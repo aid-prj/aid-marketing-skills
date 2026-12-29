@@ -30,7 +30,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-VERSION = "2.0.3"
+VERSION = "2.1.0"
 JST = dt.timezone(dt.timedelta(hours=9))
 HEX64_RE = re.compile(r"^[0-9a-fA-F]{64}$")
 
@@ -298,6 +298,8 @@ FIELD_LABEL = {
     "drafts": "draft files",
     "owner_questions": "questions planned for the owner",
     "output_type": "registered output-type template and exemplar",
+    "objective_cascade": "objective cascade and parent links",
+    "fix_record": "fix record objective and missed stage",
 }
 
 FIELD_TO_SKILL = {
@@ -313,6 +315,8 @@ FIELD_TO_SKILL = {
     "one_off_visual_receipt": "dispatch-quality-gate",
     "score_ledger": "output-score-ledger",
     "drafts": "dispatch-quality-gate",
+    "objective_cascade": "dispatch-quality-gate / stac-objective-setting",
+    "fix_record": "root-cause-before-action / feedback-to-system-loop",
     "owner_questions": "delegation-contract-enforcer",
     "output_type": "output-type-onboarding",
     "deliverable": "front-door-triage",
@@ -817,6 +821,262 @@ def load_helper(name):
             spec.loader.exec_module(mod)
             return mod
     raise FileNotFoundError("Required gate helper %s.py is not installed." % name)
+
+
+OBJECTIVE_STAGES = (
+    "strategy",
+    "canonical_quadrant",
+    "brand_holotype",
+    "perception_flow",
+    "brief",
+    "output",
+)
+OBJECTIVE_STAGE_INDEX = {name: idx for idx, name in enumerate(OBJECTIVE_STAGES)}
+
+REFUSAL_CODES = (
+    "OBJ_CASCADE_MISSING_OBJECTIVE",
+    "OBJ_CASCADE_RULES_WITHOUT_OBJECTIVE",
+    "OBJ_CASCADE_MISSING_TEST",
+    "OBJ_CASCADE_BROKEN_PARENT",
+    "OBJ_CASCADE_STALE_PARENT",
+    "OBJ_CASCADE_FIX_MISSING_MISSED_OBJECTIVE",
+    "OBJ_CASCADE_UNLABELLED_BACKSTOP",
+)
+
+
+def _has_text(val):
+    return isinstance(val, str) and bool(val.strip())
+
+
+def _extract_observable_test(block):
+    if not isinstance(block, dict):
+        return ""
+    if _has_text(block.get("observable_test")):
+        return block["observable_test"].strip()
+    stac = block.get("stac_objective")
+    if isinstance(stac, dict) and _has_text(stac.get("testable")):
+        return stac["testable"].strip()
+    return ""
+
+
+def _validate_stac_block(block, resolve_fn, root):
+    stac = block.get("stac_objective")
+    if isinstance(stac, str):
+        return bool(stac.strip())
+    if isinstance(stac, dict):
+        if stac.get("path"):
+            p = resolve_fn(stac.get("path"), root)
+            if not p or not os.path.isfile(p):
+                return False
+            with open(p, encoding="utf-8", errors="replace") as fh:
+                return bool(re.search(r"\bSTAC\b", fh.read()))
+        return all(_has_text(stac.get(k)) for k in ("specific", "testable", "achievable", "consistent"))
+    return False
+
+
+def _check_backstop_rules(rep, field, container):
+    if not isinstance(container, dict):
+        return
+    for bad_key in ("rules", "bans", "mechanical_rules"):
+        if container.get(bad_key):
+            rep.fail(
+                field,
+                "[OBJ_CASCADE_UNLABELLED_BACKSTOP] Mechanical rules or bans under '%s' must be moved to 'backstop_rules' and explicitly labelled as backstops subordinate to the objective."
+                % bad_key,
+            )
+    backstops = container.get("backstop_rules")
+    if backstops is not None:
+        if not isinstance(backstops, list):
+            rep.fail(field, "[OBJ_CASCADE_UNLABELLED_BACKSTOP] backstop_rules must be a list of labelled backstop entries.")
+            return
+        for idx, item in enumerate(backstops, 1):
+            if not isinstance(item, dict) or str(item.get("label", "")).strip().lower() != "backstop" or not _has_text(item.get("rule")):
+                rep.fail(
+                    field,
+                    "[OBJ_CASCADE_UNLABELLED_BACKSTOP] backstop_rules item %d must be a mapping with label: backstop and a rule description." % idx,
+                )
+
+
+def check_objective_cascade(rep, m, dtype, root, stage, resolve_fn):
+    """Enforce objective cascade links and lead-with-objective rules (manifest v2.1+ or explicit blocks)."""
+    mver = str(m.get("manifest_version") or "1.0").strip()
+    is_v21 = False
+    if "." in mver:
+        parts = mver.split(".")
+        try:
+            is_v21 = (int(parts[0]), int(parts[1])) >= (2, 1)
+        except ValueError:
+            is_v21 = False
+
+    oc = m.get("objective_cascade")
+    fx = m.get("fix_record")
+    active = is_v21 or (oc is not None) or (fx is not None)
+    if not active:
+        return
+
+    is_fix = fx is not None or (is_v21 and dtype == "skill_change" and str((m.get("deliverable") or {}).get("work_kind", "")).strip().lower() == "fix")
+    if is_fix:
+        if not isinstance(fx, dict):
+            rep.fail("fix_record", "[OBJ_CASCADE_FIX_MISSING_MISSED_OBJECTIVE] Fix work requires a fix_record block naming the missed objective, missed stage, objective served, and observable test.")
+        else:
+            has_rules_only = bool(fx.get("leads_with_rules")) or bool(fx.get("rules")) or bool(fx.get("bans"))
+            has_obj = bool(fx.get("serves_objective_ref")) or bool(fx.get("parent_objective_ref")) or _has_text(fx.get("objective_id")) or _validate_stac_block(fx, resolve_fn, root)
+            if has_rules_only and not has_obj:
+                rep.fail("fix_record", "[OBJ_CASCADE_RULES_WITHOUT_OBJECTIVE] Fix record leads with rules or bans without declaring an objective.")
+            elif not has_obj:
+                rep.fail("fix_record", "[OBJ_CASCADE_MISSING_OBJECTIVE] Fix record does not declare the objective it serves.")
+            if not _extract_observable_test(fx):
+                rep.fail("fix_record", "[OBJ_CASCADE_MISSING_TEST] Fix record has no observable_test showing how the objective is verified.")
+            missed_obj = fx.get("missed_objective_id") or fx.get("missed_objective")
+            missed_stage = str(fx.get("missed_stage") or "").strip().lower()
+            if not _has_text(missed_obj):
+                rep.fail("fix_record", "[OBJ_CASCADE_FIX_MISSING_MISSED_OBJECTIVE] Fix record must name missed_objective_id (or missed_objective) for the failed output.")
+            if missed_stage not in OBJECTIVE_STAGE_INDEX:
+                rep.fail(
+                    "fix_record",
+                    "[OBJ_CASCADE_FIX_MISSING_MISSED_OBJECTIVE] Fix record must name a valid missed_stage (%s); got %r."
+                    % (", ".join(OBJECTIVE_STAGES), fx.get("missed_stage")),
+                )
+            if has_obj:
+                _check_backstop_rules(rep, "fix_record", fx)
+
+    if oc is None:
+        if is_v21 and (dtype == "brief" or (dtype in TYPES and TYPES[dtype]["creative"])):
+            rep.fail("objective_cascade", "[OBJ_CASCADE_MISSING_OBJECTIVE] Manifest v2.1+ requires an objective_cascade block linking this %s to its upstream objective." % dtype)
+        return
+
+    if not isinstance(oc, dict):
+        rep.fail("objective_cascade", "[OBJ_CASCADE_MISSING_OBJECTIVE] objective_cascade must be a mapping.")
+        return
+
+    chain_raw = oc.get("chain")
+    has_rules_only = bool(oc.get("leads_with_rules")) or bool(oc.get("rules")) or bool(oc.get("bans"))
+    if has_rules_only and not chain_raw and not _has_text(oc.get("objective_id")):
+        rep.fail("objective_cascade", "[OBJ_CASCADE_RULES_WITHOUT_OBJECTIVE] Brief or deliverable leads with rules or bans and has no declared objective.")
+        return
+    if not chain_raw:
+        if dtype == "brief" or (dtype in TYPES and TYPES[dtype]["creative"]):
+            rep.fail("objective_cascade", "[OBJ_CASCADE_MISSING_OBJECTIVE] objective_cascade.chain is missing or empty; every stage must declare an objective block.")
+        return
+
+    stages = {}
+    if isinstance(chain_raw, dict):
+        for k, v in chain_raw.items():
+            if isinstance(v, dict):
+                st = str(v.get("stage") or k).strip().lower()
+                stages[st] = v
+    elif isinstance(chain_raw, list):
+        for item in chain_raw:
+            if isinstance(item, dict) and _has_text(item.get("stage")):
+                stages[item["stage"].strip().lower()] = item
+    else:
+        rep.fail("objective_cascade", "[OBJ_CASCADE_MISSING_OBJECTIVE] objective_cascade.chain must be a mapping or list of stage objective blocks.")
+        return
+
+    _check_backstop_rules(rep, "objective_cascade", oc)
+
+    if dtype == "brief" and "brief" not in stages:
+        rep.fail("objective_cascade", "[OBJ_CASCADE_MISSING_OBJECTIVE] Brief manifest has no 'brief' objective block in objective_cascade.chain.")
+    if dtype in TYPES and TYPES[dtype]["creative"] and "output" not in stages:
+        rep.fail("objective_cascade", "[OBJ_CASCADE_MISSING_OBJECTIVE] Creative output manifest has no 'output' objective block in objective_cascade.chain.")
+
+    stage_meta = {}
+    for st_name, blk in stages.items():
+        if st_name not in OBJECTIVE_STAGE_INDEX:
+            rep.fail("objective_cascade", "[OBJ_CASCADE_BROKEN_PARENT] Unknown chain stage %r in objective_cascade.chain." % st_name)
+            continue
+        blk_rules_only = bool(blk.get("leads_with_rules")) or bool(blk.get("rules")) or bool(blk.get("bans"))
+        has_stac = _validate_stac_block(blk, resolve_fn, root)
+        if blk_rules_only and not has_stac:
+            rep.fail("objective_cascade", "[OBJ_CASCADE_RULES_WITHOUT_OBJECTIVE] Stage '%s' leads with rules or bans and has no STAC objective." % st_name)
+        elif not _has_text(blk.get("objective_id")) or not has_stac:
+            rep.fail("objective_cascade", "[OBJ_CASCADE_MISSING_OBJECTIVE] Stage '%s' must declare both objective_id and a valid stac_objective." % st_name)
+        if not _extract_observable_test(blk):
+            rep.fail("objective_cascade", "[OBJ_CASCADE_MISSING_TEST] Stage '%s' must declare an observable_test (or stac_objective.testable)." % st_name)
+        if has_stac:
+            _check_backstop_rules(rep, "objective_cascade", blk)
+
+        actual_lock = str(blk.get("lock_status") or "").strip().lower()
+        actual_sha = str(blk.get("sha256") or "").strip().lower()
+        if blk.get("path"):
+            p = resolve_fn(blk.get("path"), root)
+            if not p or not os.path.isfile(p):
+                actual_lock = "missing"
+            else:
+                with open(p, encoding="utf-8", errors="replace") as fh:
+                    file_lock, _ = lock_status_from_text(fh.read())
+                actual_lock = file_lock
+                actual_sha = sha256_file(p).lower()
+        stage_meta[st_name] = {
+            "objective_id": str(blk.get("objective_id") or "").strip(),
+            "version": str(blk.get("version") or "").strip(),
+            "sha256": actual_sha,
+            "lock_status": actual_lock,
+            "locked_at": parse_ts(blk.get("locked_at") or blk.get("created_at")),
+            "raw_locked_at": blk.get("locked_at") or blk.get("created_at"),
+        }
+
+    for st_name in OBJECTIVE_STAGES:
+        if st_name not in stages or st_name == "strategy":
+            continue
+        blk = stages[st_name]
+        idx = OBJECTIVE_STAGE_INDEX[st_name]
+        expected_parent_stage = OBJECTIVE_STAGES[idx - 1]
+        pref = blk.get("parent_objective_ref")
+        serves = blk.get("serves_parent")
+        if not _has_text(serves):
+            rep.fail("objective_cascade", "[OBJ_CASCADE_BROKEN_PARENT] Stage '%s' is missing serves_parent explaining how it serves its parent objective." % st_name)
+        if not isinstance(pref, dict) or not _has_text(pref.get("objective_id")):
+            rep.fail("objective_cascade", "[OBJ_CASCADE_BROKEN_PARENT] Stage '%s' is missing parent_objective_ref.objective_id." % st_name)
+            continue
+        if not _has_text(pref.get("version")) and not _has_text(pref.get("sha256")):
+            rep.fail("objective_cascade", "[OBJ_CASCADE_BROKEN_PARENT] Stage '%s' parent_objective_ref must include a parent version or sha256." % st_name)
+
+        parent_meta = stage_meta.get(expected_parent_stage)
+        if not parent_meta:
+            rep.fail(
+                "objective_cascade",
+                "[OBJ_CASCADE_BROKEN_PARENT] Stage '%s' requires locked upstream stage '%s' in objective_cascade.chain."
+                % (st_name, expected_parent_stage),
+            )
+            continue
+        if parent_meta["lock_status"] != "locked":
+            rep.fail(
+                "objective_cascade",
+                "[OBJ_CASCADE_BROKEN_PARENT] Stage '%s' links to upstream stage '%s', which is not locked (status: %r)."
+                % (st_name, expected_parent_stage, parent_meta["lock_status"]),
+            )
+            continue
+        if pref["objective_id"].strip() != parent_meta["objective_id"]:
+            rep.fail(
+                "objective_cascade",
+                "[OBJ_CASCADE_BROKEN_PARENT] Stage '%s' parent_objective_ref.objective_id (%r) does not match '%s' objective_id (%r)."
+                % (st_name, pref["objective_id"], expected_parent_stage, parent_meta["objective_id"]),
+            )
+            continue
+
+        if _has_text(pref.get("version")) and parent_meta["version"]:
+            if norm_version(pref["version"]) != norm_version(parent_meta["version"]):
+                rep.fail(
+                    "objective_cascade",
+                    "[OBJ_CASCADE_STALE_PARENT] Stage '%s' references '%s' version %s, but current locked parent is version %s. Run reuse-freshness-gate and cascade updates top-down."
+                    % (st_name, expected_parent_stage, pref["version"], parent_meta["version"]),
+                )
+        if _has_text(pref.get("sha256")) and parent_meta["sha256"]:
+            if pref["sha256"].strip().lower() != parent_meta["sha256"].lower():
+                rep.fail(
+                    "objective_cascade",
+                    "[OBJ_CASCADE_STALE_PARENT] Stage '%s' references '%s' sha256 %s, but current locked parent sha256 is %s. Run reuse-freshness-gate and cascade updates top-down."
+                    % (st_name, expected_parent_stage, pref["sha256"][:12], parent_meta["sha256"][:12]),
+                )
+        child_meta = stage_meta.get(st_name) or {}
+        if parent_meta["locked_at"] and child_meta.get("locked_at"):
+            if strictly_before(child_meta["locked_at"], parent_meta["locked_at"]):
+                rep.fail(
+                    "objective_cascade",
+                    "[OBJ_CASCADE_STALE_PARENT] Stage '%s' was locked at %s, before its parent '%s' was locked at %s. Re-lock downstream stages after upstream changes."
+                    % (st_name, child_meta["raw_locked_at"], expected_parent_stage, parent_meta["raw_locked_at"]),
+                )
 
 
 def check_owner_questions(rep, m, root, packets=()):
@@ -1792,6 +2052,9 @@ class Gate:
         packets = getattr(self.o, "packet", None) or []
         rep.owner_questions = check_owner_questions(rep, m, root, packets)
         self._check_output_type(rep, m, dtype, root, stage)
+        if getattr(self.o, "require_objective_cascade", False) and m.get("objective_cascade") is None and m.get("fix_record") is None:
+            rep.fail("objective_cascade", "[OBJ_CASCADE_MISSING_OBJECTIVE] --require-objective-cascade is set, but manifest has no objective_cascade or fix_record block.")
+        check_objective_cascade(rep, m, dtype, root, stage, self.resolve)
 
         log_path = getattr(self.o, "failure_log", None) or os.environ.get("DISPATCH_GATE_FAILURE_LOG")
         if log_path and rep.missing:
@@ -1831,6 +2094,7 @@ def main(argv=None):
     ap.add_argument("--private-repo", default="project-overlay-skills")
     ap.add_argument("--public-raw", default="https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main")
     ap.add_argument("--require-sha256", action="store_true")
+    ap.add_argument("--require-objective-cascade", action="store_true")
     ap.add_argument("--require-visual-design", action="store_true")
     ap.add_argument("--visual-gate-script", help="Optional external visual design gate script")
     ap.add_argument("--failure-log", help="Append failed check rows to this JSONL file")

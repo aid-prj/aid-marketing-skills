@@ -95,3 +95,33 @@ output_type:
 # frozen_main_sha:
 #   aid-marketing-skills: "<full public commit SHA>"
 #   aid-prj/aid-skills: "<full private commit SHA>"  # required when frozen work uses private skills
+
+# Optional on v2.0, required on manifest_version: "2.1" (schema: references/objective-cascade.md)
+# objective_cascade:
+#   chain:
+#     strategy:
+#       objective_id: OBJ-STRAT-001
+#       stage: strategy
+#       lock_status: locked
+#       version: "1.0.0"
+#       locked_at: "2026-12-29 09:00 JST"
+#       stac_objective: {specific: "...", testable: "...", achievable: "...", consistent: "..."}
+#       observable_test: "..."
+#     brief:
+#       objective_id: OBJ-BRIEF-001
+#       stage: brief
+#       lock_status: locked
+#       version: "1.0.0"
+#       locked_at: "2026-12-29 09:40 JST"
+#       parent_objective_ref: {objective_id: OBJ-PFM-001, version: "1.0.0"}
+#       serves_parent: "Translates the Perception Flow Model into a concrete work brief."
+#       stac_objective: {specific: "...", testable: "...", achievable: "...", consistent: "..."}
+#       observable_test: "..."
+#   backstop_rules:
+#     - {label: backstop, rule: "Hard platform or compliance constraint subordinate to the objective."}
+#
+# fix_record:
+#   serves_objective_ref: {objective_id: OBJ-PFM-001, version: "1.0.0"}
+#   observable_test: "Regression test fails on old code and passes on new code."
+#   missed_objective_id: OBJ-PFM-001
+#   missed_stage: perception_flow

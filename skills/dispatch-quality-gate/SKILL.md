@@ -1,6 +1,6 @@
 ---
 name: dispatch-quality-gate
-version: "2.0.3"
+version: "2.1.0"
 description: "Layer 0 unified mechanical gate checking aid-run-manifest.yaml before delegation (--stage dispatch) and before showing or publishing (--stage show). Unifies one-off visual receipts and visual design checks, generates briefs with embedded SKILL.md texts and PASS receipt (aid_brief_build.py), and writes session re-anchors (aid_reanchor.py)."
 ---
 
@@ -8,7 +8,7 @@ description: "Layer 0 unified mechanical gate checking aid-run-manifest.yaml bef
 
 ## Header
 
-- Skill slug: dispatch-quality-gate | Skill version: v2.0.3 (2026-12-29) | Layer: Layer 0 universal meta-process (brand-agnostic, domain-agnostic, tool-agnostic and model-agnostic)
+- Skill slug: dispatch-quality-gate | Skill version: v2.1.0 (2026-12-29) | Layer: Layer 0 universal meta-process (brand-agnostic, domain-agnostic, tool-agnostic and model-agnostic)
 - Scope: every delegation brief before it is sent, and every deliverable (including one-off visuals) before it is shown to its owner or published.
 - Companion skills: `foundation-order-gate`, `stac-objective-setting`, `research-skills-before-iterating-output`, `reuse-freshness-gate`, `output-score-ledger`, `delegation-contract-enforcer`, `pre-flight-skill-discovery`, `generated-asset-acceptance-check`, `brand-visual-lock-and-series-consistency`, `carousel-and-diagram-sequence-brief`, `publishing-qa`, `output-type-onboarding`.
 
@@ -37,7 +37,8 @@ Written rules decay over long sessions. This gate moves quality enforcement out 
 ## Hard Checks (No Soft Warnings for Core Violations)
 
 1. **Foundation order**: all four lock files (`strategy`, `canonical_quadrant`, `brand_holotype`, `perception_flow`) must exist and read `LOCKED` on disk. `GO_INFERRED` is forbidden when `perception_flow` is not `LOCKED`.
-2. **STAC before draft**: `stac_objective.locked_at` and `scoring_criteria.locked_at` must be strictly earlier than every draft's `created_at` (or file mtime). A lock time later than or equal to a draft is a hard **FAIL**.
+2. **Objective cascade and lead-with-objective (v2.1.0)**: every chain stage (`Strategy`, `Canonical Quadrant`, `Brand Holotype Model`, `Perception Flow Model`, `brief`, `output`) declares a STAC objective block with `objective_id`, `parent_objective_ref`, and `serves_parent`; briefs and fix records open with the objective they serve, the observable test, and (for fixes) the missed objective and stage, with mechanical rules permitted only as labelled backstops. Full schema and refusal codes: [references/objective-cascade.md](references/objective-cascade.md).
+3. **STAC before draft**: `stac_objective.locked_at` and `scoring_criteria.locked_at` must be strictly earlier than every draft's `created_at` (or file mtime). A lock time later than or equal to a draft is a hard **FAIL**.
 3. **Research before show**: a missing research record is a hard **FAIL** (holds the output).
 4. **Skill version and SHA-256**: every listed skill must match main's version and (in manifest v2.0 or with `--require-sha256`) its `SKILL.md` SHA-256 digest. A manifest with `frozen_main_sha` must match each skill's full hash at that saved commit; a mismatch fails. If live main later changes only the file and keeps the same version, the gate warns and lists the change. A newer live version fails, because the work must be re-run under the new version. Without a saved commit, the gate compares directly with live main. The gate locates the private skill library automatically. Private skills that cannot be verified fail at show, and frozen private pins must be Git commit IDs. See `references/HOWTO.md`.
 5. **Non-maker reviewer + review file**: at `show`, the reviewer must differ from the maker, record `PASS`, and attach a non-empty `reviewer.review_file` on disk.

@@ -1,4 +1,4 @@
-# Run manifest format (dispatch-quality-gate v1.0.0)
+# Run manifest format (dispatch-quality-gate v2.1.0)
 
 One file named `aid-run-manifest.yaml` per delegation brief and per deliverable, saved beside the brief or output.
 
@@ -92,3 +92,12 @@ The script reads the `Status:` line in the first 40 lines of each lock file. `PA
 Record planned questions to the owner under `owner_questions`. Each item is a question string or a mapping with `question`, optional `options`, and optional `category`. The gate classifies the question itself. Allowed categories are `strategy`, `money`, `legal`, and `irreversible`; `creative` fails. Unrecognized questions also fail closed. Attach approval packets with `approval_packet` or pass `--packet`.
 
 Creative deliverables must name an `output_type` registry entry with a registered template and an approved exemplar. The exception for the first reviewed piece of a new type is described in `HOWTO.md`. `--output-registry` or `DISPATCH_GATE_OUTPUT_REGISTRY` supplies a project registry. See `skills/output-type-onboarding/SKILL.md`. Internal briefs, internal research, and skill changes are exempt unless they declare an `output_type`.
+
+
+## Objective Cascade and Fix Records (v2.1.0)
+
+Manifests at `manifest_version: "2.1"` (or any manifest carrying `objective_cascade` or `fix_record`) are checked against the objective cascade rules defined in [objective-cascade.md](objective-cascade.md):
+
+- `objective_cascade.chain`: ordered stage blocks (`strategy`, `canonical_quadrant`, `brand_holotype`, `perception_flow`, `brief`, `output`), each with `objective_id`, `stac_objective`, `observable_test`, `locked_at`, and (after `strategy`) `parent_objective_ref` (`objective_id` plus `version` or `sha256`) and `serves_parent`.
+- `fix_record`: required for fix work (`work_kind: fix` or when present), naming `serves_objective_ref` / `parent_objective_ref`, `observable_test`, `missed_objective_id`, and `missed_stage`.
+- `backstop_rules`: optional list of mechanical backstop entries (`label: backstop`, `rule`). Rules or bans without a declared objective are refused.
