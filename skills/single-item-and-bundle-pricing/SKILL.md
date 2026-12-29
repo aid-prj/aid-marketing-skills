@@ -1,6 +1,5 @@
 ---
 name: single-item-and-bundle-pricing
-version: "0.1.0"
 legacy_id: single-item-and-bundle-pricing
 description: "Design production corporate single-offer vs. bundle pricing and order/volume-threshold economics for B2B, SaaS, distributor, or B2C lines, including a thin-data pricing fallback when survey and price-history records are absent."
 ---
@@ -13,8 +12,8 @@ Status: PRODUCTION v1.0.0 (2026-12-28; upgraded from v0.1 DRAFT built 2026-12-21
 
 - FW ID: single-item-and-bundle-pricing
 - Framework name: Raising Single-Item Base Price While Holding Bundle Price Flat + Free-Shipping Threshold. Japanese working name: 単品値上げ・セット価格据え置きと送料無料ライン.
-- Author credit: AID only, in the exact credit line at F3.
-- Skill version: v0.1.0 (2026-12-28; upgraded from v0.1 DRAFT 2026-12-21).
+- Author credit: Library maintainers only, in the exact credit line at F3.
+- Skill version: v1.0.2 (2026-12-28; upgraded from v0.1 DRAFT 2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and both levers below carry that pin.
 - Last checked against sources: 2026-12-21.
 - Job of this skill: given one online seller of consumable or multi-buy products, improve unit economics without discounting by running the source's two levers (a free-shipping threshold in place of blanket free shipping, and a higher single-item price with bundle prices held flat) and produce the record of F3: the scope and fit record, one record per lever, and the conversion monitoring record the caution requires.
@@ -80,7 +79,7 @@ Field 4. Monitoring record. Per lever change: the conversion rate (or the closes
 Corporate-run mapping (corporate runs only): monitor each lever change by order conversion, average contract value (ACV), distributor reorder rate, or rebate-tier uptake, as counted from the reader's own records over a named period, or as not countable, with the same unmonitored rule.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「Single-Item and Bundle Pricing（単品・バンドル価格および発注条件設計）」v1.0.1、2026-12-28。法人向けMOV/スイートバンドル標準パス、薄データ時のフォールバック規約、およびStage 6中間役員サマリーは[AID]による標準化設計である。
+出典：ライブラリ管理者「Single-Item and Bundle Pricing（単品・バンドル価格および発注条件設計）」v1.0.1、2026-12-28。法人向けMOV/スイートバンドル標準パス、薄データ時のフォールバック規約、およびStage 6中間役員サマリーは[Local]による標準化設計である。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
@@ -97,7 +96,7 @@ Discounting, coupons, or sale pricing inside this skill (the levers work by rais
 
 ## F6 No additions rule
 
-Only the F3 output, in the F8 layers, plus the v1.0.0 Corporate In-House Marketer Production Layer (2026-12-28) appended after the Procedure, which is chartered here for corporate B2B, SaaS, distributor, and B2C offer-packaging runs inside Chain 8, together with the corporate-run mapping lines inside F3 Fields 1 to 4. Those lines map B2B contract, minimum-order, and rebate equivalents onto the existing F3 fields for corporate runs; they add no lever and no figure, and they do not change the retail record. Field 4's monitoring record operationalizes the queue's caution; it adds no lever. The computed discount percentages at Field 3 are arithmetic on the reader's own prices, labelled as computed; they add no figure. Outside the chartered layer and its F3 mapping lines, no [AID] addition is admitted in this skill.
+Only the F3 output, in the F8 layers, plus the v1.0.0 Corporate In-House Marketer Production Layer (2026-12-28) appended after the Procedure, which is chartered here for corporate B2B, SaaS, distributor, and B2C offer-packaging runs inside Chain 8, together with the corporate-run mapping lines inside F3 Fields 1 to 4. Those lines map B2B contract, minimum-order, and rebate equivalents onto the existing F3 fields for corporate runs; they add no lever and no figure, and they do not change the retail record. Field 4's monitoring record operationalizes the queue's caution; it adds no lever. The computed discount percentages at Field 3 are arithmetic on the reader's own prices, labelled as computed; they add no figure. Outside the chartered layer and its F3 mapping lines, no [Local] addition is admitted in this skill.
 
 ## F7 Deviation classes
 

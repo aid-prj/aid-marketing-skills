@@ -5,8 +5,8 @@ description: "Define a market by which products customers would swap in a given 
 ---
 
 # Substitution in Use
-Header: FW ID substitution-in-use. Framework name: Substitution in Use. Author credit: Day, Shocker and Srivastava (1979); Srivastava, Leone and Shocker (1981); Srivastava, Alpert and Shocker (1984), Journal of Marketing. Skill version: v1.0.4. Master: Master v1.0; no Drive ID, local lane). Master version: v1.0.
-Source pin: held primary basis. Srivastava, Leone and Shocker (1981), Journal of Marketing 45 (Summer), 38-48, and Srivastava, Alpert and Shocker (1984), Journal of Marketing 48 (Spring), 32-45, read in full on 2026-12-20 (verification method and routes in source-gate-record.md). Day, Shocker and Srivastava (1979), Journal of Marketing 43 (Fall), 8-19, is not held in full and enters only as quoted inside the two held papers, marked "cited in P2" or "cited in P3" wherever used. Evidence labels: [A] the held papers; [I] inference; [AID] local design choice. Absent evidence is written "not supplied", never filled in. No wording is ever presented as the 1979 paper's own beyond what the held papers quote from it, and no number from the authors' financial services application is presented as a general constant.
+Header: FW ID substitution-in-use. Framework name: Substitution in Use. Author credit: Day, Shocker and Srivastava (1979); Srivastava, Leone and Shocker (1981); Srivastava, Alpert and Shocker (1984), Journal of Marketing. Skill version: v1.0.2. Master: Master v1.0; no Drive ID, local lane). Master version: v1.0.
+Source pin: held primary basis. Srivastava, Leone and Shocker (1981), Journal of Marketing 45 (Summer), 38-48, and Srivastava, Alpert and Shocker (1984), Journal of Marketing 48 (Spring), 32-45, read in full on 2026-12-20 (verification method and routes in source-gate-record.md). Day, Shocker and Srivastava (1979), Journal of Marketing 43 (Fall), 8-19, is not held in full and enters only as quoted inside the two held papers, marked "cited in P2" or "cited in P3" wherever used. Evidence labels: [A] the held papers; [I] inference; [Local] local design choice. Absent evidence is written "not supplied", never filled in. No wording is ever presented as the 1979 paper's own beyond what the held papers quote from it, and no number from the authors' financial services application is presented as a general constant.
 
 ## Required Evidence Inputs
 
@@ -55,14 +55,14 @@ Chain layer: strategy. Basis in the built text: the skill's decision output is a
 ---
 
 ## Version note (2026-12-27)
-- v0.1.1 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.1.1 (2026-12-27): wired to the 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `substitution-in-use` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (249-framework slide library):**
 - **Framework:** Substitution in use / 使う場面で見る代わりの品
 - **Subject:** Market and rivals
 - **Core question:** What would customers use instead of ours, and when?
@@ -71,18 +71,18 @@ A run of `substitution-in-use` is **NOT complete** until the filled framework te
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
 **Self-check gate (terminal PNG verification):**
-- Confirm the `PNG` image file exists, matches the filled framework content, has readable text with no clipping or overlap, and uses the AID visual hierarchy (`#FFFFFF` background, `#111111` text, single `#C62128` accent). If not, stop and report `BLOCKED/INCOMPLETE`.
+- Confirm the `PNG` image file exists, matches the filled framework content, has readable text with no clipping or overlap, and uses the visual hierarchy (`#FFFFFF` background, `#111111` text, single `#C62128` accent). If not, stop and report `BLOCKED/INCOMPLETE`.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
