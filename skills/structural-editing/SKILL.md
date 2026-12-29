@@ -24,7 +24,7 @@ description: "Edit the structure of a draft: order, argument, what is missing an
 ## Framework Operational Gates (Mandatory Before Release)
 
 1. **Minto Pyramid SCQA & Logic Gate**: Map the draft's governing thesis and section-level supporting points before recommending cuts or moves. PASS: 1 explicit governing thesis backed by 3-5 MECE sections ordered logically (SCQA or causal chain); FAIL: missing governing thesis, duplicate sections, or non-MECE overlap -> reorder/cut required.
-2. **Williams & Bizup Cohesion/Coherence Gate**: Check every section boundary for topic continuity (old information -> new information) and consistent central subject. PASS: 100% of adjacent sections link cleanly without abrupt topic jumps; FAIL: >= 1 orphan section or broken transition -> flag exact move/bridge needed.
+2. **Williams & Bizup Cohesion/Coherence Gate**: Check every section boundary for topic continuity (old information -> new information) and consistent central subject. PASS: 100% of adjacent sections link cleanly without abrupt topic jumps; FAIL: >= 1 orphan section or broken transition -> flag exact move/bridge needed. Library operating threshold (not from Williams & Bizup): the 100% clean-transition rule is a library completeness check, not a figure stated by Williams & Bizup.
 3. **Zinsser Pruning & Evidence-Backed Claim Gate**: Audit every section and claim for relevance to the thesis and evidentiary support. PASS: 0 off-thesis digressions retained and 0 unsupported quantitative claims softened into vague prose (every unsupported claim cut or flagged with exact evidence needed); FAIL: off-thesis fluff retained or unsupported claim softened instead of cut/flagged.
 
 ## F1 Header block
