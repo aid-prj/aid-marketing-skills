@@ -156,6 +156,9 @@ Field 8. Boss-ready line and next action: one sentence the reader can take to a 
 Credit line, written exactly as the last line of the framework output:
 出典：front-door-triage「フロントドア（痛みの言葉から始める振り分けとチェーン選定）」は共有スキルライブラリの独自メソッドです。
 === OUTPUT SPECIFICATION ENDS ===
+Organisation type is not limited to the two named here. Record what the organisation actually is, then choose the intake by how it works: `corporate-marketing-intake` where decisions pass through several people and records exist, `little-data-intake` where one or two people decide and records are few.
+Where a chain or one of its skills is written for one market, language or buyer type and the case is another, keep the order and the job of each stage and use the library skill that does that job for this case; if there is none, do the stage's job directly and record it.
+In the RouteRecord, `matched_row` also takes `9A` and `13A`. For `13A`, write `NONE` in `chain_id` and name the one-off and visual deliverable route in `entry_handoff`.
 
 ## F4 Mandatory self-check (run at the end of every output, recorded with the build, never shown in the output)
 - FD1. Is the pain stated in the reader's own words, with no framework vocabulary required from the reader and none put into the reader's mouth?

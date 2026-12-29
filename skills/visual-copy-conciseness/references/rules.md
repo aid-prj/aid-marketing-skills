@@ -127,6 +127,8 @@ Full verbatim grounding: <structured text>
 
 END OUTPUT SPEC
 
+**Applying Principles 5 and 6 to other surfaces:** the 390px check and the 4:5 ratio apply when a phone feed is where the target reader meets the visual. For any other surface, take the shape, size and viewing distance from that surface, run the same readability check there, and record the ratio with its reason in the Asset type and aspect ratio line.
+
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 QC gate table:
 

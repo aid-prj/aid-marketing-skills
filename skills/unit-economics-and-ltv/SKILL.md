@@ -20,6 +20,16 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## Objective and Test (STAC)
 
 - **Specific:** Calculate customer acquisition cost (CAC), churn, lifetime value (LTV), LTV:CAC ratio, and CAC payback months for subscriptions or repeat businesses and evaluate whether growth pays under David Skok's guidelines and the F3 contract.
@@ -36,6 +46,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 ## Framework Operational Gates (Mandatory Before Release)
 
 1. **Skok SaaS Metrics 2.0 Viability Gate**: Compute gross-margin LTV (`ARPA * Gross_Margin_pct / Monthly_Churn_pct`), LTV:CAC ratio, and CAC Payback months (`CAC / (ARPA * Gross_Margin_pct)`). PASS: LTV:CAC >= 3.0x AND CAC Payback <= 12 months (or explicit `DO NOT SCALE YET` warning naming the exact shortfall); FAIL: computing LTV on top-line revenue (ignoring gross margin) or approving paid scale when LTV:CAC < 3.0x or payback > 12 months.
+   Where this gate and Field 5 differ, Field 5 holds: compute both ratios, read the 3x guideline with its own conditions, and report 3x and 12 months as guidelines. A miss is a reading to explain against this business's own cash limit and buying cycle, not an automatic fail.
 2. **Gupta & Lehmann / Fader Retention-Sensitivity & Heterogeneity Gate**: Stress-test LTV at +1pp monthly churn (retention sensitivity) and verify segment scope. PASS: shows retention-sensitivity LTV impact AND flags any blended cohort where segment ARPA/churn differs by >= 2x; FAIL: single-point naive LTV without margin/churn sensitivity or unflagged multi-segment blending. Library operating threshold (not from Gupta & Lehmann / Fader): the +1pp churn stress and >= 2x segment cutoff are library sensitivity settings, not figures stated by Gupta & Lehmann or Fader.
 
 ## Required Evidence Inputs
@@ -61,6 +72,7 @@ Field 5. The two guideline readings: (a) LTV to CAC ratio, computed as revenue L
 Field 6. Result and decision: the two readings from Field 5, one decision (increase acquisition spending, hold spending and fix a named input, or stop a named acquisition source), the single input the decision turns on (CAC, churn, ARPA, or gross margin), the next evidence step (the measurement that would change a reading, for example churn by signup cohort, or CAC computed per lead source or per segment, which are Skok's own named uses), and one sentence on what the result does not show: it does not show company profit, because fixed costs outside the unit are not in these fields, and it does not show which single cause moved a number unless the run was segmented for that cause.
 Credit line, written exactly as the last line of every output: 出典：David Skok, "SaaS Metrics 2.0 - A Guide to Measuring and Improving what Matters" and "SaaS Metrics 2.0 - Detailed Definitions", forEntrepreneurs (primary: unit economics, CAC, customer lifetime, LTV, the LTV to CAC guideline, and the months to recover CAC guideline).
 END OUTPUT SPEC
+When customers buy again without a contract, there is no cancellation to count. Set the time without a purchase after which a customer counts as gone from this business's own repurchase intervals, state it in Field 3, and compute the churn rate from that. When most customers buy only once, say that the lifetime formula does not fit and read the margin of the first purchase against CAC.
 
 ## Procedure
 Master section 7 order: fix unit, segment, period; compute CAC fully loaded; name churn and compute lifetime or hold; both LTV forms; both readings with conditions and context; decision, input, next evidence step, limits sentence.

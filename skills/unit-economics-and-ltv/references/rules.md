@@ -3,6 +3,7 @@
 
 ## F1 Header block
 FW ID: unit-economics-and-ltv | Framework: Unit Economics and LTV | Author credit: David Skok, in the exact credit line at F3 | Skill version: v0.1.9 | Master: unit-economics-and-ltv Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+Version note: the current version is the one in the front matter of `SKILL.md`. The number in this header belongs to an earlier build.
 Scope statement: this skill produces only the Master's six-field unit economics measurement at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as measurement and checking steps.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)

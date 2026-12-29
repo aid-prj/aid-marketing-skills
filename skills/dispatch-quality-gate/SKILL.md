@@ -6,6 +6,16 @@ description: "Layer 0 unified mechanical gate checking aid-run-manifest.yaml bef
 
 # Dispatch Quality Gate
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## Header
 
 - Skill slug: dispatch-quality-gate | Skill version: v2.5.9 (2026-12-29) | Layer: Layer 0 universal meta-process (brand-agnostic, domain-agnostic, tool-agnostic and model-agnostic)
@@ -33,6 +43,9 @@ Written rules decay over long sessions. This gate moves quality enforcement out 
 | Creative (`article`, `social_post`, `profile_text`, `visual`, `profile_visual`, `carousel`) | `research-skills-before-iterating-output` |
 | Visuals (`visual`, `profile_visual`, `visual_identity`, `carousel`) | `generated-asset-acceptance-check`, `brand-visual-lock-and-series-consistency` (plus `visual-identity-option-generation` for `visual_identity`) |
 | Carousels (`carousel`) | `carousel-and-diagram-sequence-brief` |
+
+
+An output in another form (printed, physical, spoken, filmed, live or built into a product) runs under the listed type whose checks fit what the audience meets, with its real form named in `output_type.name`. Record how it was checked in the place and form where the audience meets it. If the script cannot take that evidence, report the check as open; do not mark it passed.
 
 ## Hard Checks (No Soft Warnings for Core Violations)
 

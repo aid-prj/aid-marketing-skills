@@ -7,6 +7,16 @@ description: "Fact-check native Japanese articles, social posts, and marketing m
 
 # Fact-Checking and Citations (Native Japanese)
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## Inputs / Outputs / Failure behaviour
 
 **Inputs**
@@ -67,6 +77,7 @@ Field 6. Final Cuts/Restorations Log and Release Decision:
 
 Credit line, written exactly as the last line of the Field 1 to Field 6 output: 出典：ライブラリ管理者「fact-checking-ja Fact-Checking and Citations (Native Japanese)」v1.0.1、2026-12-28。ライブラリ内製であり、外部の著者の理論ではない。
 END OUTPUT SPEC
+[Local] Before Field 5 may state that no flag was triggered, identify what is being sold, who may sell it and who it is aimed at, look up on official pages which laws, ministry guidelines and industry codes govern advertising for that offer, and screen the draft against those as well. List the rules checked with the date read. The categories in Field 5 are the common ones, not the full set.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - FC1. Does Field 1 inventory the draft and separate held primary sources from unheld sources?

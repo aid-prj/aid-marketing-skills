@@ -19,6 +19,16 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## Objective and Test (STAC)
 
 - **Specific:** Plan and check organic Japanese Threads posts and weekly slot plans (carousels, link-free multi-part threads, replies, single native Topic Tag, and format triage rejecting verbatim cross-posts and bare link drops) strictly as drafts.
@@ -36,8 +46,11 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 ## Framework Operational Gates (Mandatory Before Release)
 
 1. **Sharp & Romaniuk CEP Topic-Tag Gate**: Map every planned Threads post and its single native Topic Tag to a real corporate-marketer Category Entry Point. PASS: 100% of posts anchor to a named buyer CEP with exactly 1 specific Topic Tag (0 generic multi-hashtag spam); FAIL: any post uses >= 2 hashtags or generic brand chatter with 0 CEP link. Library operating threshold (not from Sharp & Romaniuk): the 100% CEP coverage and exactly-1 Topic Tag rules are library posting rules, not figures stated by Sharp or Romaniuk.
+   The buyer in this gate is the brand's own Target Audience Cohort (input 2), whoever that is. Find its category entry points from that audience's real buying and using situations; read "corporate-marketer" as one brand's case.
 2. **Cialdini Conversational Reciprocity Gate**: Check the weekly slot plan for genuine manual outbound reply allocation and link-free conversational framing. PASS: >= 10 minutes/day (or stated brand reply window) of manual outbound replies scheduled and 0 bare link drops in main posts; FAIL: broadcast-only plan (0 reply time) or >= 1 bare link drop. Library operating threshold (not from Cialdini): the >= 10 minutes/day reply window is a library operating rule, not a figure stated by Cialdini.
+   The reply time is the one in the brand's Cadence Slots (input 3); the 10 minutes apply only when the brand has set none.
 3. **Heath & Heath SUCCESs Receipt-Concreteness Gate**: Verify every multi-part thread or carousel carries 1 concrete receipt from the Evidence Store. PASS: >= 1 dated, specific receipt/number from the supplied Evidence Store per post and 0 verbatim cross-posts from X/Note; FAIL: abstract tips with 0 Evidence Store receipt or verbatim cross-post detected. Library operating threshold (not from Heath & Heath): the >= 1 receipt rule is a library evidence rule, not a count stated by Heath & Heath.
+   Ask for a receipt where the post makes a claim. A post whose job is to be enjoyed, to show the product or to ask a question passes when what it shows is real and it claims nothing without a record.
 
 ## Required Evidence Inputs
 Before any draft output, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-research-readiness-gate`):

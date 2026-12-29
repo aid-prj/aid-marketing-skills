@@ -21,6 +21,16 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 Version note (2026-12-20): v0.10 to v0.11. First fidelity-pass rebuild under the queue brief (brief Doc 1hJBZau9PsSiRex0fL_g1bIF5aWg-kCNAi3XwAxu_5y8). The v0.10 file described itself as "a newly paraphrased case-free implementation"; this version replaces the paraphrase with the Master's own rules: the MANDATORY OUTPUT RULES below carry the Master's output specification word for word (F3), the runtime procedure compiles the Master's Part 13 candidate rules (R01–R08) against Parts 0–12 with the Master's own later amendments applied (v0.8 F1/F2, v0.8.1 A1–A3), and every conflict found in that compilation is flagged in the Conflicts register at the end of this file instead of being resolved silently. Nothing from v0.10 is carried where it conflicts with the Master; the plain-explanation rule and check from v0.10 are retained unchanged because they restate the Master's plain-explanation section. This is a candidate build for fidelity judging, not an installed skill, complete Master acceptance or demonstrated improvement; the Master's own acceptance gates (independent extraction, keys, matched runs) remain pending on the Master's record.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## When to use, and routing
 
 Use this audit when assessing an existing launch, positioning or investment bet before commitment: given an original proposal and evidence about roles, actual alternatives, switch reasons, access and economics, choose proceed, bounded test, reframe or do not proceed as proposed, instead of accepting a pitch on assertion. Include "blue ocean"/competitive-story challenges and role/access viability.

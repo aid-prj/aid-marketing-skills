@@ -19,6 +19,16 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 Skill slug: japanese-x-channel | Framework: Japanese X channel skill (catalogue entry 601, proposal P7) | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.7 (2026-12-28) | Master: Japanese X Channel Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field Japanese X cut at F3, from a finished Japanese note draft taken as given, in the library voice. Where its rules restate the x-single-posts-je or x-threads-je discipline, the Master credits the channel plan basis on its face; this skill contains none of the siblings' English-publication or cross-language material. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as cutting and checking steps.
@@ -36,6 +46,7 @@ Field 5. Fidelity verdict and exclusions surfaced: the verdict that no claim, nu
 Field 6. Handover note: the posts are drafts only; nothing is posted or scheduled by this skill, and publication stays held. For a no-cut return, this field names what would have to change in the article for a cut to become possible, as an observation about the article, not as an instruction to rewrite it.
 Credit line, written exactly as the last line of every output: 出典：ライブラリ管理者
 END OUTPUT SPEC
+If a post fits none of the four cutting forms in Field 3, name its form by what it does for the reader. Every honesty, one-idea and counting rule still applies. Where this file names a sibling skill the library does not hold, use the rules written here.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - SC1. Does each post carry one idea only, statable in one sentence in Field 3?
@@ -110,6 +121,7 @@ Before cutting any Japanese X post or thread, verify the following inputs are su
 If any required input is missing or stale, stop and return **`HOLD: Research Required`** naming the exact missing input and verification check needed before drafting posts.
 
 ## Must-Follow X Craft, Self-Contained Teaser, and Directional Ranking Rules (v0.1.6, 2026-12-28)
+The audience, hook frames, scenes, closing question and link placement in this section, and the audience scope in Required Evidence Inputs, are settings for one account. For any other account, take the audience and scenes from the article's own reader and the link rule from that brand's channel policy; build the first line from the strongest claim in Field 1, in whatever frame carries it honestly.
 1. **Hook and Tightness Craft Rules:**
    - **Zero throat-clearing on line 1:** open directly with a concrete corporate marketing craft tension, diagnostic leak, or verified finding; ban greetings, preambles, and topic announcements.
    - **Permitted high-signal hook frames:** (a) loss-framed diagnostic hooks showing where corporate B2B/B2C marketing value quietly leaks without fear-mongering, (b) measured-reality reveals using strictly verified numbers and bounded conditions (zero unverified duration or percentage claims), (c) strictly model-agnostic and tool-agnostic AI mistake-to-fix hooks showing a naive failure mode and its structural fix, and (d) Category Entry Point (CEP) workplace-moment hooks anchored in real corporate scenes (budget review, landing-page drop-off, positioning review, Brand Holotype Model alignment).

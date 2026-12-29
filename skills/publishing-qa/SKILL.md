@@ -7,6 +7,16 @@ description: "Check one piece just before publishing: right version, images, lin
 
 # Publishing QA and Operations
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## Inputs / Outputs / Failure behaviour
 
 **Inputs**
@@ -29,6 +39,7 @@ Field 6. SEO fields: the search fields the platform requires as supplied (title 
 Field 7. QA decision and handoff: exactly one decision. READY means every applicable field above passed and every not applicable field carries its reason; a READY piece is handed to the scheduling step only, where it is scheduled and the scheduled batch is shown to the owner in chat under the publishing approval mechanic (his silence is approval and the posts fire at their scheduled times; a reply from him stops or changes them), and this skill itself publishes, posts, and schedules nothing. STOP means at least one check failed; a STOP piece goes no further, and this field names each failed check, the fix each failure needs, the owner of each fix, and the next check (a fresh run of this skill on the corrected piece). A failed check never waves a piece through, and no field may be marked passed on a promise that a fix will happen later.
 Credit line, written exactly as the last line of the framework output in every output, before the chartered plain block that closes the output: Credit: Library maintainers.
 END OUTPUT SPEC
+The platforms, language versions, palette, disclosure and affiliate rules, approval route and upstream checks named in this skill come from one publishing set-up. Take each from this piece's own plan and its organisation's rules, and where the plan does not call for a check, mark it not applicable with the reason.
 
 ## Procedure
 Master section 7 order: intake, versions, images, links and tags, credits, numbers, SEO fields, decision.

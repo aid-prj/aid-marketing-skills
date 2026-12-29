@@ -24,6 +24,16 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 **In this skill:** with no diagnosis supplied, run the root-problem and market steps yourself first, then walk the loop. Every box gets its best-supported choice.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## Required Evidence Inputs
 
 Before producing any final recommendation, diagnosis, or commitment with **FICC Strategy Quadrant (戦略クアドラント)** (`ficc-strategy-quadrant`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: From a brand's diagnosis, build its marketing strategy as FICC's Strategy Quadrant® (戦略クアドラント®): a purpose at the centre and four connected choices (source of sales growth,...):

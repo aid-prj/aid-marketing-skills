@@ -7,9 +7,20 @@ description: "Shape a page so that AI answers can quote it: clear definition, di
 
 # GEO Writing (Being Cited by AI Answers)
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 FW ID: geo-writing-for-ai-answers | Skill: GEO Writing (Being Cited by AI Answers), the library writing workflow, no external author | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.0 | Master: geo-writing-for-ai-answers Master v1.1 (2026-12-20, amendment 2026-12-21), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six field GEO writing output at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as checking, observation, and evidence gathering steps.
+For ordinary search, use `seo-writing-en`, `seo-writing-ja` or `seo-writing-je`; the line-editing skills only edit wording. The paper named in F2 is not stored in this repository: read it at its arXiv number or DOI.
 
 ## F2 Source pin
 Pin: Skills Map v0.3, Part C, entry W-17, plus Part A skill 10 for context. Operative moves, in the Map's own words: clear definitions, data tables, sourced claims, consistent naming. Held and used, for its measured findings only (amended 2026-12-21): Aggarwal et al., "GEO: Generative Engine Optimization" (KDD 2024; arXiv:2311.09735v3; DOI 10.1145/3637528.3671900), full text held in this line as source-geo-paper-arxiv-2311.09735.pdf with the verification record in source-gate.md. Not held and never used: unverified third-party GEO prompt packs (flagged unverified in the Map), Google Search Central docs, and any claim about how a named AI system selects sources beyond the paper's measured findings. Labels: [Local] local method and design, [P] the held paper for the findings Field 4 states. Absent evidence: "not held". Honesty rules, binding on every run: never fabricate a statistic, quotation, citation, source, or study result; never plant a fake citation; never promise a citation outcome; state the paper's results only with the paper named and its setup attached, never as a promise or prediction for the piece in hand; mark any other claim about AI source selection as unconfirmed, never teach it as fact.

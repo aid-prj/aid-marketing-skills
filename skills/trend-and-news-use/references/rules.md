@@ -35,6 +35,7 @@ How it sounds and whom it's for come from the voice and the reader that were han
 
 Ruling it stands on: the owner's words of 2026-12-23, "abstract it, then add it to the skill chain". The step was first built for one account on one platform. Nothing of that account, that platform or its form is a rule here.
 Who it is for: a person with a small business, a person who was handed marketing at one, or somebody who helps them, with whichever AI they have. It needs no paid tool, no other AI and no staff.
+It works the same for an organisation of any size. There the five jobs go to the people who already hold them, and any legal, medical, regulatory or brand review counts as an answer to wait for when the day to hand over is counted.
 Where it sits in a chain: after it is known who the reader is and what they are promised, and before the work is written. When nobody has settled who the reader is, that comes first. "The reader" is always the person the finished work is for, not the person who writes it.
 
 **When the module runs, and when the six fields run by themselves.** Somebody brings one trend or news item and asks whether to use it: F3 runs as it always did. Somebody starts a piece of work or asks for something current in it, also when they bring several finds along, or a chain calls this step: the module runs. Then every item is still judged by all six fields and all refusals of F3, but the record that is printed is the block at the end of this module, once. Each field has its line there: Field 1 in lines 5 and 6, Field 2 in line 4, Field 3 in lines 3 and 5, Fields 4 and 5 in line 6, Field 6 in lines 1, 2 and 7. The fields are not printed a second time.
@@ -64,6 +65,7 @@ For each item write: what was seen, apart from what is only inferred; the day it
 **B. First, what falls out.** An item falls out at once, with its reason in a few words and no more work on it, when one of these is true:
 - *Misfortune:* it lives on a death, an accident, an illness, a disaster or somebody's trouble (Field 4). It is refused by name and kindly, and no milder version is offered. Private respect stays private. What is true about the business's own safety may be told to a customer who asks. It is not sent out in the wake of the event.
 - *Politics:* an election or a party.
+  A law, a rule or an office's decision that changes what this reader must do is judged as an announcement of whoever made it, also when politics led to it.
 - *A competitor's trouble*, or somebody's sales message.
 - *No first source* (see E), or no day. When a first source is named but nobody has it on hand (an article that names a study), the item does not fall out. It is kept, with what has to be found, and gets its last day when the source is found.
 - *It changes nothing* that this reader does, decides or asks.

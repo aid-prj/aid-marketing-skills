@@ -19,6 +19,16 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## Inputs / Outputs / Failure behaviour
 
 **Inputs**
@@ -172,6 +182,7 @@ When presenting a campaign visual series or carousel plan for approval, accompan
 Before building a visual Execution Packet, verify the following inputs are supplied and dated (gated by `decision-research-readiness-gate`):
 1. **Approved source copy and verified claim sheet:** exact Japanese headlines, body points, numbers, and dates traceable to an approved source draft.
 2. **Locked Brand Holotype Model and palette specification:** exact ground (`#FFFFFF`), primary foreground (`#111111`), single accent (`#C62128`), typography hierarchy, and real product/logo asset references.
+   - **Whose values:** read the ground, foreground, accent and type from the written brand sheet of the brand this packet is for. The colour values printed in this file belong to one brand and are never used as a default for another.
    - **Objective:** Every social image, carousel, cover, or thumbnail a reader sees is recognizably on-brand from the first version.
    - **Why It Matters:** Drafts made without a written brand sheet come out generic and off-brand, and have to be redone.
    - **Guiding Principle:** Before choosing brand visual lock invariants or writing any visual direction or text layer, read the written Brand Holotype Model sheet, as defined by [brand-holotype](../brand-holotype/SKILL.md), or an equivalent written brand sheet supplied by the brand owner, and confirm that it contains voice, visual identity, do's and don'ts, and target. A blank field, a placeholder, or an oral description counts as missing. If the sheet is absent or any field is missing, stop and return `HOLD: Research Required`, name every missing field, and point to `brand-holotype` to build or complete the sheet. Do not infer missing brand decisions from the approved source copy or from product photos alone.
@@ -192,6 +203,7 @@ If any required input is missing or stale, stop and return **`HOLD: Research Req
      - **Card 2:** Core constraint or diagnostic problem structure (visual diagram + short JA labels).
      - **Card 3:** Underlying mechanism or framework breakdown (filled Brand Holotype Model or structural comparison; zero text wall).
      - **Card 4:** 3-step Monday corporate-marketer takeaway + calm attribution line (zero bare external URL baked into the image).
+4. **When this section applies:** use the card count, size, title form, audience lock and card order above only for a teaching carousel aimed at marketers. For any other offer or reader, first set the change this piece must cause and what the reader needs to see for it, then set card count, order, title and closing action from that, from the placement's current specification, and from strong examples found in the offer's own category; draw examples from that reader's world.
 
 ## Changelog
 - v1.1.0 (2026-12-29): Required live visible-area measurement and desktop/mobile live-render verification before final check; help-page sizes are inputs, never proof.

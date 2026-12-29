@@ -7,6 +7,16 @@ description: "Turn a real exchange into an interview or Q&A without changing wha
 
 # Interview and Q&A Pieces
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 FW ID: SK-W33 | Framework: Interview and Q&A pieces | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.0 | Master: SK-W33 Master v1.1 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field interview check at F3 (exchange intake, answer inventory, verdict per pair and form verdict, the piece or the question set, fidelity check, decision and limits). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as checking and record-gathering steps. Boundaries: SK-W23 Case studies writes from a case record; SK-W32 Opinion essays argues a position; this skill produces an interview or Q&A piece from an actual exchange (questions asked, answers given), or from a supplied answer record when no live exchange exists. This skill never invents an answer, a quote, or an interviewee, and it does not publish anything.

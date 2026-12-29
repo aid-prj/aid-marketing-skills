@@ -20,10 +20,21 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 - **Skill**: Brand Purpose and Vision Design (ブランドパーパス・ビジョン設計)
 - **Canonical slug**: `brand-purpose-and-vision-design`
 - **Version**: `1.1.0`
+- The `version` field in the front matter is the current one. Use it wherever this file asks for a version, including the metadata block.
 - **Chain home**: C13: Internal Brand, Purpose Alignment and Organizational Penetration (Stage 2a) / C2 Corporate Branch
 - **Target user**: Japanese in-house corporate marketers, brand leads, corporate planning teams, and executive sponsors.
 - **Core deliverable**: Articulate a credible, distinctive, decision-ready Brand Purpose and Vision grounded in organizational heritage, real strengths, and stakeholder value.
@@ -73,6 +84,7 @@ Produce the following 5 copy-pasteable Japanese Markdown sections:
    - 各案について「パーパス一文案」「3〜5年ビジョン案」「核となる独自性」「日々の業務判断で何を捨てるか（トレードオフ）」「強みと懸念点」を対比。
    - 推奨1案の選定理由を、固有性・現実根拠・現場での語りやすさの3点で明示。
 3. **ステークホルダー別意味づけマップ**: 顧客・社員・管理職・採用候補者それぞれにとって、推奨案が何を約束し、どう翻訳されるかを表で整理。
+   - 行にする相手は、上の4軸整理表の(d)で出た、この組織に実際に関わる相手から選ぶ。上に挙げた相手がいなければ外し、足りなければ加える。
 4. **経営層・現場の合意論点リスト**: 役員会や部門長会議で人間が議論し決定すべき論点（3〜5項目）と、合意形成時の確認質問。
 5. **仮置き前提台帳（Assumption Ledger）＆次工程ハンドオフ**: `purpose-statement-validity-check`（妥当性検証ゲート）への引き継ぎブロック。
 
@@ -143,6 +155,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 1. Collect past/present/future context and target stakeholders via max 4 plain-Japanese questions with skip cue.
 2. Build the Past-Present-Future-Stakeholder reinterpretation table, marking missing heritage or customer facts as 【仮値・本人感覚】.
 3. Draft 3 genuinely distinct Purpose + Vision options (e.g., Customer-Transformation lens, Societal-Role lens, Craft/Capability lens) so executives can debate real strategic choices rather than cosmetic word swaps.
+   The lenses in brackets are samples, not the three answers. Take each option's lens from a different finding in the reinterpretation table, and check that the options would lead to different decisions.
 4. Define explicit 'what we will NOT do' decision boundaries for each option to prevent hollow slogans.
 5. Map stakeholder meaning and executive discussion points, then package the Assumption Ledger and handoff to purpose-statement-validity-check.
 

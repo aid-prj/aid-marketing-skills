@@ -12,6 +12,7 @@
 - Job of this skill: given one offer (a product or service the reader sells) and the reader's real facts about it, lay the offer's landing page out in the source's exact section order (a four-part hero, then fifteen blocks below the fold), write or place the reader's copy into each section, and produce the run record of F3.
 - Scope statement: the section structure and copy order of one landing page of about 834 words. Not the page's build workflow (this skill owns that), not ad operation, and not a design skill. The page itself is built and published by the reader's own route; both are outside this skill.
 - Disposition of the other Row 2 entries (recorded here per the build queue's rulings, execution-build-queue-2026-12-21.md section 2C.6 and gap inventory A9): Q02-01 is the build survivor and is this skill, a separate line. Q02-02 is this skill, the copy-structure complement. Q02-03 (trust logos) and Q02-04 (dual CTA) are conversion parts converting separately as their own lines in this batch. Q02-05 (4-Step AI Website Build) is a distinct alternate build workflow, not built. Q02-06 (first-view patterns) is a first-view complement converting separately in this batch. Q10-04 converts as the Row 10 to Row 2 bridge in this batch, not as a second LP build.
+- Where the lines above say "this skill" for the page's build workflow or for Q02-01, the skill meant is `landing-page-in-five-steps`.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
 

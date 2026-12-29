@@ -19,6 +19,16 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## Objective and Test (STAC)
 
 - **Specific:** Tighten copy destined for slides, diagrams, charts, carousel cards, or framework sheets so the core message is scannable on both desktop and phone width without losing the objective or evidence.
@@ -38,6 +48,8 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 1. **Mayer Coherence & Signaling Gate**: Compare every visual label against the stated visual objective. PASS: 0 extraneous words/decorative sub-clauses unrelated to the objective, and 1 explicit visual signal (bold/number/heading) per unit; FAIL: any redundant explanatory clause that repeats the graphic.
 2. **Sweller Phone-Width Cognitive Load Gate**: Check line length and chunk count at 375px phone width. PASS: <= 2 lines per label/box (<= 30 Japanese chars or <= 12 English words per line) and <= 4 chunks per card/diagram; FAIL: >= 3-line wrapped prose blocks or >= 5 chunks on one phone screen. Library operating threshold (not from Sweller): the 375px width, <= 2 lines, <= 30 Japanese chars, <= 12 English words and <= 4 chunks caps are library phone-width limits, not figures stated by Sweller.
 3. **Nielsen Scannability & Strunk-White Omission Gate**: Audit every sentence for needless filler words and front-loaded verbs/nouns. PASS: >= 25% reduction in word/char count on verbose drafts with 0 loss of core meaning and 0 filler phrases (`まず最初に`, `極めて重要です`, `in order to`); FAIL: filler phrases remain or core facts are deleted. Library operating threshold (not from Nielsen & Strunk-White): the >= 25% reduction target is a library editing target, not a figure stated by Nielsen or Strunk & White.
+
+**How to read the numbers in these gates:** the line, character, chunk and reduction figures are triggers for a second look, not quotas. [references/background.md](references/background.md) governs: a visual passes when the target reader gets the point, unaided, at the size it is really seen. Take the test width and any limits from the surfaces recorded in Target Reader and from supplied Zone Character Targets. Never cut Required Text or needed meaning to reach a figure.
 
 ## Inputs / Outputs / Failure behaviour
 

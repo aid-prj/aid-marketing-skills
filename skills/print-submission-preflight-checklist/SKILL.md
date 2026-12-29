@@ -9,6 +9,16 @@ description: "Check a flyer or business card file before printing: colour mode, 
 
 Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 17, print production; the thin rows batch under gap inventory item A10). Source: queue entry Q17-01, the row's only candidate (296 saves). Fidelity self-check written beside this file (fidelity-self-check-SK-EX-PRINT-PREFLIGHT-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill changes nothing in any tool itself; it produces the check record of F3, and the reader runs the checks and fixes the file by their own hand.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 
 - FW ID: SK-EX-PRINT-PREFLIGHT
@@ -45,6 +55,7 @@ Tool dependency judgment (the wide-acceptance rule): Illustrator and Photoshop a
 Recorded caution from the discovery record, carried in full and never presented as the source's own words: the source does not include printer price tables; the steps are written for Illustrator/Photoshop, and beginners using Canva still need the same 3mm bleed, CMYK/PDF-print export, 300 dpi photo, and single-black QR checks. Consequence recorded: the six checks bind whatever tool made the file; where the reader's tool is not Illustrator or Photoshop, the check is run in that tool's own way and the record names the tool used, and this skill states no Canva menu steps, because none are held.
 
 Evidence discipline: a check result enters the record only as the reader found it (pass, fixed, or not checked). A value the file does not hold (a resolution, a colour mode) is never filled from expectation. The printer's own spec, where the reader has it, governs step 5's bundling form, as the source states.
+Where the printer's own spec states a different value for any of the six checks, record both values and judge the file against the printer's, because that is the press it goes to. Use the source's value only where the printer states none.
 
 Drops, with reasons: none. The source's "Why it fits the reader" line is discovery record, not technique, and is not carried beyond what the caution already states.
 

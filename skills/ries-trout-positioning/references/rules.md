@@ -136,6 +136,7 @@ P3. The route is a head-on quality attack on the firm leader. (Breaks F-e.)
 P4. "We are better than the leader" comparative copy is presented as repositioning the competition. (Breaks F-e.)
 P5. A successful name is extended to a second, unrelated category as the growth plan. (Breaks F-i.)
 14.4 Test briefs: 3 constructed briefs, one each for packaged good, service/retail, B2B, using unnamed brands. Written in full in this line's cases.md.
+The cases.md file named above is not in this repository. To run the test, write one brief per kind of business named above from supplied marketplace evidence.
 14.5 Pass bar: every checklist item present and correct on all 3 outputs; no fatal error; reviewer catches every planted error before its scores count. Second run only for a failed item. Plain AI output is shown beside the results for readers and is not the gate.
 14.6 Who runs it: per the coordinator route rule in force (owner, 2026-12-20), judging runs through the seats, not the paid APIs. The internal leg is run in this lane and recorded in gate-record.md; the Grok leg and the research AI assistant leg are recorded as OWED (seat route) in the gate record.
 

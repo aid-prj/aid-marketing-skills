@@ -3,6 +3,7 @@
 
 ## F1 Header block
 Skill slug: threads-organic-growth-ja | Skill: Threads Organic Growth (Japanese) | Skill version: v1.0.3 (2026-12-29) | Layer: Layer 1 brand-agnostic domain capability (marketing and social content; usable by any brand or project) | Scope: planning, triaging, and gating organic Japanese Threads posts, replies, and weekly slot plans for any brand.
+Version note: the current version is the one in the front matter of `SKILL.md`. The number in this header belongs to an earlier build.
 Scope statement: this skill produces only the Threads Organic Growth Packet at F3. It solves one problem: brands often treat Threads as a copy of another short-text feed, paste the same posts across, drop bare links, stack typed hashtags, and post back to back. Threads has its own format limits, ranking signals, and conversation habits. This skill chooses a Threads-native format for each slot, triages candidate formats with KEEP / RESHAPE / MERGE / CUT, applies the link, Topic Tag, spacing, reply, and emoji rules, and returns a DRAFT ONLY packet with gate results. It does not post, reply, follow, like, schedule, approve, or publish anything, does not define a brand's voice, and does not choose models or tools. Every brand, audience, or cadence specific enters only through explicit generic input slots: Brand Voice & House Style, Target Audience Cohort, Cadence Slots, Conversion Destination, Topic Tag List, Evidence Store, Candidate Formats, Source Posts From Other Feeds, Account Age, Platform Limits Record, and Brand Overlay Rules. Brand-level overrides, such as a brand that bans all emoji, enter through the Brand Voice & House Style slot. The skill names no brand, tagline, vendor, model, tool, monitored account, or internal path. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 Complement rule: this skill plans and gates Threads format choices. It does not replace the Japanese social copy skill that writes native Threads copy, the visual packet skill that specifies carousel cards, or the pre-publish skepticism review for Japanese Threads posts. It hands off to them (see Handoff Contract).
@@ -127,6 +128,10 @@ Evidence gate: decision-research-readiness-gate = GO | HOLD: Research Required
 - To owner approval: <human-gate decisions>
 ```
 END OUTPUT SPEC
+How to read Stages 2 and 4 for any brand:
+- The ten formats are a starting set and are not complete. Add a format when the brand's material or its readers' habits on Threads call for one, and give it a verdict and a reason in the same table. The axis is what the reader does with the post: looks, reads, replies, saves or goes on to something else.
+- The final card of T-1 carries whatever helps this reader act on this offer. A checklist or a starter prompt belongs there only when the reader would use one.
+- `friction-seed-stage-zero`, `insight-first-content-gate`, `reuse-freshness-gate` and `brand-safe-humor-and-meme-mechanics` are now in this library; open them by those names.
 
 ### QC Gate Table
 | # | Check | Type | Pass condition |

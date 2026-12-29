@@ -7,6 +7,8 @@
 - Framework name: Perception Flow® Model （パーセプションフロー・モデル)
 - Author credit: 音部大輔 (Daisuke Otobe), Coup Marketing Company
 - Skill version: 0.2.24 (2026-12-29; both sequence coverage alternatives require a designed-stage hit; template v1.4 unchanged). Previous: 0.2.23 (2026-12-29; 4-state rubric, calibrated per-box floors, sequence coverage, panel schema v2 with moves_when; template v1.4 unchanged). Previous: 0.2.22 (2026-12-29; do not use a fix count as the main proof; show the discovery the reader made because of the order of asking; pass bar stays at least 8 of 10; template v1.4 unchanged). Previous: 0.2.21 (2026-12-29; one box starts one transition and is not required to prove a result always happens; writing pattern for each skeptic type; shorten wording rather than drop a final 。; judging follows the locked next perception, including its hedges; pass bar stays at least 8 of 10; template v1.4 unchanged). Previous: 0.2.20 (2026-12-29; fixed reader panel and judging rubric for the read-aloud test, shared by the maker pretest and the non-maker review; template v1.4 unchanged). Previous: 0.2.19 (2026-12-29; stimulus anatomy: visible before state, in-box outcome signal, self-contained referents, cross-industry recognition, and the shareable thing itself at later stages; template v1.4 unchanged). Previous: 0.2.18 (2026-12-29; stimuli are the concrete thing the reader meets, gated by the ten-persona read-aloud test; template v1.4 unchanged). Previous: 0.2.17 (2026-12-28; carried the self-contained Design Specification block into SKILL.md with locked palette #111111 / #C62128 / #FFFFFF, structural-grey structural greys #BDBDBD / #F2F2F2 / #666666 / #FBE7E8, Sheet Legibility Gate Sheet Legibility Gate, aid_design_standards v1.2 reference, and terminal PNG image gate reference; template v1.4 unchanged). Previous: 0.2.12 (2026-12-28; named Step 9, Reality check, added after the flow is drafted and its sheet drawn and before any downstream step consumes the flow; template v1.4 unchanged). Previous: 0.2.11 (2026-12-28; heading correction in template-spec.md from v1.3 to v1.4, no other change; template v1.4 unchanged). Earlier: 0.2.10 (2026-12-27 20:23 JST; owner correction: reduced top-right 枠外 box font size to Sheet Legibility Gate A4 floor - field values 8.5 pt, sub-labels 7.0 pt - shrinking 枠外 box from 524 x 103 pt to 468 x 90.5 pt; template v1.4; all 8 枠外 fields and 59 sheet fields preserved)
+
+- The current version is the one in the front matter of SKILL.md; the line above is the history up to 0.2.24.
 - Master: perception-flow Master v1.2 (reader-order patch, 2026-12-20; local file master-v120.md in this line's work folder; on Master v1.1, rebuilt 2026-12-20, local file master-v110.md). The v1.0 Master of record stands at Doc ID 1UxQMWkN2DM23UTaN74t9fXw34Ft_occtPyY2l9U0Lf8; v1.1 and v1.2 are local at the time of this build.
 - Job of this skill: take one brand, a defined target, and one marketing objective, and produce its perception-flow plan in the output specification of F3: the objective in marketing-role units, the eight state records 1 to 8, the seven stimulus records ① to ⑦, the terminal State 8 advocacy contract, and the claim trail, followed by the reader layers of F8.
 - Locked sheet: `template/perception-flow-sheet.html`, template v1.5 (Perception Flow Model v5.0 verified, book pp. 166-167, 177-178), specified in `template-spec.md`. Its use is fixed in Section T.
@@ -194,6 +196,8 @@ The book's standard form （標準型， 図表2-6) as one landscape page: the �
 
 ### T3. How to fill it
 
+The three PNG files named in T2 are not in this repository. For an empty sheet, open the template with no data; for the drawn example, run `render_sheet.py` on `sheet-data.example.json`.
+
 1. Finish the F3 records first, through step 7 of the Procedure. The sheet is filled from them and never the other way round.
 2. Write the data file in the shape of T4. Every field is filled.
 3. Draw it: `python3 template/render_sheet.py run.json PerceptionFlow_<brand>_<YYYY-MM-DD>.png`. Without Python: put the data in place of `null` in the template's data block, open the file in a browser, press the save button.
@@ -233,6 +237,8 @@ The book's standard form （標準型， 図表2-6) as one landscape page: the �
 | `end.*` | Removed from the delivered sheet in v0.2.9 / template v1.3 (AQ2; 59 fields on sheet). The eight State 8 advocacy contract items stay required in the F3 working record only. | Working record only |
 
 Rules for the words:
+
+- "The person's work" in the `stimuli[].stimulus` line means the moment of work or life in which this offer matters to the target.
 
 - The sheet says the same as the records, in fewer words. No new claim, no new number, no softened doubt. A condition that the records hold (not built yet, a guess, no measurement) is said on the sheet too, in short. [v0.2.7: for the delivered sheet, Section T9 overrides only the last sentence of this line, where a condition would be said as a mark. The rest of this line stands.]
 - Unknown is written `未確認` (`Not assessed` in English), in the field where it belongs. An empty field is refused, a guess in its place is a failed run. [v0.2.7: for the delivered sheet, Section T9 overrides this line. It still governs the working record.]

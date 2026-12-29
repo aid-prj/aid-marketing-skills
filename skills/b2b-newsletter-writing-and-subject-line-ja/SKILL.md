@@ -19,6 +19,16 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 Skill: B2B Newsletter Issue Writing and Subject-Line Gate (Japanese Corporate Inbox) | Canonical slug: b2b-newsletter-writing-and-subject-line-ja | Author credit: Library maintainers | Skill version: v1.0.1 (2026-12-28) | Scope: single-issue Japanese B2B newsletter writing, subject-line + preview-text craft, plain-text desk readability, and pre-send 4-persona open/click simulation.
 Scope statement: this skill produces only the seven-field Newsletter Issue and Pre-Send Simulation Pack defined at F3. It complements `b2b-newsletter-sequence-ja` (multi-email lifecycle sequence architecture) by governing the exact Japanese prose, subject-line craft, plain-text parity, and pre-send corporate-reader simulation of every individual newsletter issue. Strictly model-agnostic, platform-agnostic, and tool-agnostic. Never fabricates open rates, click rates, or unverified claims.
@@ -29,6 +39,7 @@ Scope statement: this skill produces only the seven-field Newsletter Issue and P
 - Absent evidence is written "not supplied" (材料なし). Never invent open-rate benchmarks, reader testimonials, or unverified claims.
 
 ## F3 MANDATORY OUTPUT RULES
+Read every mention of a corporate marketer below as the reader this newsletter is really sent to. For Field 5, build the four personas from the roles that receive, use, approve or pay for this offer. Make them differ in time, knowledge and doubt, include one sceptic and one non-specialist, and keep the pass rule.
 BEGIN OUTPUT SPEC
 Every execution of this skill MUST output exactly these seven fields in order, with zero extra sections and zero omitted fields.
 

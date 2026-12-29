@@ -87,6 +87,8 @@ Every chain in Router v6 (C1 through C21) calls this pair when its trigger occur
 
 A piece that asks the reader for no action records both gates as not applicable, with the reason. The skip is recorded. It is not silent.
 
+When this buyer's final act happens later, elsewhere, or through someone else, the Target CTA is the step the reader can take at the moment of contact, and ACHIEVED is judged on that step. The ten readers vary along this target reader's own life and buying situation, not along job titles, unless the offer is bought at work.
+
 ### 1.1 Which Chains Produce Reader-Facing Deliverables
 
 A chain hits these gates when it produces, checks, or presents a reader-facing piece meant to make the reader do something. Diagnosis-only work inside a chain does not hit the gates until that piece is outlined or drafted.

@@ -20,6 +20,16 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 FW ID: category-entry-points | Framework: Category Entry Points (CEPs), the cues category buyers use to access their memories when faced with a buying situation | Author credit: Jenni Romaniuk, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.9 | Master: category-entry-points Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary, Jenni Romaniuk, Category Entry Points in a B2B World (The B2B Institute at LinkedIn, 2022), full report read first hand; foundation paper Romaniuk and Sharp (2004) on brand salience held locally and read first hand. Better Brand Health (2023) and Building Distinctive Brand Assets (2018) are not held and no element of this skill rests on them.
@@ -57,6 +67,7 @@ BEGIN OUTPUT SPEC
 10. 出典行：最後に次の行をそのまま置く。
 出典：Jenni Romaniuk『Category Entry Points in a B2B World』（The B2B Institute at LinkedIn、2022年）。カテゴリー・エントリー・ポイントは、買い手が買う場面で記憶を引き出す手がかりである。
 END OUTPUT SPEC
+項目3の出どころは、挙げた3つに限らない。買い手本人の言葉や行動が残っている公開の記録も使い、何を見たかを書く。項目6の接点も、かっこの中から選ぶのではなく、この品目の買い手がその場面で実際に触れるものを調べて書く。
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

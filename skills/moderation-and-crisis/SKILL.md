@@ -7,6 +7,16 @@ description: "Decide how to treat a hostile, false or viral comment: draft a rep
 
 # Moderation and Crisis Handling
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 FW ID: this skill | Framework: Moderation and crisis handling | Author credit: Skills Map v0.3 (the library), in the exact credit line at F3 | Skill version: v0.1.0 | Master: this skill Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field moderation output at F3 (record, classification and escalation check, decision, draft or silence or escalation note, exclusions and holds, next evidence and report). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as record checks and evidence gathering, and it may name a decision only the owner can make, as the owner's, with later steps gated on it. Standing caveat on the face of the Master: the Map is a planning draft flagging its entrants UNVERIFIED; this skill rests on the Map entry alone, and no rule rests on the external texts the entry names, which are not held.
@@ -36,6 +46,7 @@ Field 5. Exclusions and holds: every act this skill refuses for this incident, s
 Field 6. Next evidence, report, and reopening: what to check next and when, stated as observations and record checks only; the report line for this incident, with the completion count and the comprehension count kept separate where a report is involved; what remains "not supplied" stated as still unknown; and the observation that would reopen this decision (a new fact supplied, the same misstatement spreading to a new place, the owner deciding the escalated point, or a repeat incident from the same source).
 Credit line, written exactly as the last line of the framework output: 出典：Skills Map v0.3, Moderation and crisis handling (S-17), 2026-12-15. Library maintainers.
 END OUTPUT SPEC
+The kinds in Field 2 cover what the comment says, how widely it is repeated, and what risk it carries, so record each of the three separately when an incident has more than one. If the incident fits none of the kinds, describe it in plain words as its own kind and check who could be harmed, which rule or duty applies to this offer, and who must be told. A report that the product or service may have harmed someone, exposed private information, or broken a duty to report is treated like a safety or legal claim: preserve it, escalate at once and draft no public reply. Where this file sends a normal complaint to "this skill", use `complaint-handling`.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - MC1. Does Field 1 preserve the incident before any action, with its state per item, every absent item written "not supplied", and nothing deleted, edited, or hidden before the record exists?

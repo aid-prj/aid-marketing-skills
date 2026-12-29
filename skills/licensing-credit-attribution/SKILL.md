@@ -20,6 +20,16 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 FW ID: SK-A21 | Framework: Licensing, credit and attribution | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.1 | Master: SK-A21 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six field output at F3. The plain block is a chartered explanatory layer under the prevention pack rulings: it sits in a separate bounded container after the full framework output, the skill states here that it is explanatory and not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as observations, checks, and evidence gathering. It may name a decision only the owner can make, as the owner's, with later steps gated on it.
@@ -37,6 +47,8 @@ Field 5. Licence check for benchmarked material: for each benchmark skill or too
 Field 6. Decision per item and for the piece: one decision per item, chosen from USE WITH CREDIT, USE MARKED SECONDARY, HOLD, or REFUSE, with the reason in one sentence, the exact credit from Field 3 repeated for every USE item, and the next evidence step for every HOLD item. A request to drop a required credit, to use a figure whose primary is not held, to present secondary material as verbatim, or to use a direct quote without the primary held is REFUSE for that item, and the rest of the piece is decided on its own items.
 Credit line, written exactly as the last line of every output: 出典：ライブラリ管理者、Licensing, credit and attribution, 2026-12-20.
 END OUTPUT SPEC
+Items of any kind: Field 1 covers every borrowed item in the piece, including images, video, music, fonts, data, customer content, a person's name or likeness, trademarks and AI-made material. For an item outside the six classes, name the permission its use rests on (ownership, a licence, written consent, a legal exception, or no protection), list each separate right in it, and record the source of that permission with its limits on place, time, medium and purpose. Hold it only when no permission can be shown.
+Whose rules: the credit form, the figure rule R5 and the publisher name above are the library's own publishing rules. For another publisher, use its own credit rules and the terms and law that apply where the piece will appear, looked up for this run; a use that stays unclear after that is HOLD.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - LC1. Is every item in Field 1 listed with its source and hold status, with nothing written as held that is not held?

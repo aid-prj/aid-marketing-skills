@@ -1,6 +1,7 @@
 # Marketing brief template (marketing-brief v1.2.1)
 
 Copy this file for each brief. Replace every prompt in angle brackets with a decision. Keep each section's objective line, so every section says why it is there.
+If no outside agency makes the piece, the client lines in section 11 take the role that owns the result and the agency lines take the role that makes it.
 
 # Marketing brief: <name of the piece>
 

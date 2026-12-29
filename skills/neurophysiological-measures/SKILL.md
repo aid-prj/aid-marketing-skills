@@ -21,6 +21,16 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 Header: neurophysiological-measures, Neurophysiological measures beyond fMRI (EDA, EEG, facial EMG), framework, Creative Pre-Test stage. Credit: Venkatraman et al. (2015); Bell et al. (2018, marked secondary, facial EMG only), as pinned in the Master. Skill version v0.1.3. Master: neurophysiological-measures Master v1.0, 2026-12-20 (Doc ID recorded in the lane gate records after upload).
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## Purpose
 Audit a study design, report, or vendor claim that uses EDA, EEG, or facial EMG on advertising: decide, per claim, whether it may be carried as a bounded group-level signal finding, must be downgraded to exploratory, or must be rejected. This skill does not run measurements, does not diagnose anyone, and never presents a physiological signal as proof of an emotion or of sales. These measures are group-level signals with contested predictive value for sales, not per-person mind reading.
 
@@ -54,6 +64,7 @@ BEGIN OUTPUT SPEC
 出典行：最後に次の1行をそのまま書く。
 出典：Venkatraman et al. (2015) の神経生理学的方法による広告効果研究に基づく EDA と EEG の監査手順と、Bell et al. (2018) の二次資料に基づく顔面筋電図の標準的な説明です。顔面筋電図は Venkatraman et al. (2015) の研究対象外のため、二次資料として扱います。
 END OUTPUT SPEC
+Work the seven fields above in their order; that order is the procedure when the Master is not at hand. Where this file sends fMRI material to `neurophysiological-measures`, use `fmri-creative-pre-test`.
 
 ## Elements and rules (summary, Master governs)
 Measure identity (physical signal and derived measure), construct mapping (EDA arousal only, never valence; occipital alpha attention; frontal asymmetry affect with the approach-motivation rival reading; facial EMG valence by muscle on the secondary basis; no measure carries memory or desirability), signal quality and artefacts (baseline, aggregation window, preprocessing, confounds, exclusions), denominators per measure and phase (never merged or borrowed), validation (traditional baseline, incremental test, independent market criterion). Edges NP-E1 to NP-E6 and invariants INV-1 to INV-5 in the Master govern every disposition. Procedure: Master section 7, steps 1 to 7, in order.

@@ -102,6 +102,8 @@ Field 10. Chain C1 / Chain C9 / Chain C11 / Stage 0S / sales-marketing alignment
 Credit: FICC (2016), "説得する力 : ワンページメモライティング", https://www.ficc.jp/blog/one-page-memo-writing/; the library Corporate Production Layer v1.0.3 (2026-12-28).
 END OUTPUT SPEC
 
+How to use this record outside one company's approval process: the recipient is whoever can say yes or no to this request, inside or outside the organisation. The persuasion order and the evidence rules stay. The chain, intake and approval-form lines in Fields 1, 9 and 10 apply only where those records and steps exist; otherwise write the decision asked, the facts still missing and who acts next. In a language other than Japanese the length is what fits one readable page.
+
 ## F4 Stop-and-ask and escalation gates
 - Missing recipient profile (no named decider role or criteria): stop and request the decider's role, logical criteria, and key concerns via `corporate-marketing-intake` before finalizing Field 1.
 - Missing WOW Fact, Cost of Inaction, or verified economic numbers: mark as "not supplied" (材料なし in the working record) and issue `HOLD - MISSING EVIDENCE OR UNVERIFIED STRATEGY` for formal ringi sign-off; never invent statistics, precedents, or quotes. To avoid leaving a time-constrained marketer empty-handed before a meeting, also emit the Provisional 1-Page Preview defined in Field 9, opened by its plain Japanese sentence, with explicit `[要確認: ...]` slots for internal discussion only.

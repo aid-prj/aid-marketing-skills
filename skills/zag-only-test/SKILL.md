@@ -19,6 +19,16 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 Canonical slug: zag-only-test | Framework: Zag, radical differentiation tested by the onliness statement | Author credit: Marty Neumeier, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.6 | Master: zag-only-test Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary, Marty Neumeier, Zag: The Number-One Strategy of High-Performance Brands (New Riders, copyright 2007; ISBN 0-321-42677-0), full text retrieved by the title plus pdf route and read first hand on 2026-12-20, including Checkpoint 6 (the onliness test, pages 65 to 69) and the good-different chart (pages 35 to 37). Published chapter notes were used as labelled cross-checks [P] only where the same point was first found in the held primary. No element of this skill rests on an unread source.
@@ -85,6 +95,7 @@ Order: ① the 3-line box (まず3行) first; ② the full framework output, unc
 ① The 3-line box: three lines only; the decision first; what not to do stated early (do not compete on the same claims as everyone else; do not soften the difference just because someone called it strange); at most 2 numbers.
 ② The framework output: the ten F3 items in order, then the credit line character exact as the last element.
 ③ The plain-explanation block: fixed form, 結論, なぜ, 次にやること (up to 3, this week), スタッフへの伝え方, plus the reader's likely worry answered. It is explanatory and is not the Master's framework content. It adds no claim the framework output does not make, upgrades no uncertainty, adds no fact, number, cause, or promised outcome, and contains no masked name or placeholder. Hard terms are explained in the sentence where they first appear: 差別化 is ほかの店と違うところ, オンリーネス is 「うちだけ」と言えること, カテゴリー is お客様が比べるときの分類, トゥルーライン is その店について言える、たった一つの本当の文, at first use, then used consistently. Where the framework output marks a point 未確認 or a test as failed, the plain layer carries the same openness in plain words.
+In these plain wordings, replace 店 with what is actually being judged in item 1 (the product, service, company or brand) and use the word its own customers use when they compare.
 
 ## F9 Internal self check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.

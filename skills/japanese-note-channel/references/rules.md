@@ -70,6 +70,7 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
 
 ## Must-Follow Discovery-Surface, Depth, and In-App Completion Rules (v0.2.1, 2026-12-28)
+The audience, palette, weekly mix and cadence, length range, tags, footer and deferred formats in this section are settings for one account. For any other account, set each one from its Brand Voice & House Style specification, its readers and its own results on note, and keep the purpose of each rule: complete value inside the article, a recognisable header, a varied feed and a useful next read.
 1. **Discovery-Surface and Depth Rules (Mode 1 Lock):**
    - **Explicit discovery-surface declaration:** Declare `GOOGLE SEARCH` or `NOTE SUGGESTIONS` in Field 1 before drafting begins.
    - **Self-contained depth floor:** For `NOTE SUGGESTIONS` case studies, teardowns, and experiment logs, enforce a **1,800 to 3,200 full-width Japanese character** self-contained depth floor so articles deliver complete in-app value rather than thin teasers.

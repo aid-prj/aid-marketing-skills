@@ -19,6 +19,16 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 Canonical slug: trimmed-match | Framework: Trimmed Match | Author credit: Chen and Au, in the exact credit line at F3 | Skill version: v0.1.8 | Master: trimmed-match Master v1.0 (2026-12-20), local ~internal Master record | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field Trimmed Match design, estimate, and decision at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as design and checking steps.
@@ -61,6 +71,7 @@ END OUTPUT SPEC
 
 ## F5 Exclusions
 Unpaired or non-randomised geo comparisons as Trimmed Match; untrimmed ratio as headline; trimming by eye, one tail only, or on response or spend separately; synthetic control and Meta GeoLift; difference-in-differences, GBR, TBR; user-level lift (trimmed-match); per-geo iROAS claims; invented pair counts, trim rates, or intervals.
+Where this list puts this skill's own name behind user-level lift, it means the separate skill `conversion-lift`; difference-in-differences and synthetic control are `difference-in-differences` and `synthetic-control`.
 
 ## F6 No additions rule
 Only the F3 output in F8 layers. No extra sections or tactic briefs. A hold is a complete output.
@@ -96,6 +107,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 2. 比較できる地域・店舗の数（何エリアまたは何店舗あるか）。
 3. 各エリアの事前期間の売上・来店データ（週次または日次が何週分あるか）。
 4. エリア間で客層や季節イベントが混ざる恐れ（隣接商圏の行き来など）。
+この4点は、規模や業種にかかわらず確かめる。売上や来店がその事業の成果でないときは、項目1で決めた成果（注文、申込、契約など）で数える。
 
 ## Unverified & Honesty Gate（未確認データの扱い）
 [Local] Trimmed Match は複数地域の事前データによるペアリングを前提とするため、1店舗のみ・地域数が極端に少ない・事前データがない場合は成立しない。欠損データや地域ペアを創作せず「未確認（地域実験の前提未達）」と正直に宣言し、小規模オーナーが取れる安全な検証手順（例：事前記録の蓄積や単店での時間帯・週次比較の注意点）を示す。

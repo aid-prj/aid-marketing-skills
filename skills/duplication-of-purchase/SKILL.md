@@ -21,6 +21,16 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 Header: FW ID duplication-of-purchase. Framework name: Duplication of Purchase. Author credit: Byron Sharp, How Brands Grow (2010), mainly Chapter 6. Skill version: v1.0.6. Master: Master v1.0; no Drive ID, local lane). Master version: v1.0.
 Source pin: SECONDARY basis. Governing record 257-secondary.md (Grade A). Held anchors: Romaniuk, "The Duplicate Purchase Law" in How B2B Brands Grow, and the Duplication chapter (pp. 27 to 32) of How B2B Tech Brands Grow, consistency checking only. The 2010 full text is not held. Evidence labels: [A] held Romaniuk chapters only; SECONDARY for every secondary-derived rule; [I] inference; [Local] local design choice. Absent evidence is written "not supplied", never filled in. No quotation of Sharp is ever produced.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## Required Evidence Inputs
 
 Before producing any final recommendation, diagnosis, or commitment with **Duplication of Purchase** (`duplication-of-purchase`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Read which brands share customers from purchase data, after Byron Sharp's How Brands Grow, chapter 6, and spot groups that share more or less than expected. Use when buying...):

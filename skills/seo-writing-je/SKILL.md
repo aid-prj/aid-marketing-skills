@@ -20,6 +20,16 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 FW ID: SK-W15-JE | Framework: SEO writing (search intent and on-page), Japanese-writer variant, for note and Japanese X | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.1 | Master: SK-W15-JE Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field shaping output at F3 (demand record, intent statement, routing decision, title (the note title, or the lead line on Japanese X), opening and structure, honesty check and decision). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as record-checking and shaping steps. JE variant only: the EN variant is a separate line and none of its material is in this file. For a full-article run where an SK-W36 contract exists, this skill presumes SK-W36 (passed) for the drafting route: the writer's facts come from the SK-W36 contract. For a title-only run over calendar or plan pieces where no SK-W36 contract exists, the facts come from the piece's own record (its case sheet, its plan row, or the piece record), and every claim in a title must trace directly to that record. In both cases this skill never supplies facts of its own. Run forms: one piece is shaped in the single-piece form; two or more titles are shaped in the slate form. Both forms are defined at F3.
@@ -40,6 +50,9 @@ Slate form (two or more titles). The single-piece form is the six fields above, 
 Credit line, written exactly as the last line of every output: Credit: Library maintainers.
 
 END OUTPUT SPEC
+Demand record: use the dated search-demand record this business holds or can obtain for the term's own language and market, and name it with its date. The records named in Field 1 are the maintainers' own and are not in this repository. The rule stands that no figure is estimated or recalled from memory.
+Door routing for any offer: the framework-name rule is one case of a general one. A name this business owns or uses gets its own door only where a record shows people search for it. For every other term, establish what the searcher wants from the wording and the current results, and route it to what honestly answers that. Record a GAP only when nothing this business has can answer it.
+Surface: take the language and the publishing surface from the request, and build the title and opening for what that surface shows the reader first.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - SE1. Is the demand record named with its date in Field 1, and is every volume copied from it or written "not supplied", with no invented volume, difficulty score, or ranking statement anywhere?

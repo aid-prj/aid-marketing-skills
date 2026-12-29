@@ -87,6 +87,8 @@ Every chain runs `L0-G1` at entry and `L0-G4` on any failure. `L0-G2` fires when
 
 Each contract below follows the Router v6 Section 7.1 `HandoffContract` schema and uses the exact input, output, status, and handoff field names defined in the four `SKILL.md` files on `main`.
 
+Two processes named in the return routes, `upstream-change-dependency-cascade` and `meta-layer-skill-abstraction`, have no skill folder in this library. For the first, use the cascade in Router v6 Section 4C and Step 6 of `feedback-to-system-loop`; for the second, use Step 4 of `feedback-to-system-loop`.
+
 ### 2.1 Gate L0-G1: `pre-flight-skill-discovery` v1.0.1
 
 ~~~

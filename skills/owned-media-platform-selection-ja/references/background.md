@@ -9,3 +9,5 @@
 - Evidence labels for every platform fact: `VERIFIED` read on the platform's own page or source code with the access date; `SECONDARY` a third-party page with its date; `INFERENCE` our reading, not a platform statement; `NOT VERIFIED` could not be confirmed and must not be relied on for a launch decision.
 - Absent evidence is written "not supplied" (in Japanese reader text: 材料なし), never invented. Prices, fees, localization states, and directory counts change; every such fact carries its access date, and a fact older than 90 days is re-checked before it decides anything.
 - Audience lock: Japanese in-house corporate marketers who manage budgets, briefs, partners, or internal alignment. Many open links on a work PC behind corporate mail filtering. Promotion advice aimed at personal businesses or local shops is out of scope.
+
+- This lock describes one audience. For a brand with other readers, lock the audience to that brand's target reader and to the devices and mail services that reader uses.

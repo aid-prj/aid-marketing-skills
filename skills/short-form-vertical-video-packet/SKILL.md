@@ -19,6 +19,16 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 Skill: Short-Form Vertical Video Packet (6-30s 9:16 Hook, Story Arc, Beats & Continuity) | Slug: short-form-vertical-video-packet | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28) | Scope: Track C short-form vertical video execution for Chain C5 Stages 4 to 6 (after `communication-design-for-video`, `product-video-plan`, and `storyboard-and-shot-list`, which are existing upstream input skills; listing them in the chain router is maintained separately and does not change this input contract) and Chain C6 Stage 9 (organic short vertical video), adhering to `social-execution-packet-spec`.
 Scope statement: this skill produces a generation-ready, vendor-neutral Execution Packet for 6 to 30 second `9:16` vertical videos (Reels, TikTok, YouTube Shorts, and short corporate/PR clips). It is strictly model-agnostic and tool-agnostic: it writes the script, first-2-second hook, narrative arc, timed beat sheet, continuity lock list, Japanese text safe zones, sound-off subtitle pacing, voice/sound direction, and concrete retake criteria in plain structured fields that any video engine or shooting/editing team can execute via an optional external adapter note. It never names AI video models, voice vendors, or editing apps, and never outputs engine-specific reference-tag syntax. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
@@ -94,6 +104,9 @@ Field 9. Acceptance & Chain Handoff (`acceptance_and_handoff`):
 Credit line (verbatim at bottom of working record):
 `Source: Library maintainers Short-Form Vertical Video Packet (v1.0.1) | Track C Execution Output`
 END OUTPUT SPEC
+Story shape: decide first what this video must change in the viewer's perception and why they would watch to the end. Then choose the shape that does it. The four parts in Field 3 are one shape, for a video that works by raising a problem and proving an answer. Whatever the shape, keep a reason to stay in the opening, one development, and an ending that delivers what the opening promised, and scale the times to the chosen length.
+Opening frame: the ban on opening with the product applies to a static or generic product slide. If the product or its use is itself what stops this viewer, it may open the video.
+Safe zones: before layout, look up the current overlay areas for each chosen platform and ad format, record the date, and use those in place of the percentages in Field 6.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 1. First-2-second hook locked (visual action + spoken/on-screen line + promise match) before any generation instructions?

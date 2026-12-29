@@ -49,6 +49,8 @@ New version beside old, never shorter. Strictly model-agnostic and tool-agnostic
 ## Mandatory Content Entry Pair Before Hook Generation (v1.0.2, 2026-12-29)
 Before Field 2 hook variations are generated, and before a post or thread is outlined or drafted from a claim, run the two-step content entry pair in order: the Layer 0 Friction Seed Stage Zero skill (friction-seed-stage-zero) v1.0.0, then the Layer 0 insight-first content gate (insight-first-content-gate) v1.0.0, which consumes its Friction Seed Record. Both are maintained separately from this library's main branch and are named in prose here. Their rules are not restated here. Hook generation starts only when the insight-first content gate returns PASS; on HOLD, or when the Friction Seed Record is missing, return to that pair.
 
+Location update: `friction-seed-stage-zero`, `insight-first-content-gate`, `reuse-freshness-gate` and `delete-and-rebuild-rule` are now in this library; open and run them from there. `upstream-change-dependency-cascade` is not in this library: when an upstream decision changes, list the pieces that depend on it and recheck each one before reuse.
+
 ## Deterministic Red-Flag Auto-Fails and Must-Follow Rubric Anchors (v1.0.1, 2026-12-28)
 1. **Field 3 and Field 7 Deterministic Red-Flag Auto-Fails (Automatic `BLOCK` / `REVISE BEFORE PUBLISH`):**
    - **(a) 9-13 Bare Note Link Violation:** Any bare Note URL in the main X post OR in the first self-reply triggers an immediate `BLOCK`.

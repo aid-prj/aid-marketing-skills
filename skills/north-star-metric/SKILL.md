@@ -19,6 +19,16 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## Required Evidence Inputs
 
 Before producing any final recommendation, diagnosis, or commitment with **North Star Metric （ノーススター指標)** (`north-star-metric`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Choose one measure that shows the value customers get and the inputs that move it, after Amplitude's North Star Playbook. Use when a team follows many numbers and none of them...):
@@ -61,6 +71,7 @@ Before producing any final recommendation, diagnosis, or commitment with **North
 | [Local] Decision trail | Keep compact recommendation separate from evidence notes. Every factual field traces claim/source/locator/date/unit/scope/uncertainty;preserve alternatives and reversing observation. Strong unsupported ideas belong under What would have to be true;Not assessed is unscored. |
 案内行（Master v1.2 amendment, 2026-12-21。枠組みの出力（②）の中にだけ、出典行の直前に、次の1行をそのまま書く。まず3行（①）と平易な説明ブロック（③）には書かない）：
 案内：数える数字がすでに決まっていて、それを動かす小さな数字への分解が仕事の場合は、north-star-metric（KPI Tree）を使う。このスキル（north-star-metric North Star Metric）は、どの数字を一番大事な数字にするかがまだ決まっていないときに使う。
+上の案内行を出力に書くときは、KPI Tree のスキル名を `kpi-tree` として書く。`north-star-metric` は、このスキル自身の名前としてだけ使う。
 出典行（決済時に規定。最後に次の1行をそのまま書く）：
 出典：Amplitude『The North Star Playbook』2024年改訂版（63ページ）、John Cutler ほか共著。
 

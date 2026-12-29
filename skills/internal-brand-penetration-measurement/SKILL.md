@@ -20,6 +20,16 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 - **Skill**: Internal Brand Penetration Measurement (社内ブランド浸透度測定・共感×行動グリッド設計)
 - **Canonical slug**: `internal-brand-penetration-measurement`
@@ -66,6 +76,7 @@ Before locking any final formal recommendation, executive approval, or policy co
   - **② 実務ワークシート本体**: 下掲のコア構成を自然な日本語見出し・コピー可能なMarkdown表で簡潔に出力する。
   - **③ 詳細記録のオンデマンド分離**: 仮置き前提台帳と次工程ハンドオフは既定では要点テーブル（3〜5行）に圧縮し、監査用の全量記録はユーザーが `「詳細記録を表示」` と指示したときのみ展開する。
 - **日本企業実務アンカー（匿名性n>=5ガードと既存ES3問相乗り）**: 新規の大規模アンケートによる回答疲れを避けるため「既存ESへの3問相乗り軽量版」を既定オプションに含め、回答者特定を防ぐ `n>=5` セル秘匿ルールと、結果悪化時の撤退・修正トリガーを必ず明記する。
+- **人数や調査の仕組みが合わない組織の場合**: 集計単位が秘匿の基準に届かないときは、単位をまとめて出す。それでも届かないときや既存の社内調査がないときは、共感と行動の2軸はそのままにして、日々の行動の観察記録や、信頼できる人による聞き取りで測る。設問数と頻度は、答える人の負担と判断の時期から決める。
 Produce the following 5 copy-pasteable Japanese Markdown sections:
 1. **浸透KPI設計＆「共感×行動」4象限診断グリッド**:
    - 2軸（共感度：高い／低い × 行動実践度：高い／低い）で社内状態を4分類：

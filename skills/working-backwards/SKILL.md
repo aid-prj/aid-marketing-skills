@@ -26,6 +26,16 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 - Master: working-backwards Master v1.0 (settled 2026-12-20), local text at a working file. Master Doc ID: not held in the local record.
 - Source pin: no held primary; the whole method is cross-checked secondary, from S1 (wepushers.com full read), S2 (pmmkb.com), S3 (productmanagementresources.com), S4 (nidhiwadmark.substack.com), S5 (books.gds.ph and winchellhouse.com), with the authors' own site workingbackwards.com as practitioner material [P]. Evidence labels used in this skill: [A] held primary (none in this line), [C] author's documented case, [I] interpretation, [P] named practitioner material, [Local] local design choice. Absent evidence is written "not supplied", never filled in.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## What this skill does
 
 Given a proposed product, service, or major initiative that has not been built, it names one customer segment, answers the 5 starting questions from the brief's facts, drafts the launch press release (under one page, all 8 parts, customer language only), writes the external and internal FAQ (five pages or less, mandatory questions answered or marked unconfirmed), records the review based decision (proceed, revise, or stop) with its reason, and ends with the prescribed credit line. Reader order in every output: 1) the 3 line box, 2) the full framework output ending with the prescribed credit line, 3) the plain block. The plain block is explanatory and is not the Master's framework content; it sits in its own bounded container after the full framework output, presents nothing as the Master's content beyond restating the framework output, and its next steps are only the observations and checks the framework itself calls for (answering the 5 questions, drafting the documents, confirming the unconfirmed answers).

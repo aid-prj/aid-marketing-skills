@@ -22,6 +22,16 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Batch B, Row 6, writing that sells). Source: queue entry Q06-03. Fidelity self-check written beside this file (fidelity-self-check-this skillv0.1.md). Independent fidelity judging and the value read are still owed before this line is offered through the front door (F12). Execution layer: the weekly update applies (Section W). This skill publishes nothing and posts nothing; it produces a ranked complaint-to-differentiator copy table and the first copy written from it.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 
 - FW ID: this skill
@@ -86,6 +96,7 @@ Field 6. Hold and open line. Every unfilled row, every unsupplied fact, and any 
 出典行：最後に次の1行をそのまま書く。
 出典：ライブラリ管理者「this skill 競合レビュー採掘とコピー表」v0.1、2026-12-21。土台はXの実務投稿1件（DTC Midas @DTCMidas、2026-09-08、保存385件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、例は出典の例として明記した。内容は2026-12-21時点の記録であり、使用前に再確認する。
 END OUTPUT SPEC
+[Local] Review sources: the named set is the source's own. First find where buyers of this category write about what they bought or used, and read those places, naming each one in Field 1. Record that no competitor reviews exist only after that search; then also search for buyers' public words about the alternatives they use today, name them as such, and keep them apart from competitor reviews.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
 

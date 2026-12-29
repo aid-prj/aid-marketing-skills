@@ -229,6 +229,8 @@ For a Japanese in-house corporate marketing team, three reuse failures show up a
 
 The contracts below extend Router v6 Section 7.4 (`C12-01` through `C12-14` and `C12-R`) additively without modifying any existing C12 contract row. They also sit beside the C12-L0-01 through C12-L0-05 rows in the existing Layer 0 wiring addendum, which this document does not edit.
 
+The IDs C12-L0-06 to C12-L0-08 are also used, for different contracts, in the Layer 0 Feedback, Plain-Language and Objective-First wiring. Both sets apply; name the file with the ID when you cite one.
+
 | # | From | To | Gate Wired | Output Artifact and Fields | Acceptance Check | Reject Route |
 |---|---|---|---|---|---|---|
 | **C12-L0-06** | Stage 0 case facts, or a prior approved guideline / mandate / quality standard / Stage 4L record | Stage 2, Stage 4L, or Stage 4, whichever is about to reuse that item | **L0-G5** (`reuse-freshness-gate` v1.0.1) | `Reuse Freshness Record` (Item, Origin date, Upstream inputs, Latest upstream change, Verdict, Action, Revalidation Handoff, Owner Notice) | Every reused locked or approved item has a record; verdict `Fresh` with a one-line reason; locked label did not skip the check | `Possibly Stale`: return to C12 Stage 2, Stage 3, Stage 4L, or Stage 4, matching the Originating Process. `HOLD: Research Required`: stop the consuming stage and name the missing inputs |

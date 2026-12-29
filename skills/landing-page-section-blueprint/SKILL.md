@@ -22,6 +22,16 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 Status: PRODUCTION v1.0.0 (2026-12-28). Originally drafted 2026-12-21 from execution discovery (Batch B, Row 2, queue entry Q02-02); upgraded 2026-12-28 to corporate production v1.0.0 per the Chain C2 to C6 meta-audit with Mode A surgical single-constraint fix specification and release/kill gate handoff. Execution layer: the weekly update applies (Section W). This skill writes no live page directly; it outputs the locked section specification for review, QA, and Owner approval.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## Required Evidence Inputs
 
 Before producing any final recommendation, diagnosis, or commitment with **834-Word Landing Page Section Blueprint** (`landing-page-section-blueprint`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Produce either a surgical single-constraint landing-page fix specification (default for Chain C3 bottleneck fixes) or a complete 4-part hero plus 15-block landing-page...):
@@ -53,6 +63,7 @@ Field 5. Hold and open line. Every block not filled, every fact not supplied, an
 出典行：最後に次の1行をそのまま書く。
 出典：ライブラリ管理者「this skill LPセクション設計図」v0.1、2026-12-21。土台はXの実務投稿1件（DTC Midas @DTCMidas、2026-07-31、保存1,447件）であり、外部の著者の理論ではない。セクションの順序と見出しの型は投稿のままに記し、発見記録の注意（人工的な希少性の扱い）は出典の手順ではなく適用ルールとして明記した。内容は2026-12-21時点の記録であり、使用前に再確認する。
 END OUTPUT SPEC
+Fit to this offer: the 4 plus 15 blocks, the headline formula and the length are one author's pattern. Before writing, list what this buyer must understand, believe and check before acting, and match each block to one of those points. Keep the blocks that answer one, record the others as dropped with the reason, and add a block where a point has none. Let the buyer's questions and the rules for this offer set the length and the headline form; Field 4 records the difference from the source.
 
 ## Procedure
 

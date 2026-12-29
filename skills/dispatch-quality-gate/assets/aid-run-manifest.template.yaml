@@ -8,6 +8,7 @@ run_id: <output-id>
 deliverable:
   id: <output-id>
   type: <profile_visual | visual | carousel | profile_text | social_post | article | brief | internal_research | skill_change>
+  # visual_identity is also an accepted type.
   public_facing: <true | false>
   shown_to_owner: <true | false>
   maker: <role or seat that makes the output>

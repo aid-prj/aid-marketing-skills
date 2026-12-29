@@ -20,6 +20,16 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F3 MANDATORY OUTPUT RULES
 BEGIN OUTPUT SPEC
 Intake Pacing & Provisional Search-Intent Mode (会話ペースと有料ツール不要の暫定モード):
@@ -66,6 +76,12 @@ Field 5. Native Japanese SEO Shaping Verdict and Verified Editing Handoff:
 Credit line, written exactly as the last line of the framework output:
 出典：seo-writing-ja「日本語SEOライティング・検索意図設計（ネイティブ日本語版）」はライブラリの独自メソッドです。
 END OUTPUT SPEC
+入口の決め方（どの商品・サービスにも使う読み方）：
+- 「フレームワーク名」は、この事業が持つ名前（ブランド名、商品名、手法名など）の1つの例として読む。名前の入口は、その名前が実際に検索されている記録がある場合だけ使う。
+- 「痛み」は、検索する人がその言葉で得たいこと、避けたいこと、比べたいこと、買いたいこと、使いたいこと、楽しみたいことの1つの例として読む。検索の言葉と今の検索結果から、どれに当たるかを決め、それに正直に答えられる内容へつなぐ。暫定モードでも同じ手順で決める。
+- `GAP` は、この事業のどの商品、サービス、情報でも答えられないときだけ使う。
+- 検索意図の4分類に入らない検索（すでに知っている名前やページを探すものなど）は、無理に当てはめず、その意図を言葉で書く。
+- Field 2 の「仕事の場面」は、検索する人が実際にその言葉を打つ場面として読む。仕事とは限らない。
 
 ## Procedure
 1. Record the exact Japanese query, held demand record (with date, or `not supplied`), observed SERP pattern, and current AI-answer presence (Field 1).

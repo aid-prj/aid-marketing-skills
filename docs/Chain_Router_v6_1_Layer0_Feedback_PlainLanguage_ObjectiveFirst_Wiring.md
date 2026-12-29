@@ -331,6 +331,8 @@ In Router v6, Chain 12 assesses AI adoption readiness (Stage 1), drafts guidelin
 
 The contracts below extend Router v6 Section 7.4 and the C12 Regression Guardrail Loop Addendum additively without modifying any existing C12 contract row.
 
+The IDs C12-L0-06 to C12-L0-08 are also used, for different contracts, in the Layer 0 Reuse Freshness Gate wiring. Both sets apply; name the file with the ID when you cite one.
+
 | # | From | To | Gate Wired | Output Artifact and Fields | Acceptance Check | Reject Route |
 |---|---|---|---|---|---|---|
 | **C12-L0-06** | Stage 2 Draft AI Marketing Guideline | Stage 3 governance mandate lock | **L0-G8** (`objective-first-rule-refactoring` v1.0.1), then **L0-G7** (`plain-language-as-intelligence-test` v1.0.1) | Objective-First Rule Refactoring Record; Plain Language as Intelligence Test Record | Every guideline rule classified and traced to an objective; `Verdict = PASS` or provisional with adoption held; every guideline passage has a plain statement with insight preserved and no upstream returns | `L0-G8` `FAIL`: return to Step 2 or Step 3 of `L0-G8`. `L0-G7` upstream return: back to Stage 2 to clarify the rule. HOLD: stay until the missing input is supplied |

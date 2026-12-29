@@ -6,6 +6,7 @@
 - **Framework name**: Five Forces as Strategy (Strategy Core). Runtime name: five-forces-as-strategy (Structural move appraisal).
 - **Author credit (exact form prescribed by the Master)**: Michael E. Porter, “The Five Competitive Forces That Shape Strategy,” Harvard Business Review, January 2008, reprint R0801E. This is a library structural-appraisal application, not a new Porter framework.
 - **Skill version**: v0.7 (2026-12-20, the library rebuild build under a library decision of 2026-12-20 that the library does all secondary model tasks internally; supersedes v0.4; saved as a new Doc beside the old; never shorter than v0.4 - custody record at the end of this file).
+- Version note: the current version is the one in the front matter of `SKILL.md`. The number in this header belongs to an earlier build.
 - **Master**: Master v1.3 (2026-12-19).
 - **Status**: BUILT, UNTESTED. Fidelity self-check passed by the builder (record in the sweep log below). Quality judging has not run on this version.
 - **Job (one line)**: Given a dated industry diagnosis and a specified move, appraise how that move could change structural pressures and the focal firm's retained margin relative to current policy.
@@ -68,6 +69,7 @@ The base runtime's closing check, the same list in runtime form, is carried word
 
 ## Exclusions (F5) - named
 1. **structural-move-appraisal Five Forces diagnosis output (line 11)**: this skill appraises a supplied move against a dated diagnosis; it does not re-issue the diagnosis output, and it does not borrow the diagnosis skill's fields.
+   In this library the diagnosis is a separate skill, `porters-five-forces`; where this item says "diagnosis skill", it means that one.
 2. **Sixth forces**: industry growth rate, technology or innovation, government, and complements are never forces; each is traced only through N, S, B, T and R (E0).
 3. **Scores and forecasts**: no summed force score, no force average, no attractiveness total, no margin percentage or ROI derived from a force label, no company-return forecast, no superiority claim.
 4. **Strategy selection and execution**: no choosing among alternatives the case did not supply, no rollout or implementation prescription, no campaign or conversion prediction, no tactic or execution brief in place of the appraisal.

@@ -23,6 +23,16 @@ Header: FW ID pact-copy-testing. Skill version: v1.2.5. Framework name: PACT. Au
 Source pin: secondary basis only, as pinned in the Master settlement record: S1 Pechmann and Andrews (2010) chapter proof hosted by the FTC, listing the nine principles at PACT (1982, p. 10-27) and adding a tenth separately; S2 Southern Illinois University Office of Scale Research reports TR-93-03 and TR-95-01; S3 Belch and Belch Figure 15.6 as reproduced in course material; S4 publisher and JSTOR metadata for identity only. The 1982 original body is not held; no output claims its wording. Evidence labels used in this skill file only: [secondary] the pins above; [Local] the library working rule. In outputs, absent evidence is written "not supplied", never filled in.
 Charter statement: this skill is bounded to auditing a copy test design against the nine PACT principles. It states on its face that the Master limits the framework to that scope, that the plain explanation block in every output is explanatory and is not the Master's framework content, and that the excluded items named below are not part of this skill.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## Required Evidence Inputs
 
 Before producing any final recommendation, diagnosis, or commitment with **PACT (Positioning Advertising Copy Testing, 1982)** (`pact-copy-testing`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Check a planned ad test against PACT, the nine principles for copy testing issued by US agencies in 1982. Use when buying or designing ad research and asking whether the test...):

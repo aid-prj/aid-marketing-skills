@@ -88,6 +88,7 @@ Every change is a new version saved as a new file beside the old; a new version 
 ## Elements (labels and definitions carried from the Master §3)
 
 Random assignment; holdout (withheld group); exposed treatment subset; ghost ads; predicted ghost ads; substitute ad (PSA) design; delivery optimization symmetry; lift on identified subsets. Definitions, evidence needs, and missing input actions are as recorded in the Master §3 table, which is the record.
+Where a line here sends you to the Master for detail this file does not carry, work from the definitions and rules in this skill and from the public source it names, and record any detail still missing as not supplied; never supply it from memory.
 
 ## Terminal output: Dual-Mode Markdown Default + Optional Framework Slide Image (PNG) / 最終出力：Markdown標準出力＋任意フレームワーク画像（PNG）
 

@@ -95,6 +95,8 @@ The skill's scope is the text placed inside any visual that a reader takes in at
 
 The gate does not decide whether a visual should exist at all; that belongs to the upstream visual decision for the deliverable. It does not edit the prose body of an article or document outside a visual, does not choose colors, fonts, or layout systems, and does not render images.
 
+The 390px and desktop proof is for visuals read on a screen. Where the reader meets the visual somewhere else, run the same proof at that surface's real size and viewing distance, and record the screen rows as not applicable with the reason.
+
 ### 1.2 Result handling (all chains)
 
 | Result | What the producing stage does | Route |

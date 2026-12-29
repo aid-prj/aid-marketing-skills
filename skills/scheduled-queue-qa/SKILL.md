@@ -20,6 +20,16 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 FW ID: SK-S22 | Skill: Scheduling operations and queue QA | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.1 | Master: SK-S22 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill checks approved posts before they go out (images, links, language versions, affiliate tag, credits, SEO fields, timing), lets only items that pass every check stand in the queue, and holds and routes back every item that fails. It publishes and posts nothing itself, and no live loading happens without the owner's go-ahead for that queue. The plain block at F8 is a chartered explanatory layer: separate container, stated here as explanatory and not the Master's framework content, nothing in it presented as the Master's content, no distortion of the framework output, and its next steps stay inside the Master's scope as checks, holds, and evidence gathering. A plain block may name a decision only the owner can make, as the owner's, with later steps gated on it; it never decides in the framework's place.
@@ -37,6 +47,9 @@ Field 5. Refusals, exclusions, and holds: every act this skill refuses for this 
 Field 6. Release summary and next evidence: the items standing, listed exactly as they stand in Field 3 with their accounts and scheduled times; the items held, listed exactly as they stand in Field 3 with their defects in short form; the next check this skill recommends, stated as a queue operation only (which held items to recheck, on what evidence, and by when relative to their intended times); what remains "not supplied" stated as still unknown; and the observation that would reopen this record (a fixed item returned for recheck, a changed scheduled time or approval supplied in a new brief, or the owner's go-ahead supplied or withdrawn). The plain block follows this field, and the credit line closes the output.
 Credit line, written exactly as the last line of the whole output, after the plain block: 出典：Skills Map v0.3, Scheduling operations and queue QA (S-22), 2026-12-15. Library maintainers.
 END OUTPUT SPEC
+The eight checks cover what is attached to an item, where it goes and when. Before the run, add a check for anything else this item must carry or avoid under the platform's current rules and the rules for this offer, and for anything in the news or in stock, price or availability that has changed since approval. Record each added check in the same way.
+A check for an image, link or tag applies only where the item's format calls for one; otherwise write it as not applicable with the reason.
+SK-A16 is the older code for `publishing-qa`.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - SL1. Is the batch defined in Field 1 with its items, accounts, intended times with timezones, approval evidence as given, and the owner's go-ahead stated as given or written not supplied?

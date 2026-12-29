@@ -3,6 +3,7 @@
 - **Date:** 2026-12-27
 - **Base list:** Full framework census (`Framework census, full: EN and JP names with skill IDs, 2026-12-27`, 256 distinct frameworks across 258 listed entries, folding the two paired framework families: Five Forces / Five Forces as Strategy, and Working Backwards / PR/FAQ).
 - **Repo snapshot:** `aid-prj/aid-marketing-skills` `main` (`75a5983`), mapped via `LEGACY_ID_MAP.csv` (both legacy ID and current repo slug shown).
+- **Line numbers:** The `L` numbers in the author source column belong to that snapshot. The skill files have changed since, so find the credit in the current file by searching for the author's name.
 - **Extraction rule:** Strictly recorded authors only, verified against each skill file in `aid-prj/aid-marketing-skills` or its named Drive skill/Master file. Zero authors guessed from general knowledge. The library owns no frameworks; any skill file that credits only the library is recorded as `not recorded` and flagged below.
 
 ## Compiled Frameworks and Authors Table

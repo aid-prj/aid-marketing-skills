@@ -20,10 +20,21 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 - **Skill**: Capability Curriculum Design (社内マーケティング・新規事業育成カリキュラム設計)
 - **Canonical slug**: `capability-curriculum-design`
 - **Version**: `1.1.0`
+- The `version` field in the front matter is the current one. Use it wherever this file asks for a version, including the metadata block.
 - **Chain home**: C15: Marketing Capability Building and Training Program Design (Stage 2; shares Stage 1 entry marketing-capability-maturity-assessment with C14)
 - **Target user**: Japanese in-house marketing leaders, HR/L&D program owners, and corporate transformation leads.
 - **Core deliverable**: Design practical, business-linked internal training programs where participants apply strategy frameworks directly to their own company's brand or new-business theme.
@@ -66,6 +77,7 @@ Before locking any final formal recommendation, executive approval, or policy co
   - **② 実務ワークシート本体**: 下掲のコア構成を自然な日本語見出し・コピー可能なMarkdown表で簡潔に出力する。
   - **③ 詳細記録のオンデマンド分離**: 仮置き前提台帳と次工程ハンドオフは既定では要点テーブル（3〜5行）に圧縮し、監査用の全量記録はユーザーが `「詳細記録を表示」` と指示したときのみ展開する。
 - **日本企業実務アンカー（講義30：自社実務演習70・事前課題30分上限・上長2行合意スクリプト）**: 知識詰め込み型の座学研修を禁止し、講義30%：自社実務演習70%の時間配分、事前課題30分以内の上限、および「研修だけで終わらせないための受講者上長向け事前合意スクリプト（2行）」を必ず組み込む。
+- 上の割合、分数、フェーズ数は出発点として置く。到達目標が知識か判断か実技か、受講者が今どこまでできるか、確保できる時間から決め直し、変えたら理由を書く。
 Produce the following 6 copy-pasteable Japanese Markdown sections:
 1. **プログラム全体設計サマリー**: 対象者、到達目標（観察できる成果物で定義）、3フェーズ構成（(1) 目的・資源の再発見 -> (2) 戦略・コンセプト・KPI設計 -> (3) 小規模検証・実践発表）、総学習時間、人間講師の役割境界。
 2. **回別シラバス＆セッション設計表**:

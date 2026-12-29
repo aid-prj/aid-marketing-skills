@@ -7,3 +7,4 @@
   - **[I]** = agent inference: the library's application of an idea in the article to a case, or the library's reading of it. The page of the idea is given. Not Porter's words.
   - **[Local]** = the library's own house rule (evidence handling, thresholds, output form). Not from Porter. Never present a library or I rule as Porter's.
 - Absent evidence is written `"not supplied"` (or `資料にない` / `不明` / `要確認`), never filled in.
+- When `references/concepts.md` or `references/quote_check.md` is not in this folder, the steps in SKILL.md and rules.md stand on their own, and the answer uses no direct Porter quotes.

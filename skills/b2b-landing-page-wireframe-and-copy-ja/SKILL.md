@@ -19,6 +19,16 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 Skill: B2B Landing Page Wireframe and Copy (Japanese Owned Hubs) | Canonical slug: b2b-landing-page-wireframe-and-copy-ja | Author credit: Library maintainers | Skill version: v1.0.3 (2026-12-29) | Scope: structural wireframe, section order, above-the-fold value proposition, single-CTA hierarchy, copy-paste starter block, side-by-side proof card copy, and reusable next-time template for Japanese B2B landing pages and Start Here hub pages.
 Scope statement: this skill produces only the seven-field Landing Page Wireframe and Copy Specification defined at F3. It builds the structural skeleton and Japanese copy BEFORE visual styling and CRO/design QA (`landing-page-cro-and-design-qa-ja`), ensuring a skeptical Japanese corporate marketer understands what the page offers within 5 seconds, faces zero choice paralysis, can copy-paste a safe starter workflow in under 30 seconds, sees verifiable side-by-side proof, and leaves with a blank reusable template for a different task next week. Strictly model-agnostic, platform-agnostic, and tool-agnostic. Never fabricates testimonials, client logos, or performance numbers.
@@ -43,6 +53,7 @@ Before producing any final recommendation, diagnosis, or commitment with **B2B L
 - **Run-on:** this stop does not stop the run. Do the listed research yourself, list what is still unknown as assumed, and deliver (see "Run from whatever you are given").
 
 ## F3 MANDATORY OUTPUT RULES
+The page is for the offer and buyer role in `[BRIEF]`. Where the fields below speak of a corporate marketer, a starter prompt, an AI tool, an AI output or a trial, use the role, the first step, the proof and the single action this offer really has. If the offer cannot be tried on the page, keep the job of each block (a low-effort first step, a comparison the reader can check, something useful to keep for next time), give it the form that fits this offer, and score that job in Field 6.
 BEGIN OUTPUT SPEC
 Every execution of this skill MUST output exactly these seven fields in order, with zero extra sections and zero omitted fields.
 

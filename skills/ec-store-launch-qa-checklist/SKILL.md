@@ -9,6 +9,16 @@ description: "Take one product through seven stages to an online launch: scoutin
 
 Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 14, selling online). Source: queue entry Q14-01, the row's survivor. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-EC-LAUNCH-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill changes nothing in any store or tool itself; it produces the run record of F3, and the reader does each stage in their own accounts by their own hand.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 
 - FW ID: SK-EX-EC-LAUNCH
@@ -71,6 +81,7 @@ Field 8. Hold and open line. Every stage or item not performed, and the run's st
 出典行：最後に次の1行をそのまま書く。
 出典：ライブラリ管理者「SK-EX-EC-LAUNCH 小さなEC店舗の開店7段階チェック」v0.1、2026-12-21。土台はXの実務投稿1件（Frogify @0xFrogify、2026-11-27、保存979件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[Local]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
 END OUTPUT SPEC
+[Local] Each stage asks a question; the named surface is only where the source answered it. Where a named surface or store platform does not serve this product, country or category, mark the source row as not performed with the reason, then find the surface that does and record its answer in a separate row beside it, labelled with the surface used. Work out how many suppliers to compare, and which rules and checks this product needs before sale, from the product itself.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
 

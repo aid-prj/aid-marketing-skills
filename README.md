@@ -2,10 +2,13 @@
 
 This is a library of marketing skills for people who ended up in charge of marketing without ever training for it: people who make and sell products, offer a service, sell to other companies, built an app or run a shop, people about to start, small nonprofits, and staff who were handed the job. Each skill does real marketing work with a proven framework, then explains the result in plain words the reader can act on.
 
+The library works for any product, service, company or organisation, of any size, sold to people or to companies. People who already know marketing can use it too: open the framework you want and run it on your own case.
+
 ## How to use a skill
 
 1. Open the skill you need.
 2. Paste the contents of its `SKILL.md` into the AI chat you already use.
+   If the `SKILL.md` tells the AI to read files in its `references/` folder, paste those too, or give the AI the address of the skill's folder.
 3. Describe your product, service, app, shop, company, organization, or work situation.
 4. Read the first answer, then add whatever it asks for.
 
@@ -16,6 +19,8 @@ Start with the front door skill, [Marketer](https://github.com/aid-prj/marketer)
 ## What is in the library
 
 490 skill files, all in the [skills](./skills) folder, named by framework, author, or task slug so each skill is self-explanatory. Legacy code IDs (such as legacy framework and method codes) are preserved in each file's `legacy_id` frontmatter field and mapped in [LEGACY_ID_MAP.csv](./LEGACY_ID_MAP.csv). The front door skill is kept [on its own page](https://github.com/aid-prj/marketer). 320 of the files were checked against their named source before they were admitted. The other 37 are drafts and still wait for that check. Every skill carries its source, its version, and its working assumptions inside its own `SKILL.md`. To set and lock the objective of a piece of work, and the scoring rubric derived from it, before drafting, use [STAC Objective Setting](./skills/stac-objective-setting/SKILL.md). Every answer follows the same shape: the conclusion first, why, the next steps for this week (at most three), and words you can pass on to your staff or your boss as they are.
+
+How the counts fit together: the [skills](./skills) folder holds 490 `SKILL.md` files. The 320 checked files and 37 drafts named above add up to 357, so they describe an earlier set and not all 490. The front door's index is a separate list of 310 rows. To see where one skill stands, read the version and status lines inside its own `SKILL.md`.
 
 The framework skills are the stable layer. The library also grows an execution layer (tool-based, practical skills), which is reviewed on a weekly cycle because the tools behind it change fast.
 
@@ -34,3 +39,5 @@ Three skills contain text from other people's work. Their names and license stan
 ## Status
 
 This repository is in preparation and is not yet launched. Contents are updated as the checking process advances.
+
+What is here now: the files are public, and each skill can be opened and pasted as described under "How to use a skill".

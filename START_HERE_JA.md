@@ -2,6 +2,8 @@
 
 企業のマーケティング実務で「施策を増やしても結果が戻ってしまう」「上司から広告やLPの改善を求められているが、本当の原因が見えていない」と感じたとき、最初に使う入口ガイドです。
 
+会社の担当者でない人（持ち主、一人で働く人、これから始める人、団体の人）も、商品やサービスの種類に関係なく、同じ手順で使えます。下の文の「上司・役員」は「最後に決める人（自分のときは自分）」、「営業など関係部署」は「お客さんと直接やり取りする人」と読み替え、貼り付けたあとに「上司はいません。決めるのは私です」のように一行書き足してください。
+
 GitHubの操作や環境構築は不要です。ふだん業務で使っている任意のAIチャットを開き、下のブロックをそのままコピー＆ペーストするだけで始められます。特定のAIモデルや特定ツールへの依存はありません。
 
 ---
@@ -70,6 +72,7 @@ GitHubの操作や環境構築は不要です。ふだん業務で使ってい�
 Chain 1 で「施策の前に原因と未確認事実を整理する感覚」がつかめたら、状況に合わせて次のスキル連鎖へ進んでください。最初から一覧を眺める必要はありません。
 
 - 課題別の全体マップ（Chain Router）： [docs/Marketer_Problem_Spectrum_Chain_Router_v5.md](docs/Marketer_Problem_Spectrum_Chain_Router_v5.md)
+  - いまの版はこちらです： [docs/Marketer_Problem_Spectrum_Chain_Router_v6.md](docs/Marketer_Problem_Spectrum_Chain_Router_v6.md)（v5は前の版の記録です）
 - Chain 1 の基盤スキル（より深く使いたい方向け）：
   - [skills/corporate-marketing-intake/SKILL.md](skills/corporate-marketing-intake/SKILL.md)
   - [skills/workflow-strategy/SKILL.md](skills/workflow-strategy/SKILL.md)

@@ -5,6 +5,7 @@ One file named `aid-run-manifest.yaml` per delegation brief and per deliverable,
 The parser reads a subset of YAML: mappings, lists, lists of mappings, inline lists `[a, b]`, inline mappings `{a: 1, b: 2}`, quoted and plain scalars, and `#` comments.
 
 ## Fields
+`deliverable.type` also accepts `visual_identity` and `carousel`, in addition to the values in the table.
 
 | Field | Content | dispatch | show |
 |---|---|---|---|
@@ -117,6 +118,7 @@ Manifests at `manifest_version: "2.1"` (or any manifest carrying `objective_casc
 - `backstop_rules`: optional list of mechanical backstop entries (`label: backstop`, `rule`). Rules or bans without a declared objective are refused.
 
 ## Marketing brief (v2.5.5)
+Use the version of `marketing-brief` that is in this library now; the number in the table shows when the row was written.
 
 | Field | Content | dispatch | show |
 |---|---|---|---|

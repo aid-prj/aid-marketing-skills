@@ -21,6 +21,16 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 Header: FW ID substitution-in-use. Framework name: Substitution in Use. Author credit: Day, Shocker and Srivastava (1979); Srivastava, Leone and Shocker (1981); Srivastava, Alpert and Shocker (1984), Journal of Marketing. Skill version: v1.0.5. Master: Master v1.0; no Drive ID, local lane). Master version: v1.0.
 Source pin: held primary basis. Srivastava, Leone and Shocker (1981), Journal of Marketing 45 (Summer), 38-48, and Srivastava, Alpert and Shocker (1984), Journal of Marketing 48 (Spring), 32-45, read in full on 2026-12-20 (verification method and routes in source-gate-record.md). Day, Shocker and Srivastava (1979), Journal of Marketing 43 (Fall), 8-19, is not held in full and enters only as quoted inside the two held papers, marked "cited in P2" or "cited in P3" wherever used. Evidence labels: [A] the held papers; [I] inference; [Local] local design choice. Absent evidence is written "not supplied", never filled in. No wording is ever presented as the 1979 paper's own beyond what the held papers quote from it, and no number from the authors' financial services application is presented as a general constant.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## Required Evidence Inputs
 
 Before producing any final recommendation, diagnosis, or commitment with **Substitution in Use** (`substitution-in-use`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Define a market by which products customers would swap in a given situation, after Day, Shocker and Srivastava. Use to draw the boundary of a market from use situations and...):

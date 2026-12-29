@@ -7,11 +7,13 @@
 - Framework name: Two-Stage Price-Tiered Product Lineup (Low-Price Entry Items + High-Ticket Anchor Items), a 6-Step Price Ladder. Japanese working name: 入口商品と高額アンカーの2段階価格帯ラインナップ.
 - Author credit: Library maintainers only, in the exact credit line at F3.
 - Skill version: v0.1.0 (2026-12-28; upgraded from v0.1 DRAFT 2026-12-21).
+- Version note: the current version is the one in the front matter of `SKILL.md`. The number in this header belongs to an earlier build.
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every step below carries that pin.
 - Last checked against sources: 2026-12-21.
 - Job of this skill: for corporate B2B, FMCG, SaaS, distributor, or retail marketing leads, structure a product/plan lineup on two-stage Good-Better-Best price-tier logic (entry tier that drives category entry and trial, core mid-tier, and high-ticket flagship/anchor tier that protects total margin and frames value) and produce an executive-ready Tiered Lineup & Margin Card (営業本部向け価格帯ラインナップ・粗利確認カード). (The original physical pop-up / handmade-booth case is preserved solely in F2 source attribution.)
 - Scope statement: the price-tier structure of a physical lineup and its stocking. Not price display typography (price-display-symbol), not online bundle and shipping pricing (single-item-and-bundle-pricing), and not the setting of any individual item's price from cost or market data, which no step here does: the ladder's yen bands are the source case's bands, and the reader's own prices are recorded as the reader sets them.
 - Disposition of the other Row 7 entries: Q07-02 is this skill. The queue records it as a distinct technique from Q07-01 (shrinking the ¥ symbol relative to price digits, @appmarkelabo, 599 saves, the row's strongest candidate, built as price-display-symbol) and Q07-03 (raising the single-item price while holding the bundle price flat, with a free-shipping threshold, @DTCMidas, 228 saves, built as single-item-and-bundle-pricing); all convert separately in this same batch. Sections 2C and 2D of the queue record no near-duplicate cluster and no silo pairing for Row 7, so nothing is folded or merged.
+- `price-display-symbol` is not in this library. How a price is displayed stays outside this skill; record it as an open item when it matters.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
 
@@ -68,6 +70,7 @@ This production upgrade expands `two-stage-price-tiered-lineup` from market stal
 
 ### Chain 8 Risk, Approval, Rollback, and Commitment Sequence (Exact Order, Router v2 C8 Steps 5 to 12)
 For corporate pricing tier changes, the Chain 8 handoff after this skill follows Router v2 Chain 8 Steps 5 to 12 in this exact order:
+Take the steps from the newest router file in `docs/`; where its Chain 8 differs from the list below, the router file holds. Use the roles and approvals this business really has.
 1. **Step 5, Position check:** `bowmans-strategy-clock`.
 2. **Step 6, Economics check:** `unit-economics-and-ltv` (margin and churn effect).
 3. **Step 7, Decision build:** `proact-decision-making` -> `rapid-daci-decision-roles`.

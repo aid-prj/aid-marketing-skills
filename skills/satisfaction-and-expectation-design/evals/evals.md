@@ -9,3 +9,4 @@
 
 ## Results
 No agent runs recorded yet for version 1.0.0.
+When running these cases, also run E1 and E3 with an offer unlike the worked example in SKILL.md in category, buyer and way of buying. E1 repeats that example, so a pass on it alone does not show that the method carries over.

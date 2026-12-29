@@ -110,6 +110,8 @@ The Series Receipt Ledger is input 11 of threads-organic-growth-ja v1.0.2. It co
 
 **Threads Gate Record:** An internal working record attached beside the Threads Organic Growth Packet, leaving the packet's own section order unchanged. It contains the updated Series Receipt Ledger with the version received and the version returned, the per-slot results of gates 1 to 10 and Q1 to Q29, the rendered visuals and text twins or a record of each conversion to text-only, and the Reuse Freshness Record or a statement that nothing was reused. It is never copied into reader-facing text.
 
+Where this file says threads-organic-growth-ja v1.0.2, run the version now in this repository, and judge whether an earlier PASS can be reused against that version.
+
 ### 4.1 C6 contracts
 
 | # | From | To | Output artifact and fields | Acceptance check | Reject route |

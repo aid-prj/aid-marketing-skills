@@ -22,6 +22,16 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Conversions Batch A, Row 1, getting found). Source: queue entry Q01-09. Fidelity self-check written beside this file (fidelity-self-check-this skillv0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill publishes nothing itself; it produces the run record of F3, and the reader builds the pages and works the profile by their own hand.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 
 - FW ID: this skill
@@ -32,6 +42,7 @@ Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Conversions B
 - Last checked against sources: 2026-12-21.
 - Job of this skill: given one local business whose homepage targets a broad, highly competitive term, run the source case's phases in their order and produce the run record of F3: the audit, the hyper-specific targeting shift, the pages built per service-and-area combination, the link work, the profile work, and the later, more specific pages.
 - Scope statement: the page-targeting and phase work for one local business's own site and Google Business Profile. Not the profile playbook in full (this skill), not citation building (this skill), and not a promise of the case's results: the case's figures are the author's own claims and stand in this skill only as that. This skill overlaps the "one page per service per location" idea in the Q01-02 roadmap entry; per the queue's ruling, Q01-02 is the cluster alternate and is not built, and this skill carries Q01-09's distinct part, the specific-service by smaller-area targeting logic, in the case's own phase order.
+- Reading the pointers: where this file says "(this skill)" for a job it excludes, it means a separate job. The full profile playbook is `google-maps-gbp-playbook`; for any other excluded job, look for a matching skill in the library, and if there is none, record the job as outside this run.
 - Disposition of the other Row 1 entries (recorded here per the build queue's rulings, execution-build-queue-2026-12-21.md section 2C.1 and the Q01-09 caution): Q01-01 is the cluster survivor and is built as this skill. Q01-02 is the named alternate and is not built. The other playbook-cluster members are not built twice for the same job: Q01-05, Q01-06, Q01-08, and cross-row Q29-02. The distinct sub-jobs convert separately in this batch: Q01-03 (this skill), Q01-04 (this skill), Q01-07 (this skill), Q01-10 (this skill), Q01-11 (this skill), and Q01-12 (this skill).
 
 ## F2 Source pin and evidence discipline

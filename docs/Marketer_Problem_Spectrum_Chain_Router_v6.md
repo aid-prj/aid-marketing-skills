@@ -33,8 +33,11 @@ This section wins over every line in this router, its wiring notes and addenda, 
 7. **Templates.** Brand Holotype Model and Perception Flow Model sheets are drawn without being asked: the skill's own template where code can run; otherwise `skills/brand-holotype/template/chat-sheet.html` and `skills/perception-flow/template/chat-sheet.html` shown as HTML with only the data filled; otherwise every field as tables in template order.
 8. **Result order.** Conclusion, sheets, the plan built from them (each item tagged with its sheet and finds), next actions, how to explain it. Credit lines stay.
 9. **Publishing plans (any chain whose result is a content or social plan, Chain 6 included)** answer, each from finds and the person's facts: who reads and with what problem; why they would read the next one; which kinds, what each gives the reader and why not others; whether series, a continuing story or long pieces are needed and how they are built; which platforms; how often and how many, from how successful examples publish and what the person can make and check; every slot of the first period the plan decides on; how a reader gets from reading to trying; what is counted, when it is reviewed and what stops. There is no set answer; "none needed" is an answer when the finds say so.
+   - **Kinds are made, not picked.** Follow "How kinds are made" in `skills/content-type-optimizer/references/content-kinds.md`: cross the perception change each piece has to cause (the changes between the Perception Flow Model states, plus "keep" for pieces that only hold a place in memory) with where its material comes from (the business, its customers, third parties, events in the world). Research every crossing in this business's own category, and say why an empty one stays empty. The older list in that file is opened only after the grid is filled, to look for misses. Notices that law, safety, a platform or a regulator requires are planned beside the grid.
 10. **Publishing-plan route.** In this order, each stage working from the one before: (1) study what worked: research-protocol, competitor-ad-creative-research, competitor-review-mining-to-copy; (2) strategy sheets: ficc-strategy-quadrant, category-entry-points, brand-holotype, perception-flow; (3) story, when the sheets show one is needed: strategic-narrative-and-pr-story, story-spine, case-study-writing; (4) kinds and calendar: content-type-optimizer, hero-hub-help, monthly-marketing-calendar, with social-hook-test to compare openings; (5) check with insight-first-content-gate and six-reader-decisions-check. Write sheets and plan in the language the person wrote in.
+   - Step (4) begins with that grid: `content-type-optimizer` fills it before any format, series, frequency or calendar slot is chosen, and the calendar takes its kinds only from the filled grid.
 11. **Checks before delivery.** Trace: every plan item leads to a sheet and numbered finds, or it is researched again or cut. A content kind, form, story shape or frequency needs a find showing that very thing working, or a fact of the person's; where only related data exists, the reason says it is a guess and from what. Swap test: an item that could go to another business by changing the name is researched further. Nothing undone is written as done; every claim carries evidence or the post is held. Compare with the likely plain-AI plan, redo any stage that says the same, and end with a short table of differences.
+12. **Any product, service or company.** Every line in this router, its wiring notes and addenda has to work for goods, software, services, regulated products and organisations of any size, selling to people or to companies, online or not. Examples, lists, channels, roles, budgets, records and data sources named in them show what kind of thing is needed; they are not complete and do not say what this business is. Where a line assumes something this business does not have, keep the line's purpose, use the closest real thing, and record what was used. A named framework's own elements and credit lines stay as their authors set them. Look up the legal, safety, platform and professional rules for this offer before the first sheet; they come before everything else here.
 
 Where a routed skill forbids a calendar, blocks without an image file, or asks for unverified marks, this section wins.
 
@@ -65,6 +68,8 @@ Where a routed skill forbids a calendar, blocks without an image file, or asks f
 ### 0V6.3 Skill sources for C16 to C21
 
 Skill slugs and versions were read from the integration branch feat/overnight-quality-and-owned-hub-stack-20261228 (PR #28) at commit 723ac2c8 (723ac2c8ed334d4335dc42431c1ff26d7fd01b48), which stacks the 2026-12-28 skill branches and P0-07 Round 1 root patches. This branch is based on main bab4fc3 and does not copy those skill files. On main (bab4fc30), 8 of the 30 referenced skills are present today (one-page-memo, corporate-slide-deck-architecture-and-design, line-editing-ja, corporate-marketing-intake, fact-checking-ja, decision-journal-and-kill-criteria, publishing-qa, front-door-triage); the remaining 22 of 30 arrive when PR #28 is reviewed and merged. No chain in C16 to C21 can be Production Ready before that merge.
+
+Status since then: every skill named for C16 to C21 now has a folder under `skills/` in this repository, so nothing in these chains waits for that merge. Which chains have been dry-run is recorded in Section 9.
 
 ### 0V6.4 Post-v6 wiring (2026-12-29)
 
@@ -308,6 +313,8 @@ All verified C1 to C11 chain definitions, defect closures (Section 0.1 and Secti
 | R7 | **Deterministic chain selection.** First matching row of Section 2.3 wins; the selected pre-built chain runs intact, with no 2 to 4 skill cap | Router | Exactly one chain, C1 to C15 |
 | R8 | **RouteRecord.** Emit every field in Section 2.4 | front-door-triage Field 5 | Chain starts |
 
+**Reading this table for any organisation:** `organization_type` is not limited to corporate in-house or local business. Record what the organisation actually is, then choose the intake by how it works: corporate-marketing-intake where decisions pass through several people and records exist, little-data-intake where one or two people decide and records are few. R7 chooses among all the chains in Section 3 (C1 to C21). In the RouteRecord, `matched_row` also takes 9A and 13A, and `signals` also carries S6; for 13A (one piece outside the chains, Section 4D), write NONE in `chain_id` and name that route in `entry_handoff`.
+
 ### 2.2 Six diagnostic signals (front-door-triage v0.4.0 definitions)
 
 | Signal | Question | Values |
@@ -318,6 +325,8 @@ All verified C1 to C11 chain definitions, defect closures (Section 0.1 and Secti
 | S4 Evidence and domain status | Cynefin domain from R2 plus binding level certainty from R4 | Domain, and verified first / provisional / unresolved |
 | S5 Scope ownership | Is the work internal, or a review of an external proposal? | Internal strategy or execution / External agency, vendor, or budget proposal review |
 | S6 Brand Holotype Model lock status | Does a locked Brand Holotype Model (`brand-holotype-lock.md`) already exist? | Locked / Provisional / Missing or stale |
+
+S2 names the layers that have a chain of their own; it is not the full range of marketing problems. When a problem fits none of its values, write the layer in the person's own words and let the first matching row, or Row 14, decide.
 
 The v1 signal names (problem clarity, business stage, funnel layer) are retired in v2 because they were scored from requester wording. Problem clarity is now carried by S4 (domain and certainty) and by the R4 binding level.
 
@@ -507,6 +516,10 @@ These Layer 0 skills apply across C1 to C21. The selected chain calls the skill 
 
 "Conditional" means the stage runs only when its condition holds. Stage-level contracts for C2 to C11 are written during each chain's V2 rerun on these v2 definitions. Stage-level contracts for C13 to C15 are in Section 7.5. Stage-level contracts for C16 to C21 are in Section 7.6. Cross-cutting output suites are in Section 4A.
 
+**Buyers, readers and language (applies to every chain below):** Where a chain's name, trigger, persona set, legal check or pass bar names B2B buyers, corporate marketers or Japanese readers, that is the case it was first written for. Keep the stages, their order, the score bars and the stop rules; draw simulated readers from this offer's own target reader in the brand sheet and the Perception Flow Model, and use the writing, legal and interface checks of the language and market the piece is for. Where a named skill is written for another buyer, language or place, use the library skill that does the same job for this case; if there is none, do the stage's job directly and record it.
+
+**Version numbers:** a number beside a skill name records the version the line was written against. Open the skill as it is in this repository; a different number there does not make the skill missing and does not hold the stage.
+
 **Perception Flow handoffs (v6.0.23):** Objective: downstream copy and briefs start only from stimuli proven to move the target reader. In every chain and cross-cutting suite, a stage that receives or reuses a Perception Flow must pass the read-aloud handoff in Section 7.11 before using it.
 
 **Per-piece brief handoffs (v6.0.35):** Objective: every reader-facing piece is made and reviewed against one agreed outcome inherited from the strategy. Test: before the first outline or draft, that piece has a `marketing-brief` v1.2.1 brief that passes `check_marketing_brief.py` and has been accepted by its receiver. Section 7.12 applies to C1 through C21 and to Sections 4A and 4D, including work that enters a chain at a later stage or drafts a reader-facing piece at a stage not named below.
@@ -598,6 +611,8 @@ These Layer 0 skills apply across C1 to C21. The selected chain calls the skill 
 0. **Stage 0, entry and brand context load:** load saved `strategy-and-target-lock.md`, `brand-holotype-lock.md`, and `brand-voice-lock.md` (approved strategy and audience, locked Brand Holotype Model, and locked Voice Card); if any required doc is missing, halt and escalate to C1 (E1) or C2 (E18). **Foundation order (v6.0.15):** also load the locked Perception Flow Model (`pfm-lock.md`) and confirm that the Canonical Quadrant saved with `strategy-and-target-lock.md` is complete, before any stage that briefs, drafts, or judges reader-facing output serving a Perception Flow Model stage. If either is missing, stale, or provisional, run `foundation-order-gate` v1.2.1; on HOLD: Foundation Missing, stop that stage and route to the stage that produces the missing layer (C1 Stage 1 for the Canonical Quadrant, C2 Stage 9 for the Perception Flow Model), then resume.
 1. **Baseline demand:** category-entry-points (load `cep-map-lock.md` when saved), share-of-search, search demand records, current AI-answer presence.
 2. **Content architecture:** content-type-optimizer v1.0.0 (built) -> hero-hub-help -> see-think-do-care, with the conversion bridge named.
+   - **Kinds first:** content-type-optimizer fills the grid in `skills/content-type-optimizer/references/content-kinds.md` ("How kinds are made") before hero-hub-help or see-think-do-care sorts anything (Section 0S item 9).
+   - **Places and forms:** the stages below are written out for Note, X and Threads because those were wired first. They run only where the finds chose those places. For any other place or form, keep the stage order, the brief and the checks, make the piece with the library skill for that form, and use Section 4D first-of-type onboarding when there is none.
    - **Stage 2b, Note Magazine and hub architecture (conditional, v6.0.6):** runs when Note is the owned hub or the creator-page library. note-magazine-and-hub-architecture-ja v1.0.1 designs the pinned Start-Here article, job-based free Magazines, top-pinned entry order, Keyword Page tag spread, and X series parity. HOLD: Research Required when dated Note Help Center rules, article inventory, job taxonomy, or visual tokens are missing or stale. Live Magazine creation, pinning, and tag assignment stay under owner publication hold. Skipped when Note is not the hub.
 3. **Voice system:** load `brand-voice-lock.md` and `brand-holotype-lock.md` instead of regenerating voice from scratch; run voice-system-builder only to create or delta-update and save `brand-voice-lock.md`.
 4. **Calendar:** monthly-marketing-calendar v0.3.0.
@@ -700,6 +715,7 @@ These Layer 0 skills apply across C1 to C21. The selected chain calls the skill 
 - **Demand basis:** Keyword research cluster P17, Generative AI adoption, AI rules and AI-written text quality, 9 terms, 12,240 monthly searches: AI 文章作成 (5,400), AI 文章 (2,900), 生成AI ガイドライン (1,600), AI 導入 (1,000), AIっぽい文章 (1,000), 生成AI 導入 (170), 生成AI ルール (70), AI 文章 人間らしく (50), AI導入 課題 (50). Volume source credit: keyword research service. Volumes count searches, not buyers.
 - **Trigger:** "We want to introduce generative AI to the marketing team but do not know where to start." "We have no company rules for generative AI." "Our AI drafts sound AI-written and nobody trusts them." "AI adoption stalled because of internal resistance." 「AIへの指示書（プロンプト・スキル）は日本語で書くべきか、英語で書くべきか」 「英語のプロンプトテンプレートをそのまま翻訳して使ってよいか」
 - **Not C12:** a pure external AI-vendor contract, quote, or proposal audit (C9); writing or fixing one article (C6); a live public incident caused by AI output, such as a spreading false claim (C10 first, then C12 for the rule fix).
+- **Size and place:** a small organisation with the same problem runs the same stages in short form, with one person holding several roles, instead of being sent away at Stage 0. The refresh protocol's monitoring covers the rules, disclosure duties and adoption practice of the markets this team works in.
 - **Ordered stages:**
   0. **Stage 0, entry, brand context load, and thin-facts intake:** RouteRecord with matched_row 6A. Load saved `strategy-and-target-lock.md`, `brand-holotype-lock.md`, and `brand-voice-lock.md` (locked Brand Holotype Model required before setting team-wide AI voice and output-quality standards); if `brand-holotype-lock.md` is missing, halt and escalate to C2 (E18). When facts are thin (current AI tools in use, who uses them, what is produced, existing rules, known incidents, approval owners), corporate-marketing-intake runs and its returned facts go back to Stage 0. Local businesses are outside C12 and use little-data-intake at R3. **Foundation order (v6.0.15):** also load the locked Perception Flow Model (`pfm-lock.md`) and confirm that the Canonical Quadrant saved with `strategy-and-target-lock.md` is complete, before any stage that briefs, drafts, or judges reader-facing output serving a Perception Flow Model stage. If either is missing, stale, or provisional, run `foundation-order-gate` v1.2.1; on HOLD: Foundation Missing, stop that stage and route to the stage that produces the missing layer (C1 Stage 1 for the Canonical Quadrant, C2 Stage 9 for the Perception Flow Model), then resume.
   1. **Stage 1, adoption readiness:** marketing-ai-adoption-readiness v1.0.0 assesses readiness across the marketing team's tasks, skills, data handling, current AI use, and adoption challenges, and names which marketing tasks are candidates for AI, which stay human, and which risks block adoption. Output: AI Adoption Readiness Record.
@@ -815,6 +831,7 @@ These Layer 0 skills apply across C1 to C21. The selected chain calls the skill 
   6. **Stage 6, exit:** owner approval before the page is published or changed live.
 - **Revision loop stop rule:** at most 2 fix passes per QA stage; then hold and escalate to the owner with the open defects.
 - **Verification bar:** Stages 1, 2, 3, and 5 >= 27/30, no dimension below 4/5, at least three at 5/5; Stage 4 >= 27/30, no dimension below 4/5, and the primary bar that skeptical corporate marketer personas would trust the page and try the next step, with both viewports checked.
+- **Readers for this chain:** any page with one job runs these stages, whoever it sells to and whatever the action is. The reader bar above is met by this page's own target readers, found through the rule at the head of Section 4.
 - **Expected deliverable:** LandingTrustRedesignPack: baseline diagnosis with Sweep verdict, wireframe and Japanese copy specification, design system tokens, redesign QA record, trust simulation report, theme and accessibility record, confirmation pass record, owner approval.
 - **Next-chain handoff:** C11 once the redesigned page is live and its inquiry result must be read (E6); C3 when the diagnosis shows the binding drop is outside the page.
 
@@ -858,6 +875,7 @@ These Layer 0 skills apply across C1 to C21. The selected chain calls the skill 
   6. **Stage 6, final gate and exit:** publishing-qa runs the final pre-publish gate; owner approval before publishing. The chain never publishes.
 - **Revision loop stop rule:** at most 2 fix passes per simulation stage; then hold and escalate to the owner.
 - **Verification bar:** Stage 2 >= 27/30, no dimension below 4/5, at least 3 of 4 personas 試す (Yes), zero 試さない (No); Stage 3 >= 27/30, no dimension below 4/5, Trial Intent >= 4/5, zero BLOCK; Stage 4 >= 27/30, no dimension below 4/5, zero unresolved fatal dunk vectors, at least 3 of 4 試す, zero 試さない; Stage 5 >= 27/30.
+- **Readers and feeds for this chain:** personas are this piece's own target readers, found through the rule at the head of Section 4. For a feed other than X or Threads, run the same two questions, whether the opening holds attention and how a cold reader reacts, against that feed's own habits.
 - **Expected deliverable:** AntiSlopPreflightPack: edited draft, fact-check ledger, reader simulation record, hook score and feed simulation records when social, repurposed hub assets when planned, publishing gate record, owner approval.
 - **Next-chain handoff:** back to the owning chain (C5 or C6) for owner publishing; C12 when the same AI-sounding pattern repeats across the team's output (E11); C20 when the proof receipt card needs packaging.
 
@@ -879,6 +897,7 @@ These Layer 0 skills apply across C1 to C21. The selected chain calls the skill 
   5. **Stage 5, exit:** owner approval before the proof card is published or the issue is sent.
 - **Revision loop stop rule:** at most 2 fix passes per stage gate; then hold and escalate to the owner.
 - **Verification bar:** Stages 1, 2, and 4 >= 27/30, no dimension below 4/5, at least three at 5/5; Stage 3 >= 27/30, no dimension below 4/5, at least 3 of 4 personas 試す (Yes), zero 試さない (No); Stage 4 at least 3 of 4 personas willing to open and click or try.
+- **Proof of another kind:** Track A and Track B are the two kinds with a template, not the only kinds. Proof that is neither a run log nor a customer case enters with the same four things: the original record, what it was compared with, the right to use it and to say it for this kind of offer, and how a reader can check it. A blank next-time template is needed only when the reader could repeat the method. Readers are this offer's own.
 - **Expected deliverable:** ProofPackagingPack: packaged receipt or case-study proof card with blank next-time template, diagram gate record when applicable, reader simulation record, newsletter issue with subject line and simulation when newsletter distribution is requested, owner approval.
 - **Next-chain handoff:** C18 or C6 for placement in the hub proof library; C11 for click-to-trial results after sending.
 
@@ -920,6 +939,8 @@ These suites are not chains. The router never routes a case to a suite. A chain 
 | brand-visual-lock-and-series-consistency v1.0.0 | Series consistency: every size, scene, or wording version is derived from one approved master, never from another version, and checked side by side against the master. Runs before social-image-and-carousel-packet when a visual has more than one version, and supplies the master and side-by-side result to generated-asset-acceptance-check | C5 Stage 6, C6 Stage 9, C15 Stage 4b |
 | carousel-and-diagram-sequence-brief v1.0.1 | Sequence brief: one point per slide, the line-length limit of social-image-and-carousel-packet, a promise-wording check, and aspect ratio by asset type per visual-copy-conciseness Principle 6. Runs before social-image-and-carousel-packet for carousels, swipe sequences, and diagram sequences | C5 Stage 6, C6 Stage 9, C15 Stage 4b |
 | visual-template-and-token-gate v1.0.1 | Template and token lock before Track B render; measured safe-zone overlays, side-by-side exemplar comparison before the non-maker check, and the 5-field visual manifest before showing | C5 Stage 6, C6 Stage 9, C15 Stage 4b |
+
+The table lists nine skills; read it, not the count in the heading. Tracks A, B and C are the forms wired so far. A piece in another form keeps the shared packet, the brief and the owner's approval, goes through Section 4D with `output-type-onboarding`, and returns to the calling stage.
 
 - **Inbound:** C2 Stage 5 (brand-holotype, Brand Holotype Model, plus the brand-holotype-check result), C5 Stages 4 and 5, C6 Stage 8. Track B does not start without the Section 4B sheet. On HOLD, return to C2 Stage 5, then resume the calling stage.
 
@@ -981,6 +1002,8 @@ Tier extension through Tier 3. The dependency graph above continues past the Tie
 | Tier 1 | Canonical living docs and their direct strategy outputs | `strategy-and-target-lock.md`, story base lock, canonical quadrant lock (`ficc-strategy-quadrant`), `positioning-statement`, `cep-map-lock.md`, `brand-holotype-lock.md` (Brand Holotype Model), `pfm-lock.md` (Perception Flow Model), `brand-voice-lock.md` (Voice Card), `evidence-and-customer-bank.md`, `pricing-and-economics-lock.md`, `kpi-and-decision-journal.md` |
 | Tier 2 | Channel, calendar, and architecture docs | locked taglines and customer-facing slogans (dependent on `strategy-and-target-lock.md`, `brand-holotype-lock.md`, and `pfm-lock.md`; the locked line is stored in `brand-voice-lock.md`; Originating Process: `tagline` v0.1.5 Revalidation Mode); content architecture, pillars, and editorial calendar (`monthly-marketing-calendar`, `content-type-optimizer`); channel specs, bios, bridges, and messaging packs (`social-execution-packet-spec`); offer and marketplace portfolio (`marketplace-offer-portfolio-and-pricing-ja`) |
 | Tier 3 | Deliverable chains and deliverable sets | Note article chain (`note-long-form-article-ja`) and its publish-ready articles and header visuals (`headers-thumbnails-social-cards`); X post bank chain (`japanese-x-channel`) and its scheduled post-bank drafts; slide deck chain (`corporate-slide-deck-architecture-and-design`); owned hub page chain (`owned-hub-architecture-and-ja-localization`) and its owned hub pack; marketplace offer chain (`marketplace-offer-portfolio-and-pricing-ja`) |
+
+The items named in Tier 2 and Tier 3 are those wired so far. Add every other piece this business has in use that carries the changed decision, wherever a customer meets it, and place it in the tier of what it depends on.
 
 **Tagline and slogan revalidation in the cascade (v6.0.9):** When `strategy-and-target-lock.md`, `brand-holotype-lock.md`, or `pfm-lock.md` changes, list the locked tagline and customer-facing slogans under Tier 2. Their Originating Process is `tagline` v0.1.5 in **Revalidation Mode**, also used when L0-G5 (`reuse-freshness-gate`) marks one of them `Possibly Stale`. This also applies when Mission, Manifesto, Brand Name, Target, Positioning, or Brand Voice changes. Hold the line for new deliverables while it is under review. Once the updated upstream sheets are confirmed, run Revalidation Mode under Section 7.8. Save the owner's choice to `brand-voice-lock.md` with a dated versioned update, preserving the prior decision history, and then re-run L0-G5 before applying the line to Tier 3 deliverables. Internal brand mantras remain with `brand-mantra` at C2 Stage 5.
 
@@ -1090,6 +1113,8 @@ Mandatory ordered impact listing and top-down confirmation: on any upstream Stra
 | Pre-publish check for AI-sounding tone, cold reactions, or being scrolled past | C19 (row 10G) |
 | Case study or receipt that reads as self-praise, to package as proof | C20 (row 10H) |
 | Diagram or business manga explaining a complex B2B offer | C21 (row 10I) |
+
+This table shows problems with a tested route, not every problem or every kind of organisation. Route a problem that is not here by its binding level (R4) and the first matching row; when none matches, Row 14 takes it to C1.
 
 ## 6. Chain Verification Protocol (unchanged from v1, with one clarification)
 
@@ -1425,6 +1450,8 @@ The eleven v1 scenarios are unchanged. Expected router results are restated agai
 | C20 | Marketing team, case-study page listing results reads as self-praise, verbatim before and after run logs supplied | Row 10H, C20 |
 | C21 | B2B equipment maker, 6-page business manga and one process diagram explaining a complex service, rendered pages supplied | Row 10I, C21 |
 
+These scenarios come mostly from corporate and business-to-business cases. Before a change to the router or a chain is called tested, also run it on kinds of offer, buyer, organisation size and regulation that the table does not contain.
+
 ## 9. Verification Matrix
 
 | Object | V1 Structural audit | V2 Contract check | V3 Dry-run | Status | Remaining items |
@@ -1520,6 +1547,8 @@ The eleven v1 scenarios are unchanged. Expected router results are restated agai
 | output-type-onboarding v1.0.1 | On main (PR #127). Objective: the first piece of a new output type starts from dated research, live safe-zone measurement, a registered template, locked STAC criteria, and an approved exemplar | Section 2.7 (Start and prepare); Section 4D first-of-type onboarding, before drafting |
 | dispatch-quality-gate v2.5.9 | On main (PR #179). Objective: every delegation brief and every shown deliverable passes one mechanical gate, including the brief builder, the per-piece marketing brief, and the owner-question filter | Section 2.7 (Delegate and review); Section 4D gates 3 and 9; Section 7.12 |
 | marketing-brief v1.2.1 | On main (PR #179). Objective: every reader-facing piece starts from one locked, objective-linked brief | Section 2.7 (Start and prepare); C1 to C21 when each writes or checks reader-facing work; Sections 4A and 4D; Section 7.12 |
+
+Sections 9 to 11 are a record of the state on each inspection date. Every skill named in this table now has a folder under `skills/`, and Rows 10A to 10I are in front-door-triage, so "branch only", "not yet committed" and "PR" no longer limit use. The causal design selection rule is still not built: at C11 Stage 3, use the conditions written in that stage.
 
 ## 11. Next steps
 

@@ -3,6 +3,7 @@
 Skill version under test: 1.0.0. These evals test whether an agent following the skill writes or checks a brief correctly. They are separate from the structural tests in \`tests/\`.
 
 How to run: give a fresh agent the skill folder and one prompt below, with no other hints. Judge the output against the pass criteria. Record the date, the agent or model used, and pass or fail per case.
+For a brief under the transition contract 1.2, also require the section 13 fields and both dated sign-offs in the pass criteria of E1 and E6, and record the skill version that was actually run. Run E1 again with an offer, a buyer and a piece of a different kind, and compare whether the brief changes with them.
 
 | ID | Type | Prompt | Pass criteria |
 |---|---|---|---|

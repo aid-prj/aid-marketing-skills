@@ -20,6 +20,16 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 FW ID: this skill | Framework: Reviews and ratings | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.1 | Master: this skill Master v1.1 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field review handling check at F3 (matter intake, record inventory, verdict per item and matter verdict, the artefact or hold or refusal record, fidelity check, decision and limits). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as checking and record-gathering steps. Boundaries: this skill Social listening (passed) owns observation of public posts; reviews-and-ratings Search-Need Mapping (passed) confirmed the MEO and review-asking need as a catalogue gap cluster, and this skill owns the library's own review handling, not a client's local SEO; this skill Moderation (passed) owns hostile material records, and a threatening review routes there; this skill Community replies (passed) owns replies on the library's own posts, and a review answer is a different surface with its own record. This skill never steers an ask, never states a platform rule from itself, gives working rules and not legal advice, and does not publish anything.
@@ -50,6 +60,8 @@ Field 5. Fidelity check: every ask in Field 4 is neutral, unselected, incentive 
 Field 6. Decision and limits: what was made, held, refused, or routed, and why, in one line each for what proceeded, what is held and what record would release it, what was refused and which discipline it broke, and what was routed to a neighbour and why; what remains unknown or unsupplied; one sentence stating that these are working rules, not legal advice; and one sentence on what this run does not do (it does not steer an ask, buy or plant a review, display a rating without its count and window, dispute a fact beyond its record, state a platform rule from itself, or publish, post, or schedule anything).
 Credit line, written exactly as the last line of every output: 出典：ライブラリ管理者、Reviews and ratings, 2026-12-20. ライブラリ内製であり、外部の著者の理論ではない。
 END OUTPUT SPEC
+Whose review: the business whose offer was reviewed is the subject of every field. Where a line says the library, read that business: its records, its voice, its buyers and its surfaces.
+Routing: where a line sends a threatening, extorting or hostile review to "this skill", it goes to `moderation-and-crisis`.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - RR1. Is the request quoted in Field 1 word for word, is the matter type named item by item, and are the records listed one by one in the order supplied, or recorded as no records supplied?

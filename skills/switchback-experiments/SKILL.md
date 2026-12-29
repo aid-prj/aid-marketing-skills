@@ -19,6 +19,16 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 Canonical slug: switchback-experiments | Framework: Switchback Experiments | Author credit: Bojinov, Simchi-Levi and Zhao, in the exact credit line at F3 | Skill version: v0.1.8 | Master: switchback-experiments Master v1.0 (2026-12-20), local ~internal Master record | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field Switchback Experiments design, validity check, and decision at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as design and checking steps.
@@ -61,6 +71,7 @@ END OUTPUT SPEC
 
 ## F5 Exclusions
 Deterministic ABAB alternation as randomization; user-level A/B tests under interference; geo experiments (switchback-experiments); conversion lift user-level RCTs (switchback-experiments); before-and-after comparisons; raw all-period differences as the effect; user-level or order-level standard errors; platform product names, interfaces, defaults; invented carryover lengths, power figures, or baselines.
+Where this list puts this skill's own name behind geo experiments and conversion lift, it means the separate skills `geo-experiments` and `conversion-lift`.
 
 ## F6 No additions rule
 Only the F3 output in F8 layers. No extra sections or tactic briefs. A hold is a complete output.
@@ -96,9 +107,11 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 2. 切り替え単位と期間（日ごと・週ごと、何週間続けられるか）。
 3. 1期間あたりの取引件数と、天気・給料日・連休などの大きな変動要因。
 4. 前の期間の効果が次の期間に残るか（常連のまとめ買い・持ち越し効果の有無）。
+この4点は、規模や業種にかかわらず、ひとつのまとまり（市場、サービス全体、拠点など）を時間で切り替えるときにも同じように確かめる。
 
 ## Unverified & Honesty Gate（未確認データの扱い）
 [Local] 切り替え回数（期間数）が少ない場合や持ち越し効果（キャリーオーバー）が未確認の場合、統計的な有意差を捏造して断定しない。未測定の分散や持ち越しリスクは「未確認（not supplied）」と明記し、まずは最低限の記録表（日付・オン/オフ・客数・売上・天気メモ）を2〜4週間つける現実的な次の一手を提示する。
+記録をつける長さと項目は、その事業の売れ方の周期、前の期間の影響が残る長さ、必要な切り替え回数から決める。上の2〜4週間と項目の並びは一例である。
 ## Amendment 2026-12-26 (Batch 1B solo-owner usability & fault fix: v0.1.4)
 Aligned stale title version (v0.1.0) and header version (v0.1.3) to v0.1.4, added a 4-question Solo-Owner Minimum Intake, and added an Unverified & Honesty Gate addressing small-shop carryover and low period counts honestly. All Master F3 rules, exclusions, and earlier amendment notes are preserved untouched.
 ---

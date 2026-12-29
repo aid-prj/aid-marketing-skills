@@ -22,6 +22,16 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 Status: PRODUCTION v1.0.0 (2026-12-28). Originally drafted 2026-12-21 from execution discovery (Row 12, queue entry Q12-01, 646 saves); upgraded 2026-12-28 to corporate production v1.0.0 per the Chain C2 to C6 meta-audit with multi-channel corporate scope, explicit kill/scale decision rules, Owner approval gate, and Decision Journal handoff. Execution layer: the weekly update applies (Section W). This skill pauses or launches no live ads on its own; it produces the weekly decision record and next-week creative brief.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 
 - FW ID: this skill
@@ -32,6 +42,7 @@ Status: PRODUCTION v1.0.0 (2026-12-28). Originally drafted 2026-12-21 from execu
 - Last checked against sources: 2026-12-28.
 - Job of this skill: given the ads and posts one shop ran in one week, hold the source's fixed weekly review over every piece, winners first and then losers, score each piece on the source's eight dimensions, extract the "why", and produce the review record of F3, ending in the brief for next week's iterations.
 - Scope statement: one weekly review of the pieces the reader actually ran (ads or organic posts). The discovery record also files this entry as serving Row 8 (ads on a small budget); it is built once, here, under its Row 12 filing. Not the hit-rate judgement of a batch of test ads (that is this skill, built from Q12-02), not the daily numbers tracker (this skill, built from Q12-03), and not the writing of next week's pieces themselves.
+- Neighbouring skill: the hit-rate judgement of a batch of test ads is `batch-ad-hit-rate-calculation`, not this skill. "Shop" in this file means the brand or business under review. Where a week brings too few pieces or results to judge, or the buying decision takes longer than a week, keep the weekly record but give the verdict only over the period in which a result can really appear, and state that period in Field 1.
 - Disposition of the other Row 12 entries: the build queue names no survivor, fold, or cluster ruling for Row 12 in its sections 2C and 2D; the six entries are distinct sub-jobs and each converts separately. Q12-02 (batch ad hit-rate), Q12-03 (KPI spreadsheet tracker), Q12-04 (Search Console page-2 rewrite), Q12-05 (unit economics) and Q12-06 (Excel dashboard rules) each build as their own line in this folder, and none is merged into this skill. The queue's ruling 2A.2 concerns Q12-04's shared thread with Q01-11 and does not touch this entry.
 
 ## F2 Source pin and evidence discipline

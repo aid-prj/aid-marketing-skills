@@ -20,6 +20,16 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## Objective and Test (STAC)
 
 - **Specific:** Deliver a complete, honest Week 1 X launch packet (channel-fit verdict, bio, pinned post, three launch posts, five reply-search phrases with ready answers, sustainable operator cadence, and Week 1 review metric) grounded in the account's own buyer questions and real weekly hours.
@@ -37,6 +47,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 1. **Sharp & Romaniuk Category Entry Point (CEP) Gate**: Map the pinned post, all 3 launch posts, and all 5 reply-search phrases to named buyer buying situations / CEPs supplied by the owner. PASS: >= 4 of 4 posts (pinned + 3 launch) and >= 5 reply-search phrases cite a concrete buyer CEP; FAIL: any post opens with internal company news or generic advice without a buyer CEP. Library operating threshold (not from Sharp & Romaniuk): the 4-of-4 post and 5-phrase coverage counts come from this skill's Week 1 deliverables, not from Sharp or Romaniuk.
 2. **Schwartz Five Stages of Awareness Gate**: Tag each launch post with its target Schwartz Awareness Stage (Stage 1 Unaware, Stage 2 Problem-Aware, Stage 3 Solution-Aware, Stage 4 Product-Aware, Stage 5 Most Aware). PASS: 100% of Week 1 cold-reader launch posts open in Stages 1-3 before mentioning the brand; FAIL: any Week 1 launch post opens at Stage 5 product-only pitch without establishing buyer friction. Library operating threshold (not from Schwartz): the 100% Stage 1-3 coverage rule is a library launch rule; Schwartz defines the stages but no coverage percentage.
+   - **Set the stage from who is really there.** Look first at who will see this account in the first week: strangers, people who already know the product, or existing customers. The Stage 1-3 rule holds for posts meant for strangers. A post meant for people who already know the product is tagged with their real stage and with the evidence for it, passes on that basis, and may open with news that changes something for them.
 
 v0.6.0, 29 December 2026. Skill version: v0.6.1. Made by the Library maintainers (free). Built, not proven: AI helpers tried it on made-up accounts. No smaller AI, no live account and no real owner has used it yet.
 

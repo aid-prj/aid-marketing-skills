@@ -19,6 +19,16 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 Skill slug: note-magazine-and-hub-architecture-ja | Skill: Note Magazine and Hub Architecture (Japanese Corporate Marketers) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: multi-article Note creator-page hub design, Start-Here orientation specification, free Theme Magazine taxonomy, top-pinned entry ordering, Keyword Page tag spread, and cross-surface series parity with X for Japanese corporate B2B/B2C marketers.
 Scope statement: this skill produces only the seven-field Note Magazine and Hub Architecture blueprint at F3. It is strictly model-agnostic and tool-agnostic: it does not edit live Note accounts, does not publish articles, and does not alter locked body text of already-approved launch articles. It operates additively on creator-page topology, Magazine grouping, pin order, and tag spread. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
@@ -80,6 +90,8 @@ Field 7. Days 31 to 90 Evolution Hooks and Publication Hold Handoff:
 
 Credit: Library maintainers
 END OUTPUT SPEC
+
+How to fill Fields 1 to 7 for this account: the reader is the account's own target reader, named by the job that reader has to get done, and may be a buyer, user or partner of any kind. The number, themes and titles of the Magazines and the starting paths come from grouping the real article inventory by those reader jobs, so that every article has one home and no Magazine is empty or repeats another; four is a starting point. The palette is the brand's own, and the series and X fields apply only where the account uses them.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 1. All four Required Evidence Inputs verified and dated within recency rules (or `HOLD: Research Required` issued)?

@@ -48,6 +48,7 @@ Any NO requires repair or an explicit unresolved hold. These self-checks do not 
 - The Wiley 2005 chapter's additions (explicit target/reason-to-believe formulation, its goal/abstraction/extension exposition) presented as 2002 article elements.
 - Kotler and Keller's Marketing Management restatement merged into Keller 2002 (its desirable/deliverable/differentiating wording and its correlational POP class are not this line's criteria).
 - A positioning statement, tagline, strategy selection, market selection or success prediction: this skill prepares the evidence-bounded configuration and the hand-off line; points-of-parity-and-difference writes the statement (Master Part A, Parts 0-1; base step 7).
+- The statement itself is written by the `positioning-statement` skill. Where this file names this skill as the writer of the statement or the receiver of the hand-off, read `positioning-statement`.
 - Market sizing, causal advertising-effect estimates, factual product certification and segment selection (Master Part A, Part 1).
 - Compensatory scoring: any aggregate score or total that lets a failed or unknown decisive filter disappear (Master Part A, Part 3 gate ledger; section 14, PE5).
 - Source cases and constructed illustrations (Subway, FedEx, Envoy/Palm, the bookkeeping outputs PP-V1/V2, the worked pairs) used as test inputs or as evidence about a real business.

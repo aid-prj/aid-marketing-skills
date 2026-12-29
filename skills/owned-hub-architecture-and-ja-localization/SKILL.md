@@ -19,6 +19,16 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 Skill: Owned-Hub Information Architecture and Japanese Localization (B2B) | Canonical slug: owned-hub-architecture-and-ja-localization | Author credit: Library maintainers | Skill version: v1.0.2 (2026-12-28) | Scope: information architecture, Japanese UI localization audit, URL/taxonomy governance, and canonical SEO rules for a Japanese B2B owned hub paired with external discovery platforms.
 Scope statement: this skill produces only the seven-field Owned-Hub Architecture and Localization Specification defined at F3. It governs page hierarchy, navigation, archive taxonomy, Japanese UI copy localization, and canonical/indexing rules so an owned hub feels like a credible native Japanese B2B publication and never cannibalizes discovery-platform search equity. It is strictly model-agnostic, platform-agnostic, and tool-agnostic: it never names, ranks, or recommends specific AI models, CMS vendors, or proprietary plugins, and works on any owned-media stack. It never fabricates traffic numbers, search volumes, or live analytics.
@@ -105,6 +115,8 @@ Gate rule:
 - Handoff targets: `jp-owned-media-design-system` (typography and visual tokens), `b2b-landing-page-wireframe-and-copy-ja` (front-door wireframe), `responsive-theme-customization-and-a11y-ja` (CSS overrides and a11y), `web-page-ux-and-trust-simulator-ja` (pre-launch trust simulation).
 - Exact skills executed in this run.
 END OUTPUT SPEC
+
+How to fill Fields 1 to 3 for this hub: the reader is this company's own buyer or user, in that person's trade. The core pages and top-level categories come from what that reader has to decide, check or do before and after buying, sorted by one stated question so that each page has one place. The proof and guide pages hold the kinds of proof and help this company really has. Front door, operator information and legal pages stay.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - Verify all 7 fields exist in order.

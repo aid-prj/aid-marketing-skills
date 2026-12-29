@@ -22,6 +22,16 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 **In this skill:** with no strategy or Canonical Quadrant, run those steps first. List the brand tracking, sales and trademark records you do not have as assumed or unchecked, and still write all eight elements. The delivered sheet carries no guess marks.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## Chat sheet (where code cannot run)
 
 This section wins over lines that say to deliver text and report the picture missing, or that block a run without an image file, when the chat can show HTML. Open [template/chat-sheet.html](template/chat-sheet.html) (https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/brand-holotype/template/chat-sheet.html), replace only `null` with the sheet data (the same keys as `template/sheet-data.example.json`), change no other line, and show it as one HTML page. It counts as the drawn sheet for this run. It holds the same boxes, order, colours and credit as the locked print template, which stays the one for a saved A4 image. The rules on finished values (no placeholders, no disclaimer marks) apply to its data. When the result is shown inside a chain, add under it what was decided, why, and what was not chosen.

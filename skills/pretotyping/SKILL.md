@@ -19,6 +19,16 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 Canonical slug: pretotyping. Framework: Pretotyping. Author credit: Alberto Savoia, "Pretotype It", Second Pretotype Edition, October 2011. Skill version: v0.1.6. Master: pretotyping Master v1.0 (settled 2026-12-20). Master Doc ID: not supplied (local Master;
 
@@ -95,6 +105,7 @@ Every change is a new version saved beside the old; a new version is never short
 2. State the should we build it question. Where a testable percentage form is used, mark it SECONDARY.
 3. Record the threshold set before the run, or state that none was set and cap the decision.
 4. Pick one technique from the Master section 3 list; name what was faked and what the customer experienced as real.
+   If that list is not open to you, take the techniques from the pinned book and note where they were read. Choose the one that gets a costly action from this customer group for the least time and money, given what this offer is.
 5. Count opportunities offered and actions taken; compute ILI as actions divided by opportunities. Never count opinions as actions.
 6. State what each counted action cost the person, from case facts only.
 7. Where repeat behaviour decides success, present ongoing interest over time, or keep the decision provisional.

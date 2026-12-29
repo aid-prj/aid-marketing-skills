@@ -25,6 +25,16 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 - Master: pay-what-you-want Master v1.0 (settled 2026-12-20), local text at a working file. Master Doc ID: not held in the local record.
 - Source pin: held primary, the full postprint of Kim, Natter and Spann, "Pay What You Want: A New Participative Pricing Mechanism", Journal of Marketing, Vol. 73 (January 2009), pages 44 to 58, postprint final version dated July 4, 2008, retrieved as a PDF and verified by its postprint notice, title, affiliations and body text [A]; cross-checked secondary for one neighbouring case only, Gneezy, Gneezy, Nelson and Brown (2010), Science 329, pages 325 to 327, via its PubMed abstract (PMID 20647467) and the Berkeley Haas newsroom report [SECONDARY]. Evidence labels used in this skill: [A] held primary, [C] author's documented case, [I] interpretation, [P] named practitioner material, [Local] local design choice. Absent evidence is written "not supplied", never filled in.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## What this skill does
 
 Given one named offering with its regular price and cost facts, it checks the four mechanism conditions that make an offer Pay What You Want at all, reads what buyers are likely to base their chosen price on (their internal reference price and the drivers, with the paper's evidence states kept), reads the seller's suitability and risk from the cost per sale, requires a baseline before any run, and judges a finished run only on its own measurements, ending with the prescribed credit line. Reader order in every output: 1) the 3 line box, 2) the full framework output ending with the prescribed credit line, 3) the plain block. The plain block is explanatory and is not the Master's framework content; it sits in its own bounded container after the full framework output, presents nothing as the Master's content beyond restating the framework output, and its next steps are only the observations and checks the framework itself calls for (checking the mechanism, recording the baseline, measuring the run).

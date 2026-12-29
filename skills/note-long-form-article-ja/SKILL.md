@@ -20,6 +20,16 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## Objective and Test (STAC)
 
 - **Specific:** Write the complete, publish-ready Japanese long-form Note article body under the seven-field F3 contract (Craft lock, Full article body, Rhythm and re-entry record, Two-tier title check, Ending and CTA record, Value-test gate, Craft handoff) using the supplied brief, `editorial-narrative-arc-ja` story arc (Arc A/B), and `japanese-note-channel` spec.
@@ -69,6 +79,7 @@ Field 7. Craft handoff: what is handed downstream and its state: (1) to `japanes
 
 Credit line, written exactly as the last line of the Field 1 to Field 7 output: 出典：「note-long-form-article-ja note Long-Form Articles (JA)」v0.7.0、2026-12-29。このスキルライブラリ独自の手法であり、外部の著者の理論ではない。
 END OUTPUT SPEC
+Choose the story mode from the article's own job. Arc A and Arc B fit only an article whose real subject is a framework turned into a working method; never reshape another subject to fit them. For any other article, use `Non-narrative`, or a governing order derived from two things: the change in the reader's view the article must cause, and where its material comes from (the business, its customers, third parties, or events in the world). Record that order and its reason in Field 1. In every gate of this skill, the target reader is the one named in the brief, in the situation where they meet this subject, whether at work or in private life; a corporate marketer is the reader only when the brief says so.
 
 ## Procedure
 Lock Field 1 with the `editorial-narrative-arc-ja` v1.0.0 story mode (Arc A 4-beat Framework, Arc B 5-beat Case Study, or Non-narrative) and `japanese-note-channel` Mode 1 inputs, track-appropriate evidence grounding (completed framework run or verified corporate owned-media source facts), active brand voice contract, and two-tier Japanese title check (28 to 32 full-width SEO front-load and <=45 Note display headline); build sections in the governing order; write the full body complying strictly with the brand voice contract on bold, register, punctuation, and CTA; write the contract-compliant ending inside the body; run the rhythm and `stop-ai-slop-jp` cluster work; record lanes and comparison records; run the Field 6 value-test gate; record the Field 7 handoff to `japanese-note-channel` Mode 2 and the locked C6 editorial chain (`geo-writing-for-ai-answers` -> `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`).

@@ -7,6 +7,16 @@ description: "Check a finished detailed plan against twelve fixed questions befo
 
 # Final checks （最終品質確認）
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 
 FW ID: MT-026 | Framework: Final checks （最終品質確認）, the 12-item final quality check of a finished detailed plan | Author credit: no individual author named in the source; credit in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.0 | Master: MT-026 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template).
@@ -41,6 +51,7 @@ KPIは目的に近く、意思決定に使えるか
 出典行：最後に次の1行をそのまま書く。
 出典：Marketer originals（familiar mainstream_brand_strategy_operating_guide.md）第18節「最終品質確認」。
 END OUTPUT SPEC
+[Local] 12項目は出典どおりに使い、増やさない。ただし12項目は計画に必要な確認のすべてではない。総合判定の下に「12項目の外」と書き、この商品・サービスの法律、安全、業界や掲載先の決まり、そのほか計画の成否を左右するのに12項目が問わないものを調べ、確認できたかどうかを書く。未解決のものがあれば、総合判定は「直してから回答する」とする。
 
 The 12 items are produced in the block's order, each exactly once, and the credit line (出典行) is the output's last element, character-exact.
 

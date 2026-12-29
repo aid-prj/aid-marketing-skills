@@ -19,6 +19,16 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 Skill slug: note-to-marketplace-bridge-ja | Skill: Note to Marketplace Bridge (Japanese Corporate Marketers) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: designing calm, transparent, fixed-scope conversion bridges from free educational Japanese Note articles (or owned-hub mirrors) to verified, AI-disclosed marketplace offers (such as Coconala Tier-A chain offers) for Japanese corporate B2B/B2C marketers.
 Scope statement: this skill produces only the seven-field Note-to-Marketplace Bridge specification at F3. It is strictly model-agnostic and tool-agnostic: it ensures every Note article finishes with complete standalone value (zero off-platform funnel gating), keeps marketplace mentions strictly inside Note or the owned hub (NEVER as bare links in X posts), enforces upfront AI-assisted delivery disclosure, and marks all unapproved marketplace offers `DRAFT ONLY` until Owner sign-off. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
@@ -75,6 +85,8 @@ Field 7. QA Handoff and Owner Approval Gate:
 
 Credit: Library maintainers
 END OUTPUT SPEC
+
+How to fill Fields 1 to 7 for this seller: the free path in Step 1 is whatever the reader can really use from the article at no cost, and a library skill only where one is part of it. The reader is the article's own target reader. The disclosure in Field 4 describes how this deliverable is really made: state AI assistance and human checking only where they take place, and never state a step that does not happen. The eligibility tier is this seller's own record of whether the offer is approved, defined in scope and deliverable.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 1. All four Required Evidence Inputs verified and dated, and offer confirmed Tier-A eligible (else `HOLD: Research Required`)?

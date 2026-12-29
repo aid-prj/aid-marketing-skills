@@ -19,6 +19,16 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 Skill: Marketplace Offer Portfolio and Pricing (JA) | Canonical slug: marketplace-offer-portfolio-and-pricing-ja | Author credit: Library maintainers | Skill version: v1.0.2 (2026-12-28) | Scope: selecting and pricing fixed service packages built from verified the library chains for Japanese skill marketplaces, before any listing copy is written.
 Scope statement: this skill governs the portfolio decision (which verified chains become offers, on which marketplace, in which order) and the price decision (the price band and the exact listed price for each offer). It brings the service-pricing rules previously held only outside the repository (price tiers, growth points, floor computation, job-board budget rule) into repository custody, and adds the marketplace offer rules set on 2026-12-28: fixed packages only with no bidding when that policy is configured, safety-tier gating, explicitly low pricing with a transparent AI rationale, and coverage of the full verified chain catalog rather than a hand-picked few. It outputs one structured offer portfolio table. It writes no listing copy (that is `marketplace-listing-and-sample-case-study-ja`), publishes nothing, changes no live price, and sends nothing. Every price it outputs is a proposal for owner approval. It is strictly model-agnostic and tool-agnostic and never names or requires a specific AI model or vendor tool.
@@ -89,6 +99,7 @@ Tier assignment:
 | 5 全体の仕事 | ¥100,000 to ¥200,000 | A whole plan or receiving system over weeks | Whole system or whole plan with a re-check | 2 to 3 weeks | ¥120,000 | ¥150,000 (market point, read 2026-12-21) |
 
 Tier bands were read on Coconala for marketing and strategy services. On another marketplace, the deliverable test still sorts the offer, and the growth point is marked `guess: scale from another marketplace`.
+Before using the table for any other service category, marketplace or date, read comparable listings with sales records (E6) and reset each band, growth point and turnaround from them; keep the tier order and the deliverable test. Where no comparable is found, mark the band as a guess and let the floor in Section 5 and the buyer's alternatives decide the price.
 
 ### 5. Fee-floor math
 - Delivery-cost floor = (estimated delivery hours × internal hourly rate) ÷ (1 − platform fee rate), rounded up to the next ¥100.
@@ -106,6 +117,7 @@ Tier bands were read on Coconala for marketing and strategy services. On another
 5. Write the transparent rationale in plain words: what a comparable human-delivered service costs (with source and date), why this price is lower (structured AI production plus review), and what review happens before delivery. Never claim a quality or result advantage that is not evidenced.
 6. Record seller take = listed price × (1 − fee rate), and note the ¥160 payout fee where it bites.
 7. Price rises only on evidence (sales record, then results record), by a stated next step, never by feel.
+8. Steps 3 and 5 apply when E1 records a low-price, AI-transparent stance and the production really is AI-structured. Where E1 records another stance, place the price in the tier from the comparables, the floor and the evidence held, and write the rationale that is true for this seller.
 
 ### 7. Hold / Launch gate
 - `LAUNCH CANDIDATE`: Tier A, price at or above floor, all Required Evidence Inputs present, and a real sample case study available. Still requires owner approval before listing.

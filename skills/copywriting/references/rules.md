@@ -33,6 +33,7 @@ D1 to D21 from the prevention pack were checked against this skill and its outpu
 
 ## Custody
 Every change is a new version saved as a new file beside the old. This is v0.1.0, the first skill for this line.
+The current version is the one in the front matter of SKILL.md; v0.1.0 above records the first build.
 
 ## Runtime self-check list (Master section 13.1, reproduced for the builder; run at the end of every output, recorded with the build records, never reproduced in any reader facing output)
 SC1. The diagnosis is stated in one line with its input evidence, and no change exceeds what that diagnosis permits.

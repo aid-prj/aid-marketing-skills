@@ -7,6 +7,16 @@ description: "Trace every claim, number and quotation in an English draft to its
 
 # Fact-Checking and Citations (Native English)
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 FW ID: SK-W14-EN | Framework: Fact-checking and citations, native-English variant | Author credit: Library maintainers only, in the exact credit line at F3, plus each checked framework's own credit line carried exactly in Field 4 | Skill version: v0.1.0 | Master: SK-W14-EN Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field check record at F3, for a native English draft, plus the plain block at F8. It contains no translation-drift check points, no back-translation, and no cross-language material; that is SK-W14-JE, a separate line. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as checking steps.
@@ -24,6 +34,7 @@ Field 5. Flags, cuts, and marks: every mismatch, untraceable claim, incomplete c
 Field 6. Decision: one decision, passes, passes after corrections, or held, with the reason; a draft whose central claim is untraceable, or whose records were not supplied, is held, and a draft is never passed around an untraceable claim that was silently kept.
 Credit line, written exactly as the last line of every output: Source: Library maintainers, Fact-Checking and Citations, native-English variant, 2026. Credit the library only.
 END OUTPUT SPEC
+[Local] The two kinds of draft named in Field 1 are not the full range. For any other text, go claim by claim: ask who or what could show that this claim is true, take the dated record closest to that origin as the one it must answer to, and list it in Field 1. A claim that no such record supports is treated as untraceable.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - FC1. Was every factual claim in the draft inventoried before any verdict, including claims inside subordinate clauses and captions?

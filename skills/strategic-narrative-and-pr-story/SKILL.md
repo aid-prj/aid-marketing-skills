@@ -19,6 +19,16 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## Required Evidence Inputs
 
 Before producing any final recommendation, diagnosis, or commitment with **Strategic Narrative and PR Story Architecture** (`strategic-narrative-and-pr-story`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Build a master strategic narrative and PR story architecture sitting above individual campaigns, decks, press releases, and social posts so a Japanese corporate brand or...):
@@ -114,6 +124,7 @@ Field 10. Chain wiring, handoff contracts, and readiness verdict (チェーン�
 
 Credit: Andy Raskin (2016-2018), Strategic Narrative architecture; Japanese Corporate Public Relations practice (社会課題・時流接続); the library Corporate Production Layer v1.0.0 (2026-12-28).
 END OUTPUT SPEC
+In Field 6, choose the outlets and people to approach from where this brand's audiences actually learn about and judge its category, in the markets it serves, and name the tier by that role; the tiers listed do not cover every kind of brand. Keep the four press lenses, and test each against what those outlets have recently run. In Fields 2, 4 and 7, name the buyers, users and internal readers this organisation really has, including where buyer and user differ or one person fills several roles.
 
 ## Procedure
 1. Read verified inputs from `corporate-marketing-intake`, the Chain C1 strategy lock (`ficc-strategy-quadrant` and Stage 0 Root-Problem), and the Chain C2 Stage 5 Brand Holotype Model (`brand-holotype`); for an executive or movement narrative, entry after the Chain C1 strategy lock is allowed. If the strategy lock is unverified, fire **E5** to Chain C1 and hold.

@@ -30,6 +30,7 @@ Scope statement: this skill produces only the Refresh Decision Record and, when 
 
 ## F6 No additions rule
 Do not add triggers, sources, or steps that are not listed here unless the project overlay supplies them as input.
+The three source families in Step 3 are the minimum. When the failure is about something none of them can show, add the kind of source that can, and record why in the receipt.
 
 ## F7 Deviation classes
 - Minor: wording of a record field. Record it.

@@ -21,6 +21,16 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 Status: WORKING DRAFT v0.1.0. New skill, not in the library. Official Canonical slug: profit-per-owner-hour-plowhorse-check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 
 - ID: profit-per-owner-hour-plowhorse-check
@@ -136,6 +146,7 @@ Every change is a new version saved as a new file beside the old. This draft wai
 4. Name the Plowhorse: many owner hours and busy, but below the average per hour.
 5. Check the transition conditions for each candidate.
 6. Choose keep, reprice, trim or close, with the reason.
+   Money left per hour changes with the money, with the hours, and with who spends the hours. Check all three before choosing. If the better move is to change who does the work or how it is done, use the closest of the four labels, write that change as the reason, and test it in step 7.
 7. Write one small test per recommendation, with a stop rule and a check-in date.
 8. Run the self-check.
 ---
