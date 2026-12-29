@@ -1,4 +1,5 @@
 import copy
+import hashlib
 import json
 import shutil
 import sys
@@ -113,6 +114,87 @@ def invented_packet():
     }
     sheet = {"stimuli": [{"stimulus": x["stimulus"]} for x in items]}
     panel = {"schema_version": 2, "panel_id": "panel-test-1", "locked_at": "2026-12-29", "personas": personas}
+    statements = [
+        "Hard braking on a slope makes the wheel squeak.",
+        "A wet rim needs a longer distance to stop.",
+        "Worn pads leave a thin groove near the metal.",
+        "Loose cable tension delays the lever response.",
+        "A monthly inspection finds uneven wear early.",
+        "Two riders can use the same inspection card.",
+        "Sharing that card helps colleagues notice faults.",
+    ]
+    checkers = [
+        "Whether hard downhill braking makes your wheel squeak.",
+        "Whether your wet bicycle takes longer to stop.",
+        "Whether your worn pads show a thin groove.",
+        "Whether a loose cable delays your brake lever.",
+        "Whether monthly checks find wear on your bicycle.",
+        "Whether another rider can use your inspection card.",
+        "Whether sharing the card helps your colleagues.",
+    ]
+    mechanisms = ["contrast", "constraint", "consequence"]
+    for item, text, reader_check in zip(items, statements, checkers):
+        item.update({"stimulus": text, "voc_refs": [f"V{item['id']:02d}"],
+                     "statement_form": "checkable_statement", "reader_check": reader_check})
+    items[-1]["action_result"] = statements[-1]
+    for entry, item in zip(sheet["stimuli"], items):
+        entry["stimulus"] = item["stimulus"]
+    record["voc"] = [
+        {"id": f"V{i:02d}", "url": f"https://example.org/voc/{i}", "date": "2026-12-28",
+         "quote": statements[(i - 1) % 7], "closeness": "target", "pfm_state": "current"}
+        for i in range(1, 31)
+    ]
+    reaction_panel = {
+        "panel_id": "reaction-panel-test-1",
+        "locked_at": "2026-12-29",
+        "reaction_floor": 6,
+        "screening_criteria": {
+            "company_size_range": [20, 300],
+            "allowed_roles": ["marketing"],
+            "allowed_ai_use": ["weekly"],
+            "require_redo_evidence": True,
+        },
+        "personas": [
+            {"id": f"B{k:02d}", "company_size": 50 + k, "role": "marketing",
+             "ai_use": "weekly", "ai_stance": "uses AI weekly",
+             "screened_has_problem": True, "problem_evidence": "commutes by bicycle",
+             "redo_evidence": "checks the same bicycle brakes repeatedly"}
+            for k in range(1, 11)
+        ],
+    }
+    record["reaction_panel_lock"] = {
+        "reaction_panel_file": "reaction_panel.json",
+        "reaction_panel_sha256": hashlib.sha256(
+            json.dumps(reaction_panel, sort_keys=True).encode("utf-8")
+        ).hexdigest(),
+        "reaction_floor": 6,
+    }
+    record["reaction_floor"] = 6
+    record["candidates"] = [
+        {"id": x["id"], "candidates": [
+            {"id": f"c{x['id']}_{j}", "mechanism": mechanisms[j % 3],
+             "text": x["stimulus"] if j == 0 else f"Alternative bicycle statement {x['id']}-{j}."}
+            for j in range(5)
+        ]}
+        for x in items
+    ]
+    record["blind_reaction_pretest"].update({
+        "reaction_floor": 6,
+        "reaction_panel": copy.deepcopy(reaction_panel),
+        "transitions": [{"id": x["id"], "from": x["from"], "to": x["to"]} for x in items],
+        "candidate_selection": {
+            "selector_role": "blind non-maker reaction pretester",
+            "winners": [{"id": x["id"], "text": x["stimulus"]} for x in items],
+        },
+        "standalone_read": [
+            {"id": x["id"], "shown_alone": True, "readers": [
+                {"persona": f"B{k:02d} busy reader", "understood": True, "reacted": True,
+                 "reaction_level": 3, "quote": "That matches my own commute."}
+                for k in range(1, 11)
+            ]}
+            for x in items
+        ],
+    })
     return record, sheet, panel
 
 
@@ -164,7 +246,8 @@ class PerceptionFlowShowGateTests(unittest.TestCase):
         self.assert_refused(self.show(), "PF_MISSING_BLIND_PRETEST")
 
     def test_failed_blind_pretest_refused(self):
-        for reader in self.record["blind_reaction_pretest"]["busy_one_read"][0]["readers"][:3]:
+        # Five of ten reacting is below the locked floor of six.
+        for reader in self.record["blind_reaction_pretest"]["busy_one_read"][0]["readers"][:5]:
             reader["reacted"] = False
             reader["reaction_level"] = 0
             reader["reaction_words"] = "A flat report."
