@@ -23,7 +23,7 @@ description: "Test two openings of the same post on one platform, with the measu
 ## Framework Operational Gates (Mandatory Before Release)
 
 1. **Kohavi, Tang & Xu Pre-Registered OEC Gate**: Verify the Overall Evaluation Criterion (observable measure, time window, and data source) is written before the run and comparability checks pass item by item. PASS: pre-written measure + fixed window + named source + 0 comparability breaks; FAIL: measure chosen post-hoc, window/source missing, or platform/timing comparability broken -> verdict MUST be `invalid and refused`.
-2. **Caples Split-Run Single-Variable Gate**: Diff Variant A and Variant B before declaring any provisional winner. PASS: exactly 1 element changed (the opening hook) while body, CTA, visual, and platform are 100% identical; FAIL: >= 2 elements changed -> verdict MUST be `invalid and refused`.
+2. **Caples Split-Run Single-Variable Gate**: Diff Variant A and Variant B before declaring any provisional winner. PASS: exactly 1 element changed (the opening hook) while body, CTA, visual, and platform are 100% identical; FAIL: >= 2 elements changed -> verdict MUST be `invalid and refused`. Library operating threshold (not from Caples): the exactly-1-element and 100% identical rules are library test-control rules, not figures stated by Caples.
 
 ## F1 Header block
 FW ID: this skill | Framework: Hook testing on social (experiments) | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.2.0 | Master: this skill Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.

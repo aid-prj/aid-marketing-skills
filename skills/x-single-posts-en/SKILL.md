@@ -22,8 +22,8 @@ description: "Cut a finished piece into single X posts for native English reader
 
 ## Framework Operational Gates (Mandatory Before Release)
 
-1. **Caples & Ogilvy Specific-Proof Opening Gate**: Audit every cut single post's first line and body against the supplied English source. PASS: opening line names a specific mechanism, number, or contrast directly from the source (<= 280 weighted chars, 0 invented stats); FAIL: opening is generic advice or contains any claim not verifiable in the supplied source.
-2. **Kahneman System 1 Feed Triage Gate**: Test whether a scrolling reader grasps the single governing point in the first 12 words without re-reading. PASS: main claim appears within the first 12 words in plain active syntax (1 claim per post); FAIL: claim is buried after word 12 or requires multi-clause decoding.
+1. **Caples & Ogilvy Specific-Proof Opening Gate**: Audit every cut single post's first line and body against the supplied English source. PASS: opening line names a specific mechanism, number, or contrast directly from the source (<= 280 weighted chars, 0 invented stats); FAIL: opening is generic advice or contains any claim not verifiable in the supplied source. Library operating threshold (not from Caples & Ogilvy): 280 weighted characters is the X platform post limit, not a figure stated by Caples or Ogilvy.
+2. **Kahneman System 1 Feed Triage Gate**: Test whether a scrolling reader grasps the single governing point in the first 12 words without re-reading. PASS: main claim appears within the first 12 words in plain active syntax (1 claim per post); FAIL: claim is buried after word 12 or requires multi-clause decoding. Library operating threshold (not from Kahneman): the first-12-words placement rule is a library feed-triage limit, not a figure stated by Kahneman.
 
 ## F1 Header block
 FW ID: SK-W08-EN | Framework: X single posts, native-English variant | Author credit: X platform counting rules and draft 39 paired draft sets (B2 cutting forms), in the exact credit line at F3 | Skill version: v0.2.0 | Master: SK-W08-EN Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.

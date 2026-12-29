@@ -29,7 +29,7 @@ NORMATIVE_RE = re.compile(
     r"fail|block|pass|floor|ceiling|cap|limit|at least|at most|no more than|"
     r"minimum|maximum|do not|don't|cannot|can't|banned|forbid|forbidden|prohibited|exempt|"
     r"handoff|hand off|route to|pass to|invoke|verify|threshold|contract|"
-    r"min_[a-z0-9_]+|max_[a-z0-9_]+|must_include[a-z0-9_]*|require_[a-z0-9_]+|"
+    r"every|each|all|only|min_[a-z0-9_]+|max_[a-z0-9_]+|must_include[a-z0-9_]*|require_[a-z0-9_]+|"
     r"mode\s*\d+|arc\s+[a-z]|stage\s*\d+|tier\s*\d+|f[1-9]\b)\b"
     r"|(?:必須|禁止|必ず|絶対|不可|以上|以下|未満|以内|まで|全角|半角|保留|停止|拒否|"
     r"引き継|渡す|検証|出力|ルール|ゲート|厳守|前提|上限|下限|基準|原則|例外)"
@@ -37,6 +37,16 @@ NORMATIVE_RE = re.compile(
     r")",
     re.IGNORECASE,
 )
+
+# Frequency / scope quantifiers. Strong forms (always, never, every, each, all) are obligations of
+# coverage; weakening them (always -> usually, never -> rarely, every -> most, all -> some) is a
+# softening and must be caught. Each quantifier is tracked by its own count inside the matched window.
+QUANTIFIER_RE = re.compile(
+    r"\b(?:always|never|every|each|all|usually|rarely|sometimes|occasionally|often|mostly|most|some|seldom)\b"
+    r"|(?:必ず|常に|絶対|すべて|全て|通常|まれに)",
+    re.IGNORECASE,
+)
+STRONG_QUANTIFIERS = {"always", "never", "every", "each", "all", "必ず", "常に", "絶対", "すべて", "全て"}
 
 # Modal & negation tokens that must never be silently softened or flipped
 MODAL_NEGATION_RE = re.compile(
@@ -267,6 +277,24 @@ def token_in_text(tok: str, text_lower: str, text_compact: str) -> bool:
     return re.sub(r"\s+", "", tl) in text_compact
 
 
+def quantifier_counts(text: str) -> Dict[str, int]:
+    counts: Dict[str, int] = {}
+    for m in QUANTIFIER_RE.finditer(text):
+        tok = m.group(0).lower()
+        counts[tok] = counts.get(tok, 0) + 1
+    return counts
+
+
+def quantifiers_preserved(base_norm: str, win_lower: str) -> bool:
+    """Every strong quantifier in the base rule must still appear at least as often in the window."""
+    base_q = quantifier_counts(base_norm)
+    win_q = quantifier_counts(win_lower)
+    for tok in STRONG_QUANTIFIERS:
+        if base_q.get(tok, 0) > win_q.get(tok, 0):
+            return False
+    return True
+
+
 def modals_preserved(base_modals: List[str], win_lower: str) -> bool:
     if not base_modals:
         return True
@@ -324,6 +352,8 @@ def check_skill_preservation(
                 if not all(token_in_text(tok, win2, win_compact) for tok in tokens):
                     continue
                 if not modals_preserved(modals, win2):
+                    continue
+                if not quantifiers_preserved(norm, win2):
                     continue
                 w_words = content_words(win2)
                 overlap = len(norm_words & w_words) / len(norm_words)

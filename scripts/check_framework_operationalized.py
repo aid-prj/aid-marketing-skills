@@ -27,8 +27,22 @@ from typing import Dict, List, Set, Tuple
 
 HEADING_RE = re.compile(r"^\s*(#{1,6})\s+(.*)$")
 CITATION_ITEM_RE = re.compile(r"^\s*(\d+)\.\s+\*\*([^*]+)\*\*\s*(?:[-:])\s*(.+)$")
-PASS_COND_RE = re.compile(r"\bPASS\b|合格", re.IGNORECASE)
-FAIL_COND_RE = re.compile(r"\b(?:FAIL|HOLD|BLOCK|REFUSE)\b|不合格|差し戻し|要修正|保留", re.IGNORECASE)
+# Structured verdict clauses: an uppercase verdict label followed by a colon and a condition.
+PASS_CLAUSE_RE = re.compile(r"(?<![A-Za-z])(?:PASS|合格)\s*[:：]\s*(?P<cond>[^;\n]+)")
+FAIL_CLAUSE_RE = re.compile(r"(?<![A-Za-z])(?:FAIL|HOLD|BLOCK|REFUSE|不合格|差し戻し|要修正|保留)(?:\s*/\s*(?:FAIL|HOLD|BLOCK|REFUSE|不合格|差し戻し|要修正|保留))*\s*(?:->|→)?\s*[:：]\s*(?P<cond>[^;\n]+)")
+STEP_LINE_RE = re.compile(r"^\s*(?:\d+[.)]|[-*+]\s)\s*")
+VAGUE_CONDITION_WORDS = {
+    "good", "bad", "ok", "okay", "fine", "poor", "great", "nice", "proper", "properly", "correct",
+    "correctly", "right", "wrong", "acceptable", "unacceptable", "adequate", "inadequate", "quality",
+    "passes", "fails", "pass", "fail", "if", "when", "is", "it", "the", "a", "an", "and", "or", "not",
+    "must", "check", "checked", "done", "yes", "no", "satisfied", "meets", "met", "otherwise",
+}
+OBSERVABLE_RE = re.compile(
+    r"\d|\b(?:zero|none|no|every|all|each|any|exact|exactly|explicit|verified|observable|quoted|dated|named|"
+    r"missing|absent|present|stated|cited|identical|same|without|only|before|after|within|first|last)\b"
+    r"|なし|ない|すべて|全て|各|明記|記載|引用",
+    re.IGNORECASE,
+)
 THRESHOLD_OR_CRITERION_RE = re.compile(
     r"(?:>=|<=|>|<|==|\d+\s*/\s*\d+|\d+\s*(?:%|px|pt|chars?|words?|lines?|items?|points?|steps?|months?|hours?|x|:1|文字|点|つ|個|件|案|行|倍)|\b\d+\b|"
     r"\b(?:zero|none|every|all|exact|explicit|verified|observable|binary|quoted|dated|separate|named)\b)",
@@ -42,6 +56,144 @@ GENERIC_FILLER = {
     "shows", "show", "uses", "use", "concrete", "clear", "valid", "proper", "complete",
     "full", "good", "better", "strong", "honest", "specific", "real", "true", "false",
 }
+
+
+def condition_is_concrete(cond: str) -> bool:
+    """A verdict condition is concrete when it names an observable criterion or a number,
+    not only vague quality words such as 'good' or 'bad'."""
+    c = cond.strip().strip("`").strip()
+    if not c:
+        return False
+    # Judge the condition text itself; a trailing verdict action ("-> HOLD") does not make it concrete.
+    c = re.split(r"->|→", c)[0]
+    words = [w.lower() for w in re.findall(r"[A-Za-z]+", c)]
+    content = [w for w in words if w not in VAGUE_CONDITION_WORDS]
+    has_cjk = bool(re.search(r"[\u3040-\u30ff\u4e00-\u9fff]", c))
+    return bool(content) or has_cjk or bool(re.search(r"\d", c))
+
+
+def block_is_operational_step(blk: str) -> Tuple[bool, str]:
+    """A real gate is a numbered/bulleted step (not a heading) whose body carries a structured
+    'PASS:' clause and a structured 'FAIL:'/'HOLD:' clause, each with a concrete condition."""
+    lines = [l for l in blk.splitlines() if l.strip()]
+    if not lines:
+        return False, "empty block"
+    if not any(STEP_LINE_RE.match(l) for l in lines):
+        return False, "not a numbered or bulleted step (heading-only or prose)"
+    body = "\n".join(l for l in lines if not HEADING_RE.match(l))
+    pm = PASS_CLAUSE_RE.search(body)
+    fm = FAIL_CLAUSE_RE.search(body)
+    if not pm or not fm:
+        return False, "missing structured 'PASS:' and 'FAIL:'/'HOLD:' clauses"
+    if not condition_is_concrete(pm.group("cond")):
+        return False, "PASS condition is not concrete/observable"
+    if not condition_is_concrete(fm.group("cond")):
+        return False, "FAIL condition is not concrete/observable"
+    if not THRESHOLD_OR_CRITERION_RE.search(body):
+        return False, "no numeric threshold or observable criterion"
+    return True, "ok"
+
+
+VERDICT_TOKEN_RE = re.compile(
+    r"\b(?:FAIL|FAILED|HOLD|BLOCK|BLOCKED|REFUSE|REFUSED|REJECT|REJECTED|FIX|INVALID|STOP)\b"
+    r"|invalid and refused|要修正|保留|差し戻し|不合格|修正",
+    re.IGNORECASE,
+)
+
+
+def eval_assertions_are_behavioral(cid: str, assert_cases: Dict[str, object]) -> Tuple[bool, str]:
+    """The eval case must assert a verdict outcome (FAIL/HOLD/...), not only framework keywords."""
+    entry = assert_cases.get(cid) if isinstance(assert_cases, dict) else None
+    if not isinstance(entry, dict):
+        return False, f"eval case '{cid}' has no assertions.json entry"
+    ac = entry.get("answer_checks", {})
+    must_any = [str(t) for t in (ac.get("must_include_any", []) if isinstance(ac, dict) else [])]
+    rubric = entry.get("rubric", {}) if isinstance(entry.get("rubric", {}), dict) else {}
+    rubric_text = " ".join(str(x) for x in rubric.get("pass_if_all_true", []))
+    if not any(VERDICT_TOKEN_RE.search(t) for t in must_any):
+        return False, f"eval case '{cid}' assertions are keyword-only (no FAIL/HOLD/verdict token in must_include_any): {must_any}"
+    if rubric_text and not VERDICT_TOKEN_RE.search(rubric_text):
+        return False, f"eval case '{cid}' rubric does not assert a failure/HOLD verdict"
+    return True, "ok"
+
+
+# --- Threshold attribution ---------------------------------------------------------------
+# A numeric threshold inside an author-named gate must be honest about its source: it is either
+# stated by the cited author (listed in SOURCE_STATED_THRESHOLDS), carries a cited page/section,
+# or is labelled "Library operating threshold (not from <author>): <reason>".
+LIBRARY_LABEL_RE = re.compile(r"Library operating threshold \(not from [^)]+\)\s*[:：]\s*\S+", re.IGNORECASE)
+PAGE_OR_SECTION_RE = re.compile(
+    r"\bpp?\.\s*\d+|\bchapters?\s+\d+|\bsections?\s+\d+|\bSC\s+\d+\.\d+|第\s*\d+\s*[章節]",
+    re.IGNORECASE,
+)
+AUTHOR_NAMES = [
+    "Kahneman", "Mayer", "Sweller", "Minto", "Nielsen", "Zinsser", "PLAIN", "Fogg", "Bringhurst", "Vignelli",
+    "Sharp", "Romaniuk", "Ramanujam", "Tacke", "Nagle", "Müller", "Muller", "Simon", "Fader", "Gupta", "Lehmann",
+    "Calder", "Tufte", "Krug", "Heath", "Cialdini", "Ogilvy", "Caples", "Gawande", "Knaflic", "Porter", "Dunford",
+    "Rumelt", "Schwartz", "Kohavi", "Petty", "Cacioppo", "Friestad", "Wright", "Orwell", "Williams", "Bizup",
+    "Lafley", "Martin", "Binet", "Skok", "WCAG", "W3C", "Strunk", "Keller", "Marn", "Baker", "Ries",
+    "Trout", "Norman",
+]
+# Thresholds the cited source itself states (verified by the round-2 non-maker review).
+SOURCE_STATED_THRESHOLDS = {
+    "Skok": [r"3(?:\.0)?x", r"12\s*months?"],
+    "WCAG": [r"4\.5\s*:\s*1", r"3(?:\.0)?\s*:\s*1", r"18\s*pt", r"14\s*pt"],
+    "W3C": [r"4\.5\s*:\s*1", r"3(?:\.0)?\s*:\s*1", r"18\s*pt", r"14\s*pt"],
+    "Binet": [r"60\s*/\s*40"],
+}
+# Tokens that contain digits but are not thresholds.
+NON_THRESHOLD_PATTERNS = [
+    r"^\s*\d+[.)]",                      # list marker
+    r"#[0-9A-Fa-f]{6}\b",                 # hex colour
+    r"\b\d+D\b",                          # 3D
+    r"\b(?:WCAG|Metrics|v|V)\s*\d+\.\d+(?:\.\d+)?",  # spec / version numbers
+    r"\b(?:19|20)\d{2}\b",                 # years
+    r"\b(?:Stages?|Fields?|Cards?|Steps?|Decisions?|GATE|Pillars?|Parts?|Units?|Arcs?|Modes?|Tiers?|Levels?|Conditions?|Turn|Post|Slide|Week|Days?|Sections?|Items?)\s*\d+(?:\s*[-/]\s*\d+)?",
+    r"\b[A-Z]{1,4}-[A-Z]?\d+(?:-\d+)?\b",   # IDs such as UX-C2-03
+    r"\b\d{2}_[A-Z_]+",                    # file ids such as 03_JUDGE
+    r"\bv\d+\.\d+\.\d+\b",
+    r"\bSystem\s*1\s*/\s*2\b",
+]
+THRESHOLD_NUM_RE = re.compile(
+    r"(?:(?:>=|<=|>|<|≥|≤)\s*~?\s*\d+(?:\.\d+)?(?:\s*/\s*\d+)?(?:\s*(?:%|x\b|:1|pp\b|px\b|pt\b|words?\b|chars?\b|characters?\b|Japanese\b|JA\b|文字|lines?\b|seconds?\b|minutes?\b|hours?\b|days?\b|months?\b|秒|日|分))?)"
+    r"|(?:~?\b\d+(?:\.\d+)?\s*(?:%|x\b|:1|pp\b|px\b|pt\b|words?\b|chars?\b|characters?\b|Japanese\b|JA\b|文字|lines?\b|seconds?\b|minutes?\b|hours?\b|days?\b|months?\b|秒|日|分))"
+    r"|(?:\b\d+\s*/\s*\d+\b)"
+    r"|(?:\b\d+\s*-\s*(?:second|minute|day)\b)",
+    re.IGNORECASE,
+)
+
+
+def gate_authors(line: str) -> List[str]:
+    return [a for a in AUTHOR_NAMES if re.search(r"\b" + re.escape(a) + r"\b", line)]
+
+
+def threshold_attribution_issues(blk: str) -> List[str]:
+    issues: List[str] = []
+    first = next((l for l in blk.splitlines() if l.strip()), "")
+    authors = gate_authors(first)
+    if not authors:
+        return issues
+    if LIBRARY_LABEL_RE.search(blk) or PAGE_OR_SECTION_RE.search(blk):
+        return issues
+    text = blk
+    for pat in NON_THRESHOLD_PATTERNS:
+        text = re.sub(pat, " ", text, flags=re.IGNORECASE if "Stages" in pat else 0)
+    allowed: List[str] = []
+    for a in authors:
+        allowed.extend(SOURCE_STATED_THRESHOLDS.get(a, []))
+    found: List[str] = []
+    for m in THRESHOLD_NUM_RE.finditer(text):
+        tok = m.group(0).strip()
+        if any(re.search(ap, tok, re.IGNORECASE) for ap in allowed):
+            continue
+        found.append(tok)
+    if found:
+        issues.append(
+            "unlabelled numeric threshold(s) in author-named gate (" + ", ".join(authors) + "): "
+            + ", ".join(sorted(set(found)))
+            + " -- add 'Library operating threshold (not from <author>): <reason>' or a cited page/section"
+        )
+    return issues
 
 
 def strip_frontmatter(text: str) -> str:
@@ -128,8 +280,7 @@ def extract_operational_blocks(skill_texts: Dict[str, str]) -> List[str]:
                     current_block = []
                 ht = hm.group(2).strip().lower()
                 in_excluded = any(ht.startswith(ex) for ex in excluded_headings)
-                if not in_excluded:
-                    current_block.append(line)
+                # Headings are structure, never an operational step: a heading-only "gate" is not a gate.
                 continue
             if in_excluded:
                 continue
@@ -203,30 +354,60 @@ def check_skill_operationalized(
     for fw in frameworks:
         fw_name = str(fw["name"])
         terms: List[str] = list(fw["match_terms"])  # type: ignore[arg-type]
+        fw_authors = [a.lower() for a in gate_authors("1. **" + fw_name + "** " + str(fw["citation"]))]
+        if fw_authors and not any(
+            any(re.search(r"\b" + re.escape(a) + r"\b", (next((l for l in b.splitlines() if l.strip()), "")).lower()) for a in fw_authors)
+            for b in op_blocks
+        ):
+            fw_authors = []
 
         # 1. Find matching operational body block with explicit PASS and FAIL/HOLD + threshold/criterion
         step_match = None
+        step_block = None
+        reject_reasons: List[str] = []
         for blk in op_blocks:
-            blk_low = blk.lower()
-            if not any(t in blk_low for t in terms):
+            first_line = next((l for l in blk.splitlines() if l.strip()), "")
+            title_m = re.match(r"^\s*(?:\d+[.)]|[-*+])\s*\*\*([^*]+)\*\*", first_line)
+            # Match on the step title when the step has a bold title, so a framework cannot borrow another gate.
+            blk_low = (title_m.group(1) if title_m else blk).lower()
+            if fw_authors:
+                # Prefer the cited author's surname in the step title (first names such as "William" collide).
+                if not any(re.search(r"\b" + re.escape(a.lower()) + r"\b", blk_low) for a in fw_authors):
+                    continue
+            elif not any(t in blk_low for t in terms):
                 continue
-            if PASS_COND_RE.search(blk) and FAIL_COND_RE.search(blk) and THRESHOLD_OR_CRITERION_RE.search(blk):
+            ok, why = block_is_operational_step(blk)
+            if ok:
                 step_match = blk.splitlines()[0].strip()[:140]
+                step_block = blk
                 break
+            reject_reasons.append(why)
         if not step_match:
-            failures.append(f"Framework '{fw_name}' has no operational body step with explicit PASS/FAIL condition and threshold/criterion")
+            extra = f" (rejected candidate: {reject_reasons[0]})" if reject_reasons else ""
+            failures.append(f"Framework '{fw_name}' has no operational body step with explicit PASS/FAIL condition and threshold/criterion{extra}")
+        elif step_block:
+            for issue in threshold_attribution_issues(step_block):
+                failures.append(f"Framework '{fw_name}': {issue}")
 
         # 2. Find matching eval case referencing this framework + non-generic assertions
         eval_match = None
+        eval_problems: List[str] = []
         for cid, cdata in cases.items():
             blob = (cid + " " + str(cdata["prompt"]) + " " + " ".join(cdata["pass"]) + " " + " ".join(cdata["fail"])).lower()  # type: ignore[arg-type]
             if any(t in blob for t in terms):
                 # Must have at least one fail criterion or refusal check
-                if cdata["fail"]:
+                if not cdata["fail"]:
+                    continue
+                ok, why = eval_assertions_are_behavioral(cid, assert_cases)  # type: ignore[arg-type]
+                if ok:
                     eval_match = cid
                     break
+                eval_problems.append(why)
         if not eval_match:
-            failures.append(f"Framework '{fw_name}' has no eval case in cases.yaml testing that step")
+            if eval_problems:
+                failures.append(f"Framework '{fw_name}' eval is not behavioral: {eval_problems[0]}")
+            else:
+                failures.append(f"Framework '{fw_name}' has no eval case in cases.yaml testing that step")
 
         if step_match and eval_match:
             operationalized += 1

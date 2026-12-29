@@ -164,5 +164,36 @@ version: 1.1.0
             self.assertEqual(res["status"], "PASS")
 
 
+
+
+class TestFrequencyQuantifierSoftening(unittest.TestCase):
+    def _status(self, base, new):
+        return crp.check_skill_preservation("probe", {"SKILL.md": base}, {"SKILL.md": new})["status"]
+
+    def test_always_softened_to_usually_fails(self):
+        self.assertEqual(self._status(
+            "Always verify every quantitative figure against the primary filing before citing it in the brief.",
+            "Usually verify every quantitative figure against the primary filing before citing it in the brief."), "FAIL")
+
+    def test_never_softened_to_rarely_fails(self):
+        self.assertEqual(self._status(
+            "Never publish a post that names a client without written consent from the owner.",
+            "Rarely publish a post that names a client without written consent from the owner."), "FAIL")
+
+    def test_every_softened_to_most_fails(self):
+        self.assertEqual(self._status(
+            "Check every headline against the locked brief before the draft is handed to the reviewer.",
+            "Check most headlines against the locked brief before the draft is handed to the reviewer."), "FAIL")
+
+    def test_all_softened_to_some_fails(self):
+        self.assertEqual(self._status(
+            "Verify all quantitative claims against the source document before release of the article.",
+            "Verify some quantitative claims against the source document before release of the article."), "FAIL")
+
+    def test_unchanged_quantifiers_pass(self):
+        line = "Always verify every quantitative figure against the primary filing before citing it in the brief."
+        self.assertEqual(self._status(line, line), "PASS")
+
+
 if __name__ == "__main__":
     unittest.main()
