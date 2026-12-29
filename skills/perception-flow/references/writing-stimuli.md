@@ -412,3 +412,20 @@ Full bibliographic entry lives in [sources.md](sources.md).
 ### Read-aloud flow order (book pp. 283-284)
 - **Objective:** Verify seamless causal flow across the entire sheet before locking KPIs.
 - Read the sheet aloud in the exact alternating order `a -> 1 -> ① -> b -> 2 -> ② -> c -> 3 -> ③ -> d -> 4 -> ④ -> e -> 5 -> ⑤ -> f -> 6 -> ⑥ -> g -> 7 -> ⑦ -> h -> 8` (book pp. 283-284). Run `scripts/check_stimulus_read_aloud.py --v5-check RECORD.json` to verify the sequence mechanically alongside the other v5.0 structural checks.
+
+## Recorded panel overrides and reader kinds (v0.3.2)
+
+### One-point panel miss
+- **Objective:** A one-point variation in a simulated panel does not by itself force a rebuild, while clear misses still fail. In the main panel, when `panel reached` or `panel reached or softened` misses its floor by 1 point or less, add an entry to the record's `panel_overrides` list. Each entry names `box`, the exact `stimulus` text, the current `target` (the stimulus field `to`), `original_score`, `floor`, and `reason`. It also includes two separate evidence records:
+  - `independent_judgement`: `reviewer`, `reviewer_role` set to `non-maker`, `file`, and `score` from 0 to 10. The score must meet the floor, and the file must contain that score written as `N/10`.
+  - `reader_read`: `reader_kind`, `read_by_role` set to `non-maker`, `file`, and either `quotes` contained in that file or a `score` that meets the floor and appears in that file as `N/10`.
+- **Objective:** The owner can see the original result and why it was overridden. Evidence file paths are absolute or relative to the directory containing the record. Keep the original panel responses unchanged. The checker prints a separate `OVERRIDDEN` line with the original score and the reason.
+- **Objective:** An override rests on current, independent evidence. The checker refuses the override with `PANEL_OVERRIDE_REFUSED` if the miss is more than 1 point, either evidence record or file is missing, a reviewer is the maker, the judgement is below the floor, the recorded scores differ, or the stimulus or target has changed since review.
+
+### Reader kinds
+- **Objective:** Internal work can use a declared fresh-context reader proxy, while public work is checked by a human reader. `real_reader_reaction.reader_kind` and `reader_read.reader_kind` accept `real` for a human reader at every tier, and `ai_proxy_fresh_context` for an AI reader started in a fresh context, only for internal work. Record the reader's actual kind and never label a proxy as `real`.
+- Declare internal work with the record field `risk_tier` set to `B` or `C`. In the dispatch gate, `deliverable.public_facing: false` also identifies internal work unless the record declares Tier A. Set `risk_tier` to `A` for public work. A proxy used for Tier A public work is refused with `AI_PROXY_TIER_A_REFUSED`; a proxy without an internal declaration is refused with `AI_PROXY_NOT_INTERNAL`.
+- These override and reader rules apply to the default check, `--show`, and the dispatch show gate. The separate `real_reader_reaction` requirement remains part of showing the work.
+
+### Foundation sheets before the brief
+- **Objective:** The Perception Flow Model sheet can be completed before the marketing brief, because the brief comes after Strategy, the Canonical Quadrant, the Brand Holotype Model, and the Perception Flow Model. When showing the internal foundation sheet itself through dispatch-quality-gate, set `deliverable.foundation_sheet` to `perception-flow`. Reader-facing pieces built from that sheet still need a marketing brief.

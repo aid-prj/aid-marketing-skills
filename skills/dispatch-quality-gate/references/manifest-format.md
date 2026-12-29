@@ -1,4 +1,4 @@
-# Run manifest format (dispatch-quality-gate v2.5.5)
+# Run manifest format (dispatch-quality-gate v2.5.6)
 
 One file named `aid-run-manifest.yaml` per delegation brief and per deliverable, saved beside the brief or output.
 
@@ -10,6 +10,7 @@ The parser reads a subset of YAML: mappings, lists, lists of mappings, inline li
 |---|---|---|---|
 | `deliverable.type` | One of `profile_visual`, `visual`, `profile_text`, `social_post`, `article`, `brief`, `internal_research`, `skill_change` | required | required |
 | `deliverable.public_facing` | `true` or `false` | required | required |
+| `deliverable.foundation_sheet` | Objective: the foundation sheet can be completed before its downstream brief. Set to `perception-flow` or `brand-holotype` only when the internal deliverable is that foundation sheet itself. With a non-creative type and `public_facing: false`, no marketing brief is required. Reader-facing pieces still require a marketing brief. | optional | optional |
 | `deliverable.shown_to_owner` | `true` or `false` | optional | optional |
 | `deliverable.maker` | Who makes the output | optional | required |
 | `foundation.result` | `GO`, `GO_INFERRED`, or `HOLD` | required | required |
@@ -162,6 +163,8 @@ The gate reads `routes[<visual_identity.routing.image_class>].tool` and compares
 
 ### Perception Flow Model show packet (v2.4.0)
 
+Objective: internal foundation work can proceed with proportionate checks. For internal work, the record may declare `real_reader_reaction.reader_kind: ai_proxy_fresh_context`, and a one-point main-panel miss may carry `panel_overrides`, as defined in perception-flow `references/writing-stimuli.md`. The dispatch gate treats the work as public unless `deliverable.public_facing` is false. Accepted overrides are printed as separate warning lines.
+
 Objective: no Perception Flow Model lock reaches the owner without a recorded real-reader reaction read by a non-maker.
 
 Detection: add the top-level manifest field `perception_flow_packet` whenever the packet shows a Perception Flow Model lock, its sheet, or its stimulus record. Paths are absolute or relative to the run root.
@@ -181,6 +184,9 @@ At `--stage dispatch`, this check does not run. At `--stage show`, the gate impo
 
 | Refusal code | Meaning |
 |---|---|
+| `AI_PROXY_TIER_A_REFUSED` | A declared fresh-context AI reader proxy was used for Tier A public work, which requires a human reader. |
+| `AI_PROXY_NOT_INTERNAL` | A fresh-context AI reader proxy was used without declaring internal work. |
+| `PANEL_OVERRIDE_REFUSED` | A recorded panel override does not meet the conditions in perception-flow `references/writing-stimuli.md`. |
 | `PF_MISSING_REAL_READER_READ` | The record is missing, or has no reaction from a real reader, read by a non-maker, with quotes. |
 | `PF_MISSING_BLIND_PRETEST` | The record or its blind reaction pretest is missing. |
 | `PF_FAILED_BLIND_PRETEST` | The blind reaction pretest fails the perception-flow checker. |

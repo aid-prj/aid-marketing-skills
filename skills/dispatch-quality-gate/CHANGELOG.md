@@ -1,5 +1,8 @@
 # Changelog: dispatch-quality-gate
 
+## v2.5.6 (2026-12-29)
+- Objective: the dispatch show gate applies the same reader checks as perception-flow v0.3.2, and internal Perception Flow Model and Brand Holotype Model foundation sheets do not need the marketing brief that comes after them. Added `deliverable.foundation_sheet`; reader-facing pieces still require a marketing brief. Added refusal codes `PANEL_OVERRIDE_REFUSED`, `AI_PROXY_TIER_A_REFUSED`, and `AI_PROXY_NOT_INTERNAL`.
+
 ## v2.5.5 (2026-12-29)
 - Page-cite cross-check (2026-12-29): Objective: every reader finds the cited statement on the printed page named. The book cites were compared with a second review record, CITATION_CHECK.md, and with the printed pages where the records differed in scope. No cite changed. The cross-check is recorded in [references/sources.md](references/sources.md).
 - Page-cite verification (2026-12-29): Objective: every reader finds the cited statement on the printed page named. Fix record: at the citation check against the book page images, some cites to 『ブランディングの文法』 pointed to neighbouring pages or included pages on other topics. The cites are corrected, and each check is recorded under Page-cite verification in [references/sources.md](references/sources.md). The version is unchanged because this version has not been merged. The corrected cite is a comment in the bundled scripts/check_marketing_brief.py, which stays identical to the marketing-brief copy.

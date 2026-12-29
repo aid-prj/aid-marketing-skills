@@ -2,11 +2,13 @@
 
 **Update for Router v6.0.41 (2026-12-29):** Objective: current wiring points to the current router and the current skill versions. Router v6.0.41 pins delete-and-rebuild-rule v1.0.1 in current failure-handling routes; historical entries keep their versions. See [Router v6 Section 7.12](Marketer_Problem_Spectrum_Chain_Router_v6.md#712-stage-level-contracts-for-the-per-piece-marketing-brief-v6041) for the handoffs and HOLD paths.
 
+**Update for Router v6.0.40 (2026-12-29):** Objective: current wiring points to the current router. Router v6.0.40 pins perception-flow v0.3.2 and dispatch-quality-gate v2.5.6.
+
 **Update for Router v6.0.39 (2026-12-29):** Objective: current wiring points to the current router and the current skill versions. Router v6.0.39 refreshes current skill pins; historical entries keep their versions.
 
 **Update for Router v6.0.38 (2026-12-29):** Objective: current wiring points to the current router. Router v6.0.38 wires seven new branding-grammar skills, routes Customer Journey Map versus Perception Flow Model selection, and pins workflow-iteration v0.4.5. Current workflow-iteration pins in this note stay at v0.4.5. See [Router v6 Section 7.12](Marketer_Problem_Spectrum_Chain_Router_v6.md#712-stage-level-contracts-for-the-per-piece-marketing-brief-v6041) for the handoffs and HOLD paths.
 
-**Update for Router v6.0.37 (2026-12-29):** Objective: every reader-facing piece starts from one locked, objective-linked brief. The inputs in this addendum feed `marketing-brief` v1.2.0, the required per-piece brief; passing the checks described in this addendum is not, by itself, permission to start drafting. Test: before outlining or drafting, the brief passes `check_marketing_brief.py`, its receiver has accepted it, and `dispatch-quality-gate` v2.5.5 has passed. See [Router v6 Section 7.12](Marketer_Problem_Spectrum_Chain_Router_v6.md#712-stage-level-contracts-for-the-per-piece-marketing-brief-v6041) for the handoffs and HOLD paths, and the Brief Reconciliation Rule in C5 Stage 2.
+**Update for Router v6.0.37 (2026-12-29):** Objective: every reader-facing piece starts from one locked, objective-linked brief. The inputs in this addendum feed `marketing-brief` v1.2.0, the required per-piece brief; passing the checks described in this addendum is not, by itself, permission to start drafting. Test: before outlining or drafting, the brief passes `check_marketing_brief.py`, its receiver has accepted it, and `dispatch-quality-gate` v2.5.6 has passed. See [Router v6 Section 7.12](Marketer_Problem_Spectrum_Chain_Router_v6.md#712-stage-level-contracts-for-the-per-piece-marketing-brief-v6041) for the handoffs and HOLD paths, and the Brief Reconciliation Rule in C5 Stage 2.
 
 **Update for Router v6.0.36 (2026-12-29):** Objective: current wiring points to the current router. Fix record: updated the link to Router v6 Section 7.12. Router v6.0.36 pins perception-flow v0.3.0.
 
@@ -194,7 +196,7 @@ Each list below is copied from the `## Required Evidence Inputs` section of the 
 
 ### 3.4 Channel, content, budget, and funnel lists
 
-**C1 Channel and media list** (perception-flow v0.3.0, media-choice-reach-efficiency-effectiveness v0.1.6)
+**C1 Channel and media list** (perception-flow v0.3.2, media-choice-reach-efficiency-effectiveness v0.1.6)
 
 | # | Required input | Source | Recency rule |
 |---|---|---|---|
@@ -368,7 +370,7 @@ Each entry names the v6 stage, the decision type, the gated skill or skills, and
 
 ### Chain 5: Campaign, Creative and Media Execution
 - **G0 before Stage 2, brief (offer and audience framing):** account-planning v0.1.6 as the governing communication brief. List C4.
-- **G0 before Stage 3, plan layer (channel intent):** perception-flow v0.3.0. List C1.
+- **G0 before Stage 3, plan layer (channel intent):** perception-flow v0.3.2. List C1.
 - **G0 before Stage 7, budget, then media (budget and channel):** objective-and-task-budgeting v0.1.6 (List C3), media-choice-reach-efficiency-effectiveness v0.1.6 (List C1), workflow-media v0.3.4 (List S3).
 - Not gated: creative, production, and the social execution output suite are craft and QC stages.
 
