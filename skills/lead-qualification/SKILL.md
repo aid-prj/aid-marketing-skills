@@ -1,5 +1,6 @@
 ---
 name: lead-qualification
+version: "0.1.0"
 legacy_id: SK-B33
 description: "Decide whether an inquiry fits what you can deliver and write a yes or a kind no. Use when a new inquiry comes in."
 ---
@@ -7,7 +8,7 @@ description: "Decide whether an inquiry fits what you can deliver and write a ye
 # Lead Qualification and Fit (Saying No Well)
 
 ## F1 Header block
-FW ID: this skill | Framework: Lead qualification and fit (saying no well) | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.3 | Master: this skill Master v1.1 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: this skill | Framework: Lead qualification and fit (saying no well) | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.0 | Master: this skill Master v1.1 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field fit judgment at F3 (lead intake, deliverable check, verdict per need and overall verdict, the reply wording, honesty check, decision and limits). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as checking and record-gathering steps. Boundaries: this skill Inbound triage and first response (in build) classifies the enquiry and drafts the first response; this skill makes the fit judgment the triage routes to. this skill Expectation setting (in build) writes the expectation text for an accepted engagement; this skill runs before it, and only a fit or fit with named limits verdict routes a lead there. This skill never returns fit now for a need resting on a skill in build or judging, never softens a no, and does not publish anything.
 
 ## F2 Source pin
