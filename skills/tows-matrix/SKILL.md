@@ -10,7 +10,7 @@ description: "Turn opportunities, threats, strengths and weaknesses into strateg
 - Framework ID: tows-matrix
 - Framework name: TOWS Matrix
 - Author credit: 出典：The TOWS Matrix（Heinz Weihrich、1982年）の方法に基づく。
-- Skill version: v0.1.4
+- Skill version: v0.1.7
 - Master: tows-matrix Master v1.0, settled 2026-12-20;
 
 ## F2 Source pin and evidence discipline

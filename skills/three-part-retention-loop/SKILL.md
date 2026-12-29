@@ -1,5 +1,6 @@
 ---
 name: three-part-retention-loop
+version: "0.1.0"
 legacy_id: three-part-retention-loop
 description: "Design and run a production corporate B2B, B2C, or SaaS 3-part retention loop (onboarding-to-first-value education, pre-cancel/pre-renewal survey with flexible pause or buffer, and margin-checked value-add recognition) wired strictly after churn-cause-diagnosis."
 ---
@@ -13,7 +14,7 @@ Status: PRODUCTION v1.0.0 (2026-12-28; upgraded from v0.1 DRAFT built 2026-12-21
 - FW ID: three-part-retention-loop
 - Framework name: 3-Part Retention Loop (Post-Purchase Education Flow, Pre-Cancel Overstock Pause Email, Surprise Mystery Gift). Japanese working name: 解約を減らす3つの仕掛け.
 - Author credit: AID only, in the exact credit line at F3.
-- Skill version: v1.0.2 (2026-12-28; upgraded from v0.1 DRAFT 2026-12-21).
+- Skill version: v0.1.0 (2026-12-28; upgraded from v0.1 DRAFT 2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every part below carries that pin.
 - Last checked against sources: 2026-12-21.
 - Job of this skill: given one shop or service with repeat or subscription customers, run the source's three retention steps in order and produce the run record of F3: the post-purchase education flow as set, the pre-cancel survey and pause email as set, and the mystery gift as included, with its cost checked against margin.
