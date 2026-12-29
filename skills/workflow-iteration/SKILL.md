@@ -113,7 +113,7 @@ v0.4.3 (2026-12-28): added frontmatter version field in parity with F1, replaced
 
 ## Post-Launch Mechanism vs Intervention Learning Cross-Link (Additive, 2026-12-29)
 
-Source: 『ブランディングの文法』 (Daisuke Otobe, Sendenkaigi, 2026), pp. 315-321.
+Source: 『ブランディングの文法』 (Daisuke Otobe, Sendenkaigi, 2026), pp. 315-321. See [Page-cite verification](references/sources.md).
 
 - **Prepare for the Second Repetition:** Objective: turn iteration into cumulative organizational learning rather than blame/credit reporting. Before locking the WF-08 iteration set, invoke `perception-flow-three-stage-verification` (Stage 3 Post-Launch) whenever a Perception Flow Model governed the campaign, and separate every learning into **Mechanism** (reusable consumer/market causality) vs **Intervention** (the team's 4P lever to repeat or fix in Cycle 2).
 

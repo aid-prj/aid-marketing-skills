@@ -12,7 +12,7 @@ Layer: Layer 1 brand-agnostic domain capability. Draft Perception Flow Models an
 
 Stress-test a brand's Perception Flow Model before launch in a structured, psychologically safe simulation so teams discover competitive vulnerabilities, pre-empt rival counter-moves, and add early-warning KPIs without office politics.
 
-Source basis: Daisuke Otobe, 『ブランディングの文法』 (Sendenkaigi, 2026), Chapter 5, pp. 223-229 (Competitive Wargaming Exercise, five-step rotation protocol).
+Source basis: Daisuke Otobe, 『ブランディングの文法』 (Sendenkaigi, 2026), Chapter 5, pp. 223-228 (Competitive Wargaming Exercise, five-step rotation protocol).
 
 ## Required Evidence Inputs
 
@@ -28,23 +28,23 @@ If the Own Draft Perception Flow Model or at least two Named Competitor Profiles
 
 ## Core Rules
 
-1. **Use the Perception Flow Model as the shared operating system across all teams (pp. 214, 223-225).**
+1. **Use the Perception Flow Model as the shared operating system across all teams (pp. 215, 224-225, 228).**
    - Objective: let teams compare moves stage by stage (which perception transition a rival attacks) instead of trading abstract opinions.
    - Every competitor counter-move must name the exact Perception Flow Model transition (Transitions 1-7) it disrupts or intercepts.
 
-2. **Follow the five-step seat-rotation protocol (pp. 225-229).**
+2. **Follow the five-step seat-rotation protocol (pp. 224-228).**
    - Objective: break confirmation bias by forcing planners to think ruthlessly as rivals using real rival resources, then immediately translate findings into own-plan hardening.
    - **Step 1 - Prepare & Present Drafts:** own team (and parallel brand teams, ideally 3 teams total) presents its draft Perception Flow Model and strategic intent.
    - **Step 2 - Clarify Questions Only (No Defense):** listeners ask factual clarification questions without debating or defending.
    - **Step 3 - Rotate Seats as Competitors:** teams switch seats to embody Competitor A and Competitor B, building concrete counter Perception Flow Models using those rivals' actual resources and constraints (not omnipotent strawmen).
    - **Step 4 - Present Competitor Counter-Moves:** rival-role teams present how they will intercept or neutralize the focal brand's transitions.
-   - **Step 5 - Return to Own Seat & Harden Plan:** the focal team returns to its own seat, patches vulnerable transitions, adds early-warning KPIs to detect rival counter-moves quickly (aligned with p. 289), and outputs Hardened Perception Flow Model v+1.
+   - **Step 5 - Return to Own Seat & Harden Plan:** the focal team returns to its own seat, patches vulnerable transitions, adds early-warning KPIs to detect rival counter-moves quickly (aligned with p. 288), and outputs Hardened Perception Flow Model v+1.
 
-3. **Ground every rival counter-move in realistic rival resources and reaction windows (pp. 226-228).**
+3. **Ground every rival counter-move in realistic rival resources and reaction windows (pp. 224-225).**
    - Objective: avoid both complacency ("rivals won't notice") and paranoia ("rivals have infinite budget").
    - Backstop: reject any counter-move that omits the rival's required resource, lead time, and targeted transition number.
 
-4. **Convert every high-severity counter-move into an Early-Warning KPI and a pre-agreed patch (pp. 228-229, 289).**
+4. **Convert every high-severity counter-move into an Early-Warning KPI and a pre-agreed patch (pp. 228, 287-288).**
    - Objective: ensure the team spots rival retaliation in-flight before sales collapse, rather than discovering it in a post-mortem.
 
 ## Procedure
@@ -83,6 +83,7 @@ If the Own Draft Perception Flow Model or at least two Named Competitor Profiles
 
 ## Cross-References
 
+- [Page-cite verification](references/sources.md): records the printed pages checked for this skill.
 - `perception-flow`: source draft being stress-tested and target for v+1 patches.
 - `perception-flow-three-stage-verification`: monitors the Early-Warning KPIs during In-Flight verification.
 - `stakeholder-workshop-design-kit`: general internal brand/purpose alignment workshop kit (different job; do not confuse).

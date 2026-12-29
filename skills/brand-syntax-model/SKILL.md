@@ -37,10 +37,10 @@ If Target Consumer Evidence or Category Evaluation Criteria are missing, stop an
    - Objective: prevent tactic-first planning and keep concept and embodiment strictly separated.
    - **Step 1 - WHO (Target Consumers) and WHAT (Brand as Meaning / Benefit):** define together first inside the Concept block.
    - **Step 2 - WHERE (Marketing as Market Creation):** define how attribute importance shifts so the relative value of WHAT rises.
-   - **Step 3 - HOW (4P or 7P Embodiment):** design Product, Price, Place, Promotion (adding People, Process, Physical Evidence for services, p. 90) solely as the delivery vehicle for WHAT and WHERE.
-   - Backstop: reject any draft that starts from 4P ("we should make a viral video" or "let's launch a new flavor") before Step 1 and Step 2 are settled (p. 90).
+   - **Step 3 - HOW (4P or 7P Embodiment):** design Product, Price, Place, Promotion (adding People, Process, Physical Evidence for services, p. 89) solely as the delivery vehicle for WHAT and WHERE.
+   - Backstop: reject any draft that starts from 4P ("we should make a viral video" or "let's launch a new flavor") before Step 1 and Step 2 are settled (pp. 89-90).
 
-3. **Ban defining WHAT as a physical product or SKU (pp. 91-92).**
+3. **Ban defining WHAT as a physical product or SKU (pp. 90-91).**
    - Objective: allow the brand to outlive its first-generation product lifecycle.
    - WHAT must state the consumer-side Meaning or Benefit, never a physical item or feature specification.
    - Backstop: if WHAT names a product/SKU instead of a benefit/meaning, fail with `WHAT_IS_PRODUCT` and rewrite in consumer-benefit terms.
@@ -48,12 +48,12 @@ If Target Consumer Evidence or Category Evaluation Criteria are missing, stop an
 4. **Adopt a dynamic market view instead of static STP assumptions (pp. 92-93).**
    - Objective: treat markets as actively created where a brand's meaning meets target consumers and competitors, rather than assuming fixed pre-existing segments.
 
-5. **Place Points of Parity, Points of Failure, and Points of Difference correctly across the grammar (pp. 94-95).**
+5. **Place Points of Parity, Points of Failure, and Points of Difference correctly across the grammar (pp. 93-95).**
    - Objective: stop teams from celebrating technical 4P differences consumers ignore while missing deal-breaking hygiene failures.
    - **Point of Parity (POP)** and **Point of Failure (POF)** sit primarily in the 4P/HOW embodiment check (hygiene thresholds and deal-breakers such as bad access or price shock).
    - **Point of Difference (POD)** must pass a POD-to-Benefit conversion check so it connects back to WHAT (consumer-subject benefit), not merely an isolated 4P spec. Cross-reference `points-of-parity-and-difference` for full POP/POD scoring.
 
-6. **Reverse-engineer competitor cases from 4P back to Concept (pp. 88-90).**
+6. **Reverse-engineer competitor cases from 4P back to Concept (pp. 95-97).**
    - Objective: prevent blind imitation of rival ads or packaging by exposing the underlying WHO, WHAT, and WHERE that made the rival's 4P work.
 
 ## Procedure
@@ -62,7 +62,7 @@ If Target Consumer Evidence or Category Evaluation Criteria are missing, stop an
 2. **Map Step 1 (WHO & WHAT):** state the Target Consumer (homogeneity + scale) and Brand Meaning/Benefit in consumer-subject language. Run the `WHAT_IS_PRODUCT` check.
 3. **Map Step 2 (WHERE - Market Creation):** state the current category "good product" criteria and the attribute shift that elevates WHAT (cross-reference `market-creation-attribute-rank-shift`).
 4. **Map Step 3 (HOW - 4P/7P Embodiment):** map Product, Price, Place, Promotion (and 7P if service) and verify each element serves WHAT and WHERE without contradictions.
-5. **Run POP / POF / POD Placement Check (pp. 94-95):** list mandatory 4P parity items (POP), fatal deal-breakers to eliminate (POF), and confirm every POD converts into a consumer Benefit in WHAT.
+5. **Run POP / POF / POD Placement Check (pp. 93-95):** list mandatory 4P parity items (POP), fatal deal-breakers to eliminate (POF), and confirm every POD converts into a consumer Benefit in WHAT.
 6. **Check alignment and hand off:** confirm Concept/Target aligns with `brand-holotype` and 4P Embodiment hands off cleanly to `perception-flow`.
 
 ## Output Template
@@ -99,6 +99,7 @@ If Target Consumer Evidence or Category Evaluation Criteria are missing, stop an
 
 ## Cross-References
 
+- [Page-cite verification](references/sources.md): records the printed pages checked for this skill.
 - `strategic-syntax-model`: overarching Strategy 6 Steps sitting above the Brand Syntax Model (p. 155).
 - `who-what-how`: P&G triad checklist for one-page brand plans (now cross-linked with WHERE and the WHAT-not-product rule).
 - `brand-holotype`: detailed 8-box specification of the Concept and Target blocks.

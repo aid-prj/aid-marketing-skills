@@ -18,9 +18,9 @@ Source basis: Daisuke Otobe, 『ブランディングの文法』 (Sendenkaigi, 
 
 | Input Slot | Required | What Counts as Sufficient Evidence |
 | --- | --- | --- |
-| Business Objective | Yes | Dated higher-level business goal stated in SMAC terms (Specific, Measurable, Achievable, Consistent; pp. 130-131) with explicit gap between current and desired state. |
+| Business Objective | Yes | Dated higher-level business goal stated in SMAC terms (Specific, Measurable, Achievable, Consistent; pp. 129-130) with explicit gap between current and desired state. |
 | Brand Context Pack | Yes (for existing brands) | Current locked Brand Holotype Model (or explicit statement that this is a new brand launch). |
-| Resource Inventory | Yes | Factual list of internal and external tangible and intangible assets across 4P capabilities, existing brand equity, and target consumer base (pp. 132-133, 144-146). |
+| Resource Inventory | Yes | Factual list of internal and external tangible and intangible assets across 4P capabilities, existing brand equity, and target consumer base (pp. 131-132, 143-145). |
 | Market and Competitor Reality | Yes | Dated baseline figures for current target headcount, purchase/usage frequency, and price/willingness-to-pay proxies, plus named competitors. |
 
 ### Failure Behaviour
@@ -29,43 +29,43 @@ If any required evidence input is missing, undated, or contradicts the locked Br
 
 ## Core Rules
 
-1. **State strategy as a resource-utilization guideline, not a wish list (pp. 129-130).**
+1. **State strategy as a resource-utilization guideline, not a wish list (p. 128).**
    - Objective: keep strategy focused on closing the gap between desired state and current state under finite resources, rather than reacting passively to past numbers or rivals.
    - Backstop: reject any strategy draft that omits either the current-to-desired gap or the finite resource constraint.
 
 2. **Translate monetary objectives into consumer units before touching 4P (pp. 139-140).**
    - Objective: make business goals actionable through brand meaning and consumer behavior instead of financial abstractions.
    - Reinterpret the monetary target into three consumer levers: Benefit Attractiveness (in monetary willingness-to-pay), Target Consumer Headcount, and Purchase or Usage Frequency.
-   - Backstop: block any plan that jumps straight from a monetary objective to ad, price, or product tactics without showing the consumer-unit reinterpretation (the Objective-to-4P jump anti-pattern, pp. 151-152).
+   - Backstop: block any plan that jumps straight from a monetary objective to ad, price, or product tactics without showing the consumer-unit reinterpretation (the Objective-to-4P jump anti-pattern, pp. 150-151).
 
-3. **Mine resources across three buckets, including the brand-equity feedback loop (pp. 144-146).**
+3. **Mine resources across three buckets, including the brand-equity feedback loop (pp. 143-145).**
    - Objective: uncover overlooked advantages instead of defaulting to media budget alone.
-   - Audit (a) 4P capabilities (R&D, sourcing, distribution, creative/media), (b) existing Brand Meaning and Equity (which compound upward as a strategic resource for future cycles, p. 146), and (c) Target Consumers (loyal users and their networks).
+   - Audit (a) 4P capabilities (R&D, sourcing, distribution, creative/media), (b) existing Brand Meaning and Equity (which compound upward as a strategic resource for future cycles, pp. 144-145), and (c) Target Consumers (loyal users and their networks).
 
-4. **Establish verifiable Resource Advantage and check scale dynamics (pp. 133-134, 147-150).**
+4. **Establish verifiable Resource Advantage and check scale dynamics (pp. 132-133, 146-149).**
    - Objective: choose the reinterpretation where your resources win most efficiently.
-   - Evaluate whether the competitive arena follows localized one-on-one competition (Lanchester First Law, where focused concentration wins) or broad mass reach (Lanchester Second Law, where force scales with the square of resources, pp. 148-150).
+   - Evaluate whether the competitive arena follows localized one-on-one competition (Lanchester First Law, where focused concentration wins) or broad mass reach (Lanchester Second Law, where force scales with the square of resources, pp. 148-149).
    - Backstop: if a smaller challenger selects a broad mass-reach arena without a concentrated resource advantage, flag `FAIL: RESOURCE_DISADVANTAGE` and require reinterpretation.
 
-5. **Respect non-waterfall entry modes (pp. 141-143, 154).**
+5. **Respect non-waterfall entry modes (pp. 141-143, 151-153).**
    - Objective: protect long-term brand DNA while allowing genuine product breakthroughs to surface.
    - **New Brand or Strategy Cascade Mode:** run top-down from Objective to Brand Syntax Model to 4P.
    - **Annual Plan Mode (existing brand):** do not rewrite Brand Holotype Model DNA to chase a short-term annual target; if the target exceeds what current DNA can support, escalate for a portfolio or new-brand decision (p. 142).
-   - **Upward Discovery Mode:** when a breakthrough 4P or product innovation appears, climb upward through the syntax to verify what new Benefit, Target, and Strategy it enables before scaling (p. 143).
+   - **Upward Discovery Mode:** when a breakthrough 4P or product innovation appears, climb upward through the syntax to verify what new Benefit, Target, and Strategy it enables before scaling (pp. 142-143, 151).
 
-6. **Write the strategy in shareable prose and plan organizational deployment (pp. 134-135).**
+6. **Write the strategy in shareable prose and plan organizational deployment (pp. 133-134).**
    - Objective: ensure cross-functional teams understand and execute the same guideline, because reading a slide does not equal understanding or execution.
    - Cross-reference `coup-marketing-document-set` for the one-page strategy prose memo.
 
 ## Procedure
 
 1. **Validate inputs and select mode** (New Brand, Annual Plan, or Upward Discovery). Issue `HOLD: Research Required` if required evidence is missing.
-2. **Step 1 - Confirm SMAC Objective (pp. 130-131):** verify Specific, Measurable, Achievable, and Consistent criteria against higher-level corporate goals.
-3. **Step 2 - Reinterpret Objective into Consumer Units (pp. 131, 139-140):** generate at least two alternative consumer-unit paths (Benefit Attractiveness x Target Headcount x Frequency) plus any Market Creation shift (WHERE) that raises relative value.
-4. **Step 3 - Search Three Resource Buckets (pp. 132-133, 144-146):** map internal and external assets across 4P, Brand Equity, and Target Consumers, noting overlooked assets that can be reframed.
-5. **Step 4 - Select Resource-Advantage Path (pp. 133-134, 147-150):** compare candidate reinterpretations against competitors using resource concentration and Lanchester First/Second Law dynamics. Pick one path and state why alternatives were rejected.
-6. **Step 5 - Draft Strategy Prose (p. 134):** write a concise one-paragraph strategy statement connecting Objective, Consumer-Unit Reinterpretation, and Resource Advantage.
-7. **Step 6 - Define Deployment and 4P Handoff (pp. 135, 150, 155):** state how the strategy hands off to `brand-syntax-model`, `brand-holotype` (Concept and Target), and `perception-flow` (4P Embodiment), and name the cross-functional alignment checks.
+2. **Step 1 - Confirm SMAC Objective (pp. 129-130):** verify Specific, Measurable, Achievable, and Consistent criteria against higher-level corporate goals.
+3. **Step 2 - Reinterpret Objective into Consumer Units (pp. 130-131, 139-140):** generate at least two alternative consumer-unit paths (Benefit Attractiveness x Target Headcount x Frequency) plus any Market Creation shift (WHERE) that raises relative value.
+4. **Step 3 - Search Three Resource Buckets (pp. 131-132, 143-145):** map internal and external assets across 4P, Brand Equity, and Target Consumers, noting overlooked assets that can be reframed.
+5. **Step 4 - Select Resource-Advantage Path (pp. 132-133, 146-149):** compare candidate reinterpretations against competitors using resource concentration and Lanchester First/Second Law dynamics. Pick one path and state why alternatives were rejected.
+6. **Step 5 - Draft Strategy Prose (pp. 133-134):** write a concise one-paragraph strategy statement connecting Objective, Consumer-Unit Reinterpretation, and Resource Advantage.
+7. **Step 6 - Define Deployment and 4P Handoff (pp. 134, 149-150, 155):** state how the strategy hands off to `brand-syntax-model`, `brand-holotype` (Concept and Target), and `perception-flow` (4P Embodiment), and name the cross-functional alignment checks.
 
 ## Output Template
 
@@ -96,6 +96,7 @@ If any required evidence input is missing, undated, or contradicts the locked Br
 
 ## Cross-References
 
+- [Page-cite verification](references/sources.md): records the printed pages checked for this skill.
 - `brand-syntax-model`: lower block of the unified model map (Concept, Embodiment, Target; p. 155).
 - `brand-holotype`: specifies the Concept and Target blocks.
 - `perception-flow`: orchestrates the 4P Embodiment block.

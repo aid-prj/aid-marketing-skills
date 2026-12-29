@@ -12,7 +12,7 @@ Layer: Layer 1 brand-agnostic domain capability. Product reality, target profile
 
 Prevent post-purchase disappointment and zero-repeat trials by engineering the later states of the Perception Flow Model (First Impression -> Usage Experience -> Attachment) so real usage reliably and slightly exceeds expectations for the right buyers, while actively avoiding buyers likely to be dissatisfied.
 
-Source basis: Daisuke Otobe, 『ブランディングの文法』 (Sendenkaigi, 2026), Chapter 4-1 pp. 172-175 (Elevator Model vs Funnel Model), Chapter 6-1 pp. 235-244 (three mechanisms of emotional satisfaction, expectation calibration, 4P sensory & price-per-satisfaction details), and Chapter 6-2 p. 278 (Switching Costs in Transition 6).
+Source basis: Daisuke Otobe, 『ブランディングの文法』 (Sendenkaigi, 2026), Chapter 4-1 pp. 172-174 (Elevator Model vs Funnel Model), Chapter 6-2 pp. 235-244 (three mechanisms of emotional satisfaction, expectation calibration, 4P sensory & price-per-satisfaction details), and Chapter 6-6 pp. 277-278 (Switching Costs in Transition 6).
 
 ## Required Evidence Inputs
 
@@ -29,27 +29,27 @@ If Product Reality or Current Acquisition Promises are missing, stop and output 
 
 ## Core Rules
 
-1. **Apply the Elevator Model: work backward from Attachment and define who NOT to acquire (pp. 172-175).**
+1. **Apply the Elevator Model: work backward from Attachment and define who NOT to acquire (pp. 172-174).**
    - Objective: stop wasting upper-stage budget on mismatched buyers whose bad trials actively damage brand meaning and ROI.
    - Unlike a classical funnel that maximizes top-of-funnel reach, explicitly specify a Target Exclusion profile ("who NOT to acquire") so dissatisfied trials are filtered out before purchase.
    - Backstop: reject any expectation design that omits an explicit Target Exclusion specification.
 
-2. **Design around the Three Mechanisms of Emotional Satisfaction (pp. 235-241).**
+2. **Design around the Three Mechanisms of Emotional Satisfaction (pp. 235-240).**
    - Objective: engineer repeatable delight instead of vague "great UX" slogans.
    - **Mechanism 1 - Between People (p. 236):** strong brands sit between the consumer and someone important to them (family, friends, colleagues, community), not merely one-to-one with a solitary buyer. Check whether the usage experience strengthens a meaningful human relationship.
    - **Mechanism 2 - Expectation vs Experience Calibration (pp. 236-239):** moving satisfaction happens when real experience **slightly exceeds** expectation (for example, expectation 7/10 and real experience 8/10; 7/10 meets expectations neutrally, while overpromising to 9/10 turns an 8/10 product into disappointment, and an uncalibrated extreme gap can feel uncanny).
-   - **Mechanism 3 - Input-Output Gap (pp. 240-241):** match category dynamics. In hobby/passion categories, slight unpredictability between user input and output fuels engagement; in reliability categories (transit, utilities, core workflows), dependable output - or unexpected care during disruption - creates emotional loyalty.
+   - **Mechanism 3 - Input-Output Gap (pp. 239-240):** match category dynamics. In hobby/passion categories, slight unpredictability between user input and output fuels engagement; in reliability categories (transit, utilities, core workflows), dependable output - or unexpected care during disruption - creates emotional loyalty.
 
-3. **Control Expectation Calibration with Three Levers (pp. 237-239).**
+3. **Control Expectation Calibration with Three Levers (pp. 236-239).**
    - Objective: make expectation management operational across Promotion, Product, and Targeting.
    - **Lever 1 - Proper Expectation Setting (half of satisfaction):** strip overpromises from ads, landing pages, and retail copy so promised expectation sits ~1 step below real delivered experience.
-   - **Lever 2 - Proper Usage Guidance:** design onboarding, packaging, cap/lid inserts, and first-use cues (pp. 241-244) so users actually get the 8/10 experience rather than failing through misuse.
+   - **Lever 2 - Proper Usage Guidance:** design onboarding, packaging, cap/lid inserts, and first-use cues (pp. 238, 240-241) so users actually get the 8/10 experience rather than failing through misuse.
    - **Lever 3 - Proper Target Selection:** attract high-satisfaction buyers and actively exclude likely-dissatisfied buyers (aligned with the Elevator Model).
 
-4. **Engineer Multi-Sensory 4P Usage Details and Switching Costs (pp. 75, 241-244, 278).**
+4. **Engineer Multi-Sensory 4P Usage Details and Switching Costs (pp. 74-75, 240-244, 277-278).**
    - Objective: convert first-time usage into durable Attachment (Transition 6).
-   - Actual usage engages multiple senses simultaneously and carries far higher information density than sight-and-sound ads (p. 75); design packaging, opening, scent/texture/sound, and price-per-satisfaction deliberately (pp. 241-244).
-   - Account for **Switching Costs** (p. 278): identify what makes switching from the prior habit costly (learning, setup, social risk) and what makes staying with the new brand reassuring (accumulated habit and loss aversion, p. 299).
+   - Actual usage engages multiple senses simultaneously and carries far higher information density than sight-and-sound ads (p. 74); design packaging, opening, scent/texture/sound, and price-per-satisfaction deliberately (pp. 240-244).
+   - Account for **Switching Costs** (pp. 277-278): identify what makes switching from the prior habit costly (learning, setup, social risk) and what makes staying with the new brand reassuring (accumulated habit and loss aversion, p. 299).
 
 ## Procedure
 
@@ -92,6 +92,7 @@ If Product Reality or Current Acquisition Promises are missing, stop and output 
 
 ## Cross-References
 
+- [Page-cite verification](references/sources.md): records the printed pages checked for this skill.
 - `perception-flow`: consumes this spec directly for States 5-7 and Transition 5-6 stimuli.
 - `expectation-setting`: pre-agreement B2B/service scope, timeline, and pricing honesty disclaimer (different job; do not confuse).
 - `perception-flow-three-stage-verification`: verifies States 5-7 stimulus quality pre-launch and checks early-buyer reactions in-flight.

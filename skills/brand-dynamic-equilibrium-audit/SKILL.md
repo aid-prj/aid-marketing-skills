@@ -28,16 +28,16 @@ If Locked Brand DNA or the 4P history is missing, stop and output `HOLD: Researc
 
 ## Core Rules
 
-1. **Separate Product Lifecycle from Brand Lifecycle (pp. 118-120).**
+1. **Separate Product Lifecycle from Brand Lifecycle (pp. 118-119).**
    - Objective: keep the brand alive across multiple product generations.
    - Physical products and technologies inevitably decline; a brand (Meaning/Benefit) has no fixed biological lifespan if managed in Dynamic Equilibrium.
 
-2. **Verify Dynamic Equilibrium: constant DNA, actively renewed 4P (pp. 120-122).**
+2. **Verify Dynamic Equilibrium: constant DNA, actively renewed 4P (pp. 119-121).**
    - Objective: preserve memory compounding while adapting to changing consumer environments, channels, and cultures.
    - **Must stay constant:** core Target and Benefit DNA.
    - **Must actively renew:** 4P execution (product formulation/format, pricing structure, distribution channels, communication expression).
 
-3. **Screen for all three causes of premature brand decline (pp. 122-123).**
+3. **Screen for all three causes of premature brand decline (pp. 121-123).**
    - Objective: catch the exact failure mode before approving an annual plan or renewal.
    - **Cause 1 - Outdated 4P (Stagnation):** DNA is intact, but Product, Price, Place, or Promotion has not evolved with modern usage or channels.
    - **Cause 2 - Careless DNA Stretch or Dilution:** Target or Benefit was stretched arbitrarily to chase short-term volume, blurring what the brand means.
@@ -47,10 +47,10 @@ If Locked Brand DNA or the 4P history is missing, stop and output `HOLD: Researc
    - Objective: protect memory compounding (the long-tail accumulation of consistent benefit communication across years, p. 83) and avoid self-cancelling spend.
    - Backstop: if a renewal proposal keeps an existing brand name solely for its awareness while replacing its core Meaning/Benefit, flag `FAIL: NAME_ONLY_REUSE_TRAP`. Erasing entrenched old meaning while building a conflicting new meaning costs more than launching a new brand name (p. 84).
 
-5. **Connect brand health to profit Structure and Mechanism, and align Brand ROI definitions (pp. 80-86).**
+5. **Connect brand health to profit Structure and Mechanism, and align Brand ROI definitions (pp. 80-85).**
    - Objective: defend multi-year brand consistency in CFO-ready terms.
    - Verify whether added meaning still supports price minus cost margin (Structure, pp. 80-81) and whether consistent benefit messaging is compounding year-over-year memory rather than resetting every fiscal year (Mechanism, pp. 81-83).
-   - If Brand ROI is disputed, require explicit alignment with finance on both numerator (sales vs profit, single-period vs multi-year carryover) and denominator (media only vs full 4P/store/packaging cost; pp. 84-86).
+   - If Brand ROI is disputed, require explicit alignment with finance on both numerator (sales vs profit, single-period vs multi-year carryover) and denominator (media only vs full 4P/store/packaging cost; pp. 84-85).
 
 ## Procedure
 
@@ -87,6 +87,7 @@ If Locked Brand DNA or the 4P history is missing, stop and output `HOLD: Researc
 
 ## Cross-References
 
+- [Page-cite verification](references/sources.md): records the printed pages checked for this skill.
 - `brand-holotype`: holds the locked DNA audited by this skill.
 - `brand-management-role-and-process-design`: embeds this audit into annual brand planning and manager handovers.
 - `brand-extension-fit`: evaluates whether a specific proposed new-category extension fits existing brand equity.

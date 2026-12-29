@@ -1,7 +1,7 @@
 ---
 name: perception-flow-three-stage-verification
 version: "1.0.0"
-description: "Run the three-stage verification loop for a Perception Flow Model: Pre-Launch (loyalist archetype and 4P stimulus quality tests), In-Flight ('1st Fish' early-signal reading and two-pillar Objective/Resource VUCA triage), and Post-Launch ('Mechanism vs Intervention' learning for the second repetition). Use across launch and post-launch review. For agency workflow step-8 post-report routing only, see workflow-iteration."
+description: "Run the three-stage verification loop for a Perception Flow Model: Pre-Launch (loyalist archetype and 4P stimulus quality tests), In-Flight ('1st Fish' early-signal reading and two-pillar Objective/Resource VUCA triage), and Post-Launch ('Mechanism vs Intervention' learning for the second repetition). Use across launch and post-launch review, or to choose between a customer journey map and a Perception Flow Model. For agency workflow step-8 post-report routing only, see workflow-iteration."
 ---
 
 # Perception Flow Three-Stage Verification
@@ -12,7 +12,7 @@ Layer: Layer 1 brand-agnostic domain capability. Locked Perception Flow Model, K
 
 Turn campaign verification from a post-hoc blame-or-credit report into a three-stage organizational learning loop that catches weak stimuli before launch, adapts calmly to unexpected shocks in-flight, and extracts repeatable consumer causality for the next cycle.
 
-Source basis: Daisuke Otobe, 『ブランディングの文法』 (Sendenkaigi, 2026), Chapter 7, pp. 307-321 (Pre-Launch verification pp. 308-311, In-Flight verification & "1st Fish" / VUCA two-pillar triage pp. 312-315, Post-Launch "Mechanism vs Intervention" learning pp. 315-321).
+Source basis: Daisuke Otobe, 『ブランディングの文法』 (Sendenkaigi, 2026), Chapter 7, pp. 307-321 (Pre-Launch verification pp. 308-311, In-Flight verification & "1st Fish" / VUCA two-pillar triage pp. 312-314, Post-Launch "Mechanism vs Intervention" learning pp. 315-321).
 
 ## Required Evidence Inputs
 
@@ -26,6 +26,8 @@ Source basis: Daisuke Otobe, 『ブランディングの文法』 (Sendenkaigi, 
 
 If the Locked Perception Flow Model or the required Stage-Specific Evidence for an active evaluation is missing, stop and output `HOLD: Research Required` naming the missing records. Never declare a campaign "success" or "failure" from top-line sales alone without stage-level perception/behavior evidence.
 
+If the request is only to choose between a customer journey map and a Perception Flow Model, use the routing section below. This comparison needs the stakeholder objective and, if available, the existing map; it does not require a locked Perception Flow Model or campaign data.
+
 ## Core Rules
 
 1. **Stage 1 - Pre-Launch Verification tests both Loyalist Archetype and 4P Stimulus Quality (pp. 308-311).**
@@ -33,19 +35,19 @@ If the Locked Perception Flow Model or the required Stage-Specific Evidence for 
    - Verify (a) whether the target perception flow holds against real loyalist/target consumer archetypes, and (b) whether each 4P perceptual stimulus (not only ads, but product, packaging, price cue, and retail/landing presentation) actually triggers its intended transition before release.
    - Output a clear Go / Fix-Stimulus / No-Go verdict tied to pre-agreed Action Standards.
 
-2. **Stage 2 - In-Flight Verification uses "1st Fish" reading and Two-Pillar VUCA Triage (pp. 312-315).**
+2. **Stage 2 - In-Flight Verification uses "1st Fish" reading and Two-Pillar VUCA Triage (pp. 312-314).**
    - Objective: adjust stimuli early from real market signals without panicking or thrashing strategy.
-   - **"1st Fish" Check (pp. 314-315):** like an angler reading the day's pattern from the first catch, inspect early adopters' and test-market reactions closely (who bought, what surprised them, which transition stalled) to tune stimuli before scaling spend.
-   - **Two-Pillar VUCA Triage (pp. 312-314):** when an unexpected external shock or rival move hits, check the two pillars of Strategy first before touching tactics:
+   - **"1st Fish" Check (pp. 313-314):** like an angler reading the day's pattern from the first catch, inspect early adopters' and test-market reactions closely (who bought, what surprised them, which transition stalled) to tune stimuli before scaling spend.
+   - **Two-Pillar VUCA Triage (pp. 312-313):** when an unexpected external shock or rival move hits, check the two pillars of Strategy first before touching tactics:
      1. **Did the Objective change?**
      2. **Did total available Resources change significantly?**
    - If neither pillar changed, keep Strategy locked and adjust 4P stimuli inside the Perception Flow Model; if either pillar shifted materially, escalate upstream to `strategic-syntax-model` before re-allocating.
 
 3. **Stage 3 - Post-Launch Verification prepares for the 2nd repetition, not individual blame or credit (pp. 315-316).**
    - Objective: accumulate organizational capability so every subsequent cycle performs better than the last.
-   - Backstop: reject any post-launch review that stops at "sales +X% = success" or "share -Y% = failure" without explaining *why* through consumer perception and behavior shifts (p. 317).
+   - Backstop: reject any post-launch review that stops at "sales +X% = success" or "share -Y% = failure" without explaining *why* through consumer perception and behavior shifts (pp. 317-318).
 
-4. **Separate "Mechanism" from "Intervention" in every Post-Launch learning record (pp. 317-321).**
+4. **Separate "Mechanism" from "Intervention" in every Post-Launch learning record (pp. 316-321).**
    - Objective: produce portable knowledge that transfers across seasons, channels, and brands instead of one-off anecdotes.
    - **Mechanism (how the consumer/market works):** the underlying consumer perception-and-behavior causality (e.g., why households stock up before long holidays to avoid running out).
    - **Intervention (how the team acted to move it):** the specific 4P stimulus, media, timing, and execution craft used to trigger that mechanism.
@@ -92,8 +94,23 @@ If the Locked Perception Flow Model or the required Stage-Specific Evidence for 
   - *Intervention:* In-store "holiday backup" shelf talkers triggered Transition 3 effectively, but the refill spout spilled during pouring, stalling Transition 6.
 - **Cycle 2 Action:** Replicate the holiday-backup Mechanism for summer break; fix the Intervention by upgrading the refill pouch nozzle before Cycle 2.
 
+## Routing: Customer Journey Map vs Perception Flow Model
+
+Source: Daisuke Otobe, 『ブランディングの文法』 (Sendenkaigi, 2026), pp. 187-194.
+
+Objective: choose the right mapping tool in under 30 seconds when stakeholders ask how a customer journey map differs from a Perception Flow Model.
+
+- **Three Similarities (pp. 188-189):** both support consumer-centric management, provide a holistic end-to-end view, and align measurement with each touchpoint's role.
+- **Three Differences (pp. 190-194):**
+  1. **Behavior vs Perception:** Customer journey maps track observable behavior at brand touchpoints; Perception Flow Models center on the **perception shifts** that motivate and cause each behavior change.
+  2. **Present Floorplan vs Future Blueprint:** Customer journey maps diagnose an existing building (current typical buying process); Perception Flow Models act as an architectural blueprint for a future perception flow to be built.
+  3. **Existing-Market Efficiency vs Market Creation & Differentiation:** Customer journey maps optimize efficiency inside an existing category (so rivals' maps look nearly identical); Perception Flow Models design unique market creation and differentiation (every brand's flow is distinct).
+- **Routing Rule:** Stay in `consumer-decision-journey` to diagnose drop-offs and improve touchpoint efficiency in an existing category. Route to `perception-flow` when you need to engineer new perception shifts, differentiate, or create a market.
+
 ## Cross-References
 
+- [Page-cite verification](references/sources.md): records the printed pages checked for this skill.
+- `consumer-decision-journey`: diagnoses drop-offs and improves touchpoint efficiency in an existing category.
 - `perception-flow`: holds the locked transitions, stimuli, KPIs, and Learning Objective verified here.
 - `workflow-iteration`: Step 8 agency workflow routing after campaign reporting (cross-linked to this skill's Mechanism vs Intervention rule).
 - `competitive-perception-flow-wargame`: supplies Early-Warning KPIs monitored during Stage 2 (In-Flight).

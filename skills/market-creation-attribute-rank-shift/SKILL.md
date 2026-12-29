@@ -36,7 +36,7 @@ If Category History or Consumer Usage Evidence is missing, stop and output `HOLD
    - Identify an under-ranked or newly relevant attribute that can move into the top tier and change what counts as a "good product."
    - Backstop: if a plan only proposes beating the category leader on the leader's existing #1-#2 attributes without a resource advantage, flag `ME_TOO_LEADER_TRAP`.
 
-3. **Reject the illusion that consumers already know the answer (pp. 63-64, 69).**
+3. **Reject the illusion that consumers already know the answer (pp. 62-64, 70).**
    - Objective: stop teams from expecting survey respondents to invent the next market definition.
    - Consumers can evaluate existing objects ("this feels outdated"), but marketers must synthesize a concrete proposal for the next "good product" definition and test consumer response to that proposal.
 
@@ -64,7 +64,7 @@ If Category History or Consumer Usage Evidence is missing, stop and output `HOLD
 2. **Run the 10-Year Cycle Diagnostic (p. 70):** record when the category's current "good product" definition became dominant and assign status (`RIPE_FOR_RECREATION`, `TRANSITIONING`, or `RECENTLY_SHIFTED`).
 3. **Audit Current Attribute Ranking (pp. 60-65):** list the current top 3-5 attributes owned by the category leader and check whether the brand is caught in `ME_TOO_LEADER_TRAP`.
 4. **Build the Three-Lens Competition Map (pp. 65-69):** map Product Category rivals, Benefit Market rivals, and Cross-Category rivals (Time, Stomach, Wallet) to locate the true Source of Business.
-5. **Formulate Attribute Rank Conversion Hypothesis (pp. 60-64, 69):** propose the candidate attribute to elevate, the consumer evidence supporting why it matters now, and the new "good product" definition to propose to consumers.
+5. **Formulate Attribute Rank Conversion Hypothesis (pp. 60-64, 70):** propose the candidate attribute to elevate, the consumer evidence supporting why it matters now, and the new "good product" definition to propose to consumers.
 6. **Define Handoff:** route the WHERE shift into `brand-syntax-model`, buying-moment cues into `category-entry-points`, and competitive map axes into positioning skills.
 
 ## Output Template
@@ -95,6 +95,7 @@ If Category History or Consumer Usage Evidence is missing, stop and output `HOLD
 
 ## Cross-References
 
+- [Page-cite verification](references/sources.md): records the printed pages checked for this skill.
 - `brand-syntax-model`: consumes the WHERE (Market Creation) output directly.
 - `category-entry-points`: maps specific buying and usage occasions without duplicating CEP methodology here.
 - `ries-trout-positioning` / `positioning-statement`: executes dynamic positioning maps (moving axes rather than fighting on the leader's axes, pp. 157-162).
