@@ -7,8 +7,8 @@ description: "Cut a finished Japanese note article into Japanese X posts, with a
 # Japanese X channel skill
 
 ## F1 Header block
-Skill slug: japanese-x-channel | Framework: Japanese X channel skill (catalogue entry 601, proposal P7) | Author credit: the library only, in the exact credit line at F3 | Skill version: v0.1.6 (2026-12-28) | Master: Japanese X Channel Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
-Scope statement: this skill produces only the Master's six-field Japanese X cut at F3, from a finished Japanese note draft taken as given, in the the library voice. Where its rules restate the x-single-posts-je or x-threads-je discipline, the Master credits the channel plan basis on its face; this skill contains none of the siblings' English-publication or cross-language material. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as cutting and checking steps.
+Skill slug: japanese-x-channel | Framework: Japanese X channel skill (catalogue entry 601, proposal P7) | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.6 (2026-12-28) | Master: Japanese X Channel Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+Scope statement: this skill produces only the Master's six-field Japanese X cut at F3, from a finished Japanese note draft taken as given, in the library voice. Where its rules restate the x-single-posts-je or x-threads-je discipline, the Master credits the channel plan basis on its face; this skill contains none of the siblings' English-publication or cross-language material. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as cutting and checking steps.
 
 ## F2 Source pin
 Pin: audit reconciliation 2026-12-20, section 3 proposal P7 and finding A3; channel drafting plan 2026-12-20, Section 3.1 (X counting rules: 280 weighted characters, link 23, emoji 2, threads open to every account, self-contained units), Section 8.4 (the Japanese cutting forms) and Section 7.1 (the cutting job). Labels: [A] reconciliation and plan basis, [Local] local design. Absent evidence: "not supplied".
@@ -59,7 +59,7 @@ No tags, IDs, gate language, or builder commentary in reader output.
 New version beside old, never shorter. Master Index not edited.
 
 ## Procedure
-Master section 7 order: build the claim sheet from the article, run the honesty tests and decide the cut form, name the form and one idea per post, draft in the the library voice from article claims only, count weighted, check fidelity post by post, close with the handover note. A case failing the honesty tests returns no posts and says why.
+Master section 7 order: build the claim sheet from the article, run the honesty tests and decide the cut form, name the form and one idea per post, draft in the library voice from article claims only, count weighted, check fidelity post by post, close with the handover note. A case failing the honesty tests returns no posts and says why.
 ---
 
 ## Version note (2026-12-27)
