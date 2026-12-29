@@ -1,5 +1,5 @@
 skill: front-door-triage
-skill_version: "0.4.4"
+skill_version: "0.5.0"
 cases:
   route-vague-problem:
     prompt: "うちの会社はBtoBの部品メーカーで、問い合わせが半年で半分に減りました。何から手をつければいいか分かりません。"

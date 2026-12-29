@@ -1,5 +1,5 @@
 skill: publishing-qa
-skill_version: "0.1.14"
+skill_version: "0.1.15"
 cases:
   pre-publish-check:
     prompt: "明日公開するnote記事の最終チェックをお願いします。本文は添付します。アイキャッチ画像と参考リンクが2つあります。"
