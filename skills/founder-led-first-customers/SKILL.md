@@ -1,5 +1,6 @@
 ---
 name: founder-led-first-customers
+version: "0.1.0"
 legacy_id: SK-EX-FIRST-CUSTOMERS
 description: "Win the first 100 customers through the founder's own messages, then up to 1,000 through communities, while watching first use. Use for a business that has just opened. Draft."
 ---
@@ -12,7 +13,7 @@ Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 13, openi
 
 - FW ID: this skill
 - Framework name: Founder-Led First 100 (Direct DMs) and First 1,000 Customers (Community Conversations and Live Onboarding Observation). Japanese working name: 最初の100人と1000人（創業者が自分で取る）.
-- Author credit: AID only, in the exact credit line at F3.
+- Author credit: Library maintainers only, in the exact credit line at F3.
 - Skill version: v0.1 DRAFT (2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every part below carries that pin.
 - Last checked against sources: 2026-12-21.
@@ -70,7 +71,7 @@ Field 3. Stage 3 record (live first-use observation). The first-time uses watche
 Field 4. Hold and open line. Every stage not performed, every count not yet in, and the run's state. The stage figures (100, 1,000) appear only as the source's stage names; no customer count, growth rate, or timing is promised anywhere in the record.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「this skill 最初の100人と1000人」v0.1、2026-12-21。土台はXの実務投稿1件（アプリマーケティング研究所 @appmarkelabo、2026-07-29、保存117件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[AID]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
+出典：ライブラリ管理者「this skill 最初の100人と1000人」v0.1、2026-12-21。土台はXの実務投稿1件（アプリマーケティング研究所 @appmarkelabo、2026-07-29、保存117件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[Local]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
@@ -87,7 +88,7 @@ Promising a customer count, a reply rate, a growth rate, or a timing for reachin
 
 ## F6 No additions rule
 
-Only the F3 output, in the F8 layers. No addition is admitted in this skill: no [AID] field and no merged step from any other entry. The community and observation substitutions in F3 are the discovery record's caution carried as record form, labelled as such at F2; they add no technique, since the three stages and their contents are exactly the source's. Where a reader needs a neighbouring job, it is a separate line, per the dispositions recorded at F1.
+Only the F3 output, in the F8 layers. No addition is admitted in this skill: no [Local] field and no merged step from any other entry. The community and observation substitutions in F3 are the discovery record's caution carried as record form, labelled as such at F2; they add no technique, since the three stages and their contents are exactly the source's. Where a reader needs a neighbouring job, it is a separate line, per the dispositions recorded at F1.
 
 ## F7 Deviation classes
 

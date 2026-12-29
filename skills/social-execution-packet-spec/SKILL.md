@@ -7,13 +7,13 @@ description: "Strictly model-agnostic, tool-agnostic shared Execution Packet spe
 # Social Execution Packet Spec (Shared Vendor-Neutral Output Contract)
 
 ## F1 Header block
-Skill: Social Execution Packet Spec (Shared Vendor-Neutral Output Contract) | Slug: social-execution-packet-spec | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28) | Scope: Shared output contract for Chain C5 Stage 6 (Production) and Chain C6 Stage 9 (Distribution), carrying locked brand guardrails from Chain C2 Stage 5 (Brand Holotype Model).
+Skill: Social Execution Packet Spec (Shared Vendor-Neutral Output Contract) | Slug: social-execution-packet-spec | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28) | Scope: Shared output contract for Chain C5 Stage 6 (Production) and Chain C6 Stage 9 (Distribution), carrying locked brand guardrails from Chain C2 Stage 5 (Brand Holotype Model).
 Scope statement: this skill defines and assembles the vendor-neutral Execution Packet that connects strategy, voice, and brand standards to finished social copy, social images and carousels, and short-form vertical video. It is strictly model-agnostic and tool-agnostic: the deliverable is a plain-text structured Execution Packet with zero engine syntax, zero reference-tag dialect, and zero vendor parameters. Engine-specific adapter notes live strictly outside core skills as optional runtime translation sheets. This skill does not write platform-specific copy (see `social-native-post-and-caption-writing`), build image/carousel slide specs (see `social-image-and-carousel-packet`), build short-video shot sheets (see `short-form-vertical-video-packet`), or run post-generation asset QA (see `generated-asset-acceptance-check`). The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
-- Basis: [AID] AID original vendor-neutral Social Execution Output Layer specification (2026-12-28) and Japanese Practitioner AI Social Output Quality Gaps synthesis (2026-12-28).
+- Basis: [Local] library original vendor-neutral Social Execution Output Layer specification (2026-12-28) and Japanese Practitioner AI Social Output Quality Gaps synthesis (2026-12-28).
 - Core architectural principle: separate strategic and creative intent (core portable packet) from runtime rendering dialect (optional external adapter). A marketer can paste the same Execution Packet into any text, image, layout, or video engine they already use and compare returned assets side by side.
-- Evidence labels (working record only; stripped from delivered sheets per Delivered-Sheet Gate): [SUPPLIED] brand definition from Brand Holotype Model, approved source article or campaign brief, primary facts, reference assets, and legal/compliance constraints; [AID] packet schema, adapter boundary rule, observable-terms translation, and retake discipline.
+- Evidence labels (working record only; stripped from delivered sheets per Delivered-Sheet Gate): [SUPPLIED] brand definition from Brand Holotype Model, approved source article or campaign brief, primary facts, reference assets, and legal/compliance constraints; [Local] packet schema, adapter boundary rule, observable-terms translation, and retake discipline.
 - Absent evidence is never invented: missing brand invariants, primary facts, or reference assets are marked "not supplied" (材料なし) in the working record and routed to open-item resolution before production.
 
 ## F3 MANDATORY OUTPUT RULES
@@ -81,7 +81,7 @@ Field 10. Acceptance Checklist and Chain Handoff (`acceptance_and_handoff`):
   - Chain C6 Stage 9 queue: `weekly-social-content-loop` supplies the weekly slot plan / queue before packet assembly; after Owner approval, cleared items go to `scheduled-queue-qa` (post-owner-approval scheduling gate).
 
 Credit line (verbatim at bottom of working record):
-`Source: AID Social Execution Packet Spec (v1.0.2) | Vendor-Neutral Output Contract`
+`Source: Library maintainers Social Execution Packet Spec (v1.0.2) | Vendor-Neutral Output Contract`
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -123,10 +123,10 @@ Credit line (verbatim at bottom of working record):
 - T3 (Retake precision): feed a failed clip with uncanny water movement; confirm Field 8 emits a single-weakest-point retake with explicit Keep list and Remove/Change instruction.
 
 ## F11 No leakage
-- Never expose internal working tags (`[SUPPLIED]`, `[AID]`, `材料なし`, `【要確認】`), internal skill IDs, or prompt mechanics onto a delivered sheet.
+- Never expose internal working tags (`[SUPPLIED]`, `[Local]`, `材料なし`, `【要確認】`), internal skill IDs, or prompt mechanics onto a delivered sheet.
 
 ## F12 Custody
-- Owner: AID Project. Maintained in `aid-prj/aid-marketing-skills`. Changes require feature-branch review and repository hygiene verification.
+- Owner: the library maintainers. Maintained in `aid-prj/aid-marketing-skills`. Changes require feature-branch review and repository hygiene verification.
 
 ## Procedure
 1. **Intake & Routing:** Confirm chain/stage (C5 Stage 6 or C6 Stage 9), platform, placement, goal, audience, and track. Pull locked brand inputs from `brand-holotype` (Brand Holotype Model).
@@ -158,7 +158,7 @@ When delivering a client-ready or executive summary sheet for an Execution Packe
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record rules intact.
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, evidence tags (`[SUPPLIED]`, `[AID]`, `HOLD`), or prompt mechanics onto a delivered sheet.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, evidence tags (`[SUPPLIED]`, `[Local]`, `HOLD`), or prompt mechanics onto a delivered sheet.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `材料なし`, `【要確認】`, confidence badges, or caveat footnotes on a delivered sheet. Keep all knowledge-state marks strictly in the internal working record.
 3. **Condition 5 (No Clutter) and Bare-Label Gate:** Keep the delivered sheet strictly to the Execution Packet's own clean fields and credit line.
 4. **Palette Lock:** `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key lock), and `#FFFFFF` (ground).

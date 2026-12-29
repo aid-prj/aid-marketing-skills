@@ -1,5 +1,6 @@
 ---
 name: writing-with-numbers
+version: "0.1.0"
 legacy_id: SK-W24
 description: "Check and rewrite sentences with statistics so that size, source and uncertainty are right. Use for articles and reports with figures."
 ---
@@ -7,11 +8,11 @@ description: "Check and rewrite sentences with statistics so that size, source a
 # Writing with Numbers (Stats in Prose)
 
 ## F1 Header block
-FW ID: SK-W24 | Framework: Writing with numbers (stats in prose) | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.3 | Master: SK-W24 Master v1.1 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-W24 | Framework: Writing with numbers (stats in prose) | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.0 | Master: SK-W24 Master v1.1 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field numbers check at F3 (draft intake, per-number record, verdict per number, rewritten passage, uncertainty and ties, decision and limits). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as checking and evidence-gathering steps. This skill checks numbers inside prose; it does not design charts, write captions or alt text (SK-W25), run counts, or compute new statistics.
 
 ## F2 Source pin
-Pin: AID Skills Map v0.3, Part C W-24 entry, plus the lane charter for this line (a number in prose keeps its source, its base, and its comparison; a number whose base or source is missing is flagged, never smoothed over). Band B caveat: the Map is a planning draft flagging its entrants UNVERIFIED; this skill rests on the Map entry alone. Not held: How Charts Lie (Cairo); The Art of Statistics (Spiegelhalter); Winton Centre communication guidance. No rule rests on any of them. Labels: [AID] AID-original. Absent evidence: "no source supplied", "no base supplied", "no comparison supplied", "no window supplied".
+Pin: Skills Map v0.3, Part C W-24 entry, plus the lane charter for this line (a number in prose keeps its source, its base, and its comparison; a number whose base or source is missing is flagged, never smoothed over). Band B caveat: the Map is a planning draft flagging its entrants UNVERIFIED; this skill rests on the Map entry alone. Not held: How Charts Lie (Cairo); The Art of Statistics (Spiegelhalter); Winton Centre communication guidance. No rule rests on any of them. Labels: [Local] library original. Absent evidence: "no source supplied", "no base supplied", "no comparison supplied", "no window supplied".
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->
@@ -21,7 +22,7 @@ Field 3. Verdict per number: exactly one verdict per number, in Field 1 order: p
 Field 4. Rewritten passage: the passage rewritten using only the numbers that passed Field 3, each carrying its source, its base, and its comparison in the prose itself or in the sentence immediately after; a withheld number is removed, and where the sentence cannot stand without it, the sentence is removed or rewritten in plain words that claim no number; no number appears in the rewrite that was not in Field 1 or in the supplied records.
 Field 5. Uncertainty and ties: every estimate, range, or rounded figure in the rewrite stated as a range or with its rounding named, never as an exact point the supplied records do not support; two compared values whose difference is no larger than the counting step stated in the supplied records written as the same or as a tie, never as a win for either side; where no counting step is supplied, both values and both bases are reported and no winner is declared.
 Field 6. Decision and limits: what was published, what was repaired and how, and what was withheld and why, each in one line; what remains unknown or unsupplied; and one sentence on what this run does not do (it does not invent a source, a base, or a comparison; it does not compute new statistics from records it was not given; it does not judge whether the underlying counting was done well, only whether the prose states what was supplied).
-Credit line, written exactly as the last line of every output: 出典：AIDWriting with numbers, 2026-12-20. AID内製であり、外部の著者の理論ではない。
+Credit line, written exactly as the last line of every output: 出典：ライブラリ管理者、Writing with numbers, 2026-12-20. ライブラリ内製であり、外部の著者の理論ではない。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)

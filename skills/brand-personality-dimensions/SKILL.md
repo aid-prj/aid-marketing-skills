@@ -6,8 +6,8 @@ description: "Describe a brand's personality on Jennifer L. Aaker's five dimensi
 
 # Brand Personality Dimensions (Aaker 1997)
 
-Header: FW ID brand-personality-dimensions. Framework name: Brand Personality Dimensions (5 dimensions). Author credit: Jennifer L. Aaker, as prescribed by the Master. Skill version: v1.2.2. Master: brand-personality-dimensions Master v1.0, settled 2026-12-20 (local master.md in this lane; template of record the Framework Study Master template).
-Source pin: primary held, Jennifer L. Aaker, "Dimensions of Brand Personality", Journal of Marketing Research, Vol. 34, No. 3 (August 1997), pp. 347-356, read in full on 2026-12-20 (settlement record in the Master). The culture limit rests on Aaker, Benet-Martinez and Garolera (2001), abstract only, marked secondary wherever it appears. Evidence labels used in this skill file only: [A] the held 1997 paper, with page locator; [secondary] the 2001 abstract record; [AID] the AID working rule. In outputs, absent evidence is written "not supplied", never filled in.
+Header: FW ID brand-personality-dimensions. Framework name: Brand Personality Dimensions (5 dimensions). Author credit: Jennifer L. Aaker, as prescribed by the Master. Skill version: v1.2.4. Master: brand-personality-dimensions Master v1.0, settled 2026-12-20 (local master.md in this lane; template of record the Framework Study Master template).
+Source pin: primary held, Jennifer L. Aaker, "Dimensions of Brand Personality", Journal of Marketing Research, Vol. 34, No. 3 (August 1997), pp. 347-356, read in full on 2026-12-20 (settlement record in the Master). The culture limit rests on Aaker, Benet-Martinez and Garolera (2001), abstract only, marked secondary wherever it appears. Evidence labels used in this skill file only: [A] the held 1997 paper, with page locator; [secondary] the 2001 abstract record; [Local] the library working rule. In outputs, absent evidence is written "not supplied", never filled in.
 Charter statement: this skill is bounded to profiling perceived brand personality on the paper's five dimensions, fifteen facets and 42 traits. It states on its face that the Master limits the framework to that scope, that the plain explanation block at the end of every output is explanatory and is not the Master's framework content, and that the excluded frameworks and moves named below are not part of this skill.
 
 ## Required Evidence Inputs
@@ -54,27 +54,27 @@ Every output is presented in this order: ① the plain conclusion box (まず3�
 Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). No other content is changed.
 
 ## Solo-Owner Minimum Intake（最小入力・個人事業主向け）
-[AID] When a solo owner asks to check or sharpen their shop's "brand personality" without a consumer survey, gather three plain inputs first (missing items are marked 「未確認」):
+[Local] When a solo owner asks to check or sharpen their shop's "brand personality" without a consumer survey, gather three plain inputs first (missing items are marked 「未確認」):
 1. 店・サービスの名前と主な商品、お客さん像。
 2. いまお客さんから実際に言われる言葉（Googleレビュー、DM、店頭の感想など2〜3個）。
 3. これから一番伝えたい印象（例：誠実で安心、気さくで元気、上質で静か など1〜2語）。
 
 ## Unverified & Honesty Gate（未確認データの扱い）
-[AID] Aaker (1997) measures perceived personality through consumer ratings across 42 traits. When no consumer rating data is supplied, never fabricate 1-to-5 scores or claim a verified dimension profile. Label owner-only descriptions as 「オーナー見立て（未確認）」, separate them strictly from customer-sourced evidence, and give a 10-minute check (ask 5 customers to pick 3 words that describe the shop) in the next steps.
+[Local] Aaker (1997) measures perceived personality through consumer ratings across 42 traits. When no consumer rating data is supplied, never fabricate 1-to-5 scores or claim a verified dimension profile. Label owner-only descriptions as 「オーナー見立て（未確認）」, separate them strictly from customer-sourced evidence, and give a 10-minute check (ask 5 customers to pick 3 words that describe the shop) in the next steps.
 
 ## Amendment 2026-12-26 (Batch 1A solo-owner usability & fault fix: v1.2.1)
 Normalized skill version to semver v1.2.1 in title and header, added a 3-item Solo-Owner Minimum Intake, and added an explicit Unverified & Honesty Gate preventing fabricated 42-trait survey scores when only owner notes or reviews exist. All original Mandatory Output Rules, exclusions, and prior amendments are preserved untouched.
 ---
 
 ## Version note (2026-12-27)
-- v1.2.2 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v1.2.2 (2026-12-27): wired to the 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `brand-personality-dimensions` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (249-framework slide library):**
 - **Framework:** Brand personality dimensions / ブランド・パーソナリティの5次元
 - **Subject:** Brand
 - **Core question:** If our brand were a person, who would it be?
@@ -83,18 +83,18 @@ A run of `brand-personality-dimensions` is **NOT complete** until the filled fra
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
 **Self-check gate (terminal PNG verification):**
-- Confirm the `PNG` image file exists, matches the filled framework content, has readable text with no clipping or overlap, and uses the AID visual hierarchy (`#FFFFFF` background, `#111111` text, single `#C62128` accent). If not, stop and report `BLOCKED/INCOMPLETE`.
+- Confirm the `PNG` image file exists, matches the filled framework content, has readable text with no clipping or overlap, and uses the visual hierarchy (`#FFFFFF` background, `#111111` text, single `#C62128` accent). If not, stop and report `BLOCKED/INCOMPLETE`.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.

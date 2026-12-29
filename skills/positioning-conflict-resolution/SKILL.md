@@ -8,16 +8,16 @@ description: "Reconcile conflicting positioning outputs from obviously-awesome-p
 # Positioning Conflict Resolution (Multi-Framework Positioning Tie-Break Protocol)
 
 ## F1 Header block
-Skill ID: this skill | Skill: Positioning Conflict Resolution (Multi-Framework Positioning Tie-Break Protocol) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: reusable positioning reconciliation gate for Japanese in-house corporate marketing and brand teams (B2B, B2C, SaaS, multi-product, and corporate brand rebuilds) operating Chain C2.
+Skill ID: this skill | Skill: Positioning Conflict Resolution (Multi-Framework Positioning Tie-Break Protocol) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28) | Scope: reusable positioning reconciliation gate for Japanese in-house corporate marketing and brand teams (B2B, B2C, SaaS, multi-product, and corporate brand rebuilds) operating Chain C2.
 Scope statement: this skill takes the completed outputs of `obviously-awesome-positioning`, `ries-trout-positioning`, and `differentiate-or-die` (plus buyer and competitive evidence from `jobs-to-be-done-demand`, `jobs-based-competition`, and `kantar-meaningful-different-salient`), classifies every divergence as either a complementary layer split or a genuine strategic collision, resolves collisions using a fixed four-tier evidence-weighted tie-break hierarchy, and produces one reconciled positioning contract that feeds directly into `brand-holotype` (Brand Holotype Model). It does not invent new positioning doctrines, does not author the eight elements of the Brand Holotype Model itself, and never blends incompatible claims into a diluted compromise. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
-- Basis: [AID] AID original reconciliation protocol built from the 2026-12-28 Chain C2 meta-audit findings, which established that running `obviously-awesome-positioning` (market category and positioning style), `ries-trout-positioning` (target mental concept and competitive route), and `differentiate-or-die` (single differentiating idea and proof) in sequence without a governing tie-break rule leaves conflict resolution to ad-hoc judgment.
+- Basis: [Local] library original reconciliation protocol built from the 2026-12-28 Chain C2 meta-audit findings, which established that running `obviously-awesome-positioning` (market category and positioning style), `ries-trout-positioning` (target mental concept and competitive route), and `differentiate-or-die` (single differentiating idea and proof) in sequence without a governing tie-break rule leaves conflict resolution to ad-hoc judgment.
 - Upstream framework boundaries preserved faithfully:
   1. `obviously-awesome-positioning` (April Dunford): governs competitive alternatives, unique attributes, buyer value, target customer segment, and market category frame (head-to-head, big-fish-small-pond, or create-a-new-game).
   2. `ries-trout-positioning` (Al Ries and Jack Trout): governs the buyer's existing mental ladder, the incumbent leader's owned word/slot, and the competitive route (be first, reposition the competition, or own an unoccupied mental slot).
   3. `differentiate-or-die` (Jack Trout and Steve Rivkin): governs the single differentiating idea, the credentials/proof that make it believable, and the discipline of sacrificing secondary claims.
-- Evidence labels: [SUPPLIED] verified internal buyer records (win/loss logs, CRM switching data, customer interview transcripts, brand tracking, sales call notes); [PUBLIC] verified competitor pages, pricing, public category reviews, and published claims checked with date; [AID] reconciliation hierarchy and handoff schema.
+- Evidence labels: [SUPPLIED] verified internal buyer records (win/loss logs, CRM switching data, customer interview transcripts, brand tracking, sales call notes); [PUBLIC] verified competitor pages, pricing, public category reviews, and published claims checked with date; [Local] reconciliation hierarchy and handoff schema.
 - Evidence discipline: internal executive preference, agency taglines, or unverified brainstorming never outrank verified buyer switching evidence. Missing buyer evidence is recorded as "not supplied" (Japanese reader text: 材料なし) and caps the resolution verdict at `HOLD - BUYER EVIDENCE REQUIRED` or `OWNER TRADE-OFF REQUIRED`.
 
 ## Required Evidence Inputs
@@ -63,7 +63,7 @@ Field 6. Resolution Verdict and Gate Status: issue exactly one verdict:
 - `HOLD - BUYER EVIDENCE REQUIRED`: Tier 1 cannot run for final sign-off because buyer/switching evidence is thin or missing; keep final sign-off gated and return to `corporate-marketing-intake` or `research-protocol`, **AND** emit a clearly bannered **Provisional Positioning Comparison + Top 3 Buyer Verification Questions** (`[暫定プレビュー：購買切替データ未取得のため最終承認は保留]`) so the marketer can run next week's internal alignment meeting without walking in empty-handed.
 
 Credit line (fixed, verbatim, at the close of every output):
-`Author credit: AID - Positioning Conflict Resolution` (for Japanese delivered sheets: `提供：AID`).
+`Author credit: Library maintainers - Positioning Conflict Resolution` (for Japanese delivered sheets: `提供：ライブラリ管理者`).
 
 ### Reader-Facing Japanese Presentation & Field-Sales Translation (UX-C2-03)
 - Lead every Japanese output with a plain-Japanese executive summary (`結論と合意ポイント`) in business Japanese; move English audit codes (`ALIGNED`, `COMPLEMENTARY LAYER`, `GENUINE COLLISION`, `CI1-CI7`) into an optional collapsible audit footer (`<details><summary>検証メモ（任意）</summary>...</details>`).
@@ -107,7 +107,7 @@ Run CI1 to CI7 before delivery. Any Class A or Class B failure triggers an immed
 - Test 3 (Missing buyer evidence): All three positioning drafts come from internal workshops with zero buyer interviews or win/loss data. Verify Field 6 returns `HOLD - BUYER EVIDENCE REQUIRED`.
 
 ## F11 No leakage
-Never expose `this skill`, `[SUPPLIED]`, `[PUBLIC]`, `[AID]`, `HOLD`, `CI1-CI7`, or internal workflow jargon on any delivered sheet or visual card.
+Never expose `this skill`, `[SUPPLIED]`, `[PUBLIC]`, `[Local]`, `HOLD`, `CI1-CI7`, or internal workflow jargon on any delivered sheet or visual card.
 
 ## F12 Custody
 Every update is saved as a new semantic version with a changelog entry and is never shorter than the version it replaces. Keep `LEGACY_ID_MAP.csv` synchronized when adding or renaming skills.
@@ -135,13 +135,13 @@ Every update is saved as a new semantic version with a changelog entry and is ne
 **DUAL-MODE OUTPUT RULE (完了条件・デュアルモード出力ルール / UX-LIB-01):**
 A run of `positioning-conflict-resolution` operates in **Dual-Mode Output**:
 1. **Default Mode (Multi-Stage Chains & Text-Only Runtimes):** Deliver a clean, copy-pasteable Japanese Markdown executive memo and structured table ready for corporate ringi (稟議), chat/email alignment, or slide drafting. A text-only runtime completes cleanly in Default Mode and never aborts for lack of image rendering.
-2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the locked AID palette (white ground `#FFFFFF`, primary text `#111111`, single red accent `#C62128`) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
+2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the locked fixed palette (white ground `#FFFFFF`, primary text `#111111`, single red accent `#C62128`) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.

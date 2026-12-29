@@ -1,0 +1,43 @@
+name: dispatch-quality-gate checks
+
+on:
+  pull_request:
+    paths:
+      - "skills/dispatch-quality-gate/**"
+      - ".github/workflows/dispatch-quality-gate.yml"
+  push:
+    branches: [main]
+    paths:
+      - "skills/dispatch-quality-gate/**"
+      - ".github/workflows/dispatch-quality-gate.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run gate tests
+        working-directory: skills/dispatch-quality-gate
+        run: python3 -m unittest discover -s tests -v
+      - name: Passing fixtures pass
+        working-directory: skills/dispatch-quality-gate
+        run: |
+          python3 scripts/aid_dispatch_gate.py tests/fixtures/pass_show_article/aid-run-manifest.yaml --stage show --versions-file tests/fixtures/versions.json
+          python3 scripts/aid_dispatch_gate.py tests/fixtures/pass_show_profile_visual/aid-run-manifest.yaml --stage show --versions-file tests/fixtures/versions.json
+          python3 scripts/aid_dispatch_gate.py tests/fixtures/pass_dispatch_brief/aid-run-manifest.yaml --stage dispatch --versions-file tests/fixtures/versions.json
+      - name: Banner reproduction fails
+        working-directory: skills/dispatch-quality-gate
+        run: |
+          if python3 scripts/aid_dispatch_gate.py tests/fixtures/fail_banner_reproduction/aid-run-manifest.yaml --stage show --versions-file tests/fixtures/versions.json; then
+            echo "banner reproduction unexpectedly passed"
+            exit 1
+          fi

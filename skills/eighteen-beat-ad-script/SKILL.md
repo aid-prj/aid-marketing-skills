@@ -1,5 +1,6 @@
 ---
 name: eighteen-beat-ad-script
+version: "0.1.0"
 legacy_id: SK-EX-AD-SCRIPT-18
 description: "Write a video ad script or long sales post in eighteen ordered beats from problem to offer. Use when an offer needs a persuasive long script. Draft."
 ---
@@ -13,7 +14,7 @@ Status: DRAFT v0.1.1, built 2026-12-21 from the execution discovery (Batch B, Ro
 - FW ID: SK-EX-AD-SCRIPT-18
 - Framework name: 18-Beat Problem-to-Offer Short-Form Ad Script. Japanese working name: 問題からオファーへの18ビート広告台本.
 - Author credit: eighteen-beat-ad-script only, in the exact credit line at F3.
-- Skill version: v0.1.1 DRAFT (2026-12-21).
+- Skill version: v0.1.0 DRAFT (2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every beat below carries that pin.
 - Last checked against sources: 2026-12-21.
 - Job of this skill: given one offer and the reader's real facts about it and its customers, write a conversion-focused video script or long sales post in the source's eighteen ordered beats, and produce the run record of F3.

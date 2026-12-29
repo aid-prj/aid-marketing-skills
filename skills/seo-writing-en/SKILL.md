@@ -1,5 +1,6 @@
 ---
 name: seo-writing-en
+version: "0.1.0"
 legacy_id: SK-W15-EN
 description: "Shape an English article for Medium or Substack to what people search for: intent, title, opening and structure. Use for native English writing. For a Japanese writer, use SK-W15-JE."
 ---
@@ -7,11 +8,11 @@ description: "Shape an English article for Medium or Substack to what people sea
 # SEO Writing (search intent and on-page), native-English variant, for Medium and Substack
 
 ## F1 Header block
-ID: SK-W15-EN | Skill: SEO Writing (search intent and on-page), native-English variant | Author credit: in the exact credit line at F3 | Skill version: v0.1.3 | Master: SK-W15-EN Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+ID: SK-W15-EN | Skill: SEO Writing (search intent and on-page), native-English variant | Author credit: in the exact credit line at F3 | Skill version: v0.1.0 | Master: SK-W15-EN Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field SEO shaping at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside intent checking, title, opening, and structure work. This EN file contains no cross-language material of any kind.
 
 ## F2 Source pin
-Pin: channel drafting plan Sections 3.3, 3.4, and 5.5 (SK-W15 and SK-W16 entry), FW-TI-029 Search-Need Mapping (passed; gap and routing rules binding), and the Ubersuggest name check TSV (2026-12-20, 125 terms, 71 with volume). Labels: [A] held plan basis, [AID] local design and the AID-original mapping method. Absent evidence: "not supplied".
+Pin: channel drafting plan Sections 3.3, 3.4, and 5.5 (SK-W15 and SK-W16 entry), FW-TI-029 Search-Need Mapping (passed; gap and routing rules binding), and the Ubersuggest name check TSV (2026-12-20, 125 terms, 71 with volume). Labels: [A] held plan basis, [Local] local design and the library original mapping method. Absent evidence: "not supplied".
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->
@@ -21,7 +22,7 @@ Field 3. Opening: the first screen on Medium, or the opening lines and subtitle 
 Field 4. Structure and on-page placement: the headed sections in final order, each heading carrying the intent naturally where it fits and never repeating the searched phrase as a formula; where the searched phrase and related plain words sit in the piece (title, opening, at most the headings where they read naturally, and the body where the topic itself requires them); for Medium, at most 5 tags chosen as part of the draft and a publication target named in the brief; for Substack, the Section the post belongs to, named, because a Section is a subscription promise; no keyword count, density figure, or placement quota is set or reported, because none is supported by any held record.
 Field 5. Stuffing and clickbait check: the finished draft scanned for keyword stuffing (the searched phrase or a variant repeated beyond natural use, listed with its count and locations) and for clickbait (a title or opening that withholds the point, overstates a result, promises an outcome, or uses urgency or disbelief wording the body does not earn); every instance found is refused by name, with the reason stated, and the piece is rebuilt to the honest form at Fields 2 to 4 before it proceeds; a draft with no instance records that plainly; a ranking, traffic, or income promise anywhere in the piece fails this field outright.
 Field 6. Plain-layer close: after the check, a separate bounded plain block headed Conclusion, Why, Next steps, How to tell staff, stating in plain words what need the piece answers and how honestly it is shaped, up to three next steps for this week that stay inside checking the intent record, the title, the opening, and the structure, and no claim the fields above do not support.
-Credit line, written exactly as the last line of every output: Credit: AID.
+Credit line, written exactly as the last line of every output: Credit: Library maintainers.
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)

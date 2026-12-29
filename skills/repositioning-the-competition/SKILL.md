@@ -7,12 +7,12 @@ description: "Decide whether and how to change what people believe about a rival
 # Repositioning the Competition
 
 ## F1 Header block
-Canonical slug: repositioning-the-competition | Framework: Repositioning the Competition, the challenger move inside positioning for when no creneau is left | Author credit: Al Ries and Jack Trout, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: repositioning-the-competition Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: repositioning-the-competition | Framework: Repositioning the Competition, the challenger move inside positioning for when no creneau is left | Author credit: Al Ries and Jack Trout, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.5 | Master: repositioning-the-competition Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary, Al Ries and Jack Trout, Positioning: The Battle for Your Mind, 20th Anniversary Edition (McGraw-Hill, 2001), Chapter 8 read first hand in full. No element of this skill rests on an unread chapter, no printed page number is claimed, and Trout and Rivkin's Repositioning (2009) is not a source of this skill.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a repositioning decision for one named competitor in one category, specified at F3. It checks whether an open hole exists, states the prospect's current belief about the competitor, selects one undercutting fact the prospect can check against the competitor's own material, states the new belief that fact leaves behind, and places the challenger's own product in the space created. It does not write a better-than campaign, does not use an unverified fact, does not set prices, and does not design the challenger's product. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the precondition check, the fact verification, the wording check, and the decider's own decision named as the decider's. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
-Pin: Al Ries and Jack Trout, Positioning: The Battle for Your Mind, 20th Anniversary Edition, McGraw-Hill, 2001 (first published 1981), eBook ISBN 978-0-07-170587-5; Chapter 8, "Repositioning the Competition", read first hand on 2026-12-20 from the retrieved full text (PDF pages 55 to 61 of the retrieved copy; locators are chapter and section headings, as the text layer carries no printed page numbers). Evidence labels: [A] the pinned book, [C] a documented case in a source, [I] interpretation, [P] named practitioner material, [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No share, sales, or effect figure for repositioning is supplied by the pinned source beyond the authors' own case claims, and no run states one; figures in a run come only from the case facts.
+Pin: Al Ries and Jack Trout, Positioning: The Battle for Your Mind, 20th Anniversary Edition, McGraw-Hill, 2001 (first published 1981), eBook ISBN 978-0-07-170587-5; Chapter 8, "Repositioning the Competition", read first hand on 2026-12-20 from the retrieved full text (PDF pages 55 to 61 of the retrieved copy; locators are chapter and section headings, as the text layer carries no printed page numbers). Evidence labels: [A] the pinned book, [C] a documented case in a source, [I] interpretation, [P] named practitioner material, [Local] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No share, sales, or effect figure for repositioning is supplied by the pinned source beyond the authors' own case claims, and no run states one; figures in a run come only from the case facts.
 
 ## Required Evidence Inputs
 
@@ -90,14 +90,14 @@ Run the creneau check first: list the category's occupied positions from the mat
 ---
 
 ## Version note (2026-12-27)
-- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.1.3 (2026-12-27): wired to the 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `repositioning-the-competition` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (249-framework slide library):**
 - **Framework:** Repositioning the competition / リポジショニング
 - **Subject:** Positioning
 - **Core question:** A strong rival won't move. Where do we fit in?
@@ -106,7 +106,7 @@ A run of `repositioning-the-competition` is **NOT complete** until the filled fr
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
@@ -114,7 +114,7 @@ A run of `repositioning-the-competition` is **NOT complete** until the filled fr
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.

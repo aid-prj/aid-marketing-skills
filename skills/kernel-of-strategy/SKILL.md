@@ -10,12 +10,12 @@ description: "Write a strategy as Richard Rumelt's kernel: diagnosis, guiding po
 
 - Canonical slug: kernel-of-strategy
 - Framework: Rumelt's Kernel of Strategy, Richard P. Rumelt, Good Strategy Bad Strategy (Crown Business, 2011).
-- Skill version: v0.1.4 (2026-12-20)
+- Skill version: v0.1.8 (2026-12-20)
 - Master: kernel-of-strategy Master v1.0 (settled 2026-12-20); Master Doc ID recorded at upload in the build record.
 
 ## F2. Source pin
 
-- Exact sources: Good Strategy Bad Strategy (2011), Introduction p. 7 and Chapter 1, held publisher proof excerpt; and Richard Rumelt, "The perils of bad strategy", McKinsey Quarterly, June 2011, adapted from the book. Evidence labels: [A] a pinned source; [C] an author's documented case; [I] interpretation; [P] named practitioner material; [AID] a local design choice of this skill line.
+- Exact sources: Good Strategy Bad Strategy (2011), Introduction p. 7 and Chapter 1, held publisher proof excerpt; and Richard Rumelt, "The perils of bad strategy", McKinsey Quarterly, June 2011, adapted from the book. Evidence labels: [A] a pinned source; [C] an author's documented case; [I] interpretation; [P] named practitioner material; [Local] a local design choice of this skill line.
 - Chapter 5 of the book is not held; its contents are not supplied and are never claimed.
 - Absent evidence is written "not supplied" in working notes and 「材料が足りない」 inside reader outputs, never filled in.
 
@@ -46,7 +46,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Rumel
 出典：Richard P. Rumelt『Good Strategy Bad Strategy』（Crown Business、2011年）。
 <!-- END OUTPUT SPEC -->
 
-Reader layers (Master sections 15 and 16, additions only, never replacing the rules above): every output is presented in the order ① まず3行 box, ② the framework output exactly as specified above, ③ plain-explanation block. The plain layers are a chartered explanatory layer of the AID template, not the Master's framework content, and they claim no more than ②. Limits: at most 2 numbers in ①, at most 3 in ③; at most 3 jargon terms, each explained in the same sentence at first use; no evidence tags, rule numbers, or other frameworks in ① and ③; the plain block's next steps are only observations, counts, and checks the framework output itself calls for, or a decision named as the owner's own open decision with later steps gated on it.
+Reader layers (Master sections 15 and 16, additions only, never replacing the rules above): every output is presented in the order ① まず3行 box, ② the framework output exactly as specified above, ③ plain-explanation block. The plain layers are a chartered explanatory layer of the slide template, not the Master's framework content, and they claim no more than ②. Limits: at most 2 numbers in ①, at most 3 in ③; at most 3 jargon terms, each explained in the same sentence at first use; no evidence tags, rule numbers, or other frameworks in ① and ③; the plain block's next steps are only observations, counts, and checks the framework output itself calls for, or a decision named as the owner's own open decision with later steps gated on it.
 
 ## F4. Runtime self-check
 
@@ -95,14 +95,14 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ---
 
 ## Version note (2026-12-27)
-- v0.1.1 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.1.1 (2026-12-27): wired to the 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `kernel-of-strategy` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (249-framework slide library):**
 - **Framework:** The kernel of strategy / 戦略の核（カーネル）
 - **Subject:** Strategy
 - **Core question:** How do we get past our biggest obstacle?
@@ -111,18 +111,18 @@ A run of `kernel-of-strategy` is **NOT complete** until the filled framework tem
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (record unconfirmed points in the internal working record rather than inventing facts or stamping knowledge-state marks onto the delivered sheet).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
 **Self-check gate (terminal PNG verification):**
-- Confirm the `PNG` image file exists, matches the filled framework content, has readable text with no clipping or overlap, and uses the AID visual hierarchy (`#FFFFFF` background, `#111111` text, single `#C62128` accent). If not, stop and report `BLOCKED/INCOMPLETE`.
+- Confirm the `PNG` image file exists, matches the filled framework content, has readable text with no clipping or overlap, and uses the visual hierarchy (`#FFFFFF` background, `#111111` text, single `#C62128` accent). If not, stop and report `BLOCKED/INCOMPLETE`.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
@@ -186,7 +186,7 @@ Source: kernel-of-strategy Master v1.0 (Drive ID `1Wv13p9m-gofAOFAn-weMajKNvRm9t
 - D20. Uneven craftsmanship across the 3 cases (one output weaker or hedged).
 - D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
 
-## AID Design Specification (Self-Contained; Certification Gate)
+## Design Specification (Self-Contained; Certification Gate)
 
 This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
 
@@ -203,8 +203,8 @@ This self-contained design specification governs every visual deliverable (frame
   - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
 
 ## Version note (2026-12-28)
-- v0.1.5 (2026-12-28): specialist reviewer batch 1 class fix applied: Item 3 (verbatim 13.1); Item 3 (verbatim S1-S5); Item 3 (verbatim D1-D21); Item 4 (AID design tokens + release-gate check + aid_design_standards v1.2).
-- v0.1.6 (2026-12-28): release-gate check one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 release-gate check values, with their roles. No other change.
+- v0.1.5 (2026-12-28): specialist reviewer batch 1 class fix applied: Item 3 (verbatim 13.1); Item 3 (verbatim S1-S5); Item 3 (verbatim D1-D21); Item 4 (design tokens + release-gate check + aid_design_standards v1.2).
+- v0.1.6 (2026-12-28): release-gate check one-line fix brief (2026-12-28): the structural grey line in the Design Specification block corrected to the aid_design_standards v1.2 release-gate check values, with their roles. No other change.
 
 ## Canonical Living-Doc Exit Save and Delta-Update Contract
 

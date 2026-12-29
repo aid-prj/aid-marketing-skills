@@ -1,5 +1,6 @@
 ---
 name: ja-to-en-localization
+version: "0.1.0"
 legacy_id: SK-W18
 description: "Localise a Japanese text into English by term and tone instead of translating word for word, with a check back. Use for finished Japanese text. To draft new English from Japanese thinking, use SK-W36."
 ---
@@ -7,11 +8,11 @@ description: "Localise a Japanese text into English by term and tone instead of 
 # JA and EN Localization (Not Translation), JE Only
 
 ## F1 Header block
-FW ID: SK-W18 | Framework: JA and EN Localization (Not Translation), JE only | Author credit: momong; エリカ; 保井崇志, in the exact credit line at F3 | Skill version: v0.1.3 | Master: SK-W18 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-W18 | Framework: JA and EN Localization (Not Translation), JE only | Author credit: momong; エリカ; 保井崇志, in the exact credit line at F3 | Skill version: v0.1.0 | Master: SK-W18 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field term-and-register localization at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as term and checking steps. JE only: no EN variant material is in this file.
 
 ## F2 Source pin
-Pin: momong, Medium, December 7, 2026; エリカ, note, March 15, 2026; 保井崇志, note, May 9, 2026; each read first-hand in full, locators in Master source-gate. Labels: [A] primary, [AID] AID bilingual records (seed glossary entries only). Absent evidence: "not supplied". No dictionary or style guide is pinned; none is held.
+Pin: momong, Medium, December 7, 2026; エリカ, note, March 15, 2026; 保井崇志, note, May 9, 2026; each read first-hand in full, locators in Master source-gate. Labels: [A] primary, [Local] the library bilingual records (seed glossary entries only). Absent evidence: "not supplied". No dictionary or style guide is pinned; none is held.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->

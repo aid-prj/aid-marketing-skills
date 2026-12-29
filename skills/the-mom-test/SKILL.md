@@ -8,12 +8,12 @@ description: "Prepare questions for a customer talk that bring facts instead of 
 # The Mom Test, customer interview discipline
 
 ## F1 Header block
-FW ID: the-mom-test | Framework: The Mom Test, customer interview discipline, by Rob Fitzpatrick | Author credit: Rob Fitzpatrick, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: the-mom-test Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 form
+FW ID: the-mom-test | Framework: The Mom Test, customer interview discipline, by Rob Fitzpatrick | Author credit: Rob Fitzpatrick, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.7 | Master: the-mom-test Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 form
 Basis, on the skill's face: SECONDARY, cross-checked. No primary text of The Mom Test is held in this line. The basis is five independent secondary summaries and reviews that agree on the core (the three rules; compliments, fluff, and ideas as the three kinds of bad data, with deflect, anchor, and dig as their countermoves; commitment in time, reputation, or money, or a clear rejection, as the only successful close), read first hand on 2026-12-20 and recorded in source-gate.md. Every framework element in this skill is SECONDARY, no element is presented as Fitzpatrick's verbatim words, and no run contains a quotation attributed to Fitzpatrick.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a preparation and record sheet for one customer conversation about one named decision: the draft questions classified and rewritten into past specific form, the questions not to ask, the bad data handling, the closing commitment ask in a named currency, the conduct rules, and the record fields. It does not ask anyone whether the business idea is good, does not count compliments, future promises, or feature requests as validation, does not issue a build instruction, and does not decide a launch, a price, or a product; those are the owner's later acts. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the question preparation, conversation conduct, and fact recording the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
-Pin: SECONDARY basis as recorded in source-gate.md (no primary held; the custody research Doc saved locally is an unfilled template stating no study was done yet, and its Sources subfolder was empty; Rob Fitzpatrick, The Mom Test (2013), is the framework's own book and is cited as lineage only; it was not read in this line and no page in it is claimed. Evidence labels: [A] a pinned primary source (none in this line), [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material, [AID] local design choice; secondary framework material is marked SECONDARY wherever the Master marks it. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No numeric rule for the method is supplied by the agreed core, and no run states one: no listening ratio, interview count, or threshold appears in any output as a rule.
+Pin: SECONDARY basis as recorded in source-gate.md (no primary held; the custody research Doc saved locally is an unfilled template stating no study was done yet, and its Sources subfolder was empty; Rob Fitzpatrick, The Mom Test (2013), is the framework's own book and is cited as lineage only; it was not read in this line and no page in it is claimed. Evidence labels: [A] a pinned primary source (none in this line), [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material, [Local] local design choice; secondary framework material is marked SECONDARY wherever the Master marks it. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No numeric rule for the method is supplied by the agreed core, and no run states one: no listening ratio, interview count, or threshold appears in any output as a rule.
 
 ## Required Evidence Inputs
 
@@ -41,7 +41,7 @@ Before producing any final recommendation, diagnosis, or commitment with **The M
 8. 話の進め方：自分の案は先に説明しない、自分が話すより相手の話を聞く、褒め言葉をもらいにいかない、メモは事実だけを書く、と書く。
 9. 記録の項目：相手が話した事実（過去の出来事、試したこと、かかった費用）、褒め言葉、あいまいな話、相手からの提案、終わりに得た約束または断り。この項目で分けて記録する、と書く。
 10. 出典行：最後に次の行をそのまま置く。
-出典：ロブ・フィッツパトリック『The Mom Test』に由来するお客さんへの聞き方。この説明は二次資料で確認した方法にもとづき、原文の引用は含まない。作成：AID。
+出典：ロブ・フィッツパトリック『The Mom Test』に由来するお客さんへの聞き方。この説明は二次資料で確認した方法にもとづき、原文の引用は含まない。作成：ライブラリ管理者。
 <!-- END OUTPUT SPEC -->
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
@@ -91,20 +91,20 @@ State the decision in one sentence with the owner, and name the kind of customer
 ---
 
 ## Version note (2026-12-27)
-- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and added the PNG image terminal gate (superseded by UX-LIB-01 Dual-Mode Output) (historically enforced PNG terminal gate; superseded by UX-LIB-01 Dual-Mode Output); added terminal PNG gate check to self-check.
+- v0.1.3 (2026-12-27): wired to the 249-framework slide template (5 slides) and added the PNG image terminal gate (superseded by UX-LIB-01 Dual-Mode Output) (historically enforced PNG terminal gate; superseded by UX-LIB-01 Dual-Mode Output); added terminal PNG gate check to self-check.
 
 ## Terminal output: Dual-Mode Output (Markdown default + optional PNG visual card) / 最終出力：デュアルモード出力（Markdown標準＋任意PNGカード）
 
 **DUAL-MODE OUTPUT RULE (完了条件・デュアルモード出力ルール / UX-LIB-01):**
 A run of `the-mom-test` operates in **Dual-Mode Output**:
 1. **Default Mode (Multi-Stage Chains & Text-Only Runtimes):** Deliver a clean, copy-pasteable Japanese Markdown executive memo and structured table ready for corporate ringi (稟議), chat/email alignment, or slide drafting. A text-only runtime completes cleanly in Default Mode and never aborts for lack of image rendering.
-2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the locked AID palette (white ground `#FFFFFF`, primary text `#111111`, single red accent `#C62128`) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
+2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the locked fixed palette (white ground `#FFFFFF`, primary text `#111111`, single red accent `#C62128`) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.

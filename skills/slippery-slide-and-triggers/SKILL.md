@@ -9,28 +9,28 @@ description: "Audit sales copy after Joseph Sugarman's Adweek Copywriting Handbo
 
 ## F1 Header block
 
-FW ID: FW-CN-027 | Framework: Triggers and the Slippery Slide | Author credit: Joseph Sugarman, The Adweek Copywriting Handbook, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.3 (first compiled skill for this line; no prior skill exists) | Master: FW-CN-027 Master v1.0 (settled 2026-12-20), Doc ID recorded in the lane build record after upload | Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
+FW ID: FW-CN-027 | Framework: Triggers and the Slippery Slide | Author credit: Joseph Sugarman, The Adweek Copywriting Handbook, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.4 (first compiled skill for this line; no prior skill exists) | Master: FW-CN-027 Master v1.0 (settled 2026-12-20), Doc ID recorded in the lane build record after upload | Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the slide-and-trigger audit of one piece of sales copy specified at F3. The Master limits the framework to the Adweek Handbook pair: Chapter 8's slide and Chapter 19's 31 triggers. The 30-trigger list of the separate book Triggers (1999) is not this framework and is never used. The plain-explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain-layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as checks and preparations the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 
 - Pin: Joseph Sugarman, The Adweek Copywriting Handbook (Wiley, 2007), archive.org item the-adweek-copywriting-handbook, PDF and DjVu text retrieved 2026-12-20 and verified (title page present, readable text layer, printed page numbers). Coverage: Chapters 4, 5, 6, 7, 8, 10 and 19, plus Appendix C (printed pages 321 to 324). The rest of the book is HOLD and never used.
-- Evidence labels: [A] verified author statement, [C] source's case, [P] named later or secondary material, [I] interpretation, [AID] constructed safeguard or contract. Every sourced rule carries its locator (chapter and printed page).
+- Evidence labels: [A] verified author statement, [C] source's case, [P] named later or secondary material, [I] interpretation, [Local] constructed safeguard or contract. Every sourced rule carries its locator (chapter and printed page).
 - The Triggers book (1999) was retrieved only to establish that its 30 list differs; it supplies no rule here.
 - Absent evidence is written "not supplied" (in Japanese reader text: 材料なし／不明), never filled in. A repair is built only from facts supplied for this run.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 
 <!-- BEGIN OUTPUT SPEC -->
-[AID] Table=Output specification | Field=対象の文章 | Type=監査する文章1点（媒体、読み手、最後に取ってほしい行動）、文章の出所（下書きか、公開済みか） | Allowed unknowns=読み手や行動が材料にない場合はその旨を書く | Dependencies=依頼者の材料 | Next decision=監査の範囲が決まる
-[AID] Table=Output specification | Field=入口の確認 | Type=見出し、サブ見出し、写真とその説明文など、本文の前に置かれた要素を順に挙げ、それぞれが「最初の一文を読みたくさせるか」を判定する。要素がない場合は「なし」と書く | Allowed unknowns=レイアウトが材料にない要素は「材料にない」と書く | Dependencies=対象の文章 | Next decision=入口で直す場所が決まる
-[AID] Table=Output specification | Field=最初の一文 | Type=実際の一文をそのまま引用し、短さと読みやすさを判定する。直しが必要な場合は、材料の事実だけで作った直し案を書く | Allowed unknowns=なし（本文がある限り必ず書く） | Dependencies=対象の文章 | Next decision=文章の出発点が決まる
-[AID] Table=Output specification | Field=滑りの穴 | Type=読者が無理なく止まれる場所を、文章の順にすべて挙げる。各場所について、止まれる理由と、材料の事実だけで作った直しを書く。穴がない場合は「穴なし」と、その根拠を書く | Allowed unknowns=なし（必ず書く） | Dependencies=対象の文章 | Next decision=本文で直す場所と順番が決まる
-[AID] Table=Output specification | Field=段落のつなぎ | Type=段落の終わりごとに、次の段落を読みたくさせる短い一文（好奇心の種）があるかを確認する。ない場所には、材料の事実だけで作った種の案を書く | Allowed unknowns=段落が1つしかない場合はその旨を書く | Dependencies=滑りの穴 | Next decision=つなぎの直しが決まる
-[AID] Table=Output specification | Field=働いている引き金 | Type=31の引き金のうち、この文章で実際に働いているもの、または材料の事実から働かせられるものを挙げる。各引き金について、根拠になる文章の箇所か材料の事実を書く。3つまでを主として挙げ、それ以外は名前だけの列挙にしない | Allowed unknowns=事実が足りず判定できない引き金は「材料不足」と書く | Dependencies=対象の文章、依頼者の事実 | Next decision=文章の強みと、足す引き金が決まる
-[AID] Table=Output specification | Field=使わない引き金 | Type=検討したがこの案件では使わない引き金を、少なくとも近いもの2つ挙げ、使わない理由を書く | Allowed unknowns=なし（必ず書く） | Dependencies=働いている引き金 | Next decision=事実に合わない演出を先に消す
-[AID] Table=Output specification | Field=この案件でやらないこと | Type=この枠組みの除外のうち、この案件に触れるものを具体的に書く | Allowed unknowns=なし（必ず書く） | Dependencies=セクション13.3の除外一覧 | Next decision=やってはいけない直しを先に消す
+[Local] Table=Output specification | Field=対象の文章 | Type=監査する文章1点（媒体、読み手、最後に取ってほしい行動）、文章の出所（下書きか、公開済みか） | Allowed unknowns=読み手や行動が材料にない場合はその旨を書く | Dependencies=依頼者の材料 | Next decision=監査の範囲が決まる
+[Local] Table=Output specification | Field=入口の確認 | Type=見出し、サブ見出し、写真とその説明文など、本文の前に置かれた要素を順に挙げ、それぞれが「最初の一文を読みたくさせるか」を判定する。要素がない場合は「なし」と書く | Allowed unknowns=レイアウトが材料にない要素は「材料にない」と書く | Dependencies=対象の文章 | Next decision=入口で直す場所が決まる
+[Local] Table=Output specification | Field=最初の一文 | Type=実際の一文をそのまま引用し、短さと読みやすさを判定する。直しが必要な場合は、材料の事実だけで作った直し案を書く | Allowed unknowns=なし（本文がある限り必ず書く） | Dependencies=対象の文章 | Next decision=文章の出発点が決まる
+[Local] Table=Output specification | Field=滑りの穴 | Type=読者が無理なく止まれる場所を、文章の順にすべて挙げる。各場所について、止まれる理由と、材料の事実だけで作った直しを書く。穴がない場合は「穴なし」と、その根拠を書く | Allowed unknowns=なし（必ず書く） | Dependencies=対象の文章 | Next decision=本文で直す場所と順番が決まる
+[Local] Table=Output specification | Field=段落のつなぎ | Type=段落の終わりごとに、次の段落を読みたくさせる短い一文（好奇心の種）があるかを確認する。ない場所には、材料の事実だけで作った種の案を書く | Allowed unknowns=段落が1つしかない場合はその旨を書く | Dependencies=滑りの穴 | Next decision=つなぎの直しが決まる
+[Local] Table=Output specification | Field=働いている引き金 | Type=31の引き金のうち、この文章で実際に働いているもの、または材料の事実から働かせられるものを挙げる。各引き金について、根拠になる文章の箇所か材料の事実を書く。3つまでを主として挙げ、それ以外は名前だけの列挙にしない | Allowed unknowns=事実が足りず判定できない引き金は「材料不足」と書く | Dependencies=対象の文章、依頼者の事実 | Next decision=文章の強みと、足す引き金が決まる
+[Local] Table=Output specification | Field=使わない引き金 | Type=検討したがこの案件では使わない引き金を、少なくとも近いもの2つ挙げ、使わない理由を書く | Allowed unknowns=なし（必ず書く） | Dependencies=働いている引き金 | Next decision=事実に合わない演出を先に消す
+[Local] Table=Output specification | Field=この案件でやらないこと | Type=この枠組みの除外のうち、この案件に触れるものを具体的に書く | Allowed unknowns=なし（必ず書く） | Dependencies=セクション13.3の除外一覧 | Next decision=やってはいけない直しを先に消す
 出典行：最後に次の1行をそのまま書く。
 出典：Joseph Sugarman『The Adweek Copywriting Handbook』（Wiley、2007年）第8章「The Slippery Slide」と第19章「The Psychological Triggers」。
 <!-- END OUTPUT SPEC -->
@@ -109,7 +109,7 @@ The Master's section 14 fidelity test pack runs against this skill unchanged. Th
 
 ## F11 No leakage
 
-Internal tags ([A]/[C]/[I]/[P]/[AID]), trigger IDs, edge IDs, self-check item numbers, test IDs, other skills' framework IDs, and builder commentary never appear in reader-facing output (①, ②, ③). Inside ②, triggers are named by their book names, not their IDs.
+Internal tags ([A]/[C]/[I]/[P]/[Local]), trigger IDs, edge IDs, self-check item numbers, test IDs, other skills' framework IDs, and builder commentary never appear in reader-facing output (①, ②, ③). Inside ②, triggers are named by their book names, not their IDs.
 
 ## F12 Custody
 
@@ -149,14 +149,14 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ---
 
 ## Version note (2026-12-27)
-- v0.1.1 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.1.1 (2026-12-27): wired to the 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `FW-CN-027` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (249-framework slide library):**
 - **Framework:** The slippery slide / すべり台と引き金
 - **Subject:** What to say
 - **Core question:** Where do people stop reading?
@@ -165,7 +165,7 @@ A run of `FW-CN-027` is **NOT complete** until the filled framework template bel
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
@@ -173,7 +173,7 @@ A run of `FW-CN-027` is **NOT complete** until the filled framework template bel
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.

@@ -7,12 +7,12 @@ description: "Rate the outcomes customers want from a job by importance and sati
 # Outcome-Driven Innovation (ODI)
 
 ## F1 Header block
-Canonical slug: outcome-driven-innovation | Framework: Outcome-Driven Innovation (ODI), Anthony W. Ulwick's outcome-based innovation method | Author credit: Anthony W. Ulwick, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: outcome-driven-innovation Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: outcome-driven-innovation | Framework: Outcome-Driven Innovation (ODI), Anthony W. Ulwick's outcome-based innovation method | Author credit: Anthony W. Ulwick, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.6 | Master: outcome-driven-innovation Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary, Anthony W. Ulwick, "Turn Customer Input into Innovation", Harvard Business Review, January 2002, read first hand in full; Strategyn's own published ODI process page used as a labelled cross-check [P] for the current five-step formalisation and the exact opportunity formula; practitioner score bands and rating conversions are SECONDARY and are not used as the author's rules. The 2005 book What Customers Want is not held and nothing in this skill rests on it.
 Scope statement, on the skill's face: this skill produces only the Master's own output, an innovation targeting decision for one named job, specified at F3. It defines the market around the job, captures and formats desired outcomes, rates them where rating material exists, computes opportunity values, segments by unmet outcomes, and judges concepts against the targeted outcomes. It does not design solutions or features, does not ask customers for solutions, does not segment by demographics, geography, price, or company size, and never promises a sales or success effect. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the capture, formatting, rating, and checking steps the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
-Pin: Anthony W. Ulwick, "Turn Customer Input into Innovation", Harvard Business Review, January 2002, vol. 80(1), pp. 91-97, 126 (bibliographic identity verified against PubMed PMID 12964470); full article body read 2026-12-20 in a reprint headed as originally published in Harvard Business Review. The reprint does not carry the body of the sidebar "The Opportunity Algorithm"; the formula's exact form is pinned instead to Strategyn's own ODI page [P], read 2026-12-20. Cross-check [P]: Strategyn jobs-to-be-done template page (job statement form, eight-step job map), later owner formalisation, kept separate from the 2002 article. Evidence labels: [A] the pinned article, [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material, [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No rating, count, sample size, score band, or result for this method is supplied beyond what the held sources state, and no run states one; numbers in a run come only from the case facts or the user's own study material.
+Pin: Anthony W. Ulwick, "Turn Customer Input into Innovation", Harvard Business Review, January 2002, vol. 80(1), pp. 91-97, 126 (bibliographic identity verified against PubMed PMID 12964470); full article body read 2026-12-20 in a reprint headed as originally published in Harvard Business Review. The reprint does not carry the body of the sidebar "The Opportunity Algorithm"; the formula's exact form is pinned instead to Strategyn's own ODI page [P], read 2026-12-20. Cross-check [P]: Strategyn jobs-to-be-done template page (job statement form, eight-step job map), later owner formalisation, kept separate from the 2002 article. Evidence labels: [A] the pinned article, [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material, [Local] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No rating, count, sample size, score band, or result for this method is supplied beyond what the held sources state, and no run states one; numbers in a run come only from the case facts or the user's own study material.
 
 ## Required Evidence Inputs
 
@@ -89,28 +89,28 @@ Every change is a new version saved as a new file beside the old; a new version 
 Define the market as a group of people and the job they are trying to get done, in a job statement with no solution name; deconstruct the job into its process steps. Plan and run the capture interviews with only the customer types directly involved, as diverse as possible inside each type, a moderator working step by step. Translate each raw statement, with the participants, into the prescribed outcome form (direction of improvement plus unit of measure, solution-free, free of ambiguous words such as easy, reliable, comfortable), confirm each translation with them, and record every solution-shaped statement beside its rewrite. Compile the comprehensive list, remove duplicates, and group the outcomes by process step; a statement that cannot be put in the form stays 未確定 and is not rated. Where rating material exists, state who rated, and on what scale; compute each opportunity value as importance + max(0, importance minus satisfaction), show both inputs beside it, rank, and divide underserved outcomes (important, poorly satisfied) from served outcomes (satisfaction at or above importance, or low importance). Where no rating material exists, write 評点未実施 and end the output at the organized outcome set, with any interview-based ordering marked 仮. Form segments only from differences in unmet outcomes. Set a target value on a targeted outcome only where the material gives a basis, else write 目標は未設定. Judge each concept by the degree to which it satisfies the targeted outcomes; drop or rework, on the record, any concept answering only served outcomes. Branches: a sponsor supplies a feature list, the output translates what it can into the outcomes those features are meant to serve and states that the untranslatable remainder is a solution list, not an outcome set; a step of the job is unconfirmed, capture for it is marked as such and its outcomes stay provisional until the step is confirmed.
 
 ## Solo-Owner Minimum Intake（最小入力・個人事業主向け）
-[AID] 小規模事業者が「お客さんが本当に困っていることを知りたい」と相談した場合、本体の手順に入る前に次の4点だけを短い1往復で確認する（入力の確認）。欠けている項目は「未確認（not supplied）」として進め、推測で埋めない：
+[Local] 小規模事業者が「お客さんが本当に困っていることを知りたい」と相談した場合、本体の手順に入る前に次の4点だけを短い1往復で確認する（入力の確認）。欠けている項目は「未確認（not supplied）」として進め、推測で埋めない：
 1. お客さんが片づけたい用事（商品の名前ではなく、動詞で。例：「平日の夕食を早く用意する」）。
 2. その用事をする人。
 3. 用事の段取りについて、お客さんに聞いたこと。なければ「未確認」。
 4. 重要度と満足度の評点を聞いた人数。まだなら「評点未実施」。
 
 ## Unverified & Honesty Gate（未確認データの扱い）
-[AID] 重要度と満足度の評点がない場合、機会の値や成果の順位を出してはならない。その場合は「評点未実施」と書き、誰に何人聞くかを示す。 手元にない数字・回答・記録は「未確認」または「not supplied」と書き、推測値を実測のように見せない。未確認の項目がある場合は、それを確かめる今週の小さな確認手順（誰に・何を・いつまで）を1つ添える。
+[Local] 重要度と満足度の評点がない場合、機会の値や成果の順位を出してはならない。その場合は「評点未実施」と書き、誰に何人聞くかを示す。 手元にない数字・回答・記録は「未確認」または「not supplied」と書き、推測値を実測のように見せない。未確認の項目がある場合は、それを確かめる今週の小さな確認手順（誰に・何を・いつまで）を1つ添える。
 
 ## Amendment 2026-12-26 (Batch 3 solo-owner usability & fault fix: v0.1.3)
 Bumped from v0.1.2 to v0.1.3. Added a 4-question Solo-Owner Minimum Intake and an Unverified & Honesty Gate (the scanner found no unverified-data wording). Version lines updated (2). All Master output rules, exclusions, credit lines, and earlier amendment notes are preserved.
 ---
 
 ## Version note (2026-12-27)
-- v0.1.4 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.1.4 (2026-12-27): wired to the 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `outcome-driven-innovation` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (249-framework slide library):**
 - **Framework:** Outcome-Driven Innovation (ODI) / アウトカム・ドリブン・イノベーション（ODI）
 - **Subject:** Know your customers
 - **Core question:** What would have to happen for customers to say it went well?
@@ -119,7 +119,7 @@ A run of `outcome-driven-innovation` is **NOT complete** until the filled framew
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
@@ -127,7 +127,7 @@ A run of `outcome-driven-innovation` is **NOT complete** until the filled framew
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.

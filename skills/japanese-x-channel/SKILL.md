@@ -7,11 +7,11 @@ description: "Cut a finished Japanese note article into Japanese X posts, with a
 # Japanese X channel skill
 
 ## F1 Header block
-Skill slug: japanese-x-channel | Framework: Japanese X channel skill (catalogue entry 601, proposal P7) | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.6 (2026-12-28) | Master: Japanese X Channel Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
-Scope statement: this skill produces only the Master's six-field Japanese X cut at F3, from a finished Japanese note draft taken as given, in the AID voice. Where its rules restate the x-single-posts-je or x-threads-je discipline, the Master credits the channel plan basis on its face; this skill contains none of the siblings' English-publication or cross-language material. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as cutting and checking steps.
+Skill slug: japanese-x-channel | Framework: Japanese X channel skill (catalogue entry 601, proposal P7) | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.6 (2026-12-28) | Master: Japanese X Channel Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+Scope statement: this skill produces only the Master's six-field Japanese X cut at F3, from a finished Japanese note draft taken as given, in the library voice. Where its rules restate the x-single-posts-je or x-threads-je discipline, the Master credits the channel plan basis on its face; this skill contains none of the siblings' English-publication or cross-language material. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as cutting and checking steps.
 
 ## F2 Source pin
-Pin: audit reconciliation 2026-12-20, section 3 proposal P7 and finding A3; channel drafting plan 2026-12-20, Section 3.1 (X counting rules: 280 weighted characters, link 23, emoji 2, threads open to every account, self-contained units), Section 8.4 (the Japanese cutting forms) and Section 7.1 (the cutting job). Labels: [A] reconciliation and plan basis, [AID] local design. Absent evidence: "not supplied".
+Pin: audit reconciliation 2026-12-20, section 3 proposal P7 and finding A3; channel drafting plan 2026-12-20, Section 3.1 (X counting rules: 280 weighted characters, link 23, emoji 2, threads open to every account, self-contained units), Section 8.4 (the Japanese cutting forms) and Section 7.1 (the cutting job). Labels: [A] reconciliation and plan basis, [Local] local design. Absent evidence: "not supplied".
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->
@@ -21,7 +21,7 @@ Field 3. Cut map and posts: for a single-post cut, the finished Japanese posts, 
 Field 4. Weighted count: for each post or unit, its weighted character count under the X counting rules (280 maximum, every link counts as 23, every emoji counts as 2), and whether it complies. A post over 280 weighted characters is cut again or dropped, never escaped by splitting one idea across posts. For a no-cut return, this field records zero posts and no counts.
 Field 5. Fidelity verdict and exclusions surfaced: the verdict that no claim, number, or cause appears in any post that Field 1 does not carry, checked post by post; what the cut leaves out and why; and the exclusions for this case, naming what the posts do not claim. For a no-cut return, this field records the fidelity reason no post could pass: the claim, number, or conclusion that could not be carried honestly.
 Field 6. Handover note: the posts are drafts only; nothing is posted or scheduled by this skill, and publication stays held. For a no-cut return, this field names what would have to change in the article for a cut to become possible, as an observation about the article, not as an instruction to rewrite it.
-Credit line, written exactly as the last line of every output: 出典：AID
+Credit line, written exactly as the last line of every output: 出典：ライブラリ管理者
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -59,7 +59,7 @@ No tags, IDs, gate language, or builder commentary in reader output.
 New version beside old, never shorter. Master Index not edited.
 
 ## Procedure
-Master section 7 order: build the claim sheet from the article, run the honesty tests and decide the cut form, name the form and one idea per post, draft in the AID voice from article claims only, count weighted, check fidelity post by post, close with the handover note. A case failing the honesty tests returns no posts and says why.
+Master section 7 order: build the claim sheet from the article, run the honesty tests and decide the cut form, name the form and one idea per post, draft in the library voice from article claims only, count weighted, check fidelity post by post, close with the handover note. A case failing the honesty tests returns no posts and says why.
 ---
 
 ## Version note (2026-12-27)
@@ -70,10 +70,10 @@ Master section 7 order: build the claim sheet from the article, run the honesty 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `japanese-x-channel` is **NOT complete** until a clean filled visual-summary card of the framework output has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the text output. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Template status:** No pre-built slide template exists for `japanese-x-channel` in the AID 249-framework slide index (The result is the posts. The post templates belong to the social calendar). Render a structured 1-page visual-summary card (`PNG`) containing the headline decision/finding, the key framework output elements, and any open hypotheses or next checks.
+**Template status:** No pre-built slide template exists for `japanese-x-channel` in the 249-framework slide index (The result is the posts. The post templates belong to the social calendar). Render a structured 1-page visual-summary card (`PNG`) containing the headline decision/finding, the key framework output elements, and any open hypotheses or next checks.
 
 **Visual rendering and verification rules:**
-1. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+1. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 2. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content.
 3. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
@@ -81,7 +81,7 @@ A run of `japanese-x-channel` is **NOT complete** until a clean filled visual-su
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.

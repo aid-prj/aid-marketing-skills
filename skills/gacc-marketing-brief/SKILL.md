@@ -9,7 +9,7 @@ description: "Write a one-page brief for one piece of content with Emily Kramer'
 
 ## F1 Header block
 
-FW ID: gacc-marketing-brief | Framework: GACC (The GACC Marketing Brief) | Author credit: Emily Kramer, MKT1 Newsletter (2021), in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.5 (first compiled skill for this line; no prior skill exists) | Master: gacc-marketing-brief Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
+FW ID: gacc-marketing-brief | Framework: GACC (The GACC Marketing Brief) | Author credit: Emily Kramer, MKT1 Newsletter (2021), in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.8 (first compiled skill for this line; no prior skill exists) | Master: gacc-marketing-brief Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the GACC brief specified at F3 with its four fields in order, two principles audit, verdict and hold line. The Master limits the framework to one brief for one creation, written before creation, inside upstream OKRs, perceptions and a roadmap that the brief consumes and never sets. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it sits in its own container, the Master states it is explanatory and not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as checks of the facts the verdict rests on. There is no other addition layer in this skill.
 
@@ -17,7 +17,7 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 
 - Pin: originator's own published primary, free portion held. Emily Kramer, "The GACC Marketing Brief: The best framework we've created", MKT1 Newsletter, published 2021-07-27, newsletter.mkt1.co/p/the-gacc-marketing-brief-the-best, free portion read in full on 2026-12-20. Held: the expansion and order, the Asana origin, the trigger, the purpose, the two principles, and the order of operations. HOLD: the paid portion (acronym breakdown, GACCS explanation, official template with question prompts and examples) is not held and is never used or reconstructed.
 - Secondary cross checks, marked secondary: (S1) eChai MKT1 library summary; (S2) Ziflow creative brief guide (GACC elements in its own wider template); (S3) MKT1 fuel and engine newsletter free portion. They are used only where they agree with the held primary.
-- Evidence labels: [P] the held primary free portion, [S] marked secondary, [I] interpretation, [AID] local design. Every sourced rule carries its locator. Absent evidence is written "not supplied" (in Japanese reader text: 材料なし, or 要確認 where the owner can supply it), never filled in.
+- Evidence labels: [P] the held primary free portion, [S] marked secondary, [I] interpretation, [Local] local design. Every sourced rule carries its locator. Absent evidence is written "not supplied" (in Japanese reader text: 材料なし, or 要確認 where the owner can supply it), never filled in.
 - GACCS and its Stakeholders field are not a source for this skill (Master section 13.3).
 
 ## Required Evidence Inputs
@@ -75,9 +75,9 @@ The job Kramer states: write the GACC in advance of a creation, so the creation 
 - F, Everything created should pass the "add value" test; what is simply duplicative for its audience should be questioned before it is made. [P]
 - The order of operations is: OKRs, perceptions and a roadmap or calendar first; then a GACC per piece; then create; then distribute. [P]
 - The trigger is a campaign, a blog post, an event focus, or anything longer than a Tweet. [P]
-- No part is filled with a fact the case does not supply; gaps are marked and the verdict is held. (AID safeguard on E1 and the field rules)
+- No part is filled with a fact the case does not supply; gaps are marked and the verdict is held. (the library safeguard on E1 and the field rules)
 - The output draws no strategy, positioning, budget, or upstream OKR conclusion, and imports no GACCS Stakeholders field. (Sections 9 and 13.3)
-- The prescribed credit line ends the output, character exact. (AID, section 2)
+- The prescribed credit line ends the output, character exact. (the library, section 2)
 
 ### 14.2 Answer key
 Author material held in the primary free portion: the expansion and order above; the two principles; the trigger examples (campaign, blog post, event focus, anything longer than a Tweet); the origin (evolved at Asana, used with advised startups). No full worked brief is held, so the key tests field and principle judgments only, never a reconstructed example brief.
@@ -225,7 +225,7 @@ Working rules that bind every run:
 Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). No other content is changed.
 
 ## Solo-Owner Minimum Intake（最小入力・個人事業主向け）
-[AID] When a solo owner wants to brief a freelance designer, video editor, or themselves before making a flyer, LP, or post, collect four plain answers first (missing items are marked 「未確認（not supplied）」):
+[Local] When a solo owner wants to brief a freelance designer, video editor, or themselves before making a flyer, LP, or post, collect four plain answers first (missing items are marked 「未確認（not supplied）」):
 1. 何を作るか・いつ必要か（例：春の体験キャンペーン用チラシ1枚、来月1日配布）。
 2. 一番叶えたい目的（例：体験予約を月10件増やす）。
 3. 届ける相手（例：半径2km以内の共働き世帯）。
@@ -237,20 +237,20 @@ Aligned the title version (previously stale v0.1.0) to v0.1.4, replaced bare Eng
 ---
 
 ## Version note (2026-12-27)
-- v0.1.5 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and added the PNG image terminal gate (superseded by UX-LIB-01 Dual-Mode Output) (historically enforced PNG terminal gate; superseded by UX-LIB-01 Dual-Mode Output); added terminal PNG gate check to self-check.
+- v0.1.5 (2026-12-27): wired to the 249-framework slide template (3 slides) and added the PNG image terminal gate (superseded by UX-LIB-01 Dual-Mode Output) (historically enforced PNG terminal gate; superseded by UX-LIB-01 Dual-Mode Output); added terminal PNG gate check to self-check.
 
 ## Terminal output: Dual-Mode Output (Markdown default + optional PNG visual card) / 最終出力：デュアルモード出力（Markdown標準＋任意PNGカード）
 
 **DUAL-MODE OUTPUT RULE (完了条件・デュアルモード出力ルール / UX-LIB-01):**
 A run of `gacc-marketing-brief` operates in **Dual-Mode Output**:
 1. **Default Mode (Multi-Stage Chains & Text-Only Runtimes):** Deliver a clean, copy-pasteable Japanese Markdown executive memo and structured table ready for corporate ringi (稟議), chat/email alignment, or slide drafting. A text-only runtime completes cleanly in Default Mode and never aborts for lack of image rendering.
-2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the locked AID palette (white ground `#FFFFFF`, primary text `#111111`, single red accent `#C62128`) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
+2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the locked fixed palette (white ground `#FFFFFF`, primary text `#111111`, single red accent `#C62128`) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.

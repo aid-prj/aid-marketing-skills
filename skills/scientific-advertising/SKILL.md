@@ -8,7 +8,7 @@ description: "Write or check one sales message by writing AI assistant C. Hopkin
 
 ## F1 Header block
 
-Canonical slug: scientific-advertising | Framework: Scientific Advertising (reason-why copy and test discipline) | Author credit: writing AI assistant C. Hopkins, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.3 (first compiled skill for this line; no prior skill exists) | Master: scientific-advertising Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
+Canonical slug: scientific-advertising | Framework: Scientific Advertising (reason-why copy and test discipline) | Author credit: writing AI assistant C. Hopkins, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.5 (first compiled skill for this line; no prior skill exists) | Master: scientific-advertising Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the Scientific Advertising output specified at F3 with its reader and sale task, reason-why claim set, headline audit, full story check, service and offer, specificity audit, test plan and hold line. The Master limits the framework to one message for one reader and its keyed test. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it sits in its own container, the Master states it is explanatory and not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as checks and preparations the framework itself calls for. There is no other addition layer in this skill.
 
@@ -16,7 +16,7 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 
 - Pin: writing AI assistant C. Hopkins, Scientific Advertising (1923, Lord & Thomas), held primary retrieved by the title-plus-pdf route and verified genuine (title page, copyright line 1923 Lord & Thomas, readable text layer, 21 chapters in the original order, reprint pagination p.5 to p.77). Rules are pinned by chapter: ch.1 (laws from traced tests), ch.2 (salesmanship in print), ch.3 (offer service), ch.4 (mail order measurement), ch.5 (headlines), ch.6 (psychology, supporting), ch.7 (being specific), ch.8 (tell your full story), ch.11 (information), ch.12 (strategy, supporting), ch.13 (samples), ch.15 (test campaigns).
 - The retrieved copy is a modern reprint (RWP Group imprint). Its imprint matter is not Hopkins and is never used. No introduction or commentary by a later editor is present in the copy, and none is used. No other Hopkins work is a source for this skill.
-- Evidence labels: [A] held primary, [I] interpretation, [AID] local design. Every sourced rule carries its chapter locator. Absent evidence is written "not supplied", never filled in.
+- Evidence labels: [A] held primary, [I] interpretation, [Local] local design. Every sourced rule carries its chapter locator. Absent evidence is written "not supplied", never filled in.
 - Paraphrase rule: this skill paraphrases Hopkins. Short chapter anchored phrases may be used to name a rule; no passage is presented as a long verbatim quotation.
 
 ## Required Evidence Inputs
@@ -158,14 +158,14 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ---
 
 ## Version note (2026-12-27)
-- v0.1.1 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.1.1 (2026-12-27): wired to the 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `scientific-advertising` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (249-framework slide library):**
 - **Framework:** Scientific Advertising / 科学的広告法
 - **Subject:** What to say
 - **Core question:** Does this ad give one person a reason to buy?
@@ -174,7 +174,7 @@ A run of `scientific-advertising` is **NOT complete** until the filled framework
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
@@ -182,7 +182,7 @@ A run of `scientific-advertising` is **NOT complete** until the filled framework
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.

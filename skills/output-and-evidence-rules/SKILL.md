@@ -1,5 +1,6 @@
 ---
 name: output-and-evidence-rules
+version: "0.1.0"
 legacy_id: MT-025
 description: "Deliver a proposal with a one-page memo in the same answer, with evidence and unknowns marked. Use when presenting a plan for a decision."
 ---
@@ -8,14 +9,14 @@ description: "Deliver a proposal with a one-page memo in the same answer, with e
 
 ## F1 Header block
 
-FW ID: MT-025 | Framework: Output and evidence rules (K06), the delivery and evidence method used by One Page Memo | Author credit: no individual author named in the source; credit in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.2 | Master: MT-025 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template).
+FW ID: MT-025 | Framework: Output and evidence rules (K06), the delivery and evidence method used by One Page Memo | Author credit: no individual author named in the source; credit in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.0 | Master: MT-025 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template).
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the proposal response specified at F3, whose core is the One Page Memo delivered in the same response, under the evidence discipline of F3. The Master limits the method to output form and evidence; it creates no plan, idea, or strategy of its own. The plain-explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain-layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as checking steps against the supplied material. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 
 - Pin: Methods Index row TT-25; primary text in references/originals/kikaku/06_Output_and_Evidence_Rules.md, held locally in the Marketer skill originals and read in full at settlement. The custody extraction for TT-25 carried the source heading only; the full text was read in the original file it names.
-- Evidence labels: [A] verified source statement, [C] source case, [I] interpretation, [P] named practitioner material, [AID] local design choice. Every sourced rule carries its locator.
+- Evidence labels: [A] verified source statement, [C] source case, [I] interpretation, [P] named practitioner material, [Local] local design choice. Every sourced rule carries its locator.
 - Absent evidence is written "not supplied" (in Japanese reader text: 材料なし), never filled in.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)

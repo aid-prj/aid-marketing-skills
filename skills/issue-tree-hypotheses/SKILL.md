@@ -10,12 +10,12 @@ description: "Break one problem into an issue tree with a hypothesis for each br
 
 - Canonical slug: issue-tree-hypotheses
 - Framework: Hypothesis-driven problem solving and issue trees, a consulting practice form with no single inventor, as recorded in the Master source pin: Ethan M. Rasiel, The McKinsey Way (McGraw-Hill, 1999), Chapter 1 excerpt, and McKinsey and Company, McKinsey Podcast transcript with Charles Conn and Hugo Sarrazin (2019). Elements marked [SECONDARY] in the Master rest on secondary accounts cross-checked against those two descriptions.
-- Skill version: v0.1.5 (2026-12-20)
+- Skill version: v0.1.8 (2026-12-20)
 - Master: issue-tree-hypotheses Master v1.1 (settled 2026-12-20); Master Doc ID recorded at upload in the build record.
 
 ## F2. Source pin
 
-- Exact sources: Rasiel (1999), Chapter 1 excerpt reprinted by permission of McGraw-Hill (coverage: Chapter 1 and the opening of Chapter 2 only); McKinsey Podcast transcript, "How to master the seven-step problem-solving process", published 2019-09-13, with Charles Conn and Hugo Sarrazin. Evidence labels: [A] a pinned published description; [C] a documented case in a pinned description; [I] interpretation; [P] named practitioner material; [AID] a local design choice of this skill line; [SECONDARY] an element resting on secondary accounts cross-checked against [A].
+- Exact sources: Rasiel (1999), Chapter 1 excerpt reprinted by permission of McGraw-Hill (coverage: Chapter 1 and the opening of Chapter 2 only); McKinsey Podcast transcript, "How to master the seven-step problem-solving process", published 2019-09-13, with Charles Conn and Hugo Sarrazin. Evidence labels: [A] a pinned published description; [C] a documented case in a pinned description; [I] interpretation; [P] named practitioner material; [Local] a local design choice of this skill line; [SECONDARY] an element resting on secondary accounts cross-checked against [A].
 - Locators: Rasiel excerpt section locators and podcast step locators only. No finer page claim is made for a single rule.
 - Absent evidence is written "not supplied" in working notes and as unconfirmed or untested inside reader outputs, never filled in.
 - Held and never used: consulting firms' internal training material, and any part of Rasiel, Rasiel and Friga, or Conn and McLean outside the coverage recorded in the source gate. Minto, The Pyramid Principle, is not a source for this skill.
@@ -94,14 +94,14 @@ Fix note, 2026-12-21 (governing reader order pass): this version follows issue-t
 ---
 
 ## Version note (2026-12-27)
-- v0.1.4 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.1.4 (2026-12-27): wired to the 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `issue-tree-hypotheses` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (249-framework slide library):**
 - **Framework:** Issue tree / イシューツリーと仮説
 - **Subject:** Deciding
 - **Core question:** How do we cut a big problem down to a size we can check?
@@ -110,18 +110,18 @@ A run of `issue-tree-hypotheses` is **NOT complete** until the filled framework 
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (record unconfirmed points in the internal working record rather than inventing facts or stamping knowledge-state marks onto the delivered sheet).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
 **Self-check gate (terminal PNG verification):**
-- Confirm the `PNG` image file exists, matches the filled framework content, has readable text with no clipping or overlap, and uses the AID visual hierarchy (`#FFFFFF` background, `#111111` text, single `#C62128` accent). If not, stop and report `BLOCKED/INCOMPLETE`.
+- Confirm the `PNG` image file exists, matches the filled framework content, has readable text with no clipping or overlap, and uses the visual hierarchy (`#FFFFFF` background, `#111111` text, single `#C62128` accent). If not, stop and report `BLOCKED/INCOMPLETE`.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
@@ -181,7 +181,7 @@ Source: issue-tree-hypotheses Master v1.0 (Drive ID `10irYLmcXGvaicTOzKxNqk3aWJr
 - D20. Uneven craftsmanship across the 3 cases (one output weaker or hedged).
 - D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
 
-## AID Design Specification (Self-Contained; Certification Gate)
+## Design Specification (Self-Contained; Certification Gate)
 
 This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
 
@@ -198,5 +198,5 @@ This self-contained design specification governs every visual deliverable (frame
   - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
 
 ## Version note (2026-12-28)
-- v0.1.6 (2026-12-28): specialist reviewer batch 1 class fix applied: Item 3 (verbatim 13.1); Item 3 (verbatim S1-S5); Item 3 (verbatim D1-D21); Item 4 (AID design tokens + release-gate check + aid_design_standards v1.2).
-- v0.1.7 (2026-12-28): release-gate check one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 release-gate check values, with their roles. No other change.
+- v0.1.6 (2026-12-28): specialist reviewer batch 1 class fix applied: Item 3 (verbatim 13.1); Item 3 (verbatim S1-S5); Item 3 (verbatim D1-D21); Item 4 (design tokens + release-gate check + aid_design_standards v1.2).
+- v0.1.7 (2026-12-28): release-gate check one-line fix brief (2026-12-28): the structural grey line in the Design Specification block corrected to the aid_design_standards v1.2 release-gate check values, with their roles. No other change.

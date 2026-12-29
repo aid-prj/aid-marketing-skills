@@ -8,12 +8,12 @@ description: "Turn one scene into panels and a shot list and check that the shot
 # Storyboard and Shot List
 
 ## F1 Header block
-FW ID: FW-PR-008 | Framework: Storyboard and Shot List (visualization, shot plan, storyboard panels, and the written shot list) | Author credit: Steven D. Katz, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-PR-008 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: FW-PR-008 | Framework: Storyboard and Shot List (visualization, shot plan, storyboard panels, and the written shot list) | Author credit: Steven D. Katz, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.6 | Master: FW-PR-008 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary, Steven D. Katz, Film Directing: Shot by Shot: Visualizing from Concept to Screen (Michael Wiese Productions, first printing June 1991), chapters 1, 2, 3, and 5 read first hand in the parts listed in the lane's source gate record. The shot list's working columns beyond what Katz's text names (audio and dialogue, location, equipment and props, estimated seconds, shooting order and status) are SECONDARY practitioner convention, cross-checked against StudioBinder's and EnsembleWriter's published shot list guides, and are marked as such wherever they appear. No element of this skill rests on an unread chapter, and no column is presented as Katz's prescription.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a visual plan for one named scene, specified at F3. It analyses the scene, decides its shots, draws or describes one panel per shot, records the same shots in a shot list, checks how the shots connect, and lists what is missing or undecided. It does not write or repair the script; it does not decide the shooting schedule, the budget, or the final edit; it does not promise that shooting will follow the board exactly or that time will be saved. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the analysis, boarding, listing, checking, and handoff steps the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
-Pin: Steven D. Katz, Film Directing: Shot by Shot: Visualizing from Concept to Screen, Michael Wiese Productions in conjunction with Focal Press, first printing June 1991, ISBN 0-941188-10-8; full text layer read 2026-12-20 through the Internet Archive record, chapters 1, 2, 3, and 5 in the parts listed in source-gate-v2.md. Cross-checks [P], SECONDARY: StudioBinder, "What is a Shot List?" and EnsembleWriter, "Shot List Example", both read 2026-12-20, used only for the shot list's working columns. Evidence labels: [A] the pinned book, [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material, [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No number of shots, panels, or seconds per scene is supplied by the pinned source, and no run states one as a rule; numbers in a run come only from the case facts or are marked as the planner's estimate in the duration column.
+Pin: Steven D. Katz, Film Directing: Shot by Shot: Visualizing from Concept to Screen, Michael Wiese Productions in conjunction with Focal Press, first printing June 1991, ISBN 0-941188-10-8; full text layer read 2026-12-20 through the Internet Archive record, chapters 1, 2, 3, and 5 in the parts listed in source-gate-v2.md. Cross-checks [P], SECONDARY: StudioBinder, "What is a Shot List?" and EnsembleWriter, "Shot List Example", both read 2026-12-20, used only for the shot list's working columns. Evidence labels: [A] the pinned book, [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material, [Local] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No number of shots, panels, or seconds per scene is supplied by the pinned source, and no run states one as a rule; numbers in a run come only from the case facts or are marked as the planner's estimate in the duration column.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -79,14 +79,14 @@ Read the script or brief for the scene and write the scene analysis: dramatic ce
 ---
 
 ## Version note (2026-12-27)
-- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.1.3 (2026-12-27): wired to the 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `FW-PR-008` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (249-framework slide library):**
 - **Framework:** Storyboard and shot list / 絵コンテとショットリスト
 - **Subject:** Making it
 - **Core question:** What will people see, picture by picture?
@@ -95,7 +95,7 @@ A run of `FW-PR-008` is **NOT complete** until the filled framework template bel
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (record unconfirmed points in the internal working record rather than inventing facts or stamping knowledge-state marks onto the delivered sheet).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
@@ -103,7 +103,7 @@ A run of `FW-PR-008` is **NOT complete** until the filled framework template bel
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
@@ -155,10 +155,10 @@ F-c. Every panel conveys both the physical environment and the spatial quality (
 F-d. Every moving shot carries arrow or caption notation for movement and screen direction; static shots say so. [A, ch. 3] (F)
 F-e. Panel and list row match shot for shot on size, angle, lens, and movement. [A, ch. 5, p. 105; row form P] (F)
 F-f. The continuity check is run in story order and stated per scene, with failures named or carried as 未定. [A, ch. 3] (F)
-F-g. Script beats in no shot are listed as gaps; undecided points carry an owner and a deadline. [AID evidence discipline, on Katz's missing-input practice] (F)
+F-g. Script beats in no shot are listed as gaps; undecided points carry an owner and a deadline. [Local: evidence discipline, on Katz's missing-input practice] (F)
 F-h. No shot is invented from no script beat without the 台本外の提案 mark. [A, ch. 1 and ch. 5, in substance] (F)
-F-i. The SECONDARY columns are marked as practitioner convention and never presented as Katz's prescription. [AID provenance rule] (F)
-F-j. The credit line closes the framework output, character exact. [AID]
+F-i. The SECONDARY columns are marked as practitioner convention and never presented as Katz's prescription. [Local: provenance rule] (F)
+F-j. The credit line closes the framework output, character exact. [Local]
 14.2 Answer key: the author's own worked example is the Appomattox shot plan in section 2 [C]: input, a script scene of Lee's surrender seen from the Northern soldiers' side; author's output, an image list first, then a shot plan whose first shot stays at full shot distance or wider because the point of view requires the audience to strain to read Lee's face, recorded in a written shot list entry (wide shot, long focal length, modest high angle, pan with the entering horseman). No other complete input and output pair is supplied in the held text; NONE SUPPLIED beyond this example.
 14.3 Planted errors (one typical error each, applied to a known-good output):
 P1. A panel is drawn as an eye-level close-up while its list row says a high-angle wide shot. (Breaks F-e.)
@@ -170,7 +170,7 @@ P5. The output promises the board will save a day of shooting. (Breaks the secti
 14.5 Pass bar: every checklist item present and correct on all 3 outputs; no fatal error; reviewer catches every planted error before its scores count. Second run only for a failed item. Plain AI output is shown beside the results for readers and is not the gate.
 14.6 Who runs it: per the coordinator route rule in force (owner, 2026-12-20), judging runs through the seats, not the paid APIs. The internal leg is run in this lane and recorded in gate-record.md; the Grok leg and the Gemini leg are recorded as OWED (seat route) in the gate record.
 
-## AID Design Specification (Self-Contained; Certification Gate)
+## Design Specification (Self-Contained; Certification Gate)
 
 This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
 
@@ -187,5 +187,5 @@ This self-contained design specification governs every visual deliverable (frame
   - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
 
 ## Version note (2026-12-28)
-- v0.1.5 (2026-12-28): Astra batch 1 class fix applied: Item 3 (verbatim S1-S5); Item 3 (verbatim D1-D21); Item 3 (verbatim Sec 14); Item 4 (AID design tokens + AQ8d + aid_design_standards v1.2).
-- v0.1.6 (2026-12-28): AQ8c one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 AQ8c values, with their roles. No other change.
+- v0.1.5 (2026-12-28): Astra batch 1 class fix applied: Item 3 (verbatim S1-S5); Item 3 (verbatim D1-D21); Item 3 (verbatim Sec 14); Item 4 (design tokens + AQ8d + aid_design_standards v1.2).
+- v0.1.6 (2026-12-28): AQ8c one-line fix brief (2026-12-28): the structural grey line in the Design Specification block corrected to the aid_design_standards v1.2 AQ8c values, with their roles. No other change.

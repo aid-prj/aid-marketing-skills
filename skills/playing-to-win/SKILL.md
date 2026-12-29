@@ -11,16 +11,16 @@ description: "Make one strategy choice through five linked questions, after A. G
 - Canonical slug: playing-to-win
 - Framework name: Playing to Win (the Strategy Choice Cascade)
 - Author credit: A. G. Lafley and Roger L. Martin, Playing to Win: How Strategy Really Works (Harvard Business Review Press, 2013)
-- Skill version: 0.5.1 (2026-12-26, working draft. Built on 0.4.2, the first skill built against a Master of record for this line, 2026-12-20, which replaced the article-based SKILL-v0.3)
+- Skill version: 0.5.3 (2026-12-26, working draft. Built on 0.4.2, the first skill built against a Master of record for this line, 2026-12-20, which replaced the article-based SKILL-v0.3)
 - Master: playing-to-win Master v1.1 (settled 2026-12-20)
 - Job of this skill: take one scoped competitive decision and produce one strategy choice record: five integrated choices (Winning Aspiration, Where to Play, How to Win, Must-Have Capabilities, Enabling Management Systems) with their evidence trail, fact sheet and decision status, in the output specification of F3, followed by the reader layers of F8.
 
 ## F2 Source pin and evidence discipline
 
-- Pinned source: the Master above. Its canonical pin is the 2013 book (ISBN 9781422187395), whose text is NOT HELD: verified canonical [A] quotes are 0, and no book page locator exists in the Master. The Master's framework elements rest on its marked layers: [secondary] cross-checked secondary reporting of the book (four independent sources, 2026-12-20), [P] later-author lineage (Roger Martin's January 5, 2026 article) and named practitioner material (Roberto Ki, Aydoo), and [AID] design (the output contract, edges E1-E8, invariants V1-V5).
-- Evidence labels: [A] the pinned primary text; [C] an author's documented case; [I] interpretation; [P] named later-author or practitioner material; [secondary] cross-checked secondary reporting; [AID] a local design choice.
+- Pinned source: the Master above. Its canonical pin is the 2013 book (ISBN 9781422187395), whose text is NOT HELD: verified canonical [A] quotes are 0, and no book page locator exists in the Master. The Master's framework elements rest on its marked layers: [secondary] cross-checked secondary reporting of the book (four independent sources, 2026-12-20), [P] later-author lineage (Roger Martin's January 5, 2026 article) and named practitioner material (Roberto Ki, Aydoo), and [Local] design (the output contract, edges E1-E8, invariants V1-V5).
+- Evidence labels: [A] the pinned primary text; [C] an author's documented case; [I] interpretation; [P] named later-author or practitioner material; [secondary] cross-checked secondary reporting; [Local] a local design choice.
 - Every sourced rule carries its locator (Master section). Evidence absent from the Master is written "not supplied", never filled in. No rule, quote, number, threshold or case may be used that is not in the Master.
-- Edition discipline: the 2025 expanded edition is excluded from the pin; Martin 2026 material is lineage [P], never backdated to 2013; secondary material is never presented as the authors' verbatim words and never carries a page cite; published Japanese equivalents of the choice names are unverified, so outputs use the English element names and plain-language Japanese explanations. v0.5.0 changes this for the reader-facing record: the five choices are headed by plain Japanese everyday labels, with the English name in brackets, because the English abbreviations were unexplained jargon for a solo owner. These labels are AID's everyday wording, not claimed as published Japanese translations.
+- Edition discipline: the 2025 expanded edition is excluded from the pin; Martin 2026 material is lineage [P], never backdated to 2013; secondary material is never presented as the authors' verbatim words and never carries a page cite; published Japanese equivalents of the choice names are unverified, so outputs use the English element names and plain-language Japanese explanations. v0.5.0 changes this for the reader-facing record: the five choices are headed by plain Japanese everyday labels, with the English name in brackets, because the English abbreviations were unexplained jargon for a solo owner. These labels are the library's everyday wording, not claimed as published Japanese translations.
 
 ## Required Evidence Inputs
 
@@ -39,7 +39,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Playi
 === OUTPUT SPECIFICATION BEGINS ===
 ## Output specification (playing-to-win Playing to Win)
 
-A finished output is one strategy choice record for one named scope. It contains the fields below, in this order. A provisional record may contain unknowns, visibly marked; a decision-ready record may not hide a decisive unknown. All contract and scoring fields are AID design [AID]; the five choice fields are the framework's own, in the Master's order (EL1 to EL5).
+A finished output is one strategy choice record for one named scope. It contains the fields below, in this order. A provisional record may contain unknowns, visibly marked; a decision-ready record may not hide a decisive unknown. All contract and scoring fields are the library design [Local]; the five choice fields are the framework's own, in the Master's order (EL1 to EL5).
 
 1. Scope/version: business, decider, geography, date, horizon. No unknown decider or unit for release.
 2. 勝ちたい姿（Winning Aspiration）: one testable ambition statement plus metric hypothesis. Horizon/metric can be provisional, visibly marked.
@@ -56,7 +56,7 @@ A finished output is one strategy choice record for one named scope. It contains
 13. Credit line: the last line of the output is exactly this line:
 Framework: Playing to Win, A. G. Lafley and Roger L. Martin (2013). Source status: the 2013 book text is not held; this output rests on playing-to-win Master v1.0 and its marked [secondary] and [P] layers.
 
-Additions of v0.5.0 (AID design, not part of the Master text; they add content inside the fields above and never remove or reorder a field):
+Additions of v0.5.0 (the library design, not part of the Master text; they add content inside the fields above and never remove or reorder a field):
 
 P. 取引先・お店のもうけの確認（Partner / Venue Economics Check）：商品を、お店、飲食店、卸、販売の仲介などを通して売るときは、項目4「どう勝つか」の前に必ず確かめる。
    - 取引先は、1テーブル、1棚、1注文、1枠あたり、いくら残るか。今の売り方と、こちらの提案の売り方で、それぞれ書く。
@@ -177,7 +177,7 @@ Upstream-change cascade rule: when `strategy-and-target-lock.md` changes, show t
 ## Changelog
 
 - v0.5.3 (2026-12-29): Added Canonical Living-Doc Exit Save (`strategy-and-target-lock.md`) and Load -> Detect Delta -> Versioned Update contract with upstream-change cascade and STALE marker rule.
-- v0.4.0 (2026-12-20): first skill built against a Master of record (playing-to-win Master v1.0, settled 2026-12-20) in the settlement run. Supersedes the article-based SKILL-v0.3, which remains in Drive unchanged. F3 is the Master's section 2 output specification carried verbatim; F4 is the Master's section 13.1 self-check carried in full. Source status travels with the skill: the 2013 book text is not held, [A] count 0, elements rest on the Master's marked [secondary] and [P] layers and [AID] design. Gate 1 character comparison: run at build (recorded with the build). Fidelity run: NOT RUN. Reader test: NOT RUN.
+- v0.4.0 (2026-12-20): first skill built against a Master of record (playing-to-win Master v1.0, settled 2026-12-20) in the settlement run. Supersedes the article-based SKILL-v0.3, which remains in Drive unchanged. F3 is the Master's section 2 output specification carried verbatim; F4 is the Master's section 13.1 self-check carried in full. Source status travels with the skill: the 2013 book text is not held, [A] count 0, elements rest on the Master's marked [secondary] and [P] layers and [Local] design. Gate 1 character comparison: run at build (recorded with the build). Fidelity run: NOT RUN. Reader test: NOT RUN.
 - v0.4.1 (2026-12-20): reader-order patch only. F8 now prescribes ① 3-line box, ② full framework output, ③ plain block, following Master v1.1; the F8 layer statements are swapped, their text unchanged. See gate-record-reader-order-2026-12-20.md.
 
 ## Amendment 2026-12-26 (v0.5.0 working draft: plain labels, partner economics, showpiece product)
@@ -195,14 +195,14 @@ Status: self-run simulated smoke test only. Not judged for fidelity, not run col
 ---
 
 ## Version note (2026-12-27)
-- v0.5.1 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.5.1 (2026-12-27): wired to the 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `playing-to-win` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (249-framework slide library):**
 - **Framework:** Playing to Win / Playing to Win（戦略の5つの選択）
 - **Subject:** Strategy
 - **Core question:** Where will we compete, and how will we win?
@@ -211,7 +211,7 @@ A run of `playing-to-win` is **NOT complete** until the filled framework templat
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
@@ -219,7 +219,7 @@ A run of `playing-to-win` is **NOT complete** until the filled framework templat
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.

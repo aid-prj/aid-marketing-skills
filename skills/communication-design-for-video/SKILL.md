@@ -7,12 +7,12 @@ description: "Decide the brief and concept for one video before production: rout
 # Communication Design for Video (CD for Video)
 
 ## F1 Header block
-Canonical slug: communication-design-for-video | Framework: Communication Design for Video, AID's communication design procedure for video (operative version v1.1.0) | Author credit: AID, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: communication-design-for-video Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
-Basis, on the skill's face: AID's own internal skill, held locally: the operative text Communication Design for Video v1.1.0 with its framework-selection reference and its verification reference (basis/v110/), read first hand 2026-12-20. The skill is a synthesis, not one agency's universal workflow. The candidate version v1.2.1-alpha is NOT adopted: its own adoption record states its P1 and P2 tests did not prove superiority over v1.1.0 or plain AI and the decision was to keep the current version. Nothing from the candidate is an operative rule of this skill.
+Canonical slug: communication-design-for-video | Framework: Communication Design for Video, the library's communication design procedure for video (operative version v1.1.0) | Author credit: Library maintainers, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.5 | Master: communication-design-for-video Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Basis, on the skill's face: the library's own internal skill, held locally: the operative text Communication Design for Video v1.1.0 with its framework-selection reference and its verification reference (basis/v110/), read first hand 2026-12-20. The skill is a synthesis, not one agency's universal workflow. The candidate version v1.2.1-alpha is NOT adopted: its own adoption record states its P1 and P2 tests did not prove superiority over v1.1.0 or plain AI and the decision was to keep the current version. Nothing from the candidate is an operative rule of this skill.
 Scope statement, on the skill's face: this skill produces only the Master's own output, specified at F3: for one video job, the route choice, the one-page communication brief in its 4 numbered parts, the planning framework selection record, and the pre-production proof and concept comparison record, ending at the owner's concept selection and production approval for a version. It does not write scripts, render video, approve publication, substantiate product claims, or promise any persuasion, sales, or viewing outcome. It refuses the ad route where the barrier is price, availability, or the offer rather than a belief, and names the noncommunication repair instead. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the brief, evidence, comparison, and proof steps the procedure itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
-Pin: Communication Design for Video v1.1.0, SKILL.md plus references/framework-selection.md plus references/verification.md (basis/v110/communication-design-for-video/, AID internal skill, held locally, read first hand 2026-12-20). Evidence labels: [A] the pinned operative text or its references, [C] a documented case in a source, [I] interpretation, [P] named practitioner material inside the verification reference, [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. Framework entries are used only inside their status labels in the framework-selection reference (named, case-derived, context); a brand assignment proves who worked on a case, not what proprietary method they used, and no different SKU's claims are imported and no famous execution is copied. The candidate v1.2.1-alpha text is a record, never a source of rules. No audience result is claimed from a dry run, a paper test, a mock review, or a model simulation.
+Pin: Communication Design for Video v1.1.0, SKILL.md plus references/framework-selection.md plus references/verification.md (basis/v110/communication-design-for-video/, the library internal skill, held locally, read first hand 2026-12-20). Evidence labels: [A] the pinned operative text or its references, [C] a documented case in a source, [I] interpretation, [P] named practitioner material inside the verification reference, [Local] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. Framework entries are used only inside their status labels in the framework-selection reference (named, case-derived, context); a brand assignment proves who worked on a case, not what proprietary method they used, and no different SKU's claims are imported and no famous execution is copied. The candidate v1.2.1-alpha text is a record, never a source of rules. No audience result is claimed from a dry run, a paper test, a mock review, or a model simulation.
 
 ## Required Evidence Inputs
 
@@ -40,7 +40,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Commu
 8. 制作前の検証：初見の人に一度だけ普通に見せ、順に「何を言っていたか」「なぜそう思ったか」「何は証明していないか」、関係する場合は「次に何をするか」を聞く。その後に、具体的な誤読の危険を1つ確かめる。注目、意味と正確さ、ブランドの想起（関係する場合）、説得、観察された行動を分けて記録する。いいね数、内部の模擬レビュー、モデルの模擬結果は、実際の視聴者の証拠ではない。ドライランを実際の視聴者データとして報告しない。
 9. コンセプト比較と承認の状態：原則として、同じブリーフに対して異なる見せ方のコンセプト3案を、実際のキー画像、同等の完成度、版の明記で比べる。見出し、声、根拠がコンセプトに不可欠なら、その文面や音声を試写に入れる。指示文や様式の差し替えはコンセプトではない。本人がコンセプトを選ぶ。選ばれたコンセプトだけについて、意味のある違いを持つ絵コンテ2案を、コマ、正確な言葉と音、時間、終わり方まで具体化する。最終の生成の前に、本人の選択と制作承認を得る。使用権、プライバシー、許可を両段階で保つ。誤った主張、でっち上げに見える根拠、承認済みの選択がない場合は、その段階で止めて直す。
 10. 出典行：最後に次の行をそのまま置く。
-出典：AID『Communication Design for Video』（映像のコミュニケーションデザイン）。公開資料に基づく統合であり、特定の代理店の普遍的な手順ではない。
+出典：ライブラリ管理者『Communication Design for Video』（映像のコミュニケーションデザイン）。公開資料に基づく統合であり、特定の代理店の普遍的な手順ではない。
 <!-- END OUTPUT SPEC -->
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
@@ -90,14 +90,14 @@ Choose the route: ad starts from the brand strategy material, documentary from t
 ---
 
 ## Version note (2026-12-27)
-- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.1.3 (2026-12-27): wired to the 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `communication-design-for-video` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (249-framework slide library):**
 - **Framework:** Communication design for video / 映像のコミュニケーションデザイン
 - **Subject:** Making it
 - **Core question:** What should this video change in people's minds?
@@ -106,7 +106,7 @@ A run of `communication-design-for-video` is **NOT complete** until the filled f
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
@@ -114,7 +114,7 @@ A run of `communication-design-for-video` is **NOT complete** until the filled f
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.

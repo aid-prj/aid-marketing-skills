@@ -8,12 +8,12 @@ description: "Diagnose a recurring problem one layer up with Chris Argyris and D
 # Double-Loop Learning (Single-Loop vs. Double-Loop Learning)
 
 ## F1 Header block
-Skill ID: this skill | Skill: Double-Loop Learning (Chris Argyris and Donald Schön) | Author credit: Chris Argyris and Donald Schön, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: reusable root-problem diagnosis for any organization, brand, or in-house marketing team.
+Skill ID: this skill | Skill: Double-Loop Learning (Chris Argyris and Donald Schön) | Author credit: Chris Argyris and Donald Schön, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28) | Scope: reusable root-problem diagnosis for any organization, brand, or in-house marketing team.
 Scope statement: this skill produces only the root-problem diagnosis and one-layer-up rewrite specified at F3. It is Stage 0 of the Root-Problem Strategy Skill Group (current-reality-tree, then double-loop-learning, then meadows-leverage-points), which runs strictly before ficc-strategy-quadrant. It pairs with poka-yoke when the rewritten rule needs a device that stops the error recurring, and with a process-first workflow rebuild when the rewrite reaches the process design itself. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
-- Basis: [A] Chris Argyris and Donald Schön, Organizational Learning: A Theory of Action Perspective (Addison-Wesley, 1978), and Chris Argyris, "Double Loop Learning in Organizations", Harvard Business Review, September to October 1977. [AID] the evidence-verified Five Whys discipline and the Stage 0 routing are AID design choices, labelled as such and never presented as the authors' doctrine.
-- Evidence labels: [A] the pinned sources; [C] a documented case; [I] interpretation; [P] named practitioner material; [SUPPLIED] case facts, records, and observations provided for the run; [AID] a local design choice.
+- Basis: [A] Chris Argyris and Donald Schön, Organizational Learning: A Theory of Action Perspective (Addison-Wesley, 1978), and Chris Argyris, "Double Loop Learning in Organizations", Harvard Business Review, September to October 1977. [Local] the evidence-verified Five Whys discipline and the Stage 0 routing are the library design choices, labelled as such and never presented as the authors' doctrine.
+- Evidence labels: [A] the pinned sources; [C] a documented case; [I] interpretation; [P] named practitioner material; [SUPPLIED] case facts, records, and observations provided for the run; [Local] a local design choice.
 - Primary evidence means a record, measurement, document, log, or direct observation that can be pointed to and dated. Opinion, recollection without a record, and common belief are not primary evidence.
 - Absent evidence is written "not supplied" (in Japanese reader text: 材料なし), never filled in, never inferred. An assumption without primary evidence stays marked as an untested assumption.
 

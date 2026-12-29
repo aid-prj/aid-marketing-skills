@@ -9,11 +9,11 @@ description: "Break one main number into the parts and actions that move it, aft
 
 ## F1 Header block
 
-FW ID: kpi-tree | Framework: KPI Tree | Author credit: Natalie Fitch, App Growth Summit, May 23, 2023 | Skill version: v0.1.12 | Master: kpi-tree Master v1.2 (settled 2026-12-20; amended 2026-12-21) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template) | Built.
+FW ID: kpi-tree | Framework: KPI Tree | Author credit: Natalie Fitch, App Growth Summit, May 23, 2023 | Skill version: v0.1.14 | Master: kpi-tree Master v1.2 (settled 2026-12-20; amended 2026-12-21) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template) | Built.
 
 ## F2 Source pin and evidence discipline
 
-Exact source: Natalie Fitch, "KPI Trees: Breaking Down Broad North-Star Metrics Into Focused, Actionable Builder Metrics", App Growth Summit, May 23, 2023, English public author article, https://appgrowthsummit.com/mobile-app-growth-articles/kpi-trees-breaking-down-broad-north-star-metrics-into-focused-actionable-builder-metrics/ . Full prose archived locally (source-fitch-2023-ags.txt, retrieved 2026-12-20). Evidence labels: [A] author source, [C] source case, [I] interpretation, [AID] AID safeguard or audit. Quote register: exactly one verbatim quote is carried, KT-Q1 "holding the other three builder KPIs constant" (source: the paragraph beginning "Since all four builder KPIs"; claim scope: the source's hypothesized upstream effect is explicitly conditional on other builders staying fixed). Absent evidence is written "Not assessed" or "not supplied", never filled in. Bounds that bind every run: the article's diagrams were never transcribed, so no node or branch may be claimed from a diagram; generic KPI-tree origin is unverified, and this method is never assigned to Lean Analytics or to Ben Yoskovitz; the ProductMap guide's attribution is a curator mismatch, not authorship (Master section 0). Japanese element terms are unverified; element labels stay in the Master's English forms (R, D, L, I, H, J).
+Exact source: Natalie Fitch, "KPI Trees: Breaking Down Broad North-Star Metrics Into Focused, Actionable Builder Metrics", App Growth Summit, May 23, 2023, English public author article, https://appgrowthsummit.com/mobile-app-growth-articles/kpi-trees-breaking-down-broad-north-star-metrics-into-focused-actionable-builder-metrics/ . Full prose archived locally (source-fitch-2023-ags.txt, retrieved 2026-12-20). Evidence labels: [A] author source, [C] source case, [I] interpretation, [Local] the library safeguard or audit. Quote register: exactly one verbatim quote is carried, KT-Q1 "holding the other three builder KPIs constant" (source: the paragraph beginning "Since all four builder KPIs"; claim scope: the source's hypothesized upstream effect is explicitly conditional on other builders staying fixed). Absent evidence is written "Not assessed" or "not supplied", never filled in. Bounds that bind every run: the article's diagrams were never transcribed, so no node or branch may be claimed from a diagram; generic KPI-tree origin is unverified, and this method is never assigned to Lean Analytics or to Ben Yoskovitz; the ProductMap guide's attribution is a curator mismatch, not authorship (Master section 0). Japanese element terms are unverified; element labels stay in the Master's English forms (R, D, L, I, H, J).
 
 ## Required Evidence Inputs
 
@@ -31,18 +31,18 @@ Before producing any final recommendation, diagnosis, or commitment with **KPI T
 
 | Field | Type / allowed unknown | Dependency / next decision |
 | --- | --- | --- |
-| [AID] Root | Outcome,unit,cohort,window,owner;unknown→HOLD | R;decision target |
-| [AID] Metric nodes | Definitions,numerators/denominators,data/version/units | D;comparability |
-| [AID] Typed edges | Identity/additivepartition/correlation/hypothesis with conditions/evidence | L;what can be inferred |
-| [AID] Initiative | Proposed action,feasible changedinputs and confounders | I;testable proposal |
-| [AID] Health/tensions | Other affectedmetrics,tradeoffs,ownerdecisionrule | H;avoid local-onlyoptimization |
-| [AID] Decision/trace | Diagnosis/conditionalhypothesis/HOLD,factIDs,uncertainty,reversal | J;safereview |
-| [AID] Routing line | Required line inside the framework output only, after Decision/trace and immediately before the credit line, in the exact form prescribed below; never omitted, never placed in the box or the plain block | Routing; which sibling skill applies and when |
+| [Local] Root | Outcome,unit,cohort,window,owner;unknown→HOLD | R;decision target |
+| [Local] Metric nodes | Definitions,numerators/denominators,data/version/units | D;comparability |
+| [Local] Typed edges | Identity/additivepartition/correlation/hypothesis with conditions/evidence | L;what can be inferred |
+| [Local] Initiative | Proposed action,feasible changedinputs and confounders | I;testable proposal |
+| [Local] Health/tensions | Other affectedmetrics,tradeoffs,ownerdecisionrule | H;avoid local-onlyoptimization |
+| [Local] Decision/trace | Diagnosis/conditionalhypothesis/HOLD,factIDs,uncertainty,reversal | J;safereview |
+| [Local] Routing line | Required line inside the framework output only, after Decision/trace and immediately before the credit line, in the exact form prescribed below; never omitted, never placed in the box or the plain block | Routing; which sibling skill applies and when |
 
 
-[AID] Blank template: Root=Not assessed; Metric nodes=Not assessed; Typed edges=Not assessed; Initiative=Not assessed; Health/tensions=Not assessed; Decision/trace=Not assessed; Routing line=carried as prescribed below, never omitted; recommendation=HOLD. Unknown is never an invented zero or score.
-[AID] Canonical reconstruction: article proposes describing a monthly-active-user goal plainly,identifying builder metrics and initiatives,then retaining other metrics as health checks when inputs interact. Exact visual nodes/formulas are not transcribed. Source’s three examples in Part5 are hypothetical,no measured outcomes. Constructed minimal valid output has root and one labeled hypothesis with missingevidence held; full valid fictional identity inPart3 has coherent units and a separate unproved intervention branch. Polished invalid output multiplies arbitrary rates from incompatible cohorts then calls it a causal forecast.
-[AID] Decision trail: field→element→edge→exact source/quote ID or explicitly labeled AID mathematical/measurement guard. Reasoning and evidence remain separate from the compact output; source date, units and uncertainty accompany the handoff.
+[Local] Blank template: Root=Not assessed; Metric nodes=Not assessed; Typed edges=Not assessed; Initiative=Not assessed; Health/tensions=Not assessed; Decision/trace=Not assessed; Routing line=carried as prescribed below, never omitted; recommendation=HOLD. Unknown is never an invented zero or score.
+[Local] Canonical reconstruction: article proposes describing a monthly-active-user goal plainly,identifying builder metrics and initiatives,then retaining other metrics as health checks when inputs interact. Exact visual nodes/formulas are not transcribed. Source’s three examples in Part5 are hypothetical,no measured outcomes. Constructed minimal valid output has root and one labeled hypothesis with missingevidence held; full valid fictional identity inPart3 has coherent units and a separate unproved intervention branch. Polished invalid output multiplies arbitrary rates from incompatible cohorts then calls it a causal forecast.
+[Local] Decision trail: field→element→edge→exact source/quote ID or explicitly labeled the library mathematical/measurement guard. Reasoning and evidence remain separate from the compact output; source date, units and uncertainty accompany the handoff.
 
 案内行：枠組みの出力（②）の中にだけ、出典行の直前に、次の1行をそのまま書く。まず3行（①）と平易な説明ブロック（③）には書かない。
 案内：数える数字そのものがまだ決まっていない場合は、north-star-metric（North Star Metric）を使う。このスキル（kpi-tree KPI Tree）は、数える数字が決まったあと、それを動かす小さな数字に分けるときに使う。
@@ -53,11 +53,11 @@ Before producing any final recommendation, diagnosis, or commitment with **KPI T
 
 | Check | Yes earns release when | No / unknown response |
 | --- | --- | --- |
-| [AID] 1 | Are root/nodes fully defined with common units,cohort and horizon? | Repair/HOLD;E01/E02/E07. |
-| [AID] 2 | Are identities,partitions,associations and causalhypotheses typed distinctly? | Correctinference;E03/E04. |
-| [AID] 3 | Do exact formulas reconcile without overlap or denominator duplication? | Discloseresidual/repair;E02/E04/E08. |
-| [AID] 4 | Are feasible joint effects and healthtradeoffs retained? | Reopenproposal;E05/E06/E09. |
-| [AID] 5 | Are provenance,uncertainty and unassessed/causal boundaries explicit? | Withdrawunsupportedclaim;E10/sourcegate. |
+| [Local] 1 | Are root/nodes fully defined with common units,cohort and horizon? | Repair/HOLD;E01/E02/E07. |
+| [Local] 2 | Are identities,partitions,associations and causalhypotheses typed distinctly? | Correctinference;E03/E04. |
+| [Local] 3 | Do exact formulas reconcile without overlap or denominator duplication? | Discloseresidual/repair;E02/E04/E08. |
+| [Local] 4 | Are feasible joint effects and healthtradeoffs retained? | Reopenproposal;E05/E06/E09. |
+| [Local] 5 | Are provenance,uncertainty and unassessed/causal boundaries explicit? | Withdrawunsupportedclaim;E10/sourcegate. |
 
 The contrastive pair that governs check 4 (Master section 13.1, carried as the rule's worked form): constructed identity R = N x p with N 100, p .2; an initiative changes N to 120 and p to .15. Correct application: root 20 -> 18; the local volume gain is offset by the conversion loss; causality still unproved. Plausible incorrect application: root must be 24 because N grew 20%. Exact rule: E05/E06, the other factor falsely held fixed.
 
@@ -139,11 +139,11 @@ Every change is a new version saved as a new Doc beside the old; a new version i
 
 ## Elements (summary; the Master's section 3 is the record)
 
-R, root outcome: the decision-relevant focus metric, defined by unit, cohort and window; not automatically revenue and not a universal North Star. D, defined nodes: counts, rates and behaviors with explicit numerators, denominators, events and time units. L, typed link: identity, additive partition, observed association or initiative hypothesis, each with conditions, lag, evidence and confidence. I, initiative: a candidate action mapped to the metrics it could change, with assumptions and a falsifying observation; never an observed effect. H, health metrics: other affected metrics and countereffects, tracked with owner tolerances only where actually supplied. J, evidence and decision contract (AID): what the map can justify, what remains unassessed, and where the decision boundary sits. Worked forms: the source's three hypothetical illustrations (Master section 5) and the fictional identity of Master section 3 (1,000 x .08 x 1.5 x 20 = 2,400, one matched period; an identity, not a causal claim).
+R, root outcome: the decision-relevant focus metric, defined by unit, cohort and window; not automatically revenue and not a universal North Star. D, defined nodes: counts, rates and behaviors with explicit numerators, denominators, events and time units. L, typed link: identity, additive partition, observed association or initiative hypothesis, each with conditions, lag, evidence and confidence. I, initiative: a candidate action mapped to the metrics it could change, with assumptions and a falsifying observation; never an observed effect. H, health metrics: other affected metrics and countereffects, tracked with owner tolerances only where actually supplied. J, evidence and decision contract (the library): what the map can justify, what remains unassessed, and where the decision boundary sits. Worked forms: the source's three hypothetical illustrations (Master section 5) and the fictional identity of Master section 3 (1,000 x .08 x 1.5 x 20 = 2,400, one matched period; an identity, not a causal claim).
 
 ## Source facts (Master section 8 claim table, summary)
 
-KTF1: the canonical source is Fitch's article as pinned in F2; full substantive text read; diagrams not captured as exact branch structures. KTF2: the Building/Using procedure and KT-Q1 are a conditional practitioner heuristic. KTF3: the source's examples are hypothetical, with no observed effects. KTF4: the Part 3 fictional identity is AID arithmetic, not a causal model. Facts checked 2026-12-15 (candidate) and source snapshot re-verified 2026-12-20 (audit). Recheck on any source, edition, instrument or data-definition change.
+KTF1: the canonical source is Fitch's article as pinned in F2; full substantive text read; diagrams not captured as exact branch structures. KTF2: the Building/Using procedure and KT-Q1 are a conditional practitioner heuristic. KTF3: the source's examples are hypothetical, with no observed effects. KTF4: the Part 3 fictional identity is the library arithmetic, not a causal model. Facts checked 2026-12-15 (candidate) and source snapshot re-verified 2026-12-20 (audit). Recheck on any source, edition, instrument or data-definition change.
 
 ## Canonical Living-Doc Exit Save and Delta-Update Contract
 
@@ -156,18 +156,18 @@ KTF1: the canonical source is Fitch's article as pinned in F2; full substantive 
 - v0.1.0 (2026-12-20): first compiled skill for kpi-tree, built from Master v1.0 in the settlement run. The candidate's Part 13 runtime proposal (v0.1, uncompiled) is superseded by this compiled version; nothing in the proposal's substantive conditions was dropped. F3 is the Master's section 2 output specification carried verbatim; F4 is the Master's section 13.1 self-check carried in full. Gate 1 character comparison: run at build (recorded with the build). Fidelity judging: NOT RUN. Reader test: NOT RUN.
 - v0.1.1 (2026-12-20): reader-order patch only. F8 now prescribes ① 3-line box, ② full framework output, ③ plain block, following Master v1.1; the F8 layer statements are swapped, their text unchanged. See gate-record-reader-order-2026-12-20.md.
 - v0.1.2 (2026-12-21): cross-reference note only (self-application fix). A note naming the overlap with north-star-metric and when each skill applies was added after F1. No rule, specification field, self-check item, or exclusion changes; the Master is untouched.
-- v0.1.3 (2026-12-21): routing line fix, following Master v1.2. The cross-reference note after F1 is removed, and the routing it carried now lives in F3 as a required element of the output specification: the routing line is written inside the framework output (layer ②), after Decision/trace and immediately before the credit line, which remains exact and last. F8 and the Procedure step 7 carry the same placement rule. The plain block's rule against other-framework references is unchanged, and the routing line never appears in the box or the plain block. No self-check item or exclusion is changed or removed. Evidence: the 2026-12-21 AID self-application re-run, whose outputs were substantively identical to the v1 runs because the v0.1.2 note could not appear in any output.
+- v0.1.3 (2026-12-21): routing line fix, following Master v1.2. The cross-reference note after F1 is removed, and the routing it carried now lives in F3 as a required element of the output specification: the routing line is written inside the framework output (layer ②), after Decision/trace and immediately before the credit line, which remains exact and last. F8 and the Procedure step 7 carry the same placement rule. The plain block's rule against other-framework references is unchanged, and the routing line never appears in the box or the plain block. No self-check item or exclusion is changed or removed. Evidence: the 2026-12-21 the library self-application re-run, whose outputs were substantively identical to the v1 runs because the v0.1.2 note could not appear in any output.
 ---
 
 ## Version note (2026-12-27)
-- v0.1.6 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the dual-mode output gate (Markdown default + optional PNG when rendering is available); added terminal PNG gate check to self-check.
+- v0.1.6 (2026-12-27): wired to the 249-framework slide template (3 slides) and enforced the dual-mode output gate (Markdown default + optional PNG when rendering is available); added terminal PNG gate check to self-check.
 
 ## Terminal output: Filled framework slide image (Dual-Mode: Markdown Default + Optional PNG) / 最終出力：フレームワーク画像（デュアルモード：Markdown標準＋任意PNG）
 
 **DUAL-MODE OUTPUT (Markdown default; PNG optional / デュアルモード出力：Markdown標準・PNG任意):**
 **Dual-mode delivery rule (デュアルモード出力ルール):** Deliver the complete, copy-pasteable structured Japanese Markdown summary table/card as the primary deliverable (always complete and valid in text-only runtimes; never mark a run `BLOCKED` or `INCOMPLETE` solely because image rendering is unavailable). When image rendering is available and requested, optionally also render a clean 1-page visual-summary `PNG` matching the Markdown output.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (249-framework slide library):**
 - **Framework:** KPI tree / KPIツリー
 - **Subject:** Measuring
 - **Core question:** Which small numbers move the big one?
@@ -176,7 +176,7 @@ KTF1: the canonical source is Fitch's article as pinned in F2; full substantive 
 
 **Visual rendering and verification rules:**
 1. Optionally, when image rendering is available, render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (record unconfirmed points in the internal working record rather than inventing facts or stamping knowledge-state marks onto the delivered sheet).
 4. When an optional PNG is rendered, visually inspect it before finalizing.
 
@@ -184,7 +184,7 @@ KTF1: the canonical source is Fitch's article as pinned in F2; full substantive 
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
@@ -200,15 +200,15 @@ Source: kpi-tree Master v1.0 (settled 2026-12-20) (Drive ID `1aQdbUVpZoD_ZMSWECx
 
 | Constructed comparable input | Correct application | Plausible incorrect application | Exact rule / changed outcome |  
 | --- | --- | --- | --- |  
-| [AID] ConstructedidentityR=N×p withN100,p.2;initiativechangesN120,p.15. | Root20→18;localvolumegain offset byconversionloss;causalitystillunproved. | Rootmustbe24 becauseNgrew20%. | E05/E06:otherfactorfalselyheldfixed. |
+| [Local] ConstructedidentityR=N×p withN100,p.2;initiativechangesN120,p.15. | Root20→18;localvolumegain offset byconversionloss;causalitystillunproved. | Rootmustbe24 becauseNgrew20%. | E05/E06:otherfactorfalselyheldfixed. |
 
 | Check | Yes earns release when | No / unknown response |  
 | --- | --- | --- |  
-| [AID] 1 | Are root/nodes fully defined with common units,cohort and horizon? | Repair/HOLD;E01/E02/E07. |  
-| [AID] 2 | Are identities,partitions,associations and causalhypotheses typed distinctly? | Correctinference;E03/E04. |  
-| [AID] 3 | Do exact formulas reconcile without overlap or denominator duplication? | Discloseresidual/repair;E02/E04/E08. |  
-| [AID] 4 | Are feasible joint effects and healthtradeoffs retained? | Reopenproposal;E05/E06/E09. |  
-| [AID] 5 | Are provenance,uncertainty and unassessed/causal boundaries explicit? | Withdrawunsupportedclaim;E10/sourcegate. |
+| [Local] 1 | Are root/nodes fully defined with common units,cohort and horizon? | Repair/HOLD;E01/E02/E07. |  
+| [Local] 2 | Are identities,partitions,associations and causalhypotheses typed distinctly? | Correctinference;E03/E04. |  
+| [Local] 3 | Do exact formulas reconcile without overlap or denominator duplication? | Discloseresidual/repair;E02/E04/E08. |  
+| [Local] 4 | Are feasible joint effects and healthtradeoffs retained? | Reopenproposal;E05/E06/E09. |  
+| [Local] 5 | Are provenance,uncertainty and unassessed/causal boundaries explicit? | Withdrawunsupportedclaim;E10/sourcegate. |
 
 ### Master Section 14 Fidelity Test Pack
 Source: kpi-tree Master v1.0 (settled 2026-12-20) (Drive ID `1aQdbUVpZoD_ZMSWECxjf66Zba7n-k69Lkife1SGoaVs`), reproduced verbatim in original wording and order:
@@ -257,7 +257,7 @@ Every checklist item present and correct on all 3 outputs; no fatal error; the r
 
 Independent reviewer pass using a separate session from the builder (model-agnostic); judging runs as a separate step outside the build.
 
-## AID Design Specification (Self-Contained; Certification Gate)
+## Design Specification (Self-Contained; Certification Gate)
 
 This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
 
@@ -274,6 +274,6 @@ This self-contained design specification governs every visual deliverable (frame
   - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
 
 ## Version note (2026-12-28)
-- v0.1.8 (2026-12-28): AID class self-containment and design-token specification aligned with aid_design_standards v1.2.
+- v0.1.8 (2026-12-28): the library class self-containment and design-token specification aligned with aid_design_standards v1.2.
 - v0.1.9 (2026-12-28): Design specification structural-grey palette aligned with aid_design_standards v1.2.
 - v0.1.11 (2026-12-28): Cosmetic patch and version-of-record settlement: aligned F1 Header block Skill version with frontmatter version (v0.1.10). Settled version of record against main: local-only v0.1.7 was folded into v0.1.8 (commit 73732e90fb497eef62b25107435a5dc347d793e4) and superseded by v0.1.9 (commit 541239cc127c20549b69fc010a4f22456dd60f5a) and v0.1.10; local-only v0.1.7 is retired and not pushed. Run 24 used v0.1.5 and any re-run or replacement should carry repo-current v0.1.10. No framework content changed.

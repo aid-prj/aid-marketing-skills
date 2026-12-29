@@ -7,12 +7,12 @@ description: "Test one stated strategy on Tsuyoshi Morioka's four points: select
 # Morioka 4S
 
 ## F1 Header block
-Canonical slug: morioka-4s | Framework: Morioka 4S, the four criteria for testing whether a strategy is a good one (Selective, Sufficient, Sustainable, Synchronized) | Author credit: Tsuyoshi Morioka, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: morioka-4s Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: morioka-4s | Framework: Morioka 4S, the four criteria for testing whether a strategy is a good one (Selective, Sufficient, Sustainable, Synchronized) | Author credit: Tsuyoshi Morioka, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.5 | Master: morioka-4s Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY. No primary text of Morioka (2016) is held. The Master's basis is four cross-checked secondary sources, recorded in source-gate-v2.md; every framework element in this skill is marked SECONDARY in the Master, no wording is presented as Morioka's verbatim words, and no page number is claimed.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a four criterion test of one stated strategy, specified at F3. It judges whether the strategy distinguishes doing from not doing, whether its committed resources are sufficient for the situation, whether it can be maintained over the medium to long term, and whether it uses the company's own characteristics to advantage, and it rules whether tactics may proceed. It does not write the strategy, set the objective, choose tactics, or score the strategy. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the fixes and fact checks the verdicts call for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
-Pin: Tsuyoshi Morioka, "USJ wo Gekiteki ni Kaeta, Tatta Hitotsu no Kangaekata: Seiko wo Hikiyoseru Marketing Nyumon", KADOKAWA, 2016, as the canonical source, NOT HELD. Held basis: four secondary sources read 2026-12-20 (Heart Rainbow blog chapter reading of the book; AI Kido summary and review; Casio Human Systems column; Money Forward Cloud column), agreeing on the four names, their order, and each definition. Evidence labels: [A] a pinned primary (none is held for this line), [C] a documented case in a source, [I] interpretation, [P] named practitioner material, [AID] local design choice, SECONDARY for every framework element resting on the held basis. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or 分からない, never filled in. No numeric threshold, score, or weight for any criterion is supplied by the basis, and no run states one; numbers in a run come only from the case facts.
+Pin: Tsuyoshi Morioka, "USJ wo Gekiteki ni Kaeta, Tatta Hitotsu no Kangaekata: Seiko wo Hikiyoseru Marketing Nyumon", KADOKAWA, 2016, as the canonical source, NOT HELD. Held basis: four secondary sources read 2026-12-20 (Heart Rainbow blog chapter reading of the book; AI Kido summary and review; Casio Human Systems column; Money Forward Cloud column), agreeing on the four names, their order, and each definition. Evidence labels: [A] a pinned primary (none is held for this line), [C] a documented case in a source, [I] interpretation, [P] named practitioner material, [Local] local design choice, SECONDARY for every framework element resting on the held basis. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or 分からない, never filled in. No numeric threshold, score, or weight for any criterion is supplied by the basis, and no run states one; numbers in a run come only from the case facts.
 
 ## Required Evidence Inputs
 
@@ -90,14 +90,14 @@ Write the objective and the goal from the case facts; a goal with no number or d
 ---
 
 ## Version note (2026-12-27)
-- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.1.3 (2026-12-27): wired to the 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `morioka-4s` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (249-framework slide library):**
 - **Framework:** Morioka's 4S / 戦略の4S（森岡毅）
 - **Subject:** Strategy
 - **Core question:** Is this strategy ready to go?
@@ -106,7 +106,7 @@ A run of `morioka-4s` is **NOT complete** until the filled framework template be
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
@@ -114,7 +114,7 @@ A run of `morioka-4s` is **NOT complete** until the filled framework template be
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.

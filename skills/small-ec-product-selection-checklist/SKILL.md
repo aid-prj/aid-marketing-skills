@@ -1,5 +1,6 @@
 ---
 name: small-ec-product-selection-checklist
+version: "0.1.0"
 legacy_id: SK-EX-PRODUCT-SELECTION
 description: "Score a product on six points before you buy stock or list it online. Use when choosing what to sell. Draft."
 ---
@@ -12,7 +13,7 @@ Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 14, selli
 
 - FW ID: this skill
 - Framework name: 6-Point Small-EC Physical Product Selection Checklist. Japanese working name: 小さなECの商品選び6つの物差し.
-- Author credit: AID only, in the exact credit line at F3.
+- Author credit: Library maintainers only, in the exact credit line at F3.
 - Skill version: v0.1 DRAFT (2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every part below carries that pin.
 - Last checked against sources: 2026-12-21.
@@ -75,7 +76,7 @@ Field 3. Creative record (the source's closing rule). The reader's own ad creati
 Field 4. Decision and open line. The reader's decision (list, source, or pass), recorded as the reader's, with the criteria that decided it named from Field 2. Every fact not supplied is named. No sales result, margin outcome, or market outcome is promised anywhere in the record.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「this skill 小さなECの商品選び6つの物差し」v0.1、2026-12-21。土台はXの実務投稿1件（DTC Midas @DTCMidas、2026-11-06、保存273件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[AID]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
+出典：ライブラリ管理者「this skill 小さなECの商品選び6つの物差し」v0.1、2026-12-21。土台はXの実務投稿1件（DTC Midas @DTCMidas、2026-11-06、保存273件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[Local]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
@@ -92,7 +93,7 @@ Scoring a criterion on an invented margin, shipping cost, or market fact; presen
 
 ## F6 No additions rule
 
-Only the F3 output, in the F8 layers. No addition is admitted in this skill: no [AID] field and no merged step from any other entry. The weighting record at Field 1 is the discovery record's caution carried as record form, labelled as such at F2; it adds no criterion and changes no criterion's content. Where a reader needs a neighbouring job, it is a separate line, per the dispositions recorded at F1.
+Only the F3 output, in the F8 layers. No addition is admitted in this skill: no [Local] field and no merged step from any other entry. The weighting record at Field 1 is the discovery record's caution carried as record form, labelled as such at F2; it adds no criterion and changes no criterion's content. Where a reader needs a neighbouring job, it is a separate line, per the dispositions recorded at F1.
 
 ## F7 Deviation classes
 

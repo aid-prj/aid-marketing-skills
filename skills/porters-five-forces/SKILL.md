@@ -10,8 +10,8 @@ description: Diagnose how the structure of a defined industry distributes bargai
 - **FW ID**: porters-five-forces
 - **Framework Name**: Five Forces (industry structure diagnosis)
 - **Author Credit (exact prescribed form)**: Michael E. Porter, How Competitive Forces Shape Strategy, Harvard Business Review, March–April 1979, digital reprint 79208. Restatement carried distinctly, per Master Working v0.8: Michael E. Porter, The Five Competitive Forces That Shape Strategy, Harvard Business Review, January 2008, reprint R0801E. Book source: Michael E. Porter, Competitive Strategy: Techniques for Analyzing Industries and Competitors, Free Press, 1980; the held copy is the 1998 Free Press reprint of the 1980 text and is cited as the reprint wherever it is used.
-- **Skill Version**: package 0.4.2 (built 2026-12-20; internal takeover build by AID under an AID decision of 2026-12-20 that AID does all secondary model tasks internally; full sweep across F1–F12 and D1–D21 against the Master of record; supersedes package 0.3.0; never shorter than 0.3.0: the whole 0.3.0 package is reproduced in full inside this package - see Custody).
-- **Master Doc ID & Master Version**: `an internal record` - Five Forces diagnosis, Working v0.8 (2026-12-19), single Master rebuild with the AID plain-explanation layer. Master settlement for this run: Working v0.8 is the Master of record (queue record and rebuild brief agree). Its lineage inputs (the v0.2 internal reviewer-review draft and the additive v0.3-A1 repair) are preserved inside the Master's own SOURCE LINEAGE section and are not rival Masters; nothing was merged silently.
+- **Skill Version**: package 0.4.2 (built 2026-12-20; internal takeover build by the library under a library decision of 2026-12-20 that the library does all secondary model tasks internally; full sweep across F1–F12 and D1–D21 against the Master of record; supersedes package 0.3.0; never shorter than 0.3.0: the whole 0.3.0 package is reproduced in full inside this package - see Custody).
+- **Master Doc ID & Master Version**: `an internal record` - Five Forces diagnosis, Working v0.8 (2026-12-19), single Master rebuild with the library plain-explanation layer. Master settlement for this run: Working v0.8 is the Master of record (queue record and rebuild brief agree). Its lineage inputs (the v0.2 internal reviewer-review draft and the additive v0.3-A1 repair) are preserved inside the Master's own SOURCE LINEAGE section and are not rival Masters; nothing was merged silently.
 - **Status**: BUILT; Fidelity self-check run at build and recorded with this build (see the Gate 1 record in the Full-Sweep Log). NOT JUDGED. The Master's source-lineage note "the 1980 book remains unread" is superseded as a custody fact by the 2026-12-20 source audit (the book was retrieved as the 1998 reprint and verified); the Master's text itself is not edited by this build.
 - **Framework job, one sentence**: Diagnose how the structure of a defined industry distributes bargaining leverage and pressures industry returns, and state, descriptively and conditionally, which positions are more or less exposed to the controlling pressure. Diagnosis only; this skill never chooses an investment, an entry or exit, a business option or an implementation plan.
 
@@ -23,7 +23,7 @@ description: Diagnose how the structure of a defined industry distributes bargai
 - **2008 restatement**: Michael E. Porter, "The Five Competitive Forces That Shape Strategy", Harvard Business Review, January 2008, reprint R0801E. Held: verified PDF archived with the line's source audit (reprint number R0801E checked on PDF p.1 by pdftotext). FOUND quotes, retrieved PDF p.4: "The strongest competitive force or forces determine the profitability of an industry and become the most important to strategy formulation." Entry barriers, same page: "Entry barriers are advantages that incumbents have relative to new entrants. There are seven major sources."
 - **1980 book, held as the 1998 reprint**: Michael E. Porter, Competitive Strategy: Techniques for Analyzing Industries and Competitors, The Free Press. Copyright page of the held copy: "Copyright © 1980 by The Free Press; New introduction copyright © 1998; First Free Press Edition 1980; ISBN 0-684-84148-7". Cited as the 1998 reprint of the 1980 text wherever used. FOUND quote, Ch.1, pp.4–5: "The goal of competitive strategy for a business unit in an industry is to find a position in the industry where the company can best defend itself against these competitive forces or can influence them in its favor."
 - **1979 / 2008 discipline**: the two articles are kept distinct, as the Master requires. A rule that exists only in the 2008 restatement (for example the seven entry mechanisms) is labelled 2008 where it is used; it is never back-attributed to 1979. The 1998 introduction to the book is not 1980 text and is never cited as such.
-- **Evidence labels**: **[A]** the pinned source states it, with locator; **[C]** an author's documented case; **[I]** interpretation; **[P]** named practitioner or later-version material; **[AID]** AID safeguard or design choice. Absent evidence is written "not supplied", never filled in. Missing evidence remains unknown; a provisional diagnosis names the exact missing observation that would change it (Master, SCOPE AND EVIDENCE).
+- **Evidence labels**: **[A]** the pinned source states it, with locator; **[C]** an author's documented case; **[I]** interpretation; **[P]** named practitioner or later-version material; **[Local]** the library safeguard or design choice. Absent evidence is written "not supplied", never filled in. Missing evidence remains unknown; a provisional diagnosis names the exact missing observation that would change it (Master, SCOPE AND EVIDENCE).
 - **Locator rule**: every sourced rule in the runtime carries its source (1979 / 2008 / 1980 book as 1998 reprint) and, where the audit verified one, its page or section locator.
 
 ---
@@ -40,14 +40,14 @@ Full sweep against F1–F12 and D1–D21, per the rebuild brief for line 11. Thi
 - **Entry runtime rebuilt to the Master's seven mechanisms (D10 guard).** The 0.3.0 runtime assessed "six scoped 1979 barriers". The 0.4.0 runtime uses the Master's seven 2008 mechanisms distinctly, with expected retaliation treated separately, exactly as the Master's ENTRY section prescribes.
 - **Reader layers completed (D5 guard).** The 0.3.0 output rule carried only the closing plain-explanation block. The 0.4.0 output rule carries the full Master template §16 shape: ① まず3行 box first, ② the full framework output, ③ the plain-explanation block closing the output, under the §16 limits.
 - **Output structure locked to F3 (D11 guard).** The runtime's output assembly follows the Master's OUTPUT specification word for word (scoped diagnosis and confidence first; controlling mechanism and strongest contrary evidence; other material forces without forced equal coverage; quantities and the qualified historical-return check; decisive unknowns; conditional descriptive positioning handoff last).
-- **Self-check provenance made explicit (D16 guard).** Master Working v0.8 carries no separate runtime self-check list of its own. Rather than inventing one and attributing it to the Master, F4 below carries, in full and unchanged, the five binary checks and the plain-explanation check from package 0.3.0, labelled with their true provenance (the base skill, not the Master), and the F9 gate is stated as an [AID] build gate. Nothing was added to the carried lists and nothing was dropped from them.
+- **Self-check provenance made explicit (D16 guard).** Master Working v0.8 carries no separate runtime self-check list of its own. Rather than inventing one and attributing it to the Master, F4 below carries, in full and unchanged, the five binary checks and the plain-explanation check from package 0.3.0, labelled with their true provenance (the base skill, not the Master), and the F9 gate is stated as an [Local] build gate. Nothing was added to the carried lists and nothing was dropped from them.
 - **Line boundary hardened (D18 guard).** This skill diagnoses industry structure. Structural-move appraisal is porters-five-forces (line 12) and is named in F5 as excluded; the conditional handoff describes exposure only and never appraises a move.
 
 **Cold check of every remaining class against the 0.4.0 text:**
 - D1: the framework job sentence in F1 is one clean sentence. Not found.
 - D2, D3, D4: positioning-statement classes; this framework produces no positioning statement, category frame or point of difference. Checked; not applicable to any field of the Master's output, and no positioning content has been imported.
 - D6: the Master's plain section (d) translation table is carried in full in the reference layer of this skill and governs ① and ③ wording; the F9 gate re-checks unexplained jargon per output.
-- D7: the author credit is the base's prescribed form for 1979, with the 2008 restatement credited in the same form on its own line, as the Master's lineage names both articles; no other credit (FICC, 音部大輔, AID) appears. AID stays anonymous.
+- D7: the author credit is the base's prescribed form for 1979, with the 2008 restatement credited in the same form on its own line, as the Master's lineage names both articles; no other credit (FICC, 音部大輔, the library) appears. the library stays anonymous.
 - D8: the only quotations in this skill are the three FOUND quotes in F2, each with its verified locator from the 2026-12-20 audit; no invented labels.
 - D9: exclusions are named in F5 and enforced in the runtime; no excluded framework, taxonomy or extra "force" is imported.
 - D12: no section beyond the Master's specification and the template's fixed parts exists in the output structure.
@@ -94,7 +94,7 @@ Lead with the scoped diagnosis and its confidence. Explain the controlling mecha
 Every reader-facing output produced by this skill obeys the Master template §16 order, as the brief for this line binds it:
 1. **① まず3行** (first, at the very top): the conclusion in one sentence; one action for this week (who does what); and what to decide today, if anything. Limits (§16b): at most 2 numbers; at most 3 jargon terms, each explained in everyday words at first use; no evidence tags, rule numbers, version labels, other frameworks or hand-off fields; never claims more than ②.
 2. **② 詳しい分析** (the full framework output, unchanged in substance): the F3 specification in full - scoped diagnosis and confidence; controlling mechanism; strongest contrary evidence; the other material forces with per-force evidence states; available quantities and the qualified historical-return check; decisive unknowns; and the conditional descriptive positioning handoff closing the analysis.
-3. **③ 平易な説明ブロック （AID）** (closing the output, after the full framework output, never instead of it): the four required sub-parts - 結論 (one sentence), なぜ (2–3 sentences), 次にやること (up to 3 concrete actions this week, each with who, when, what, and effort and money where the evidence supplies them; where it does not), スタッフへの伝え方 (2–3 sentences that can be said as is). Drawn from the Master's plain-explanation section, carried in full in the reference layer below. Limits (§16b/16c): at most 3 numbers; at most 3 jargon terms, each explained at first use; one running example (the reader's own business); one analogy at most; no evidence tags or rule numbers; never claims more than ②.
+3. **③ 平易な説明ブロック （ライブラリ）** (closing the output, after the full framework output, never instead of it): the four required sub-parts - 結論 (one sentence), なぜ (2–3 sentences), 次にやること (up to 3 concrete actions this week, each with who, when, what, and effort and money where the evidence supplies them; where it does not), スタッフへの伝え方 (2–3 sentences that can be said as is). Drawn from the Master's plain-explanation section, carried in full in the reference layer below. Limits (§16b/16c): at most 3 numbers; at most 3 jargon terms, each explained at first use; one running example (the reader's own business); one analogy at most; no evidence tags or rule numbers; never claims more than ②.
 
 ---
 
@@ -169,7 +169,7 @@ Assemble the output exactly per F3 and F8: ① まず3行 box; ② the full fram
 ---
 
 ## Mandatory Self-Check List (F4) & Internal Self-Check Gate (F9)
-*Provenance, stated plainly: Master Working v0.8 carries no separate runtime self-check list of its own. The list below is carried in full and unchanged from package 0.3.0 - the five binary checks and the plain-explanation check - and is the skill's mandatory self-check. Nothing has been added to it and nothing dropped from it. Items 4 and 5 speak of response options in the base runtime's broader wording; under Master Working v0.8 they are applied to the conditional handoff's stated conditions (the structural condition and capability that would have to hold), never to options this skill proposes. [AID application note, not a change to the list.]*
+*Provenance, stated plainly: Master Working v0.8 carries no separate runtime self-check list of its own. The list below is carried in full and unchanged from package 0.3.0 - the five binary checks and the plain-explanation check - and is the skill's mandatory self-check. Nothing has been added to it and nothing dropped from it. Items 4 and 5 speak of response options in the base runtime's broader wording; under Master Working v0.8 they are applied to the conditional handoff's stated conditions (the structural condition and capability that would have to hold), never to options this skill proposes. [Local: application note, not a change to the list.]*
 - Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #111111 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
 
 ## Five binary checks before answering
@@ -179,10 +179,10 @@ Assemble the output exactly per F3 and F8: ① まず3行 box; ② the full fram
 4. **Feasible response?** Each option fits capability and net costs, with tensions, next owner and a reversal observation. If no, hold commitment and name the needed fact.
 5. **Honest inference and handoff?** Industry returns, firm position, growth and causal effects stay distinct; edition, provenance and uncertainty travel downstream. If no, correct attribution or downgrade to hypothesis.
 
-## Plain-explanation check (AID) - carried from package 0.3.0
-Plain-explanation check (AID): a reviewer who has not seen the framework output reads only the plain-explanation block, as a small shop owner with no marketing background, and answers: (1) Can I restate it in my own words? (2) Do I know what to do this week? (3) Does it match the full framework output? All three must pass. If one fails, fix the skill and the template, not just that output.
+## Plain-explanation check (the library) - carried from package 0.3.0
+Plain-explanation check (the library): a reviewer who has not seen the framework output reads only the plain-explanation block, as a small shop owner with no marketing background, and answers: (1) Can I restate it in my own words? (2) Do I know what to do this week? (3) Does it match the full framework output? All three must pass. If one fails, fix the skill and the template, not just that output.
 
-**Internal Self-Check Gate (F9) [AID].** Before any output goes to judging, it is checked against F3, F4, F5, F6 and F8, and the result is recorded with the build. At case-set level the gate refuses submission when any single case lacks any F3 element, carries an F5 exclusion, adds a section beyond F6, breaks the F8 layer order or limits, or differs from the other cases in structure or care. A failed or unrun gate never reaches a judge. The gate's record is a builder record; no self-check text appears inside any reader-facing output.
+**Internal Self-Check Gate (F9) [Local].** Before any output goes to judging, it is checked against F3, F4, F5, F6 and F8, and the result is recorded with the build. At case-set level the gate refuses submission when any single case lacks any F3 element, carries an F5 exclusion, adds a section beyond F6, breaks the F8 layer order or limits, or differs from the other cases in structure or care. A failed or unrun gate never reaches a judge. The gate's record is a builder record; no self-check text appears inside any reader-facing output.
 
 ---
 
@@ -226,7 +226,7 @@ Checked in full on every build and every output of this skill:
 
 ### The Master's plain-explanation section (reproduced in full from Master Working v0.8)
 
-Plain explanation (AID)
+Plain explanation (the library)
 
 
 a. The one-sentence version
@@ -272,14 +272,14 @@ g. How to explain the result to staff or a boss (sayable as is)
 ---
 
 ## Version note (2026-12-27)
-- package 0.4.1 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- package 0.4.1 (2026-12-27): wired to the 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `porters-five-forces` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (249-framework slide library):**
 - **Framework:** Five Forces / ファイブフォース
 - **Subject:** Market and rivals
 - **Core question:** Who ends up with the profit in our business?
@@ -288,7 +288,7 @@ A run of `porters-five-forces` is **NOT complete** until the filled framework te
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
@@ -296,7 +296,7 @@ A run of `porters-five-forces` is **NOT complete** until the filled framework te
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.

@@ -1,5 +1,6 @@
 ---
 name: interview-and-qa-piece
+version: "0.1.0"
 legacy_id: SK-W33
 description: "Turn a real exchange into an interview or Q&A without changing what was said, or prepare the questions. Use for interviews with owners, customers or experts."
 ---
@@ -7,11 +8,11 @@ description: "Turn a real exchange into an interview or Q&A without changing wha
 # Interview and Q&A Pieces
 
 ## F1 Header block
-FW ID: SK-W33 | Framework: Interview and Q&A pieces | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.3 | Master: SK-W33 Master v1.1 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-W33 | Framework: Interview and Q&A pieces | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.0 | Master: SK-W33 Master v1.1 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field interview check at F3 (exchange intake, answer inventory, verdict per pair and form verdict, the piece or the question set, fidelity check, decision and limits). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as checking and record-gathering steps. Boundaries: SK-W23 Case studies writes from a case record; SK-W32 Opinion essays argues a position; this skill produces an interview or Q&A piece from an actual exchange (questions asked, answers given), or from a supplied answer record when no live exchange exists. This skill never invents an answer, a quote, or an interviewee, and it does not publish anything.
 
 ## F2 Source pin
-Pin: AID Skills Map v0.3, Part C W-33 entry, plus the lane charter for this line (an answer is quoted or paraphrased only from a supplied record; never invent an answer, a quote, or an interviewee; length edits are marked where they change wording; meaning is never sharpened; no exchange record means a question set and an intake record, not a piece; consent and attribution follow the record, a person named only as the record names them). Band B caveat: the Map is a planning draft flagging its entrants UNVERIFIED; this skill rests on the Map entry alone. Not held: the interview chapters of the book named in the Map entry; journalism Q&A editing practice as a text. No rule rests on either of them. Labels: [AID] AID-original. Absent evidence: "no exchange record supplied", "no question in the record", "no answer in the record", "not supplied in the record".
+Pin: Skills Map v0.3, Part C W-33 entry, plus the lane charter for this line (an answer is quoted or paraphrased only from a supplied record; never invent an answer, a quote, or an interviewee; length edits are marked where they change wording; meaning is never sharpened; no exchange record means a question set and an intake record, not a piece; consent and attribution follow the record, a person named only as the record names them). Band B caveat: the Map is a planning draft flagging its entrants UNVERIFIED; this skill rests on the Map entry alone. Not held: the interview chapters of the book named in the Map entry; journalism Q&A editing practice as a text. No rule rests on either of them. Labels: [Local] library original. Absent evidence: "no exchange record supplied", "no question in the record", "no answer in the record", "not supplied in the record".
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->
@@ -21,7 +22,7 @@ Field 3. Verdict per pair and form verdict: exactly one verdict per Field 2 entr
 Field 4. The piece, or the question set: where the form verdict is a piece or a partial piece, the piece itself, in the form asked for, built only from pairs that passed Field 3, in an order that keeps each answer with its own question; every quote is the recorded answer or a marked length edit of it; every paraphrase is marked as a paraphrase and carries no more than the recorded answer carries; every gap the form verdict names appears in the piece as a gap, not filled; the interviewee is named only as the record names them. Where the form verdict is no piece, this field carries instead a question set (the questions to ask, drawn only from the request's stated topic) and an intake record (what record, consent, and attribution would be needed before a piece could be made), and carries no answer, quote, or interviewee statement of any kind.
 Field 5. Fidelity check: every quote in Field 4 traces word for word to Field 2 or to a marked edit shown there; no answer's meaning is sharpened, no claim appears that no recorded answer supports, no unusable or withheld answer appears in any form, and consent and attribution match the record; any point that fails this check is named here and the affected pair returns to withheld.
 Field 6. Decision and limits: what was made (piece, partial piece, or question set only) and why, in one line each for what was used, what was edited and how the edit is marked, what was withheld and why, and what is missing or thin and what record would supply it; what remains unknown or unsupplied; and one sentence on what this run does not do (it does not invent an answer, a quote, or an interviewee; it does not sharpen a meaning; it does not publish, post, or schedule the piece).
-Credit line, written exactly as the last line of every output: 出典：AIDInterview and Q&A pieces, 2026-12-20. AID内製であり、外部の著者の理論ではない。
+Credit line, written exactly as the last line of every output: 出典：ライブラリ管理者、Interview and Q&A pieces, 2026-12-20. ライブラリ内製であり、外部の著者の理論ではない。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -34,7 +35,7 @@ Credit line, written exactly as the last line of every output: 出典：AIDInter
 - CL7. Is the interviewee named only as the record names them, does Field 6 state what was made, used, edited, withheld, and missing, the unknowns, and the non-actions, and is the credit line exact and last?
 
 ## F5 Exclusions
-Inventing an answer, a quote, or an interviewee; sharpening, completing, or filling out a recorded answer; an unmarked edit that changes wording; a paraphrase presented in quote marks as spoken words; carrying material the record marks off the record or not for publication; naming a speaker beyond the record, or adding a title or role the record does not state; writing a case study from a case record (SK-W23); arguing a position of AID's own (SK-W32); conducting a live interview or contacting an interviewee; summarising a meeting or event from no record; any rule resting on the book named in the Map entry or on journalism Q&A editing practice as a text (neither held); publishing, posting, or scheduling.
+Inventing an answer, a quote, or an interviewee; sharpening, completing, or filling out a recorded answer; an unmarked edit that changes wording; a paraphrase presented in quote marks as spoken words; carrying material the record marks off the record or not for publication; naming a speaker beyond the record, or adding a title or role the record does not state; writing a case study from a case record (SK-W23); arguing a position of the library's own (SK-W32); conducting a live interview or contacting an interviewee; summarising a meeting or event from no record; any rule resting on the book named in the Map entry or on journalism Q&A editing practice as a text (neither held); publishing, posting, or scheduling.
 
 ## F6 No additions rule
 Only the F3 output in F8 layers. No extra sections or tactic briefs. A run with no exchange record is a complete output: Field 4 is a question set and an intake record.

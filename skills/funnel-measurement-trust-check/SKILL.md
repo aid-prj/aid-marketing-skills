@@ -8,13 +8,13 @@ description: "Audit funnel tracking integrity, attribution comparability, denomi
 # Funnel Measurement Trust Check (Pre-Diagnosis Tracking, Denominator & Power Audit)
 
 ## F1 Header block
-Skill ID: this skill | Skill: Funnel Measurement Trust Check (Pre-Diagnosis Tracking, Denominator & Power Audit) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28) | Scope: mandatory pre-diagnosis measurement integrity gate for Japanese in-house corporate marketing, growth, e-commerce, and B2B demand-generation teams operating Chain C3 (and pre-experiment checks in Chain C11).
+Skill ID: this skill | Skill: Funnel Measurement Trust Check (Pre-Diagnosis Tracking, Denominator & Power Audit) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.4 (2026-12-28) | Scope: mandatory pre-diagnosis measurement integrity gate for Japanese in-house corporate marketing, growth, e-commerce, and B2B demand-generation teams operating Chain C3 (and pre-experiment checks in Chain C11).
 Scope statement: this skill audits whether reported funnel numbers can be trusted before any constraint diagnosis (`constraint-closest-to-sales`, `kpi-tree`), page diagnosis (`landing-page-conversion-diagnosis`), fix specification (`landing-page-section-blueprint`), or split test (`ab-testing`) runs. It checks event definitions, tracking and CRM sync integrity, attribution and traffic-mix comparability, denominator drift, and statistical sample power. It does NOT diagnose buyer psychology, rewrite landing pages, or design A/B test variants. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
-- Basis: [AID] AID original measurement-integrity protocol built from the 2026-12-28 Chain C3 meta-audit findings, which established that starting funnel diagnosis without verifying event definitions, tracking continuity, period comparability, and sample power causes teams to "fix" broken tracking or run underpowered tests on phantom conversion drops.
+- Basis: [Local] library original measurement-integrity protocol built from the 2026-12-28 Chain C3 meta-audit findings, which established that starting funnel diagnosis without verifying event definitions, tracking continuity, period comparability, and sample power causes teams to "fix" broken tracking or run underpowered tests on phantom conversion drops.
 - Statistical power discipline: standard two-proportion sample-size estimation (two-sided alpha = 0.05, power = 0.80 as baseline unless the Owner sets a stricter threshold) applied to the candidate step's verified weekly volume, baseline conversion rate, and minimum detectable effect (MDE).
-- Evidence labels: [SUPPLIED] verified analytics exports, tag manager and web analytics platform event definitions, CRM stage logs, ad platform reports, and engineering release logs with dates; [PUBLIC] live page inspection of tags, redirects, and form behaviour checked with date; [AID] trust thresholds and routing rules.
+- Evidence labels: [SUPPLIED] verified analytics exports, tag manager and web analytics platform event definitions, CRM stage logs, ad platform reports, and engineering release logs with dates; [PUBLIC] live page inspection of tags, redirects, and form behaviour checked with date; [Local] trust thresholds and routing rules.
 - Evidence discipline: an unverified assumption that "the web analytics platform is probably fine" is never treated as trusted. Any uninspected step is marked `not verified` (Japanese reader text: 未検証 in internal working records only; never stamped onto delivered sheets) and prevents a full `TRUSTED` verdict.
 
 ## Required Evidence Inputs
@@ -77,7 +77,7 @@ Field 6. Measurement Trust Verdict and Routing Handoff: issue exactly one verdic
 - `UNTRUSTED - INSTRUMENTATION FIX REQUIRED BEFORE DIAGNOSIS`: material tracking break, >10% unexplained CRM mismatch, or denominator distortion found; STOP funnel diagnosis as a final judgment, issue the prioritized tracking-fix ticket list, and set the re-audit date. Alongside that ticket list and re-audit date, always append a clearly bannered **Provisional Bottleneck Hypothesis Preview** headed `[暫定仮説プレビュー：計測修正完了まで最終判断は保留]`: list the candidate bottleneck hypotheses the available (untrusted) numbers and qualitative signals suggest, each tagged as a hypothesis with the tracking fix that would confirm or reject it, so the team can prepare internal alignment before the re-audit without treating any number as final.
 
 Credit line (fixed, verbatim, at the close of every output):
-`Author credit: AID - Funnel Measurement Trust Check` (for Japanese delivered sheets: `提供：AID`).
+`Author credit: Library maintainers - Funnel Measurement Trust Check` (for Japanese delivered sheets: `提供：ライブラリ管理者`).
 
 ### Reader-Facing Japanese Lead & Collapsible Audit Footer (UX-C3-03)
 - Lead every Japanese output with a plain-Japanese 3-line summary (`計測の信頼度と今すぐ取る一手`) and place English statistical/audit tokens (`alpha = 0.05`, `MDE`, `POWERED FOR A/B TEST`, `CI1-CI7`) inside an optional collapsible footer (`<details><summary>検証メモ（任意）</summary>...</details>`).
@@ -119,7 +119,7 @@ Run CI1 to CI7 before delivery. Any Class A or Class B failure halts handoff to 
 - Test 3 (Low-volume B2B step): Enterprise LP gets 300 visits/week at 2.0% CVR (6 leads/week) and team wants to A/B test a 15% relative lift. Verify Field 5 flags `UNDERPOWERED FOR A/B TEST` and prohibits a noisy split test.
 
 ## F11 No leakage
-Never expose `this skill`, `[SUPPLIED]`, `[PUBLIC]`, `[AID]`, `HOLD`, `CI1-CI7`, or internal workflow jargon on any delivered sheet or visual card.
+Never expose `this skill`, `[SUPPLIED]`, `[PUBLIC]`, `[Local]`, `HOLD`, `CI1-CI7`, or internal workflow jargon on any delivered sheet or visual card.
 
 ## F12 Custody
 Every update is saved as a new semantic version with a changelog entry and is never shorter than the version it replaces. Keep `LEGACY_ID_MAP.csv` synchronized when adding or renaming skills.
@@ -149,13 +149,13 @@ Every update is saved as a new semantic version with a changelog entry and is ne
 **DUAL-MODE OUTPUT RULE (完了条件・デュアルモード出力ルール / UX-LIB-01):**
 A run of `funnel-measurement-trust-check` operates in **Dual-Mode Output**:
 1. **Default Mode (Multi-Stage Chains & Text-Only Runtimes):** Deliver a clean, copy-pasteable Japanese Markdown executive memo and structured table ready for corporate ringi (稟議), chat/email alignment, or slide drafting. A text-only runtime completes cleanly in Default Mode and never aborts for lack of image rendering.
-2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the locked AID palette (white ground `#FFFFFF`, primary text `#111111`, single red accent `#C62128`) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
+2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the locked fixed palette (white ground `#FFFFFF`, primary text `#111111`, single red accent `#C62128`) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.

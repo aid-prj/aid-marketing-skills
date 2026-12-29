@@ -4,6 +4,7 @@ This list covers the library as a whole. The newest version is at the top.
 
 ## Unreleased - 2026-12-29
 
+- New skill: Dispatch Quality Gate ([dispatch-quality-gate](./skills/dispatch-quality-gate/SKILL.md), v1.0.0). A Layer 0 mechanical gate: every delegation brief and deliverable carries an `aid-run-manifest.yaml`, and `aid_dispatch_gate.py` refuses, with a plain-language list, when a required step is missing. Router v6.0.17 lists it in Section 2.7; `delegation-contract-enforcer` v1.0.1 and `publishing-qa` v0.1.15 reference it.
 - New skill: STAC Objective Setting ([stac-objective-setting](./skills/stac-objective-setting/SKILL.md), v1.0.0). It writes a creative output's objective in STAC form (Specific, Testable, Achievable, Consistent), the restatement of SMAC with Measurable replaced by Testable, and derives and locks the scoring rubric from the objective before drafting. Includes a record template, worked examples, a structural validator with tests and fixtures, and behaviour evals.
 - Scoring and ledger skills now point to the STAC Objective Record: `cta-achievement-reader-test` v1.0.3, `output-quality-reader-simulator-ja` v1.0.9, `slide-quality-review-simulator-ja` v1.0.6, `copywriting-craft-ja` v1.0.2, `output-score-ledger` v1.0.2, and `research-skills-before-iterating-output` v1.0.1.
 - Router v6.0.14 lists `stac-objective-setting` in Section 2.7. `foundation-order-gate` v1.0.1 now names `stac-objective-setting` by slug instead of "planned slug".
@@ -49,13 +50,13 @@ No skill has changed.
 
 No skill has changed.
 
-- The README links the English edition of the front door skill, AID-Marketer.
+- The README links the English edition of the front door skill.
 
 ## 0.1.2, 25 December 2026
 
 No skill has changed.
 
-- The front door skill has a new name: AID-Marketer. It was MRKTR before. Its address is the same. The README and the fault form use the new name.
+- The front door skill has a new name. It was MRKTR before. Its address is the same. The README and the fault form use the new name.
 - The README now speaks to people with a product, a service, an app or a company as well as to shops.
 
 ## 0.1.1, 25 December 2026
@@ -73,7 +74,7 @@ The first version with a number. The skills are the same as on 24 December.
 
 ## Before version numbers
 
-- 24 December 2026: FW-OP-012 (inclusive design) updated to version 0.1.3, with twelve new examples written by AID.
+- 24 December 2026: FW-OP-012 (inclusive design) updated to version 0.1.3, with twelve new examples written by the library maintainers.
 - 24 December 2026: a name and a short description added at the top of 352 skills, so that an AI app can tell what each one is for.
 - 24 December 2026: wording tidied in the skill files.
 - 23 December 2026: 355 skills in the library.

@@ -8,11 +8,11 @@ description: "Report campaign results against pre-launch expectations (or flagge
 # Workflow: Reporting
 
 ## F1 Header block
-FW ID: WF-07 | Framework: 07 Reporting (AID-original workflow skill) | Author credit: AID, in the exact credit line at F3 | Skill version: v0.1.4 | Master: WF-07 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: WF-07 | Framework: 07 Reporting (library original workflow skill) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v0.1.5 | Master: WF-07 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field report at F3 (decision and route, results against the pre-launch observables, main page numbers, stuck points and behaviour measures, limits, recommendations as inputs to the iteration decision step). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as observations and checks plus naming the owner's decision at the iteration decision step as the owner's. The three-route ending is this line's chartered multiple-choice ending, tied to the chain. Boundaries: the originating strategy chain sets observables and strategy; the launch step executes and records; the iteration decision step decides and approves changes. This skill does none of those jobs.
 
 ## F2 Source pin
-Pin: the WF-07 row approved in AID internal authoring review on 2026-12-20 with amendments, an AID authoring record (approval record and drafted row, local, see source-gate.md). AID-original: no external author, book, or framework. Labels: [APPR] approved row, [AID] AID-original design. Absent evidence: "not supplied".
+Pin: the WF-07 row approved in the library internal authoring review on 2026-12-20 with amendments, a library authoring record (approval record and drafted row, local, see source-gate.md). library original: no external author, book, or framework. Labels: [APPR] approved row, [Local] library original design. Absent evidence: "not supplied".
 
 ## Required Evidence Inputs
 
@@ -34,7 +34,7 @@ Field 3. Main page numbers: at most 3 numbers, each drawn from Field 2 or Field 
 Field 4. Stuck points and behaviour measures: the stuck points readers reported, in the readers' own topics, with the count of reports for each topic where the launch record gives one; and, for the organization's owned channels, the behaviour measures from the launch record: completed target actions (for example inquiries, downloads, or conversions) as recorded in the launch record as one count and reader stuck-point reports as a separate count. Completion and comprehension are kept as separate counts and are never merged, averaged, or presented as one figure; a completed target action is never reported as understood.
 Field 5. Limits and what was not measured: each observable that could not be measured and why, each deviation from the plan named in the launch record and what it does to the comparison, and each confound or unknown that limits what Field 2 can claim. A claim Field 2 cannot support is withheld here, not softened.
 Field 6. Recommendations as inputs to the iteration decision step: each recommendation stated as an input for the iteration decision step to decide, tied to the Field 2 result or Field 4 stuck point it rests on. The report recommends; it does not approve, schedule, or enact any change. The owner receives the report; changes are approved at the iteration decision step, not inside the report.
-Credit line, written exactly as the last line of every output: Credit: AID.
+Credit line, written exactly as the last line of every output: Credit: Library maintainers.
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -75,5 +75,5 @@ New version beside old, never shorter. Master Index not edited.
 Master section 7 order: read the observables exactly as written before launch, measure each in its own unit and window, write Field 2 with any refusal inside it, write Field 4 with the counts kept separate, write Field 5, choose at most 3 main page numbers, set exactly one route in Field 1, write Field 6 as inputs, close with the plain block, the three-route ending, and the credit line.
 
 ## Changelog (v0.1.4)
-- v0.1.3 (2026-12-28, UX-C11-01): Scrubbed AID-internal workflow codes and AID-owned channel framing into neutral corporate marketer register; added retroactive no-baseline Assumption-Ledger fallback; scrubbed AI-seat authoring name at F2.
+- v0.1.3 (2026-12-28, UX-C11-01): Scrubbed internal workflow codes and library-owned channel framing into neutral corporate marketer register; added retroactive no-baseline Assumption-Ledger fallback; scrubbed AI-seat authoring name at F2.
 - v0.1.4 (2026-12-28, BC-R2-008): Replaced the "completed skill runs" behaviour measure in Field 4 (and the matching self-check and exclusion wording) with completed target actions (for example inquiries, downloads, or conversions) as recorded in the launch record.

@@ -9,7 +9,7 @@ description: "Direct how a recurring character, scene or phrase should look and 
 
 ## F1 Header block
 
-FW ID: FW-AD-007 | Framework: Fluent Devices | Author credit: System1 Group, Orlando Wood, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.5 (first compiled skill for this line; no prior skill exists) | Master: FW-AD-007 Master v1.0 (settled 2026-12-20), Drive Doc ID recorded with the build after upload | Master template of record: Framework Study Master v1.4 (the Framework Study Master template).
+FW ID: FW-AD-007 | Framework: Fluent Devices | Author credit: System1 Group, Orlando Wood, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.6 (first compiled skill for this line; no prior skill exists) | Master: FW-AD-007 Master v1.0 (settled 2026-12-20), Drive Doc ID recorded with the build after upload | Master template of record: Framework Study Master v1.4 (the Framework Study Master template).
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the per candidate device treatment for one named campaign specified at F3. The Master limits the framework to that scope. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as observation, check, and evidence gathering steps. There is no other addition layer in this skill.
 
@@ -17,19 +17,19 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 
 - Pin: System1 Group published sources S1 "Introducing Fluent Devices" (2017, updated 2023), S2 Tom Ewing, "Mystery, Mustard and Marketing: The Birth of the Fluent Device" (2017, updated 2023), S3 "Fluent Devices 2: This Time It's Digital", interview with Orlando Wood (2018, updated 2024), all on system1group.com, fetched and read in full 2026-12-20 (the citable pin per the settled Master).
 - Orlando Wood's books Lemon (2019) and Look Out (2021) are NOT sources for this skill: the books were not opened and their material is HOLD (Master section 13.2, H-AD007-1). No book wording, chapter locators, or book only examples may appear. The full IPA and System1 research reports are likewise HOLD (H-AD007-2); findings are used only at the level S1 to S3 report them.
-- Evidence labels: [A] originator stated in a held primary source, [C] source's case, [P] named practitioner material, [I] interpretation, [AID] AID construction. Every sourced rule carries its locator.
+- Evidence labels: [A] originator stated in a held primary source, [C] source's case, [P] named practitioner material, [I] interpretation, [Local] the library construction. Every sourced rule carries its locator.
 - Absent evidence is written "not supplied" (in Japanese reader text: 材料なし／不明), except for unassessed recognition and enjoyment states which must be written exactly "Not assessed, no score" (未評価、スコアなし), never filled in, never inferred from team opinion, follower counts, sales, or how long a candidate has been used.
 - Recorded disagreement carried from the Master: the loose use of "fluent device" for logos, fonts and colours is rejected; S2's drives the creative test governs.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 
 <!-- BEGIN OUTPUT SPEC -->
-[AID] Field=Campaign header | Content=the one named campaign or series, the brand, the executions it covers or will cover (media and count, from case facts only), the period, and the audience it is shown to | Unknowns=any item not supplied is written not supplied | Next decision=fixes what recurrence and recognition are judged against
-[AID] Field=Candidate row, one per candidate device | Content=the candidate exactly as it appears (character, recurring situation, or slogan or song, with its exact wording or form); its form type; the drives the story test (remove the candidate: the story of the executions falls apart, is weakened but stands, or stands unchanged, with the reason from the execution facts); the recurrence record (in how many separate executions it has already carried the story, over what period, or none yet); the recognition state (evidence that the audience names this brand from the device without the brand name shown, assessed with its source and date, or Not assessed, no score); the enjoyment state (evidence that the audience likes or looks forward to the device, assessed with its source and date, or Not assessed, no score); the one treatment for this campaign (carry the campaign, feature only, build by recurrence, or do not use) | Unknowns=an unassessed state is never scored, never zero, and never inferred from team opinion, follower counts, sales, or how long the team has used the candidate | Next decision=states what this candidate may and may not do in this campaign
-[AID] Field=Media carry row | Content=for the candidate treated as carry or build: the media the campaign actually runs in, and in which of them the device itself appears as the story carrier; any medium where the device is absent is named | Unknowns=media facts not supplied are written not supplied, never assumed | Next decision=states whether recognition can carry across the whole campaign or only part of it
-[AID] Field=Consistency row | Content=whether the device appears in the same form in every execution (same character form, same situation frame, same slogan wording or tune); any change made or planned is named, and a changed device is treated as a new candidate whose recognition state is Not assessed | Unknowns=the established form not supplied is written not supplied | Next decision=states whether past recognition still covers what will be shown
-[AID] Field=Exclusions for this campaign | Content=what this campaign must not do, named from the candidate rows: no asset credited as a device, no repetition of a device the audience dislikes, no change to an established device's form inside the campaign, no dropping of an established device without the recognition cost being stated, no device confined to one medium while the campaign runs in others without that gap being named | Unknowns=none; an exclusion is a decision, not evidence | Next decision=stops the known failure shapes before the campaign is made
-[AID] Field=Campaign decision | Content=one of: build around the named device; keep and extend the named device; hold, with the decisive missing evidence named; or no device for this campaign; the owner of the next step; the observation that would reverse the decision | Unknowns=hold and no device are valid decisions and are never hidden | Next decision=closes the run
+[Local] Field=Campaign header | Content=the one named campaign or series, the brand, the executions it covers or will cover (media and count, from case facts only), the period, and the audience it is shown to | Unknowns=any item not supplied is written not supplied | Next decision=fixes what recurrence and recognition are judged against
+[Local] Field=Candidate row, one per candidate device | Content=the candidate exactly as it appears (character, recurring situation, or slogan or song, with its exact wording or form); its form type; the drives the story test (remove the candidate: the story of the executions falls apart, is weakened but stands, or stands unchanged, with the reason from the execution facts); the recurrence record (in how many separate executions it has already carried the story, over what period, or none yet); the recognition state (evidence that the audience names this brand from the device without the brand name shown, assessed with its source and date, or Not assessed, no score); the enjoyment state (evidence that the audience likes or looks forward to the device, assessed with its source and date, or Not assessed, no score); the one treatment for this campaign (carry the campaign, feature only, build by recurrence, or do not use) | Unknowns=an unassessed state is never scored, never zero, and never inferred from team opinion, follower counts, sales, or how long the team has used the candidate | Next decision=states what this candidate may and may not do in this campaign
+[Local] Field=Media carry row | Content=for the candidate treated as carry or build: the media the campaign actually runs in, and in which of them the device itself appears as the story carrier; any medium where the device is absent is named | Unknowns=media facts not supplied are written not supplied, never assumed | Next decision=states whether recognition can carry across the whole campaign or only part of it
+[Local] Field=Consistency row | Content=whether the device appears in the same form in every execution (same character form, same situation frame, same slogan wording or tune); any change made or planned is named, and a changed device is treated as a new candidate whose recognition state is Not assessed | Unknowns=the established form not supplied is written not supplied | Next decision=states whether past recognition still covers what will be shown
+[Local] Field=Exclusions for this campaign | Content=what this campaign must not do, named from the candidate rows: no asset credited as a device, no repetition of a device the audience dislikes, no change to an established device's form inside the campaign, no dropping of an established device without the recognition cost being stated, no device confined to one medium while the campaign runs in others without that gap being named | Unknowns=none; an exclusion is a decision, not evidence | Next decision=stops the known failure shapes before the campaign is made
+[Local] Field=Campaign decision | Content=one of: build around the named device; keep and extend the named device; hold, with the decisive missing evidence named; or no device for this campaign; the owner of the next step; the observation that would reverse the decision | Unknowns=hold and no device are valid decisions and are never hidden | Next decision=closes the run
 出典行：最後に次の1行をそのまま書く。
 出典：System1 Group（Orlando Wood ほか）「Introducing Fluent Devices」「Mystery, Mustard and Marketing: The Birth of the Fluent Device」「Fluent Devices 2: This Time It's Digital」System1 Group 公式サイト（2026年12月20日取得）。書籍『Lemon』『Look Out』は未読であり、本書の言い回しは示していません。
 <!-- END OUTPUT SPEC -->
@@ -49,7 +49,7 @@ Each item is answered yes or no against the finished output. Any "no" holds the 
 
 ## F5 Exclusions (named; from the Master, section 13.3)
 
-- Distinctive Asset Grid and Distinctive Brand Assets (separate disciplines; skill IDs not currently in the AID Drive library / 未収録): separate lines; their evidence may be an input state here, their grids, scores, and text are never imported, and a strong asset result never converts into device status.
+- Distinctive Asset Grid and Distinctive Brand Assets (separate disciplines; skill IDs not currently in the library Drive library / 未収録): separate lines; their evidence may be an input state here, their grids, scores, and text are never imported, and a strong asset result never converts into device status.
 - Logos, colours, fonts, and packaging shapes treated as devices in themselves: the loose use recorded in Master section 0; such elements are assets, judged by the asset lines.
 - Positioning, value proposition, message, offer, and media plan decisions.
 - Mascot design, character drawing, casting, and slogan writing as crafts: this framework judges a candidate, it does not create one.
@@ -106,7 +106,7 @@ The Master's section 14 fidelity test pack runs against this skill unchanged. Th
 
 ## F11 No leakage
 
-Internal tags ([A]/[C]/[I]/[P]/[AID]), element IDs, edge IDs, check IDs, other skills' framework IDs, and builder commentary never appear in reader facing output (the 3 line box, the plain block, or the framework output). Inside the framework output, elements are named by their labels, not their IDs.
+Internal tags ([A]/[C]/[I]/[P]/[Local]), element IDs, edge IDs, check IDs, other skills' framework IDs, and builder commentary never appear in reader facing output (the 3 line box, the plain block, or the framework output). Inside the framework output, elements are named by their labels, not their IDs.
 
 ## F12 Custody
 
@@ -143,7 +143,7 @@ D Device candidate; T Drives the story test; R Recurrence; K Recognition state; 
 Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order. No other content is changed.
 
 ## Solo-Owner Minimum Intake（最小入力・個人事業主向け）
-[AID] Before running F3 when a solo owner asks whether to create a recurring character, mascot, or visual motif for X, Instagram, flyers, or packaging, collect four short facts (mark absent items 「未確認（not supplied）」):
+[Local] Before running F3 when a solo owner asks whether to create a recurring character, mascot, or visual motif for X, Instagram, flyers, or packaging, collect four short facts (mark absent items 「未確認（not supplied）」):
 1. 店・商品と一番届けたいお客さん。
 2. 検討しているキャラクター・登場人物・繰り返す仕掛け（まだ案がなければ「未定」）。
 3. 出し続ける場所と頻度（例：週2回のX投稿、店頭POP、毎月チラシ）。
@@ -151,18 +151,18 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 Never route the user to missing skill IDs; if distinctive brand assets (logo, color, font) are raised, note plainly that asset-grid scoring is a separate discipline outside this skill.
 
 ## Amendment 2026-12-26 (Batch 1A solo-owner usability & fault fix: v0.1.4)
-Aligned the title version (previously stale v0.1.0) to v0.1.4, removed broken cross-references to nonexistent Drive skill IDs (for Distinctive Asset Grid and Distinctive Brand Assets) by naming them in plain text as separate disciplines currently not in the AID library, and added a 4-item Solo-Owner Minimum Intake. All Master F3 rules, D-class checks, and earlier amendments are preserved untouched.
+Aligned the title version (previously stale v0.1.0) to v0.1.4, removed broken cross-references to nonexistent Drive skill IDs (for Distinctive Asset Grid and Distinctive Brand Assets) by naming them in plain text as separate disciplines currently not in the library, and added a 4-item Solo-Owner Minimum Intake. All Master F3 rules, D-class checks, and earlier amendments are preserved untouched.
 ---
 
 ## Version note (2026-12-27)
-- v0.1.5 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.1.5 (2026-12-27): wired to the 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `FW-AD-007` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (249-framework slide library):**
 - **Framework:** Fluent devices / フルーエント・デバイス
 - **Subject:** Making it
 - **Core question:** Which one can play the lead in our ads?
@@ -171,7 +171,7 @@ A run of `FW-AD-007` is **NOT complete** until the filled framework template bel
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
@@ -179,7 +179,7 @@ A run of `FW-AD-007` is **NOT complete** until the filled framework template bel
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.

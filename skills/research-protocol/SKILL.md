@@ -1,5 +1,6 @@
 ---
 name: research-protocol
+version: "0.1.0"
 legacy_id: MT-002
 description: "Decide what to research for one marketing decision, find the evidence and say what it changes. Use before a strategy or plan. To test how old the evidence may be, use MT-003."
 ---
@@ -10,12 +11,12 @@ description: "Decide what to research for one marketing decision, find the evide
 - FW ID: MT-002
 - Framework name: Research protocol (K02)
 - Author credit, exact form: Method: Research protocol (K02), from the Research Protocol in the installed Marketer (references/originals/kikaku/02_Research_Protocol.md), Methods Index TT-02.
-- Skill version: v0.1.3
+- Skill version: v0.1.0
 - Master: MT-002 Master v1.0, settled 2026-12-20; Drive Doc ID recorded by the coordinator after upload)
 
 ## F2. Source pin and evidence discipline
 - Source pin: references/originals/kikaku/02_Research_Protocol.md in the installed Marketer, read in full, plus Methods Index row TT-02 and its extraction.
-- Evidence labels used in the Master only: [A] held primary, [I] inference, [AID] Master addition. No secondary source is used.
+- Evidence labels used in the Master only: [A] held primary, [I] inference, [Local] Master addition. No secondary source is used.
 - Absent evidence is written "not supplied", never filled in. No research is claimed where tools or sources were unavailable. The companion text 08_Marketing_Foundation.md is not held and is never quoted or paraphrased as content.
 
 ## Required Evidence Inputs

@@ -11,7 +11,7 @@ description: "Check whether the reasons a brand gives really support its promise
 - Canonical slug: reason-to-believe-audit
 - Framework name: Reason to Believe (RTB)
 - Author credit, in the exact form the Master prescribes: Alice M. Tybout and Brian Sternthal, "Brand Positioning", Chapter 1 in Kellogg on Branding (Wiley, 2005)
-- Skill version: v0.1.5 (first compiled skill for this line; no prior skill exists)
+- Skill version: v0.1.6 (first compiled skill for this line; no prior skill exists)
 - Master: reason-to-believe-audit Master v1.1, settled 2026-12-20
 - What this skill is: an audit of the support (reason to believe) behind one defined brand claim. RTB is element 4 of the four positioning components in the pinned chapter (1 target, 2 frame of reference, 3 point of difference, 4 supporting evidence, "referred to as reasons to believe", printed pp. 12-13). It is not a standalone theory, and this skill never presents it as one.
 
@@ -19,10 +19,10 @@ description: "Check whether the reasons a brand gives really support its promise
 
 - Canonical pin [A]: Alice M. Tybout and Brian Sternthal, "Brand Positioning", Chapter 1 in Kellogg on Branding (Wiley, 2005), publisher-hosted catalogue excerpt, ISBN stem 0471690163, printed pp. 11-26, held PDF in the line folder. Quotes only from this PDF, only in short fragments, always with printed-page locators.
 - Comparison source [A-2019]: Alice M. Tybout (sole author), "Brand Positioning: The Foundation for Building a Strong Brand", Chapter 1 in Kellogg on Branding in a Hyper-Connected World (Wiley, 2019, ISBN 9781119533184), held excerpt. Comparison only; credited to Tybout alone; never merged into the 2005 text; never evidence of edition equivalence.
-- Evidence labels: [A] author text, 2005 chapter, with locator; [A-2019] the 2019 comparison chapter; [P] named practitioner/secondary material; [secondary] corroboration admitted under the 2026-12-20 secondary ruling, marked and never quoted as the authors' words; [I] operational interpretation of the pinned chapter; [AID] AID policy, never author doctrine.
+- Evidence labels: [A] author text, 2005 chapter, with locator; [A-2019] the 2019 comparison chapter; [P] named practitioner/secondary material; [secondary] corroboration admitted under the 2026-12-20 secondary ruling, marked and never quoted as the authors' words; [I] operational interpretation of the pinned chapter; [Local] the library policy, never author doctrine.
 - Verified quote register (Master section 0): Q1 "Supporting evidence" (p. 12); Q2 "concrete (verifiable)" (p. 13); Q3 "their own reason to believe" (p. 13); Q4 "Attribute, image, or attitude information" (p. 18); Q5 "not always technically relevant" (p. 18); Q6 "multiple reasons to believe" (p. 22); Q7 "frame of reference" (pp. 12, 25).
 - Absent evidence is written "not supplied" (in Japanese output: 要確認 / 未観察 as the output specification prescribes), never filled in. No fabricated certification, endorsement, measurement, or audience response.
-- HOLDs binding on every run (Master sections 0 and 13.2): H29-1 no standalone RTB doctrine, sole inventor/earliest origin, or evidence hierarchy; H29-2 no full-book claims beyond Chapter 1 in either edition, no translations, no edition numbers beyond the pinned ISBN stems; H29-3 the 2001 earlier chapter is not retrieved and never equated; H29-4 official Japanese element terms unverified (operational Japanese is AID wording); H29-5 no efficacy claim, source cases are illustrations, not causal proof.
+- HOLDs binding on every run (Master sections 0 and 13.2): H29-1 no standalone RTB doctrine, sole inventor/earliest origin, or evidence hierarchy; H29-2 no full-book claims beyond Chapter 1 in either edition, no translations, no edition numbers beyond the pinned ISBN stems; H29-3 the 2001 earlier chapter is not retrieved and never equated; H29-4 official Japanese element terms unverified (operational Japanese is the library wording); H29-5 no efficacy claim, source cases are illustrations, not causal proof.
 
 ## Required Evidence Inputs
 
@@ -40,7 +40,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Reaso
 
 ## 出力仕様（reason-to-believe-audit Reason to Believe 監査の型）
 
-出力は、1つのブランド主張（対象・枠組み・差異が決まっているもの）について、その主張を支える根拠（Reason to Believe）を監査した記録だけを作る。ポジショニング全体の開発、広告表現の制作、売上や効果の予測は扱わない。書かれていない事実は作らず、分からないことは「要確認」と書く。出典の印 [A]（2005年章テキスト）・[A-2019]（2019年章テキスト、比較専用）・[AID]（このスキルの運用規則）を混ぜない。
+出力は、1つのブランド主張（対象・枠組み・差異が決まっているもの）について、その主張を支える根拠（Reason to Believe）を監査した記録だけを作る。ポジショニング全体の開発、広告表現の制作、売上や効果の予測は扱わない。書かれていない事実は作らず、分からないことは「要確認」と書く。出典の印 [A]（2005年章テキスト）・[A-2019]（2019年章テキスト、比較専用）・[Local]（このスキルの運用規則）を混ぜない。
 
 1. 範囲：監査する主張、対象読者、主張の日付と利用場面を書く。主張そのものが未定義の場合は、ここで止めて「主張の定義が先」と書く。
 2. T（対象）：誰に向けた主張かを書く。対象の目標と利用場面を添える。不明なら「要確認」とし、最終選択は保留する。
@@ -64,7 +64,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Reaso
 | RTB-Y4 | Are claim form, support type and quality distinct (I4/E4)? | Verification retained; no universal extra-story rule | Repair classification and evidence requirement |
 | RTB-Y5 | Are source limits and decisive unknowns explicit (I5/I6)? | Exact file pin, uncertainty, reversing observation; no score for unassessed fields | Restore boundary; request evidence or hold |
 
-The checks operationalise invariants I1-I6 (Master section 6): I1 shared scope; I2 each support item tied to an exact assertion and provenance; I3 credibility, technical truth and financial outcome separate; I4 claim abstraction, support type and evidence quality distinct; I5 every decisive unknown has a reversible observation and reversal trigger; I6 source version, secondary variation and AID safeguards explicit.
+The checks operationalise invariants I1-I6 (Master section 6): I1 shared scope; I2 each support item tied to an exact assertion and provenance; I3 credibility, technical truth and financial outcome separate; I4 claim abstraction, support type and evidence quality distinct; I5 every decisive unknown has a reversible observation and reversal trigger; I6 source version, secondary variation and the library safeguards explicit.
 
 ## F5 Exclusions (named; from the Master, section 13.3)
 
@@ -122,7 +122,7 @@ The Master's section 14 fidelity pack (Part 12 stems, Part 12.1 development fixt
 
 ## F11 No leakage
 
-Internal tags ([A], [AID], [I], quote IDs, edge IDs, check IDs), rule numbers, other skills' framework IDs, and builder commentary never appear in reader-facing output. Provenance inside the framework output ② is carried in the form the F3 specification itself prescribes (the support items' provenance and role fields, and the credit line), not as bracketed study tags.
+Internal tags ([A], [Local], [I], quote IDs, edge IDs, check IDs), rule numbers, other skills' framework IDs, and builder commentary never appear in reader-facing output. Provenance inside the framework output ② is carried in the form the F3 specification itself prescribes (the support items' provenance and role fields, and the credit line), not as bracketed study tags.
 
 ## F12 Custody
 
@@ -157,7 +157,7 @@ Non-links (binding): persuasive support does not establish technical causality; 
 1. Fix target/goal/decision context and claim date; if the positioning itself is undefined, stop and route to positioning development (the output records "主張の定義が先").
 2. Collect relevant alternative/goal evidence and the explicit claim wording; target/frame may iterate (E1).
 3. Classify claim abstraction/verifiability; distinguish functional from emotional benefit (K).
-4. Inventory candidate support: for each item, its content, type (attribute/image/attitude information), provenance and date, the exact assertion it supports (F or D), and its role (persuasive cue or technical evidence). Apply the AID inference-admission gate [AID]: (a) map every support item to an exact assertion; category membership is not superiority; (b) separate the factual premise about the cue from the audience inference it is meant to support (P1): verify any asserted provenance, endorsement, usage or feature fact at its actual scope; record the audience connection as observed, hypothesised, or unassessed, independently; a verified cue fact does not establish persuasion, and a plausible association does not verify the cue fact or the performance claim; (c) keep softer cues (image, use context, attitude) admissible as belief support without demanding a technical mechanism, while never letting them carry a performance or causal claim; (d) for each weakening observation, state actor/population, conditions, timing, and the inference it bears on (P2): distinguish no observation, an inconclusive observation, and a genuine contrary observation; a negative belief observation reopens the credibility bridge, not product performance by itself, and a performance result does not by itself establish the audience interpretation.
+4. Inventory candidate support: for each item, its content, type (attribute/image/attitude information), provenance and date, the exact assertion it supports (F or D), and its role (persuasive cue or technical evidence). Apply the library inference-admission gate [Local]: (a) map every support item to an exact assertion; category membership is not superiority; (b) separate the factual premise about the cue from the audience inference it is meant to support (P1): verify any asserted provenance, endorsement, usage or feature fact at its actual scope; record the audience connection as observed, hypothesised, or unassessed, independently; a verified cue fact does not establish persuasion, and a plausible association does not verify the cue fact or the performance claim; (c) keep softer cues (image, use context, attitude) admissible as belief support without demanding a technical mechanism, while never letting them carry a performance or causal claim; (d) for each weakening observation, state actor/population, conditions, timing, and the inference it bears on (P2): distinguish no observation, an inconclusive observation, and a genuine contrary observation; a negative belief observation reopens the credibility bridge, not product performance by itself, and a performance result does not by itself establish the audience interpretation.
 5. Check E1-E4; select, qualify, or hold bounded support; concrete self-evidence remains possible.
 6. Treat E5 as a credibility hypothesis; route objective efficacy/sales questions to separate evidence assessment.
 7. If fortifying, apply E6 without changing the benefit silently; retain alternatives.
@@ -165,38 +165,38 @@ Non-links (binding): persuasive support does not establish technical causality; 
 
 Missing input: ask for the exact claim, provenance, and the smallest discriminating observation; estimates explicit and nondecisive only; otherwise branch or hold. Conflict: preserve contradictory records and scope; never average incompatible support. Reversal: name the observation and the affected edge before rewriting.
 
-## Runtime: quality bar [AID design; the author gives no ranking]
+## Runtime: quality bar [Local: design; the author gives no ranking]
 
 Rank 1, exact assertion and scope. Rank 2, separate evidence lanes. Rank 3, proportionate support need. Rank 4, focused coherent fortification. Sharpness: one decision-changing support connection and observation over many weak reasons. Critical errors: invented evidence; mis-scoped support; belief-to-truth conversion; forced abstraction; frame narrowed to POD-only. A justified hold is a valid output. A decisive assertion/provenance gap blocks a factual claim.
 
 ## Changelog
 
-- v0.1.0 (2026-12-20): first compiled skill for reason-to-believe-audit, built from Master v1.0 (settled 2026-12-20) in the same run. F3 is the Master's output specification verbatim; F4 is the candidate's Part 13.1 runtime self-check list (RTB-Y1 to RTB-Y5) verbatim, per settlement ruling R29-2; the [AID] inference-admission gate with P1/P2 is carried in the procedure as AID policy, per ruling R29-3.
+- v0.1.0 (2026-12-20): first compiled skill for reason-to-believe-audit, built from Master v1.0 (settled 2026-12-20) in the same run. F3 is the Master's output specification verbatim; F4 is the candidate's Part 13.1 runtime self-check list (RTB-Y1 to RTB-Y5) verbatim, per settlement ruling R29-2; the [Local] inference-admission gate with P1/P2 is carried in the procedure as the library policy, per ruling R29-3.
 - v0.1.1 (2026-12-20): reader-order patch only. F8 now prescribes ① 3-line box, ② full framework output, ③ plain block, following Master v1.1; the F8 layer statements are swapped, their text unchanged. See gate-record-reader-order-2026-12-20.md.
 
 ## Solo-Owner Minimum Intake（最小入力・個人事業主向け）
-[AID] 小規模事業者が「うちの宣伝の言葉に裏づけがあるか見てほしい」と相談した場合、本体の手順に入る前に次の4点だけを短い1往復で確認する（入力の確認）。欠けている項目は「未確認（not supplied）」として進め、推測で埋めない：
+[Local] 小規模事業者が「うちの宣伝の言葉に裏づけがあるか見てほしい」と相談した場合、本体の手順に入る前に次の4点だけを短い1往復で確認する（入力の確認）。欠けている項目は「未確認（not supplied）」として進め、推測で埋めない：
 1. お店の名前と、確かめたい宣伝の言葉（例：「近所で一番早く届く」）。
 2. その言葉を届けたい相手。
 3. その言葉を支える手元の根拠（数字、写真、お客さんの声、資格など）と、その出どころ・日付。
 4. お客さんがその言葉を信じたかどうか見たことがあるか。なければ「未観察」。
 
 ## Unverified & Honesty Gate（未確認データの扱い）
-[AID] 根拠の出どころや日付が分からない場合、その根拠を採用と書いてはならない。その場合は「要確認」とし、判断は保留にする。信じられ方を見ていない場合は「未観察」と書く。 手元にない数字・回答・記録は「未確認」または「not supplied」と書き、推測値を実測のように見せない。未確認の項目がある場合は、それを確かめる今週の小さな確認手順（誰に・何を・いつまで）を1つ添える。
+[Local] 根拠の出どころや日付が分からない場合、その根拠を採用と書いてはならない。その場合は「要確認」とし、判断は保留にする。信じられ方を見ていない場合は「未観察」と書く。 手元にない数字・回答・記録は「未確認」または「not supplied」と書き、推測値を実測のように見せない。未確認の項目がある場合は、それを確かめる今週の小さな確認手順（誰に・何を・いつまで）を1つ添える。
 
 ## Amendment 2026-12-26 (Batch 3 solo-owner usability & fault fix: v0.1.3)
 Bumped from v0.1.2 to v0.1.3. Aligned the title version (it read v0.1.1) with the header Skill version v0.1.2, then bumped both to v0.1.3. Added a 4-question Solo-Owner Minimum Intake and an Unverified & Honesty Gate in solo-owner words. All Master output rules, exclusions, credit lines, and earlier amendment notes are preserved.
 ---
 
 ## Version note (2026-12-27)
-- v0.1.4 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.1.4 (2026-12-27): wired to the 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `reason-to-believe-audit` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (249-framework slide library):**
 - **Framework:** Reason to believe / 信じる理由（Reason to Believe）
 - **Subject:** Positioning
 - **Core question:** Which reasons really hold up our promise?
@@ -205,7 +205,7 @@ A run of `reason-to-believe-audit` is **NOT complete** until the filled framewor
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
@@ -213,7 +213,7 @@ A run of `reason-to-believe-audit` is **NOT complete** until the filled framewor
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.

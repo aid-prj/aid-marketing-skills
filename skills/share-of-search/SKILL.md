@@ -8,11 +8,11 @@ description: "Compare how often people search for a brand and its rivals as a si
 # Share of Search
 
 ## F1 Header block
-Skill slug: share-of-search | Framework: Share of Search | Author credit: Les Binet, and James Hankins with the IPA Share of Search Thinktank, in the exact credit line at F3 | Skill version: v0.1.5 | Master: share-of-search Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4 | Catalogue candidate: 276.
+Skill slug: share-of-search | Framework: Share of Search | Author credit: Les Binet, and James Hankins with the IPA Share of Search Thinktank, in the exact credit line at F3 | Skill version: v0.1.6 | Master: share-of-search Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4 | Catalogue candidate: 276.
 Scope statement: this skill produces only the Master's six-field Share of Search output at F3. The plain block at F8 is a chartered explanatory layer: it sits in a separate bounded container after the full Field output, this skill states here that it is explanatory and not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the Field output, and its next steps stay inside the Master's scope as the recounts, validity checks, and next measurements the framework itself calls for, never as budget, channel, or campaign decisions. Where a plain block names a decision only the owner can make (for example whether to commission the market share figure the reading needs), it names it as the owner's own open decision, with later steps gated on it.
 
 ## F2 Source pin
-Pins: P1, IPA news report, "Binet presents fast, cheap, predictive Share of Search metric", ipa.co.uk, October 2020 (Les Binet, EffWorks Global 2020; definition and the 10 significant findings). P2, IPA and FT, "Share of search: Is this the metric you've been searching for?", ipa.co.uk published PDF, 2020 (lead times by category; the Heineken 0.0 case). P3, James Hankins and the IPA Share of Search Thinktank, "Share of Search: One year on", EffWorks Global 2021 final deck, ipa.co.uk published PDF, October 2021, read in full (the equation, the 6 to 12 month rolled average, correlation not causality, the demand side model, small brand and multi-product handling, 30 cases, the 83 percent average and 0.82 Pearson correlation, going dark decay, the 10 summary insights). Verification: the three publications were read in full on the IPA's own domain on 2026-12-20 and their attribution verified from the pages themselves, method in source-gate-record.md. Labels: [A] the pinned primaries, [C] an author's documented case, [I] interpretation, [P] practitioner material, [AID] local design choice. Absent evidence is written "not supplied", never filled in. HOLD: Binet's original 2020 slide deck beyond P1 and P2's reporting of it.
+Pins: P1, IPA news report, "Binet presents fast, cheap, predictive Share of Search metric", ipa.co.uk, October 2020 (Les Binet, EffWorks Global 2020; definition and the 10 significant findings). P2, IPA and FT, "Share of search: Is this the metric you've been searching for?", ipa.co.uk published PDF, 2020 (lead times by category; the Heineken 0.0 case). P3, James Hankins and the IPA Share of Search Thinktank, "Share of Search: One year on", EffWorks Global 2021 final deck, ipa.co.uk published PDF, October 2021, read in full (the equation, the 6 to 12 month rolled average, correlation not causality, the demand side model, small brand and multi-product handling, 30 cases, the 83 percent average and 0.82 Pearson correlation, going dark decay, the 10 summary insights). Verification: the three publications were read in full on the IPA's own domain on 2026-12-20 and their attribution verified from the pages themselves, method in source-gate-record.md. Labels: [A] the pinned primaries, [C] an author's documented case, [I] interpretation, [P] practitioner material, [Local] local design choice. Absent evidence is written "not supplied", never filled in. HOLD: Binet's original 2020 slide deck beyond P1 and P2's reporting of it.
 
 ## Required Evidence Inputs
 
@@ -79,7 +79,7 @@ Master section 7 order: fix the setup or hold, pull every brand in the set on th
 ---
 
 ## Version note (2026-12-27)
-- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (5 slides).
+- v0.1.3 (2026-12-27): wired to the 249-framework slide template (5 slides).
 - v0.1.5 (2026-12-28, UX-C11-05): Generalized search-interest data source from single-vendor lock-in to any consistent search-volume trend index; converted terminal PNG hard gate to dual-mode Markdown default + optional PNG; scrubbed legacy internal code.
 
 ## Terminal output: Dual-Mode Markdown Default + Optional Framework Slide Image (PNG) / 最終出力：Markdown標準出力＋任意フレームワーク画像（PNG）
@@ -88,7 +88,7 @@ Master section 7 order: fix the setup or hold, pull every brand in the set on th
 - **Default (Text-First Mode):** A run of `share-of-search` is **complete** once the filled 6-field Share of Search table and reading are delivered in copy-pasteable Japanese Markdown.
 - **Optional PNG Export:** Render the filled framework template below as a `PNG` image file only when requested for slides and rendering is available in the runtime. Never block executive reporting on PNG rendering.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (249-framework slide library):**
 - **Framework:** Share of search / シェア・オブ・サーチ
 - **Subject:** Measuring
 - **Core question:** Do people search for our name, or for our rivals?
@@ -97,7 +97,7 @@ Master section 7 order: fix the setup or hold, pull every brand in the set on th
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
 4. When an optional `PNG` is generated, visually inspect it before finalizing to confirm zero clipping or overlap.
 
@@ -105,7 +105,7 @@ Master section 7 order: fix the setup or hold, pull every brand in the set on th
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.

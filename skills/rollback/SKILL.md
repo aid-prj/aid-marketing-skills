@@ -8,12 +8,12 @@ description: "Prepare how to undo a change: last good state, trigger, who decide
 # Rollback (変更を元に戻す手順)
 
 ## F1 Header block
-FW ID: FW-OQA-015 | Framework: Rollback (the prepared route back from a failed change) | Author credit: no single author; the credit line prescribed in the Master section 2, naming the three cross-checked secondary sources | Skill version: v0.1.3 | Master: FW-OQA-015 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: FW-OQA-015 | Framework: Rollback (the prepared route back from a failed change) | Author credit: no single author; the credit line prescribed in the Master section 2, naming the three cross-checked secondary sources | Skill version: v0.1.4 | Master: FW-OQA-015 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY, cross-checked. Rollback planning is a standard change and operations practice with no single framework author and no authored primary text. The basis is three secondary sources read first hand on 2026-12-20: ITserva, "What Is a Rollback Plan? Definition, Examples and How It Works" (2026); ITILigence, "Rollback Planning: Controls, Risks and Recovery"; Ovoco, "How to Configure Rollback Plans and Impact Reports in Any Change Management System". No element is presented as an author's verbatim words, no direct quotes are used, and no book or page numbers are claimed.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a rollback arrangement for one named change, specified at F3. It records the known-good state, sets the measurable trigger, names the authority and the decision deadline, examines reversibility and the data statement per part, writes the ordered reversal steps, checks the prerequisites, states the rehearsal status, and defines verification and the record. It does not design or approve the change itself, does not run the incident or the root-cause investigation after a recovery, does not choose backup products, and does not design deployment methods. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the recording, checking, rehearsal, and verification steps the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
-Pin: the three secondary sources above, as recorded in source-gate-v2.md with their agreement check and the one resolved difference of emphasis (rollback as default only where reversibility was established in advance). Evidence labels: [A] a pinned source (none held as primary in this line), [C] a documented case in a source, [I] interpretation, [P] named practitioner material, [AID] local design choice; every substantive rule in this line is [SECONDARY] with its source (S1, S2, or S3) as recorded in the Master. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No universal trigger threshold, rollback duration, or success rate is supplied by the sources, and no run states one; numbers in a run come only from the case facts, or are the owner's to set, marked as such.
+Pin: the three secondary sources above, as recorded in source-gate-v2.md with their agreement check and the one resolved difference of emphasis (rollback as default only where reversibility was established in advance). Evidence labels: [A] a pinned source (none held as primary in this line), [C] a documented case in a source, [I] interpretation, [P] named practitioner material, [Local] local design choice; every substantive rule in this line is [SECONDARY] with its source (S1, S2, or S3) as recorded in the Master. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No universal trigger threshold, rollback duration, or success rate is supplied by the sources, and no run states one; numbers in a run come only from the case facts, or are the owner's to set, marked as such.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 <!-- BEGIN OUTPUT SPEC -->
@@ -29,7 +29,7 @@ Pin: the three secondary sources above, as recorded in source-gate-v2.md with th
 8. 前提の確認：戻す先の版や記録が残っていること、復旧の試し済みかどうか、実行に必要な権限や道具、担当と代わりの人がその時間帯に連絡がつくことを、それぞれ確かめたかどうか書く。欠けているものは「未確認」または「なし」と書き、埋める手順と担当を置く。
 9. 戻ったことの確かめと記録：戻した後に行う確かめを書く（仕事の中心の作業が最後まで通ること、データの件数や金額が変更前と合うこと、数字が変更前の水準に戻ること）。ツールの成功表示だけでは「戻った」としない。誰が「戻った」と受け入れるかを書く。記録する項目（合図が起きた時刻、決めた時刻と決めた人、実行の時刻、確かめの結果、残っている問題とその担当）も書く。
 10. 出典行：最後に次の行をそのまま置く。
-出典：Rollback（変更を元に戻す手順）は二次資料に基づく。ITserva『What Is a Rollback Plan?』、ITILigence『Rollback Planning: Controls, Risks and Recovery』、Ovoco『How to Configure Rollback Plans and Impact Reports in Any Change Management System』を照合してAIDが作成した。[SECONDARY basis, see Master section 0.]
+出典：Rollback（変更を元に戻す手順）は二次資料に基づく。ITserva『What Is a Rollback Plan?』、ITILigence『Rollback Planning: Controls, Risks and Recovery』、Ovoco『How to Configure Rollback Plans and Impact Reports in Any Change Management System』を照合してライブラリが作成した。[SECONDARY basis, see Master section 0.]
 <!-- END OUTPUT SPEC -->
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
@@ -79,14 +79,14 @@ Name the change and the system it touches. Record the known-good state exactly (
 ---
 
 ## Version note (2026-12-27)
-- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.1.3 (2026-12-27): wired to the 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `FW-OQA-015` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (249-framework slide library):**
 - **Framework:** Rollback plan / ロールバック（元に戻す手順）
 - **Subject:** Running and improving
 - **Core question:** If it fails, by when must we decide to switch back?
@@ -95,7 +95,7 @@ A run of `FW-OQA-015` is **NOT complete** until the filled framework template be
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
@@ -103,7 +103,7 @@ A run of `FW-OQA-015` is **NOT complete** until the filled framework template be
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.

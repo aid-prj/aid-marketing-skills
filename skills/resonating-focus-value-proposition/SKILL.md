@@ -11,14 +11,14 @@ description: "Build a business-to-business value proposition after Anderson, Nar
 - Canonical slug: resonating-focus-value-proposition
 - Framework name: Resonating-focus value proposition (B2B)
 - Author credit: James C. Anderson, James A. Narus and Wouter van Rossum, "Customer Value Propositions in Business Markets", Harvard Business Review 84(3), March 2006, pp. 90-99, reprint R0603F
-- Skill version: 0.3.1 (first compiled skill for this line, 2026-12-20)
+- Skill version: 0.3.4 (first compiled skill for this line, 2026-12-20)
 - Master: resonating-focus-value-proposition Master v1.1 (settled 2026-12-20)
 - Job of this skill: given one offering, its seller, and the facts available about the target business customer, produce the record of F3: research the customer's priorities, pin the real next-best alternative, classify the elements as parity, difference or contention with their evidence, select the resonating focus or hold it, and keep estimate, demonstration and delivered record separate, followed by the reader layers of F8.
 
 ## F2 Source pin and evidence discipline
 
 - Pinned source: the Master above. Its source layer is Anderson, Narus and van Rossum (2006), the article body held as primary at printed pp. 91-99 in two copies (main copy and reprint R0603F copy); every locator names its pagination system. The printed p. 90 summary page is not held as primary: its verbatim wording is never quoted, and its substance, where used, is marked [secondary] (PubMed/HBR Store record). The Further Reading list is quoted only from the reprint copy and cited as the reprint copy's Further Reading page, never as journal p. 149.
-- Evidence labels: [A] the pinned article; [C] an author's documented case; [I] interpretation; [P] named practitioner material; [AID] a local design choice.
+- Evidence labels: [A] the pinned article; [C] an author's documented case; [I] interpretation; [P] named practitioner material; [Local] a local design choice.
 - Every sourced rule carries its locator (printed page). Evidence absent from the case facts or the Master is written "未評価" (not assessed) or "未確認" (unconfirmed), never filled in. No rule, quote, number, threshold or case may be used that is not in the Master.
 - Status discipline: the article is management-practice research with selected best-practice cases, not a randomised general performance law (Master Part A, Part 0). Its 2006 case figures are historical attributed accounts, never current company claims, and never upgraded to verified realised savings.
 
@@ -54,7 +54,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Reson
 11. 判断と条件：いま言える判断を書く。判断が成り立つために必要な条件（「〜が本当なら」）を分けて書く。判断を変える観察が何かも書く。証拠が足りなければ、判断ではなく「保留」とし、次に確かめることを書く。
 12. 事実シート：主張ごとに、主張、根拠、出典と場所、日付と範囲、最後に確かめた日、分からないことを表で書く。確かめた事実と、仮説と、提案を混ぜない。
 13. 出典行：最後に次の1行をそのまま書く。
-出典：James C. Anderson、James A. Narus、Wouter van Rossum「Customer Value Propositions in Business Markets」（Harvard Business Review, 2006）の方法に基づく。金額や効果は同論文の条件つきの推定であり、この案件の実績や約束ではない。ブリーフの形式はAIDの設計。
+出典：James C. Anderson、James A. Narus、Wouter van Rossum「Customer Value Propositions in Business Markets」（Harvard Business Review, 2006）の方法に基づく。金額や効果は同論文の条件つきの推定であり、この案件の実績や約束ではない。ブリーフの形式はライブラリの設計。
 === OUTPUT SPECIFICATION ENDS ===
 
 ## F4 Mandatory self-check list (verbatim from the Master, section 13.1S; run at the end of every output)
@@ -160,14 +160,14 @@ Customer business priorities and research; next-best alternative; points of pari
 ---
 
 ## Version note (2026-12-27)
-- v0.1.2 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.1.2 (2026-12-27): wired to the 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `resonating-focus-value-proposition` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (249-framework slide library):**
 - **Framework:** Resonating focus (business customers) / 共鳴する焦点（企業向けの価値提案）
 - **Subject:** What to say
 - **Core question:** What one thing makes a company choose us?
@@ -176,7 +176,7 @@ A run of `resonating-focus-value-proposition` is **NOT complete** until the fill
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (record unconfirmed points in the internal working record rather than inventing facts or stamping knowledge-state marks onto the delivered sheet).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
@@ -184,7 +184,7 @@ A run of `resonating-focus-value-proposition` is **NOT complete** until the fill
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
@@ -199,7 +199,7 @@ NOT HELD: Master Section 13.1 runtime self-check list is not held in the accessi
 ### Master Section 14 Fidelity Test Pack
 NOT HELD: Master Section 14 fidelity test pack is not held in the accessible Drive/repo sources for `resonating-focus-value-proposition`. Settling source: resonating-focus-value-proposition Master v1.0 (settled 2026-12-20). Never reconstruct missing test items; hold Section 14 certification open until the settling source is supplied.
 
-## AID Design Specification (Self-Contained; Certification Gate)
+## Design Specification (Self-Contained; Certification Gate)
 
 This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
 
@@ -216,5 +216,5 @@ This self-contained design specification governs every visual deliverable (frame
   - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
 
 ## Version note (2026-12-28)
-- v0.3.2 (2026-12-28): specialist reviewer batch 1 class fix applied: Item 3 (13.1 NOT HELD note); Item 3 (Sec 14 NOT HELD note); Item 4 (AID design tokens + release-gate check + aid_design_standards v1.2).
-- v0.3.3 (2026-12-28): release-gate check one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 release-gate check values, with their roles. No other change.
+- v0.3.2 (2026-12-28): specialist reviewer batch 1 class fix applied: Item 3 (13.1 NOT HELD note); Item 3 (Sec 14 NOT HELD note); Item 4 (design tokens + release-gate check + aid_design_standards v1.2).
+- v0.3.3 (2026-12-28): release-gate check one-line fix brief (2026-12-28): the structural grey line in the Design Specification block corrected to the aid_design_standards v1.2 release-gate check values, with their roles. No other change.

@@ -9,7 +9,7 @@ description: "Record a pre-test and launch decision for one finished ad in one v
 
 ## F1 Header block
 
-FW ID: system1-creative-pre-test | Framework: System1 Creative Pre-Test (Test Your Ad method) | Author credit: System1 Group, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.5 (first compiled skill for this line; no prior skill exists) | Master: system1-creative-pre-test Master v1.0 (settled 2026-12-20), Drive Doc ID recorded with the build after upload | Master template of record: Framework Study Master v1.4.
+FW ID: system1-creative-pre-test | Framework: System1 Creative Pre-Test (Test Your Ad method) | Author credit: System1 Group, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.8 (first compiled skill for this line; no prior skill exists) | Master: system1-creative-pre-test Master v1.0 (settled 2026-12-20), Drive Doc ID recorded with the build after upload | Master template of record: Framework Study Master v1.4.
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the pre-test record and launch decision for one creative piece in one version specified at F3. The Master limits the framework to that scope. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as observation, check, and evidence gathering steps. There is no other addition layer in this skill.
 
@@ -17,7 +17,7 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 
 - Pin: System1 Group published sources P1 "Test Your Ad: Ad Testing Platform", P2 "Fame, Feeling and Fluency" (2015, updated 2024-11-01), P3 "The Four New Habits of Highly Effective Advertising" (System1 and Ebiquity study report), all on system1group.com, fetched and read in full 2026-12-20 (the citable pin per the settled Master).
 - The proprietary scoring is NOT a source for this skill: the weighting from emotion to Star, the Spike formula, the exact survey items, and all category norms are HOLD (Master section 13.2, H-CPT-1 and H-CPT-2). No score is computed, estimated, or reconstructed by this skill, ever. Orlando Wood's books Lemon (2019) and Look Out (2021) were not opened and are HOLD (H-CPT-3).
-- Evidence labels: [A] originator stated in a held primary source, [C] source's case, [P] named practitioner material, [I] interpretation, [AID] AID construction. Every sourced rule carries its locator.
+- Evidence labels: [A] originator stated in a held primary source, [C] source's case, [P] named practitioner material, [I] interpretation, [Local] the library construction. Every sourced rule carries its locator.
 - Absent evidence is written "not supplied" or, for a measured state, "Not measured, no score" (in Japanese reader text: まだ測れていない), never filled in, never inferred from team opinion, likes, clicks, views, or follower counts.
 - Recorded disagreement carried from the Master: the facial coding reading of the method is rejected; the originator's published self-report method (emotion picked from Ekman's set or neutral, with strength, second-by-second on rewatching) governs.
 
@@ -36,13 +36,13 @@ Before producing any final recommendation, diagnosis, or commitment with **Syste
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 
 <!-- BEGIN OUTPUT SPEC -->
-[AID] Field=Test header | Content=the one named creative piece and its exact version, the brand, the production stage (script, storyboard, animatic, draft, or finished, from case facts only), the medium and length or size, the audience it was or will be shown to, and the date of the showing or "not shown yet" | Unknowns=any item not supplied is written not supplied | Next decision=fixes which version the measured states cover
-[AID] Field=Emotion row | Content=what the audience felt, from an actual showing only: the emotions named (from happiness, surprise, sadness, fear, anger, disgust, contempt, or neutral), which emotion was largest, how strong the feeling was reported, and the audience's own stated reasons where supplied; the source and date of the showing and how many people saw it, from case facts only | Unknowns=no showing is written Not measured, no score; team opinion, likes, clicks, and follower counts are never the emotion state | Next decision=states whether feeling supports launch, revision, or stopping this version
-[AID] Field=Emotional journey row | Content=for pieces with a sequence (video, audio, a multi-page piece): the moments where feeling rose and where it fell, as recorded in a second-by-second or moment-by-moment account supplied by the case, including what an opening surprise turned into (happiness, another feeling, or nothing) where recorded | Unknowns=no moment account supplied is written Not measured; a journey is never reconstructed from the maker's intention | Next decision=names the exact moment a revision must fix, or states that no moment is indicted
-[AID] Field=Branding row | Content=how quickly and how correctly the audience knew whose piece it was: recognition in the opening seconds where recorded, recognition by the end where recorded, and any naming of another brand, each with source and date from the showing | Unknowns=not recorded is written Not measured, no score; recognition is never inferred from how big or how early the logo appears | Next decision=states whether branding arrives early enough to be credited to this brand
-[AID] Field=Published metric row | Content=a Star Rating, Spike Rating, or Fluency Rating only where a real test supplied that exact value for this exact version, with the test's source and date; otherwise the row reads Not measured, no score, for each metric | Unknowns=a metric is never computed, estimated, converted from another measure, or carried over from a changed version or from an AI screening range | Next decision=states whether any published metric exists to support the decision at all
-[AID] Field=Exclusions for this piece | Content=what must not happen for this piece, named from the rows above: no launch on team opinion in place of a showing, no invented or converted score, no keeping a mainly negative feeling because recognition is high, no change to the measured version while keeping its results, no surprise left unexamined where it is the main emotion | Unknowns=none; an exclusion is a decision, not evidence | Next decision=stops the known failure shapes before launch
-[AID] Field=Pre-test decision | Content=one of: launch this version as it is; revise and retest, with the named fix; hold for the named measurement; or do not launch this version; the owner of the next step; the observation that would reverse the decision | Unknowns=hold and do not launch are valid decisions and are never hidden | Next decision=closes the run
+[Local] Field=Test header | Content=the one named creative piece and its exact version, the brand, the production stage (script, storyboard, animatic, draft, or finished, from case facts only), the medium and length or size, the audience it was or will be shown to, and the date of the showing or "not shown yet" | Unknowns=any item not supplied is written not supplied | Next decision=fixes which version the measured states cover
+[Local] Field=Emotion row | Content=what the audience felt, from an actual showing only: the emotions named (from happiness, surprise, sadness, fear, anger, disgust, contempt, or neutral), which emotion was largest, how strong the feeling was reported, and the audience's own stated reasons where supplied; the source and date of the showing and how many people saw it, from case facts only | Unknowns=no showing is written Not measured, no score; team opinion, likes, clicks, and follower counts are never the emotion state | Next decision=states whether feeling supports launch, revision, or stopping this version
+[Local] Field=Emotional journey row | Content=for pieces with a sequence (video, audio, a multi-page piece): the moments where feeling rose and where it fell, as recorded in a second-by-second or moment-by-moment account supplied by the case, including what an opening surprise turned into (happiness, another feeling, or nothing) where recorded | Unknowns=no moment account supplied is written Not measured; a journey is never reconstructed from the maker's intention | Next decision=names the exact moment a revision must fix, or states that no moment is indicted
+[Local] Field=Branding row | Content=how quickly and how correctly the audience knew whose piece it was: recognition in the opening seconds where recorded, recognition by the end where recorded, and any naming of another brand, each with source and date from the showing | Unknowns=not recorded is written Not measured, no score; recognition is never inferred from how big or how early the logo appears | Next decision=states whether branding arrives early enough to be credited to this brand
+[Local] Field=Published metric row | Content=a Star Rating, Spike Rating, or Fluency Rating only where a real test supplied that exact value for this exact version, with the test's source and date; otherwise the row reads Not measured, no score, for each metric | Unknowns=a metric is never computed, estimated, converted from another measure, or carried over from a changed version or from an AI screening range | Next decision=states whether any published metric exists to support the decision at all
+[Local] Field=Exclusions for this piece | Content=what must not happen for this piece, named from the rows above: no launch on team opinion in place of a showing, no invented or converted score, no keeping a mainly negative feeling because recognition is high, no change to the measured version while keeping its results, no surprise left unexamined where it is the main emotion | Unknowns=none; an exclusion is a decision, not evidence | Next decision=stops the known failure shapes before launch
+[Local] Field=Pre-test decision | Content=one of: launch this version as it is; revise and retest, with the named fix; hold for the named measurement; or do not launch this version; the owner of the next step; the observation that would reverse the decision | Unknowns=hold and do not launch are valid decisions and are never hidden | Next decision=closes the run
 出典行：最後に次の1行をそのまま書く。
 出典：System1 Group「Test Your Ad（広告テストの仕組み）」「Fame, Feeling and Fluency」「The Four New Habits of Highly Effective Advertising」System1 Group 公式サイト（2026年12月20日取得）。評価の計算方法と基準値は公開されていないため、数値スコアは作っていません。
 <!-- END OUTPUT SPEC -->
@@ -62,7 +62,7 @@ Each item is answered yes or no against the finished output. Any "no" holds the 
 
 ## F5 Exclusions (named; from the Master, section 13.3)
 
-- system1-creative-pre-test Fluent Devices and the distinctive asset disciplines (Distinctive Asset Grid / Distinctive Brand Assets, separate disciplines not currently in the AID Drive library / 未収録): separate lines; their questions are not answered here, and no device or asset result is imported as a pre-test state.
+- system1-creative-pre-test Fluent Devices and the distinctive asset disciplines (Distinctive Asset Grid / Distinctive Brand Assets, separate disciplines not currently in the library Drive library / 未収録): separate lines; their questions are not answered here, and no device or asset result is imported as a pre-test state.
 - Test Your Brand and brand tracking: a different System1 platform and stage; its brand Star translation is not used for a creative piece.
 - Computing, estimating, or reconstructing a Star Rating, Spike Rating, or Fluency Rating, and converting an AI screening range into one.
 - Rational message testing and purchase intention questions as the basis of a state: the method measures feeling.
@@ -120,7 +120,7 @@ The Master's section 14 fidelity test pack runs against this skill unchanged. Th
 
 ## F11 No leakage
 
-Internal tags ([A]/[C]/[I]/[P]/[AID]), element IDs, edge IDs, check IDs, other skills' framework IDs, and builder commentary never appear in reader facing output (the 3 line box, the plain block, or the framework output). Inside the framework output, elements are named by their labels, not their IDs.
+Internal tags ([A]/[C]/[I]/[P]/[Local]), element IDs, edge IDs, check IDs, other skills' framework IDs, and builder commentary never appear in reader facing output (the 3 line box, the plain block, or the framework output). Inside the framework output, elements are named by their labels, not their IDs.
 
 ## F12 Custody
 
@@ -155,33 +155,33 @@ V Creative version; A Audience showing; E Emotion state; J Emotional journey; B 
 Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order. No other content is changed.
 
 ## Solo-Owner Minimum Intake（最小入力・個人事業主向け）
-[AID] Solo owners almost never have paid System1 Test Your Ad panel scores (Star Rating, Spike Rating, Fluency). Before running F3, collect three plain items (mark missing items 「未確認（not supplied）」):
+[Local] Solo owners almost never have paid System1 Test Your Ad panel scores (Star Rating, Spike Rating, Fluency). Before running F3, collect three plain items (mark missing items 「未確認（not supplied）」):
 1. テストしたい動画・画像・チラシの案（1本または2案比較）。
 2. いまある反応データ（もしあれば：知人や常連に見せた感想、SNSのテスト投稿反応。なければ「未測定」）。
 3. 公開・出稿の期限と予算（例：来週Instagramに1万円出稿予定）。
 
 ## Unverified & Honesty Gate for Solo Owners（未測定スコアの扱い）
-[AID] When no paid System1 showing exists, never invent Star/Spike/Fluency numbers. Record 「未測定（Not measured）」 in the metric row exactly as F3 requires, and in the plain-explanation block give a practical 5-person real-reaction check (show the ad silently for 5 seconds to 5 target customers, ask what they felt first and whether they remembered the shop name) before spending ad budget.
+[Local] When no paid System1 showing exists, never invent Star/Spike/Fluency numbers. Record 「未測定（Not measured）」 in the metric row exactly as F3 requires, and in the plain-explanation block give a practical 5-person real-reaction check (show the ad silently for 5 seconds to 5 target customers, ask what they felt first and whether they remembered the shop name) before spending ad budget.
 
 ## Amendment 2026-12-26 (Batch 1A solo-owner usability & fault fix: v0.1.4)
 Aligned the title version (previously stale v0.1.0) to v0.1.4, removed broken cross-references to nonexistent Drive skill IDs (for Distinctive Asset Grid and Distinctive Brand Assets), added a 3-item Solo-Owner Minimum Intake, and added an explicit Unverified & Honesty Gate guiding solo owners without paid System1 panel scores to a 5-person reaction check. All Master F3 rules and prior amendments are preserved untouched.
 ---
 
 ## Version note (2026-12-27)
-- v0.1.5 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and added the PNG image terminal gate (superseded by UX-LIB-01 Dual-Mode Output) (historically enforced PNG terminal gate; superseded by UX-LIB-01 Dual-Mode Output); added terminal PNG gate check to self-check.
+- v0.1.5 (2026-12-27): wired to the 249-framework slide template (5 slides) and added the PNG image terminal gate (superseded by UX-LIB-01 Dual-Mode Output) (historically enforced PNG terminal gate; superseded by UX-LIB-01 Dual-Mode Output); added terminal PNG gate check to self-check.
 
 ## Terminal output: Dual-Mode Output (Markdown default + optional PNG visual card) / 最終出力：デュアルモード出力（Markdown標準＋任意PNGカード）
 
 **DUAL-MODE OUTPUT RULE (完了条件・デュアルモード出力ルール / UX-LIB-01):**
 A run of `system1-creative-pre-test` operates in **Dual-Mode Output**:
 1. **Default Mode (Multi-Stage Chains & Text-Only Runtimes):** Deliver a clean, copy-pasteable Japanese Markdown executive memo and structured table ready for corporate ringi (稟議), chat/email alignment, or slide drafting. A text-only runtime completes cleanly in Default Mode and never aborts for lack of image rendering.
-2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the locked AID palette (white ground `#FFFFFF`, primary text `#111111`, single red accent `#C62128`) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
+2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the locked fixed palette (white ground `#FFFFFF`, primary text `#111111`, single red accent `#C62128`) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.

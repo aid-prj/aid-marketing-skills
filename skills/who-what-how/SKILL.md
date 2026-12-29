@@ -7,12 +7,12 @@ description: "Settle who the brand is for, what it promises and how it delivers,
 # P&G Who, What, and How
 
 ## F1 Header block
-Canonical slug: who-what-how | Framework: P&G Who, What, and How | Author credit: in the exact form of the credit line prescribed in the Master section 2 (the framework is a P&G company practice; no personal author is credited) | Skill version: v0.1.3 | Master: who-what-how Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: who-what-how | Framework: P&G Who, What, and How | Author credit: in the exact form of the credit line prescribed in the Master section 2 (the framework is a P&G company practice; no personal author is credited) | Skill version: v0.1.5 | Master: who-what-how Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY, cross-checked. The triad is settled from three independent published accounts read in full (Japan Inc; AlleyWatch, 2016, a former P&G brand manager; a report of Marc Pritchard, P&G Chief Brand Officer, on the WARC podcast The Effective CMO). A held primary (Lafley and Charan, The Game-Changer, 2008, Chapter 3) supports the Who element's depth rules only, labelled [A] in the Master. No element is presented as P&G's verbatim internal wording, and no single author is claimed for the framework.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a settled Who, What, How set for one named brand, specified at F3. It settles the target consumer first, then the equity and benefit, then the delivery across product, packaging, communication, and retail experience, and it names every delivery item that does not trace to the promise. It does not choose media before the Who and What are settled; it does not set price, portfolio, or company strategy; it never imports the Playing to Win cascade or OGSM. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the definitions and matching checks the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
-Pin: secondary basis as above, read in full on 2026-12-20; held primary for Who depth: A. G. Lafley and Ram Charan, The Game-Changer, Crown Business, 2008, Chapter 3, "The Customer Is Boss", local text layer read first hand on 2026-12-20. Evidence labels: [A] the pinned primary, [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material, [AID] local design choice; the triad's elements carry SECONDARY on the Master's face. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No numeric threshold or effect size for this framework is supplied by any source read, and no run states one; counts in a run come only from the case facts.
+Pin: secondary basis as above, read in full on 2026-12-20; held primary for Who depth: A. G. Lafley and Ram Charan, The Game-Changer, Crown Business, 2008, Chapter 3, "The Customer Is Boss", local text layer read first hand on 2026-12-20. Evidence labels: [A] the pinned primary, [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material, [Local] local design choice; the triad's elements carry SECONDARY on the Master's face. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No numeric threshold or effect size for this framework is supplied by any source read, and no run states one; counts in a run come only from the case facts.
 
 ## Required Evidence Inputs
 
@@ -40,7 +40,7 @@ Before producing any final recommendation, diagnosis, or commitment with **P&G W
 8. 次に確かめること：Who、What、Howのうち、材料が足りない項目について、次に何を、誰が、いつまでに確かめるかを書く。
 9. 記録の項目：決めた日、決める人、Who、What、How、そろい方の確かめの結果、直した項目。この項目で記録する、と書く。
 10. 出典行：最後に次の行をそのまま置く。
-出典：P&Gのブランドづくりの考え方「Who, What, How」に基づく。Whoは対象となる消費者、Whatはブランドが表すものと提供する便益、Howはそれを届ける実行である。本資料はAIDが作成した。
+出典：P&Gのブランドづくりの考え方「Who, What, How」に基づく。Whoは対象となる消費者、Whatはブランドが表すものと提供する便益、Howはそれを届ける実行である。本資料はライブラリが作成した。
 <!-- END OUTPUT SPEC -->
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
@@ -90,14 +90,14 @@ Name the brand and its owner. Write the Who from the case facts (who buys and us
 ---
 
 ## Version note (2026-12-27)
-- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.1.3 (2026-12-27): wired to the 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `who-what-how` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (249-framework slide library):**
 - **Framework:** Who, What, How / Who・What・How
 - **Subject:** Brand
 - **Core question:** Who is it for, what do we promise, and how do we deliver it?
@@ -106,7 +106,7 @@ A run of `who-what-how` is **NOT complete** until the filled framework template 
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
@@ -114,7 +114,7 @@ A run of `who-what-how` is **NOT complete** until the filled framework template 
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.

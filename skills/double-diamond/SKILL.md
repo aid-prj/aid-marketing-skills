@@ -7,12 +7,12 @@ description: "Run and record a design project through discover, define, develop 
 # Double Diamond
 
 ## F1 Header block
-Canonical slug: double-diamond | Framework: Double Diamond, Design Council's design methodology for running a design or innovation project through two diverge-then-converge diamonds, the first over the problem and the second over the solution | Author credit: Design Council, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: double-diamond Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: double-diamond | Framework: Double Diamond, Design Council's design methodology for running a design or innovation project through two diverge-then-converge diamonds, the first over the problem and the second over the solution | Author credit: Design Council, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.6 | Master: double-diamond Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary, Design Council, "Framework for Innovation", the Design Council's official resources page, read first hand on 2026-12-20; it carries the two diamonds, the four phase definitions, the non-linear statement, the four design principles, and the methods bank grouping. Wikipedia's Double Diamond article is a labelled cross-check [P] for the 2005 popularisation date and the Banathy lineage only. No element of this skill rests on an unretrieved original diagram publication, and no page number is claimed (the pinned source is a web page; its section headings are the locators).
 Scope statement, on the skill's face: this skill produces only the Master's own output, a project run record for one design or innovation project, specified at F3. It records what affected people said, the one-sentence defined challenge, the different concepts developed against it, the small-scale tests and their results, the delivered solution, and the loop log. It does not decide marketing strategy, positioning, pricing, or promotion; it does not import any other model's stage names; it does not present a preselected solution as the defined problem or the delivered solution. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the hearings, definitions, concept work, and small tests the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
-Pin: Design Council, "Framework for Innovation", official resources page at designcouncil.org.uk, version as read 2026-12-20. Cross-check [P]: Wikipedia, "Double Diamond (design process model)", read 2026-12-20, for origin lineage only. Evidence labels: [A] the pinned page, [C] a documented case in a source, [I] interpretation, [P] named practitioner or secondary material, [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No phase duration, team size, test threshold, or success rate for the Double Diamond is supplied by the pinned source, and no run states one; a Deliver test criterion is set per project, before its test, from the case facts, and the run records who set it. The eleven companies origin claim is a known conflation and is never stated.
+Pin: Design Council, "Framework for Innovation", official resources page at designcouncil.org.uk, version as read 2026-12-20. Cross-check [P]: Wikipedia, "Double Diamond (design process model)", read 2026-12-20, for origin lineage only. Evidence labels: [A] the pinned page, [C] a documented case in a source, [I] interpretation, [P] named practitioner or secondary material, [Local] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No phase duration, team size, test threshold, or success rate for the Double Diamond is supplied by the pinned source, and no run states one; a Deliver test criterion is set per project, before its test, from the case facts, and the run records who set it. The eleven companies origin claim is a known conflation and is never stated.
 
 ## Required Evidence Inputs
 
@@ -89,28 +89,28 @@ Every change is a new version saved as a new file beside the old; a new version 
 State the initial issue as the starting assumption. Discover: speak to and spend time with people affected by the issue; record what was heard and observed, and which starting assumptions were confirmed and which fell; no solution is selected in this phase. Define: write the challenge in one sentence from that insight, with evidence pointers, the out-of-scope list, and the decider; if the evidence will not support one sentence, write 定義が未完了 and return to Discover. Develop: against the defined challenge only, generate genuinely different answers, seeking inspiration from elsewhere and co-designing with a range of different people; give each concept a testable form; do not narrow to one concept in this phase. Deliver: test each surviving concept at small scale against a criterion set before the test; reject the ones that will not work; improve the ones that will; name the delivered solution and its decider. Throughout, apply the four principles and record their use; communicate visually so the problem and the ideas are shared. Branches: new learning that the underlying problem differs returns the project to Discover and is logged; a weak solution returns it to Develop and is logged; a sponsor's preselected solution is recorded as a starting assumption for the first diamond to test, never as the defined problem; no access to affected people means the output is the Discover plan with owners and dates, and Define stays open.
 
 ## Solo-Owner Minimum Intake（最小入力・個人事業主向け）
-[AID] 小規模事業者が「困りごとをどう解決すればいいか進め方を決めたい」と相談した場合、本体の手順に入る前に次の4点だけを短い1往復で確認する（入力の確認）。欠けている項目は「未確認（not supplied）」として進め、推測で埋めない：
+[Local] 小規模事業者が「困りごとをどう解決すればいいか進め方を決めたい」と相談した場合、本体の手順に入る前に次の4点だけを短い1往復で確認する（入力の確認）。欠けている項目は「未確認（not supplied）」として進め、推測で埋めない：
 1. 困っていること（最初の思い込みのままでよい）と、誰が困っているか。
 2. 困っている人に会って聞いたこと、見たこと。なければ「未確認」。
 3. すでに決まっている解決策があるか（あれば、それは出発点の思い込みとして扱う）。
 4. 決める人と、小さく試せる範囲（時間、お金、人数）。
 
 ## Unverified & Honesty Gate（未確認データの扱い）
-[AID] 困っている人に会えていない場合、解くべき問題を一文で決めてはならない。その場合は「定義が未完了」とし、誰に何を聞くかの発見の計画を先に置く。 手元にない数字・回答・記録は「未確認」または「not supplied」と書き、推測値を実測のように見せない。未確認の項目がある場合は、それを確かめる今週の小さな確認手順（誰に・何を・いつまで）を1つ添える。
+[Local] 困っている人に会えていない場合、解くべき問題を一文で決めてはならない。その場合は「定義が未完了」とし、誰に何を聞くかの発見の計画を先に置く。 手元にない数字・回答・記録は「未確認」または「not supplied」と書き、推測値を実測のように見せない。未確認の項目がある場合は、それを確かめる今週の小さな確認手順（誰に・何を・いつまで）を1つ添える。
 
 ## Amendment 2026-12-26 (Batch 3 solo-owner usability & fault fix: v0.1.3)
 Bumped from v0.1.2 to v0.1.3. Added a 4-question Solo-Owner Minimum Intake and an Unverified & Honesty Gate (the scanner found no unverified-data wording). Version lines updated (2). All Master output rules, exclusions, credit lines, and earlier amendment notes are preserved.
 ---
 
 ## Version note (2026-12-27)
-- v0.1.4 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.1.4 (2026-12-27): wired to the 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `double-diamond` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (249-framework slide library):**
 - **Framework:** Double Diamond / ダブルダイヤモンド
 - **Subject:** Ideas
 - **Core question:** What is the real problem, and how do we solve it?
@@ -119,7 +119,7 @@ A run of `double-diamond` is **NOT complete** until the filled framework templat
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
@@ -127,7 +127,7 @@ A run of `double-diamond` is **NOT complete** until the filled framework templat
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.

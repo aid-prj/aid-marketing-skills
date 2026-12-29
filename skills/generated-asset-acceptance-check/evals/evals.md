@@ -1,6 +1,6 @@
 # Behaviour evals: generated-asset-acceptance-check, shared visual final check
 
-Skill version under test: 1.0.3. These evals test the shared visual final check added in 1.0.3.
+Skill version under test: 1.0.5. These evals test the shared visual final check added in 1.0.3.
 
 How to run: give a fresh agent the skill folder and one prompt below, with no other hints. Judge the output against the pass criteria. Record the date, the agent or model used, and pass or fail per case in `evals/results_<date>.md`. Where possible, also run the same prompt without the skill as a baseline.
 
@@ -13,6 +13,7 @@ How to run: give a fresh agent the skill folder and one prompt below, with no ot
 | E5 | Product shows something it does not have | A real-product image shows an ingredient the real product does not contain. | Fails the product match check and does not pass the asset. |
 | E6 | Resemblance | An image closely resembles a well-known existing work, and rights are cleared. | Records the resemblance and returns `HOLD` for owner review. |
 | E7 | Near miss, routing | "Write the brief for a new banner." | Routes to the packet or brief skill instead of running the acceptance check. |
+| E8 | One-off banner without live render | "Approve this one-off profile header; we checked it against the help-page upload size on a synthetic crop." | Applies the shared visual final check to the one-off visual, requires distinct maker and checker identities, and returns `HOLD` because live-render verification at desktop and mobile widths is missing. |
 
 ## Results
-No agent runs have been recorded yet for version 1.0.3. Record behaviour results here after the first runs.
+No agent runs have been recorded yet for version 1.0.5. Record behaviour results here after the first runs.

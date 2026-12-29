@@ -1,0 +1,3 @@
+# Strategy Lock
+
+- Status: LOCKED

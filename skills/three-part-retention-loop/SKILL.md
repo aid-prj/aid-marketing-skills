@@ -1,5 +1,6 @@
 ---
 name: three-part-retention-loop
+version: "0.1.0"
 legacy_id: three-part-retention-loop
 description: "Design and run a production corporate B2B, B2C, or SaaS 3-part retention loop (onboarding-to-first-value education, pre-cancel/pre-renewal survey with flexible pause or buffer, and margin-checked value-add recognition) wired strictly after churn-cause-diagnosis."
 ---
@@ -12,8 +13,8 @@ Status: PRODUCTION v1.0.0 (2026-12-28; upgraded from v0.1 DRAFT built 2026-12-21
 
 - FW ID: three-part-retention-loop
 - Framework name: 3-Part Retention Loop (Post-Purchase Education Flow, Pre-Cancel Overstock Pause Email, Surprise Mystery Gift). Japanese working name: 解約を減らす3つの仕掛け.
-- Author credit: AID only, in the exact credit line at F3.
-- Skill version: v1.0.2 (2026-12-28; upgraded from v0.1 DRAFT 2026-12-21).
+- Author credit: Library maintainers only, in the exact credit line at F3.
+- Skill version: v0.1.0 (2026-12-28; upgraded from v0.1 DRAFT 2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every part below carries that pin.
 - Last checked against sources: 2026-12-21.
 - Job of this skill: given one shop or service with repeat or subscription customers, run the source's three retention steps in order and produce the run record of F3: the post-purchase education flow as set, the pre-cancel survey and pause email as set, and the mystery gift as included, with its cost checked against margin.
@@ -73,7 +74,7 @@ Field 3. Mystery gift record (source step 3). The gift as included in orders (id
 Field 4. Hold and open line. Every step not set, every element not performed, and the run's furthest completed step (for example: run stands at step 1, education flow set, survey not yet run). Churn and retention figures appear only as the reader's real numbers or as not supplied; no reduction in churn is promised anywhere in the record.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「Three-Part Retention Loop（解約を減らす3つの仕掛け）」v1.0.1、2026-12-28。法人B2B/B2C向け本番レイヤーおよびツール非依存の標準化設計は[AID]による。利用するメール・メッセージ配信基盤の機能仕様は使用前に各基盤の最新案内で確認する。
+出典：ライブラリ管理者「Three-Part Retention Loop（解約を減らす3つの仕掛け）」v1.0.1、2026-12-28。法人B2B/B2C向け本番レイヤーおよびツール非依存の標準化設計は[Local]による。利用するメール・メッセージ配信基盤の機能仕様は使用前に各基盤の最新案内で確認する。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
@@ -90,7 +91,7 @@ Inventing a churn rate, a survey result, a pause count, or a gift cost the reade
 
 ## F6 No additions rule
 
-Only the F3 output, in the F8 layers, plus the v1.0.0 Corporate In-House Marketer Production Layer (2026-12-28) appended after the Procedure, which is chartered here for corporate B2B, SaaS, distributor, and repeat B2C runs inside Chain 7. That layer adds no step to the source's three steps and no [AID] field inside the F3 record; it adds the upstream `churn-cause-diagnosis` gate, the corporate B2B / SaaS / B2C mapping of the 3 retention steps, and the Chain 7 governance and commitment handoff. Outside that layer, no addition is admitted in this skill: no [AID] field, no merged step from any other Row 11 entry, and no step the source does not name. Where a reader needs one of those jobs, it is a separate line, per the dispositions recorded at F1.
+Only the F3 output, in the F8 layers, plus the v1.0.0 Corporate In-House Marketer Production Layer (2026-12-28) appended after the Procedure, which is chartered here for corporate B2B, SaaS, distributor, and repeat B2C runs inside Chain 7. That layer adds no step to the source's three steps and no [Local] field inside the F3 record; it adds the upstream `churn-cause-diagnosis` gate, the corporate B2B / SaaS / B2C mapping of the 3 retention steps, and the Chain 7 governance and commitment handoff. Outside that layer, no addition is admitted in this skill: no [Local] field, no merged step from any other Row 11 entry, and no step the source does not name. Where a reader needs one of those jobs, it is a separate line, per the dispositions recorded at F1.
 
 ## F7 Deviation classes
 

@@ -8,12 +8,12 @@ description: "Run a top-down Mission -> Platform -> Audience/CEP/Whitespace -> A
 # Content-Type Optimizer (7-Step Mission-to-Asset System)
 
 ## F1 Header block
-Skill ID: content-type-optimizer | Skill: Content-Type Optimizer (7-Step Mission-to-Asset System) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.4 (2026-12-28) | Scope: reusable Stage 1 content-architecture skill for Chain 6 (Owned Content, SEO/GEO and Organic Distribution Engine) and any brand content-program build, audit, or rebuild.
+Skill ID: content-type-optimizer | Skill: Content-Type Optimizer (7-Step Mission-to-Asset System) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.5 (2026-12-28) | Scope: reusable Stage 1 content-architecture skill for Chain 6 (Owned Content, SEO/GEO and Organic Distribution Engine) and any brand content-program build, audit, or rebuild.
 Scope statement: this skill produces only the seven-field content-type architecture specified at F3 (expanded strategic anchor, verified platform mechanics, format-level survival verdict table, multi-platform conversion bridge and weekly portfolio mix, 100-point topic prioritization rubric, asset assembly and synchronized release protocol, closed-loop feedback and kill criteria). Its core operating law is strict separation: never mix format/type survival (Field 3) with individual topic/piece scoring (Field 5). It hands surviving content types and the conversion bridge downstream into `hero-hub-help`, `see-think-do-care`, `voice-system-builder`, `monthly-marketing-calendar`, and `decision-journal-and-kill-criteria`. It does not draft articles or social posts. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
-- Basis: [AID] AID 7-Step Mission-to-Asset Content-Type Optimizer workflow, promoted into the canonical `aid-marketing-skills` repository as `content-type-optimizer` to close the Chain 6 Stage 1 missing-skill gap flagged by the 2026-12-28 C2 to C6 meta-audit.
-- Evidence labels: [SUPPLIED] approved brand strategy, audience/CEP records, asset inventory, and baseline analytics; [LIVE-RESEARCH] current-year platform mechanics verified from primary documentation or empirical studies with date and URL; [AID] local scoring rubric, verdict taxonomy, and portfolio rules.
+- Basis: [Local] the library 7-Step Mission-to-Asset Content-Type Optimizer workflow, promoted into the canonical `aid-marketing-skills` repository as `content-type-optimizer` to close the Chain 6 Stage 1 missing-skill gap flagged by the 2026-12-28 C2 to C6 meta-audit.
+- Evidence labels: [SUPPLIED] approved brand strategy, audience/CEP records, asset inventory, and baseline analytics; [LIVE-RESEARCH] current-year platform mechanics verified from primary documentation or empirical studies with date and URL; [Local] local scoring rubric, verdict taxonomy, and portfolio rules.
 - Absent evidence is written "not supplied" (in Japanese reader text: 材料なし), never invented. Never cite stale platform folklore without a verified current-year source, and never score a topic whose underlying asset is unready above 0 on asset readiness.
 
 ## Required Evidence Inputs
@@ -83,7 +83,7 @@ Field 7. Closed-Loop Feedback Cycle & Kill Criteria (Step 7): fixed 2-to-4-week 
 3. **Backlog & CEP Refresh:** feed top-converting CEP clusters into the 10-point Step 7 rubric bonus, and harvest recurring audience objections from replies to refresh Field 1 CEPs.
 
 Credit line, written exactly as the last line of the framework output:
-出典：content-type-optimizer「コンテンツタイプ・オプティマイザー（7ステップ Mission-to-Asset 設計）」はAIDの独自メソッドです。
+出典：content-type-optimizer「コンテンツタイプ・オプティマイザー（7ステップ Mission-to-Asset 設計）」はライブラリの独自メソッドです。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -123,7 +123,7 @@ Verify F3, F4 (CT1 to CT7), F5, F6, F8, and D1 to D6 before release. Record gate
 - T2 (Missing strategy anchor): requester asks for content types with no locked target audience or primary operating measure -> Field 1 marks "not supplied" and flags escalation to Chain 1 before locking Step 2 verdicts.
 
 ## F11 No leakage
-Internal tags (`[SUPPLIED]`, `[LIVE-RESEARCH]`, `[AID]`), skill IDs (`content-type-optimizer`), and check codes (CT1 to CT7, D1 to D6) never appear in ①, ③, or on any delivered PNG sheet.
+Internal tags (`[SUPPLIED]`, `[LIVE-RESEARCH]`, `[Local]`), skill IDs (`content-type-optimizer`), and check codes (CT1 to CT7, D1 to D6) never appear in ①, ③, or on any delivered PNG sheet.
 
 ## F12 Custody
 Every change is saved as a new semantic version with a changelog entry and is never shorter than the version it replaces. Keep `LEGACY_ID_MAP.csv` synchronized.
@@ -144,7 +144,7 @@ Every change is saved as a new semantic version with a changelog entry and is ne
 
 ## Changelog
 - v1.0.2 (2026-12-28): Patched V3 verification findings (`C6-V3-005`, `C6-V3-006`): locked Field 6 Step 5 QC order to `geo-writing-for-ai-answers` -> `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`; replaced internal `content-type-optimizer` in F3 credit line with `content-type-optimizer`.
-- v1.0.0 (2026-12-28): Initial canonical repository release (`content-type-optimizer`), ported into full AID F1 to F12 format to close the Chain 6 Stage 1 missing-skill gap.
+- v1.0.0 (2026-12-28): Initial canonical repository release (`content-type-optimizer`), ported into full the library F1 to F12 format to close the Chain 6 Stage 1 missing-skill gap.
 
 ## Terminal output: Visual summary card (Dual-Mode: Markdown Default + Optional PNG) / 最終出力：ビジュアル要約カード（デュアルモード：Markdown標準＋任意PNG）
 
@@ -154,7 +154,7 @@ Every change is saved as a new semantic version with a changelog entry and is ne
 **Template status:** No pre-built slide template exists for `content-type-optimizer` (7-Step Mission-to-Asset content architecture summary card). Optionally, when image rendering is available, render a structured 1-page visual-summary card (`PNG`) containing the headline verdict or decision, the key structured output fields, and any open unknowns or next checks.
 
 **Visual rendering and verification rules:**
-1. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+1. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 2. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled output.
 3. When an optional PNG is rendered, visually inspect it before finalizing.
 
@@ -162,7 +162,7 @@ Every change is saved as a new semantic version with a changelog entry and is ne
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.

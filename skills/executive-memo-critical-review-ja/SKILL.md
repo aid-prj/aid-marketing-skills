@@ -7,11 +7,11 @@ description: "Adversarial approver-perspective review for Japanese corporate dec
 # Executive Memo Critical Review (Approver Perspective, Native Japanese)
 
 ## F1 Header block
-Skill: Executive Memo Critical Review (Approver Perspective, Native Japanese) | Canonical slug: executive-memo-critical-review-ja | Author credit: AID only, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: pre-submission adversarial review of Japanese corporate decision documents (`稟議書`, `予算申請書`, `提案書`, `企画書`, `経営報告書`) from the decision-maker's perspective (`決裁者の目`).
+Skill: Executive Memo Critical Review (Approver Perspective, Native Japanese) | Canonical slug: executive-memo-critical-review-ja | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: pre-submission adversarial review of Japanese corporate decision documents (`稟議書`, `予算申請書`, `提案書`, `企画書`, `経営報告書`) from the decision-maker's perspective (`決裁者の目`).
 Scope statement: this skill produces only the seven-field Executive Memo Critical Review Record specified at F3. It audits the thinking, logic, premises, counterfactuals, and actionability of a decision document, and is explicitly distinct from prose/style editing (use `line-editing-ja`) and initial memo construction (use `one-page-memo`). It is strictly model-agnostic and tool-agnostic: it never names, ranks, or recommends specific AI models or vendor tools, and works inside whatever tool or workflow the corporate marketer already uses. It uses ONLY facts and numbers present in the supplied document, never fabricates business metrics, never rewrites the author's judgment silently, and frames every review finding as a line-numbered question to the author.
 
 ## F2 Source pin and evidence discipline
-- Basis: [AID] AID corporate decision-memo quality standard (2026-12-28), paired with `one-page-memo` (`skills/one-page-memo/SKILL.md`) and `line-editing-ja` (`skills/line-editing-ja/SKILL.md`).
+- Basis: [Local] the library corporate decision-memo quality standard (2026-12-28), paired with `one-page-memo` (`skills/one-page-memo/SKILL.md`) and `line-editing-ja` (`skills/line-editing-ja/SKILL.md`).
 - External craft principles adapted (see References and Adaptation Notes below): approver-perspective dual-track inspection (`logic` and `somosomo`), strict "questions, not rewrites" discipline, line-numbered findings, and 3-question author escalation cap adapted from `coji/natural-japanese` (`critical-thinking`, MIT).
 - Evidence labels: [DOC] verbatim line and line number (`L##`) from the supplied draft; [AUTHOR] explicit answer supplied by the author during follow-up; [MISSING] fact or evidence category absent from the document.
 - Zero invention rule: never invent costs, conversion rates, benchmarks, competitor actions, or executive quotes. When external premise checks (`somosomo`) reveal a gap, specify only the *type* of evidence needed to close the question, leaving both the evidence and the conclusion to the author.
@@ -54,7 +54,7 @@ Field 5. Separate Working Revision and Confirmation Sheet (modes `full`, `fix`, 
 - **Revised Draft (Separate Copy):** restructure and tighten ONLY what can be fixed from facts already in the document (or author-supplied answers in `fix` mode). Place explicit `【要確認：〜の数値／判断】` markers wherever an author-only question remains open. Never fabricate figures.
 - **External Confirmation List:** a concise checklist of open items to confirm with stakeholders (Finance, Sales, Agency, Legal) before final submission.
 
-Field 6. AID 30-Point Approver Readiness Rubric (before -> after if revised):
+Field 6. the library 30-Point Approver Readiness Rubric (before -> after if revised):
 Score on 6 dimensions x 5 points (passing bar: >= 27/30, no dimension < 4/5, at least three at 5/5):
 1. Decision Clarity & Ask Specificity (1-5)
 2. Premise & Counterfactual Rigor (1-5)
@@ -69,7 +69,7 @@ Field 7. Handoff and Next-Step Contract:
 - Prose polish reminder: after logical blockers are closed, run `line-editing-ja` to lock natural Japanese cadence and formatting before submission.
 - One sentence stating what this pass did not do (it did not verify external numbers against accounting records, did not speak for the approver, and did not send or submit the memo).
 
-Credit line, written exactly as the last line of the Field 1 to Field 7 output: 出典：AID「executive-memo-critical-review-ja Executive Memo Critical Review (Approver Perspective, Native Japanese)」v1.0.0、2026-12-28。AID内製であり、外部の著者の理論ではない。
+Credit line, written exactly as the last line of the Field 1 to Field 7 output: 出典：ライブラリ管理者「executive-memo-critical-review-ja Executive Memo Critical Review (Approver Perspective, Native Japanese)」v1.0.0、2026-12-28。ライブラリ内製であり、外部の著者の理論ではない。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -116,7 +116,7 @@ New version beside old, never shorter. Initial release v1.0.0 (2026-12-28).
 7. Issue the handoff verdict to approver submission, author follow-up, `one-page-memo`, or `line-editing-ja` (Field 7) and run the F4 self-check.
 
 ## References and Adaptation Notes
-- `coji/natural-japanese` (`critical-thinking`, MIT): adapted the approver-perspective review lens (`決裁者の目`), `logic` vs. `somosomo` two-track separation, strict "questions, not rewrites" rule, line-number anchoring, zero-invention evidence-category discipline, 3-question author escalation cap, and multi-mode workflow (`full`, `logic`, `somosomo`, `fix`, `short`, `detail`, `rebuild`), extended with AID's 30-point Approver Readiness Rubric and `one-page-memo` handoff contract.
+- `coji/natural-japanese` (`critical-thinking`, MIT): adapted the approver-perspective review lens (`決裁者の目`), `logic` vs. `somosomo` two-track separation, strict "questions, not rewrites" rule, line-number anchoring, zero-invention evidence-category discipline, 3-question author escalation cap, and multi-mode workflow (`full`, `logic`, `somosomo`, `fix`, `short`, `detail`, `rebuild`), extended with the library's 30-point Approver Readiness Rubric and `one-page-memo` handoff contract.
 
 ## Skills Executed
 - `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.

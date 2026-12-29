@@ -8,12 +8,12 @@ description: "Work out positioning from the real alternatives, unique attributes
 # Obviously Awesome (Dunford positioning method)
 
 ## F1 Header block
-FW ID: obviously-awesome-positioning | Framework: Obviously Awesome, April Dunford's positioning method | Author credit: April Dunford, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.2.1 (2026-12-26, working draft) | Master: obviously-awesome-positioning Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: obviously-awesome-positioning | Framework: Obviously Awesome, April Dunford's positioning method | Author credit: April Dunford, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.2.6 (2026-12-26, working draft) | Master: obviously-awesome-positioning Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY. No primary text of Obviously Awesome (Ambient Press, 2019) is held. This skill rests on three cross-checked secondary sources read first hand on 2026-12-20 (PSI Selling book digest; Category Record explained guide; Lenny's Podcast playbook), recorded in source-gate-v2.md. No wording in this skill is presented as Dunford's verbatim words, and no page number is claimed.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a captured positioning for one named product, specified at F3. It works, in order, the true competitive alternatives, the unique attributes against them, the value themes, the best-fit customers, and the market category and style, then the trend line and the capture form. It does not write messaging or copy, does not set prices, does not decide product features or the roadmap, and never starts from the category. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the evidence and checking steps the framework itself calls for. There is no other addition layer in this skill. v0.2.0 adds two checks inside the existing items (additions P and S below): the partner or venue economics check, and the split between a prestige showpiece product and the workhorse product. Neither sets a price or writes copy.
 
 ## F2 Source pin and evidence discipline
-Pin: April Dunford, Obviously Awesome: How to Nail Product Positioning so Customers Get It, Buy It, Love It, Ambient Press, 2019, as reported by the secondary basis; the book itself is NOT HELD and this pin is a secondary pin, marked as such wherever it matters. Evidence labels: [A] the pinned source (here: not held, so no [A] claim is made from the book), [C] a documented case in a source, [I] interpretation, [P] named practitioner material, [AID] local design choice; secondary material is marked SECONDARY with its source named (S1, S2, S3 as defined in source-gate-v2.md). Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No sales result, growth figure, or effect size is supplied by the basis as this skill's promise; figures inside reported cases stay reported case facts. Counts in a run come only from the case facts, except the framework's own reported theme range of one to four.
+Pin: April Dunford, Obviously Awesome: How to Nail Product Positioning so Customers Get It, Buy It, Love It, Ambient Press, 2019, as reported by the secondary basis; the book itself is NOT HELD and this pin is a secondary pin, marked as such wherever it matters. Evidence labels: [A] the pinned source (here: not held, so no [A] claim is made from the book), [C] a documented case in a source, [I] interpretation, [P] named practitioner material, [Local] local design choice; secondary material is marked SECONDARY with its source named (S1, S2, S3 as defined in source-gate-v2.md). Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No sales result, growth figure, or effect size is supplied by the basis as this skill's promise; figures inside reported cases stay reported case facts. Counts in a run come only from the case facts, except the framework's own reported theme range of one to four.
 
 
 ### Question Pacing & C2 Fast-Track Spine (UX-C2-02)
@@ -46,9 +46,9 @@ Before producing any final recommendation, diagnosis, or commitment with **Obvio
 8. 流行の扱い：一番合うお客さんがすでに気にしている流行が、価値と直接つながる場合だけ、その流行とつながり方を書く。つながりが弱い場合は「流行は使わない」と書く。流行そのものをカテゴリーや売り文句にしない。
 9. やらないことと、共有の形：この位置づけで扱わないものを名前で挙げる（例：広告文やキャッチコピーを書くこと、価格を決めること、商品の機能を決めること）。あわせて、位置づけを社内で共有する形（商品名と説明、カテゴリー、代替案と独自の属性と価値の対応表）がそろっているか書く。
 10. 出典行：最後に次の行をそのまま置く。
-出典：April Dunford『Obviously Awesome』（Ambient Press、2019年）に基づく二次資料による再構成。著者の原文ではなく、AIDがまとめた実行形である。
+出典：April Dunford『Obviously Awesome』（Ambient Press、2019年）に基づく二次資料による再構成。著者の原文ではなく、ライブラリがまとめた実行形である。
 
-追加（v0.2.0、AIDの設計。上の10項目の順序と文言は変えない）：
+追加（v0.2.0、ライブラリの設計。上の10項目の順序と文言は変えない）：
 
 P. 取引先・お店のもうけの確認：商品を、お店、飲食店、卸、販売の仲介などを通して売り、その相手が勧めるか、置くか、仕入れるかを決めるときは、項目6「一番合うお客さん」と項目7「市場のカテゴリーと置き方」で必ず確かめる。
    - 取引先は、1テーブル、1棚、1注文、1枠あたり、いくら残るか。今の売り方と、こちらの提案の売り方で、それぞれ書く。
@@ -121,20 +121,20 @@ Status: self-run simulated smoke test only. Not judged for fidelity, not run col
 ---
 
 ## Version note (2026-12-27)
-- v0.2.1 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and added the PNG image terminal gate (superseded by UX-LIB-01 Dual-Mode Output) (historically enforced PNG terminal gate; superseded by UX-LIB-01 Dual-Mode Output); added terminal PNG gate check to self-check.
+- v0.2.1 (2026-12-27): wired to the 249-framework slide template (5 slides) and added the PNG image terminal gate (superseded by UX-LIB-01 Dual-Mode Output) (historically enforced PNG terminal gate; superseded by UX-LIB-01 Dual-Mode Output); added terminal PNG gate check to self-check.
 
 ## Terminal output: Dual-Mode Output (Markdown default + optional PNG visual card) / 最終出力：デュアルモード出力（Markdown標準＋任意PNGカード）
 
 **DUAL-MODE OUTPUT RULE (完了条件・デュアルモード出力ルール / UX-LIB-01):**
 A run of `obviously-awesome-positioning` operates in **Dual-Mode Output**:
 1. **Default Mode (Multi-Stage Chains & Text-Only Runtimes):** Deliver a clean, copy-pasteable Japanese Markdown executive memo and structured table ready for corporate ringi (稟議), chat/email alignment, or slide drafting. A text-only runtime completes cleanly in Default Mode and never aborts for lack of image rendering.
-2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the locked AID palette (white ground `#FFFFFF`, primary text `#111111`, single red accent `#C62128`) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
+2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the locked fixed palette (white ground `#FFFFFF`, primary text `#111111`, single red accent `#C62128`) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
@@ -188,8 +188,8 @@ F-e. Best-fit customers are written as identifiable characteristics that explain
 F-f. The market category is chosen last, one of the three styles is named with its reason, and the assumptions the category sets off are checked as true for this product. [SECONDARY, S1 step 8, S2] (F)
 F-g. A trend appears only with a stated direct link to the value and the best-fit customers, or is recorded as not used; a trend is never the category. [SECONDARY, S1 step 9]
 F-h. Exclusions are named, and the capture form (product name and description, category, alternatives to attributes to value table) is complete. [SECONDARY, S1 step 10] (F)
-F-i. No number, result, or customer fact appears that the case facts do not supply; unevidenced items are marked 要確認. [AID evidence discipline] (F)
-F-j. The credit line closes the framework output, character exact, carrying the SECONDARY marking. [AID]
+F-i. No number, result, or customer fact appears that the case facts do not supply; unevidenced items are marked 要確認. [Local: evidence discipline] (F)
+F-j. The credit line closes the framework output, character exact, carrying the SECONDARY marking. [Local]
 14.2 Answer key: the author's own worked example as reported is the database case in section 5, Case 1 [SECONDARY, S2]: input, a database framed against a desktop database leader and about to be shut down; reported output, the same product repositioned as an embeddable database for mobile devices for the customers who used it to sync field data. No other worked example with a full input and output pair is supplied in the held secondary material; NONE SUPPLIED beyond Case 1.
 14.3 Planted errors (one typical error each, applied to a known-good output):
 P1. The category is chosen first and the alternatives are then picked to fit it. (Breaks F-b and F-f.)
@@ -201,7 +201,7 @@ P5. The output closes with a tagline and a promise that sales will grow. (Breaks
 14.5 Pass bar: every checklist item present and correct on all 3 outputs; no fatal error; reviewer catches every planted error before its scores count. Second run only for a failed item. Plain AI output is shown beside the results for readers and is not the gate.
 14.6 Who runs it: judging runs via an independent multi-reviewer evaluation pass recorded in gate-record.md (model-agnostic and vendor-neutral).
 
-## AID Design Specification (Self-Contained; Certification Gate)
+## Design Specification (Self-Contained; Certification Gate)
 
 This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
 
@@ -218,5 +218,5 @@ This self-contained design specification governs every visual deliverable (frame
   - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
 
 ## Version note (2026-12-28)
-- v0.2.3 (2026-12-28): Batch 1 class fix applied: Item 3 (verbatim S1-S5); Item 3 (verbatim D1-D21); Item 3 (verbatim Sec 14); Item 4 (AID design tokens + Sheet Legibility Gate + aid_design_standards v1.2).
-- v0.2.4 (2026-12-28): structural-grey one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 structural-grey values, with their roles. No other change.
+- v0.2.3 (2026-12-28): Batch 1 class fix applied: Item 3 (verbatim S1-S5); Item 3 (verbatim D1-D21); Item 3 (verbatim Sec 14); Item 4 (design tokens + Sheet Legibility Gate + aid_design_standards v1.2).
+- v0.2.4 (2026-12-28): structural-grey one-line fix brief (2026-12-28): the structural grey line in the Design Specification block corrected to the aid_design_standards v1.2 structural-grey values, with their roles. No other change.

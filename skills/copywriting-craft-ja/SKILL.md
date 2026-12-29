@@ -7,7 +7,7 @@ description: "Layer 1 brand-agnostic Japanese-first copy craft for short lines a
 # Copywriting Craft (Japanese-first short lines)
 
 ## F1 Header block
-Skill slug: copywriting-craft-ja | Skill: Copywriting Craft (Japanese-first short lines) | Skill version: v1.0.0 (2026-12-29) | Layer: Layer 1 domain capability (brand-agnostic copy craft for any brand, audience, language, and platform) | Scope: writing and choosing short reader-facing lines that must be understood, felt, and remembered in a glance.
+Skill slug: copywriting-craft-ja | Skill: Copywriting Craft (Japanese-first short lines) | Skill version: v1.0.2 (2026-12-29) | Layer: Layer 1 domain capability (brand-agnostic copy craft for any brand, audience, language, and platform) | Scope: writing and choosing short reader-facing lines that must be understood, felt, and remembered in a glance.
 
 Scope statement: this skill produces only the Copy Craft Record at F3: an evidence gate, the one promise, the reader insight, a wide candidate set across distinct angles, a cold reader test, a sound and rhythm check, and a ranked shortlist with paired sub-lines. It owns the craft of the line. It does not decide strategy, positioning, or the brand definition; those arrive as inputs. It does not write page bodies, long-form articles, or post bodies, and it does not replace editing, fact checking, disclosure review, or owner approval. It never publishes and never declares a final winner; the owner chooses.
 

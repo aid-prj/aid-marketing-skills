@@ -1,5 +1,6 @@
 ---
 name: x-single-posts-je
+version: "0.1.0"
 legacy_id: SK-W08-JE
 description: "Write single English X posts for a Japanese writer, with the intent noted in Japanese and checked afterwards. Use when the source or the thinking is Japanese. For an English source, use SK-W08-EN."
 ---
@@ -7,11 +8,11 @@ description: "Write single English X posts for a Japanese writer, with the inten
 # X single posts (Japanese-writer variant)
 
 ## F1 Header block
-FW ID: SK-W08-JE | Framework: X single posts, Japanese-writer variant | Author credit: the channel drafting plan basis, in the exact credit line at F3 | Skill version: v0.1.3 | Master: SK-W08-JE Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-W08-JE | Framework: X single posts, Japanese-writer variant | Author credit: the channel drafting plan basis, in the exact credit line at F3 | Skill version: v0.1.0 | Master: SK-W08-JE Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's five-field X single post cut at F3, for a Japanese writer publishing in English. It carries none of the SK-W08-EN native-speaker material. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as cutting and checking steps.
 
 ## F2 Source pin
-Pin: channel drafting plan 2026-12-20, Section 3.1 (X counting rules: 280 weighted characters, link 23, emoji 2), Section 5.2 (SK-W08 job, four cutting forms, JE variant rule, case rule), and Section 4.3 (the SK-W36 method). Labels: [A] primary plan basis, [AID] local design. Absent evidence: "not supplied". AID-39 paired draft sets: Drive held per the plan, custody check owed, wording not relied on.
+Pin: channel drafting plan 2026-12-20, Section 3.1 (X counting rules: 280 weighted characters, link 23, emoji 2), Section 5.2 (SK-W08 job, four cutting forms, JE variant rule, case rule), and Section 4.3 (the SK-W36 method). Labels: [A] primary plan basis, [Local] local design. Absent evidence: "not supplied". draft 39 paired draft sets: Drive held per the plan, custody check owed, wording not relied on.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->
@@ -20,7 +21,7 @@ Field 2. Cut map: for each post, its cutting form (judgment line, misunderstandi
 Field 3. Posts: the finished English posts, numbered, each printed alone. Each post carries one idea only. Each post uses short sentences and only words the writer can explain in Japanese. No post is half of an idea split across two posts.
 Field 4. Weighted count: for each post, its weighted character count under the X counting rules (280 maximum, every link counts as 23, every emoji counts as 2), and whether it complies. A post over 280 weighted characters is cut again or dropped, never posted as a thread by this skill.
 Field 5. Intent check: for each post, a short Japanese back-translation of the English post, compared against Field 1, with the result kept or held. A post whose back-translation adds, drops, or changes a claim is held and cut again. A post is kept only if the writer can defend every sentence in Japanese. No claim appears in a post that Field 1 does not carry.
-Credit line, written exactly as the last line of every output: 出典：SK-W08-JE X single posts, from the X counting rules in the Channel drafting plan 2026-12-20, Section 3.1, and the AID-39 paired draft sets (Drive held, custody check owed), drafted by the SK-W36 method (momong, "I Think in Japanese and Publish in English", Medium, December 2026).
+Credit line, written exactly as the last line of every output: 出典：SK-W08-JE X single posts, from the X counting rules in the Channel drafting plan 2026-12-20, Section 3.1, and the draft 39 paired draft sets (Drive held, custody check owed), drafted by the SK-W36 method (momong, "I Think in Japanese and Publish in English", Medium, December 2026).
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)

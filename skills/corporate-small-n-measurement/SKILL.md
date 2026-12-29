@@ -11,9 +11,9 @@ description: "Measure and make disciplined directional decisions on low-sample c
 
 - Skill ID: this skill
 - Skill name: Corporate Small-N Measurement & Directional Decision Rules. Japanese working name: 法人向け小標本計測・方向性判断ルール.
-- Author credit: AID only, in the exact credit line at F3.
-- Skill version: v1.0.2 (2026-12-28).
-- Master equivalent: AID original corporate measurement standard adapting small-sample Bayesian/directional decision discipline, pre-post matched-cohort controls, and leading-indicator triangulation for B2B/enterprise marketing (replacing shop-only `small-n-measurement` for corporate teams in Chain 11).
+- Author credit: Library maintainers only, in the exact credit line at F3.
+- Skill version: v1.0.3 (2026-12-28).
+- Master equivalent: library original corporate measurement standard adapting small-sample Bayesian/directional decision discipline, pre-post matched-cohort controls, and leading-indicator triangulation for B2B/enterprise marketing (replacing shop-only `small-n-measurement` for corporate teams in Chain 11).
 - Last checked against sources: 2026-12-28.
 - Job of this skill: given a corporate marketing, pricing, retention, or ABM initiative with too few accounts, deals, regions, or events for a powered randomised experiment (for example 5 to 80 enterprise accounts, 10 to 40 distributors, or a 6-week pilot), produce an honest, non-overclaimed directional reading with explicit uncertainty bounds, confounder audit, and a structured recommendation that feeds into `decision-journal-and-kill-criteria` Review Record BEFORE `workflow-iteration`.
 - Scope statement: sits in Chain 11 (Measurement, Reporting, and Iteration) as the corporate small-sample branch of Stage 2 (Causal & Directional Reading). Keeps `small-n-measurement` intact for small local shops; uses this skill for in-house corporate B2B, SaaS, distributor, and low-volume high-ticket B2C teams.
@@ -46,7 +46,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Corpo
 
 ## F3 MANDATORY OUTPUT RULES
 
-Every run of this skill MUST output the following 7 numbered fields in order, with zero omitted fields and zero overclaimed causality. Credit line at the end of the sheet: `AID | Corporate Small-N Measurement (this skill)`.
+Every run of this skill MUST output the following 7 numbered fields in order, with zero omitted fields and zero overclaimed causality. Credit line at the end of the sheet: `Library maintainers | Corporate Small-N Measurement (this skill)`.
 
 Field 1. Causal Design Selection Gate (why Small-N applies):
 - Explicit check of the Chain 11 Causal Design Selection Rule:
@@ -129,7 +129,7 @@ Never expose F4 self-check notes, internal build instructions, or raw prompt tex
 
 ## F12 Custody
 
-Canonical AID standalone skill `this skill` (`corporate-small-n-measurement`), created 2026-12-28 to close the Chain 11 corporate small-sample measurement gap and codify the Causal Design Selection Rule and pre-iteration journal handoff. New version beside old, never shorter.
+Canonical the library standalone skill `this skill` (`corporate-small-n-measurement`), created 2026-12-28 to close the Chain 11 corporate small-sample measurement gap and codify the Causal Design Selection Rule and pre-iteration journal handoff. New version beside old, never shorter.
 
 ## Procedure
 
