@@ -423,7 +423,7 @@ Full bibliographic entry and page map live in [sources.md](sources.md).
 ### 2. Elevator Model and target exclusion (book pp. 172-174)
 - **Objective:** Protect brand meaning and marketing return on investment by designing backward from Attachment (【愛着】) rather than maximizing raw upper-stage inflow.
 - Every v5.0 flow must record `target_exclusion`: an explicit statement of **who to avoid acquiring** at upper stages because they are likely to be dissatisfied after purchase and damage brand meaning through negative experience or word of mouth.
-- For detailed design of States 5 to 7 using the three mechanisms of emotional satisfaction (between-people framing, slight-exceed expectation calibration, and input-output gap), see `satisfaction-and-expectation-design` (planned) (book pp. 235-240).
+- For detailed design of States 5 to 7 using the three mechanisms of emotional satisfaction (between-people framing, slight-exceed expectation calibration, and input-output gap), see `satisfaction-and-expectation-design` (book pp. 235-240).
 
 ### 3. Two-pass build order: Step 2 anchors then Step 3 bridges (book pp. 251-269)
 - **Objective:** Anchor the flow in real consumer research before bridging intermediate states logically, preventing marketer-convenient fiction.
@@ -450,7 +450,7 @@ Full bibliographic entry and page map live in [sources.md](sources.md).
   2. `stimulus_quality`: completion quality of the stimulus itself (creative or product performance);
   3. `stimulus_volume_reach`: delivery volume, frequency, or reach of the stimulus (media weight, distribution / 配荷率).
 - **Objective roll-up (book p. 284):** Confirm logically that meeting all seven stage KPIs implies meeting the top-right project objective.
-- **"Do not build a plane that does not fly" check (book pp. 287-288):** Review the completed sheet critically from the top of the frame assuming something is wrong. Confirm: (a) if the plan fails, the KPIs can diagnose *which* stage failed; (b) the KPIs can spot further upside opportunities; (c) the KPIs can detect competitor counter-moves early (see `competitive-perception-flow-wargame` (planned), book pp. 223-228); and (d) third-party review and formal executive approval are recorded. For pre-launch, in-flight, and post-launch verification, see `perception-flow-three-stage-verification` (planned) (book pp. 307-321).
+- **"Do not build a plane that does not fly" check (book pp. 287-288):** Review the completed sheet critically from the top of the frame assuming something is wrong. Confirm: (a) if the plan fails, the KPIs can diagnose *which* stage failed; (b) the KPIs can spot further upside opportunities; (c) the KPIs can detect competitor counter-moves early (see `competitive-perception-flow-wargame`, book pp. 223-228); and (d) third-party review and formal executive approval are recorded. For pre-launch, in-flight, and post-launch verification, see `perception-flow-three-stage-verification` (book pp. 307-321).
 
 ### 7. Media selection: 50-touchpoint catalog and "symphony, not unison" (book pp. 297-298)
 - **Objective:** Select the best touchpoint for each stage's specific perception shift across the full `paid` / `owned` / `earned` / `その他` grid rather than defaulting to ad channels or repeating one uniform message everywhere.
