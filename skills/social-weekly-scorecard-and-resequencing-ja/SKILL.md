@@ -7,7 +7,7 @@ description: "Run the deterministic Saturday Japanese X and Note performance sco
 # Social Weekly Scorecard and Re-Sequencing (Japanese X and Note)
 
 ## F1 Header block
-Skill slug: social-weekly-scorecard-and-resequencing-ja | Skill: Social Weekly Scorecard and Re-Sequencing (Japanese X and Note) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: deterministic Saturday X and Note weekly measurement, bottleneck diagnosis, 6-trigger next-week calendar re-sequencing, Live Outlier Swipe File curation, and Day 30+ governance gates for Japanese corporate marketing channels.
+Skill slug: social-weekly-scorecard-and-resequencing-ja | Skill: Social Weekly Scorecard and Re-Sequencing (Japanese X and Note) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: deterministic Saturday X and Note weekly measurement, bottleneck diagnosis, 6-trigger next-week calendar re-sequencing, Live Outlier Swipe File curation, and Day 30+ governance gates for Japanese corporate marketing channels.
 Scope statement: this skill produces only the seven-field Saturday Scorecard and Re-Sequencing decision sheet at F3. It is strictly model-agnostic and tool-agnostic: it requires no analytics API or scraping tool, operates solely on dated metrics supplied by the marketer, never invents baselines, and never cites historical 2023 X Heavy Ranker numeric weights as guaranteed live multipliers. It hands next-week calendar re-sequencing directives to the brand's editorial calendar orchestration workflow under human approval. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline

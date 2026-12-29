@@ -1,5 +1,6 @@
 ---
 name: small-shop-ai-recommendation-order
+version: "0.1.0"
 legacy_id: SK-EX-AI-ORDER
 description: "Put a small shop's work in order so that AI assistants and local search can recommend it: basics, local ads, customer voices, case stories, upkeep. Use when an owner asks how to be recommended by AI. Draft."
 ---
