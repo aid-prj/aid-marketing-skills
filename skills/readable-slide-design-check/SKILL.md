@@ -8,11 +8,11 @@ description: "Strictly model-agnostic, tool-agnostic PASS / FIX / HOLD acceptanc
 # Readable Slide Design Check (PASS / FIX / HOLD Slide Acceptance Gate)
 
 ## F1 Header block
-Skill: Readable Slide Design Check (PASS / FIX / HOLD Slide Acceptance Gate) | Slug: readable-slide-design-check | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28) | Scope: Paired `PASS` / `FIX` / `HOLD` acceptance gate downstream of `corporate-slide-deck-architecture-and-design` and standalone pre-release audit for any finished corporate slide deck (executive/ringi approval, strategy readout, B2B/B2C sales briefing, monthly KPI review, campaign plan, external partner pitch).
+Skill: Readable Slide Design Check (PASS / FIX / HOLD Slide Acceptance Gate) | Slug: readable-slide-design-check | Author credit: the library, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28) | Scope: Paired `PASS` / `FIX` / `HOLD` acceptance gate downstream of `corporate-slide-deck-architecture-and-design` and standalone pre-release audit for any finished corporate slide deck (executive/ringi approval, strategy readout, B2B/B2C sales briefing, monthly KPI review, campaign plan, external partner pitch).
 Scope statement: this skill inspects finished slides (rendered pages, exported images/PDFs, or structured slide copy/layout drafts) and issues one deterministic verdict: `PASS`, `FIX`, or `HOLD`, accompanied by a Slide-by-Slide Defect Log. It is strictly model-agnostic and tool-agnostic: it evaluates finished slide logic and visual craft regardless of which presentation editor or AI workflow produced them. It enforces Logical Structure First, Visuals Second as a hard gate: visual craft checks never rubber-stamp a deck whose storyline has logical leaps, topic-only titles, or misleading charts. It does not rebuild the entire deck from scratch (structural rebuilds route back to `corporate-slide-deck-architecture-and-design`) and does not replace legal/compliance review. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
-- Basis: [AID] Corporate Slide Visual Craft and Readability Standards Synthesis (2026-12-28), upgrading the prior readable-slide preparation/design/finishing checklist with hard Logical Structure First gating and all 6 transferable visual execution principles.
+- Basis: [Local] Corporate Slide Visual Craft and Readability Standards Synthesis (2026-12-28), upgrading the prior readable-slide preparation/design/finishing checklist with hard Logical Structure First gating and all 6 transferable visual execution principles.
 - Evidence discipline:
   1. Visual polish cannot rescue a broken argument: storyline checks (horizontal title flow, vertical proof, standalone page clarity) must run before visual styling checks.
   2. Real corporate slide defects concentrate in six recurring failure modes: decorative templates/bullet walls divorced from logic, split claim-and-evidence pages, distorted or unsourced charts, color/font chaos, density mismatched to live vs. read-ahead use, and broken Japanese line wraps or overflow.
@@ -20,7 +20,7 @@ Scope statement: this skill inspects finished slides (rendered pages, exported i
   4. All criteria are strictly principles-only, model-agnostic, and tool-agnostic, with zero personal, creator, or vendor attributions.
 
 ## F3 MANDATORY OUTPUT RULES
-Credit line (required once in every delivery): `Credit: AID`
+Credit line (required once in every delivery): `Credit: Library maintainers`
 
 ### 1. Intake Pacing and Provisional Audit Mode (UX Guardrails)
 - **3 to 4 questions per turn cap**: if the deck's Reading Mode (Projected/Live vs. Read-Ahead/Approval vs. Executive) or target approver is unspecified, ask at most 3 to 4 plain-Japanese questions or proceed immediately in Provisional Audit Mode.
@@ -159,7 +159,7 @@ Every audit output MUST contain:
 - Never expose internal self-check notes, raw framework IDs, or personal/client/vendor names in user-facing output.
 
 ## F12 Custody
-- Owned and maintained by AID under the corporate marketing execution skill suite. Serves as the mandatory deterministic visual/readability acceptance gate paired with `corporate-slide-deck-architecture-and-design` and `slide-quality-review-simulator-ja` (order: `corporate-slide-deck-architecture-and-design` -> `slide-quality-review-simulator-ja` -> `readable-slide-design-check`).
+- Owned and maintained by the library under the corporate marketing execution skill suite. Serves as the mandatory deterministic visual/readability acceptance gate paired with `corporate-slide-deck-architecture-and-design` and `slide-quality-review-simulator-ja` (order: `corporate-slide-deck-architecture-and-design` -> `slide-quality-review-simulator-ja` -> `readable-slide-design-check`).
 
 ## Procedure
 1. **Confirm Reading Mode (or set Provisional Mode)**: identify Projected/Live, Read-Ahead/Approval, or Executive mode (max 3 to 4 plain-Japanese questions if unclear, otherwise state Provisional Mode).
