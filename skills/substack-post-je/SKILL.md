@@ -1,5 +1,6 @@
 ---
 name: substack-post-je
+version: "0.1.0"
 legacy_id: SK-W11-JE
 description: "Prepare an English Substack post for a Japanese writer, with a check before sending and account set-up. Use when the writer works from Japanese. For native English writers, use SK-W11-EN."
 ---
@@ -7,7 +8,7 @@ description: "Prepare an English Substack post for a Japanese writer, with a che
 # Substack Posts (Japanese-Writer Variant)
 
 ## F1 Header block
-FW ID: SK-W11-JE | Skill: Substack posts, Japanese-writer variant | Author credit: in the exact credit line at F3 | Skill version: v0.1.3 | Master: SK-W11-JE Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-W11-JE | Skill: Substack posts, Japanese-writer variant | Author credit: in the exact credit line at F3 | Skill version: v0.1.0 | Master: SK-W11-JE Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's seven-field Substack post package at F3, for a Japanese writer publishing in English. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as drafting and checking steps. The growth module (Notes-first discovery, recommendation exchanges across time zones) is part of this skill inside Fields 5 and 7; it is not a separate skill in this build.
 
 ## F2 Source pin

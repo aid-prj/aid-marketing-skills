@@ -7,7 +7,7 @@ description: "Check one proposed analogy or comparison with Gentner's structure-
 # Structure-Mapping
 
 ## F1 Header block
-Canonical slug: structure-mapping | Framework: Structure-Mapping for analogy | Author credit: Gentner, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.2 | Master: structure-mapping Master v1.0 (settled 2026-12-20), template of record Framework Study Master v1.4 (the Framework Study Master template)
+Canonical slug: structure-mapping | Framework: Structure-Mapping for analogy | Author credit: Gentner, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: structure-mapping Master v1.0 (settled 2026-12-20), template of record Framework Study Master v1.4 (the Framework Study Master template)
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the structure-mapping check of one proposed analogy for one case, specified at F3. The Master limits the framework to that scope. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as checks and observations. There is no other addition layer in this skill.
 
