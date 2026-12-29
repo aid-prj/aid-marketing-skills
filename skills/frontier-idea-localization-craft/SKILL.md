@@ -36,7 +36,7 @@ If input 1, 2, 3, or 4 is missing, or the gap statement is absent, stop and retu
   6. **Model-agnostic and tool-agnostic.** Never name or require a specific AI model, vendor, or tool in the craft rules; starter prompts name only the kind of tool the reader already uses, as supplied.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 
 ### Stage 0: Evidence gate
 Record the run date and inputs 1 to 5 with their sources. Run `decision-research-readiness-gate`. On `HOLD: Research Required`, output only the hold, the missing inputs, and where they come from, and stop.
@@ -155,7 +155,7 @@ Evidence gate: GO | HOLD: Research Required
 - Score: <X> / 10 : PASS | FAIL
 - On FAIL: stage to fix, regenerate, fresh cold re-check
 ```
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 | # | Check | Pass condition |

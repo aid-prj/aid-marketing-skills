@@ -48,7 +48,7 @@ If input 1 cannot be inspected at all, return `HOLD: Research Required` and name
 - A blank field, a placeholder, an oral description, or a record marked stale or provisional counts as missing for a locked deliverable.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 
 ### Step 1: Check the foundation in order
 - Walk the layers in order 1 to 5. For each layer, record present, missing, stale, or provisional, with the record name and date.
@@ -111,7 +111,7 @@ Scoring dimensions as reader evidence, with anchored levels 3 / 4 / 5: <list>
 Verdict: GO | GO (objective inferred) | HOLD: Foundation Missing | HOLD: Objective Not Testable | HOLD: Scoring Criteria Not Locked
 Missing layer and producing stage: <if held>
 ```
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - Layers were checked in order, and the first gap is named.

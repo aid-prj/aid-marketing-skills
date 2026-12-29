@@ -16,7 +16,7 @@ Scope statement, on the skill's face: this skill produces only the Master's own 
 Pin: Google, "A playbook for building effective creative on YouTube" (Think with Google, ABCD Complete, 11 pages, printed page locators); Google Ads Help, "About the ABCDs of effective video ads" (section locators); Google, YouTube for Business, "ABCDs of effective video ads", May 2023. Evidence labels: [A] the pinned Google publications, [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material (here, Google's own reference sheet), [Local] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. Timing judgments rest only on timed material (a timed script, a storyboard, or a finished cut); otherwise the rule is written 未確認. Google's published population figures are never restated as an ad's expected result.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：対象の動画広告の名前または仮題、長さ、狙う目的（知ってもらう、比べてもらう、行動してもらう、全部の段階、のどれか）、決める人の名前、適用を始める日。
@@ -30,7 +30,7 @@ Pin: Google, "A playbook for building effective creative on YouTube" (Think with
 9. 根拠の状態：点検した決まりごとに、材料（台本、絵コンテ、完成した動画のどれか）で確かめたか、材料がなくて確かめられなかったかを書く。確かめられなかった決まりは「未確認」と書き、埋めない。
 10. 出典行：最後に次の行をそのまま置く。
 出典：Google『ABCDs of effective video ads』（Google Ads HelpおよびThink with Googleプレイブック）。本フレームワークはGoogleが公開した動画広告の指針である。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

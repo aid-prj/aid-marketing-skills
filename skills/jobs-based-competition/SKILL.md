@@ -26,7 +26,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Jobs-
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (prior-feedback audit, decision-question and kill-criteria sign-off, and verified participant screening frame). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. The job and the evidence base: the job stated as the progress the customer seeks in a named circumstance, with no product named in the job statement; the job's functional, emotional, and social dimensions as far as the facts state them; the focal offering and what the customer currently hires for this job, if supplied; the hire evidence supplied; and every element the brief does not supply written as "not supplied". If the facts do not establish a job, Field 1 says so and the remaining fields record what cannot yet be drawn.
 Field 2. In-category rivals: the products of the same type as the focal offering that the customer could hire, or is known to have hired, for this job; for each, why the customer would hire it instead, on the supplied facts; and the evidence state (supplied or not supplied).
 Field 3. Cross-category rivals: the products and services of a different form that the customer hires for the same job, including different form with the same purpose; for each, why the customer hires it instead, on the supplied facts; and the evidence state.
@@ -35,7 +35,7 @@ Field 5. Nonconsumption: the option of hiring nothing and leaving the job undone
 Field 6. Why each rival wins when it wins: for each rival class in Fields 2 to 5, the job dimensions (functional, emotional, social) on which that class beats the focal offering in the supplied facts, and the dimensions on which the focal offering wins; stated per class, never averaged across classes, and never averaged across two different jobs. Where the facts do not say, the dimension is written as "not supplied".
 Field 7. Decision: the real competitive set for this job (the rivals the offering must actually beat, ranked by evidence state); what is explicitly not competed against and why; one decision (adopt the job-defined competitive set for the next strategy step, hold for named evidence, or reject the job statement the set was built on); and the next evidence step, inside this framework's scope, that the decision depends on (observing customers in the circumstance, or asking recent hirers what they hired instead on the occasions they did not hire the focal offering).
 Credit line, written exactly as the last line of every output: 出典：Clayton M. Christensen, Scott Cook, and Taddy Hall, "Marketing Malpractice: The Cause and the Cure", Harvard Business Review, December 2005 (Reprint R0512D); Clayton M. Christensen, Taddy Hall, Karen Dillon, and David S. Duncan, "Competing Against Luck", HarperBusiness, 2016.
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - JC1. Is the job stated as progress in a named circumstance, with no product named in the job statement, or honestly recorded as not established?

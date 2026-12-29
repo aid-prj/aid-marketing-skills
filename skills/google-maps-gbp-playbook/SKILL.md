@@ -58,7 +58,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Googl
 
 ## F3 MANDATORY OUTPUT RULES
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 The output is one run record with the following fields in this order, followed by the credit line as the last line. The record states which parts ran in this run; a part not run is recorded as not run, never skipped silently.
 
 Field 1. Baseline record (source Baseline). The route run, A or B. The 3 money keywords as the reader states them, without city names. For route A: the grid tool used and the "before" map as held (screenshot identified). For route B: the 3 target neighborhoods visited and the phone search results as held (screenshots identified). The baseline numbers as logged. Any element not performed is recorded as not performed. No baseline, no later comparison: a run that skips the baseline says so here, in those words.
@@ -75,7 +75,7 @@ Field 6. Hold and open line. Every part not run, every setup item not set, every
 
 出典行：最後に次の1行をそのまま書く。
 出典：ライブラリ管理者「this skill Googleマップで見つけてもらう実行プレイブック」v0.1、2026-12-21。土台はXの実務記事1件（Sarvesh Shrivastava @bloggersarvesh、2026-11-23、保存1,464件）であり、外部の著者の理論ではない。手順は記事の順序のままに記し、追加は[Local]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
 

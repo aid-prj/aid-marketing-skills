@@ -44,7 +44,7 @@ Evidence discipline: a fact the reader does not supply is recorded as not suppli
 
 ## F3 MANDATORY OUTPUT RULES
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 The output is one run record with the following fields in this order, followed by the credit line as the last line. The landing page files themselves (the HTML, CSS and JavaScript) accompany the record; the record is what is checked.
 
 Field 1. Purpose record (source step 1). The four answers, each as supplied by the reader or recorded as not supplied: who the page sells to; what it sells; which problem it solves; and the one button the reader wants pressed at the end. Then the structure request as actually given to ChatGPT, in the source's form (the four answers carried into a request for the LP structure: 悩み, 共感, 商品説明, 実績, FAQ, 購入導線, adapted only to the reader's own offer, with any adaptation visible in the request as recorded). No purpose record, no run: the design is never decided before the purpose.
@@ -65,7 +65,7 @@ Field 8. Hold and open line. Every step not done, every placeholder not swapped,
 
 出典行：最後に次の1行をそのまま書く。
 出典：ライブラリ管理者「SK-EX-LP5 画像から作るLP 5ステップ」v0.2、2026-12-21。土台はXの実務投稿1件（あい @ai_300、2026-07-15、保存4,242件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[Local]と明記した箇所だけである。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
 

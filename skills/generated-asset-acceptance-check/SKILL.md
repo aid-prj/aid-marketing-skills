@@ -20,7 +20,7 @@ description: "Strictly model-agnostic, tool-agnostic PASS / FIX / HOLD acceptanc
 - If the source copy is missing, HOLD rather than proof against memory.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Asset and Packet Identification (`asset_and_packet_id`):
 - Asset ID/filename, deliverable type (`banner`, `single_image`, `carousel_swipe`, `cover_thumbnail`, or `short_video`), linked Execution Packet ID, target platform/placement, and editable-source status (`EDITABLE_LAYER_PRESENT` vs. `FLAT_RASTER_ONLY`).
 
@@ -76,7 +76,7 @@ Field 8. Downstream Release Handoff (`release_handoff`):
 
 Credit line (verbatim at bottom of working record):
 `Source: Generated Asset Acceptance Check (v1.0.5) | Pre-Release Acceptance Gate`
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## Procedure
 1. **Bind Asset to Packet:** Load the returned asset(s), source Execution Packet, approved source copy, and Brand Holotype Model invariants.

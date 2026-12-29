@@ -27,7 +27,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Idea-
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer-friction observation/interviews, existing-solution audit, and feasibility/evaluation-criteria confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1 Message: the one sentence the work must say, in plain words, naming who it is for. Allowed unknown: not supplied if the brief gives no audience.
 Field 2 Insight: the human truth or case fact the idea rests on, with its source in the case facts, or not supplied. No invented research.
 Field 3 Central idea: one sentence that can be stated without describing how it looks, and that could travel to at least two different formats. If it only works in one format, it is an execution, not an idea, and the output holds at this field.
@@ -37,7 +37,7 @@ Field 6 Travel check: the central idea restated for the smallest or hardest form
 Field 7 Hold and next evidence: what is unknown, what would change the idea or a craft choice, and the one check that resolves it. No outcome, sales, or response claim is made in any field.
 Credit line: last, exactly as follows.
 出典：Idea-Led Craft（idea-led-craft）は二次資料に基づく方法です。D&AD Crafts 審査基準（2019年発表）、実務者のアートディレクション解説（2026年12月20日取得）に基づきます。著者の原典の言葉ではありません。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The seven fields are produced in the block's order, and the credit line is the output's last element, character exact.
 
 ## F4 Mandatory self-check list

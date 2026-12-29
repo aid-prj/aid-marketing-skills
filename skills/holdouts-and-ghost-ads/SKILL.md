@@ -33,7 +33,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Holdo
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, §2S)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Decision question and baseline design: the campaign, the audience, the outcome the decision rests on, and the baseline design chosen (plain holdout reading over all assigned users, substitute ad (PSA) design, intent-to-treat reading, ghost ads, or predicted ghost ads), with the reason for the choice stated from the platform facts.
 Field 2. Random assignment and groups: the unit assigned, the assignment moment (before any exposure decision), the split, the eligibility rules applied before assignment, and confirmation that neither the user nor the operator could steer assignment.
 Field 3. Counterfactual identification: how the control counterparts of the exposed users are identified. For a plain holdout, the withheld group itself, with no would-be exposure subset claimed. For ghost ads, the would-be impressions logged by the platform's simulated auction for control users. For predicted ghost ads, the prediction method and what it was trained or simulated on. For a substitute ad design, the substitute ad and its delivery terms. A design that cannot identify this set says so and does not borrow a stronger design's name.
@@ -41,7 +41,7 @@ Field 4. Primary measure and guardrails: the one primary measure with its numera
 Field 5. Validity checks: assignment balance on pre campaign facts, symmetry of the would-be impression logging or prediction between groups (including delivery optimization acting the same way on both sides), contamination (control users seeing the campaign through another route), pre campaign outcomes equal between the compared subsets, and no mid run change to targeting, bidding, or budget rules that touches one side only.
 Field 6. Result and decision: the observed lift with its uncertainty, the cost of the design against the substitute ad alternative where relevant, the guardrail results, and one decision, continue, stop, scale, or hold and rerun, plus one sentence on what the result does not show.
 Credit line, written exactly as the last line of every output: 出典：Johnson, Lewis and Nubbemeyer (2017) "Ghost Ads: Improving the Economics of Measuring Online Effectiveness", Journal of Marketing Research 54(6), pp.867-884. Holdout design elements are marked secondary in Master §0.
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 The six fields are produced in the block's order, inside layer ②, and the credit line is the output's last element, character exact.
 

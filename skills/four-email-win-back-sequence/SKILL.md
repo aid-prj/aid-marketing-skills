@@ -63,7 +63,7 @@ Before producing any final recommendation, diagnosis, or commitment with **4-Ema
 
 ## F3 MANDATORY OUTPUT RULES
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Corporate Primary Path & Turn-Pacing Cap (法人マーケター標準パス・会話ペース):
 - **Turn-Pacing Cap:** Ask at most 3 to 4 plain-Japanese questions per turn.
 - **Corporate B2B / B2C Primary Path (F3標準):** Lead with corporate re-engagement framing (休眠顧客・未更新見込みアカウントの再接点設計, compliant with corporate sender/opt-out rules and aligned with `churn-cause-diagnosis` Route A) across the 4-touch sequence (Day 0, Day 3, Day 8, Day 13) on any email marketing or messaging automation platform. Small-shop/EC origin notes remain solely as F2 attribution.
@@ -81,7 +81,7 @@ Field 5. Hold and open line. Every email not sent, every element not performed, 
 
 出典行：最後に次の1行をそのまま書く。
 出典：ライブラリ管理者「Four-Email Win-Back Sequence（眠ったお客様を戻す4通のメール）」v1.0.1、2026-12-28。法人B2B/B2C向け本番レイヤーおよびツール非依存の標準化設計は[Local]による。配信機能と休眠配信規約は使用前に自社配信基盤の最新案内で確認する。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
 

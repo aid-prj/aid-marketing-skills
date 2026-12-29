@@ -20,7 +20,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Funne
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (metric-definition and CRM/finance reconciliation, multi-period time-series export, and tracking-gap audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 ### Lite Measurement Triage Mode (UX-C3-01 - Solo / Non-Technical Marketers)
 - When the user is a solo or non-technical marketer without direct access to tag managers, ITP logs, or CRM webhook records, run **3 plain-Japanese triage checks** (max 3-4 questions in 1 turn) instead of demanding all 6 engineering-grade audits up front:
   1. 問い合わせ数や注文数の「一番信頼できる元の数字」（CRM・受注表・メール件数など）は何か？
@@ -71,7 +71,7 @@ Credit line (fixed, verbatim, at the close of every output):
 
 ### Reader-Facing Japanese Lead & Collapsible Audit Footer (UX-C3-03)
 - Lead every Japanese output with a plain-Japanese 3-line summary (`計測の信頼度と今すぐ取る一手`) and place English statistical/audit tokens (`alpha = 0.05`, `MDE`, `POWERED FOR A/B TEST`, `CI1-CI7`) inside an optional collapsible footer (`<details><summary>検証メモ（任意）</summary>...</details>`).
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## Procedure
 1. Gather funnel exports, event definitions, CRM/order totals, and recent release notes from `corporate-marketing-intake` or the requester.

@@ -27,7 +27,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Gener
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (dated competitor offer/pricing audit, primary industry-data verification, and internal win-loss/capability review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：対象の事業の名前、業種、決める人の名前、適用を始める日。
@@ -41,7 +41,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Gener
 9. 記録の項目：診断の日、コストの位置の根拠、独自性の根拠、対象の範囲、選んだ戦略、捨てたもの、整合の点検の結果、見直しの条件。この項目で記録する、と書く。
 10. 出典行：最後に次の行をそのまま置く。
 出典：Michael E. Porter『Competitive Strategy: Techniques for Analyzing Industries and Competitors』（Free Press、1980年）第2章。一般戦略は、コストリーダーシップ、差別化、集中の3つである。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

@@ -21,7 +21,7 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, §2S)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 [Local] Table=Output specification | Field=判定 | Type=one of: 直す / 一部だけ直す / 直さない, with the one-line basis | Allowed unknowns=none; the decision is always stated | Dependencies=whole draft read first | Next decision=opens the output; the reader sees the decision before any apparatus
 [Local] Table=Output specification | Field=書き直し文 | Type=the finished text, complete, in the writer's voice; if no change is needed, the original returned unchanged | Allowed unknowns=none; no passage silently dropped | Dependencies=protection rules and voice rules applied | Next decision=the text the reader publishes or sends
 [Local] Table=Output specification | Field=見つけた癖 | Type=patterns found, strongest first, each with the passage it was found in and what was done | Allowed unknowns=a pattern suspected but not evidenced is not listed | Dependencies=the 26-pattern catalogue | Next decision=lets the writer check the edit was aimed, not general
@@ -30,7 +30,7 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 [Local] Table=Output specification | Field=未確認 | Type=details the text needs but the draft does not supply, listed for the writer to fill; never filled by the rewrite | Allowed unknowns=this field is where unknowns live; it may be empty, stated as なし | Dependencies=the library safeguard in §13.2 | Next decision=the writer supplies the detail or deletes the sentence
 出典行：最後に次の1行をそのまま書く。
 出典：Humanizer v5.0.1（blader/humanizer、GitHub、コミット f71fb82485eea4b8c4ba046d18578fe780f5fc04、2026年12月20日取得）。土台資料は Wikipedia「Signs of AI writing」（WikiProject AI Cleanup）。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 The six fields are produced in the block's order: 判定； 書き直し文； 見つけた癖； 守ったもの; 直さなかったもの; 未確認； and the credit line (出典行） as the output's last element, character-exact.
 

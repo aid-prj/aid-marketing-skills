@@ -33,7 +33,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Kelle
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 1. Brand and category line: the brand as customers name it, the product category or need it is linked to in customers' minds, and the customer group whose knowledge is being diagnosed, each copied from the case or marked not supplied. No brand line, no diagnosis.
 2. Salience record (identity, who are you): depth of awareness (how easily the brand is recalled and recognised, unaided and aided where the case supplies it) and breadth of awareness (the range of purchase and usage situations in which the brand comes to mind), each stated with its evidence state (case fact, customer record, or not supplied). A salience claim with no customer evidence behind it is recorded as not supplied, never as an impression of the owner.
 3. Performance record (meaning, functional side): the associations customers hold on each of the five performance types, (a) primary characteristics and secondary features, (b) reliability, durability and serviceability, (c) service effectiveness, efficiency and empathy, (d) style and design, (e) price. Each type carries the association as customers hold it, or not supplied, and each stated association is profiled on strength, favourability and uniqueness. An owner's own claim about the product is recorded as the owner's claim, never as a customer association.
@@ -45,7 +45,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Kelle
 9. Lowest block and planning line: the lowest block that is weak, missing or not supplied, named as the point where brand building currently stops; what evidence would settle that block, named as a gathering action; and the planning implication stated only at that block's level (what a plan may work on next, in the framework's own terms), with every other open block listed. A diagnosis that names no lowest block, or that plans for resonance while a lower block is not supplied, is a hold, not a finished output.
 出典行：最後に次の1行をそのまま書く。
 出典：Kevin Lane Keller『Conceptualizing, Measuring, and Managing Customer-Based Brand Equity』（Journal of Marketing、1993年）および『Building Customer-Based Brand Equity』（Marketing Science Institute Report No. 01-107、2001年）。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 The fields are produced in the block's order: brand and category line; salience record; performance record; imagery record; judgments record; feelings record; resonance record; dependency audit; lowest block and planning line; and the credit line as the output's last element, character exact.
 

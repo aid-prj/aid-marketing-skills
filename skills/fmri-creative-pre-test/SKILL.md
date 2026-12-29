@@ -29,7 +29,7 @@ Before producing any final recommendation, diagnosis, or commitment with **fMRI 
 ## MANDATORY OUTPUT RULES
 Present every output in the settled reader order: ① plain conclusion first, ③ plain next steps and plain block second, ② the full framework output last. The framework output itself follows this specification word for word:
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 [Local] Field=Audit header | Content=the study or claim under audit (who ran it, for which ads or campaigns, for which decision), the material supplied (report, paper, vendor summary, or claim only), and the date | Unknowns=any item not supplied is written not supplied | Next decision=fixes what is being judged and on what evidence
 [Local] Field=Criterion row | Content=the population criterion the neural result is said to predict: exact endpoint (what was counted), population, month before and month after or other stated window, denominator or unit, and whether the criterion was observed independently of the scan results | Unknowns=endpoint, window or denominator not supplied is written not supplied; a ranking with no criterion is not a validated forecast | Next decision=states whether any forecast claim can be tested at all
 [Local] Field=Units row | Content=three counts kept separate: participants recruited and participants analyzed; stimuli or ads shown; and independent campaign or market outcomes compared. Many participants do not create many independent outcomes | Unknowns=a count not supplied is written not supplied, never merged with another count | Next decision=states how much independent evidence the comparison actually contains
@@ -40,7 +40,7 @@ Present every output in the settled reader order: ① plain conclusion first, �
 [Local] Field=Claim disposition | Content=one disposition per claim in the material: carry as a bounded group-level ranking hypothesis within its declared scope; downgrade to exploratory (retrospective or unproven interpretation); or reject (endpoint substitution, per-person verdict, sales proof, or a mental state presented as proven). Plus the audit decision: use the material for the named decision, use only with the named downgrades, or do not use; the owner of the next step; and the observation that would reverse the decision | Unknowns=a claim whose supporting row is not supplied receives no stronger disposition than exploratory | Next decision=closes the audit
 出典行：最後に次の1行をそのまま書く。
 出典：Falk, Berkman and Lieberman (2012) の神経フォーカスグループ研究と、Gore (2003) および Poldrack (2006) の方法上の限界に基づく fMRI 監査手順です。原著に基づきますが、2015年比較研究と教科書は未検証のため含みません。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## Elements and rules (summary, Master governs)
 Criterion, units (participants, stimuli, independent outcomes, never merged), BOLD signal and contrast, region and provenance (a priori or outcome-informed, control region), reverse inference check, comparator. Edges FM-E1 to FM-E5 and invariants INV-1 to INV-4 in the Master govern every disposition. Procedure: Master section 7, steps 1 to 8, in order.

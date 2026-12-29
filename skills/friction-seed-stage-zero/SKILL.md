@@ -22,7 +22,7 @@ Before any record is produced, verify that all required inputs are supplied, spe
 Run `decision-research-readiness-gate` on these inputs. If input 1, 2, 3, 4, 5, 7, or 9 is missing or unconfirmed, stop immediately and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. If the friction source cannot be tied to a dated item in Outside Reality Sources or the Evidence Store, return `HOLD: Research Required` for `friction_source`. Never invent a friction, a source, a test result, a counter-argument attributed to a real person, or an owner decision.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 
 ### Stage 0a: Evidence gate
 Run `decision-research-readiness-gate` on the Required Evidence Inputs. On a missing or unconfirmed required input, output `HOLD: Research Required` with each gap named, as specified in Required Evidence Inputs.
@@ -88,7 +88,7 @@ Request is a bare topic or framework name? yes / no | Search area used: <topic>
 - To Owner for confirmation: <open questions, or the HOLD and its missing source>
 ```
 
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## Procedure
 1. Collect the Required Evidence Inputs and run `decision-research-readiness-gate`. Stop on any missing input required to start.

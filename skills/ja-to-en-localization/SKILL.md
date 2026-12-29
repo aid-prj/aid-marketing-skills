@@ -15,7 +15,7 @@ Scope statement: this skill produces only the Master's six-field term-and-regist
 Pin: momong, Medium, December 7, 2026; エリカ, note, March 15, 2026; 保井崇志, note, May 9, 2026; each read first-hand in full, locators in Master source-gate. Labels: [A] primary, [Local] the library bilingual records (seed glossary entries only). Absent evidence: "not supplied". No dictionary or style guide is pinned; none is held.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Source pair and intent: the Japanese term or paragraph as given, the meaning the writer states they intend, the strength of the claim (settled, cautious, or unsure), the reader and platform, and anything the writer marks as not known, written as "not supplied" where the case gives nothing.
 Field 2. Term decisions: every flagged term, one line each, with its class (must not be translated literally, concept term kept and explained, or ordinary term), the English rendering chosen, the literal or fluent rendering rejected, and the reason tied to the intended meaning.
 Field 3. Register decisions: the strength decision (no cautious sentence made stronger, no direct sentence made vaguer), the directness and formality choice for the named reader, every omitted Japanese subject made explicit in English, and every long Japanese sentence split, each decision tied to Field 1.
@@ -23,7 +23,7 @@ Field 4. Localized English text: the full term list or paragraph in English with
 Field 5. Back-check: the Field 4 text read back into Japanese and compared with Field 1, with drift reported by class (upgrade, generalization, invented detail, subject shift, register shift) or "none found", and every correction made listed; fluency alone is never reported as a pass.
 Field 6. Glossary update and decision: new or changed standing glossary entries in the glossary form (Japanese term, chosen English, rejected rendering, register note, status settled or provisional), terms held as unresolved, and one decision (use as localized, hold and rework the named terms, or refuse the draft as not localizable from what was supplied).
 Credit line, written exactly as the last line of every output: 出典：momong, "I Think in Japanese and Publish in English. Here's How I Keep AI From Rewriting What I Meant", Medium, December 7, 2026; エリカ, 「音読で見えてくる：ClaudeとNotebookLMでnote記事を翻訳してMediumでグローバル展開」, note, March 15, 2026; 保井崇志, 「Substackのすすめ」, note, May 9, 2026.
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - LZ1. Is Field 1 intent and strength recorded before any rendering?

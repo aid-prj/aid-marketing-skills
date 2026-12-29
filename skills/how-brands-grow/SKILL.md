@@ -27,7 +27,7 @@ Before producing any final recommendation, diagnosis, or commitment with **How B
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (brand-tracking or share-of-search pull, CRM/panel penetration analysis, and category entry point / distinctive-asset audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：対象のブランド名、品目の名前と買い手の範囲（誰がその品目を買う人か）、決める人の名前、対象の期間。
@@ -41,7 +41,7 @@ Before producing any final recommendation, diagnosis, or commitment with **How B
 9. 次に確かめること：判定に必要で材料にないもの（浸透率、重複、場面との結びつき、置かれている場所）を、どうやって確かめるか、担当と期限とともに書く。確かめる前は、その点の判定を「未確認」のままにする。
 10. 出典行：最後に次の行をそのまま置く。
 出典：Byron Sharp『How Brands Grow』（Oxford University Press、2010年）の法則群と、Ehrenberg-Bass Instituteの公表論文・報告書に基づく。ブランドの成長は、新しい買い手を増やすことから来る。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

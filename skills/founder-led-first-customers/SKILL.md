@@ -59,7 +59,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Found
 
 ## F3 MANDATORY OUTPUT RULES
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 The output is one run record with the following fields in this order, followed by the credit line as the last line.
 
 Field 1. Stage 1 record (first 100, direct DMs). The friends, acquaintances, and former colleagues the founder personally messaged, as the reader lists them or counts them. The replies and the customers won, counted only as the reader counted them. The run's current customer count as the reader states it. Or the stage recorded as not performed with the reader's reason.
@@ -72,7 +72,7 @@ Field 4. Hold and open line. Every stage not performed, every count not yet in, 
 
 出典行：最後に次の1行をそのまま書く。
 出典：ライブラリ管理者「this skill 最初の100人と1000人」v0.1、2026-12-21。土台はXの実務投稿1件（アプリマーケティング研究所 @appmarkelabo、2026-07-29、保存117件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[Local]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
 

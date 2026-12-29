@@ -21,7 +21,7 @@ Before producing any final recommendation, diagnosis, or commitment with **GACC 
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 1. Piece and trigger line: what is being made (one campaign, one blog post, one event focus, or another named creation), and whether it passes the trigger: a creation longer than a Tweet needs a GACC; a creation no longer than a Tweet is marked out of scope and no brief is written. Plus the upstream input state: the OKRs, perceptions and roadmap or calendar this piece sits under, each marked case fact, provisional reading, or not supplied.
 2. Goals field: the goal this piece serves, stated as the perception it should build and/or the OKR/goal it ladders up to, in the case's own terms, with its evidence state (case fact, provisional reading, or not supplied). A goal stated only as activity (post more, be visible) does not pass this field.
 3. Audience field: the specific audience for this piece, named narrowly enough that a reviewer can tell who it is not for, plus what this audience currently gets or does without the piece, each marked case fact, provisional reading, or not supplied. Everyone, or a demographic label alone, does not pass this field.
@@ -32,7 +32,7 @@ Before producing any final recommendation, diagnosis, or commitment with **GACC 
 8. Hold and unresolved line: every field or check whose evidence is not supplied or only provisional is named here, with the check or upstream decision that would settle it. A proceed verdict is never given while the goal rests on an upstream OKR or perception that was not supplied.
 出典行：最後に次の1行をそのまま書く。
 出典：Emily Kramer（MKT1）「The GACC Marketing Brief」（MKT1 Newsletter、2021年）。GACCはGoals、Audience、Creative、Channelsの順に書く簡易ブリーフであり、詳細解説は有料部分のため未保持で、本技能は公開部分と二次資料の一致範囲に基づく。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 The fields are produced in the block's order: the piece and trigger line; the goals field; the audience field; the creative field; the channels field; the two principles audit; the verdict; the hold and unresolved line; and the credit line as the output's last element, character exact.
 

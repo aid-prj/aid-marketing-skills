@@ -27,7 +27,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Hyper
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (dated competitor offer/pricing audit, primary industry-data verification, and internal win-loss/capability review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：対象の会社と市場の名前、決める人の名前、適用を始める日。
@@ -41,7 +41,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Hyper
 9. 次の優位へのつなぎと見直し：今設計した優位が崩れ始めたサインを名前で挙げ、そのサインが出たら何を見直すか、次の一手の種（まだ打っていない手の候補）を書く。見直しの担当と時期も書く。
 10. 出典行：最後に次の行をそのまま置く。
 出典：Richard A. D'Aveni『Hypercompetition: Managing the Dynamics of Strategic Maneuvering』（Free Press、1994年）。優位は続かない前提で、一時的な優位の連なりを作るための「新しい7S」による分析である。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact. Where the diagnosis verdict is that the market is not yet hypercompetitive, items 4 to 7 and 9 are not produced as a design; the output states the non-firing and the checks instead, exactly as item 3 prescribes, and items 8 and 10 still close the output.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)
