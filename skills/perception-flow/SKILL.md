@@ -2,14 +2,14 @@
 name: perception-flow
 legacy_id: perception-flow
 description: "Map and design customer perception shifts step by step using the Perception Flow Model (パーセプションフロー・モデル)."
-version: "0.3.2"
+version: "0.3.3"
 ---
 
-# SKILL: perception-flow Perception Flow® Model （パーセプションフロー・モデル) v0.3.2
+# SKILL: perception-flow Perception Flow® Model （パーセプションフロー・モデル) v0.3.3
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **SKILL: perception-flow Perception Flow® Model （パーセプションフロー・モデル) v0.3.2** (`perception-flow`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Map and design customer perception shifts step by step using the Perception Flow Model (パーセプションフロー・モデル)):
+Before producing any final recommendation, diagnosis, or commitment with **SKILL: perception-flow Perception Flow® Model （パーセプションフロー・モデル) v0.3.3** (`perception-flow`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Map and design customer perception shifts step by step using the Perception Flow Model (パーセプションフロー・モデル)):
 
 0. **Upstream foundation: Brand Holotype Model (required, upstream layer):** the written Brand Holotype Model sheet (`brand-holotype-lock.md` or equivalent) that passed its check, with version or date, including the Target Reader and the current and target perception handed off by the Brand Holotype Model. If it is missing, stale, or provisional, stop and output `HOLD: Research Required`, naming the Brand Holotype Model, and route to the brand definition stage.
 1. **Target-buyer media-presence and reach data**: Verified audience reach, platform usage, and category-buyer media habits from credible industry or platform sources (dated within 6 months).

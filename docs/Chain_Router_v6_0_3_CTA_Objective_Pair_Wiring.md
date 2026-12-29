@@ -1,6 +1,6 @@
 # Chain Router v6.0.3 CTA Objective Pair Wiring (Additive Addendum to Router v6)
 
-**Update for Router v6.0.41 (2026-12-29):** Objective: current wiring points to the current router and the current skill versions. Router v6.0.41 pins delete-and-rebuild-rule v1.0.1 in current failure-handling routes; historical entries keep their versions. See [Router v6 Section 7.12](Marketer_Problem_Spectrum_Chain_Router_v6.md#712-stage-level-contracts-for-the-per-piece-marketing-brief-v6041) for the handoffs and HOLD paths.
+**Update for Router v6.0.41 (2026-12-29):** Objective: current wiring points to the current router and the current skill versions. Router v6.0.41 pins delete-and-rebuild-rule v1.0.1 in current failure-handling routes and perception-flow v0.3.3 in current Perception Flow Model routes; historical entries keep their versions. See [Router v6 Section 7.12](Marketer_Problem_Spectrum_Chain_Router_v6.md#712-stage-level-contracts-for-the-per-piece-marketing-brief-v6041) for the handoffs and HOLD paths.
 
 **Update for Router v6.0.40 (2026-12-29):** Objective: current wiring points to the current router. Router v6.0.40 pins perception-flow v0.3.2 and dispatch-quality-gate v2.5.6.
 

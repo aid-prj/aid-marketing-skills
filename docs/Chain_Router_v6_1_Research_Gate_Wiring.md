@@ -1,6 +1,6 @@
 # Chain Router v6.1 Research Gate Wiring (Additive Addendum to Router v6)
 
-**Update for Router v6.0.41 (2026-12-29):** Objective: current wiring points to the current router and the current skill versions. Router v6.0.41 pins delete-and-rebuild-rule v1.0.1 in current failure-handling routes; historical entries keep their versions. See [Router v6 Section 7.12](Marketer_Problem_Spectrum_Chain_Router_v6.md#712-stage-level-contracts-for-the-per-piece-marketing-brief-v6041) for the handoffs and HOLD paths.
+**Update for Router v6.0.41 (2026-12-29):** Objective: current wiring points to the current router and the current skill versions. Router v6.0.41 pins delete-and-rebuild-rule v1.0.1 in current failure-handling routes and perception-flow v0.3.3 in current Perception Flow Model routes; historical entries keep their versions. See [Router v6 Section 7.12](Marketer_Problem_Spectrum_Chain_Router_v6.md#712-stage-level-contracts-for-the-per-piece-marketing-brief-v6041) for the handoffs and HOLD paths.
 
 **Update for Router v6.0.40 (2026-12-29):** Objective: current wiring points to the current router. Router v6.0.40 pins perception-flow v0.3.2 and dispatch-quality-gate v2.5.6.
 
@@ -196,7 +196,7 @@ Each list below is copied from the `## Required Evidence Inputs` section of the 
 
 ### 3.4 Channel, content, budget, and funnel lists
 
-**C1 Channel and media list** (perception-flow v0.3.2, media-choice-reach-efficiency-effectiveness v0.1.6)
+**C1 Channel and media list** (perception-flow v0.3.3, media-choice-reach-efficiency-effectiveness v0.1.6)
 
 | # | Required input | Source | Recency rule |
 |---|---|---|---|
@@ -370,7 +370,7 @@ Each entry names the v6 stage, the decision type, the gated skill or skills, and
 
 ### Chain 5: Campaign, Creative and Media Execution
 - **G0 before Stage 2, brief (offer and audience framing):** account-planning v0.1.6 as the governing communication brief. List C4.
-- **G0 before Stage 3, plan layer (channel intent):** perception-flow v0.3.2. List C1.
+- **G0 before Stage 3, plan layer (channel intent):** perception-flow v0.3.3. List C1.
 - **G0 before Stage 7, budget, then media (budget and channel):** objective-and-task-budgeting v0.1.6 (List C3), media-choice-reach-efficiency-effectiveness v0.1.6 (List C1), workflow-media v0.3.4 (List S3).
 - Not gated: creative, production, and the social execution output suite are craft and QC stages.
 

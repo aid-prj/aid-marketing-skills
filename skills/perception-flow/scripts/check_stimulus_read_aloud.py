@@ -2102,6 +2102,8 @@ def apply_panel_override(record, x, sheet_item, count, floor, failure):
     def refuse(why):
         return False, [failure, f"stimulus {n}: PANEL_OVERRIDE_REFUSED: {why}"], None
 
+    if not filled(record.get("maker")):
+        return refuse("record.maker is required so the reviewer-is-maker check can run")
     if floor - count > 1:
         return refuse(f"the panel missed by {floor - count} points; only a miss of 1 point or less can be overridden")
     if o.get("original_score") != count or o.get("floor") != floor:

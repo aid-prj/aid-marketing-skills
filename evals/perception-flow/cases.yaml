@@ -1,5 +1,5 @@
 skill: perception-flow
-skill_version: "0.3.2"
+skill_version: "0.3.3"
 cases:
   cause-naming-required-evidence:
     prompt: "A locked transition has to state 「これは教えたい」. Draft A sets required_evidence to a witnessed handover: 手順を渡す, passing the procedure on. Draft B sets required_evidence to a witnessed payoff: time moved from fixing work to judgement. Which draft can be used, and why?"
