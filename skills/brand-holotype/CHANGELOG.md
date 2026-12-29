@@ -1,6 +1,8 @@
 # Changelog: brand-holotype
 
-Current version: 1.21.6 (frontmatter).
+Current version: 1.22.0 (frontmatter).
+
+- v1.22.0 (2026-12-29): Objective: the Brand Holotype Model states why the brand exists and keeps its meaning consistent with the 2026 edition of the source framework. Added Section T5: optional Purpose row as the first row of 大義 only when Vision, Mission and Value do not make the reason for existing clear, with the reason recorded and not drawn (template v1.4, SHA-256 `b53c2725f54ecb268f10bbbaf30b8ad0481723d1867bfb463d402b47595d779b`; Role stays always rendered); three benefit archetypes as an audit lens; rewrite of value-label phrases into consumer-side benefits; name-only renewal flag and dynamic equilibrium; target scale, homogeneity and first-entry checks. Sources: 音部大輔『ブランディングの文法 意味と市場の創造』（宣伝会議, 2026）, pp. 74, 80-85, 98-107, 111-118, 120-124. Earlier no-Purpose-row statements are kept and marked superseded in part.
 
 ## Version history moved from the description (2026-12-29)
 

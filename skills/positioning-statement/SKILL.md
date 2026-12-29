@@ -3,8 +3,8 @@ name: positioning-statement
 legacy_id: positioning-statement
 description: "Writes a brand positioning statement the way Bobby J. Calder sets it out: one sentence with a target insight, the category customers compare with, and a meaningful point of difference, written for the team. Use when someone asks for a positioning statement, or to check or rewrite one."
 metadata:
-  version: "1.6.0"
-version: "1.6.0"
+  version: "1.7.0"
+version: "1.7.0"
 ---
 
 # Positioning Statement (Calder 2010)
@@ -27,7 +27,7 @@ version: "1.6.0"
 
 name: fw-pos-003-positioning-statement
 description: Write a brand positioning statement (ポジショニング・ステートメント, 店の考えの1文) the way Bobby J. Calder sets it out in Kellogg on Marketing (2nd ed., Wiley 2010, ch.5) - one sentence, three parts (target with a real insight, the category customers compare with, a meaningful point of difference), written for the team, not for customers. Use when someone asks for a positioning statement, "what are we, in one sentence", 店のコンセプトを1文で, or to check or rewrite one. Output follows the library: ① まず3行, ③ やさしい説明, then ② 詳しい分析. Version 1.5.0 (2026-12-19; full sweep across D1–D21 and F1–F12: verbatim Master v1.0 §2 output specification added, seasonal-capacity POD collapse banned [D4], rejected-alternative tag leakage blocked [D21], D1/D2/D3/D5/D6/D20 locked, duplicate 1.4.0 changelog entries merged).
-version: "1.6.0"
+version: "1.7.0"
 master_doc: positioning-statement | Positioning Statement (Calder 2010) | Framework Study Master v1.0 (template v1.3 + v1.4 §16–17), 2026-12-19
 positioning-statement Positioning Statement (the library)
 
@@ -35,7 +35,7 @@ Header Block (F1/F2)
 * FW ID: positioning-statement
 * Framework name: Positioning Statement (Calder 2010)
 * Author credit (exact): Bobby J. Calder, "Writing a Brand Positioning Statement and Translating It into Brand Design," chapter 5 in Alice M. Tybout and Bobby J. Calder (eds.), Kellogg on Marketing, 2nd ed., Hoboken, NJ: John Wiley & Sons, 2010, pp.92–111. DOI 10.1002/9781119199892.ch5.
-* Skill version: 1.6.0 (2026-12-19)
+* Skill version: 1.7.0 (2026-12-19)
 * Master version: Framework Study Master v1.0 (template v1.3 + v1.4 §16–17), 2026-12-19
 * Evidence labels: [A] the pinned source says it (page given) · [C] the author's own worked case · [I] my interpretation · [Local] our own design choice, not Calder's. Absent evidence is written "not supplied", never filled in.
 
@@ -88,6 +88,9 @@ Credit: method by Bobby J. Calder (Kellogg School of Management), "Writing a Bra
 
 Author rules, library additions, the review check, and later additions are in [references/rules.md](references/rules.md), under "Author rules and later additions (continued from SKILL.md)". The embedded Calder reference is in [references/background.md](references/background.md). The embedded changelog is in [references/HISTORY.md](references/HISTORY.md).
 
+## Mature category leader check (v1.7.0)
+**Objective:** a positioning statement against a mature category leader should not settle for becoming a well-made second place. Before locking a statement that moves the brand toward the leader's position, check whether the evaluation axes can be moved instead: place the brands first, discover the axes, and prefer raising the importance of an attribute the brand already stands on, unless the case is an existential turnaround. The full protocol and its record check are in `positioning-conflict-resolution`, [references/dynamic-positioning.md](../positioning-conflict-resolution/references/dynamic-positioning.md). Source: 音部大輔『ブランディングの文法 意味と市場の創造』（宣伝会議, 2026）, pp. 92-93, 147-148, 157-162. The Calder statement form itself is unchanged.
+
 ## Required reading (part of this skill)
 
 The files below are part of this skill, not optional background. Read each one at the point named and follow it exactly. If a file cannot be read, stop and say so instead of continuing without it.
@@ -97,6 +100,9 @@ The files below are part of this skill, not optional background. Read each one a
 - [references/background.md](references/background.md): read when you need the source rules. It holds: the Calder (2010) author rules that were embedded in SKILL.md.
 
 ## Changelog
+
+### v1.7.0 (2026-12-29)
+- Objective: avoid settling for a well-made second place against a mature category leader. Added the mature category leader check, pointing to the dynamic positioning protocol. Source: 音部大輔『ブランディングの文法 意味と市場の創造』（宣伝会議, 2026）, pp. 92-93, 147-148, 157-162.
 
 ### v1.6.0 (2026-12-29)
 - Operationalized Calder Three-Part Internal Statement Gate (1 sentence, 3 parts, GATE 1-17 pass) with dedicated eval; removed decorative Ries & Trout / Dunford citation to align strictly with GATE 13.
