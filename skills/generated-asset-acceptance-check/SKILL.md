@@ -1,20 +1,20 @@
 ---
 name: generated-asset-acceptance-check
-version: "1.0.3"
+version: "1.0.4"
 description: "Strictly model-agnostic, tool-agnostic PASS / FIX / HOLD acceptance gate for returned social images, carousels, and short-form video clips. Runs character-by-character Japanese text proofing against source copy, uncanny-valley and physical-discomfort inspection, timing/continuity/brand-drift checks, rights and real-person likeness checks, and AI disclosure verification before publishing-qa and owner approval."
 ---
 
 # Generated Asset Acceptance Check (PASS / FIX / HOLD Pre-Release Gate)
 
 ## F1 Header block
-Skill: Generated Asset Acceptance Check (PASS / FIX / HOLD Pre-Release Gate) | Slug: generated-asset-acceptance-check | Author credit: generated-asset-acceptance-check, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28) | Scope: Post-generation asset acceptance gate for Chain C5 Stage 6 (finished-form check) and Stage 8 (pre-launch gate), and Chain C6 Stage 9 (before disclosure checks and owner approval), checking returned assets against `social-execution-packet-spec`, `social-image-and-carousel-packet`, and `short-form-vertical-video-packet`.
-Scope statement: this skill inspects returned images, banners, carousels, covers, thumbnails, and short-form vertical video clips against their source Execution Packet and issues a single deterministic verdict: `PASS`, `FIX`, or `HOLD`. It is strictly model-agnostic and tool-agnostic: it evaluates the returned asset and its editable text/layout layers regardless of which engine or production workflow created them. It enforces human whole-composition judgment alongside structured checks because automated element-level checks (font size, contrast) can pass while an asset remains unusable or uncanny. It does not regenerate assets itself and does not replace legal counsel or final `publishing-qa`. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
+Skill: Generated Asset Acceptance Check (PASS / FIX / HOLD Pre-Release Gate) | Slug: generated-asset-acceptance-check | Author credit: generated-asset-acceptance-check, in the exact credit line at F3 | Skill version: v1.0.4 (2026-12-29) | Scope: Acceptance gate for Chain C5 Stage 6 (finished-form check) and Stage 8 (pre-launch gate), and Chain C6 Stage 9 (before disclosure checks and owner approval), checking returned assets against `social-execution-packet-spec`, `social-image-and-carousel-packet`, and `short-form-vertical-video-packet`.
+Scope statement: this skill inspects returned images, banners, carousels, covers, thumbnails, and short-form vertical video clips against their source Execution Packet and issues a single deterministic verdict: `PASS`, `FIX`, or `HOLD`. It is strictly model-agnostic and tool-agnostic, evaluating the returned asset and its editable text/layout layers regardless of the engine or production workflow. It requires human whole-composition judgment alongside structured checks, because automated checks (font size, contrast) can pass an unusable or uncanny asset. It does not regenerate assets itself and does not replace legal counsel or final `publishing-qa`. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
 - Basis: [W] Social Execution Output Skills Audit (2026-12-28) and Japanese Practitioner AI Social Output Quality Gaps Research (2026-12-28).
 - Practitioner evidence addressed:
   1. Generated visuals with Japanese text frequently corrupt glyphs, alter commas/periods/digits, or silently add wording not in the brief; assets must never be released until every character is read back against source copy.
-  2. Audiences reject uncanny food, products, faces, hands, and synthetic water/motion ("不自然で気持ち悪い") and notice mass-produced AI sameness ("量産型", "みんな同じ"), causing trust damage that spreads to the brand.
+  2. Audiences reject uncanny food, products, faces, hands, and synthetic water/motion ("不自然で気持ち悪い") and notice mass-produced AI sameness ("量産型", "みんな同じ"), damaging trust in the brand.
   3. Subtle brand drift (トンマナ崩壊) and product/logo alteration between cuts cannot be published even when an image looks superficially polished.
   4. Platforms increasingly require AI disclosure and allow viewers to filter synthetic content; rights, likeness consent, and honest disclosure are hard release gates.
 - Evidence labels (working record only): [SUPPLIED] returned asset(s), source Execution Packet, approved source copy, Brand Holotype Model invariants, rights/consent records; [W] 6-dimension inspection checklist, verdict precedence rules, and retake patch format.
@@ -59,7 +59,7 @@ Field 6. Deterministic Verdict and Precedence (`verdict_and_precedence`):
     3. Product shape, packaging, or logo is visibly altered/distorted, unless an editable layer and a clean real product or logo asset both exist for deterministic replacement (then `FIX`).
     4. Baked garbled Japanese text with no editable text layer.
     5. Severe uncanny-valley defect ("気持ち悪い") or promise-breaking clickbait mismatch.
-  - **`FIX` (Targeted Single-Weakest-Point Patch):** triggers when no `HOLD` condition applies, but one or more localized defects exist (editable text typo, safe-zone clip, single weak video timestamp, minor colour/series drift, subtitle pacing tweak). A `FLAT_RASTER_ONLY` asset whose baked Japanese text has zero typos is `FIX`, not `PASS`, because a separate editable text layer is still required.
+  - **`FIX` (Targeted Single-Weakest-Point Patch):** triggers when no `HOLD` condition applies, but one or more localized defects exist (editable text typo, safe-zone clip, single weak video timestamp, minor colour/series drift, subtitle pacing tweak). `FLAT_RASTER_ONLY` with typo-free baked Japanese text is `FIX`, not `PASS`, per Field 2.
   - **`PASS` (Cleared for Final Publishing Gate):** zero `HOLD` triggers, zero `FIX` defects, 100% character-by-character text match, Brand Visual Lock intact, and disclosure ready.
 
 Field 7. Concrete Keep/Remove Patch List (when `FIX` or `HOLD`, else "None") (`patch_list`):
@@ -75,14 +75,14 @@ Field 8. Downstream Release Handoff (`release_handoff`):
 - On `FIX` / `HOLD`: block release, return Field 7 Patch List to production, and require re-inspection of the updated asset before any publishing gate.
 
 Credit line (verbatim at bottom of working record):
-`Source: Generated Asset Acceptance Check (v1.0.3) | Pre-Release Acceptance Gate`
+`Source: Generated Asset Acceptance Check (v1.0.4) | Pre-Release Acceptance Gate`
 <!-- END OUTPUT SPEC -->
 
 ## Shared Visual Final Check (v1.0.3, 2026-12-29)
-This section adds the shared final check for generated or edited visual assets. It adds to Fields 3 to 6 and does not replace them.
+This check applies to generated or edited visual assets and adds to Fields 3 to 6 without replacing them.
 
 - **Objective:** a visual reaches readers only after someone other than its maker has checked it, at a strictness set by how far a failure would spread.
-- **Why It Matters:** the person who made an asset in seconds is the worst judge of its detail errors, and one inspection standard treats an internal rough and a brand or product image the same way.
+- **Why It Matters:** makers often miss detail errors, and a single inspection standard ignores the difference between an internal rough and a brand or product image.
 
 ### STAC objective
 Before the final check, confirm the asset has a locked STAC Objective Record from `stac-objective-setting`, written in its record format (Specific, Testable, Achievable, Consistent). The layout rationale and the final check are judged against that objective. If the asset has no record, write it with `stac-objective-setting` first.
@@ -100,7 +100,7 @@ If no tier was recorded before generation, return `HOLD` and record the tier bef
 
 ### Stricter check for brand and real-product tiers
 - Any product, packaging, or logo shown is the real photo, composited as `social-image-and-carousel-packet` requires, not a generated redraw.
-- Product and logo fidelity is checked as Field 4 states, and in addition nothing appears that the real product does not have, such as an added ingredient, part, label, or feature.
+- Product and logo fidelity is checked as Field 4 states; in addition, the image shows nothing the real product lacks, such as an added ingredient, part, label, or feature.
 - The side-by-side check against the approved master from `brand-visual-lock-and-series-consistency` is attached when the asset is a version in a series.
 
 ### Non-maker final check
@@ -163,27 +163,21 @@ Add to the acceptance report: risk tier and when it was set; final checker and c
 
 ## Procedure
 1. **Bind Asset to Packet:** Load the returned asset(s), source Execution Packet, approved source copy, and Brand Holotype Model invariants.
-2. **Proof Japanese Text Character by Character:** Read back every visible character, digit, date, price, and punctuation mark; check phone-size readability and safe zones.
-3. **Run Uncanny-Valley & Whole-Composition Check:** Inspect faces, hands, food, motion, and daily-life realism at phone width; check promise match.
-4. **Verify Timing, Continuity & Brand Lock:** Check product/logo fidelity, series side-by-side consistency, and (for video) 2-second hook, story arc, cut continuity, and sound-off subtitles.
-5. **Verify Rights, Likeness & AI Disclosure:** Confirm consent, zero third-party IP leaks, and disclosure readiness (`platform-disclosure-rules`, `honesty-and-ai-disclosure`).
-6. **Issue Verdict & Patch List:** Apply `HOLD` > `FIX` > `PASS` precedence; emit concrete Keep/Remove patch entries on `FIX`/`HOLD`, or route `PASS` to `publishing-qa` and Owner approval.
+2. **Proof Japanese Text Character by Character:** Field 2.
+3. **Run Uncanny-Valley & Whole-Composition Check:** Field 3.
+4. **Verify Timing, Continuity & Brand Lock:** Field 4.
+5. **Verify Rights, Likeness & AI Disclosure:** Field 5.
+6. **Issue Verdict & Patch List:** Fields 6 to 8.
 
 ## Elements
-- Asset and Packet Identification (`asset_and_packet_id`)
-- Character-by-Character Japanese Text Proofing (`ja_text_proof`)
-- Uncanny-Valley and Whole-Composition Inspection (`uncanny_and_composition_check`)
-- Timing, Continuity, and Brand-Drift Check (`timing_continuity_brand_check`)
-- Rights, Likeness, and AI Disclosure Gate (`rights_likeness_disclosure`)
-- Deterministic Verdict and Precedence (`verdict_and_precedence`)
-- Concrete Keep/Remove Patch List (`patch_list`)
-- Downstream Release Handoff (`release_handoff`)
+Fields 1 to 8 in F3: `asset_and_packet_id`, `ja_text_proof`, `uncanny_and_composition_check`, `timing_continuity_brand_check`, `rights_likeness_disclosure`, `verdict_and_precedence`, `patch_list`, `release_handoff`.
 
 ## Changelog
-- v1.0.3 (2026-12-29): Added the shared visual final check: risk tier set before generating (internal, everyday, brand, real product), real photos and a stricter check for brand and real-product tiers, final check by someone other than the maker, the maker's one-sentence layout rationale, and resemblance and product-match checks. Replaced organization-specific wording with generic wording.
-- v1.0.2 (2026-12-28): Field 6 HOLD #3 aligned with Field 4: a distorted product or logo is `HOLD` unless an editable layer and a clean real product or logo asset both exist (then `FIX`).
+- v1.0.4 (2026-12-29): Trimmed redundant wording. No rules, fields, or checks changed.
+- v1.0.3 (2026-12-29): Added the Shared Visual Final Check section. Replaced organization-specific wording with generic wording.
+- v1.0.2 (2026-12-28): Field 6 HOLD #3 aligned with Field 4 on distorted products or logos.
 - v1.0.1 (2026-12-28): Split distorted product/logo verdict: `FIX` only when an editable layer and a clean real product or logo asset exist; otherwise `HOLD`. `FLAT_RASTER_ONLY` with baked Japanese text and zero typos is `FIX`, not `PASS`.
-- v1.0.0 (2026-12-28): Initial release of vendor-neutral PASS / FIX / HOLD acceptance gate for generated social images, carousels, and short-form video clips.
+- v1.0.0 (2026-12-28): Initial release.
 
 ## Behaviour evals
 See [evals/evals.md](evals/evals.md).

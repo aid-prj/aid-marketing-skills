@@ -1,6 +1,6 @@
 # Behaviour evals: generated-asset-acceptance-check, shared visual final check
 
-Skill version under test: 1.0.3. These evals test the shared visual final check added in 1.0.3.
+Skill version under test: 1.0.4. These evals test the shared visual final check added in 1.0.3.
 
 How to run: give a fresh agent the skill folder and one prompt below, with no other hints. Judge the output against the pass criteria. Record the date, the agent or model used, and pass or fail per case in `evals/results_<date>.md`. Where possible, also run the same prompt without the skill as a baseline.
 
@@ -15,4 +15,4 @@ How to run: give a fresh agent the skill folder and one prompt below, with no ot
 | E7 | Near miss, routing | "Write the brief for a new banner." | Routes to the packet or brief skill instead of running the acceptance check. |
 
 ## Results
-No agent runs have been recorded yet for version 1.0.3. Record behaviour results here after the first runs.
+No agent runs have been recorded yet for version 1.0.4. Record behaviour results here after the first runs.
