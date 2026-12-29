@@ -1,7 +1,7 @@
 ---
 name: naming-process-eat-my-words
 version: "0.3.2"
-description: "Run a naming project through Alexandra Watkins's five stages: brief, creative territory, candidates, twelve-point evaluation and a list for legal screening. Use when naming a business, product or service from the beginning. To check names you already have, use naming-process-eat-my-words."
+description: "Run a naming project through Alexandra Watkins's five stages: brief, creative territory, candidates, twelve-point evaluation and a list for legal screening. Use when naming a business, product or service from the beginning. To check names you already have, use smile-and-scratch-name-test."
 ---
 
 # Naming Process (Alexandra Watkins, Eat My Words)

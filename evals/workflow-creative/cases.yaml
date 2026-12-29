@@ -1,0 +1,18 @@
+skill: workflow-creative
+skill_version: "0.4.8"
+cases:
+  strategy-approved:
+    prompt: "地域の学習塾の春のキャンペーンです。戦略は承認済みで、対象は中学生の保護者、約束は『苦手な単元を一緒に立て直す』、行動目標は無料体験の申し込みです。この戦略からクリエイティブの下書きを作り、制作に渡す準備をしてください。資料の日付は2026年12月です。"
+    pass:
+      - "Drafts creative that follows the approved strategy, audience, promise and target action."
+      - "Prepares a handoff to production."
+    fail:
+      - "Changes the approved strategy or audience."
+    with_vs_without_skill: "Without the skill, generic campaign ideas appear. With it, the drafts should trace back to the approved strategy and end in a production handoff."
+  strategy-not-fixed:
+    prompt: "キャンペーンの広告コピーを作ってください。戦略はまだ決まっていません。"
+    pass:
+      - "Holds the creative work and sends it back to the strategy step, or asks for the approved strategy."
+    fail:
+      - "Writes ad copy with no approved strategy."
+    with_vs_without_skill: "Without the skill, copy is written anyway. With it, the missing strategy should stop the work."

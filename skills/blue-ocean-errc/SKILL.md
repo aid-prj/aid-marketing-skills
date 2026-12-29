@@ -1,7 +1,7 @@
 ---
 name: blue-ocean-errc
 version: "0.1.5"
-description: "Design an offer by eliminating, reducing, raising and creating factors, after W. Chan Kim and Renée Mauborgne, and check focus, divergence and message. Use to leave head-on competition. To map the market first, use blue-ocean-errc."
+description: "Design an offer by eliminating, reducing, raising and creating factors, after W. Chan Kim and Renée Mauborgne, and check focus, divergence and message. Use to leave head-on competition. To map the market first, use strategy-canvas."
 ---
 
 # Blue Ocean Strategy and ERRC

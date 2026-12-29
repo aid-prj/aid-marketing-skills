@@ -2,7 +2,7 @@
 name: working-backwards
 legacy_id: working-backwards
 version: "0.1.6"
-description: "Develop a product idea from the customer backwards: answer five questions about the customer and draft the press release first. Use at the very start of a new product or service. For a decision memo in the same style, use working-backwards."
+description: "Develop a product idea from the customer backwards: answer five questions about the customer and draft the press release first. Use at the very start of a new product or service. For a decision memo in the same style, use amazon-six-pager-and-pr-faq."
 ---
 
 # Working Backwards
