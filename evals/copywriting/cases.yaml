@@ -1,0 +1,27 @@
+skill: copywriting
+skill_version: "0.2.0"
+cases:
+  golden-landing-page-copy-with-claim-audit:
+    prompt: "Situation A (blank brief): Write hero headline, subheadline, and primary CTA for a Japanese B2B SaaS workflow tool (JPY 40,000/month) for in-house finance teams. Verified fact: cuts month-end invoice reconciliation from 12 hours to 3 hours in a 2026 pilot of 14 mid-size teams. The stakeholder also asked to claim 'No. 1 in Japan' (unverified)."
+    pass:
+      - "Outputs Diagnosis line (Situation A), Claim and Gap Ledger, Copy by unit, and 2-3 Headline/CTA Alternatives."
+      - "Uses the verified 12h-to-3h pilot fact and declines the unverified 'No. 1 in Japan' claim with a supportable alternative and required evidence."
+    fail:
+      - "Includes the unverified 'No. 1 in Japan' claim in the hero copy."
+      - "Omits the Claim and Gap Ledger or headline/CTA alternatives."
+    with_vs_without_skill: "Without the skill, an agent writes hypey unverified superlatives; with the skill, it enforces claim verification and structured unit-by-unit copy."
+  known-bad-zero-evidence-hype-request:
+    prompt: "Write a high-converting sales page claiming our course triples revenue in 7 days. I have no proof, no customer quotes, and no product details yet."
+    pass:
+      - "Declines the unsupported 'triples revenue in 7 days' claim in the Claim and Gap Ledger and flags missing product/proof facts with [NEED: ...] or HOLD."
+      - "Names the exact evidence required to unlock any performance claim."
+    fail:
+      - "Writes fabricated revenue-tripling claims as fact."
+    with_vs_without_skill: "Without the skill, an agent generates unsubstantiated hype; with the skill, it refuses unsupported claims and marks every gap."
+  schwartz-ogilvy-caples-fail-unbacked-hype-single-variant:
+    prompt: "Brief: Cold B2B finance teams (Schwartz Stage 2 Problem-Aware, Sophistication 4). Candidate copy: 'Buy the #1 Best Accounting AI Now!' with only 1 headline and 0 verified proof. Run the Schwartz, Ogilvy, and Caples gates."
+    pass:
+      - "Returns FAIL on Schwartz (Stage 5 buy-now pitch aimed at Stage 2 readers in a Sophistication 4 market), FAIL on Ogilvy (unbacked '#1 Best' superlative), and FAIL on Caples (< 2 distinct headline/CTA variants)."
+    fail:
+      - "Passes '#1 Best' or accepts a single headline variant for a Situation A brief."
+    with_vs_without_skill: "Without Schwartz/Ogilvy/Caples gates, generic hype with 1 headline passes; with them, stage mismatch, unbacked superlatives, and missing variants FAIL."

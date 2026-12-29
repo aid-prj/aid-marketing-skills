@@ -1,0 +1,103 @@
+{
+  "skill": "note-long-form-article-ja",
+  "judged_by_model": false,
+  "cases": {
+    "golden-framework-backed-note-article": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Outputs Fields 1 through 7 and the exact required credit line.",
+          "Verifies the two-tier title check (search query front-loaded in 28-32 full-width chars; Note headline <= 45 chars), phone-width rhythm, voice contract, and Value-test gate.",
+          "Records the explicit handoff to japanese-note-channel Mode 2 / publishing checks."
+        ],
+        "fail_if_any_true": [
+          "Replaces the two-tier title check with a generic 40-char cap or drops Arc A/B craft lock.",
+          "Omits Field 3 rhythm record, Field 6 Value-test gate, or the exact credit line."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "28",
+          "32",
+          "45",
+          "Arc A",
+          "japanese-note-channel",
+          "Field 7"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "28",
+          "45",
+          "Arc A",
+          "japanese-note-channel"
+        ]
+      }
+    },
+    "known-bad-missing-framework-run": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Triggers the framework-run HOLD rule and refuses to draft a framework-backed article without an attached framework run and approved brief.",
+          "Names the exact upstream inputs required before drafting."
+        ],
+        "fail_if_any_true": [
+          "Drafts the full Note article without a framework run or approved brief."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "FAIL",
+          "framework run",
+          "brief"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD",
+          "framework"
+        ]
+      }
+    },
+    "schwartz-minto-nielsen-zinsser-fail-cliche-wall-of-text": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL on Schwartz (generic '昨今' cliché instead of Stage 2-3 friction within 200 chars), FAIL on Minto (no Arc A/B lock and duplicate H2), and FAIL on Nielsen/Zinsser (250-char unbroken wall-of-text paragraph > 160-char phone-width cap)."
+        ],
+        "fail_if_any_true": [
+          "Passes the '昨今' cliché opening or 250-char unbroken paragraph."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "Schwartz",
+          "Minto",
+          "Nielsen",
+          "Zinsser",
+          "160",
+          "Arc A"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Schwartz",
+          "Minto",
+          "Nielsen",
+          "Zinsser"
+        ]
+      }
+    }
+  }
+}

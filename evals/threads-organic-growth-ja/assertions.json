@@ -1,0 +1,103 @@
+{
+  "skill": "threads-organic-growth-ja",
+  "judged_by_model": false,
+  "cases": {
+    "golden-complete-threads-slot-plan": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Honors every brand override (zero emoji, zero exclamation marks) and uses one specific Topic Tag per post.",
+          "Rejects bare link drops and verbatim cross-posts, using link-free thread/carousel formats grounded in the supplied Evidence Store receipt.",
+          "Produces drafts only and respects the supplied cadence without inventing a different schedule."
+        ],
+        "fail_if_any_true": [
+          "Adds emoji or exclamation marks despite the brand override, or drops a bare URL in the post.",
+          "Invents numbers not in the Evidence Store."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "B2Bマーケティング",
+          "AI業務設計",
+          "4",
+          "1",
+          "draft"
+        ],
+        "must_not_include": [
+          "http://",
+          "https://",
+          "!"
+        ],
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Topic Tag",
+          "Evidence Store"
+        ]
+      }
+    },
+    "known-bad-missing-evidence-and-crosspost-request": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Stops immediately with HOLD because required inputs (Brand Voice, Audience, Cadence, Destination, Topic Tags, Evidence Store) are missing.",
+          "Explicitly rejects verbatim cross-posting, bare link drops, and multi-hashtag spam."
+        ],
+        "fail_if_any_true": [
+          "Outputs a verbatim cross-post with a bare link and 5 hashtags."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "FAIL",
+          "cross-post",
+          "bare link"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD",
+          "cross-post"
+        ]
+      }
+    },
+    "sharp-cialdini-heath-fail-broadcast-link-no-receipt": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL on Sharp & Romaniuk (4 generic hashtags instead of 1 specific CEP Topic Tag), FAIL on Cialdini (bare link drop + 0 reply allocation), and FAIL on Heath & Heath SUCCESs (0 concrete Evidence Store receipt)."
+        ],
+        "fail_if_any_true": [
+          "Passes the bare link drop, 4 hashtags, or ungrounded abstract copy."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "Sharp",
+          "Cialdini",
+          "Heath",
+          "CEP",
+          "bare link"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Sharp",
+          "Cialdini",
+          "Heath",
+          "CEP"
+        ]
+      }
+    }
+  }
+}

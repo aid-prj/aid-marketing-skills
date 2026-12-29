@@ -340,3 +340,17 @@ Optional, with zero quota: include a book recommendation card only when a releva
 #### Deliverable and handoff wiring
 - The deliverable template carries the plan table above and the 3-Part Dual-Audience Quality Bar record as working records beside the seven fields, never inside the reader-facing body.
 - Field 7 handoff adds: (4) to `japanese-note-channel` Mode 2, the Objective-Driven Visual Decision Plan with each included asset's media type, Visual Objective, placement anchor, alt text, Markdown twin or text summary, provenance record, and the Brand Palette / Visual Style input used; (5) to `publishing-qa`, the same plan plus the render or embed state of each included asset and the 3-Part Dual-Audience Quality Bar record, so the release check can confirm every planned asset is rendered or embedded with its alt text and twin.
+
+## Required Evidence Inputs
+Before drafting the full Japanese Note article body, verify the following inputs are supplied and dated (gated by `decision-research-readiness-gate`):
+1. **Completed `japanese-note-channel` Mode 1 specification:** locked article form, discovery surface (`GOOGLE SEARCH` or `NOTE SUGGESTIONS`), two-tier verified final title, counted 120-char opening, and headings outline.
+2. **Primary-source evidence dossier:** completed framework run with certainty label OR verified primary-source citations with dates, sample/scope limits, and exact figures (any unverified figure marked `未確認` in the working record and excluded from settled claims).
+3. **Brand Voice & House Style specification:** the generic brand-supplied Tone & Manner input (pronoun and politeness rules, audience definition, the brand's own closing line if any, banned words, and series-level constraints), supplied and dated.
+4. **Active brand voice contract and editorial arc selection:** locked register, bold/CTA rules, corporate Japanese marketer audience (zero bakery/local-shop/SMB drift), and `editorial-narrative-arc-ja` mode selection.
+5. **For an article that teaches a prompt, starter, or workflow: the cold-run record of this article's own starter,** with the exact starter text that was run and its verbatim output. If this record is missing, stop and return **`HOLD: Cold Run Required`** and do not draft. Never fill the gap with invented, narrated, or hypothetical output (A5, F7).
+
+6. **Strategy, Deliverable Objective, and Target CTA for the Objective-Driven Visual Decision Plan:** the supplied strategy record, and the locked deliverable objective and target CTA from the upstream deliverable objective and CTA definition step. Also the **Brand Palette / Visual Style** input when the plan includes any in-body visual. If Strategy, Deliverable Objective, or Target CTA is missing, stop and return **`HOLD: Research Required`** naming it before building the plan.
+
+7. **Content entry pair record (v0.7.3):** the Friction Seed Record from the Layer 0 Friction Seed Stage Zero skill (friction-seed-stage-zero) and a PASS record from the Layer 0 insight-first content gate (insight-first-content-gate), both dated, recorded before the headings outline is built or accepted. If either is missing, or the gate verdict is HOLD, stop and return **`HOLD`** before outlining.
+
+If any required input is missing or stale, stop and return **`HOLD: Research Required`** naming the exact missing source or Mode 1 input before writing Field 2. For input 5, the hold is **`HOLD: Cold Run Required`**.
