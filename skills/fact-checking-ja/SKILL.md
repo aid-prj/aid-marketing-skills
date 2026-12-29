@@ -8,11 +8,11 @@ description: "Fact-check native Japanese articles, social posts, and marketing m
 # Fact-Checking and Citations (Native Japanese)
 
 ## F1 Header block
-Skill ID: SK-W14-JA | Skill: Fact-Checking and Citations for Native Japanese Content | Author credit: AID only, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: claim-by-claim factual, numeric, quotation, and Japan regulatory awareness verification for Japanese articles, short-form social posts, and marketing materials.
+Skill ID: SK-W14-JA | Skill: Fact-Checking and Citations for Native Japanese Content | Author credit: the library only, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: claim-by-claim factual, numeric, quotation, and Japan regulatory awareness verification for Japanese articles, short-form social posts, and marketing materials.
 Scope statement: this skill produces only the six-field Japanese fact-checking output at F3. It verifies Japanese drafts for Japanese readers and is explicitly distinct from fact-checking-je (which checks English text written from Japanese for translation drift) and fact-checking-en (which checks native English drafts). This skill never invents a missing source, never guesses an unheld quotation, and never provides formal legal advice; regulatory flags route to legal or compliance review as explicit holds.
 
 ## F2 Source pin and evidence discipline
-- Basis: [AID] AID verification standard (2026-12-28), aligned with Japan Consumer Affairs Agency (消費者庁) public guidance categories on 景品表示法 (Act against Unjustifiable Premiums and Misleading Representations) including 優良誤認, 有利誤認, and ステマ規制 (effective October 2023), plus general Japanese quotation doctrine (著作権法第32条, 引用要件).
+- Basis: [Local] the library verification standard (2026-12-28), aligned with Japan Consumer Affairs Agency (消費者庁) public guidance categories on 景品表示法 (Act against Unjustifiable Premiums and Misleading Representations) including 優良誤認, 有利誤認, and ステマ規制 (effective October 2023), plus general Japanese quotation doctrine (著作権法第32条, 引用要件).
 - Evidence labels: [PRIMARY] verified primary source (official statistic, statutory text, primary research paper, official company announcement, verbatim held record); [SECONDARY] secondary report or summary (never sufficient alone for a high-stakes quantitative or legal claim); [SUPPLIED] verified internal record provided by the writer; [UNHELD] source cited in draft but not supplied or inspected in this check.
 - Absent evidence is written "not supplied" (材料なし) and triggers UNVERIFIED, never assumed true.
 
@@ -54,7 +54,7 @@ Field 6. Final Cuts/Restorations Log and Release Decision:
 - One clear decision: RELEASE (zero UNVERIFIED claims and zero unresolved regulatory flags), RELEASE AFTER CORRECTIONS (specific cuts, citations, or restorations listed in Fields 2 to 5 must be applied first), or HOLD (unverified core claims or unresolved regulatory/legal holds block release).
 - One explicit sentence stating what this check did NOT verify (for example, unheld paywalled sources or formal legal sign-off).
 
-Credit line, written exactly as the last line of the Field 1 to Field 6 output: 出典：AID「fact-checking-ja Fact-Checking and Citations (Native Japanese)」v1.0.1、2026-12-28。AID内製であり、外部の著者の理論ではない。
+Credit line, written exactly as the last line of the Field 1 to Field 6 output: 出典：ライブラリ管理者「fact-checking-ja Fact-Checking and Citations (Native Japanese)」v1.0.1、2026-12-28。AID内製であり、外部の著者の理論ではない。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
