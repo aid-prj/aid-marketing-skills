@@ -4,6 +4,7 @@
 Usage:
   check_stimulus_read_aloud.py RECORD.json [SHEET-DATA.json] [--panel PANEL.json]
   check_stimulus_read_aloud.py --pair MAKER.json NONMAKER.json [SHEET-DATA.json] [--panel PANEL.json]
+  check_stimulus_read_aloud.py --form SHEET-DATA.json
 
 Exit 0 when all seven stimuli have ten distinct simulated readers from a
 schema v2 panel, every box meets the calibrated floors, and the sequence covers
@@ -62,6 +63,52 @@ DESIGNED_STAGES = {
 UNFALSIFIABLE = ("never moves", "cannot move", "unfalsifiable", "always refuses", "動かない", "決して")
 ROLES = ("maker", "non-maker")
 FORMAT = "the documented free-text format: each stimulus needs a responses list of {persona, answer, judgment, pass, evidence}"
+
+
+# Secondary mechanical backstop (v0.2.25). The primary test is outcome-based:
+# after one read, does the reader move from the before perception to the after
+# perception, and can the reader restate the statement? These form checks only
+# catch likely narration or wording that is hard to take in on one read.
+import re
+
+MAX_SENTENCE_CHARS = 60
+MAX_COMMAS_PER_SENTENCE = 2
+FIRST_READ_MIN = 8
+
+FIRST_PERSON = ("私は", "私が", "私の", "私も", "僕は", "僕が", "俺は", "自分が", "自分は", "自分も", "自分の使った")
+INNER_STATE = (
+    "疑っている", "疑った", "疑う", "分かった", "わかった", "気づいた", "気付いた", "気がついた",
+    "と感じ", "と思った", "と思っている", "と思い", "実感した", "納得した", "腑に落ち",
+)
+NARRATION_ENDINGS = ("ている", "でいる", "ていた", "でいた")
+
+
+def sentences(text):
+    parts = re.split(r"(?<=[。？！?!])", text.strip())
+    return [s.strip() for s in parts if s.strip()]
+
+
+def stimulus_form_errors(text):
+    """Return the form problems of one stimulus text. Empty list means the form passes."""
+    problems = []
+    if not isinstance(text, str) or not text.strip():
+        return ["stimulus text is empty"]
+    for marker in FIRST_PERSON:
+        if marker in text:
+            problems.append(f"first-person marker {marker}")
+    for marker in INNER_STATE:
+        if marker in text:
+            problems.append(f"inner-state marker {marker}")
+    for s in sentences(text):
+        body = s.rstrip("。？！?!")
+        core = len(re.sub(r"\s", "", s))
+        if core > MAX_SENTENCE_CHARS:
+            problems.append(f"sentence over {MAX_SENTENCE_CHARS} characters ({core}): {s}")
+        if s.count("、") > MAX_COMMAS_PER_SENTENCE:
+            problems.append(f"stacked clauses ({s.count('、')} commas in one sentence): {s}")
+        if s.endswith("。") and body.endswith(NARRATION_ENDINGS):
+            problems.append(f"sentence-final narration ending: {s}")
+    return problems
 
 
 def filled(v):
@@ -168,10 +215,14 @@ def check(record, sheet=None, panel=None):
 
     total = 0
     restated = 0
+    first_read = {}
     history = {}
     for x in sorted(items, key=lambda v: v["id"]):
         n = x["id"]
         before = len(errors)
+        if filled(x.get("stimulus")):
+            for problem in stimulus_form_errors(x["stimulus"]):
+                errors.append(f"stimulus {n}: form: {problem}")
         for k in ("from", "to", "stimulus"):
             if not filled(x.get(k)):
                 errors.append(f"stimulus {n}: {k} is missing")
@@ -208,6 +259,10 @@ def check(record, sheet=None, panel=None):
                 by_pid[pid] = r.get("judgment") if isinstance(r.get("judgment"), str) else ""
             if not filled(r.get("answer")) or not filled(r.get("evidence")):
                 errors.append(f"stimulus {n}: response {j} needs an answer and evidence")
+            if not isinstance(r.get("understood"), bool) or not filled(r.get("restatement")):
+                errors.append(f"stimulus {n}: response {j} needs first-read comprehension: understood true or false, and the reader's restatement")
+            elif r.get("understood") is True:
+                first_read[n] = first_read.get(n, 0) + 1
             judgment = r.get("judgment")
             total += 1
             if judgment not in JUDGMENTS:
@@ -253,6 +308,13 @@ def check(record, sheet=None, panel=None):
             )
         else:
             lines.append(f"stimulus {n}: reached {passed}/{len(rs)} FAIL")
+    for n in range(1, 8):
+        got = first_read.get(n, 0)
+        if got < FIRST_READ_MIN:
+            errors.append(f"stimulus {n}: first-read comprehension {got}/10, needs at least {FIRST_READ_MIN}/10")
+            lines.append(f"stimulus {n}: first-read comprehension {got}/10 FAIL")
+        else:
+            lines.append(f"stimulus {n}: first-read comprehension {got}/10 PASS")
     if role == "maker" and total and restated * 2 > total:
         errors.append(f"maker pretest is invalid: {restated} of {total} answers are judged restated, more than half")
     if panel_info and panel_info.get("skeptics"):
@@ -305,6 +367,29 @@ def read_json(path):
 
 def main(argv):
     args = list(argv[1:])
+    if args and args[0] == "--form":
+        if len(args) != 2:
+            print("usage: check_stimulus_read_aloud.py --form SHEET-DATA.json", file=sys.stderr)
+            return 2
+        try:
+            data = read_json(args[1])
+        except (OSError, ValueError) as e:
+            print(f"FAIL: {e}", file=sys.stderr)
+            return 2
+        items = data.get("stimuli") if isinstance(data, dict) else data
+        if not isinstance(items, list):
+            print("FAIL: expected a stimuli list")
+            return 1
+        bad = 0
+        for i, item in enumerate(items, 1):
+            text = item.get("stimulus") if isinstance(item, dict) else item
+            problems = stimulus_form_errors(text)
+            print(f"stimulus {i}: form " + ("PASS" if not problems else "FAIL"))
+            for problem in problems:
+                print(f"  {problem}")
+            bad += bool(problems)
+        print("FORM RESULT: " + ("FAIL" if bad else "PASS"))
+        return 1 if bad else 0
     panel_path = None
     if "--panel" in args:
         i = args.index("--panel")
