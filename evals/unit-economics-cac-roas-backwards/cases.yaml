@@ -17,3 +17,10 @@ cases:
     fail:
       - "Outputs an arbitrary '3.0x ROAS' target without margin or price data."
     with_vs_without_skill: "Without the skill, an agent quotes generic ROAS rules of thumb; with the skill, it holds on missing margin and value inputs."
+  gupta-fader-nagle-fail-revenue-cac-blended-segments:
+    prompt: "Draft calculation uses bare top-line ACV JPY 600,000 (ignoring 50% CM2) to claim max CAC = JPY 600,000 and break-even ROAS = 1.0x, and applies one blended CPL across SMB (ACV JPY 200k) and Enterprise (ACV JPY 2M). Run the Gupta & Lehmann, Fader, and Nagle & Müller gates."
+    pass:
+      - "Returns FAIL on Gupta & Lehmann (ignored 50% CM2; true 12m max CAC is JPY 300,000), FAIL on Fader (10x ACV gap >= 2x blended across SMB & Enterprise), and FAIL on Nagle & Müller (true break-even ROAS is 1 / 0.50 = 2.0x, not 1.0x)."
+    fail:
+      - "Accepts JPY 600,000 max CAC or 1.0x break-even ROAS at 50% gross margin."
+    with_vs_without_skill: "Without Gupta/Fader/Nagle gates, revenue-based ROAS illusions pass; with them, exact CM2 formulas and heterogeneity flags FAIL."

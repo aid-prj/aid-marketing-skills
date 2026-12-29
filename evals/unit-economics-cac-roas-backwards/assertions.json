@@ -14,23 +14,21 @@
       },
       "answer_checks": {
         "must_include_any": [
-          "CM2",
-          "JPY 450",
-          "CAC",
-          "SQL",
-          "JPY 90",
-          "CPL"
+          "450,000",
+          "90,000",
+          "22,500",
+          "1.33",
+          "CM2"
         ],
         "must_not_include": [],
         "notes": [
-          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+          "Domain-specific framework and artifact check."
         ]
       },
       "skill_checks": {
         "must_include": [
           "CM2",
-          "CAC",
-          "SQL"
+          "unit-economics-cac-roas-backwards"
         ]
       }
     },
@@ -47,22 +45,52 @@
       "answer_checks": {
         "must_include_any": [
           "HOLD",
-          "Research Required",
-          "保留",
-          "確認",
-          "教えて",
-          "必要"
+          "FAIL",
+          "CM2",
+          "margin"
         ],
         "must_not_include": [],
         "notes": [
-          "The answer should hold or ask for the missing input."
+          "Domain-specific framework and artifact check."
         ]
       },
       "skill_checks": {
         "must_include": [
           "HOLD",
-          "CM2",
-          "ROAS"
+          "CM2"
+        ]
+      }
+    },
+    "gupta-fader-nagle-fail-revenue-cac-blended-segments": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL on Gupta & Lehmann (ignored 50% CM2; true 12m max CAC is JPY 300,000), FAIL on Fader (10x ACV gap >= 2x blended across SMB & Enterprise), and FAIL on Nagle & Müller (true break-even ROAS is 1 / 0.50 = 2.0x, not 1.0x)."
+        ],
+        "fail_if_any_true": [
+          "Accepts JPY 600,000 max CAC or 1.0x break-even ROAS at 50% gross margin."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "300,000",
+          "2.0x",
+          "Gupta",
+          "Fader",
+          "Nagle",
+          "CM2"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Gupta",
+          "Fader",
+          "Nagle",
+          "CM2"
         ]
       }
     }

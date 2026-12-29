@@ -25,8 +25,11 @@ version: 0.7.0
 ## Primary Frameworks
 
 1. **What Is Strategy? (Operational Effectiveness vs. Strategic Positioning, Trade-Offs, and Activity-System Fit)** - Michael E. Porter, "What Is Strategy?", *Harvard Business Review*, Vol. 74, No. 6, pp. 61-78, Nov-Dec 1996. *Governs:* Steps 1-11 verbatim: separating OE from positioning (pp. 61-64), identifying the source of position (pp. 65-68), testing trade-offs and straddling (pp. 65, 68-70), and evaluating activity-system fit (pp. 70-75).
-2. **Competitive Advantage & Activity Value Chain (Supporting Context)** - Michael E. Porter, *Competitive Advantage: Creating and Sustaining Superior Performance*, Free Press, 1985. *Governs:* decomposing the firm's concrete activities rather than abstract mission slogans.
-3. **When Not to Use:** Do not use to design a brand-new strategy from scratch or pick between options on financial modeling (this skill diagnoses an existing stated strategy and activity system only).
+2. **When Not to Use:** Do not use to design a brand-new strategy from scratch or pick between options on financial modeling (this skill diagnoses an existing stated strategy and activity system only).
+
+## Framework Operational Gates (Mandatory Before Release)
+
+1. **Porter 1996 Trade-Off & Non-Straddling Gate**: Before issuing the final diagnosis across Steps 1-11, verify every activity is classified as Operational Effectiveness (OE) vs. Strategic Positioning and test for incompatible trade-offs. PASS: >= 1 explicit trade-off (what the firm deliberately chooses NOT to do and why copying hurts rivals) is verified from dated activities, OR the strategy is explicitly diagnosed as `OE only` or `straddling` with the #1 weakness to fix first; FAIL: calling a slogan or incompatible straddling activity set a valid strategy -> FAIL and re-run Steps 2-5.
 
 ## Procedure
 Work through the steps in order. Steps 3 to 7 can loop: a fact found in one step often changes another.
@@ -99,5 +102,6 @@ The files below are part of this skill, not optional background. Read each one a
 ## Changelog
 
 ### v0.7.0 (2026-12-29)
+- Operationalized Porter 1996 Trade-Off & Non-Straddling Gate (>= 1 verified trade-off or explicit OE/straddling diagnosis) with dedicated eval; removed decorative Porter 1985 citation.
 - Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Porter 1996; Porter 1985), and `evals/porter-tradeoffs/cases.yaml` + `assertions.json`.
 - Preserved all existing Procedure steps (Steps 0-11) and `references/` files verbatim. Retired rules: none.

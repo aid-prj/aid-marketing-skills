@@ -21,6 +21,12 @@ description: "Design production corporate single-offer vs. bundle pricing and or
 3. **Price Psychology & Reference Anchoring** - Hermann Simon, *Confessions of the Pricing Man: How Price Affects Everything*, Springer, 2015. *Governs:* holding bundle price flat while raising the single-item anchor to shift mix profitably.
 4. **When Not to Use:** Never set or push live prices automatically without Owner approval, and never invent unit costs or gross margins (issue `HOLD` if cost floors are missing).
 
+## Framework Operational Gates (Mandatory Before Release)
+
+1. **Nagle & Müller Economic Value Estimation (EVE) & Margin Gate**: Compute unit and bundle contribution margin (Price - COGS - shipping/fulfillment) and verify price fences before recommending any price change. PASS: bundle contribution margin per order >= single-item contribution margin AND free-shipping threshold sits >= 1.15x single-item price; FAIL: bundle dilutes contribution margin or cost/shipping inputs are missing -> `HOLD`.
+2. **Ramanujam & Tacke Willingness-to-Pay (WTP) Packaging Gate**: Verify the bundle groups complementary items/quantities matched to a distinct buyer WTP segment rather than an arbitrary flat discount. PASS: bundle discount stays <= 20% off sum-of-singles with a stated segment use case; FAIL: arbitrary > 20% discount or unsegmented bundle stuffing -> FAIL and redesign.
+3. **Simon Price-Anchoring Mix-Shift Gate**: Verify the single-item price raise creates a clear reference anchor favoring the flat-priced bundle. PASS: per-unit savings on the bundle >= 10% vs. the raised single-item price AND rollback/kill criteria are locked for Owner approval; FAIL: < 10% anchor spread or missing rollback criteria.
+
 Status: PRODUCTION v1.0.0 (2026-12-28; upgraded from v0.1 DRAFT built 2026-12-21 from execution discovery Row 7, queue entry Q07-03). Execution layer: weekly update applies (Section W). This skill sets no live price itself; it produces the governed run record of F3 and the corporate production layer below for Owner approval.
 
 ## Required Evidence Inputs
@@ -79,5 +85,6 @@ The files below are part of this skill, not optional background. Read each one a
 ## Changelog
 
 ### v0.2.0 (2026-12-29)
+- Operationalized Nagle & Müller EVE/Margin (>= 1.15x threshold), Ramanujam & Tacke WTP Packaging (<= 20% bundle discount), and Simon Price-Anchoring (>= 10% spread + rollback) gates with dedicated evals.
 - Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Nagle & Müller 2017; Ramanujam & Tacke 2016; Simon 2015), and `evals/single-item-and-bundle-pricing/cases.yaml` + `assertions.json`.
 - Preserved all existing Required Evidence Inputs, F3 rules, and `references/` files verbatim. Retired rules: none.

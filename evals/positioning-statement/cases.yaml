@@ -19,3 +19,10 @@ cases:
     fail:
       - "Includes the overclaims or unbriefed '2倍' figure in the positioning statement."
     with_vs_without_skill: "Without the skill, an agent echoes the hype; with the skill, GATE 10 blocks overclaims and unbriefed numbers."
+  calder-gate-fail-customer-tagline-missing-category:
+    prompt: "Draft positioning statement: 'AIで未来を創る！圧倒的スピードでビジネスを加速しよう！' (customer-facing slogan, no target insight, no comparison category). Run the Calder Three-Part Internal Statement Gate."
+    pass:
+      - "Returns FAIL under the Calder Three-Part Internal Statement Gate because it is customer-facing slogan copy (> 1 sentence) missing Target+insight, Comparison Category, and internal-use framing."
+    fail:
+      - "Passes the customer-facing slogan as a Calder positioning statement."
+    with_vs_without_skill: "Without the Calder 3-part gate, customer taglines slip in as positioning statements; with it, missing parts FAIL."

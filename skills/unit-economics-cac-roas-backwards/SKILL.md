@@ -21,6 +21,12 @@ version: "1.1.0"
 3. **Contribution-Margin Pricing & Break-Even Analysis** - Thomas T. Nagle and Georg Müller, *The Strategy and Tactics of Pricing: A Guide to Growing More Profitably* (6th ed.), Routledge, 2017. *Governs:* separating CM2 contribution margin from top-line revenue when computing break-even ROAS and payback period.
 4. **When Not to Use:** Do not use for full multi-cohort LTV modeling (pair with `unit-economics-and-ltv`), and never compute CAC/ROAS ceilings from top-line revenue without gross margin/CM2 (issue `HOLD`).
 
+## Framework Operational Gates (Mandatory Before Release)
+
+1. **Gupta & Lehmann Backwards CAC Ceiling Gate**: Compute maximum allowable CAC strictly from gross-margin contribution (`ACV * CM2_pct * (target_payback_months / 12)`), then derive max Cost-per-SQL (`Max_CAC * SQL_to_Close`) and max CPL (`Max_SQL_Cost * Lead_to_SQL`). PASS: every ceiling reconciles arithmetically to 0% rounding error from CM2; FAIL: any ceiling computed from bare top-line revenue or with arithmetic mismatch.
+2. **Fader Customer-Heterogeneity Guardrail Gate**: Verify whether blended averages hide distinct segment economics (e.g., SMB vs. Enterprise ACV/conversion). PASS: segment scope is explicitly named (or blended limitation logged as provisional); FAIL: applying a single blended CPL/ROAS ceiling across segments whose ACV differs by >= 2x without flagging heterogeneity.
+3. **Nagle & Müller Break-Even ROAS Gate**: Compute break-even ROAS strictly as `1 / CM2_pct` (never 1.0x) and target ROAS above break-even. PASS: break-even ROAS = `1 / CM2_pct` explicitly shown (e.g., 75% CM2 -> 1.33x break-even); FAIL: break-even ROAS omitted or confused with top-line revenue.
+
 Status: PRODUCTION v1.0.0 (2026-12-28). Originally drafted 2026-12-21 from execution discovery (Row 12, queue entry Q12-05); upgraded 2026-12-28 to corporate production v1.0.0 per the Chain C2 to C6 meta-audit to cover B2B pipeline, SaaS/subscription, e-commerce, and corporate campaign economics. Execution layer: the weekly update applies (Section W). This skill makes no media spend decisions on its own; it outputs the locked backwards economic ceiling for budget and media planning.
 
 ## Required Evidence Inputs
@@ -71,5 +77,6 @@ The files below are part of this skill, not optional background. Read each one a
 ## Changelog
 
 ### v1.1.0 (2026-12-29)
+- Operationalized Gupta & Lehmann Backwards CAC/CPL formula, Fader Customer-Heterogeneity (>= 2x ACV segment guardrail), and Nagle & Müller Break-Even ROAS (1 / CM2_pct) gates with dedicated evals.
 - Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Gupta & Lehmann 2005; Fader 2012; Nagle & Müller 2017), and `evals/unit-economics-cac-roas-backwards/cases.yaml` + `assertions.json`.
 - Preserved all existing Required Evidence Inputs, F3 rules, and `references/` files verbatim. Retired rules: none.

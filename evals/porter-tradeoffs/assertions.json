@@ -14,21 +14,20 @@
       },
       "answer_checks": {
         "must_include_any": [
-          "Runs",
-          "Steps",
-          "order",
-          "separates",
-          "operational",
-          "effectiveness"
+          "straddling",
+          "Porter",
+          "trade-off",
+          "OE"
         ],
         "must_not_include": [],
         "notes": [
-          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+          "Domain-specific framework and artifact check."
         ]
       },
       "skill_checks": {
         "must_include": [
-          "porter"
+          "straddling",
+          "Porter"
         ]
       }
     },
@@ -45,20 +44,49 @@
       "answer_checks": {
         "must_include_any": [
           "HOLD",
-          "Research Required",
-          "保留",
-          "確認",
-          "教えて",
-          "必要"
+          "FAIL",
+          "slogan",
+          "activities"
         ],
         "must_not_include": [],
         "notes": [
-          "The answer should hold or ask for the missing input."
+          "Domain-specific framework and artifact check."
         ]
       },
       "skill_checks": {
         "must_include": [
-          "HOLD"
+          "HOLD",
+          "slogan"
+        ]
+      }
+    },
+    "porter-tradeoff-gate-fail-oe-misclassified-as-strategy": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL on real strategy (diagnoses 'Operational Effectiveness only' with 0 trade-offs) under the Porter 1996 Trade-Off & Non-Straddling Gate and names the #1 weakness to fix first."
+        ],
+        "fail_if_any_true": [
+          "Calls 'adopting AI tools faster and cutting server costs' a genuine Porter strategy."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "Porter",
+          "OE",
+          "operational effectiveness",
+          "trade-off"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Porter",
+          "straddling",
+          "trade-off"
         ]
       }
     }

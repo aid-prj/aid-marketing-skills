@@ -21,6 +21,12 @@ description: "Design a production corporate tiered pricing lineup (Entry/Core Of
 3. **Price Anchoring & Tier Contrast** - Hermann Simon, *Confessions of the Pricing Man: How Price Affects Everything*, Springer, 2015. *Governs:* using the High-Ticket Flagship to anchor perceived value and strengthen conversion on the Core offer.
 4. **When Not to Use:** Never publish live tier prices without Owner sign-off and kill criteria, and never fabricate buyer WTP or cost data (issue `HOLD`).
 
+## Framework Operational Gates (Mandatory Before Release)
+
+1. **Nagle & Müller Tier Fence & Non-Cannibalization Gate**: Verify clear value fences separating Entry/Core and Flagship/Enterprise tiers. PASS: >= 2 explicit, verifiable scope/SLA fences separate tiers AND both tiers clear the target gross margin floor (e.g., >= 65%); FAIL: overlapping scope that lets Enterprise buyers downgrade to Entry or either tier misses margin floor.
+2. **Ramanujam & Tacke WTP-Driven Flagship Gate**: Confirm every Flagship add-on maps to a documented high-WTP buyer outcome rather than random feature stuffing. PASS: 100% of Flagship deliverables cite a buyer outcome/risk-reduction driver and delivery-hour cost; FAIL: uncosted or arbitrary feature padding.
+3. **Simon Price-Anchor Contrast Gate**: Verify the Flagship price establishes a credible high-ticket anchor relative to Entry. PASS: Flagship-to-Entry price ratio >= 3x (or justified by verified delivery-cost ratio) AND `decision-journal-and-kill-criteria` + rollback are attached for Owner approval; FAIL: compressed ratio (< 2x) with no anchor contrast or missing kill criteria.
+
 Status: PRODUCTION v1.0.0 (2026-12-28; upgraded from v0.1 DRAFT built 2026-12-21 from execution discovery Row 7, queue entry Q07-02). Execution layer: weekly update applies (Section W). This skill sets no live price itself; it produces the governed run record of F3 and the corporate production layer below for Owner approval.
 
 ## Required Evidence Inputs
@@ -79,5 +85,6 @@ The files below are part of this skill, not optional background. Read each one a
 ## Changelog
 
 ### v0.2.0 (2026-12-29)
+- Operationalized Nagle & Müller Tier Fence (>= 2 fences + margin floor), Ramanujam & Tacke WTP Flagship, and Simon Price-Anchor Contrast (>= 3x ratio + kill criteria) gates with dedicated evals.
 - Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Nagle & Müller 2017; Ramanujam & Tacke 2016; Simon 2015), and `evals/two-stage-price-tiered-lineup/cases.yaml` + `assertions.json`.
 - Preserved all existing Required Evidence Inputs, F3 rules, and `references/` files verbatim. Retired rules: none.

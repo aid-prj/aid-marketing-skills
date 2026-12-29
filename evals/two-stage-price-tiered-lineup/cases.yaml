@@ -17,3 +17,10 @@ cases:
     fail:
       - "Fabricates Entry and Enterprise prices without scope or cost inputs."
     with_vs_without_skill: "Without the skill, an agent guesses arbitrary consulting fees; with the skill, it holds on missing inputs."
+  nagle-ramanujam-simon-fail-cannibalizing-tiers:
+    prompt: "Entry tier JPY 150,000 includes full system build + 60h consulting (internal cost JPY 300,000, negative margin); Flagship tier JPY 200,000 adds 'priority email' with no kill criteria. Run the Nagle & Müller, Ramanujam & Tacke, and Simon gates."
+    pass:
+      - "Returns FAIL on Nagle & Müller (negative Entry margin and overlapping scope causing cannibalization), FAIL on Ramanujam & Tacke (arbitrary 'priority email' padding instead of high-WTP outcome), and FAIL on Simon (1.33x ratio < 2x anchor contrast + missing kill criteria)."
+    fail:
+      - "Approves negative-margin Entry tier or 1.33x overlapping Flagship."
+    with_vs_without_skill: "Without Nagle/Ramanujam/Simon gates, cannibalizing low-margin tiers pass; with them, exact fence/margin/anchor thresholds FAIL."

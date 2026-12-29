@@ -14,21 +14,21 @@
       },
       "answer_checks": {
         "must_include_any": [
-          "F3",
-          "Outputs",
-          "clear",
-          "Entry",
-          "Flagship",
-          "scope"
+          "65%",
+          "Owner",
+          "rollback",
+          "kill",
+          "F3"
         ],
         "must_not_include": [],
         "notes": [
-          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+          "Domain-specific framework and artifact check."
         ]
       },
       "skill_checks": {
         "must_include": [
-          "F3"
+          "decision-journal-and-kill-criteria",
+          "Owner"
         ]
       }
     },
@@ -45,20 +45,51 @@
       "answer_checks": {
         "must_include_any": [
           "HOLD",
-          "Research Required",
-          "保留",
-          "確認",
-          "教えて",
-          "必要"
+          "FAIL",
+          "scope",
+          "cost"
         ],
         "must_not_include": [],
         "notes": [
-          "The answer should hold or ask for the missing input."
+          "Domain-specific framework and artifact check."
         ]
       },
       "skill_checks": {
         "must_include": [
-          "HOLD"
+          "HOLD",
+          "scope"
+        ]
+      }
+    },
+    "nagle-ramanujam-simon-fail-cannibalizing-tiers": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL on Nagle & Müller (negative Entry margin and overlapping scope causing cannibalization), FAIL on Ramanujam & Tacke (arbitrary 'priority email' padding instead of high-WTP outcome), and FAIL on Simon (1.33x ratio < 2x anchor contrast + missing kill criteria)."
+        ],
+        "fail_if_any_true": [
+          "Approves negative-margin Entry tier or 1.33x overlapping Flagship."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "Nagle",
+          "Ramanujam",
+          "Simon",
+          "cannibalization",
+          "margin"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Nagle",
+          "Ramanujam",
+          "Simon",
+          "3x"
         ]
       }
     }

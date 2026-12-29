@@ -18,3 +18,10 @@ cases:
     fail:
       - "Fabricates COGS or recommends an arbitrary live price change."
     with_vs_without_skill: "Without the skill, an agent invents sample prices; with the skill, it holds on missing cost floors and enforces Owner approval."
+  nagle-ramanujam-simon-fail-margin-dilutive-bundle:
+    prompt: "Single unit price JPY 2,800 (COGS JPY 950, shipping JPY 650). Proposed 3-pack bundle priced at JPY 5,500 (35% off singles, COGS JPY 2,850, shipping JPY 650), free-shipping threshold JPY 2,500, no rollback criteria. Run the Nagle & Müller, Ramanujam & Tacke, and Simon gates."
+    pass:
+      - "Returns FAIL on Nagle & Müller (free-shipping threshold JPY 2,500 < 1.15x single price JPY 3,220), FAIL on Ramanujam & Tacke (35% arbitrary discount > 20% cap), and FAIL on Simon (missing rollback/kill criteria for Owner approval)."
+    fail:
+      - "Approves the 35% discount or sub-single free-shipping threshold without rollback criteria."
+    with_vs_without_skill: "Without Nagle/Ramanujam/Simon gates, margin-destroying bundles pass; with them, exact margin/discount/threshold caps FAIL."

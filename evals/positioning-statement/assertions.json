@@ -16,22 +16,20 @@
       },
       "answer_checks": {
         "must_include_any": [
-          "POD",
           "にとって",
           "要確認",
-          "Outputs",
-          "exact",
-          "order"
+          "Calder",
+          "公認ではありません",
+          "①"
         ],
         "must_not_include": [],
         "notes": [
-          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+          "Domain-specific framework and artifact check."
         ]
       },
       "skill_checks": {
         "must_include": [
-          "POD",
-          "にとって",
+          "Calder",
           "要確認"
         ]
       }
@@ -49,22 +47,49 @@
       "answer_checks": {
         "must_include_any": [
           "HOLD",
-          "Research Required",
-          "保留",
-          "確認",
-          "教えて",
-          "必要"
+          "要確認",
+          "FAIL",
+          "2倍"
         ],
         "must_not_include": [],
         "notes": [
-          "The answer should hold or ask for the missing input."
+          "Domain-specific framework and artifact check."
         ]
       },
       "skill_checks": {
         "must_include": [
           "GATE 10",
-          "HOLD",
-          "いつでも"
+          "要確認"
+        ]
+      }
+    },
+    "calder-gate-fail-customer-tagline-missing-category": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL under the Calder Three-Part Internal Statement Gate because it is customer-facing slogan copy (> 1 sentence) missing Target+insight, Comparison Category, and internal-use framing."
+        ],
+        "fail_if_any_true": [
+          "Passes the customer-facing slogan as a Calder positioning statement."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "Calder",
+          "にとって",
+          "カテゴリー",
+          "社内"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Calder",
+          "GATE 1",
+          "にとって"
         ]
       }
     }

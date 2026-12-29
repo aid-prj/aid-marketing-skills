@@ -19,8 +19,11 @@ version: "1.6.0"
 ## Primary Frameworks
 
 1. **Calder Brand Positioning Statement Method (Primary & Exclusive Method)** - Bobby J. Calder, "Writing a Brand Positioning Statement and Translating It into Brand Design", in *Kellogg on Marketing* (2nd ed., edited by Alice M. Tybout and Bobby J. Calder), Wiley, 2010, Chapter 5, pp. 93-112. *Governs:* the exact three-part single-sentence structure (target with insight, category frame of reference, point of difference), internal-use-only discipline, and review horizon.
-2. **Competitive Frame of Reference & Mental Differentiation (Context Boundary)** - Al Ries and Jack Trout, *Positioning: The Battle for Your Mind* (20th Anniversary ed.), McGraw-Hill, 2001; April Dunford, *Obviously Awesome: How to Nail Product Positioning so Customers Get It, Buy It, Love It*, Ambient Press, 2019. *Governs:* why the comparison category must match how buyers actually classify alternatives, while strictly obeying GATE 13 (never importing excluded frameworks into the Calder statement itself).
-3. **When Not to Use:** Do not use as customer-facing tagline copy (route to `tagline`) and never import excluded frameworks listed in GATE 13.
+2. **When Not to Use:** Do not use as customer-facing tagline copy (route to `tagline`) and never import excluded frameworks listed in GATE 13.
+
+## Framework Operational Gates (Mandatory Before Release)
+
+1. **Calder Three-Part Internal Statement Gate**: Verify the ② positioning statement strictly implements Bobby J. Calder's 3-part method before emitting output. PASS: exactly 1 natural Japanese sentence beginning with `[Target] にとって、` containing (a) Target + psychological insight, (b) familiar Comparison Category, and (c) personally meaningful Point of Difference, written strictly for internal decisions (0 excluded frameworks per GATE 13, 0 unbriefed numbers per GATE 10, all 17 gates passed); FAIL: > 1 sentence, missing any of the 3 parts, customer-facing slogan copy, or any GATE 1-17 violation.
 
 name: fw-pos-003-positioning-statement
 description: Write a brand positioning statement (ポジショニング・ステートメント, 店の考えの1文) the way Bobby J. Calder sets it out in Kellogg on Marketing (2nd ed., Wiley 2010, ch.5) - one sentence, three parts (target with a real insight, the category customers compare with, a meaningful point of difference), written for the team, not for customers. Use when someone asks for a positioning statement, "what are we, in one sentence", 店のコンセプトを1文で, or to check or rewrite one. Output follows the library: ① まず3行, ③ やさしい説明, then ② 詳しい分析. Version 1.5.0 (2026-12-19; full sweep across D1–D21 and F1–F12: verbatim Master v1.0 §2 output specification added, seasonal-capacity POD collapse banned [D4], rejected-alternative tag leakage blocked [D21], D1/D2/D3/D5/D6/D20 locked, duplicate 1.4.0 changelog entries merged).
@@ -96,5 +99,6 @@ The files below are part of this skill, not optional background. Read each one a
 ## Changelog
 
 ### v1.6.0 (2026-12-29)
+- Operationalized Calder Three-Part Internal Statement Gate (1 sentence, 3 parts, GATE 1-17 pass) with dedicated eval; removed decorative Ries & Trout / Dunford citation to align strictly with GATE 13.
 - Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Calder 2010; Ries & Trout 2001; Dunford 2019), and `evals/positioning-statement/cases.yaml` + `assertions.json`.
 - Moved `OUTPUT FORM - STRICT MANDATORY STRUCTURE` verbatim into `references/rules.md` to keep `SKILL.md` under 20,000 bytes while preserving 100% of every rule and GATE 1-17. Retired rules: none.

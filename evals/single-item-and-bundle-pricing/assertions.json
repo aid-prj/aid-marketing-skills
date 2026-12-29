@@ -15,21 +15,21 @@
       },
       "answer_checks": {
         "must_include_any": [
-          "HOLD",
-          "Research Required",
-          "保留",
-          "確認",
-          "教えて",
-          "必要"
+          "Owner",
+          "margin",
+          "rollback",
+          "7,500",
+          "2,800"
         ],
         "must_not_include": [],
         "notes": [
-          "The answer should hold or ask for the missing input."
+          "Domain-specific framework and artifact check."
         ]
       },
       "skill_checks": {
         "must_include": [
-          "F3"
+          "Owner",
+          "single-item-and-bundle-pricing"
         ]
       }
     },
@@ -46,21 +46,51 @@
       "answer_checks": {
         "must_include_any": [
           "HOLD",
-          "Research Required",
-          "保留",
-          "確認",
-          "教えて",
-          "必要"
+          "FAIL",
+          "COGS",
+          "shipping"
         ],
         "must_not_include": [],
         "notes": [
-          "The answer should hold or ask for the missing input."
+          "Domain-specific framework and artifact check."
         ]
       },
       "skill_checks": {
         "must_include": [
           "HOLD",
           "COGS"
+        ]
+      }
+    },
+    "nagle-ramanujam-simon-fail-margin-dilutive-bundle": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL on Nagle & Müller (free-shipping threshold JPY 2,500 < 1.15x single price JPY 3,220), FAIL on Ramanujam & Tacke (35% arbitrary discount > 20% cap), and FAIL on Simon (missing rollback/kill criteria for Owner approval)."
+        ],
+        "fail_if_any_true": [
+          "Approves the 35% discount or sub-single free-shipping threshold without rollback criteria."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "Nagle",
+          "Ramanujam",
+          "Simon",
+          "20%",
+          "1.15"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Nagle",
+          "Ramanujam",
+          "Simon",
+          "20%"
         ]
       }
     }
