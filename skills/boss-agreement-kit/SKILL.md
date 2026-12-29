@@ -1,7 +1,7 @@
 ---
 name: boss-agreement-kit
 legacy_id: SK-DM-026
-version: "1.0.3"
+version: "1.0.4"
 description: "Turn a finished result into the internal case for agreement, in one of four formats: one-page memo, pyramid, SCQA opening or project proposal. Use when 上司の合意 or an owner's yes is needed for a decision already worked out."
 ---
 
@@ -253,3 +253,17 @@ Use this deterministic rule across `boss-agreement-kit`, `one-page-memo`, and `c
 | (a) Informal boss / verbal consultation (口頭相談), single-owner decision, or rapid meeting sheet | `boss-agreement-kit` | `rapid-daci-decision-roles` only if decision authority is disputed |
 | (b) Formal ringi (稟議), budget approval, strategy lock, or multi-department sign-off | `one-page-memo` (draft first) | Attach `boss-agreement-kit` A4 paper alongside after memo lock (never reordering the 8 FICC beats); `rapid-daci-decision-roles` upstream if authority is disputed |
 | (c) Pre-meeting nemawashi (根回し), ongoing executive reporting, or priority/tradeoff script | `corporate-managing-up-and-alignment` | Hand off to `one-page-memo` when a formal decision paper is needed; `rapid-daci-decision-roles` only if authority is disputed |
+
+## One-Page Internal Decision Sheet for a Meeting the Requester Does Not Attend (v1.0.4, draft trial)
+- **Objective:** give the person who carries a proposal into an internal decision meeting, where the requester is not present, one page that answers that meeting's questions, and record afterwards what was actually agreed and who checks what by when.
+- **Why It Matters:** the requester does not hear the objections raised in that meeting, and a vague note such as "the internal reaction was good" hides who agreed, who was concerned, and what happens next.
+- **Relation to the existing formats:** this sheet is an optional companion for that meeting. It does not replace or reorder the four formats in item 8, the one-page meeting paper, or `one-page-memo`.
+- **Draft trial first:** because this changes what the kit can output, use it on one draft case first and have the owner review that draft before it is used on further cases.
+- **Before the meeting, collect from the contact:** who will attend, by job role; objections raised on past investments of similar size; and how the contact would answer if asked why not choose a cheaper alternative.
+- **The page:** one page the contact can carry in, built from the supplied answers and the completed result this kit carries. It does not add facts.
+- **After the meeting, record:** each attendee's job role, whether that person agreed or which concern they raised, and who checks what by when.
+- **Roles, not names:** write job roles instead of personal names. Leave unknown fields blank; do not fill them with guesses.
+- Evidence note: this sheet follows one practitioner's method for preparing internal decision meetings, with no measured results reported. Treat its benefit as untested until the draft trial is reviewed.
+
+## Version note (2026-12-29)
+- v1.0.4 (2026-12-29): Added the optional One-Page Internal Decision Sheet for a meeting the requester does not attend, to be tried on one draft first. Before the meeting it collects attendees, past objections on similar investments, and the answer to a cheaper alternative; afterwards it records each attendee's role, agreement or concern, and who checks what by when, using job roles and leaving unknown fields blank.

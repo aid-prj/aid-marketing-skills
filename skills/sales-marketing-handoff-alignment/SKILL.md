@@ -1,13 +1,13 @@
 ---
 name: sales-marketing-handoff-alignment
-version: "1.0.2"
+version: "1.0.3"
 description: "Two-mode corporate sales and marketing alignment skill selected at Step 1 Intake: Mode A (B2B Lead-to-Revenue Handoff, Conditional Stage 5H in Chain C3) co-defines MQL/SAL/SQL criteria, two-way SLA, fixed rejection-reason codes, and shared post-handoff outcome metrics; Mode B (B2C/FMCG Brand-to-Sales and Trade Alignment, Chain C2/C1 execution bridge) translates brand strategy into a 1-page buyer/trade pitch sheet, resolves brand-equity vs. price-promo/rebate tension, builds pre-launch sales briefings and objection Q&A, and establishes a structured field-feedback loop. Both modes share Step 1 alignment-stage diagnosis and Step 5 executive sign-off via boss-agreement-kit and one-page-memo. Strictly model-agnostic and tool-agnostic."
 ---
 
 # Sales and Marketing Handoff Alignment (Two-Mode: B2B Lead-to-Revenue & B2C/FMCG Brand-to-Sales)
 
 ## F1 Header block
-Skill: Sales and Marketing Handoff Alignment | Canonical slug: sales-marketing-handoff-alignment | Author credit: Kotler, Rackham and Krishnaswamy (2006), Forrester Revenue Waterfall principles (2021), and Japanese revenue-process handoff practice (2019), in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28) | Scope: Two-mode corporate sales and marketing alignment for Japanese in-house teams, selected at Step 1 Intake: Mode A (B2B Lead-to-Revenue Handoff, Conditional Stage 5H inside Chain C3) and Mode B (B2C / FMCG Brand-to-Sales and Trade Alignment, Chain C2 / Chain C1 launch and campaign execution bridge).
+Skill: Sales and Marketing Handoff Alignment | Canonical slug: sales-marketing-handoff-alignment | Author credit: Kotler, Rackham and Krishnaswamy (2006), Forrester Revenue Waterfall principles (2021), and Japanese revenue-process handoff practice (2019), in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-29) | Scope: Two-mode corporate sales and marketing alignment for Japanese in-house teams, selected at Step 1 Intake: Mode A (B2B Lead-to-Revenue Handoff, Conditional Stage 5H inside Chain C3) and Mode B (B2C / FMCG Brand-to-Sales and Trade Alignment, Chain C2 / Chain C1 launch and campaign execution bridge).
 Scope statement: this skill produces only the Handoff Alignment Pack specified at F3 for the selected mode (shared Step 1 AlignmentStageRecord, mode-specific operational agreements in Steps 2 to 4, shared Step 5 ExecutiveSignOffRecord when leadership sign-off is required, and Field 7 chain handoff contract with readiness verdict). It is strictly model-agnostic and tool-agnostic: it names no AI model, recommends no AI model or vendor, and depends on no CRM, SFA, marketing automation, retail-audit, spreadsheet, or messaging product. Every record can be maintained in whatever system the company already uses, including a shared sheet or existing lead and trade records. It does not re-audit funnel tracking (`funnel-measurement-trust-check`), re-diagnose landing page or response-time mechanics (`landing-page-conversion-diagnosis` Branch C), judge one individual inquiry (`lead-qualification`), relocate the funnel constraint (`constraint-closest-to-sales`), or replace the named executive decider. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -122,6 +122,8 @@ Field 5. Step 5 Executive Sign-Off Package (`ExecutiveSignOffRecord`, shared by 
   7. **`decision-journal-and-kill-criteria`** records the executive decision, review date, and revise/kill criterion only after that owner approval is recorded. If approval details are missing, hold the journal entry.
 - **Output**: signed or pending approval record naming the executive decider, exact decision scope, pilot boundaries, and next review date.
 
+One-Page Internal Decision Sheet (v1.0.3, cross-reference): when a buyer-side contact must carry a proposal into an internal decision meeting that the sales or marketing team does not attend, use the optional One-Page Internal Decision Sheet defined in `boss-agreement-kit` (v1.0.4), including its draft-trial-first condition. This skill does not restate that sheet. It is separate from the Mode B `TradePitchSheet`, which is a buyer-facing pitch for field sales.
+
 Field 6. Handoff Alignment Pack Summary (`HandoffAlignmentPack`):
 - Consolidated one-screen summary listing: selected mode (Mode A or Mode B), named owners (Marketing, Sales / Inside Sales / Field Sales, Executive Decider if Step 5 ran), key agreed rules, primary shared metric, open items explicitly marked "not supplied" (要確認), and exact next review date.
 
@@ -220,3 +222,6 @@ Every change is saved as a new version beside the old, never shorter than the ve
    - Mode B: translate brand strategy into the 1-page buyer-facing `TradePitchSheet`; resolve brand-equity vs. price-promo/rebate tension in the `BrandPromoGuardrailAgreement` with Give-Get rules and margin floors; deliver the pre-launch briefing plan, buyer/store Objection Q&A, closed-list `F1` to `F6` field-feedback loop, and shared commercial outcome metric (`FieldEnablementAndFeedbackPack`).
 4. **Evaluate Step 5 executive sign-off**: if targets, rewards, rebate/budget authority, or reporting lines change (or owners cannot agree), run Step 5 in this order: `rapid-daci-decision-roles` names one decider; decision check (`strategic-decision-check` where the chain requires it); `one-page-memo`; `boss-agreement-kit` attached alongside, with `corporate-managing-up-and-alignment` for the ongoing upward alignment rhythm; owner approval; then `decision-journal-and-kill-criteria` only after that approval is recorded.
 5. **Verify F9 quality gates and package output**: confirm zero invented numbers, zero model/vendor names, zero em dashes or horizontal bars, and emit ①, ② (Fields 1 to 7 + exact F3 credit line), and ③.
+
+## Changelog
+- v1.0.3 (2026-12-29): Added a cross-reference to the optional One-Page Internal Decision Sheet in `boss-agreement-kit` v1.0.4, for a buyer-side contact who carries a proposal into an internal decision meeting the team does not attend. No rule is duplicated here.
