@@ -8,7 +8,7 @@ description: "Plan a pair of articles from the same facts, one that starts from 
 # Content Production Set (the two article forms)
 
 ## F1 Header block
-ID: FW-MED-022 | Skill: Content Production Set, execution | Author credit: in the exact credit line at F3 | Skill version: v0.1.4 | Master: FW-MED-022 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+ID: FW-MED-022 | Skill: Content Production Set, execution | Author credit: in the exact credit line at F3 | Skill version: v0.1.5 | Master: FW-MED-022 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's seven-field article set output at F3, as the form layer on top of the Article Production Waterfall (the gate sequence, not rebuilt; catalogue check and boundary in source-gate.md). The plain block at F8 is a chartered explanatory layer: separate container after the full output, not the Master's framework content, nothing presented as the Master's, no distortion, next steps inside checking and preparing the article set. This skill is the production specification the drafting seat runs under. Drafting is preparation only; nothing is published, posted, or scheduled.
 
 ## F2 Source pin
