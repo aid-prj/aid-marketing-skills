@@ -10,7 +10,7 @@ description: "Audit whether a business's skills and resources lead to an advanta
 
 - Canonical slug: sources-position-performance
 - Framework: Sources, Position, Performance Advantage Audit, from George S. Day and Robin Wensley, "Assessing Advantage: A Framework for Diagnosing Competitive Superiority", Journal of Marketing, Vol. 52, No. 2 (April 1988), pp. 1 to 20.
-- Skill version: v0.1.4 (2026-12-20)
+- Skill version: v0.1.5 (2026-12-20)
 - Master: sources-position-performance Master v1.0 (settled 2026-12-20); Master Doc ID recorded at upload by the coordinator.
 
 ## F2. Source pin
