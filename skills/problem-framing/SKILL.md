@@ -1,5 +1,6 @@
 ---
 name: problem-framing
+version: "0.1.0"
 legacy_id: SK-B08
 description: "Define what a project's problem is and is not, what would count as solved and what is in scope. Use when a client asks for a solution before the problem is clear."
 ---
@@ -7,7 +8,7 @@ description: "Define what a project's problem is and is not, what would count as
 # Problem Framing and Project Definition
 
 ## F1 Header block
-FW ID: this skill | Framework: Problem framing and project definition | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.3 | Master: this skill Master v1.1 (2026-12-20, reader order patch 2026-12-21), local a working file | Template: Framework Study Master v1.4.
+FW ID: this skill | Framework: Problem framing and project definition | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.0 | Master: this skill Master v1.1 (2026-12-20, reader order patch 2026-12-21), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field framing output at F3 (input record, what the problem is and is not, what would count as solved, scope, evidence missing before diagnosis, frame decision and limits). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as observation, checking, and evidence-gathering steps. Boundaries: WF-02 Strategy (passed) routes into the strategy skills once a problem is framed; this skill never chooses a strategy. The diagnosis family (FW-DIA lines) diagnoses a framed problem; this skill never states a cause as diagnosed. this skill Discovery interviews (in build) gathers the facts; this skill frames what the facts support and names what they do not. The flagship (P1, built last) will call framing like this; this skill is standalone, not the flagship. This skill never adopts the requester's diagnosis as the frame on its own, never issues a frame the facts do not support, and does not publish anything.
 
 ## F2 Source pin
