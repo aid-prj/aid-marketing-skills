@@ -8,13 +8,13 @@ description: "Corporate marketing AI adoption diagnostic and workflow scoping fo
 # Marketing AI Adoption Readiness (Corporate Diagnostic and Workflow Scoping)
 
 ## F1 Header block
-Skill ID: this skill | Skill: Marketing AI Adoption Readiness (Corporate Diagnostic and Workflow Scoping) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28) | Scope: Stage 1 of Chain C12 (Marketing AI Adoption, Governance and Output Quality) for Japanese corporate in-house marketing teams (B2B, B2C, SaaS, and brand organizations).
+Skill ID: this skill | Skill: Marketing AI Adoption Readiness (Corporate Diagnostic and Workflow Scoping) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28) | Scope: Stage 1 of Chain C12 (Marketing AI Adoption, Governance and Output Quality) for Japanese corporate in-house marketing teams (B2B, B2C, SaaS, and brand organizations).
 Scope statement: this skill produces only the seven-field AI Adoption Readiness Record specified at F3 (Stage 0 root-problem and organizational context verification, marketing workflow inventory and AI-fit matrix, human-in-the-loop checkpoints and accountability map, adoption blockers and anti-AI-for-AI's-sake gate verdict, scope boundaries and exclusions, Stage 1 to Stage 2 handoff contract to `corporate-ai-marketing-guidelines`, and boss-ready line with immediate next action). It is strictly model-agnostic and tool-agnostic: it never names, ranks, compares, or recommends specific AI models or vendors, and works inside whatever tool or model the corporate marketer already uses. It does not draft internal governance rules (Stage 2 `corporate-ai-marketing-guidelines`), lock executive sign-off (Stage 3 `rapid-daci-decision-roles` and `boss-agreement-kit`), set text quality standards (Stage 4 `ai-output-quality-and-voice-control`), or audit external vendor contracts (Chain C9). The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
-- Basis: [AID] AID original corporate adoption diagnostic built for Chain C12 in Marketer Problem-Spectrum Chain Router v4 (2026-12-28), anchored on `corporate-marketing-intake` (v1.0.1) for verified organizational facts and `front-door-triage` (v0.3.0, Row 6A) for deterministic routing. No external author doctrine is claimed.
+- Basis: [Local] library original corporate adoption diagnostic built for Chain C12 in Marketer Problem-Spectrum Chain Router v4 (2026-12-28), anchored on `corporate-marketing-intake` (v1.0.1) for verified organizational facts and `front-door-triage` (v0.3.0, Row 6A) for deterministic routing. No external author doctrine is claimed.
 - Tool and model neutrality rule: every assessment criterion evaluates the marketing task, its risk profile, and the team's human verification capacity, never a named AI vendor or model.
-- Evidence labels: [SUPPLIED] verified internal workflow logs, headcount, incident records, or stakeholder facts from `corporate-marketing-intake` / Stage 0 with source and date; [AID] local readiness scoring structure and gate rules.
+- Evidence labels: [SUPPLIED] verified internal workflow logs, headcount, incident records, or stakeholder facts from `corporate-marketing-intake` / Stage 0 with source and date; [Local] local readiness scoring structure and gate rules.
 - Absent evidence is written "not supplied" (in Japanese reader text: 材料なし), never guessed or filled from industry benchmarks. An executive directive to "introduce AI" is recorded in Field 1 as a stakeholder request, never treated as proof of a verified workflow bottleneck.
 
 ## Required Evidence Inputs
@@ -88,7 +88,7 @@ Field 7. Boss-ready line and immediate next action:
 - One concrete next action for this week inside stated limits, naming who does it, when, and what owner decision is required.
 
 Credit line, written exactly as the last line of the framework output:
-出典：marketing-ai-adoption-readiness「マーケティングAI導入レディネス診断（社内ワークフロー棚卸しと導入可否判定）」はAIDの独自メソッドです。
+出典：marketing-ai-adoption-readiness「マーケティングAI導入レディネス診断（社内ワークフロー棚卸しと導入可否判定）」はライブラリの独自メソッドです。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -166,7 +166,7 @@ Every change is a new version saved beside the old, never shorter than the versi
 **Template status:** Render a structured 1-page visual-summary card (`PNG`) showing the readiness verdict, workflow disposition counts (`AI-CANDIDATE`, `HUMAN-ONLY`, `BLOCKED`), key HITL checkpoints, and concrete next actions (resolved facts and explicit next actions only; zero knowledge-state badges such as 未確認, 未判定, or Not assessed on the delivered PNG card, preserving Delivered-Sheet Gate Condition 4).
 
 **Visual rendering and verification rules:**
-1. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or readiness verdict.
+1. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or readiness verdict.
 2. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled output.
 3. When an optional `PNG` is generated, visually inspect it before finalizing to confirm zero clipping or overlap.
 
@@ -174,7 +174,7 @@ Every change is a new version saved beside the old, never shorter than the versi
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.

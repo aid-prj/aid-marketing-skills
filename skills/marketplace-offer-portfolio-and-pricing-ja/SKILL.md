@@ -1,13 +1,13 @@
 ---
 name: marketplace-offer-portfolio-and-pricing-ja
 version: "1.0.1"
-description: "Decide which verified AID chains and skills become fixed service packages on Japanese skill marketplaces (Coconala, CrowdWorks fixed packages, and similar), enforce a no-bidding / fixed-package-only policy when configured, score each candidate into a safety tier (end-to-end safe, needs human review, hold), and set explicitly low, AI-transparent prices that clear platform fee floors and category minimums with a stated rationale. Outputs an offer portfolio table with safety tier, fee-floor math, price band, backing skill chain, and a Hold/Launch gate. Strictly model-agnostic and tool-agnostic."
+description: "Decide which verified the library chains and skills become fixed service packages on Japanese skill marketplaces (Coconala, CrowdWorks fixed packages, and similar), enforce a no-bidding / fixed-package-only policy when configured, score each candidate into a safety tier (end-to-end safe, needs human review, hold), and set explicitly low, AI-transparent prices that clear platform fee floors and category minimums with a stated rationale. Outputs an offer portfolio table with safety tier, fee-floor math, price band, backing skill chain, and a Hold/Launch gate. Strictly model-agnostic and tool-agnostic."
 ---
 
 # Marketplace Offer Portfolio and Pricing (JA) (マーケットプレイス出品ポートフォリオと価格設計)
 
 ## F1 Header block
-Skill: Marketplace Offer Portfolio and Pricing (JA) | Canonical slug: marketplace-offer-portfolio-and-pricing-ja | Author credit: AID | Skill version: v1.0.1 (2026-12-28) | Scope: selecting and pricing fixed service packages built from verified AID chains for Japanese skill marketplaces, before any listing copy is written.
+Skill: Marketplace Offer Portfolio and Pricing (JA) | Canonical slug: marketplace-offer-portfolio-and-pricing-ja | Author credit: Library maintainers | Skill version: v1.0.0 (2026-12-28) | Scope: selecting and pricing fixed service packages built from verified the library chains for Japanese skill marketplaces, before any listing copy is written.
 Scope statement: this skill governs the portfolio decision (which verified chains become offers, on which marketplace, in which order) and the price decision (the price band and the exact listed price for each offer). It brings the service-pricing rules previously held only outside the repository (price tiers, growth points, floor computation, job-board budget rule) into repository custody, and adds the marketplace offer rules set on 2026-12-28: fixed packages only with no bidding when that policy is configured, safety-tier gating, explicitly low pricing with a transparent AI rationale, and coverage of the full verified chain catalog rather than a hand-picked few. It outputs one structured offer portfolio table. It writes no listing copy (that is `marketplace-listing-and-sample-case-study-ja`), publishes nothing, changes no live price, and sends nothing. Every price it outputs is a proposal for owner approval. It is strictly model-agnostic and tool-agnostic and never names or requires a specific AI model or vendor tool.
 
 ## Required Evidence Inputs
@@ -22,13 +22,13 @@ Before any portfolio or price decision, run `decision-research-readiness-gate` w
 | E5 | Category minimum prices for each candidate category on each marketplace | Official category minimum table or dated record of it | Read or re-confirmed within 30 days |
 | E6 | Comparable listings and their sales records for each offer class, where held | Dated market check | Checked within 90 days |
 | E7 | Delivery effort per offer: estimated hours, labelled estimate or measured | Delivery records or estimate sheet | Latest recorded value |
-| E8 | Internal hourly rate used in the floor | Owner price sheet if set, otherwise the provisional AID rate | Latest recorded value |
+| E8 | Internal hourly rate used in the floor | Owner price sheet if set, otherwise the provisional the library rate | Latest recorded value |
 | E9 | Sample case-study availability: whether a verified chain output exists that can become a real sample case study | Chain run records or receipt library | Current state |
 
 CrowdWorks fee rates and minimums were not found in the earlier marketplace research. Until E4 and E5 are supplied for CrowdWorks from a dated official source, every CrowdWorks row stays `HOLD: Research Required`.
 
 ## F2 Source pin and evidence discipline
-- Basis: [AID] marketplace research and listing records (2026-12-03 to 2026-12-23), the service pricing decision draft v0.3.6 held outside the repository (2026-12-23), the offer scope sheet (rows still blank on 2026-12-28), the Coconala listing package skill v0.3 fee and minimum-price ledger, and the owner marketplace decisions of 2026-12-28 (fixed offers only, no bidding; strategy first; low demand acceptable; explicitly low price because the output is produced by a verified AI marketing process, disclosed upfront; real sample case studies; owner sign-off before anything goes live; offer the full verified chain catalog).
+- Basis: [Local] marketplace research and listing records (2026-12-03 to 2026-12-23), the service pricing decision draft v0.3.6 held outside the repository (2026-12-23), the offer scope sheet (rows still blank on 2026-12-28), the Coconala listing package skill v0.3 fee and minimum-price ledger, and the owner marketplace decisions of 2026-12-28 (fixed offers only, no bidding; strategy first; low demand acceptable; explicitly low price because the output is produced by a verified AI marketing process, disclosed upfront; real sample case studies; owner sign-off before anything goes live; offer the full verified chain catalog).
 - Evidence discipline:
   1. Every fee, minimum, comparable price, and sales count carries its source and date. A figure without both is not used.
   2. Platform figures are recorded as dated records with `RE-VERIFY BEFORE USE`, never stated as current.
@@ -81,7 +81,7 @@ Tier bands were read on Coconala for marketing and strategy services. On another
 - Delivery-cost floor = (estimated delivery hours × internal hourly rate) ÷ (1 − platform fee rate), rounded up to the next ¥100.
 - Floor = the greater of the category minimum (E5) and the delivery-cost floor.
 - Coconala dated record: seller fee 22 percent; buyer pays listed price plus 5.5 percent service fee; a payout under ¥3,000 carries a ¥160 transfer fee (as of 2026-12-09, RE-VERIFY BEFORE USE). Category minimum ¥2,000 for マーケティング戦略・立案 and ¥3,000 for マーケティングコンサルティング (as of 2026-12-07 to 2026-12-10, RE-VERIFY BEFORE USE).
-- Provisional internal rate: ¥3,000 per hour (AID's own, provisional, set 2026-12-21), replaced by an owner-set rate when one exists, and later by recorded delivery times.
+- Provisional internal rate: ¥3,000 per hour (the library's own, provisional, set 2026-12-21), replaced by an owner-set rate when one exists, and later by recorded delivery times.
 - On another platform, that platform's dated fee and minimum replace Coconala's in the same formula. If they are not held, the row is `HOLD: Research Required`.
 - The floor is a gate the price must clear, never the method that sets the price.
 
@@ -154,7 +154,7 @@ Deliver the Output Contract in Section 8 in exact order.
 
 ## F8 Reader layers
 Plain Japanese explanation layer:
-「このスキルは、検証済みのAIDチェーンのうち、どれをマーケットプレイスの固定パッケージとして出品できるかを、安全度（そのまま提供できる／人の確認が必要／保留）で仕分けし、プラットフォーム手数料と最低価格を踏まえた下限を計算したうえで、『AIによる構造化された制作プロセスだから低価格』という理由を明示した価格案を一覧にするスキルです。必要な根拠が足りない場合は『HOLD: Research Required』で止まり、出品や価格変更はオーナーの承認なしに行いません。」
+「このスキルは、検証済みのライブラリチェーンのうち、どれをマーケットプレイスの固定パッケージとして出品できるかを、安全度（そのまま提供できる／人の確認が必要／保留）で仕分けし、プラットフォーム手数料と最低価格を踏まえた下限を計算したうえで、『AIによる構造化された制作プロセスだから低価格』という理由を明示した価格案を一覧にするスキルです。必要な根拠が足りない場合は『HOLD: Research Required』で止まり、出品や価格変更はオーナーの承認なしに行いません。」
 
 ## F9 Internal self-check gate
 Check F3, F4, F5, F6, and F11 before judging; record with the build.
@@ -169,7 +169,7 @@ Check F3, F4, F5, F6, and F11 before judging; record with the build.
 Zero internal framework IDs, zero private file paths, zero real client names, zero personal names, zero retired taglines, zero AI vendor or seat names, and zero em dashes (U+2014/U+2015).
 
 ## F12 Custody
-- **Maintainer**: AID Skills Architecture
+- **Maintainer**: the library Skills Architecture
 - **Target Repo**: `aid-prj/aid-marketing-skills`
 - **Path**: `skills/marketplace-offer-portfolio-and-pricing-ja/SKILL.md`
 

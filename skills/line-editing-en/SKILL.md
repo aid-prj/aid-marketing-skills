@@ -1,6 +1,5 @@
 ---
 name: line-editing-en
-version: "0.1.0"
 legacy_id: SK-W13-EN
 description: "Edit an English draft line by line and remove signs of AI writing without changing claims, with a log. Use for native English drafts. For English written from Japanese, use SK-W13-JE."
 ---
@@ -8,11 +7,11 @@ description: "Edit an English draft line by line and remove signs of AI writing 
 # Line Editing and AI-Tell Removal (Native English)
 
 ## F1 Header block
-FW ID: SK-W13-EN | Framework: Line editing and AI-tell removal, native-English variant | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.0 | Master: SK-W13-EN Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-W13-EN | Framework: Line editing and AI-tell removal, native-English variant | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.2 | Master: SK-W13-EN Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field edit record at F3, for a native English draft, plus the plain block at F8. It contains no translationese patterns, no defendability pass, and no cross-language material; that is SK-W13-JE, a separate line. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as editing and checking steps.
 
 ## F2 Source pin
-Pin: Channel Drafting Plan 2026-12-20, Section 5.5 (SK-W13 job) and Section 1 (variant rule), held locally and read first-hand; Natural Japanese Gate (AID operating skill) as discipline mirror only. Labels: [A] plan-held or gate-held, [AID] local design. Absent evidence: "not supplied". Credit AID only; no external author.
+Pin: Channel Drafting Plan 2026-12-20, Section 5.5 (SK-W13 job) and Section 1 (variant rule), held locally and read first-hand; Natural Japanese Gate (the library operating skill) as discipline mirror only. Labels: [A] plan-held or gate-held, [Local] local design. Absent evidence: "not supplied". Credit the library only; no external author.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->
@@ -22,7 +21,7 @@ Field 3. Edited text: the full draft after editing, with every claim, number, an
 Field 4. Claim preservation check: each Field 1 claim matched to its wording in Field 3, claim by claim, with strength, numbers, and commitments compared and any difference named; a difference that cannot be repaired without the writer is not repaired here and is carried to Field 5.
 Field 5. Flags for the writer: every tempting edit that would change a claim, named with the original wording, the tempting wording, and what the change would do to the claim, left unmade for the writer to decide, or none.
 Field 6. Decision: one decision, ready, ready with flags, or held, with the reason; a draft whose claims cannot be inventoried is held, never edited on a guess.
-Credit line, written exactly as the last line of every output: Source: AID, Line Editing and AI-Tell Removal, native-English variant, 2026. Credit AID only.
+Credit line, written exactly as the last line of every output: Source: Library maintainers, Line Editing and AI-Tell Removal, native-English variant, 2026. Credit the library only.
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
