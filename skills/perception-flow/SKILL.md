@@ -59,3 +59,8 @@ The files below are part of this skill, not optional background. Read each one a
 - Each blind reaction records `reaction_type`: `intended_shift`, `recognition_only` or `none`. Only `intended_shift` counts toward the 6/10 floor. `recognition_only` is logged separately and cannot pass boxes 2 to 7 (`RECOGNITION_ONLY_NOT_SHIFT`). Agreement is computed on `intended_shift`.
 - A term from a locked upstream record is accepted in any box only as a documented deliberate paraphrase: source record ID or file, lock version or date, and the source text cited. Undocumented entries fail `DELIBERATE_PARAPHRASE_UNDOCUMENTED`. The CTA-only `--brand-terms` mechanism stays for everything else.
 - Each transition lists `required_evidence` entries with stable ids; each candidate declares `evidence_id` and a literal `evidence_span`, and a blind verifier records `evidence_judgement` for the selected candidate. Boxes 6 and 7 together cover the request-and-verify pair. Box 7 declares `solo_viable: true` and a rationale, and must work for a solo practitioner.
+
+## Control items for panel calibration (v0.2.32)
+
+- Objective: a known past item calibrates the panel without becoming a candidate.
+- A candidate or extra box item with `control: true` skips the form and lexicon lints. It can never be selected or locked (`CONTROL_ITEM_SELECTED`). Its reactions do not count toward box floors or agreement; its blind reactions appear in the separate panel calibration section. See references/writing-stimuli.md.

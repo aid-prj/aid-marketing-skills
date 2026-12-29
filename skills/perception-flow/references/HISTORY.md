@@ -6,6 +6,10 @@
   - **Required evidence:** Each required_evidence entry now has a stable id and a description. Each candidate declares evidence_id and evidence_span, the exact substring of its own text. The checker verifies the literal span and the id. The blind or non-maker verifier records the semantic verdict as evidence_judgement; a selected or locked candidate fails when that judgement is missing or negative. Description-to-text substring matching is removed.
   - **Transitions file:** --transitions also reads a fenced json block in Markdown. An existing file from which no transitions parse fails TRANSITIONS_UNPARSED.
 
+  - **Control objective:** A known past item calibrates the panel without becoming a candidate.
+  - **Control fix record:** Under v0.2.31, at the blind panel stage, any calibration item mixed into the candidates or boxes was either refused by the form and lexicon lints or broke the seven-box record, and nothing prevented such an item from being selected or counted in scoring.
+  - **Control flag:** Candidates or box items with `control: true` skip the form and lexicon lints and do not count toward the candidate pool. Any lock, selection or winner that refers to a control fails `CONTROL_ITEM_SELECTED`. Control reactions are excluded from box floors and agreement, and blind control reactions are reported in a separate panel calibration section.
+
 - **v0.2.31 (2026-12-29):**
   - **Objective:** Every box causes its intended perception shift in at least 6 of 10 blind readers.
   - **Fix record:** v0.2.30 missed that objective at two stages. At the stimulus-form stage, `checkable_statement` allowed general claims, capability statements and comparisons in the later boxes; blind readers understood those claims and read them as explanations, so they did not move. At the scoring stage, recognition ("that is me") was counted as a shift, so a reader who only recognised the current situation could fill the 6/10 floor. The only later box that had passed a blind pretest showed an observable event. The owner constraint stays: stimuli are statements that create the shift, not first-person narration.

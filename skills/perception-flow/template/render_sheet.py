@@ -17,6 +17,12 @@ def main():
     if sys.argv[1] == "--blank": query, out = "?lang=" + sys.argv[2], sys.argv[3]
     else:
         data, out = json.loads(pathlib.Path(sys.argv[1]).read_text(encoding="utf-8")), sys.argv[2]
+        # Objective: a known past item calibrates the panel without becoming part of the locked sheet.
+        if isinstance(data, dict) and isinstance(data.get("stimuli"), list):
+            controls = [x for x in data["stimuli"] if isinstance(x, dict) and x.get("control") is True]
+            if controls:
+                print("NO SHEET SAVED. CONTROL_ITEM_SELECTED: a control calibrates the panel and can never be locked or rendered as a locked sheet.")
+                sys.exit(1)
         block = json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")
         html, n = re.subn(r'(<script id="data" type="application/json">)null(</script>)', lambda m: m[1] + block + m[2], html)
         if n != 1: sys.exit("template damaged: the data block was not found once")

@@ -333,3 +333,13 @@ A `transitions.md` file passed with `--transitions` may hold the transitions in 
 ```
 
 The block may also be a JSON list. Optional transition fields are `evidence_parts`, `solo_viable` and `solo_rationale`. Numbered lines (`1. from -> to`) and tables remain readable, but a transition without `required_evidence` ids fails `REQUIRED_EVIDENCE_MISSING`. If the file exists and no transitions parse, the checker fails `TRANSITIONS_UNPARSED`.
+
+## Control items for panel calibration (v0.2.32)
+
+**Objective:** A known past item calibrates the panel without becoming a candidate.
+
+- Mark a candidate or an extra box item with `"control": true`, and give it a distinct string `id`, such as `ctl_3`. Add control candidates to a box's `candidates` list, or add extra control items to `stimuli`, `busy_one_read` or `standalone_read`, or to a `controls` list in the record, sheet or blind pretest.
+- Record the control's blind reactions in the blind pretest, as an extra item referring to its `control_id`, or in the control item's `blind_reactions`. An individual reaction to a control can also carry `control: true` or `control_id`.
+- A control skips the form and lexicon lints, including `STIMULUS_NARRATION`, `GENERAL_CLAIM_IN_EVENT_BOX`, `COMPANY_NAME_HIDDEN`, `LEXICON_BACKSTOP`, `ADJACENT_PHRASE_REUSE` and the evidence declaration checks. It does not count toward the minimum number of candidates or mechanisms.
+- A control can never be selected or locked. Any winner, selection, lock or final box that refers to a control by id or by its text fails `CONTROL_ITEM_SELECTED`.
+- Control reactions never count toward box floors or agreement. Its blind reactions are reported in a separate `panel calibration:` section.

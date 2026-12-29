@@ -65,7 +65,10 @@ scores or a pending status instead of these responses is not a read-aloud record
 Each response persona starts with its panel persona id, such as R01.
 judgment is one of reached, softened, restated, other. pass is true only for reached.
 """
+import copy
 import csv
+import functools
+import inspect
 import datetime
 import hashlib
 import json
@@ -995,6 +998,8 @@ def intended_shift_counts(items, label, errors, lines):
         n = next((item.get(k) for k in ("id", "box", "stimulus_id") if isinstance(item.get(k), int) and not isinstance(item.get(k), bool)), None)
         if n not in range(1, 8):
             continue
+        if item.get("_control_final_box"):
+            continue
         counts = {"intended_shift": 0, "recognition_only": 0, "none": 0}
         missing, invalid = [], []
         for reader in _reader_list(item):
@@ -1042,7 +1047,10 @@ def check_intended_shift(record, lines, floor, blind_override=None):
     bitems = blind.get("busy_one_read")
     bmap = intended_shift_counts(bitems, "blind reaction pretest", errors, lines)
     if bmap is not None:
+        control_boxes = {x.get("id") for x in bitems if isinstance(x, dict) and x.get("_control_final_box")}
         for n in range(1, 8):
+            if n in control_boxes:
+                continue
             got, rec_only = _box_counts(bitems, n)
             if got < floor:
                 errors.append(f"stimulus {n}: intended_shift {got}/10, needs at least {floor}/10 (locked floor, counted on intended_shift only)")
@@ -1064,7 +1072,7 @@ def check_intended_shift(record, lines, floor, blind_override=None):
         sa = record.get("standalone_read")
     if isinstance(sa, list):
         for item in sa:
-            if not isinstance(item, dict):
+            if not isinstance(item, dict) or item.get("_control_final_box"):
                 continue
             n = item.get("id")
             shifted = rec_only = 0
@@ -1367,6 +1375,8 @@ def check_non_reactor_audit(record, prior_record, lines):
         counts = {}
         for item in items:
             if not isinstance(item, dict) or not isinstance(item.get("readers"), list):
+                continue
+            if item.get("_control_final_box"):
                 continue
             for r in item["readers"]:
                 rid = reader_id_of(r)
@@ -1793,6 +1803,8 @@ def check_blind_only(data, reaction_panel=None, reaction_panel_bytes=None, lock=
     blind_map = _reaction_map(blind.get("busy_one_read"), "blind reaction pretest", errors)
     if blind_map is not None:
         for n in range(1, 8):
+            if any(isinstance(x, dict) and x.get("id") == n and x.get("_control_final_box") for x in blind.get("busy_one_read") or []):
+                continue
             got = sum(1 for (b, _), v in blind_map.items() if b == n and v)
             if got < floor:
                 errors.append(f"stimulus {n}: blind busy-reader reaction {got}/10, needs at least {floor}/10 (locked 60% screened-panel floor)")
@@ -2208,6 +2220,8 @@ def _reaction_map(items, label, errors):
             continue
         n = item_id
         seen.add(n)
+        if item.get("_control_final_box"):
+            continue
         readers = item.get("readers")
         if not isinstance(readers, list) or len(readers) != 10:
             errors.append(f"stimulus {n}: {label} needs 10 readers")
@@ -2247,6 +2261,8 @@ def check_blind_reaction(record, lines, reaction_floor=None, transitions=None):
     blind_map = _reaction_map(blind.get("busy_one_read"), "blind reaction pretest", errors)
     if blind_map is not None:
         for n in range(1, 8):
+            if any(isinstance(x, dict) and x.get("id") == n and x.get("_control_final_box") for x in blind.get("busy_one_read") or []):
+                continue
             got = sum(1 for (b, _), v in blind_map.items() if b == n and v)
             if got < floor:
                 errors.append(f"stimulus {n}: blind busy-reader reaction {got}/10, needs at least {floor}/10 (locked 60% screened-panel floor)")
@@ -2266,8 +2282,13 @@ def check_blind_reaction(record, lines, reaction_floor=None, transitions=None):
         )
         return errors
     keys = sorted(set(blind_map) & set(maker_map))
-    if len(keys) != 70:
-        errors.append(f"maker vs blind reaction agreement cannot be computed for all 70 reader-box slots, found {len(keys)}")
+    excluded = {x.get("id") for seq in (blind.get("busy_one_read"), record.get("busy_one_read")) if isinstance(seq, list)
+                for x in seq if isinstance(x, dict) and x.get("_control_final_box")}
+    expected_slots = 70 - 10 * len(excluded)
+    if len(keys) != expected_slots:
+        errors.append(f"maker vs blind reaction agreement cannot be computed for all {expected_slots} reader-box slots, found {len(keys)}")
+        return errors
+    if not keys:
         return errors
     same = sum(1 for k in keys if blind_map[k] == maker_map[k])
     pct = same / len(keys)
@@ -2309,6 +2330,498 @@ def check_pair(maker, nonmaker, sheet=None, panel=None, **kwargs):
     else:
         lines.append(f"panel_id match: {a.strip()}")
     return errors, lines
+
+
+# ---------------------------------------------------------------------------
+# v0.2.32 control items
+# Objective: a known past item calibrates the panel without becoming a candidate.
+# ---------------------------------------------------------------------------
+CONTROL_ITEM_LISTS = ("stimuli", "busy_one_read", "standalone_read", "adjacent_distinctness")
+CONTROL_RESPONSE_LISTS = ("readers", "responses", "reactions", "blind_reactions")
+CONTROL_DEDICATED_LISTS = ("controls", "control_items")
+SELECTION_KEYS = (
+    "candidate_selection", "selected_candidates", "winners", "winner", "selected",
+    "selected_candidate", "selected_id", "selected_text", "selections", "selection",
+    "locked_stimuli", "locked_candidates", "locked_items",
+)
+
+
+def _is_control(x):
+    return isinstance(x, dict) and x.get("control") is True
+
+
+def _containers(label, obj):
+    out = []
+    if isinstance(obj, dict):
+        out.append((label, obj))
+        b = obj.get("blind_reaction_pretest")
+        if isinstance(b, dict):
+            out.append((label + " blind reaction pretest" if label != "blind" else "blind reaction pretest", b))
+    return out
+
+
+def _control_ids(c):
+    ids = []
+    for k in ("control_id", "candidate_id", "id"):
+        v = c.get(k)
+        if isinstance(v, str) and v.strip():
+            ids.append(v.strip())
+    return ids
+
+
+def _reaction_refers_control(r, ids):
+    if not isinstance(r, dict):
+        return False
+    if r.get("control") is True:
+        return True
+    for k in ("control_id", "candidate_id", "control_ref"):
+        v = r.get(k)
+        if isinstance(v, str) and v.strip() in ids:
+            return True
+    return False
+
+
+def _list_box(x, i=None):
+    if not isinstance(x, dict):
+        return None
+    v = x.get("id")
+    if isinstance(v, int) and not isinstance(v, bool):
+        return v
+    for k in ("box", "stimulus_id"):
+        v = x.get(k)
+        if isinstance(v, int) and not isinstance(v, bool):
+            return v
+    return None
+
+
+def _pool_list(pool):
+    if isinstance(pool, dict):
+        return pool.get("boxes") or pool.get("stimuli") or pool.get("candidates")
+    return pool
+
+
+def _calibration_lines(entries):
+    if not entries:
+        return []
+    lines = ["panel calibration: control items only; excluded from box floors and agreement"]
+    seen = set()
+    for label, cid, readers in entries:
+        counts = {"intended_shift": 0, "recognition_only": 0, "none": 0}
+        total = 0
+        for r in readers:
+            if not isinstance(r, dict):
+                continue
+            total += 1
+            kind = classify_reaction(r)
+            counts[kind if kind in counts else "none"] += 1
+        line = (f"panel calibration: {cid} ({label}): readers {total}, "
+                f"intended_shift {counts['intended_shift']}, recognition_only {counts['recognition_only']}, "
+                f"none {counts['none']}")
+        if line not in seen:
+            seen.add(line)
+            lines.append(line)
+    return lines
+
+
+def prepare_controls(data):
+    """Separate control items from active items.
+
+    data maps argument names to JSON values. Returns cleaned copies, errors, calibration lines,
+    and the set of final boxes that themselves hold a control.
+    """
+    pools = []
+    if data.get("candidates") is not None:
+        pools.append(("candidates", data["candidates"]))
+    conts = []
+    for key in ("record", "sheet", "blind_data"):
+        if data.get(key) is not None:
+            conts.extend(_containers(key, data[key]))
+    for label, c in list(conts):
+        for pk in ("candidates", "candidate_pool"):
+            if c.get(pk) is not None:
+                pools.append((label + " candidates", c[pk]))
+
+    controls = []
+
+    def add(c, label, blind=False):
+        if isinstance(c, dict) and not any(c is x[0] for x in controls):
+            controls.append((c, label, blind))
+
+    for label, pool in pools:
+        pl = _pool_list(pool)
+        if isinstance(pl, list):
+            for box in pl:
+                if isinstance(box, dict) and isinstance(box.get("candidates"), list):
+                    for c in box["candidates"]:
+                        if _is_control(c):
+                            add(c, label)
+        if isinstance(pool, dict):
+            for dk in CONTROL_DEDICATED_LISTS:
+                for c in pool.get(dk) or []:
+                    if _is_control(c):
+                        add(c, label)
+
+    for label, c in conts:
+        blind = "blind" in label
+        for dk in CONTROL_DEDICATED_LISTS:
+            if isinstance(c.get(dk), list):
+                for x in c[dk]:
+                    if _is_control(x):
+                        add(x, label, blind)
+        for lk in CONTROL_ITEM_LISTS:
+            if isinstance(c.get(lk), list):
+                for x in c[lk]:
+                    if _is_control(x):
+                        add(x, label + " " + lk, blind)
+
+    ids = set()
+    texts = set()
+    for c, _, _ in controls:
+        ids.update(_control_ids(c))
+        tx = _item_text(c)
+        if tx:
+            texts.add(tx.strip())
+
+    # Individual reactions that mark themselves as control reactions.
+    nested = False
+    for label, c in conts:
+        for lk in CONTROL_ITEM_LISTS:
+            for x in c.get(lk) or [] if isinstance(c.get(lk), list) else []:
+                if isinstance(x, dict):
+                    for rk in CONTROL_RESPONSE_LISTS:
+                        if isinstance(x.get(rk), list) and any(_reaction_refers_control(r, ids) for r in x[rk]):
+                            nested = True
+
+    lock = data.get("lock")
+    lock_controls = []
+
+    def scan_lock_controls(v):
+        if isinstance(v, dict):
+            if _is_control(v):
+                lock_controls.append(v)
+            for child in v.values():
+                scan_lock_controls(child)
+        elif isinstance(v, list):
+            for child in v:
+                scan_lock_controls(child)
+
+    scan_lock_controls(lock)
+    if not controls and not nested and not lock_controls:
+        return data, [], [], set()
+
+    errors = []
+
+    def name_of(c, i=1):
+        got = _control_ids(c) if isinstance(c, dict) else []
+        return got[0] if got else f"control {i}"
+
+    control_name = {}
+    for i, (c, _, _) in enumerate(controls, 1):
+        for x in _control_ids(c):
+            control_name[x] = x
+        tx = _item_text(c)
+        if tx:
+            control_name[tx.strip()] = name_of(c, i)
+
+    def fail(where, what):
+        msg = f"CONTROL_ITEM_SELECTED: {where} refers to control item {what}; a control calibrates the panel and can never be selected or locked"
+        if msg not in errors:
+            errors.append(msg)
+
+    # Determine which control items occupy one of the seven final boxes.
+    final_boxes = set()
+
+    def extra_indices(items, positional=False):
+        """Return indices of extra control items, distinct from final boxes holding a control."""
+        extra = set()
+        if not isinstance(items, list):
+            return extra
+        for i, x in enumerate(items):
+            if not isinstance(x, dict):
+                continue
+            if not _is_control(x):
+                ref = x.get("control_id")
+                if isinstance(ref, str) and ref in ids:
+                    extra.add(i)
+                continue
+            n = _list_box(x)
+            if n is None and positional:
+                # Sheet items may omit ids. Controls are extra unless the sheet has exactly seven items.
+                noncontrol = [y for y in items if not _is_control(y)]
+                if len(items) > 7:
+                    extra.add(i)
+                elif len(noncontrol) < len(items):
+                    final_boxes.add(i + 1)
+                continue
+            if n not in range(1, 8):
+                extra.add(i)
+                continue
+            others = [y for j, y in enumerate(items) if j != i and isinstance(y, dict) and not _is_control(y) and _list_box(y) == n]
+            if others:
+                extra.add(i)
+            else:
+                final_boxes.add(n)
+        return extra
+
+    # A reaction list may contain only a control entry for no active reason.
+    removals = []
+    for label, c in conts:
+        for dk in CONTROL_DEDICATED_LISTS:
+            if dk in c:
+                removals.append((c, dk))
+        for lk in CONTROL_ITEM_LISTS:
+            if isinstance(c.get(lk), list):
+                positional = label == "sheet" and lk == "stimuli"
+                ex = extra_indices(c[lk], positional=positional)
+                removals.append((c, lk, ex))
+
+    # Final boxes: collect all boxes whose final record or sheet text is a control.
+    def check_final(label, container):
+        if not isinstance(container, dict) or not isinstance(container.get("stimuli"), list):
+            return
+        items = container["stimuli"]
+        ex = set()
+        for rem in removals:
+            if rem[0] is container and rem[1] == "stimuli" and len(rem) == 3:
+                ex = rem[2]
+        kept = [x for i, x in enumerate(items) if i not in ex]
+        for i, x in enumerate(kept, 1):
+            if not isinstance(x, dict):
+                continue
+            n = _list_box(x) or i
+            tx = _item_text(x).strip()
+            refs = [x.get(k) for k in ("candidate_id", "control_id", "selected_id")]
+            refhit = next((v for v in refs if isinstance(v, str) and v in ids), None)
+            if _is_control(x) or tx in texts or refhit:
+                final_boxes.add(n)
+                fail(f"{label} stimulus {n}", refhit or control_name.get(tx) or name_of(x))
+
+    check_final("record", data.get("record"))
+    check_final("sheet", data.get("sheet"))
+
+    def scan_selection(v, where, top=False):
+        if isinstance(v, str):
+            s = v.strip()
+            if s in ids or s in texts:
+                fail(where, control_name.get(s, s))
+        elif isinstance(v, list):
+            for child in v:
+                scan_selection(child, where)
+        elif isinstance(v, dict):
+            if _is_control(v):
+                fail(where, name_of(v))
+            for k, child in v.items():
+                if k in ("evidence_judgement", "evidence_judgment", "evidence_judgements"):
+                    continue
+                scan_selection(child, where)
+
+    def find_selections(obj, label):
+        if not isinstance(obj, dict):
+            return
+        for k in SELECTION_KEYS:
+            if k in obj and obj[k] is not None and not isinstance(obj[k], bool):
+                scan_selection(obj[k], f"{label} {k}")
+
+    for label, c in conts:
+        find_selections(c, label)
+    if data.get("selection") is not None:
+        scan_selection(data["selection"], "selection")
+
+    def scan_lock(v, label):
+        if isinstance(v, str):
+            s = v.strip()
+            if s in ids or s in texts:
+                fail(label, control_name.get(s, s))
+        elif isinstance(v, list):
+            for child in v:
+                scan_lock(child, label)
+        elif isinstance(v, dict):
+            if _is_control(v):
+                fail(label, name_of(v))
+            for child in v.values():
+                scan_lock(child, label)
+
+    if lock is not None:
+        scan_lock(lock, "lock")
+    for label, c in conts:
+        for k in ("lock", "locked"):
+            if isinstance(c.get(k), (dict, list)):
+                scan_lock(c[k], f"{label} {k}")
+
+    for c, label, _ in controls:
+        status = str(c.get("status") or "").strip().lower()
+        if any(c.get(k) is True for k in ("selected", "winner", "locked", "chosen")) or status in ("selected", "winner", "locked", "chosen"):
+            fail(label, name_of(c))
+
+    # Blind calibration reports.
+    reports = []
+    for i, (c, label, blind) in enumerate(controls, 1):
+        cid = name_of(c, i)
+        if isinstance(c.get("blind_reactions"), list):
+            reports.append(("blind reactions", cid, c["blind_reactions"]))
+        if blind:
+            for rk in ("readers", "responses", "reactions"):
+                if isinstance(c.get(rk), list):
+                    reports.append((label.replace("record ", ""), cid, c[rk]))
+
+    # Blind reaction entries may refer to a control by control_id without repeating control: true.
+    for label, c in conts:
+        if "blind" not in label:
+            continue
+        for lk in CONTROL_ITEM_LISTS:
+            for x in c.get(lk) or [] if isinstance(c.get(lk), list) else []:
+                if not isinstance(x, dict):
+                    continue
+                if not _is_control(x) and isinstance(x.get("control_id"), str) and x.get("control_id") in ids:
+                    reports.append((label.replace("record ", ""), x["control_id"], x.get("readers") or x.get("responses") or []))
+                    continue
+                if _is_control(x):
+                    continue
+                n = _list_box(x)
+                if n in final_boxes:
+                    reports.append((label.replace("record ", ""), f"stimulus {n}", x.get("readers") or x.get("responses") or []))
+                    continue
+                for rk in CONTROL_RESPONSE_LISTS:
+                    rs = [r for r in x.get(rk) or [] if _reaction_refers_control(r, ids)] if isinstance(x.get(rk), list) else []
+                    groups = {}
+                    for r in rs:
+                        cid = next((r.get(k) for k in ("control_id", "candidate_id", "control_ref") if isinstance(r.get(k), str)), f"stimulus {n}")
+                        groups.setdefault(cid, []).append(r)
+                    for cid, group in groups.items():
+                        reports.append((label.replace("record ", ""), cid, group))
+
+    # Build a cleaned copy, preserving shared references among the inputs.
+    bundle = copy.deepcopy(data)
+
+    # Map original containers to copies by walking parallel structures is unnecessary:
+    # apply the same removal plan using recorded paths.
+    paths = []
+
+    def record_paths(root, name):
+        if not isinstance(root, dict):
+            return []
+        res = [((name,), root)]
+        if isinstance(root.get("blind_reaction_pretest"), dict):
+            res.append(((name, "blind_reaction_pretest"), root["blind_reaction_pretest"]))
+        return res
+
+    def get(path):
+        v = bundle
+        for k in path:
+            v = v[k]
+        return v
+
+    for name in ("record", "sheet", "blind_data"):
+        for path, orig in record_paths(data.get(name), name):
+            cp = get(path)
+            for rem in removals:
+                if rem[0] is not orig:
+                    continue
+                if len(rem) == 2:
+                    cp.pop(rem[1], None)
+                    continue
+                lk, ex = rem[1], rem[2]
+                kept = []
+                for i, x in enumerate(cp[lk]):
+                    if i in ex:
+                        continue
+                    if isinstance(x, dict):
+                        n = _list_box(x)
+                        if n is None and name == "sheet" and lk == "stimuli":
+                            n = len(kept) + 1
+                        for rk in CONTROL_RESPONSE_LISTS:
+                            if isinstance(x.get(rk), list):
+                                x[rk] = [r for r in x[rk] if not _reaction_refers_control(r, ids)]
+                        if n in final_boxes:
+                            x["_control_final_box"] = True
+                    kept.append(x)
+                cp[lk] = kept
+
+    def strip_pool(pool):
+        pl = _pool_list(pool)
+        if isinstance(pl, list):
+            for box in pl:
+                if isinstance(box, dict) and isinstance(box.get("candidates"), list):
+                    box["candidates"] = [c for c in box["candidates"] if not _is_control(c)]
+        if isinstance(pool, dict):
+            for dk in CONTROL_DEDICATED_LISTS:
+                pool.pop(dk, None)
+
+    if "candidates" in bundle:
+        strip_pool(bundle["candidates"])
+    for name in ("record", "sheet", "blind_data"):
+        v = bundle.get(name)
+        if isinstance(v, dict):
+            for c in [v] + ([v["blind_reaction_pretest"]] if isinstance(v.get("blind_reaction_pretest"), dict) else []):
+                for pk in ("candidates", "candidate_pool"):
+                    if c.get(pk) is not None:
+                        strip_pool(c[pk])
+
+    # Ensure corresponding final boxes in every collection carry the marker.
+    for name in ("record", "sheet", "blind_data"):
+        v = bundle.get(name)
+        if not isinstance(v, dict):
+            continue
+        for c in [v] + ([v["blind_reaction_pretest"]] if isinstance(v.get("blind_reaction_pretest"), dict) else []):
+            for lk in CONTROL_ITEM_LISTS:
+                if isinstance(c.get(lk), list):
+                    for i, x in enumerate(c[lk], 1):
+                        if isinstance(x, dict):
+                            n = _list_box(x)
+                            if n is None and name == "sheet" and lk == "stimuli":
+                                n = i
+                            if n in final_boxes:
+                                x["_control_final_box"] = True
+
+    return bundle, errors, _calibration_lines(reports), final_boxes
+
+
+def _control_wrapper(fn, first):
+    sig = inspect.signature(fn)
+
+    @functools.wraps(fn)
+    def wrapped(*args, **kwargs):
+        bound = sig.bind(*args, **kwargs)
+        bound.apply_defaults()
+        a = bound.arguments
+        data = {first if first != "data" else "blind_data": a.get(first)}
+        keymap = {first if first != "data" else "blind_data": first}
+        for k in ("sheet", "candidates", "selection", "lock"):
+            if k in a:
+                data[k] = a[k]
+                keymap[k] = k
+        cleaned, cerrors, creport, final_boxes = prepare_controls(data)
+        if cleaned is not data:
+            for k, arg in keymap.items():
+                a[arg] = cleaned[k]
+        result = fn(*bound.args, **bound.kwargs)
+        if cleaned is data:
+            return result
+
+        def keep(msg):
+            if not final_boxes or not isinstance(msg, str):
+                return True
+            m = re.match(r"^stimulus (\d+): ", msg)
+            if m and int(m.group(1)) in final_boxes:
+                return False
+            m = re.match(r"^ADJACENT_PHRASE_REUSE \[backstop\]: boxes (\d+) and (\d+)", msg)
+            if m and (int(m.group(1)) in final_boxes or int(m.group(2)) in final_boxes):
+                return False
+            return True
+
+        if isinstance(result, tuple):
+            errors, lines = result
+            return cerrors + [e for e in errors if keep(e)], [l for l in lines if keep(l)] + creport
+        return cerrors + [e for e in result if keep(e)]
+
+    return wrapped
+
+
+
+check = _control_wrapper(check, "record")
+check_blind_only = _control_wrapper(check_blind_only, "data")
+check_blind_reaction = _control_wrapper(check_blind_reaction, "record")
+check_show = _control_wrapper(check_show, "record")
 
 
 def read_json(path):
@@ -2355,6 +2868,8 @@ def main(argv):
         for e in policy_errors:
             print(e)
             bad += 1
+        form_controls = [item for item in items if _is_control(item)]
+        items = [item for item in items if not _is_control(item)]
         norm_items = []
         for i, item in enumerate(items, 1):
             if isinstance(item, dict):
@@ -2382,6 +2897,12 @@ def main(argv):
             for problem in problems:
                 print(f"  {problem}")
             bad += bool(problems)
+        for i, c in enumerate(form_controls, 1):
+            print(f"control {(_control_ids(c) or [str(i)])[0]}: form and lexicon lints skipped; panel calibration only")
+            status = str(c.get("status") or "").strip().lower()
+            if any(c.get(k) is True for k in ("selected", "winner", "locked", "chosen")) or status in ("selected", "winner", "locked", "chosen"):
+                print("FAIL: CONTROL_ITEM_SELECTED: a control calibrates the panel and can never be selected or locked")
+                bad += 1
         print("FORM RESULT: " + ("FAIL" if bad else "PASS"))
         return 1 if bad else 0
     show = False
