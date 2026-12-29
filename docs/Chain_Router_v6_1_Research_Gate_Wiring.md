@@ -2,6 +2,8 @@
 
 **Update for Router v6.0.41 (2026-12-29):** Objective: current wiring points to the current router and the current skill versions. Router v6.0.41 pins delete-and-rebuild-rule v1.0.1 in current failure-handling routes; historical entries keep their versions. See [Router v6 Section 7.12](Marketer_Problem_Spectrum_Chain_Router_v6.md#712-stage-level-contracts-for-the-per-piece-marketing-brief-v6041) for the handoffs and HOLD paths.
 
+**Update for Router v6.0.39 (2026-12-29):** Objective: current wiring points to the current router and the current skill versions. Router v6.0.39 refreshes current skill pins; historical entries keep their versions.
+
 **Update for Router v6.0.38 (2026-12-29):** Objective: current wiring points to the current router. Router v6.0.38 wires seven new branding-grammar skills, routes Customer Journey Map versus Perception Flow Model selection, and pins workflow-iteration v0.4.5. Current workflow-iteration pins in this note stay at v0.4.5. See [Router v6 Section 7.12](Marketer_Problem_Spectrum_Chain_Router_v6.md#712-stage-level-contracts-for-the-per-piece-marketing-brief-v6041) for the handoffs and HOLD paths.
 
 **Update for Router v6.0.37 (2026-12-29):** Objective: every reader-facing piece starts from one locked, objective-linked brief. The inputs in this addendum feed `marketing-brief` v1.2.0, the required per-piece brief; passing the checks described in this addendum is not, by itself, permission to start drafting. Test: before outlining or drafting, the brief passes `check_marketing_brief.py`, its receiver has accepted it, and `dispatch-quality-gate` v2.5.5 has passed. See [Router v6 Section 7.12](Marketer_Problem_Spectrum_Chain_Router_v6.md#712-stage-level-contracts-for-the-per-piece-marketing-brief-v6041) for the handoffs and HOLD paths, and the Brief Reconciliation Rule in C5 Stage 2.
@@ -134,7 +136,7 @@ Each list below is copied from the `## Required Evidence Inputs` section of the 
 
 ### 3.2 Positioning, brand, and purpose lists
 
-**P1 Positioning list** (obviously-awesome-positioning v0.2.6, positioning-conflict-resolution v1.0.2, positioning-statement v1.5.9, value-proposition-canvas v0.1.7, repositioning-the-competition v0.1.5)
+**P1 Positioning list** (obviously-awesome-positioning v0.2.6, positioning-conflict-resolution v1.2.0, positioning-statement v1.7.0, value-proposition-canvas v0.1.8, repositioning-the-competition v0.1.5)
 
 | # | Required input | Source | Recency rule |
 |---|---|---|---|
@@ -143,7 +145,7 @@ Each list below is copied from the `## Required Evidence Inputs` section of the 
 | 3 | Substantiated capability and proof points | Verified product or service attributes, operational metrics, or third-party proof that back any claimed point of difference | Dated within 6 months |
 | 4 | Target segment and category frame definition | Confirmed target buyer profile, category entry context, and current brand perception baseline | Dated within 6 months |
 
-**P2 Brand portfolio list** (brand-holotype v1.21.5, brand-relationship-spectrum v0.1.5)
+**P2 Brand portfolio list** (brand-holotype v1.22.0, brand-relationship-spectrum v0.1.5)
 
 | # | Required input | Source | Recency rule |
 |---|---|---|---|
@@ -284,7 +286,7 @@ Each list below is copied from the `## Required Evidence Inputs` section of the 
 | 3 | Stakeholder impact and channel-spread assessment | Verified count and severity of affected customers, active public or media threads, and sentiment trajectory | Live, dated today |
 | 4 | Approved escalation chain and spokesperson authority | Named incident commander, legal or executive sign-off path, and official response channels | Current policy |
 
-**O1 Organization and capability list** (marketing-ai-adoption-readiness v1.0.3, corporate-ai-marketing-guidelines v1.0.4, marketing-capability-maturity-assessment v1.1.0, marketing-organization-operating-model-design v1.1.0, brand-management-role-and-process-design v1.1.0, capability-curriculum-design v1.1.0)
+**O1 Organization and capability list** (marketing-ai-adoption-readiness v1.0.3, corporate-ai-marketing-guidelines v1.0.4, marketing-capability-maturity-assessment v1.1.0, marketing-organization-operating-model-design v1.1.0, brand-management-role-and-process-design v1.2.0, capability-curriculum-design v1.1.0)
 
 | # | Required input | Source | Recency rule |
 |---|---|---|---|
@@ -345,8 +347,8 @@ Each entry names the v6 stage, the decision type, the gated skill or skills, and
 - Not gated: Pre-Stage 0 evidence intake and the Market Reality Bridge gather evidence; the post-decision feedback loop reads results (its iteration decision is gated in C11).
 
 ### Chain 2: Brand Positioning, Architecture and Differentiation Rebuild
-- **G0 before Stage 4, positioning choice (positioning):** obviously-awesome-positioning v0.2.6, positioning-conflict-resolution v1.0.2. List P1.
-- **G0 before Stage 5, brand definition (positioning):** brand-holotype v1.21.5. List P2. positioning-statement v1.5.9 adds List P1.
+- **G0 before Stage 4, positioning choice (positioning):** obviously-awesome-positioning v0.2.6, positioning-conflict-resolution v1.2.0. List P1.
+- **G0 before Stage 5, brand definition (positioning):** brand-holotype v1.22.0. List P2. positioning-statement v1.7.0 adds List P1.
 - **G0 before Stage 6, architecture (conditional, portfolio):** brand-relationship-spectrum v0.1.5. List P2.
 - **G0 before Stage 8, decision and commitment (strategy commitment):** proact-decision-making v0.1.5, rapid-daci-decision-roles v0.1.6, strategic-decision-check v0.1.5, boss-agreement-kit v1.0.3. Lists S2 and S1.
 
@@ -359,7 +361,7 @@ Each entry names the v6 stage, the decision type, the gated skill or skills, and
 ### Chain 4: New Product, Category and Market Entry Launch
 - **G0 before Stage 1, entry and framing (strategy):** working-backwards v0.1.6. List S1.
 - **G0 before Stage 3, discovery synthesis and validation (offer go or kill):** discovery-synthesis-and-validation v1.0.2. List V1.
-- **G0 before Stage 4, offer and price before build (offer and pricing):** monetizing-innovation v0.1.6. List R1. value-proposition-canvas v0.1.7 adds List P1.
+- **G0 before Stage 4, offer and price before build (offer and pricing):** monetizing-innovation v0.1.6. List R1. value-proposition-canvas v0.1.8 adds List P1.
 - **G0 before Stage 5, validation (offer go or kill):** validate-before-building v1.0.2. List V1.
 - **G0 before Stage 6, economics (investment):** investment-memo v0.1.5. List C3.
 - **G0 before Stage 8, decision and commitment (strategy commitment):** Lists S2 and S1.
@@ -416,7 +418,7 @@ Each entry names the v6 stage, the decision type, the gated skill or skills, and
 ### Chain 14: Marketing Organization, Brand Management System and Leader Advisory
 - **G0 before Stage 1, maturity assessment (chain routing between C14 and C15):** marketing-capability-maturity-assessment v1.1.0. List O1.
 - **G0 before Stage 2, operating model (organization design):** marketing-organization-operating-model-design v1.1.0. List O1.
-- **G0 before Stage 3, brand management system (organization design):** brand-management-role-and-process-design v1.1.0. List O1.
+- **G0 before Stage 3, brand management system (organization design):** brand-management-role-and-process-design v1.2.0. List O1.
 - **G0 before Stage 4, leader advisory (strategy):** marketing-leader-advisory-brief v1.1.0. List S1.
 - **G0 before Stage 6, decision and commitment (commitment):** rapid-daci-decision-roles v0.1.6, boss-agreement-kit v1.0.3. List S2.
 
@@ -544,7 +546,7 @@ Versions below were re-read from the skill files on main 78fac4b on 2026-12-29 (
 | ficc-strategy-quadrant | v1.3.10 | v1.3.12 | v1.3.12 | v1.3.12 |
 | strategic-decision-check | Not versioned in v6 | v0.1.5 | v0.1.5 | v0.1.5 |
 | decision-journal-and-kill-criteria | v1.0.0 | v1.0.2 | v1.0.2 | v1.0.2 |
-| positioning-conflict-resolution | v1.0.0 | v1.0.2 | v1.0.2 | v1.0.2 |
+| positioning-conflict-resolution | v1.2.0 | v1.2.0 | v1.0.2 | v1.2.0 |
 | funnel-measurement-trust-check | v1.0.1 | v1.0.4 | v1.0.4 | v1.0.4 |
 | landing-page-conversion-diagnosis | v1.0.1 | v1.0.3 | v1.0.3 | v1.0.3 |
 | landing-page-section-blueprint | v1.0.1 | v1.0.3 | v1.0.3 | v1.0.3 |

@@ -2,6 +2,8 @@
 
 **Update for Router v6.0.41 (2026-12-29):** Objective: current wiring points to the current router and the current skill versions. Router v6.0.41 pins delete-and-rebuild-rule v1.0.1 in current failure-handling routes; historical entries keep their versions. See [Router v6 Section 7.12](Marketer_Problem_Spectrum_Chain_Router_v6.md#712-stage-level-contracts-for-the-per-piece-marketing-brief-v6041) for the handoffs and HOLD paths.
 
+**Update for Router v6.0.39 (2026-12-29):** Objective: current wiring points to the current router and the current skill versions. Router v6.0.39 refreshes current skill pins; historical entries keep their versions.
+
 **Update for Router v6.0.38 (2026-12-29):** Objective: current wiring points to the current router. Router v6.0.38 wires seven new branding-grammar skills, routes Customer Journey Map versus Perception Flow Model selection, and pins workflow-iteration v0.4.5. See [Router v6 Section 7.12](Marketer_Problem_Spectrum_Chain_Router_v6.md#712-stage-level-contracts-for-the-per-piece-marketing-brief-v6041) for the handoffs and HOLD paths.
 
 **Update for Router v6.0.37 (2026-12-29):** Objective: every reader-facing piece starts from one locked, objective-linked brief. The inputs in this addendum feed `marketing-brief` v1.2.0, the required per-piece brief; passing the checks described in this addendum is not, by itself, permission to start drafting. Test: before outlining or drafting, the brief passes `check_marketing_brief.py`, its receiver has accepted it, and `dispatch-quality-gate` v2.5.5 has passed. See [Router v6 Section 7.12](Marketer_Problem_Spectrum_Chain_Router_v6.md#712-stage-level-contracts-for-the-per-piece-marketing-brief-v6041) for the handoffs and HOLD paths, and the Brief Reconciliation Rule in C5 Stage 2.
@@ -115,7 +117,7 @@ Quoted input name (workflow-creative Required Evidence Input #5):
 | Chain ID | C5 (Campaign, Creative and Media Execution). Also the C5-Lite path named in account-planning, and the Lightweight Campaign Entry Bridge named in workflow-creative |
 | Stage | Brand-sheet entry check inserted before C5 Stage 4 Creative. The same check runs at Lightweight Campaign Entry Bridge entry, and before `workflow-creative` on the C5-Lite path |
 | Old skill and version | C5 Stage 4 already ran workflow-creative. Router v6 named no brand-sheet pre-check. workflow-creative before v0.4.7 had no Required Evidence Input #5 |
-| New skill and version | workflow-creative v0.4.7 introduced the check (PR #71). Current main file is v0.4.8, with the same check. Fail route uses brand-holotype v1.21.5 then brand-holotype-check v0.1.6 at C2 Stage 5 |
+| New skill and version | workflow-creative v0.4.7 introduced the check (PR #71). Current main file is v0.4.8, with the same check. Fail route uses brand-holotype v1.22.0 then brand-holotype-check v0.1.6 at C2 Stage 5 |
 | Why the upgrade improves the job | The marketer learns that the written brand sheet is missing before Stage 4 starts, and the chain routes the case to the stage that builds and checks the sheet, then returns to Stage 4 with the sheet as the input artifact |
 | Contracts that change | Stage 3 (and C5-CEP, when that addendum is in force) to the brand-sheet entry check; the check to C5 Stage 4; the check to C2 Stage 5 on HOLD; C2 Stage 5 back to C5 Stage 1 with the sheet. Lightweight bridge entry and C5-Lite entry gain the same pair of contracts. All other C5 contracts are unchanged |
 | Renumbering | None. C5 Stage numbers 1 to 9 keep their v6 meaning. No new chain ID |
@@ -289,7 +291,7 @@ C2 Stage 5 in Router v6 continues after the check with positioning-statement and
 
 ## 6. Changes to the C5 record in v6 (read with this addendum)
 
-- **Skill versions:** workflow-creative v0.4.8 on current main, carrying the v0.4.7 brand-sheet check. Fail route: brand-holotype v1.21.5, brand-holotype-check v0.1.6.
+- **Skill versions:** workflow-creative v0.4.8 on current main, carrying the v0.4.7 brand-sheet check. Fail route: brand-holotype v1.22.0, brand-holotype-check v0.1.6.
 - **C5 Stage 4 entry:** add the brand-sheet entry check before Stage 4.
 - **C5 entry artifact (Section 7.2, read with this addendum):** Approved strategy hand, plus the written brand sheet before Stage 4. The Lightweight bridge still uses the 4-Item Mini Strategy Lock, and still requires the written brand sheet before drafting.
 - **Verification bar:** add "Before Stage 4: written brand sheet present, with voice, visual identity, do's and don'ts, and target filled. Missing sheet or field: HOLD: Research Required, no draft."
