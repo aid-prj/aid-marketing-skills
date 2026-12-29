@@ -248,6 +248,7 @@ def extract_normative_items(base_texts: Dict[str, str]) -> List[Dict[str, object
                 "file": path,
                 "line": lineno,
                 "raw": raw.strip(),
+                "exact": raw,
                 "norm": norm,
                 "tokens": sorted(extract_tokens(raw)),
                 "modals": sorted(extract_modal_tokens(norm)),
@@ -414,6 +415,18 @@ EXPLICIT_RULE_DISPOSITIONS["front-door-triage"] = [
     }
 ]
 
+EXPLICIT_RULE_DISPOSITIONS["front-door-triage"].append(
+    {
+        "old_file": "references/rules.md",
+        "old_sha256": "31420a72cf26c0e3b0db7f5e26cca0ba6627f3f012c8e478ff98044b68e1e8ed",
+        "label": "references/rules.md:151",
+        "disposition": "mapped",
+        "new_file": "references/rules.md",
+        "new_text": "Field 8. Boss-ready line and next action: one sentence the reader can take to a boss, executive sponsor, partner, or team as the case for the route chosen, naming what will be done, what will not be done, and what will be checked; plus the first action for this week, naming who does it, when, what it costs in time and money, and using only what the reader already has. A decision that only the reader or the boss can make is named as that person's decision, with later steps gated on it, and is never made or steered by this output. When the route produces or reviews a reader-facing piece, the next action names `marketing-brief` v1.2.0 and `dispatch-quality-gate` v2.5.7 before drafting starts (Router v6 Section 7.12).",
+        "reason": "Field 8 keeps the same next-action rule; only the current dispatch-quality-gate version pin moved from v2.5.6 to v2.5.7."
+    }
+)
+
 EXPLICIT_RULE_DISPOSITIONS["objective-discovery"] = [
     {
         "old_file": "SKILL.md",
@@ -441,6 +454,47 @@ def active_file_lines(text: str) -> Set[str]:
     return lines
 
 
+# Objective: rule preservation catches lost rule text, not version pins that moved.
+# Only semantic version tokens are normalized; every other character must stay identical.
+SEMVER_TOKEN_RE = re.compile(r"(?<![A-Za-z0-9_.])v?[0-9]+\.[0-9]+\.[0-9]+(?![A-Za-z0-9_]|\.[0-9])")
+
+
+def normalize_versions(line: str) -> str:
+    return SEMVER_TOKEN_RE.sub(lambda m: ("v" if m.group(0).startswith("v") else "") + "<X.Y.Z>", line)
+
+
+def active_exact_lines(path: str, text: str) -> Set[str]:
+    if os.path.basename(path).upper() == "HISTORY.MD":
+        return set()
+    lines: Set[str] = set()
+    excluded = False
+    for line in strip_frontmatter(text).splitlines():
+        # Match the extraction order: fenced content remains checked.
+        if not line.strip().startswith(FENCE) and HEADING_RE.match(line):
+            excluded = bool(CHANGELOG_HEADING_RE.match(line)) or bool(NON_ENFORCED_HEADING_RE.match(line))
+            continue
+        if not excluded:
+            lines.add(line)
+    return lines
+
+
+def version_only_replacements(base_texts: Dict[str, str], new_texts: Dict[str, str]) -> Dict[str, Set[str]]:
+    result: Dict[str, Set[str]] = {}
+    for path, base_text in base_texts.items():
+        if path not in new_texts or base_text == new_texts[path]:
+            continue
+        old = active_exact_lines(path, base_text)
+        added = active_exact_lines(path, new_texts[path]) - old
+        added_norm = {normalize_versions(line) for line in added if SEMVER_TOKEN_RE.search(line)}
+        result[path] = {
+            line for line in old
+            if line not in new_texts[path].splitlines()
+            and SEMVER_TOKEN_RE.search(line)
+            and normalize_versions(line) in added_norm
+        }
+    return result
+
+
 def check_skill_preservation(
     skill: str,
     base_texts: Dict[str, str],
@@ -448,6 +502,7 @@ def check_skill_preservation(
 ) -> Dict[str, object]:
     items = extract_normative_items(base_texts)
     retirements = extract_retirements(new_texts)
+    version_only = version_only_replacements(base_texts, new_texts)
 
     new_norm_corpus = normalize_corpus(new_texts)
     new_norm_corpus_lower = new_norm_corpus.lower()
@@ -533,6 +588,11 @@ def check_skill_preservation(
             if handled:
                 break
         if handled:
+            continue
+
+        # 3c. Only semantic version pins changed in the same active file
+        if str(item["exact"]) in version_only.get(str(item["file"]), set()):
+            mapped += 1
             continue
 
         # 4. Unmapped

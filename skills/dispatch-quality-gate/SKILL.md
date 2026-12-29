@@ -1,6 +1,6 @@
 ---
 name: dispatch-quality-gate
-version: "2.5.6"
+version: "2.5.7"
 description: "Layer 0 unified mechanical gate checking aid-run-manifest.yaml before delegation (--stage dispatch) and before showing or publishing (--stage show). Unifies one-off visual receipts and visual design checks, generates briefs with embedded SKILL.md texts and PASS receipt (aid_brief_build.py), and writes session re-anchors (aid_reanchor.py)."
 ---
 
@@ -8,7 +8,7 @@ description: "Layer 0 unified mechanical gate checking aid-run-manifest.yaml bef
 
 ## Header
 
-- Skill slug: dispatch-quality-gate | Skill version: v2.5.6 (2026-12-29) | Layer: Layer 0 universal meta-process (brand-agnostic, domain-agnostic, tool-agnostic and model-agnostic)
+- Skill slug: dispatch-quality-gate | Skill version: v2.5.7 (2026-12-29) | Layer: Layer 0 universal meta-process (brand-agnostic, domain-agnostic, tool-agnostic and model-agnostic)
 - Scope: every delegation brief before it is sent, and every deliverable (including one-off visuals) before it is shown to its owner or published.
 - Companion skills: `foundation-order-gate`, `stac-objective-setting`, `research-skills-before-iterating-output`, `reuse-freshness-gate`, `output-score-ledger`, `delegation-contract-enforcer`, `pre-flight-skill-discovery`, `generated-asset-acceptance-check`, `visual-identity-option-generation`, `brand-visual-lock-and-series-consistency`, `carousel-and-diagram-sequence-brief`, `publishing-qa`, `output-type-onboarding`.
 
@@ -53,6 +53,8 @@ Written rules decay over long sessions. This gate moves quality enforcement out 
 12. **Visual-identity option-generation show packet (v2.3.0)**: at `--stage show`, any `visual_identity` deliverable or manifest declaring `visual_identity` is refused if it lacks a dated reference research record (`VI_MISSING_RESEARCH`), a full-brief record with real assets and `fragment_only: false` (`VI_FRAGMENT_ONLY`), a pre-scoring stylistic-range check across distinct visual axes (`VI_MISSING_RANGE_CHECK`), complete-lockup evidence (`VI_INCOMPLETE_LOCKUP`), or routed-tool verification matching the project's image routing config (`VI_UNROUTED_TOOL`). The gate reads the routed tool from the JSON config at `visual_identity.routing.routing_config_path`; see [references/manifest-format.md](references/manifest-format.md). Single-design mode (v2.5.3): Objective: when the owner has decided on one design, the show packet proves that decision with a dated owner record, shows exactly one design, and renders exact type by code, while the full-brief and complete-lockup checks still hold. `visual_identity.mode: single_design` requires a dated `owner_record`, exactly one design, and `routing.image_class: exact_type` rendered by code; it waives the stylistic-range check only and refuses a failed requirement with `VI_SINGLE_DESIGN_INVALID`.
 
 13. **Perception Flow Model show packet (v2.4.0)**: objective: no Perception Flow Model lock reaches the owner without a recorded real-reader reaction read by a non-maker. At `--stage show`, a manifest with `perception_flow_packet` is checked by the perception-flow checker, imported directly. The gate refuses a missing or invalid real-reader read with `PF_MISSING_REAL_READER_READ`, a missing blind reaction pretest with `PF_MISSING_BLIND_PRETEST`, a failed one with `PF_FAILED_BLIND_PRETEST`, a selected or locked control item with `PF_CONTROL_SELECTED`, and any other checker failure with `PF_CHECK_FAILED`. See [references/manifest-format.md](references/manifest-format.md). Objective: the show gate applies the same proportionate reader checks as perception-flow. It accepts a recorded one-point panel override and a declared `ai_proxy_fresh_context` reader for internal work. A proxy on Tier A public work is refused with `AI_PROXY_TIER_A_REFUSED`; a refused override is reported as `PANEL_OVERRIDE_REFUSED`.
+
+14. **Skills used, SEO lock and title gate (v2.5.7)**: objective: a content brief records which skills shaped it, and Japanese Note articles do not skip the SEO and title gates. At both `--stage dispatch` and `--stage show`, an article, Note, slide, post, carousel or brief must carry `SKILLS_USED`, a non-empty list of `{slug, version, step}`, or the gate refuses `SKILLS_USED_MISSING`. A Japanese Note article (`deliverable.platform: note`, `deliverable.language: ja`, or the existing `live_surface` platform) needs `seo_lock`, or `"not supplied: <reason>"`, else `SEO_LOCK_MISSING`; and a passing `title_gate` for `japanese-note-channel` Field 2, else `TITLE_GATE_MISSING`. See [references/manifest-format.md](references/manifest-format.md).
 
 ## Failure Handling
 
