@@ -1,5 +1,6 @@
 ---
 name: seo-writing-je
+version: "0.1.0"
 legacy_id: SK-W15-JE
 description: "Shape an English article by a Japanese writer to search demand: intent, where it should be published, title and opening. Use when planning from Japanese. For native English writers, use SK-W15-EN."
 ---
@@ -7,7 +8,7 @@ description: "Shape an English article by a Japanese writer to search demand: in
 # SEO Writing, Search Intent and On-Page (Japanese-writer variant)
 
 ## F1 Header block
-FW ID: SK-W15-JE | Framework: SEO writing (search intent and on-page), Japanese-writer variant, for note and Japanese X | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.5 | Master: SK-W15-JE Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-W15-JE | Framework: SEO writing (search intent and on-page), Japanese-writer variant, for note and Japanese X | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.0 | Master: SK-W15-JE Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field shaping output at F3 (demand record, intent statement, routing decision, title (the note title, or the lead line on Japanese X), opening and structure, honesty check and decision). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as record-checking and shaping steps. JE variant only: the EN variant is a separate line and none of its material is in this file. For a full-article run where an SK-W36 contract exists, this skill presumes SK-W36 (passed) for the drafting route: the writer's facts come from the SK-W36 contract. For a title-only run over calendar or plan pieces where no SK-W36 contract exists, the facts come from the piece's own record (its case sheet, its plan row, or the piece record), and every claim in a title must trace directly to that record. In both cases this skill never supplies facts of its own. Run forms: one piece is shaped in the single-piece form; two or more titles are shaped in the slate form. Both forms are defined at F3.
 
 ## F2 Source pin
