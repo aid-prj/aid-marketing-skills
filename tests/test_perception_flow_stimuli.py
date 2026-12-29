@@ -683,3 +683,9 @@ def upgrade_v031_en(record, sheet=None):
     if isinstance(blind, dict):
         mark(blind.get("busy_one_read"))
         mark(blind.get("standalone_read"))
+    import sys
+    from pathlib import Path
+
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from pf_evidence_fixture import upgrade_evidence
+    upgrade_evidence(record, sheet)

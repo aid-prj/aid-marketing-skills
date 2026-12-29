@@ -1,5 +1,24 @@
 # Changelog: dispatch-quality-gate
 
+## v2.5.4 (2026-12-29)
+- Objective: every refusal names its actual cause, and a control item can never become a winner, selection or lock, whatever it is renamed or re-punctuated to.
+- The Perception Flow Model show check now reports checker `CONTROL_ITEM_SELECTED` as `PF_CONTROL_SELECTED`, keeping the checker code in the message. `CANDIDATE_ID_UNRESOLVED` is reported as `PF_CHECK_FAILED`.
+- Fix record: under v2.5.3, at the show-gate stage, every error from the show and blind-reaction checks took the generic code of that check, so a selected control was reported as `PF_MISSING_REAL_READER_READ` or `PF_FAILED_BLIND_PRETEST`.
+- Added `tests/test_perception_flow_control_gate.py`.
+
+## v2.5.3 (2026-12-29)
+- Objective: when the owner has decided on one design, the show packet proves that decision with a dated owner record, shows exactly one design, and renders exact type by code, while the full-brief and complete-lockup checks still hold.
+- Added `visual_identity.mode: single_design`. It requires a dated owner record (`visual_identity.owner_record`), exactly one design (`design_count: 1` or a `designs` list with one entry), and `routing.image_class: exact_type` whose routed tool is code rendering.
+- `single_design` waives the stylistic-range check (`range_check`) only. The research record, full-brief record, complete-lockup evidence, and routed-tool checks still apply. A missing or undated owner record, a future-dated owner record, more or fewer than one design, another image class, a non-code route, or an unknown mode is refused with `VI_SINGLE_DESIGN_INVALID`.
+- Fix record: before this version the gate had no single-design mode, so a packet showing one owner-chosen design failed `VI_MISSING_RANGE_CHECK` unless it produced a range of directions the owner had not asked for.
+- Added `tests/test_single_design_mode.py`.
+
+## v2.5.2 (2026-12-29)
+- Objective: no statement ships without a brief that is accepted and current against the latest locked strategy.
+- Synced the bundled `scripts/check_marketing_brief.py` with `marketing-brief` v1.1.2: the strategy record value stops at the next field label, a brief with no labelled strategy line fails `UPSTREAM_LOCK_UNVERSIONED`, and a cascade waiver dated after the run date fails `CASCADE_WAIVER_FUTURE_DATED`.
+- On a cascade opt-out, the gate passes `--run-date` from the manifest's `foundation.checked_at` date when recorded.
+- Split the same-line `Serves:` clause onto its own line in the shipped brief fixtures, matching the template layout.
+
 ## v2.5.1 (2026-12-29)
 - Objective: no statement ships without a brief that is accepted and current against the latest locked strategy.
 - Synced the bundled `scripts/check_marketing_brief.py` with `marketing-brief` v1.1.1: the strategy lock is compared only with the brief's strategy record line, and a cited lock header with no comparable version or date fails `UPSTREAM_LOCK_UNVERSIONED`.

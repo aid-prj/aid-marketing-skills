@@ -1,4 +1,4 @@
-# Run manifest format (dispatch-quality-gate v2.5.1)
+# Run manifest format (dispatch-quality-gate v2.5.4)
 
 One file named `aid-run-manifest.yaml` per delegation brief and per deliverable, saved beside the brief or output.
 
@@ -102,12 +102,12 @@ Manifests at `manifest_version: "2.1"` (or any manifest carrying `objective_casc
 - `fix_record`: required for fix work (`work_kind: fix` or when present), naming `serves_objective_ref` / `parent_objective_ref`, `observable_test`, `missed_objective_id`, and `missed_stage`.
 - `backstop_rules`: optional list of mechanical backstop entries (`label: backstop`, `rule`). Rules or bans without a declared objective are refused.
 
-## Marketing brief (v2.5.1)
+## Marketing brief (v2.5.4)
 
 | Field | Content | dispatch | show |
 |---|---|---|---|
-| `marketing_brief.path` | The marketing brief written with `marketing-brief` (v1.1.1), checked by `check_marketing_brief.py` against the manifest's locked `strategy` and `perception_flow` files | required for creative types and `brief` | required for creative types and `brief` |
-| `marketing_brief.require_cascade` | Defaults to `true` for reader-facing deliverables and `brief`; set `false` only when an overlay explicitly waives the brief's Objective cascade section, and then name that waiver in `marketing_brief.cascade_waiver`; the waiver file must name the overlay, carry a date (YYYY-MM-DD), state the waiver, and cite its objective on an `Objective:` line, otherwise the gate refuses `CASCADE_WAIVER_UNDOCUMENTED` | optional (default `true` for reader-facing) | optional (default `true` for reader-facing) |
+| `marketing_brief.path` | The marketing brief written with `marketing-brief` (v1.1.2), checked by `check_marketing_brief.py` against the manifest's locked `strategy` and `perception_flow` files | required for creative types and `brief` | required for creative types and `brief` |
+| `marketing_brief.require_cascade` | Defaults to `true` for reader-facing deliverables and `brief`; set `false` only when an overlay explicitly waives the brief's Objective cascade section, and then name that waiver in `marketing_brief.cascade_waiver`; the waiver file must name the overlay, carry a date (YYYY-MM-DD), state the waiver, and cite its objective on an `Objective:` line, otherwise the gate refuses `CASCADE_WAIVER_UNDOCUMENTED`. A waiver dated after the run date (the manifest's `foundation.checked_at` date, or today when none is recorded) is refused with `CASCADE_WAIVER_FUTURE_DATED` | optional (default `true` for reader-facing) | optional (default `true` for reader-facing) |
 
 N/A: `marketing_brief: {na: true, na_reason: not_reader_facing}` is allowed only for `internal_research` and `skill_change`.
 
@@ -122,6 +122,18 @@ Deliverables of type `visual_identity` (or any visual manifest declaring a `visu
 - `visual_identity.range_check`: `path` (non-empty file on disk), `checked_before_scoring: true`, `status: PASS`, `distinct_directions_count >= 3`, `distinct_axes` with at least 2 axes, and no unrejected near-duplicates (refusal code `VI_MISSING_RANGE_CHECK`).
 - `visual_identity.complete_lockup_evidence`: `path` (non-empty file on disk), `all_options_complete: true`, and empty `missing_assets` (refusal code `VI_INCOMPLETE_LOCKUP`).
 - `visual_identity.routing`: required `routing_config_path`, `image_class`, and `tool_used`; optional `routed_tool` (refusal code `VI_UNROUTED_TOOL`).
+
+### Single-design mode (v2.5.3)
+
+Objective: when the owner has decided on one design, the show packet proves that decision with a dated owner record, shows exactly one design, and renders exact type by code, while the full-brief and complete-lockup checks still hold.
+
+Set `visual_identity.mode: single_design` (the default is `range`). The mode requires:
+
+- `visual_identity.owner_record`: `path` to a non-empty owner decision record on disk that carries a date (`YYYY-MM-DD`), or `date` declared in the manifest and written in that record. The date must not be after the run date (`foundation.checked_at` date when recorded, else today).
+- Exactly one design: `visual_identity.design_count: 1`, or `visual_identity.designs` with one entry.
+- `visual_identity.routing.image_class: exact_type`, and the project routing config route `routes.exact_type.tool` must be code rendering.
+
+`single_design` waives `visual_identity.range_check` only. `research_record`, `full_brief_record`, `complete_lockup_evidence`, and the routed-tool check still apply. Any failed single-design requirement, or an unknown `mode`, is refused with `VI_SINGLE_DESIGN_INVALID`.
 
 ### Project image routing config
 
@@ -173,4 +185,5 @@ At `--stage dispatch`, this check does not run. At `--stage show`, the gate impo
 | `PF_MISSING_BLIND_PRETEST` | The record or its blind reaction pretest is missing. |
 | `PF_FAILED_BLIND_PRETEST` | The blind reaction pretest fails the perception-flow checker. |
 | `PF_CHECK_FAILED` | The sheet or panel is missing, or the perception-flow checker reports another failure. |
+| `PF_CONTROL_SELECTED` | A winner, selection, lock or final box is a control item, including a renamed copy whose normalised text matches a control. |
 | `PF_CHECKER_UNAVAILABLE` | The current perception-flow checker is not installed. |

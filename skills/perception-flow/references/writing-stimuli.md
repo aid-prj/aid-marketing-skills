@@ -301,7 +301,89 @@ A discovery can still be part of the message, but only as something the message 
 - **Claims in event boxes:** A later box that is a general claim, a capability statement or a comparison fails `GENERAL_CLAIM_IN_EVENT_BOX`. The pattern list is a mechanical backstop, configurable with `--claim-patterns`.
 - **Endings:** A past or completed witnessed ending is allowed in an event box, for example 〜と返ってくる or 返ってきた. The sentence-final past-tense check is relaxed for `witnessed_event` only. Still refused: inner-state narration, quoted inner thoughts, ad-style before/after wording (なくなった), 今回は anecdotes, and hook questions.
 - **Hidden company name:** No earlier checker rule covered this. `COMPANY_NAME_HIDDEN` is a configurable backstop (`--company-hiding-patterns`). A generic placeholder such as 某社 or A社, or wording that hides the company name, fails. The event must stand on what is shown.
-- **Required evidence:** Each transition record names the observable evidence its box must show (`required_evidence`). The box `observed_event` must match it (`REQUIRED_EVIDENCE_MISSING`, `REQUIRED_EVIDENCE_MISMATCH`).
+- **Required evidence (v0.2.32):** Each transition record lists `required_evidence` entries with stable ids. Candidates and final boxes declare `evidence_id` and `evidence_span`, and the blind verifier judges whether the span shows the required evidence. See Required evidence ids and transitions files below.
 - **Request-and-verify pair:** Boxes 6 and 7 together must cover both requesting work and verifying output. The pair is configurable per brief.
 - **Solo practitioner:** Box 7 declares `solo_viable: true` and a `solo_rationale`. A boss, team or reviewer named as a required actor fails `SOLO_NOT_VIABLE`.
 - **Upstream terms:** In any box, a term from a locked upstream record is accepted only as a documented deliberate paraphrase with the source record ID or file, its lock version or date, and the source text cited. A bare or undocumented entry fails `DELIBERATE_PARAPHRASE_UNDOCUMENTED`. Other terms absent from the voice-of-customer file stay under the CTA-only `--brand-terms` rule.
+
+## Required evidence ids and transitions files (v0.2.32)
+
+**Objective:** Prove each event box shows its required evidence. The checker verifies literal text and ids only; the blind verifier judges meaning.
+
+- Each transition lists `required_evidence` as a list of objects: `{"id": "box-3-e1", "description": "A planning discussion took place."}`. Ids are stable and unique within the box.
+- Each candidate declares `evidence_id`, naming an id in its own box's transition, and `evidence_span`, the exact substring of its own text that shows that evidence. The final record, sheet or selected winner may carry the same two fields; if none does, the checker uses the candidate with the same text.
+- The blind selection record carries `evidence_judgement` on each winner, or a list for the whole selection with one entry per box: `{"evidence_id": "box-3-e1", "verdict": "PASS", "verifier_role": "blind non-maker verifier"}`. A lock may record the same judgement. Every selected or locked candidate needs a PASS judgement.
+- Refusal codes: `REQUIRED_EVIDENCE_MISSING`, `EVIDENCE_ID_DUPLICATE`, `EVIDENCE_SPAN_MISSING`, `EVIDENCE_SPAN_NOT_FOUND`, `EVIDENCE_ID_MISSING`, `EVIDENCE_ID_UNKNOWN`, `EVIDENCE_SELECTION_MISMATCH`, `EVIDENCE_JUDGEMENT_MISSING`, `EVIDENCE_JUDGEMENT_NEGATIVE`, `EVIDENCE_JUDGEMENT_MISMATCH`.
+
+## Cause-naming required evidence (v0.2.32)
+
+**Objective:** A transition's `required_evidence` names the observable cause that produces the `to` perception. When the evidence describes the end state, every candidate reads as a report of that end state, and readers it does not apply to have nothing to react to.
+
+Fix record: in a real blind test, a final box failed (best 5/10) because the evidence was the procedure being passed on. Every candidate read as a handover report, and solo readers had no one to hand it to.
+
+Write the evidence as a witnessed cause, not as the `to` act or end state.
+
+- Name what a reader can watch happen that would produce the next perception.
+- Do not restate the literal act or end state in the `to` clause.
+- Prefer a payoff that still works for a solo reader, such as time moving from fixing work to judgement.
+
+Generic example, `to` state 「これは教えたい」:
+
+| | required_evidence |
+| --- | --- |
+| Non-example | 手順を渡す場面が見えた。 Passing the procedure on. Every candidate becomes a handover report. A solo reader has no one to hand it to. |
+| Example | 直し作業の時間が判断に移った。 Time moved from fixing work to judgement. A solo reader can witness that payoff. |
+
+English pair for the same rule, `to` state "I want to teach this":
+
+| | required_evidence |
+| --- | --- |
+| Non-example | The procedure is taught to a colleague. |
+| Example | Time moved from fixing work to judgement. |
+
+**Backstop traced to the objective:** `REQUIRED_EVIDENCE_RESTATES_TARGET` flags a `required_evidence` description whose key verb or noun mirrors the transition's `to` clause. English uses normalized token or stem overlap. Japanese uses character n-gram or verb-stem overlap. The default overlap threshold is 0.5. Override it with `--restate-threshold`, replace the stopword list with `--restate-stopwords FILE` (`{"en": [...], "jp": [...]}` or a JSON list), and set the Japanese n-gram size with `--restate-jp-ngram`. Passing the backstop does not show that the evidence names a cause; the writer still names the cause.
+
+A `transitions.md` file passed with `--transitions` may hold the transitions in a fenced json block:
+
+```json
+{
+  "transitions": [
+    {
+      "id": 1,
+      "from": "Starting perception",
+      "to": "Next perception",
+      "required_evidence": [
+        {"id": "box-1-e1", "description": "The observable evidence this box must show."}
+      ]
+    }
+  ]
+}
+```
+
+The block may also be a JSON list. Optional transition fields are `evidence_parts`, `solo_viable` and `solo_rationale`. Numbered lines (`1. from -> to`) and tables remain readable, but a transition without `required_evidence` ids fails `REQUIRED_EVIDENCE_MISSING`. If the file exists and no transitions parse, the checker fails `TRANSITIONS_UNPARSED`.
+
+## Control items for panel calibration (v0.2.32)
+
+**Objective:** A known past item calibrates the panel without becoming a candidate.
+
+- Mark a candidate or an extra box item with `"control": true`, and give it a distinct string `id`, such as `ctl_3`. Add control candidates to a box's `candidates` list, or add extra control items to `stimuli`, `busy_one_read` or `standalone_read`, or to a `controls` list in the record, sheet or blind pretest.
+- Record the control's blind reactions in the blind pretest, as an extra item referring to its `control_id`, or in the control item's `blind_reactions`. An individual reaction to a control can also carry `control: true` or `control_id`.
+- A control skips the form and lexicon lints, including `STIMULUS_NARRATION`, `GENERAL_CLAIM_IN_EVENT_BOX`, `COMPANY_NAME_HIDDEN`, `LEXICON_BACKSTOP`, `ADJACENT_PHRASE_REUSE` and the evidence declaration checks. It does not count toward the minimum number of candidates or mechanisms.
+- A control can never be selected or locked. Objective: a control item can never become a winner, selection or lock, whatever it is renamed or re-punctuated to. Any winner, selection, lock or final box that refers to a control by id or by its text fails `CONTROL_ITEM_SELECTED`.
+- The checker and `template/render_sheet.py` share `normalise_control_text`. Objective: a control can't win under any punctuation, spacing, case, symbol or invisible-character edit. The key applies NFKC, then casefold, then deletes every character whose Unicode category starts with P (punctuation), Z (separator) or S (symbol), or is Cf (format), and every whitespace character. Any non-control item whose normalised text equals a control's normalised text is treated as that control, as is an item whose `derived_from`, `copied_from`, `source_control_id`, `derived_from_id` or `control_ref` names a control. Matching is exact after normalisation. Reworded text is a new candidate, not a control copy, unless it declares that it is derived from a control.
+- Every winner, selection, lock and final-box candidate id is resolved through the candidate pool to the candidate's text. If that text matches a control, the check fails `CONTROL_ITEM_SELECTED`. If the id does not resolve, the check fails `CANDIDATE_ID_UNRESOLVED`. Every candidate id in the candidate pool must be unique, across all boxes and including controls; a duplicate id fails `CANDIDATE_ID_DUPLICATE` in both the checker and the renderer.
+- The renderer reads controls embedded in the sheet (`controls`, `control_items`, `candidates`) and reads `candidates.json`, `record.json` and `lock.json` beside the sheet when they exist. Pass `--candidates`, `--record` or `--lock` after the output path for other file names.
+
+**Accepted control schema**
+
+**Objective:** A control item can never be laundered through another flag key or a non-boolean value.
+
+| Field | Accepted value |
+|---|---|
+| `control` | The only control flag. JSON boolean `true` marks a control; `false` marks an ordinary item. Omitting it also marks an ordinary item, unless its text matches a control. |
+| `controls`, `control_items` | Lists of separate control items. Every entry must be an object with `"control": true`. |
+| `control_id`, `control_ref`, `source_control_id` | References to a control item, not flags. |
+
+Any other key that looks like a control flag, such as `is_control`, `isControl`, `control_item` or `Control`, and any `control` value that is not a boolean, such as `"True"`, `1`, `null`, a list or an object, fails `CONTROL_FLAG_INVALID` in both the checker and `template/render_sheet.py`. The check applies to candidates, winners, selections, locks, final boxes and reactions. The checker also uses the internal marker `_control_final_box` between its own stages; input files must not supply it.
+
+- Control reactions never count toward box floors or agreement. Its blind reactions are reported in a separate `panel calibration:` section.

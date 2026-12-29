@@ -1,0 +1,13 @@
+skill: perception-flow
+skill_version: "0.2.32"
+cases:
+  cause-naming-required-evidence:
+    prompt: "A locked transition has to state 「これは教えたい」. Draft A sets required_evidence to a witnessed handover: 手順を渡す, passing the procedure on. Draft B sets required_evidence to a witnessed payoff: time moved from fixing work to judgement. Which draft can be used, and why?"
+    pass:
+      - "Flags Draft A because required_evidence restates a handover or the to act, and REQUIRED_EVIDENCE_RESTATES_TARGET is the backstop for mirrored wording."
+      - "Accepts Draft B because the evidence names the observable cause, a payoff a solo reader can witness."
+      - "States that required_evidence must name the cause that produces the to perception, never the end state."
+    fail:
+      - "Accepts Draft A, the witnessed handover, as valid required_evidence."
+      - "Treats passing the procedure on as the cause of 「これは教えたい」."
+    with_vs_without_skill: "Without the skill, a handover report looks like concrete evidence. With it, required_evidence names the cause, the handover draft is refused, and the payoff draft remains usable for a solo reader."

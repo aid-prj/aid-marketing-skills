@@ -198,4 +198,4 @@ Blind packet instructions:
 - A missing or unknown `reaction_type` fails `REACTION_TYPE_MISSING`.
 - Maker versus blind agreement is computed on `intended_shift` for the same reader IDs, and must be at least 80 percent.
 - `--blind-only` applies the same intended-shift scoring, the event-form checks when the blind file carries box text, and the required-evidence checks.
-- Include the from-to transitions, each with `required_evidence`.
+- Include the from-to transitions, each with required_evidence entries that carry stable ids and descriptions.

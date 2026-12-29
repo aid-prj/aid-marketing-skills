@@ -1,4 +1,4 @@
-# aid-run-manifest.yaml (template, dispatch-quality-gate v2.5.1)
+# aid-run-manifest.yaml (template, dispatch-quality-gate v2.5.4)
 # Paths are relative to this file, or absolute. Times use YYYY-MM-DD HH:MM and a time zone label.
 # A field may be N/A only as {na: true, na_reason: <allowed code>}; see references/manifest-format.md.
 
@@ -32,7 +32,7 @@ scoring_criteria:
 # Required for every reader-facing deliverable and deliverable.type: brief.
 # Allowed as {na: true, na_reason: not_reader_facing} only for internal_research and skill_change.
 marketing_brief:
-  path: <path to accepted marketing brief checked by marketing-brief v1.1.1>
+  path: <path to accepted marketing brief checked by marketing-brief v1.1.2>
   require_cascade: true
   # Set require_cascade: false only with cascade_waiver: <overlay waiver file, dated, naming the overlay, citing its objective>
 
@@ -156,6 +156,10 @@ output_type:
 #     path: records/vi_complete_lockups.md
 #     all_options_complete: true
 #     missing_assets: []
+#   mode: range  # optional; single_design needs a dated owner_record, exactly one design, and image_class exact_type by code rendering; waives range_check only
+#   owner_record:
+#     path: records/vi_owner_record.md  # single_design only; the record carries a date (YYYY-MM-DD)
+#   design_count: 1  # single_design only; exactly one design
 #   routing:
 #     routing_config_path: config/image-routing.json  # required; gate reads routes.<image_class>.tool
 #     image_class: non_photographic

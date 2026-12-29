@@ -209,6 +209,10 @@ def build_v030_fixture(tmp: Path, reaction_count: int = 6):
     panel_path.write_text(json.dumps(shift_panel, indent=2), encoding="utf-8")
     rec_path = tmp / "record.json"
     upgrade_v031(record, sheet, blind_obj)
+    sys.path.insert(0, str(ROOT / "tests"))
+    from pf_evidence_fixture import upgrade_evidence
+    upgrade_evidence(record, sheet, blind_obj, candidates_pool)
+    cand_path.write_text(json.dumps({"boxes": candidates_pool}, ensure_ascii=False, indent=2), encoding="utf-8")
     rec_path.write_text(json.dumps(record, ensure_ascii=False, indent=2), encoding="utf-8")
     sheet_path = tmp / "sheet.json"
     sheet_path.write_text(json.dumps(sheet, ensure_ascii=False, indent=2), encoding="utf-8")

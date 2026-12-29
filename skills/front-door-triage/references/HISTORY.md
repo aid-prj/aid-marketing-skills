@@ -11,6 +11,9 @@
 - v0.1.3 / v0.1.4 (2026-12-27): Added the PNG visual-summary image terminal gate (superseded by UX-LIB-01 Dual-Mode Output) and Delivered-Sheet Gate.
 
 ## Changelog
+- v0.5.7 (2026-12-29): Synced the Field 8 and routing pins to `dispatch-quality-gate` v2.5.4, and set the rules header skill version to v0.5.7.
+- v0.5.6 (2026-12-29): Synced the Field 8 and routing pins to `dispatch-quality-gate` v2.5.3, and set the rules header skill version to v0.5.6.
+- v0.5.5 (2026-12-29): Synced the Field 8 and routing pins to `marketing-brief` v1.1.2 and `dispatch-quality-gate` v2.5.2, and set the rules header skill version to v0.5.5.
 - v0.5.4 (2026-12-29): Synced the Field 8 and routing pins to `marketing-brief` v1.1.1 and `dispatch-quality-gate` v2.5.1, and set the rules header skill version to v0.5.4.
 - v0.5.3 (2026-12-29): Objective: every routed reader-facing piece uses current brief and gate versions consistently across SKILL.md and references/rules.md. Pinned `marketing-brief` v1.1.0 and `dispatch-quality-gate` v2.5.0, and added the matching per-piece marketing brief requirement sentence to Field 8 in `references/rules.md` (matching Router v6.0.29).
 - v0.5.2 (2026-12-29): Objective: every routed reader-facing piece starts from one locked, objective-linked brief. Test: routing to a chain or the one-off route directs the work through `marketing-brief` v1.0.0 and `dispatch-quality-gate` v2.2.0 before drafting. Added `marketing-brief` v1.0.0 to the cross-chain pre-draft list, the Row 13A one-off route, and the next action in the route record, matching Router v6.0.27. Routing rows are unchanged.

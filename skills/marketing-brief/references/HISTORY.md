@@ -1,5 +1,13 @@
 # Changelog: marketing-brief
 
+## v1.1.2 (2026-12-29)
+- Objective: no statement ships without a brief that is accepted and current against the latest locked strategy.
+- Fix record (missed objective and stage): at the brief check stage, the strategy record value ran to the end of the physical line, so a current version written in a same-line `Serves:` clause could satisfy the strategy lock, and a brief with no labelled strategy line fell back to other section 2 lines that name the strategy.
+- The strategy record value now stops at the next field label on the same line. A brief with no labelled strategy line fails `UPSTREAM_LOCK_UNVERSIONED` instead of falling back.
+- New `CASCADE_WAIVER_FUTURE_DATED`: a cascade waiver dated after the run date is refused.
+- Set the version labels in `references/sources.md` and `tests/test_check_marketing_brief.py` to v1.1.2.
+- Synced the bundled checker in `skills/dispatch-quality-gate/scripts/check_marketing_brief.py`.
+
 ## v1.1.1 (2026-12-29)
 - Objective: no statement ships without a brief that is accepted and current against the latest locked strategy.
 - Fix record (missed objective and stage): at the brief check stage, the strategy lock comparison read the whole of section 2, so a date or version on the Perception Flow Model line could satisfy the strategy lock, and a strategy lock header with no version or date skipped the comparison.
