@@ -1,0 +1,5 @@
+## F2 Source pin and evidence discipline
+- Basis: [Local] library original corporate adoption diagnostic built for Chain C12 in Marketer Problem-Spectrum Chain Router v4 (2026-12-28), anchored on `corporate-marketing-intake` (v1.0.1) for verified organizational facts and `front-door-triage` (v0.3.0, Row 6A) for deterministic routing. No external author doctrine is claimed.
+- Tool and model neutrality rule: every assessment criterion evaluates the marketing task, its risk profile, and the team's human verification capacity, never a named AI vendor or model.
+- Evidence labels: [SUPPLIED] verified internal workflow logs, headcount, incident records, or stakeholder facts from `corporate-marketing-intake` / Stage 0 with source and date; [Local] local readiness scoring structure and gate rules.
+- Absent evidence is written "not supplied" (in Japanese reader text: 材料なし), never guessed or filled from industry benchmarks. An executive directive to "introduce AI" is recorded in Field 1 as a stakeholder request, never treated as proof of a verified workflow bottleneck.
