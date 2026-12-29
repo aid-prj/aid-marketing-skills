@@ -7,7 +7,7 @@ description: "Layer 0 universal meta-process for choosing and validating the lan
 # Native-Language Skill Authoring
 
 ## F1 Header block
-Skill slug: native-language-skill-authoring | Skill: Native-Language Skill Authoring | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, tool/model-agnostic) | Scope: deciding, writing, and validating the authoring language of any reusable skill, procedure, playbook, checklist, or instruction document, in any domain and any operator language.
+Skill slug: native-language-skill-authoring | Skill: Native-Language Skill Authoring | Author credit: the library, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, tool/model-agnostic) | Scope: deciding, writing, and validating the authoring language of any reusable skill, procedure, playbook, checklist, or instruction document, in any domain and any operator language.
 Scope statement: this skill produces only the Native-Language Skill Authoring Decision Record at F3. It solves one problem: teams often default to English when authoring reusable skill files, even when the operators who read, maintain, and correct those files work in another language. Authoring in the operators' native language can remove comprehension and translation effort, preserve local domain nuance, and, for high-density writing systems, express the same rules in fewer written characters. Whether any of these advantages holds for a given team, skill, and execution environment is a measured question, not an assumption. This skill chooses a candidate language with a decision matrix, sets rules for writing a clean native-language contract, requires a logged head-to-head native vs. English validation run before the language is locked, and checks quality and portability. It does not translate deliverables for end readers, does not publish or approve a skill version, and does not choose AI models or tools. Every project, brand, or domain specific enters only through explicit generic input slots: Target Operators & Native Language, Distribution Scope, Execution Environment, Existing Skill Library Conventions, Candidate Skill, Real Briefs, Scoring Rubric, and Project Overlay Rules. The skill names no brand, tagline, vendor, model, tool, or internal script path. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## Required Evidence Inputs
@@ -138,7 +138,7 @@ Locked outcome: <outcome> | Basis: <matrix plus trade-off table> | Unvalidated l
 - To owner approval: <human-gate decisions>
 ```
 
-Credit: AID
+Credit: Library maintainers
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -177,7 +177,7 @@ Only the Native-Language Skill Authoring Decision Record at F3, in its section o
 - D8: Embedding a brand name, tagline, vendor or model name, internal path, internal ID, em dash, or horizontal bar.
 
 ## F8 Reader layers
-Order: (1) 3-line plain summary (at most 2 numbers), (2) the Native-Language Skill Authoring Decision Record with its six sections and handoff block, ending with `Credit: AID`, (3) plain action block: conclusion / why / next steps (up to 3) / how to brief the skill maintainer. At most 3 specialist terms in (1) and (3), explained at first use.
+Order: (1) 3-line plain summary (at most 2 numbers), (2) the Native-Language Skill Authoring Decision Record with its six sections and handoff block, ending with `Credit: Library maintainers`, (3) plain action block: conclusion / why / next steps (up to 3) / how to brief the skill maintainer. At most 3 specialist terms in (1) and (3), explained at first use.
 
 ## F9 Internal self-check gate
 Run the F4 table before delivery. Any failed check stops delivery until fixed. A `HOLD: Research Required` output is complete only when every missing input and its source are named.
@@ -194,7 +194,7 @@ Run the F4 table before delivery. Any failed check stops delivery until fixed. A
 No internal tags, internal IDs, gate language, builder commentary, or working labels in reader output, except the record field names, the outcome tokens, and the `HOLD: Research Required` verdict.
 
 ## F12 Custody
-Owner: AID Project. Maintained in `aid-prj/aid-marketing-skills` at `skills/native-language-skill-authoring/SKILL.md`. Layer 0 universal meta-process. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic. New version beside old, never shorter.
+Owner: the library maintainers. Maintained in `aid-prj/aid-marketing-skills` at `skills/native-language-skill-authoring/SKILL.md`. Layer 0 universal meta-process. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic. New version beside old, never shorter.
 
 ## Procedure
 1. Collect the Required Evidence Inputs and run `decision-research-readiness-gate`. If Target Operators & Native Language or Distribution Scope is missing or unconfirmed, return `HOLD: Research Required` and stop.
