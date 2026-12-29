@@ -195,5 +195,48 @@ class TestFrequencyQuantifierSoftening(unittest.TestCase):
         self.assertEqual(self._status(line, line), "PASS")
 
 
+class TestVersionPinChanges(unittest.TestCase):
+    PATH = "references/rules.md"
+    OLD = "- Always hand the brief to `dispatch-quality-gate` v2.5.6 before drafting, using contract 1.2.0."
+
+    def _status(self, lines, new_path=None):
+        content = lines if lines.startswith("## ") else "## Rules\n" + lines + "\n"
+        return self._run(content, new_path)
+
+    def _run(self, content, new_path=None):
+        return crp.check_skill_preservation(
+            "probe",
+            {self.PATH: "## Rules\n" + self.OLD + "\n"},
+            {new_path or self.PATH: content},
+        )
+
+    def test_pin_only_change_passes(self):
+        new = self.OLD.replace("v2.5.6", "v2.5.7").replace("1.2.0", "1.2.1")
+        res = self._status(new)
+        self.assertEqual(res["status"], "PASS")
+        self.assertEqual(res["mapped"], 1)
+
+    def test_deleting_pinned_rule_fails(self):
+        res = self._status("## Rules\n")
+        self.assertEqual(res["status"], "FAIL")
+        self.assertEqual(res["unmapped"], 1)
+
+    def test_pin_change_with_text_change_fails(self):
+        for new in (
+            self.OLD.replace("v2.5.6", "v2.5.7").replace(" before drafting", ""),
+            self.OLD.replace("v2.5.6", "v2.5.7").replace("Always", "Usually"),
+            self.OLD.replace("v2.5.6", "v2.5"),
+        ):
+            with self.subTest(new=new):
+                res = self._status(new)
+                self.assertEqual(res["status"], "FAIL")
+
+    def test_pin_change_in_another_file_or_legacy_section_fails(self):
+        new = self.OLD.replace("v2.5.6", "v2.5.7")
+        self.assertEqual(self._status(new, "references/other.md")["status"], "FAIL")
+        self.assertEqual(self._status("## Legacy\n" + new)["status"], "FAIL")
+        self.assertEqual(self._status("## Changelog\n" + new)["status"], "FAIL")
+
+
 if __name__ == "__main__":
     unittest.main()

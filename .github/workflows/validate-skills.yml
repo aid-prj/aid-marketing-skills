@@ -33,6 +33,10 @@ jobs:
       - name: Run validator tests
         run: python3 -m unittest discover -s tests -v
 
+      - name: Run Japanese Note hedge disclaimer tests
+        working-directory: skills/note-long-form-article-ja
+        run: python3 -m unittest discover -s tests -v
+
       - name: Check eval rubrics and deterministic assertions
         run: python3 scripts/check_eval_assertions.py .
 

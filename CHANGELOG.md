@@ -4,6 +4,10 @@ This list covers the library as a whole. The newest version is at the top.
 
 ## Unreleased - 2026-12-29
 
+- [note-long-form-article-ja](./skills/note-long-form-article-ja/SKILL.md) v0.8.2: Objective: public Japanese drafts speak directly to the reader without narrating the limits of the article's own knowledge. Added A7 and `scripts/check_hedge_disclaimers.py` (`HEDGE_DISCLAIMER_FOUND`), allowing required advertising, associate and review-copy disclosure lines. Fix record: at the drafting and pre-publish check stage, public drafts retained hedge lines about the article's own knowledge because the zero-disclaimer pass did not detect those phrases. Router v6.0.43 pins v0.8.2 in current routes.
+
+- Rule preservation check: Objective: catch lost rule text without flagging version pins that moved. Fix record: at the router pin update stage, a third pin-only bump was flagged as a lost rule, in front-door-triage Field 8 (dispatch-quality-gate v2.5.6 to v2.5.7). The checker now accepts a removed line when an added line in the same file is identical after normalizing semantic version tokens; any other text difference is checked as before. Recorded the Field 8 change as a mapped disposition and added tests.
+
 - Router v6.0.43 pins [dispatch-quality-gate](./skills/dispatch-quality-gate/SKILL.md) v2.5.7. Objective: a content brief records which skills shaped it, and Japanese Note articles do not skip the SEO and title gates. The gate adds `SKILLS_USED_MISSING`, `SEO_LOCK_MISSING` and `TITLE_GATE_MISSING`. [front-door-triage](./skills/front-door-triage/SKILL.md) v0.5.10 routes to the same gate.
 
 - Router v6.0.42: Objective: current routes send work to the current skill versions. Updated the active router and C6 pins for output-quality-reader-simulator-ja to v1.1.2 and research-skills-before-iterating-output to v1.2.2, and the reported current pins for copywriting-craft-ja to v1.0.2 and delegation-contract-enforcer to v1.2.1; historical changelog entries and records of earlier checks keep their original versions.

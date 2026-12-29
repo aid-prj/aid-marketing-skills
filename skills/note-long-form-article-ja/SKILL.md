@@ -1,7 +1,7 @@
 ---
 name: note-long-form-article-ja
 legacy_id: SK-W07
-version: "0.8.1"
+version: "0.8.2"
 description: "Writes the full text of a long Japanese article for note, using the editorial story arc and the note channel specification, checking the title length, and handing off to the note editing and publishing checks. Use when writing a long Japanese article for note."
 ---
 
@@ -76,6 +76,9 @@ The files below are part of this skill, not optional background. Read each one a
 - [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Changelog (v0.4.0).
 
 ## Changelog
+
+### v0.8.2 (2026-12-29)
+- Objective: public Japanese drafts speak directly to the reader without narrating the limits of the article's own knowledge. Added A7 and `scripts/check_hedge_disclaimers.py` (`HEDGE_DISCLAIMER_FOUND`), allowing required advertising, associate and review-copy disclosure lines. Fix record: at the drafting and pre-publish check stage, public drafts retained hedge lines about the article's own knowledge because the zero-disclaimer pass did not detect those phrases.
 
 ### v0.8.1 (2026-12-29)
 - Objective: a failed article is handed to the current failure-handling rule. Updated the active failure handoff in references/rules.md to delete-and-rebuild-rule v1.0.1. Fix record: the handoff still named v1.0.0.
