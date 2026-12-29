@@ -1,12 +1,13 @@
 # Changelog: marketing-brief
 
 ## v1.2.0 (2026-12-29)
+- Page-cite verification (2026-12-29): Objective: every reader finds the cited statement on the printed page named. Fix record: at the citation check against the book page images, some cites to 『ブランディングの文法』 pointed to neighbouring pages or included pages on other topics. The cites are corrected, and each check is recorded under Page-cite verification in [references/sources.md](sources.md). The version is unchanged because this version has not been merged.
 - Objective: a brief for one stimulus states the one Perception Flow Model perception change it must cause, keeps the tone tied to the Brand Holotype Model personality, fixes the go or no-go standard before the work is judged, and is signed by both the client and the agency, so a request that was never briefed cannot restart the work after the proposal.
-- Added the Perception Flow Model transition fields (GAP_MAP row 14, figure 6-2 and its notes, pp. 289 to 294): the transition row, before and after perception, personality tone, action standards, and the no-unbriefed-rework rule in a new section 13, and client and agency sign-offs with dates in section 11. Each field states its objective in `SKILL.md`.
+- Added the Perception Flow Model transition fields (GAP_MAP row 14, figure 6-2 and its notes, pp. 289 to 293): the transition row, before and after perception, personality tone, action standards, and the no-unbriefed-rework rule in a new section 13, and client and agency sign-offs with dates in section 11. Each field states its objective in `SKILL.md`.
 - The checker enforces them only under the transition contract, entered by the header `Brief contract: transition 1.2` or by recording any transition field. New codes: `TRANSITION_MISSING`, `BEFORE_PERCEPTION_MISSING`, `AFTER_PERCEPTION_MISSING`, `PERCEPTION_NO_SHIFT`, `PERSONALITY_TONE_MISSING`, `ACTION_STANDARDS_MISSING`, `DUAL_SIGNOFF_MISSING`, `DUAL_SIGNOFF_UNDATED`, `UNBRIEFED_REWORK_RULE_MISSING`, `UNBRIEFED_REWORK_RULE_WEAK`.
 - Compatibility: briefs written under 1.1.x carry none of these fields and no contract line. They pass when they meet every 1.1 requirement, and are not put on HOLD for lacking the transition fields.
-- Added `assets/creative-brief-template.md`, a companion one-page creative brief layout with nine fields and dual approval, paraphrased from figure 6-2 (pp. 289 to 294).
-- Documented the brief-level insight as the dominant motive developed by marketers (GAP_MAP row 26, pp. 291, 293) and the three Perception Flow Model KPI types for action standards (GAP_MAP row 20, pp. 284, 288 to 289).
+- Added `assets/creative-brief-template.md`, a companion one-page creative brief layout with nine fields and dual approval, paraphrased from figure 6-2 (pp. 289 to 293).
+- Documented the brief-level insight as the dominant motive developed by marketers (GAP_MAP row 26, pp. 291, 292) and the three Perception Flow Model KPI types for action standards (GAP_MAP row 20, pp. 284, 288).
 - Added `tests/test_transition_contract.py` and the fixture `tests/fixtures/transition_brief.md`.
 - Synced the bundled checker in `skills/dispatch-quality-gate/scripts/check_marketing_brief.py`.
 

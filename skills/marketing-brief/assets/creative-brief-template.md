@@ -1,12 +1,12 @@
 # Creative brief template (marketing-brief v1.2.0)
 
-A one-page brief for commissioning one creative stimulus that moves one Perception Flow Model transition. It is a companion layout to [brief-template.md](brief-template.md): use it when a client team briefs an agency or another creative specialist on one stimulus. The field labels below are paraphrased from the creative brief format in 『ブランディングの文法』 (figure 6-2 and its notes, pp. 289 to 294). The layout is described, not reproduced.
+A one-page brief for commissioning one creative stimulus that moves one Perception Flow Model transition. It is a companion layout to [brief-template.md](brief-template.md): use it when a client team briefs an agency or another creative specialist on one stimulus. The field labels below are paraphrased from the creative brief format in 『ブランディングの文法』 (figure 6-2 and its notes, pp. 289 to 293). The layout is described, not reproduced.
 
 Objective: the specialist knows exactly which perception change the stimulus must cause and is free to decide how to cause it, and both sides judge the result against a standard they signed before the work began.
 
 Structure: a header naming the project and the brief author; nine fields, each with the objective it serves; and a footer where the agency lead and the client lead both sign and date. One brief covers one stimulus and one transition.
 
-Briefing principle (pp. 289 to 290): state the expected result clearly, and leave the specialist free to find how to reach it. Do not prescribe the execution.
+Briefing principle (p. 289): state the expected result clearly, and leave the specialist free to find how to reach it. Do not prescribe the execution.
 
 # Creative brief: <project name or ID>
 
@@ -29,7 +29,7 @@ Objective of this field: the end point of the change is written down, so the wor
 
 ## 4. Insight
 Objective of this field: the message has a motive to work with.
-<The dominant motive that drives the audience's action. In the broad sense an insight is an unspoken truth; in a brief it is this narrower motive. Marketers develop it; audiences rarely state it themselves (pp. 291, 293). Do not paste a survey quote in its place.>
+<The dominant motive that drives the audience's action. In the broad sense an insight is an unspoken truth; in a brief it is this narrower motive. Marketers develop it; audiences rarely state it themselves (pp. 291, 292). Do not paste a survey quote in its place.>
 
 ## 5. Appeal content
 Objective of this field: the stimulus to be developed is named without dictating the execution.
@@ -37,7 +37,7 @@ Objective of this field: the stimulus to be developed is named without dictating
 
 ## 6. Tone and manner
 Objective of this field: expression stays consistent across touchpoints.
-<The Brand Holotype Model personality, written as a person rather than as a list of adjectives (pp. 291 to 292).>
+<The Brand Holotype Model personality, written as a person rather than as a list of adjectives (pp. 291 to 293).>
 
 ## 7. Considerations
 Objective of this field: constraints are known without dictating the idea.
@@ -45,7 +45,7 @@ Objective of this field: constraints are known without dictating the idea.
 
 ## 8. Action standard and KPI
 Objective of this field: the go or no-go decision after the work is presented follows a standard agreed before it.
-<The measure, the bar, and the action taken at or below the bar, for example the on-air standard for a television commercial (pp. 291, 294). Where useful, tag the measure as a perception or behaviour shift, stimulus quality, or stimulus volume (p. 284).>
+<The measure, the bar, and the action taken at or below the bar, for example the on-air standard for a television commercial (pp. 291, 293). Where useful, tag the measure as a perception or behaviour shift, stimulus quality, or stimulus volume (p. 284).>
 
 ## 9. Schedule
 Objective of this field: everyone shares the dates that matter.

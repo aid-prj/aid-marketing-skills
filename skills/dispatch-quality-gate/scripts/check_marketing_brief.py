@@ -313,7 +313,7 @@ def waiver_problem(waiver_text, run_date=None):
 # keeps the tone tied to the Brand Holotype Model personality, fixes the go or no-go
 # standard before the work is judged, and is signed by both the client and the agency,
 # so later requests that were never briefed cannot quietly restart the work
-# (book figure 6-2 and its notes, pp. 289 to 294).
+# (book figure 6-2 and its notes, pp. 289 to 293).
 #
 # Compatibility: a brief written under marketing-brief 1.1.x carries none of these
 # fields and no contract declaration. It stays under the 1.1 contract and passes or

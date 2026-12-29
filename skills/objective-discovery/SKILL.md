@@ -102,9 +102,10 @@ Bumped from v0.1.3 to v0.1.4. Aligned the title version (it read v0.1.0) with th
 
 ## Routing note (2026-12-29): SMAC and STAC
 - Objective: each objective is checked by the rule that fits how it will be judged.
-- The objectives this skill discovers are business objectives found from a diagnosis, written so they can be measured. They follow SMAC: Specific, Measurable, Achievable, Consistent (『ブランディングの文法』, pp. 130 to 131). A post-launch KPI objective is also written in SMAC.
+- The objectives this skill discovers are business objectives found from a diagnosis, written so they can be measured. They follow SMAC: Specific, Measurable, Achievable, Consistent (『ブランディングの文法』, pp. 129 to 130). A post-launch KPI objective is also written in SMAC.
 - A pre-release creative objective, judged on a draft before it ships, follows STAC as defined by `stac-objective-setting`. This note routes between the two rules. It adds nothing to the F3 output and does not expand the acronyms inside the output (F5, F6).
 - v0.1.9 (2026-12-29): added this routing note (GAP_MAP row 13).
+- Page-cite verification (2026-12-29): Objective: every reader finds the cited statement on the printed page named. Fix record: at the citation check against the book page images, some cites to 『ブランディングの文法』 pointed to neighbouring pages or included pages on other topics. The cites are corrected, and each check is recorded under Page-cite verification in [references/sources.md](references/sources.md). The version is unchanged because this version has not been merged.
 
 ## Version note (2026-12-27)
 - v0.1.5 (2026-12-27): wired to the 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.

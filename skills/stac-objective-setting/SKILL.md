@@ -44,7 +44,7 @@ Objective: each objective is checked by the rule that fits how it will be judged
 
 | Objective type | Rule | Why |
 |---|---|---|
-| Business objective: a strategy objective, a sales, share, growth or profit objective, or the project objective in the frame of a Perception Flow Model | SMAC: Specific, Measurable, Achievable, Consistent | It is judged after the activity, by measuring the result in the market. The book states business and strategy objectives in SMAC (『ブランディングの文法』, pp. 130 to 131) and the Perception Flow Model project objective in SMAC (pp. 247 to 248). |
+| Business objective: a strategy objective, a sales, share, growth or profit objective, or the project objective in the frame of a Perception Flow Model | SMAC: Specific, Measurable, Achievable, Consistent | It is judged after the activity, by measuring the result in the market. The book states business and strategy objectives in SMAC (『ブランディングの文法』, pp. 129 to 130) and the Perception Flow Model project objective in SMAC (p. 247). |
 | Post-launch KPI objective: a Perception Flow Model KPI or a later measure read after release | SMAC | It is judged by measurement after launch, and meeting the KPIs must mean meeting the project objective (p. 284). |
 | Pre-release creative objective: the objective of one article, post, slide deck, carousel, page, email, or short line, judged on the draft before it ships | STAC: Specific, Testable, Achievable, Consistent | It is judged before release, by testing the draft against the target reader. Testable replaces Measurable for this case only. |
 
