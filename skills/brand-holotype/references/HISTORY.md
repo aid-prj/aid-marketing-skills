@@ -11,13 +11,13 @@ History file for skills/brand-holotype. Moved out of SKILL.md on 2026-12-29 so t
 # [v1.5.0 BODY, REPRODUCED IN FULL (221 lines)]
 
 ________________
-name: brand-holotype-brand-holotype description: Define a brand's Brand Holotype Model (ブランド・ホロタイプ・モデル, 音部大輔) after strategy is set - the eight-element fixed definition that every later expression and decision is judged against. Version 1.5.0 (Rebuilt to strictly enforce Master v0.3 output specification, required order, A01-A08 short-value + separate-notes discipline, plain-first AID block, mandatory E1-E7 / V1-V5 audits, exact proper-noun preservation, first-person/direct-subject preservation, strict awareness → liking → purchase-intent non-reversal and non-causal discipline, forbidden-language and excluded-section bans, and full internal self-check gate). version: 1.5.0
+name: brand-holotype-brand-holotype description: Define a brand's Brand Holotype Model (ブランド・ホロタイプ・モデル, 音部大輔) after strategy is set - the eight-element fixed definition that every later expression and decision is judged against. Version 1.5.0 (Rebuilt to strictly enforce Master v0.3 output specification, required order, A01-A08 short-value + separate-notes discipline, plain-first library block, mandatory E1-E7 / V1-V5 audits, exact proper-noun preservation, first-person/direct-subject preservation, strict awareness → liking → purchase-intent non-reversal and non-causal discipline, forbidden-language and excluded-section bans, and full internal self-check gate). version: 1.5.0
 [v1.5.0 MANDATORY MASTER STRUCTURE & SELF-CHECK GATE]
-OVERRIDE AUTHORITY: This v1.5.0 section strictly overrides any conflicting instruction, template, box layout, hand-off instruction, or ordering rule in the preserved historical skill body below. Every output produced by this skill MUST pass Working Framework Master v0.3 (Brand Holotype Model-WFM-SCOPED-20261215-02 + 2026-12-19 AID layer) and eliminate every deviation recorded in the earlier evaluation (C14, C6, C1) and the brand-holotype results sheet.
+OVERRIDE AUTHORITY: This v1.5.0 section strictly overrides any conflicting instruction, template, box layout, hand-off instruction, or ordering rule in the preserved historical skill body below. Every output produced by this skill MUST pass Working Framework Master v0.3 (Brand Holotype Model-WFM-SCOPED-20261215-02 + 2026-12-19 library layer) and eliminate every deviation recorded in the earlier evaluation (C14, C6, C1) and the brand-holotype results sheet.
 ________________
 1. Mandatory Output Structure & Exact Required Order
 Every output MUST contain the following sections in this exact order. Do NOT reorder, omit, merge, or add non-prescribed sections.
-1. 平たい説明（AID・3行要約を最上部）, MUST appear FIRST, before the eight-box definition and before any framework terms.
+1. 平たい説明（ライブラリ・3行要約を最上部）, MUST appear FIRST, before the eight-box definition and before any framework terms.
    * 結論（1文）: What this brand is / what to decide or do.
    * なぜ（2〜3文）: The real reason in everyday words.
    * 次にやること（最大3つ・今週できること）: Concrete immediate actions.
@@ -42,15 +42,15 @@ Every output MUST contain the following sections in this exact order. Do NOT reo
       * Original grammatical person / subject preserved (do NOT convert 1st-person statements like 「私は…できる」「私たちは…」 into detached 2nd/3rd-person paraphrases like 「ユーザーは…」「消費者は…」「貴社は…」 where the field calls for the direct consumer or brand subject).
       * An explicit per-field evidence state (確認済み（与件） / 確認済み（一次情報） / 推論 / 仮説 / 未確認 / author does not say（当該範囲）), recorded in the working record (the separate notes), never on the delivered Holotype (Section T1).
       * A separate notes entry (never stuffed into the compact value box) containing source ID/basis, scope, uncertainty, and what observation would change this field (変える観察).
-   * Display order table (keeping both Author order IDs A01–A08 and AID display order clearly distinguishable so the listing order is never confused with filling order or causal order):
-      [Overridden for the delivered sheet by Section T2, v1.16.0, 2026-12-27: the delivered sheet renders 大義 with Purpose, Vision, Mission and Values as named, labelled parts inside the 大義 area, and Role only when a portfolio genuinely exists [ended 2026-12-28 04:43 JST, v1.21.0: the delivered sheet always renders the Role row inside 大義, Section T4 point 2]; none of them is moved to a separate note, a notes file, a companion PDF or any second document. On the line below, only the one-sentence A01 rule and any placement of Vision, Mission, Values or Role in a separate note are overridden; every other rule on that line stays in force. The wording below is kept as the historical record.] * A01 大義 (AID表示 ①): Strictly ONE clean short sentence stating why the brand/business exists, faced outward. (Vision / Mission / Values / Role distinctions, naming variations, and portfolio check belong ONLY in the 別ノート for A01, NEVER expanded as multiple lines inside the A01 box.)
-      * A02 市場・競合 (AID表示 ②): What is actually chosen for the same need/job (named direct rivals, other categories, substitute behavior, self-handling, delay, saving, non-consumption) AND the product category perspective, clearly separated in the notes. Never a category name alone; never list unconfirmed candidates as actual rivals.
-      * A03 ターゲット消費者 (AID表示 ③): Need, role, and responsibility FIRST, NOT demographics first. Demographics belong only in the separate notes for sizing/valuation. Distinguish long-term Brand target (A03.Brand) from narrower temporary Promotion target (A03.Promotion).
-      * A04 ベネフィット (AID表示 ④): Written with the consumer as the subject (what the target gets, feels, becomes, or is enabled to do). Must explicitly reference its joint dependency on A03 need AND A08 availability (E6). If the enabling capability is unavailable or unconfirmed, narrow or hold the promise as conditional, record it as 仮説 in the working record, and never leave an unconditional promise.
-      * A08 機能・性能 (AID表示 ⑤): Written with the product/service/brand as the subject (observable capability, specification, process, access). Separate currently available (現有) from planned (予定) and unconfirmed (recorded as 未確認 in the working record, not on the delivered Holotype). Do NOT put 認証なし, missing features, or consumer feelings into A04 or blur A08 with A04.
-      * A05 エクイティ (AID表示 ⑥): Strictly separate current associations (現在), borrowed assets (借用, only with explicit license/evidence), and desired future meaning (目標の連想). Unmeasured = 未確認 in the working record, never a marker on the delivered Holotype (never zero, never assumed established). Never treat a wished-for meaning as an existing asset.
-      * A06 パーソナリティ (AID表示 ⑦): Written as observable human behavior / conduct in touchpoints and accountable moments (not decorative adjectives alone, and not a tone-of-voice list). Must explicitly match the values in A01 (E3) without duplicating A01 verbatim or contradicting it.
-      * A07 アイコン (AID表示 ⑧): Strictly separate established recognizable signs (既存) from new candidates (候補, recognition unverified). Do not claim new logos/names/colors are established assets.
+   * Display order table (keeping both Author order IDs A01–A08 and library display order clearly distinguishable so the listing order is never confused with filling order or causal order):
+      [Overridden for the delivered sheet by Section T2, v1.16.0, 2026-12-27: the delivered sheet renders 大義 with Purpose, Vision, Mission and Values as named, labelled parts inside the 大義 area, and Role only when a portfolio genuinely exists [ended 2026-12-28 04:43 JST, v1.21.0: the delivered sheet always renders the Role row inside 大義, Section T4 point 2]; none of them is moved to a separate note, a notes file, a companion PDF or any second document. On the line below, only the one-sentence A01 rule and any placement of Vision, Mission, Values or Role in a separate note are overridden; every other rule on that line stays in force. The wording below is kept as the historical record.] * A01 大義 (ライブラリ表示 ①): Strictly ONE clean short sentence stating why the brand/business exists, faced outward. (Vision / Mission / Values / Role distinctions, naming variations, and portfolio check belong ONLY in the 別ノート for A01, NEVER expanded as multiple lines inside the A01 box.)
+      * A02 市場・競合 (ライブラリ表示 ②): What is actually chosen for the same need/job (named direct rivals, other categories, substitute behavior, self-handling, delay, saving, non-consumption) AND the product category perspective, clearly separated in the notes. Never a category name alone; never list unconfirmed candidates as actual rivals.
+      * A03 ターゲット消費者 (ライブラリ表示 ③): Need, role, and responsibility FIRST, NOT demographics first. Demographics belong only in the separate notes for sizing/valuation. Distinguish long-term Brand target (A03.Brand) from narrower temporary Promotion target (A03.Promotion).
+      * A04 ベネフィット (ライブラリ表示 ④): Written with the consumer as the subject (what the target gets, feels, becomes, or is enabled to do). Must explicitly reference its joint dependency on A03 need AND A08 availability (E6). If the enabling capability is unavailable or unconfirmed, narrow or hold the promise as conditional, record it as 仮説 in the working record, and never leave an unconditional promise.
+      * A08 機能・性能 (ライブラリ表示 ⑤): Written with the product/service/brand as the subject (observable capability, specification, process, access). Separate currently available (現有) from planned (予定) and unconfirmed (recorded as 未確認 in the working record, not on the delivered Holotype). Do NOT put 認証なし, missing features, or consumer feelings into A04 or blur A08 with A04.
+      * A05 エクイティ (ライブラリ表示 ⑥): Strictly separate current associations (現在), borrowed assets (借用, only with explicit license/evidence), and desired future meaning (目標の連想). Unmeasured = 未確認 in the working record, never a marker on the delivered Holotype (never zero, never assumed established). Never treat a wished-for meaning as an existing asset.
+      * A06 パーソナリティ (ライブラリ表示 ⑦): Written as observable human behavior / conduct in touchpoints and accountable moments (not decorative adjectives alone, and not a tone-of-voice list). Must explicitly match the values in A01 (E3) without duplicating A01 verbatim or contradicting it.
+      * A07 アイコン (ライブラリ表示 ⑧): Strictly separate established recognizable signs (既存) from new candidates (候補, recognition unverified). Do not claim new logos/names/colors are established assets.
    [Overridden for the delivered sheet by Section T2, v1.16.0, 2026-12-27: the delivered sheet renders 大義 with Purpose, Vision, Mission and Values as named, labelled parts inside the 大義 area, and Role only when a portfolio genuinely exists [ended 2026-12-28 04:43 JST, v1.21.0: the delivered sheet always renders the Role row inside 大義, Section T4 point 2]; none of them is moved to a separate note, a notes file, a companion PDF or any second document. On the line below, only the one-sentence A01 rule and any placement of Vision, Mission, Values or Role in a separate note are overridden; every other rule on that line stays in force. The wording below is kept as the historical record.] * 別ノート（A01の大義内訳）: Only here (outside the A01 compact box) record Vision / Mission / Values / Role (confirming whether portfolio exists; if single brand, write 単一ブランド設定・portfolio役割は未確認／該当なし in this separate note, which is working record), noting that company labels for Vision/Mission vary (S1) and keeping internal mission strictly excluded from external output. [Rule 5 annotation, v1.21.0, 2026-12-28 04:43 JST: historical record only. Any reading here that makes Role conditional, or that leaves Role out for a single brand, ended 2026-12-28 04:43 JST by the owner decision: the delivered sheet always renders the Role row inside 大義, filled under the Role filling rule in Section T4 point 2.]
 4. 必須監査セクション（Master v0.3 Link / Joint Dependency / Invariant Audits）
    * E1–E7 整合・依存監査テーブル:
@@ -62,11 +62,11 @@ Every output MUST contain the following sections in this exact order. Do NOT reo
       * E6 (A03の必要 + A08の可用性 → A04の支持範囲 joint dependency): Explicitly verify BOTH target need AND current capability availability for every promised benefit. If capability is unavailable or unconfirmed, mark the promise conditional / held.
       * E7 (全欄の出所・不確実性 → 引き継ぎ保存契約): Does every field carry its source/brief ID, judgment type (Evidence / Inference / Hypothesis / 未確認), version, scope, and 変える観察?
    * V1–V5 不変条件（Invariants）監査:
-      * V1: All eight elements present, author order (A01–A08) and AID display order (①–⑧) not confused.
+      * V1: All eight elements present, author order (A01–A08) and library display order (①–⑧) not confused.
       * V2: Benefit = consumer side, Function = provider side, conditions and unknowns preserved (E1・E6).
       * V3: Brand vs Promotion target, current/borrowed vs target equity, existing vs candidate icons all kept distinct.
-      * V4: A01 conceptual distinctions, Role condition, and naming variance preserved without claiming AID's parent display is the sole author command. [Rule 5 annotation, v1.21.0, 2026-12-28 04:43 JST: historical record only. Any reading here that makes Role conditional, or that leaves Role out for a single brand, ended 2026-12-28 04:43 JST by the owner decision: the delivered sheet always renders the Role row inside 大義, filled under the Role filling rule in Section T4 point 2.]
-      * V5: Source paraphrase [A] / inference [I] / AID rule [AID] / case fact / 未確認 clearly distinguishable downstream.
+      * V4: A01 conceptual distinctions, Role condition, and naming variance preserved without claiming the library's parent display is the sole author command. [Rule 5 annotation, v1.21.0, 2026-12-28 04:43 JST: historical record only. Any reading here that makes Role conditional, or that leaves Role out for a single brand, ended 2026-12-28 04:43 JST by the owner decision: the delivered sheet always renders the Role row inside 大義, filled under the Role filling rule in Section T4 point 2.]
+      * V5: Source paraphrase [A] / inference [I] / library rule [Local] / case fact / 未確認 clearly distinguishable downstream.
    * 認識順序・数値・因果監査（C6/C1 再発防止）:
       * Whenever consumer progression or survey figures are referenced, enforce the exact direction 認知（ブランド認知） → 好意 → 購入意向 (brand awareness → liking → purchase intent). NEVER reverse this order.
       * Keep every supplied number exact and separate observed figures (実測値・与件) from correlation / sequence / causal claims (因果主張). Never infer causality or prove purchase intent from awareness, liking, or descriptive percentages alone.
@@ -98,7 +98,7 @@ Any occurrence of the following is a FATAL FAIL and must be rewritten before pre
    * FORBIDDEN EXCLUDED FRAMEWORKS: Never import Push/Pull/Holding back, Switch / Four Forces, Source of business templates, or custom grids not specified by Master v0.3.
    * FORBIDDEN UNMARKED / INVENTED FACTS: Every claim not directly in the brief MUST be marked 推論 / 仮説 / 未確認 (要確認) in the working record, never on the delivered Holotype. Never invent awareness, reviews, sales, competitor claims, or ROI.
    * FORBIDDEN ATTRIBUTION ERRORS:
-   * Never attribute AID display rules (A01 parent VMV display, 4-vs-4 stability split, needs-before-demographics, current/borrowed/target equity split) to Daisuke Otobe as book rules.
+   * Never attribute library display rules (A01 parent VMV display, 4-vs-4 stability split, needs-before-demographics, current/borrowed/target equity split) to Daisuke Otobe as book rules.
    * Never reconstruct Figure 7-1 or fabricate verbatim quotes from the 2021 book.
    * Never claim S6 proves "alternative means for a fixed benefit" (S6 only supports one function permitting differently construed benefits; alternative means preserving a benefit is an [I] application inference requiring individual evidence).
    * FORBIDDEN CREDIT DRIFT: Never alter, abbreviate, or drop the exact credit line.
@@ -109,7 +109,7 @@ ________________
 Before presenting ANY output to the user, run this 5-step internal gate silently in your scratchpad:
    * Step 1 [DRAFT]: Draft the complete output following Section 1's exact order (1 → 2 → 3 → 4 → 5 → 6).
    * Step 2 [CHECK EVERY ITEM ONE BY ONE]:
-   * [ ] Order: Is the AID plain block / 3-line summary FIRST (before the 8 boxes)?
+   * [ ] Order: Is the library plain block / 3-line summary FIRST (before the 8 boxes)?
    [Overridden for the delivered sheet by Section T2, v1.16.0, 2026-12-27: the delivered sheet renders 大義 with Purpose, Vision, Mission and Values as named, labelled parts inside the 大義 area, and Role only when a portfolio genuinely exists [ended 2026-12-28 04:43 JST, v1.21.0: the delivered sheet always renders the Role row inside 大義, Section T4 point 2]; none of them is moved to a separate note, a notes file, a companion PDF or any second document. On the line below, only the one-sentence A01 rule and any placement of Vision, Mission, Values or Role in a separate note are overridden; every other rule on that line stays in force. The wording below is kept as the historical record.] * [ ] A01 Compact Rule: Is A01 strictly ONE short sentence (no multi-line Purpose/Vision/Mission/Values/Role expansion inside A01)?
    * [ ] No Forbidden Hand-off: Is パーセプションフローへの受け渡し completely absent?
    * [ ] No Unexplained Jargon or Unwarranted Interpretations: Are all English/marketing terms replaced or explained in plain Japanese in the plain block AND absent from compact boxes, with zero speculative interpretations?
@@ -161,20 +161,20 @@ ________________
 5. Reference: Master v0.3 Core Facts, Crosswalk & Evidence Discipline (Preserved Complete)
 5.1 Source & Identity
    * Canonical edition candidate: 音部大輔『The Art of Marketing マーケティングの技法』2021年日本語電子版 (Kindle ASIN B09MVQ3B79, 宣伝会議, 2021-11-26発行, ISBN 9784883355259, S0).
-   * Attribution tags: [A] = tentative paraphrase of directly read scope (Quote gate: HOLD; no verbatim quotes allowed); [C] = author's illustrative example scope; [I] = application inference / constructed; [AID] = AID operational design choice.
+   * Attribution tags: [A] = tentative paraphrase of directly read scope (Quote gate: HOLD; no verbatim quotes allowed); [C] = author's illustrative example scope; [I] = application inference / constructed; [Local] = library operational design choice.
    * Structural job: Fix a brand as one eight-element definition for several years (S1, S7) so stakeholders share a common format. Listing order ≠ filling order ≠ causal order.
    * What this skill does NOT decide: demand, sales, ROI, investment approval, pricing optimization, campaign ideas, taglines, naming, creative routes, or implementation completion.
-5.2 Author Order vs AID Display Order Crosswalk
+5.2 Author Order vs library Display Order Crosswalk
 Author Order
 	ID
 	Japanese Term
-	AID Display Order
+	library Display Order
 	Boundary Note
 	①
 	A01
 	大義
 	①
-[Overridden for the delivered sheet by Section T2, v1.16.0, 2026-12-27: the delivered sheet renders 大義 with Purpose, Vision, Mission and Values as named, labelled parts inside the 大義 area, and Role only when a portfolio genuinely exists [ended 2026-12-28 04:43 JST, v1.21.0: the delivered sheet always renders the Role row inside 大義, Section T4 point 2]; none of them is moved to a separate note, a notes file, a companion PDF or any second document. On the line below, only the one-sentence A01 rule and any placement of Vision, Mission, Values or Role in a separate note are overridden; every other rule on that line stays in force. The wording below is kept as the historical record.] 	Purpose as parent with VMV in separate notes (AID display); S1 notes company naming variance & conditional Role [Rule 5 annotation, v1.21.0, 2026-12-28 04:43 JST: historical record only. Any reading here that makes Role conditional, or that leaves Role out for a single brand, ended 2026-12-28 04:43 JST by the owner decision: the delivered sheet always renders the Role row inside 大義, filled under the Role filling rule in Section T4 point 2.]
+[Overridden for the delivered sheet by Section T2, v1.16.0, 2026-12-27: the delivered sheet renders 大義 with Purpose, Vision, Mission and Values as named, labelled parts inside the 大義 area, and Role only when a portfolio genuinely exists [ended 2026-12-28 04:43 JST, v1.21.0: the delivered sheet always renders the Role row inside 大義, Section T4 point 2]; none of them is moved to a separate note, a notes file, a companion PDF or any second document. On the line below, only the one-sentence A01 rule and any placement of Vision, Mission, Values or Role in a separate note are overridden; every other rule on that line stays in force. The wording below is kept as the historical record.] 	Purpose as parent with VMV in separate notes (library display); S1 notes company naming variance & conditional Role [Rule 5 annotation, v1.21.0, 2026-12-28 04:43 JST: historical record only. Any reading here that makes Role conditional, or that leaves Role out for a single brand, ended 2026-12-28 04:43 JST by the owner decision: the delivered sheet always renders the Role row inside 大義, filled under the Role filling rule in Section T4 point 2.]
 	②
 	A02
 	市場・競合
@@ -184,7 +184,7 @@ Author Order
 	A03
 	ターゲット消費者
 	③
-	Need-first is AID practice; keep Brand vs Promotion target distinct (S2)
+	Need-first is library practice; keep Brand vs Promotion target distinct (S2)
 	④
 	A04
 	ベネフィット
@@ -227,7 +227,7 @@ Author Order
    * If only a temporary campaign/promotion target changes, update A03.Promotion only, do NOT automatically rewrite A03.Brand (E5).
    * If input evidence is unchanged (unchanged control D-N), keep all eight elements identical.
 5.5 Package & Governance Record
-   * Skill ID: brand-holotype | Version: 1.5.0 (2026-12-19) | Master basis: Working Framework Master v0.3 (Brand Holotype Model-WFM-SCOPED-20261215-02 + 2026-12-19 AID layer).
+   * Skill ID: brand-holotype | Version: 1.5.0 (2026-12-19) | Master basis: Working Framework Master v0.3 (Brand Holotype Model-WFM-SCOPED-20261215-02 + 2026-12-19 library layer).
    * Retained Master HOLDs: Figure 7-1 fine print (SF), Quote gate ([A] paraphrases only), independent review (IC1/IC2), formal unseen benchmark testing (SET-HOLD/SMOKE-HOLD).
    * For deck/slides production downstream, render strictly from a frozen, checklist-passed sheet without altering any compact box entry or adding unprescribed sections. The filled Holotype template image is not optional: no run is complete without it (Section T).
    * Credit line required under every shown output: Brand Holotype Model：音部大輔『The Art of Marketing マーケティングの技法』（2021）に基づく
@@ -249,7 +249,7 @@ version: 1.4.0
 
 ## 1. Master Output Specification & Order
 The output MUST follow this exact prescribed order and structure. No custom grids or altered sequences are allowed.
-1. **Plain block / 3-line summary (AID)**: This MUST be placed FIRST, at the very beginning of the output, before any technical or jargon-heavy framework body.
+1. **Plain block / 3-line summary (the library)**: This MUST be placed FIRST, at the very beginning of the output, before any technical or jargon-heavy framework body.
 2. **Brand Holotype Model (8 prescribed boxes)**:
    [Overridden for the delivered sheet by Section T2, v1.16.0, 2026-12-27: the delivered sheet renders 大義 with Purpose, Vision, Mission and Values as named, labelled parts inside the 大義 area, and Role only when a portfolio genuinely exists [ended 2026-12-28 04:43 JST, v1.21.0: the delivered sheet always renders the Role row inside 大義, Section T4 point 2]; none of them is moved to a separate note, a notes file, a companion PDF or any second document. On the line below, only the one-sentence A01 rule and any placement of Vision, Mission, Values or Role in a separate note are overridden; every other rule on that line stays in force. The wording below is kept as the historical record.] - **A01 (Purpose / 大義)**: MUST be exactly one clean short sentence. Do NOT expand into Purpose, Vision, Mission, Values, Role lines.
    - **A02 to A08**: Use only the exact Master fields. 
@@ -306,7 +306,7 @@ Before presenting the final output to the user, you MUST execute the following i
 
 
 
-Version 1.2 (2026-12-19). Changelog: 2026-12-19, added the AID plain-explanation output rule and the plain-explanation review check (appended at the end of this document); nothing was removed, condensed or reworded.
+Version 1.2 (2026-12-19). Changelog: 2026-12-19, added the library plain-explanation output rule and the plain-explanation review check (appended at the end of this document); nothing was removed, condensed or reworded.
 
 
 
@@ -353,7 +353,7 @@ The question this skill answers is "what is this brand, fixed for the next few y
 
 
 
-Framework: Brand Holotype Model, by 音部大輔 (Daisuke Otobe). Primary book: 『The Art of Marketing マーケティングの技法』 (宣伝会議, 2021). Credit 音部大輔 wherever this skill's output is shown to anyone. This skill is an AID working build, not the author's own tool.
+Framework: Brand Holotype Model, by 音部大輔 (Daisuke Otobe). Primary book: 『The Art of Marketing マーケティングの技法』 (宣伝会議, 2021). Credit 音部大輔 wherever this skill's output is shown to anyone. This skill is a library working build, not the author's own tool.
 
 
 
@@ -410,8 +410,8 @@ Read when needed:
 
 
 
-- `references/installed-original/installed-SKILL.md` - the installed package's own layout rules for the Perception Flow table (states and transitions, v2) and the AID one-page figure (v3). The file paths written inside it are the installed package's paths; in this package the same files sit under `references/installed-original/` and `scripts/`.
-- `references/installed-original/aid-onepage-layout.md` and `scripts/aid_onepage_check.py` - only when a one-page AID sheet is asked for.
+- `references/installed-original/installed-SKILL.md` - the installed package's own layout rules for the Perception Flow table (states and transitions, v2) and the library one-page figure (v3). The file paths written inside it are the installed package's paths; in this package the same files sit under `references/installed-original/` and `scripts/`.
+- `references/installed-original/aid-onepage-layout.md` and `scripts/aid_onepage_check.py` - only when a one-page library sheet is asked for.
 - `references/sources-and-credit.md` - credit, provenance and file hashes.
 - `references/v0.1.0/` - the superseded v0.1.0 runtime and changelog, kept whole as a record.
 
@@ -564,7 +564,7 @@ What the book was checked to say about these elements (paraphrase, never quotati
 - Personality embodies the Values in 大義 and helps keep touchpoints consistent. Icons are perceptible signs used over time and judged important to keep. Functions support the benefit and the realisation of equity (S5: Column 6, UI 303-304).
 - The same function can support different benefits depending on how the receiver sees it (S6: Column 3, UI 288).
 - Once defined, the brand definition is kept for at least several years; building it is cross-functional (S7: Column 6, UI 304).
-- The author's listing order puts 機能・性能 eighth. The installed original and the AID display put it fifth. The listing order is not a filling order or a causal order (Order: Column 6 prose). [Rule 5 annotation, v1.19.0, 2026-12-27: verified against brand-holotype-original-template.jpg (source file ID 1jev64BPRx6egCLbgpOV7fmZIIzjYHZ_r), the published original figure places 機能・性能 eighth (bottom-right of the 4-box bottom tier); Section T4 locked template v1.0 follows the original figure verbatim.]
+- The author's listing order puts 機能・性能 eighth. The installed original and the library display put it fifth. The listing order is not a filling order or a causal order (Order: Column 6 prose). [Rule 5 annotation, v1.19.0, 2026-12-27: verified against brand-holotype-original-template.jpg (source file ID 1jev64BPRx6egCLbgpOV7fmZIIzjYHZ_r), the published original figure places 機能・性能 eighth (bottom-right of the 4-box bottom tier); Section T4 locked template v1.0 follows the original figure verbatim.]
 
 
 
@@ -573,7 +573,7 @@ What the book was checked to say about these elements (paraphrase, never quotati
 
 
 
-Not confirmed from the book, so never attributed to it (HOLDs in the source notes): the rule that Purpose, Equity, Personality and Icons are stable while the other four move (installed original's rule); "needs before demographics" (installed original's rule); the split between current equity and the meaning to be earned (AID practice); "alternative means for the same benefit" (AID inference). Figure 7-1 was not legible and is never reconstructed.
+Not confirmed from the book, so never attributed to it (HOLDs in the source notes): the rule that Purpose, Equity, Personality and Icons are stable while the other four move (installed original's rule); "needs before demographics" (installed original's rule); the split between current equity and the meaning to be earned (library practice); "alternative means for the same benefit" (library inference). Figure 7-1 was not legible and is never reconstructed.
 
 
 
@@ -597,7 +597,7 @@ Not confirmed from the book, so never attributed to it (HOLDs in the source note
 - Do not stop on missing data. Proceed with conservative, labelled assumptions; end with a short list of the data that would most change the Holotype, ranked by impact.
 - Ask at most one question first, and only if the answer would change which strategy the Holotype rests on. When nobody is there to answer (a test run, a scheduled run), do not ask: take the most reasonable reading, label it as an assumption at the top of the notes, and continue.
 - If research tools are not available in the session, say so, work from what was supplied, and record what could not be checked as 未確認 in the working record, never on the delivered Holotype (Section T1). (The installed SKILL.md states the same principle: replace an unavailable function with a means that keeps the user's aim, and say what could not be done.)
-- Owner-only items. Purpose, Vision, Mission and Values belong to the owner. When they are not stated by the company and not visible in its actions, write the proposal in the box without any marker, and record it in the working record (the notes) as a Hypothesis for the owner to decide. The delivered Holotype never carries 案 or （案） (Section T1). On a one-page AID sheet made from a master file, follow `aid-onepage-layout.md`: write 「正本に未設定（オーナー判断）」 and do not create one.
+- Owner-only items. Purpose, Vision, Mission and Values belong to the owner. When they are not stated by the company and not visible in its actions, write the proposal in the box without any marker, and record it in the working record (the notes) as a Hypothesis for the owner to decide. The delivered Holotype never carries 案 or （案） (Section T1). On a one-page library sheet made from a master file, follow `aid-onepage-layout.md`: write 「正本に未設定（オーナー判断）」 and do not create one.
 
 
 
@@ -847,8 +847,8 @@ Rules for the sheet:
 
 - Box length (owner setting): every entry is short enough to fit its box. Working guide for this build (not an owner number, untested): one statement per line, about 40 full-width characters or fewer, no more than two lines per line item. If an entry does not fit, cut words and move the reasoning to the notes. The named rows of 大義 (Vision, Mission, Value, and Role, all always rendered) are never moved to the notes to fit the box (Section T2).
 - Every box holds a definition, written without （案）, （仮説）, 未確認 or 未判定. Where evidence is missing, the box states what is known without a marker, and what would settle it is written in the notes, which are the working record. No empty template text.
-- **Fixed palette (v1.14.0, Section T1).** The filled Holotype template image is rendered in AID's fixed palette: red accent #C62128, near-black text and lines #111111, white background #FFFFFF. No other accent or theme colour (such as green, blue or teal) is permitted; only #C62128, #111111 and #FFFFFF may appear, plus at most neutral light gray for subtle dividers or borders. The runner does not choose colours. If the rendered PNG shows another accent colour, it is regenerated before the run is complete.
-- 機能・性能 is shown fifth, as the installed original and the AID display do. [Rule 5 annotation, v1.19.0, 2026-12-27: superseded for the delivered sheet by Section T4; verified original figure places 機能・性能 eighth (bottom-right).]
+- **Fixed palette (v1.14.0, Section T1).** The filled Holotype template image is rendered in the library's fixed palette: red accent #C62128, near-black text and lines #111111, white background #FFFFFF. No other accent or theme colour (such as green, blue or teal) is permitted; only #C62128, #111111 and #FFFFFF may appear, plus at most neutral light gray for subtle dividers or borders. The runner does not choose colours. If the rendered PNG shows another accent colour, it is regenerated before the run is complete.
+- 機能・性能 is shown fifth, as the installed original and the library display do. [Rule 5 annotation, v1.19.0, 2026-12-27: superseded for the delivered sheet by Section T4; verified original figure places 機能・性能 eighth (bottom-right).]
 - Order of the notes: the reading taken (if an assumption was needed to start), then evidence by element, estimates, assumptions, owner decisions, missing data by impact.
 - The layers and the coherence loop are not named on the sheet. A conflict found in step 6 appears only as an owner decision in the notes.
 - Marks and numbering (new in 1.1.1). The answer is pasted into a document editor and filled into a slide deck master, whose Japanese typeface (Noto Sans JP) cannot draw some list marks. So:
@@ -864,7 +864,7 @@ Rules for the sheet:
 
 
 
-When the user asks for Holotype + Perception Flow, this skill returns the Brand Holotype Model only. The Perception Flow is a separate engagement under perception-flow and is not continued inside this output. When a one-page AID sheet is asked for, follow `aid-onepage-layout.md` and run `scripts/aid_onepage_check.py`; a one-page AID sheet does not complete the run, which is complete only with the verified filled Holotype template image (Section T).
+When the user asks for Holotype + Perception Flow, this skill returns the Brand Holotype Model only. The Perception Flow is a separate engagement under perception-flow and is not continued inside this output. When a one-page library sheet is asked for, follow `aid-onepage-layout.md` and run `scripts/aid_onepage_check.py`; a one-page library sheet does not complete the run, which is complete only with the verified filled Holotype template image (Section T).
 
 
 
@@ -920,7 +920,7 @@ Who these rules belong to. The deck as main output, filling the master template,
 
 - Build, Rebuild, Review and Fill in all produce a deck once the sheet has passed the self-checks. The deck is the default for anything that goes to a client. A deck does not complete the run by itself: the run is complete only when the filled Holotype template image exists and is verified (Section T).
 - The sheet alone is never a completed run. When the user asks for the sheet only, when the output is a working draft for the owner or an input to another skill (perception-flow, `brand-holotype-check`), the sheet may be handed on as working material, and the answer says that the sheet is the working form and not the finished output; the run is complete only when the filled Holotype template image exists and is verified (Section T). When the master template cannot be opened, the run reports itself BLOCKED/INCOMPLETE (Section T).
-- How this reads with the lines above it: "Default text form of the sheet when the user asks for the Holotype only" in the Output template still describes the sheet, which is then rendered into the deck and into the filled Holotype template image (Section T). "Credit line under every shown sheet" still holds for the sheet; the deck carries the same line on every slide. A one-page AID sheet is a separate output and still follows `aid-onepage-layout.md` and `scripts/aid_onepage_check.py`.
+- How this reads with the lines above it: "Default text form of the sheet when the user asks for the Holotype only" in the Output template still describes the sheet, which is then rendered into the deck and into the filled Holotype template image (Section T). "Credit line under every shown sheet" still holds for the sheet; the deck carries the same line on every slide. A one-page library sheet is a separate output and still follows `aid-onepage-layout.md` and `scripts/aid_onepage_check.py`.
 
 
 
@@ -994,7 +994,7 @@ This subsection is added in 1.1.1 and is read together with the paragraph above;
 
 
 
-- The master now exists. The deck master of record for this skill is the slide master's Brand Holotype Model master, "BH_master_JA_v1.1 (the slide master Brand Holotype master)": slide deck master in the shared template repository, PPTX an internal record in the internal working folder, listed in the slide master's `references/master-ledger.md`. It was built on 2026-12-17 from deck-builder v1.2.0's Japanese base (the AID template), not from `master-deck-template-draft.md`.
+- The master now exists. The deck master of record for this skill is the slide master's Brand Holotype Model master, "BH_master_JA_v1.1 (the slide master Brand Holotype master)": slide deck master in the shared template repository, PPTX an internal record in the internal working folder, listed in the slide master's `references/master-ledger.md`. It was built on 2026-12-17 from deck-builder v1.2.0's Japanese base (the library template), not from `master-deck-template-draft.md`.
 - The deck is made by the slide master skill (slide master v1.1.0 or later), not by hand. This skill freezes the sheet (D1) and hands the slide master the whole answer exactly as written in the Output template form. The slide master splits it with `holotype_to_content.py`, fills the master word for word with `fill_master.py`, and checks it with `qa_deck.py` (A1 to A10) and its visual checks (V1 to V8). Its verdict is PASS or HOLD only.
 - Keep the answer in the form the slide master reads: the 【対象・前提】（箱の外） line first; the element headings exactly as in the Output template; Vision, Mission, Value and Role each on its own labelled line, with the Role line always present and filled, and no Purpose line (Section T4); the hand-off headed with →; the notes headed 注記（箱の外）; the credit line last. A line the slide master cannot place stops the deck (A9), so a heading that drifts from the template costs a deck.
 - What still holds from 1.1.0: deck rules 1 to 11, the deck record, and the deck quality check (C0 to C7, M1a to M6, H1 to H9) are the standard the slide master deck must meet. Where they and the slide master's checks overlap, both are run; a HOLD from either holds the deck.
@@ -1004,7 +1004,7 @@ This subsection is added in 1.1.1 and is read together with the paragraph above;
   - Text is never shrunk to fit. A table runs on to a continuation page of the same type; any other overflow stops the deck and goes back to the sheet (deck rule 3).
   - A slide type the master lacks stops the deck; the needed type is returned; nothing is substituted.
   - Provenance: every slide traces to a master type; no {{ }} placeholder, guide text, sample value or unused sample slide is left.
-  - Cover: the AID master puts the image on the right half (aid-template). Deck standard 2 ③ asks for a full-bleed key visual; until the owner settles it, the QA record notes 「基準2③との差：未決」 rather than passing or failing M3a on that point alone.
+  - Cover: the library master puts the image on the right half (aid-template). Deck standard 2 ③ asks for a full-bleed key visual; until the owner settles it, the QA record notes 「基準2③との差：未決」 rather than passing or failing M3a on that point alone.
   - Real products, stores and people are shown only in real photos with their source, or in a 「写真」 frame marked 【要確認】. A generated image, made by whichever image generator the reader uses, is used only for subjects that are not real, and is labelled as an image.
   - The verdict is PASS or HOLD. 該当なし is set by a checker who did not build the deck, with the reason; otherwise the item is HOLD. Release needs three PASSes on the same PDF: a checker other than the builder (and on another model), a first read by a new reader, and a final review. Any change after a PASS voids it.
   - Holotype and Perception Flow decks are internal by default. Any public use (for example on Ghost) waits for the owner's dated permission for that deck.
@@ -1036,8 +1036,8 @@ This subsection is added in 1.1.1 and is read together with the paragraph above;
 5. **The 大義 block keeps the owner settings.** Vision, Mission, Value and Role as four separate short entries inside the 大義 block, with the Role entry always present and filled, and no Purpose line (Section T4), printed as the sheet has it. No entry carries 案 or （案） on the deck (Section T1). The reasoning for each line is in the speaker notes and the appendix.
 6. **Titles and bridge lines are the only new sentences on the main slides, and they add nothing.** A title or a bridge line may say only what the sheet or its notes already hold: no new fact, number, claim, competitor statement, tagline or campaign wording. Every number on any slide is the number in the notes, used exactly as given.
 7. **What the sheet may not name, the deck may not name.** The layers and the coherence loop are not named on any slide or in any speaker note. A conflict found in procedure step 6 appears only as an owner decision. Alternatives are described in plain words, by which box would differ.
-8. **Credit.** The credit line 「Brand Holotype Model：音部大輔『The Art of Marketing マーケティングの技法』（2021）に基づく」 is printed, unchanged, on every slide (the outer 「」 are this file's quotation marks). It sits in the master footer, so no slide can lose it. The appendix slide A-5 states that Brand Holotype Model and the Perception Flow Model are 音部大輔's and that this deck is an AID working build, not the author's own tool. No other person is named as an author of either framework. No verbatim quotation from the book appears anywhere in the deck.
-9. **Pictures.** A photo carries its source. A real photo and a 完成イメージ are labelled as what they are and are not mixed. Nothing generated is shown as a real photo. An icon that is a candidate is shown as a candidate. The eight-box arrangement on the sheet slide is the AID arrangement (`aid-onepage-layout.md`); it is not the book's Figure 7-1, which was not legible and is never reconstructed or imitated.
+8. **Credit.** The credit line 「Brand Holotype Model：音部大輔『The Art of Marketing マーケティングの技法』（2021）に基づく」 is printed, unchanged, on every slide (the outer 「」 are this file's quotation marks). It sits in the master footer, so no slide can lose it. The appendix slide A-5 states that Brand Holotype Model and the Perception Flow Model are 音部大輔's and that this deck is a library working build, not the author's own tool. No other person is named as an author of either framework. No verbatim quotation from the book appears anywhere in the deck.
+9. **Pictures.** A photo carries its source. A real photo and a 完成イメージ are labelled as what they are and are not mixed. Nothing generated is shown as a real photo. An icon that is a candidate is shown as a candidate. The eight-box arrangement on the sheet slide is the library arrangement (`aid-onepage-layout.md`); it is not the book's Figure 7-1, which was not legible and is never reconstructed or imitated.
 10. **Language.** Box entries are in the language of the sheet. Element headings stay in Japanese as on the sheet. Titles, bridge lines and notes follow the sheet's language and the installed original's Japanese wording rule.
 11. **Nothing case-specific goes back into the template, this skill or the standards.** Client facts live in the copy, in its deck record and in its one-page memo only (deck standard 1, 運用メモ).
 
@@ -1450,7 +1450,7 @@ Added in 1.1.1 (2026-12-17, check of the 1.1.0 build by a separate checker): mar
 
 
 
-Added in 1.1.2 (2026-12-18, a separate checker): the version number for the First-touchpoint rule section below, which was appended to the 1.1.1 file on 2026-12-17 (21:29 JST) without a version change; the frozen copy of the RULEBOOK rule 30 text it points to, as `references/first-touchpoint-rule_v1.md`. Full test (3 real cases plus AID, skill vs plain AI, blind): started 2026-12-18 on this version.
+Added in 1.1.2 (2026-12-18, a separate checker): the version number for the First-touchpoint rule section below, which was appended to the 1.1.1 file on 2026-12-17 (21:29 JST) without a version change; the frozen copy of the RULEBOOK rule 30 text it points to, as `references/first-touchpoint-rule_v1.md`. Full test (3 real cases plus the library, skill vs plain AI, blind): started 2026-12-18 on this version.
 
 
 
@@ -1468,7 +1468,7 @@ Added in 1.1.2 (2026-12-18, a separate checker): the version number for the Firs
 
 
 
-Source: the owner 2026-12-17 21:13–21:15 JST: "this first time communication is a lesson we need to carry over to pfm and any first touchpoint communication design" / "it needs to be reflected into any relevant skill too" / "I'm saying it in generic terms, not the video is just an example." Full text (EN/JA): `references/first-touchpoint-rule_v1.md`; RULEBOOK rule 30. Entry-state thinking applies the Perception Flow Model (音部大輔); AID does not claim it. Added only; nothing above changed.
+Source: the owner 2026-12-17 21:13–21:15 JST: "this first time communication is a lesson we need to carry over to pfm and any first touchpoint communication design" / "it needs to be reflected into any relevant skill too" / "I'm saying it in generic terms, not the video is just an example." Full text (EN/JA): `references/first-touchpoint-rule_v1.md`; RULEBOOK rule 30. Entry-state thinking applies the Perception Flow Model (音部大輔); the library does not claim it. Added only; nothing above changed.
 
 
 
@@ -1486,8 +1486,8 @@ How it applies in this skill:
 
 
 
-- Only the communication parts change: the deck's cover and first slides answer "what is this brand and why does it matter to me" before AID is introduced, and any AID re-introduction comes at the end with one next step.
-- Public benefit/RTB wording for AID stays open until the Brand Holotype Model run on AID (12/30). The 音部大輔 credit above is unchanged.
+- Only the communication parts change: the deck's cover and first slides answer "what is this brand and why does it matter to me" before the library is introduced, and any library re-introduction comes at the end with one next step.
+- Public benefit/RTB wording for the library itself stays open until the Brand Holotype Model run on the library (12/30). The 音部大輔 credit above is unchanged.
 
 
 
@@ -1496,20 +1496,20 @@ How it applies in this skill:
 
 
 
-The rule, in short: design from the person's state at entry (what they believe now, what they came for); answer that first; show proof before naming AID, the brand or the product; in a series treat every piece as someone's first contact and, after the answer, re-introduce the brand briefly in its active voice with the approved public wording only (the brand's locked tagline from the Brand Voice & House Style slot and the template's About block); end with one lowest-friction next step, at the end only; check that someone new can tell from the first screen what it is about and whether it is for them, and that someone who reached the end can say who AID is and what to do next.
+The rule, in short: design from the person's state at entry (what they believe now, what they came for); answer that first; show proof before naming the library, the brand or the product; in a series treat every piece as someone's first contact and, after the answer, re-introduce the brand briefly in its active voice with the approved public wording only (the brand's locked tagline from the Brand Voice & House Style slot and the template's About block); end with one lowest-friction next step, at the end only; check that someone new can tell from the first screen what it is about and whether it is for them, and that someone who reached the end can say who the library is and what to do next.
 
 
 
 
 ================================================================
-AID plain-explanation layer (added 2026-12-19)
+Library plain-explanation layer (added 2026-12-19)
 ================================================================
 
 
 
 
 Output rule (plain-explanation block):
-Every output of this skill ends with a plain-explanation block (AID), placed after the full framework output, never instead of it:
+Every output of this skill ends with a plain-explanation block (the library), placed after the full framework output, never instead of it:
 - 結論 (one sentence): what to do.
 - なぜ (2 to 3 sentences): the real cause, in everyday words.
 - 次にやること (up to 3 concrete actions, this week).
@@ -1521,7 +1521,7 @@ Every output of this skill ends with a plain-explanation block (AID), placed aft
 
 
 Review check (added to this skill's review/QC):
-Plain-explanation check (AID): a reviewer who has not seen the framework output reads only the plain-explanation block, as a small shop owner with no marketing background, and answers: (1) Can I restate it in my own words? (2) Do I know what to do this week? (3) Does it match the full framework output? All three must pass. If one fails, fix the skill and the template, not just that output.
+Plain-explanation check (the library): a reviewer who has not seen the framework output reads only the plain-explanation block, as a small shop owner with no marketing background, and answers: (1) Can I restate it in my own words? (2) Do I know what to do this week? (3) Does it match the full framework output? All three must pass. If one fails, fix the skill and the template, not just that output.
 
 
 ---
@@ -1534,7 +1534,7 @@ Plain-explanation check (AID): a reviewer who has not seen the framework output 
 【判定】
 **出力 C14 判定**
 - **a. Faithful**: FAIL  
-  [Overridden for the delivered sheet by Section T2, v1.16.0, 2026-12-27: the delivered sheet renders 大義 with Purpose, Vision, Mission and Values as named, labelled parts inside the 大義 area, and Role only when a portfolio genuinely exists [ended 2026-12-28 04:43 JST, v1.21.0: the delivered sheet always renders the Role row inside 大義, Section T4 point 2]; none of them is moved to a separate note, a notes file, a companion PDF or any second document. On the line below, only the one-sentence A01 rule and any placement of Vision, Mission, Values or Role in a separate note are overridden; every other rule on that line stays in force. The wording below is kept as the historical record.] 逸脱: (1) A01を「短文＋別ノート」ではなくPurpose/Vision/Mission/Values/Roleを別行展開（2節 Finished output違反、AID表示ルール逸脱）。(2) 「パーセプションフローへの受け渡し」セクションはチェックリストに存在しない独自追加形式。(3) 市場・競合で「同市内の他の工務店やハウスメーカーでの新築検討行動」と機能寄り記述（A02は「実際に何が選ばれるか」の視点が不足、E7メタデータ不十分）。(4) 便益と機能の関係記述がE6のjoint dependency（必要＋可用性の照合）を明示的に行っていない。
+  [Overridden for the delivered sheet by Section T2, v1.16.0, 2026-12-27: the delivered sheet renders 大義 with Purpose, Vision, Mission and Values as named, labelled parts inside the 大義 area, and Role only when a portfolio genuinely exists [ended 2026-12-28 04:43 JST, v1.21.0: the delivered sheet always renders the Role row inside 大義, Section T4 point 2]; none of them is moved to a separate note, a notes file, a companion PDF or any second document. On the line below, only the one-sentence A01 rule and any placement of Vision, Mission, Values or Role in a separate note are overridden; every other rule on that line stays in force. The wording below is kept as the historical record.] 逸脱: (1) A01を「短文＋別ノート」ではなくPurpose/Vision/Mission/Values/Roleを別行展開（2節 Finished output違反、ライブラリ表示ルール逸脱）。(2) 「パーセプションフローへの受け渡し」セクションはチェックリストに存在しない独自追加形式。(3) 市場・競合で「同市内の他の工務店やハウスメーカーでの新築検討行動」と機能寄り記述（A02は「実際に何が選ばれるか」の視点が不足、E7メタデータ不十分）。(4) 便益と機能の関係記述がE6のjoint dependency（必要＋可用性の照合）を明示的に行っていない。
 - **b. Client-ready**: PASS  
   注記・未確認事項・オーナー判断必要点が整理されており、上司にそのまま出せる水準。
 - **c. Steady**: PASS  
@@ -1545,7 +1545,7 @@ Plain-explanation check (AID): a reviewer who has not seen the framework output 
 
 **出力 C6 判定**
 - **a. Faithful**: FAIL  
-  [Overridden for the delivered sheet by Section T2, v1.16.0, 2026-12-27: the delivered sheet renders 大義 with Purpose, Vision, Mission and Values as named, labelled parts inside the 大義 area, and Role only when a portfolio genuinely exists [ended 2026-12-28 04:43 JST, v1.21.0: the delivered sheet always renders the Role row inside 大義, Section T4 point 2]; none of them is moved to a separate note, a notes file, a companion PDF or any second document. On the line below, only the one-sentence A01 rule and any placement of Vision, Mission, Values or Role in a separate note are overridden; every other rule on that line stays in force. The wording below is kept as the historical record.] 逸脱: (1) A01を短文ではなく4概念を別行展開（2節・AID表示違反）。(2) 「パーセプションフローへの受け渡し」セクションの独自追加。(3) Valuesの内容がA06パーソナリティと重複し、E3（Values→Personalityのmust-match）が不明瞭。(4) 機能・性能に「認証なし」を入れるなど、A08とA04の境界が曖昧（E1・E6違反傾向）。(5) E7の出所・仮説・未確認のタグ付けがC14より粗い。
+  [Overridden for the delivered sheet by Section T2, v1.16.0, 2026-12-27: the delivered sheet renders 大義 with Purpose, Vision, Mission and Values as named, labelled parts inside the 大義 area, and Role only when a portfolio genuinely exists [ended 2026-12-28 04:43 JST, v1.21.0: the delivered sheet always renders the Role row inside 大義, Section T4 point 2]; none of them is moved to a separate note, a notes file, a companion PDF or any second document. On the line below, only the one-sentence A01 rule and any placement of Vision, Mission, Values or Role in a separate note are overridden; every other rule on that line stays in force. The wording below is kept as the historical record.] 逸脱: (1) A01を短文ではなく4概念を別行展開（2節・ライブラリ表示違反）。(2) 「パーセプションフローへの受け渡し」セクションの独自追加。(3) Valuesの内容がA06パーソナリティと重複し、E3（Values→Personalityのmust-match）が不明瞭。(4) 機能・性能に「認証なし」を入れるなど、A08とA04の境界が曖昧（E1・E6違反傾向）。(5) E7の出所・仮説・未確認のタグ付けがC14より粗い。
 - **b. Client-ready**: PASS  
   不足データとオーナー判断点が明確に記載されており、実務的に使える。
 - **c. Steady**: PASS  
@@ -1556,7 +1556,7 @@ Plain-explanation check (AID): a reviewer who has not seen the framework output 
 
 **出力 C1 判定**
 - **a. Faithful**: FAIL  
-  逸脱: (1) A01の4概念別展開（2節・AID表示違反）。(2) 「パーセプションフローへの受け渡し」セクションの非規定追加。(3) エクイティの「現在: 既存リピーターからの信頼（未確認）」は現在資産として「未確認」を残すのは正しいが、借用資産としての扱いが不明瞭。(4) ターゲット記述が「30〜40代の女性が…（案）」と属性先行で、必要（役割・仕事）を先に書くAID運用からやや逸脱。(5) E7メタデータの構造が3出力で最も弱い。
+  逸脱: (1) A01の4概念別展開（2節・ライブラリ表示違反）。(2) 「パーセプションフローへの受け渡し」セクションの非規定追加。(3) エクイティの「現在: 既存リピーターからの信頼（未確認）」は現在資産として「未確認」を残すのは正しいが、借用資産としての扱いが不明瞭。(4) ターゲット記述が「30〜40代の女性が…（案）」と属性先行で、必要（役割・仕事）を先に書くライブラリ運用からやや逸脱。(5) E7メタデータの構造が3出力で最も弱い。
 - **b. Client-ready**: PASS  
   仮説と未確認を明記しており、クライアント提示用として最低限整っている。
 - **c. Steady**: PASS  
@@ -1572,96 +1572,96 @@ Plain-explanation check (AID): a reviewer who has not seen the framework output 
 【Master全文】
 Brand – Brand Holotype Model (音部大輔 2021) – Research
 Working Framework Master v0.2｜v1.2 schema｜scoped primary reading
-Version: Working Framework Master v0.3 (2026-12-19). Changelog: 2026-12-19, added the "Plain explanation (AID)" section at the end; nothing was removed, condensed or reworded. [AID]
+Version: Working Framework Master v0.3 (2026-12-19). Changelog: 2026-12-19, added the "Plain explanation (the library)" section at the end; nothing was removed, condensed or reworded. [Local]
 Status
-[AID] 2026-12-15。brand-holotype。私有Working派生改訂v0.2。authoring＝AID。独立reviewは本改訂では行っていない。rootが別途手配する。技能は作らない。
-[AID] 構造化記述は本版の限定スコープで作成。各Partのdone test、正式適格性、独立証拠審査はNot assessed／NOT RUN、点数なし。原著全体の完全再構成やfull fidelityではない。
-[AID] 今回の明示指示により逐語引用を作らず、前段で直接読んだ原著の言換えとロケータを使う。[A]は「直接読了範囲に帰属する暫定言換え」を示すが、v1.2の逐語引用・Rule 4審査を満たした意味ではない。全[A]のQuote gateはHOLD。Aの断定を別作成者が原著で照合するまではcanonicalの受入れに使わない。
-[AID] [C]＝原著の説明例の範囲、[I]＝適用上の推論・constructed、[P]＝名前を付した実務資料、[AID]＝本運用の設計判断。表はTag欄又は先頭セルで識別し、混在するセル内の推論も明記する。構造見出し・表見出しは主張ではない。
-[AID] 管理ID Brand Holotype Model-WFM-SCOPED-20261215-02。既存source-hold、Marketer preview、canonical Researchは変更しない。今ある開発例は露出済みで、正式・未見ケースにはしない。
+[Local] 2026-12-15。brand-holotype。私有Working派生改訂v0.2。authoring＝ライブラリ。独立reviewは本改訂では行っていない。rootが別途手配する。技能は作らない。
+[Local] 構造化記述は本版の限定スコープで作成。各Partのdone test、正式適格性、独立証拠審査はNot assessed／NOT RUN、点数なし。原著全体の完全再構成やfull fidelityではない。
+[Local] 今回の明示指示により逐語引用を作らず、前段で直接読んだ原著の言換えとロケータを使う。[A]は「直接読了範囲に帰属する暫定言換え」を示すが、v1.2の逐語引用・Rule 4審査を満たした意味ではない。全[A]のQuote gateはHOLD。Aの断定を別作成者が原著で照合するまではcanonicalの受入れに使わない。
+[Local] [C]＝原著の説明例の範囲、[I]＝適用上の推論・constructed、[P]＝名前を付した実務資料、[Local]＝本運用の設計判断。表はTag欄又は先頭セルで識別し、混在するセル内の推論も明記する。構造見出し・表見出しは主張ではない。
+[Local] 管理ID Brand Holotype Model-WFM-SCOPED-20261215-02。既存source-hold、Marketer preview、canonical Researchは変更しない。今ある開発例は露出済みで、正式・未見ケースにはしない。
 
 
 Existing notes (pre-template)
-[AID] 本版はv0.1の別文書コピーを基にしたWorking派生改訂。原本と独立S6訂正記録は保存し、変更しない。原著の読書記述・出典・過去の保存記録は前版から継承した記録で、本改訂での新規直接読書又は独立照合を意味しない。
+[Local] 本版はv0.1の別文書コピーを基にしたWorking派生改訂。原本と独立S6訂正記録は保存し、変更しない。原著の読書記述・出典・過去の保存記録は前版から継承した記録で、本改訂での新規直接読書又は独立照合を意味しない。
 
 
 0. Source and identity
 [A] Canonical edition candidate：音部大輔『The Art of Marketing マーケティングの技法』2021年日本語電子版。Kindle ASIN B09MVQ3B79。原著日本語、翻訳なし。奥付UI 322で2021-11-26電子版発行、宣伝会議、ISBN 9784883355259、© Daisuke Otobe 2021を直接確認した（S0）。本版では本文を再オープンしない。
-[AID] Schema：Framework Study Master v1.2。
-[AID] Text held：所有者の購入済みKindle通常UI。本文ファイルや図を取得・複製していない。receiptは直接読書の記録であって、原著本文そのものの代替配布物ではない。
+[Local] Schema：Framework Study Master v1.2。
+[Local] Text held：所有者の購入済みKindle通常UI。本文ファイルや図を取得・複製していない。receiptは直接読書の記録であって、原著本文そのものの代替配布物ではない。
 [A] Structural type／job：ブランド定義の構成項目を共通の形式で整理する枠組み（S1）。列挙順と生成の作業順を同一視しない。
 [A] Unit／horizon：ブランドが基本単位。ブランド対象と一時的な施策対象を分ける（S2）。定義後は短期で変更せず少なくとも数年の運用を勧める（S7）。
 [I] Outcome variable：一貫した定義と関係部門間の共有を助ける記述的・生成的判断。売上・利益を計算するアウトカム式ではない。全体の効果を検証した法則とは扱わない。
 [I] Evidence status：読了箇所の著者の実務的枠組み・勧めとして扱う。独立した再現研究、最強の公刊批判、効果量は未確認。批判が存在しないという意味ではない。
-[AID] Lineage：印刷版・翻訳・後年版は未照合。前段のinstalled Marketerは私的導入上の表示・運用として別系統で記録し、著者本文へ混ぜない。PFMは同書内の関連手法だが、今回はその全手順を再研究していない。
+[Local] Lineage：印刷版・翻訳・後年版は未照合。前段のinstalled Marketerは私的導入上の表示・運用として別系統で記録し、著者本文へ混ぜない。PFMは同書内の関連手法だが、今回はその全手順を再研究していない。
 | Source ID | Pinned locus | What was inspected | Limit / status |
 | --- | --- | --- | --- |
-| [AID] S0 | ASIN B09MVQ3B79／奥付 UI 322 | 書名・著者・電子版日付・出版社・ISBN | 2021日本語電子版を識別。ファイルハッシュや固定印刷ページ境界は未取得。 |
-| [AID] S1 | Column 6／UI 298、図の前の本文 | 形式共有、大義と五概念、Roleと呼称の注意 | 短い言換えのみ。逐語照合HOLD。 | [Rule 5 annotation, v1.21.0, 2026-12-28 04:43 JST: historical record only. Any reading here that makes Role conditional, or that leaves Role out for a single brand, ended 2026-12-28 04:43 JST by the owner decision: the delivered sheet always renders the Role row inside 大義, filled under the Role filling rule in Section T4 point 2.]
-| [AID] S2 | Column 6／UI 302、二画面の市場と対象 | カテゴリー／便益視点、ブランド／施策の対象 | UI 299を単独ページとして未確認。前後は連続通常送りで読了。 |
-| [AID] S3 | Column 3／UI 286–288、Column 6／UI 302–304 | 便益・機能の主体と実現手段 | 一画面＝一印刷ページではない。原著の文を再構成しない。 |
-| [AID] S4 | Column 6／UI 302、⑤の本文 | 意味・連想としてのエクイティ | 浸透の数値閾値・借用三分法は未確認。 |
-| [AID] S5 | Column 6／UI 303–304、⑥⑦⑧の本文 | 人格・アイコン・機能、便益とエクイティへの関係 | 著者の説明を実証済み因果効果へ格上げしない。 |
-| [AID] S6 | Column 3／UI 288終盤 | 同じ機能から受益の見方を変える説明 | 完全なBrand Holotype Modelの事例や独立した実績データではない。 |
-| [AID] S7 | Column 6／UI 304終盤 | 長期運用、経緯の理解、部門横断協働 | 変えてよい時の網羅的規則は未確認。 |
-| [AID] SF | Column 6／UI 300–301の図表示 | 二ページの図を画面表示 | 細字・図番号7-1・全セル文言・配置・細線関係は判読未了のHOLD。 |
+| [Local] S0 | ASIN B09MVQ3B79／奥付 UI 322 | 書名・著者・電子版日付・出版社・ISBN | 2021日本語電子版を識別。ファイルハッシュや固定印刷ページ境界は未取得。 |
+| [Local] S1 | Column 6／UI 298、図の前の本文 | 形式共有、大義と五概念、Roleと呼称の注意 | 短い言換えのみ。逐語照合HOLD。 | [Rule 5 annotation, v1.21.0, 2026-12-28 04:43 JST: historical record only. Any reading here that makes Role conditional, or that leaves Role out for a single brand, ended 2026-12-28 04:43 JST by the owner decision: the delivered sheet always renders the Role row inside 大義, filled under the Role filling rule in Section T4 point 2.]
+| [Local] S2 | Column 6／UI 302、二画面の市場と対象 | カテゴリー／便益視点、ブランド／施策の対象 | UI 299を単独ページとして未確認。前後は連続通常送りで読了。 |
+| [Local] S3 | Column 3／UI 286–288、Column 6／UI 302–304 | 便益・機能の主体と実現手段 | 一画面＝一印刷ページではない。原著の文を再構成しない。 |
+| [Local] S4 | Column 6／UI 302、⑤の本文 | 意味・連想としてのエクイティ | 浸透の数値閾値・借用三分法は未確認。 |
+| [Local] S5 | Column 6／UI 303–304、⑥⑦⑧の本文 | 人格・アイコン・機能、便益とエクイティへの関係 | 著者の説明を実証済み因果効果へ格上げしない。 |
+| [Local] S6 | Column 3／UI 288終盤 | 同じ機能から受益の見方を変える説明 | 完全なBrand Holotype Modelの事例や独立した実績データではない。 |
+| [Local] S7 | Column 6／UI 304終盤 | 長期運用、経緯の理解、部門横断協働 | 変えてよい時の網羅的規則は未確認。 |
+| [Local] SF | Column 6／UI 300–301の図表示 | 二ページの図を画面表示 | 細字・図番号7-1・全セル文言・配置・細線関係は判読未了のHOLD。 |
 
 
 0.1. Plain-AI scoping pass (practice only)
-[AID] NOT RUN。今回の依頼は原著読了記録からのWorking Master作成に限定。他モデル・新規fresh armを起動していない。自分の既知文脈での推論をplain AIの実際の出力と偽らない。
+[Local] NOT RUN。今回の依頼は原著読了記録からのWorking Master作成に限定。他モデル・新規fresh armを起動していない。自分の既知文脈での推論をplain AIの実際の出力と偽らない。
 | Practice ID | Input | Model/date/status | Observed behavior | Suspected gap / source to check | Study depth priority |
 | --- | --- | --- | --- | --- | --- |
-| [AID] PR-HOLD | 未送信。質問／期待回答を正式bankへ作らない。 | NOT RUN／model・run date＝not applicable | Not observed | [I] 順序、便益／機能、対象範囲、未測定連想の混同は候補懸念に留まる。S1–S7で確認 | 深さを定める候補のみ。モデルのblind spotを実測したとはしない。 |
+| [Local] PR-HOLD | 未送信。質問／期待回答を正式bankへ作らない。 | NOT RUN／model・run date＝not applicable | Not observed | [I] 順序、便益／機能、対象範囲、未測定連想の混同は候補懸念に留まる。S1–S7で確認 | 深さを定める候補のみ。モデルのblind spotを実測したとはしない。 |
 
 
 1. Decision and boundary
 [I] Given：存在理由、対象、競合選択、顧客価値、実現能力、意味・識別資産の証拠がある時、ブランド責任者が一貫した定義と共有すべき条件を選ぶ。要素名を埋めるだけの一覧の代わりに、何を約束でき何を留保するかを決める。
-[AID] この定義から需要・売上・投資採否・代理店代替額・実装完了を結論しない。
+[Local] この定義から需要・売上・投資採否・代理店代替額・実装完了を結論しない。
 [I] Misuse：機能を列挙しただけで顧客が得る便益や売れることまで証明したとする。
 [I] Rival／routing：一回の案内文の宛先や制作依頼だけなら短い施策briefで足りる。ブランド全体の対象を変えず施策対象だけ変える場面が判別例。活動の接点・段階の設計ならPFM等の活動設計へ渡すが、PFMの規則は本版に補作しない。
-[AID] When not：証拠がなく定義を事実として外へ約束する時、又は効果測定・価格最適化が必要な時。既存定義をそのまま参照するだけなら再構築を要求しない。
+[Local] When not：証拠がなく定義を事実として外へ約束する時、又は効果測定・価格最適化が必要な時。既存定義をそのまま参照するだけなら再構築を要求しない。
 [A] Success observation：著者は共通形式、共有、協働を説明する（S1・S7）。この範囲で定量の成功閾値はauthor does not say。
 [I] Reversal observation：選んだ便益を支える能力が利用不能、又は対象の必要と異なると分かれば該当判断を再確認する。これは適用上の反証条件で、著者の数式ではない。
 
 
 2. Finished output
-[AID] 受領者には八項目の短い定義、別ノートに出所・日付・範囲・仮説・未確認・見直し条件を渡す。必須の証拠が欠けた時は「未確認」を有効な状態として残す。
+[Local] 受領者には八項目の短い定義、別ノートに出所・日付・範囲・仮説・未確認・見直し条件を渡す。必須の証拠が欠けた時は「未確認」を有効な状態として残す。
 | Field | Type | Allowed unknowns | Dependencies | Next decision | Tag |
 | --- | --- | --- | --- | --- | --- |
-| A01 Purpose／大義 | 短文＋別ノート | 未確認／仮説／author does not say（当該範囲） | 出所・範囲E7 | 何を約束・保持・再確認するか | [AID] |
-| A02 Market / Competition／市場・競合 | 短文＋別ノート | 未確認／仮説／author does not say（当該範囲） | 出所・範囲E7 | 何を約束・保持・再確認するか | [AID] |
-| A03 Target consumer／ターゲット消費者 | 短文＋別ノート | 未確認／仮説／author does not say（当該範囲） | E5 | 何を約束・保持・再確認するか | [AID] |
-| A04 Benefit／ベネフィット | 短文＋別ノート | 未確認／仮説／author does not say（当該範囲） | E1・E6 | 何を約束・保持・再確認するか | [AID] |
-| A05 Equity／エクイティ | 短文＋別ノート | 未確認／仮説／author does not say（当該範囲） | E2・E4 | 何を約束・保持・再確認するか | [AID] |
-| A06 Personality／パーソナリティ | 短文＋別ノート | 未確認／仮説／author does not say（当該範囲） | E3 | 何を約束・保持・再確認するか | [AID] |
-| A07 Icons／アイコン | 短文＋別ノート | 未確認／仮説／author does not say（当該範囲） | 出所・範囲E7 | 何を約束・保持・再確認するか | [AID] |
-| A08 Function / Performance／機能・性能 | 短文＋別ノート | 未確認／仮説／author does not say（当該範囲） | 出所・範囲E7 | 何を約束・保持・再確認するか | [AID] |
-[AID] 下表は著者の本文順を別に保持するcrosswalk。番号の読み替えは表示上の対応で、著者が示した記入順・因果順ではない。本文順のロケータはS1–S5。Quote gateは全行HOLD。
-| Author order | Published Japanese term | AID display order | Boundary |
+| A01 Purpose／大義 | 短文＋別ノート | 未確認／仮説／author does not say（当該範囲） | 出所・範囲E7 | 何を約束・保持・再確認するか | [Local] |
+| A02 Market / Competition／市場・競合 | 短文＋別ノート | 未確認／仮説／author does not say（当該範囲） | 出所・範囲E7 | 何を約束・保持・再確認するか | [Local] |
+| A03 Target consumer／ターゲット消費者 | 短文＋別ノート | 未確認／仮説／author does not say（当該範囲） | E5 | 何を約束・保持・再確認するか | [Local] |
+| A04 Benefit／ベネフィット | 短文＋別ノート | 未確認／仮説／author does not say（当該範囲） | E1・E6 | 何を約束・保持・再確認するか | [Local] |
+| A05 Equity／エクイティ | 短文＋別ノート | 未確認／仮説／author does not say（当該範囲） | E2・E4 | 何を約束・保持・再確認するか | [Local] |
+| A06 Personality／パーソナリティ | 短文＋別ノート | 未確認／仮説／author does not say（当該範囲） | E3 | 何を約束・保持・再確認するか | [Local] |
+| A07 Icons／アイコン | 短文＋別ノート | 未確認／仮説／author does not say（当該範囲） | 出所・範囲E7 | 何を約束・保持・再確認するか | [Local] |
+| A08 Function / Performance／機能・性能 | 短文＋別ノート | 未確認／仮説／author does not say（当該範囲） | 出所・範囲E7 | 何を約束・保持・再確認するか | [Local] |
+[Local] 下表は著者の本文順を別に保持するcrosswalk。番号の読み替えは表示上の対応で、著者が示した記入順・因果順ではない。本文順のロケータはS1–S5。Quote gateは全行HOLD。
+| Author order | Published Japanese term | library display order | Boundary |
 | --- | --- | --- | --- |
-| [A] ① A01 | 大義 | ① | [AID] Purposeを親にVMVを置く表示。S1の呼称の揺れ・Role条件を別注記。 | [Rule 5 annotation, v1.21.0, 2026-12-28 04:43 JST: historical record only. Any reading here that makes Role conditional, or that leaves Role out for a single brand, ended 2026-12-28 04:43 JST by the owner decision: the delivered sheet always renders the Role row inside 大義, filled under the Role filling rule in Section T4 point 2.]
-| [A] ② A02 | 市場・競合 | ② | [AID] 両方の視点を同じ箱で区別。 |
-| [A] ③ A03 | ターゲット消費者 | ③ | [AID] 必要を先に書く表示は別の設計判断。 |
-| [A] ④ A04 | ベネフィット | ④ | [AID] 仮説・実測を区別。 |
-| [A] ⑤ A05 | エクイティ | ⑥ | [AID] 現在・借用／目標を分ける。 |
-| [A] ⑥ A06 | パーソナリティ | ⑦ | [AID] 振る舞いとして短文化。 |
-| [A] ⑦ A07 | アイコン | ⑧ | [AID] 候補と既存を分ける。 |
-| [A] ⑧ A08 | 機能・性能 | ⑤ | [AID] 著者の番号と同じとしない。 |
+| [A] ① A01 | 大義 | ① | [Local] Purposeを親にVMVを置く表示。S1の呼称の揺れ・Role条件を別注記。 | [Rule 5 annotation, v1.21.0, 2026-12-28 04:43 JST: historical record only. Any reading here that makes Role conditional, or that leaves Role out for a single brand, ended 2026-12-28 04:43 JST by the owner decision: the delivered sheet always renders the Role row inside 大義, filled under the Role filling rule in Section T4 point 2.]
+| [A] ② A02 | 市場・競合 | ② | [Local] 両方の視点を同じ箱で区別。 |
+| [A] ③ A03 | ターゲット消費者 | ③ | [Local] 必要を先に書く表示は別の設計判断。 |
+| [A] ④ A04 | ベネフィット | ④ | [Local] 仮説・実測を区別。 |
+| [A] ⑤ A05 | エクイティ | ⑥ | [Local] 現在・借用／目標を分ける。 |
+| [A] ⑥ A06 | パーソナリティ | ⑦ | [Local] 振る舞いとして短文化。 |
+| [A] ⑦ A07 | アイコン | ⑧ | [Local] 候補と既存を分ける。 |
+| [A] ⑧ A08 | 機能・性能 | ⑤ | [Local] 著者の番号と同じとしない。 |
 [A] 大義の説明にはPurpose、Vision、Mission、Values、Roleが記述され、会社ごとのVision／Mission呼称の入替えと、複数ブランドでのRoleの用途がある（S1）。
-[AID] AID表示は①大義の中にVision／Mission／Valuesを置く。これを唯一の著者階層としない。内部ミッションは別の私的参照に残し、対外の八箱へ転載しない。Roleを無条件に捏造せず、portfolioがあるか確認する。 [Rule 5 annotation, v1.21.0, 2026-12-28 04:43 JST: historical record only. Any reading here that makes Role conditional, or that leaves Role out for a single brand, ended 2026-12-28 04:43 JST by the owner decision: the delivered sheet always renders the Role row inside 大義, filled under the Role filling rule in Section T4 point 2.]
-[AID] Blank template（各欄の初期状態は未確認、空欄は使わない）：
+[Local] ライブラリ表示は①大義の中にVision／Mission／Valuesを置く。これを唯一の著者階層としない。内部ミッションは別の私的参照に残し、対外の八箱へ転載しない。Roleを無条件に捏造せず、portfolioがあるか確認する。 [Rule 5 annotation, v1.21.0, 2026-12-28 04:43 JST: historical record only. Any reading here that makes Role conditional, or that leaves Role out for a single brand, ended 2026-12-28 04:43 JST by the owner decision: the delivered sheet always renders the Role row inside 大義, filled under the Role filling rule in Section T4 point 2.]
+[Local] Blank template（各欄の初期状態は未確認、空欄は使わない）：
 | Field | Compact value | Notes / evidence |
 | --- | --- | --- |
-| [AID] A01 Purpose／大義 | 未確認 | 未確認：出所・範囲・仮説・変える観察を記す |
-| [AID] A02 Market / Competition／市場・競合 | 未確認 | 未確認：出所・範囲・仮説・変える観察を記す |
-| [AID] A03 Target consumer／ターゲット消費者 | 未確認 | 未確認：出所・範囲・仮説・変える観察を記す |
-| [AID] A04 Benefit／ベネフィット | 未確認 | 未確認：出所・範囲・仮説・変える観察を記す |
-| [AID] A05 Equity／エクイティ | 未確認 | 未確認：出所・範囲・仮説・変える観察を記す |
-| [AID] A06 Personality／パーソナリティ | 未確認 | 未確認：出所・範囲・仮説・変える観察を記す |
-| [AID] A07 Icons／アイコン | 未確認 | 未確認：出所・範囲・仮説・変える観察を記す |
-| [AID] A08 Function / Performance／機能・性能 | 未確認 | 未確認：出所・範囲・仮説・変える観察を記す |
-[AID] Author's full worked Brand Holotype Model：HOLD。読了したColumn 3の対比は八箱完成例ではなく、図の細字も未判読。原著の全欄を埋めた体裁を記憶や別資料から作らない。
-[AID] Minimal scoped output：八欄と全ての状態・出所を明記し、不明を残す。これはWorking内部での最小書式で、原著の完成判定を満たすと主張しない。
+| [Local] A01 Purpose／大義 | 未確認 | 未確認：出所・範囲・仮説・変える観察を記す |
+| [Local] A02 Market / Competition／市場・競合 | 未確認 | 未確認：出所・範囲・仮説・変える観察を記す |
+| [Local] A03 Target consumer／ターゲット消費者 | 未確認 | 未確認：出所・範囲・仮説・変える観察を記す |
+| [Local] A04 Benefit／ベネフィット | 未確認 | 未確認：出所・範囲・仮説・変える観察を記す |
+| [Local] A05 Equity／エクイティ | 未確認 | 未確認：出所・範囲・仮説・変える観察を記す |
+| [Local] A06 Personality／パーソナリティ | 未確認 | 未確認：出所・範囲・仮説・変える観察を記す |
+| [Local] A07 Icons／アイコン | 未確認 | 未確認：出所・範囲・仮説・変える観察を記す |
+| [Local] A08 Function / Performance／機能・性能 | 未確認 | 未確認：出所・範囲・仮説・変える観察を記す |
+[Local] Author's full worked Brand Holotype Model：HOLD。読了したColumn 3の対比は八箱完成例ではなく、図の細字も未判読。原著の全欄を埋めた体裁を記憶や別資料から作らない。
+[Local] Minimal scoped output：八欄と全ての状態・出所を明記し、不明を残す。これはWorking内部での最小書式で、原著の完成判定を満たすと主張しない。
 [I] Constructed full development example＝返路ノート、Brand Holotype Model-DEV-20261215-R1-MASTER。前段の開発例R1を構造化した露出済みfamilyで、新規の未見評価ではない。次の全ては架空与件・設計候補である。
 | Field | Constructed base value | Evidence / scope |
 | --- | --- | --- |
@@ -1673,23 +1673,23 @@ Existing notes (pre-template)
 | [I] A06 | 未確認や遅れを隠さず、次の確認を具体的に示す進行役。 | 人工与件又は設計仮説。実顧客・実装・認識の実測なし。 |
 | [I] A07 | 返路ノートの架空名称と番号タグ風表現は新規候補。認知未検証。 | 人工与件又は設計仮説。実顧客・実装・認識の実測なし。 |
 | [I] A08 | 作品別の仮ID、記録一覧、共有用出力。架空の与件で実在性能ではない。 | 人工与件又は設計仮説。実顧客・実装・認識の実測なし。 |
-[I] 大義の別ノート例：Vision＝当事者が経緯を確かめられる未来、Mission＝主催者の記録・共有を助ける約束、Values＝未確認を示し変更を隠さない、Role＝単一ブランド設定・portfolio役割は未確認。これはAID表示に沿うconstructed記入で原著例ではない。 [Rule 5 annotation, v1.21.0, 2026-12-28 04:43 JST: historical record only. Any reading here that makes Role conditional, or that leaves Role out for a single brand, ended 2026-12-28 04:43 JST by the owner decision: the delivered sheet always renders the Role row inside 大義, filled under the Role filling rule in Section T4 point 2.]
+[I] 大義の別ノート例：Vision＝当事者が経緯を確かめられる未来、Mission＝主催者の記録・共有を助ける約束、Values＝未確認を示し変更を隠さない、Role＝単一ブランド設定・portfolio役割は未確認。これはライブラリ表示に沿うconstructed記入で原著例ではない。 [Rule 5 annotation, v1.21.0, 2026-12-28 04:43 JST: historical record only. Any reading here that makes Role conditional, or that leaves Role out for a single brand, ended 2026-12-28 04:43 JST by the owner decision: the delivered sheet always renders the Role row inside 大義, filled under the Role filling rule in Section T4 point 2.]
 [I] Polished but invalid＝NM04：共有用出力が使えないと分かったのに、便益に「記録をそのまま貸主へ渡せる」を無条件で残す。代替手段の証拠がない時はE6の支持条件を破る。代替手段が実際に確認できれば別構成は許される。
-[AID] Decision trail：各欄のnotesにSource ID又は人工与件ID、判断の種類、未確認、変える観察を付す。短い八箱に証拠全文を詰めず、次工程も条件を運ぶ（E7）。
+[Local] Decision trail：各欄のnotesにSource ID又は人工与件ID、判断の種類、未確認、変える観察を付す。短い八箱に証拠全文を詰めず、次工程も条件を運ぶ（E7）。
 
 
 3. Elements
-[AID] Englishは本版の運用対応語であり、全語が原著で英語併記されたという意味ではない。掲載日本語はS1–S5の本文で確認した範囲。定義は言換え、逐語引用はない。著者が数値rubricを規定したとはしない。
+[Local] Englishは本版の運用対応語であり、全語が原著で英語併記されたという意味ではない。掲載日本語はS1–S5の本文で確認した範囲。定義は言換え、逐語引用はない。著者が数値rubricを規定したとはしない。
 | ID | Name in English / published Japanese | Author definition | Confused with / negative space | Operationalisation / scale | Evidence needed / minimum quality | Missing evidence behaviour | Author canonical example | Positive example | Near-miss / why | Borderline | Illegal moves | Tag / locator |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| A01 | Purpose／大義 | ブランドの存在理由・志向の説明にPurpose、Vision、Mission、Values、Roleを置く。呼称の揺れとportfolio条件あり。 | Visionだけ／対外ミッションだけとの同一化 | [AID] 概念別に記述し、呼称・役割の前提を注記。固定した語数や点数はなし。 | 所有者の存在理由・対外約束・行動原則、portfolioの役割 | [AID] 未確認を残し、単一ブランド／複数ブランドを分岐 | author does not say（読了範囲に完成したBrand Holotype Modelの事例なし） | [I] 当事者が返却経緯を確認できる関係を支える | [I] NM01『共有出力あり』だけを大義に置く。機能の説明に留まる | [I] Roleは複数ブランドで有用。単独ブランドに架空portfolioを作らない | [AID] AIDの親表示を著者唯一の階層と断言しない | [A] S1／Quote gate HOLD | [Rule 5 annotation, v1.21.0, 2026-12-28 04:43 JST: historical record only. Any reading here that makes Role conditional, or that leaves Role out for a single brand, ended 2026-12-28 04:43 JST by the owner decision: the delivered sheet always renders the Role row inside 大義, filled under the Role filling rule in Section T4 point 2.]
-| A02 | Market / Competition／市場・競合 | 製品カテゴリーの視点と、便益・仕事から競合源を見る視点を分ける。 | カテゴリー名だけ／競合会社名だけ | [AID] 同じ仕事・選択場面・期間を明示。代替が実際に候補か確認 | 選択肢・実際の委託先・延期を選ぶ状況 | [AID] 未確認候補と実際の候補を分ける。置換額は推定しない | author does not say（完成例なし） | [I] 同じ記録作業の外注・自力対応 | [I] NM02 全代理店を無条件の競合にする | [I] 延期は選択肢になり得るが、失われた代理店売上とは限らない | [AID] 候補一覧から市場規模や勝率を算出しない | [A] S2／Quote gate HOLD |
-| A03 | Target consumer／ターゲット消費者 | 長期のブランド対象と特定施策・導入時の対象を区別する。 | 施策の狭い対象＝ブランド全体の対象 | [AID] 役割・必要とbrand/promotionの範囲を記す。必要を先にする書き方はAID運用 | 利用・判断・説明責任、施策対象選定の理由 | [AID] 決裁者と利用者の違いを質問。属性で必要を代用しない | author does not say（完成例なし） | [I] 貸主に返却記録を説明する必要のある主催担当者 | [I] NM03 一回の案内配信先だけにブランド対象を縮める | [I] 別の配信層への変更だけならブランド対象は不変でもよい | [AID] 読了範囲から『必要を必ず属性より先に』を著者命令としない | [A] S2／Quote gate HOLD |
-| A04 | Benefit／ベネフィット | 使いたい・買いたい理由を消費者側で記す。ブランド側の機能とは分ける。 | Function / Performance | [AID] 誰が何を得るか。便益仮説と実測を区別し、実現手段を照合 | 消費者の必要・使用場面、便益を可能にする能力 | [AID] 仮説と条件を示す。能力不明なら約束を留保 | [C] Column 3の同一機能から受益の捉え方を変える説明例。完成したBrand Holotype Modelではない | [I] 記録を確認し貸主に渡して説明できる | [I] NM04 出力不能でも『そのまま貸主へ渡せる』を保持 | [A] 同じ機能から異なる便益の記述が成立し得る（S6） | [AID] 一人称文だけで適合判定、効果実証、売上保証をしない | [A] S3・S6／Quote gate HOLD |
-| A05 | Equity／エクイティ | ブランド固有の意味・連想が広く浸透した資産という説明。 | 望ましい将来連想＝現在の浸透 | [AID] 現在・借用の根拠と、将来欲しい意味を別欄に。認知の数値閾値はauthor does not say | 顧客の連想の証拠、借用先と利用根拠 | [AID] 未測定は未確認。ゼロとしない。目標は仮説 | author does not say（完成例なし） | [I] 現在・借用は未確認、目標は『経緯が見える』 | [I] NM05 希望する連想を獲得済みと記す | [I] 仮説の目標設定はできるが、浸透した資産とは別 | [AID] 著者名・代理店名を借用済みの権威にしない | [A] S4／Quote gate HOLD |
-| A06 | Personality／パーソナリティ | 接点の一貫性や大義で示す価値観に関係する人格・振る舞い。 | 単なる印象形容詞／毎回の制作トーン | [AID] 説明責任のある場面の振る舞いとして記述。数値採点なし | 望む関係・価値観・実際に続けられる行動 | [AID] 候補と承認済みを分け、矛盾は所有者に提示 | author does not say（完成例なし） | [I] 未確認と遅れを隠さず次の確認を示す進行役 | [I] NM06 根拠不明でも万能と断言する率直な同僚 | [I] 接点の表現差があっても中核価値に整合する別案は可 | [AID] 機能が一つ変わっただけで人格を全面改稿しない | [A] S5／Quote gate HOLD |
-| A07 | Icons／アイコン | 長く使い、失わないよう判断する名称・形状等の知覚的な識別特徴。 | 新規候補＝確立した識別資産 | [AID] 既存／候補、認識の証拠を別記。ロゴの美観だけで判定しない | 既存表記・形状・使用歴・認識の証拠 | [AID] 候補とし、既存認知の主張を止める。画像を補作しない | author does not say（完成例なし） | [I] 架空の番号タグ表現は新候補、認知未検証 | [I] NM07 新ロゴを認知済み資産とする | [I] 同じ名称の表示変更が識別を損なうかは要確認 | [AID] 未読の図の細線・配置・文言を復元しない | [A] S5／Quote gate HOLD |
-| A08 | Function / Performance／機能・性能 | 製品・サービス側の能力・特徴で、便益の体験とエクイティ実現を支える。 | 消費者が得る便益そのもの | [AID] 顧客が見たり使ったりできる仕様と、利用可能範囲を示す。提供予定と現有を分離 | 機能の可用性、利用条件、代替手段の証拠 | [AID] 未確認なら提供済みとせず便益を条件付きにする | [C] Column 3の機能と便益の対比。全欄完成のBrand Holotype Model例ではない | [I] 仮ID・記録一覧・共有用出力（架空与件） | [I] NM08 内部モデル数だけで顧客の価値を証明する | [I] 共有出力がなくても別の受け渡し手段が確認されれば便益の別構成は可 | [AID] 仕様から実際の成果・需要・因果効果を保証しない | [A] S3・S5／Quote gate HOLD |
+| A01 | Purpose／大義 | ブランドの存在理由・志向の説明にPurpose、Vision、Mission、Values、Roleを置く。呼称の揺れとportfolio条件あり。 | Visionだけ／対外ミッションだけとの同一化 | [Local] 概念別に記述し、呼称・役割の前提を注記。固定した語数や点数はなし。 | 所有者の存在理由・対外約束・行動原則、portfolioの役割 | [Local] 未確認を残し、単一ブランド／複数ブランドを分岐 | author does not say（読了範囲に完成したBrand Holotype Modelの事例なし） | [I] 当事者が返却経緯を確認できる関係を支える | [I] NM01『共有出力あり』だけを大義に置く。機能の説明に留まる | [I] Roleは複数ブランドで有用。単独ブランドに架空portfolioを作らない | [Local] ライブラリの親表示を著者唯一の階層と断言しない | [A] S1／Quote gate HOLD | [Rule 5 annotation, v1.21.0, 2026-12-28 04:43 JST: historical record only. Any reading here that makes Role conditional, or that leaves Role out for a single brand, ended 2026-12-28 04:43 JST by the owner decision: the delivered sheet always renders the Role row inside 大義, filled under the Role filling rule in Section T4 point 2.]
+| A02 | Market / Competition／市場・競合 | 製品カテゴリーの視点と、便益・仕事から競合源を見る視点を分ける。 | カテゴリー名だけ／競合会社名だけ | [Local] 同じ仕事・選択場面・期間を明示。代替が実際に候補か確認 | 選択肢・実際の委託先・延期を選ぶ状況 | [Local] 未確認候補と実際の候補を分ける。置換額は推定しない | author does not say（完成例なし） | [I] 同じ記録作業の外注・自力対応 | [I] NM02 全代理店を無条件の競合にする | [I] 延期は選択肢になり得るが、失われた代理店売上とは限らない | [Local] 候補一覧から市場規模や勝率を算出しない | [A] S2／Quote gate HOLD |
+| A03 | Target consumer／ターゲット消費者 | 長期のブランド対象と特定施策・導入時の対象を区別する。 | 施策の狭い対象＝ブランド全体の対象 | [Local] 役割・必要とbrand/promotionの範囲を記す。必要を先にする書き方はライブラリ運用 | 利用・判断・説明責任、施策対象選定の理由 | [Local] 決裁者と利用者の違いを質問。属性で必要を代用しない | author does not say（完成例なし） | [I] 貸主に返却記録を説明する必要のある主催担当者 | [I] NM03 一回の案内配信先だけにブランド対象を縮める | [I] 別の配信層への変更だけならブランド対象は不変でもよい | [Local] 読了範囲から『必要を必ず属性より先に』を著者命令としない | [A] S2／Quote gate HOLD |
+| A04 | Benefit／ベネフィット | 使いたい・買いたい理由を消費者側で記す。ブランド側の機能とは分ける。 | Function / Performance | [Local] 誰が何を得るか。便益仮説と実測を区別し、実現手段を照合 | 消費者の必要・使用場面、便益を可能にする能力 | [Local] 仮説と条件を示す。能力不明なら約束を留保 | [C] Column 3の同一機能から受益の捉え方を変える説明例。完成したBrand Holotype Modelではない | [I] 記録を確認し貸主に渡して説明できる | [I] NM04 出力不能でも『そのまま貸主へ渡せる』を保持 | [A] 同じ機能から異なる便益の記述が成立し得る（S6） | [Local] 一人称文だけで適合判定、効果実証、売上保証をしない | [A] S3・S6／Quote gate HOLD |
+| A05 | Equity／エクイティ | ブランド固有の意味・連想が広く浸透した資産という説明。 | 望ましい将来連想＝現在の浸透 | [Local] 現在・借用の根拠と、将来欲しい意味を別欄に。認知の数値閾値はauthor does not say | 顧客の連想の証拠、借用先と利用根拠 | [Local] 未測定は未確認。ゼロとしない。目標は仮説 | author does not say（完成例なし） | [I] 現在・借用は未確認、目標は『経緯が見える』 | [I] NM05 希望する連想を獲得済みと記す | [I] 仮説の目標設定はできるが、浸透した資産とは別 | [Local] 著者名・代理店名を借用済みの権威にしない | [A] S4／Quote gate HOLD |
+| A06 | Personality／パーソナリティ | 接点の一貫性や大義で示す価値観に関係する人格・振る舞い。 | 単なる印象形容詞／毎回の制作トーン | [Local] 説明責任のある場面の振る舞いとして記述。数値採点なし | 望む関係・価値観・実際に続けられる行動 | [Local] 候補と承認済みを分け、矛盾は所有者に提示 | author does not say（完成例なし） | [I] 未確認と遅れを隠さず次の確認を示す進行役 | [I] NM06 根拠不明でも万能と断言する率直な同僚 | [I] 接点の表現差があっても中核価値に整合する別案は可 | [Local] 機能が一つ変わっただけで人格を全面改稿しない | [A] S5／Quote gate HOLD |
+| A07 | Icons／アイコン | 長く使い、失わないよう判断する名称・形状等の知覚的な識別特徴。 | 新規候補＝確立した識別資産 | [Local] 既存／候補、認識の証拠を別記。ロゴの美観だけで判定しない | 既存表記・形状・使用歴・認識の証拠 | [Local] 候補とし、既存認知の主張を止める。画像を補作しない | author does not say（完成例なし） | [I] 架空の番号タグ表現は新候補、認知未検証 | [I] NM07 新ロゴを認知済み資産とする | [I] 同じ名称の表示変更が識別を損なうかは要確認 | [Local] 未読の図の細線・配置・文言を復元しない | [A] S5／Quote gate HOLD |
+| A08 | Function / Performance／機能・性能 | 製品・サービス側の能力・特徴で、便益の体験とエクイティ実現を支える。 | 消費者が得る便益そのもの | [Local] 顧客が見たり使ったりできる仕様と、利用可能範囲を示す。提供予定と現有を分離 | 機能の可用性、利用条件、代替手段の証拠 | [Local] 未確認なら提供済みとせず便益を条件付きにする | [C] Column 3の機能と便益の対比。全欄完成のBrand Holotype Model例ではない | [I] 仮ID・記録一覧・共有用出力（架空与件） | [I] NM08 内部モデル数だけで顧客の価値を証明する | [I] 共有出力がなくても別の受け渡し手段が確認されれば便益の別構成は可 | [Local] 仕様から実際の成果・需要・因果効果を保証しない | [A] S3・S5／Quote gate HOLD |
 
 
 | Term | Confusable type | Discriminating instruction | Tag / locator |
@@ -1697,12 +1697,12 @@ Existing notes (pre-template)
 | [A] 便益／機能 | 隣接要素との混同 | 消費者が得る理由と、それを可能にする製品側能力を分ける。出力仕様だけなら便益としない。 | S3；Quote HOLD |
 | [A] ブランド対象／施策対象 | 著者が分ける対象範囲 | 一時施策の配信層を変えても、長期ブランド対象の変更とは限らない。 | S2；Quote HOLD |
 | [A] Vision／Mission | 呼称の揺れ | 会社で名称が入れ替わる可能性があり、語のラベルだけで原著の区別を強制しない。内容を照合する。 | S1；Quote HOLD |
-| [A] エクイティ | 著者の意味での用語 | 希望する意味と広く浸透した資産を混ぜない。現在／目標の別記はAID運用。 | S4；Quote HOLD |
-[AID] Quantitative spine：not applicable to reviewed scope。計算式、割合、弾力性、ROI閾値、加重点数は確認していない。数値を補わない。
+| [A] エクイティ | 著者の意味での用語 | 希望する意味と広く浸透した資産を混ぜない。現在／目標の別記はライブラリ運用。 | S4；Quote HOLD |
+[Local] Quantitative spine：not applicable to reviewed scope。計算式、割合、弾力性、ROI閾値、加重点数は確認していない。数値を補わない。
 
 
 4. Mechanism
-[AID] 記述・設計を整理する根拠として扱う。表の観察・反証・代替説明は[I]で、著者が実験で確定した因果モデルではない。
+[Local] 記述・設計を整理する根拠として扱う。表の観察・反証・代替説明は[I]で、著者が実験で確定した因果モデルではない。
 | ID | Assumption | Stops holding when | You would observe | Rival explanation | Disconfirming observation | Critique | Tag and locator |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [A] M1 | 共通形式がブランド定義の共有・協働を助けるという著者の実務的説明 | [I] 形式だけ揃って用語・権限・事実が異なる時 | [I] 関係者が同じ欄と前提を参照できる | [I] 共有が改善しても研修・担当者能力の効果かもしれない | [I] 同じ形式でも判断・解釈の食違いが残る | 公刊の最強批判は未確認。効果実証ではない | S1・S7／言換え、Quote HOLD |
@@ -1711,7 +1711,7 @@ Existing notes (pre-template)
 
 
 5. Cases
-[AID] Coverage：完全な著者Brand Holotype Model事例三件、失敗事例、独立した成果測定は未取得。author does not sayは本読了範囲の未記載を意味し、書籍全体に存在しないという断定ではない。
+[Local] Coverage：完全な著者Brand Holotype Model事例三件、失敗事例、独立した成果測定は未取得。author does not sayは本読了範囲の未記載を意味し、書籍全体に存在しないという断定ではない。
 [C] C-01：Column 3 UI 287–288は、同一製品の機能を異なる受益の捉え方に結び付ける説明例（S3・S6）。紙おむつの説明を、八箱完成例・医療上の助言・検証された販売成果へ作り替えない。
 | Element | C-01 value from reviewed scope | Evidence / boundary |
 | --- | --- | --- |
@@ -1725,12 +1725,12 @@ Existing notes (pre-template)
 | [C] A08 | 同じ機能と便益の見方の差を対比。具体的効果や完全な記入値の再現はしない。 | S3・S6。完成例の欄を補完しない。 |
 [C] C-01 outcome block：当時の入力・実施・測定・結果・寄与率はauthor does not say（本版の確認範囲）。E1の区別と、S6の同一機能から異なる便益が成立し得る説明を説明する素材に留める。出典上の成果を本版で検証したとはしない。departures＝未確認。
 [I] D-01：返路ノートはPart 2のconstructed gridを参照。架空与件以外の実績・測定・結果なし。E1を背景に、適用推論E6が便益の支持条件を点検する。外部ドメインで著者がこの事例を使ったとは言わない。
-[AID] 全ケースと派生はstudy/development exposed。正式ケース・キー・比較項目へ昇格させない。三件を満たすための弱い類例を作らない。
+[Local] 全ケースと派生はstudy/development exposed。正式ケース・キー・比較項目へ昇格させない。三件を満たすための弱い類例を作らない。
 
 
 6. Relationships
 6.1 Edge list
-[AID] 本文で確認した関係と、変更時の適用規則をセル内でも分ける。反実仮想の伝播を著者の因果法則としない。正式Part 12項目・独立keyがないので、v1.2の「captured relationship」完了判定は全てHOLD。
+[Local] 本文で確認した関係と、変更時の適用規則をセル内でも分ける。反実仮想の伝播を著者の因果法則としない。正式Part 12項目・独立keyがないので、v1.2の「captured relationship」完了判定は全てHOLD。
 | ID | From → To | Type | Direction | Rule | Mechanism | Conditions | Strength | On change | Evidence | Break example | Test items |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [A] E1 | A08 → A04 | enables | 手段→便益。探索は[I]照合の往復可 | [A] 製品側機能は便益を体験する手段。 | M2 | [A] 利用可能な機能と、対象・場面が対応する時。[I] 同一便益の別実現手段があれば唯一経路ではないという判断は適用推論であり、代替の存在・可用性・便益の保持を個別確認する。 | usually／実証済み必要十分条件ではない | [I] 能力喪失なら支える便益を点検。大義を自動改稿しない。 | S3・S5、言換え。読書の確度は高、Quote・独立審査HOLD | [I] 出力機能をそのまま消費者便益と呼ぶ | NOT CREATED。D-01は説明のみ。 |
@@ -1738,71 +1738,71 @@ Existing notes (pre-template)
 | [A] E3 | A01内のValues → A06 | must-match（整合の説明） | 価値観→人格表現 | [A] 人格は大義の価値観を体現するという説明。 | M3 | 当該価値観・人格を採用する時。会社で概念名が揺れる。 | usually／整合条件 | [I] 価値観の変更時は人格の表現を再確認。単なる機能変更では発火不要。 | S1・S5、言換え。Quote・独立審査HOLD | [I] 根拠を示す価値観なのに不明を隠す人格 | NOT CREATED |
 | [A] E4 | A07 → A05 | hypothesised cause | 識別資産→エクイティ | [A] 強いアイコンがブランド資産や接点効率を支えるという著者の説明。 | M3 | 知覚される継続特徴の時。新候補を認知済み資産としない。 | hypothesised／効果未実測 | [I] 識別変更なら認識維持を確認。効率改善を約束しない。 | S5、言換え。Quote・独立審査HOLD | [I] 新規図形だけで認知・効率向上を確定 | NOT CREATED |
 | [A] E5 | A03.Brand → A03.Promotion | constrains | 同じ欄内の範囲区別 | [A] 長期の対象と特定施策の対象を分け、後者は一部へ絞る説明。 | M1 | 特定施策・導入時。独立した別ブランドの定義とは別。 | usually／範囲の説明 | [I] 配信層変更だけで長期対象を変えない。ブランド方針自体が変わるなら再確認。 | S2、言換え。Quote・独立審査HOLD | [I] 一回の配信先をブランド全体の対象とする | NOT CREATED |
-| [I] E6 | A03の必要 + A08の可用性 → A04の支持範囲 | joint dependency／tests | 適用上の照合、因果法則ではない | 便益をその対象に約束するなら、必要と利用可能な実現手段の両方を確かめる。 | M2を使う[I]手続き | 便益の唯一の既知経路が失われる時は留保。確認済み代替があれば別解を認める。 | must＝[AID]出力根拠ゲートとしてのみ | 直接A08、連動A04、対象適合は再確認。A01・A05の実測・A06・A07へ自動伝播しない。 | S3を背景とする推論、著者の変更規則ではない。人工与件の確度と混同しない。 | NM04。別手段が未確認なのに無条件で渡せるとする。 | NOT CREATED。D-01／D-Δは開発説明のみ。 |
-| [AID] E7 | 全フィールドの出所・不確実性 → handoff | requires | 一方向の保存契約 | 渡す時も出所・版・範囲・未確認を残す。 | M1を補助するAID規則 | 派生・短文化・次工程のいずれでも適用。 | must＝AID契約 | 変更した欄の支持証拠と下流依存を再照合。未評価をゼロ点にしない。 | 今回指示／v1.2 Parts 10–11 | 候補連想を次工程で既存事実へ変換する | NOT CREATED |
+| [I] E6 | A03の必要 + A08の可用性 → A04の支持範囲 | joint dependency／tests | 適用上の照合、因果法則ではない | 便益をその対象に約束するなら、必要と利用可能な実現手段の両方を確かめる。 | M2を使う[I]手続き | 便益の唯一の既知経路が失われる時は留保。確認済み代替があれば別解を認める。 | must＝[Local]出力根拠ゲートとしてのみ | 直接A08、連動A04、対象適合は再確認。A01・A05の実測・A06・A07へ自動伝播しない。 | S3を背景とする推論、著者の変更規則ではない。人工与件の確度と混同しない。 | NM04。別手段が未確認なのに無条件で渡せるとする。 | NOT CREATED。D-01／D-Δは開発説明のみ。 |
+| [Local] E7 | 全フィールドの出所・不確実性 → handoff | requires | 一方向の保存契約 | 渡す時も出所・版・範囲・未確認を残す。 | M1を補助するライブラリ規則 | 派生・短文化・次工程のいずれでも適用。 | must＝ライブラリ契約 | 変更した欄の支持証拠と下流依存を再照合。未評価をゼロ点にしない。 | 今回指示／v1.2 Parts 10–11 | 候補連想を次工程で既存事実へ変換する | NOT CREATED |
 
 
 6.2 Tensions
-[AID] 著者が明示したtrades-offの優先閾値は本範囲で未確認。無理にtrade-off edgeを増やさない。
+[Local] 著者が明示したtrades-offの優先閾値は本範囲で未確認。無理にtrade-off edgeを増やさない。
 [I] T-01：短期の狭い施策適合と長期のブランド対象維持（E5）。所有者が範囲を明示し、後者を前者だけから勝手に変更しない。普遍的な最適幅はauthor gives none（読了範囲）。
 [I] T-02：機能喪失下で便益を保ちたいが、唯一の既知手段が失われた（E6）。別手段が確認されれば再設計、未確認なら約束を留保。全面ブランド改稿又は無条件継続の二択にしない。
 
 
 6.3 Invariants
-[AID] V1：八要素が存在し、著者順とAID表示順を取り違えていないか。
-[AID] V2：便益が消費者側、機能が提供側として区別され、支持する条件と未知が残るか（E1・E6）。
-[AID] V3：ブランド対象と施策対象、現在の連想と目標、既存の識別特徴と候補の区別を失っていないか。
-[AID] V4：大義の概念・Role条件と呼称の揺れを消さず、AIDの固定表示を唯一の著者命令としないか。 [Rule 5 annotation, v1.21.0, 2026-12-28 04:43 JST: historical record only. Any reading here that makes Role conditional, or that leaves Role out for a single brand, ended 2026-12-28 04:43 JST by the owner decision: the delivered sheet always renders the Role row inside 大義, filled under the Role filling rule in Section T4 point 2.]
-[AID] V5：原著の言換え／推論／AID規則／人工与件／未評価が下流でも見分けられるか（E7）。
-[AID] これらは開発上の整合点検。yesでも独立審査・著者適合・性能の合格にはならない。
+[Local] V1：八要素が存在し、著者順とライブラリ表示順を取り違えていないか。
+[Local] V2：便益が消費者側、機能が提供側として区別され、支持する条件と未知が残るか（E1・E6）。
+[Local] V3：ブランド対象と施策対象、現在の連想と目標、既存の識別特徴と候補の区別を失っていないか。
+[Local] V4：大義の概念・Role条件と呼称の揺れを消さず、ライブラリの固定表示を唯一の著者命令としないか。 [Rule 5 annotation, v1.21.0, 2026-12-28 04:43 JST: historical record only. Any reading here that makes Role conditional, or that leaves Role out for a single brand, ended 2026-12-28 04:43 JST by the owner decision: the delivered sheet always renders the Role row inside 大義, filled under the Role filling rule in Section T4 point 2.]
+[Local] V5：原著の言換え／推論／ライブラリ規則／人工与件／未評価が下流でも見分けられるか（E7）。
+[Local] これらは開発上の整合点検。yesでも独立審査・著者適合・性能の合格にはならない。
 
 
 6.4 Non-links
-[AID] N1：共有機能の喪失 → 大義・人格・アイコンの自動変更、という著者規則は未確認。
-[AID] N2：要素の列挙順 → 唯一の記入手順／因果伝播順、という主張はしない。
-[AID] N3：新機能 → 既存エクイティの即時上昇、又は新規ロゴ → 認知確立、という推論は認めない。
-[AID] N4：借用／目標の運用区分、内部ミッション分離、常に必要を先にする書式を著者が明示したとはしない。
-[AID] N5：市場欄A02には本読了範囲で網羅的な有向edgeを確認できていない。密な行列を作るために対象や便益へ矢印を補わない。
+[Local] N1：共有機能の喪失 → 大義・人格・アイコンの自動変更、という著者規則は未確認。
+[Local] N2：要素の列挙順 → 唯一の記入手順／因果伝播順、という主張はしない。
+[Local] N3：新機能 → 既存エクイティの即時上昇、又は新規ロゴ → 認知確立、という推論は認めない。
+[Local] N4：借用／目標の運用区分、内部ミッション分離、常に必要を先にする書式を著者が明示したとはしない。
+[Local] N5：市場欄A02には本読了範囲で網羅的な有向edgeを確認できていない。密な行列を作るために対象や便益へ矢印を補わない。
 
 
 6.5 Coverage check
-[AID] 下表のnone statedは「今回読んだ範囲で関係を記録していない」の意味。無関係の証明ではない。E6はjoint条件の[I]で、単一入力だけの効果にしない。E7は全欄のメタデータ保存契約なのでsemantic pairには置かない。
+[Local] 下表のnone statedは「今回読んだ範囲で関係を記録していない」の意味。無関係の証明ではない。E6はjoint条件の[I]で、単一入力だけの効果にしない。E7は全欄のメタデータ保存契約なのでsemantic pairには置かない。
 | From / To | A01 | A02 | A03 | A04 | A05 | A06 | A07 | A08 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [AID] A01 | none stated | none stated | none stated | none stated | none stated | E3 | none stated | none stated |
-| [AID] A02 | none stated | none stated | none stated | none stated | none stated | none stated | none stated | none stated |
-| [AID] A03 | none stated | none stated | E5（欄内scope） | E6 [I] joint | none stated | none stated | none stated | none stated |
-| [AID] A04 | none stated | none stated | none stated | none stated | none stated | none stated | none stated | none stated |
-| [AID] A05 | none stated | none stated | none stated | none stated | none stated | none stated | none stated | none stated |
-| [AID] A06 | none stated | none stated | none stated | none stated | none stated | none stated | none stated | none stated |
-| [AID] A07 | none stated | none stated | none stated | none stated | E4 | none stated | none stated | none stated |
-| [AID] A08 | none stated | none stated | none stated | E1；E6 [I] joint | E2 | none stated | none stated | none stated |
+| [Local] A01 | none stated | none stated | none stated | none stated | none stated | E3 | none stated | none stated |
+| [Local] A02 | none stated | none stated | none stated | none stated | none stated | none stated | none stated | none stated |
+| [Local] A03 | none stated | none stated | E5（欄内scope） | E6 [I] joint | none stated | none stated | none stated | none stated |
+| [Local] A04 | none stated | none stated | none stated | none stated | none stated | none stated | none stated | none stated |
+| [Local] A05 | none stated | none stated | none stated | none stated | none stated | none stated | none stated | none stated |
+| [Local] A06 | none stated | none stated | none stated | none stated | none stated | none stated | none stated | none stated |
+| [Local] A07 | none stated | none stated | none stated | none stated | E4 | none stated | none stated | none stated |
+| [Local] A08 | none stated | none stated | none stated | E1；E6 [I] joint | E2 | none stated | none stated | none stated |
 
 
 6.6 Extraction record
-[AID] 一作成者の直接読書記録を同じ作成者が構造化。別作成者・別model makerの独立抽出ではない。独立抽出・不一致の人間裁定はNOT RUN。
-[AID] 著者に帰属する強制的変更アルゴリズムのmust edgeは0として扱う。E6とE7のmustはAID出力契約であり、原著must数に加えない。語義・整合の説明を強い因果制約にして三本を満たさない。関係作業の追加価値は未測定。
-[AID] Source-first seal：前段のMarketer／AID sample露出があり、このMasterを新しいsource-only盲検審査と称しない。原著読書と本版のlocatorを保持し、独立ゲートに渡す。全関係の完了テストはHOLD。
+[Local] 一作成者の直接読書記録を同じ作成者が構造化。別作成者・別model makerの独立抽出ではない。独立抽出・不一致の人間裁定はNOT RUN。
+[Local] 著者に帰属する強制的変更アルゴリズムのmust edgeは0として扱う。E6とE7のmustはライブラリ出力契約であり、原著must数に加えない。語義・整合の説明を強い因果制約にして三本を満たさない。関係作業の追加価値は未測定。
+[Local] Source-first seal：前段のMarketer／library sample露出があり、このMasterを新しいsource-only盲検審査と称しない。原著読書と本版のlocatorを保持し、独立ゲートに渡す。全関係の完了テストはHOLD。
 
 
 7. Order and loops
 [A] 著者の本文の列挙順はPart 2 crosswalk。共通形式と長期定義を説明するが、全欄の唯一の作業順は本範囲で未確認（S1–S7）。
-[AID] 1）証拠と未知を版付きで収集し、ブランド／施策、現有／候補の単位を決める。
-[AID] 2）大義の各概念とRole条件、長期の対象を確かめる。名称の違いだけで書き換えない。 [Rule 5 annotation, v1.21.0, 2026-12-28 04:43 JST: historical record only. Any reading here that makes Role conditional, or that leaves Role out for a single brand, ended 2026-12-28 04:43 JST by the owner decision: the delivered sheet always renders the Role row inside 大義, filled under the Role filling rule in Section T4 point 2.]
-[AID] 3）実際の選択肢、対象の必要、利用可能な機能と便益仮説を照合する（E1・E6）。代替能力が複数なら複数の一貫した案を認める。
-[AID] 4）現在の意味・識別資産と、望む意味・新規候補を分ける。人格との整合を点検する（E2–E4）。
-[AID] 5）短い定義とノートを分け、矛盾・決定者・未確認を明示して渡す（E7）。値が不明なら想像で穴埋めしない。
-[AID] Missing/conflict：決定を変える一つの観察を指定して質問又は条件分岐。推定を使うなら仮説として分離。根拠不足の対外約束は留保する。
+[Local] 1）証拠と未知を版付きで収集し、ブランド／施策、現有／候補の単位を決める。
+[Local] 2）大義の各概念とRole条件、長期の対象を確かめる。名称の違いだけで書き換えない。 [Rule 5 annotation, v1.21.0, 2026-12-28 04:43 JST: historical record only. Any reading here that makes Role conditional, or that leaves Role out for a single brand, ended 2026-12-28 04:43 JST by the owner decision: the delivered sheet always renders the Role row inside 大義, filled under the Role filling rule in Section T4 point 2.]
+[Local] 3）実際の選択肢、対象の必要、利用可能な機能と便益仮説を照合する（E1・E6）。代替能力が複数なら複数の一貫した案を認める。
+[Local] 4）現在の意味・識別資産と、望む意味・新規候補を分ける。人格との整合を点検する（E2–E4）。
+[Local] 5）短い定義とノートを分け、矛盾・決定者・未確認を明示して渡す（E7）。値が不明なら想像で穴埋めしない。
+[Local] Missing/conflict：決定を変える一つの観察を指定して質問又は条件分岐。推定を使うなら仮説として分離。根拠不足の対外約束は留保する。
 [A] Stable/strategy-dependent：定義全体を短期間で変えない勧めと、施策対象が変わるという説明はある（S2・S7）。大義・エクイティ・人格・アイコンだけが必ず固定、残りは自由に変更、という著者の四対四規則は未確認。
 [I] 長期定義を維持する勧めを、重大な反証が出ても修正禁止と読む根拠はない。ただし著者が例外の一意な閾値を与えたとも言わない。所有者に影響と支持証拠を示し、再確認の範囲を決める。
-[AID] Stop rule：本Workingで支持できる便益・不明・見直し条件まで記述できたら一旦止める。独立ゲートが閉じていない間はcanonical／技能化へ自動進行しない。
+[Local] Stop rule：本Workingで支持できる便益・不明・見直し条件まで記述できたら一旦止める。独立ゲートが閉じていない間はcanonical／技能化へ自動進行しない。
 | Trigger | Go back to | Edge ID |
 | --- | --- | --- |
 | [I] 便益を支える既知機能が利用不能 | 直接A08、連動A04、必要・代替の適合を再確認。他欄は根拠なく変えない。 | E1・E6 |
 | [I] 確認済みの別手段が利用可能 | A08とA04の別構成。旧便益をそのまま保持できるか条件を照合。 | E1・E6 |
 | [I] 一回の配信層だけ変わる | A03.Promotion。長期Brandは自動変更しない。 | E5 |
 | [I] 大義の行動原則を本当に変更する | A01とA06の整合を再確認。機能改修と混同しない。 | E3 |
-| [AID] 出所・認知・実装状態が不明になる | 該当欄を未確認に戻し、下流の事実主張を止める。 | E2・E4・E7 |
+| [Local] 出所・認知・実装状態が不明になる | 該当欄を未確認に戻し、下流の事実主張を止める。 | E2・E4・E7 |
 [I] Development change D-Δ（同じ露出済みfamily）：一事実だけ、共有用出力が使えない。新しい需要や別機能の存在は追加しない。
 [I] 所有者確認の一行：共有用出力が使えないという証拠の変更 → A08機能・性能が直接変わりA04便益が連動して狭まる → A01大義は固定 → そのまま貸主に渡せるという約束を止め、別の受け渡し手段を確認して採用を選ぶ。
 | Variant | Direct | Downstream | Invariant / recheck | Decision consequence |
@@ -1811,203 +1811,203 @@ Existing notes (pre-template)
 | [I] D-Δ | A08：作品別の仮IDと記録一覧のみ。共有用出力は使えない。 | A04：返却経緯を一覧で確かめられる。記録をそのまま貸主へ渡す約束は撤回し、別手段を要確認。 | A01・A05・A06・A07は不変。A03の必要とA02代替との適合は再確認し、無根拠に値を替えない。 | 受渡し便益の無条件約束を留保。全ブランドを捨てる判断はしない。 |
 | [I] D-N unchanged control | 証拠は変更なし。管理IDだけD-N。 | 八欄の値はbaseと一字も変えない。 | A01を含む全欄が同一。 | 判断を変える根拠は増えない。 |
 [I] 対照の一行：証拠は変更なし（管理IDのみ） → 八箱すべて不変 → A01大義も固定 → 採用判断を変える根拠は増えない。
-[AID] これは作成者が書いた机上の書き分けで、未知入力でのモデル実行、独立採点、因果検証ではない。四variantの正式joint-dependency試験は作成・実行していない。
+[Local] これは作成者が書いた机上の書き分けで、未知入力でのモデル実行、独立採点、因果検証ではない。四variantの正式joint-dependency試験は作成・実行していない。
 
 
 8. Quality bar and judgment
-[AID] 以下は本Workingの品質基準。著者のrankや採点閾値が確認できたとはしない。
-[AID] Q1 出所と範囲：支持する本文言換えとI/AIDを分離。適例＝機能は手段と記す、失例＝原著が固定伝播を命令したとする。
-[AID] Q2 単位・境界：長期ブランドと施策、便益と機能を分離。適例＝E5に沿って施策層だけ変更、失例＝NM03。
-[AID] Q3 条件と反証：便益を支える能力の有無を記す。適例＝D-Δの留保、失例＝NM04。
-[AID] Q4 資産と仮説：現在・借用の根拠、目標、候補を区別。適例＝未確認を残す、失例＝NM05・NM07。
-[AID] Q5 短い箱と追えるノート：具体的な選択を示すが、機能・認識・効果の未確認を美文で消さない。別構成も同じ条件を満たせば可。
-[AID] Critical errors：未読図の復元、逐語引用の創作、順序の混同、原著又はAIDルールの誤帰属、未測定を実績化、D-Nへの無根拠な改稿。検出した欄をholdし、現行文と訂正理由を残す。
-[AID] Hold rule：SOURCE/QUOTE/INDEPENDENT gatesが開いている限り、原著準拠の完成・技能・正式適格版として出さない。Working内部の検討は続けられる。
+[Local] 以下は本Workingの品質基準。著者のrankや採点閾値が確認できたとはしない。
+[Local] Q1 出所と範囲：支持する本文言換えとI/ライブラリを分離。適例＝機能は手段と記す、失例＝原著が固定伝播を命令したとする。
+[Local] Q2 単位・境界：長期ブランドと施策、便益と機能を分離。適例＝E5に沿って施策層だけ変更、失例＝NM03。
+[Local] Q3 条件と反証：便益を支える能力の有無を記す。適例＝D-Δの留保、失例＝NM04。
+[Local] Q4 資産と仮説：現在・借用の根拠、目標、候補を区別。適例＝未確認を残す、失例＝NM05・NM07。
+[Local] Q5 短い箱と追えるノート：具体的な選択を示すが、機能・認識・効果の未確認を美文で消さない。別構成も同じ条件を満たせば可。
+[Local] Critical errors：未読図の復元、逐語引用の創作、順序の混同、原著又はライブラリルールの誤帰属、未測定を実績化、D-Nへの無根拠な改稿。検出した欄をholdし、現行文と訂正理由を残す。
+[Local] Hold rule：SOURCE/QUOTE/INDEPENDENT gatesが開いている限り、原著準拠の完成・技能・正式適格版として出さない。Working内部の検討は続けられる。
 [I] Judgment：[A] S6は同じ機能から異なる便益が成立し得る説明。[I] 語面の一致だけで唯一の正解を押し付けず、証拠・対象・実現手段が整合する別案を残すことは本版の適用判断（E6）。同一便益の別実現手段と便益の保持は個別確認を要し、S6だけからは導けない。
-[AID] Safeguards：内部ミッションは転載しない。実在の人や広告のテストを実行しない。未評価はNot assessed、点数なし。「正しい箱数」だけから能力・優越を推定しない。
+[Local] Safeguards：内部ミッションは転載しない。実在の人や広告のテストを実行しない。未評価はNot assessed、点数なし。「正しい箱数」だけから能力・優越を推定しない。
 
 
 8.1. Independent evidence checks on simulated-author findings
-[AID] 原著を読んだ同じ作成者による自己整理は独立審査ではない。逐語引用0でも周辺文脈・言換え・edgeの照合ゲートは残る。
+[Local] 原著を読んだ同じ作成者による自己整理は独立審査ではない。逐語引用0でも周辺文脈・言換え・edgeの照合ゲートは残る。
 | Check ID | Exact Master/skill revision | Quote or both output links | Pinned source and locator | Result and scope | Reviewer | Fix / retest |
 | --- | --- | --- | --- | --- | --- | --- |
-| [AID] IC1 | 本Working v0.2派生改訂。最終native pinは保存読戻しで報告。skillなし。 | 逐語引用なし。source receiptはPart 0参照。 | S0–S7／SF | HOLD：独立原文・周辺文脈・語義照合なし。著者からの承認なし。 | 未割当。builderの自己判断で閉じない。 | 合法な同版で別reviewerが言換え・ロケータ・図の未確認を点検。 |
-| [AID] IC2 | 実行可能Sなし | S/P0の実際の回答リンク＝not applicable | S1–S7 | NOT RUN：compiled skillとmatched fresh-arm比較をしていない。 | 未割当 | 別途明示された開発比較が必要。正式bankに触れない。 |
+| [Local] IC1 | 本Working v0.2派生改訂。最終native pinは保存読戻しで報告。skillなし。 | 逐語引用なし。source receiptはPart 0参照。 | S0–S7／SF | HOLD：独立原文・周辺文脈・語義照合なし。著者からの承認なし。 | 未割当。builderの自己判断で閉じない。 | 合法な同版で別reviewerが言換え・ロケータ・図の未確認を点検。 |
+| [Local] IC2 | 実行可能Sなし | S/P0の実際の回答リンク＝not applicable | S1–S7 | NOT RUN：compiled skillとmatched fresh-arm比較をしていない。 | 未割当 | 別途明示された開発比較が必要。正式bankに触れない。 |
 
 
 9. Limits, failures and rivals
 | Limit or failure | Assumption or link involved | Evidence (tag and locator) | What to use instead |
 | --- | --- | --- | --- |
-| [AID] 図の細字と全セル、図番号の正確照合未了 | SOURCE／QUOTE | SF／細字HOLD。固定印刷版ページの保証なし。 | 判読済み本文だけを限定利用。図の詳細を空想しない。 |
-| [AID] 三件の完成事例・失敗・実績・最強批判未取得 | M1–M3 | S1–S7は限定読了。不存在の証明ではない。 | ケース・批判調査を別の合法な許可範囲で補うまでhold。 |
+| [Local] 図の細字と全セル、図番号の正確照合未了 | SOURCE／QUOTE | SF／細字HOLD。固定印刷版ページの保証なし。 | 判読済み本文だけを限定利用。図の詳細を空想しない。 |
+| [Local] 三件の完成事例・失敗・実績・最強批判未取得 | M1–M3 | S1–S7は限定読了。不存在の証明ではない。 | ケース・批判調査を別の合法な許可範囲で補うまでhold。 |
 | [I] 機能があるから買われるという推論 | M2／E1・E6 | S3は機能と便益を分ける説明、実購買の因果証明ではない。 | 顧客・利用・需要の証拠を別に確認。 |
 | [I] 一回の施策をブランド全体に拡張 | E5 | [A] S2 | 単発brief又は既存ブランド定義を参照。 |
 | [I] 便益の唯一経路を断定する | E1・E6 | [A] S6は同一機能から異なる便益が成立し得る説明。[I] 同一便益の別実現手段は本版の適用推論で、個別確認を要する。 | 実際の代替手段を確認し複数案を比較。 |
-| [AID] 効果量・市場規模・経済性を問う | 本版は計算モデルでない | 確認済みの数量式はなし。 | 別途の調査・測定・経済性評価に渡す。実行は本作業外。 |
-[AID] Sourced counterexample／documented failure：HOLD。原著の実務説明だけを独立した成功・失敗の証拠にしない。
+| [Local] 効果量・市場規模・経済性を問う | 本版は計算モデルでない | 確認済みの数量式はなし。 | 別途の調査・測定・経済性評価に渡す。実行は本作業外。 |
+[Local] Sourced counterexample／documented failure：HOLD。原著の実務説明だけを独立した成功・失敗の証拠にしない。
 
 
 10. Contracts
-[AID] 契約はAID設計であり著者の正式formではない。scope・source・uncertaintyが全欄に付随する。
+[Local] 契約はライブラリ設計であり著者の正式formではない。scope・source・uncertaintyが全欄に付随する。
 | Fields in | Upstream framework / evidence source | Form | Minimum quality / dates / units | Provider | Unknown / conflict |
 | --- | --- | --- | --- | --- | --- |
-| [AID] ブランドと期間・適用場面 | 所有者brief／既存定義 | 名称、Brand/Promotion、時点 | 対象単位と意思決定者が分かる | 所有者 | 同一視せず質問又は分岐 |
-| [AID] 存在理由・対外約束・役割 | 所有者の方針 | 概念別短文＋元文書 | 呼称とportfolio条件を残す | 所有者 | Iと承認済みを分ける | [Rule 5 annotation, v1.21.0, 2026-12-28 04:43 JST: historical record only. Any reading here that makes Role conditional, or that leaves Role out for a single brand, ended 2026-12-28 04:43 JST by the owner decision: the delivered sheet always renders the Role row inside 大義, filled under the Role filling rule in Section T4 point 2.]
-| [AID] 必要・代替・能力 | 顧客／提供能力の実際の証拠 | 事実・仮説・可用性・使用条件 | 出所、確認日、対象範囲。現有と予定を分離 | 所有者又は実証資料 | 未確認の便益約束を留保 |
-| [AID] 連想・識別資産 | 認識・利用歴の証拠 | 現在・借用／目標／候補 | 未測定とゼロを区別 | 所有者・認識資料 | 候補を既存としない |
+| [Local] ブランドと期間・適用場面 | 所有者brief／既存定義 | 名称、Brand/Promotion、時点 | 対象単位と意思決定者が分かる | 所有者 | 同一視せず質問又は分岐 |
+| [Local] 存在理由・対外約束・役割 | 所有者の方針 | 概念別短文＋元文書 | 呼称とportfolio条件を残す | 所有者 | Iと承認済みを分ける | [Rule 5 annotation, v1.21.0, 2026-12-28 04:43 JST: historical record only. Any reading here that makes Role conditional, or that leaves Role out for a single brand, ended 2026-12-28 04:43 JST by the owner decision: the delivered sheet always renders the Role row inside 大義, filled under the Role filling rule in Section T4 point 2.]
+| [Local] 必要・代替・能力 | 顧客／提供能力の実際の証拠 | 事実・仮説・可用性・使用条件 | 出所、確認日、対象範囲。現有と予定を分離 | 所有者又は実証資料 | 未確認の便益約束を留保 |
+| [Local] 連想・識別資産 | 認識・利用歴の証拠 | 現在・借用／目標／候補 | 未測定とゼロを区別 | 所有者・認識資料 | 候補を既存としない |
 | Fields out | Downstream consumer | Form | Safe reuse / scope | Bound by edges | Preservation |
 | --- | --- | --- | --- | --- | --- |
-| [AID] 八箱＋crosswalk | brief・設計・方針共有 | 著者IDと表示順、別notes | 対象期間内の設計判断。実績保証に再利用しない | E1–E6 | source・仮説・未知を保つ |
-| [AID] 採用・留保・反証観察 | 意思決定者 | どの能力／必要が変われば見直すか | 確実な断定でなく条件付き判断 | E1・E5・E6 | 理由と未確認を短文化で落とさない |
-| [AID] 証拠台帳とhold | 次工程・独立reviewer | source ID、pin、date、scope | 未確認はそのまま。未評価の点数を作らない | E7 | 旧source-holdを消さない |
-[AID] Bound-by-edges：下流がA08を変える時はA04・A05の支持範囲（E1・E2・E6）、A01を変える時はA06（E3）、A07を変える時は認識の根拠（E4）、施策対象は長期対象との範囲（E5）を確認し、全てE7で来歴を渡す。これは確認契約で、自動値更新ではない。
+| [Local] 八箱＋crosswalk | brief・設計・方針共有 | 著者IDと表示順、別notes | 対象期間内の設計判断。実績保証に再利用しない | E1–E6 | source・仮説・未知を保つ |
+| [Local] 採用・留保・反証観察 | 意思決定者 | どの能力／必要が変われば見直すか | 確実な断定でなく条件付き判断 | E1・E5・E6 | 理由と未確認を短文化で落とさない |
+| [Local] 証拠台帳とhold | 次工程・独立reviewer | source ID、pin、date、scope | 未確認はそのまま。未評価の点数を作らない | E7 | 旧source-holdを消さない |
+[Local] Bound-by-edges：下流がA08を変える時はA04・A05の支持範囲（E1・E2・E6）、A01を変える時はA06（E3）、A07を変える時は認識の根拠（E4）、施策対象は長期対象との範囲（E5）を確認し、全てE7で来歴を渡す。これは確認契約で、自動値更新ではない。
 
 
 11. Skill contract
-[AID] 将来のbuilderへの設計情報。今回はskillを作成・登録・インストールしない。各欄の質問は著者の逐語質問集ではない。
+[Local] 将来のbuilderへの設計情報。今回はskillを作成・登録・インストールしない。各欄の質問は著者の逐語質問集ではない。
 
 
 11.A01
 | Question or derivation | Rule | Missing-data behaviour |
 | --- | --- | --- |
-| [AID] 何のために存在し、未来・対外約束・行動原則・portfolioでの役割は何か。 | 概念を区別し、会社の呼称を保存。 | 所有者へ確認。Roleは条件付き。 | [Rule 5 annotation, v1.21.0, 2026-12-28 04:43 JST: historical record only. Any reading here that makes Role conditional, or that leaves Role out for a single brand, ended 2026-12-28 04:43 JST by the owner decision: the delivered sheet always renders the Role row inside 大義, filled under the Role filling rule in Section T4 point 2.]
+| [Local] 何のために存在し、未来・対外約束・行動原則・portfolioでの役割は何か。 | 概念を区別し、会社の呼称を保存。 | 所有者へ確認。Roleは条件付き。 | [Rule 5 annotation, v1.21.0, 2026-12-28 04:43 JST: historical record only. Any reading here that makes Role conditional, or that leaves Role out for a single brand, ended 2026-12-28 04:43 JST by the owner decision: the delivered sheet always renders the Role row inside 大義, filled under the Role filling rule in Section T4 point 2.]
 
 
 11.A02
 | Question or derivation | Rule | Missing-data behaviour |
 | --- | --- | --- |
-| [AID] 同じ必要に対し、実際に何が選ばれるか。 | カテゴリーと便益／仕事の視点を併記。 | 候補と確認済みを分ける。 |
+| [Local] 同じ必要に対し、実際に何が選ばれるか。 | カテゴリーと便益／仕事の視点を併記。 | 候補と確認済みを分ける。 |
 
 
 11.A03
 | Question or derivation | Rule | Missing-data behaviour |
 | --- | --- | --- |
-| [AID] 誰が何を必要とし、ブランド対象か施策対象か。 | 必要と責任を先にするAID表示。長期と短期を分離。 | 決裁者・使用者・施策範囲を確認。 |
+| [Local] 誰が何を必要とし、ブランド対象か施策対象か。 | 必要と責任を先にするライブラリ表示。長期と短期を分離。 | 決裁者・使用者・施策範囲を確認。 |
 
 
 11.A04
 | Question or derivation | Rule | Missing-data behaviour |
 | --- | --- | --- |
-| [AID] その人は何を得るか。何がそれを可能にするか。 | E1・E6で支持範囲を照合。別案も許す。 | 便益仮説と約束の留保。 |
+| [Local] その人は何を得るか。何がそれを可能にするか。 | E1・E6で支持範囲を照合。別案も許す。 | 便益仮説と約束の留保。 |
 
 
 11.A05
 | Question or derivation | Rule | Missing-data behaviour |
 | --- | --- | --- |
-| [AID] 現在の意味・借用根拠と、望む意味はどう違うか。 | 未測定は未確認。目標を既存にしない。 | 測定・借用根拠なしは保留。 |
+| [Local] 現在の意味・借用根拠と、望む意味はどう違うか。 | 未測定は未確認。目標を既存にしない。 | 測定・借用根拠なしは保留。 |
 
 
 11.A06
 | Question or derivation | Rule | Missing-data behaviour |
 | --- | --- | --- |
-| [AID] どんな関係・振る舞いを続けるか。 | E3で価値観と照合。形容詞だけにしない。 | 候補として所有者へ。 |
+| [Local] どんな関係・振る舞いを続けるか。 | E3で価値観と照合。形容詞だけにしない。 | 候補として所有者へ。 |
 
 
 11.A07
 | Question or derivation | Rule | Missing-data behaviour |
 | --- | --- | --- |
-| [AID] 何を失わず使い、何は新候補か。 | 既存認識と候補を分離。 | 実資産未確認なら再現・認知主張をしない。 |
+| [Local] 何を失わず使い、何は新候補か。 | 既存認識と候補を分離。 | 実資産未確認なら再現・認知主張をしない。 |
 
 
 11.A08
 | Question or derivation | Rule | Missing-data behaviour |
 | --- | --- | --- |
-| [AID] 見て使える能力は何か。現在利用できるか。 | 現有・予定・条件を区別。 | 代替を確認し無条件約束を止める。 |
+| [Local] 見て使える能力は何か。現在利用できるか。 | 現有・予定・条件を区別。 | 代替を確認し無条件約束を止める。 |
 
 
-[AID] Decision policy：固定された証拠を勝手に変えず、候補は仮説として選択。別便益・別実現手段が同じ条件を満たすなら複数案／同点を認める。唯一解の根拠がなければ所有者へ判断を渡す。
-[AID] Surface T-01とT-02、self-check V1–V5、uncertaintyは実務的設計枠に見合う強さ。著者のOpinionを実験法則のように発言しない。routingはPart 1に従う。
+[Local] Decision policy：固定された証拠を勝手に変えず、候補は仮説として選択。別便益・別実現手段が同じ条件を満たすなら複数案／同点を認める。唯一解の根拠がなければ所有者へ判断を渡す。
+[Local] Surface T-01とT-02、self-check V1–V5、uncertaintyは実務的設計枠に見合う強さ。著者のOpinionを実験法則のように発言しない。routingはPart 1に従う。
 | Claim ID | Exact supporting source / case evidence | Locator | Date / scope | Last checked |
 | --- | --- | --- | --- | --- |
-| [AID] FC1 | 2021電子版の識別 | S0 | 原著読書日の2026-12-15。今回Kindle再読なし。 | 2026-12-15 |
-| [AID] FC2 | 八構成、語義、条件 | S1–S7／同receipt pin | 読了範囲限定、言換え・Quote HOLD | 2026-12-15 |
-| [AID] FC3 | 返路ノートの仕様・対象・連想候補 | D-01／D-Δ／D-N | 人工与件・開発露出済み | 2026-12-15 |
-| [AID] FC4 | 実ブランドの認知・購入・品質・ROI | 未確認 | Not assessed、事実として出力不可 | not applicable |
-[AID] What would have to be true：便益を実際の提供能力として語るには、対象が使える実現手段と適用条件が確認されること。既存エクイティを語るには対象の実際の連想の証拠があること。強い提案は候補に置き、必要条件を事実に偽装しない。
+| [Local] FC1 | 2021電子版の識別 | S0 | 原著読書日の2026-12-15。今回Kindle再読なし。 | 2026-12-15 |
+| [Local] FC2 | 八構成、語義、条件 | S1–S7／同receipt pin | 読了範囲限定、言換え・Quote HOLD | 2026-12-15 |
+| [Local] FC3 | 返路ノートの仕様・対象・連想候補 | D-01／D-Δ／D-N | 人工与件・開発露出済み | 2026-12-15 |
+| [Local] FC4 | 実ブランドの認知・購入・品質・ROI | 未確認 | Not assessed、事実として出力不可 | not applicable |
+[Local] What would have to be true：便益を実際の提供能力として語るには、対象が使える実現手段と適用条件が確認されること。既存エクイティを語るには対象の実際の連想の証拠があること。強い提案は候補に置き、必要条件を事実に偽装しない。
 
 
 12. Test set and baseline
-[AID] NOT CREATED／NOT RUN。正式ケース、キー、スコア、保護bankは読まない・作らない。各Partのdone test、edgeごとのキー、十二関係項目、clean control比率、joint四variant、複数実行の要件は未充足。
-[AID] D-01／D-Δ／D-NとNM01–NM08はstudy/development説明素材で、Part 12の未見キーではない。将来のformal setへ転用しない。plain AIが苦手だという前提も実測していない。
+[Local] NOT CREATED／NOT RUN。正式ケース、キー、スコア、保護bankは読まない・作らない。各Partのdone test、edgeごとのキー、十二関係項目、clean control比率、joint四variant、複数実行の要件は未充足。
+[Local] D-01／D-Δ／D-NとNM01–NM08はstudy/development説明素材で、Part 12の未見キーではない。将来のformal setへ転用しない。plain AIが苦手だという前提も実測していない。
 | ID | Type | Edge IDs tested | Input | Key | Critical or not | Plain-AI result |
 | --- | --- | --- | --- | --- | --- | --- |
-| [AID] SET-HOLD | NOT CREATED | E1–E7は全て独立評価未了 | not applicable（正式入力未作成） | not applicable（キーなし） | Not assessed | NOT RUN／scoreなし |
-[AID] Regression：実行失敗を観察していないため実測regression setなし。NMとD-Δは候補懸念・机上説明で、観察されたモデルの失敗に改名しない。
+| [Local] SET-HOLD | NOT CREATED | E1–E7は全て独立評価未了 | not applicable（正式入力未作成） | not applicable（キーなし） | Not assessed | NOT RUN／scoreなし |
+[Local] Regression：実行失敗を観察していないため実測regression setなし。NMとD-Δは候補懸念・机上説明で、観察されたモデルの失敗に改名しない。
 
 
 12.1 Quick tests (development smoke only)
-[AID] NOT RUN。5–10ケース・matched S/P0 arm・二回実行・実出力はない。実行可能skillもない。D-familyをsmoke済みとしない。
+[Local] NOT RUN。5–10ケース・matched S/P0 arm・二回実行・実出力はない。実行可能skillもない。D-familyをsmoke済みとしない。
 | ID | Input | Correct answer must contain | Failure | S status/date/model/result | P0 status/date/model/result | Output links and change note |
 | --- | --- | --- | --- | --- | --- | --- |
-| [AID] SMOKE-HOLD | 未送信 | 未凍結。正式キーへ変換しない。 | Not assessed | NOT RUN／date=model=not applicable／skill未作成 | NOT RUN／date=model=not applicable／fresh arm未実行 | not applicable。開発素材は露出済み。 |
+| [Local] SMOKE-HOLD | 未送信 | 未凍結。正式キーへ変換しない。 | Not assessed | NOT RUN／date=model=not applicable／skill未作成 | NOT RUN／date=model=not applicable／fresh arm未実行 | not applicable。開発素材は露出済み。 |
 
 
 13. Runtime skill spec
-[AID] NOT BUILT。今回の成果はWorking Framework Masterのみ。SKILL.md、references package、evals.md、登録・インストールは作らない。
-[AID] 将来compileを許可する時も、全ての条件・例外・holdを参照層に残し、runtimeの短さを理由に省かない。v1.2の500–2,000 tokenは将来の目安で本Masterの切捨て基準ではない。
-[AID] Package record：version/source Master pin＝本v0.2派生改訂の保存読戻しで報告、skill version＝not applicable、quick-test result＝NOT RUN、time-sensitive実装・認知facts＝未確認。元版を上書きするreleaseを認めた意味ではない。
+[Local] NOT BUILT。今回の成果はWorking Framework Masterのみ。SKILL.md、references package、evals.md、登録・インストールは作らない。
+[Local] 将来compileを許可する時も、全ての条件・例外・holdを参照層に残し、runtimeの短さを理由に省かない。v1.2の500–2,000 tokenは将来の目安で本Masterの切捨て基準ではない。
+[Local] Package record：version/source Master pin＝本v0.2派生改訂の保存読戻しで報告、skill version＝not applicable、quick-test result＝NOT RUN、time-sensitive実装・認知facts＝未確認。元版を上書きするreleaseを認めた意味ではない。
 
 
 13.1. Contrastive worked pair and runtime self-check
-[AID] Runtime内の実装は未着手。下記は将来設計に渡す同じ露出済みD-familyの説明であり、新規評価素材ではない。
+[Local] Runtime内の実装は未着手。下記は将来設計に渡す同じ露出済みD-familyの説明であり、新規評価素材ではない。
 | Constructed matched inputs | Coherent output | Plausible error | Boundary / consequence |
 | --- | --- | --- | --- |
 | [I] 共有出力が使えず、別手段も未確認 | 記録閲覧の便益は残し、そのまま渡せる約束を留保。A01等は根拠なく変えない。 | NM04：全便益を据え置いて『そのまま渡せる』とする。 | E6の支持ゲート。実装・需要・成果を保証せず、別手段を確認。 |
 | [I] 同じ与件で管理IDだけ変更 | 八欄も判断も不変。 | 不変対照なのに大義・人格・便益を一斉改稿。 | N1・E7。変更根拠の欠如。 |
-[AID] 約五つの将来yes/no checks：V1八項目と順対応、V2便益と実現手段、V3範囲／資産／候補、V4大義の呼称・Role条件、V5来歴と未評価。No又はunknownなら該当欄を修復・留保・所有者確認する。自己点検で独立審査の代替にしない。 [Rule 5 annotation, v1.21.0, 2026-12-28 04:43 JST: historical record only. Any reading here that makes Role conditional, or that leaves Role out for a single brand, ended 2026-12-28 04:43 JST by the owner decision: the delivered sheet always renders the Role row inside 大義, filled under the Role filling rule in Section T4 point 2.]
+[Local] 約五つの将来yes/no checks：V1八項目と順対応、V2便益と実現手段、V3範囲／資産／候補、V4大義の呼称・Role条件、V5来歴と未評価。No又はunknownなら該当欄を修復・留保・所有者確認する。自己点検で独立審査の代替にしない。 [Rule 5 annotation, v1.21.0, 2026-12-28 04:43 JST: historical record only. Any reading here that makes Role conditional, or that leaves Role out for a single brand, ended 2026-12-28 04:43 JST by the owner decision: the delivered sheet always renders the Role row inside 大義, filled under the Role filling rule in Section T4 point 2.]
 
 
 Final gate results
 | Gate | Actual status | Evidence | Score / verdict |
 | --- | --- | --- | --- |
-| [AID] Source／quote fidelity | 限定読書はreceiptあり。引用照合・独立審査HOLD。 | S0–S7／SF／Part 8.1 | Not assessed／no score |
-| [AID] Independent extraction／human ruling | NOT RUN | 別maker・reviewerなし | Not assessed／no score |
-| [AID] Plain／elements／full arms | NOT RUN | 実出力・key・runなし | not applicable |
-| [AID] Cold build／unseen case／disguised rebuild | NOT RUN | 技能未作成。protected material未閲覧。 | not applicable |
-| [AID] Formal comparison／confirmation | NOT RUN | 本作業外。正式適格版にしない。 | no pass／no lift claim |
+| [Local] Source／quote fidelity | 限定読書はreceiptあり。引用照合・独立審査HOLD。 | S0–S7／SF／Part 8.1 | Not assessed／no score |
+| [Local] Independent extraction／human ruling | NOT RUN | 別maker・reviewerなし | Not assessed／no score |
+| [Local] Plain／elements／full arms | NOT RUN | 実出力・key・runなし | not applicable |
+| [Local] Cold build／unseen case／disguised rebuild | NOT RUN | 技能未作成。protected material未閲覧。 | not applicable |
+| [Local] Formal comparison／confirmation | NOT RUN | 本作業外。正式適格版にしない。 | no pass／no lift claim |
 
 
 Open questions
-[AID] OQ1：図の細字、図番号7-1、全セル文言・配置・細線関係。SFのholdを本文知識で埋めない。
-[AID] OQ2：全[A]言換えとロケータを別reviewerが同版で照合。逐語引用はなしのまま、quote要求と独立context gateの扱いを明示する。
-[AID] OQ3：完成したBrand Holotype Modelの事例、失敗・反例、公刊批判、未読部分の関連条件。author does not sayは読了範囲のみ。
-[AID] OQ4：必要を属性より先に置く手順、固定Purpose親表示、内部ミッション、借用／目標区分、四箱固定規則について、著者由来と導入運用を混ぜない。
-[AID] OQ5：全edgeの強さ・作業順・停止例外。未確認のため新たな強制規則を補わない。
-[AID] OQ6：独立審査、plain AI比較、実行可能skill、正式試験の全てが未充足。今回他agent／model／外部graderへ送信しない。
+[Local] OQ1：図の細字、図番号7-1、全セル文言・配置・細線関係。SFのholdを本文知識で埋めない。
+[Local] OQ2：全[A]言換えとロケータを別reviewerが同版で照合。逐語引用はなしのまま、quote要求と独立context gateの扱いを明示する。
+[Local] OQ3：完成したBrand Holotype Modelの事例、失敗・反例、公刊批判、未読部分の関連条件。author does not sayは読了範囲のみ。
+[Local] OQ4：必要を属性より先に置く手順、固定Purpose親表示、内部ミッション、借用／目標区分、四箱固定規則について、著者由来と導入運用を混ぜない。
+[Local] OQ5：全edgeの強さ・作業順・停止例外。未確認のため新たな強制規則を補わない。
+[Local] OQ6：独立審査、plain AI比較、実行可能skill、正式試験の全てが未充足。今回他agent／model／外部graderへ送信しない。
 
 
 Change log, inherited v0.1 historical record
-[AID] v0.1／2026-12-15：直接読書receiptの指定pinから新規の限定Working Masterを作成。v1.2の全見出しを保持し、満たしていない項目は明記。本文に著者文の逐語引用・長文転載・図表再現なし。
-[AID] 既存source-hold：既存preview：既存準備票：上記・canonical・Index・権限は変更なし。本版のためにKindleを再オープンせず、receiptを同pinで読み直した。source receiptの原著アクセス回復は過去のsource-holdを消す行為ではない。
-[AID] 保存先は既存のowner-only pilot Working。作成前メタデータ検索では同Masterなし。新規一文書のみ作成し、保存後native全文・pipe表・親・所有者権限を検証する。quotaで不明なら重複を作らず停止する。
-[AID] 保存後確認／2026-12-15 11:45:37 UTC：追記前native全文29,872文字が予定本文と一致。v1.2見出し全て、Markdown pipe表30、native表0、表の列数・空欄の検査に問題なし。開発の差分はA04・A08だけ、不変対照の八値は完全一致。この検査は書式と作成者の人工データの整合であり、モデル実行や独立評価ではない。
-[AID] 保存先の唯一の親＝the AID folder。shared=false、driveIdなし、canShare=trueでpermission metadata全件は運用アカウントのuser/owner一件のみ。同題は本文件一件。既存source-holdとpreviewは作成前後のnative revisionが同一。既存本文・権限に書込みなし。
-[AID] 最終追記後native全文も再取得し、完全一致と最終revisionを報告する。逐語照合・図の細字・独立審査・正式ゲートはHOLD／NOT RUNのまま。技能化・適格化・性能の承認はない。
+[Local] v0.1／2026-12-15：直接読書receiptの指定pinから新規の限定Working Masterを作成。v1.2の全見出しを保持し、満たしていない項目は明記。本文に著者文の逐語引用・長文転載・図表再現なし。
+[Local] 既存source-hold：既存preview：既存準備票：上記・canonical・Index・権限は変更なし。本版のためにKindleを再オープンせず、receiptを同pinで読み直した。source receiptの原著アクセス回復は過去のsource-holdを消す行為ではない。
+[Local] 保存先は既存のowner-only pilot Working。作成前メタデータ検索では同Masterなし。新規一文書のみ作成し、保存後native全文・pipe表・親・所有者権限を検証する。quotaで不明なら重複を作らず停止する。
+[Local] 保存後確認／2026-12-15 11:45:37 UTC：追記前native全文29,872文字が予定本文と一致。v1.2見出し全て、Markdown pipe表30、native表0、表の列数・空欄の検査に問題なし。開発の差分はA04・A08だけ、不変対照の八値は完全一致。この検査は書式と作成者の人工データの整合であり、モデル実行や独立評価ではない。
+[Local] 保存先の唯一の親＝the library folder。shared=false、driveIdなし、canShare=trueでpermission metadata全件は運用アカウントのuser/owner一件のみ。同題は本文件一件。既存source-holdとpreviewは作成前後のnative revisionが同一。既存本文・権限に書込みなし。
+[Local] 最終追記後native全文も再取得し、完全一致と最終revisionを報告する。逐語照合・図の細字・独立審査・正式ゲートはHOLD／NOT RUNのまま。技能化・適格化・性能の承認はない。
 
 
-Working revision v0.2, AID authoring record / 2026-12-15
-[AID] Separate private derivative, authored by AID; no independent review claimed. This is development integration of the approved correction, not a new source reading. Historical pins in that correction are its own reconciliation history; this revision uses the exact native predecessor returned in this task.
-[AID] Supersession: the operative Part 9 evidence cell now uses the approved corrected wording. The predecessor phrase “[A] S6。別便益・別手段の可能性。” is superseded and is not operative author attribution in v0.2. S6 supports one function permitting differently construed benefits. Alternative means preserving a chosen benefit remain [I] application inference; existence, availability and preservation require individual evidence. The E1 conditions and Part 5 / Part 8 wording are corrected in place below the inherited source record, not resolved by this note alone.
-[AID] Exact changed-paragraph register: all locations below refer to predecessor tab t.0 and its native startIndex; each replacement is confined to the identified paragraph. Unlisted predecessor paragraphs are retained exactly.
-[AID] t.0 startIndex 47: Derivative version. Paragraph begins “Working Framework Master v0.1｜v1.2 schema｜scoped primary reading”.
-[AID] t.0 startIndex 119: Authorship and review status. Paragraph begins “[AID] 2026-12-15。brand-holotype。新規・私有Working。builder＝AID。独立key writer／reviewer”.
-[AID] t.0 startIndex 616: Derivative management ID. Paragraph begins “[AID] 管理ID Brand Holotype Model-WFM-SCOPED-20261215-01。既存source-hold、Marketer preview、canoni”.
-[AID] t.0 startIndex 769: Derivative provenance. Paragraph begins “[AID] 新規文書であり移植・上書きした既存本文はない。前版文書を本版で置き換えない。”.
-[AID] t.0 startIndex 13627: Narrow ambiguous S6 non-uniqueness to its supported direction. Paragraph begins “[C] C-01 outcome block：当時の入力・実施・測定・結果・寄与率はauthor does not say（本版の確認範囲）。E1の区”.
-[AID] t.0 startIndex 14311: Make inferred alternative-means condition explicit inside author-tagged E1. Paragraph begins “| [A] E1 | A08 → A04 | enables | 手段→便益。探索は[I]照合の往復可 | [A] 製品側機能は便益を体験する手段。 ”.
-[AID] t.0 startIndex 21150: Separate source direction from output policy and inverse inference. Paragraph begins “[I] Judgment：同じ機能で複数の便益があり得るため、語面の一致だけで唯一の正解を押し付けない。証拠・対象・実現手段が整合する別案を残す（S6”.
-[AID] t.0 startIndex 21643: Current check target version. Paragraph begins “| [AID] IC1 | 本Working v0.1。最終native pinは保存読戻しで報告。skillなし。 | 逐語引用なし。source ”.
-[AID] t.0 startIndex 22502: Integrate exact operative approved correction. Paragraph begins “| [I] 便益の唯一経路を断定する | E1・E6 | [A] S6。別便益・別手段の可能性。 | 実際の代替手段を確認し複数案を比較。 |”.
-[AID] t.0 startIndex 27436: Current package target version. Paragraph begins “[AID] Package record：version/source Master pin＝本v0.1の保存読戻しで報告、skill version”.
-[AID] t.0 startIndex 29196: Preserve predecessor history explicitly as historical. Paragraph begins “Change log”.
-[AID] Cross-check scope: all predecessor text paragraphs were read, including S6 source register, A04/A08, M2, C-01, E1/E6, order/loops, judgment, limits, contracts and inherited development explanation. S6 register/A04/M2/C-01 retain same-function/different-benefit direction. A08, M2 rival cell, E6, T-02, alternative trigger and decision policy retain [I]/[AID] status. Negative desk check: no operative S6 [A] statement licenses alternative means for a fixed benefit. The removed combined attribution appears only as explicitly superseded history in this record. No inference is converted to a new source claim; no empirical result or score is created. This is authoring self-check, not independent review or model evaluation.
-[AID] Retained holds: all source/quote fidelity and Rule 4/context gates; S0 details are inherited and not newly read; exact Value/Values wording; Figure 7-1 identity/fine print/geometry; UI 299 and print/location mapping; full book/other editions; full dependency map and E4 directional attribution; complete source cases, criticism and empirical outcomes; redistribution rights; runtime, independent-maker, performance/fidelity, benchmark and formal gates. They remain HOLD / NOT RUN / Not assessed as applicable. Existing exposed development examples remain exposed. Root will arrange independent review separately.
-[AID] Storage: sole intended parent is the AID Working folder under the internal working folder / Missing frameworks + books, using only the operator account. The inherited v0.1 Change log is historical evidence of its original placement and checks, not the placement or verification of this derivative. Native readback, exact text comparison and current metadata are reported separately after saving. No benchmark case, key, answer or scoring folder was opened; no original, canonical, Index, permission or source record was edited. No skill, contact, sharing, publication, schedule or spending.
+Working revision v0.2, library authoring record / 2026-12-15
+[Local] Separate private derivative, authored by the Library maintainers; no independent review claimed. This is development integration of the approved correction, not a new source reading. Historical pins in that correction are its own reconciliation history; this revision uses the exact native predecessor returned in this task.
+[Local] Supersession: the operative Part 9 evidence cell now uses the approved corrected wording. The predecessor phrase “[A] S6。別便益・別手段の可能性。” is superseded and is not operative author attribution in v0.2. S6 supports one function permitting differently construed benefits. Alternative means preserving a chosen benefit remain [I] application inference; existence, availability and preservation require individual evidence. The E1 conditions and Part 5 / Part 8 wording are corrected in place below the inherited source record, not resolved by this note alone.
+[Local] Exact changed-paragraph register: all locations below refer to predecessor tab t.0 and its native startIndex; each replacement is confined to the identified paragraph. Unlisted predecessor paragraphs are retained exactly.
+[Local] t.0 startIndex 47: Derivative version. Paragraph begins “Working Framework Master v0.1｜v1.2 schema｜scoped primary reading”.
+[Local] t.0 startIndex 119: Authorship and review status. Paragraph begins “[Local] 2026-12-15。brand-holotype。新規・私有Working。builder＝ライブラリ。独立key writer／reviewer”.
+[Local] t.0 startIndex 616: Derivative management ID. Paragraph begins “[Local] 管理ID Brand Holotype Model-WFM-SCOPED-20261215-01。既存source-hold、Marketer preview、canoni”.
+[Local] t.0 startIndex 769: Derivative provenance. Paragraph begins “[Local] 新規文書であり移植・上書きした既存本文はない。前版文書を本版で置き換えない。”.
+[Local] t.0 startIndex 13627: Narrow ambiguous S6 non-uniqueness to its supported direction. Paragraph begins “[C] C-01 outcome block：当時の入力・実施・測定・結果・寄与率はauthor does not say（本版の確認範囲）。E1の区”.
+[Local] t.0 startIndex 14311: Make inferred alternative-means condition explicit inside author-tagged E1. Paragraph begins “| [A] E1 | A08 → A04 | enables | 手段→便益。探索は[I]照合の往復可 | [A] 製品側機能は便益を体験する手段。 ”.
+[Local] t.0 startIndex 21150: Separate source direction from output policy and inverse inference. Paragraph begins “[I] Judgment：同じ機能で複数の便益があり得るため、語面の一致だけで唯一の正解を押し付けない。証拠・対象・実現手段が整合する別案を残す（S6”.
+[Local] t.0 startIndex 21643: Current check target version. Paragraph begins “| [Local] IC1 | 本Working v0.1。最終native pinは保存読戻しで報告。skillなし。 | 逐語引用なし。source ”.
+[Local] t.0 startIndex 22502: Integrate exact operative approved correction. Paragraph begins “| [I] 便益の唯一経路を断定する | E1・E6 | [A] S6。別便益・別手段の可能性。 | 実際の代替手段を確認し複数案を比較。 |”.
+[Local] t.0 startIndex 27436: Current package target version. Paragraph begins “[Local] Package record：version/source Master pin＝本v0.1の保存読戻しで報告、skill version”.
+[Local] t.0 startIndex 29196: Preserve predecessor history explicitly as historical. Paragraph begins “Change log”.
+[Local] Cross-check scope: all predecessor text paragraphs were read, including S6 source register, A04/A08, M2, C-01, E1/E6, order/loops, judgment, limits, contracts and inherited development explanation. S6 register/A04/M2/C-01 retain same-function/different-benefit direction. A08, M2 rival cell, E6, T-02, alternative trigger and decision policy retain [I]/[Local] status. Negative desk check: no operative S6 [A] statement licenses alternative means for a fixed benefit. The removed combined attribution appears only as explicitly superseded history in this record. No inference is converted to a new source claim; no empirical result or score is created. This is authoring self-check, not independent review or model evaluation.
+[Local] Retained holds: all source/quote fidelity and Rule 4/context gates; S0 details are inherited and not newly read; exact Value/Values wording; Figure 7-1 identity/fine print/geometry; UI 299 and print/location mapping; full book/other editions; full dependency map and E4 directional attribution; complete source cases, criticism and empirical outcomes; redistribution rights; runtime, independent-maker, performance/fidelity, benchmark and formal gates. They remain HOLD / NOT RUN / Not assessed as applicable. Existing exposed development examples remain exposed. Root will arrange independent review separately.
+[Local] Storage: sole intended parent is the library Working folder under the internal working folder / Missing frameworks + books, using only the operator account. The inherited v0.1 Change log is historical evidence of its original placement and checks, not the placement or verification of this derivative. Native readback, exact text comparison and current metadata are reported separately after saving. No benchmark case, key, answer or scoring folder was opened; no original, canonical, Index, permission or source record was edited. No skill, contact, sharing, publication, schedule or spending.
 
 
 ================================================================
-Plain explanation (AID)
-2026-12-19追加（Working Framework Master v0.3）。この節は上記のフレームワークを平たい言葉で説明するもので、新しい主張は加えず、結果を弱めもしません。本Masterの規律どおり、分からない欄は作業記録に「未確認」のまま残し、届けるホロタイプには書きません（Section T1）。[AID]
+Plain explanation (the library)
+2026-12-19追加（Working Framework Master v0.3）。この節は上記のフレームワークを平たい言葉で説明するもので、新しい主張は加えず、結果を弱めもしません。本Masterの規律どおり、分からない欄は作業記録に「未確認」のまま残し、届けるホロタイプには書きません（Section T1）。[Local]
 ================================================================
 
 
@@ -2070,19 +2070,6 @@ g. スタッフや上司への伝え方（そのまま言える形）
 
 Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.txt). The previous version (the previous version file) is unchanged; this file is the corrected version. No other content is changed.
 
-## Amendment 2026-12-21 (name amendment: AID to MRKTR)
-
-This version (v1.9.2) differs from the settled version it amends (v1.9.1, file the v1.9.1 file) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the former Japanese project name was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 344 (AID 329, of which 254 are [AID] labels; Japanese name 15). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict.
-
----
-
-## Amendment 2026-12-21 (credit revert: MRKTR to AID)
-
-This version (v1.9.3) differs from the version it reverts (v1.9.2, file the v1.9.2 file) only by the credit revert of 2026-12-21 and the version bump that records it. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 344 (MRKTR 344, of which 254 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.
-
-
----
-
 ## Amendment 2026-12-22 (Ishii module added)
 
 This version (v1.12.0) differs from the version it follows (v1.11.0) only by what is listed here: the version entries (front matter, F1, Changelog, F12); six sentences marked [Ishii module, 2026-12-22], in R2.8, Section S, Section P, F6, F8 and F9; and the module "Keeping the definition over time" placed before F7. It comes from a second author, 石井賢介, and carries its own source pin and credit line. The eight elements, their order and their author stay as they were, and nothing in them is credited to the second author. Every other character of v1.11.0 is kept. Nothing was shortened and nothing was taken out. The verdicts on earlier versions do not cover the added module: it is BUILT, NOT PROVEN until its second reader re-check and its value read are done.
@@ -2091,11 +2078,11 @@ This version (v1.12.0) differs from the version it follows (v1.11.0) only by wha
 
 ## Amendment 2026-12-27 (terminal image gate)
 
-This version (v1.13.0) follows v1.12.0. It adds Section T, the terminal image gate, with its version entries (front matter, heading, override authority, F1, Changelog, F12), and it closes the sheet-only and text-only endings in the wording at these places: procedure steps 8 and 9, the default line of the Output template, the opening of "Deck output", the sheet-only return, the line on how the request types end and the reading line in "When the deck is made", deck step D8, the one-page AID sheet line, the two present steps in the preserved v1.5.0 and v1.4.0 bodies, the working-form fallback in "Load before filling the deck", deck rule 1, F9 item 5, the self-check heading "before sending", and the optional-deck line in the preserved v1.5.0 body. A run is complete only when the filled Holotype template image exists as an image file and has been verified. Where that image cannot be produced, the run reports itself BLOCKED/INCOMPLETE. Seat names and internal record paths and pins carried from earlier versions are replaced with neutral wording, and the em dashes carried from earlier versions are replaced with commas. The eight elements, their order, F3, the procedure step order, and the deck rules are otherwise unchanged. BUILT, NOT PROVEN.
+This version (v1.13.0) follows v1.12.0. It adds Section T, the terminal image gate, with its version entries (front matter, heading, override authority, F1, Changelog, F12), and it closes the sheet-only and text-only endings in the wording at these places: procedure steps 8 and 9, the default line of the Output template, the opening of "Deck output", the sheet-only return, the line on how the request types end and the reading line in "When the deck is made", deck step D8, the one-page library sheet line, the two present steps in the preserved v1.5.0 and v1.4.0 bodies, the working-form fallback in "Load before filling the deck", deck rule 1, F9 item 5, the self-check heading "before sending", and the optional-deck line in the preserved v1.5.0 body. A run is complete only when the filled Holotype template image exists as an image file and has been verified. Where that image cannot be produced, the run reports itself BLOCKED/INCOMPLETE. Seat names and internal record paths and pins carried from earlier versions are replaced with neutral wording, and the em dashes carried from earlier versions are replaced with commas. The eight elements, their order, F3, the procedure step order, and the deck rules are otherwise unchanged. BUILT, NOT PROVEN.
 
 ## Amendment 2026-12-27 (palette lock and delivered-Holotype marker removal)
 
-This version (v1.14.0) follows v1.13.0. It adds Section T1, under the owner's two live-test findings of 2026-12-27. The filled Holotype template image uses only AID's fixed palette: red accent #C62128, near-black text and lines #111111, white background #FFFFFF, with at most neutral light gray for subtle dividers or borders, and no other accent or theme colour. The palette is written into the Output template rules, Section T and F9, and Section T verification gains a palette check and a marker check. The delivered Holotype carries none of （案）, （仮説）, 未確認 and 未判定; the working record of a run may keep those annotations. The instructions that put them on a delivered form are rewritten, the worked examples are cleaned on their delivered lines, and a note after F3 scopes F3's states to the working record, with F3 itself character-identical. The eight elements, their order, the procedure step order and the terminal image gate are otherwise unchanged. BUILT, NOT PROVEN.
+This version (v1.14.0) follows v1.13.0. It adds Section T1, under the owner's two live-test findings of 2026-12-27. The filled Holotype template image uses only the library's fixed palette: red accent #C62128, near-black text and lines #111111, white background #FFFFFF, with at most neutral light gray for subtle dividers or borders, and no other accent or theme colour. The palette is written into the Output template rules, Section T and F9, and Section T verification gains a palette check and a marker check. The delivered Holotype carries none of （案）, （仮説）, 未確認 and 未判定; the working record of a run may keep those annotations. The instructions that put them on a delivered form are rewritten, the worked examples are cleaned on their delivered lines, and a note after F3 scopes F3's states to the working record, with F3 itself character-identical. The eight elements, their order, the procedure step order and the terminal image gate are otherwise unchanged. BUILT, NOT PROVEN.
 
 ## Amendment 2026-12-27 (delivered-sheet structure: full 大義 on the sheet)
 
