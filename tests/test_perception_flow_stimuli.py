@@ -52,5 +52,21 @@ class StimulusReadAloudTest(unittest.TestCase):
         self.assertTrue(mod.check(r, s)[0])
 
 
+    def test_record_without_free_text_responses_names_the_format(self):
+        r, s = record(10)
+        for x in r["stimuli"]:
+            x["exact_text_multiple_choice_tests"] = []
+            del x["responses"]
+        r["status"] = "INCOMPLETE"
+        errors = mod.check(r, s)[0]
+        self.assertTrue(any("documented free-text format" in e for e in errors))
+        self.assertTrue(any("status" in e for e in errors))
+
+    def test_choice_response_fails(self):
+        r, s = record(10)
+        r["stimuli"][0]["responses"][0] = {"persona": "reader 0", "choice": "target", "pass": True, "evidence": "x"}
+        self.assertTrue(any("choice" in e for e in mod.check(r, s)[0]))
+
+
 if __name__ == "__main__":
     unittest.main()

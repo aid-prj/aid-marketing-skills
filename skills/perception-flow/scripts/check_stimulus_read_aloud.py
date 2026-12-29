@@ -1,15 +1,36 @@
 #!/usr/bin/env python3
-"""Check the read-aloud test record for Perception Flow Model stimuli.
+"""Check the free-text read-aloud test record for Perception Flow Model stimuli.
 
 Usage: check_stimulus_read_aloud.py RECORD.json [SHEET-DATA.json]
 Exit 0 when all seven stimuli have ten distinct simulated readers and at least
 8 pass for every stimulus. Exit 1 on a failed or incomplete record, 2 on bad usage.
+
+The record is the free-text format documented in references/writing-stimuli.md:
+
+    {
+      "method": "who or what simulated the readers, and the date",
+      "stimuli": [
+        {
+          "id": 1,
+          "from": "starting perception",
+          "to": "next perception",
+          "stimulus": "exact box text",
+          "responses": [
+            {"persona": "reader 1", "answer": "reader's own words", "pass": true, "evidence": "part of the stimulus that caused it"}
+          ]
+        }
+      ]
+    }
+
+Each response is one reader's free-text answer. A record that stores choices,
+scores or a pending status instead of these responses is not a read-aloud record.
 """
 import json
 import sys
 from pathlib import Path
 
 PASS_BAR = 8
+FORMAT = "the documented free-text format: each stimulus needs a responses list of {persona, answer, pass, evidence}"
 
 
 def filled(v):
@@ -22,6 +43,8 @@ def check(record, sheet=None):
         return ["record must be an object"], lines
     if not filled(record.get("method")):
         errors.append("method is missing")
+    if "status" in record and str(record.get("status")).strip().upper() not in ("", "COMPLETE"):
+        errors.append(f"record status is {record.get('status')!r}; only a complete free-text record can pass")
     items = record.get("stimuli")
     if not isinstance(items, list):
         return errors + ["stimuli must be a list"], lines
@@ -48,7 +71,10 @@ def check(record, sheet=None):
                 errors.append(f"stimulus {n}: tested text differs from the sheet")
         rs = x.get("responses")
         if not isinstance(rs, list):
-            errors.append(f"stimulus {n}: responses must be a list")
+            others = sorted(k for k in x if k not in ("id", "from", "to", "stimulus"))
+            detail = f"; found {', '.join(others)} instead" if others else ""
+            errors.append(f"stimulus {n}: responses must be a list in {FORMAT}{detail}")
+            lines.append(f"stimulus {n}: no free-text responses FAIL")
             continue
         names = set()
         passed = 0
@@ -56,6 +82,8 @@ def check(record, sheet=None):
             if not isinstance(r, dict):
                 errors.append(f"stimulus {n}: response {j} must be an object")
                 continue
+            if "choice" in r and "answer" not in r:
+                errors.append(f"stimulus {n}: response {j} stores a choice, not a free-text answer")
             name = r.get("persona")
             if not filled(name):
                 errors.append(f"stimulus {n}: response {j} has no persona")
