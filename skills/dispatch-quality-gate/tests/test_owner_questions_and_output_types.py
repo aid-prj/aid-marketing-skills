@@ -71,6 +71,31 @@ class OwnerQuestionTests(unittest.TestCase):
                 self.assertTrue(errs)
                 self.assertEqual(classified[0]["category"], "creative")
 
+    def test_publication_approval_cli(self):
+        creative = [
+            "HOLD or publish variant 2?",
+            "Post 3: APPROVE / EDIT / HOLD for option A or option B",
+            "Which banner should we publish for the launch?",
+            "投稿3はA案とB案どちらで公開を承認しますか",
+            "この見出しで公開OK？それとも別案？",
+            "どちらのバナーで公開しますか",
+            "公開する画像はどれにしますか",
+            "公開前に案を選んでください",
+            "候補から公開する文面を選んでください",
+        ]
+        cases = [(q, 1, "creative") for q in creative] + [
+            ("Post 1: APPROVE / EDIT / HOLD", 0, "irreversible"),
+            ("投稿1：承認／修正／保留", 0, "irreversible"),
+        ]
+        with tempfile.TemporaryDirectory() as td:
+            packet = Path(td) / "packet.json"
+            for question, code, category in cases:
+                with self.subTest(question=question):
+                    packet.write_text(json.dumps({"owner_questions": [question]}, ensure_ascii=False), encoding="utf-8")
+                    r = run(packet, "--owner-packet", "--json")
+                    self.assertEqual(r.returncode, code, r.stdout + r.stderr)
+                    self.assertEqual([q["category"] for q in json.loads(r.stdout)["owner_questions"]], [category])
+
     def test_packet_modes(self):
         with tempfile.TemporaryDirectory() as td:
             td = Path(td)

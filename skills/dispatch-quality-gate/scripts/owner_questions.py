@@ -44,8 +44,6 @@ IRREVERSIBLE = [
     r"\bdelete (?:the |this |our )?(?:account|repository|database|archive|all)\b",
     r"\bclose (?:the |our )?account\b", r"\bmerge (?:the |this )?(?:pull request|branch)\b",
     r"元に戻せ", r"永久", r"取り消せ",
-    # Objective: the owner keeps the manual, per-post decision to publish, which is irreversible.
-    r"\bpublish", r"\bpublication approval\b", r"APPROVE\s*/\s*EDIT\s*/\s*HOLD", r"公開", r"投稿",
 ]
 MONEY = [
     r"\bbudget", r"\bspend", r"\bpurchas", r"\bpay(?:ment|ments|ing|s)?\b", r"\bprices?\b",
@@ -66,12 +64,22 @@ def has(text, patterns):
     return any(re.search(p, text, re.I) for p in patterns)
 
 
+# Objective: only an exact per-post publication approval passes as irreversible.
+PUBLICATION_APPROVAL = [
+    re.compile(r"^Post\s+\d+\s*[:：]\s*APPROVE\s*/\s*EDIT\s*/\s*HOLD$"),
+    re.compile(r"^投稿\d+\s*[:：]\s*承認\s*[／/]\s*修正\s*[／/]\s*保留$"),
+]
+
+
 def classify(question, declared=None):
     """Classify by the question itself, so a wrong label cannot let a creative choice through."""
     text = str(question or "").strip()
     declared = str(declared or "").strip().lower()
     if declared == "creative":
         return "creative"
+    lines = [" ".join(line.split()) for line in text.splitlines()]
+    if lines and all(any(p.fullmatch(line) for p in PUBLICATION_APPROVAL) for line in lines):
+        return "irreversible"
     if has(text, CREATIVE):
         # A rights, spending, or irreversible decision about an existing asset remains the owner's.
         # A choice between creative options does not become the owner's because it mentions strategy or cost.

@@ -1,6 +1,6 @@
 ---
 name: front-door-triage
-version: "0.5.10"
+version: "0.5.11"
 description: "Front-door router for marketing problems: screens live crises, classifies the problem type, checks evidence, finds the binding constraint, and routes to one of 21 pre-built chains (C1 to C21) with a complete route record. Use when a marketing problem arrives and the right chain is not yet known."
 ---
 
