@@ -7,7 +7,7 @@ description: "Build a prose-first Japanese editorial story arc for Note and long
 # Editorial Narrative Arc (Native Japanese)
 
 ## F1 Header block
-Skill slug: editorial-narrative-arc-ja | Skill: Editorial Narrative Arc (Native Japanese) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: prose-first Japanese editorial story-arc architecture for Note articles and long-form Japanese marketing explainers and case studies written for in-house corporate marketers.
+Skill slug: editorial-narrative-arc-ja | Skill: Editorial Narrative Arc (Native Japanese) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: prose-first Japanese editorial story-arc architecture for Note articles and long-form Japanese marketing explainers and case studies written for in-house corporate marketers.
 Scope statement: this skill produces only the seven-field Japanese editorial narrative-arc blueprint at F3 (narrative intake and upstream locks, arc selection gate, beat-by-beat narrative blueprint, Japanese editorial craft and H2 mapping, evidence and fabrication audit, prose-first and visual-companion boundary, and downstream handoff contract). It translates general narrative and strategy frameworks (`story-spine`, `storybrand-sb7`, `strategy-as-a-story`, `strategic-narrative-and-pr-story`, `case-study-writing`) into native Japanese Note prose craft before `article-outline-ja`, `japanese-note-channel`, `framework-explainer-ja`, and `note-long-form-article-ja` execute. It is strictly model-agnostic and tool-agnostic: every rule is written as editorial craft and works in any writing environment without naming or requiring any AI model or vendor tool. It does not write the full article body, does not generate manga panels or images, and does not replace `line-editing-ja`, `fact-checking-ja`, or `publishing-qa`. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -18,12 +18,12 @@ Scope statement: this skill produces only the seven-field Japanese editorial nar
   4. `strategic-narrative-and-pr-story` v1.0.1: World Shift (Old Game of ad-hoc manual fixes vs. New Game of framework-backed reusable skills) and Structural Enemy (broken workflow premise, never a personal attack).
   5. `case-study-writing` v0.1.3: single-case evidence discipline (illustrates a mechanism, never proves a general causal law; list claims left out; zero invented results, quotes, or numbers).
   6. `article-outline-ja` v1.0.1, `japanese-note-channel` v0.2.0, `voice-system-builder`, and `content-type-optimizer` Step 2.5 (`SEEN` vs `INFERRED`, single-case observation caveat when studying an external Japanese serialized work-story source).
-- Evidence labels: `[SUPPLIED]` verified case facts, completed framework runs, primary sources with dates, and active brand voice contract; `[AID]` Japanese editorial narrative-arc rules in this skill.
+- Evidence labels: `[SUPPLIED]` verified case facts, completed framework runs, primary sources with dates, and active brand voice contract; `[Local]` Japanese editorial narrative-arc rules in this skill.
 - Absent evidence is written "not supplied" (in Japanese reader text: 材料なし), never invented. Every created illustrative scene must be labeled `架空の例` at the exact place it appears.
 
 ## F3 MANDATORY OUTPUT RULES
 <!-- BEGIN OUTPUT SPEC -->
-Credit line (required once, placed last in the Field output): `Credit: AID`
+Credit line (required once, placed last in the Field output): `Credit: Library maintainers`
 
 Field 1. Narrative intake and upstream locks:
 - **Article track and reader lock:** declare the track (`framework article`, `case study`, or `non-narrative corporate owned-media`), the target reader (default: an in-house corporate marketer managing external partners, briefs, reports, or budgets), their exact weekday work trigger (CEP), and explicit exclusions when supplied.
@@ -34,7 +34,7 @@ Field 1. Narrative intake and upstream locks:
 Field 2. Arc selection gate (hard gate before beat mapping):
 Choose exactly one editorial arc from the article track. Do not mix arcs, do not add extra beats, and do not force a narrative arc onto a piece whose job requires a plain reference structure.
 - **Arc A: Framework article (4 beats).** Use when teaching one checked marketing framework:
-  1. **Beat 1 (Frustration / 苛立ち):** The peer narrator (AIDの中の人) faces a concrete, repeatable quality failure when fixing plain-AI output in a real weekday marketing task. Opens with an inner-thought or felt work moment before any framework term appears.
+  1. **Beat 1 (Frustration / 苛立ち):** The peer narrator (社内マーケター) faces a concrete, repeatable quality failure when fixing plain-AI output in a real weekday marketing task. Opens with an inner-thought or felt work moment before any framework term appears.
   2. **Beat 2 (Research / 調べる):** The narrator investigates why that specific failure happens and identifies the checked marketing framework that addresses it, stating its parts and decision rule faithfully to its source.
   3. **Beat 3 (Reverse-engineer / スキル化):** The narrator reverse-engineers the framework into a repeatable skill (explicit inputs, ordered steps, decision rules, and quality checks) without altering or inflating the framework's claims. This beat carries the strategic critical core.
   4. **Beat 4 (Deliverable / 効いた):** The narrator shows the working deliverable produced through the skill (and what changed versus the plain output) within the supplied facts, closing on one concrete practice step for the reader's own work.
@@ -80,7 +80,7 @@ Record the exact next skills in order and confirm no step is skipped:
 5. Editorial and compliance chain: `seo-writing-ja` (upstream search intent where applicable) -> `geo-writing-for-ai-answers` -> `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `platform-disclosure-rules` -> `publishing-qa`
 6. Record every executed skill and version in the deliverable's `Skills Executed` block.
 
-Credit: AID
+Credit: Library maintainers
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -91,7 +91,7 @@ Credit: AID
 - One locked running example only; every created scene labeled `架空の例`; zero invented numbers, quotes, or company outcomes.
 - Single-case causal ceiling enforced for Arc B; claims left out listed in Field 5.
 - Zero manga panel instructions, zero AI model/vendor/seat names, zero em dashes (U+2014) or horizontal bars (U+2015), zero personal names, and zero internal IDs in reader text.
-- Credit line `Credit: AID` appears once at the end of Field 7.
+- Credit line `Credit: Library maintainers` appears once at the end of Field 7.
 
 ## F5 Exclusions
 - Does not write the full Note article body (handled by `note-long-form-article-ja`).
@@ -112,7 +112,7 @@ No extra beats beyond Arc A (4 beats) or Arc B (5 beats), no unverified claims, 
 - D6: Leaking manga panel/shot instructions, AI model/vendor names, em dashes, or internal IDs into prose blueprints.
 
 ## F8 Reader layers
-Order ①, ②, ③. ① three-line plain summary (at most 2 numbers). ② Fields 1 to 7 in fixed order, ending with `Credit: AID`. ③ plain block: 結論 / なぜ / 次にやること (up to 3 steps, this week, in scope) / スタッフへの伝え方. At most 3 specialist terms in ① and ③, explained at first use.
+Order ①, ②, ③. ① three-line plain summary (at most 2 numbers). ② Fields 1 to 7 in fixed order, ending with `Credit: Library maintainers`. ③ plain block: 結論 / なぜ / 次にやること (up to 3 steps, this week, in scope) / スタッフへの伝え方. At most 3 specialist terms in ① and ③, explained at first use.
 
 ## F9 Internal self-check gate
 Check F3, F4, F5, F6, F7, and F8 before delivery; record pass/fail with build; a failed gate stops delivery until fixed.

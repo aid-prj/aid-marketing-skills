@@ -1,6 +1,5 @@
 ---
 name: framework-explainer-je
-version: "0.1.0"
 legacy_id: SK-W19-JE
 description: "Write an article that teaches one checked framework, for a Japanese writer, with a faithfulness check. Use when working from Japanese. For native English writers, use SK-W19-EN."
 ---
@@ -8,11 +7,11 @@ description: "Write an article that teaches one checked framework, for a Japanes
 # Framework Explainers (Teaching Writing), Japanese-Writer Variant
 
 ## F1 Header block
-FW ID: SK-W19-JE | Framework: Framework explainers (teaching writing) | Author credit: AID only, in the exact credit line at F3; each taught framework keeps its own credit line, carried exactly as its Master prescribes | Skill version: v0.1.0 | Master: SK-W19-JE Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-W19-JE | Framework: Framework explainers (teaching writing) | Author credit: Library maintainers only, in the exact credit line at F3; each taught framework keeps its own credit line, carried exactly as its Master prescribes | Skill version: v0.1.3 | Master: SK-W19-JE Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's seven-field explainer output at F3 (pass gate, fidelity record, Japanese contract, article draft, fidelity and defendability check, plain layer, decision). The plain block at F8 is a chartered explanatory layer: separate container, not the framework's content, nothing presented as the framework's, no distortion, next steps inside the Master's scope as checking and drafting steps. JE variant only; the EN variant is a separate file and carries none of this file's cross-language material.
 
 ## F2 Source pin
-Pin: channel drafting plan 2026-12-20, Section 5.5 (SK-W19 entry), read in full; SK-W36 Master v1.0 (passed) as the drafting route; FW-DM-025 (passed) for the plain layer no-new-claims rule where it applies; each taught framework's own Master and gate record, read in that framework's lane. Labels: [A] primary, [AID] local design. Absent evidence: "not supplied".
+Pin: channel drafting plan 2026-12-20, Section 5.5 (SK-W19 entry), read in full; SK-W36 Master v1.0 (passed) as the drafting route; FW-DM-025 (passed) for the plain layer no-new-claims rule where it applies; each taught framework's own Master and gate record, read in that framework's lane. Labels: [A] primary, [Local] local design. Absent evidence: "not supplied".
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->
@@ -23,7 +22,7 @@ Field 4. The article draft, in the channel form named in Field 1: for Substack, 
 Field 5. The fidelity and defendability check: each main claim of the article compared with the framework's Master, claim by claim, and each difference classified as one of: changed claim (the article says something the Master does not), added claim (a fact, cause, or promise the Master and the case facts do not carry), or wording difference only (meaning unchanged). Changed and added claims are cut or restored to the Master's wording before release. Each remaining sentence is one the writer can defend in Japanese: the writer can say where it came from in the Master or the case facts, and what it does and does not claim.
 Field 6. The plain layer: a plain explanation of the same article content, drawn from the framework Master's plain explanation section, in the standard plain block shape that ends every output (see the output order below). The plain layer adds no new claim, number, cause, or promise beyond Field 4 and the framework output it explains; where the shared plain-language translator FW-DM-025 applies, its no-new-claims rule governs this field.
 Field 7. Result and decision: one decision (release as a draft, hold and fix, or refuse), the drift found and fixed in Field 5 stated in one line, what remains unknown from Field 3(c) stated as still unknown, whether this case is the framework's first English explainer and therefore doubles as that framework's English value check (stated on the case record), and one sentence on what this article does not claim.
-Credit lines, written exactly as the last lines of every output, in this order: first the framework's own credit line, copied exactly as its Master prescribes (Field 2); then this skill's credit line: Credit: AID, Framework Explainers SK-W19-JE. This skill is an AID working build.
+Credit lines, written exactly as the last lines of every output, in this order: first the framework's own credit line, copied exactly as its Master prescribes (Field 2); then this skill's credit line: Credit: Library maintainers, Framework Explainers SK-W19-JE. This skill is a library working build.
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -37,7 +36,7 @@ Credit lines, written exactly as the last lines of every output, in this order: 
 - EX8. Does Field 7 keep unknowns unknown, state the English value check position, and end with the two credit lines exact and in order?
 
 ## F5 Exclusions
-Explainers for unpassed frameworks; summaries from memory; reviews, rankings, or endorsements of frameworks; simplification that changes a claim; invented worked examples not built from the case facts; cross-platform repurposing and the JE self-adaptation flow (SK-W28-JE); growth, posting, and scheduling; any presentation of a framework as AID's invention, or of this skill's teaching layer as the framework's own content.
+Explainers for unpassed frameworks; summaries from memory; reviews, rankings, or endorsements of frameworks; simplification that changes a claim; invented worked examples not built from the case facts; cross-platform repurposing and the JE self-adaptation flow (SK-W28-JE); growth, posting, and scheduling; any presentation of a framework as the library's invention, or of this skill's teaching layer as the framework's own content.
 
 ## F6 No additions rule
 Only the F3 output in F8 layers. No extra sections or tactic briefs. A refusal is a complete output.

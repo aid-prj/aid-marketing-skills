@@ -8,12 +8,12 @@ description: "Build a verified minimum corporate fact sheet for Japanese in-hous
 # Corporate Marketing Intake (In-House B2B/B2C/SaaS Fact Sheet)
 
 ## F1 Header block
-Skill ID: corporate-marketing-intake | Skill: Corporate Marketing Intake (In-House B2B/B2C/SaaS Fact Sheet) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.6 (2026-12-28, Output Quality UX conciseness patch on v1.0.4) | Scope: reusable corporate pre-routing intake for Japanese in-house corporate marketing teams (B2B, B2C, SaaS, multi-product, and brand organizations).
+Skill ID: corporate-marketing-intake | Skill: Corporate Marketing Intake (In-House B2B/B2C/SaaS Fact Sheet) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.5 (2026-12-28, Output Quality UX conciseness patch on v1.0.4) | Scope: reusable corporate pre-routing intake for Japanese in-house corporate marketing teams (B2B, B2C, SaaS, multi-product, and brand organizations).
 Scope statement: this skill produces only the six-field corporate intake fact sheet specified at F3 (request and organizational context, verified commercial baseline, customer and channel evidence, stakeholder and governance constraints, open unknowns and evidence-gap register, intake readiness verdict and re-entry handoff). It is invoked by `front-door-triage` at R3 whenever a corporate marketing case fails the thin-facts gate. It does not diagnose constraints, run root-cause trees, choose a marketing strategy, or recommend tactics. For local small businesses (single shops, clinics, local trades), route to `little-data-intake` instead. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
-- Basis: [AID] AID original intake protocol built from the 2026-12-28 Front-Door Router and Chains C7 to C11 meta-audit findings, which established that small-business map/review intake (`little-data-intake`) cannot supply the internal CRM, renewal, pricing/discount, pipeline, budget, or proposal records required to enter corporate problem-spectrum chains (C1 to C11). No external author doctrine is claimed.
-- Evidence labels: [SUPPLIED] internal records, documents, or figures provided by the requester or organization with source and date; [PUBLIC] verified public filings, live product pages, or published pricing checked with date; [AID] local intake structure and readiness thresholds.
+- Basis: [Local] library original intake protocol built from the 2026-12-28 Front-Door Router and Chains C7 to C11 meta-audit findings, which established that small-business map/review intake (`little-data-intake`) cannot supply the internal CRM, renewal, pricing/discount, pipeline, budget, or proposal records required to enter corporate problem-spectrum chains (C1 to C11). No external author doctrine is claimed.
+- Evidence labels: [SUPPLIED] internal records, documents, or figures provided by the requester or organization with source and date; [PUBLIC] verified public filings, live product pages, or published pricing checked with date; [Local] local intake structure and readiness thresholds.
 - Absent evidence is written "not supplied" (in Japanese reader text: 材料なし), never invented, never guessed, and never filled from industry averages. A boss's wish or internal rumour is recorded in Field 1 as a stakeholder statement, never promoted as verified evidence. **Provisional Estimate Mode**: when a requester has a same-day or imminent meeting deadline and supplies rough operational figures from memory or field reports, carry those figures explicitly tagged `【仮値・本人感覚】` (provisional estimate, never upgraded to verified `[SUPPLIED]` records) so routing can proceed provisionally while verified pulls remain logged in Field 5.
 
 ## Required Evidence Inputs
@@ -75,7 +75,7 @@ Field 6. Intake readiness verdict and re-entry handoff:
 - Re-entry contract: names the exact facts (`intake_return_facts`) passed back to `front-door-triage` R3 (or required from the requester to unlock R3 re-entry), confirms whether the case is corporate (stays on `corporate-marketing-intake`) or local small business (redirect to `little-data-intake`), and states zero diagnostic conclusions or tactic choices.
 
 Credit line, written exactly as the last line of the framework output:
-出典：corporate-marketing-intake「コーポレート・マーケティング・インテーク（社内マーケター向け事実整理シート）」はAIDの独自メソッドです。
+出典：corporate-marketing-intake「コーポレート・マーケティング・インテーク（社内マーケター向け事実整理シート）」はライブラリの独自メソッドです。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -117,7 +117,7 @@ Before releasing any output, verify F3, F4 (CI1 to CI7), F5, F6, F8, and D1 to D
 - T3 (Local shop misrouted here): single neighborhood bakery with no CRM -> Field 6 redirects cleanly to `little-data-intake`.
 
 ## F11 No leakage
-Internal tags (`[SUPPLIED]`, `[PUBLIC]`, `[AID]`), legacy skill IDs, self-check codes (CI1 to CI7), and deviation codes (D1 to D6) never appear in ①, ③, or on any delivered PNG sheet.
+Internal tags (`[SUPPLIED]`, `[PUBLIC]`, `[Local]`), legacy skill IDs, self-check codes (CI1 to CI7), and deviation codes (D1 to D6) never appear in ①, ③, or on any delivered PNG sheet.
 
 ## F12 Custody
 Every update is saved as a new semantic version with a changelog entry and is never shorter than the version it replaces. Keep `LEGACY_ID_MAP.csv` synchronized when adding or renaming skills.
@@ -150,13 +150,13 @@ Every update is saved as a new semantic version with a changelog entry and is ne
 **DUAL-MODE OUTPUT RULE (完了条件・デュアルモード出力ルール / UX-LIB-01):**
 A run of `corporate-marketing-intake` operates in **Dual-Mode Output**:
 1. **Default Mode (Multi-Stage Chains & Text-Only Runtimes):** Deliver a clean, copy-pasteable Japanese Markdown executive memo and structured table ready for corporate ringi (稟議), chat/email alignment, or slide drafting. A text-only runtime completes cleanly in Default Mode and never aborts for lack of image rendering.
-2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the locked AID palette (white ground `#FFFFFF`, primary text `#111111`, single red accent `#C62128`) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
+2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the locked fixed palette (white ground `#FFFFFF`, primary text `#111111`, single red accent `#C62128`) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.

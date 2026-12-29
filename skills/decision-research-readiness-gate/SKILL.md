@@ -7,7 +7,7 @@ description: "Pre-decision evidence gate that runs before any strategy, pricing,
 # Decision Research Readiness Gate (意思決定前リサーチ準備ゲート)
 
 ## F1 Header block
-Skill: Decision Research Readiness Gate (意思決定前リサーチ準備ゲート) | Canonical slug: decision-research-readiness-gate | Author credit: AID | Skill version: v1.0.1 (2026-12-28) | Scope: the mandatory pre-decision gate for every decision-making AID skill and every decision-making step inside a chain (strategy, pricing, offer, channel, positioning, portfolio, chain routing, and any other choice that commits a direction, a price, or a public statement).
+Skill: Decision Research Readiness Gate (意思決定前リサーチ準備ゲート) | Canonical slug: decision-research-readiness-gate | Author credit: Library maintainers | Skill version: v1.0.0 (2026-12-28) | Scope: the mandatory pre-decision gate for every decision-making the library skill and every decision-making step inside a chain (strategy, pricing, offer, channel, positioning, portfolio, chain routing, and any other choice that commits a direction, a price, or a public statement).
 Scope statement: this skill decides one thing only: whether the evidence in hand is good enough to let a decision skill produce a final recommendation. It produces an Evidence Brief with four fixed parts: (a) verified facts, each with its source and date; (b) critical unknowns that could flip the decision; (c) a binary verdict, `GO` or `HOLD: Research Required`; and (d) the exact research queries and checks to run when the verdict is HOLD. It does not make the downstream decision, does not write the recommendation, and does not perform the research itself; it names the research and hands it to the research step. It is strictly model-agnostic and tool-agnostic: it works with any research source the operator can actually open (official platform pages, internal records, public listings, buyer-supplied documents) and never names or requires a specific AI model, search product, or vendor tool.
 
 ## Required Evidence Inputs
@@ -20,7 +20,7 @@ This gate is itself evidence-bound. Before it issues any verdict it must hold:
 If item 1 or item 3 is missing, the gate returns `HOLD: Research Required` with the missing item named. The gate never fills a missing source from memory.
 
 ## F2 Source pin and evidence discipline
-- Basis: [AID] standing research-gate rule (2026-12-28): every decision-making AID skill must declare mandatory Required Evidence Inputs and pass this gate; if required evidence is missing or stale, the skill must halt with `HOLD: Research Required` instead of outputting a final recommendation.
+- Basis: [Local] standing research-gate rule (2026-12-28): every decision-making the library skill must declare mandatory Required Evidence Inputs and pass this gate; if required evidence is missing or stale, the skill must halt with `HOLD: Research Required` instead of outputting a final recommendation.
 - Evidence discipline:
   1. **A fact is verified only with a source and a date.** A statement without a locator, or without a date, is an assumption, and assumptions go to part (b), never to part (a).
   2. **Recency is part of verification.** A fact that was true on its recorded date can be stale today. Each required input carries a recency rule (Section 3). A stale fact is treated exactly like a missing fact.
@@ -134,7 +134,7 @@ Check F3, F4, F5, F6, and F11 before judging; record with the build; a failed ga
 Zero internal framework IDs, zero private file paths, zero real client names, zero personal names, zero retired taglines, zero AI vendor or seat names, and zero em dashes (U+2014/U+2015).
 
 ## F12 Custody
-- **Maintainer**: AID Skills Architecture
+- **Maintainer**: the library Skills Architecture
 - **Target Repo**: `aid-prj/aid-marketing-skills`
 - **Path**: `skills/decision-research-readiness-gate/SKILL.md`
 

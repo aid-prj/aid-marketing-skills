@@ -7,7 +7,7 @@ description: "Universal post-draft conversion gate. Runs 10 distinct, time-poor,
 # CTA Achievement Reader Test (10-Persona Binary Conversion Gate)
 
 ## F1 Header block
-Skill slug: cta-achievement-reader-test | Skill: CTA Achievement Reader Test (10-Persona Binary Conversion Gate) | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, brand-agnostic, tool/model-agnostic) | Scope: deciding, before release or pre-stage, whether a finished deliverable actually moves its Target Reader to execute one locked Target CTA, for any brand, any channel, and any deliverable type (long-form article, social post or thread, landing page, carousel, offer page, slide deck, email, or other).
+Skill slug: cta-achievement-reader-test | Skill: CTA Achievement Reader Test (10-Persona Binary Conversion Gate) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, brand-agnostic, tool/model-agnostic) | Scope: deciding, before release or pre-stage, whether a finished deliverable actually moves its Target Reader to execute one locked Target CTA, for any brand, any channel, and any deliverable type (long-form article, social post or thread, landing page, carousel, offer page, slide deck, email, or other).
 Scope statement: this skill produces only the CTA Achievement Test Record at F3: a scorecard header, a 10-persona verdict table, and, on FAIL, a Root-Cause Friction Map with an upstream revision and re-test directive. It tests the finished draft against the locked Target CTA produced upstream by `deliverable-objective-and-cta-definition`. Every brand or project specific enters only through explicit generic input slots: Target Reader (from the brand's Brand Holotype Model), Deliverable Draft, Target CTA, Brand Voice and House Style, and Living Docs. The skill names no brand, tagline, vendor, model, or tool. It does not rewrite the draft, and it does not replace fact checking, disclosure review, or owner approval. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -98,7 +98,7 @@ STOP: FAIL: CTA Achievement Below 90%
 PASS: <next QA gate, for example output-quality-reader-simulator-ja where applicable, then publishing-qa>
 ```
 
-Credit: AID
+Credit: Library maintainers
 <!-- END OUTPUT SPEC -->
 
 ### Objective anchor, score ledger, and research refresh (v1.0.1)
@@ -144,7 +144,7 @@ Only the CTA Achievement Test Record at F3, in the F8 order. No extra personas, 
 - D6: Embedding a brand name, tagline, vendor or model name, internal path, em dash, or horizontal bar.
 
 ## F8 Reader layers
-Order: (1) 3-line plain summary with the scorecard (at most 2 numbers beyond the score), (2) the CTA Achievement Test Record, ending with `Credit: AID`, (3) plain action block: conclusion / why / next steps (up to 3) / how to brief the reviser. At most 3 specialist terms in (1) and (3), explained at first use.
+Order: (1) 3-line plain summary with the scorecard (at most 2 numbers beyond the score), (2) the CTA Achievement Test Record, ending with `Credit: Library maintainers`, (3) plain action block: conclusion / why / next steps (up to 3) / how to brief the reviser. At most 3 specialist terms in (1) and (3), explained at first use.
 
 ## F9 Internal self-check gate
 Run the F4 table before delivery. Any failed check stops delivery until fixed. A `HOLD: Research Required` output is complete only when every missing input and its source are named.
@@ -160,7 +160,7 @@ Run the F4 table before delivery. Any failed check stops delivery until fixed. A
 No internal tags, internal IDs, gate language, builder commentary, or working labels in reader output, except the verdict labels, the scorecard, and the `HOLD: Research Required` and `STOP: FAIL: CTA Achievement Below 90%` verdicts.
 
 ## F12 Custody
-Owner: AID Project. Maintained in `aid-prj/aid-marketing-skills` at `skills/cta-achievement-reader-test/SKILL.md`. Layer 0 universal meta-process. Strictly project-agnostic, brand-agnostic, and tool/model-agnostic. New version beside old, never shorter.
+Owner: the library maintainers. Maintained in `aid-prj/aid-marketing-skills` at `skills/cta-achievement-reader-test/SKILL.md`. Layer 0 universal meta-process. Strictly project-agnostic, brand-agnostic, and tool/model-agnostic. New version beside old, never shorter.
 
 ## Procedure
 1. Collect Required Evidence Inputs and run `decision-research-readiness-gate`. If the Target Reader from the Brand Holotype Model or the locked Target CTA is missing, generic, or unconfirmed, return `HOLD: Research Required` and stop.
