@@ -1,7 +1,7 @@
 ---
 name: note-magazine-and-hub-architecture-ja
 version: "1.0.0"
-description: "Design and maintain a Japanese Note creator's multi-article library topology: 1 pinned Start-Here orientation article (1,200 to 1,800 chars, #はじめてのnote eligible), 4 curated free Theme Magazines organized by corporate marketer job, top-pinned entry articles and reading order inside every Magazine, Keyword Page 1-per-creator tag spread, and cross-surface series code parity with X. Strictly model-agnostic and tool-agnostic."
+description: "Design and maintain a Japanese Note creator's multi-article library topology: 1 pinned Start-Here orientation article (1,200 to 1,800 chars, #はじめてのnote eligible), 4 curated free Theme Magazines organized by corporate marketer job, top-pinned entry articles and reading order inside every Magazine, Keyword Page 1-per-creator tag spread, and cross-surface series code parity with X. Use when organizing a note creator's articles into magazines and a start-here page."
 ---
 
 # Note Magazine and Hub Architecture (Japanese Corporate Marketers)

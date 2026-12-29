@@ -1,7 +1,7 @@
 ---
 name: jp-owned-media-design-system
 version: "1.0.1"
-description: "In-house Japanese web typography and owned-media design-system specification for B2B corporate publications and skill hubs. Locks CJK reading ergonomics (36 to 42 full-width characters per line, 1.75 to 1.9 line-height, Noto Sans JP / Hiragino / Yu Gothic font stack, heading palt discipline), #111111 ink hierarchy, whitespace rhythm, mobile-first corporate ergonomics, semantic HTML for dual-audience readability (humans and AI search), and WCAG AA contrast. Strictly model-agnostic and tool-agnostic."
+description: "Specifies Japanese web typography and design rules for owned-media publications and hubs: line length, line height, font stack, ink hierarchy, whitespace, mobile reading, semantic HTML and WCAG AA contrast. Use when setting typography and design rules for a Japanese owned-media site."
 ---
 
 # Japanese Owned-Media Design System (Typography and Editorial Ergonomics)

@@ -1,7 +1,7 @@
 ---
 name: social-native-post-and-caption-writing
 version: "1.0.2"
-description: "Strictly model-agnostic, tool-agnostic Japanese corporate social copy skill for native Threads-app posts, Instagram captions, LinkedIn posts, TikTok and Reels captions, designed X threads, and Note promo sets. Enforces Facts-First / Zero-Added-Opinions drafting, a structured human voice pass wired to stop-ai-slop-jp -> line-editing-ja -> fact-checking-ja -> publishing-qa, and a Full-Week Series Variation Audit that counts repeated openings and closings across a week."
+description: " Enforces Facts-First / Zero-Added-Opinions drafting, a structured human voice pass wired to stop-ai-slop-jp -> line-editing-ja -> fact-checking-ja -> publishing-qa, and a Full-Week Series Variation Audit that counts repeated openings and closings across a week. Use when writing Japanese social posts or captions."
 ---
 
 # Social Native Post and Caption Writing (Multi-Platform Japanese Copy & Series Variation)

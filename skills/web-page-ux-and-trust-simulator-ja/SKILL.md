@@ -1,7 +1,7 @@
 ---
 name: web-page-ux-and-trust-simulator-ja
 version: "1.0.0"
-description: "Pre-launch 4-persona Japanese corporate marketer web-page UX, trust, and trial-intent simulator. Stress-tests any B2B owned hub, landing page, or resource library on desktop and mobile against a 6-dimension 30-point rubric (>= 27/30 passing bar, zero dimension below 4/5, at least three 5/5). Primary pass/fail bar: would a skeptical Japanese corporate marketer trust this hub and actually try a skill? Strictly model-agnostic and tool-agnostic."
+description: "Pre-launch 4-persona Japanese corporate marketer web-page UX, trust, and trial-intent simulator. Stress-tests any B2B owned hub, landing page, or resource library on desktop and mobile against a 6-dimension 30-point rubric (>= 27/30 passing bar, zero dimension below 4/5, at least three 5/5). Primary pass/fail bar: would a skeptical Japanese corporate marketer trust this hub and actually try a skill? Use before launching a Japanese owned hub, landing page or resource library."
 ---
 
 # Web Page UX and Trust Simulator (Japanese Corporate Marketer 4-Persona Gate)

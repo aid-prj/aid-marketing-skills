@@ -2,7 +2,7 @@
 name: internal-brand-alignment-diagnosis
 legacy_id: internal-brand-alignment-diagnosis
 version: "1.1.0"
-description: "Diagnoses gaps between stated brand purpose, department missions, management signals, and daily employee behavior for Japanese corporate marketers. Produces an Alignment Gap Map, Department Misalignment Table, and Top-3 Intervention Shortlist in copy-pasteable Japanese Markdown with Provisional Estimate Mode fallback."
+description: "Diagnoses gaps between stated brand purpose, department missions, management signals, and daily employee behavior for Japanese corporate marketers. Produces an Alignment Gap Map, Department Misalignment Table, and Top-3 Intervention Shortlist in copy-pasteable Japanese Markdown with Provisional Estimate Mode fallback. Use when checking whether departments live the stated brand purpose."
 ---
 
 # Internal Brand Alignment Diagnosis (社内ブランド整合・理念浸透ギャップ診断)

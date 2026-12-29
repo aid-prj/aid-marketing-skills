@@ -2,7 +2,7 @@
 name: marketing-leader-advisory-brief
 legacy_id: marketing-leader-advisory-brief
 version: "1.1.0"
-description: "Prepares a structured executive sounding-board and second-opinion brief for newly appointed or stretched marketing leaders, framing tough decisions, options with trade-offs, blind-spot checklists, and confidential dialogue questions in Japanese Markdown."
+description: "Prepares a structured executive sounding-board and second-opinion brief for newly appointed or stretched marketing leaders, framing tough decisions, options with trade-offs, blind-spot checklists, and confidential dialogue questions in Japanese Markdown. Use when a marketing leader wants a second opinion on a hard decision."
 ---
 
 # Marketing Leader Advisory Brief (マーケティング責任者向け壁打ち・セカンドオピニオン整理ブリーフ)

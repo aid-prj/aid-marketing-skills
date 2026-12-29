@@ -2,7 +2,7 @@
 name: voice-system-builder
 legacy_id: voice-system-builder
 version: "1.0.2"
-description: "Engineer a testable brand voice and writing-style system for any brand or in-house marketing team: six explicit parameters, a 5+1 strategy-aligned golden corpus, a 100-point rubric, blind cold testing, and a 2 to 4 week closed-loop upgrade cycle."
+description: "Engineer a testable brand voice and writing-style system for any brand or in-house marketing team: six explicit parameters, a 5+1 strategy-aligned golden corpus, a 100-point rubric, blind cold testing, and a 2 to 4 week closed-loop upgrade cycle. Use when defining or checking a brand voice."
 ---
 
 # Voice System Builder

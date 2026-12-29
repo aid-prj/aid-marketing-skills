@@ -2,7 +2,7 @@
 name: note-long-form-article-ja
 legacy_id: SK-W07
 version: "0.7.7"
-description: "Write the full text of a long Japanese article for note (framework-backed or non-framework corporate owned-media), consuming editorial-narrative-arc-ja (selectable Arc A 4-beat Framework, Arc B 5-beat Case Study, or Non-narrative governing order) and japanese-note-channel Mode 1 spec, verifying the two-tier title gate (28 to 32 full-width SEO front-load / <=45 Note display), and handing off to japanese-note-channel Mode 2 plus the locked C6 editorial chain (geo-writing-for-ai-answers -> stop-ai-slop-jp -> line-editing-ja -> fact-checking-ja -> output-quality-reader-simulator-ja -> publishing-qa)."
+description: "Writes the full text of a long Japanese article for note, using the editorial story arc and the note channel specification, checking the title length, and handing off to the note editing and publishing checks. Use when writing a long Japanese article for note."
 ---
 
 # note Long-Form Articles (JA)

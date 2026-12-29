@@ -2,7 +2,7 @@
 name: brand-purpose-and-vision-design
 legacy_id: brand-purpose-and-vision-design
 version: "1.1.0"
-description: "Reinterprets an organization's past heritage, present buried strengths, future societal/customer aspiration, and stakeholder recognition to draft 3 differentiated Brand Purpose and Vision options in plain Japanese Markdown with Provisional Estimate Mode fallback."
+description: "Reinterprets an organization's past heritage, present buried strengths, future societal/customer aspiration, and stakeholder recognition to draft 3 differentiated Brand Purpose and Vision options in plain Japanese Markdown with Provisional Estimate Mode fallback. Use when drafting brand purpose or vision options."
 ---
 
 # Brand Purpose and Vision Design (ブランドパーパス・ビジョン設計)

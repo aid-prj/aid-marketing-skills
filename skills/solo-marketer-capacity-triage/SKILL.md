@@ -1,7 +1,7 @@
 ---
 name: solo-marketer-capacity-triage
 version: "1.0.5"
-description: "Run Solo-Marketer Mode (conditional Stage 0S in Chain C1, with a narrow entry check from Chain C9) to triage workload for solo, dual-role (兼務), or 1-2 person Japanese corporate marketing teams. Produces a ten-field SoloMarketerCapacityRecord covering full Capacity Inventory and single binding bottleneck, explicit Stop-Doing / Defer List with pull-based new-request rule, Core-in-house vs. Context split with Chain C9 handoff packet, one-page Minimum-Viable Reporting Cadence, and structured Solo Decision Sanity-Check (assumption check plus pre-mortem). Strictly model-agnostic and tool-agnostic."
+description: "Triages workload for solo, dual-role or one-to-two person Japanese corporate marketing teams: capacity inventory, the single binding bottleneck, a stop-doing and defer list, what stays in-house, a minimum reporting cadence, and a decision sanity check. Use when a solo or very small marketing team is overloaded."
 ---
 
 # Solo-Marketer Capacity Triage (ひとりマーケター業務トリアージ)

@@ -1,6 +1,6 @@
 ---
 name: trimmed-match
-description: "Run a Trimmed Match geo-experiment to estimate incremental marketing lift across matched geographic markets."
+description: "Run a Trimmed Match geo-experiment to estimate incremental marketing lift across matched geographic markets. Use when estimating lift by comparing matched regions."
 version: "0.1.7"
 ---
 

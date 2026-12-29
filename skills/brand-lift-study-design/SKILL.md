@@ -1,7 +1,7 @@
 ---
 name: brand-lift-study-design
 legacy_id: brand-lift-study-design
-description: "Plan and interpret a vendor-neutral Brand Lift survey/experiment study across any media mix (TV, retail, digital video, display, search) to measure incremental awareness, consideration, and brand preference."
+description: "Plan and interpret a vendor-neutral Brand Lift survey/experiment study across any media mix (TV, retail, digital video, display, search) to measure incremental awareness, consideration, and brand preference. Use when planning or reading a brand lift study."
 version: "0.1.9"
 ---
 

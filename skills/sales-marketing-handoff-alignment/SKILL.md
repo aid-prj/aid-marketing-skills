@@ -1,7 +1,7 @@
 ---
 name: sales-marketing-handoff-alignment
 version: "1.0.3"
-description: "Two-mode corporate sales and marketing alignment skill selected at Step 1 Intake: Mode A (B2B Lead-to-Revenue Handoff, Conditional Stage 5H in Chain C3) co-defines MQL/SAL/SQL criteria, two-way SLA, fixed rejection-reason codes, and shared post-handoff outcome metrics; Mode B (B2C/FMCG Brand-to-Sales and Trade Alignment, Chain C2/C1 execution bridge) translates brand strategy into a 1-page buyer/trade pitch sheet, resolves brand-equity vs. price-promo/rebate tension, builds pre-launch sales briefings and objection Q&A, and establishes a structured field-feedback loop. Both modes share Step 1 alignment-stage diagnosis and Step 5 executive sign-off via boss-agreement-kit and one-page-memo. Strictly model-agnostic and tool-agnostic."
+description: "Aligns sales and marketing in two modes: B2B lead handoff (lead criteria, two-way service levels, rejection reasons, shared outcome measures) and B2C or consumer-goods brand-to-sales alignment (one-page pitch sheet, brand versus price-promotion tension, sales briefings, field feedback). Ends with executive sign-off. Use when sales and marketing disagree about leads, handoffs or promotions."
 ---
 
 # Sales and Marketing Handoff Alignment (Two-Mode: B2B Lead-to-Revenue & B2C/FMCG Brand-to-Sales)

@@ -1,6 +1,6 @@
 ---
 name: switchback-experiments
-description: "Design and analyze Switchback Experiments to measure causal lift in marketplaces and network-effect environments."
+description: "Design and analyze Switchback Experiments to measure causal lift in marketplaces and network-effect environments. Use when measuring lift where users affect each other."
 version: "0.1.7"
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: profit-per-owner-hour-plowhorse-check
-description: "Audit profit per owner hour and run a plowhorse check to identify busy products or services that drain time without leaving profit."
+description: "Audit profit per owner hour and run a plowhorse check to identify busy products or services that drain time without leaving profit. Use when a busy product or service may not be earning its time."
 version: "0.1.3"
 ---
 

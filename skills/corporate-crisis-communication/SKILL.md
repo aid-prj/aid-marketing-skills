@@ -2,7 +2,7 @@
 name: corporate-crisis-communication
 legacy_id: SK-CR-001
 version: "1.0.2"
-description: "Draft and govern company-wide corporate crisis communications: holding statements, full stakeholder statements, channel sequencing, spokesperson lock, and Legal/PR/Executive approval workflow, strictly grounded in incident-fact-base."
+description: "Draft and govern company-wide corporate crisis communications: holding statements, full stakeholder statements, channel sequencing, spokesperson lock, and Legal/PR/Executive approval workflow, strictly grounded in incident-fact-base. Use when a company must respond publicly to an incident."
 ---
 
 # Corporate Crisis Communication (Executive, PR, Legal & Multi-Stakeholder Statement Governance)

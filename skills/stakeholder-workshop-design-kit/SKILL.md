@@ -2,7 +2,7 @@
 name: stakeholder-workshop-design-kit
 legacy_id: stakeholder-workshop-design-kit
 version: "1.1.0"
-description: "Builds a complete human-facilitated internal brand/purpose workshop preparation kit (objectives, minute-by-minute agenda, pre-reads, psychological-safety discussion prompts, and post-session synthesis templates) in copy-pasteable Japanese Markdown."
+description: "Builds a complete human-facilitated internal brand/purpose workshop preparation kit (objectives, minute-by-minute agenda, pre-reads, psychological-safety discussion prompts, and post-session synthesis templates) in copy-pasteable Japanese Markdown. Use when preparing an internal brand or purpose workshop."
 ---
 
 # Stakeholder Workshop Design Kit (社内ステークホルダー・ワークショップ設計キット)

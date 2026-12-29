@@ -1,7 +1,7 @@
 ---
 name: manga-page-inspection-ja
 version: "1.0.0"
-description: "Mandatory page-by-page visual inspection and QA gate for Japanese business and marketing explainer manga. Adapts manga-production inspection discipline into a model-agnostic, tool-agnostic checklist covering right-to-left panel reading flow, speech-bubble readability and tail accuracy, character/clothing/background consistency, page-layout variety, and educational marketing payoff per page. Strictly model-agnostic and tool-agnostic."
+description: "Mandatory page-by-page visual inspection and QA gate for Japanese business and marketing explainer manga. Adapts manga-production inspection discipline into a model-agnostic, tool-agnostic checklist covering right-to-left panel reading flow, speech-bubble readability and tail accuracy, character/clothing/background consistency, page-layout variety, and educational marketing payoff per page. Strictly model-agnostic and tool-agnostic. Use before delivering a Japanese explainer manga."
 ---
 
 # Business Manga Page Inspection (Japanese QA Gate)

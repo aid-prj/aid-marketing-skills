@@ -2,7 +2,7 @@
 name: purpose-penetration-program-design
 legacy_id: purpose-penetration-program-design
 version: "1.1.0"
-description: "Designs a staged internal brand adoption program progressing from Recognition to Empathy, Daily Behavior, and Business Results, including internal touchpoint initiatives, manager 1-on-1 dialogue prompts, and an internal champion plan in Japanese Markdown."
+description: "Designs a staged internal brand adoption program progressing from Recognition to Empathy, Daily Behavior, and Business Results, including internal touchpoint initiatives, manager 1-on-1 dialogue prompts, and an internal champion plan in Japanese Markdown. Use when planning how employees adopt the brand purpose."
 ---
 
 # Purpose Penetration Program Design (パーパス・理念浸透プログラム設計)

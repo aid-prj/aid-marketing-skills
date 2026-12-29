@@ -2,7 +2,7 @@
 name: content-type-optimizer
 legacy_id: content-type-optimizer
 version: "1.0.5"
-description: "Run a top-down Mission -> Platform -> Audience/CEP/Whitespace -> Asset Inventory -> Content-Type Optimization -> Conversion Bridge -> Topic Prioritization -> Closed-Loop Feedback architecture for any brand or owned content program. Separates format survival (KEEP/RESHAPE/MERGE/CUT) from 100-point topic scoring."
+description: "Run a top-down Mission -> Platform -> Audience/CEP/Whitespace -> Asset Inventory -> Content-Type Optimization -> Conversion Bridge -> Topic Prioritization -> Closed-Loop Feedback architecture for any brand or owned content program. Separates format survival (KEEP/RESHAPE/MERGE/CUT) from 100-point topic scoring. Use when deciding which content formats and topics a brand should keep, change or drop."
 ---
 
 # Content-Type Optimizer (7-Step Mission-to-Asset System)

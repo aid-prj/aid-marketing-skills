@@ -1,7 +1,7 @@
 ---
 name: owned-media-platform-selection-ja
 version: "1.0.1"
-description: "Choose where a Japanese corporate brand or marketing team publishes long-form owned media, hosts its front door and proof library, and keeps direct contact with readers who tried. Runs a Role Split Audit (Discovery vs Owned Hub vs Direct Inbox / Newsletter), a 6-Axis Evaluation Matrix, a Phased Rollout and Launch Trigger Gate, explicit Kill / Rollback Criteria, and a one-page A4 Japanese Decision Sheet. Publishing platforms are scored only as neutral market examples against the criteria, never pitched. Strictly model-agnostic and tool-agnostic."
+description: "Chooses where a Japanese corporate brand publishes long-form owned media, hosts its front door and proof library, and keeps direct contact with readers. Compares discovery, owned hub and newsletter roles, scores options on six axes, and sets rollout and stop criteria in a one-page decision sheet. Use when choosing where to publish long-form owned media."
 ---
 
 # Owned-Media Platform Selection (Japanese Corporate Marketers)

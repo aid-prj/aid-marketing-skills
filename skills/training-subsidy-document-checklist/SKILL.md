@@ -2,7 +2,7 @@
 name: training-subsidy-document-checklist
 legacy_id: training-subsidy-document-checklist
 version: "1.1.0"
-description: "Prepares an internal administrative document checklist and HR/finance handoff pack for corporate training and reskilling subsidy preparation (curriculum alignment evidence, attendance/outcome logs, schedule proofs), explicitly stating official eligibility verification and filing stay human."
+description: "Prepares an internal administrative document checklist and HR/finance handoff pack for corporate training and reskilling subsidy preparation (curriculum alignment evidence, attendance/outcome logs, schedule proofs), explicitly stating official eligibility verification and filing stay human. Use when preparing documents for a training subsidy."
 ---
 
 # Training Subsidy Document Checklist (社内研修・リスキリング助成金 準備書類チェックリスト)

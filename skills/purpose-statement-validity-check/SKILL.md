@@ -2,7 +2,7 @@
 name: purpose-statement-validity-check
 legacy_id: purpose-statement-validity-check
 version: "1.1.0"
-description: "6-criteria acceptance gate (合格 / 要修正 / 保留) that stress-tests draft brand purpose and vision statements for distinctiveness, credibility, decision utility, employee translatability, observable stakeholder value, and plain language. Outputs actionable rewrites in Japanese Markdown."
+description: "6-criteria acceptance gate (合格 / 要修正 / 保留) that stress-tests draft brand purpose and vision statements for distinctiveness, credibility, decision utility, employee translatability, observable stakeholder value, and plain language. Outputs actionable rewrites in Japanese Markdown. Use when checking a draft purpose or vision statement."
 ---
 
 # Purpose Statement Validity Check (パーパス・理念文の妥当性検証ゲート)

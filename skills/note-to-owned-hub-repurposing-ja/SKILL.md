@@ -1,7 +1,7 @@
 ---
 name: note-to-owned-hub-repurposing-ja
 version: "1.0.1"
-description: "Repurpose each flagship Japanese discovery article (such as a Note long-form piece) into three synchronized owned-hub assets without duplicating writing effort: an owned-hub canonical or differentiated mirror edition, a standalone scannable proof receipt card, and a 3-minute work-inbox newsletter digest. Enforces strict canonical anti-cannibalization rules and a <= 45-minute repurposing time ceiling. Includes a >= 27/30 gate. Strictly model-agnostic, platform-agnostic, and tool-agnostic."
+description: "Repurpose each flagship Japanese discovery article (such as a Note long-form piece) into three synchronized owned-hub assets without duplicating writing effort: an owned-hub canonical or differentiated mirror edition, a standalone scannable proof receipt card, and a 3-minute work-inbox newsletter digest. Enforces strict canonical anti-cannibalization rules and a <= 45-minute repurposing time ceiling. Includes a >= 27/30 gate. Use when turning a flagship article into owned-hub assets."
 ---
 
 # Flagship Discovery Article to Owned-Hub Repurposing (JA)

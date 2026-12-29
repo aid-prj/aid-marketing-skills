@@ -2,7 +2,7 @@
 name: marketing-capability-maturity-assessment
 legacy_id: marketing-capability-maturity-assessment
 version: "1.1.0"
-description: "Assesses an in-house corporate marketing organization across 6 capability pillars on a 5-level maturity scale, surfacing the top 3 structural bottlenecks and a 90-day capability roadmap in copy-pasteable Japanese Markdown with Provisional Estimate Mode fallback."
+description: "Assesses an in-house corporate marketing organization across 6 capability pillars on a 5-level maturity scale, surfacing the top 3 structural bottlenecks and a 90-day capability roadmap in copy-pasteable Japanese Markdown with Provisional Estimate Mode fallback. Use when assessing how capable a marketing organization is."
 ---
 
 # Marketing Capability Maturity Assessment (マーケティング組織・ケイパビリティ成熟度診断)

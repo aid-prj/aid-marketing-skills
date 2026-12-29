@@ -2,7 +2,7 @@
 name: employee-narrative-interview-and-credo
 legacy_id: employee-narrative-interview-and-credo
 version: "1.1.0"
-description: "Provides a structured employee narrative interview guide, synthesis framework, department-mission linkage table, and actionable credo draft (with concrete Do/Don't behaviors) so employees can express the brand in their own words."
+description: "Provides a structured employee narrative interview guide, synthesis framework, department-mission linkage table, and actionable credo draft (with concrete Do/Don't behaviors) so employees can express the brand in their own words. Use when gathering employee stories to express the brand in their own words."
 ---
 
 # Employee Narrative Interview and Credo (社員ナラティブ抽出・行動指針（クレド）設計)

@@ -1,7 +1,8 @@
 ---
 name: ficc-strategy-quadrant
+version: "1.3.12"
 legacy_id: ficc-strategy-quadrant
-description: "From a brand's diagnosis, build its marketing strategy as FICC's Strategy Quadrant® (戦略クアドラント®): a purpose at the centre and four connected choices (source of sales growth, unique function or resource, benefit, target defined by 欲求 (desire)), each following from the last along FICC's arrows, each arrow argued, the whole checked via mandatory E1–E7 link audit, V1–V5 invariant audit, per-field source-and-claims audit, verdict block, and final summary table. A strategy-building job (decision). Not for diagnosis alone, and not for auditing statements without building."
+description: "Builds a brand's marketing strategy as FICC's Strategy Quadrant (戦略クアドラント): a purpose at the centre and four connected choices (source of sales growth, unique function or resource, benefit, and target defined by desire), with each link argued and audited. Not for diagnosis alone. Use when building a brand's marketing strategy from its diagnosis."
 metadata:
   version: "1.3.12"
 ---

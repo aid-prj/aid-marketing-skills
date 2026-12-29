@@ -2,7 +2,7 @@
 name: corporate-slide-deck-architecture-and-design
 legacy_id: SK-SD-001
 version: "1.0.6"
-description: "Universal, strictly model-agnostic and tool-agnostic corporate marketing slide deck architecture and design skill. Enforces Logical Structure First, Visuals Second across all 8 logical architecture principles (3 pre-design decisions, 5 locked premises, text skeleton first, horizontal storyline test, reader-subject action titles, standalone conclusion lines on data pages, executive summary and map first, 10-point storyline-first review), vertical proof per slide, logic-driven layout selection, and mode-matched Japanese corporate density. Outputs a copy-pasteable Japanese Markdown Slide-by-Slide Execution Packet by default."
+description: "Plans and designs corporate marketing slide decks with logic before visuals: storyline, action titles, conclusion lines on data pages, executive summary first, proof per slide, and layout chosen by logic. Outputs a slide-by-slide packet in Japanese Markdown. Use when planning or reviewing the structure of a corporate slide deck."
 ---
 
 # Corporate Slide Deck Architecture and Design (Universal Corporate Deck System)

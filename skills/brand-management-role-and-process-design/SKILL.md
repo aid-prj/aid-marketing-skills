@@ -2,7 +2,7 @@
 name: brand-management-role-and-process-design
 legacy_id: brand-management-role-and-process-design
 version: "1.1.0"
-description: "Defines the in-house Brand Manager role charter, annual brand planning and review cycle, ownership of brand definition (Brand Holotype Model) and activity blueprint, and personnel handover continuity rules in copy-pasteable Japanese Markdown."
+description: "Defines the in-house Brand Manager role charter, annual brand planning and review cycle, ownership of brand definition (Brand Holotype Model) and activity blueprint, and personnel handover continuity rules in copy-pasteable Japanese Markdown. Use when defining the brand manager role or its yearly planning cycle."
 ---
 
 # Brand Management Role and Process Design (ブランドマネジメント役割・年間運用プロセス設計)

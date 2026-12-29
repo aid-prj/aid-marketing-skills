@@ -2,7 +2,7 @@
 name: capability-curriculum-design
 legacy_id: capability-curriculum-design
 version: "1.1.0"
-description: "Architects a multi-phase corporate marketing and new-business capability training curriculum (learning outcomes, session syllabus, applied capstone on the company's own brand, and human-led delivery plan) in copy-pasteable Japanese Markdown."
+description: "Architects a multi-phase corporate marketing and new-business capability training curriculum (learning outcomes, session syllabus, applied capstone on the company's own brand, and human-led delivery plan) in copy-pasteable Japanese Markdown. Use when designing a marketing training curriculum."
 ---
 
 # Capability Curriculum Design (社内マーケティング・新規事業育成カリキュラム設計)

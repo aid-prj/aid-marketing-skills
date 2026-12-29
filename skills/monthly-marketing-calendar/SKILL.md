@@ -2,7 +2,7 @@
 name: monthly-marketing-calendar
 legacy_id: monthly-marketing-calendar
 version: "0.3.3"
-description: "Plan a month of strategy-first, multi-channel marketing in seven steps with an AI assistant, from offer and strategy lock to a checked first week. Works for in-house corporate marketing teams managing external agencies as well as small businesses."
+description: "Plan a month of strategy-first, multi-channel marketing in seven steps with an AI assistant, from offer and strategy lock to a checked first week. Works for in-house corporate marketing teams managing external agencies as well as small businesses. Use when planning a month of marketing activity."
 ---
 
 # Plan a Month of Marketing

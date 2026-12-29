@@ -1,7 +1,7 @@
 ---
 name: skill-to-chain-expansion-audit
 version: "1.0.1"
-description: "Periodically (daily scan, pull-request merge trigger, or weekly deep review) audit newly added or upgraded skills across the library skill repositories to decide whether they unlock new Japanese corporate marketer user-need chains or upgrade existing chains in the Marketer Problem-Spectrum Chain Router. Applies strict inclusion criteria: real corporate marketer job-to-be-done, non-overlapping with existing chains, verified stage-to-stage handoff contracts, zero bloat, and explicit Stop/Hold gates. Strictly model-agnostic and tool-agnostic."
+description: "Audits newly added or upgraded skills, daily, on merge, or weekly, to decide whether they unlock new chains or upgrade existing chains in the chain router, using strict inclusion criteria and stop gates. Use when new or upgraded skills may change the chain router."
 ---
 
 # Skill-to-Chain Expansion Audit (スキル追加に伴うチェーン拡張監査)
