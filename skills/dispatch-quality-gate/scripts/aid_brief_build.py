@@ -24,7 +24,7 @@ if str(SCRIPT_DIR) not in sys.path:
 
 import aid_dispatch_gate as gate_mod
 
-VERSION = "1.0.0"
+VERSION = "1.1.0"
 JST = dt.timezone(dt.timedelta(hours=9))
 BT = chr(96)
 
@@ -119,9 +119,26 @@ def build_brief(manifest_path, opts):
     sc = m.get("scoring_criteria") or {}
     rs = m.get("research") or {}
 
+    oc = m.get("objective_cascade") if isinstance(m.get("objective_cascade"), dict) else None
+    oc_lines = []
+    if oc and isinstance(oc.get("chain"), dict):
+        brief_blk = oc["chain"].get("brief") or oc["chain"].get("output") or {}
+        if isinstance(brief_blk, dict):
+            pref = brief_blk.get("parent_objective_ref") or {}
+            oc_lines = [
+                "## Objective Cascade (Lead with Objective)",
+                "",
+                f"- Objective ID: {BT}{brief_blk.get('objective_id', '')}{BT}",
+                f"- Parent objective ref: {BT}{pref.get('objective_id', '')}{BT} (version: {BT}{pref.get('version', '')}{BT}, sha256: {BT}{pref.get('sha256', '')}{BT})",
+                f"- Serves parent: {brief_blk.get('serves_parent', '')}",
+                f"- Observable test: {gate_mod._extract_observable_test(brief_blk)}",
+                "",
+            ]
+
     lines = [
         f"# Delegation Brief: {run_id}",
         "",
+        *oc_lines,
         "## Attached Dispatch Gate Receipt",
         "",
         f"- {BT}DISPATCH_GATE_RECEIPT: PASS{BT}",

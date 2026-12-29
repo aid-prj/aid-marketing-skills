@@ -1,5 +1,11 @@
 # Changelog: dispatch-quality-gate
 
+## v2.1.0 (2026-12-29)
+- Added canonical objective cascade schema ([references/objective-cascade.md](references/objective-cascade.md)) covering Strategy, Canonical Quadrant, Brand Holotype Model, Perception Flow Model, brief, and output.
+- Enforced parent link integrity, upstream staleness detection (version, SHA-256, and lock timestamp), lead-with-objective checks for briefs and fix records, labelled backstop rules, and explicit refusal codes in `scripts/aid_dispatch_gate.py`.
+- Updated `scripts/aid_brief_build.py` (v1.1.0) to open generated delegation briefs with the Objective Cascade block when present.
+- Added unit test suite `tests/test_objective_cascade.py`.
+
 ## v2.0.3 (2026-12-29)
 - Allow the first piece of a new output type to be shown after a passing reader test and non-maker review, with its exemplar pending approval. Refuse the first-piece exception when an approved exemplar already exists.
 - Locate the private skill library automatically, fail at show when private skills cannot be verified, and require Git commit IDs for frozen private pins.
