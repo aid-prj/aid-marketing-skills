@@ -69,7 +69,7 @@ The output specification below is reproduced from the Master §2S, character for
 - Descriptive keyword naming justified by search ranking: excluded; a user choosing that route must be told keyword domains stopped being a ranking signal in 2012 (the primary's dated claim, reported as the primary's).
 - Fixed imported territory taxonomies: excluded; territories are derived per brief.
 - Composite averaged quality scores in the report: excluded.
-- Any framework, taxonomy, or naming theory not in the pinned primary: excluded, including the the library v0.2 study's analytical reconstruction labels.
+- Any framework, taxonomy, or naming theory not in the pinned primary: excluded, including the library v0.2 study's analytical reconstruction labels.
 
 ## Plain layer (chartered, bounded)
 

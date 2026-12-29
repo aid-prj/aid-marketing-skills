@@ -41,7 +41,7 @@ Before producing any final recommendation, diagnosis, or commitment with **M-For
 9. 動きの測り方：狙うセグメント間の移動を測る指標、比べる相手（前回または競合）、次に測る日を書く。販売促進の動き（買う段階の前進）と、ブランドの動き（選好の上昇）とを分けて書く。
 10. やらないこと：この分析で扱わないものを名前で挙げる（例：媒体や広告文の設計、価格の決定、一人の話だけで市場全体を断定すること）。
 11. 出典行：最後に次の行をそのまま置く。
-出典：西口一希『たった一人の分析から事業は成長する 実践 顧客起点マーケティング』（翔泳社、2019年）とM-Force株式会社の9segs公開資料に基づく二次資料の要約。著者の原文そのものではない。the library
+出典：西口一希『たった一人の分析から事業は成長する 実践 顧客起点マーケティング』（翔泳社、2019年）とM-Force株式会社の9segs公開資料に基づく二次資料の要約。著者の原文そのものではない。ライブラリ
 <!-- END OUTPUT SPEC -->
 The eleven items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
@@ -169,7 +169,7 @@ F-e. Every N1 is a real, named person in a named segment, interviewed with 4W1H 
 F-f. The WHAT (benefit and uniqueness) and both idea hypotheses trace to named lines of N1 records, and are labelled 仮説. [P] (F)
 F-g. The quantitative check (method, segment, timing) is set, and no idea is presented as settled before it. [Secondary] (F)
 F-h. The movement measure uses the same definitions and split rule as the first map, and separates the purchase direction from the intention direction. [P; Secondary] (F)
-F-i. No figure, threshold, or effect appears that the case data does not supply. [the library evidence discipline] (F)
+F-i. No figure, threshold, or effect appears that the case data does not supply. [Local: evidence discipline] (F)
 F-j. The credit line closes the framework output, character exact, carrying the secondary basis statement. [Local]
 14.2 Answer key: the documented application in the sources is the cotta distribution reading in section 5, Case 1 [C, Secondary]: input, a customer distribution for a baking supplies mail order brand; author's side output as reported, a large ⑦積極認知・未購買顧客 layer identified as the growth opportunity. No worked example with a full input and output pair beyond this is supplied in the sources read; NONE SUPPLIED beyond Case 1.
 14.3 Planted errors (one typical error each, applied to a known-good output):

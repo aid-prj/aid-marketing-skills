@@ -13,7 +13,7 @@ Status: v0.3.2 (2026-12-28), upgraded from v0.2 DRAFT (2026-12-21) to generalize
 
 - Skill ID: monthly-marketing-calendar
 - Framework name: Strategy-First Monthly Marketing Calendar with an AI Assistant (One File per Decision, Separate Planner and Builder Sessions, 7 Steps from Strategy and Offer Lock to a Checked First Week). Japanese working name: AIアシスタントで1か月分のマーケティングを計画する（意思決定ごとに1ファイル、計画と作成の分離、戦略起点の7ステップ）.
-- Author credit: the library only, in the exact credit line at F3.
+- Author credit: Library maintainers only, in the exact credit line at F3.
 - Skill version: v0.3.2 (2026-12-28).
 - Master equivalent: the held practitioner source pinned at F2, extended with [Local] strategy-first slotting and corporate multi-channel / external-agency governance rules (clearly labeled [Local]).
 - Last checked against sources: 2026-12-28.

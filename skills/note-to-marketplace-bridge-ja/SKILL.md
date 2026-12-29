@@ -7,7 +7,7 @@ description: "Design a natural, non-pushy conversion bridge from a free educatio
 # Note to Marketplace Bridge (Japanese Corporate Marketers)
 
 ## F1 Header block
-Skill slug: note-to-marketplace-bridge-ja | Skill: Note to Marketplace Bridge (Japanese Corporate Marketers) | Author credit: the library, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: designing calm, transparent, fixed-scope conversion bridges from free educational Japanese Note articles (or owned-hub mirrors) to verified, AI-disclosed marketplace offers (such as Coconala Tier-A chain offers) for Japanese corporate B2B/B2C marketers.
+Skill slug: note-to-marketplace-bridge-ja | Skill: Note to Marketplace Bridge (Japanese Corporate Marketers) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: designing calm, transparent, fixed-scope conversion bridges from free educational Japanese Note articles (or owned-hub mirrors) to verified, AI-disclosed marketplace offers (such as Coconala Tier-A chain offers) for Japanese corporate B2B/B2C marketers.
 Scope statement: this skill produces only the seven-field Note-to-Marketplace Bridge specification at F3. It is strictly model-agnostic and tool-agnostic: it ensures every Note article finishes with complete standalone value (zero off-platform funnel gating), keeps marketplace mentions strictly inside Note or the owned hub (NEVER as bare links in X posts), enforces upfront AI-assisted delivery disclosure, and marks all unapproved marketplace offers `DRAFT ONLY` until Owner sign-off. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
