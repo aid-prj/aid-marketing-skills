@@ -1,13 +1,55 @@
 {
   "aid-marketing-skills": {
-    "foundation-order-gate": "1.0.1",
-    "stac-objective-setting": "1.0.0",
-    "research-skills-before-iterating-output": "1.0.1",
-    "reuse-freshness-gate": "1.0.0",
-    "output-score-ledger": "1.0.2",
-    "headers-thumbnails-social-cards": null
+    "foundation-order-gate": {
+      "version": "1.1.0",
+      "sha256": "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"
+    },
+    "stac-objective-setting": {
+      "version": "1.0.0",
+      "sha256": "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"
+    },
+    "research-skills-before-iterating-output": {
+      "version": "1.2.0",
+      "sha256": "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"
+    },
+    "reuse-freshness-gate": {
+      "version": "1.0.0",
+      "sha256": "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"
+    },
+    "output-score-ledger": {
+      "version": "1.0.2",
+      "sha256": "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"
+    },
+    "pre-flight-skill-discovery": {
+      "version": "1.0.0",
+      "sha256": "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"
+    },
+    "delegation-contract-enforcer": {
+      "version": "1.2.0",
+      "sha256": "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"
+    },
+    "generated-asset-acceptance-check": {
+      "version": "1.0.3",
+      "sha256": "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"
+    },
+    "brand-visual-lock-and-series-consistency": {
+      "version": "1.0.0",
+      "sha256": "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"
+    },
+    "carousel-and-diagram-sequence-brief": {
+      "version": "1.0.0",
+      "sha256": "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"
+    },
+    "headers-thumbnails-social-cards": null,
+    "output-type-onboarding": {
+      "version": "1.0.0",
+      "sha256": "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"
+    }
   },
   "project-overlay-skills": {
-    "example-voice-overlay": "0.8.1"
+    "example-voice-overlay": {
+      "version": "0.8.1",
+      "sha256": "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"
+    }
   }
 }

@@ -1,85 +1,53 @@
 ---
 name: dispatch-quality-gate
-version: "1.0.0"
-description: "Layer 0 mechanical gate that checks a run manifest before work is delegated and again before a result is shown or published. Use when handing a brief to a worker or before showing or releasing a deliverable. Runs scripts/aid_dispatch_gate.py, which refuses when a required step has no record: foundation order, locked STAC objective and criteria, research, current skill versions, reuse freshness, non-maker review, live-surface evidence for visuals, or the score ledger row."
+version: "2.0.1"
+description: "Layer 0 unified mechanical gate checking aid-run-manifest.yaml before delegation (--stage dispatch) and before showing or publishing (--stage show). Unifies one-off visual receipts and visual design checks, generates briefs with embedded SKILL.md texts and PASS receipt (aid_brief_build.py), and writes session re-anchors (aid_reanchor.py)."
 ---
 
 # Dispatch Quality Gate
 
 ## Header
 
-- Skill slug: dispatch-quality-gate | Skill version: v1.0.0 (2026-12-29) | Layer: Layer 0 universal meta-process (brand-agnostic, domain-agnostic, tool-agnostic and model-agnostic)
-- Scope: every delegation brief before it is sent, and every deliverable before it is shown to its owner or published.
-- Companion skills: `foundation-order-gate`, `stac-objective-setting`, `research-skills-before-iterating-output`, `reuse-freshness-gate`, `output-score-ledger`, `delegation-contract-enforcer`, `publishing-qa`.
+- Skill slug: dispatch-quality-gate | Skill version: v2.0.1 (2026-12-29) | Layer: Layer 0 universal meta-process (brand-agnostic, domain-agnostic, tool-agnostic and model-agnostic)
+- Scope: every delegation brief before it is sent, and every deliverable (including one-off visuals) before it is shown to its owner or published.
+- Companion skills: `foundation-order-gate`, `stac-objective-setting`, `research-skills-before-iterating-output`, `reuse-freshness-gate`, `output-score-ledger`, `delegation-contract-enforcer`, `pre-flight-skill-discovery`, `generated-asset-acceptance-check`, `brand-visual-lock-and-series-consistency`, `carousel-and-diagram-sequence-brief`, `publishing-qa`, `output-type-onboarding`.
 
 ## Objective
 
-A reader receives work that rests on the decisions made before it, pursues a stated objective, reflects current best practice, was checked by someone other than its maker, and looks right on the page where the reader will actually see it. Each of those conditions depends on a step that is easy to skip when a brief is written from memory. A skipped step is invisible in the finished file, so the reader meets the consequence instead: a message that does not match the strategy, a score judged against criteria chosen after the draft existed, a design that is cut off on the real page.
+Written rules decay over long sessions. This gate moves quality enforcement out of memory and into one mechanical entry point (`aid_dispatch_gate.py`) reading one run manifest (`aid-run-manifest.yaml`). Delegation briefs are never written from memory: `aid_brief_build.py` runs the dispatch gate, embeds the full current `SKILL.md` texts with verified SHA-256 digests, and attaches a `DISPATCH_GATE_RECEIPT: PASS` block that receivers require. At the start of each session and after context summaries, `aid_reanchor.py` refreshes the short standing-rules and open-manifests anchor.
 
-This gate moves the check out of memory. Every brief and every deliverable carries one run manifest, `aid-run-manifest.yaml`, and a script reads it. If a required step has no record, the script refuses and lists what is missing in plain language. The work does not start, and the result is not shown, until the record is complete.
+## Unified Entry Point and Scripts
 
-## Why each field protects the reader
-
-| Field | What it protects |
+| Script | Purpose |
 |---|---|
-| Deliverable type and public-facing flag | Decides which checks apply, so a visual is not released with the checks meant for a text brief. |
-| Foundation-order-gate result, with the four lock files and their lock status | The reader meets one consistent brand. If Strategy, the Canonical Quadrant, the Brand Holotype Model or the Perception Flow Model is not locked, the maker would guess the audience or the intended perception change, and the guess reaches the reader. |
-| STAC objective file, locked before any draft | The objective is the standard the work is judged by. If it is written or changed after the draft exists, the standard bends to fit the draft, and the reader gets work judged by convenience. |
-| Scoring criteria | Criteria derived from the objective and locked with it make every score traceable to what the reader should experience. |
-| Research step (research-skills-before-iterating-output) | Readers compare the work with the best examples they know. Research before making, and before each new round, keeps quality from stalling at the maker's habits. |
-| Skills loaded, with versions on main | The reader benefits from every earlier lesson only if the current version of each skill was used. An old copy quietly drops later fixes. |
-| Reuse-freshness check | Old decisions, templates and approved text can be out of date after an upstream change. Reusing them unchecked carries the old message to the reader. |
-| Non-maker reviewer and verdict | The maker sees what they intended. A different reviewer sees what the reader sees. |
-| Live-surface verification for visuals and profile items | Platforms crop, scale and overlay images. A design checked only at upload size, or on a mock, can be cut off or unreadable where the reader sees it. Screenshots of the real page at desktop and mobile widths, with the measured visible area, show the reader's view. |
-| Score ledger row | Recording every score makes repeated shortfalls visible, so the skill behind them gets improved instead of the same flaw returning. |
+| `scripts/aid_dispatch_gate.py` | Single entry point for `--stage dispatch`, `--stage show`, standalone one-off visual receipts (`--receipt`), visual design gate plug-in (`visual_design` section / `--visual-gate-script`), append-only failure logging (`--failure-log`), and failure summaries (`--summarize-failures`). |
+| `scripts/aid_brief_build.py` | Runs `--stage dispatch` first (refusing on FAIL), fetches full current `SKILL.md` texts from main, checks SHA-256 digests, and outputs a delegation brief with an attached `DISPATCH_GATE_RECEIPT: PASS` and the exact show-stage gate command. |
+| `scripts/aid_reanchor.py` | Scans open `aid-run-manifest.yaml` files and writes a concise `REANCHOR.md` (standing rules + open manifests table) to re-read at session start and after summaries. |
 
-## Inputs
+## Required Skills by Deliverable Type
 
-| Input | Required | Notes |
-|---|---|---|
-| Run manifest `aid-run-manifest.yaml` | Yes | One per brief or deliverable. Template: [assets/aid-run-manifest.template.yaml](assets/aid-run-manifest.template.yaml). Format: [references/manifest-format.md](references/manifest-format.md). |
-| Stage | Yes | `dispatch` before work starts; `show` before the result is shown to the owner or published. |
-| Access to skill versions on main | Yes for version checks | Public repository read over the network; private repository from a local clone. If neither is available, the version check is skipped with a warning. |
-| Project Overlay Rules | Optional | Project paths, such as the ledger location, supplied by the project. Never written into this skill. |
+| Deliverable type | Required skills in `skills_loaded` |
+|---|---|
+| All reader-facing / creative | `foundation-order-gate`, `stac-objective-setting` |
+| `brief` | `pre-flight-skill-discovery`, `delegation-contract-enforcer` |
+| Creative (`article`, `social_post`, `profile_text`, `visual`, `profile_visual`, `carousel`) | `research-skills-before-iterating-output` |
+| Visuals (`visual`, `profile_visual`, `carousel`) | `generated-asset-acceptance-check`, `brand-visual-lock-and-series-consistency` |
+| Carousels (`carousel`) | `carousel-and-diagram-sequence-brief` |
 
-## Procedure
+## Hard Checks (No Soft Warnings for Core Violations)
 
-1. **Before dispatch.** The delegator fills the manifest for the brief: deliverable type and public-facing flag, foundation result with the four lock files, STAC objective and scoring criteria with lock times, research plan, skills to load with versions, reuse-freshness result. Run:
-   `python3 scripts/aid_dispatch_gate.py <folder>/aid-run-manifest.yaml --stage dispatch`
-   Send the brief only on exit code 0.
-2. **During the work.** The worker keeps the same manifest beside the output and fills in drafts with their creation times, the completed research record, and the review.
-3. **Before showing or publishing.** Run:
-   `python3 scripts/aid_dispatch_gate.py <folder>/aid-run-manifest.yaml --stage show`
-   Show or publish only on exit code 0.
-4. **On failure.** Do not edit the manifest to make it pass. Do the missing step. If the output itself failed, follow `delete-and-rebuild-rule`: fix the upstream cause, discard the failed output, and rebuild from scratch with a new manifest.
+1. **Foundation order**: all four lock files (`strategy`, `canonical_quadrant`, `brand_holotype`, `perception_flow`) must exist and read `LOCKED` on disk. `GO_INFERRED` is forbidden when `perception_flow` is not `LOCKED`.
+2. **STAC before draft**: `stac_objective.locked_at` and `scoring_criteria.locked_at` must be strictly earlier than every draft's `created_at` (or file mtime). A lock time later than or equal to a draft is a hard **FAIL**.
+3. **Research before show**: a missing research record is a hard **FAIL** (holds the output).
+4. **Skill version and SHA-256**: every listed skill must match main's version and (in manifest v2.0 or with `--require-sha256`) its `SKILL.md` SHA-256 digest.
+5. **Non-maker reviewer + review file**: at `show`, the reviewer must differ from the maker, record `PASS`, and attach a non-empty `reviewer.review_file` on disk.
+6. **Live-surface verification**: visuals and profile items require real `live_platform_page` desktop and mobile screenshots with measured visible areas and `content_inside_visible_area: true`.
+7. **Visual design plug-in & one-off receipt**: validates `visual_design` (template, tokens, token lint, exemplar comparison, optional `--visual-gate-script` hook) and `one_off_visual_receipt` when present.
+8. **Append-only failure log**: pass `--failure-log <path>` to log every missed step and `--summarize-failures <path>` to surface repeated misses and the skill to fix.
 
-## Output
+9. **Owner-question filter**: every planned question to the owner in the manifest or an attached approval packet is classified as strategy, money, legal, irreversible, or creative. A creative question fails, even if it is labelled as another category. Decide it with a target-reader test against the locked STAC criteria and a non-maker check. Use `--owner-packet` to check a standalone approval packet.
+10. **Output-type library**: every creative deliverable names `output_type` with a project registry. No registered template or no approved exemplar is a hard **FAIL** until `output-type-onboarding` is complete. Dispatch may send the first piece only after research, live measurement, template registration, and the STAC lock are recorded; showing it still requires the approved exemplar.
 
-- Exit code 0: `PASS`, with any warnings (for example a version that could not be checked).
-- Exit code 1: `FAIL` and a numbered plain-language list of what is missing or wrong.
-- Exit code 2: the manifest is missing or unreadable.
+## Failure Handling
 
-## Rules the script enforces
-
-- A foundation layer counts as locked only when its record says LOCKED. PARTIAL LOCK, HOLD, DRAFT or a missing status fails.
-- The STAC lock time must be provably earlier than every draft. A date without a time on the same day as a draft cannot prove order and fails.
-- A skill version that differs from main fails. A skill that is not on main fails.
-- N/A is accepted only with a reason code allowed for that field and deliverable type. For example, live-surface verification can be N/A for an article or a text post (`not_a_visual_or_profile_item`), but not for a profile banner.
-- At `show`, the reviewer must be named, must differ from the maker, and must give a PASS verdict, whenever the deliverable is public-facing or shown to the owner.
-- Live-surface evidence must come from the real platform page (`evidence_source: live_platform_page`). Mocks, crops and previews made from the upload file fail.
-- The ledger row reference must appear in the ledger file.
-
-## Failure behaviour
-
-- Manifest missing: treat as FAIL. A brief or deliverable without a manifest has no proof that the steps ran.
-- Foundation not locked: HOLD. Send the work back to the stage that locks the missing layer.
-- Version cannot be checked: warning, not a pass of that check. Recheck when access returns.
-
-## Files
-
-- [scripts/aid_dispatch_gate.py](scripts/aid_dispatch_gate.py): the gate.
-- [assets/aid-run-manifest.template.yaml](assets/aid-run-manifest.template.yaml): blank manifest.
-- [references/manifest-format.md](references/manifest-format.md): every field, both stages, and the allowed N/A reasons.
-- [tests/](tests/): unit tests and pass and fail fixtures, including a reproduction of a profile banner run that skipped steps.
-- [evals/evals.md](evals/evals.md): behaviour checks.
-- [CHANGELOG.md](CHANGELOG.md): version history.
+Never edit a manifest to fake a PASS. Complete the missing step, and if a finished deliverable failed QA, fix the upstream skill first and rebuild from scratch (`delete-and-rebuild-rule`).

@@ -4,6 +4,8 @@ This list covers the library as a whole. The newest version is at the top.
 
 ## Unreleased - 2026-12-29
 
+- Progressive disclosure, batch 2: 20 more long chain skills, including perception-flow, japanese-note-channel, x-hook-and-post-scorer-ja and the slide and reader review skills, now keep a short SKILL.md with their other sections moved word for word into references/. The size baseline was trimmed to the skills still over 20,000 bytes.
+- Progressive disclosure, batch 1: 20 long skills used in the chains now keep a short SKILL.md and move their other sections word for word into references/rules.md, references/background.md and references/HISTORY.md, with a required-reading list in SKILL.md. The pattern is described in docs/progressive-disclosure.md. CI now enforces a 20,000-byte size budget for SKILL.md (scripts/check_skill_size.py); skills already over the budget are listed in scripts/skill_size_baseline.json and cannot grow.
 - Router v6.0.19 wires `visual-template-and-token-gate` v1.0.0 into Section 4D and the numbered chains that produce or review programmatic visuals. Template and tokens lock before rendering; first-of-type onboarding registers the template, measures live safe zones, locks STAC criteria, and promotes the first passing piece to the approved exemplar; the 5-field visual manifest runs before the non-maker final check.
 - New skill: Dispatch Quality Gate ([dispatch-quality-gate](./skills/dispatch-quality-gate/SKILL.md), v1.0.0). A Layer 0 mechanical gate: every delegation brief and deliverable carries an `aid-run-manifest.yaml`, and `aid_dispatch_gate.py` refuses, with a plain-language list, when a required step is missing. Router v6.0.17 lists it in Section 2.7; `delegation-contract-enforcer` v1.0.1 and `publishing-qa` v0.1.15 reference it.
 - New skill: STAC Objective Setting ([stac-objective-setting](./skills/stac-objective-setting/SKILL.md), v1.0.0). It writes a creative output's objective in STAC form (Specific, Testable, Achievable, Consistent), the restatement of SMAC with Measurable replaced by Testable, and derives and locks the scoring rubric from the objective before drafting. Includes a record template, worked examples, a structural validator with tests and fixtures, and behaviour evals.
@@ -59,7 +61,7 @@ No skill has changed.
 
 No skill has changed.
 
-- The front door skill has a new name. It was MRKTR before. Its address is the same. The README and the fault form use the new name.
+- The front door skill has a new name. Its address is the same. The README and the fault form use the new name.
 - The README now speaks to people with a product, a service, an app or a company as well as to shops.
 
 ## 0.1.1, 25 December 2026
@@ -72,7 +74,7 @@ No skill has changed.
 
 The first version with a number. The skills are the same as on 24 December.
 
-- The README now leads to MRKTR, the front door skill, on its own page. The old pointer led to a folder that does not exist.
+- The README now leads to the front door skill, on its own page. The old pointer led to a folder that does not exist.
 - New: this list of changes, and a form for reporting a fault.
 
 ## Before version numbers

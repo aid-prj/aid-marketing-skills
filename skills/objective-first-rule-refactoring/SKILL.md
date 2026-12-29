@@ -6,12 +6,6 @@ description: "Layer 0 universal meta-process for refactoring rules, checklist it
 
 # Objective-First Rule Refactoring
 
-## F1 Header block
-Skill slug: objective-first-rule-refactoring | Skill: Objective-First Rule Refactoring | Skill version: v1.0.0 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, tool/model-agnostic) | Scope: reviewing and rewriting the rules of any skill, standard operating procedure, playbook, checklist, or instruction document, in any domain.
-Trigger: whenever an agent encounters, imports, or drafts a rule, checklist item, quota, or constraint that states what to do without stating why (no explicit objective or reader/system outcome). Apply this skill before importing or adopting such a rule.
-Scope statement: this skill produces only the Objective-First Rule Refactoring Record at F3. It solves one problem: an agent given only a mechanical instruction treats the instruction itself as the goal. It then fills quotas, repeats outdated workarounds, or fails in situations the original author did not foresee. Restoring the objective lets the agent judge new situations by the outcome the rule exists to produce. This skill does not adopt, publish, or approve the refactored rule set. Every project, brand, or domain specific enters only through explicit generic input slots: Rule Set Under Review, Deliverable Objective / Target CTA, Owner for confirmation, Origin Evidence, Current Binding Constraints, Edge-Case Test Set, and Project Overlay Rules.
-Relationship to the ablation and determinism audit: the skill prose ablation and determinism audit tags rules as checkable, judgment, or human-gate and ablates prose to measure whether it improves results. This skill runs first and restores missing objectives. The ablation and determinism audit then decides how the restored rules should be enforced and which prose can be removed. Ablation must not remove the objective or the reason that makes a refactored rule understandable.
-
 ## Required Evidence Inputs
 Before any decision output, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-research-readiness-gate`):
 1. **Rule Set Under Review (required):** the full text of the incoming, imported, or newly drafted skill, standard operating procedure, or checklist, with its source, version, and date. If missing, stop.
@@ -23,17 +17,6 @@ Before any decision output, verify that all required inputs are supplied, specif
 7. **Project Overlay Rules (optional):** any project-specific configuration supplied by the requester, used only as input and never written into this skill.
 
 Run `decision-research-readiness-gate` on these inputs. If input 1, 2, or 3 is missing or unconfirmed, stop immediately and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. If input 4 or 5 is not supplied, return `HOLD: Research Required` for that input. If input 6 is missing, return `HOLD: Research Required` for verification and adoption. Never invent objectives, evidence, constraints, owner decisions, or test results.
-
-## F2 Source pin and evidence discipline
-- Basis: objective-first rule refactoring standard (2026-12-29): every rule is kept, rewritten, or retired according to the current outcome it serves, and the refactored rule set is adopted only after a logged comparison shows that fresh agents make better edge-case judgments with it.
-- Evidence labels (working record only): `[SUPPLIED]` a dated document or record the requester provides; `[OWNER CONFIRMED]` a recorded decision by the Owner for confirmation; `[MEASURED]` a result from a recorded run; `[PROVISIONAL]` a candidate not yet verified; `[UNKNOWN]` an objective that cannot be reconstructed from evidence; `[MISSING]` a required input not supplied.
-- Discipline:
-  1. **Objectives are outcomes.** An objective names a change for a user, reader, or system. Restating the action ("include 3 images so that the article has 3 images") is not an objective.
-  2. **No invented objectives.** If the objective cannot be reconstructed from evidence, record it as unknown. A plausible guess may be written only as a question to the Owner for confirmation.
-  3. **Current validity.** An objective that was valid when the rule was written must still apply to the current Deliverable Objective / Target CTA and environment.
-  4. **Invariants are exceptions.** Only legal or compliance requirements, platform technical constraints, and safety or security boundaries qualify as hard invariants. Preference, habit, and house style do not.
-  5. **Trace every rule.** Every original rule appears in the classification table, including rules retained unchanged and rules removed.
-  6. **Model-agnostic and tool-agnostic.** Any execution environment and any grader the requester chooses may be used.
 
 ## F3 MANDATORY OUTPUT RULES
 <!-- BEGIN OUTPUT SPEC -->
@@ -132,62 +115,6 @@ Verdict: PASS | FAIL | HOLD: Research Required
 
 <!-- END OUTPUT SPEC -->
 
-## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
-QC gate table:
-
-| # | Check | Pass condition |
-|---|---|---|
-| 1 | Evidence gate | `decision-research-readiness-gate` run; Rule Set Under Review, Deliverable Objective / Target CTA, and Owner for confirmation supplied; otherwise `HOLD: Research Required` |
-| 2 | Coverage | Every original rule has a row; extracted count equals row count |
-| 3 | Evidence | Every reconstructed objective cites evidence; unreconstructable objectives are marked unknown |
-| 4 | Objective-derived format | Every objective-derived rule has Objective, Why It Matters, Guiding Principle, and Example Implementation; no arbitrary quota remains |
-| 5 | Hard invariants | Every hard invariant is a legal/compliance requirement, platform technical constraint, or safety/security boundary, stays mechanical, and states why it is non-negotiable |
-| 6 | Safe removal | Every removed rule is confirmed not to be an invariant and its removal is approved; unknown or possibly binding rules remain pending and unchanged |
-| 7 | Verification | Pre-registered edge cases, isolated runs, blind grading, and a logged result; no edge-case set means `HOLD: Research Required` |
-| 8 | Boundary and hygiene | Zero brand or project names, zero vendor or model names, zero personal names, zero internal paths or internal IDs, zero em dashes (U+2014) or horizontal bars (U+2015) |
-
-## F5 Exclusions
-- Does not adopt, publish, or approve the refactored rule set.
-- Does not give legal advice; it uses the Current Binding Constraints supplied by the requester and refers uncertainty to the Owner for confirmation.
-- Does not tag rules as checkable, judgment, or human-gate, and does not run prose ablation; that belongs to the skill prose ablation and determinism audit.
-- Does not invent objectives, evidence, owner decisions, or test results.
-- Does not choose or recommend AI models, vendors, or tools.
-
-## F6 No additions rule
-Only the Objective-First Rule Refactoring Record at F3, in its section order. No published rule set as final, no tool recommendations, and no extra commentary sections.
-
-## F7 Deviation classes
-- D1: Producing a refactor while the Rule Set Under Review, Deliverable Objective / Target CTA, or Owner for confirmation is missing (must return `HOLD: Research Required`).
-- D2: Writing an invented objective as fact when evidence does not support it.
-- D3: Classifying a preference, habit, or quota as a hard invariant, or keeping a hard invariant without its reason.
-- D4: Removing a rule without a record, or removing or relaxing a rule that might be an invariant.
-- D5: Replacing one quota with another quota instead of deriving a guiding principle.
-- D6: Verifying with unregistered cases, shared context between runs, non-blind grading, or no logged result.
-- D7: Claiming improvement or recommending adoption without a passing verification log.
-- D8: Embedding a brand name, project name, personal name, vendor or model name, internal path, internal ID, em dash, or horizontal bar.
-
-## F8 Reader layers
-Order: (1) 3-line plain summary (at most 2 numbers), (2) the Objective-First Rule Refactoring Record with its five sections and handoff block, (3) plain action block: conclusion / why / next steps (up to 3) / how to brief the Owner for confirmation. At most 3 specialist terms in (1) and (3), explained at first use.
-
-## F9 Internal self-check gate
-Run the F4 table before delivery. Any failed check stops delivery until fixed. A `HOLD: Research Required` output is complete only when every missing input and its source are named. A provisional record may be delivered with its hold clearly stated.
-
-## F10 Test hooks
-- T1: Rule Set Under Review missing: returns `HOLD: Research Required` and produces no refactor.
-- T2: Deliverable Objective / Target CTA missing: returns `HOLD: Research Required` naming that input.
-- T3: A content checklist says "include 3 images", and review notes show readers could not follow a multi-step process: the rule becomes an objective-derived principle about comprehension.
-- T4: A rule requires a legally mandated disclosure: it stays mechanical as a hard invariant with the reason it is non-negotiable.
-- T5: A rule has no origin evidence and could be a security boundary: its objective is unknown, it is retained unchanged, and it is flagged for owner confirmation.
-- T6: No edge-case set exists: verification returns `HOLD: Research Required`.
-- T7: The refactored version ties the raw checklist: verification fails and no improvement is claimed.
-- T8: Public boundary and hygiene check on this file passes with zero boundary hits. Never copy test hooks into reader outputs.
-
-## F11 No leakage
-No internal tags, internal IDs, gate language, builder commentary, or working labels in reader output, except the record field names, the classification and outcome tokens, and the `HOLD: Research Required` verdict.
-
-## F12 Custody
-Owner: the maintainer of the shared skill library that holds this file. Maintained at skills/objective-first-rule-refactoring/SKILL.md. Layer 0 universal meta-process. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic. New version beside old, never shorter.
-
 ## Procedure
 1. Collect the Required Evidence Inputs and run `decision-research-readiness-gate`. Stop on any missing input required to start.
 2. Step 1: extract and flag objective-less rules.
@@ -209,37 +136,14 @@ Owner: the maintainer of the shared skill library that holds this file. Maintain
 - Upstream change review: when the Deliverable Objective / Target CTA changes, rerun this skill on the affected rules.
 - `publishing-qa`: may confirm that a released rule set carries its refactoring record.
 
-## Worked Example (brand-agnostic)
-Illustrative example only. Input: a content checklist for an explanatory article. Deliverable Objective: help readers understand a process. Target CTA: readers try the process themselves. Owner for confirmation: the editorial owner.
-- Rule 1: "Include 3 images." Reader feedback records that readers got lost in multi-step processes when the article was text only.
-- Rule 2: "Show a disclosure before any paid recommendation." The supplied compliance record states that applicable advertising law requires the disclosure before the recommendation.
-- Rule 3: "Keep each paragraph under 200 characters." Change history shows this matched a retired publishing system's field limit. The current system has no such limit.
-- Rule 4: "Always copy the archive mailbox." No origin evidence exists. It may relate to record retention.
-
-| # | Original rule | Objective | Failure mode | Evidence | Classification | Disposition |
-|---|---|---|---|---|---|---|
-| 1 | Include 3 images. | Readers understand the process quickly. | Readers lose track of how the steps connect. | [SUPPLIED] reader feedback | OBJECTIVE_DERIVED | rewritten |
-| 2 | Show a disclosure before any paid recommendation. | Readers know a recommendation is paid before they consider it. | Readers are misled and the publisher breaks the law. | [SUPPLIED] compliance record | HARD_INVARIANT | kept |
-| 3 | Keep each paragraph under 200 characters. | Fit a retired system's field limit. | Nothing breaks in the current system. | [SUPPLIED] change history | OBSOLETE | removed after owner approval |
-| 4 | Always copy the archive mailbox. | unknown | unknown | [UNKNOWN] | PENDING_CONFIRMATION | retained pending owner |
-
-Refactored rule 1:
-- **Objective:** Readers understand the process quickly enough to try it themselves.
-- **Why It Matters:** Text alone can make the order and connections between steps hard to follow. Images that add nothing distract readers and slow them down.
-- **Guiding Principle:** Add an image only where it explains a point better than text, and leave it out where text is already clear.
-- **Example Implementation:** A flow diagram showing the steps of the process. This is an example, not a quota; an article may use no images or several.
-
-Retained rule 2:
-- **Rule:** Show a disclosure before any paid recommendation.
-- **Why This Is Non-Negotiable:** Legal requirement. The supplied compliance record states that applicable advertising law requires disclosure before a paid recommendation; omitting it misleads readers and breaks the law.
-
-Owner question for rule 4: What does copying the archive mailbox protect, and is it required for record retention or security? The rule stays in place until the editorial owner answers.
-
-Verification plan: pre-register three edge cases. (1) A short article whose single idea is already clear in text: use no images. (2) An article describing a complex process with several branches: add a diagram that explains the branches. (3) A paid recommendation placed in the middle of an article: show the disclosure before it. Run fresh, isolated agents on the raw checklist and on the refactored rule set, grade blind, and log the scores. Until that log exists, the record is provisional and verification is `HOLD: Research Required`.
-
-## Changelog
-- v1.0.0 (2026-12-29): Initial release of the Layer 0 protocol for flagging objective-less rules, tracing objectives, classifying and refactoring rules, and verifying agent reasoning.
-
 ## Skills Executed
 - `decision-research-readiness-gate` v1.0.0: PASS
 - `publishing-qa` v0.1.7: PASS
+
+## Required reading (part of this skill)
+
+The files below are part of this skill, not optional background. Read each one at the point named and follow it exactly. If a file cannot be read, stop and say so instead of continuing without it.
+
+- [references/rules.md](references/rules.md): read before you produce the output, and again before you finish. It holds: F1 Header block; F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output); F5 Exclusions; F6 No additions rule; F7 Deviation classes; F8 Reader layers; F9 Internal self-check gate; F10 Test hooks; F11 No leakage; F12 Custody.
+- [references/background.md](references/background.md): read when you need the source, evidence labels or a worked example. It holds: F2 Source pin and evidence discipline; Worked Example (brand-agnostic).
+- [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Changelog.

@@ -6,12 +6,6 @@ description: "Layer 0 universal meta-process triage entry step that runs wheneve
 
 # Root Cause Before Action
 
-## F1 Header block
-Skill slug: root-cause-before-action | Skill: Root Cause Before Action | Skill version: v1.0.0 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, tool/model-agnostic) | Scope: the first response to any flagged flaw, rejected output, failed quality gate, or impulse to add a new rule or skill, in any domain.
-Trigger: whenever a person points out a quality flaw, design weakness, or unexpected choice in a deliverable; whenever a quality gate fails or an output feels generic, thin, or off its intended voice; and whenever an agent feels the impulse to write a new rule or new skill to prevent a repeat. Apply this skill before any patch, new rule, or new skill proposal is written.
-Scope statement: this skill produces only the Root Cause Triage Record at F3. It solves one problem: when a flaw is flagged, agents tend to patch the visible output or add a new rule immediately, without checking whether the system already had the right skill and whether it was used. The result is surface fixes that do not last, and duplicate rules that drift from the originals. A brief diagnostic pause that inspects the actual files and classifies the failure sends each flaw to the remedy that fixes its cause. This skill is the triage entry step. It does not itself rewrite skills, wire chains, correct upstream objectives, or verify rebuilt outputs; it names the bucket and routes to the remedy, and systemic upgrades continue in the feedback-to-system loop. Every project, brand, or domain specific enters only through explicit generic input slots: Flaw Signal, Affected Output, Deliverable Objective / Target CTA, Production Chain Map, Skill Library Inventory, Run Records, Owner for confirmation, and Project Overlay Rules.
-Companion processes: the pre-flight skill discovery process supplies the inventory and the execution manifest used as evidence; the delegation contract enforcement process supplies the handoff brief and returned provenance manifest when the work was delegated; the feedback-to-system loop receives the triage result and carries a systemic lesson through refactoring, layering, paving, cascade, and verification; the objective-first rule refactoring process shapes any new or revised skill the Missing Skill remedy calls for; the upstream-change dependency cascade process orders the downstream updates the Wrong Objective remedy calls for. This skill records their inputs and outputs but does not restate their rules.
-
 ## Required Evidence Inputs
 Before any decision output, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-research-readiness-gate`):
 1. **Flaw Signal (required):** the exact flaw, rejection, failed gate result, or question, quoted verbatim where possible, with its source and date. If missing, stop.
@@ -24,17 +18,6 @@ Before any decision output, verify that all required inputs are supplied, specif
 8. **Project Overlay Rules (optional):** any project-specific configuration supplied by the requester, used only as input and never written into this skill.
 
 Run `decision-research-readiness-gate` on these inputs. If input 1, 2, 3, or 7 is missing or unconfirmed, stop immediately and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. If input 4 or 5 is missing, return `HOLD: Research Required` for classification and routing. If input 6 is declared "none available" and the bucket cannot be decided without it, record the candidate buckets, mark the decision `[UNKNOWN]`, and ask the Owner for confirmation. Never invent flaws, run records, causes, buckets, or owner decisions.
-
-## F2 Source pin and evidence discipline
-- Basis: root-cause-before-action standard (2026-12-29): when a flaw is flagged, the agent pauses before acting, inspects the actual files and records of the failed run, classifies the failure into one of four buckets, and applies only the remedy that matches that bucket.
-- Evidence labels (working record only): `[SUPPLIED]` a dated document, record, or quoted feedback the requester provides; `[OWNER CONFIRMED]` a recorded decision by the Owner for confirmation; `[MEASURED]` a result from a recorded check, search, or file inspection; `[PROVISIONAL]` a candidate not yet verified; `[UNKNOWN]` a cause or bucket that cannot be decided from evidence; `[MISSING]` a required input not supplied.
-- Discipline:
-  1. **Files over impressions.** The diagnosis reads the actual output file, brief, skills, templates, and run records, not a recollection of them.
-  2. **Cause before remedy.** The remedy is chosen after the bucket is decided, never before.
-  3. **One primary bucket.** Each flaw gets exactly one primary bucket. Secondary buckets may be recorded, but routing follows the primary one first.
-  4. **Execution gaps are not library gaps.** A skill that exists but was skipped or not triggered is not evidence that a new skill is needed.
-  5. **No blame language.** The record names the system location of the failure, not a person.
-  6. **Model-agnostic and tool-agnostic.** Any execution environment, file system, or review process the requester chooses may be used.
 
 ## F3 MANDATORY OUTPUT RULES
 <!-- BEGIN OUTPUT SPEC -->
@@ -127,62 +110,6 @@ Receiver: <role or process> | Remedy status: <status> | Rebuilt output check: PA
 - To Owner for confirmation: <unknown bucket, objective correction, remedy approval>
 ```
 
-## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
-QC gate table:
-
-| # | Check | Pass condition |
-|---|---|---|
-| 1 | Evidence gate | `decision-research-readiness-gate` run; Flaw Signal, Affected Output, Deliverable Objective / Target CTA, and Owner for confirmation supplied; otherwise `HOLD: Research Required` |
-| 2 | Pause before patching | Brief bounded diagnostic pause recorded; no edit, rule, or skill proposed before inspection |
-| 3 | File-level inspection | Output, brief or objective record, skill inventory, chain map, and run records inspected, with findings and evidence labels |
-| 4 | One primary bucket | Exactly one primary bucket chosen from Missing Skill, Unwired Skill, Skipped Skill, Wrong Objective, or marked `[UNKNOWN]` with an owner question |
-| 5 | Matching remedy | Remedy matches the primary bucket exactly; no duplicate skill or rule for an Unwired or Skipped Skill; no skill added to compensate for a Wrong Objective |
-| 6 | Plain statement | Primary bucket stated in one sentence, naming the system location, without blame |
-| 7 | Hand off and verify | Remedy handed to its owner; systemic changes routed to the feedback-to-system loop; rebuilt output checked against the flaw |
-| 8 | Boundary and hygiene | Zero brand or project names, zero vendor or model names, zero personal names, zero internal paths or internal IDs, zero em dashes (U+2014) or horizontal bars (U+2015) |
-
-## F5 Exclusions
-- Does not itself rewrite skills, wire chains, correct upstream objectives, or verify rebuilt outputs; it routes to the processes that do.
-- Does not replace the feedback-to-system loop; it is the triage entry step that decides which remedy that loop or another owner carries out.
-- Does not run root-cause analysis of business or market problems; it diagnoses why a deliverable or process produced a flagged flaw.
-- Does not invent flaws, run records, causes, buckets, or owner decisions.
-- Does not choose or recommend AI models, vendors, or tools.
-
-## F6 No additions rule
-Only the Root Cause Triage Record at F3, in its section order. No patched deliverable presented as final, no new rule text, no tool recommendations, and no extra commentary sections.
-
-## F7 Deviation classes
-- D1: Producing a triage record while the Flaw Signal, Affected Output, Deliverable Objective / Target CTA, or Owner for confirmation is missing (must return `HOLD: Research Required`).
-- D2: Proposing a patch, new rule, or new skill before the diagnostic pause and file inspection.
-- D3: Classifying from impressions or recollection instead of file-level evidence.
-- D4: Recording more than one primary bucket, or a bucket outside the four.
-- D5: Writing a new skill or rule when the primary bucket is Unwired Skill or Skipped Skill.
-- D6: Adding a skill or rule to compensate for a Wrong Objective instead of correcting the objective.
-- D7: Applying a remedy from a bucket other than the primary bucket.
-- D8: Closing the triage without handing off the remedy or checking the rebuilt output.
-- D9: Embedding a brand name, project name, personal name, vendor or model name, internal path, internal ID, em dash, or horizontal bar.
-
-## F8 Reader layers
-Order: (1) 3-line plain summary (at most 2 numbers), (2) the Root Cause Triage Record with its six sections and handoff block, (3) plain action block: conclusion / why / next steps (up to 3) / how to brief the Owner for confirmation. At most 3 specialist terms in (1) and (3), explained at first use.
-
-## F9 Internal self-check gate
-Run the F4 table before delivery. Any failed check stops delivery until fixed. A `HOLD: Research Required` output is complete only when every missing input and its source are named. A partial record may be delivered with its hold clearly stated.
-
-## F10 Test hooks
-- T1: Flaw Signal missing: returns `HOLD: Research Required` and produces no triage record.
-- T2: A reviewer flags a flaw that an existing, referenced skill covers, and the run record shows the skill was never read: primary bucket Skipped Skill; remedy enforces discovery, delegation contract, and proof of execution; no new skill.
-- T3: A covering skill exists but no chain or producing skill references it: primary bucket Unwired Skill; remedy adds a cross-reference without duplicating content.
-- T4: No skill covers the objective: primary bucket Missing Skill; remedy designs a skill objective-first at the right layer and hands it to the feedback-to-system loop.
-- T5: All skills were followed, but the brief named the wrong audience: primary bucket Wrong Objective; remedy corrects the objective and cascades.
-- T6: Run Records declared "none available" and Skipped versus Unwired cannot be decided: bucket `[UNKNOWN]`, owner question recorded.
-- T7: Public boundary and hygiene check on this file passes with zero boundary hits. Never copy test hooks into reader outputs.
-
-## F11 No leakage
-No internal tags, internal IDs, gate language, builder commentary, or working labels in reader output, except the record field names, the four bucket names, and the `HOLD: Research Required` verdict.
-
-## F12 Custody
-Owner: the maintainer of the shared skill library that holds this file. Maintained at skills/root-cause-before-action/SKILL.md. Layer 0 universal meta-process. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic. New version beside old, never shorter.
-
 ## Procedure
 1. Collect the Required Evidence Inputs and run `decision-research-readiness-gate`. Stop on any missing input required to start.
 2. Step 1: pause before patching.
@@ -208,26 +135,14 @@ Owner: the maintainer of the shared skill library that holds this file. Maintain
 - Upstream-change dependency cascade process: receives the corrected objective from the Wrong Objective remedy.
 - Owner for confirmation: receives unknown-bucket questions, objective corrections, and remedy approval.
 
-## Anti-Patterns
-- **Knee-jerk patching.** Editing the flagged output immediately. The output looks fixed once, and the cause produces the same flaw again. Pause and inspect first.
-- **Rule inflation.** Adding a new rule for every flagged flaw. The rule set grows, duplicates appear, and agents follow rules without knowing why. Classify first; add guidance only for Missing Skill.
-- **Duplicate skill for a skipped skill.** Writing a new skill because an existing one was not followed. Enforce discovery, delegation, and proof of execution instead.
-- **Copying an unwired skill.** Pasting an existing skill's content into the chain that failed to call it. Add a cross-reference or trigger instead.
-- **Compensating for a wrong objective.** Adding checks to force an output toward the right outcome while the brief still states the wrong one. Correct the objective and cascade.
-- **Diagnosis from memory.** Classifying without opening the files and run records. Inspect at file level.
-
-## Worked Example (brand-agnostic)
-Illustrative example only. Flaw Signal: a reviewer writes "The process diagram is a set of plain boxes with thin black borders and looks unfinished." Affected Output: a process diagram in an onboarding guide, version 2. Deliverable Objective: new team members understand the process well enough to follow it. Target CTA: new team members complete their first process run without asking for help. Owner for confirmation: the onboarding owner.
-
-1. **Diagnostic Pause.** The agent pauses before editing, opens the diagram file, the brief, and the run records, and proposes no patch.
-2. **File Inspection.** The diagram confirms the flaw. The brief asks for a clear, finished diagram. The Skill Library Inventory shows a diagram clarity and taste gate that covers framing and surface restraint. The Production Chain Map shows the guide-writing skill does not reference that gate. The Run Records show the gate was never run.
-3. **Classification.** Wrong Objective: no, the brief asked for a finished diagram. Missing Skill: no, the gate exists and its guidance is sound. Unwired Skill: yes, the producing skill does not reference or trigger the gate. Skipped Skill: the gate was not run, but because nothing referenced it, this is secondary. Primary bucket: Unwired Skill.
-4. **Routing.** "Primary bucket: Unwired Skill. Remedy: add a cross-reference from the guide-writing skill to the existing diagram clarity and taste gate as a required review step. No new rule written."
-5. **Hand Off and Verification.** The change is handed to the feedback-to-system loop, which proposes the cross-reference on a feature branch. The diagram is rebuilt through the wired chain, and an independent check confirms the flaw no longer appears.
-
-## Changelog
-- v1.0.0 (2026-12-29): Initial release of the Layer 0 triage entry step: bounded diagnostic pause, file-level inspection, four-bucket classification, and strict routing to the matching remedy.
-
 ## Skills Executed
 - `decision-research-readiness-gate` v1.0.0: PASS
 - `publishing-qa` v0.1.7: PASS
+
+## Required reading (part of this skill)
+
+The files below are part of this skill, not optional background. Read each one at the point named and follow it exactly. If a file cannot be read, stop and say so instead of continuing without it.
+
+- [references/rules.md](references/rules.md): read before you produce the output, and again before you finish. It holds: F1 Header block; F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output); F5 Exclusions; F6 No additions rule; F7 Deviation classes; F8 Reader layers; F9 Internal self-check gate; F10 Test hooks; F11 No leakage; F12 Custody; Anti-Patterns.
+- [references/background.md](references/background.md): read when you need the source, evidence labels or a worked example. It holds: F2 Source pin and evidence discipline; Worked Example (brand-agnostic).
+- [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Changelog.

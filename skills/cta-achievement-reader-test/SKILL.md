@@ -6,21 +6,6 @@ description: "Universal post-draft conversion gate. Runs 10 distinct, time-poor,
 
 # CTA Achievement Reader Test (10-Persona Binary Conversion Gate)
 
-## F1 Header block
-Skill slug: cta-achievement-reader-test | Skill: CTA Achievement Reader Test (10-Persona Binary Conversion Gate) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, brand-agnostic, tool/model-agnostic) | Scope: deciding, before release or pre-stage, whether a finished deliverable actually moves its Target Reader to execute one locked Target CTA, for any brand, any channel, and any deliverable type (long-form article, social post or thread, landing page, carousel, offer page, slide deck, email, or other).
-Scope statement: this skill produces only the CTA Achievement Test Record at F3: a scorecard header, a 10-persona verdict table, and, on FAIL, a Root-Cause Friction Map with an upstream revision and re-test directive. It tests the finished draft against the locked Target CTA produced upstream by `deliverable-objective-and-cta-definition`. Every brand or project specific enters only through explicit generic input slots: Target Reader (from the brand's Brand Holotype Model), Deliverable Draft, Target CTA, Brand Voice and House Style, and Living Docs. The skill names no brand, tagline, vendor, model, or tool. It does not rewrite the draft, and it does not replace fact checking, disclosure review, or owner approval. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
-
-## F2 Source pin and evidence discipline
-- Basis: CTA achievement reader test standard (2026-12-29), paired with the upstream producer `deliverable-objective-and-cta-definition` v1.0.0, gated by `decision-research-readiness-gate`, grounded in the Target Reader of `brand-holotype`, complementary to `output-quality-reader-simulator-ja`, and handed to `publishing-qa`.
-- Evidence labels (working record only): `[SUPPLIED]` a dated record the requester provides; `[LOCKED]` a field fixed by the upstream locked brief; `[SIMULATED]` a persona verdict produced by this test; `[MISSING]` a required input not supplied.
-- Discipline:
-  1. **Action beats approval.** A reader who finds the piece useful, clear, or pleasant but does not execute the Target CTA is `NOT_ACHIEVED`.
-  2. **"Maybe later" is failure.** Saving for later, bookmarking, "might try it next week", or "would consider it" always counts as `NOT_ACHIEVED`.
-  3. **Cold reading only.** Each persona reads the full deliverable exactly as a real reader would see it, with zero author-supplied explanation, context, or intent notes.
-  4. **Skeptical by default.** Personas are time-poor and skeptical. Polite, agreeable, or sycophantic personas and rubber-stamp passes are prohibited.
-  5. **Root cause over surface edits.** A FAIL is traced to the upstream process or skill gap that produced the friction, never closed with surface copy tweaks alone.
-  6. **Model-agnostic and tool-agnostic.** The test never names or requires a specific AI model, vendor, or tool.
-
 ## Required Evidence Inputs
 Before running the test, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-research-readiness-gate`):
 1. **Target Reader Description (required):** pulled directly from the brand's Brand Holotype Model living doc (`brand-holotype-lock.md` or the equivalent Brand Holotype Model specification), including role, situation, pains, decision criteria, objections, and prior attempts. If it is missing, generic, stale, or unconfirmed, stop immediately. Never invent a persona from thin air.
@@ -111,57 +96,6 @@ Credit: Library maintainers
 - **Research refresh:** then run the post-QA check of `research-skills-before-iterating-output`. A result below the release floor, two or more rework rounds on the same output, a repeated shortfall on the same dimension in the ledger, or new reader or user feedback triggers a craft research refresh of the skill behind the output before the output is regenerated from scratch.
 - **Requires STAC objective (v1.0.3):** before scoring, this skill requires a STAC Objective Record from `stac-objective-setting` v1.0.0: the objective in STAC form (Specific, Testable, Achievable, Consistent) and the scoring rubric derived from it and locked before drafting. Score each dimension against that locked objective and rubric, using its anchored levels. Every score cites its reader evidence; a dimension with no cited evidence scores 0. If no STAC record exists, apply the declared-or-inferred anchor rule above, and recommend writing the STAC record before the next draft.
 
-## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
-| # | Check | Pass condition |
-|---|---|---|
-| 1 | Evidence gate | Target Reader from the Brand Holotype Model and locked Target CTA present and confirmed; otherwise `HOLD: Research Required` |
-| 2 | Persona grounding | Exactly 10 personas, all inside the Brand Holotype Model Target Reader, distinct across the variation axes |
-| 3 | Zero sycophancy | No polite, agreeable, or rubber-stamp persona; personas are time-poor and skeptical |
-| 4 | Cold reading | No persona uses author-supplied explanation or intent |
-| 5 | Binary-only verdicts | Every verdict is `ACHIEVED` or `NOT_ACHIEVED`; every "maybe later", save for later, or postpone is `NOT_ACHIEVED` |
-| 6 | Verbatim drop-off quotes | Every `NOT_ACHIEVED` cites a verbatim quote or exact section or line, plus a one-sentence reason |
-| 7 | Score arithmetic | `ACHIEVED` count equals X; Y = X times 10; PASS only when X is at least 9 |
-| 8 | Upstream root-cause tracing | On FAIL, every cluster names a failure category, an upstream process or skill gap, and the exact upstream revision; no surface-only fixes |
-| 9 | Re-test directive | On FAIL, fresh cold re-test across all 10 personas is mandated |
-| 10 | Boundary and hygiene | Zero brand names not supplied by the requester, zero vendor or model names, zero internal script paths, Brand Holotype Model written in full, zero em dashes (U+2014) or horizontal bars (U+2015) |
-
-## F5 Exclusions
-- Does not rewrite, edit, or redesign the deliverable.
-- Does not define the Target CTA or objective (that is `deliverable-objective-and-cta-definition`).
-- Does not replace the reader-quality rubric of `output-quality-reader-simulator-ja`, fact checking, disclosure review, or owner approval.
-- Does not measure live conversion data; it is a pre-release simulated reader gate.
-- Does not publish, schedule, or approve anything.
-
-## F6 No additions rule
-Only the CTA Achievement Test Record at F3, in the F8 order. No extra personas, no partial credit, no third verdict, and no tool recommendations.
-
-## F7 Deviation classes
-- D1: Running the test while the Target Reader from the Brand Holotype Model or the locked Target CTA is missing, generic, or unconfirmed (must return `HOLD: Research Required`).
-- D2: Counting "maybe later", bookmarking, or polite interest as `ACHIEVED`.
-- D3: Using fewer than 10 personas, personas outside the Brand Holotype Model, or sycophantic personas.
-- D4: Issuing PASS below 9 of 10 `ACHIEVED`, or re-testing only failed personas.
-- D5: Reporting a FAIL with surface copy tweaks only and no upstream root-cause tracing.
-- D6: Embedding a brand name, tagline, vendor or model name, internal path, em dash, or horizontal bar.
-
-## F8 Reader layers
-Order: (1) 3-line plain summary with the scorecard (at most 2 numbers beyond the score), (2) the CTA Achievement Test Record, ending with `Credit: Library maintainers`, (3) plain action block: conclusion / why / next steps (up to 3) / how to brief the reviser. At most 3 specialist terms in (1) and (3), explained at first use.
-
-## F9 Internal self-check gate
-Run the F4 table before delivery. Any failed check stops delivery until fixed. A `HOLD: Research Required` output is complete only when every missing input and its source are named.
-
-## F10 Test hooks
-- T1: Target Reader missing, or Target CTA absent from both the locked brief and the request, returns `HOLD: Research Required` and runs no personas.
-- T2: A draft where 3 of 10 personas say "useful, I might try it later" yields 7 of 10 `ACHIEVED` at most, FAIL, and a Root-Cause Friction Map.
-- T3: A draft with two competing CTAs is returned as `HOLD: Research Required` or traced to `deliverable-objective-and-cta-definition` as multi-CTA dilution.
-- T4: A re-test after revision runs all 10 personas cold again.
-- T5: `aid_doc_check.py --repo public --strict-palette` exits 0. Never copy test hooks into reader outputs.
-
-## F11 No leakage
-No internal tags, internal IDs, gate language, builder commentary, or working labels in reader output, except the verdict labels, the scorecard, and the `HOLD: Research Required` and `STOP: FAIL: CTA Achievement Below 90%` verdicts.
-
-## F12 Custody
-Owner: the library maintainers. Maintained in `aid-prj/aid-marketing-skills` at `skills/cta-achievement-reader-test/SKILL.md`. Layer 0 universal meta-process. Strictly project-agnostic, brand-agnostic, and tool/model-agnostic. New version beside old, never shorter.
-
 ## Procedure
 1. Collect Required Evidence Inputs and run `decision-research-readiness-gate`. If the Target Reader from the Brand Holotype Model or the locked Target CTA is missing, generic, or unconfirmed, return `HOLD: Research Required` and stop.
 2. Confirm the Target CTA, Deliverable Objective, Value Exchange, and success criterion against the locked brief from `deliverable-objective-and-cta-definition`.
@@ -185,31 +119,14 @@ Owner: the library maintainers. Maintained in `aid-prj/aid-marketing-skills` at 
 - FAIL: back to the upstream skill named in the Root-Cause Friction Map (for example `deliverable-objective-and-cta-definition`, `brand-holotype`, `perception-flow`, `article-outline-ja`, `note-long-form-article-ja`, `b2b-landing-page-wireframe-and-copy-ja`, or `line-editing-ja`), then a fresh cold re-test across all 10 personas.
 - `publishing-qa`: verifies the PASS record for conversion-oriented or action-oriented deliverables before READY.
 
-## Worked Example (brand-agnostic)
-Input: the generic B2B SaaS scheduling company from the `deliverable-objective-and-cta-definition` worked example. Target Reader: operations manager at a mid-size services firm, burned by two broken spreadsheets, distrusts vendor demos. Deliverable: blog article. Locked Target CTA: download the one-page weekly shift coordination template.
-
-Personas (abridged): P01 senior operations director, desk deep read, high skepticism; P02 operations manager, mobile skim between meetings, 1 minute; P03 coordinator promoted last quarter, moderate skepticism; P04 multi-site manager, prior failed spreadsheet rollout; P05 budget holder who forwards articles to the team; and P06 to P10 varying urgency, skepticism, and context inside the same Target Reader.
-
-Illustrative result: 7 / 10 (70%) : FAIL.
-- P02 `NOT_ACHIEVED`: drop-off at "Our platform unifies workforce orchestration across distributed teams." Reason: jargon with no link to this week's schedule.
-- P04 `NOT_ACHIEVED`: drop-off at "Book a demo to see it in action." Reason: a second CTA asks for a sales call the reader distrusts.
-- P07 `NOT_ACHIEVED`: "Looks useful, I'll save it for later." Reason: maybe later counts as `NOT_ACHIEVED`.
-
-Root-Cause Friction Map (abridged):
-| Cluster | Failure category | Personas | Upstream process or skill gap | Required upstream revision |
-|---|---|---|---|---|
-| Jargon opening | cognitive load or jargon | P02 | `article-outline-ja` opening and `line-editing-ja` clarity | Open on the reader's weekly scheduling pain in plain words |
-| Second CTA | objective or CTA drift from the locked brief | P04 | `deliverable-objective-and-cta-definition` anti-goals not enforced in drafting | Remove the demo CTA; keep only the template download |
-| No reason to act now | missing next-step friction removal | P07 | `perception-flow` reader state progression | Show the template in use on next week's schedule before the CTA |
-
-Directive: `STOP: FAIL: CTA Achievement Below 90%`. Return to the named upstream skills, revise, then run a fresh cold re-test across all 10 personas until at least 9 / 10 (90% or more) `ACHIEVED`.
-
-## Changelog
-- v1.0.2 (2026-12-29): Added objective-derived scoring: criteria locked before drafting, dimensions as observable reader evidence with anchored levels, quoted evidence for each score, and a dimension score with no quoted evidence counts as 0.
-- v1.0.3 (2026-12-29): Requires a STAC Objective Record from `stac-objective-setting` v1.0.0 before scoring: the objective in STAC form and the rubric derived from it and locked before drafting; every score cites reader evidence, and no evidence means 0. Release floor unchanged.
-- v1.0.1 (2026-12-29): Added the objective anchor to the Perception Flow Model stage, target perception change, and Target CTA, with declared or inferred marking and the invalid rule for genuinely ambiguous anchors; each dimension is judged against that anchor. Added the ledger write to `output-score-ledger` and the post-QA research refresh check of `research-skills-before-iterating-output`. Release floor unchanged.
-- v1.0.0 (2026-12-29): Initial release of the 10-persona binary CTA achievement gate with a hard bar of at least 9 of 10 `ACHIEVED` (90% or more), Root-Cause Friction Map, and upstream revision and re-test loop, paired with `deliverable-objective-and-cta-definition`.
-
 ## Skills Executed
 - `decision-research-readiness-gate` v1.0.0: PASS
 - `publishing-qa` v0.1.7: PASS
+
+## Required reading (part of this skill)
+
+The files below are part of this skill, not optional background. Read each one at the point named and follow it exactly. If a file cannot be read, stop and say so instead of continuing without it.
+
+- [references/rules.md](references/rules.md): read before you produce the output, and again before you finish. It holds: F1 Header block; F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output); F5 Exclusions; F6 No additions rule; F7 Deviation classes; F8 Reader layers; F9 Internal self-check gate; F10 Test hooks; F11 No leakage; F12 Custody.
+- [references/background.md](references/background.md): read when you need the source, evidence labels or a worked example. It holds: F2 Source pin and evidence discipline; Worked Example (brand-agnostic).
+- [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Changelog.
