@@ -27,7 +27,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Workf
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (intake fact-base verification, upstream-artifact inventory, and capacity/deadline constraint check). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Opening box: must surface the section 13.3 exclusions early in the output.
 Field 1. Decision and destination: the decision first, in one sentence, then exactly one destination step, which is the step the route received from the reporting step names: the strategy step when the route is reopen the strategy, the plan step when the route is adjust the plan, or the launch step when the route is keep. No second destination is chosen, and no work belonging to the destination step is done in this field or anywhere in the record.
 Field 2. Route as received and its basis: the one route exactly as the reporting step's report states it, the recommendation inputs the report addresses to this step, and the result or stuck point each input rests on, all stated as received. No result is re-measured, no route is re-judged, and no number, measure, or target first appearing at this step enters this field or anywhere in the record. Where the report is not decidable (no route, or an input tied to no result or stuck point), this field names the gap and Field 1 returns the report to the reporting step.
@@ -36,10 +36,10 @@ Field 4. What does not change and what is refused: everything material that stay
 Field 5. Hand to the destination step: the exact package the destination receives. On reopen the strategy: the findings package for the strategy step, carrying the report's results and stuck points that contradict the strategy, as received. On adjust the plan: the approved changes from Field 3, for the plan step to work into the plan. On keep: the continuation record for the launch step, carrying what continues, unchanged, with the observables as already written down before launch, carried unchanged and never rewritten here. The hand states what the destination is asked to do and what it is not asked to do.
 Field 6. Approval and next cycle start: the owner named, the iteration set approved as a set or not, and the next cycle's start as gated on that approval. No approval means no hand is released and no next cycle starts. A change to the set after approval reopens this field and needs the owner's approval again.
 Credit line, written exactly as the last line of every output: Credit: Library maintainers.
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (verbatim from Master section 13.1; run at end of every output, recorded with build, never shown in output)
-<!-- BEGIN SELF-CHECK -->
+BEGIN SELF-CHECK
 [Local] ID=IT1 | Yes/no question=Is Field 1 first, with the decision in one sentence and exactly one destination, the step the received route names? | Failure behavior=restore the destination the route names and remove any second destination
 [Local] ID=IT2 | Yes/no question=Does Field 2 state the route, the recommendation inputs, and their basis exactly as received, with nothing re-measured, re-judged, or newly numbered? | Failure behavior=restore the report's wording and remove any judgment or number of this step's own
 [Local] ID=IT3 | Yes/no question=Does every Field 3 item state what changes, what stays, who does it, by when, and with what budget or effort, and rest on a Field 2 input, or, on keep, state the continuation items the same way? | Failure behavior=complete the item from the report, or move it to Field 4 as not carried
@@ -48,7 +48,7 @@ Credit line, written exactly as the last line of every output: Credit: Library m
 [Local] ID=IT6 | Yes/no question=Does Field 6 name the owner, record the set approved as a set or not, and gate the hand's release and the next cycle's start on that approval? | Failure behavior=mark the hand not released and the cycle not started until the approval is recorded
 [Local] ID=IT7 | Yes/no question=Is a report with no route, or an input tied to no result or stuck point, returned to the reporting step with the gap named, instead of decided here? | Failure behavior=write the return and name the gap; decide nothing on the incomplete report
 [Local] ID=IT8 | Yes/no question=Do the reader layers claim no more than the framework output, does the output end with the plain block, then the destination ending with exactly one destination marked, then the credit line character exact as the last line? | Failure behavior=rewrite the ending in that order and restore the credit line
-<!-- END SELF-CHECK -->
+END SELF-CHECK
 
 ## F5 Exclusions
 Re-judging, recalculating, or replacing the reporting step's route or results; setting, changing, or sharpening an observable at this step (forwarded as a proposal to the strategy step or the plan step only); reworking the strategy; rewriting the plan; launching or relaunching work; approving a change that rests on nothing in the report; releasing the hand or starting the next cycle without the owner's approval of the set as a set; more than one destination in a record; any personal name or internal ID in the credit line; any rule resting on the destination steps' own Masters (they receive the hand, they do not supply this output shape).

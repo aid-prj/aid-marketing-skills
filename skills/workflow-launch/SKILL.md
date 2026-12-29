@@ -37,7 +37,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Workf
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 [Local] Table=Output specification | Field=Launch decision | Type=one of GO, HOLD, or STOP, with the one reason that decides it | Allowed unknowns=none: a decision is always stated | Dependencies=observables check, owner approval, and approved production check below | Next decision=the launch goes live, waits, or is sent back
 [Local] Table=Output specification | Field=What goes live | Type=each item that goes live, its form, and its version as approved; video is the main execution format, following the agreed brief to video chain | Allowed unknowns=form may be provisional only before approval, never after | Dependencies=approved production output received | Next decision=what the public sees is the approved form, or the launch does not proceed
 [Local] Table=Output specification | Field=Where and when | Type=the channels named at strategy, and the launch date and time as planned | Allowed unknowns=not supplied, channel by channel | Dependencies=channels named at strategy and the launch date received | Next decision=any channel or timing change is a deviation and is named as one
@@ -50,7 +50,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Workf
 [Local] Item=Decision trail | Value=Every fact in the launch pack traces to the received production output, the strategy and plan records, the owner's approval, or what actually happened at launch, or is marked not supplied. A change to the item, the channel, the date, the observables, or the approval reopens the affected fields; a wording change alone does not.
 出典行：最後に次の1行をそのまま書く。
 出典：ライブラリ管理者「06 Launch」（ライブラリ、2026年12月20日）。本スキルはライブラリの内製手順であり、外部の著者の理論ではない。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 The nine fields are produced in the block's order: Launch decision; What goes live; Where and when; Who does what; Owner approval of the final form; Pre-launch observables check; Approved production check; Launch record and deviations; Hand to reporting; then the plain block, then the multiple-choice next steps, and the credit line as the output's last element, character exact.
 

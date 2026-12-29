@@ -27,7 +27,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Zag (
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer win-loss or switch interviews, buyer-validated competitive alternatives audit, and internal proof-point verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：対象のブランド（商品、サービス、店、会社のどれか）の名前、属する分類（カテゴリー）、決める人の名前、適用を始める日。
@@ -41,7 +41,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Zag (
 9. 続けるための条件：次の4つを書く。(a) 忠誠：新規のお客様より先に、今のお客様に忠実であること。(b) 広げ方：ブランドの意味を強める広げ方だけをし、意味を薄める広げ方、首位の競合と正面からぶつかる広げ方はしない。(c) 守り方：ポートフォリオを壊す4つ（伝染、混乱、矛盾、複雑さ）を避ける。(d) 見直し：自社の状態（はさみ、岩、紙のどれか）が変わる時に、唯一性を見直す時期を書く。
 10. 出典行：最後に次の行をそのまま置く。
 出典：Marty Neumeier『Zag: The Number-One Strategy of High-Performance Brands』（New Riders、2007年）。ブランドはお客様の直感であり、「唯一」と言えるかどうかが差別化の試金石である。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

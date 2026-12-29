@@ -15,7 +15,7 @@ Scope statement: this skill produces only the Master's six-field post set at F3,
 Pin: Channel Drafting Plan 2026-12-20, Sections 3.1 and 5.2 (counting rules and SK-W08 job), held locally and read first-hand. draft 39 paired draft sets: worked examples held in Drive, custody check owed, wording not relied on. Labels: [A] plan-held, [Local] local design. Absent evidence: "not supplied".
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Source piece and claim inventory: the source piece identified by title or first line, and each claim the posts will use, listed in the source piece's own terms, with no claim added.
 Field 2. Judgment line post: one post stating the source piece's central judgment in one idea, written to stand alone, inside the weighted budget in Field 6.
 Field 3. Misunderstanding cut post: one post naming the one misunderstanding the source piece corrects, and the correction, in one idea, inside the weighted budget in Field 6.
@@ -23,7 +23,7 @@ Field 4. One thing to do this week post: one post naming one action the reader c
 Field 5. Red flag post: one post naming one warning sign the source piece supports, and what it means, in one idea, inside the weighted budget in Field 6.
 Field 6. Weighted count record and decision: for each post in Fields 2 to 5, its weighted count (280 maximum; each link counts as 23 characters, each emoji as 2, every other character as 1 unless X weighting gives it 2), pass or over stated per post, then one decision: ready, ready with named posts held, or held in full, with the reason.
 Credit line, written exactly as the last line of every output: Source: X platform counting rules (weighted 280 characters per post; each link counts as 23 characters, each emoji as 2), Channel Drafting Plan Section 3.1, 2026-12-20; and draft 39 paired draft sets (B2 cutting forms), worked examples held in Drive, custody check owed.
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - XW1. Is every post at or under 280 weighted, with links priced at 23 and emoji at 2?

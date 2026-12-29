@@ -21,7 +21,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Workf
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 [W] Table=Output specification | Field=Received brief check | Type=the approved 01 Brief named as received, with each gap in it named, or none | Allowed unknowns=a gap is named and returned to 01, never filled by guessing | Dependencies=the approved brief as handed over | Next decision=a brief with a decisive gap stops this step and goes back to 01
 [W] Table=Output specification | Field=Decision | Type=the approach decided, in one line, before any creative exists | Allowed unknowns=none: where no approach can be decided on the brief as received, the decision line reads return to 01, or stop, or refuse, with the reason | Dependencies=received brief check and route taken | Next decision=the plan step works from this decision and from no other
 [W] Table=Output specification | Field=Route taken | Type=the FICC quadrant loop first, then targeting, JTBD, and positioning, each marked used or not needed for this case, with the reason in one line | Allowed unknowns=none | Dependencies=the brief's facts | Next decision=shows which existing strategy skills did the work; no new framework is defined here
@@ -35,7 +35,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Workf
 [W] Table=Output specification | Field=Time and cost (agency vs own route) | Type=deadline, and the time and money for each route as stated in the brief; temporary input alias for this version only: accept the previous parenthetical label, namely the earlier Time and cost label that compared an agency with the originating organization, and read that field as Time and cost (agency vs own route); always write Time and cost (agency vs own route) in output, matching the strategy, creative, and production steps; this alias will be removed in the next minor version, v0.5.0 | Allowed unknowns=not supplied, route by route | Dependencies=the brief's stated limits | Next decision=a route is chosen on stated facts, never on an invented saving
 [W] Item=Decision trail | Value=Every fact in the hand traces to the approved brief or is marked not supplied or provisional. A change to the decision, the target perception, or the observable reopens this step; a change to wording alone does not.
 Credit: workflow-strategy.
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 The eleven fields are produced in the block's order: Received brief check; Decision; Route taken; Current perception; Target perception; Gap; What to stop or refuse; Observable measurement will check; Plan-layer reference carried in the hand; Human approval point; Time and cost (agency vs own route). After the framework output, every output carries the plain explanation block, then the multiple-choice next steps tied to the chain, and the credit line as the output's last element, character exact.
 

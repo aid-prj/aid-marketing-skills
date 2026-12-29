@@ -37,7 +37,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Workf
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 [Local] Table=Output specification | Field=Media decision | Type=one of READY, RETURN, or REFUSE in part, with the one reason that decides it; READY means the placement set below is complete and goes to launch on approval; RETURN means a named gap goes back to production or to the plan step and no set is handed on; REFUSE in part means a named placement is refused, with the reason, and the rest of the set is stated | Allowed unknowns=none: a decision is always stated | Dependencies=received check, channel intent and observables, and placement set below | Next decision=launch receives a complete set, or the named step receives the gap or the refusal
 [Local] Table=Output specification | Field=Exclusions surfaced | Type=the step's exclusions stated early as guidance for this case, from the section 13.3 list: this step decides placements only; it does not schedule, buy, book, or publish media, does not make, remake, or adapt assets, does not set, change, or sharpen the observables, does not change the strategy or the plan's intent, and does not score or redefine the media choice method it calls; anything the case asks for that sits on this list is named here and routed to its own step or to the owner, never absorbed into the placement set | Allowed unknowns=none: the exclusions are always stated | Dependencies=section 13.3 exclusions and the received material | Next decision=excluded work is decided by its own step or by the owner; this step's set contains placements only
 [Local] Table=Output specification | Field=Received check | Type=the finished production assets named one by one with form and approved version, the plan's channel intent named as received, and each gap in either named, or none | Allowed unknowns=a gap is named and returned, never filled by guessing; an unfinished or unapproved asset is named as not placeable | Dependencies=the production hand and the plan as handed over | Next decision=a decisive gap stops this step and goes back to production or to the plan step
@@ -52,7 +52,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Workf
 [Local] Item=Decision trail | Value=Every fact in the placement set traces to the production hand, the plan's channel intent, or the observables as carried, or is marked not supplied. A change to an asset, a channel, or an observable reopens this step; a change to wording alone does not.
 出典行：最後に次の1行をそのまま書く。
 出典：ライブラリ管理者「05 Media」（ライブラリ、2026年12月20日）。本スキルはライブラリの内製手順であり、外部の著者の理論ではない。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 The eleven fields are produced in the block's order: Media decision; Exclusions surfaced; Received check; Channel intent and observables carried; Placement set; What each placement must achieve; Media choice check; Cost and effort per placement; What is not placed, and why; Hand to WF-06 Launch; Human approval point. After the framework output, every output carries the plain explanation block, then the multiple-choice next steps tied to the chain, and the credit line as the output's last element, character exact.
 
