@@ -1,7 +1,7 @@
 ---
 name: output-quality-reader-simulator-ja
 legacy_id: SK-RS-001
-version: "1.1.1"
+version: "1.1.2"
 description: "Scores Note articles, explainers, X posts, and visual explainers with simulated Japanese corporate marketer readers on mobile. Use before publishing Japanese content. Uses a 30-point reader rubric, with a passing bar of 27/30, and gives before-and-after fixes until the draft passes."
 ---
 
@@ -62,6 +62,9 @@ The files below are part of this skill, not optional background. Read each one a
 - [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Changelog.
 
 ## Changelog
+
+### v1.1.2 (2026-12-29)
+- Objective: the diagnostic-note eval passes only when the final score is unchanged. The binary-failure-note-keeps-scores eval now asks for a final score line and requires that whole line to equal Final score: 26/30. Fix record: the automatic answer check accepted any answer containing 26, so an answer that mentioned the old score and reported a different final score could pass.
 
 ### v1.1.1 (2026-12-29)
 - Objective: the fix is chosen from a clear yes-or-no on a named failure, without changing the release score. Added Binary failure note (diagnosis only), which records for each dimension below 5 the named failure, present or absent, and a quoted line, and uses it with the Gulf label from delete-and-rebuild-rule Step 0b only to choose the fix; the 0 to 5 scores, floors and ledger are unchanged. Added an eval case that checks the note leaves scores unchanged. Fix record: at the scoring output stage, a dimension below 5 carried only its score and a short reason, with no separate statement of whether a named failure was present.

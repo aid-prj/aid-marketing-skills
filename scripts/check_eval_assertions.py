@@ -151,6 +151,12 @@ def check_answer(text, checks):
     for bad in checks.get("must_not_include") or []:
         if bad.lower() in text.lower():
             problems.append("contains forbidden: " + bad)
+    for pattern in checks.get("must_match_regex") or []:
+        if not re.search(pattern, text, re.M):
+            problems.append("missing pattern: " + pattern)
+    for pattern in checks.get("must_not_match_regex") or []:
+        if re.search(pattern, text, re.M):
+            problems.append("contains forbidden pattern: " + pattern)
     return problems
 
 

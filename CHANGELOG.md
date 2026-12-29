@@ -4,6 +4,8 @@ This list covers the library as a whole. The newest version is at the top.
 
 ## Unreleased - 2026-12-29
 
+- Router v6.0.42: Objective: current routes send work to the current skill versions. Updated the active router and C6 pins for output-quality-reader-simulator-ja to v1.1.2 and research-skills-before-iterating-output to v1.2.2, and the reported current pins for copywriting-craft-ja to v1.0.2 and delegation-contract-enforcer to v1.2.1; historical changelog entries and records of earlier checks keep their original versions.
+
 - Router v6.0.41 pins [delete-and-rebuild-rule](./skills/delete-and-rebuild-rule/SKILL.md) v1.0.1, which adds Step 0b to name the Gulf before fixing, and moves 13 current delete-and-rebuild-rule pins from v1.0.0 to v1.0.1. [research-skills-before-iterating-output](./skills/research-skills-before-iterating-output/SKILL.md) v1.2.1 adds step 2a, reading up to 10 recent real outputs during a due refresh. [output-quality-reader-simulator-ja](./skills/output-quality-reader-simulator-ja/SKILL.md) v1.1.1 adds a diagnostic binary failure note that does not change scores. [perception-flow](./skills/perception-flow/SKILL.md) v0.3.3 requires `record.maker` on a panel override so the reviewer-is-maker check can run, and current router pins name perception-flow v0.3.3.
 
 - Router v6.0.40 pins [perception-flow](./skills/perception-flow/SKILL.md) v0.3.2 and [dispatch-quality-gate](./skills/dispatch-quality-gate/SKILL.md) v2.5.6. Objective: foundation sheets use proportionate reader checks and are completed before their downstream briefs.

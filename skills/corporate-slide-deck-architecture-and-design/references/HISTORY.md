@@ -1,4 +1,5 @@
 ## Changelog
+- v1.1.1 (2026-12-29): Objective: a failed deck is handed to the current failure-handling rule. Updated the active failure handoff in references/rules.md to delete-and-rebuild-rule v1.0.1. Fix record: the handoff still named v1.0.0.
 - v1.0.6 (2026-12-29): Replaced brand-specific names in the header, body, and credit line with generic wording.
 - v1.0.5 (2026-12-29): Added a hard rule routing QA failures and substantive feedback to the Layer 0 delete and rebuild rule (delete-and-rebuild-rule) v1.0.0; synced the F1 header version. Cross-reference only, no duplicated rules.
 - v1.0.4 (2026-12-29): Wired the two-step Layer 0 content entry pair, the Friction Seed Stage Zero skill (friction-seed-stage-zero) v1.0.0 followed by the insight-first content gate (insight-first-content-gate) v1.0.0, as a mandatory step before Step 2.1 (Three Pre-Design Decisions); removed a pre-existing internal wiring line so the file passes the public boundary check. Cross-reference only, no duplicated rules.
