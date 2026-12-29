@@ -1,5 +1,6 @@
 ---
 name: final-checks
+version: "0.1.0"
 legacy_id: MT-026
 description: "Check a finished detailed plan against twelve fixed questions before it is handed over. Use as the last step of planning. It makes no plan of its own."
 ---
@@ -8,7 +9,7 @@ description: "Check a finished detailed plan against twelve fixed questions befo
 
 ## F1 Header block
 
-FW ID: MT-026 | Framework: Final checks （最終品質確認）, the 12-item final quality check of a finished detailed plan | Author credit: no individual author named in the source; credit in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.2 | Master: MT-026 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template).
+FW ID: MT-026 | Framework: Final checks （最終品質確認）, the 12-item final quality check of a finished detailed plan | Author credit: no individual author named in the source; credit in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.0 | Master: MT-026 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template).
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the check record specified at F3. The Master limits the method to checking a finished detailed plan against 12 fixed questions; it creates no plan, strategy, or evidence of its own. The source presents the check as internal, its process not normally disclosed; the check-record form is this pipeline's packaging of the check's result, is not the Master's framework content, and is never presented as the source's own output form. The plain-explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain-layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as checking steps against the plan. There is no other addition layer in this skill.
 
