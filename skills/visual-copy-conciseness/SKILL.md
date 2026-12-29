@@ -6,6 +6,17 @@ description: "Shortens visual copy so a slide, diagram, chart, carousel card, or
 
 # Visual Copy Conciseness
 
+## Inputs / Outputs / Failure behaviour
+
+**Inputs**
+- The visual copy, the visual type, and the objective of the visual.
+
+**Outputs**
+- Shorter visual copy, with phone-width readability checked.
+
+**Failure behaviour**
+- If required inputs are missing, hold. Do not render copy that repeats itself or cannot be read at phone width.
+
 ## Required Evidence Inputs
 Before any copy decision, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-research-readiness-gate`):
 1. **Visual Under Review (required):** the drafted copy of the visual, split by zone (for example headline, subhead, body boxes, labels, axis text, footer, source line), with the visual type and its intended display surfaces. If missing, stop.

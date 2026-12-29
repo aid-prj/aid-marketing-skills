@@ -4,6 +4,7 @@ This list covers the library as a whole. The newest version is at the top.
 
 ## Unreleased - 2026-12-29
 
+- Added an Inputs / Outputs / Failure behaviour section to the next 20 public chain skills, ranked by how often the router documents name them.
 - Shortened the 42 descriptions that were over 500 characters, keeping what each skill does and when to use it.
 - Added tests for the two sheet render helpers (perception-flow and brand-holotype). They check missing arguments and that an existing picture is not overwritten.
 - Added a judging rubric and deterministic checks for all 34 eval cases. CI confirms each case has a rubric, an answer check, and a skill check. No model judged the cases.
