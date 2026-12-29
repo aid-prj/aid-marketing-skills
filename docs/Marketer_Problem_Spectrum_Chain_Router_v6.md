@@ -1,7 +1,7 @@
 # Marketer Problem-Spectrum Chain Router and Pre-Built Chain Library v6
 
 **Document:** Marketer_Problem_Spectrum_Chain_Router_v6
-**Version:** 6.0.15 (previous version: 6.0.14)
+**Version:** 6.0.16 (previous version: 6.0.15)
 **Date:** 2026-12-29 (JST)
 **Supersedes:** Marketer_Problem_Spectrum_Chain_Router_v5 (kept unchanged in this repository at docs/Marketer_Problem_Spectrum_Chain_Router_v5.md)
 **Type:** Router and chain library revision on feature branch feat/chains-c13-to-c18-router-20261228, branched from aid-marketing-skills main bab4fc3. main was not touched. Nothing was published. The six new chains are built but not yet dry-run verified (Section 9).
@@ -50,6 +50,8 @@ This subsection records a post-v6 wiring on the same v6 file. It does not create
 Stage 4L is named 4L so it stays distinct from any later Stage 4A insertion after Stage 4. The skill is on main at v1.0.0 (PR #44). This wiring is built and is not yet dry-run verified.
 
 ### 0V6.5 Changelog
+
+- v6.0.16 (2026-12-29): Objective: every version of a brand visual stays consistent with one approved master, every carousel or diagram sequence gives one readable point per slide without promising results, and every visual is finally checked by someone other than its maker at a strictness set by its risk tier. Added brand-visual-lock-and-series-consistency v1.0.0 and carousel-and-diagram-sequence-brief v1.0.0 to Section 4A.1, which runs before social-image-and-carousel-packet at C5 Stage 6, C6 Stage 9, and C15 Stage 4b. Named the shared visual final check in generated-asset-acceptance-check v1.0.3 in the Tracks B and C QA route. No chain, stage number, or routing row is added or changed, and front-door-triage is unchanged because it routes to chains, not to suite skills.
 
 - v6.0.15 (2026-12-29): Objective: every downstream chain starts from the full foundation, so reader-facing work is briefed, drafted, and judged against the locked strategy, Canonical Quadrant, Brand Holotype Model, and Perception Flow Model. Stage 0 of C3, C4, C5, C6, C7, C8, C12, C13, C14, C15, C17, C18, C19, C20, and C21 now also loads the locked Perception Flow Model (`pfm-lock.md`) and confirms the Canonical Quadrant saved with `strategy-and-target-lock.md` before stages that brief, draft, or judge reader-facing output serving a Perception Flow Model stage, and runs `foundation-order-gate` v1.0.1 when either is missing. C10 does the same without delaying a live crisis. C14, C19, and C21 now hold on a missing foundation instead of only recording it. C9 and C16 gain a foundation load. C5 Stage 2 now waits for a locked `pfm-lock.md`, running Stage 3 first when none exists. No chain, stage number, or routing row is renumbered.
 - v6.0.14 (2026-12-29): Objective: every creative output starts from an objective that can be tested before release, and its scoring rubric is derived from that objective and locked before drafting. Added `stac-objective-setting` v1.0.0 to Section 2.7 (Start and prepare). Added a "Requires STAC objective" reference to `cta-achievement-reader-test` v1.0.3, `output-quality-reader-simulator-ja` v1.0.9, `slide-quality-review-simulator-ja` v1.0.6, `copywriting-craft-ja` v1.0.2, `output-score-ledger` v1.0.2, and `research-skills-before-iterating-output` v1.0.1. The foundation-order gate runs before the STAC record is locked and checks it. Release floors unchanged.
@@ -789,7 +791,7 @@ These Layer 0 skills apply across C1 to C21. The selected chain calls the skill 
 
 These suites are not chains. The router never routes a case to a suite. A chain stage calls the suite, and the suite returns its checked output to that stage.
 
-### 4A.1 Social execution output suite (5 skills)
+### 4A.1 Social execution output suite (7 skills)
 
 | Skill | Role | Where called |
 |---|---|---|
@@ -798,10 +800,13 @@ These suites are not chains. The router never routes a case to a suite. A chain 
 | social-image-and-carousel-packet | Track B: banners, single images, carousels, covers, thumbnails; text-free plate plus real-text layer. Requires the Section 4B written brand sheet that passed brand-holotype-check | C5 Stage 6, C6 Stage 9, C15 Stage 4b |
 | short-form-vertical-video-packet | Track C: 6 to 30 second 9:16 video packet; upstream inputs communication-design-for-video, product-video-plan, storyboard-and-shot-list | C5 Stages 4 to 6, C6 Stage 9 |
 | generated-asset-acceptance-check | Acceptance gate for Tracks B and C (HOLD > FIX > PASS) | C5 Stage 6 and Stage 8, C6 Stage 9 |
+| brand-visual-lock-and-series-consistency v1.0.0 | Series consistency: every size, scene, or wording version is derived from one approved master, never from another version, and checked side by side against the master. Runs before social-image-and-carousel-packet when a visual has more than one version, and supplies the master and side-by-side result to generated-asset-acceptance-check | C5 Stage 6, C6 Stage 9, C15 Stage 4b |
+| carousel-and-diagram-sequence-brief v1.0.0 | Sequence brief: one point per slide, the line-length limit of social-image-and-carousel-packet, a promise-wording check, and aspect ratio by asset type per visual-copy-conciseness Principle 6. Runs before social-image-and-carousel-packet for carousels, swipe sequences, and diagram sequences | C5 Stage 6, C6 Stage 9, C15 Stage 4b |
 
 - **Inbound:** C2 Stage 5 (brand-holotype, Brand Holotype Model, plus the brand-holotype-check result), C5 Stages 4 and 5, C6 Stage 8. Track B does not start without the Section 4B sheet. On HOLD, return to C2 Stage 5, then resume the calling stage.
 - **Track A copy QA (native Japanese):** social-native-post-and-caption-writing -> stop-ai-slop-jp -> line-editing-ja -> fact-checking-ja -> platform-disclosure-rules -> honesty-and-ai-disclosure -> publishing-qa -> owner approval.
-- **Tracks B and C QA:** builder -> generated-asset-acceptance-check -> platform-disclosure-rules -> honesty-and-ai-disclosure -> publishing-qa -> owner approval.
+- **Series and sequence briefs (v6.0.16):** when a Track B visual has more than one size, scene, or wording version, brand-visual-lock-and-series-consistency runs first. For a carousel, swipe sequence, or diagram sequence, carousel-and-diagram-sequence-brief runs first. Both hand their records to social-image-and-carousel-packet.
+- **Tracks B and C QA:** builder -> generated-asset-acceptance-check (including the shared visual final check added in v1.0.3: risk tier set before generating, final check by someone other than the maker, layout rationale, resemblance and product match) -> platform-disclosure-rules -> honesty-and-ai-disclosure -> publishing-qa -> owner approval.
 - **C6 Stage 9 queue:** weekly-social-content-loop supplies the weekly slot plan before packet assembly; after owner approval, cleared items go to scheduled-queue-qa.
 - **Language rule:** native Japanese copy QA uses line-editing-ja and fact-checking-ja (Japanese writing branch, merge before or with the suite). The English-scoped pair is reserved for English written by Japanese writers.
 
