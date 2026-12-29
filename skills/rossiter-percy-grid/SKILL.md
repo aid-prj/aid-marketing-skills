@@ -8,7 +8,7 @@ description: "Place one purchase on the Rossiter-Percy grid (awareness objective
 
 ## F1 Header block
 
-Canonical slug: rossiter-percy-grid | Framework: Rossiter-Percy Grid | Author credit: Rossiter, Percy and Donovan (1991), in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.4 (first compiled skill for this line; no prior skill exists) | Master: rossiter-percy-grid Master v1.1 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
+Canonical slug: rossiter-percy-grid | Framework: Rossiter-Percy Grid | Author credit: Rossiter, Percy and Donovan (1991), in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.6 (first compiled skill for this line; no prior skill exists) | Master: rossiter-percy-grid Master v1.1 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the quadrant placement specified at F3 with its findings, quadrant strategy, audience type, ruled out line and hold line. The Master limits the framework to the grid only, not the authors' full five-step advertising planning model. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it sits in its own container, the Master states it is explanatory and not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as checks of the facts the placement rests on. There is no other addition layer in this skill.
 
