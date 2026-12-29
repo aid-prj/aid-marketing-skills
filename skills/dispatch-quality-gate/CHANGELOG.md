@@ -1,5 +1,10 @@
 # Changelog: dispatch-quality-gate
 
+## v2.5.8 (2026-12-29)
+- Objective: Note checks fail closed, so a Japanese Note cannot skip the SEO and title checks through a missing platform or an unknown language value, and Japanese output-type names receive the same skills check.
+- Fix record: at the brief dispatch and show stages, any language value other than a few Japanese forms skipped the Japanese Note checks, a missing platform was accepted, and Japanese output-type names did not require `SKILLS_USED`.
+- Added `CONTENT_LANGUAGE_UNKNOWN` and `CONTENT_PLATFORM_MISSING`, and Japanese output-type names for article, Note, slide, post and carousel content.
+
 ## v2.5.7 (2026-12-29)
 - Objective: a content brief records which skills shaped it, and Japanese Note articles do not skip the SEO and title gates.
 - Fix record: at the brief dispatch stage, a Note brief went out without `seo-writing-ja` and the title-length and front-loading gate, because no one ran pre-flight skill discovery and the gate did not check for it.

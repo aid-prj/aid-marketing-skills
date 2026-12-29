@@ -107,6 +107,7 @@ SKILLS_CAROUSEL_OK = SKILLS_VISUAL_OK + f"""  - {{name: carousel-and-diagram-seq
 PASS_SHOW_ARTICLE = """manifest_version: "2.0"
 run_id: example-article-01
 deliverable:
+  platform: website
   id: example-article-01
   type: article
   public_facing: true
@@ -145,6 +146,7 @@ score_ledger:
 PASS_DISPATCH_BRIEF = """manifest_version: "2.0"
 run_id: example-brief-01
 deliverable:
+  platform: website
   id: example-brief-01
   type: brief
   public_facing: false

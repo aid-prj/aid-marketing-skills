@@ -1,6 +1,7 @@
 manifest_version: "2.0"
 run_id: example-carousel-01
 deliverable:
+  platform: website
   id: example-profile-header-01
   type: carousel
   public_facing: true

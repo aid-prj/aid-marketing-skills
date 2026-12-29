@@ -14,34 +14,38 @@ PATTERNS = (
     "現時点では",
     "時点では",
     "分かりません",
+    "わかりません",
     "確認できていません",
     "かどうかは不明",
 )
 PATTERN_RE = re.compile("|".join(PATTERNS))
 
-# Whole-line allowlist for legally required disclosures. A disclosure on its own
-# line does not exempt neighbouring lines or text written after an inline label.
-LABEL = r"(?:【広告】|\[広告\]|（広告）|\(広告\)|広告)"
-DISCLOSURE_RE = re.compile(
-    "(?:" + "|".join((
-        LABEL,
-        r"(?:広告|広告開示|アフィリエイト開示)[：:].+",
-        r"(?:この記事|本記事|このページ)には(?:アフィリエイト)?広告(?:リンク)?が含まれ(?:ています|ます)。?",
-        r"アソシエイト開示[：:].+",
-        r"[^。、\n]{1,40}のアソシエイトとして、[^。\n]*(?:収入|報酬)を得ています。?",
-        r"(?:献本|献本開示)(?:[：:].+)?",
-        r"[^。、\n]{1,40}(?:から|より)献本を受け(?:ました|ています)。?",
-    )) + ")"
+# Exact allowed disclosure texts, compared after trimming surrounding whitespace.
+DISCLOSURE_TEXTS = (
+    "広告",
+    "【広告】",
+    "[広告]",
+    "（広告）",
+    "(広告)",
+    "この記事にはアフィリエイト広告が含まれています。",
+    "広告開示：この記事にはアフィリエイト広告が含まれています。",
+    "出版社から献本を受けました。",
+    "献本開示：出版社から献本を受けました。",
 )
-INLINE_AD_LABEL_RE = re.compile(r"^(?:【広告】|\[広告\]|（広告）|\(広告\))\s*")
+# Narrow name slots: one word of letters, digits, dots or hyphens, up to 20 characters.
+NAME_SLOT = r"[0-9A-Za-zァ-ヶー一-龯々&][0-9A-Za-zァ-ヶー一-龯々&.-]{0,19}"
+DISCLOSURE_RE = re.compile(
+    NAME_SLOT + r"のアソシエイトとして、" + NAME_SLOT + r"は適格販売により収入を得ています。?"
+)
+
 QUOTED_RE = re.compile(r"「[^」]*」|『[^』]*』|“[^”]*”|\"[^\"\n]*\"")
 
 
 def is_disclosure(line: str) -> bool:
     s = line.strip()
-    if len(s) > 4 and s.startswith("**") and s.endswith("**"):
-        s = s[2:-2].strip()
-    return bool(DISCLOSURE_RE.fullmatch(s))
+    if s in DISCLOSURE_TEXTS:
+        return True
+    return bool(DISCLOSURE_RE.fullmatch(s)) and not PATTERN_RE.search(s)
 
 
 def check(text: str):
@@ -50,7 +54,6 @@ def check(text: str):
         if is_disclosure(raw):
             continue
         line = raw.strip()
-        line = INLINE_AD_LABEL_RE.sub("", line)
         # 分かりません is a hedge when it is the author's own voice. Quoted dialogue,
         # quoted citations and Markdown blockquotes carry someone else's words.
         # Any remaining occurrence counts, because Japanese often omits the subject.
@@ -61,7 +64,7 @@ def check(text: str):
             for q in QUOTED_RE.finditer(line):
                 quoted.update(range(q.start(), q.end()))
         for m in PATTERN_RE.finditer(line):
-            if m.group(0) == "分かりません" and m.start() in quoted:
+            if m.group(0) in ("分かりません", "わかりません") and m.start() in quoted:
                 continue
             findings.append((number, m.group(0), raw.strip()))
     return findings

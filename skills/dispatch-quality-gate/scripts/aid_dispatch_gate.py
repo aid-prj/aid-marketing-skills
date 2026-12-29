@@ -30,7 +30,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-VERSION = "2.5.7"
+VERSION = "2.5.8"
 JST = dt.timezone(dt.timedelta(hours=9))
 HEX64_RE = re.compile(r"^[0-9a-fA-F]{64}$")
 
@@ -2347,12 +2347,47 @@ class Gate:
 CONTENT_TYPES = {"article", "social_post", "carousel", "brief"}
 CONTENT_OUTPUT_RE = re.compile(r"(?:^|[-_ ])(article|note|slides?|slide[-_ ]deck|post|carousel)(?:$|[-_ ])", re.I)
 
+CONTENT_OUTPUT_JA_RE = re.compile(
+    r"スライド|プレゼン|資料|記事|コラム|投稿|ポスト|スレッド|カルーセル|連続画像|ノート記事|ノート投稿"
+)
+# ISO 639-1 codes other than Japanese. Only these, alone or as the primary subtag
+# of a BCP 47 tag, opt a Note article out of the Japanese Note checks.
+NON_JA_LANGUAGES = set("""aa ab ae af ak am an ar as av ay az ba be bg bh bi bm bn bo br bs ca ce ch co cr cs cu cv cy da de dv dz ee el en eo es et eu fa ff fi fj fo fr fy ga gd gl gn gu gv ha he hi ho hr ht hu hy hz ia id ie ig ii ik io is it iu jv ka kg ki kj kk kl km kn ko kr ks ku kv kw ky la lb lg li ln lo lt lu lv mg mh mi mk ml mn mr ms mt my na nb nd ne ng nl nn no nr nv ny oc oj om or os pa pi pl ps pt qu rm rn ro ru rw sa sc sd se sg si sk sl sm sn so sq sr ss st su sv sw ta te tg th ti tk tl tn to tr ts tt tw ty ug uk ur uz ve vi vo wa wo xh yi yo za zh zu""".split())
+BCP47_RE = re.compile(r"([a-z]{2})(?:-[a-z]{4})?(?:-(?:[a-z]{2}|[0-9]{3}))?(?:-(?:[a-z0-9]{5,8}|[0-9][a-z0-9]{3}))*")
 
 def _recorded(v):
     if v is None or isinstance(v, (bool, dict, list)):
         return False
     t = str(v).strip()
     return bool(t) and not re.fullmatch(r"<[^>]*>", t)
+
+
+def _platforms(m):
+    d = m.get("deliverable") if isinstance(m.get("deliverable"), dict) else {}
+    platforms = [d.get("platform")]
+    ls = m.get("live_surface")
+    if isinstance(ls, dict):
+        items = ls.get("items") or []
+        if isinstance(items, dict):
+            items = [items]
+        platforms += [it.get("platform") for it in items if isinstance(it, dict)]
+    return [x for x in platforms if _recorded(x)]
+
+
+def _content_language(d):
+    """Objective: Note checks fail closed. Return ja, other (recognized non-Japanese), or unknown."""
+    v = d.get("language")
+    if v is None or (isinstance(v, str) and not v.strip()):
+        return "ja"  # An undeclared language does not skip the Japanese Note checks.
+    if not isinstance(v, str):
+        return "unknown"
+    lang = v.strip().lower().replace("_", "-")
+    if lang in ("ja", "jpn", "日本語") or re.fullmatch(r"(?:ja|jpn)(?:-[a-z0-9]+)+", lang):
+        return "ja"
+    match = BCP47_RE.fullmatch(lang)
+    if match and match.group(1) in NON_JA_LANGUAGES:
+        return "other"
+    return "unknown"
 
 
 def _is_japanese_note_article(m, dtype):
@@ -2366,23 +2401,15 @@ def _is_japanese_note_article(m, dtype):
     if target not in ("article", "brief"):
         return False
 
-    platforms = [d.get("platform")]
-    ls = m.get("live_surface")
-    if isinstance(ls, dict):
-        items = ls.get("items") or []
-        if isinstance(items, dict):
-            items = [items]
-        platforms += [it.get("platform") for it in items if isinstance(it, dict)]
+    platforms = _platforms(m)
     on_note = any(str(x or "").strip().lower() in ("note", "note.com") for x in platforms)
 
     out_name = str(out.get("name") or "").strip().lower()
-    japanese_note_output = bool(re.search(r"(?:^|[-_ ])note(?:$|[-_ ])", out_name)) and bool(
-        re.search(r"(?:^|[-_ ])ja(?:$|[-_ ])", out_name))
+    japanese_note_output = (bool(re.search(r"(?:^|[-_ ])note(?:$|[-_ ])", out_name)) and bool(
+        re.search(r"(?:^|[-_ ])ja(?:$|[-_ ])", out_name))) or bool(re.search(r"(?:note|ノート)記事", out_name))
 
-    language = str(d.get("language") or "").strip().lower()
-    # A Note article with no declared language still needs the Japanese Note checks,
-    # so leaving the language out cannot skip them. An explicit other language opts out.
-    if language and language not in ("ja", "ja-jp", "japanese"):
+    # Only a recognized non-Japanese language code opts out.
+    if _content_language(d) == "other":
         return False
     return on_note or japanese_note_output
 
@@ -2399,9 +2426,14 @@ def check_content_skills(rep, m, dtype, stage):
     out = m.get("output_type") if isinstance(m.get("output_type"), dict) else {}
     content = dtype in CONTENT_TYPES
     if not content and dtype in TYPES and TYPES[dtype]["creative"]:
-        content = bool(CONTENT_OUTPUT_RE.search(str(out.get("name") or "")))
+        name = str(out.get("name") or "")
+        content = bool(CONTENT_OUTPUT_RE.search(name) or CONTENT_OUTPUT_JA_RE.search(name))
 
     if content:
+        if not _platforms(m):
+            rep.fail("deliverable", "[CONTENT_PLATFORM_MISSING] A content deliverable needs deliverable.platform (or live_surface.items[].platform).")
+        if _content_language(d) == "unknown":
+            rep.fail("deliverable", "[CONTENT_LANGUAGE_UNKNOWN] deliverable.language is not a recognized language code. Use ja, ja-JP, ja_JP, jpn, 日本語, or a recognized non-Japanese code such as en, en-US or zh-Hans.")
         used = m.get("SKILLS_USED")
         if not isinstance(used, list) or not used:
             rep.fail("SKILLS_USED", "[SKILLS_USED_MISSING] A content brief needs a SKILLS_USED list of {slug, version, step} recording the skills that shaped it. Run pre-flight skill discovery and record each skill.")

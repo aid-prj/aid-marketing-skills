@@ -1,4 +1,4 @@
-# aid-run-manifest.yaml (template, dispatch-quality-gate v2.5.7)
+# aid-run-manifest.yaml (template, dispatch-quality-gate v2.5.8)
 # Paths are relative to this file, or absolute. Times use YYYY-MM-DD HH:MM and a time zone label.
 # A field may be N/A only as {na: true, na_reason: <allowed code>}; see references/manifest-format.md.
 
@@ -11,8 +11,10 @@ deliverable:
   public_facing: <true | false>
   shown_to_owner: <true | false>
   maker: <role or seat that makes the output>
+  # Required for article, Note, slide, post and carousel content, and for briefs.
+  platform: <platform>
+  # Language code: ja, ja-JP, ja_JP, jpn, 日本語, or a non-Japanese code such as en, en-US, zh-Hans.
   # Set platform: note and language: ja for a Japanese Note article.
-  # platform: <platform>
   # language: <language code>
 
 foundation:
