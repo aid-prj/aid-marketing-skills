@@ -30,7 +30,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-VERSION = "2.4.0"
+VERSION = "2.5.1"
 JST = dt.timezone(dt.timedelta(hours=9))
 HEX64_RE = re.compile(r"^[0-9a-fA-F]{64}$")
 
@@ -2301,8 +2301,31 @@ def check_marketing_brief(rep, m, dtype, root, stage, resolve_fn, required_flag=
                 first = (t, item.get("created_at"))
     if first is not None:
         cmd += ["--first-draft-at", str(first[1])]
-    if mb.get("require_cascade") is True:
+    # v2.5.0 (P1-003): require objective cascade by default for reader-facing briefs unless explicitly opted out
+    req_cascade = mb.get("require_cascade")
+    # v2.5.1 (PR180-013): require_cascade false (boolean or the string "false") is an opt-out.
+    # The opt-out holds only when the manifest names an overlay waiver that is dated,
+    # documented, and cites its objective; otherwise the checker fails CASCADE_WAIVER_UNDOCUMENTED.
+    opted_out = req_cascade is False or (isinstance(req_cascade, str) and req_cascade.strip().strip('"').strip("'").lower() == "false")
+    if opted_out:
+        waiver = mb.get("cascade_waiver")
+        if isinstance(waiver, dict):
+            waiver = waiver.get("path")
+        if isinstance(waiver, str) and waiver.strip():
+            cmd += ["--cascade-waiver", resolve_fn(waiver.strip(), root)]
+        else:
+            cmd += ["--cascade-waiver", resolve_fn("cascade-waiver-not-named", root)]
+    elif req_cascade is True or (req_cascade is None and creative):
         cmd.append("--require-cascade")
+    # v2.5.0 (P1-003): pass locked strategy and Perception Flow Model paths when present on disk
+    layers = (m.get("foundation") or {}).get("layers") if isinstance(m.get("foundation"), dict) else None
+    if isinstance(layers, dict):
+        for layer_key, flag in (("strategy", "--strategy-lock"), ("perception_flow", "--pfm-lock")):
+            lobj = layers.get(layer_key)
+            if isinstance(lobj, dict) and lobj.get("path"):
+                lp = resolve_fn(lobj.get("path"), root)
+                if os.path.isfile(lp):
+                    cmd += [flag, lp]
     r = subprocess.run(cmd, capture_output=True, text=True)
     if r.returncode == 0:
         for ln in r.stdout.splitlines():
@@ -2315,8 +2338,17 @@ def check_marketing_brief(rep, m, dtype, root, stage, resolve_fn, required_flag=
     probs = [ln.strip() for ln in r.stdout.splitlines() if re.match(r"^\d+\.\s", ln.strip())]
     if not probs:
         probs = [r.stdout.strip() or r.stderr.strip()]
+    # v2.5.0 (P1-005): HOLD_RESEARCH_REQUIRED (exit code 3) maps to distinct HOLD refusal code
+    emitted_hold = False
     for pr in probs:
-        rep.fail("marketing_brief", "[MARKETING_BRIEF_INCOMPLETE] " + re.sub(r"^\d+\.\s*", "", pr))
+        clean_pr = re.sub(r"^\d+\.\s*", "", pr)
+        if "HOLD_RESEARCH_REQUIRED" in clean_pr:
+            rep.fail("marketing_brief", "[MARKETING_BRIEF_HOLD_RESEARCH_REQUIRED] " + clean_pr)
+            emitted_hold = True
+        else:
+            rep.fail("marketing_brief", "[MARKETING_BRIEF_INCOMPLETE] " + clean_pr)
+    if r.returncode == 3 and not emitted_hold:
+        rep.fail("marketing_brief", "[MARKETING_BRIEF_HOLD_RESEARCH_REQUIRED] HOLD: Research Required (audience evidence with source and date is missing).")
 
 
 # ---------------------------------------------------------------- perception-flow show (v2.4.0)

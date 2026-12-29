@@ -9,6 +9,7 @@ Objective of this section: the maker knows the problem the work must solve.
 Many readers who manage marketing inside a company ask an AI tool for a plan before a meeting and get a plan that misses their real problem. They do not know why, so they blame the tool and stop using it.
 
 ## 2. Upstream strategy this brief serves
+Perception Flow Model lock: Perception Flow Model v1 (2026-12-28).
 Objective of this section: the brief inherits direction instead of inventing it.
 Strategy record: Strategy v3, locked 2026-12-28. Serves: help in-house marketers design how they use AI, instead of collecting tips.
 
@@ -21,6 +22,7 @@ From: AI gives generic plans
 To: the plan missed because my request had no design behind it
 
 ## 4. Audience
+Audience evidence: 2026-12-20 reader survey (n=24) and 6 user interviews.
 Objective of this section: the work speaks to someone specific.
 Who: in-house marketers at companies who brief outside partners and manage budgets, and who have tried AI for planning and been disappointed.
 Not for: solo shop owners writing their own shop introduction.
@@ -63,3 +65,6 @@ Accepted at: 2026-12-29 09:30 JST
 
 ## Change log
 No changes after acceptance.
+
+## Objective cascade
+Strategy -> Canonical Quadrant -> Brand Holotype Model -> Perception Flow Model -> brief -> output

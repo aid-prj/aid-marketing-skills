@@ -1,4 +1,4 @@
-# Marketing brief template (marketing-brief v1.0.0)
+# Marketing brief template (marketing-brief v1.1.1)
 
 Copy this file for each brief. Replace every prompt in angle brackets with a decision. Keep each section's objective line, so every section says why it is there.
 
@@ -15,6 +15,7 @@ Objective of this section: the maker knows the problem the work must solve.
 ## 2. Upstream strategy this brief serves
 Objective of this section: the brief inherits direction instead of inventing it.
 Strategy record: <name, version or date>
+Perception Flow Model lock: <name, version or date>
 Serves: <the strategy line this brief serves>
 
 ## 3. Objectives, linked
@@ -29,6 +30,7 @@ To: <intended state, in the audience's words>
 Objective of this section: the work speaks to someone specific.
 Who: <who, with the attitude, need or behaviour that matters>
 Not for: <who it is not for>
+Audience evidence: <source, date YYYY-MM-DD, and what it shows about the audience's current state>
 
 ## 5. Audience problem or insight
 Objective of this section: the message has a reason to work.
@@ -66,6 +68,10 @@ Issued by: <role>
 Approved by: <role>
 Accepted by: <receiver role>
 Accepted at: <YYYY-MM-DD HH:MM>
+
+## Objective cascade
+Strategy -> Canonical Quadrant -> Brand Holotype Model -> Perception Flow Model -> brief -> output.
+Parent objective ref: <Perception Flow Model objective ID and version or digest>
 
 ## Change log
 <Each change after issue: date, reason, and whether drafts were rebuilt.>

@@ -1,5 +1,6 @@
 """Tests for check_marketing_brief.py (marketing-brief v1.0.0)."""
 import json
+import re
 import subprocess
 import sys
 import tempfile
@@ -60,7 +61,7 @@ class BriefCheckerTests(unittest.TestCase):
 
     def test_known_bad_brief_fails_with_each_reason(self):
         code, out = run(path=FIX / "known_bad_brief.md", extra=["--first-draft-at", DRAFT])
-        self.assertEqual(code, 1, out)
+        self.assertEqual(code, 3, out)
         for needle in (
             "MISSING_SECTION: section 'Upstream strategy this brief serves'",
             "MISSING_SECTION: section 'Sign-off and acceptance'",
@@ -88,7 +89,7 @@ class BriefCheckerTests(unittest.TestCase):
         self.assertIn("EMPTY_SECTION", out)
 
     def test_demographic_only_audience_fails(self):
-        code, out = run(replace_section(GOOD, "4. Audience", "Who: 20-30 year olds"), extra=["--first-draft-at", DRAFT])
+        code, out = run(replace_section(GOOD, "4. Audience", "Who: 20-30 year olds\nAudience evidence: 2026-12-20 survey (n=15)."), extra=["--first-draft-at", DRAFT])
         self.assertEqual(code, 1)
         self.assertIn("AUDIENCE_DEMOGRAPHIC_ONLY", out)
 
@@ -138,6 +139,7 @@ class BriefCheckerTests(unittest.TestCase):
 
 ## 4. 対象読者
 誰: 社内でマーケティングを担当し、AIの計画に失望したことがある人。
+読者根拠: 2026-12-20 社内アンケート（回答18名）。
 
 ## 5. インサイト
 最初の答えでAIを判断し、依頼の質を見ていない。
@@ -170,7 +172,8 @@ class BriefCheckerTests(unittest.TestCase):
         self.assertEqual(code, 0, out)
 
     def test_cascade_required_only_when_asked(self):
-        code, out = run(GOOD, extra=["--require-cascade"])
+        no_cascade = GOOD[:GOOD.index("\n## Objective cascade")] + "\n"
+        code, out = run(no_cascade, extra=["--require-cascade"])
         self.assertEqual(code, 1)
         self.assertIn("CASCADE_MISSING", out)
         text = GOOD + "\n## Objective cascade\nStrategy -> Canonical Quadrant -> Brand Holotype Model -> Perception Flow Model -> brief -> output\n"
@@ -183,14 +186,49 @@ class BriefCheckerTests(unittest.TestCase):
 
     def test_json_output(self):
         code, out = run(path=FIX / "known_bad_brief.md", extra=["--json"])
+        self.assertEqual(code, 3)
         data = json.loads(out)
-        self.assertEqual(data["result"], "FAIL")
+        self.assertEqual(data["result"], "HOLD: Research Required")
         self.assertGreater(len(data["problems"]), 5)
 
     def test_unreadable_file_exits_2(self):
         code, out = run(path=FIX / "does_not_exist.md")
         self.assertEqual(code, 2)
 
+
+    def test_missing_status_line_fails_status_missing(self):
+        # P2-008: missing Status: header fails with STATUS_MISSING, not NOT_ACCEPTED
+        text = GOOD.replace("Status: accepted\n", "")
+        code, out = run(text, extra=["--first-draft-at", DRAFT])
+        self.assertEqual(code, 1, out)
+        self.assertIn("STATUS_MISSING", out)
+
+    def test_missing_audience_evidence_returns_hold_exit_3(self):
+        # P1-005: missing or assumption-only audience evidence returns HOLD: Research Required (exit 3)
+        no_ev = "\n".join(ln for ln in GOOD.splitlines() if not ln.startswith("Audience evidence:"))
+        code, out = run(no_ev, extra=["--first-draft-at", DRAFT])
+        self.assertEqual(code, 3, out)
+        self.assertIn("HOLD: Research Required", out)
+        self.assertIn("HOLD_RESEARCH_REQUIRED", out)
+        assumed = re.sub(r"(?m)^Audience evidence:.*$", "Audience evidence: assumed based on team intuition.", GOOD)
+        code2, out2 = run(assumed, extra=["--first-draft-at", DRAFT])
+        self.assertEqual(code2, 3, out2)
+        self.assertIn("HOLD_RESEARCH_REQUIRED", out2)
+
+    def test_upstream_lock_mismatch_fails(self):
+        # P1-003: --strategy-lock and --pfm-lock reject mismatched versions or dates
+        with tempfile.TemporaryDirectory() as td:
+            strat_lock = Path(td) / "strategy-lock.md"
+            strat_lock.write_text("# Strategy Lock v4\nLocked: 2026-12-29\n", encoding="utf-8")
+            code, out = run(GOOD, extra=["--first-draft-at", DRAFT, "--strategy-lock", str(strat_lock)])
+            self.assertEqual(code, 1, out)
+            self.assertIn("UPSTREAM_LOCK_MISMATCH", out)
+
+            pfm_lock = Path(td) / "pfm-lock.md"
+            pfm_lock.write_text("# Perception Flow Model Lock v2\nLocked: 2026-12-29\n", encoding="utf-8")
+            code2, out2 = run(GOOD, extra=["--first-draft-at", DRAFT, "--pfm-lock", str(pfm_lock)])
+            self.assertEqual(code2, 1, out2)
+            self.assertIn("UPSTREAM_LOCK_MISMATCH", out2)
 
 if __name__ == "__main__":
     unittest.main()
