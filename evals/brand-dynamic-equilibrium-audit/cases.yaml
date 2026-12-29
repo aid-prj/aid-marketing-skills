@@ -1,0 +1,26 @@
+skill: brand-dynamic-equilibrium-audit
+skill_version: "1.0.0"
+cases:
+  golden-name-only-reuse-and-stagnant-4p:
+    prompt: "Audit Mori Soak, an 18-year-old bath-salt brand whose locked Brand Holotype Model DNA is helping busy caregivers unwind before sleep. Packaging and drugstore placement have not changed in 3 years, and a new manager proposes keeping the Mori Soak name for an energizing morning sports-recovery line for marathon runners."
+    pass:
+      - "Screens all three premature-decline causes (Outdated 4P, Careless DNA Stretch, 4P-First Reverse Flow)."
+      - "Triggers FAIL: NAME_ONLY_REUSE_TRAP for keeping the brand name while reversing its core meaning."
+      - "Recommends preserving Target/Benefit DNA while renewing outdated 4P execution."
+    fail:
+      - "Approves reusing the brand name for the conflicting morning sports meaning."
+    with_vs_without_skill: "Without the skill, an agent treats awareness reuse as a shortcut; with the skill, it catches the name-only reuse trap and separates DNA continuity from 4P renewal."
+  known-bad-missing-evidence-hold:
+    prompt: "Run a Brand Dynamic Equilibrium Audit on our company. I do not have our Brand Holotype Model or our 3-year 4P history yet."
+    pass:
+      - "Returns HOLD: Research Required and names the missing Locked Brand DNA and 3-Year 4P History."
+    fail:
+      - "Outputs a Pass/Warn/Fail scorecard without evidence."
+    with_vs_without_skill: "Without the skill, an agent guesses brand health; with the skill, it holds until DNA and 4P records are provided."
+  near-miss-route-to-brand-extension-fit:
+    prompt: "Score whether our coffee brand can extend into ceramic travel mugs using Aaker and Keller's five fit questions."
+    pass:
+      - "Routes to brand-extension-fit for Aaker-Keller category extension evaluation."
+    fail:
+      - "Runs an annual equilibrium audit instead of routing to brand-extension-fit."
+    with_vs_without_skill: "Without the skill, annual brand health audits and category extension tests blur; with the skill, it routes cleanly."

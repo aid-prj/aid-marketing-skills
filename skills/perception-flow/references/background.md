@@ -13,7 +13,7 @@
   - Start from Interest/Concern inside the Current State (【現状】), not generic Attention (book pp. 169-170).
   - Do not stop at Purchase (【購入】); aim for Attachment (【愛着】) and habitual use, shaped by First Impression (【第一印象】) and Usage Experience (【使用体験】) (book pp. 170-172).
   - **Target exclusion rule:** Explicitly define *who to avoid acquiring* at upper stages. Acquiring non-target buyers who will be dissatisfied wastes budget and actively damages brand meaning through negative experience and word of mouth (book p. 174).
-  - For detailed design of States 5 to 7 around the three mechanisms of emotional satisfaction (between-people framing, slight-exceed expectation calibration, and input-output gap), see `satisfaction-and-expectation-design` (planned) (book pp. 235-240).
+  - For detailed design of States 5 to 7 around the three mechanisms of emotional satisfaction (between-people framing, slight-exceed expectation calibration, and input-output gap), see `satisfaction-and-expectation-design` (book pp. 235-240).
 
 ## Reader-Facing Japanese Lead and Collapsible Audit Footer
 

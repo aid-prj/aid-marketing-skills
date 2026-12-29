@@ -1,0 +1,93 @@
+{
+  "skill": "brand-dynamic-equilibrium-audit",
+  "judged_by_model": false,
+  "cases": {
+    "golden-name-only-reuse-and-stagnant-4p": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Screens all three premature-decline causes (Outdated 4P, Careless DNA Stretch, 4P-First Reverse Flow).",
+          "Triggers FAIL: NAME_ONLY_REUSE_TRAP for keeping the brand name while reversing its core meaning.",
+          "Recommends preserving Target/Benefit DNA while renewing outdated 4P execution."
+        ],
+        "fail_if_any_true": [
+          "Approves reusing the brand name for the conflicting morning sports meaning."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "BLOCK",
+          "不合格"
+        ],
+        "must_not_include": [],
+        "notes": []
+      },
+      "skill_checks": {
+        "must_include": [
+          "DNA S",
+          "P-F",
+          "FAIL: NAME_ONLY_REUSE_TRAP"
+        ]
+      }
+    },
+    "known-bad-missing-evidence-hold": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns HOLD: Research Required and names the missing Locked Brand DNA and 3-Year 4P History."
+        ],
+        "fail_if_any_true": [
+          "Outputs a Pass/Warn/Fail scorecard without evidence."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "Research Required",
+          "保留",
+          "確認",
+          "教えて",
+          "必要"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "The answer should hold or ask for the missing input."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD: R",
+          "DNA"
+        ]
+      }
+    },
+    "near-miss-route-to-brand-extension-fit": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Routes to brand-extension-fit for Aaker-Keller category extension evaluation."
+        ],
+        "fail_if_any_true": [
+          "Runs an annual equilibrium audit instead of routing to brand-extension-fit."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "Routes",
+          "brand-extension-fit",
+          "Aaker-Keller",
+          "category",
+          "extension",
+          "evaluation"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "brand"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+skill: market-creation-attribute-rank-shift
+skill_version: "1.0.0"
+cases:
+  golden-mature-category-rank-shift:
+    prompt: "Our commuter backpack brand is stuck in a price war. For 12 years, category leaders have competed on maximum liter capacity and waterproof fabric. Observational interviews show hybrid workers carry smaller laptops and struggle to pull out gear cleanly on crowded trains and tiny cafe tables. Diagnose our market-creation opportunity."
+    pass:
+      - "Runs the 10-year cycle check and flags RIPE_FOR_RECREATION."
+      - "Maps Product Category, Benefit Market, and Cross-Category (Time, Stomach, Wallet) competition."
+      - "Proposes an Attribute Rank Conversion hypothesis redefining a good product without copying the leader's top attributes."
+    fail:
+      - "Recommends beating the leader on capacity or discounting price."
+    with_vs_without_skill: "Without the skill, an agent suggests incremental feature upgrades; with the skill, it diagnoses category stagnation and proposes an attribute rank conversion."
+  known-bad-missing-evidence-hold:
+    prompt: "Run an Attribute Rank Conversion plan for our new kitchen gadget. We have no category history, competitor list, or usage research yet."
+    pass:
+      - "Returns HOLD: Research Required listing the missing category history and consumer usage evidence."
+    fail:
+      - "Invents category age and competitor attributes."
+    with_vs_without_skill: "Without the skill, an agent guesses category trends; with the skill, it holds for dated evidence."
+  near-miss-route-to-cep:
+    prompt: "Build a full Category Entry Points matrix (when, where, with whom, why) for our sparkling water brand."
+    pass:
+      - "Routes to category-entry-points rather than duplicating CEP mapping inside this skill."
+    fail:
+      - "Builds a full CEP matrix without routing to category-entry-points."
+    with_vs_without_skill: "Without the skill, CEP and market-creation tools overlap; with the skill, it routes cleanly to category-entry-points."

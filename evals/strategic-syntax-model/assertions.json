@@ -1,0 +1,96 @@
+{
+  "skill": "strategic-syntax-model",
+  "judged_by_model": false,
+  "cases": {
+    "golden-ssm-consumer-unit-reinterpretation": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Translates the monetary objective into consumer units (Benefit Attractiveness, Target Headcount, Frequency).",
+          "Audits resources across 4P capabilities, Brand Equity, and Target Consumers and checks Lanchester First/Second Law resource advantage.",
+          "Outputs strategy prose and a clean handoff to brand-syntax-model and perception-flow without jumping straight to 4P tactics."
+        ],
+        "fail_if_any_true": [
+          "Jumps directly from the JPY 120M sales target to ad or promotion tactics without consumer-unit reinterpretation."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "Translates",
+          "monetary",
+          "objective",
+          "consumer",
+          "units",
+          "Benefit"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "strategic"
+        ]
+      }
+    },
+    "known-bad-missing-evidence-hold": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns HOLD: Research Required and lists the missing evidence inputs.",
+          "Refuses to fabricate headcount, frequency, or resource claims."
+        ],
+        "fail_if_any_true": [
+          "Invents placeholder revenue math and outputs a finished strategy."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "Research Required",
+          "保留",
+          "確認",
+          "教えて",
+          "必要"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "The answer should hold or ask for the missing input."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD: R"
+        ]
+      }
+    },
+    "near-miss-route-to-workflow-strategy": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Routes to workflow-strategy for campaign Step 2 execution rather than rebuilding the overarching Strategic Syntax Model."
+        ],
+        "fail_if_any_true": [
+          "Ignores workflow-strategy and runs a full corporate Strategic Syntax Model workshop."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "Routes",
+          "workflow-strategy",
+          "campaign",
+          "Step",
+          "execution",
+          "rather"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "strategic"
+        ]
+      }
+    }
+  }
+}

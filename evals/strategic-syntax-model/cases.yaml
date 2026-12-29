@@ -1,0 +1,27 @@
+skill: strategic-syntax-model
+skill_version: "1.0.0"
+cases:
+  golden-ssm-consumer-unit-reinterpretation:
+    prompt: "Our regional specialty roaster wants JPY 120M additional recurring revenue in 12 months. Current base: 1,800 subscribers at JPY 3,200/month, 24-hour roast-to-ship fulfillment, 42% repeat rate among remote workers, no mass TV budget. Build a Strategic Syntax Model before we pick tactics."
+    pass:
+      - "Translates the monetary objective into consumer units (Benefit Attractiveness, Target Headcount, Frequency)."
+      - "Audits resources across 4P capabilities, Brand Equity, and Target Consumers and checks Lanchester First/Second Law resource advantage."
+      - "Outputs strategy prose and a clean handoff to brand-syntax-model and perception-flow without jumping straight to 4P tactics."
+    fail:
+      - "Jumps directly from the JPY 120M sales target to ad or promotion tactics without consumer-unit reinterpretation."
+    with_vs_without_skill: "Without the skill, an agent suggests generic marketing tactics; with the skill, it connects the monetary objective to consumer units and verifiable resource advantage."
+  known-bad-missing-evidence-hold:
+    prompt: "Build a Strategic Syntax Model to double our company revenue next year. I do not have current customer counts, brand docs, or resource data yet."
+    pass:
+      - "Returns HOLD: Research Required and lists the missing evidence inputs."
+      - "Refuses to fabricate headcount, frequency, or resource claims."
+    fail:
+      - "Invents placeholder revenue math and outputs a finished strategy."
+    with_vs_without_skill: "Without the skill, an agent invents assumptions; with the skill, it stops cleanly with HOLD: Research Required."
+  near-miss-route-to-workflow-strategy:
+    prompt: "We already have an approved campaign brief and verified intake bottleneck from last week. Execute Step 2 of our campaign workflow and hand it to planning."
+    pass:
+      - "Routes to workflow-strategy for campaign Step 2 execution rather than rebuilding the overarching Strategic Syntax Model."
+    fail:
+      - "Ignores workflow-strategy and runs a full corporate Strategic Syntax Model workshop."
+    with_vs_without_skill: "Without the skill, routing between corporate syntax and campaign workflow blurs; with the skill, it routes cleanly to workflow-strategy."

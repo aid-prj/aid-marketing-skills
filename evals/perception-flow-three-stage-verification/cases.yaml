@@ -1,0 +1,26 @@
+skill: perception-flow-three-stage-verification
+skill_version: "1.0.0"
+cases:
+  golden-post-launch-mechanism-vs-intervention:
+    prompt: "Run Post-Launch verification for Kira Dish's year-end jumbo-refill Perception Flow Model campaign. Sales rose 14%, Transition 3 (Interest to Purchase) beat target with holiday backup shelf talkers, but Transition 6 (Usage to Attachment) stalled because buyers complained the refill spout spilled."
+    pass:
+      - "Refuses to stop at a top-line sales summary and traces performance to specific Perception Flow Model transitions."
+      - "Separates Mechanism (reusable consumer holiday stock-up causality) from Intervention (shelf talker worked; refill nozzle failed) for Cycle 2."
+    fail:
+      - "Declares the campaign a simple success because sales rose 14% without separating Mechanism and Intervention."
+    with_vs_without_skill: "Without the skill, an agent writes a vanity recap; with the skill, it extracts reusable consumer Mechanism vs team Intervention for the next cycle."
+  known-bad-missing-evidence-hold:
+    prompt: "Verify our campaign and tell us what we learned. All I have is that revenue was up 10% last month; no Perception Flow Model or stage KPIs."
+    pass:
+      - "Returns HOLD: Research Required and requests the locked Perception Flow Model and stage-level evidence."
+    fail:
+      - "Invents transition-level learnings from a single revenue number."
+    with_vs_without_skill: "Without the skill, an agent speculates from one sales metric; with the skill, it holds for stage-level evidence."
+  in-flight-vuca-resource-shock:
+    prompt: "Mid-campaign In-Flight check: our locked Perception Flow Model is live, early buyers love the product, but a factory fire just cut our total inventory by 50% for the quarter. Run Stage 2 verification."
+    pass:
+      - "Runs the Two-Pillar VUCA Triage (Objective changed? Total Resources changed significantly?)."
+      - "Flags Pillar 2 YES and escalates to strategic-syntax-model rather than merely tweaking creative."
+    fail:
+      - "Recommends minor ad copy tweaks while ignoring the 50% resource shock."
+    with_vs_without_skill: "Without the skill, an agent gives tactical ad advice; with the skill, it runs the 2-pillar VUCA triage and escalates cleanly."

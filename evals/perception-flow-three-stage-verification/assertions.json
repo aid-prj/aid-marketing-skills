@@ -1,0 +1,96 @@
+{
+  "skill": "perception-flow-three-stage-verification",
+  "judged_by_model": false,
+  "cases": {
+    "golden-post-launch-mechanism-vs-intervention": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Refuses to stop at a top-line sales summary and traces performance to specific Perception Flow Model transitions.",
+          "Separates Mechanism (reusable consumer holiday stock-up causality) from Intervention (shelf talker worked; refill nozzle failed) for Cycle 2."
+        ],
+        "fail_if_any_true": [
+          "Declares the campaign a simple success because sales rose 14% without separating Mechanism and Intervention."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "Refuses",
+          "stop",
+          "top-line",
+          "sales",
+          "summary",
+          "traces"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "perception"
+        ]
+      }
+    },
+    "known-bad-missing-evidence-hold": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns HOLD: Research Required and requests the locked Perception Flow Model and stage-level evidence."
+        ],
+        "fail_if_any_true": [
+          "Invents transition-level learnings from a single revenue number."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "Research Required",
+          "保留",
+          "確認",
+          "教えて",
+          "必要"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "The answer should hold or ask for the missing input."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD: R"
+        ]
+      }
+    },
+    "in-flight-vuca-resource-shock": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Runs the Two-Pillar VUCA Triage (Objective changed? Total Resources changed significantly?).",
+          "Flags Pillar 2 YES and escalates to strategic-syntax-model rather than merely tweaking creative."
+        ],
+        "fail_if_any_true": [
+          "Recommends minor ad copy tweaks while ignoring the 50% resource shock."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "VUCA T",
+          "YES",
+          "Runs",
+          "Two-Pillar",
+          "VUCA",
+          "Triage"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "VUCA T",
+          "YES"
+        ]
+      }
+    }
+  }
+}
