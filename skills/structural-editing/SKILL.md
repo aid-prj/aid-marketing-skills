@@ -1,5 +1,6 @@
 ---
 name: structural-editing
+version: "0.1.0"
 legacy_id: SK-W27
 description: "Edit the structure of a draft: order, argument, what is missing and what does not belong. Use before line editing."
 ---
@@ -7,7 +8,7 @@ description: "Edit the structure of a draft: order, argument, what is missing an
 # Structural Editing (Developmental Edit)
 
 ## F1 Header block
-FW ID: SK-W27 | Framework: Structural editing (developmental edit) | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.2 | Master: SK-W27 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-W27 | Framework: Structural editing (developmental edit) | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.0 | Master: SK-W27 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's seven-field structural edit output at F3, for one draft piece as supplied, plus the plain block at F8. It edits structure only: section order, argument flow, what is missing, and what does not belong, before line-level work. It does not do line editing or style work (SK-W35 Style Guide Upkeep maintains the style guide and never edits a passed Master; this skill does not maintain the guide). It is not the final gate: SK-A16 Publishing QA is the final gate and this skill sits upstream of it. FW-PR-007 Article Finishing was RETIRED; this skill is not built under that ID and does not absorb a finishing checklist job. It does not write missing sections beyond naming what is missing and what record would fill it, does not invent evidence, and never softens an unsupported claim into a vaguer one: an unsupported claim is cut or flagged with the evidence named. If the draft's central claim has no record, the skill refuses to restructure around it. If the draft is too thin to edit structurally, the skill says so and names what is missing. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as observation, checking, and evidence-gathering steps; it may name a decision only the owner can make, as the owner's, with later steps gated on it, and never decides in the framework's place. Band B caveat: the basis Map is a planning draft flagging its entrants UNVERIFIED; this skill rests on the Map entry alone, and no rule rests on the entrant texts the entry names, which are not held.
 
 ## F2 Source pin
