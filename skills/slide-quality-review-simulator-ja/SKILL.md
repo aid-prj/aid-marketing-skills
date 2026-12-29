@@ -6,6 +6,17 @@ description: "Strictly model-agnostic, tool-agnostic Japanese executive presenta
 
 # Slide Quality Review Simulator (日本語プレゼン資料 厳格レビュー・シミュレーター)
 
+## Inputs / Outputs / Failure behaviour
+
+**Inputs**
+- The slide deck or outline, rendered or in a reviewable form.
+
+**Outputs**
+- A score on the executive review rubric, red flags, and slide-by-slide fixes.
+
+**Failure behaviour**
+- If the deck cannot be inspected, do not score it. A score without the slide evidence is not a result.
+
 ## Skills Executed
 - `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.
 

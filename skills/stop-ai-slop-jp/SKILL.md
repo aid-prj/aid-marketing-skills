@@ -7,6 +7,17 @@ description: "Review a Japanese draft and remove the marks of AI writing, after 
 
 # stop-ai-slop-jp
 
+## Inputs / Outputs / Failure behaviour
+
+**Inputs**
+- The Japanese draft to review.
+
+**Outputs**
+- Problem phrases quoted and classified, and a rewrite that keeps the meaning.
+
+**Failure behaviour**
+- If the draft is English, route to the English AI-slop review skill. Do not rewrite without naming the problems.
+
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, §2S)
 
 BEGIN OUTPUT SPEC
