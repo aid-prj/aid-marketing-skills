@@ -8,7 +8,7 @@ description: "Judge and set up a pay-what-you-want offer with its conditions and
 
 - Framework: Pay What You Want (PWYW), pay-what-you-want
 - Authors: Ju-Young Kim, Martin Natter and Martin Spann, in the exact form the Master prescribes: Ju-Young Kim、Martin Natter、Martin Spann「Pay What You Want: A New Participative Pricing Mechanism」(2009年)
-- Skill version: v0.1.4
+- Skill version: v0.1.5
 - Master: pay-what-you-want Master v1.0 (settled 2026-12-20), local text at a working file. Master Doc ID: not held in the local record.
 - Source pin: held primary, the full postprint of Kim, Natter and Spann, "Pay What You Want: A New Participative Pricing Mechanism", Journal of Marketing, Vol. 73 (January 2009), pages 44 to 58, postprint final version dated July 4, 2008, retrieved as a PDF and verified by its postprint notice, title, affiliations and body text [A]; cross-checked secondary for one neighbouring case only, Gneezy, Gneezy, Nelson and Brown (2010), Science 329, pages 325 to 327, via its PubMed abstract (PMID 20647467) and the Berkeley Haas newsroom report [SECONDARY]. Evidence labels used in this skill: [A] held primary, [C] author's documented case, [I] interpretation, [P] named practitioner material, [AID] local design choice. Absent evidence is written "not supplied", never filled in.
 
