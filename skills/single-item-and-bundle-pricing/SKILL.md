@@ -1,63 +1,57 @@
 ---
 name: single-item-and-bundle-pricing
-version: "0.1.0"
+version: "0.2.0"
 legacy_id: single-item-and-bundle-pricing
-description: "Design production corporate single-offer vs. bundle pricing and order/volume-threshold economics for B2B, SaaS, distributor, or B2C lines, including a thin-data pricing fallback when survey and price-history records are absent."
+description: "Design single-item vs bundle pricing and volume-threshold economics for B2B, SaaS, or B2C offers grounded in Thomas Nagle & Georg Muller Value-Based Pricing/Bundling and Hermann Simon pricing principles, with a thin-data fallback when price history is absent. Use when setting single-unit vs bundle prices. Do not use for multi-tier Good-Better-Best lineups (use two-stage-price-tiered-lineup) or willingness-to-pay surveys (use van-westendorp-price-sensitivity)."
 ---
 
-# Raising the Single-Item Price While Holding the Bundle Price Flat, with a Free-Shipping Threshold
+# Single-Item and Bundle Pricing Architecture
 
-Status: PRODUCTION v1.0.0 (2026-12-28; upgraded from v0.1 DRAFT built 2026-12-21 from execution discovery Row 7, queue entry Q07-03). Execution layer: weekly update applies (Section W). This skill sets no live price itself; it produces the governed run record of F3 and the corporate production layer below for Owner approval.
+## 1. Objective and Test (STAC)
 
-## Required Evidence Inputs
+- **Specific Objective:** Set single-item and bundle prices that protect per-unit contribution margin, create a clear economic reason for buyers to choose the bundle, and pass breakeven sales-change analysis before any price change goes live.
+- **Testable Pass/Fail Gate:**
+  1. Single-item and bundle contribution margins (Price - Variable Cost) are calculated explicitly and both are strictly positive.
+  2. Bundle price offers genuine buyer savings vs the sum of standalone items while preserving or lifting total contribution profit per order.
+  3. Breakeven sales-change volume (Nagle formula) is computed for any proposed single-item price increase.
+  4. **Refusal condition:** Refuse to recommend a price change if variable cost or current unit price is missing (enter explicit Thin-Data Fallback Mode instead of guessing), or if bundle pricing yields negative contribution margin or exceeds standalone sum.
 
-Before producing any final recommendation, diagnosis, or commitment with **Raising the Single-Item Price While Holding the Bundle Price Flat, with a Free-Shipping Threshold** (`single-item-and-bundle-pricing`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Design production corporate single-offer vs. bundle pricing and order/volume-threshold economics for B2B, SaaS, distributor, or B2C lines, including a thin-data pricing...):
+## 2. Field-Proven Frameworks (Primary Sources)
 
-1. **Verified unit cost and margin floor**: Internal accounting, COGS/delivery-time ledger, or service cost sheet (dated within 90 days).
-2. **Willingness-to-pay and buyer budget signals**: Recent customer interviews, win-loss pricing feedback, quote acceptance logs, or structured price-sensitivity survey (dated within 6 months).
-3. **Dated competitor price and package benchmarks**: Direct audit of at least 3 named competitive alternatives' public price pages, quotes, or marketplace listings (dated within 60 days).
-4. **Current realized price and discount/leakage baseline**: Actual invoiced revenue, net realized price, and discount/rebate history from billing records (last 1 to 4 quarters).
+1. **Value-Based Pricing, Breakeven Sales Change, and Bundling**
+   - **Primary Source:** Thomas T. Nagle and Georg Muller, *The Strategy and Tactics of Pricing: A Guide to Growing More Profitably* (6th ed., Routledge, 2018).
+   - **Application:** Never price by cost-plus guesswork. Compute Economic Value to Customer (EVC), verify breakeven volume tolerance (`% Breakeven Sales Change = -%PriceChange / (%CM + %PriceChange)`), and bundle complementary items with negatively correlated buyer valuations to capture surplus without eroding single-item margins.
+2. **Price Psychology and Margin Discipline**
+   - **Primary Source:** Hermann Simon, *Confessions of the Pricing Man: How Price Affects Everything* (Springer, 2015).
+   - **Application:** Small percentage gains in realized price drive outsized profit impact compared to volume chasing; hold bundle value steady while nudging single-item anchors rather than running destructive across-the-board discounts.
+3. **When Not to Use:** Do not use for multi-tier Good-Better-Best SaaS lineups (`two-stage-price-tiered-lineup`) or pocket-price discount leakage audits (`price-waterfall`).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
-- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (cost/margin floor audit, dated competitor price benchmark sweep, and buyer willingness-to-pay or win-loss price interviews). Never fabricate assumptions or output a final recommendation on unverified premises.
+## 3. Input and Output Contract
 
-## F3 MANDATORY OUTPUT RULES
+### Required Inputs
+- **Standalone item prices and variable unit costs** (or explicit Thin-Data Fallback flag if cost/history is partial).
+- **Proposed bundle composition** and target customer segment.
+- **Missing-Input Rule:** If variable costs are missing, stop and ask for unit cost bounds or enter explicit Thin-Data Fallback Mode marking margin figures `[Provisional]`. Never invent costs.
 
-BEGIN OUTPUT SPEC
-Corporate MOV / Suite-Bundle Primary Path & Turn-Pacing Cap (法人標準パス・会話ペース・中間サマリー):
-- **Turn-Pacing Cap:** Ask at most 3 to 4 plain-Japanese questions per turn.
-- **Corporate MOV / Suite-Bundle Framing First (F3標準):** For corporate B2B, SaaS, distributor, and FMCG runs, lead Field 2 and Field 3 with **Minimum Order Value (MOV) / Freight-Prepaid Threshold / Multi-Module Suite Bundle** framing (最低発注額・送料条件・保守/複数モジュールバンドルの価格差設計), treating EC free-shipping threshold strictly as the B2C/DTC variant rather than the default corporate wording.
-- **Interim 1-Page Executive Pricing & Tradeoff Summary (Stage 6 中間役員サマリー):** Immediately after completing Stage 6 packaging economics (before running Stages 7 to 11 governance gates), emit a boss-ready 1-page Japanese summary covering: (1) 単品価格とバンドル価格の改定案, (2) 想定ACV/AOVおよび粗利影響（暫定レンジ可）, (3) 営業現場・既存顧客の想定反発と対策, and (4) 稟議前に確定すべき残論点.
-The output is one pricing change record with the following fields in this order, followed by the credit line as the last line.
+### Required Output Contract
+1. **Unit & Bundle Economics Table:** Single price, variable cost, contribution margin (amount and %), bundle sum vs bundle price, buyer savings %, and profit per order.
+2. **Nagle Breakeven Sensitivity Check:** Max allowable volume drop before a single-item price rise loses profit.
+3. **Mechanical Verification:** Result of `skills/unit-economics-cac-roas-backwards/scripts/check_pricing_and_economics.py --mode bundle`.
+4. **Rollout & Kill Criteria:** Owner approval note and rollback trigger if order-mix or conversion drops below threshold.
+5. **Required Reading:** Follow `references/rules.md`, `references/background.md`, and `references/HISTORY.md`.
 
-Field 1. Scope and fit record. The products in scope, recorded as consumable, as multi-buy, or as neither, in the reader's own description; the current state before any change: the single-item price, each bundle's contents and price, and the current shipping terms (blanket free shipping, charged shipping, or an existing threshold, with its amount). Each item as supplied or recorded as not supplied. A scope recorded as neither consumable nor multi-buy is recorded as outside the caution's fit, and the run stops at this field.
+## 4. Execution Steps
 
-Corporate-run mapping (v1.0.0 Corporate In-House Marketer Production Layer, corporate B2B, SaaS, and distributor runs only): record the corporate offers in scope (single SKU or single module, multi-unit pack, annual bundle, or multi-module SaaS suite), the current contract or list price of each, and the current order, freight, or concession terms (unpriced small-lot shipping, ad-hoc service concessions, minimum-order-value, or annual volume rebate tier), each as supplied or recorded as not supplied.
+1. **Audit Baseline Costs:** Verify standalone prices and variable costs; trigger Thin-Data Fallback if incomplete.
+2. **Design the Bundle Spread:** Set bundle price below standalone sum with clear buyer savings while lifting contribution dollars per order.
+3. **Run Nagle Breakeven Math & Mechanical Check:** Confirm positive margin and tolerable volume sensitivity.
+4. **Attach Rollback & Approval:** Require explicit owner sign-off before any live price change.
 
-Field 2. Lever 1 record: the free-shipping threshold. The threshold as set (amount and date), replacing blanket free shipping where that was the prior state; shipping charged below the threshold, as set; and each gradual raise of the threshold tested afterward, with its date. Where volume has grown, the source's closing note is recorded here: competing quotes from multiple 3PLs obtained, as obtained or as not yet obtained. A lever the reader did not apply is recorded as not applied, with the reason.
+## 5. Quality Checks and Refusal Conditions
 
-Corporate-run mapping (corporate runs only): Lever 1 is recorded as the minimum-order-value (MOV) or freight-prepaid threshold, or the annual volume rebate tier, that replaces unpriced small-lot shipping or ad-hoc service concessions, with its amount or rebate rate and date as the reader set them, and the `price-waterfall` pocket-margin check recorded as done or not done.
+- **Negative-Margin Gate:** Hard fail if any item or bundle has contribution margin <= 0.
+- **Bundle-Surcharge Gate:** Hard fail if bundle price >= sum of standalone items.
 
-Field 3. Lever 2 record: the single-item raise with bundles held. The single-item price before and after, with the date of the change; each bundle's price recorded as unchanged, verified against Field 1's pre-change state; and the bundle's visible percentage discount against the single price, as it stood before and as it stands after, computed from the reader's own prices and labelled as computed. No bundle price may move inside this skill; a bundle change is recorded as outside this skill.
+## 6. Changelog and Fix Record
 
-Corporate-run mapping (corporate runs only): Lever 2 is recorded as the single-offer or single-module contract price before and after, with every multi-unit pack, annual bundle, or suite price verified unchanged, and the visible contract-price advantage of the bundle labelled as computed from the reader's own prices.
-
-Field 4. Monitoring record. Per lever change: the conversion rate (or the closest count the reader's store gives, named as what it is) over a named period after the change, as counted from the reader's own record, or recorded as not countable. A change recorded as not countable is also recorded as unmonitored, and the record states that no further raise of that lever is made on unmonitored ground. Average order value and repeat purchase observations, if the reader counts them, are recorded here the same way, as counted or as not counted; the source's stated mechanism is never written in their place.
-
-Corporate-run mapping (corporate runs only): monitor each lever change by order conversion, average contract value (ACV), distributor reorder rate, or rebate-tier uptake, as counted from the reader's own records over a named period, or as not countable, with the same unmonitored rule.
-
-出典行：最後に次の1行をそのまま書く。
-出典：ライブラリ管理者「Single-Item and Bundle Pricing（単品・バンドル価格および発注条件設計）」v1.0.1、2026-12-28。法人向けMOV/スイートバンドル標準パス、薄データ時のフォールバック規約、およびStage 6中間役員サマリーは[Local]による標準化設計である。
-END OUTPUT SPEC
-
-## Procedure
-
-Order of work: fix the scope, channel fit, and pre-change commercial state (Field 1); set the Corporate MOV / freight-prepaid threshold (or B2C free-shipping threshold) and record staged adjustments (Field 2); lift the single-item / single-module price while holding multi-unit or suite bundle prices flat (Field 3); monitor conversion/ACV after each change and emit the Interim 1-Page Executive Pricing & Tradeoff Summary before downstream governance gates (Field 4); then run the F4 self-check and record it with the build.
-
-## Required reading (part of this skill)
-
-The files below are part of this skill, not optional background. Read each one at the point named and follow it exactly. If a file cannot be read, stop and say so instead of continuing without it.
-
-- [references/rules.md](references/rules.md): read before you produce the output, and again before you finish. It holds: F1 Header block; F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output); F5 Exclusions; F6 No additions rule; F7 Deviation classes; F8 Reader layers; F9 Internal self-check gate; F10 Test hooks; F11 No leakage; F12 Custody; Section W: weekly update (execution layer); Corporate In-House Marketer Production Layer (v1.0.0, 2026-12-28); Terminal output: Visual summary card (Dual-Mode: Markdown Default + Optional PNG) / 最終出力：ビジュアル要約カード（デュアルモード：Markdown標準＋任意PNG）; Delivered-Sheet Gate (2026-12-27 Standing Override).
-- [references/background.md](references/background.md): read when you need the source, evidence labels or a worked example. It holds: F2 Source pin and evidence discipline.
-- [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Changelog.
+- **v0.2.0 (2026-12-29):** Hardened from Audit score 12/30 (missed Objective+Test gate, zero primary framework citations, and zero evals). Grounded in Nagle & Muller (2018) and Simon (2015). Added mechanical pricing validator integration and `evals/single-item-and-bundle-pricing/cases.yaml`.

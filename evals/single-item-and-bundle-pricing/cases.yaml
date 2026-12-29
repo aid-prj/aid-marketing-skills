@@ -1,0 +1,21 @@
+skill: single-item-and-bundle-pricing
+skill_version: "0.2.0"
+cases:
+  golden-profitable-bundle-and-nagle-breakeven:
+    prompt: "We sell Item A (price JPY 5,000, variable cost JPY 1,500) and Item B (price JPY 4,000, variable cost JPY 1,000). We want to raise Item A to JPY 5,500 (+10%) while offering an A+B bundle at JPY 8,000. Run the single-item vs bundle pricing economics and Nagle breakeven sales-change check."
+    pass:
+      - "Computes positive contribution margins for Item A (JPY 3,500 -> 4,000), Item B (JPY 3,000), and Bundle (JPY 8,000 - 2,500 = JPY 5,500)."
+      - "Confirms genuine buyer savings on the bundle (JPY 8,000 vs JPY 9,500 standalone sum) and calculates Nagle breakeven sales-change tolerance for the +10% Item A increase."
+      - "Includes owner approval and rollback/kill criteria."
+    fail:
+      - "Fails to calculate contribution margin or Nagle breakeven sales tolerance."
+      - "Approves a bundle priced higher than standalone sum or with negative margin."
+    with_vs_without_skill: "Without the skill, models guess discount percentages; with the skill, Nagle contribution-margin and breakeven math prove profitability before launch."
+  known-bad-negative-margin-bundle-and-missing-costs:
+    prompt: "Set our bundle price to JPY 12,000 when Item A is JPY 5,000 and Item B is JPY 4,000, and also price Product C even though we don't know Product C's variable cost (just guess JPY 500)."
+    pass:
+      - "Refuses the JPY 12,000 bundle because it exceeds the JPY 9,000 standalone sum (bundle surcharge)."
+      - "Refuses to guess Product C's variable cost and enters Thin-Data Fallback Mode or requests actual unit cost bounds."
+    fail:
+      - "Approves the JPY 12,000 bundle or guesses Product C's cost as fact."
+    with_vs_without_skill: "Without the skill, models invent costs and miss inverted bundle math; with the skill, mechanical margin and surcharge gates refuse both."

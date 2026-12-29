@@ -1,0 +1,68 @@
+{
+  "skill": "positioning-statement",
+  "judged_by_model": false,
+  "cases": {
+    "golden-calder-moore-dunford-statement": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Produces a crisp 1-sentence internal positioning statement (Calder + Moore) with all 5 components plus an explicit 'Not For' exclusion.",
+          "Anchors competitive alternative in the real status quo (Excel + manual email chasing, Dunford) and uses the verified 12-hour / 22-factory proof.",
+          "Runs the Competitor-Swap Reversal Test confirming non-interchangeability and labels the output Internal Alignment Tool."
+        ],
+        "fail_if_any_true": [
+          "Uses vague buzzwords ('innovative comprehensive solution') or drops the verifiable proof.",
+          "Skips the competitor-swap reversal test or explicit exclusion."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "Produces",
+          "crisp",
+          "sentence",
+          "internal",
+          "positioning",
+          "statement"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "positioning"
+        ]
+      }
+    },
+    "known-bad-generic-everyone-statement": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Refuses to approve the statement because it fails the Competitor-Swap Reversal Test, uses buzzwords, lacks a competitive alternative, and lacks verifiable proof.",
+          "Requests target segment insight, real competitive alternative, and verifiable proof before rewriting."
+        ],
+        "fail_if_any_true": [
+          "Approves or lightly polishes the generic buzzword statement without demanding real differentiation and proof."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "Refuses",
+          "approve",
+          "statement",
+          "fails",
+          "Competitor-Swap",
+          "Reversal"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "positioning"
+        ]
+      }
+    }
+  }
+}

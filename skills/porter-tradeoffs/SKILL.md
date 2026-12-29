@@ -1,83 +1,57 @@
 ---
 name: porter-tradeoffs
-description: "Diagnoses whether a company's stated strategy is a real strategy in Porter's sense, only operational effectiveness, or straddling, and says what to fix first. Use when someone asks whether a strategy is really a strategy, whether rivals could copy it, or what it trades off. It does not design a new strategy."
-metadata:
-  version: "0.6.9"
+version: "0.7.0"
+description: "Diagnose whether a company's stated strategy is a real strategic position in Michael E. Porter's sense, only operational effectiveness, or straddling, and name the exact trade-offs missing. Grounded in Michael E. Porter's 'What Is Strategy?' (Harvard Business Review, 1996). Use when stress-testing whether a strategy is defensible or copyable by rivals. Do not use to design a brand-new strategy from scratch (use playing-to-win)."
 ---
 
-Part 1 of 4 - porter-tradeoffs v0.6.5 (SKILL.md, Header through Procedure Step 4)
+# Porter Strategic Trade-Offs Diagnostic
 
----
-name: fw-sc-005-porter-tradeoffs
-description: Diagnose whether a company's stated strategy, given its activities as of a date, is a real strategy in Michael E. Porter's sense ("What Is Strategy?", HBR 1996), only operational effectiveness, or straddling, and say where it is weak, including which weakness to fix first and in which direction. Use when someone asks whether a company's or business unit's strategy is "really a strategy", whether rivals could copy it, what it trades off, how its activities fit, why a strategy is blurring, or what to fix first; also to map an activity system for a diagnosis, and for plain follow-ups on a diagnosis, such as a short memo to the CEO or a question to ask at a management meeting. It does not design a new strategy or choose between named options on their economics.
-version: 0.6.8
----
-# Porter trade-offs / What Is Strategy? (v0.6.5)
+## 1. Objective and Test (STAC)
 
-## Procedure
-Work through the steps in order. Steps 3 to 7 can loop: a fact found in one step often changes another.
+- **Specific Objective:** Stress-test a stated business or marketing strategy to distinguish true strategic positioning (deliberate trade-offs and reinforcing activity fit) from copyable Operational Effectiveness (OE) or fatal straddling, returning an evidence-backed diagnosis and the #1 trade-off to fix first.
+- **Testable Pass/Fail Gate:**
+  1. Classifies the stated strategy cleanly into one of 3 Porter verdicts: `Real Strategy (Defensible Trade-Offs)`, `Operational Effectiveness Only (Copyable Best Practice)`, or `Straddling (Conflicting Activities)`.
+  2. Lists concrete **"What We Deliberately Choose NOT to Do"** trade-offs (or flags their absence as a P0 strategic failure).
+  3. Maps at least 3 internal activities and tests whether they reinforce each other (1st-, 2nd-, or 3rd-order fit) or cancel each other out.
+  4. **Refusal condition:** Hold if no stated strategy or activity description is supplied; refuse to classify generic "we will use AI, be faster, and serve everyone" statements as a real strategy.
 
-### Step 0. Frame the case
-- Write the as-of date, the unit and the stated strategy (quoted or closely paraphrased, with source). (the library)
-- **Sort the material into three classes** (the library). This matters most for disclosure material (有価証券報告書, 統合報告書, 中期経営計画, 決算説明資料), where nearly everything is the company's own statement:
-  - **Fact**: reported figures and verifiable operating facts: segment sales and profit, store, plant or route counts, own or outsourced plants, product counts, channel mix, headcount, prices, contracts. Cite source and page. A figure the company reports is a fact; do not tag it as a claim because the company reported it.
-  - **Company claim**: management's evaluations: "strong relationships", "high quality", "unique", 「強み」「きめ細かな提案力」, and the company's own comparisons with "the industry" when no source is given.
-  - **Forecast**: plans, targets and expected effects.
-- **Activity fact** (the library): one statement of how the company performs an activity: who does it, with what, how, where, how often. A result number (margin, waste rate, churn, satisfaction) is not an activity fact; nor is a contract or a customer count. Count each activity fact once, even if the material states it twice. Count activity facts by this definition for the minimum.
-- **Fact key** (the library): if the user's material is numbered (F1, F2, ...), cite those numbers. If it is not numbered, cite source and page in the answer (「統合報告書2025 p. 34」), or number the facts yourself and print a short fact key at the end of the full diagnosis (F# = source, page, one line). Never print F-numbers that have no key.
-- Note which of the eight input types are missing. (the library)
+## 2. Field-Proven Frameworks (Primary Sources)
 
-### Step 1. Stated strategy: position or slogan? (pp. 61–64, 75)
-- Restate the stated strategy in customer terms: who, which need, which varieties, how reached. (I)
-- Then check it against the activities. A position lives in activities, not in words: "the essence of strategy is in the activities" (p. 64), otherwise "a strategy is nothing more than a marketing slogan" (A, p. 64). If the stated strategy names values every rival claims ("quality", "customer first", "innovation") and no activity is different or done differently, record that as a finding for step 8. (I)
-- A stated strategy made only of financial targets (sales, profit, ROE) and improvement programmes (cost reduction, productivity, DX, scale through M&A) states no position. Record "no position stated" and look for a position in the activities instead (I, from the OE argument, pp. 61–64, and p. 75: "Programs in operational effectiveness produce reassuring progress" (p. 75)). Targets are forecasts, not results (step 0).
+1. **What Is Strategy? (Operational Effectiveness vs Strategic Positioning, Trade-Offs, and Activity Fit)**
+   - **Primary Source:** Michael E. Porter, "What Is Strategy?," *Harvard Business Review*, Vol. 74, No. 6 (November-December 1996), pp. 61 to 78.
+   - **Application:**
+     - **Operational Effectiveness (OE) is not strategy:** Performing similar activities better/faster than rivals (e.g., adopting the same AI tools) shifts the productivity frontier temporarily and leads to competitive convergence.
+     - **Trade-offs are essential:** Without choosing what *not* to do (due to image inconsistency, incompatible activities, or coordination limits), rivals can easily copy the position.
+     - **Straddling destroys value:** Trying to match a rival's features while keeping an incompatible legacy model degrades both.
+     - **Fit locks out imitators:** First-order (simple consistency), second-order (reinforcing activities), and third-order (optimization of effort across the whole system).
+2. **When Not to Use:** Do not use to invent a new strategy from a blank page (use `playing-to-win` or `workflow-strategy`).
 
-### Step 2. Sort every activity: OE or positioning? (pp. 62–64)
-For each activity fact, decide:
-- **OE**: the same activity rivals perform, done better, faster or cheaper (A, p. 62). Signs: it is best practice, benchmarked, generic, bought from the same suppliers or consultants as rivals (A, pp. 63–64). A further sign: a rival could adopt it without changing anything else (I: the library's test, not Porter's).
-- **Positioning**: a different activity, or a similar activity done in a different way, chosen to serve the position (A, p. 62).
-- **Unclear**: the case does not say how rivals do it. Say what fact would settle it. (the library)
-Named convergence signs (A, p. 63, the sidebar on Japanese companies): companies imitate and emulate one another; "All rivals offer most if not all product varieties, features, and services" (p. 63); they use all channels; they match one another's plant configurations. Record each sign only with a case fact. Never presume the pattern because the company is Japanese; the sidebar itself names exceptions (the library, from A p. 63).
-Consolidation as a symptom (A, p. 64): in OE competition, companies with no better idea buy up their rivals ("had no better idea than to buy up its rivals" (p. 64)). An acquisition made for scale or cost alone, with no position it deepens, is a convergence sign, shown by facts; it is not proof on its own (I).
-Efficiency gains are useful and are reported as such; they are not strategy on their own (I, from A pp. 62–64, 78). Keep two separate conclusions to the end: how good the company's OE is, and how distinct its position is (the library).
+## 3. Input and Output Contract
 
-### Step 3. Source of the position (pp. 65–68)
-Name the source or sources, and whether the position is broad or narrow (A, p. 67):
-- **Variety-based**: a chosen subset of the industry's products or services that the company produces best with distinctive activities (A, p. 66).
-- **Needs-based**: most or all the needs of one customer group, or of the same customers on a particular occasion (A, p. 66).
-- **Access-based**: customers whose needs may be ordinary but who are best reached by a different configuration of activities, by geography, scale, density or anything else (A, p. 67).
-Tests:
-- Give at least two case facts for the source, at least one of them an **activity** fact (the library threshold).
-- **Needs test**: a needs difference counts only if the best set of activities to serve it also differs (A, p. 66). If the needs are distinct but any rival's ordinary activities would serve them, there is no needs-based position. (I, applying A p. 66)
-- Variety and access positions need no customer difference (A, p. 68); do not reject them for lacking one.
-- Combinations are normal (A, p. 65). Say which source carries the most weight in the facts. (the library)
-- If no source passes, write "no position identified" and carry it to step 8 and to question 1 of step 9. (the library)
+### Required Inputs
+- **Stated strategy text** (strategy deck, memo, or leadership plan) and **key activities/channels/pricing**.
+- **Primary competitor(s) or category norm** (mark as inferred if obvious; hold if missing).
+- **Missing-Input Rule:** If no stated strategy is supplied, stop and request it.
 
-### Step 4. Unique activities (pp. 64–65, 68)
-List the activities that are different, or similar but done differently, and say for each what in the position it serves. This is the "tailored set" (A, p. 68). Name the rival practice it differs from where the case gives one (the library).
-Part 2 of 4 - porter-tradeoffs v0.6.5 (SKILL.md, Procedure Steps 5 through 11 including Step 10a)
+### Required Output Contract
+1. **Porter Verdict:** `Real Strategy` vs `Operational Effectiveness Only` vs `Straddling` with plain-language justification.
+2. **Trade-Off Audit Table:** Stated Claim, Is it Copyable OE or Real Trade-Off?, Explicit "What We Will NOT Do" (Present or Missing).
+3. **Activity-System Fit Map:** 3+ core activities evaluated for reinforcement vs contradiction (straddling).
+4. **Priority Fix #1:** The single trade-off or straddling conflict leadership must resolve first.
+5. **Required Reading:** Follow `references/rules.md`, `references/background.md`, and `references/HISTORY.md`.
 
-### Step 5. Trade-offs and what they cost a copier (pp. 65, 68–70, 74–75, 77)
-For each candidate trade-off, fill one row:
-| What the company does not do or gives up | Why it is incompatible (reputation / the activities themselves / coordination and control) | What a named rival would have to give up to copy it | Material? | Fact(s) |
-|---|---|---|---|---|
-- **What is given up**: features, channels, volume or efficiencies (A, p. 68); customers or needs (A, p. 75; p. 77); varieties, features or services (A, p. 77). Flexibility may also be given up (I: the library's addition; Porter does not list it). "The essence of strategy is choosing what not to do." (A, p. 70)
-- **Why incompatible**: one of Porter's three reasons (A, pp. 68–69): image or reputation; the activities themselves (product configuration, equipment, employee behaviour, skills, management systems; an activity over- or under-designed for its use); limits on coordination and control.
-- **Copier test** (I, applying A pp. 68–69): what would a named rival lose or put at risk by copying: customers it serves now, revenue, reputation, the efficiency of its own activities, a channel? If the rival could copy it and lose nothing, it is **not** a trade-off: record it as a feature or an OE gain.
-- **Material loss** (the library): the rival's loss is material when it touches customers it serves now, a channel it uses, or the economics of its own activities, and a case fact shows the rival does things the way that would be lost. A loss that rests only on inference is recorded as "unconfirmed" and does not count toward the verdict.
-- **Entrants** (A, pp. 65, 74; rule I): new entrants "do not confront the trade-offs facing established rivals" (p. 74), yet they "still face formidable barriers to imitation" (p. 74): fit. Where the likely imitator is an entrant with no position to lose, write "entrant: nothing to give up" in the copier column and judge the protection by fit (step 6), not by the trade-off.
-- **Separate three things that look like trade-offs** (I, from A p. 69): a true incompatibility; a conflict that better execution would remove (Porter's false trade-offs arise from redundant or wasted effort, poor control or weak coordination, A p. 69); and a plain budget or resource limit. Only the first counts.
-- **Frontier check** (A, p. 69): if the company or industry is far behind best practice, cost and quality may both improve at once; that is OE, not evidence against a trade-off elsewhere.
-- Do not invent a conflict or a sacrifice the facts do not show. Write 不明 / unknown instead. (the library)
+## 4. Execution Steps
 
-### Steps 6 to 11
+1. **Separate OE from Positioning:** Strip out every best-practice claim any rival can buy or copy ("use AI", "improve UX", "lower CAC").
+2. **Test for Real Trade-Offs:** Check what customers, features, channels, or price points the strategy explicitly refuses.
+3. **Test for Straddling & Fit:** Check whether core activities reinforce each other or pull in opposite directions.
+4. **Deliver Verdict & Fix #1:** Name the diagnosis plainly and specify the single highest-leverage trade-off decision.
 
-Steps 6 to 11 are in [references/rules.md](references/rules.md), under "Steps 6 to 11 (continued from SKILL.md)". Read them before step 6, and follow them in order.
+## 5. Quality Checks and Refusal Conditions
 
-## Required reading (part of this skill)
+- **OE-Disguise Gate:** Hard fail if a best-practice list with zero exclusions is praised as a "Real Strategy."
+- **Scope Gate:** Stay in diagnostic mode; do not fabricate a new business plan without being asked.
 
-The files below are part of this skill, not optional background. Read each one at the point named and follow it exactly. If a file cannot be read, stop and say so instead of continuing without it.
+## 6. Changelog and Fix Record
 
-- [references/rules.md](references/rules.md): read before you produce the output, and again before you finish. It holds: Steps 6 to 11 (continued from SKILL.md); Header Block (F1); Job (read this first); Required Evidence Inputs; MANDATORY OUTPUT RULES (F3 - verbatim from Master references); Exclusions, Named (F5); No Additions Rule (F6); Deviation Classes (F7, D1–D21); Load before the first answer; Where it sits in the chain (internal; never name these in an answer); Inputs; Short forms and follow-ups (the library); Output format (the library - ordered per F8); Plain-explanation output rule (the library) (the library, updated in v0.6.0 per F8); Evidence and inference labels (the library); When the inputs are thin (the library); Failure modes to avoid; Self-checks (run internally before sending; never print them; any "no" = fix first); Package record & custody (F12); Reference Files Attached / Carried in Full (porter-tradeoffs v0.6.0); Gate 1 / F9 Custody Check Summary (v0.6.0); Solo-Owner Minimum Intake（最小入力・個人事業主向け）; Unverified & Honesty Gate（未確認データの扱い）; Amendment 2026-12-26 (Batch 3 solo-owner usability & fault fix: 0.6.5); Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）; Delivered-Sheet Gate (2026-12-27 Standing Override).
-- [references/background.md](references/background.md): read when you need the source, evidence labels or a worked example. It holds: Source Pin and Tags on the Rules in This File (F2).
-- [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Version note (2026-12-27); Version note (2026-12-28).
+- **v0.7.0 (2026-12-29):** Hardened from Audit score 10/30 (missed Objective+Test gate, missing explicit primary citation to Porter HBR 1996 in SKILL.md, and zero evals). Grounded faithfully in Porter (HBR, Nov-Dec 1996). Added structured trade-off/fit diagnostic contract and `evals/porter-tradeoffs/cases.yaml`.

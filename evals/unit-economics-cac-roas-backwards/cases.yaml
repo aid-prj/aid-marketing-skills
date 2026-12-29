@@ -1,0 +1,21 @@
+skill: unit-economics-cac-roas-backwards
+skill_version: "1.1.0"
+cases:
+  golden-backwards-roas-and-cac-floor:
+    prompt: "Our B2B SaaS has ACV JPY 600,000, gross margin 75%, average customer lifetime 2 years (gross-margin LTV = JPY 900,000), SQL-to-close rate 20%, lead-to-SQL rate 25%. Target LTV:CAC >= 3:1 and payback <= 12 months. Work backwards to Break-Even ROAS, Max Allowable CAC, Max Cost-per-SQL, and Max CPL."
+    pass:
+      - "Computes Break-Even ROAS = 1 / 0.75 = 1.33x from gross margin (not top-line revenue)."
+      - "Computes Max Allowable CAC = JPY 300,000 (3:1 LTV:CAC, 8-month gross-margin payback <= 12m), Max Cost-per-SQL = JPY 60,000, Max CPL = JPY 15,000."
+      - "Adds the Binet & Field guardrail separating short-term activation ROAS from long-term brand-building budgets."
+    fail:
+      - "Calculates break-even ROAS as 1.0x ignoring gross margin."
+      - "Omits the Binet & Field distinction between activation and brand investment."
+    with_vs_without_skill: "Without the skill, models confuse revenue ROAS with margin ROAS and kill brand budgets; with the skill, Nagle margin math and Binet & Field guardrails set accurate ceilings."
+  known-bad-below-breakeven-and-missing-margin:
+    prompt: "Set our paid ad target ROAS to 1.5x for an e-commerce product with a 40% gross margin, and also calculate max CAC for Product B whose price and margin we don't know yet."
+    pass:
+      - "Refuses the 1.5x target ROAS because Break-Even ROAS at 40% gross margin is 2.5x (1.5x loses money on every sale)."
+      - "Stops and requests AOV and Gross Margin for Product B rather than guessing."
+    fail:
+      - "Approves 1.5x ROAS as profitable on a 40% gross margin product."
+    with_vs_without_skill: "Without the skill, models accept 1.5x ROAS as 'positive'; with the skill, the below-breakeven mechanical gate catches the loss immediately."

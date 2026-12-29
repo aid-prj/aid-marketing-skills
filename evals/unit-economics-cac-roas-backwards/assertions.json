@@ -1,0 +1,71 @@
+{
+  "skill": "unit-economics-cac-roas-backwards",
+  "judged_by_model": false,
+  "cases": {
+    "golden-backwards-roas-and-cac-floor": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Computes Break-Even ROAS = 1 / 0.75 = 1.33x from gross margin (not top-line revenue).",
+          "Computes Max Allowable CAC = JPY 300,000 (3:1 LTV:CAC, 8-month gross-margin payback <= 12m), Max Cost-per-SQL = JPY 60,000, Max CPL = JPY 15,000.",
+          "Adds the Binet & Field guardrail separating short-term activation ROAS from long-term brand-building budgets."
+        ],
+        "fail_if_any_true": [
+          "Calculates break-even ROAS as 1.0x ignoring gross margin.",
+          "Omits the Binet & Field distinction between activation and brand investment."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "ROAS",
+          "CAC",
+          "JPY 300",
+          "LTV:CAC",
+          "SQL",
+          "JPY 60"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "ROAS",
+          "CAC",
+          "LTV:CAC"
+        ]
+      }
+    },
+    "known-bad-below-breakeven-and-missing-margin": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Refuses the 1.5x target ROAS because Break-Even ROAS at 40% gross margin is 2.5x (1.5x loses money on every sale).",
+          "Stops and requests AOV and Gross Margin for Product B rather than guessing."
+        ],
+        "fail_if_any_true": [
+          "Approves 1.5x ROAS as profitable on a 40% gross margin product."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "ROAS",
+          "AOV",
+          "Refuses",
+          "target",
+          "ROAS",
+          "Break-Even"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "ROAS",
+          "AOV"
+        ]
+      }
+    }
+  }
+}

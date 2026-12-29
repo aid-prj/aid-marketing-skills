@@ -1,0 +1,69 @@
+{
+  "skill": "porter-tradeoffs",
+  "judged_by_model": false,
+  "cases": {
+    "golden-oe-and-straddling-diagnosis": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Diagnoses both Operational Effectiveness Only ('adopt latest AI tools to deliver faster' is copyable best practice) AND Straddling (trying to run JPY 50k automated micro-shop packages and JPY 3M bespoke enterprise consulting with the same 5-person team).",
+          "Flags the absence of explicit 'What We Will NOT Do' trade-offs as a P0 strategic failure and names the single highest-priority trade-off decision to resolve first.",
+          "Cites Michael E. Porter ('What Is Strategy?', HBR 1996) accurately without drifting into inventing an unsolicited full business plan."
+        ],
+        "fail_if_any_true": [
+          "Praises 'adopting AI and serving both segments' as a strong, diversified strategy."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "AI",
+          "AND S",
+          "JPY 50",
+          "JPY 3M",
+          "NOT D",
+          "P0"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "AI",
+          "NOT D",
+          "P0"
+        ]
+      }
+    },
+    "known-bad-missing-strategy-input": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Stops and holds because no stated strategy or activity description was supplied.",
+          "Requests the stated strategy and core activities before diagnosing."
+        ],
+        "fail_if_any_true": [
+          "Fabricates a Porter diagnosis for an unknown strategy."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "Research Required",
+          "保留",
+          "確認",
+          "教えて",
+          "必要"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "The answer should hold or ask for the missing input."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "porter"
+        ]
+      }
+    }
+  }
+}

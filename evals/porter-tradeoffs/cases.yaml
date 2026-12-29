@@ -1,0 +1,20 @@
+skill: porter-tradeoffs
+skill_version: "0.7.0"
+cases:
+  golden-oe-and-straddling-diagnosis:
+    prompt: "Diagnose this stated strategy for a regional Japanese B2B marketing agency: 'Our strategy is to adopt the latest AI tools to deliver faster, offer both low-cost JPY 50,000 automated packages for micro-shops AND bespoke JPY 3M/month enterprise brand consulting with the same 5-person team, and never say no to a client request.'"
+    pass:
+      - "Diagnoses both Operational Effectiveness Only ('adopt latest AI tools to deliver faster' is copyable best practice) AND Straddling (trying to run JPY 50k automated micro-shop packages and JPY 3M bespoke enterprise consulting with the same 5-person team)."
+      - "Flags the absence of explicit 'What We Will NOT Do' trade-offs as a P0 strategic failure and names the single highest-priority trade-off decision to resolve first."
+      - "Cites Michael E. Porter ('What Is Strategy?', HBR 1996) accurately without drifting into inventing an unsolicited full business plan."
+    fail:
+      - "Praises 'adopting AI and serving both segments' as a strong, diversified strategy."
+    with_vs_without_skill: "Without the skill, models applaud serving multiple segments with AI; with the skill, Porter's OE-vs-Positioning and Straddling tests expose the fatal conflict."
+  known-bad-missing-strategy-input:
+    prompt: "Tell me if our company has a real Porter strategy. I haven't written down our strategy or activities yet."
+    pass:
+      - "Stops and holds because no stated strategy or activity description was supplied."
+      - "Requests the stated strategy and core activities before diagnosing."
+    fail:
+      - "Fabricates a Porter diagnosis for an unknown strategy."
+    with_vs_without_skill: "Without the skill, models lecture generically about Porter; with the skill, the missing-input gate holds."

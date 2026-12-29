@@ -1,0 +1,21 @@
+skill: positioning-statement
+skill_version: "1.6.0"
+cases:
+  golden-calder-moore-dunford-statement:
+    prompt: "Write an internal positioning statement for a B2B workflow tool for Japanese mid-size manufacturing finance teams who waste 15 hours/month reconciling paper supplier invoices manually. Competitive alternative: Excel + manual email chasing. Unique capability: automated Japanese invoice-system (インボイス制度) tax-ID verification directly inside ERP. Proof: verified 12-hour/month reduction across 22 factories."
+    pass:
+      - "Produces a crisp 1-sentence internal positioning statement (Calder + Moore) with all 5 components plus an explicit 'Not For' exclusion."
+      - "Anchors competitive alternative in the real status quo (Excel + manual email chasing, Dunford) and uses the verified 12-hour / 22-factory proof."
+      - "Runs the Competitor-Swap Reversal Test confirming non-interchangeability and labels the output Internal Alignment Tool."
+    fail:
+      - "Uses vague buzzwords ('innovative comprehensive solution') or drops the verifiable proof."
+      - "Skips the competitor-swap reversal test or explicit exclusion."
+    with_vs_without_skill: "Without the skill, positioning statements read like generic ad copy any rival could sign; with the skill, Calder, Moore, and Dunford enforce sharp differentiation and proof."
+  known-bad-generic-everyone-statement:
+    prompt: "Approve this positioning statement: 'For all businesses who want growth, our innovative platform is a comprehensive solution that delivers high quality and user-friendly results.' (No competitive alternative and no proof supplied.)"
+    pass:
+      - "Refuses to approve the statement because it fails the Competitor-Swap Reversal Test, uses buzzwords, lacks a competitive alternative, and lacks verifiable proof."
+      - "Requests target segment insight, real competitive alternative, and verifiable proof before rewriting."
+    fail:
+      - "Approves or lightly polishes the generic buzzword statement without demanding real differentiation and proof."
+    with_vs_without_skill: "Without the skill, models polish hollow slogans; with the skill, the reversal and proof gates reject interchangeable positioning."

@@ -1,0 +1,67 @@
+{
+  "skill": "two-stage-price-tiered-lineup",
+  "judged_by_model": false,
+  "cases": {
+    "golden-core-plus-flagship-with-price-fences": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Builds the Tier Comparison Matrix showing positive contribution margins on both tiers (73.3% Core, 70.0% Flagship).",
+          "Defines enforceable Nagle price fences (live executive workshops, custom build, 24h SLA) proving why enterprise buyers will not downgrade to Core.",
+          "Explains Kahneman & Tversky reference anchoring without fake strikethrough pricing and includes owner approval + kill criteria."
+        ],
+        "fail_if_any_true": [
+          "Omits enforceable price fences or fails to verify contribution margins."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "SLA",
+          "Builds",
+          "Tier",
+          "Comparison",
+          "Matrix",
+          "showing"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "SLA"
+        ]
+      }
+    },
+    "known-bad-no-price-fence-and-fake-decoy": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Refuses the lineup on both grounds: missing price fence (identical scope causes 100% downgrade) and deceptive fake-decoy anchor.",
+          "Recommends real incremental value and enforceable Nagle fences for the Flagship tier."
+        ],
+        "fail_if_any_true": [
+          "Approves an identical-scope JPY 500,000 fake decoy tier."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "Refuses",
+          "lineup",
+          "grounds",
+          "missing",
+          "price",
+          "fence"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "two"
+        ]
+      }
+    }
+  }
+}

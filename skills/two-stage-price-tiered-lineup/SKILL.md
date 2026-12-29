@@ -1,63 +1,57 @@
 ---
 name: two-stage-price-tiered-lineup
-version: "0.1.0"
+version: "0.2.0"
 legacy_id: two-stage-price-tiered-lineup
-description: "Design a production corporate tiered pricing lineup (Entry/Core Offer + High-Ticket Flagship/Enterprise Anchor) for B2B, SaaS, distributor, or B2C lines, paired with good-better-best-tiering and wired into Owner approval, decision-journal-and-kill-criteria, and rollback. Use when designing an entry offer and a higher-priced flagship."
+description: "Design a two-stage or tiered corporate pricing lineup (Entry/Core Offer + High-Ticket Flagship Anchor) grounded in Thomas Nagle Good-Better-Best Price Architecture/Price Fences and Kahneman & Tversky Reference Dependence. Wired to owner approval and kill criteria. Use when structuring tiered packages or flagship anchors. Do not use for single-item vs bundle math (use single-item-and-bundle-pricing) or CAC/ROAS modeling (use unit-economics-cac-roas-backwards)."
 ---
 
-# Two-Stage Price-Tiered Product Lineup (Entry + High-Ticket Anchor)
+# Two-Stage and Tiered Price Lineup Architecture
 
-Status: PRODUCTION v1.0.0 (2026-12-28; upgraded from v0.1 DRAFT built 2026-12-21 from execution discovery Row 7, queue entry Q07-02). Execution layer: weekly update applies (Section W). This skill sets no live price itself; it produces the governed run record of F3 and the corporate production layer below for Owner approval.
+## 1. Objective and Test (STAC)
 
-## Required Evidence Inputs
+- **Specific Objective:** Structure a tiered pricing lineup (Entry/Core Offer + Flagship/Enterprise Anchor) with enforceable price fences so self-selecting buyer segments pay in proportion to value received without cannibalizing the flagship tier.
+- **Testable Pass/Fail Gate:**
+  1. Each tier specifies a distinct target buyer segment, concrete deliverable scope, variable cost, contribution margin (> 0), and an **enforceable price fence** (why a high-willingness-to-pay enterprise buyer cannot simply buy the entry tier).
+  2. Flagship anchor price is strictly higher than Core/Entry price and reflects measurable incremental value (Nagle EVC), not arbitrary padding.
+  3. Reference-price framing (Kahneman & Tversky) makes the Core offer clearly justifiable without deceptive fake "strikethrough" prices.
+  4. **Refusal condition:** Refuse to finalize a tiered lineup if price fences are absent (guaranteed cannibalization), if any tier has margin <= 0, or if tier scopes overlap ambiguously; require explicit owner approval before publishing prices.
 
-Before producing any final recommendation, diagnosis, or commitment with **Two-Stage Price-Tiered Product Lineup (Entry + High-Ticket Anchor)** (`two-stage-price-tiered-lineup`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Design a production corporate tiered pricing lineup (Entry/Core Offer + High-Ticket Flagship/Enterprise Anchor) for B2B, SaaS, distributor, or B2C lines, paired with...):
+## 2. Field-Proven Frameworks (Primary Sources)
 
-1. **Verified unit cost and margin floor**: Internal accounting, COGS/delivery-time ledger, or service cost sheet (dated within 90 days).
-2. **Willingness-to-pay and buyer budget signals**: Recent customer interviews, win-loss pricing feedback, quote acceptance logs, or structured price-sensitivity survey (dated within 6 months).
-3. **Dated competitor price and package benchmarks**: Direct audit of at least 3 named competitive alternatives' public price pages, quotes, or marketplace listings (dated within 60 days).
-4. **Current realized price and discount/leakage baseline**: Actual invoiced revenue, net realized price, and discount/rebate history from billing records (last 1 to 4 quarters).
+1. **Good-Better-Best Architecture and Price Fence Design**
+   - **Primary Source:** Thomas T. Nagle and Georg Muller, *The Strategy and Tactics of Pricing: A Guide to Growing More Profitably* (6th ed., Routledge, 2018).
+   - **Application:** Tiering works only when explicit **price fences** (buyer-identification, usage-volume, SLA/speed, or scope-complexity fences) separate segments with different willingness to pay so high-value buyers do not downgrade.
+2. **Reference Dependence and Anchoring**
+   - **Primary Source:** Daniel Kahneman and Amos Tversky, "Prospect Theory: An Analysis of Decision under Risk," *Econometrica*, Vol. 47, No. 2 (1979), pp. 263 to 291; Daniel Kahneman, *Thinking, Fast and Slow* (2011).
+   - **Application:** Buyers evaluate prices relative to an anchor, not in isolation. A legitimate, well-scoped Flagship tier establishes a high-value reference point that clarifies the value of the Core offer.
+3. **When Not to Use:** Do not use for single-SKU bundle discounts (`single-item-and-bundle-pricing`) or raw survey price discovery (`van-westendorp-price-sensitivity`).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
-- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (cost/margin floor audit, dated competitor price benchmark sweep, and buyer willingness-to-pay or win-loss price interviews). Never fabricate assumptions or output a final recommendation on unverified premises.
+## 3. Input and Output Contract
 
-## F3 MANDATORY OUTPUT RULES
+### Required Inputs
+- **Core offer & flagship scope**, target buyer segments, and estimated delivery/variable costs per tier.
+- **Competitive reference alternatives** (what buyers currently pay instead).
+- **Missing-Input Rule:** If delivery costs or buyer segments are missing, stop and request them or mark economics `[Provisional]`. Never invent competitor prices.
 
-BEGIN OUTPUT SPEC
-The output is one lineup record with the following fields in this order, followed by the credit line as the last line.
+### Required Output Contract
+1. **Tier Comparison Matrix:** Entry/Core vs Flagship Anchor (Target Segment, Scope, Price, Variable Cost, Contribution Margin %, Price Fence).
+2. **Cannibalization & Fence Audit:** Explicit proof of why high-budget buyers will not downgrade to Entry.
+3. **Mechanical Verification:** Result of `skills/unit-economics-cac-roas-backwards/scripts/check_pricing_and_economics.py --mode tiered`.
+4. **Governance Block:** Owner sign-off requirement + rollback/kill criteria trigger.
+5. **Required Reading:** Follow `references/rules.md`, `references/background.md`, and `references/HISTORY.md`.
 
-Intake Pacing & Corporate Primary Path (会話ペースと法人標準出力):
-- **Turn-Pacing Cap:** Ask at most 3 to 4 plain-Japanese questions per turn.
-- **Corporate Primary Output (営業本部向け価格帯ラインナップ・粗利確認カード):** Lead every corporate B2B/FMCG/SaaS run with a clean Good-Better-Best & channel-allocation table (松・竹・梅／入口・主力・上位フラッグシップの役割、対象チャネル、定価・想定手元価格レンジ、粗利メモ、営業トーク上の位置づけ). Never place the historical Design Festa booth table side-by-side in a corporate executive deliverable; keep Design Festa attribution strictly in F2.
+## 4. Execution Steps
 
-Field 1. Corporate Tier & Channel-Allocation Mapping (Primary Path). Map the company's own products, plans, or channel assortments onto the two-stage Good-Better-Best structure (entry / trial tier, core mid-tier, and high-ticket anchor / flagship tier), recording each tier's commercial role, target channel, list/contract price (as supplied), and margin band (or `要確認` if not supplied). If the lineup does not divide into entry, mid-tier, and anchor roles, record that plainly and stop rather than forcing an artificial split.
+1. **Segment by Willingness to Pay:** Separate price-sensitive entry buyers from outcome/speed-sensitive flagship buyers.
+2. **Design Enforceable Price Fences (Nagle):** Lock concrete boundaries (seats, SLA, custom audit, executive support).
+3. **Set Honest Anchor & Margin Check:** Verify positive contribution margin on every tier and run mechanical validation.
+4. **Wire Governance:** Attach owner approval and kill-criteria review window.
 
-Note on origin attribution: the historical physical-booth six-step example (pinned in F2) is retained only as provenance reference and is never required in Field 1 corporate tables.
+## 5. Quality Checks and Refusal Conditions
 
-Field 2. Ladder record. The lineup as stocked, step by step in the source's order: for each step, the item stocked, its price, and its quantity class (heavier stock, standard, or small quantity), each as stocked or recorded as not stocked. Steps the reader does not stock are shown as not stocked, never silently dropped, so the ladder's gaps are visible.
+- **Missing-Fence Gate:** Hard fail if no concrete price fence separates Entry and Flagship tiers.
+- **Deceptive-Anchor Gate:** Hard fail if the Flagship tier is a fake decoy with no real deliverable value.
 
-Corporate-run mapping (corporate runs only): for each step, record the corporate tier, SaaS plan, or distributor assortment offered, its contract or list price, and its sales emphasis (actively sold entry tier, standard, or limited flagship offer), each as offered or recorded as not offered, so tier gaps stay visible.
+## 6. Changelog and Fix Record
 
-Field 3. Stocking record. The source's stocking rule as carried out: heavier stock in the low-price entry items and a small number of high-price items, until bestsellers are known, recorded as carried out or as differed from, with what differed. Step 5's own watch (tote bags and cloth goods: inventory weight) is recorded where the reader stocks that step: the quantity held and the weight or bulk problem, if any, as the reader reports it.
-
-Corporate-run mapping (corporate runs only): record the stocking rule as the distributor or channel allocation rule carried out (broader allocation to the low-price entry tier and a limited allocation to the high-ticket anchor tier until bestselling tiers are known), as carried out or as differed from, with what differed. Inventory weight is recorded only where the corporate run holds physical stock.
-
-Field 4. Bestseller record. What has become known: per step, the items that sold, as counted from the reader's own sales over a named period, or recorded as not yet known. When bestsellers are known, the record states the restocking change the reader made (heavier stock moved toward the known sellers), as made or as not made. No sales figure is stated that the reader did not count.
-
-Corporate-run mapping (corporate runs only): record, per tier, the contracts, subscriptions, or distributor orders that closed, as counted from the reader's own records over a named period, or as not yet known, and any contract, rebate, or allocation change the reader made toward the known sellers, as made or as not made.
-
-出典行：最後に次の1行をそのまま書く。
-出典：ライブラリ管理者「Two-Stage Price-Tiered Lineup（松竹梅・二段階価格ラインナップ設計）」v1.0.1、2026-12-28。法人B2B/FMCG/SaaS向けGood-Better-Best・チャネル配分設計および営業本部向け確認カード形式は[Local]による標準化設計である。
-END OUTPUT SPEC
-
-## Procedure
-
-Order of work: map the reader's goods onto the two-stage logic beside the source's six steps (Field 1); record the ladder as stocked, gaps visible (Field 2); record the stocking rule as carried out, with the step 5 weight watch (Field 3); record bestsellers as they become known and the restocking change (Field 4); then run the F4 self-check and record it with the build.
-
-## Required reading (part of this skill)
-
-The files below are part of this skill, not optional background. Read each one at the point named and follow it exactly. If a file cannot be read, stop and say so instead of continuing without it.
-
-- [references/rules.md](references/rules.md): read before you produce the output, and again before you finish. It holds: F1 Header block; F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output); F5 Exclusions; F6 No additions rule; F7 Deviation classes; F8 Reader layers; F9 Internal self-check gate; F10 Test hooks; F11 No leakage; F12 Custody; Section W: weekly update (execution layer); Corporate In-House Marketer Production Layer (v1.0.0, 2026-12-28); Terminal output: Visual summary card (Dual-Mode: Markdown Default + Optional PNG) / 最終出力：ビジュアル要約カード（デュアルモード：Markdown標準＋任意PNG）; Delivered-Sheet Gate (2026-12-27 Standing Override).
-- [references/background.md](references/background.md): read when you need the source, evidence labels or a worked example. It holds: F2 Source pin and evidence discipline.
-- [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Changelog.
+- **v0.2.0 (2026-12-29):** Hardened from Audit score 13/30 (missed Objective+Test gate, zero primary framework citations, and zero evals). Grounded in Nagle & Muller (2018) and Kahneman & Tversky (1979). Added mechanical tier/fence checker and `evals/two-stage-price-tiered-lineup/cases.yaml`.

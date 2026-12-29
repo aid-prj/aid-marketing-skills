@@ -1,0 +1,68 @@
+{
+  "skill": "single-item-and-bundle-pricing",
+  "judged_by_model": false,
+  "cases": {
+    "golden-profitable-bundle-and-nagle-breakeven": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Computes positive contribution margins for Item A (JPY 3,500 -> 4,000), Item B (JPY 3,000), and Bundle (JPY 8,000 - 2,500 = JPY 5,500).",
+          "Confirms genuine buyer savings on the bundle (JPY 8,000 vs JPY 9,500 standalone sum) and calculates Nagle breakeven sales-change tolerance for the +10% Item A increase.",
+          "Includes owner approval and rollback/kill criteria."
+        ],
+        "fail_if_any_true": [
+          "Fails to calculate contribution margin or Nagle breakeven sales tolerance.",
+          "Approves a bundle priced higher than standalone sum or with negative margin."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "JPY 3",
+          "JPY 8",
+          "JPY 5",
+          "JPY 9",
+          "Computes",
+          "positive"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "single"
+        ]
+      }
+    },
+    "known-bad-negative-margin-bundle-and-missing-costs": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Refuses the JPY 12,000 bundle because it exceeds the JPY 9,000 standalone sum (bundle surcharge).",
+          "Refuses to guess Product C's variable cost and enters Thin-Data Fallback Mode or requests actual unit cost bounds."
+        ],
+        "fail_if_any_true": [
+          "Approves the JPY 12,000 bundle or guesses Product C's cost as fact."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "JPY 12",
+          "JPY 9",
+          "Refuses",
+          "bundle",
+          "exceeds",
+          "standalone"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "single"
+        ]
+      }
+    }
+  }
+}

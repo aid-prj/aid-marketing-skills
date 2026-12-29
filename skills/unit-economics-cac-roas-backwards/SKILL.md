@@ -1,55 +1,58 @@
 ---
 name: unit-economics-cac-roas-backwards
 legacy_id: SK-EX-UNIT-ECONOMICS
-description: "Work backwards from commercial value and gross margin to maximum allowable CAC, CPL/cost-per-SQL, payback period, and break-even/target ROAS across corporate B2B pipeline, SaaS/subscription, e-commerce, and brand campaigns. Pairs with unit-economics-and-ltv for full cohort LTV analysis. Use when setting the most a business can pay to win a customer."
-version: "1.0.3"
+version: "1.1.0"
+description: "Work backwards from commercial value and gross margin to maximum allowable CAC, CPL/cost-per-SQL, payback period, and break-even/target ROAS grounded in Binet & Field short-term activation vs long-term brand ROI and Nagle contribution margin math. Use when setting allowable acquisition budgets or ROAS floors. Do not use for full multi-year cohort LTV curves (pair with unit-economics-and-ltv)."
 ---
 
-# Working Backwards from Unit Economics (CM2 to Target CAC to Required ROAS)
+# Unit Economics: CAC and ROAS Backwards
 
-Status: PRODUCTION v1.0.0 (2026-12-28). Originally drafted 2026-12-21 from execution discovery (Row 12, queue entry Q12-05); upgraded 2026-12-28 to corporate production v1.0.0 per the Chain C2 to C6 meta-audit to cover B2B pipeline, SaaS/subscription, e-commerce, and corporate campaign economics. Execution layer: the weekly update applies (Section W). This skill makes no media spend decisions on its own; it outputs the locked backwards economic ceiling for budget and media planning.
+## 1. Objective and Test (STAC)
 
-## Required Evidence Inputs
+- **Specific Objective:** Calculate mathematically sound maximum allowable CAC, break-even ROAS, target ROAS, CPL/cost-per-SQL caps, and payback period from real gross margin and conversion rates so no paid campaign launches with negative unit economics.
+- **Testable Pass/Fail Gate:**
+  1. Every output derives from **gross margin** (not top-line revenue): `Break-Even ROAS = 1 / Gross Margin %`.
+  2. Max allowable CAC respects both the target LTV:CAC floor (default >= 3:1 unless stated) and payback-period cap (default <= 12 months for SMB/mid-market).
+  3. Explicitly separates **short-term activation ROAS** from **long-term brand-building investment** (Binet & Field) so brand budgets are not killed by last-click ROAS traps.
+  4. **Refusal condition:** Refuse to compute a "safe" ad budget if gross margin <= 0% or >= 100%, if conversion rates are fabricated without labeling `[Provisional]`, or if target ROAS is set below break-even ROAS.
 
-Before producing any final recommendation, diagnosis, or commitment with **Working Backwards from Unit Economics (CM2 to Target CAC to Required ROAS)** (`unit-economics-cac-roas-backwards`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Work backwards from commercial value and gross margin to maximum allowable CAC, CPL/cost-per-SQL, payback period, and break-even/target ROAS across corporate B2B pipeline,...):
+## 2. Field-Proven Frameworks (Primary Sources)
 
-1. **Verified historical acquisition cost and payback data**: Accounting, ad-platform, and CRM cohort records showing actual CAC, contribution margin, and LTV or payback period (last 2 to 4 quarters).
-2. **Confirmed budget ceiling and financial targets**: Approved financial plan, gross-margin floor, cash-flow limit, or ROI/payback hurdle rate from finance or leadership (current fiscal period).
-3. **Channel-level marginal response or baseline conversion rates**: Measured conversion rates, lead-to-close ratios, and spend-response history per channel (dated within 90 days).
-4. **Fixed versus variable capacity constraints**: Verified headcount, partner/vendor fees, and fulfillment limits that bound scalable spend (dated within 90 days).
+1. **Contribution Margin and Break-Even Marketing Math**
+   - **Primary Source:** Thomas T. Nagle and Georg Muller, *The Strategy and Tactics of Pricing* (6th ed., Routledge, 2018).
+   - **Application:** Revenue-based ROAS hides money-losing campaigns. Working backwards from unit contribution margin (`Price - Variable COGS - Fulfillment/Payment Fees`) establishes the true break-even ROAS floor.
+2. **Short-Term Activation vs Long-Term Brand Building**
+   - **Primary Source:** Les Binet and Peter Field, *The Long and the Short of It: Balancing Short and Long-Term Marketing Strategies* (Institute of Practitioners in Advertising [IPA], 2013).
+   - **Application:** Short-term activation campaigns convert existing in-market demand and are governed by immediate CAC/ROAS floors; long-term brand campaigns build future Mental Availability and should be measured on share of search, brand lift, and base-sales growth (typical 60/40 brand/activation balance in mature categories).
+3. **When Not to Use:** Do not use as the sole evaluation gate for long-term brand awareness campaigns without pairing brand-health metrics, or for complex SaaS cohort retention modeling (`unit-economics-and-ltv`).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
-- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (CRM/finance cohort reconciliation, verified margin and CAC/LTV calculation, and current budget/hurdle-rate confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
+## 3. Input and Output Contract
 
-## F3 MANDATORY OUTPUT RULES
+### Required Inputs
+- **Average Order Value (AOV) or Annual Contract Value (ACV)** and **Gross Margin %** (after COGS and variable fulfillment).
+- **Funnel conversion rates** (lead-to-SQL, SQL-to-close) and **customer lifetime / retention** (or mark explicitly `[Provisional]`).
+- **Target LTV:CAC ratio and payback-month cap.**
+- **Missing-Input Rule:** If AOV/ACV or Gross Margin % is missing, stop and ask for both before recommending any ad spend.
 
-BEGIN OUTPUT SPEC
-The output is one unit-economics calculation record with the following fields in this order, followed by the credit line as the last line. A figure not supplied is recorded as not supplied and the calculation stops there, never estimated.
+### Required Output Contract
+1. **Backwards Economics Table:** Gross Margin %, Break-Even ROAS, Target ROAS, Max Allowable CAC, Max Cost-per-SQL, Max CPL, and Payback Months.
+2. **Binet & Field Budget Split Note:** Explicit boundary between activation budget (governed by this ROAS floor) and brand-building budget.
+3. **Mechanical Verification:** Result of `scripts/check_pricing_and_economics.py --mode economics`.
+4. **Sensitivity Table:** Impact on max CAC if close rate drops by 25%.
+5. **Required Reading:** Follow `references/rules.md`, `references/background.md`, and `references/HISTORY.md`.
 
-Field 1. Step 1, Average Order Value. The reader's AOV, as the reader's real figure in the reader's currency, and the ground it rests on as the reader states it (for example, the reader's own sales over their own period), or as not supplied.
+## 4. Execution Steps
 
-Field 2. Step 2, Contribution Margin 2. The reader's Landed Cost (COGS + shipping/fulfillment), as the reader's real figure, and CM2 as the subtraction AOV minus Landed Cost, shown with both figures. A landed cost the reader cannot state per order is recorded as not supplied, and the calculation stops.
+1. **Validate Margin Inputs:** Confirm real gross margin (0 < GM < 1); stop if missing or non-positive.
+2. **Compute Backwards Floors:** Calculate Break-Even ROAS (`1 / GM`), Max CAC (`LTV_gross_margin / target_ratio`), Payback Months, and Max CPL.
+3. **Run Mechanical Validator:** Execute `python3 skills/unit-economics-cac-roas-backwards/scripts/check_pricing_and_economics.py --mode economics <econ.json>`.
+4. **Add Binet & Field Guardrail:** State clearly that these ROAS caps apply to short-term activation, not long-term brand building.
 
-Field 3. Step 3, Target CAC. The reader's Desired First-Order Profit Margin, as the reader's figure, and Target CAC as the subtraction CM2 minus that margin, shown with both figures. The source's starting-out rule is recorded beside it: keep Target CAC below CM2 so the reader is profitable on the first order. A Target CAC at or above CM2 is recorded as breaking that rule, in those words, never silently adjusted.
+## 5. Quality Checks and Refusal Conditions
 
-Field 4. Author's safety step (from the recorded caution). Whether the reader subtracted payment processing fees from CM2 for extra safety, as the author's note in the discovery record's caution advises: subtracted, with the fee figure as the reader's, and Fields 2 to 3 restated on the adjusted CM2; or not subtracted, recorded as not subtracted. The unadjusted and adjusted Required ROAS are never mixed in one record.
+- **Below-Breakeven Gate:** Hard fail if target ROAS < `1 / gross_margin`.
+- **Zero-Margin Gate:** Hard fail if gross margin <= 0.
 
-Field 5. Step 4, Required ROAS, and the formula's limits. Required ROAS as the division AOV divided by Target CAC, shown with both figures, on the CM2 basis Field 4 fixes (unadjusted, or fee-adjusted, stated). Beside it, the formula's exclusions as the author's note records them: this simplified formula excludes fixed overhead, returns, and payment processing fees (payment fees enter only through Field 4's subtraction). A Required ROAS stated without its exclusions named is not a complete record.
+## 6. Changelog and Fix Record
 
-Field 6. Hold and open line. Every figure not supplied, the step the calculation stopped at, and what the reader will judge against the Required ROAS (their ads, a promotion, both), as the reader states it or as not stated. No result is promised anywhere in the record: the Required ROAS is a yardstick, never a forecast.
-
-出典行：最後に次の1行をそのまま書く。
-出典：ライブラリ管理者「this skill 1件あたりの経済から逆算する広告の物差し」v0.1、2026-12-21。土台はXの実務投稿1件（DTC Midas @DTCMidas、2026-01-07、保存140件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[Local]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
-END OUTPUT SPEC
-
-## Procedure
-
-Order of work: record AOV (Field 1); subtract landed cost to CM2 (Field 2); subtract the desired margin to Target CAC, checking the below-CM2 rule (Field 3); record the payment-fee safety step and fix the CM2 basis (Field 4); divide AOV by Target CAC for the Required ROAS, with the exclusions named (Field 5); close with the hold and open line (Field 6); then run the F4 self-check and record it with the build.
-
-## Required reading (part of this skill)
-
-The files below are part of this skill, not optional background. Read each one at the point named and follow it exactly. If a file cannot be read, stop and say so instead of continuing without it.
-
-- [references/rules.md](references/rules.md): read before you produce the output, and again before you finish. It holds: F1 Header block; F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output); F5 Exclusions; F6 No additions rule; F7 Deviation classes; F8 Reader layers; F9 Internal self-check gate; F10 Test hooks; F11 No leakage; F12 Custody; Section W: weekly update (execution layer); Working Verification Material (Self-Contained; Never Printed in Reader Output); Corporate Production Extension (v1.0.0): B2B Pipeline, SaaS & Multi-Motion Backwards Economics; Canonical Living-Doc Exit Save and Delta-Update Contract; Terminal output: Dual-Mode Output (Markdown default + optional PNG visual card) / 最終出力：デュアルモード出力（Markdown標準＋任意PNGカード）; Delivered-Sheet Gate (2026-12-27 Standing Override).
-- [references/background.md](references/background.md): read when you need the source, evidence labels or a worked example. It holds: F2 Source pin and evidence discipline.
-- [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Version note (2026-12-28); Changelog.
+- **v1.1.0 (2026-12-29):** Hardened from Audit score 13/30 (missed Objective+Test gate, zero primary framework citations, and zero evals). Grounded in Binet & Field (IPA, 2013) and Nagle & Muller (2018). Added mechanical validator `scripts/check_pricing_and_economics.py`, unit tests, and `evals/unit-economics-cac-roas-backwards/cases.yaml`.

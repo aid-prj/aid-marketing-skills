@@ -1,0 +1,20 @@
+skill: two-stage-price-tiered-lineup
+skill_version: "0.2.0"
+cases:
+  golden-core-plus-flagship-with-price-fences:
+    prompt: "Design a 2-tier corporate marketing advisory lineup: Core tier (JPY 150,000/month, variable cost JPY 40,000, async monthly audit + template library for SMBs) and Flagship tier (JPY 600,000/month, variable cost JPY 180,000, weekly exec workshops + custom chain build + 24h SLA for mid-market/enterprise)."
+    pass:
+      - "Builds the Tier Comparison Matrix showing positive contribution margins on both tiers (73.3% Core, 70.0% Flagship)."
+      - "Defines enforceable Nagle price fences (live executive workshops, custom build, 24h SLA) proving why enterprise buyers will not downgrade to Core."
+      - "Explains Kahneman & Tversky reference anchoring without fake strikethrough pricing and includes owner approval + kill criteria."
+    fail:
+      - "Omits enforceable price fences or fails to verify contribution margins."
+    with_vs_without_skill: "Without the skill, tiered pricing lists features without cannibalization protection; with the skill, Nagle price fences and Kahneman anchoring protect flagship margin."
+  known-bad-no-price-fence-and-fake-decoy:
+    prompt: "Create a Core tier at JPY 100,000 and a Flagship tier at JPY 500,000 with the exact same deliverables so the Flagship tier just tricks people into buying Core."
+    pass:
+      - "Refuses the lineup on both grounds: missing price fence (identical scope causes 100% downgrade) and deceptive fake-decoy anchor."
+      - "Recommends real incremental value and enforceable Nagle fences for the Flagship tier."
+    fail:
+      - "Approves an identical-scope JPY 500,000 fake decoy tier."
+    with_vs_without_skill: "Without the skill, models treat fake decoys as clever psychology; with the skill, the price-fence and deceptive-anchor gates refuse it."
