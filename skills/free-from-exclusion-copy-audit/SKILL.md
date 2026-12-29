@@ -1,5 +1,6 @@
 ---
 name: free-from-exclusion-copy-audit
+version: "0.1.0"
 legacy_id: SK-EX-EXCLUSION-COPY
 description: "Find what rivals' products contain that customers would not want, confirm yours is free of it and write that plainly. Use for food, cosmetics and household products. Draft."
 ---
