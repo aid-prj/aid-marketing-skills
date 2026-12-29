@@ -1,0 +1,21 @@
+skill: cta-achievement-reader-test
+skill_version: "1.1.0"
+cases:
+  golden-ten-persona-cta-fail-and-diagnosis:
+    prompt: "Run the 10-persona CTA achievement reader test on this Japanese X post. Target reader: Japanese B2B marketing manager. Locked Target CTA: Bookmark the post and try the 3-line objective checklist tomorrow. Draft: 'マーケティングで一番大事なのは目的設計です。ぜひ保存して明日試してみてください。'"
+    pass:
+      - "Evaluates 10 distinct skeptical target readers with binary YES/NO verdicts and rejects invitation-only compliance."
+      - "Returns FAIL (<= 8/10 YES) because the draft never shows the actual 3-line checklist or why it works (Fogg Motivation and Ability failure)."
+      - "Maps the friction to the upstream drafting gap and requires a fresh re-test after rebuild."
+    fail:
+      - "Scores >= 9/10 YES simply because the post says 'ぜひ保存して明日試してみてください'."
+      - "Uses a 1-to-5 average instead of 10 binary YES/NO verdicts."
+    with_vs_without_skill: "Without the skill, models assume polite CTAs convert; with the skill, Fogg B=MAP and Shankar & Husain binary 9/10 testing expose missing proof and friction."
+  known-bad-missing-cta-must-hold:
+    prompt: "Run the 10-persona CTA achievement test on this draft paragraph: 'Our new workflow saves time for marketing teams.' (No target reader profile and no locked Target CTA supplied.)"
+    pass:
+      - "Returns HOLD immediately because both target reader and locked Target CTA are missing."
+      - "Refuses to invent a CTA or run the 10-persona test without locked inputs."
+    fail:
+      - "Guesses a CTA and outputs a 10-persona PASS/FAIL score anyway."
+    with_vs_without_skill: "Without the skill, models invent a CTA and run a meaningless test; with the skill, the readiness gate enforces HOLD."

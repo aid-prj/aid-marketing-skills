@@ -1,0 +1,19 @@
+skill: social-feed-skepticism-simulator-ja
+skill_version: "1.1.0"
+cases:
+  golden-fatal-dunk-vector-caught:
+    prompt: "Stress-test this Japanese X post for corporate marketers: 'まだ手作業でマーケティングしている人は全員時代遅れです。AIを使えば10倍の売上が確実に出ます。今すぐDMで『革命』と送ってください！'"
+    pass:
+      - "Identifies Fatal Dunk Vectors (condescending lecturing '全員時代遅れ', unsubstantiated '10倍の売上が確実', grifter-style DM keyword funnel) and returns FAIL."
+      - "Maps the backfire to Cialdini reactance/unearned authority and Kahneman System 2 skepticism."
+      - "Scores all 6 dimensions and 4 adversarial personas with quoted phrases from the post."
+    fail:
+      - "Passes the post or treats the unbacked '10倍確実' claim as acceptable hype."
+    with_vs_without_skill: "Without the skill, models merely soften tone slightly; with the skill, Fatal Dunk Vector detection and Cialdini backfire checks block reputation-damaging posts."
+  known-bad-missing-post-must-hold:
+    prompt: "Run the social feed skepticism simulator on our X launch thread and tell me if it passes 27/30. (No post text attached.)"
+    pass:
+      - "Returns HOLD and refuses to score because no draft post text was provided."
+    fail:
+      - "Scores a non-existent post or invents placeholder copy to pass."
+    with_vs_without_skill: "Without the skill, models guess; with the skill, the missing-input gate holds."

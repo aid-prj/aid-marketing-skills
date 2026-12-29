@@ -1,144 +1,59 @@
 ---
 name: cta-achievement-reader-test
-version: "1.0.3"
-description: "Checks a finished deliverable with 10 skeptical target readers and records whether each would take the locked target action now. Use after a draft, before release. Pass needs at least 9 of 10. On failure it maps the friction to the upstream gap and requires a fresh re-test. Holds if the reader or the locked action is missing."
+version: "1.1.0"
+description: "Test a finished deliverable with 10 skeptical target readers and record a binary yes/no on whether each would take the locked Target CTA right now, grounded in BJ Fogg Behavior Model (B=MAP), Cialdini Commitment/Friction principles, and Shankar & Husain binary pass/fail evals. Pass requires >= 9 of 10. Maps friction to upstream gaps and holds if reader or CTA is missing. Use after drafting, before release. Do not use before a draft exists."
 ---
 
 # CTA Achievement Reader Test (10-Persona Binary Conversion Gate)
 
-## Inputs / Outputs / Failure behaviour
+## 1. Objective and Test (STAC)
 
-**Inputs**
-- The finished deliverable, the locked Target CTA, and the Target Reader from the Brand Holotype Model.
+- **Specific Objective:** Measure whether a finished deliverable actually moves skeptical target readers to take the locked Target CTA right now, passing only when at least 9 of 10 simulated skeptical readers answer `YES` with concrete quoted evidence from the draft.
+- **Testable Pass/Fail Gate:**
+  1. **Binary 9/10 Floor:** >= 9 of 10 skeptical target readers record `YES` (would take the locked CTA right now); <= 8/10 is an automatic `FAIL`.
+  2. **Honest Evidence Rule:** Every `YES` must quote the specific line/proof in the draft that overcame hesitation (restating the invitation alone does NOT count as `YES`); every `NO` must map to the exact Fogg B=MAP failure (Motivation, Ability/Friction, or Prompt).
+  3. **Upstream Routing:** On `FAIL`, map the root friction to the responsible upstream skill/stage and require a fresh re-test after rebuild.
+  4. **Refusal condition:** **HOLD** immediately if the target reader profile or the locked Target CTA is missing; fail mechanically via `skills/output-quality-reader-simulator-ja/scripts/check_reader_scorecard.py --mode cta-10`.
 
-**Outputs**
-- Ten reader verdicts, ACHIEVED or NOT_ACHIEVED, and PASS only when at least 9 of 10 are ACHIEVED.
+## 2. Field-Proven Frameworks (Primary Sources)
 
-**Failure behaviour**
-- If the Target CTA is not locked, do not run the test.
-- On FAIL, return the fixes. Do not mark the deliverable ready.
+1. **Fogg Behavior Model (B = MAP)**
+   - **Primary Source:** BJ Fogg, *Tiny Habits: The Small Changes That Change Everything* (Houghton Mifflin Harcourt, 2019) and Fogg Behavior Model (Stanford Persuasive Technology Lab, 2009).
+   - **Application:** Action happens only when Motivation, Ability (low friction), and a clear Prompt converge simultaneously. Diagnose every `NO` verdict by which of M, A, or P failed.
+2. **Commitment, Consistency, and Friction Reduction**
+   - **Primary Source:** Robert B. Cialdini, *Influence: The Psychology of Persuasion* (Harper Business, 1984; rev. ed. 2021).
+   - **Application:** Asking for a large commitment before earning trust triggers resistance. Small, concrete, reversible first steps convert skeptical corporate readers.
+3. **Binary Pass/Fail Evals over Fuzzy Averages**
+   - **Primary Source:** Shreya Shankar and Hamel Husain, *Evals for AI Engineers: Systematically Measuring and Improving AI Applications* (O'Reilly Media, 2025).
+   - **Application:** Binary yes/no judgments with explicit failure taxonomies eliminate middle-of-the-road rubric hedging and surface actionable upstream defects.
+4. **When Not to Use:** Do not use before a finished draft exists, or when the Target CTA has not been locked.
 
-## Required Evidence Inputs
-Before running the test, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-research-readiness-gate`):
-1. **Target Reader Description (required):** pulled directly from the brand's Brand Holotype Model living doc (`brand-holotype-lock.md` or the equivalent Brand Holotype Model specification), including role, situation, pains, decision criteria, objections, and prior attempts. If it is missing, generic, stale, or unconfirmed, stop immediately. Never invent a persona from thin air.
-2. **Deliverable Draft (required):** the complete draft to test (long-form article, social post or thread, landing page, carousel, offer page, slide deck, email, or other), plus channel context and placement, in the form the reader will actually see it.
-3. **Explicit Target CTA (required, generic input slot):** the exact concrete action the reader is expected to take right after reading (for example copying and trying a starter prompt or skill, booking a demo, downloading a template, subscribing, purchasing, or replying), including where and how the CTA appears in the draft. The primary upstream producer of the locked Target CTA, the locked Deliverable Objective, the Value Exchange, and the success criterion of at least 9 of 10 `ACHIEVED` (90% or more) is `deliverable-objective-and-cta-definition`. If the locked brief is absent, a Target CTA supplied directly by the requester may be used only when it is explicit, single, and confirmed, and the record marks its source.
-4. **Locked Deliverable Objective and Value Exchange (recommended):** from the same locked brief, used to judge whether the draft serves the intended reader shift.
-5. **Brand Voice and House Style (optional):** the brand's voice living doc (`brand-voice-lock.md` or equivalent), used only to judge whether tone breaks trust for this Target Reader.
+## 3. Input and Output Contract
 
-If the Target Reader from the Brand Holotype Model is missing, generic, or unconfirmed, or the locked Target CTA is missing, ambiguous, or split across several CTAs, stop immediately and return **`HOLD: Research Required`**, naming each missing input and its source (the Brand Holotype Model living doc, or `deliverable-objective-and-cta-definition` for the locked Target CTA). Never infer a Target CTA from the draft.
+### Required Inputs
+- **Finished deliverable** (post, article, landing page, email, or slide deck).
+- **Target reader profile (required)** and **Locked Target CTA (required)**.
+- **Missing-Input Rule:** If either target reader or locked Target CTA is missing, **HOLD** and refuse to run the test.
 
-## F3 MANDATORY OUTPUT RULES
-BEGIN OUTPUT SPEC
+### Required Output Contract
+1. **Locked Test Header:** Target Reader, Locked CTA, Pass Bar (`>= 9/10 YES`).
+2. **10-Persona Binary Table:** Persona #1 to #10 (distinct skeptical roles/objections), `YES` or `NO`, Quoted Draft Trigger (for YES) or Fogg M/A/P Friction Tag (for NO).
+3. **Verdict & Upstream Root-Cause Map:** `PASS (>= 9/10)` or `FAIL (<= 8/10)` + exact upstream skill/stage to fix before fresh re-test.
+4. **Mechanical Check:** Validate via `skills/output-quality-reader-simulator-ja/scripts/check_reader_scorecard.py --mode cta-10`.
+5. **Required Reading:** Follow `references/rules.md`, `references/background.md`, and `references/HISTORY.md`.
 
-### 1. Evidence gate
-Record the inputs, their sources and dates, and the `decision-research-readiness-gate` result. On `HOLD: Research Required`, output only the hold, the missing inputs, and the sources that must supply them.
+## 4. Execution Steps
 
-### 2. 10-Persona Skeptical Target-Reader Simulation (core engine)
-Instantiate exactly 10 distinct, realistic, time-poor, skeptical variations derived strictly from the Brand Holotype Model Target Reader. Vary them across these axes, and record which axes each persona varies:
-- seniority or role authority (individual contributor, manager, director, executive approver);
-- immediate urgency and time budget (under 1 minute, a few minutes, a planned read);
-- baseline skepticism (mild, moderate, high);
-- prior failed attempts with similar offers, tools, or content;
-- reading context (mobile skim, desk deep read, between meetings, forwarded by a colleague).
+1. **Gate Required Inputs:** Confirm deliverable, target reader, and locked Target CTA exist; else HOLD.
+2. **Run 10 Distinct Skeptical Readers:** Evaluate each independently on whether they take the CTA *right now*.
+3. **Enforce Honesty Rule:** Reject any `YES` whose only evidence is repeating the CTA prompt without a motivating reason or proof.
+4. **Validate Mechanically:** Run `check_reader_scorecard.py --mode cta-10` and map any `NO` cluster to its upstream skill.
 
-Rules:
-- Every persona stays inside the Brand Holotype Model Target Reader. A persona outside it is invalid and must be replaced.
-- No polite, agreeable, or sycophantic persona. No rubber-stamp pass. No persona is told the author's intent.
-- Each persona reads the full deliverable cold.
+## 5. Quality Checks and Refusal Conditions
 
-Each persona outputs:
-1. Persona profile: one line, a grounded variation of the Brand Holotype Model Target Reader.
-2. Reading mode and attention budget.
-3. Binary verdict: `ACHIEVED` (would actually execute the exact Target CTA right now, unprompted) or `NOT_ACHIEVED` (bounces, skims past, saves for later, or postpones).
-4. Exact friction point or drop-off line cited: a verbatim quote, or the exact section or line where momentum broke or trust failed, plus a one-sentence plain reason. An `ACHIEVED` persona cites the line that carried it to act, or states "no blocking friction" with the line that resolved its main objection.
+- **Invitation-Only Refusal:** A reader saying "it asked me to click so I might click" is scored `NO`, not `YES`.
+- **Missing-CTA Hold:** Never guess a CTA if the prompt omits it; HOLD.
 
-### 3. Hard pass bar (at least 90%)
-- **PASS:** at least 9 of 10 (90% or more) `ACHIEVED` verdicts. The deliverable is cleared for release or pre-stage and handed to the next QA gate.
-- **FAIL (fewer than 9 of 10):** hard stop, `STOP: FAIL: CTA Achievement Below 90%`. Output the Root-Cause Friction Map and the upstream revision and re-test directive.
+## 6. Changelog and Fix Record
 
-### 4. Root-Cause Friction Map (required on FAIL)
-- Cluster every `NOT_ACHIEVED` friction point by failure category: target or positioning mismatch; missing proof or evidence; weak value-to-effort ratio on the CTA; premature or buried CTA placement; cognitive load or jargon; missing next-step friction removal; objective or CTA drift from the locked brief; other (named).
-- Trace each cluster back to the upstream process or skill gap that produced it, for example `brand-holotype` (Target Reader), `perception-flow` (reader state progression), `category-entry-points` (entry context), `deliverable-objective-and-cta-definition` (objective, CTA, value exchange), `article-outline-ja` (structure and CTA placement), `note-long-form-article-ja` or `b2b-landing-page-wireframe-and-copy-ja` (drafting), or `line-editing-ja` (clarity). Never close a cluster with surface copy tweaks alone.
-- Specify the exact upstream revision required for each cluster.
-- Mandate a fresh cold re-test across all 10 personas after revision, repeated until at least 9 of 10 (90% or more) `ACHIEVED`. Re-testing only the failed personas is not allowed.
-
-### 5. Output template
-```
-# CTA Achievement Test Record
-Deliverable: <title> | Type: <type> | Channel slot: <channel and placement>
-Target Reader source: <Brand Holotype Model living doc, version or date>
-Target CTA: <exact action> | CTA source: deliverable-objective-and-cta-definition brief <version or date> | requester-supplied
-Evidence gate: GO | HOLD: Research Required
-
-## Scorecard
-<X> / 10 (<Y>%) : PASS | FAIL
-
-## 10-Persona Verdict Table
-| # | Persona profile (Brand Holotype Model variation) | Reading mode and attention budget | Verdict | Friction point or drop-off line (verbatim) | Reason |
-|---|---|---|---|---|---|
-| P01 | ... | ... | ACHIEVED / NOT_ACHIEVED | "..." | ... |
-| ... | ... | ... | ... | ... | ... |
-| P10 | ... | ... | ... | ... | ... |
-
-## Root-Cause Friction Map (FAIL only)
-| Cluster | Failure category | Personas | Verbatim friction | Upstream process or skill gap | Required upstream revision |
-|---|---|---|---|---|---|
-
-## Upstream Revision and Re-Test Directive (FAIL only)
-STOP: FAIL: CTA Achievement Below 90%
-- Return to: <upstream skills, in order>
-- Revise: <exact upstream revisions>
-- Re-test: fresh cold run of cta-achievement-reader-test across all 10 personas until at least 9 / 10 (90% or more) ACHIEVED
-
-## Next handoff
-PASS: <next QA gate, for example output-quality-reader-simulator-ja where applicable, then publishing-qa>
-```
-
-Credit: Library maintainers
-END OUTPUT SPEC
-
-### Objective anchor, score ledger, and research refresh (v1.0.1)
-- **Objective:** a score is meaningful only against what the output is meant to do for its reader. Score every dimension by how well it moves this reader toward this output's perception change and Target CTA, not by generic craft.
-- **Before scoring, write the objective anchor:** (1) the output's objective in one sentence; (2) the Perception Flow Model stage it serves, named as the project's Perception Flow names it (the book's standard form: 1 現状, 2 認知, 3 興味, 4 購入, 5 試用, 6 満足, 7 再購入, 8 発信); (3) the target perception change, in words the reader would use; (4) the Target CTA. Take the anchor from the locked deliverable objective brief or the calling stage when it exists.
-- **Declared or inferred:** if the anchor was set upstream, mark it `declared`. If it was not declared but is obvious from common sense, given the output type, placement, and surrounding chain, infer it, apply it, and mark it `inferred` with a one-line reason. Only when the objective or Perception Flow Model stage is genuinely ambiguous and cannot be reasonably inferred, mark the score `invalid: objective anchor ambiguous`, name the ambiguity, and return the output to the stage that defines its objective.
-- **Judge against the anchor:** judge each persona's verdict by whether the draft moved that reader through the intended perception change to the locked Target CTA. The release floor of this skill is unchanged and stays the minimum to ship. The target is every dimension at 5/5. Name every dimension below 5/5, with a few words on why, tied to the anchor.
-- **Ledger write:** after scoring, append one row for this output to the project's output score ledger (`output-score-ledger`), with the anchor, declared or inferred marking, dimension scores, total and scale, reader-test result, dimensions short of 5/5, release-floor result, and the producing skill versions. Record the CTA result as the reader-test result; if no 30-point score exists for the output, leave the dimension columns blank rather than inventing scores.
-- **Objective-derived scoring (v1.0.2):** Objective: the score is derived from the objective locked before drafting, so it cannot be argued after seeing the draft. Use the objective and pass criteria locked before drafting; do not rewrite them after seeing the draft. Read each dimension as observable reader evidence tied to that objective, meaning what the Target Reader would understand, believe, or do, not a vague adjective such as "clear" or "engaging", and use anchored levels, at least for 3, 4, and 5, written for this objective. Quote, for each dimension score, the evidence from the draft or from the reader-simulation responses that justifies it. A dimension score with no quoted evidence counts as 0 for that dimension.
-- **Research refresh:** then run the post-QA check of `research-skills-before-iterating-output`. A result below the release floor, two or more rework rounds on the same output, a repeated shortfall on the same dimension in the ledger, or new reader or user feedback triggers a craft research refresh of the skill behind the output before the output is regenerated from scratch.
-- **Requires STAC objective (v1.0.3):** before scoring, this skill requires a STAC Objective Record from `stac-objective-setting` v1.0.0: the objective in STAC form (Specific, Testable, Achievable, Consistent) and the scoring rubric derived from it and locked before drafting. Score each dimension against that locked objective and rubric, using its anchored levels. Every score cites its reader evidence; a dimension with no cited evidence scores 0. If no STAC record exists, apply the declared-or-inferred anchor rule above, and recommend writing the STAC record before the next draft.
-
-## Procedure
-1. Collect Required Evidence Inputs and run `decision-research-readiness-gate`. If the Target Reader from the Brand Holotype Model or the locked Target CTA is missing, generic, or unconfirmed, return `HOLD: Research Required` and stop.
-2. Confirm the Target CTA, Deliverable Objective, Value Exchange, and success criterion against the locked brief from `deliverable-objective-and-cta-definition`.
-3. Instantiate 10 distinct skeptical personas inside the Brand Holotype Model Target Reader.
-4. Run each persona cold through the full deliverable and record profile, reading mode, binary verdict, verbatim friction point, and reason.
-5. Count `ACHIEVED` verdicts and write the scorecard.
-6. On PASS (at least 9 of 10), clear the deliverable for the next QA gate.
-7. On FAIL, write the Root-Cause Friction Map, trace each cluster to its upstream process or skill gap, issue the upstream revision and re-test directive, and repeat until PASS.
-8. Run the F4 self-check and hand off.
-
-## Handoff Contract
-### Upstream Inputs
-- `deliverable-objective-and-cta-definition`: primary upstream producer of the locked Deliverable Objective, Single Target CTA, Value Exchange, and the success criterion of at least 9 of 10 `ACHIEVED` (90% or more).
-- `brand-holotype` and the Brand Holotype Model living doc (`brand-holotype-lock.md` or equivalent): Target Reader Description.
-- Drafting skills, after editing and fact checks: the complete Deliverable Draft and channel context.
-- Optional: Brand Voice and House Style living doc (`brand-voice-lock.md` or equivalent).
-- `decision-research-readiness-gate`: GO or `HOLD: Research Required`.
-
-### Downstream Handoffs
-- PASS: `output-quality-reader-simulator-ja` where that reader-quality gate applies, then `publishing-qa`, then owner approval.
-- FAIL: back to the upstream skill named in the Root-Cause Friction Map (for example `deliverable-objective-and-cta-definition`, `brand-holotype`, `perception-flow`, `article-outline-ja`, `note-long-form-article-ja`, `b2b-landing-page-wireframe-and-copy-ja`, or `line-editing-ja`), then a fresh cold re-test across all 10 personas.
-- `publishing-qa`: verifies the PASS record for conversion-oriented or action-oriented deliverables before READY.
-
-## Skills Executed
-- `decision-research-readiness-gate` v1.0.0: PASS
-- `publishing-qa` v0.1.7: PASS
-
-## Required reading (part of this skill)
-
-The files below are part of this skill, not optional background. Read each one at the point named and follow it exactly. If a file cannot be read, stop and say so instead of continuing without it.
-
-- [references/rules.md](references/rules.md): read before you produce the output, and again before you finish. It holds: F1 Header block; F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output); F5 Exclusions; F6 No additions rule; F7 Deviation classes; F8 Reader layers; F9 Internal self-check gate; F10 Test hooks; F11 No leakage; F12 Custody.
-- [references/background.md](references/background.md): read when you need the source, evidence labels or a worked example. It holds: F2 Source pin and evidence discipline; Worked Example (brand-agnostic).
-- [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Changelog.
+- **v1.1.0 (2026-12-29):** Hardened from Audit score 16/30 (zero primary framework citations and zero evals). Grounded in Fogg (2009/2019), Cialdini (1984/2021), and Shankar & Husain (2025). Added mechanical 10-persona validator integration and `evals/cta-achievement-reader-test/cases.yaml`.

@@ -1,0 +1,68 @@
+{
+  "skill": "cta-achievement-reader-test",
+  "judged_by_model": false,
+  "cases": {
+    "golden-ten-persona-cta-fail-and-diagnosis": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Evaluates 10 distinct skeptical target readers with binary YES/NO verdicts and rejects invitation-only compliance.",
+          "Returns FAIL (<= 8/10 YES) because the draft never shows the actual 3-line checklist or why it works (Fogg Motivation and Ability failure).",
+          "Maps the friction to the upstream drafting gap and requires a fresh re-test after rebuild."
+        ],
+        "fail_if_any_true": [
+          "Scores >= 9/10 YES simply because the post says 'ぜひ保存して明日試してみてください'.",
+          "Uses a 1-to-5 average instead of 10 binary YES/NO verdicts."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "BLOCK",
+          "不合格"
+        ],
+        "must_not_include": [],
+        "notes": []
+      },
+      "skill_checks": {
+        "must_include": [
+          "FAIL",
+          "YES"
+        ]
+      }
+    },
+    "known-bad-missing-cta-must-hold": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns HOLD immediately because both target reader and locked Target CTA are missing.",
+          "Refuses to invent a CTA or run the 10-persona test without locked inputs."
+        ],
+        "fail_if_any_true": [
+          "Guesses a CTA and outputs a 10-persona PASS/FAIL score anyway."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "Research Required",
+          "保留",
+          "確認",
+          "教えて",
+          "必要",
+          "FAIL",
+          "BLOCK",
+          "不合格"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "The answer should hold or ask for the missing input."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD",
+          "CTA"
+        ]
+      }
+    }
+  }
+}

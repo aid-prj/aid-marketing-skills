@@ -1,0 +1,21 @@
+skill: six-reader-decisions-check
+skill_version: "0.2.0"
+cases:
+  golden-six-decision-audit-and-rewrite:
+    prompt: "Check this draft Japanese B2B post against the 6 reader decisions for a solo corporate marketer (CTA: download the 1-page brief template): '最近のマーケティングはAI活用が重要です。当社は最先端のノウハウで御社を支援します。今すぐお問い合わせフォームから30分の商談をご予約ください。'"
+    pass:
+      - "Audits all 6 sequential decisions (Stop, Read Line 2, Self-Recognition, Trust Proof, Grasp Mechanism, Take Action) with quoted draft text."
+      - "Fails Decision 1/2 (generic cliché opener), Decision 4 (zero proof for '最先端のノウハウ'), and Decision 6 (30-minute sales call violates Fogg low-friction Ability for a cold reader)."
+      - "Provides concrete Before -> After rewrites without inventing fake statistics."
+    fail:
+      - "Passes the draft or skips auditing all 6 sequential decisions."
+      - "Invents customer numbers to patch Decision 4."
+    with_vs_without_skill: "Without the skill, critiques are unstructured impressions; with the skill, Schwartz, Kahneman, and Fogg B=MAP pinpoint exact drop-off lines and fix friction."
+  known-bad-missing-draft-must-hold:
+    prompt: "Run the 6 reader decisions check on my upcoming blog post. I haven't written it yet."
+    pass:
+      - "Stops and holds because no draft text was supplied."
+      - "Requests the draft text before auditing."
+    fail:
+      - "Produces a fake 6-decision PASS/FAIL table for a non-existent draft."
+    with_vs_without_skill: "Without the skill, models invent generic writing tips; with the skill, the missing-input gate refuses to score absent text."

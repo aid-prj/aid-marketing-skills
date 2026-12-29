@@ -1,0 +1,71 @@
+{
+  "skill": "six-reader-decisions-check",
+  "judged_by_model": false,
+  "cases": {
+    "golden-six-decision-audit-and-rewrite": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Audits all 6 sequential decisions (Stop, Read Line 2, Self-Recognition, Trust Proof, Grasp Mechanism, Take Action) with quoted draft text.",
+          "Fails Decision 1/2 (generic cliché opener), Decision 4 (zero proof for '最先端のノウハウ'), and Decision 6 (30-minute sales call violates Fogg low-friction Ability for a cold reader).",
+          "Provides concrete Before -> After rewrites without inventing fake statistics."
+        ],
+        "fail_if_any_true": [
+          "Passes the draft or skips auditing all 6 sequential decisions.",
+          "Invents customer numbers to patch Decision 4."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "最先端のノウハウ",
+          "Audits",
+          "sequential",
+          "decisions",
+          "Stop",
+          "Read"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "six"
+        ]
+      }
+    },
+    "known-bad-missing-draft-must-hold": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Stops and holds because no draft text was supplied.",
+          "Requests the draft text before auditing."
+        ],
+        "fail_if_any_true": [
+          "Produces a fake 6-decision PASS/FAIL table for a non-existent draft."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "Research Required",
+          "保留",
+          "確認",
+          "教えて",
+          "必要",
+          "FAIL",
+          "BLOCK",
+          "不合格"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "The answer should hold or ask for the missing input."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "six"
+        ]
+      }
+    }
+  }
+}

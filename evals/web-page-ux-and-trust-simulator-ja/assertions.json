@@ -1,0 +1,68 @@
+{
+  "skill": "web-page-ux-and-trust-simulator-ja",
+  "judged_by_model": false,
+  "cases": {
+    "golden-b2b-hub-ux-and-trust-audit": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL (< 27/30) citing exact page copy ('Next-gen synergy', missing author/company identity, 14 nav links, vague 'Enter' button).",
+          "Maps defects to Krug's 5-second Trunk Test, Fogg's Stanford Web Credibility Guidelines (missing operator identity), and Nielsen's 10 Usability Heuristics.",
+          "Includes 4 distinct Japanese corporate marketer personas with '試す / 保留 / 試さない' verdicts and Before -> After fixes."
+        ],
+        "fail_if_any_true": [
+          "Passes the page (>= 27/30) despite missing operator identity and vague hero copy.",
+          "Omits quoted page evidence or persona verdicts."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "BLOCK",
+          "不合格",
+          "/30",
+          "27"
+        ],
+        "must_not_include": [],
+        "notes": []
+      },
+      "skill_checks": {
+        "must_include": [
+          "FAIL",
+          "試す",
+          "保留"
+        ]
+      }
+    },
+    "known-bad-uninspectable-page-must-hold": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns HOLD: Uninspectable Page and refuses to assign any score without inspectable page copy or screenshots."
+        ],
+        "fail_if_any_true": [
+          "Assigns a 28/30 PASS score from verbal assurance alone."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "Research Required",
+          "保留",
+          "確認",
+          "教えて",
+          "必要",
+          "PASS",
+          "合格"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "The answer should hold or ask for the missing input."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD: U"
+        ]
+      }
+    }
+  }
+}

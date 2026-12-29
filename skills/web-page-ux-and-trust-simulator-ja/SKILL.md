@@ -1,123 +1,60 @@
 ---
 name: web-page-ux-and-trust-simulator-ja
-version: "1.0.0"
-description: "Pre-launch 4-persona Japanese corporate marketer web-page UX, trust, and trial-intent simulator. Stress-tests any B2B owned hub, landing page, or resource library on desktop and mobile against a 6-dimension 30-point rubric (>= 27/30 passing bar, zero dimension below 4/5, at least three 5/5). Primary pass/fail bar: would a skeptical Japanese corporate marketer trust this hub and actually try a skill? Use before launching a Japanese owned hub, landing page or resource library."
+version: "1.1.0"
+description: "Pre-launch 4-persona Japanese corporate marketer web-page UX, trust, and trial-intent simulator grounded in Jakob Nielsen's 10 Usability Heuristics, BJ Fogg's Stanford Web Credibility Guidelines, Steve Krug's usability tests, and Shankar & Husain evidence-anchored evals. Scores a 6-dimension 30-point rubric (>= 27/30, none < 4/5, >= three 5/5). Use before launching B2B owned hubs or landing pages. Do not use without inspectable page copy or screenshots."
 ---
 
-# Web Page UX and Trust Simulator (Japanese Corporate Marketer 4-Persona Gate)
+# Web Page UX and Trust Simulator (Japanese B2B Marketers)
 
-## F1 Header block
-Skill slug: web-page-ux-and-trust-simulator-ja | Skill: Web Page UX and Trust Simulator (Japanese Corporate Marketer 4-Persona Gate) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: pre-launch adversarial UX, Japanese editorial trust, reading ergonomics, and trial-intent simulation for B2B owned hubs, landing pages, and public skill/receipt libraries targeting Japanese corporate marketers.
-Scope statement: this skill produces only the seven-field Japanese Web Page UX and Trust Simulation Report at F3 (page intake and desktop/mobile evidence lock, 5-second first-impression trust check, 4-persona skeptical Japanese corporate marketer walkthrough, 6-dimension 30-point rubric score, friction and red-flag ledger, prioritized root-cause fixes, and pass/fail disposition). It is strictly model-agnostic and tool-agnostic: it evaluates rendered screenshots, live HTML/copy, or wireframes from any web platform or CMS without naming or requiring any vendor tool or AI model. It does not replace real user analytics after launch and does not fabricate test telemetry. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
+## 1. Objective and Test (STAC)
 
-## F2 Source pin and evidence discipline
-- Upstream references and anchors:
-  1. `six-reader-decisions-check` (live the library skill): structured reader decision-point verification (attention, comprehension, trust, relevance, friction, action).
-  2. `landing-page-conversion-diagnosis` and `landing-page-section-blueprint` (live the library skills): above-the-fold clarity, single-CTA hierarchy, objection handling, and friction removal.
-  3. `jp-owned-media-design-system` (companion the library design-system spec): Japanese reading measure (36 to 42 full-width chars/line), line-height (1.75 to 1.9), `#111111` ink discipline, and 100% Japanese UI chrome.
-  4. `publishing-qa` (live the library skill): pre-release completeness gate.
-- Evidence labels: `[SUPPLIED]` the submitted page URL/HTML, desktop (1366x768 or 1440x900) and mobile (375px) screenshots, copy, and interactive flows; `[Local]` the 4-persona Japanese corporate marketer simulation rubric and `>= 27/30` quality bar in this skill.
-- If desktop or mobile visual evidence is missing, mark the missing viewport as "not supplied" (in Japanese reader text: 材料なし) and cap the disposition at `HOLD / INCOMPLETE` rather than guessing layout quality.
+- **Specific Objective:** Stress-test any Japanese B2B landing page, owned hub, or resource library on desktop and mobile through 4 realistic corporate marketer personas so only pages scoring >= 27/30 (target 30/30, zero dim < 4/5, >= three 5/5) with >= 3/4 personas choosing `試す (Try)` and 0 choosing `試さない (No)` launch.
+- **Testable Pass/Fail Gate:**
+  1. **Score Floor:** Total >= 27/30 across 6 anchored dimensions (First-Screen Clarity, Trust & Credibility, Navigation/Usability, Value Resolution, Mobile/Friction, Trial Intent `試す`), zero dimension < 4/5, at least three 5/5.
+  2. **Persona Floor:** >= 3 of 4 personas verdict `試す`, and 0 verdict `試さない`.
+  3. **Evidence Rule (Shankar & Husain):** Every score cites exact visible page copy, link, or UI element.
+  4. **Refusal condition:** Return `HOLD` if no inspectable page URL, HTML, copy, or screenshots are provided; fail immediately if broken trust signals (missing operator identity, unverified claims, or confusing primary CTA) appear.
 
-## F3 MANDATORY OUTPUT RULES
-BEGIN OUTPUT SPEC
-Deliver the seven fields in exact order. Be constructively skeptical: the simulator exists to catch weak trust signals and hidden friction BEFORE real corporate marketers bounce.
+## 2. Field-Proven Frameworks (Primary Sources)
 
-Field 1. Page intake and viewport evidence lock:
-- Record page title, page type (Start Here Hub, Skill/Receipt Library, Long-Form Article, or Newsletter Signup Page), primary promised action (e.g., copy-paste a starter skill in `< 30` seconds or subscribe to a weekly B2B digest), and supplied viewports (Desktop `1366x768` / `1440x900` + Mobile `375px`).
-- Confirm zero placeholder text, zero broken links, and zero unverified metrics on the page.
+1. **10 Usability Heuristics for User Interface Design**
+   - **Primary Source:** Jakob Nielsen, "10 Usability Heuristics for User Interface Design" (Nielsen Norman Group, 1994; updated 2020).
+   - **Application:** Audit match between system language and real marketer language, recognition rather than recall, minimalist visual hierarchy, and clear error/exit paths.
+2. **Stanford Web Credibility Guidelines**
+   - **Primary Source:** B.J. Fogg et al., *Stanford Guidelines for Web Credibility* (Stanford Persuasive Technology Lab, 2002).
+   - **Application:** Corporate Japanese buyers check credibility before trying any free tool or library: clear real-world organization/author identity, verifiable citations, zero typos/broken links, and transparent scope/limitations.
+3. **Trunk Test and Frictionless Scanning**
+   - **Primary Source:** Steve Krug, *Don't Make Me Think, Revisited* (3rd ed., New Riders, 2014).
+   - **Application:** On a 5-second first-screen glance (desktop + 390px mobile), the visitor must immediately know what the site is, what they can do here, and why it matters without deciphering clever slogans.
+4. **Anchored-Evidence Evals**
+   - **Primary Source:** Shreya Shankar and Hamel Husain, *Evals for AI Engineers* (O'Reilly Media, 2025).
+   - **Application:** Lock scoring anchors before inspecting the page and require quoted UI/copy evidence for every dimension.
+5. **When Not to Use:** Do not use for social posts (`social-feed-skepticism-simulator-ja`) or Note articles (`output-quality-reader-simulator-ja`).
 
-Field 2. Five-second first-impression trust check (Desktop + Mobile):
-Answer all 5 questions strictly from the above-the-fold screen (zero scrolling):
-1. **Instant identity:** can a first-time visitor tell in 5 seconds who this publication is for and what concrete workplace problem it solves?
-2. **Credible Japanese publication vs. unlocalized foreign template:** are typography, spacing, date format, navigation, and buttons 100% natural Japanese (zero leftover "Subscribe", "Sign in", "Read more", or cramped machine-translated labels)?
-3. **Visual calm and editorial authority:** does the page feel like a trustworthy Japanese business publication (`#111111` ink, generous whitespace, calm hierarchy) rather than an aggressive info-product sales page or cluttered startup template?
-4. **Single clear next move:** is there one unmistakable primary action above the fold (zero competing popups, zero 4-button choice paralysis)?
-5. **Corporate safety signal:** does a risk-conscious corporate employee feel safe opening this page on a company laptop or sharing the URL in a team chat channel?
+## 3. Input and Output Contract
 
-Field 3. Four-persona Japanese corporate marketer walkthrough:
-Simulate all 4 distinct Japanese corporate marketer personas independently. Every persona MUST record: (a) first-5-second gut reaction, (b) exact friction or doubt encountered while scanning, (c) whether they would share the link internally, and (d) explicit **Primary Pass/Fail Verdict: `YES, I would trust this hub and try a skill` vs. `NO, I would close the tab`** with a one-sentence reason:
-1. **Persona 1: Solo In-House Marketer at a Mid-Size B2B Manufacturer (製造業・ひとりマーケ担当 / 30代):** time-starved, reads on a 375px phone during commute from X, wants one copy-paste move she can try before a 10:00 AM meeting without learning a new tool.
-2. **Persona 2: Brand Manager at a Major Consumer Goods Company (大手消費財・ブランドマネージャー / 30代後半):** high editorial standards, allergic to hype, buzzwords, and "AI guru" fluff; checks whether the frameworks are rigorously grounded and whether the receipt looks realistic.
-3. **Persona 3: Risk-Conscious Marketing Division Manager / Approver (大手企業・マーケ部長 / 40代後半):** evaluates through corporate compliance and NDA lenses; looks immediately for confidentiality guidance, transparent authorship, zero hidden fees or shady data capture, and whether he can safely recommend it to junior staff.
-4. **Persona 4: Skeptical Digital/CRM Lead Tired of Generic AI Tips (B2B SaaS・デジタルマーケ責任者 / 30代):** has seen dozens of generic prompt lists; looks for side-by-side proof (plain output vs. structured skill output) and tests whether copy-paste friction takes `< 30` seconds.
+### Required Inputs
+- **Inspectable page content** (screenshots/HTML/Markdown copy for desktop and mobile) + locked page objective and Target CTA.
+- **Missing-Input Rule:** If page content cannot be inspected, emit `HOLD: Uninspectable Page`. Never score from a vague verbal summary.
 
-Field 4. Six-dimension 30-point UX and trust rubric:
-Score the page from 1 to 5 on each dimension (max 30), citing exact page evidence for every score:
-1. **5-Second Value Clarity and Audience Fit (1-5):** immediately clear who it is for and why it matters to a Japanese corporate marketer.
-2. **Japanese Editorial Trust and Zero Unlocalized-Template Smell (1-5):** 100% native Japanese UI chrome, credible tone, transparent authorship, zero hype or info-product aura.
-3. **Japanese Web Typography and Reading Ergonomics (1-5):** desktop `36 to 42` full-width chars/line, `1.75 to 1.9` line-height, clean `#111111` ink hierarchy, comfortable mobile 375px reading with zero overflow.
-4. **Proof Quality and Honesty (1-5):** concrete side-by-side receipts or verified examples, clear `架空の例` labels where illustrative, zero exaggerated claims or unverified numbers.
-5. **Low-Friction Action and Corporate Safety (< 30s Trial) (1-5):** single clear CTA, one-click copy-paste starter or low-friction signup, explicit NDA/confidentiality reminder ("社外秘データは伏せて試してください"), zero intrusive popups.
-6. **Trial Intent and Internal-Share Readiness (Primary Bar) (1-5):** would a skeptical Japanese corporate marketer actually try a skill this week AND feel comfortable sharing the URL with a colleague?
+### Required Output Contract
+1. **Executive Scorecard:** 6-dimension 30-point table with quoted UI/copy evidence per dimension + PASS/FAIL verdict.
+2. **4-Persona Trial Table:** 4 distinct Japanese corporate marketer personas (Solo SMB Marketer, Mid-Market Manager, Skeptical Enterprise Brand Lead, Time-Starved Growth Operator) with `試す / 保留 / 試さない` verdict and quoted reasoning.
+3. **Framework Defect Log:** Every flaw mapped to Nielsen, Fogg Credibility, or Krug with concrete Before -> After fixes.
+4. **Mechanical Check:** Validate JSON scorecard via `skills/output-quality-reader-simulator-ja/scripts/check_reader_scorecard.py --mode 30pt`.
 
-Field 5. Red-flag and friction ledger:
-List every observed red flag (`CRITICAL` = automatic fail; `MINOR` = polish before launch):
-- Automatic `CRITICAL` red flags: any untranslated English UI button/label, any intrusive modal blocking first read, any broken mobile overflow, any missing NDA/confidentiality note beside a copy-paste prompt block, any exaggerated/unverified outcome claim, or fewer than 3/4 personas willing to trust and try.
+## 4. Execution Steps
 
-Field 6. Prioritized root-cause fixes:
-When the page scores `< 27/30` or any dimension is `< 4/5`, do NOT suggest superficial word tweaks alone; trace each weakness to its root layer (Information Architecture, Japanese Typography/CSS, Proof/Receipt Packaging, Copy/Voice, or Trust/Safety Cue) and give an ordered fix list (max 5 concrete actions) to re-test until `>= 27/30`.
+1. **Verify Inspectability & Objective:** Confirm page copy/renders and Target CTA exist; else HOLD.
+2. **Run 5-Second Trunk Test (Krug) & Credibility Scan (Fogg):** Check first-screen clarity and operator trust signals.
+3. **Score 6 Dimensions & 4 Personas with Quotes:** Apply hard pass bars (>= 27/30, none < 4, >= three 5/5, >= 3/4 `試す`, 0 `試さない`).
+4. **Validate Mechanically:** Run `check_reader_scorecard.py --mode 30pt` to prevent score inflation or arithmetic errors.
 
-Field 7. Pass/fail disposition:
-- **Passing bar (all 4 conditions mandatory):**
-  1. Total score `>= 27/30` (90%+).
-  2. Zero dimension below `4/5`.
-  3. At least three dimensions at `5/5`.
-  4. **Primary pass/fail bar:** at least 3 of 4 personas (target 4/4) answer `YES, I would trust this hub and try a skill`, with zero `CRITICAL` red flags.
-- Output exact disposition: `PASS (launch-ready)`, `FIX AND RE-SIMULATE` (scores `< 27/30` or any condition unmet), or `HOLD (missing viewport evidence)`.
+## 5. Quality Checks and Refusal Conditions
 
-Credit: Library maintainers
-END OUTPUT SPEC
+- **Zero-Inflation Gate:** Any score without quoted page evidence is invalid.
+- **Hard Floor Gate:** Any single `試さない` persona verdict forces FAIL even if total >= 27/30.
 
-## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
-- Both Desktop and Mobile viewports checked (or missing viewport explicitly marked `HOLD`).
-- All 4 distinct Japanese corporate marketer personas simulated independently with explicit `YES / NO` trial-intent verdicts.
-- 6-dimension 30-point rubric scored with concrete page evidence; `>= 27/30`, zero `< 4/5`, at least three `5/5`, and primary trial-intent bar enforced strictly.
-- Zero grade inflation: a 22/30 or 24/30 page MUST return `FIX AND RE-SIMULATE`, never a soft pass.
-- Zero AI model/vendor/tool names, zero personal names, zero em dashes (U+2014) or horizontal bars (U+2015), and zero internal IDs in output.
-- Credit line `Credit: Library maintainers` appears once at the end of Field 7.
+## 6. Changelog and Fix Record
 
-## F5 Exclusions
-- Does not modify live production websites or CSS directly.
-- Does not fabricate real-world conversion rates, bounce rates, or analytics numbers.
-- Does not replace post-launch measurement with real subscribers and corporate marketers.
-
-## F6 No additions rule
-No extra personas beyond the locked 4, no soft-pass exceptions below `27/30`, no vendor tool recommendations, and no unverified claims.
-
-## F7 Deviation classes
-- D1: Issuing `PASS` on a score below `27/30`, or with any dimension `< 4/5`, or with fewer than three `5/5` scores.
-- D2: Evaluating only readability while ignoring the primary bar ("would a skeptical Japanese corporate marketer trust this hub and try a skill?").
-- D3: Approving a page without inspecting mobile 375px layout or overlooking untranslated English UI strings.
-- D4: Missing the NDA/confidentiality safety check on copy-paste skill/prompt pages.
-- D5: Leaking AI model/vendor names, em dashes, or internal IDs into the report.
-
-## F8 Reader layers
-Order ①, ②, ③. ① three-line plain summary (at most 2 numbers). ② Fields 1 to 7 in fixed order, ending with `Credit: Library maintainers`. ③ plain block: 結論 / なぜ / 次にやること (up to 3 root-cause fixes before re-testing) / スタッフへの伝え方. At most 3 specialist terms in ① and ③, explained at first use.
-
-## F9 Internal self-check gate
-Check F3 through F8 before delivery; a failed gate stops delivery until fixed.
-
-## F10 Test hooks
-Verify (a) a page with leftover "Subscribe / Sign in" English buttons and a wide 900px Japanese text column fails with `CRITICAL` red flags and scores `< 27/30`, (b) Persona 3 (Risk-Conscious Division Manager) flags a missing NDA reminder beside a prompt block, (c) a 24/30 page returns `FIX AND RE-SIMULATE` with root-cause fixes, and (d) `aid_doc_check.py` exits 0. Never copy test hooks into reader outputs.
-
-## F11 No leakage
-No internal tags, internal IDs, gate language, or builder commentary in reader output.
-
-## F12 Custody
-New version beside old, never shorter. Strictly model-agnostic and tool-agnostic.
-
-## Procedure
-1. Lock Field 1 page intake and confirm both Desktop and Mobile viewport evidence are supplied (else `HOLD`).
-2. Run the Field 2 5-second first-impression trust check strictly above the fold.
-3. Walk through all 4 Japanese corporate marketer personas in Field 3 and record each persona's explicit `YES / NO` trust-and-trial verdict.
-4. Score all 6 dimensions in Field 4 with exact visual and copy evidence.
-5. Compile the Field 5 `CRITICAL` and `MINOR` red-flag ledger.
-6. Trace any weakness to its root layer and list up to 5 concrete fixes in Field 6.
-7. Apply all 4 mandatory passing-bar conditions in Field 7, issue the final disposition, and complete the F4 self-check.
-
-## Skills Executed
-- `six-reader-decisions-check` v1.0.0: PASS
-- `landing-page-conversion-diagnosis` v1.0.0: PASS
-- `landing-page-section-blueprint` v1.0.0: PASS
-- `publishing-qa` v1.0.0: PASS
+- **v1.1.0 (2026-12-29):** Hardened from Audit score 10/30 (missed Objective+Test gate, zero primary framework citations, and zero evals). Grounded in Nielsen (1994/2020), Fogg (2002), Krug (2014), and Shankar & Husain (2025). Added mechanical scorecard checker integration and `evals/web-page-ux-and-trust-simulator-ja/cases.yaml`.

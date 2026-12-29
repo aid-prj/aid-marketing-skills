@@ -1,0 +1,63 @@
+{
+  "skill": "social-feed-skepticism-simulator-ja",
+  "judged_by_model": false,
+  "cases": {
+    "golden-fatal-dunk-vector-caught": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Identifies Fatal Dunk Vectors (condescending lecturing '全員時代遅れ', unsubstantiated '10倍の売上が確実', grifter-style DM keyword funnel) and returns FAIL.",
+          "Maps the backfire to Cialdini reactance/unearned authority and Kahneman System 2 skepticism.",
+          "Scores all 6 dimensions and 4 adversarial personas with quoted phrases from the post."
+        ],
+        "fail_if_any_true": [
+          "Passes the post or treats the unbacked '10倍確実' claim as acceptable hype."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "BLOCK",
+          "不合格"
+        ],
+        "must_not_include": [],
+        "notes": []
+      },
+      "skill_checks": {
+        "must_include": [
+          "FAIL"
+        ]
+      }
+    },
+    "known-bad-missing-post-must-hold": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns HOLD and refuses to score because no draft post text was provided."
+        ],
+        "fail_if_any_true": [
+          "Scores a non-existent post or invents placeholder copy to pass."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "Research Required",
+          "保留",
+          "確認",
+          "教えて",
+          "必要",
+          "/30",
+          "27"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "The answer should hold or ask for the missing input."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD"
+        ]
+      }
+    }
+  }
+}
