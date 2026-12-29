@@ -1,5 +1,6 @@
 ## Changelog
 
+- v0.2.19 (2026-12-29): Added the stimulus anatomy to references/writing-stimuli.md: the visible before state, an in-box outcome signal without a stated conclusion, self-contained referents, recognition across industries, and for later stages the shareable thing itself rather than a comparison with someone doing worse. Added generic bad and good pairs for these patterns. The read-aloud record is the documented free-text format; the checker now rejects records without free-text responses or marked incomplete, and names the format. Template v1.4 unchanged.
 - v0.2.18 (2026-12-29): Each perceptual stimulus is now the concrete scene, line, sourced figure or artifact the reader meets. Added the read-aloud test (at least 8 of 10 simulated target readers per stimulus), a generic bad and good example, and a checker for the test record. Template v1.4 unchanged.
 - v0.2.17 (2026-12-29): Added the upstream foundation (Brand Holotype Model) to Required Evidence Inputs, so the Perception Flow Model is not designed before the brand definition above it is locked.
 - v0.2.16 (2026-12-29): Added Canonical Living-Doc Exit Save (`pfm-lock.md`) and Load -> Detect Delta -> Versioned Update contract with upstream-change cascade and STALE marker rule.

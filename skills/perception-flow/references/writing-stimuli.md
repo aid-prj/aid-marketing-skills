@@ -27,13 +27,80 @@ Transition for a bicycle shop reader: from "a bit of noise from my bicycle is no
 
 The bad example names a category. The good example is the moment itself.
 
+## Stimulus anatomy
+
+A concrete scene can still fail the read-aloud test. Readers then describe the scene, read it as someone else's story, or take a closing sentence as being told what to think. The box has to give the reader enough to reach the next perception on their own, and nothing that decides it for them.
+
+Before writing, name the from-perception and the to-perception of that one transition. Then check the box against each part below.
+
+### (a) The visible before state
+
+Show what the reader asked, wrote or did first, in their own work context. The starting perception is a habit the reader does not yet see as a cause. When the box shows the earlier request or action, the reader can compare it with what happened next and notice the cause. A box that shows only the trouble, without what came before it, leaves readers at sympathy or at a different explanation.
+
+### (b) An outcome signal inside the box
+
+Show what happened as a result, in a way that cannot be read two ways: how much was revised, whether the result was used, or what came back. Avoid phrases that can mean opposite things, such as a gesture that could be either stopping or starting. Do not end with the writer's conclusion, such as "the difference is clear" or "this seems better". A stated conclusion reads as steering, and skeptical readers push back. Leave the conclusion for the reader to draw from the outcome.
+
+### (c) Self-contained referents
+
+Every person, object or procedure named in the box must be identifiable from the box itself. A pointer such as "the copied procedure" or "that file" refers to something the reader has not seen, and the reader stops there. Name the thing, or show it.
+
+### (d) Recognisable across industries
+
+The target readers work in different industries. A scene tied to one industry, such as one product category, makes readers from other industries treat it as someone else's case. Use a situation shared across industries, such as a monthly report, a plan or a proposal for a meeting, or show the pattern in general terms that any reader can map onto their own work.
+
+### (e) Later stages carry the shareable thing itself
+
+From satisfaction onward, including the move to repeat use and to advocacy, the box shows the thing the reader would reuse or share: the procedure, the output, or the moment of passing it on, together with the result it produced. Do not compare the reader with a colleague who is doing worse. Readers read that comparison as boasting and reject it, and a comparison gives them nothing to pass on.
+
+## Anatomy examples
+
+These examples are generic. Each pair shows one failure pattern.
+
+Before state and outcome, for a reader moving from "my bike is fine" to "the noise comes from how I brake":
+
+| | 知覚刺激 |
+| --- | --- |
+| Bad | 「坂道でブレーキがキーッと鳴った。点検したほうがいいのかもしれない。」 |
+| Good | 「下り坂で、ブレーキを最後まで一気に握った。キーッと鳴り、家に着くまで鳴り続けた。」 |
+
+The bad box shows the trouble and then tells the reader the conclusion. The good box shows what the rider did first and what followed, so the rider connects the two.
+
+Outcome that can be read two ways:
+
+| | 知覚刺激 |
+| --- | --- |
+| Bad | 「整備士のメモを見て、工具を置いた。」 |
+| Good | 「整備士のメモは、直した所と様子を見る所に分かれていた。工具を使わずに、そのまま乗って帰った。」 |
+
+Referent outside the box:
+
+| | 知覚刺激 |
+| --- | --- |
+| Bad | 「あの手順の下に、自転車の状態を一行で書く。」 |
+| Good | 「点検票の『ブレーキ』の欄に、『下り坂で鳴る』と一行だけ書いた。」 |
+
+One-industry scene:
+
+| | 知覚刺激 |
+| --- | --- |
+| Bad | 「ロードバイクのカーボンホイールで、下り坂のブレーキングを記録した。」 |
+| Good | 「通勤の自転車で、いつもの下り坂。ブレーキを握ったときの音を、その場でメモした。」 |
+
+Later stage, sharing:
+
+| | 知覚刺激 |
+| --- | --- |
+| Bad | 「隣の人はまだブレーキの音に困っている。自分はもう直して、気持ちよく走っている。」 |
+| Good | 「同僚が『またブレーキが鳴る』と言ったので、点検票に書いた一行を見せた。同僚も同じように書いて、翌日には点検に出した。」 |
+
 ## Read-aloud test
 
 Run this for every stimulus after Procedure step 4 and before locking the sheet. Rerun it for any stimulus whose words or transition change.
 
 1. Define ten distinct simulated target readers. For each stimulus, give each reader only that persona and the starting perception.
 2. Show the reader the single stimulus box text exactly as it will appear on the sheet, and ask them to read it aloud and answer: 「読んで、あなたはどう思いましたか。自分の言葉で一文で話してください。」 Do not show the intended next perception, the other boxes, the strategy or the expected answer.
-3. Record the reader's answer word for word. Count a pass only when the answer expresses the intended next perception in the reader's own meaning. Count a failure when the reader stays where they were, describes the box as an instruction, moves to a different perception, or merely says the text is clear. Record which part of the stimulus caused the answer.
+3. Record the reader's free-text answer word for word, in the responses list of the format below. A choice among prepared options is not a free-text answer and does not count. Count a pass only when the answer expresses the intended next perception in the reader's own meaning. Count a failure when the reader stays where they were, describes the box as an instruction, moves to a different perception, or merely says the text is clear. Record which part of the stimulus caused the answer.
 4. Pass bar: at least 8 of 10 readers pass, separately for each of the seven stimuli.
 5. If a stimulus fails, discard it and write a new one from the transition. Do not keep adding phrases to a failing stimulus. Keep the failed round in the working record and test the new one with all ten readers.
 6. Save the record with the working record, never on the sheet. Simulated answers are planning evidence; actual reader behaviour is measured after release.
@@ -42,7 +109,7 @@ Check the saved record with standard Python:
 
     python3 skills/perception-flow/scripts/check_stimulus_read_aloud.py read-aloud.json sheet-data.json
 
-The checker exits 1 when any stimulus is missing, a stimulus differs between the test record and the sheet, answers are missing, personas repeat, or fewer than 8 of 10 pass. It checks the record; judging what a reader meant remains the scorer's job, and a reviewer who did not write the stimuli should check that judgment.
+The checker exits 1 when any stimulus is missing, a stimulus differs between the test record and the sheet, answers are missing, personas repeat, or fewer than 8 of 10 pass. It also exits 1 when the record is not in the free-text format below, for example when a stimulus stores choices, scores or a pending status instead of a responses list, or when the record status is not complete. The error then names the documented format. It checks the record; judging what a reader meant remains the scorer's job, and a reviewer who did not write the stimuli should check that judgment.
 
 Record format:
 
