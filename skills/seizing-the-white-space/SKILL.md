@@ -35,7 +35,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Seizi
 
 ## F3. MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：会社の名前と今の商売を一文で、狙う機会を一文で、決める人の名前、判断に使う材料（お客さんの様子、売上や費用の記録、今の商売の進め方、まだ無いもの）。
@@ -47,7 +47,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Seizi
 7. やらないこと：この判断でやらないことを名前で挙げ、理由を一言添える。新しい商品だけを作って今の進め方に載せること、新しい進め方を今の進め方の残し分や物差しだけで切ること、機会が新しい市場にあるというだけでホワイトスペースと決めることは、関係する場合は必ずここで落とす。
 8. 出典行：最後に次の行をそのまま置く。
 出典：Mark W. Johnson『Seizing the White Space: Business Model Innovation for Growth and Renewal』（Harvard Business Press、2010年）。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 Reader layers (Master sections 15 and 16, additions only, never replacing the rules above): every output is presented in the order ① まず3行 box, ② the framework output exactly as specified above, ③ plain-explanation block. The plain layers are a chartered explanatory layer of the slide template, not the Master's framework content, and they claim no more than ②. Limits: at most 2 numbers in ①, at most 3 in ③; at most 3 jargon terms, each explained in the same sentence at first use; no evidence tags, rule numbers, or other frameworks in ① and ③; the plain block's next steps are only observations, checks, and evidence-gathering steps the framework output itself calls for, or a decision named as the owner's own open decision with later steps gated on it.
 

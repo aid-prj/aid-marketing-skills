@@ -16,7 +16,7 @@ Scope statement, on the skill's face: this skill produces only the Master's own 
 Pin: Walter Murch, In the Blink of an Eye: A Perspective on Film Editing, Silman-James Press, 1995 edition, pages 17 to 20 only; text read first hand 2026-12-20 through the Berkeley iSchool course page carrying the passage as a direct quotation with title, author, publisher, and page range stated. Cross-checks, SECONDARY: Video and Filmmaker tutorial summary; Video Intelligen summary; Vinc.ai research summary, read 2026-12-20. Evidence labels: [A] the pinned excerpt, [C] a documented case in a source, [I] interpretation, [P] named practitioner material, [Local] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or 分からない, never filled in. The six values (51, 23, 10, 7, 5, 4) are the author's priority weights, described by him as slightly tongue-in-cheek but not completely; no run presents them as measurements or adds them up. Timing and shot facts in a run come only from the case facts.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：判断するカット（前のショット、カットする時点、次のショット）、作品または場面の名前、決める人の名前。
@@ -28,7 +28,7 @@ Pin: Walter Murch, In the Blink of an Eye: A Perspective on Film Editing, Silman
 7. やらないこと：この判断で扱わないものを名前で挙げる（例：作品全体の評価、脚本の直し、撮影そのものの評価、点数の合計による決定）。
 8. 出典行：最後に次の行をそのまま置く。
 出典：Walter Murch『In the Blink of an Eye: A Perspective on Film Editing』（Silman-James Press、1995年）。カットは感情を第一に、6つの基準の優先順位で判断する。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The eight items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

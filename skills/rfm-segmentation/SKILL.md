@@ -28,7 +28,7 @@ Before producing any final recommendation, diagnosis, or commitment with **RFM S
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (CRM/transaction cohort pull, qualitative buyer-need interviews, and segment size/profitability verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：対象の店舗または事業の名前、分析する顧客の範囲（誰の購買記録か、人数）、集計する期間（開始日と終了日）、決める人の名前、分析する日。
@@ -42,7 +42,7 @@ Before producing any final recommendation, diagnosis, or commitment with **RFM S
 9. 記録の項目：顧客の範囲、期間、定義、境界値、顧客ごとの実数値とスコア、セグメントの条件と人数、対応の判断。この項目で記録する、と書く。
 10. 出典行：最後に次の行をそのまま置く。
 出典：RFM分析はダイレクトマーケティングの実務から生まれた手法で、Bult and Wansbeek（1995年）とHughes『Strategic Database Marketing』（1994年）に整理された。この説明は二次資料で確認した方法にもとづき、原典の引用は含まない。作成：ライブラリ管理者。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

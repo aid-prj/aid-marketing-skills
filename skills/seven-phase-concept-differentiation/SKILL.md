@@ -63,7 +63,7 @@ Before producing any final recommendation, diagnosis, or commitment with **7-Pha
 
 ## F3 MANDATORY OUTPUT RULES
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 The output is one run record with the following fields in this order, followed by the credit line as the last line.
 
 Field 1. The shop and the decision as the reader states them. What the shop or service sells, to whom today, and the concept question this run must decide, in the reader's own terms.
@@ -88,7 +88,7 @@ Field 10. Hold and open line. Every phase not performed or scaled, named with it
 
 出典行：最後に次の1行をそのまま書く。
 出典：ライブラリ管理者「this skill Who/Whatコンセプト決定7フェーズ」v0.1、2026-12-21。土台はXの実務記事1件（田部正樹 @tabemasaki1、2026-08-10、保存117件）であり、外部の著者の理論ではない。手順は記事の順序のままに記し、追加は[Local]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
 

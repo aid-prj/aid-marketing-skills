@@ -20,7 +20,7 @@ Before producing any final recommendation, diagnosis, or commitment with **検�
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (buyer inquiry/RFP review, competitor package-and-tier benchmark audit, delivery-capacity costing, and current platform fee/rule verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Plain-Japanese Reader Headers, Turn-Pacing & Provisional Strategy Anchor (日本語検収見出し・会話ペース・暫定方針ベース):
 - **Turn-Pacing Cap:** Ask at most 3 to 4 plain-Japanese questions per turn during intake.
 - **Plain-Japanese `検収` Reader Headers (読者向け標準見出し):** In Japanese outputs delivered to bosses or procurement, label Fields 1 to 7 with plain-Japanese `検収` headers: ① 検収対象と前提 (Field 1) / ② 方針と整合している点 (Field 2) / ③ 方針との矛盾点 (Field 3) / ④ 価格チェック (Field 4) / ⑤ 抜け漏れ・別途費用リスク (Field 5) / ⑥ 未検証数値・根拠不足 (Field 6) / ⑦ 検収判定と契約前質問リスト (Field 7).
@@ -34,7 +34,7 @@ Field 6 Numbers that cannot be verified: every number in the document that the a
 Field 7 Verdict and questions before signing: one verdict, chosen from: sign as is; sign only with the named conditions; do not sign as proposed; not enough material to judge. The verdict names the one or two findings it rests on. It then lists the questions the owner asks the issuer before signing, each tied to a finding in Fields 3 to 6, and the conditions a signature must carry if the verdict is conditional. A decision that only the owner can make (for example, whether the work matters enough to pay for at all) is named as the owner's decision, not made here.
 Credit line: the last element of every output is the exact credit line below.
 出典：ライブラリ管理者。本検収は、ライブラリ独自の検収手順によるもので、土台はライブラリの Marketing Reality Check である。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The seven fields are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## Procedure (Master section 7 order)

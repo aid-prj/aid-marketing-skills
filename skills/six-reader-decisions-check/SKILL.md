@@ -43,7 +43,7 @@ Evidence discipline: the piece's promise, proof, pain, and story are the reader'
 
 ## F3 MANDATORY OUTPUT RULES
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 The output is one run record with the following fields in this order, followed by the credit line as the last line. The rewritten piece accompanies the record; the record is what is checked.
 
 Field 1. Piece record. The post or article as supplied (its text, its surface, its promise as written), each as supplied or recorded as not supplied. No piece, no run.
@@ -56,7 +56,7 @@ Field 4. Hold and open line. Every unproven proof point, every unsupplied fact, 
 
 出典行：最後に次の1行をそのまま書く。
 出典：ライブラリ管理者「SK-EX-READER-DECISIONS 読者の6つの決断チェックと書き直し」v0.2、2026-12-21。土台はX記事1件（Jay Yang @Jayyanginspires、2026-12-18、保存154件）であり、外部の著者の理論ではない。6つの決断と2つの練習は記事の順序と形のままに記した。記事が挙げる成果は著者自身の投稿のものであり、期待値としては記していない。内容は2026-12-21時点の記録であり、使用前に再確認する。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
 

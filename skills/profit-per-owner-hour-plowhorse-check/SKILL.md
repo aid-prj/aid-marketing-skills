@@ -36,7 +36,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Profi
 
 ## F3 MANDATORY OUTPUT RULES
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：事業の名前、比べる商品・メニュー・売り方、決める人、週に働ける時間。
@@ -66,7 +66,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Profi
 9. 記録の項目：日付、表の数字と出どころ、並び、忙しいのに残らないもの、変えるときの条件、おすすめ、試しの結果、次に見直す日。
 10. 出典行：最後に次の1行をそのまま書く。
 出典：ライブラリ管理者「オーナー1時間あたりの利益と、忙しいのに残らない商品の見直し」作業用の下書き v0.1.0（2026-12-26）。ライブラリが小さな事業の時間の使い方を見直すために組み立てたもので、特定の著者の方法ではない。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
 

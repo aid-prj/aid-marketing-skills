@@ -34,7 +34,7 @@ If input 3 (Real Briefs) or input 4 (Scoring Rubric and Keep Threshold) is missi
   7. **Model-agnostic and tool-agnostic.** Runs may use any execution environment and any grader the requester chooses; the report never names or requires a specific AI model, vendor, or tool.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 
 ### Stage 0: Evidence gate
 Run `decision-research-readiness-gate` on the Required Evidence Inputs. On any missing required input, output `HOLD: Research Required` with each gap named, and stop.
@@ -108,7 +108,7 @@ Pre-registered keep rule: <text> | Pre-registered on: <date> | Runs per variant:
 ```
 
 Credit: Library maintainers
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 | # | Check | Pass condition |

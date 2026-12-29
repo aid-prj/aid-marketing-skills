@@ -63,7 +63,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Refer
 
 ## F3 MANDATORY OUTPUT RULES
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 The output is one swap test record with the following fields in this order, followed by the credit line as the last line.
 
 Field 1. Swap inputs record. The reference video (whose it is and that the reader holds the right to reuse it), the character sheet (whose persona it carries, and the rights and consent state for that persona), the generation tool used (the reader's chosen video generator, recorded by capability and name as the reader's choice), and the paid generation cost stated as the reader's. Each item as supplied or recorded as not supplied. A persona whose consent state is not supplied stops the run at this field; the record shows the stop.
@@ -76,7 +76,7 @@ Field 4. Paid selection and disclosure record. The videos selected to run as pai
 
 出典行：最後に次の1行をそのまま書く。
 出典：reference-swap-ai-ugc-video-test「reference-swap-ai-ugc-video-test 参照差し替えAI UGC動画のオーガニックテスト」v0.1.1、2026-12-28。土台はXの実務投稿1件（Simone Canc @simonecanciello、2026-11-27、保存101件）の2ステップであり、差し替えプロンプトは投稿の文字列のままに記した。投稿の第3ステップ（外部サービスによるファネル構築）と収入のうたい文句は本スキルに含めない。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
 

@@ -26,7 +26,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Seque
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (baseline variance and power/MDE calculation, randomization/spillover audit, and pre-period instrumentation verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Question, streams, and outcome: the experiment, the null hypothesis (no effect, theta = 0) and the alternative (theta not 0), the streams compared, the single outcome counted the same way in both streams, and the effect measure (difference in means or in conversion rates).
 Field 2. Design fixed before data: alpha; the mixing distribution H over effect sizes, in the normal case its variance tau^2 and the basis for it in the effect sizes considered plausible before the run; the data model (single-parameter exponential family, two-stream normal with known common variance, or two-stream Bernoulli under the paper's asymptotic form); the truncation cap if one is set, or "no cap set"; and the decision rule, stop and reject the first time the mixture likelihood ratio reaches 1/alpha.
 Field 3. At the current look, computed by the stated formulas only: observations per stream, the observed effect (sample average or difference D), the variance V of that effect estimate, the mixture likelihood ratio Lambda = integral over Theta of (f_theta(s_n) / f_theta0(s_n))^n dH(theta), which for normal data with H = N(0, tau^2) is Lambda = sqrt(V / (V + tau^2)) times exp(tau^2 D^2 / (2 V (V + tau^2))), and the always valid p-value, the smallest value of 1/Lambda seen at any look so far (it never rises). An ordinary fixed-horizon p-value is never reported as this test's p-value.
@@ -34,7 +34,7 @@ Field 4. Validity conditions, checked at this look: observations independent wit
 Field 5. Alternatives kept separate, named and not used: a fixed-horizon test (valid only at its one planned sample size, never at a peek); a group-sequential design with alpha spending or O'Brien-Fleming boundaries (a planned set of looks with a planned maximum sample size; a different design that yields no always valid p-value). Neither is merged with, substituted for, or averaged into the mixture likelihood ratio.
 Field 6. Decision and limits: one decision (reject and ship, continue collecting, or stop at the cap as inconclusive), the current always valid p-value and Lambda against the 1/alpha threshold, and one sentence on what the result does not show, including that failing to reject is not proof of no effect (the test never accepts the null in finite time) and that validity is bought with power and run time compared with a fixed-horizon test at its planned size.
 Credit line, written exactly as the last line of every output: 出典：Johari, Koomen, Pekelis and Walsh, "Always Valid Inference: Continuous Monitoring of A/B Tests", Operations Research 70(3), 2022 (arXiv:1512.04922).
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - MS1. Were alpha and the mixing distribution H (tau^2 in the normal case) fixed before data, with the tau^2 basis stated?

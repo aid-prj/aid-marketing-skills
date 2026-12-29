@@ -16,7 +16,7 @@ Scope statement: this skill produces only the seven-field Theme Customization an
 - Absent evidence is written "not supplied" (材料なし). Never fabricate Lighthouse scores or contrast ratios.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Every execution of this skill MUST output exactly these seven fields in order, with zero extra sections and zero omitted fields.
 
 ### Field 1. No-Fork Override Strategy and Maintenance Ceiling
@@ -87,7 +87,7 @@ Gate rule:
 - Author credit: Library maintainers
 - Handoff targets: `landing-page-cro-and-design-qa-ja` (CRO and design-taste sweep), `web-page-ux-and-trust-simulator-ja` (desktop + mobile 4-persona trust simulation).
 - Exact skills executed in this run.
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - Verify all 7 fields exist in order.

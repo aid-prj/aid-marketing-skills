@@ -26,7 +26,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Produ
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (prior-feedback audit, decision-question and kill-criteria sign-off, and verified participant screening frame). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Product and respondents: the product surveyed, who was eligible (users who had experienced the core of the product, with the eligibility rule stated exactly as applied), how many were surveyed, how many valid responses were received, and the survey window. Responses from people who no longer use the product, if the survey offered that option, are counted and reported separately, never inside the score denominator unless the run states so before reading results.
 Field 2. The core question and its answers: the question "How would you feel if you could no longer use [product]?" with the three answers very disappointed, somewhat disappointed, and not disappointed, and the count and share of each answer. No other question's answers are merged into this field.
 Field 3. Score and benchmark reading: the score is the count answering very disappointed divided by the valid responses, stated as a percentage with its numerator and denominator; the reading against Sean Ellis's benchmark is stated exactly as one of: at or above 40 percent (the benchmark Ellis published for product-market fit), or below 40 percent (below the benchmark; Ellis's published pattern is that startups struggling for traction are always under 40 percent). The benchmark is reported as Ellis's rule of thumb from comparing nearly 100 startups, never as a statistical law or a guarantee.
@@ -34,7 +34,7 @@ Field 4. Segmentation by the disappointment answer (SECONDARY, Vohra): responden
 Field 5. Validity and limits, checked before any decision: respondent count against the run's stated minimum or "not supplied", eligibility actually applied, no respondent surveyed more than once in the wave (SECONDARY, Vohra), self-selection or friendship bias named where the case facts suggest it, and the statement that the survey measures stated disappointment, not observed behaviour.
 Field 6. Result and decision: the Field 3 reading, the Field 4 segment reading if supplied, one decision (scale growth, keep building toward fit, narrow to the segment that shows fit, or hold and resurvey), the next evidence step (for a below-benchmark result, the SECONDARY engine step that applies: deepen what the very disappointed value, or address what holds back the somewhat disappointed whose main benefit matches), and one sentence on what the result does not show.
 Credit line, written exactly as the last line of every output: 出典：Sean Ellis, "The Startup Pyramid", Startup Marketing blog, 2009 (primary: the PMF survey and the 40 percent very disappointed benchmark); marked secondary: Rahul Vohra, "How Superhuman Built an Engine to Find Product-Market Fit", First Round Review, 2018.
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - PM1. Is eligibility stated exactly as applied, limited to users who experienced the core product?

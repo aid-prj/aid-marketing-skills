@@ -28,7 +28,7 @@ Before producing any final recommendation, diagnosis, or commitment with **RAPID
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (primary fact-base verification, stakeholder/decision-rights mapping, and multi-option risk/kill-criteria review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1 Decision: one decision only, stated as a question or a verb phrase, with its deadline or date if the brief gives one, and its status (open, or decided and by whom).
 Field 2 Framework used: RAPID or DACI, one only, with the one line reason it fits this decision. The framework not used is named as not used for this decision.
 Field 3 Role table: only the chosen framework's own roles, in its own order. RAPID: Recommend, Agree, Perform, Input, Decide. DACI: Driver, Approver, Contributors, Informed. Each role carries the named person or post from the brief, the duty in this decision, and the evidence state (brief fact, or not supplied). Exactly one person is named Decide (RAPID) or Approver (DACI). A role with nobody named in the brief is written as not supplied, with the action that would fill it.
@@ -38,7 +38,7 @@ Field 6 Execution and notice: for RAPID, the Perform holder and what they carry 
 Field 7 Unresolved and excluded: roles still not supplied, disagreements still open, what this assignment does not decide, and the frameworks and moves excluded for this decision.
 Credit line: the last element of every output is the exact credit line below.
 出典：RAPID は Paul Rogers and Marcia Blenko「Who Has the D?」Harvard Business Review, January 2006, Reprint R0601D（Bain & Company）。DACI は Atlassian Team Playbook「DACI: A Decision-Making Framework」（出典は発行元ページのみ、考案者は特定されていません）。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The seven fields are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

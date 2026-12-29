@@ -32,7 +32,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Publi
 - **Track rule preserved:** the gate checks only the evidence of the track that applies. A verified Track B customer case study is never held for missing Track A `[RUN-BASE]` or `[RUN-SKILL]` logs, and a Track A receipt is never held for missing Track B case records. The existing track-specific `[MISSING]` HOLD rules stay unchanged.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Every execution of this skill MUST output exactly these seven fields in order, with zero extra sections and zero omitted fields.
 
 ### Field 1. Receipt Identity and 30-Second Findability Metadata
@@ -103,7 +103,7 @@ Gate rule:
 - Author credit: Library maintainers
 - Handoff targets: `owned-hub-architecture-and-ja-localization` (library index placement), `b2b-landing-page-wireframe-and-copy-ja` (featured proof card on Start Here), `note-to-owned-hub-repurposing-ja` (newsletter digest link).
 - Exact skills executed in this run.
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - Verify all 7 fields exist in order.

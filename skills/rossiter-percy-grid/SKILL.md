@@ -33,7 +33,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Rossi
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 1. Brand awareness objective: recognition or recall, stated as the awareness task that must come before brand attitude, with the case reason (buyers choose at the shelf or point of sale, or must bring the brand to mind before purchase). Plus its evidence state.
 2. Quadrant placement: one of (Q1) low involvement, informational; (Q2) low involvement, transformational; (Q3) high involvement, informational; (Q4) high involvement, transformational. No other quadrant name is used, and no placement is given without items 3 and 4.
 3. Involvement finding: low or high, with the perceived risk evidence behind it (money, social or psychological risk in choosing this brand wrong, and the search or trial behaviour the case shows). Plus its evidence state: case fact, provisional reading, or not supplied.
@@ -44,7 +44,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Rossi
 8. Hold and unresolved line: every finding whose evidence is not supplied or only provisional is named here, and the placement is marked settled or provisional accordingly. A placement with an unknown motivation or an unknown involvement level is a hold, not a placement.
 出典行：最後に次の1行をそのまま書く。
 出典：Rossiter、Percy and Donovan「A Better Advertising Planning Grid」Journal of Advertising Research 31(5)、1991年、11-21ページ。原典論文は未所持で、本スキルは二次資料に基づく。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 The fields are produced in the block's order: the brand awareness objective; the quadrant placement; the involvement finding; the motivation finding; the quadrant strategy; the target audience type; the ruled out line; the hold and unresolved line; and the credit line as the output's last element, character exact.
 

@@ -15,7 +15,7 @@ Scope statement: this skill produces only the Master's six-field shaping output 
 Pin: channel drafting plan 2026-12-20, Sections 3.3, 3.4, and 5.5; Ubersuggest name check TSV, 2026-12-20 (125 terms, 71 with volume), held record for English terms only; Rakko returns ledger of 2026-12-27 (2,031 distinct Japanese terms, built from the Rakko returns Rakko-1121.csv and Rakko-1020.csv of 2026-12-27), held record for Japanese terms; corporate Rakko pass of 2026-12-27 (the corporate set of 2026-12-27, Japanese terms), held record for Japanese corporate terms; FW-TI-029 Search-Need Mapping Master v1.0 (passed), gap and routing rules binding; SK-W36 Master v1.0 (passed), drafting route presumed for full-article runs where an SK-W36 contract exists; for title-only runs with no SK-W36 contract, the piece's own record (case sheet, plan row, or piece record) is the fact source. Labels: [A] held basis, [Local] local design. Absent evidence: "not supplied".
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. The demand record: the term exactly as searched, its language and market, its monthly volume copied from the held record named here (record name and date stated), or "not supplied" where no held record carries the term. The held record is chosen by the term's language: for a Japanese term, the Rakko returns ledger of 2026-12-27 or the corporate Rakko pass of 2026-12-27 (corporate set 2026-12-27); for an English term, the Ubersuggest name check TSV of 2026-12-20. A term absent from its held record is unmeasured and written "not supplied"; a volume of 0 is written only where the held record measured that exact term at zero. No volume, difficulty score, competition figure, or ranking expectation may be stated from any other source, estimated, or supplied from memory.
 Field 2. The intent statement: in one sentence, what the searcher is trying to do (learn what a term means, learn how to do something, compare options, or decide), tied to the wording of the term itself, plus the piece's promise in one sentence: the answer this piece actually gives to that intent, stated at the strength the writer's facts support (the SK-W36 contract facts in a full-article run, or the piece's own record in a title-only run with no SK-W36 contract).
 Field 3. The routing decision, under FW-TI-029: one of (a) pain door, the term is a pain term with a matching skill; (b) framework-name door, allowed only where the held record in Field 1 shows real name demand for the framework name; (c) framework name behind a pain door, where the name's held volume is zero or near zero: the pain term that carries it is named, with its held volume or "not supplied", and the framework name is given no door, title position, or heading of its own as a search device; (d) GAP, the term has no matching skill: the gap is named as a gap, no neighbouring skill is presented as its match, and no piece is shaped for the term until the gap is filled. Exactly one routing is recorded.
@@ -26,7 +26,7 @@ Slate form (two or more titles). The single-piece form is the six fields above, 
 
 Credit line, written exactly as the last line of every output: Credit: Library maintainers.
 
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - SE1. Is the demand record named with its date in Field 1, and is every volume copied from it or written "not supplied", with no invented volume, difficulty score, or ranking statement anywhere?

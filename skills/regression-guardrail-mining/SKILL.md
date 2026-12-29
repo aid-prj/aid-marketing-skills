@@ -32,7 +32,7 @@ If input 1 (Defect Ledger / Review Archive) is missing or has no concrete defect
   6. **Model-agnostic and tool-agnostic.** Checks may be implemented by any mechanism the requester chooses; the report never names or requires a specific AI model, vendor, or tool.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 
 ### Stage 0: Evidence gate
 Run `decision-research-readiness-gate` on the Required Evidence Inputs. On any missing required input, output `HOLD: Research Required` with each gap named, and stop.
@@ -95,7 +95,7 @@ Coverage Target Bar: <value> | Verdict: MEETS_TARGET | BELOW_TARGET
 ```
 
 Credit: Library maintainers
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## Appendix: Optional Layer 1 Marketing Defect Catalog (brand-agnostic starter taxonomy)
 Optional. Use only when the deliverables are marketing deliverables and the archive is thin. It is a starter taxonomy for clustering, never a substitute for the Defect Ledger / Review Archive, and it never counts toward coverage by itself.

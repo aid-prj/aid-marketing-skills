@@ -36,7 +36,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Produ
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 [Local] Field=Decision line | Content=the one direction decision for this product and purpose: carry the named direction into the brief, carry it as a hypothesis pending the named observation, or hold because a decisive product fact is missing | Unknowns=a decision may not be upgraded past the evidence state of the Truth candidate row | Next decision=fixes what the brief owner does next
 [Local] Field=Source and scope line | Content=Product Truth is a library Index label; the basis is PT1 Kirkwood interview with Luke Sullivan [P] and PT2 Unbore notes [secondary]; the book Hey Whipple, Squeeze This is not held and no book content is claimed | Unknowns=none; this line is fixed in every output | Next decision=fixes the authority every later row may claim
 [Local] Field=Truth candidate row | Content=the single truest supportable thing that can be said about this product or brand, stated in one sentence; its claim type (fact, subjective judgment, or hypothesis); the evidence for it (source, scope, date) or the words not supplied | Unknowns=an observation with no supplied evidence is written as a hypothesis, never as a fact | Next decision=states what may be said as true and what may only be explored
@@ -45,7 +45,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Produ
 [Local] Field=Claim ledger | Content=every factual claim in the rows above, each with its claim type, its source or case fact, and its scope; any claim with no source is listed as unsupported and is not used | Unknowns=unsupported claims stay listed, never silently dropped and never promoted | Next decision=states what an evidence reviewer can check, claim by claim
 [Local] Field=What would have to be true and next observation | Content=the decisive assumption the direction depends on, the one observation that would confirm or reverse it, who makes that observation, and what changes if it reverses | Unknowns=where no observation can be named, the direction stays a hypothesis and the output says so | Next decision=states the evidence step that comes before any effect claim
 [Local] Credit line, exact, last element of the framework output: "出典：Product Truth は the library の索引ラベルです。Luke Sullivan の教えとして、Scott Kirkwood によるインタビュー Start with the Truth（HOW Online）[P] と、Unbore の読書ノート [secondary] に基づきます。Hey Whipple, Squeeze This の原著は未入手・未読であり、原著の文言や事例は示していません。3つの欄（ほんとうのこと、ぶつかり合い、生まれる方向）は the library が作った分析の欄です。"
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Runtime self-check
 
