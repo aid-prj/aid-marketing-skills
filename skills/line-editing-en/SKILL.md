@@ -2,7 +2,7 @@
 name: line-editing-en
 version: "0.1.0"
 legacy_id: SK-W13-EN
-description: "Edit an English draft line by line and remove signs of AI writing without changing claims, with a log. Use for native English drafts. For English written from Japanese, use SK-W13-JE."
+description: "Edit an English draft line by line and remove signs of AI writing without changing claims, with a log. Use for native English drafts. For English written from Japanese, use line-editing-je."
 ---
 
 # Line Editing and AI-Tell Removal (Native English)

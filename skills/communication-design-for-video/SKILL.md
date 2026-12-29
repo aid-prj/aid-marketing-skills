@@ -1,7 +1,7 @@
 ---
 name: communication-design-for-video
 version: "0.1.5"
-description: "Decide the brief and concept for one video before production: route, audience and meeting point, one change, claim and support, tasks for production. Use at the start of a video project. For a product demo plan, use communication-design-for-video."
+description: "Decide the brief and concept for one video before production: route, audience and meeting point, one change, claim and support, tasks for production. Use at the start of a video project. For a product demo plan, use product-video-plan."
 ---
 
 # Communication Design for Video (CD for Video)

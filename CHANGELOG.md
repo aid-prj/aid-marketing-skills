@@ -4,6 +4,7 @@ This list covers the library as a whole. The newest version is at the top.
 
 ## Unreleased - 2026-12-29
 
+- Fixed 21 skill descriptions whose pointer to a neighbouring skill named the skill itself or an old code ID. Each now names the right neighbouring skill, so the description routes to the intended skill.
 - Progressive disclosure, batch 3: 20 more long skills, the next most often named in the chain documents, now keep a short SKILL.md with their other sections moved word for word into references/. The size baseline was trimmed to the 153 skills still over 20,000 bytes.
 - Progressive disclosure, batch 2: 20 more long chain skills, including perception-flow, japanese-note-channel, x-hook-and-post-scorer-ja and the slide and reader review skills, now keep a short SKILL.md with their other sections moved word for word into references/. The size baseline was trimmed to the skills still over 20,000 bytes.
 - Progressive disclosure, batch 1: 20 long skills used in the chains now keep a short SKILL.md and move their other sections word for word into references/rules.md, references/background.md and references/HISTORY.md, with a required-reading list in SKILL.md. The pattern is described in docs/progressive-disclosure.md. CI now enforces a 20,000-byte size budget for SKILL.md (scripts/check_skill_size.py); skills already over the budget are listed in scripts/skill_size_baseline.json and cannot grow.
