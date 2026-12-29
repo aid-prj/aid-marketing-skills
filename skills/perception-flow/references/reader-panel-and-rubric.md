@@ -74,3 +74,14 @@ Record the judgment on every response, with the evidence: the part of the answer
     python3 skills/perception-flow/scripts/check_stimulus_read_aloud.py --pair MAKER.json NONMAKER.json SHEET-DATA.json --panel PANEL.json
 
 The checker exits 1 when a record has no panel_id, when its personas are not the locked panel, when a response has no judgment or its pass disagrees with its judgment, when a maker pretest mostly restates the scene, or when the maker and non-maker records name different panels. It checks the record and the panel match. Whether a judgment is right remains the scorer's responsibility, checked by the non-maker reviewer.
+
+## Judging against the locked next perception
+
+Judge each answer against the locked to-perception of that one transition, including any hedge or remaining doubt that the to-perception itself keeps.
+
+- reached, even with a reservation: the reader states that next perception, or its meaning, and connects it to the box, and only adds that the result is not yet proven for every future case or every other person. The stage did not ask for that general proof. pass is true.
+- other: the reader refuses the next perception, stays at the start, blames something else, reads the box as an instruction or a finished report, or moves elsewhere. A reservation that replaces the next perception is still a failure. pass is false.
+
+This does not change the pass bar. At least 8 of 10 readers must pass, separately for each stimulus. Do not lower the bar to make a draft pass. When the same skeptic types miss across rounds, group the misses by skeptic type and by box before writing again, and fix the writing pattern, not the bar.
+
+Before rewriting a failed stimulus, record which skeptic types missed, on which boxes, and whether the answer refused the next perception or only withheld a general proof the stage does not claim.

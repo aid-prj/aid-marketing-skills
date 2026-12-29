@@ -133,3 +133,25 @@ Record format:
 The example shows one stimulus and one response for brevity. A real record contains seven stimuli with ten responses each.
 
 The panel, the rubric and the rule that both tests use them are in [reader-panel-and-rubric.md](reader-panel-and-rubric.md). Lock the panel before drafting.
+
+## What one box must do, and what the sequence does
+
+One box starts the move of one transition. The reader meets that box alone, and the box succeeds when the reader starts the locked next perception of that transition, including a hedged next perception such as "maybe" or "it looks likely".
+
+The seven boxes together carry the sequence. Proof that a way of working repeats, and the removal of doubts that a later stage still names, belong to later boxes and to reader evidence after release. A single box is not required to convince a reader that the result always happens, or that it works for everyone.
+
+Do not write a general claim into a box to satisfy a reader who asks for "always". Show the moment of this transition. If the transition itself is about the next occasion, show that later occasion inside the box.
+
+## Writing patterns for skeptic types
+
+Use the skeptic types named in the locked panel. Write the box so that type can still start the next perception. These patterns come from the repeated misses of skeptical readers, and from research on proof for skeptical business readers: show the mechanism and the intermediate step, keep conditions visible, and let the reader draw the conclusion.
+
+- Blames the AI tool. Show what the reader did first, and show what came back differently because of that action. A better count alone can be read as the tool's luck. The link between the reader's action and the changed reply is what this reader can attribute to the way of asking.
+- One run proves nothing. Show the intermediate step between the earlier action and the result, so one occasion can still make the next perception plausible. Do not claim that it always works. When the transition is about using the same way again, show a later occasion, not only the first result.
+- Reads a scene as a procedure. Write a past moment that a person lived: what they did, and what followed. Do not write the box as an instruction to follow, and do not write a finished report of something already shared. A record of inputs and counts is read as a procedure.
+- Suspects cherry-picked numbers. Keep the conditions of a comparison visible in the box: the same person, the same task, the same day, or whatever was held constant.
+- Doubts second-hand words. Show the observed result after the other person acted, not only what someone said.
+
+## Fitting the sheet
+
+The sheet and the working record use the same words. If the box does not fit, shorten the wording and keep the sentence endings. Do not drop a final 。 or other punctuation to make the text fit. A box that lost its punctuation is not the finished stimulus.
