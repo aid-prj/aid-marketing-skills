@@ -1,0 +1,4 @@
+## F2 Source pin and evidence discipline
+
+Pin: Skills Map v0.3, Part A, skill 9. The Map is a planning draft flagging its entrants UNVERIFIED. Its named sources (the library's own rules; the thumbnail-design and graphic-design skills; platform image size docs) are candidates to study, NOT held in this lane, and no rule, quotation, size figure, or figure from any of them is used or attributed. Every substantive rule is [Local], a library design choice grounded in the Map entry's job statement [A]. Evidence labels: [A] the Map entry's own content, [C] a source case (none supplied), [I] interpretation, [P] named practitioner material (none used), [Local] the library design choice.
+Absent evidence is written "not supplied", never filled in, never inferred. No platform size is stated in any output of this skill in this version: every size reads not held, with the confirmation instruction.

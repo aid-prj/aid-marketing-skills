@@ -7,6 +7,18 @@ description: "Run a top-down Mission -> Platform -> Audience/CEP/Whitespace -> A
 
 # Content-Type Optimizer (7-Step Mission-to-Asset System)
 
+## Inputs / Outputs / Failure behaviour
+
+**Inputs**
+- Mission, platform, audience, category entry points, whitespace, and the asset inventory.
+
+**Outputs**
+- Format decisions (keep, reshape, merge, or cut), topic scores, a conversion bridge, and prioritized topics.
+
+**Failure behaviour**
+- If mission or audience is missing, stop before choosing formats.
+- Do not mix format survival with topic scoring.
+
 ## Required Evidence Inputs
 
 Before producing any final recommendation, diagnosis, or commitment with **Content-Type Optimizer (7-Step Mission-to-Asset System)** (`content-type-optimizer`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Run a top-down Mission -> Platform -> Audience/CEP/Whitespace -> Asset Inventory -> Content-Type Optimization -> Conversion Bridge -> Topic Prioritization -> Closed-Loop...):

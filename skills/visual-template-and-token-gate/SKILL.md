@@ -6,6 +6,20 @@ description: "Layer 1 brand-agnostic mechanical pipeline and quality gate that p
 
 # Visual Template and Token Gate
 
+## Inputs / Outputs / Failure behaviour
+
+**Inputs**
+- The visual, its template id, the design-token file, and the template registry.
+- The stage: dispatch or show. For show, the token lint report, safe-zone evidence, and non-maker review.
+
+**Outputs**
+- Token lint, template render, and visual gate results, with the rendered image and check reports when rendering runs.
+
+**Failure behaviour**
+- An unregistered, deprecated, or blocked template is refused.
+- A missing manifest, token file, or input file is a usage error.
+- A failed token lint, safe-zone check, or missing show-stage evidence fails the gate. The visual is not shown as ready.
+
 ## F1 Header block
 Skill slug: visual-template-and-token-gate | Skill: Visual Template and Token Gate | Skill version: v1.0.0 (2026-12-29) | Layer: Layer 1 brand-agnostic domain capability (brand-agnostic, model-agnostic, tool-agnostic) | Scope: structural enforcement of design tokens, registered templates, measured platform safe zones, side-by-side exemplar comparison, and non-maker visual review across all programmatic visual deliverables.
 

@@ -6,6 +6,19 @@ description: " Enforces Separate Picture from Text (never bake Japanese text int
 
 # Social Image and Carousel Packet (Banners, Single Images, Carousels, Covers & Thumbnails)
 
+## Inputs / Outputs / Failure behaviour
+
+**Inputs**
+- The social banner, image, carousel, cover, or thumbnail brief, the source text, and the brand visual lock.
+
+**Outputs**
+- A packet that keeps the picture separate from the text, with phone-size readability checks.
+
+**Failure behaviour**
+- Japanese text baked into the raster image fails.
+- If the brand visual lock is missing, hold.
+- Text that is not readable at phone size fails.
+
 ## F1 Header block
 Skill: Social Image and Carousel Packet (Banners, Single Images, Carousels, Covers & Thumbnails) | Slug: social-image-and-carousel-packet | Author credit: social-image-and-carousel-packet, in the exact credit line at F3 | Skill version: v1.1.0 (2026-12-29) | Scope: Track B visual execution for Chain C5 Stage 6 (Production, beside `headers-thumbnails-social-cards`) and Chain C6 Stage 9 (Organic social visuals), taking locked brand inputs from Chain C2 Stage 5 (`brand-holotype`, Brand Holotype Model) and adhering to `social-execution-packet-spec`.
 Scope statement: this skill produces a complete, vendor-neutral visual Execution Packet for social banners, single images, multi-slide carousels and swipe-picture sequences, vertical Story/Reel cover images, and short-video thumbnails. It is strictly model-agnostic and tool-agnostic: it outputs structured visual briefs, fixed template slots, and deterministic Japanese text layers that work with any image generator or layout tool the marketer already uses. It never renders pixels itself, never names AI models or design vendors, and never instructs an image generator to bake Japanese text into raster pixels. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.

@@ -7,6 +7,19 @@ description: "Strictly model-agnostic, tool-agnostic Japanese corporate marketer
 
 # Output Quality Reader Simulator (日本語コンテンツ 読み手シミュレーション検証)
 
+## Inputs / Outputs / Failure behaviour
+
+**Inputs**
+- The draft Note article, explainer, X post or thread, or rendered visual explainer.
+- The locked objective and the reader rubric.
+
+**Outputs**
+- A 30-point reader score from simulated readers, and Before to After fixes until the passing bar is met.
+
+**Failure behaviour**
+- If a required reading file cannot be read, stop and say so.
+- Below the passing bar, the draft is not ready to publish.
+
 ## Skills Executed
 - `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.
 

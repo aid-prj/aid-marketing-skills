@@ -8,6 +8,19 @@ description: "Use before producing the first piece of a new output type, such as
 
 - Skill slug: output-type-onboarding | Skill version: v1.0.0 (2026-12-29) | Layer: Layer 1 (brand-agnostic, domain-agnostic, tool-agnostic)
 
+## Inputs / Outputs / Failure behaviour
+
+**Inputs**
+- The new output type, or the existing type whose approved example is being improved.
+- Dated best-practice research, live platform measurements, and the locked STAC criteria.
+
+**Outputs**
+- A registered template, locked criteria, and, after the first piece passes the reader test and a non-maker review, an approved exemplar.
+
+**Failure behaviour**
+- Do not ship the first piece of a new type before onboarding is done.
+- If live measurements or the non-maker review are missing, the exemplar is not approved.
+
 ## Objective
 
 Every reader should get work that is easy to see, understand, and act on, whatever form it takes. A new output type therefore starts with evidence about where readers will see it and what will help them. The results become a reusable template and an approved example. Later pieces build on that example and replace it only when a new piece serves the same reader objective better.

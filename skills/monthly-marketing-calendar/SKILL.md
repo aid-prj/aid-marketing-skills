@@ -9,6 +9,18 @@ description: "Plan a month of strategy-first, multi-channel marketing in seven s
 
 Status: v0.3.2 (2026-12-28), upgraded from v0.2 DRAFT (2026-12-21) to generalize beyond small-business-only framing to in-house corporate marketing teams managing external agencies and multi-channel calendars, align with strategy-first slotting and voice-system-builder, and make the workflow assistant-agnostic. Execution layer: the weekly update applies (Section W). This skill publishes nothing itself; it produces the monthly plan record of F3.
 
+## Inputs / Outputs / Failure behaviour
+
+**Inputs**
+- The locked offer and strategy, channels, and the month being planned.
+
+**Outputs**
+- A month plan and a checked first week.
+
+**Failure behaviour**
+- If the offer or strategy is not locked, stop before planning the month.
+- If strategy changed after an earlier calendar, do not reuse that calendar until it is re-checked.
+
 ## F1 Header block
 
 - Skill ID: monthly-marketing-calendar

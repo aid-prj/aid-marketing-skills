@@ -6,6 +6,20 @@ description: "Layer 1 brand-agnostic Japanese-first copy craft for short lines a
 
 # Copywriting Craft (Japanese-first short lines)
 
+## Inputs / Outputs / Failure behaviour
+
+**Inputs**
+- The line's job, the reader, and the locked objective and Target CTA.
+- The upstream benefit or insight the line must carry.
+
+**Outputs**
+- Candidate lines across distinct angles, then the selected line, with the cold reader test result and the sound and rhythm check.
+
+**Failure behaviour**
+- If the reader or the line's job is missing, stop and say so.
+- If the cold reader test fails, do not ship the line. Write new angles rather than patching the failed line in place.
+- If the upstream benefit is not locked, hold.
+
 ## Required Evidence Inputs
 Before any writing, verify that all required inputs are supplied, specific, and current (gated by `decision-research-readiness-gate`):
 

@@ -6,6 +6,18 @@ description: "Front-door router for marketing problems: screens live crises, cla
 
 # Front Door (Triage and Problem-Spectrum Chain Router)
 
+## Inputs / Outputs / Failure behaviour
+
+**Inputs**
+- The marketing problem as it arrived, and the evidence available.
+
+**Outputs**
+- A route record: crisis screen, problem type, evidence check, binding constraint, and one chain from C1 to C21.
+
+**Failure behaviour**
+- A live crisis is screened before routing.
+- If evidence is too thin to choose a chain, say what is missing rather than guessing a route.
+
 ## Required Evidence Inputs
 
 Before producing any final recommendation, diagnosis, or commitment with **Front Door (Triage and Problem-Spectrum Chain Router)** (`front-door-triage`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Front-Door Router for marketing problems: screen live crises first, classify Cynefin domain (including Confused), check evidence via corporate-marketing-intake or...):
