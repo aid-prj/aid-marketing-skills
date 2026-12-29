@@ -1,8 +1,7 @@
 ---
 name: copywriting
-legacy_id: FW-CN-009
 version: "0.2.0"
-description: "Write or improve conversion copy for web pages, ads, and product text unit by unit, grounded in Schwartz Market Awareness & Sophistication, Ogilvy Fact-Based Persuasion, Caples Tested Headlines, and Joanna Wiebe Voice-of-Customer conversion copywriting (preserving Corey Haines unit structure). Use when drafting or rewriting conversion copy. Do not use for line-level typo polish (use line-editing-ja) or structural essay edits (use structural-editing)."
+description: "Write or improve conversion copy for web pages, ads, and product text unit by unit, grounded in Schwartz Awareness & Sophistication, Ogilvy Fact-Based Persuasion, Caples Tested Headlines, and Joanna Wiebe Voice-of-Customer copywriting (preserving Corey Haines unit structure). Use for drafting conversion copy. Do not use for line editing (use line-editing-ja) or structural edits (use structural-editing)."
 ---
 
 # Copywriting (Conversion Copy Architecture)

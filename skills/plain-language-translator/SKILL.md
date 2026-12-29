@@ -1,6 +1,5 @@
 ---
 name: plain-language-translator
-legacy_id: FW-DM-025
 version: "0.2.0"
 description: "Translate a finished technical or marketing framework result into plain everyday business language (conclusion, why, next action, and team brief) without adding new claims or dumbing down the insight. Grounded in U.S. Plain Language Guidelines, Nielsen Norman Group scannability, and George Orwell's rules of clear prose. Use when an analysis is right but the reader is non-technical. Do not use for rewriting strategy or adding new arguments (use structural-editing)."
 ---
