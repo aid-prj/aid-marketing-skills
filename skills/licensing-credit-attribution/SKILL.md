@@ -1,5 +1,6 @@
 ---
 name: licensing-credit-attribution
+version: "0.1.0"
 legacy_id: SK-A21
 description: "Decide for each borrowed image, quote, font or data item whether it may be used and how to credit it. Use before publishing anything that contains other people's material."
 ---
@@ -7,7 +8,7 @@ description: "Decide for each borrowed image, quote, font or data item whether i
 # Licensing, credit and attribution
 
 ## F1 Header block
-FW ID: SK-A21 | Framework: Licensing, credit and attribution | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.3 | Master: SK-A21 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-A21 | Framework: Licensing, credit and attribution | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.0 | Master: SK-A21 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six field output at F3. The plain block is a chartered explanatory layer under the prevention pack rulings: it sits in a separate bounded container after the full framework output, the skill states here that it is explanatory and not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as observations, checks, and evidence gathering. It may name a decision only the owner can make, as the owner's, with later steps gated on it.
 
 ## F2 Source pin
