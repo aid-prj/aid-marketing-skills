@@ -1,0 +1,160 @@
+---
+name: foundation-order-gate
+version: "1.0.0"
+description: "Layer 1 brand-agnostic gate that checks, before any brief, outline, or draft, that the upstream foundation exists in order: Strategy, then the Canonical Quadrant, then the Brand Holotype Model, then the Perception Flow Model, then the brief. Checks that the brief carries one objective in the STAC format defined by stac-objective-setting, tied to a Perception Flow Model stage and exactly one Target CTA, with pass criteria locked before drafting, and that scoring dimensions are written as observable reader evidence with anchored levels. Returns GO, GO with inferred objective, or HOLD: Foundation Missing, naming the missing layer and the stage that produces it. If the objective is not stated but is obvious, infers it and marks it inferred. Strictly brand-agnostic, model-agnostic, and tool-agnostic."
+---
+
+# Foundation Order Gate
+
+## F1 Header block
+Skill slug: foundation-order-gate | Skill: Foundation Order Gate | Skill version: v1.0.0 (2026-12-29) | Layer: Layer 1 brand-agnostic gate | Scope: every chain stage that writes a brief, a locked deliverable objective, an outline, or a first draft of a reader-facing deliverable, in any project.
+Core objective: every brief and draft rests on the decisions that come before it, and carries an objective that can be tested on every draft before it ships. A draft made without its foundation invents strategy, audience, or intended perception change on the spot, and a score made without a locked objective can be argued after the fact.
+Scope statement: this skill checks order, presence, and objective quality. It does not build strategy, the Canonical Quadrant, the Brand Holotype Model, the Perception Flow Model, or the brief; it sends the work back to the stage that does. It does not define the STAC objective format; that format is defined by `stac-objective-setting`. Every project specific enters only through generic input slots: Foundation Records, Brief or Deliverable Request, Objective Record, Scoring Plan, and Owner for confirmation.
+
+### Why each layer comes before the next
+| Order | Layer | Why it must come before the next layer |
+|---|---|---|
+| 1 | Strategy | Decides which business problem marketing will solve, for which target, and what will not be done. Without it, every later layer optimizes for a goal nobody chose. |
+| 2 | Canonical Quadrant | Turns the strategy into four connected choices (source of sales growth, unique function or resource, benefit, target defined by desire) with each link argued. The brand definition needs these choices fixed, or it describes a brand with no chosen direction. |
+| 3 | Brand Holotype Model (ブランド・ホロタイプ・モデル, 音部大輔) | Fixes the brand as one definition that every later expression is judged against, including who the Target Reader is. The Perception Flow Model needs a defined brand and reader before it can design how that reader's perception should change. |
+| 4 | Perception Flow Model (パーセプションフロー・モデル, 音部大輔) | Designs the perception the reader should hold at each stage, from the current state through to advocacy. A brief needs this, because a deliverable's objective is one perception change at one stage of this flow. |
+| 5 | Brief | Tells the maker of one deliverable which reader, which Perception Flow Model stage, which perception change, and which one Target CTA. Drafting starts only after the brief is locked. |
+
+## Required Evidence Inputs
+1. **Foundation Records (required):** the current saved records for each layer, each with its version or date and its status (locked, provisional, or marked stale): the Strategy record, the Canonical Quadrant, the Brand Holotype Model sheet and its check result, and the Perception Flow Model sheet.
+2. **Brief or Deliverable Request (required):** the deliverable type, channel and placement, and the chain and stage that is about to write the brief, outline, or draft.
+3. **Objective Record (required when a brief or objective already exists):** the objective, the Perception Flow Model stage, the target perception change, the Target CTA, and the pass criteria.
+4. **Scoring Plan (required before drafting):** the scoring dimensions to be used after drafting, with their levels.
+5. **Owner for confirmation (required):** the role that confirms an inferred objective or decides a held case.
+
+If input 1 cannot be inspected at all, return `HOLD: Research Required` and name where the foundation records are kept. Never assume a layer exists because the request sounds confident.
+
+## F2 Source pin and evidence discipline
+- Basis: the bottom-up foundation order (Strategy, Canonical Quadrant, Brand Holotype Model, Perception Flow Model, brief), and the rule that defining the objective is the most important step of any creative output, with scoring criteria derived from that objective and locked before drafting.
+- The Brand Holotype Model and the Perception Flow Model are from 音部大輔『The Art of Marketing マーケティングの技法』（宣伝会議, 2021）. Always write both names in full.
+- Evidence labels (working record only): `[SUPPLIED]` a dated record; `[INFERRED]` an objective inferred from common sense; `[MISSING]` a required layer or field not supplied.
+- A blank field, a placeholder, an oral description, or a record marked stale or provisional counts as missing for a locked deliverable.
+
+## F3 MANDATORY OUTPUT RULES
+<!-- BEGIN OUTPUT SPEC -->
+
+### Step 1: Check the foundation in order
+- Walk the layers in order 1 to 5. For each layer, record present, missing, stale, or provisional, with the record name and date.
+- Stop at the first layer that is missing, stale, or provisional. Later layers cannot repair an earlier gap, and a later layer built on a gap is itself provisional.
+
+**Minimum valid artifact per layer**
+
+| Layer | Minimum valid artifact |
+|---|---|
+| Strategy | A locked strategy record with the business problem, the target, the chosen direction, and owner approval. |
+| Canonical Quadrant | The four choices and the purpose filled, each link between them argued, and the quadrant locked or saved with the strategy record. |
+| Brand Holotype Model | A written Brand Holotype Model sheet that has passed its check, naming the Target Reader. |
+| Perception Flow Model | A locked Perception Flow Model sheet with the objective, the states and their intended perceptions, and its reality check record. |
+| Brief | One locked brief or locked deliverable objective for this deliverable, meeting Step 2. |
+
+### Step 2: Check the objective
+- The objective is written in the STAC format defined by `stac-objective-setting`. This gate checks that the objective record follows that format and does not restate it.
+- In addition, the objective record names: the Target Reader from the Brand Holotype Model; the one Perception Flow Model stage the deliverable serves; the target perception change, from the current perception to the intended perception, in words the reader would use; exactly one Target CTA; and the pass criteria that a person, a simulated reader, or an AI judge can run on a draft with a clear pass or fail.
+- **Locked before drafting.** The objective and its pass criteria are written and locked before outlining or drafting. They are not rewritten after seeing the draft. If the objective must change, write a new dated version, and any draft built on the old version is discarded and made again from scratch.
+- **Declared or inferred.** If the objective or Perception Flow Model stage is not stated but is obvious from common sense, given the deliverable type, placement, and surrounding chain, infer it, mark it `inferred` with a one-line reason, and continue. Hold only when it is genuinely ambiguous.
+
+### Step 3: Check that scoring comes from the objective
+- Before drafting, each scoring dimension is written as observable reader evidence tied to the objective: what the Target Reader would understand, believe, or do. Examples: "can retell the point to their boss in one sentence", "copies the starter prompt". Vague adjectives such as "clear" or "engaging" are not evidence.
+- Each dimension has anchored levels, at least for 3, 4, and 5, describing what the reader evidence looks like at that level for this objective, so two scorers would agree.
+- After scoring, each score quotes the evidence from the draft or from the reader-simulation responses that justifies it. A score with no quoted evidence counts as 0 for that dimension.
+- If the scoring dimensions or anchors are not written before drafting, return `HOLD: Scoring Criteria Not Locked` and write them before drafting starts.
+
+### Step 4: Decide
+| Verdict | When | What happens |
+|---|---|---|
+| GO | Layers 1 to 4 present and current, and the brief objective meets Step 2 and Step 3 | The brief or drafting stage proceeds. |
+| GO (objective inferred) | As GO, but the objective was inferred | Proceeds, with the inferred objective and its reason recorded in the brief and passed to scoring. |
+| HOLD: Foundation Missing | A layer is missing, stale, or provisional | No brief, outline, or draft is written. Name the missing layer, the record that should hold it, and the stage that produces it. Resume at the paused stage once the layer is locked. |
+| HOLD: Objective Not Testable | The foundation is present, but the objective cannot be put in the required format, names no Perception Flow Model stage, or has no pass criteria, and cannot be inferred | Return to the brief stage to write the objective. |
+| HOLD: Scoring Criteria Not Locked | Dimensions or anchored levels are not written before drafting | Write and lock them before drafting. |
+
+Crisis exception: a live incident response is never delayed by this gate. Record the missing layers and check them after stabilization.
+
+Never invent a missing layer, reader, or objective to keep the work moving.
+
+### Output record
+```markdown
+# Foundation Order Record
+Deliverable: <name> | Type: <type> | Chain and stage: <chain, stage> | Date (JST): <date>
+
+| Order | Layer | Record | Version or date | Status |
+|---|---|---|---|---|
+| 1 | Strategy | | | |
+| 2 | Canonical Quadrant | | | |
+| 3 | Brand Holotype Model | | | |
+| 4 | Perception Flow Model | | | |
+| 5 | Brief | | | |
+
+Objective: <one sentence> | Format check against stac-objective-setting: pass / fail
+Target Reader: <from the Brand Holotype Model> | Perception Flow Model stage: <stage>
+Target perception change: <from -> to> | Target CTA: <one action>
+Pass criteria: <checks with pass or fail> | Locked before drafting: yes / no | Declared / inferred (reason)
+Scoring dimensions as reader evidence, with anchored levels 3 / 4 / 5: <list>
+
+Verdict: GO | GO (objective inferred) | HOLD: Foundation Missing | HOLD: Objective Not Testable | HOLD: Scoring Criteria Not Locked
+Missing layer and producing stage: <if held>
+```
+<!-- END OUTPUT SPEC -->
+
+## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
+- Layers were checked in order, and the first gap is named.
+- The objective names the Target Reader, one Perception Flow Model stage, the perception change, and exactly one Target CTA, or is marked inferred with a reason.
+- Pass criteria and scoring anchors were locked before drafting.
+- Brand Holotype Model and Perception Flow Model are written in full.
+
+## F5 Exclusions
+- Does not create or change any foundation layer or brief.
+- Does not score drafts; it checks that scoring is set up to be derived from the objective.
+- Does not define the STAC format.
+
+## F6 No additions rule
+Only the Foundation Order Record. No draft copy, no strategy advice, no new layers.
+
+## F7 Deviation classes
+- Minor: record wording. Record it.
+- Major: passing a brief or draft while a layer is missing, rewriting locked criteria after seeing the draft, or inventing a missing layer. Not allowed.
+
+## F8 Reader layers
+The record is a working record. A hold is explained to the owner in plain language: which layer is missing, why it matters for this deliverable, and which stage produces it.
+
+## F9 Internal self-check gate
+Run F4 before returning the verdict.
+
+## F10 Test hooks
+- T-A: Strategy, Canonical Quadrant, and Brand Holotype Model are locked, but no Perception Flow Model sheet exists. A campaign brief is requested. Verdict HOLD: Foundation Missing, naming the Perception Flow Model and the stage that produces it.
+- T-B: All layers present. An article request has no stated objective, but it is clearly a first-touch explainer meant to make readers try a starter prompt. The objective is inferred, marked `inferred` with a reason, and the verdict is GO (objective inferred).
+- T-C: All layers present. The objective reads "introduce the new feature" and no pass criteria exist. Verdict HOLD: Objective Not Testable.
+- T-D: Objective and pass criteria locked, but scoring dimensions are "clear" and "engaging" with no anchors. Verdict HOLD: Scoring Criteria Not Locked.
+- T-E: A draft scored 4 on one dimension with no quoted evidence. That dimension is recorded as 0.
+
+## F11 No leakage
+No internal framework IDs, private file paths, client names, personal names, or brand taglines.
+
+## F12 Custody
+- Maintainer: the maintainer of the shared skill library
+- Target Repo: `aid-prj/aid-marketing-skills`
+
+## Procedure
+1. Collect the foundation records, the request, the objective record, and the scoring plan.
+2. Check the layers in order (Step 1).
+3. Check the objective (Step 2) and the scoring setup (Step 3).
+4. Decide and write the Foundation Order Record (Step 4).
+
+## Handoff Contract
+### Upstream Inputs
+- Strategy and Canonical Quadrant records, the Brand Holotype Model sheet and check result, the Perception Flow Model sheet, and any existing brief or objective record.
+### Downstream Handoffs
+- Brief and objective stages: the verdict and the objective record.
+- Scoring and reader-test skills and the output score ledger: the locked objective, pass criteria, and scoring anchors.
+- The stage that produces a missing layer, when held.
+
+## Changelog
+- v1.0.0 (2026-12-29): Initial release of the bottom-up foundation order gate with minimum valid artifacts per layer, the objective check in the STAC format defined by stac-objective-setting, declared or inferred marking, objective-derived scoring checks, and HOLD behavior for missing layers.
+
+## Skills Executed
+- `objective-first-rule-refactoring`: PASS: each step states the objective it serves.
