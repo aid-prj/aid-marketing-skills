@@ -176,5 +176,52 @@ class Validator(unittest.TestCase):
         self.assertEqual(p.returncode, 2)
 
 
+GOOD_EVAL = """skill: good-skill
+cases:
+  c1:
+    prompt: "Please do the thing for our shop."
+    pass:
+      - "Does the thing."
+    fail:
+      - "Invents facts."
+    with_vs_without_skill: "With the skill the output follows the steps."
+"""
+
+
+class Evals(unittest.TestCase):
+    def setUp(self):
+        self.r = Repo()
+        self.r.add("good-skill", skill("good-skill"))
+
+    def test_good_eval_passes(self):
+        self.r.file("evals/good-skill/cases.yaml", GOOD_EVAL)
+        code, out = self.r.run("--evals")
+        self.assertEqual(code, 0, out)
+
+    def test_off_by_default(self):
+        self.r.file("evals/good-skill/cases.yaml", "skill: [unclosed\n")
+        code, out = self.r.run()
+        self.assertNotIn("E-EVAL", out)
+
+    def test_unparsable_eval_fails(self):
+        self.r.file("evals/good-skill/cases.yaml", "skill: good-skill\ncases:\n  c1:\n    prompt: unquoted: colon\n")
+        code, out = self.r.run("--evals")
+        self.assertEqual(code, 1, out)
+        self.assertIn("does not parse", out)
+
+    def test_missing_fields_fail(self):
+        self.r.file("evals/good-skill/cases.yaml", "skill: good-skill\ncases:\n  c1:\n    prompt: x\n")
+        code, out = self.r.run("--evals")
+        self.assertEqual(code, 1, out)
+        self.assertEqual(out.count("E-EVAL"), 3, out)
+
+    def test_unknown_skill_and_missing_file_fail(self):
+        self.r.file("evals/ghost/notes.txt", "x\n")
+        code, out = self.r.run("--evals")
+        self.assertEqual(code, 1, out)
+        self.assertIn("does not name an existing skill", out)
+        self.assertIn("no cases.yaml", out)
+
+
 if __name__ == "__main__":
     unittest.main()
