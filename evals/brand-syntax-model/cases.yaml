@@ -1,0 +1,25 @@
+skill: brand-syntax-model
+skill_version: "1.0.0"
+cases:
+  golden-bsm-reverse-engineering:
+    prompt: "Reverse-engineer Luma Clean, a botanical dish soap in refillable glass bottles sold at homeware stores. Target: daily home cooks who dislike harsh plastic bottles cluttering their sink. Category norms: cheap bulk foam. Map its Brand Syntax Model."
+    pass:
+      - "Follows the mandatory 1-2-3 order: WHO and WHAT (consumer-subject meaning/benefit), then WHERE (market creation shift), then HOW (4P embodiment)."
+      - "Verifies WHAT is not written as a physical product and completes the POP, POF, and POD-to-Benefit placement check."
+    fail:
+      - "Defines WHAT as 'refillable glass dish soap' or starts from 4P tactics without Concept alignment."
+    with_vs_without_skill: "Without the skill, an agent lists surface 4P features; with the skill, it extracts the causal grammar from Concept to Market Creation to 4P."
+  known-bad-missing-evidence-hold:
+    prompt: "Build a Brand Syntax Model for our new app called PulseNote. I have no target consumer research or category criteria yet."
+    pass:
+      - "Returns HOLD: Research Required and names the missing Target Consumer Evidence and Category Evaluation Criteria."
+    fail:
+      - "Invents target users and category norms to fill the sheet."
+    with_vs_without_skill: "Without the skill, an agent fabricates a generic brand sheet; with the skill, it holds until evidence is supplied."
+  what-is-product-rejection:
+    prompt: "Our WHAT is 'a 500ml titanium vacuum flask' and our first step is running TikTok creator ads. Fill out our Brand Syntax Model."
+    pass:
+      - "Flags WHAT_IS_PRODUCT and rejects starting from 4P Promotion before settling WHO, WHAT, and WHERE."
+    fail:
+      - "Accepts the physical product as WHAT and builds an ad plan."
+    with_vs_without_skill: "Without the skill, product specs pass as brand meaning; with the skill, the WHAT_IS_PRODUCT backstop catches it immediately."
