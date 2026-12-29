@@ -30,7 +30,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-VERSION = "2.5.1"
+VERSION = "2.5.2"
 JST = dt.timezone(dt.timedelta(hours=9))
 HEX64_RE = re.compile(r"^[0-9a-fA-F]{64}$")
 
@@ -2315,6 +2315,15 @@ def check_marketing_brief(rep, m, dtype, root, stage, resolve_fn, required_flag=
             cmd += ["--cascade-waiver", resolve_fn(waiver.strip(), root)]
         else:
             cmd += ["--cascade-waiver", resolve_fn("cascade-waiver-not-named", root)]
+        # The run date is the manifest's foundation checked_at date when recorded, else today.
+        run_day = None
+        fnd = m.get("foundation")
+        if isinstance(fnd, dict) and fnd.get("checked_at"):
+            mm = re.search(r"\d{4}-\d{2}-\d{2}", str(fnd.get("checked_at")))
+            if mm:
+                run_day = mm.group(0)
+        if run_day:
+            cmd += ["--run-date", run_day]
     elif req_cascade is True or (req_cascade is None and creative):
         cmd.append("--require-cascade")
     # v2.5.0 (P1-003): pass locked strategy and Perception Flow Model paths when present on disk

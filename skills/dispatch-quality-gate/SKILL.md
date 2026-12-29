@@ -1,6 +1,6 @@
 ---
 name: dispatch-quality-gate
-version: "2.5.1"
+version: "2.5.2"
 description: "Layer 0 unified mechanical gate checking aid-run-manifest.yaml before delegation (--stage dispatch) and before showing or publishing (--stage show). Unifies one-off visual receipts and visual design checks, generates briefs with embedded SKILL.md texts and PASS receipt (aid_brief_build.py), and writes session re-anchors (aid_reanchor.py)."
 ---
 
@@ -8,7 +8,7 @@ description: "Layer 0 unified mechanical gate checking aid-run-manifest.yaml bef
 
 ## Header
 
-- Skill slug: dispatch-quality-gate | Skill version: v2.5.1 (2026-12-29) | Layer: Layer 0 universal meta-process (brand-agnostic, domain-agnostic, tool-agnostic and model-agnostic)
+- Skill slug: dispatch-quality-gate | Skill version: v2.5.2 (2026-12-29) | Layer: Layer 0 universal meta-process (brand-agnostic, domain-agnostic, tool-agnostic and model-agnostic)
 - Scope: every delegation brief before it is sent, and every deliverable (including one-off visuals) before it is shown to its owner or published.
 - Companion skills: `foundation-order-gate`, `stac-objective-setting`, `research-skills-before-iterating-output`, `reuse-freshness-gate`, `output-score-ledger`, `delegation-contract-enforcer`, `pre-flight-skill-discovery`, `generated-asset-acceptance-check`, `visual-identity-option-generation`, `brand-visual-lock-and-series-consistency`, `carousel-and-diagram-sequence-brief`, `publishing-qa`, `output-type-onboarding`.
 

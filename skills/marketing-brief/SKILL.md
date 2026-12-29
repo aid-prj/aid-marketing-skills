@@ -1,6 +1,6 @@
 ---
 name: marketing-brief
-version: "1.1.1"
+version: "1.1.2"
 description: "Write and check a single-minded, objective-first marketing brief for one reader-facing piece before drafting. Links business, behaviour, and communication objectives to locked upstream strategy and Perception Flow Model records, requires dated audience evidence (HOLD: Research Required if missing), locks success criteria before drafting, and requires receiver acceptance."
 ---
 

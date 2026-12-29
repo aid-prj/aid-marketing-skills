@@ -1,4 +1,4 @@
-# Run manifest format (dispatch-quality-gate v2.5.1)
+# Run manifest format (dispatch-quality-gate v2.5.2)
 
 One file named `aid-run-manifest.yaml` per delegation brief and per deliverable, saved beside the brief or output.
 
@@ -102,12 +102,12 @@ Manifests at `manifest_version: "2.1"` (or any manifest carrying `objective_casc
 - `fix_record`: required for fix work (`work_kind: fix` or when present), naming `serves_objective_ref` / `parent_objective_ref`, `observable_test`, `missed_objective_id`, and `missed_stage`.
 - `backstop_rules`: optional list of mechanical backstop entries (`label: backstop`, `rule`). Rules or bans without a declared objective are refused.
 
-## Marketing brief (v2.5.1)
+## Marketing brief (v2.5.2)
 
 | Field | Content | dispatch | show |
 |---|---|---|---|
-| `marketing_brief.path` | The marketing brief written with `marketing-brief` (v1.1.1), checked by `check_marketing_brief.py` against the manifest's locked `strategy` and `perception_flow` files | required for creative types and `brief` | required for creative types and `brief` |
-| `marketing_brief.require_cascade` | Defaults to `true` for reader-facing deliverables and `brief`; set `false` only when an overlay explicitly waives the brief's Objective cascade section, and then name that waiver in `marketing_brief.cascade_waiver`; the waiver file must name the overlay, carry a date (YYYY-MM-DD), state the waiver, and cite its objective on an `Objective:` line, otherwise the gate refuses `CASCADE_WAIVER_UNDOCUMENTED` | optional (default `true` for reader-facing) | optional (default `true` for reader-facing) |
+| `marketing_brief.path` | The marketing brief written with `marketing-brief` (v1.1.2), checked by `check_marketing_brief.py` against the manifest's locked `strategy` and `perception_flow` files | required for creative types and `brief` | required for creative types and `brief` |
+| `marketing_brief.require_cascade` | Defaults to `true` for reader-facing deliverables and `brief`; set `false` only when an overlay explicitly waives the brief's Objective cascade section, and then name that waiver in `marketing_brief.cascade_waiver`; the waiver file must name the overlay, carry a date (YYYY-MM-DD), state the waiver, and cite its objective on an `Objective:` line, otherwise the gate refuses `CASCADE_WAIVER_UNDOCUMENTED`. A waiver dated after the run date (the manifest's `foundation.checked_at` date, or today when none is recorded) is refused with `CASCADE_WAIVER_FUTURE_DATED` | optional (default `true` for reader-facing) | optional (default `true` for reader-facing) |
 
 N/A: `marketing_brief: {na: true, na_reason: not_reader_facing}` is allowed only for `internal_research` and `skill_change`.
 

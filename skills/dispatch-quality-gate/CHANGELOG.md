@@ -1,5 +1,11 @@
 # Changelog: dispatch-quality-gate
 
+## v2.5.2 (2026-12-29)
+- Objective: no statement ships without a brief that is accepted and current against the latest locked strategy.
+- Synced the bundled `scripts/check_marketing_brief.py` with `marketing-brief` v1.1.2: the strategy record value stops at the next field label, a brief with no labelled strategy line fails `UPSTREAM_LOCK_UNVERSIONED`, and a cascade waiver dated after the run date fails `CASCADE_WAIVER_FUTURE_DATED`.
+- On a cascade opt-out, the gate passes `--run-date` from the manifest's `foundation.checked_at` date when recorded.
+- Split the same-line `Serves:` clause onto its own line in the shipped brief fixtures, matching the template layout.
+
 ## v2.5.1 (2026-12-29)
 - Objective: no statement ships without a brief that is accepted and current against the latest locked strategy.
 - Synced the bundled `scripts/check_marketing_brief.py` with `marketing-brief` v1.1.1: the strategy lock is compared only with the brief's strategy record line, and a cited lock header with no comparable version or date fails `UPSTREAM_LOCK_UNVERSIONED`.

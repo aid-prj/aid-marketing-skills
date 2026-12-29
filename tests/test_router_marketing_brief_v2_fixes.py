@@ -356,5 +356,89 @@ class RouterMarketingBriefV2FixTests(Base):
         self.assertIn("CASCADE_WAIVER_UNDOCUMENTED", out)
 
 
+class PostMergeFollowupTests(Base):
+    """Report 37 P2 follow-ups: PR180-007 residual, PR184-014, PR184-015."""
+
+    # PR180-007 residual: stale marketing-brief version labels anywhere in the skill's files.
+    def test_p2_007b_no_stale_marketing_brief_labels_in_skill_files(self):
+        current = skill_version(MB_DIR)
+        stale = []
+        for p in sorted(MB_DIR.rglob("*")):
+            if not p.is_file() or p.suffix not in (".md", ".py", ".yaml", ".json", ".txt"):
+                continue
+            if p.name in ("HISTORY.md", "CHANGELOG.md") or "__pycache__" in p.parts:
+                continue
+            for n, ln in enumerate(p.read_text(encoding="utf-8").splitlines(), 1):
+                for v in re.findall(r"marketing-brief v(\d+\.\d+\.\d+)", ln):
+                    if v != current:
+                        stale.append("%s:%d v%s" % (p.relative_to(MB_DIR), n, v))
+                if p.name == "sources.md" and n == 1:
+                    for v in re.findall(r"v(\d+\.\d+\.\d+)", ln):
+                        if v != current:
+                            stale.append("%s:%d v%s" % (p.relative_to(MB_DIR), n, v))
+        self.assertEqual(stale, [], "stale marketing-brief version labels: %s" % stale)
+        # Behavioral pair: the checker reports the same current version.
+        r = subprocess.run([sys.executable, str(MB_CHECKER), "--version"], capture_output=True, text=True)
+        self.assertIn(current, r.stdout + r.stderr)
+
+    # PR184-014: the strategy value stops at the next field label.
+    def test_pr184_014_same_line_serves_clause_does_not_satisfy_strategy_lock(self):
+        brief = set_section2_line(self.good(), "Strategy record:",
+                                  "Strategy record: Strategy v1, locked 2020-01-01. Serves: built on Strategy v3.")
+        lock = "# Strategy Lock\nVersion: v3\n- Status: LOCKED\n"
+        code, out = self.run_checker(brief, ["--require-cascade"], {"--strategy-lock": lock})
+        self.assertEqual(code, 1, out)
+        self.assertIn("Strategy lock version (v3)", out)
+        code, out, _ = self.run_fixture(brief=brief, strategy_lock=lock)
+        self.assertEqual(code, 1, out)
+        self.assertIn("Strategy lock version (v3)", out)
+        # Control: a current strategy record followed by a Serves clause still passes.
+        ok = set_section2_line(self.good(), "Strategy record:",
+                               "Strategy record: Strategy v3, locked 2026-12-28. Serves: help in-house marketers.")
+        code, out = self.run_checker(ok, ["--require-cascade"], {"--strategy-lock": lock})
+        self.assertEqual(code, 0, out)
+
+    def test_pr184_014_unlabelled_strategy_line_fails_unversioned(self):
+        brief = set_section2_line(self.good(), "Strategy record:",
+                                  "Upstream direction: Strategy v3, locked 2026-12-28. Serves: help in-house marketers.")
+        lock = "# Strategy Lock\nVersion: v3\n- Status: LOCKED\n"
+        code, out = self.run_checker(brief, ["--require-cascade"], {"--strategy-lock": lock})
+        self.assertEqual(code, 1, out)
+        self.assertIn("UPSTREAM_LOCK_UNVERSIONED", out)
+        code, out, _ = self.run_fixture(brief=brief, strategy_lock=lock)
+        self.assertEqual(code, 1, out)
+        self.assertIn("UPSTREAM_LOCK_UNVERSIONED", out)
+
+    def test_pr184_014_shipped_fixture_keeps_serves_on_its_own_line(self):
+        for fx in sorted(DQG_FIX.glob("*/marketing_brief.md")):
+            for ln in fx.read_text(encoding="utf-8").splitlines():
+                if ln.startswith("Strategy record:"):
+                    self.assertNotRegex(ln, r"\sServes\s*[:：]", str(fx))
+        code, out, _ = self.run_fixture()
+        self.assertEqual(code, 0, out)
+
+    # PR184-015: a cascade waiver dated after the run date is refused.
+    def _waiver(self, date):
+        return WAIVER_OK.replace("Date: 2026-12-29", "Date: %s" % date)
+
+    def test_pr184_015_future_dated_waiver_fails(self):
+        code, out, _ = self.run_fixture(brief=strip_cascade(self.good()),
+                                        manifest_extra="  require_cascade: false\n  cascade_waiver: waiver.md\n",
+                                        files={"waiver.md": self._waiver("2027-06-01")})
+        self.assertEqual(code, 1, out)
+        self.assertIn("CASCADE_WAIVER_FUTURE_DATED", out)
+        wp = self.tmp / "future.md"
+        wp.write_text(self._waiver("2027-06-01"), encoding="utf-8")
+        code, out = self.run_checker(strip_cascade(self.good()), ["--cascade-waiver", str(wp), "--run-date", "2026-12-29"])
+        self.assertEqual(code, 1, out)
+        self.assertIn("CASCADE_WAIVER_FUTURE_DATED", out)
+
+    def test_pr184_015_waiver_dated_on_run_date_passes(self):
+        code, out, _ = self.run_fixture(brief=strip_cascade(self.good()),
+                                        manifest_extra="  require_cascade: false\n  cascade_waiver: waiver.md\n",
+                                        files={"waiver.md": self._waiver("2026-12-29")})
+        self.assertEqual(code, 0, out)
+
+
 if __name__ == "__main__":
     unittest.main()

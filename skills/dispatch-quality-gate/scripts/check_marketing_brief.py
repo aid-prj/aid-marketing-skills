@@ -29,7 +29,7 @@ import re
 from pathlib import Path
 import sys
 
-VERSION = "1.1.1"
+VERSION = "1.1.2"
 
 # key, English heading, accepted heading patterns, objective the section serves
 SECTIONS = [
@@ -227,29 +227,38 @@ def parse_ts(s):
 STRATEGY_LINE_LABELS = [r"strategy record", r"strategy lock", r"upstream strategy", r"strategy", r"戦略レコード", r"戦略"]
 
 
+# A later field on the same physical line: whitespace, then a short label, then a colon.
+NEXT_FIELD_LABEL_RE = re.compile(
+    r"\s+(?:serves|served|objective(?: of this section)?|perception flow(?: model)? lock|"
+    r"audience evidence|note|notes|source|参照|目的|根拠)\s*[:：]",
+    re.I,
+)
+
+
 def strategy_line(body):
     """Return only the brief's own strategy record line(s) from section 2.
 
     Other lines in section 2 (the Perception Flow Model lock line, the objective line,
-    the Serves line) never stand in for the strategy record. When no labelled strategy
-    line exists, fall back to lines that name the strategy and are not Perception Flow
-    Model lines.
+    the Serves line) never stand in for the strategy record. The value stops at the next
+    field label on the same line (for example " Serves:"), so a version written in a
+    later clause cannot satisfy the strategy lock. When no labelled strategy line
+    exists, return None; the caller fails UPSTREAM_LOCK_UNVERSIONED instead of
+    falling back to other lines.
     """
     picked = []
     for label, value in fields(body):
         if any(re.fullmatch(p, label) for p in STRATEGY_LINE_LABELS):
             picked.append(value)
-    if picked:
-        return "\n".join(picked)
-    loose = []
-    for ln in body.splitlines():
-        low = ln.lower()
-        if "perception flow" not in low and "パーセプション" not in ln and re.search(r"strategy|戦略", low):
-            loose.append(ln)
-    return "\n".join(loose)
+    if not picked:
+        return None
+    cut = []
+    for value in picked:
+        m = NEXT_FIELD_LABEL_RE.search(value)
+        cut.append(value[:m.start()] if m else value)
+    return "\n".join(cut)
 
 
-def waiver_problem(waiver_text):
+def waiver_problem(waiver_text, run_date=None):
     """A cascade opt-out is valid only with a dated overlay waiver that cites its objective."""
     if waiver_text is None:
         return ("CASCADE_WAIVER_UNDOCUMENTED: require_cascade is false, but no overlay cascade waiver was given. "
@@ -270,11 +279,23 @@ def waiver_problem(waiver_text):
         missing.append("the waiver statement")
     if missing:
         return "CASCADE_WAIVER_UNDOCUMENTED: the cascade waiver is not a documented overlay waiver; missing %s." % ", ".join(missing)
+    # A waiver cannot be dated after the run that relies on it.
+    waiver_dates = []
+    for label, value in fields(waiver_text):
+        if re.fullmatch(r"(?:waiver )?date|dated|日付", label):
+            waiver_dates += re.findall(r"\d{4}-\d{2}-\d{2}", value)
+    if not waiver_dates:
+        waiver_dates = re.findall(r"\d{4}-\d{2}-\d{2}", waiver_text)
+    limit = run_date or dt.date.today().isoformat()
+    later = [d for d in waiver_dates if d > limit]
+    if later:
+        return ("CASCADE_WAIVER_FUTURE_DATED: the cascade waiver is dated %s, after the run date %s. "
+                "A waiver must be dated on or before the run that relies on it." % (", ".join(later), limit))
     return None
 
 
 def check(text, first_draft_at=None, require_cascade=False, strategy_lock=None, pfm_lock=None,
-          cascade_waiver=None, cascade_waiver_given=False):
+          cascade_waiver=None, cascade_waiver_given=False, run_date=None):
     problems, warnings = [], []
     preamble, secs = split_sections(text)
     found = {}
@@ -313,6 +334,9 @@ def check(text, first_draft_at=None, require_cascade=False, strategy_lock=None, 
                 target = get_field(body, "pfm_lock") or ""
             else:
                 target = strategy_line(body)
+                if target is None:
+                    problems.append("UPSTREAM_LOCK_UNVERSIONED: section 2 has no labelled strategy record line ('Strategy record: ...'), so the brief cannot be compared with the current %s lock." % label)
+                    continue
             if not lock_vers and not lock_dates:
                 problems.append("UPSTREAM_LOCK_UNVERSIONED: the current %s lock header has no comparable version or date, so nobody can tell whether the brief is current against it." % label)
                 continue
@@ -434,7 +458,7 @@ def check(text, first_draft_at=None, require_cascade=False, strategy_lock=None, 
 
     # cascade opt-out: valid only with a dated, documented overlay waiver that cites its objective
     if cascade_waiver_given:
-        wp = waiver_problem(cascade_waiver)
+        wp = waiver_problem(cascade_waiver, run_date)
         if wp:
             problems.append(wp)
 
@@ -485,6 +509,7 @@ def main(argv=None):
     ap.add_argument("--strategy-lock", help="Path to current strategy lock file to verify version/date match")
     ap.add_argument("--pfm-lock", help="Path to current Perception Flow Model lock file to verify version/date match")
     ap.add_argument("--cascade-waiver", help="Overlay waiver file that documents a cascade opt-out (dated, names the overlay, cites its objective); without a valid waiver the check fails CASCADE_WAIVER_UNDOCUMENTED")
+    ap.add_argument("--run-date", help="Run date (YYYY-MM-DD) used to reject a cascade waiver dated after it; defaults to today")
     ap.add_argument("--json", action="store_true")
     ap.add_argument("--version", action="version", version=VERSION)
     a = ap.parse_args(argv)
@@ -509,7 +534,8 @@ def main(argv=None):
         except OSError:
             waiver_text = None  # an unreadable waiver is an undocumented waiver
     problems, warnings = check(text, a.first_draft_at, a.require_cascade, strategy_lock=strat_text, pfm_lock=pfm_text,
-                             cascade_waiver=waiver_text, cascade_waiver_given=bool(a.cascade_waiver))
+                             cascade_waiver=waiver_text, cascade_waiver_given=bool(a.cascade_waiver),
+                             run_date=a.run_date)
     ok = not problems
     is_hold = any(pr.startswith("HOLD_RESEARCH_REQUIRED:") for pr in problems)
     result = "PASS" if ok else ("HOLD: Research Required" if is_hold else "FAIL")

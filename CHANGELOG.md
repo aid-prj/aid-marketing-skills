@@ -4,6 +4,8 @@ This list covers the library as a whole. The newest version is at the top.
 
 ## Unreleased - 2026-12-29
 
+- Router v6.0.31 pins [marketing-brief](./skills/marketing-brief/SKILL.md) v1.1.2 and [dispatch-quality-gate](./skills/dispatch-quality-gate/SKILL.md) v2.5.2. The strategy record value stops at the next field label, a brief with no labelled strategy line fails `UPSTREAM_LOCK_UNVERSIONED`, and a cascade waiver dated after the run date fails `CASCADE_WAIVER_FUTURE_DATED`.
+
 - Router v6.0.30 keeps [marketing-brief](./skills/marketing-brief/SKILL.md) v1.1.1 and [dispatch-quality-gate](./skills/dispatch-quality-gate/SKILL.md) v2.5.1 as the per-piece brief and gate. The strategy lock is compared only with the brief's strategy record line, a cited lock with no comparable version or date fails `UPSTREAM_LOCK_UNVERSIONED`, and `require_cascade: false` holds only with a dated overlay waiver that cites its objective. Briefs written under marketing-brief 1.0.0 will HOLD until reissued, as expected.
 
 - Router v6.0.29 makes [marketing-brief](./skills/marketing-brief/SKILL.md) v1.1.0 the required per-piece brief and gate in every chain that produces or reviews reader-facing work (including C10 written public statements and customer responses, and C2 Stage 9 tagline revalidation), updates the Brief Reconciliation Rule, and adds Section 7.12 handoff contracts to [dispatch-quality-gate](./skills/dispatch-quality-gate/SKILL.md) v2.5.0 (default objective cascade, upstream strategy and Perception Flow Model lock verification, `STATUS_MISSING`, and `MARKETING_BRIEF_HOLD_RESEARCH_REQUIRED` exit 3). [front-door-triage](./skills/front-door-triage/SKILL.md) v0.5.3 routes to the same brief.

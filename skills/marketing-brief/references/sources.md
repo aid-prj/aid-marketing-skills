@@ -1,4 +1,4 @@
-# Sources for marketing-brief v1.0.0
+# Sources for marketing-brief v1.1.2
 
 The skill is built on public industry sources about briefing. Full research notes are kept outside the repository by the maintainers.
 

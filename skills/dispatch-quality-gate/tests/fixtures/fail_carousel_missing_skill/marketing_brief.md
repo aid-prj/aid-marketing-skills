@@ -11,7 +11,8 @@ Many readers who manage marketing inside a company ask an AI tool for a plan bef
 ## 2. Upstream strategy this brief serves
 Perception Flow Model lock: Perception Flow Model v1 (2026-12-28).
 Objective of this section: the brief inherits direction instead of inventing it.
-Strategy record: Strategy v3, locked 2026-12-28. Serves: help in-house marketers design how they use AI, instead of collecting tips.
+Strategy record: Strategy v3, locked 2026-12-28.
+Serves: help in-house marketers design how they use AI, instead of collecting tips.
 
 ## 3. Objectives, linked
 Objective of this section: success is defined at each level, and the levels agree.
