@@ -8,7 +8,7 @@ version: "0.1.8"
 # Amazon Six-Pager and PR-FAQ
 
 ## F1 Header block
-FW ID: amazon-six-pager-and-pr-faq | Framework: Amazon Six-Pager and PR-FAQ | Author credit: Jeff Bezos; Colin Bryar and Bill Carr, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.5 | Master: amazon-six-pager-and-pr-faq Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: amazon-six-pager-and-pr-faq | Framework: Amazon Six-Pager and PR-FAQ | Author credit: Jeff Bezos; Colin Bryar and Bill Carr, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.8 | Master: amazon-six-pager-and-pr-faq Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Scope statement, on the skill's face: this skill produces only the Master's own output, a PR-FAQ or a six-pager narrative memo for one decision, specified at F3. The Master limits the framework to that scope. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the document checks and evidence gathering the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline

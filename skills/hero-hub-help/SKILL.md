@@ -10,7 +10,7 @@ description: "Sort a video or content plan into hero, hub and help pieces after 
 - Canonical slug: hero-hub-help
 - Framework: Hero-Hub-Help (Production)
 - Author credit (exact form the Master prescribes): Google/YouTube「YouTube Creator Playbook for Brands」（Think with Google）のコンテンツ計画モデル Hero-Hub-Help。発行年と Help／Hygiene の呼称の変遷は未確定のため、ここでは断定しない。
-- Skill version: v0.3.4 (2026-12-28 specialist reviewer batch 1 fix: palette lock, plan.html no-marks override, self-contained verification & design spec)
+- Skill version: v0.3.6 (2026-12-28 specialist reviewer batch 1 fix: palette lock, plan.html no-marks override, self-contained verification & design spec)
 - Master: hero-hub-help Master v1.1 (settled 2026-12-20)
 
 ## F2 Source pin and evidence discipline

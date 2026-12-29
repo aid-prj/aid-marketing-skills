@@ -1,5 +1,6 @@
 ---
 name: line-editing-en
+version: "0.1.0"
 legacy_id: SK-W13-EN
 description: "Edit an English draft line by line and remove signs of AI writing without changing claims, with a log. Use for native English drafts. For English written from Japanese, use SK-W13-JE."
 ---
@@ -7,7 +8,7 @@ description: "Edit an English draft line by line and remove signs of AI writing 
 # Line Editing and AI-Tell Removal (Native English)
 
 ## F1 Header block
-FW ID: SK-W13-EN | Framework: Line editing and AI-tell removal, native-English variant | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.2 | Master: SK-W13-EN Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-W13-EN | Framework: Line editing and AI-tell removal, native-English variant | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.0 | Master: SK-W13-EN Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field edit record at F3, for a native English draft, plus the plain block at F8. It contains no translationese patterns, no defendability pass, and no cross-language material; that is SK-W13-JE, a separate line. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as editing and checking steps.
 
 ## F2 Source pin

@@ -14,7 +14,7 @@ Status: PRODUCTION v1.0.0 (2026-12-28). Originally drafted 2026-12-21 from execu
 - FW ID: this skill
 - Framework name: 834-Word Landing Page Section Blueprint. Japanese working name: LPセクション設計図（約834語）.
 - Author credit: Library maintainers only, in the exact credit line at F3.
-- Skill version: v1.0.1 (2026-12-28); supersedes v0.1 DRAFT.
+- Skill version: v1.0.3 (2026-12-28); supersedes v0.1 DRAFT.
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every block below carries that pin.
 - Last checked against sources: 2026-12-28.
 - Job of this skill: given one offer (a product or service the reader sells) and the reader's real facts about it, lay the offer's landing page out in the source's exact section order (a four-part hero, then fifteen blocks below the fold), write or place the reader's copy into each section, and produce the run record of F3.

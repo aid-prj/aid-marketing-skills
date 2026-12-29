@@ -10,7 +10,7 @@ description: "Evaluate one proposed brand extension with Aaker and Keller's fit 
 - Canonical slug: brand-extension-fit
 - Framework name: Brand-extension fit (consumer evaluations of brand extensions)
 - Author credit: David A. Aaker and Kevin Lane Keller, in the exact form of the credit line prescribed in F3.
-- Skill version: v0.1.6
+- Skill version: v0.1.7
 - Master: brand-extension-fit Master v1.0 (settled 2026-12-20), local file master.md in this lane's work folder. Master Doc ID: recorded in the lane state record after upload; the local Master is the text of record for this build.
 - Scope statement, on the skill's face: this skill produces only the Master's own output, an evaluation of one proposed brand extension (one original brand, one new product category, one consumer group), specified at F3. The Master limits the framework to that scope. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the evidence gathering steps the framework itself calls for. There is no other addition layer in this skill.
 

@@ -7,7 +7,7 @@ description: "Give craft direction for one piece or set so every visual and verb
 # Idea-Led Craft
 
 ## F1 Header block
-Canonical slug: idea-led-craft | Framework: Idea-Led Craft | Author credit: no single author; a standard art direction method built from secondary sources, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: idea-led-craft Master v1.0 (settled 2026-12-20), template of record Framework Study Master v1.4 (the Framework Study Master template)
+Canonical slug: idea-led-craft | Framework: Idea-Led Craft | Author credit: no single author; a standard art direction method built from secondary sources, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.5 | Master: idea-led-craft Master v1.0 (settled 2026-12-20), template of record Framework Study Master v1.4 (the Framework Study Master template)
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the craft direction for one piece or one set of pieces specified at F3. The Master limits the framework to that scope. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as checks and observations. There is no other addition layer in this skill.
 

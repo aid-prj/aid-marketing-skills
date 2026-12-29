@@ -7,7 +7,7 @@ version: "0.1.7"
 # See-Think-Do-Care
 
 ## F1 Header block
-Canonical slug: see-think-do-care | Framework: See-Think-Do-Care | Author credit: Avinash Kaushik, in the exact credit line at F3 | Skill version: v0.1.5 | Master: see-think-do-care Master v1.0 (2026-12-20), local ~internal Master record | Template: Framework Study Master v1.4.
+Canonical slug: see-think-do-care | Framework: See-Think-Do-Care | Author credit: Avinash Kaushik, in the exact credit line at F3 | Skill version: v0.1.7 | Master: see-think-do-care Master v1.0 (2026-12-20), local ~internal Master record | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field See-Think-Do-Care plan reading at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as evidence and repair steps.
 
 ## F2 Source pin

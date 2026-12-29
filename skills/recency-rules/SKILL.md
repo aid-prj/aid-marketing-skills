@@ -1,5 +1,6 @@
 ---
 name: recency-rules
+version: "0.1.0"
 legacy_id: MT-003
 description: "Check whether the material behind a decision is too old (18 and 36 months) and whether the recommendation holds when estimates move by 20 percent. Use when a plan rests on old or rough numbers."
 ---
@@ -10,7 +11,7 @@ description: "Check whether the material behind a decision is too old (18 and 36
 - FW ID: MT-003
 - Framework name: Recency rules (18/36 months, ±20% sensitivity)
 - Author credit, exact form: Method: Recency rules (18/36 months, ±20% sensitivity), from Research, Evidence, and Uncertainty in the Brand Holotype Model and Perception Flow framework in the installed Marketer (references/originals/native/brand_holotype_perception_flow_framework.md), Methods Index TT-03.
-- Skill version: v0.1.4
+- Skill version: v0.1.0
 - Master: MT-003 Master v1.0, settled 2026-12-20; Drive Doc ID recorded by the coordinator after upload)
 
 ## F2. Source pin and evidence discipline

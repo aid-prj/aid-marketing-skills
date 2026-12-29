@@ -8,7 +8,7 @@ description: "Run one ad version past a small panel of simulated readers under a
 
 ## F1 Header block
 
-Canonical slug: simulated-panel | Framework: Simulated Panel | Author credit: Argyle, Busby, Fulda, Gubler, Rytting and Wingate, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.3 (first skill for this line) | Master: simulated-panel Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4.
+Canonical slug: simulated-panel | Framework: Simulated Panel | Author credit: Argyle, Busby, Fulda, Gubler, Rytting and Wingate, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.5 (first skill for this line) | Master: simulated-panel Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4.
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the simulated panel verdict record specified at F3. The Master limits the framework to one panel session for creative pre-testing: composing a panel of simulated respondents, running one creative version past it under a fixed task protocol, and handling the verdict under a claim ladder whose top rule is that a simulated panel's reactions are not human evidence and cannot validate creative. The plain-explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain-layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as observation, wording-fix, and human-check steps. There is no other addition layer in this skill.
 

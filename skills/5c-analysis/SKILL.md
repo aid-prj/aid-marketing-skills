@@ -7,7 +7,7 @@ description: "Describe the situation of one business and one offer on the 5Cs: c
 # 5C Analysis
 
 ## F1 Header block
-Canonical slug: 5c-analysis | Framework: 5C Analysis (Customer, Competitor, Company, Channel, Context) | Author credit: in the exact form of the credit line prescribed in the Master section 2 (Dolan, Harvard Business School note 9-598-061, 1997, revised 2000) | Skill version: v0.1.3 | Master: 5c-analysis Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: 5c-analysis | Framework: 5C Analysis (Customer, Competitor, Company, Channel, Context) | Author credit: in the exact form of the credit line prescribed in the Master section 2 (Dolan, Harvard Business School note 9-598-061, 1997, revised 2000) | Skill version: v0.1.5 | Master: 5c-analysis Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Scope statement, on the skill's face: this skill produces only the Master's own output, an evidence stated five area situational analysis of one business and one offer, specified at F3. The Master limits the framework to that scope. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the evidence checks the framework itself calls for. There is no other addition layer in this skill. Target market selection and positioning are not part of this skill: where a reader wants them, they are a separate later step, named as such in Field 8 only.
 
 ## F2 Source pin and evidence discipline

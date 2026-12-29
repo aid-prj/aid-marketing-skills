@@ -8,7 +8,7 @@ description: "Find the right objective from a diagnosis and write it so that it 
 # Objective Discovery (SMART/SMAC)
 
 ## F1 Header block
-FW ID: MT-004 | Framework: Objective Discovery (SMART/SMAC) | Author credit: Brand Holotype & Perception Flow Operating Framework, section 6 Objective Discovery, in the exact form of the credit line prescribed in the Master section 2S | Skill version: v0.1.5 | Master: MT-004 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: MT-004 | Framework: Objective Discovery (SMART/SMAC) | Author credit: Brand Holotype & Perception Flow Operating Framework, section 6 Objective Discovery, in the exact form of the credit line prescribed in the Master section 2S | Skill version: v0.1.8 | Master: MT-004 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the objective discovery output specified at F3. The Master limits the framework to that scope. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as diagnosis, counting, and owner choice steps. There is no other addition layer in this skill.
 

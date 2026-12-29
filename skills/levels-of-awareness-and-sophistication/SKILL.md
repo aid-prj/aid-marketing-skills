@@ -9,7 +9,7 @@ description: "Diagnose how aware the market is and how many similar claims it ha
 ## F1 Header block
 - Canonical slug: levels-of-awareness-and-sophistication
 - Framework: Five Levels of Awareness and Market Sophistication (Breakthrough Advertising), Eugene M. Schwartz. SECONDARY basis only; no primary is held and nothing in this skill is a Schwartz quotation.
-- Skill version: v0.2.4
+- Skill version: v0.2.5
 - Master: levels-of-awareness-and-sophistication Master v2.0; template v1.4)
 
 ## F2 Source pin and evidence discipline

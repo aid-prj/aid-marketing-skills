@@ -10,7 +10,7 @@ description: "Judge which ad test measures really go with sales, after Haley and
 - Canonical slug: copy-test-criterion-validation
 - Framework name: Copy-test criterion validation (ARF Copy Research Validity Project)
 - Author credit: Haley and Baldinger, the ARF Copy Research Validity Project, in the exact form the Master prescribes in its credit line.
-- Skill version: v0.1.4
+- Skill version: v0.1.5
 - Master: copy-test-criterion-validation Master v1.0 (settled 2026-12-20); Master Doc ID recorded in gate-records.md when uploaded.
 
 ## F2 Source pin and evidence discipline

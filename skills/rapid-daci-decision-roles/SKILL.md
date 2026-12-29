@@ -8,7 +8,7 @@ description: "Assign who recommends, agrees, gives input, decides and carries ou
 # RAPID / DACI decision roles
 
 ## F1 Header block
-Skill slug: rapid-daci-decision-roles | Framework: RAPID / DACI decision roles | Author credit: RAPID by Paul Rogers and Marcia Blenko (Bain & Company); DACI as published in the Atlassian Team Playbook, inventor not named, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.5 | Master: rapid-daci-decision-roles Master v1.0 (settled 2026-12-20, local lane file master.md) | Master template of record: Framework Study Master v1.4.
+Skill slug: rapid-daci-decision-roles | Framework: RAPID / DACI decision roles | Author credit: RAPID by Paul Rogers and Marcia Blenko (Bain & Company); DACI as published in the Atlassian Team Playbook, inventor not named, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.6 | Master: rapid-daci-decision-roles Master v1.0 (settled 2026-12-20, local lane file master.md) | Master template of record: Framework Study Master v1.4.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a role assignment for one decision under one of the two frameworks, specified at F3. The Master limits the frameworks to that scope. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the role checks and role filling steps the frameworks themselves call for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline

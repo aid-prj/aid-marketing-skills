@@ -8,7 +8,7 @@ description: "Record pre-commitment predictions, load-bearing governing assumpti
 # Decision Journal and Kill Criteria (Pre-Commitment Prediction and Assumption Review)
 
 ## F1 Header block
-Skill ID: this skill | Skill: Decision Journal and Kill Criteria (Annie Duke, Thinking in Bets and Quit; Farnam Street Decision Journal practice) | Author credit: Annie Duke and Farnam Street Decision Journal practice, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: reusable post-commitment decision logging and outcome-vs-prediction review for any organization, brand, or Japanese corporate in-house marketing team.
+Skill ID: this skill | Skill: Decision Journal and Kill Criteria (Annie Duke, Thinking in Bets and Quit; Farnam Street Decision Journal practice) | Author credit: Annie Duke and Farnam Street Decision Journal practice, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28) | Scope: reusable post-commitment decision logging and outcome-vs-prediction review for any organization, brand, or Japanese corporate in-house marketing team.
 Scope statement: this skill produces only the Decision Journal and Kill Criteria record specified at F3, in two timed parts: the Commitment Record (written immediately after strategic-decision-check and Owner approval, before launch) and the Review Record (written at the scheduled review date or when a kill criterion fires). It closes Chain 1 by preventing hindsight bias and sunk-cost drift, and by routing any invalidated governing assumption straight back into Stage 0 double-loop-learning. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline

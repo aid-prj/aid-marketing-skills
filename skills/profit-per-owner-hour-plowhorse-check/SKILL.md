@@ -13,7 +13,7 @@ Status: WORKING DRAFT v0.1.0. New skill, not in the library. Official Canonical 
 - ID: profit-per-owner-hour-plowhorse-check
 - Working name: Profit per Owner Hour and Plowhorse Check. Japanese working name: オーナー1時間あたりの利益と、忙しいのに残らない商品の見直し.
 - Author credit: Library maintainers only, in the credit line at F3. The words "Plowhorse" and menu engineering come from restaurant menu analysis practice; this draft does not claim an author's wording and names no book as its source.
-- Skill version: v0.1.2 DRAFT (2026-12-26).
+- Skill version: v0.1.3 DRAFT (2026-12-26).
 - Companion to: profit-per-owner-hour-plowhorse-check Theory of Constraints v0.2.0, addition M. When profit-per-owner-hour-plowhorse-check finds that the owner's own hours are the constraint across several products or channels, this draft takes the ranking further to a keep, reprice, trim or close recommendation with a small test first.
 - Job of this skill: for one owner who runs several products, menu items or sales channels, compare them by the money left per hour of the owner's own time, find the Plowhorse (busy, many owner hours, low money left per hour), check what would be lost by changing it, and give one recommendation per item with a small test first.
 - Scope statement: one business, the owner's own rough weekly figures. Not full bookkeeping, not tax, not price setting beyond a test, not a promise of any profit.

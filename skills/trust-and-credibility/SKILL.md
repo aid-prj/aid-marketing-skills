@@ -1,5 +1,6 @@
 ---
 name: trust-and-credibility
+version: "0.1.0"
 legacy_id: SK-B06
 description: "Check which claims of experience, results or qualifications the records support, and write them honestly. Use for profiles, about pages and proposals of a new or small business."
 ---
@@ -7,7 +8,7 @@ description: "Check which claims of experience, results or qualifications the re
 # Trust and Credibility Building
 
 ## F1 Header block
-FW ID: this skill | Framework: Trust and credibility building | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.3 | Master: this skill Master v1.1 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: this skill | Framework: Trust and credibility building | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.0 | Master: this skill Master v1.1 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field credibility run at F3 (credibility brief intake, evidence inventory, credibility rule record, verdict per item, finished credibility wording, accumulation and next check). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as checking and record-keeping steps. This skill is the positive practice of credibility: what evidence to show, in what form, accumulated how. It does not replace or weaken the inherited honesty rules this skill states, does not collect, answer, or display reviews or ratings (this skill), does not answer identity questions or handle identity pressure (this skill), does not write any part of a surface beyond its credibility wording (for a landing page, this skill), and never states that a reader trusts a surface or will act on it.
 
 ## F2 Source pin

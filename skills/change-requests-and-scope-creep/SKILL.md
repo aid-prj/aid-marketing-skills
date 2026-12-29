@@ -1,5 +1,6 @@
 ---
 name: change-requests-and-scope-creep
+version: "0.1.0"
 legacy_id: SK-B19
 description: "Handle a request that goes beyond what was agreed: check the record, give options and get agreement. Use when a client asks for a bit more."
 ---
@@ -7,7 +8,7 @@ description: "Handle a request that goes beyond what was agreed: check the recor
 # Change Requests and Scope Creep
 
 ## F1 Header block
-FW ID: this skill | Framework: Change requests and scope creep | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.3 | Master: this skill Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: this skill | Framework: Change requests and scope creep | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.0 | Master: this skill Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field scope change record at F3 (run intake, scope test, impact statement, options and the agreement sought, record check, decision and limits). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as record checking and record gathering steps. Boundaries: this skill Feedback collection and revision management (built) manages feedback and revision rounds inside the agreed scope and routes scope changes out by name to this skill; this skill receives those routed items and settles them, and runs no feedback loop. this skill and this skill set the original scope and expectations; this skill tests later requests against the record that exists. this skill owns contract drafts and legal terms; an agreement recorded here is a working agreement on the record, never a signed contract. this skill tracks the cost of the library's own model and tool use; this skill states a change's impact on the client's agreed time and price. This skill never does changed work before its agreement is recorded, and it does not publish anything.
 
 ## F2 Source pin

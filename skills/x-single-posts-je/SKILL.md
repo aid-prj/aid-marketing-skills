@@ -1,5 +1,6 @@
 ---
 name: x-single-posts-je
+version: "0.1.0"
 legacy_id: SK-W08-JE
 description: "Write single English X posts for a Japanese writer, with the intent noted in Japanese and checked afterwards. Use when the source or the thinking is Japanese. For an English source, use SK-W08-EN."
 ---
@@ -7,7 +8,7 @@ description: "Write single English X posts for a Japanese writer, with the inten
 # X single posts (Japanese-writer variant)
 
 ## F1 Header block
-FW ID: SK-W08-JE | Framework: X single posts, Japanese-writer variant | Author credit: the channel drafting plan basis, in the exact credit line at F3 | Skill version: v0.1.3 | Master: SK-W08-JE Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-W08-JE | Framework: X single posts, Japanese-writer variant | Author credit: the channel drafting plan basis, in the exact credit line at F3 | Skill version: v0.1.0 | Master: SK-W08-JE Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's five-field X single post cut at F3, for a Japanese writer publishing in English. It carries none of the SK-W08-EN native-speaker material. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as cutting and checking steps.
 
 ## F2 Source pin

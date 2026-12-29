@@ -1,5 +1,6 @@
 ---
 name: moderation-and-crisis
+version: "0.1.0"
 legacy_id: SK-S17
 description: "Decide how to treat a hostile, false or viral comment: draft a reply, stay silent or pass it to the owner. Use when a comment section goes wrong. For a normal complaint, use this skill."
 ---
@@ -7,7 +8,7 @@ description: "Decide how to treat a hostile, false or viral comment: draft a rep
 # Moderation and Crisis Handling
 
 ## F1 Header block
-FW ID: this skill | Framework: Moderation and crisis handling | Author credit: Skills Map v0.3 (the library), in the exact credit line at F3 | Skill version: v0.1.2 | Master: this skill Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: this skill | Framework: Moderation and crisis handling | Author credit: Skills Map v0.3 (the library), in the exact credit line at F3 | Skill version: v0.1.0 | Master: this skill Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field moderation output at F3 (record, classification and escalation check, decision, draft or silence or escalation note, exclusions and holds, next evidence and report). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as record checks and evidence gathering, and it may name a decision only the owner can make, as the owner's, with later steps gated on it. Standing caveat on the face of the Master: the Map is a planning draft flagging its entrants UNVERIFIED; this skill rests on the Map entry alone, and no rule rests on the external texts the entry names, which are not held.
 
 ## F2 Source pin

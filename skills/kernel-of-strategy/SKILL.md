@@ -10,7 +10,7 @@ description: "Write a strategy as Richard Rumelt's kernel: diagnosis, guiding po
 
 - Canonical slug: kernel-of-strategy
 - Framework: Rumelt's Kernel of Strategy, Richard P. Rumelt, Good Strategy Bad Strategy (Crown Business, 2011).
-- Skill version: v0.1.4 (2026-12-20)
+- Skill version: v0.1.8 (2026-12-20)
 - Master: kernel-of-strategy Master v1.0 (settled 2026-12-20); Master Doc ID recorded at upload in the build record.
 
 ## F2. Source pin

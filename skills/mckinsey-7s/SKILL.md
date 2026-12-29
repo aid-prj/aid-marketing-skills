@@ -7,7 +7,7 @@ description: "Diagnose whether an organisation's strategy, structure, systems, s
 # McKinsey 7S
 
 ## F1 Header block
-Canonical slug: mckinsey-7s | Framework: McKinsey 7S | Author credit: Robert H. Waterman Jr., Thomas J. Peters and Julien R. Phillips, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: mckinsey-7s Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: mckinsey-7s | Framework: McKinsey 7S | Author credit: Robert H. Waterman Jr., Thomas J. Peters and Julien R. Phillips, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.6 | Master: mckinsey-7s Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Scope statement, on the skill's face: this skill produces only the Master's own output, a 7S fit diagnosis of one bounded organisation or unit, specified at F3. The Master limits the framework to that scope. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the observations, checks, and evidence gathering the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline

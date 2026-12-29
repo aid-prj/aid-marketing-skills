@@ -11,7 +11,7 @@ description: "Design two or three versions of one offer at different prices, aft
 - Canonical slug: good-better-best-tiering
 - Framework name: Good-Better-Best tiering / versioning (Offer and Pricing). Japanese working name: 価格の段階づけ（グッド・ベター・ベスト）.
 - Author credit: Rafi Mohammed. Canonical pin: "The Good-Better-Best Approach to Pricing", Harvard Business Review, September–October 2018, product R1805H-PDF-ENG. Canonical 2018 authority is HOLD SOURCE (full text not held); the HOLD SOURCE status is stated beside the pin here and in every output's credit line, in the exact form the Master prescribes (F3, item 13).
-- Skill version: 0.3.1 (first compiled skill for this line, 2026-12-20)
+- Skill version: 0.3.4 (first compiled skill for this line, 2026-12-20)
 - Master: good-better-best-tiering Master v1.1 (settled 2026-12-20)
 - Job of this skill: given one product or service, its customers and its evidence, produce the tiering examination record of F3: scoped customer differences, meaningful version candidates (two versions are a legitimate result), premium and entry roles kept separate, fences under their named provenance, economics that never call revenue profit, and a conditional recommendation, a simpler structure, or an evidence hold, followed by the reader layers of F8. The skill never sets or publishes an actual price.
 

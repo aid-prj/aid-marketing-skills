@@ -1,5 +1,6 @@
 ---
 name: print-submission-preflight-checklist
+version: "0.1.0"
 legacy_id: SK-EX-PRINT-PREFLIGHT
 description: "Check a flyer or business card file before printing: colour mode, resolution, bleed, overprint, image links and QR code. Use just before sending a file to a printer. Draft."
 ---

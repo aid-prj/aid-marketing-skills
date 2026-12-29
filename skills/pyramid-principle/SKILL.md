@@ -12,7 +12,7 @@ description: "Restructure a document so the answer comes first and grouped reaso
 - FW ID: FW-DM-005
 - Framework name: The Pyramid Principle
 - Author credit: Barbara Minto, The Pyramid Principle: Logic in Writing and Thinking (1987 text)
-- Skill version: 0.1.3 (first compiled skill for this line, 2026-12-20)
+- Skill version: 0.1.5 (first compiled skill for this line, 2026-12-20)
 - Master: FW-DM-005 Master v1.1 (settled 2026-12-20)
 - Job of this skill: take one document a reader must decide on (a plan, a proposal, a report) and produce its pyramid plan: the answer first, then the Key Line, then grouped support, in the output specification of F3, followed by the reader layers of F8.
 

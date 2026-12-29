@@ -8,7 +8,7 @@ description: "Set a promotion budget from a measurable goal, the tasks it needs 
 # Objective-and-Task Budgeting
 
 ## F1 Header block
-FW ID: objective-and-task-budgeting | Framework: Objective-and-Task Budgeting | Author credit: no single author; a standard textbook budgeting method, in the exact form of the credit line prescribed in the Master section 2S | Skill version: v0.1.3 | Master: objective-and-task-budgeting Master v1.0 (settled 2026-12-20); upload owed) | Master template of record: Framework Study Master v1.4.
+FW ID: objective-and-task-budgeting | Framework: Objective-and-Task Budgeting | Author credit: no single author; a standard textbook budgeting method, in the exact form of the credit line prescribed in the Master section 2S | Skill version: v0.1.6 | Master: objective-and-task-budgeting Master v1.0 (settled 2026-12-20); upload owed) | Master template of record: Framework Study Master v1.4.
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the objective and task budget specified at F3. The Master limits the framework to deciding a promotion budget for a stated period from a measurable objective, the tasks that objective requires, and the costed sum of those tasks, with the affordability gap named where one exists. The plain-explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain-layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as checks and evidence gathering. There is no other addition layer in this skill. Basis: SECONDARY. No primary is held; nothing in this skill is any author's verbatim text, and no page, edition, or originator is claimed.
 

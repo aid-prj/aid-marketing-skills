@@ -9,7 +9,7 @@ description: "Break one main number into the parts and actions that move it, aft
 
 ## F1 Header block
 
-FW ID: kpi-tree | Framework: KPI Tree | Author credit: Natalie Fitch, App Growth Summit, May 23, 2023 | Skill version: v0.1.12 | Master: kpi-tree Master v1.2 (settled 2026-12-20; amended 2026-12-21) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template) | Built.
+FW ID: kpi-tree | Framework: KPI Tree | Author credit: Natalie Fitch, App Growth Summit, May 23, 2023 | Skill version: v0.1.14 | Master: kpi-tree Master v1.2 (settled 2026-12-20; amended 2026-12-21) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template) | Built.
 
 ## F2 Source pin and evidence discipline
 

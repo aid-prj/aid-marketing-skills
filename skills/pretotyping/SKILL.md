@@ -7,7 +7,7 @@ description: "Test whether people want something with the cheapest possible imit
 # Pretotyping (Savoia)
 
 ## F1 Header block
-Canonical slug: pretotyping. Framework: Pretotyping. Author credit: Alberto Savoia, "Pretotype It", Second Pretotype Edition, October 2011. Skill version: v0.1.3. Master: pretotyping Master v1.0 (settled 2026-12-20). Master Doc ID: not supplied (local Master;
+Canonical slug: pretotyping. Framework: Pretotyping. Author credit: Alberto Savoia, "Pretotype It", Second Pretotype Edition, October 2011. Skill version: v0.1.5. Master: pretotyping Master v1.0 (settled 2026-12-20). Master Doc ID: not supplied (local Master;
 
 ## F2 Source pin and evidence discipline
 Pinned source: Alberto Savoia, "Pretotype It", Second Pretotype Edition, October 2011, published by the author at pretotyping.org, held and read in full in the lane (see source-gate-v2.md). Evidence labels: [A] author statements in the pinned book, [C] author cases, [I] interpretation, [P] practitioner or secondary material, [Local] local design choices. Absent evidence is written "not supplied", never filled in. The 2019 book "The Right It" is SECONDARY in this lane: its elements (XYZ hypothesis, hypozooming, YODA, TRI Meter, skin in the game caliper, Law of Market Failure) are marked SECONDARY wherever used and are never quoted. The mandated plain-explanation layer is a chartered addition: it sits in its own bounded container after the full framework output, it is explanatory and is not the Master's framework content, nothing in it is presented as the Master's content, it never distorts the framework output, and its next steps stay inside the framework scope.

@@ -10,7 +10,7 @@ description: "Map how customers choose, buy and come back with the consumer deci
 
 - Canonical slug: consumer-decision-journey
 - Framework: The Consumer Decision Journey, Court, Elzinga, Mulder and Vetvik, McKinsey Quarterly 2009. Basis: PRIMARY (the publisher's own PDF of the 2009 article, fetched in full and verified 2026-12-21; see Master v1.1 and primary-fetch-record-2026-12-21.md).
-- Skill version: v0.1.6 (2026-12-21)
+- Skill version: v0.1.10 (2026-12-21)
 - Master: consumer-decision-journey Master v1.1 (v1.0 settled 2026-12-20; basis amendment 2026-12-21); Master Doc ID recorded at upload in the build record.
 
 ## F2. Source pin

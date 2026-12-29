@@ -1,5 +1,6 @@
 ---
 name: english-from-japanese-thinking
+version: "0.1.0"
 legacy_id: SK-W36
 description: "Draft English from a Japanese writer's thoughts, translate it back as a check, and keep only what the writer can defend. Use to write something new in English. For a finished Japanese text, use SK-W18."
 ---
@@ -7,7 +8,7 @@ description: "Draft English from a Japanese writer's thoughts, translate it back
 # English Drafting from Japanese Thinking (JE only)
 
 ## F1 Header block
-FW ID: SK-W36 | Framework: English drafting from Japanese thinking | Author credit: momong, Erika (エリカ), and Yasui Takashi (保井崇志), in the exact credit line at F3 | Skill version: v0.1.3 | Master: SK-W36 Master v1.1 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-W36 | Framework: English drafting from Japanese thinking | Author credit: momong, Erika (エリカ), and Yasui Takashi (保井崇志), in the exact credit line at F3 | Skill version: v0.1.0 | Master: SK-W36 Master v1.1 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field drafting output at F3 (contract, brief, English draft, back-translation check, defendability pass, decision). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as drafting and checking steps. JE only: no EN variant exists, by definition.
 
 ## F2 Source pin

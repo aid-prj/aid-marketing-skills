@@ -1,5 +1,6 @@
 ---
 name: objection-handling
+version: "0.1.0"
 legacy_id: SK-B17
 description: "Answer one objection from a possible customer with facts on record and without pressure. Use when someone says it is too expensive, not now or not sure. For objections to a plan, use MT-010."
 ---
@@ -7,7 +8,7 @@ description: "Answer one objection from a possible customer with facts on record
 # Objection Handling
 
 ## F1 Header block
-FW ID: this skill | Framework: Objection handling | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.3 | Master: this skill Master v1.1 (2026-12-20, reader order patch 2026-12-21), local a working file | Template: Framework Study Master v1.4.
+FW ID: this skill | Framework: Objection handling | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.0 | Master: this skill Master v1.1 (2026-12-20, reader order patch 2026-12-21), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field objection handling output at F3 (objection intake, what is actually being said, record answer, wording given or wording refused, honesty and pressure check, decision with door state and route). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as checking and record-gathering steps. Boundaries: this skill Sales conversations and qualification (in build) runs the sales conversation; this skill owns only the objection moment inside or after it. this skill Lead qualification and fit (passed) makes the fit judgment; a fit fact is routed there and never argued away here. this skill Complaint handling and de-escalation (in build) owns complaints; an objection is not a complaint. This skill never offers a discount, deadline, or proof no record supplies, never re-argues a plain no, and does not publish anything.
 
 ## F2 Source pin

@@ -7,7 +7,7 @@ description: "Set measures for a strategy from four views: financial, customer, 
 # Balanced Scorecard
 
 ## F1 Header block
-Canonical slug: balanced-scorecard | Framework: Balanced Scorecard | Author credit: Robert S. Kaplan and David P. Norton, in the exact credit line at F3 | Skill version: v0.1.3 | Master: balanced-scorecard Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+Canonical slug: balanced-scorecard | Framework: Balanced Scorecard | Author credit: Robert S. Kaplan and David P. Norton, in the exact credit line at F3 | Skill version: v0.1.5 | Master: balanced-scorecard Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field Balanced Scorecard at F3. The plain block at F8 is a chartered explanatory layer: separate container after the full framework output, stated on its face as explanatory and not the Master's content, nothing in it presented as the Master's, no distortion, and its next steps are observations and checks inside the Master's scope.
 
 ## F2 Source pin

@@ -10,7 +10,7 @@ description: "Read a brand's strength in Kantar's three terms: meaningful, diffe
 - Canonical slug: kantar-meaningful-different-salient
 - Framework name: Kantar MDS (Meaningful, Different, Salient)
 - Author credit: Kantar (the originator's published accounts, BrandZ), in the exact form the Master prescribes in its credit line.
-- Skill version: v0.1.4
+- Skill version: v0.1.5
 - Master: kantar-meaningful-different-salient Master v1.0 (settled 2026-12-20); Master Doc ID pending upload, recorded in gate-records.md when uploaded.
 
 ## F2 Source pin and evidence discipline

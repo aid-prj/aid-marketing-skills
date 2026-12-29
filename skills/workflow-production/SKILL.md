@@ -1,5 +1,6 @@
 ---
 name: workflow-production
+version: "0.1.0"
 legacy_id: WF-04
 description: "Step 4 of the campaign workflow: make approved creative into finished, checked files for each place it will run. Use when drafts are approved."
 ---
@@ -8,7 +9,7 @@ description: "Step 4 of the campaign workflow: make approved creative into finis
 
 ## F1 Header block
 
-FW ID: WF-04 | Framework: 04 Production (Agency Workflow, step 4 of 8) | Author credit: workflow-production only, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.3.3 | Master: WF-04 Master v1.2 (settled 2026-12-20; v1.1 cure 2026-12-20), basis writing AI assistant's standing WF amendments (2026-12-20) and the drafted WF-04 row in this lane | Master template of record: Framework Study Master v1.4.
+FW ID: WF-04 | Framework: 04 Production (Agency Workflow, step 4 of 8) | Author credit: workflow-production only, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.0 | Master: WF-04 Master v1.2 (settled 2026-12-20; v1.1 cure 2026-12-20), basis writing AI assistant's standing WF amendments (2026-12-20) and the drafted WF-04 row in this lane | Master template of record: Framework Study Master v1.4.
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the one production hand specified at F3. The Master limits this step to making the approved creative into finished, checked assets and handing them to 05 Media; it re-decides no creative or strategy, restates no part of workflow-production's video procedure, and does the media step's job nowhere. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside this step's scope. There is no other addition layer in this skill.
 

@@ -7,7 +7,7 @@ description: "Set a measurable communication objective with Russell H. Colley's 
 # DAGMAR
 
 ## F1 Header block
-- Canonical slug: dagmar. Framework name: DAGMAR. Author credit in the exact form the Master prescribes: Russell H. Colley, 1961, Association of National Advertisers, carried as secondary (see the credit line in F3). Skill version: v0.1.4. Master: dagmar Master v1.0, settled 2026-12-20; uploaded as a new Doc in the same batched pass, ID recorded in the lane gate records).
+- Canonical slug: dagmar. Framework name: DAGMAR. Author credit in the exact form the Master prescribes: Russell H. Colley, 1961, Association of National Advertisers, carried as secondary (see the credit line in F3). Skill version: v0.1.6. Master: dagmar Master v1.0, settled 2026-12-20; uploaded as a new Doc in the same batched pass, ID recorded in the lane gate records).
 
 ## F2 Source pin and evidence discipline
 - Source pin: secondary basis only, Master section 0 and Settlement record: S1 Journalism University DAGMAR teaching text; S2 Investopedia DAGMAR; S3 Wikipedia DAGMAR marketing; S4 Umbrex DAGMAR Model Guide. All read 2026-12-20. No primary is held. Evidence labels: [A] pinned source, [C] author case, [I] interpretation, [P] practitioner, [Local] local design. Framework rules here are secondary and are never presented as Colley's verbatim wording. Absent evidence is written "not supplied", never filled in.

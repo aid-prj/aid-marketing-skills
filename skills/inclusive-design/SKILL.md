@@ -8,7 +8,7 @@ description: "Review one interaction for people it shuts out, permanently, tempo
 
 ## F1 Header block
 
-Canonical slug: inclusive-design. Framework name: Inclusive Design. Author credit in the exact form the Master prescribes: the credit line in F3, character exact, as the last line of every framework output. Skill version: v0.1.4. Master: inclusive-design Master v1.0 (2026-12-20);
+Canonical slug: inclusive-design. Framework name: Inclusive Design. Author credit in the exact form the Master prescribes: the credit line in F3, character exact, as the last line of every framework output. Skill version: v0.1.6. Master: inclusive-design Master v1.0 (2026-12-20);
 
 ## F2 Source pin
 

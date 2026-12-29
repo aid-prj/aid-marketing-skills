@@ -9,7 +9,7 @@ description: "Choose among media or touchpoints for one objective by reach times
 
 ## F1 Header block
 
-FW ID: MT-018 | Framework: Media choice, Reach × Efficiency × Effectiveness (method) | Author credit: no individual author named in the source; credit in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.3 | Master: MT-018 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template).
+FW ID: MT-018 | Framework: Media choice, Reach × Efficiency × Effectiveness (method) | Author credit: no individual author named in the source; credit in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.6 | Master: MT-018 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template).
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the media and touchpoint selection record specified at F3. It chooses among candidate media or touchpoints for one stated objective, on the product of Reach, Efficiency, and Effectiveness, with Propagation where relevant. It sets no objective, no KPI, and no material. The plain-explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as factor checks and evidence gathering.
 

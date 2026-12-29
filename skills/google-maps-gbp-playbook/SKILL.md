@@ -1,5 +1,6 @@
 ---
 name: google-maps-gbp-playbook
+version: "0.1.0"
 legacy_id: SK-GBP-PLAYBOOK
 description: "Improve a shop's Google Business Profile in five parts: baseline, profile, reviews, weekly posts and website. Use when a local business wants to be found on Google Maps. Draft."
 ---

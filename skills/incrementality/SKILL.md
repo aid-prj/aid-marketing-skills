@@ -8,7 +8,7 @@ description: "Measure what an activity really added compared with doing nothing,
 # Incrementality
 
 ## F1 Header block
-FW ID: incrementality | Framework: Incrementality | Author credit: Gordon, Zettelmeyer, Bhargava and Chapsky (primary) and Johnson, Lewis and Nubbemeyer plus cross-checked practitioner guides (marked secondary), in the exact credit line at F3 | Skill version: v0.1.3 | Master: incrementality Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: incrementality | Framework: Incrementality | Author credit: Gordon, Zettelmeyer, Bhargava and Chapsky (primary) and Johnson, Lewis and Nubbemeyer plus cross-checked practitioner guides (marked secondary), in the exact credit line at F3 | Skill version: v0.1.8 | Master: incrementality Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field Incrementality measurement at F3. The plain block at F8 is a chartered explanatory layer: separate container, stated on its face as explanatory and not the Master's content, nothing in it presented as the Master's content, no distortion of the framework output, and its next steps are the measurement and checking steps the framework itself calls for.
 
 ## F2 Source pin

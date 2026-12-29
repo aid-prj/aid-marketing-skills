@@ -1,5 +1,6 @@
 ---
 name: trend-and-news-use
+version: "0.1.0"
 legacy_id: SK-S13
 description: "Decide whether a trend or news item may be used in a post: real connection, facts, possible harm. Use before reacting to something in the news."
 ---
@@ -7,7 +8,7 @@ description: "Decide whether a trend or news item may be used in a post: real co
 # Trend and News Use
 
 ## F1 Header block
-FW ID: this skill | Skill: Trend and news use | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.2.2 (2026-12-24; puts the four ideas on top of the timely news step and asks for proof in both self checks), follows v0.2.1 (2026-12-23; settles which wording of the connection test holds), follows v0.2.0 (2026-12-23; adds the timely news step before F7; v0.1.3 is kept whole) | Master: this skill Master v1.0 (2026-12-20) | Template: Framework Study Master v1.4.
+FW ID: this skill | Skill: Trend and news use | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.0 (2026-12-24; puts the four ideas on top of the timely news step and asks for proof in both self checks), follows v0.2.1 (2026-12-23; settles which wording of the connection test holds), follows v0.2.0 (2026-12-23; adds the timely news step before F7; v0.1.3 is kept whole) | Master: this skill Master v1.0 (2026-12-20) | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field trend record at F3, for one supplied trend or news item. THE GOVERNING RULES stand on the face of this skill: a trend or news item is used only when it genuinely meets the audience's problem (a real connection to a named pain door or a named passed skill's lesson, stated in the output); riding a trend with no real connection is refused by name; a news fact is carried only from a held source with its date, and an unverified claim about an event is marked unconfirmed, never repeated as fact; tragedies, disasters, and other people's misfortune are never used as reach material, refused by name, with no softened version; speed never outranks the check, so a trend that cannot be verified in time is let go, and the record says so. Nothing is posted by this skill; a human approves each use draft. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as observation, checking, and record-keeping steps.
 
 ## F2 Source pin

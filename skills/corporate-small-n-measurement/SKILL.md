@@ -12,7 +12,7 @@ description: "Measure and make disciplined directional decisions on low-sample c
 - Skill ID: this skill
 - Skill name: Corporate Small-N Measurement & Directional Decision Rules. Japanese working name: 法人向け小標本計測・方向性判断ルール.
 - Author credit: Library maintainers only, in the exact credit line at F3.
-- Skill version: v1.0.2 (2026-12-28).
+- Skill version: v1.0.3 (2026-12-28).
 - Master equivalent: library original corporate measurement standard adapting small-sample Bayesian/directional decision discipline, pre-post matched-cohort controls, and leading-indicator triangulation for B2B/enterprise marketing (replacing shop-only `small-n-measurement` for corporate teams in Chain 11).
 - Last checked against sources: 2026-12-28.
 - Job of this skill: given a corporate marketing, pricing, retention, or ABM initiative with too few accounts, deals, regions, or events for a powered randomised experiment (for example 5 to 80 enterprise accounts, 10 to 40 distributors, or a 6-week pilot), produce an honest, non-overclaimed directional reading with explicit uncertainty bounds, confounder audit, and a structured recommendation that feeds into `decision-journal-and-kill-criteria` Review Record BEFORE `workflow-iteration`.

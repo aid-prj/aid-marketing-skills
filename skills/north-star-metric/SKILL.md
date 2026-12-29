@@ -8,7 +8,7 @@ description: "Choose one measure that shows the value customers get and the inpu
 
 ## F1 Header block
 
-Canonical slug: north-star-metric | Framework: North Star Metric | Author credit: Amplitude, The North Star Playbook (2024 revised 63-page edition); co-author John Cutler et al. | Skill version: v0.1.6 | Master: north-star-metric Master v1.2 (settled 2026-12-20; amended 2026-12-21) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template) | Built.
+Canonical slug: north-star-metric | Framework: North Star Metric | Author credit: Amplitude, The North Star Playbook (2024 revised 63-page edition); co-author John Cutler et al. | Skill version: v0.1.9 | Master: north-star-metric Master v1.2 (settled 2026-12-20; amended 2026-12-21) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template) | Built.
 
 ## F2 Source pin and evidence discipline
 

@@ -7,7 +7,7 @@ description: "Decide how to spread a fixed advertising budget over weeks and pla
 # Erwin Ephron, Reach and Recency
 
 ## F1 Header block
-Canonical slug: reach-and-recency | Framework: Reach and Recency (recency planning) | Author credit: Erwin Ephron, in the exact form of the credit line prescribed in the Master section 2S | Skill version: v0.1.3 | Master: reach-and-recency Master v1.0 (settled 2026-12-20); upload owed) | Master template of record: Framework Study Master v1.4.
+Canonical slug: reach-and-recency | Framework: Reach and Recency (recency planning) | Author credit: Erwin Ephron, in the exact form of the credit line prescribed in the Master section 2S | Skill version: v0.1.5 | Master: reach-and-recency Master v1.0 (settled 2026-12-20); upload owed) | Master template of record: Framework Study Master v1.4.
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the reach decision specified at F3. The Master limits the framework to deciding how a fixed advertising weight is spread: the weekly reach goal, the number of weeks on air, and the dispersion of the messages across outlets. The plain-explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain-layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as checks and evidence gathering. There is no other addition layer in this skill. Basis: HELD PRIMARY, The Ephron Letter, June 2005, read in full; one secondary cross-check (The Key Point summary of the 2006 book) supplies three named points only, each marked [P] and SECONDARY wherever used.
 

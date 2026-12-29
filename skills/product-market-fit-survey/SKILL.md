@@ -7,7 +7,7 @@ description: "Ask users how they would feel if they could no longer use the prod
 # Product-Market Fit Survey
 
 ## F1 Header block
-Canonical slug: product-market-fit-survey | Framework: Product-Market Fit Survey | Author credit: Sean Ellis (primary) and Rahul Vohra (marked secondary), in the exact credit line at F3 | Skill version: v0.1.3 | Master: product-market-fit-survey Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+Canonical slug: product-market-fit-survey | Framework: Product-Market Fit Survey | Author credit: Sean Ellis (primary) and Rahul Vohra (marked secondary), in the exact credit line at F3 | Skill version: v0.1.5 | Master: product-market-fit-survey Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field PMF Survey measurement at F3. Fields 4 to 6 contain the marked secondary engine layer (Vohra): it sits inside the Master's own fields as the Master prescribes, is labelled SECONDARY wherever it appears, is never presented as Ellis's content, and does not alter the Ellis score or benchmark. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as measurement and checking steps.
 
 ## F2 Source pin

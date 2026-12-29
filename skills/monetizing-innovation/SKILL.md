@@ -9,7 +9,7 @@ description: "Design a new product around what customers will pay, with the pric
 
 - Framework: Monetizing Innovation, monetizing-innovation
 - Authors: Madhavan Ramanujam and Georg Tacke, in the exact form the Master prescribes: Madhavan Ramanujam and Georg Tacke『Monetizing Innovation』(2016年)
-- Skill version: v0.1.4
+- Skill version: v0.1.6
 - Master: monetizing-innovation Master v1.0 (settled 2026-12-20), local text at a working file. Master Doc ID: not held in the local record.
 - Source pin: held primary, the front matter and the opening of Chapter 1 of Monetizing Innovation: How Smart Companies Design the Product Around the Price (John Wiley & Sons, 2016, ISBN 9781119240860), as retrieved from the Perlego hosted text of the book, for the price definition, the design around the price thesis, and the Porsche Cayenne and Dodge Dart cases [A]; cross-checked secondary for the four failure types, the nine rules, and each rule's handling, from two independent chapter by chapter reading note sets [SECONDARY], the author's own interview summary [P], an independent critical summary [SECONDARY], and two further summaries [SECONDARY]. Evidence labels used in this skill: [A] held primary, [C] author's documented case, [I] interpretation, [P] named practitioner material, [Local] local design choice. Absent evidence is written "not supplied", never filled in.
 

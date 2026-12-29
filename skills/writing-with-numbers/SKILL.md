@@ -1,5 +1,6 @@
 ---
 name: writing-with-numbers
+version: "0.1.0"
 legacy_id: SK-W24
 description: "Check and rewrite sentences with statistics so that size, source and uncertainty are right. Use for articles and reports with figures."
 ---
@@ -7,7 +8,7 @@ description: "Check and rewrite sentences with statistics so that size, source a
 # Writing with Numbers (Stats in Prose)
 
 ## F1 Header block
-FW ID: SK-W24 | Framework: Writing with numbers (stats in prose) | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.3 | Master: SK-W24 Master v1.1 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-W24 | Framework: Writing with numbers (stats in prose) | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.0 | Master: SK-W24 Master v1.1 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field numbers check at F3 (draft intake, per-number record, verdict per number, rewritten passage, uncertainty and ties, decision and limits). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as checking and evidence-gathering steps. This skill checks numbers inside prose; it does not design charts, write captions or alt text (SK-W25), run counts, or compute new statistics.
 
 ## F2 Source pin

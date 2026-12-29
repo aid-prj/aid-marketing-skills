@@ -1,5 +1,6 @@
 ---
 name: google-ads-campaign-consolidation
+version: "0.1.0"
 legacy_id: SK-EX-AD-CONSOLIDATE
 description: "Merge many small Google Ads campaigns into one main campaign, then raise the budget in two phases. Use when a budget is split too thin across campaigns. Draft."
 ---

@@ -7,7 +7,7 @@ description: "Decide whether to raise or cut an ad budget from the return on the
 # Marginal ROAS
 
 ## F1 Header block
-Canonical slug: marginal-roas | Framework: Marginal ROAS | Author credit: no originating author; the exact credit line at F3 carries the SECONDARY basis mark | Skill version: v0.1.3 | Master: marginal-roas Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+Canonical slug: marginal-roas | Framework: Marginal ROAS | Author credit: no originating author; the exact credit line at F3 carries the SECONDARY basis mark | Skill version: v0.1.5 | Master: marginal-roas Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's five-field Marginal ROAS budget change decision at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as observation and checking steps.
 
 ## F2 Source pin

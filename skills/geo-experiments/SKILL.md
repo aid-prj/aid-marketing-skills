@@ -8,7 +8,7 @@ description: "Design a test that runs ads in some areas and not in others, after
 
 ## F1 Header block
 
-Canonical slug: geo-experiments | Framework: Geo Experiments | Author credit: Vaver and Koehler (2011), Kerman, Wang and Vaver (2017), and Au (2018), credited in the exact form of the credit line prescribed in the Master's §2S | Skill version: v0.1.3 (first skill for this line) | Master: geo-experiments Master v1.0 (settled 2026-12-20), local record a working file, Drive Doc ID not recorded in this local lane | Master template of record: Framework Study Master v1.4.
+Canonical slug: geo-experiments | Framework: Geo Experiments | Author credit: Vaver and Koehler (2011), Kerman, Wang and Vaver (2017), and Au (2018), credited in the exact form of the credit line prescribed in the Master's §2S | Skill version: v0.1.5 (first skill for this line) | Master: geo-experiments Master v1.0 (settled 2026-12-20), local record a working file, Drive Doc ID not recorded in this local lane | Master template of record: Framework Study Master v1.4.
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the six field geo experiment design, precision gate, validity check, and decision specified at F3. The Master limits the framework to that scope. The plain-explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain-layer ruling: it sits in its own bounded container, it is not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as design, checking, and evidence gathering steps. There is no other addition layer in this skill.
 

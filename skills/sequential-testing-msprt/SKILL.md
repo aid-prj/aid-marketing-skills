@@ -7,7 +7,7 @@ version: "0.1.7"
 # Sequential Testing and Always-Valid P-Values (mSPRT)
 
 ## F1 Header block
-Canonical slug: sequential-testing-msprt | Framework: Sequential Testing and Always-Valid P-Values (mSPRT) | Author credit: Johari, Koomen, Pekelis and Walsh, in the exact credit line at F3 | Skill version: v0.1.5 | Master: sequential-testing-msprt Master v1.0 (2026-12-20), local ~internal Master record | Template: Framework Study Master v1.4.
+Canonical slug: sequential-testing-msprt | Framework: Sequential Testing and Always-Valid P-Values (mSPRT) | Author credit: Johari, Koomen, Pekelis and Walsh, in the exact credit line at F3 | Skill version: v0.1.7 | Master: sequential-testing-msprt Master v1.0 (2026-12-20), local ~internal Master record | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field sequential testing design, look-by-look computation, and decision at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as design and checking steps.
 
 ## F2 Source pin

@@ -1,5 +1,6 @@
 ---
 name: local-business-seo-blog-procedure
+version: "0.1.0"
 legacy_id: SK-EX-LOCAL-SEO-BLOG
 description: "Plan search terms, page roles and blog articles for a small local business that competes with big portals. Use when portals fill the first page. Draft."
 ---

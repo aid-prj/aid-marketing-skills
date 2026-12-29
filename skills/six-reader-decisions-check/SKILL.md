@@ -1,5 +1,6 @@
 ---
 name: six-reader-decisions-check
+version: "0.1.0"
 legacy_id: SK-EX-READER-DECISIONS
 description: "Check a post or article against six decisions a reader makes, from stopping to acting, and rewrite what fails. Use before publishing on social media or a blog. Draft."
 ---

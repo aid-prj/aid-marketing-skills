@@ -7,7 +7,7 @@ description: "Imagine a plan has already failed and list why, with Gary Klein's 
 # Pre-Mortem (Project Premortem)
 
 ## F1 Header block
-Canonical slug: pre-mortem | Framework: Pre-Mortem (Project Premortem) | Author credit: Gary Klein, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: pre-mortem Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
+Canonical slug: pre-mortem | Framework: Pre-Mortem (Project Premortem) | Author credit: Gary Klein, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.5 | Master: pre-mortem Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
 Scope statement, on the skill's face: this skill produces only the Master's own output, a premortem of one briefed plan, specified at F3. The Master limits the framework to that scope. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the plan checks and plan changes the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline

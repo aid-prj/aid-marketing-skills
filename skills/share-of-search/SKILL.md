@@ -8,7 +8,7 @@ description: "Compare how often people search for a brand and its rivals as a si
 # Share of Search
 
 ## F1 Header block
-Skill slug: share-of-search | Framework: Share of Search | Author credit: Les Binet, and James Hankins with the IPA Share of Search Thinktank, in the exact credit line at F3 | Skill version: v0.1.5 | Master: share-of-search Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4 | Catalogue candidate: 276.
+Skill slug: share-of-search | Framework: Share of Search | Author credit: Les Binet, and James Hankins with the IPA Share of Search Thinktank, in the exact credit line at F3 | Skill version: v0.1.6 | Master: share-of-search Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4 | Catalogue candidate: 276.
 Scope statement: this skill produces only the Master's six-field Share of Search output at F3. The plain block at F8 is a chartered explanatory layer: it sits in a separate bounded container after the full Field output, this skill states here that it is explanatory and not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the Field output, and its next steps stay inside the Master's scope as the recounts, validity checks, and next measurements the framework itself calls for, never as budget, channel, or campaign decisions. Where a plain block names a decision only the owner can make (for example whether to commission the market share figure the reading needs), it names it as the owner's own open decision, with later steps gated on it.
 
 ## F2 Source pin

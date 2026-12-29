@@ -10,7 +10,7 @@ description: "Check a brand's touchpoints on all five senses after Martin Lindst
 - Framework ID: brand-sense
 - Framework name: Brand Sense (sensory branding)
 - Author credit: Brand Sense（マーティン・リンドストロム、2005年）の方法に基づく。原著の抜粋と出版社公認の要約による。
-- Skill version: v0.1.4
+- Skill version: v0.1.6
 - Master: brand-sense Master v1.0, settled 2026-12-20; Drive Doc ID recorded in the build record after upload)
 
 ## F2 Source pin and evidence discipline

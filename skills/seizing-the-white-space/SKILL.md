@@ -10,7 +10,7 @@ description: "Design or test a new business model with Johnson's four parts: cus
 
 - Canonical slug: seizing-the-white-space
 - Framework: Seizing the White Space, business model innovation as market redefinition, Mark W. Johnson, Seizing the White Space: Business Model Innovation for Growth and Renewal, Harvard Business Press, 2010. HELD PRIMARY basis: built from the book's full text, held and verified as recorded in the source gate.
-- Skill version: v0.1.4 (2026-12-20)
+- Skill version: v0.1.5 (2026-12-20)
 - Master: seizing-the-white-space Master v1.0 (settled 2026-12-20); Master Doc ID recorded at upload in the build record. This lane makes no Drive writes;
 
 ## F2. Source pin

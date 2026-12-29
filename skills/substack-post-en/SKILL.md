@@ -1,5 +1,6 @@
 ---
 name: substack-post-en
+version: "0.1.0"
 legacy_id: SK-W11-EN
 description: "Prepare a Substack post for native English readers: title, section, body for email, Notes and close. Use for an English draft. For a Japanese writer, use SK-W11-JE."
 ---
@@ -7,7 +8,7 @@ description: "Prepare a Substack post for native English readers: title, section
 # Substack Posts (Native-English Variant)
 
 ## F1 Header block
-FW ID: SK-W11-EN | Skill: Substack posts, native-English variant | Author credit: in the exact credit line at F3 | Skill version: v0.1.3 | Master: SK-W11-EN Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-W11-EN | Skill: Substack posts, native-English variant | Author credit: in the exact credit line at F3 | Skill version: v0.1.0 | Master: SK-W11-EN Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field Substack post package at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as drafting and checking steps.
 
 ## F2 Source pin

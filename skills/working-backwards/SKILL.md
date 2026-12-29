@@ -9,7 +9,7 @@ description: "Develop a product idea from the customer backwards: answer five qu
 
 - Framework: Working Backwards (PR/FAQ), working-backwards
 - Authors: Colin Bryar and Bill Carr, in the exact form the Master prescribes: Colin Bryar and Bill Carr『Working Backwards』(2021年)
-- Skill version: v0.1.4
+- Skill version: v0.1.6
 - Master: working-backwards Master v1.0 (settled 2026-12-20), local text at a working file. Master Doc ID: not held in the local record.
 - Source pin: no held primary; the whole method is cross-checked secondary, from S1 (wepushers.com full read), S2 (pmmkb.com), S3 (productmanagementresources.com), S4 (nidhiwadmark.substack.com), S5 (books.gds.ph and winchellhouse.com), with the authors' own site workingbackwards.com as practitioner material [P]. Evidence labels used in this skill: [A] held primary (none in this line), [C] author's documented case, [I] interpretation, [P] named practitioner material, [Local] local design choice. Absent evidence is written "not supplied", never filled in.
 

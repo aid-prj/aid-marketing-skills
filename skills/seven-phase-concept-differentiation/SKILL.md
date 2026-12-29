@@ -1,5 +1,6 @@
 ---
 name: seven-phase-concept-differentiation
+version: "0.1.0"
 legacy_id: SK-EX-CONCEPT-7PHASE
 description: "Decide what a shop or service is, for whom and how it differs in seven phases, from market structure to a one-page concept story. Use when the concept itself is undecided. Draft."
 ---

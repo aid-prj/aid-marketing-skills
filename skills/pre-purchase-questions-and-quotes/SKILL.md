@@ -1,5 +1,6 @@
 ---
 name: pre-purchase-questions-and-quotes
+version: "0.1.0"
 legacy_id: SK-B47
 description: "Answer a question before purchase and draft a custom quote, or say why there is none. Use for messages on selling and skill sites and inquiry forms."
 ---
@@ -7,7 +8,7 @@ description: "Answer a question before purchase and draft a custom quote, or say
 # Pre-purchase Questions and Custom Quote Replies
 
 ## F1 Header block
-FW ID: this skill | Framework: Pre-purchase questions and custom quote replies | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.3 | Master: this skill Master v1.1 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: this skill | Framework: Pre-purchase questions and custom quote replies | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.0 | Master: this skill Master v1.1 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field reply record at F3 (question and package record, fact base for the answer, fit record, the reply draft, the quote draft or the no quote record, decision and limits). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as record checking and record gathering steps. Boundaries: this skill Inbound triage (separate line) sorts incoming messages; this skill answers the one question it is given. this skill Lead qualification and fit (separate line) owns the general fit method; this skill applies the supplied package record to one buyer and imports none of its text. this skill Scoping, briefs and statements of work (separate line) scopes beyond-package work; routed there by name, never quoted here. this skill Marketplace listing writing and optimisation (separate line) owns the listing and its FAQ; this skill records listing gaps for it and edits no listing. this skill Marketplace rules compliance (separate line) owns platform rule questions; this skill states no platform rule as fact. This skill sends nothing.
 
 ## F2 Source pin

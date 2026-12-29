@@ -7,7 +7,7 @@ description: "Test a product idea with possible buyers before making it, after U
 # Concept Testing
 
 ## F1 Header block
-Canonical slug: concept-testing | Framework: Concept Testing | Author credit: Ulrich and Eppinger, in the exact credit line at F3 | Skill version: v0.1.3 | Master: concept-testing Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+Canonical slug: concept-testing | Framework: Concept Testing | Author credit: Ulrich and Eppinger, in the exact credit line at F3 | Skill version: v0.1.5 | Master: concept-testing Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's seven field concept test design, reading, forecast, and decision at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as design, checking, and evidence gathering steps.
 
 ## F2 Source pin

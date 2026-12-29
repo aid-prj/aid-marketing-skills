@@ -8,7 +8,7 @@ description: "Compress an existing positioning into a three to five word interna
 
 ## F1 Header block
 
-Canonical slug: brand-mantra | Framework: Brand Mantras | Author credit: Kevin Lane Keller, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.3 (first compiled skill for this line; no prior skill exists) | Master: brand-mantra Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
+Canonical slug: brand-mantra | Framework: Brand Mantras | Author credit: Kevin Lane Keller, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.5 (first compiled skill for this line; no prior skill exists) | Master: brand-mantra Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the brand mantra build and screen specified at F3. The Master limits the framework to compressing a stated positioning into one internal three to five word phrase, breaking it into its three terms, and screening one proposed action against it. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it sits in its own container, the Master states it is explanatory and not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as meaning clarification, staff reaction checks and screening practice. There is no other addition layer in this skill.
 

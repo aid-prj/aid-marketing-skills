@@ -7,7 +7,7 @@ description: "List everything a customer could use for the same job, after Clayt
 # Jobs-Based Competition
 
 ## F1 Header block
-Canonical slug: jobs-based-competition | Framework: Jobs-Based Competition | Author credit: Clayton M. Christensen and co-authors, in the exact credit line at F3 | Skill version: v0.1.3 | Master: jobs-based-competition Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+Canonical slug: jobs-based-competition | Framework: Jobs-Based Competition | Author credit: Clayton M. Christensen and co-authors, in the exact credit line at F3 | Skill version: v0.1.5 | Master: jobs-based-competition Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's seven-field job-defined competitive set examination at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as observation and checking steps.
 
 ## F2 Source pin

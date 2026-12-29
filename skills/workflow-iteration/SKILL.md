@@ -8,7 +8,7 @@ description: "Decide from a campaign report what to keep, adjust, or reopen for 
 # Workflow: Iteration
 
 ## F1 Header block
-FW ID: WF-08 | Framework: Iteration Decision Step (corporate campaign iteration workflow) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v0.4.3 | Master: WF-08 Master v1.4 (2026-12-20; v1.1, v1.2 and v1.3 cures 2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: WF-08 | Framework: Iteration Decision Step (corporate campaign iteration workflow) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v0.4.4 | Master: WF-08 Master v1.4 (2026-12-20; v1.1, v1.2 and v1.3 cures 2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field iteration record at F3 (decision and destination, route as received and its basis, the iteration set, what does not change and what is refused, the hand to the destination step, approval and next cycle start). The 3 line opening box and the plain block at F8 are chartered explanatory layers: separate containers, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as observations and checks plus naming the owner's approval decision as the owner's. The destination ending is this line's chartered multiple-choice ending, tied to the chain. Boundaries: the reporting step's reports and routes; the strategy step reworks strategy and, with the plan step, sets observables; the plan step rewrites the plan; the launch step launches. This skill does none of those jobs.
 
 ## F2 Source pin

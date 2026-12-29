@@ -7,7 +7,7 @@ description: "Audit a result or plan that uses AI-generated respondents in place
 # Synthetic Respondents
 
 ## F1 Header block
-Canonical slug: synthetic-respondents-audit | Framework: Synthetic Respondents | Author credit: Brand, Israeli, Ngwe, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.3 | Master: synthetic-respondents-audit Master v1.0 (settled 2026-12-20)| Master template: Framework Study Master v1.4
+Canonical slug: synthetic-respondents-audit | Framework: Synthetic Respondents | Author credit: Brand, Israeli, Ngwe, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.5 | Master: synthetic-respondents-audit Master v1.0 (settled 2026-12-20)| Master template: Framework Study Master v1.4
 
 Scope statement: this skill produces only the Master's own output, a method and evidence audit of a synthetic respondent result or proposal. It does not generate respondents, query a model, collect human data, or replace a human study. The Master limits the framework to that audit. The plain layers are a chartered explanatory layer: they sit in their own containers in the reader order, the skill states here that they are explanatory and not the Master's framework content, nothing in them is presented as the Master's content, they do not distort the framework output, and their next steps stay inside the Master's scope as checks, with an owner's own open decision named only as the owner's.
 

@@ -7,7 +7,7 @@ description: "Diagnose why a behaviour does not happen with COM-B (capability, o
 # COM-B
 
 ## F1 Header block
-Canonical slug: com-b | Framework: COM-B (behaviour system at the hub of the Behaviour Change Wheel) | Author credit: Michie, van Stralen and West, in the exact credit line at F3 | Skill version: v0.1.3 | Master: com-b Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+Canonical slug: com-b | Framework: COM-B (behaviour system at the hub of the Behaviour Change Wheel) | Author credit: Michie, van Stralen and West, in the exact credit line at F3 | Skill version: v0.1.5 | Master: com-b Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field COM-B diagnosis and linked function selection at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as diagnosis and checking steps.
 
 ## F2 Source pin

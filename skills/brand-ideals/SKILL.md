@@ -10,7 +10,7 @@ description: "State a business's ideal, the way it improves people's lives, afte
 - Framework ID: brand-ideals
 - Framework name: Brand Ideals
 - Author credit: Brand Ideals（ジム・ステンゲル『Grow』、2011年）の方法に基づく。本書の本文は未所持であり、この内容は二次資料による。
-- Skill version: v0.1.4
+- Skill version: v0.1.5
 - Master: brand-ideals Master v1.0, settled 2026-12-20; Drive Doc ID recorded in the build record after upload)
 
 ## F2 Source pin and evidence discipline

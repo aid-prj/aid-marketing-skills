@@ -7,7 +7,7 @@ description: "Find the channel that works by listing many, testing a few cheaply
 # Bullseye Framework
 
 ## F1 Header block
-Canonical slug: bullseye-framework | Framework: Bullseye | Author credit: Gabriel Weinberg and Justin Mares, in the exact credit line at F3 | Skill version: v0.1.3 | Master: bullseye-framework Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4 | Catalogue candidate: 267.
+Canonical slug: bullseye-framework | Framework: Bullseye | Author credit: Gabriel Weinberg and Justin Mares, in the exact credit line at F3 | Skill version: v0.1.5 | Master: bullseye-framework Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4 | Catalogue candidate: 267.
 Scope statement: this skill produces only the Master's six-field Bullseye output at F3. The plain block at F8 is a chartered explanatory layer: it sits in a separate bounded container after the full Field output, this skill states here that it is explanatory and not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the Field output, and its next steps stay inside the Master's scope as the brainstorm, test designs, and evidence records the framework itself calls for, never as channel execution plans or spending commitments beyond a test the framework prescribes.
 
 ## F2 Source pin

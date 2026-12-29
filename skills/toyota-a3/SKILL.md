@@ -10,7 +10,7 @@ description: "Work through one problem on one page with Toyota's A3: background,
 
 - Canonical slug: toyota-a3
 - Framework: Toyota A3, as documented by John Shook, Managing to Learn (Lean Enterprise Institute, 2008)
-- Skill version: v0.1.4 (2026-12-20)
+- Skill version: v0.1.5 (2026-12-20)
 - Master: toyota-a3 Master v1.0 (settled 2026-12-20); Master Doc ID recorded at upload by the coordinator.
 
 ## F2. Source pin

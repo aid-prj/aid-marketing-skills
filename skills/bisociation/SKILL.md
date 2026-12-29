@@ -7,7 +7,7 @@ description: "Find a big idea by joining the product's own world with a distant 
 # Bisociation
 
 ## F1 Header block
-Canonical slug: bisociation | Framework: Bisociation | Author credit: Arthur Koestler, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: bisociation Master v1.0 (settled 2026-12-20), template of record Framework Study Master v1.4 (the Framework Study Master template)
+Canonical slug: bisociation | Framework: Bisociation | Author credit: Arthur Koestler, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.5 | Master: bisociation Master v1.0 (settled 2026-12-20), template of record Framework Study Master v1.4 (the Framework Study Master template)
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the bisociation based big idea selection for one product or service and one message specified at F3. The Master limits the framework to that scope, and the Master itself is built on a marked secondary basis with no held primary. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as checks and observations. There is no other addition layer in this skill.
 

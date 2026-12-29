@@ -10,7 +10,7 @@ description: "Build a good decision through the six links of decision quality: f
 
 - Canonical slug: decision-quality
 - Framework: Decision Quality, Carl Spetzler, Hannah Winter, and Jennifer Meyer, Decision Quality: Value Creation from Better Business Decisions (Wiley, 2016); developed in practice by Strategic Decisions Group.
-- Skill version: v0.1.4 (2026-12-20)
+- Skill version: v0.1.5 (2026-12-20)
 - Master: decision-quality Master v1.0 (settled 2026-12-20); Master Doc ID recorded at upload in the build record.
 
 ## F2. Source pin

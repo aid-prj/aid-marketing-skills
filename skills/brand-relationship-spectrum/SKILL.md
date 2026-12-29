@@ -10,7 +10,7 @@ description: "Decide how two or more brand names in one business should relate, 
 - Framework ID: brand-relationship-spectrum
 - Framework name: Brand Relationship Spectrum
 - Author credit: 出典：Aaker and Joachimsthaler「The Brand Relationship Spectrum: The Key to the Brand Architecture Challenge」（California Management Review、第42巻第4号、2000年）および Brand Leadership（Free Press、2000年）の方法に基づく。
-- Skill version: v0.1.4
+- Skill version: v0.1.5
 - Master: brand-relationship-spectrum Master v1.0, settled 2026-12-20; Drive Doc ID recorded in the build record after upload)
 
 ## F2 Source pin and evidence discipline

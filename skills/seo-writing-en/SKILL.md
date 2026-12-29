@@ -1,5 +1,6 @@
 ---
 name: seo-writing-en
+version: "0.1.0"
 legacy_id: SK-W15-EN
 description: "Shape an English article for Medium or Substack to what people search for: intent, title, opening and structure. Use for native English writing. For a Japanese writer, use SK-W15-JE."
 ---
@@ -7,7 +8,7 @@ description: "Shape an English article for Medium or Substack to what people sea
 # SEO Writing (search intent and on-page), native-English variant, for Medium and Substack
 
 ## F1 Header block
-ID: SK-W15-EN | Skill: SEO Writing (search intent and on-page), native-English variant | Author credit: in the exact credit line at F3 | Skill version: v0.1.3 | Master: SK-W15-EN Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+ID: SK-W15-EN | Skill: SEO Writing (search intent and on-page), native-English variant | Author credit: in the exact credit line at F3 | Skill version: v0.1.0 | Master: SK-W15-EN Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field SEO shaping at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside intent checking, title, opening, and structure work. This EN file contains no cross-language material of any kind.
 
 ## F2 Source pin

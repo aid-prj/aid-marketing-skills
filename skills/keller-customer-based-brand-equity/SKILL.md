@@ -8,7 +8,7 @@ description: "Diagnose a brand block by block with Kevin Lane Keller's customer-
 
 ## F1 Header block
 
-Canonical slug: keller-customer-based-brand-equity | Framework: Customer-Based Brand Equity (CBBE) | Author credit: Kevin Lane Keller, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.3 (first compiled skill for this line; no prior skill exists) | Master: keller-customer-based-brand-equity Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
+Canonical slug: keller-customer-based-brand-equity | Framework: Customer-Based Brand Equity (CBBE) | Author credit: Kevin Lane Keller, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.5 (first compiled skill for this line; no prior skill exists) | Master: keller-customer-based-brand-equity Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the CBBE diagnosis specified at F3. The Master limits the framework to diagnosing what customers know, think, feel and do about one brand, block by block, and naming the lowest unbuilt block. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it sits in its own container, the Master states it is explanatory and not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as evidence gathering for the named block. There is no other addition layer in this skill.
 

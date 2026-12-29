@@ -10,7 +10,7 @@ description: "Check how much respect and love a brand has with Kevin Roberts's L
 - Framework ID: lovemarks
 - Framework name: Lovemarks
 - Author credit: Lovemarks（ケビン・ロバーツ、2004年）の方法に基づく。原著の抜粋（35ページから46ページ）と著者公式サイトによる。
-- Skill version: v0.1.4
+- Skill version: v0.1.6
 - Master: lovemarks Master v1.0, settled 2026-12-20; Drive Doc ID recorded in the build record after upload)
 
 ## F2 Source pin and evidence discipline

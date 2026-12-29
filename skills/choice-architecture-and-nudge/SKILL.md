@@ -7,7 +7,7 @@ description: "Audit how choices are laid out and design a fair nudge, after Thal
 # Choice Architecture and Nudge
 
 ## F1 Header block
-Canonical slug: choice-architecture-and-nudge | Framework: Choice Architecture and Nudge | Author credit: Thaler and Sunstein, in the exact credit line at F3 | Skill version: v0.1.4 | Master: choice-architecture-and-nudge Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+Canonical slug: choice-architecture-and-nudge | Framework: Choice Architecture and Nudge | Author credit: Thaler and Sunstein, in the exact credit line at F3 | Skill version: v0.1.8 | Master: choice-architecture-and-nudge Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field choice architecture audit, nudge test, principle work, and design decision at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as audit and checking steps.
 
 ## F2 Source pin

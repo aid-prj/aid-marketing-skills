@@ -1,5 +1,6 @@
 ---
 name: small-ec-product-selection-checklist
+version: "0.1.0"
 legacy_id: SK-EX-PRODUCT-SELECTION
 description: "Score a product on six points before you buy stock or list it online. Use when choosing what to sell. Draft."
 ---

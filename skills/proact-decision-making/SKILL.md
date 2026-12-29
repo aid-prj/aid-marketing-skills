@@ -10,7 +10,7 @@ description: "Work through one hard choice with PrOACT: problem, objectives, alt
 
 - Canonical slug: proact-decision-making
 - Framework: PrOACT structured decision-making, John S. Hammond, Ralph L. Keeney, and Howard Raiffa, Smart Choices (Harvard Business School Press, 1999).
-- Skill version: v0.1.4 (2026-12-20)
+- Skill version: v0.1.5 (2026-12-20)
 - Master: proact-decision-making Master v1.0 (settled 2026-12-20); Master Doc ID recorded at upload in the build record.
 
 ## F2. Source pin

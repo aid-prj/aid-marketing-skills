@@ -7,7 +7,7 @@ description: "Draw a service step by step, with what the customer does, what sta
 # Service Blueprinting
 
 ## F1 Header block
-Canonical slug: service-blueprinting | Framework: Service Blueprinting | Author credit: Bitner, Ostrom and Morgan, in the exact credit line at F3 | Skill version: v0.1.4 | Master: service-blueprinting Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+Canonical slug: service-blueprinting | Framework: Service Blueprinting | Author credit: Bitner, Ostrom and Morgan, in the exact credit line at F3 | Skill version: v0.1.6 | Master: service-blueprinting Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field Service Blueprint at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as mapping and checking steps.
 
 ## F2 Source pin

@@ -1,5 +1,6 @@
 ---
 name: two-stage-price-tiered-lineup
+version: "0.1.0"
 legacy_id: two-stage-price-tiered-lineup
 description: "Design a production corporate tiered pricing lineup (Entry/Core Offer + High-Ticket Flagship/Enterprise Anchor) for B2B, SaaS, distributor, or B2C lines, paired with good-better-best-tiering and wired into Owner approval, decision-journal-and-kill-criteria, and rollback."
 ---
@@ -13,7 +14,7 @@ Status: PRODUCTION v1.0.0 (2026-12-28; upgraded from v0.1 DRAFT built 2026-12-21
 - FW ID: two-stage-price-tiered-lineup
 - Framework name: Two-Stage Price-Tiered Product Lineup (Low-Price Entry Items + High-Ticket Anchor Items), a 6-Step Price Ladder. Japanese working name: 入口商品と高額アンカーの2段階価格帯ラインナップ.
 - Author credit: Library maintainers only, in the exact credit line at F3.
-- Skill version: v1.0.2 (2026-12-28; upgraded from v0.1 DRAFT 2026-12-21).
+- Skill version: v0.1.0 (2026-12-28; upgraded from v0.1 DRAFT 2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every step below carries that pin.
 - Last checked against sources: 2026-12-21.
 - Job of this skill: for corporate B2B, FMCG, SaaS, distributor, or retail marketing leads, structure a product/plan lineup on two-stage Good-Better-Best price-tier logic (entry tier that drives category entry and trial, core mid-tier, and high-ticket flagship/anchor tier that protects total margin and frames value) and produce an executive-ready Tiered Lineup & Margin Card (営業本部向け価格帯ラインナップ・粗利確認カード). (The original physical pop-up / handmade-booth case is preserved solely in F2 source attribution.)

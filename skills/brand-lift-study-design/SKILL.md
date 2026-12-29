@@ -8,7 +8,7 @@ version: "0.1.9"
 # Brand Lift Study Design (Vendor-Neutral Multi-Channel Methodology)
 
 ## F1 Header block
-Skill slug: brand-lift-study-design | Framework: Brand Lift Study Design (Vendor-Neutral Multi-Channel Perception Lift) | Author credit: Standard exposed-vs-baseline brand-lift survey methodology (multi-channel, vendor-neutral), in the exact credit line at F3 | Skill version: v0.1.8 | Master: brand-lift-study-design Master v1.0 (2026-12-20, generalized 2026-12-28) | Template: Framework Study Master v1.4.
+Skill slug: brand-lift-study-design | Framework: Brand Lift Study Design (Vendor-Neutral Multi-Channel Perception Lift) | Author credit: Standard exposed-vs-baseline brand-lift survey methodology (multi-channel, vendor-neutral), in the exact credit line at F3 | Skill version: v0.1.9 | Master: brand-lift-study-design Master v1.0 (2026-12-20, generalized 2026-12-28) | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the six-field vendor-neutral Brand Lift study design (applicable to TV, retail, digital video, display, or multi-channel campaigns), validity check, and decision at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as design and checking steps.
 
 ## F2 Source pin

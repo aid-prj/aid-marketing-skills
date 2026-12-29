@@ -11,7 +11,7 @@ description: "Build a business-to-business value proposition after Anderson, Nar
 - Canonical slug: resonating-focus-value-proposition
 - Framework name: Resonating-focus value proposition (B2B)
 - Author credit: James C. Anderson, James A. Narus and Wouter van Rossum, "Customer Value Propositions in Business Markets", Harvard Business Review 84(3), March 2006, pp. 90-99, reprint R0603F
-- Skill version: 0.3.1 (first compiled skill for this line, 2026-12-20)
+- Skill version: 0.3.4 (first compiled skill for this line, 2026-12-20)
 - Master: resonating-focus-value-proposition Master v1.1 (settled 2026-12-20)
 - Job of this skill: given one offering, its seller, and the facts available about the target business customer, produce the record of F3: research the customer's priorities, pin the real next-best alternative, classify the elements as parity, difference or contention with their evidence, select the resonating focus or hold it, and keep estimate, demonstration and delivered record separate, followed by the reader layers of F8.
 

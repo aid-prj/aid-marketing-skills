@@ -7,7 +7,7 @@ description: "Check what a buyer finds when looking something up before buying, 
 # ZMOT, Zero Moment of Truth
 
 ## F1 Header block
-Canonical slug: zmot | Framework: ZMOT, Zero Moment of Truth | Author credit: Jim Lecinski, in the exact credit line at F3 | Skill version: v0.1.4 | Master: zmot Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+Canonical slug: zmot | Framework: ZMOT, Zero Moment of Truth | Author credit: Jim Lecinski, in the exact credit line at F3 | Skill version: v0.1.6 | Master: zmot Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field ZMOT planning diagnosis at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as evidence and checking steps.
 
 ## F2 Source pin

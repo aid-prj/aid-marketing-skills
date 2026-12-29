@@ -8,7 +8,7 @@ description: "Check a business against ten types of innovation, from profit mode
 
 - Framework: Ten Types of Innovation, ten-types-of-innovation
 - Authors: Larry Keeley, Ryan Pikkel, Brian Quinn, and Helen Walters (Doblin), in the exact form the Master prescribes: Larry Keeley、Ryan Pikkel、Brian Quinn、Helen Walters『Ten Types of Innovation』(2013年)
-- Skill version: v0.1.4
+- Skill version: v0.1.5
 - Master: ten-types-of-innovation Master v1.0 (settled 2026-12-20), local text at a working file. Master Doc ID: not held in the local record.
 - Source pin: held primary, the Deloitte Digital page "Ten Types of Innovation" (the framework owner's own published statement of the framework, fetched and read in full on 2026-12-20), for the ten type definitions, the three groups, the diagnostic use, the combination prompt, and the product performance caution [A]; cross-checked secondary for the book's bibliographic record and origin claims, from the Wiley press release of 2013 [SECONDARY], the Leader's book summary PDF's transcribed definitions with Kindle locators [SECONDARY], and independent framework summaries [SECONDARY]. Evidence labels used in this skill: [A] held primary, [C] author's documented case, [I] interpretation, [P] named practitioner material, [Local] local design choice. Absent evidence is written "not supplied", never filled in. The book itself was not retrieved; its tactic lists and case grids are not supplied and are never enumerated or quoted.
 

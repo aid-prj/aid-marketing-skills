@@ -8,7 +8,7 @@ description: "Report campaign results against pre-launch expectations (or flagge
 # Workflow: Reporting
 
 ## F1 Header block
-FW ID: WF-07 | Framework: 07 Reporting (library original workflow skill) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v0.1.4 | Master: WF-07 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: WF-07 | Framework: 07 Reporting (library original workflow skill) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v0.1.5 | Master: WF-07 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field report at F3 (decision and route, results against the pre-launch observables, main page numbers, stuck points and behaviour measures, limits, recommendations as inputs to the iteration decision step). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as observations and checks plus naming the owner's decision at the iteration decision step as the owner's. The three-route ending is this line's chartered multiple-choice ending, tied to the chain. Boundaries: the originating strategy chain sets observables and strategy; the launch step executes and records; the iteration decision step decides and approves changes. This skill does none of those jobs.
 
 ## F2 Source pin

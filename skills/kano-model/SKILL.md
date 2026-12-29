@@ -8,7 +8,7 @@ description: "Sort features into must-have, more-is-better and delightful with K
 
 - Framework: Kano Model (the theory of Attractive Quality), kano-model
 - Authors: Noriaki Kano, Nobuhiko Seraku, Fumio Takahashi and Shin-ichi Tsuji, in the exact form the Master prescribes: 狩野紀昭ほか『魅力的品質と当り前品質』(1984年)
-- Skill version: v0.1.4
+- Skill version: v0.1.5
 - Master: kano-model Master v1.0 (settled 2026-12-20), local text at a working file. Master Doc ID: not held in the local record.
 - Source pin: held primary, Kano, "Life Cycle and Creation of Attractive Quality", retrieved in full as a PDF, for the theory, the six patterns, the questionnaire style, the Others rules, the life cycle, and the documented cases [A]; the 1984 paper's abstract held via CiNii (DOI 10.20684/quality.14.2_147) [A]; cross-checked secondary for the paired question wording, the 5 by 5 evaluation table, the mode and tie rule, the Better and Worse coefficients, and the priority reading, from Berger and colleagues (Center for Quality of Management Journal, 1993) and independent method guides [SECONDARY]. Evidence labels used in this skill: [A] held primary, [C] author's documented case, [I] interpretation, [P] named practitioner material, [Local] local design choice. Absent evidence is written "not supplied", never filled in.
 
