@@ -1,5 +1,6 @@
 ---
 name: opinion-essay
+version: "0.1.0"
 legacy_id: SK-W32
 description: "Write an opinion piece from a position the author really holds, with evidence and the best counter-view. Use for columns and point-of-view posts."
 ---
@@ -7,7 +8,7 @@ description: "Write an opinion piece from a position the author really holds, wi
 # Opinion and Point-of-View Essays
 
 ## F1 Header block
-FW ID: SK-W32 | Framework: Opinion and point-of-view essays | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.3 | Master: SK-W32 Master v1.1 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-W32 | Framework: Opinion and point-of-view essays | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.0 | Master: SK-W32 Master v1.1 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's seven-field opinion essay run at F3 (request and position record, evidence ledger, position as held, counter-position record, the essay, claim check, decision and limits). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as observation, checking, and evidence-gathering steps. This skill argues a stated position from held evidence; it does not report what happened in a case (SK-W23), does not run the plain-usefulness audit (FW-CN-029), and never imitates a named writer's voice.
 
 ## F2 Source pin
