@@ -19,6 +19,16 @@ Sequence: every named skeptic either reaches at least 1 box designed to answer
 that objection, or reaches or softens at least 3 boxes including a stage designed
 to answer that objection.
 
+Reaction gate (v0.2.27), recorded before panel scoring with the fresh busy readers:
+every busy_one_read reader also records reaction_words and reacted true or false,
+and at least 8 of 10 must react on each box. adjacent_distinctness records, for
+each box 2 to 7, what each busy reader found new versus the box before it, and at
+least 7 of 10 must report something new. Stimulus 7 records action_result, the
+part of the box that shows the result the action causes. A response judged
+reached on stimulus 7 records reached_basis box_result, or invitation_only, which
+does not count as reached. A skeptic judged reached or softened records
+moves_when_evidence, the reader's words that meet the cited moves_when.
+
 The record is the free-text format documented in references/writing-stimuli.md,
 with the locked panel and rubric in references/reader-panel-and-rubric.md:
 
@@ -86,6 +96,14 @@ NARRATION_ENDINGS = ("ている", "でいる", "ていた", "でいた")
 CAUSAL_MARKERS = ("ので", "だから", "そのため", "したがって", "ゆえに")
 EXAMPLE_MARKERS = ("たとえば", "例えば")
 BUSY_READ_MIN = 8
+
+# Reaction gate (v0.2.27). Objective: each box is a statement that creates the
+# perception shift for its stage in a busy reader on one read, so the reader
+# reacts, not just understands. The counts are backstops for that objective.
+# The reaction review fixed its bar before reading: 7 of 10 or below fails, so
+# the floor is 8 of 10.
+REACTION_MIN = 8
+DISTINCT_MIN = 7
 
 
 def causal_connectors(text):
@@ -245,6 +263,10 @@ def check(record, sheet=None, panel=None):
             evidence = x.get("causal_evidence")
             if support != "supported_in_statement" or not filled(evidence) or evidence.strip() not in x["stimulus"]:
                 errors.append(f"stimulus {n}: causation: a so/therefore claim must be supported inside the statement or marked as an example")
+        if n == 7:
+            result = x.get("action_result")
+            if not filled(result) or not filled(x.get("stimulus")) or result.strip() not in x["stimulus"]:
+                errors.append("stimulus 7: action box must show the result the action causes, recorded as action_result quoted from the box; asking without a reason does not lead the reader to (h)")
         for k in ("from", "to", "stimulus"):
             if not filled(x.get(k)):
                 errors.append(f"stimulus {n}: {k} is missing")
@@ -263,6 +285,7 @@ def check(record, sheet=None, panel=None):
         pids = set()
         passed = 0
         by_pid = {}
+        invalid = set()
         for j, r in enumerate(rs, 1):
             if not isinstance(r, dict):
                 errors.append(f"stimulus {n}: response {j} must be an object")
@@ -292,6 +315,19 @@ def check(record, sheet=None, panel=None):
                 expected = panel_info.get("moves", {}).get(pid_now, "")
                 if r.get("moves_when_met") is not True or not filled(cited) or (expected and expected not in cited and cited.strip() not in expected):
                     errors.append(f"stimulus {n}: {pid_now} is judged {judgment} without applying that skeptic's moves_when literally")
+                    invalid.add(pid_now)
+                evidence = r.get("moves_when_evidence")
+                if not filled(evidence) or not filled(r.get("answer")) or evidence.strip() not in r["answer"]:
+                    errors.append(f"stimulus {n}: {pid_now} is judged {judgment} without moves_when_evidence quoted from that reader's answer; moves_when is applied strictly")
+                    invalid.add(pid_now)
+            if n == 7 and judgment == "reached":
+                basis = r.get("reached_basis")
+                if basis == "invitation_only":
+                    errors.append(f"stimulus 7: {pid_now or j} is judged reached, but the answer only restates the invitation, which does not count as reached")
+                    invalid.add(pid_now)
+                elif basis != "box_result":
+                    errors.append(f"stimulus 7: {pid_now or j} is judged reached without reached_basis box_result or invitation_only")
+                    invalid.add(pid_now)
             total += 1
             if judgment not in JUDGMENTS:
                 errors.append(f"stimulus {n}: response {j} needs a judgment of reached, softened, restated or other")
@@ -318,7 +354,7 @@ def check(record, sheet=None, panel=None):
             for pid, judgment in by_pid.items():
                 if judgment == "softened" and pid not in sk:
                     errors.append(f"stimulus {n}: {pid} is not a named skeptic, so softened is not a valid judgment")
-                history.setdefault(pid, {})[n] = judgment
+                history.setdefault(pid, {})[n] = "other" if pid in invalid else judgment
             if len(nons) != 5 or len(sk) != 5:
                 errors.append(f"panel must have 5 non-skeptics and 5 named skeptics, found {len(nons)} and {len(sk)}")
             if non_reached < NON_SKEPTIC_REACH:
@@ -360,6 +396,8 @@ def check(record, sheet=None, panel=None):
                 continue
             ids = []
             got = 0
+            reacted = 0
+            reaction_missing = False
             for reader in readers:
                 if not isinstance(reader, dict) or not filled(reader.get("persona")) or not filled(reader.get("paraphrase")) or not isinstance(reader.get("understood"), bool):
                     errors.append(f"stimulus {n}: each busy reader needs a persona, a paraphrase, and understood true or false")
@@ -367,6 +405,18 @@ def check(record, sheet=None, panel=None):
                 ids.append(reader["persona"].strip().split()[0])
                 if reader.get("understood") is True:
                     got += 1
+                if isinstance(reader, dict):
+                    if not isinstance(reader.get("reacted"), bool) or not filled(reader.get("reaction_words")):
+                        reaction_missing = True
+                    elif reader.get("reacted") is True:
+                        reacted += 1
+            if reaction_missing:
+                errors.append(f"stimulus {n}: reaction test is missing: each busy reader needs reaction_words, the reader's quoted reaction, and reacted true or false")
+            elif reacted < REACTION_MIN:
+                errors.append(f"stimulus {n}: busy-reader reaction {reacted}/10, needs at least {REACTION_MIN}/10 (backstop: 7 of 10 or below fails)")
+                lines.append(f"stimulus {n}: busy-reader reaction {reacted}/10 FAIL")
+            else:
+                lines.append(f"stimulus {n}: busy-reader reaction {reacted}/10 PASS")
             if any(i.startswith("R") for i in ids):
                 errors.append(f"stimulus {n}: busy-reader one-read test must use fresh readers, not the locked panel")
             if len(set(ids)) != 10:
@@ -378,6 +428,7 @@ def check(record, sheet=None, panel=None):
                 lines.append(f"stimulus {n}: busy-reader one-read {got}/10 PASS")
         if seen != set(range(1, 8)):
             errors.append("busy-reader one-read test must cover stimuli 1 to 7")
+    errors.extend(check_distinctness(record, lines))
     if role == "maker" and total and restated * 2 > total:
         errors.append(f"maker pretest is invalid: {restated} of {total} answers are judged restated, more than half")
     if panel_info and panel_info.get("skeptics"):
@@ -404,6 +455,49 @@ def check(record, sheet=None, panel=None):
         else:
             lines.append("sequence: FAIL")
     return errors, lines
+
+
+def check_distinctness(record, lines):
+    """Adjacent-box distinctness. Objective: each box gives the reader a new shift for its own stage."""
+    errors = []
+    items = record.get("adjacent_distinctness")
+    if not isinstance(items, list):
+        return ["adjacent-box distinctness test is missing: record adjacent_distinctness for boxes 2 to 7, with 10 fresh busy readers each"]
+    seen = set()
+    for item in items:
+        if not isinstance(item, dict) or item.get("id") not in range(2, 8):
+            errors.append("adjacent-box distinctness test has a box without id 2 to 7")
+            continue
+        n = item["id"]
+        seen.add(n)
+        readers = item.get("readers")
+        if not isinstance(readers, list) or len(readers) != 10:
+            errors.append(f"stimulus {n}: adjacent-box distinctness test needs 10 fresh busy readers")
+            continue
+        ids = []
+        new = 0
+        bad = False
+        for reader in readers:
+            if not isinstance(reader, dict) or not filled(reader.get("persona")) or not filled(reader.get("answer")) or not isinstance(reader.get("new_shift"), bool):
+                bad = True
+                continue
+            ids.append(reader["persona"].strip().split()[0])
+            if reader["new_shift"] is True:
+                new += 1
+        if bad:
+            errors.append(f"stimulus {n}: each distinctness reader needs a persona, an answer, and new_shift true or false")
+        if any(i.startswith("R") for i in ids):
+            errors.append(f"stimulus {n}: adjacent-box distinctness test must use fresh readers, not the locked panel")
+        if len(set(ids)) != 10:
+            errors.append(f"stimulus {n}: adjacent-box distinctness test needs 10 distinct readers")
+        if new < DISTINCT_MIN:
+            errors.append(f"stimulus {n}: adjacent-box distinctness {new}/10 found something new versus stimulus {n - 1}, needs at least {DISTINCT_MIN}/10; a box that only changes the scene fails")
+            lines.append(f"stimulus {n}: adjacent-box distinctness {new}/10 FAIL")
+        else:
+            lines.append(f"stimulus {n}: adjacent-box distinctness {new}/10 PASS")
+    if seen != set(range(2, 8)):
+        errors.append("adjacent-box distinctness test must cover stimuli 2 to 7")
+    return errors
 
 
 def check_pair(maker, nonmaker, sheet=None, panel=None):
