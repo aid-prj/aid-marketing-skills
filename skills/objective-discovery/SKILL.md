@@ -106,6 +106,7 @@ Bumped from v0.1.3 to v0.1.4. Aligned the title version (it read v0.1.0) with th
 - A pre-release creative objective, judged on a draft before it ships, follows STAC as defined by `stac-objective-setting`. This note routes between the two rules. It adds nothing to the F3 output and does not expand the acronyms inside the output (F5, F6).
 - v0.1.9 (2026-12-29): added this routing note (GAP_MAP row 13).
 - Page-cite verification (2026-12-29): Objective: every reader finds the cited statement on the printed page named. Fix record: at the citation check against the book page images, some cites to 『ブランディングの文法』 pointed to neighbouring pages or included pages on other topics. The cites are corrected, and each check is recorded under Page-cite verification in [references/sources.md](references/sources.md). The version is unchanged because this version has not been merged.
+- Page-cite cross-check (2026-12-29): Objective: every reader finds the cited statement on the printed page named. The book cites were compared with a second review record, CITATION_CHECK.md, and with the printed pages where the records differed in scope. No cite changed. The cross-check is recorded in [references/sources.md](references/sources.md).
 
 ## Version note (2026-12-27)
 - v0.1.5 (2026-12-27): wired to the 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.

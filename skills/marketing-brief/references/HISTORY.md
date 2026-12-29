@@ -1,6 +1,7 @@
 # Changelog: marketing-brief
 
 ## v1.2.0 (2026-12-29)
+- Page-cite cross-check (2026-12-29): Objective: every reader finds the cited statement on the printed page named. The book cites were compared with a second review record, CITATION_CHECK.md, and with the printed pages where the records differed in scope. No cite changed. The cross-check is recorded in [references/sources.md](sources.md).
 - Page-cite verification (2026-12-29): Objective: every reader finds the cited statement on the printed page named. Fix record: at the citation check against the book page images, some cites to 『ブランディングの文法』 pointed to neighbouring pages or included pages on other topics. The cites are corrected, and each check is recorded under Page-cite verification in [references/sources.md](sources.md). The version is unchanged because this version has not been merged.
 - Objective: a brief for one stimulus states the one Perception Flow Model perception change it must cause, keeps the tone tied to the Brand Holotype Model personality, fixes the go or no-go standard before the work is judged, and is signed by both the client and the agency, so a request that was never briefed cannot restart the work after the proposal.
 - Added the Perception Flow Model transition fields (GAP_MAP row 14, figure 6-2 and its notes, pp. 289 to 293): the transition row, before and after perception, personality tone, action standards, and the no-unbriefed-rework rule in a new section 13, and client and agency sign-offs with dates in section 11. Each field states its objective in `SKILL.md`.
