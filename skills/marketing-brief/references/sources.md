@@ -1,4 +1,4 @@
-# Sources for marketing-brief v1.1.2
+# Sources for marketing-brief v1.2.0
 
 The skill is built on public industry sources about briefing. Full research notes are kept outside the repository by the maintainers.
 
@@ -12,3 +12,5 @@ The skill is built on public industry sources about briefing. Full research note
 | 宣伝会議, 岡田秀美, 「オリエンの極意」 | https://www.sendenkaigi.com/marketing/media/sendenkaigi/013887/ | 2018-07-23 | Background and business importance; 目的 (what to solve) and 目標 (how far counts as success) |
 
 Not verified and not used: public brief formats from the 4A's, P&G, Unilever, BBH, Wieden+Kennedy, DDB or Mother, and the text "Brief to Brilliant".
+
+| 『ブランディングの文法 意味と市場の創造』, 宣伝会議 | book, 2026 | 2026-12-27 | Creative brief format with before and after perception, personality tone, action standards, dual client and agency approval, and the rule against unbriefed requests after the proposal (figure 6-2 and its notes, pp. 289 to 294); brief-level insight (pp. 291, 293); three Perception Flow Model KPI types (p. 284) and the review of KPIs (pp. 288 to 289). Paraphrased, with page cites. |

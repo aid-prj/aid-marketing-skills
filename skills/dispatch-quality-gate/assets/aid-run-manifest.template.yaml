@@ -32,7 +32,7 @@ scoring_criteria:
 # Required for every reader-facing deliverable and deliverable.type: brief.
 # Allowed as {na: true, na_reason: not_reader_facing} only for internal_research and skill_change.
 marketing_brief:
-  path: <path to accepted marketing brief checked by marketing-brief v1.1.2>
+  path: <path to accepted marketing brief checked by marketing-brief v1.2.0>
   require_cascade: true
   # Set require_cascade: false only with cascade_waiver: <overlay waiver file, dated, naming the overlay, citing its objective>
 

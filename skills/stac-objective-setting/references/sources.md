@@ -8,3 +8,4 @@
 - Anchored rating scales: Smith and Kendall (1963); explainer at https://www.ppsinternational.net/resources/articles/behaviorally-anchored-rating-scale
 - Criteria drift: Shreya Shankar and co-authors, "Who Validates the Validators?", UIST 2024, https://arxiv.org/abs/2404.12272
 - Binary judgements and eval practice: Hamel Husain, "Frequently Asked Questions (And Answers) About AI Evals", https://hamelhusain.substack.com/p/evals-faq
+- SMAC for strategy objectives: 『ブランディングの文法 意味と市場の創造』, 宣伝会議, 2026, pp. 130 to 131. SMAC for the Perception Flow Model project objective: pp. 247 to 248.

@@ -1,14 +1,14 @@
 ---
 name: objective-discovery
 legacy_id: MT-004
-version: "0.1.8"
+version: "0.1.9"
 description: "Find the right objective from a diagnosis and write it so that it can be measured (SMART and SMAC). Use when a request names an activity but no goal."
 ---
 
 # Objective Discovery (SMART/SMAC)
 
 ## F1 Header block
-FW ID: MT-004 | Framework: Objective Discovery (SMART/SMAC) | Author credit: Brand Holotype & Perception Flow Operating Framework, section 6 Objective Discovery, in the exact form of the credit line prescribed in the Master section 2S | Skill version: v0.1.8 | Master: MT-004 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: MT-004 | Framework: Objective Discovery (SMART/SMAC) | Author credit: Brand Holotype & Perception Flow Operating Framework, section 6 Objective Discovery, in the exact form of the credit line prescribed in the Master section 2S | Skill version: v0.1.9 | Master: MT-004 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the objective discovery output specified at F3. The Master limits the framework to that scope. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as diagnosis, counting, and owner choice steps. There is no other addition layer in this skill.
 
@@ -99,6 +99,12 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Amendment 2026-12-26 (Batch 3 solo-owner usability & fault fix: v0.1.4)
 Bumped from v0.1.3 to v0.1.4. Aligned the title version (it read v0.1.0) with the header Skill version v0.1.3, then bumped both to v0.1.4. Added a 4-question Solo-Owner Minimum Intake and an Unverified & Honesty Gate. All Master output rules, exclusions, credit lines, and earlier amendment notes are preserved.
 ---
+
+## Routing note (2026-12-29): SMAC and STAC
+- Objective: each objective is checked by the rule that fits how it will be judged.
+- The objectives this skill discovers are business objectives found from a diagnosis, written so they can be measured. They follow SMAC: Specific, Measurable, Achievable, Consistent (『ブランディングの文法』, pp. 130 to 131). A post-launch KPI objective is also written in SMAC.
+- A pre-release creative objective, judged on a draft before it ships, follows STAC as defined by `stac-objective-setting`. This note routes between the two rules. It adds nothing to the F3 output and does not expand the acronyms inside the output (F5, F6).
+- v0.1.9 (2026-12-29): added this routing note (GAP_MAP row 13).
 
 ## Version note (2026-12-27)
 - v0.1.5 (2026-12-27): wired to the 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.

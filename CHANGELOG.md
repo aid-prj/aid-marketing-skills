@@ -4,6 +4,8 @@ This list covers the library as a whole. The newest version is at the top.
 
 ## Unreleased - 2026-12-29
 
+- Router v6.0.36 pins [marketing-brief](./skills/marketing-brief/SKILL.md) v1.2.0 and [dispatch-quality-gate](./skills/dispatch-quality-gate/SKILL.md) v2.5.4. marketing-brief v1.2.0 adds the Perception Flow Model transition fields (transition row, before and after perception, Brand Holotype Model personality tone, action standards, client and agency sign-offs, and the no-unbriefed-rework rule), enforced by the checker under the transition contract, and ships `assets/creative-brief-template.md`. Briefs written under 1.1.x still pass when they meet every 1.1 requirement. [stac-objective-setting](./skills/stac-objective-setting/SKILL.md) v1.1.0 and [objective-discovery](./skills/objective-discovery/SKILL.md) v0.1.9 route business and post-launch KPI objectives to SMAC and pre-release creative objectives to STAC.
+
 - Router v6.0.35 pins [dispatch-quality-gate](./skills/dispatch-quality-gate/SKILL.md) v2.5.4. perception-flow v0.2.32 compares control items on normalised text and resolves every selected or locked candidate id. Objective: a control item can never become a winner, selection or lock, whatever it is renamed or re-punctuated to.
 
 - Router v6.0.34 pins [perception-flow](./skills/perception-flow/SKILL.md) v0.2.32 in the router's nine handoffs and in two places in the research gate wiring note. Objective: current routing refers to the current perception-flow rules. Fix record: those pins previously named v0.2.30 and v0.2.19. perception-flow v0.2.32 verifies evidence ids and spans, reads fenced json transitions, and adds control items that calibrate the panel and cannot be selected or locked.

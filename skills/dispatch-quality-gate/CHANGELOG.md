@@ -1,5 +1,9 @@
 # Changelog: dispatch-quality-gate
 
+## v2.5.4 (2026-12-29), bundled brief checker sync
+- Objective: the gate checks the brief contract that the current marketing-brief writes.
+- Synced the bundled `scripts/check_marketing_brief.py` with `marketing-brief` v1.2.0. A brief under the transition contract fails each missing Perception Flow Model transition field with its own code. Briefs written under 1.1.x keep their earlier result. The gate version and its refusal codes are unchanged, because the rule-preservation check reads the gate version token in front-door-triage Field 8.
+
 ## v2.5.4 (2026-12-29)
 - Objective: every refusal names its actual cause, and a control item can never become a winner, selection or lock, whatever it is renamed or re-punctuated to.
 - The Perception Flow Model show check now reports checker `CONTROL_ITEM_SELECTED` as `PF_CONTROL_SELECTED`, keeping the checker code in the message. `CANDIDATE_ID_UNRESOLVED` is reported as `PF_CHECK_FAILED`.
