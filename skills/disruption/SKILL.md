@@ -7,7 +7,7 @@ description: "Write a Disruption statement after Jean-Marie Dru (TBWA): list the
 # Disruption
 
 ## F1 Header block
-Canonical slug: disruption | Framework: Disruption | Author credit: Jean-Marie Dru (TBWA), in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: disruption Master v1.1 (settled 2026-12-20 as v1.0; amended 2026-12-21), template of record Framework Study Master v1.4 (the Framework Study Master template)
+Canonical slug: disruption | Framework: Disruption | Author credit: Jean-Marie Dru (TBWA), in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.6 | Master: disruption Master v1.1 (settled 2026-12-20 as v1.0; amended 2026-12-21), template of record Framework Study Master v1.4 (the Framework Study Master template)
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the Disruption statement for one brand, shop, product, or service specified at F3. The Master limits the framework to that scope. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as checks and observations. There is no other addition layer in this skill.
 

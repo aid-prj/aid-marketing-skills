@@ -7,7 +7,7 @@ description: "Read whether a brand's loyalty is normal for its size, after McPhe
 # Double Jeopardy
 
 ## F1 Header block
-Canonical slug: double-jeopardy | Framework: Double Jeopardy | Author credit: McPhee (1963) and Ehrenberg, Goodhardt and Barwise (1990), in the exact form of the credit line prescribed in the Master section 2S | Skill version: v0.1.3 | Master: double-jeopardy Master v1.0 (settled 2026-12-20); upload owed) | Master template of record: Framework Study Master v1.4.
+Canonical slug: double-jeopardy | Framework: Double Jeopardy | Author credit: McPhee (1963) and Ehrenberg, Goodhardt and Barwise (1990), in the exact form of the credit line prescribed in the Master section 2S | Skill version: v0.1.5 | Master: double-jeopardy Master v1.0 (settled 2026-12-20); upload owed) | Master template of record: Framework Study Master v1.4.
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the pattern diagnosis specified at F3. The Master limits the framework to reading a brand's penetration and loyalty figures against what its size predicts in its category, and deciding where the growth problem sits. The plain-explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain-layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as checks and evidence gathering. There is no other addition layer in this skill. Basis: SECONDARY only. No primary work for this framework is held; every element is paraphrase level from the cross-checked record in the lane source gate record, and no wording from any primary work is ever presented as a quote.
 

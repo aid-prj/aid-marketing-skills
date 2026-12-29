@@ -7,7 +7,7 @@ description: "Judge whether a new offer is a disruptive innovation in Clayton M.
 # Disruptive Innovation (low-end and new-market footholds)
 
 ## F1 Header block
-Canonical slug: disruptive-innovation | Framework: Disruptive Innovation (low-end and new-market footholds) | Author credit: Clayton M. Christensen, Michael Raynor, and Rory McDonald, in the exact credit line at F3 | Skill version: v0.1.3 | Master: disruptive-innovation Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+Canonical slug: disruptive-innovation | Framework: Disruptive Innovation (low-end and new-market footholds) | Author credit: Clayton M. Christensen, Michael Raynor, and Rory McDonald, in the exact credit line at F3 | Skill version: v0.1.5 | Master: disruptive-innovation Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's eight-field disruptive innovation classification at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as observation and checking steps.
 
 ## F2 Source pin
