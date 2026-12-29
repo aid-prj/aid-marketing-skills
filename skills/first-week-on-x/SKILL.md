@@ -80,7 +80,7 @@ The owner sees one sentence of it, near the top: "Everything here starts from th
 - Every layer (idea, lettering, composition, light; for words the manner, rhythm, length) follows one of these pieces. A picture tool gets them attached, each with what to look at and what to leave. "Take the reason, never the words or pictures" is about their content, not about hiding them from the tool.
 - Make several, drop the weak ones, and lay the best one beside the examples. Look at the whole first: would people say a beginner made it? Then again, before any small check. Then show the examples right under it, numbered: name as a link, maker, one plain line. "I started from 2 and 5. Does another one make you stop? One number gives you another direction."
 - They pick? Say in one sentence what clicked, make it again from those parts, and write the picks into the Business File beside row 17. Every later piece of this kind starts there.
-- A look or a line that is settled stays. The examples are then only for the idea of this piece. The full way: `skills/SK-RESEARCH-BOARD.md`.
+- A look or a line that is settled stays. The examples are then only for the idea of this piece.
 
 - Posts come in a row. One board and one set of picks serve the whole row. Look again when new posts look like the last ones or people stop reacting.
 
