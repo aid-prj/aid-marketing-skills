@@ -1,5 +1,6 @@
 ---
 name: reference-swap-ai-ugc-video-test
+version: "0.1.0"
 legacy_id: reference-swap-ai-ugc-video-test
 description: "Make five short user-style videos with a changed person by AI, post them, and advertise only the best. Use for product videos where AI people are allowed and disclosed. Draft."
 ---
@@ -13,7 +14,7 @@ Status: DRAFT v0.1.2, built 2026-12-21 from the execution discovery (Row 4, shor
 - Skill slug: reference-swap-ai-ugc-video-test
 - Framework name: Reference-Swap AI UGC Video Test & Organic-to-Paid Ad Filter. Japanese working name: 参照差し替えAI UGC動画のオーガニックテスト.
 - Author credit: reference-swap-ai-ugc-video-test only, in the exact credit line at F3.
-- Skill version: v0.1.2 DRAFT (2026-12-28; decoupled from named video models and tools, see Changelog).
+- Skill version: v0.1.0 DRAFT (2026-12-28; decoupled from named video models and tools, see Changelog).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and the two steps below carry that pin.
 - Last checked against sources: 2026-12-21.
 - Job of this skill: given one reference UGC video and one character sheet, produce five short UGC videos with the person swapped by the source's prompt, post all five organically first, and run only the best-performing organic videos as paid ads on the reader's ad platform, producing the record of F3: the swap inputs and prompt as run, the five videos and their organic results, the paid selection, and the disclosure record.
