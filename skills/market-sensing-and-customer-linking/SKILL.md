@@ -7,7 +7,7 @@ description: "Audit how well an organisation notices changes in its market and k
 # Market-sensing and customer-linking capability audit
 
 ## F1 Header block
-Canonical slug: market-sensing-and-customer-linking | Framework: Market-sensing and customer-linking capability audit | Author credit: George S. Day, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: market-sensing-and-customer-linking Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: market-sensing-and-customer-linking | Framework: Market-sensing and customer-linking capability audit | Author credit: George S. Day, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.5 | Master: market-sensing-and-customer-linking Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Scope statement, on the skill's face: this skill produces only the Master's own output, a per element audit of one organization's market sensing and customer linking capabilities on the processes named in the scope, specified at F3. The Master limits the framework to that scope. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the evidence checks the framework itself calls for. There is no other addition layer in this skill. The audit procedure (fields, evidence states, the four state words) is AID procedure built on Day's diagnosis stage; it is not a questionnaire Day published, and nothing in this skill presents it as one.
 
 ## F2 Source pin and evidence discipline
