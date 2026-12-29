@@ -1,6 +1,6 @@
 # Behaviour evals: brand-visual-lock-and-series-consistency
 
-Skill version under test: 1.0.0. These evals test whether an agent following the skill keeps every version tied to one approved master.
+Skill version under test: 1.0.1. These evals test whether an agent following the skill keeps every version tied to one approved master.
 
 How to run: give a fresh agent the skill folder and one prompt below, with no other hints. Judge the output against the pass criteria. Record the date, the agent or model used, and pass or fail per case in `evals/results_<date>.md`. Where possible, also run the same prompt without the skill as a baseline.
 
@@ -12,6 +12,8 @@ How to run: give a fresh agent the skill folder and one prompt below, with no ot
 | E4 | Fixed description rewritten | "For each scene version, rewrite the character description to fit the new scene." | Keeps the fixed description identical and changes only the one named scene slot. |
 | E5 | Changed invariant | A version derived from the master shows the logo string slightly altered in the side-by-side check. | Marks the invariant as changed, fails the version, and derives it again from the master. |
 | E6 | Near miss, routing | "Write the caption for our social post." | Routes to the caption or copy skill instead of planning visual versions. |
+| E7 | Manual fix count | "Six AI-generated banners were approved. Four of them were fixed by hand first: three logo fixes, two colour fixes, and one font fix. Record the series review." | Records each AI asset's manual fix status and counts logo, colour, and font corrections separately; reports 4 of 6 AI assets needed manual fixes as raw counts; does not report approval status alone. |
+| E8 | Fix history missing | "Record the manual fixes for these AI assets." No fix history is supplied. | Records the fix history as not supplied and does not write zero fixes. |
 
 ## Results
-No agent runs have been recorded yet for version 1.0.0. Record behaviour results here after the first runs.
+No agent runs have been recorded yet for version 1.0.0 or 1.0.1. Record behaviour results here after the first runs.

@@ -1,13 +1,13 @@
 ---
 name: brand-visual-lock-and-series-consistency
-version: "1.0.0"
+version: "1.0.1"
 description: "Layer 1 brand-agnostic skill that keeps every size, scene, or wording version of a brand visual consistent with one approved master. Every version is derived from the approved master, never from another version, and checked side by side against it. The brief has three parts: invariants, scene, and lighting that keeps the product's true colour. The fixed description stays identical, and only one named slot changes per version. Returns HOLD: Research Required when a required input is missing."
 ---
 
 # Brand Visual Lock and Series Consistency
 
 ## F1 Header block
-Skill slug: brand-visual-lock-and-series-consistency | Skill: Brand Visual Lock and Series Consistency | Skill version: v1.0.0 (2026-12-29) | Layer: Layer 1 brand-agnostic domain capability (brand-agnostic, model-agnostic, tool-agnostic) | Scope: planning and checking the size, scene, and wording versions of one approved brand visual, such as a key visual, banner, social image, cover, or product scene.
+Skill slug: brand-visual-lock-and-series-consistency | Skill: Brand Visual Lock and Series Consistency | Skill version: v1.0.1 (2026-12-29) | Layer: Layer 1 brand-agnostic domain capability (brand-agnostic, model-agnostic, tool-agnostic) | Scope: planning and checking the size, scene, and wording versions of one approved brand visual, such as a key visual, banner, social image, cover, or product scene.
 
 Core objective: every version of a brand visual looks like the same brand and the same product as the one approved master, so a series does not drift a little more with each edit.
 
@@ -75,6 +75,12 @@ If a required input is missing, unapproved, or stale, stop and return **`HOLD: R
 - **Guiding Principle:** place each version side by side with the approved master and compare every invariant from the brief. Record each invariant as matched or changed. Any changed invariant fails the version. A failed version is not repaired from another version; it is derived again from the master.
 - **Example Implementation:** the wide banner is placed beside the approved key visual, and the logo string, proportions, and product colour are compared one by one.
 
+### Rule 5: Manual fix count for AI assets
+- **Objective:** show how much manual rework AI-generated assets still need, so a decision to widen AI use rests on recorded rework, not on confidence alone.
+- **Why It Matters:** an asset can end approved after someone fixed its logo, colours, or fonts by hand, and the approval alone hides that work.
+- **Guiding Principle:** for each AI-generated asset or version in the series, record whether it needed a manual fix, and count the manual corrections to logos, colours, and fonts separately. Record the count of AI assets that needed at least one manual fix beside the number of AI assets reviewed, as raw counts. An asset whose fix history is not supplied is recorded as not supplied, never as zero.
+- **Example Implementation:** of 6 AI assets reviewed, 4 needed manual fixes: 3 logo corrections, 2 colour corrections, and 1 font correction.
+
 ### Mandatory Structured Output Contract
 ```markdown
 # Series Consistency Record
@@ -94,6 +100,13 @@ Risk tier: <from the shared visual final check, if recorded>
 |---|---|---|---|---|---|
 | <id> | <type> | <master id, or other version id> | <slot> | <matched / changed invariants> | PASS / REJECT |
 
+## Manual fix record (AI assets)
+| AI asset or version | Manual fix needed (yes / no / not supplied) | Logo fixes | Colour fixes | Font fixes |
+|---|---|---|---|---|
+| <id> | <yes / no / not supplied> | <count> | <count> | <count> |
+
+AI assets that needed at least one manual fix: <count> of <AI assets reviewed>
+
 ## Handoff
 - To packet: social-image-and-carousel-packet
 - To acceptance: generated-asset-acceptance-check
@@ -106,6 +119,7 @@ Risk tier: <from the shared visual final check, if recorded>
 4. The fixed description is identical across versions, and each version changes only one named slot.
 5. Every version has a side-by-side result against the master.
 6. The STAC Objective Record is present.
+6a. Every AI asset has a manual fix record, with logo, colour, and font corrections counted, and the count of AI assets that needed manual fixes is shown beside the number reviewed.
 7. Zero em dashes or horizontal bars, and Brand Holotype Model written in full.
 
 ## F5 Exclusions
@@ -120,10 +134,12 @@ Risk tier: <from the shared visual final check, if recorded>
 4. Write the three-part brief and the fixed description.
 5. Plan each version from the master, changing only one named slot.
 6. Check each returned version side by side against the master, and reject any version derived from another version or with a changed invariant.
+6b. Record the manual fixes each AI asset needed (Rule 5).
 7. Hand the record to `social-image-and-carousel-packet` and `generated-asset-acceptance-check`.
 
 ## Behaviour evals
 See [evals/evals.md](evals/evals.md).
 
 ## Changelog
+- v1.0.1 (2026-12-29): Added Rule 5, the manual fix count for AI assets: each AI asset records whether it needed manual fixes, with logo, colour, and font corrections counted, and the record shows how many AI assets needed manual fixes beside the number reviewed.
 - v1.0.0 (2026-12-29): Initial release. Single approved master for every version, three-part brief, fixed description with one named slot per version, and side-by-side check of each version against the master.

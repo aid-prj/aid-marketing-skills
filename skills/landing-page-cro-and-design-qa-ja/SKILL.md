@@ -1,13 +1,13 @@
 ---
 name: landing-page-cro-and-design-qa-ja
-version: "1.0.1"
+version: "1.0.2"
 description: "Conversion rate optimization (CRO) and design-taste QA for Japanese B2B owned hubs, Start Here pages, and landing pages. Combines 7-layer CRO conversion order, Persuade vs. Read mode critique/audit/polish separation, hero-first cold review, anti-generic-template checks, and a recorded Sweep verdict (SHIP/FIX/REBUILD/RECAPTURE) on a >= 27/30 bar. Strictly model-agnostic and tool-agnostic."
 ---
 
 # Landing Page CRO and Design QA (Japanese B2B Owned Hubs)
 
 ## F1 Header block
-Skill: Landing Page CRO and Design QA (Japanese B2B Owned Hubs) | Canonical slug: landing-page-cro-and-design-qa-ja | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-29) | Scope: pre-launch and post-launch conversion and design quality review of Japanese B2B landing pages, Start Here hub pages, service pages, and long-form owned-media pages.
+Skill: Landing Page CRO and Design QA (Japanese B2B Owned Hubs) | Canonical slug: landing-page-cro-and-design-qa-ja | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-29) | Scope: pre-launch and post-launch conversion and design quality review of Japanese B2B landing pages, Start Here hub pages, service pages, and long-form owned-media pages.
 Scope statement: this skill produces only the seven-field Landing Page CRO and Design QA Record specified at F3. It audits conversion clarity, Japanese B2B trust signals, UX/accessibility heuristics, and anti-slop visual craft, and issues a recorded Sweep verdict (`SHIP` / `FIX` / `REBUILD` / `RECAPTURE`). It is strictly model-agnostic and tool-agnostic: it never names, ranks, or recommends specific AI models, CMS platforms, or vendor CLI tools, and works inside whatever design, coding, or publishing workflow the marketer already uses. It never fabricates testimonials, customer logos, conversion benchmarks, or metrics, and never deploys live code or edits production pages directly.
 
 ## F2 Source pin and evidence discipline
@@ -74,11 +74,20 @@ Issue exactly ONE verdict with explicit exit condition:
 - `REBUILD`: hero fails cold review, value proposition is unclear, or layout feels like generic AI template slop requiring structural redesign.
 - `RECAPTURE`: visual/responsive evidence (desktop or mobile views) is missing or stale; capture fresh views before issuing a ship verdict.
 
+Site Renewal Link and QR Check (v1.0.2, run only when the page is part of a site renewal or relaunch; recorded inside Field 7):
+- Objective: before a renewal goes live, find links and QR codes in materials already distributed that still open a page but no longer let the customer do what the surrounding text promised.
+- Inventory each link and QR code in already distributed catalogs, PDFs, and email templates, with its document, page or location, surrounding text, destination URL, and the customer's intent. Remove recipient names and signatures from email templates before review.
+- Group rows with the same URL, because one URL may serve different customer intents.
+- If a link or QR destination cannot be read, do not guess; mark it 要確認.
+- Compare the inventory with the redirect list and the new page drafts. Split flagged items into questions for the web vendor and actions to test. A missing redirect may mean the old URL stays unchanged, so ask before treating it as broken.
+- Test quote and application links first, on a phone, as a customer would, using test data. Then list templates that will be distributed from now on and need updating.
+- If the distributed materials or the redirect list are not supplied, record this check as HOLD: Research Required and name what is missing.
+
 Field 7. Handoff and Scope Boundary:
 - Next skill handoff: route copy polish to `line-editing-ja`, factual proof checks to `fact-checking-ja`, or visual asset fixes to the design owner.
 - One sentence stating what this pass did not do (it did not deploy code, did not run live traffic A/B tests, and did not fabricate testimonials or analytics).
 
-Credit line, written exactly as the last line of the Field 1 to Field 7 output: 出典：ライブラリ管理者「landing-page-cro-and-design-qa-ja Landing Page CRO and Design QA (Japanese B2B Owned Hubs)」v1.0.1、2026-12-29。ライブラリ内製であり、外部の著者の理論ではない。
+Credit line, written exactly as the last line of the Field 1 to Field 7 output: 出典：ライブラリ管理者「landing-page-cro-and-design-qa-ja Landing Page CRO and Design QA (Japanese B2B Owned Hubs)」v1.0.2、2026-12-29。ライブラリ内製であり、外部の著者の理論ではない。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -89,6 +98,7 @@ Credit line, written exactly as the last line of the Field 1 to Field 7 output: 
 - LP5. Does Field 5 score all 6 dimensions on the 30-point bar (>= 27/30, no dimension < 4/5, at least three at 5/5)?
 - LP6. Does Field 6 issue one recorded Sweep verdict (`SHIP` / `FIX` / `REBUILD` / `RECAPTURE`) consistent with the score and evidence?
 - LP7. Does Field 7 state the handoff and scope boundary, with zero vendor/model names and the exact credit line last?
+- LP8. If the page is part of a site renewal, does Field 7 record the link and QR check: inventory with location, surrounding text, and customer intent, identical URLs grouped, unreadable links marked 要確認, comparison with the redirect list, and quote and application links tested first on a phone?
 
 ## F5 Exclusions
 Building production HTML/CSS/CMS templates from scratch; installing vendor CLI packages or running proprietary design-tool plugins; fabricating testimonials, client logos, or conversion rates; running live ad campaigns or modifying live analytics tags; publishing or deploying pages directly.
@@ -133,4 +143,5 @@ New version beside old, never shorter. Initial release v1.0.0 (2026-12-28).
 - `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.
 
 ## Changelog
+- v1.0.2 (2026-12-29): Added the site renewal link and QR check, recorded inside Field 7 only when the page is part of a site renewal: inventory of links and QR codes in already distributed materials, identical URLs grouped, unreadable links marked 要確認, comparison with the redirect list, and quote and application links tested first on a phone.
 - v1.0.1 (2026-12-29): Added `## Required Evidence Inputs` (current page capture, page goal and traffic source, page analytics baseline, visitor friction evidence, dated proof for trust claims) with the `decision-research-readiness-gate` pre-decision check and `HOLD: Research Required` hard stop, replacing provisional list X2 for the C17 Stage 0b baseline diagnosis.
