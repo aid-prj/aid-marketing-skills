@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Unified dispatch quality gate (dispatch-quality-gate v2.0.2).
+"""Unified dispatch quality gate (dispatch-quality-gate v2.0.3).
 
 Checks one run manifest (aid-run-manifest.yaml) at two points:
   --stage dispatch   before a delegation brief is sent to a worker
@@ -30,7 +30,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-VERSION = "2.0.2"
+VERSION = "2.0.3"
 JST = dt.timezone(dt.timedelta(hours=9))
 HEX64_RE = re.compile(r"^[0-9a-fA-F]{64}$")
 
@@ -831,10 +831,66 @@ def check_owner_questions(rep, m, root, packets=()):
     return classified
 
 
+PRIVATE_REPO_ALIASES = {"project-overlay-skills", "aid-skills"}
+COMMIT_RE = re.compile(r"[0-9a-fA-F]{7,40}")
+
+
+def locate_private_clone(opts):
+    """Find the private skill library. Explicit command options take priority."""
+    explicit = getattr(opts, "private_clone", None)
+    if explicit:
+        return os.path.expanduser(str(explicit))
+    env = os.environ.get("DISPATCH_GATE_PRIVATE_CLONE")
+    if env:
+        return os.path.abspath(os.path.expanduser(env))
+
+    here = Path(__file__).resolve().parent.parent
+    config = here / "local-config.json"
+    if config.is_file():
+        try:
+            data = json.loads(config.read_text(encoding="utf-8"))
+            value = data.get("private_clone")
+        except (OSError, ValueError, AttributeError):
+            raise ValueError("Cannot read private library setting from %s." % config)
+        if value:
+            path = Path(os.path.expanduser(str(value)))
+            return str(path if path.is_absolute() else (here / path).resolve())
+
+    candidates = [here / "private-skills"]
+    public = getattr(opts, "public_clone", None)
+    roots = []
+    if public:
+        roots.append(Path(public).resolve())
+    if len(here.parents) >= 2 and here.parent.name == "skills":
+        roots.append(here.parent.parent)
+    for root in roots:
+        candidates.extend([root.parent / "aid-skills", root.parent / "project-overlay-skills"])
+    home = Path.home()
+    candidates.extend([home / "aid-skills", home / "repos" / "aid-skills"])
+    for c in candidates:
+        if (c / "skills").is_dir():
+            return str(c)
+    return None
+
+
+def private_commit_instruction(repo):
+    key = "aid-prj/aid-skills" if repo in PRIVATE_REPO_ALIASES else repo
+    return ('Write the full 40-character commit ID of the private library main at the time of freezing, in quotes, '
+            'for example frozen_main_sha: {aid-marketing-skills: "<public 40-character commit SHA>", '
+            '%s: "<private 40-character commit SHA>"}. Get the private ID with git -C <private clone> rev-parse origin/main. '
+            'Do not use snapshot labels or file names.') % key
+
+
 class Gate:
     def __init__(self, opts):
         self.o = opts
         self.skill_cache = {}
+
+    def private_clone_path(self):
+        found = locate_private_clone(self.o)
+        if found and not getattr(self.o, "private_clone", None):
+            self.o.private_clone = found
+        return found
 
     def resolve(self, p, root):
         if p is None:
@@ -856,12 +912,26 @@ class Gate:
 
     def _main_skill_info(self, repo, skill):
         vf = self.o.versions_file
+        if vf and repo == self.o.private_repo:
+            # An existing private library is the current source; an old versions file must not hide it.
+            clone = self.private_clone_path()
+            if clone:
+                return self._private_clone_skill(clone, repo, skill)
         if vf:
             with open(vf, encoding="utf-8") as f:
                 data = json.load(f)
             data = {(k.split("/", 1)[1] if "/" in k else k): v for k, v in data.items()}
             table = data.get(repo)
+            if table is None and repo == self.o.private_repo and repo in PRIVATE_REPO_ALIASES:
+                for alias in sorted(PRIVATE_REPO_ALIASES):
+                    if alias in data:
+                        table = data[alias]
+                        break
             if table is None:
+                if repo == self.o.private_repo:
+                    clone = self.private_clone_path()
+                    if clone:
+                        return self._private_clone_skill(clone, repo, skill)
                 return ("skip", "repository %s not in versions file" % repo, None)
             if skill not in table:
                 return ("missing", None, None)
@@ -878,13 +948,10 @@ class Gate:
             raw = Path(p).read_bytes()
             return ("ok", skill_version_from_text(raw.decode("utf-8", errors="replace")), sha256_bytes(raw))
         if repo == self.o.private_repo:
-            if self.o.private_clone:
-                p = os.path.join(self.o.private_clone, "skills", skill, "SKILL.md")
-                if not os.path.isfile(p):
-                    return ("missing", None, None)
-                raw = Path(p).read_bytes()
-                return ("ok", skill_version_from_text(raw.decode("utf-8", errors="replace")), sha256_bytes(raw))
-            return ("skip", "no local clone of the private repository %s was given" % repo, None)
+            clone = self.private_clone_path()
+            if clone:
+                return self._private_clone_skill(clone, repo, skill)
+            return ("skip", "no local clone of the private repository %s was given or found" % repo, None)
         if self.o.offline:
             return ("skip", "offline mode and no versions file", None)
         url = self.o.public_raw.rstrip("/") + "/skills/%s/SKILL.md" % skill
@@ -898,6 +965,15 @@ class Gate:
             return ("skip", "could not read %s (HTTP %s)" % (url, e.code), None)
         except Exception as e:
             return ("skip", "could not reach %s (%s)" % (url, e.__class__.__name__), None)
+
+    def _private_clone_skill(self, clone, repo, skill):
+        if not os.path.isdir(os.path.join(clone, "skills")):
+            return ("skip", "private library %s was not found at %s (no skills folder)" % (repo, clone), None)
+        p = os.path.join(clone, "skills", skill, "SKILL.md")
+        if not os.path.isfile(p):
+            return ("missing", None, None)
+        raw = Path(p).read_bytes()
+        return ("ok", skill_version_from_text(raw.decode("utf-8", errors="replace")), sha256_bytes(raw))
 
     def frozen_refs(self, m, rep=None):
         """Return repository -> frozen commit. An absent field keeps live-only checks."""
@@ -956,12 +1032,14 @@ class Gate:
         if repo == self.o.public_repo:
             return getattr(self.o, "public_clone", None)
         if repo == self.o.private_repo:
-            return self.o.private_clone
+            return self.private_clone_path()
         return None
 
     def frozen_skill_info(self, repo, skill, sha):
         """Read the skill at the frozen commit. Returns (state, version, sha256, raw bytes)."""
         if not isinstance(sha, str) or not re.fullmatch(r"[0-9a-fA-F]{7,40}", sha):
+            if repo == self.o.private_repo:
+                return ("error", "Private frozen pin for %s is not a commit SHA (%r). %s" % (repo, sha, private_commit_instruction(repo)), None, None)
             return ("error", "frozen_main_sha for %s is not a commit ID (%r). Use a quoted 7 to 40 character hexadecimal commit ID." % (repo, sha), None, None)
         sha = sha.lower()
         if not isinstance(skill, str) or not skill or skill in (".", "..") or "/" in skill or chr(92) in skill:
@@ -996,6 +1074,31 @@ class Gate:
                     return ("error", "Skill %s is not in %s at frozen commit %s." % (skill, repo, sha), None, None)
             except (OSError, subprocess.SubprocessError):
                 pass
+
+        if repo == self.o.private_repo and clone:
+            # Exported private copies can retain earlier commits under frozen-snapshots/<commit SHA>/.
+            archive = Path(clone) / "frozen-snapshots"
+            matches = []
+            if archive.is_dir():
+                for d in archive.iterdir():
+                    cid = d.name.lower()
+                    if d.is_dir() and COMMIT_RE.fullmatch(cid) and (cid.startswith(sha) or sha.startswith(cid)):
+                        matches.append(d)
+            if len(matches) > 1:
+                return ("error", "Frozen private commit %s is ambiguous in %s. Write the full commit SHA." % (sha, archive), None, None)
+            if matches:
+                f = matches[0] / path
+                if f.is_file():
+                    return from_raw(f.read_bytes())
+                return ("error", "Skill %s is not in %s at frozen commit %s." % (skill, repo, sha), None, None)
+            marker = Path(clone) / ".aid_main_sha"
+            if marker.is_file():
+                cid = marker.read_text(encoding="utf-8", errors="replace").strip().lower()
+                if COMMIT_RE.fullmatch(cid) and (cid.startswith(sha) or sha.startswith(cid)):
+                    f = Path(clone) / path
+                    if f.is_file():
+                        return from_raw(f.read_bytes())
+                    return ("error", "Skill %s is not in %s at frozen commit %s." % (skill, repo, sha), None, None)
 
         snapshot = getattr(self.o, "frozen_versions_file", None) or os.environ.get("DISPATCH_GATE_FROZEN_VERSIONS_FILE")
         if snapshot:
@@ -1036,12 +1139,34 @@ class Gate:
         except Exception as e:
             return ("error", "Cannot read skill %s in %s at frozen commit %s (%s)." % (skill, repo, sha, e.__class__.__name__), None, None)
 
-    def _check_frozen_skill(self, rep, repo, name, ver, s, sha, drift):
+    def _private_unavailable(self, rep, name, stage, detail):
+        msg = ("Private skill %s (%s) could not be verified: %s. Pass --private-clone <folder>, set "
+               "DISPATCH_GATE_PRIVATE_CLONE, or configure private_clone in the gate's local-config.json."
+               % (name, self.o.private_repo, detail))
+        if stage == "show":
+            rep.fail("skills_loaded", msg)
+        else:
+            rep.warn(msg)
+
+    def _check_frozen_skill(self, rep, repo, name, ver, s, sha, drift, stage="show"):
         state, live_v, live_sha = self.main_skill_info(repo, name)
         snapshot = getattr(self.o, "frozen_versions_file", None) or os.environ.get("DISPATCH_GATE_FROZEN_VERSIONS_FILE")
-        # Preserve the existing skip for a private repository when no private source was supplied.
-        if repo == self.o.private_repo and state == "skip" and not self.o.private_clone and not snapshot:
-            rep.warn("Skill %s (%s) not checked at frozen commit %s or against main: %s." % (name, repo, sha, live_v))
+        private_clone = self.private_clone_path() if repo == self.o.private_repo else None
+        if repo == self.o.private_repo and state == "skip" and not private_clone:
+            valid = isinstance(sha, str) and bool(COMMIT_RE.fullmatch(sha))
+            if not valid:
+                rep.fail("skills_loaded", "Private frozen pin for %s is not a commit SHA (%r). %s" % (repo, sha, private_commit_instruction(repo)))
+            elif snapshot:
+                # Verify the saved record even if the current private library is unavailable.
+                fstate, info, fsha, _ = self.frozen_skill_info(repo, name, sha)
+                recorded = s.get("sha256")
+                if fstate != "ok":
+                    rep.fail("skills_loaded", str(info))
+                elif not isinstance(recorded, str) or recorded.lower() != fsha:
+                    rep.fail("skills_loaded", "Skill %s sha256 does not match %s at frozen commit %s." % (name, repo, sha))
+                elif ver and norm_version(info) and ver != norm_version(info):
+                    rep.fail("skills_loaded", "Skill %s is recorded as v%s, but %s at frozen commit %s has v%s." % (name, ver, repo, sha, info))
+            self._private_unavailable(rep, name, stage, live_v)
             return
 
         fstate, frozen_v, frozen_sha, _ = self.frozen_skill_info(repo, name, sha)
@@ -1065,6 +1190,9 @@ class Gate:
             rep.fail("skills_loaded", "Skill %s is not on main of %s." % (name, repo))
             return
         if state == "skip":
+            if repo == self.o.private_repo:
+                self._private_unavailable(rep, name, stage, live_v)
+                return
             rep.fail("skills_loaded", "Skill %s could not be compared with live main of %s: %s." % (name, repo, live_v))
             return
 
@@ -1192,6 +1320,8 @@ class Gate:
         if template_id and visual_id and template_id != visual_id:
             rep.fail("output_type", "visual_design.template_id '%s' differs from output_type.template_id '%s'." % (visual_id, template_id))
         first = block.get("first_piece") is True
+        if "first_piece" in block and not isinstance(block.get("first_piece"), bool):
+            rep.fail("output_type", "output_type.first_piece must be true or false, without quotes.")
         if first and stage == "dispatch":
             loaded = m.get("skills_loaded") or []
             if isinstance(loaded, dict):
@@ -1199,15 +1329,107 @@ class Gate:
             names = {x.get("name") if isinstance(x, dict) else x for x in loaded} if isinstance(loaded, list) else set()
             if "output-type-onboarding" not in names:
                 rep.fail("skills_loaded", "Dispatching the first piece of a new output type requires the skill 'output-type-onboarding'.")
+        selected_type = dtype if creative else block.get("deliverable_type")
+        selected_template = template_id or visual_id
         errs, entry = helper.check_registry(
             registry,
-            dtype=dtype if creative else block.get("deliverable_type"),
+            dtype=selected_type,
             name=block.get("name"),
-            template_id=template_id or visual_id,
-            allow_first_piece=first and stage == "dispatch",
+            template_id=selected_template,
+            allow_first_piece=first and stage in ("dispatch", "show"),
         )
+
+        if first and isinstance(entry, dict):
+            approved = {"approved_exemplar"}
+            registries = [registry]
+            if env and os.path.realpath(env) != os.path.realpath(registry):
+                registries.append(os.path.abspath(env))
+            existing = False
+            for reg_path in registries:
+                try:
+                    entries = helper.load(reg_path)["templates"]
+                except (OSError, ValueError) as e:
+                    errs.append("output-type registry cannot be read (%s): %s" % (reg_path, e))
+                    continue
+                for other in entries:
+                    if not isinstance(other, dict):
+                        continue
+                    same = (other.get("template_id") == entry.get("template_id") or
+                            (entry.get("output_type") and other.get("output_type") == entry.get("output_type")))
+                    xs = other.get("exemplars")
+                    if same and isinstance(xs, list) and any(isinstance(x, dict) and x.get("status") in approved for x in xs):
+                        existing = True
+            if existing:
+                errs.append("output_type.first_piece cannot be true: template %r already has an approved exemplar. "
+                            "Remove first_piece or set it to false and use the approved exemplar." % entry.get("template_id"))
+            elif stage == "show":
+                evidence = self._first_piece_evidence(rep, m, root, block, entry)
+                errs.extend(evidence)
+                if not errs:
+                    rep.warn("exemplar pending: this piece will be registered on approval")
         for e in errs:
             rep.fail("output_type", e)
+
+    def _first_piece_evidence(self, rep, m, root, block, entry):
+        errors = []
+
+        def record_ok(value):
+            if not isinstance(value, str) or not value.strip():
+                return False
+            path = self.resolve(value, root)
+            try:
+                text = Path(path).read_text(encoding="utf-8", errors="replace").strip()
+            except OSError:
+                return False
+            return bool(text) and not PLACEHOLDER_RE.match(text)
+
+        d = m.get("deliverable") if isinstance(m.get("deliverable"), dict) else {}
+        maker = str(d.get("maker") or "").strip().casefold()
+        rv = m.get("reviewer")
+        reviewer_ok = False
+        if isinstance(rv, dict) and not is_na(rv):
+            reviewer = str(rv.get("name") or "").strip().casefold()
+            verdict = str(rv.get("verdict") or "").strip().upper()
+            review_path = rv.get("review_file") or rv.get("path")
+            review_text = ""
+            if record_ok(review_path):
+                review_text = Path(self.resolve(review_path, root)).read_text(encoding="utf-8", errors="replace").strip()
+            reviewer_ok = bool(
+                maker and reviewer and reviewer != maker and rv.get("is_maker") is not True
+                and verdict.startswith("PASS") and len(review_text) >= 20
+                and not any(field == "reviewer" for field, _ in rep.missing)
+            )
+        if not reviewer_ok:
+            errors.append("First piece cannot be shown: a passing review by someone other than the maker, with its review file, is required.")
+
+        reader = block.get("reader_test")
+        top = m.get("reader_test")
+        if reader is not None and top is not None and reader != top:
+            errors.append("First piece has two different reader tests in output_type.reader_test and reader_test. Keep one.")
+        if reader is None:
+            reader = top
+        if not isinstance(reader, dict):
+            errors.append("First piece cannot be shown: record output_type.reader_test with verdict: PASS, path to the reader-test record, and criteria_id of the template's locked STAC criteria.")
+            return errors
+
+        reader_path = reader.get("path")
+        if reader.get("verdict") != "PASS" or not record_ok(reader_path):
+            errors.append("First piece cannot be shown: the target-reader test must have verdict: PASS and a non-empty record file.")
+        else:
+            text = Path(self.resolve(reader_path, root)).read_text(encoding="utf-8", errors="replace")
+            try:
+                recorded = json.loads(text)
+            except ValueError:
+                recorded = None
+            if isinstance(recorded, dict):
+                for key in ("verdict", "result"):
+                    value = recorded.get(key)
+                    if isinstance(value, str) and value.strip().upper() in ("FAIL", "FAILED", "HOLD", "REJECTED"):
+                        errors.append("First piece cannot be shown: the reader-test record says %s." % value.strip().upper())
+        stac = entry.get("stac") if isinstance(entry.get("stac"), dict) else {}
+        if not reader.get("criteria_id") or reader.get("criteria_id") != stac.get("id"):
+            errors.append("First piece reader test must use the template's locked STAC criteria: set output_type.reader_test.criteria_id to %r." % stac.get("id"))
+        return errors
 
     def run(self, manifest_path, stage):
         rep = Report(manifest_path)
@@ -1393,6 +1615,8 @@ class Gate:
                 repo = s.get("repository") or s.get("repo")
                 if isinstance(repo, str) and "/" in repo:
                     repo = repo.split("/", 1)[1]
+                if repo in PRIVATE_REPO_ALIASES and self.o.private_repo in PRIVATE_REPO_ALIASES:
+                    repo = self.o.private_repo
                 ver = norm_version(s.get("version"))
                 rec_sha = str(s.get("sha256") or "").strip().lower() or None
                 names.add(name)
@@ -1407,8 +1631,20 @@ class Gate:
                     rep.fail("skills_loaded", "Skill %s does not name its repository (%s or %s); its version cannot be checked against main." % (name, self.o.public_repo, self.o.private_repo))
                     continue
                 if repo in frozen:
-                    self._check_frozen_skill(rep, repo, name, ver, s, frozen[repo], drift)
+                    self._check_frozen_skill(rep, repo, name, ver, s, frozen[repo], drift, stage=stage)
                     continue
+                if repo == self.o.private_repo:
+                    if frozen and self.o.private_repo not in frozen:
+                        rep.fail("skills_loaded", "Frozen manifest has no private commit for skill %s. %s" % (name, private_commit_instruction(repo)))
+                    if stage == "show":
+                        state, live_v, live_sha = self.main_skill_info(repo, name)
+                        if state == "skip":
+                            self._private_unavailable(rep, name, stage, live_v)
+                            continue
+                        if state == "ok" and (not rec_sha or not HEX64_RE.match(rec_sha)):
+                            rep.fail("skills_loaded", "Private skill %s needs the full 64-character sha256 of its SKILL.md before showing." % name)
+                        if state == "ok" and (not live_sha or not norm_version(live_v)):
+                            rep.fail("skills_loaded", "Private skill %s cannot be verified: the current %s record has no readable version or sha256." % (name, repo))
                 state, mainv, main_sha = self.main_skill_info(repo, name)
                 if state == "missing":
                     rep.fail("skills_loaded", "Skill %s is not on main of %s." % (name, repo))
@@ -1425,6 +1661,19 @@ class Gate:
             for req in required_skills_for(dtype, m):
                 if req not in names:
                     rep.fail("skills_loaded", "The required skill '%s' for deliverable type '%s' is not in skills_loaded." % (req, dtype or "unknown"))
+
+        seen_private = set()
+        unique = []
+        for field, msg in rep.missing:
+            if field == "skills_loaded" and (msg.startswith("Private frozen pin for ") or "Frozen manifest has no private commit" in msg):
+                key = msg
+                if msg.startswith("Frozen manifest has no private commit"):
+                    key = msg.split(". Write the full", 1)[-1]
+                if key in seen_private:
+                    continue
+                seen_private.add(key)
+            unique.append((field, msg))
+        rep.missing[:] = unique
 
         if drift:
             rep.warn("WARNING: Skill files differ from the frozen commit, but their versions are unchanged: " + "; ".join(drift))

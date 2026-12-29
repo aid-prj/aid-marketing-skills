@@ -1,5 +1,9 @@
 # Changelog: dispatch-quality-gate
 
+## v2.0.3 (2026-12-29)
+- Allow the first piece of a new output type to be shown after a passing reader test and non-maker review, with its exemplar pending approval. Refuse the first-piece exception when an approved exemplar already exists.
+- Locate the private skill library automatically, fail at show when private skills cannot be verified, and require Git commit IDs for frozen private pins.
+
 ## v2.0.2 (2026-12-29)
 - Check frozen builds against the saved commit named in `frozen_main_sha`. A different file with the same skill version on current main now gives a warning; a newer skill version still fails. Manifests without a saved commit keep the previous checks.
 

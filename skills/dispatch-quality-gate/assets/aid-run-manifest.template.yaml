@@ -88,7 +88,10 @@ output_type:
   name: <registered output type>
   registry: <path to project output-type registry JSON>
   template_id: <registered template id>
-  # first_piece: true  # only to dispatch the first piece while onboarding a new type
+  # first_piece: true  # only for the first piece of a new type, before any approved exemplar
+  # reader_test: {verdict: PASS, path: <reader-test record>, criteria_id: <locked template STAC criteria id>}  # required to show a first piece
 
 # Optional: record the main commit used for this work. Quote the commit ID.
-# frozen_main_sha: "<commit ID>"
+# frozen_main_sha:
+#   aid-marketing-skills: "<full public commit SHA>"
+#   aid-prj/aid-skills: "<full private commit SHA>"  # required when frozen work uses private skills
