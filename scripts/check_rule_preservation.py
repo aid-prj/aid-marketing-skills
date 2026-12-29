@@ -12,6 +12,7 @@ unless explicitly retired in Changelog with an objective-traced reason.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import os
 import re
@@ -311,6 +312,121 @@ def modals_preserved(base_modals: List[str], win_lower: str) -> bool:
     return True
 
 
+# Reviewed replacements and waivers. Each entry applies only to the exact old rule.
+# A mapping succeeds only while its replacement remains active in the named file.
+EXPLICIT_RULE_DISPOSITIONS = {
+    "perception-flow": [
+        {
+            "old_file": "references/background.md",
+            "old_sha256": "07ef979512b454fc8cceef1389861f1afae0fcc2fc5486f6b1a98c52f013979f",
+            "label": "references/background.md:Pinned source",
+            "disposition": "mapped",
+            "new_file": "references/background.md",
+            "new_text": "Primary source: 『The Art of Branding : beyond Marketing ブランディングの文法 意味と市場の創造』 (音部大輔 / Daisuke Otobe, 宣伝会議, 2026). Full bibliographic details and page map live in [references/sources.md](sources.md).",
+            "reason": "The primary-source pin now names the 2026 Perception Flow Model v5.0 source and its page map."
+        },
+        {
+            "old_file": "references/background.md",
+            "old_sha256": "de4811fbe39ba119c3ad9e528e7d574879ea6333ef2c8aba10ccdd39e7cb873c",
+            "label": "references/background.md: Every sourced rule carries its locator (Master section, or S1/S3 ",
+            "disposition": "waived",
+            "new_file": "",
+            "new_text": "",
+            "reason": "The restriction to the earlier Master source was superseded; current citations use verified 2026 book pages in references/sources.md, and missing evidence remains Not assessed in SKILL.md."
+        },
+        {
+            "old_file": "references/background.md",
+            "old_sha256": "85553ff660b339b51cf677b4f79f1ab08e52339640abcd6d36ec690eadfce0d8",
+            "label": "references/background.md:Quote discipline",
+            "disposition": "waived",
+            "new_file": "",
+            "new_text": "",
+            "reason": "The archived-snapshot quotation rule and its pending quote audit were superseded by the 2026 book paraphrase and verified page-citation policy in references/sources.md."
+        },
+        {
+            "old_file": "references/background.md",
+            "old_sha256": "513c8fdf020b2c6148f7ff4cf7055036190d0cc49b7d51936eeae7e1b5632f28",
+            "label": "references/background.md:Attribution discipline",
+            "disposition": "mapped",
+            "new_file": "references/background.md",
+            "new_text": "Attribution discipline: The fixed eight-state topology (`現状 -> 課題認知 -> 興味 -> 購入 -> 第一印象 -> 使用体験 -> 愛着 -> 発信`) and seven stimuli (`①` to `⑦`) are the book's Perception Flow Model v5.0 standard form (book pp. 166-167, 177-178), not a rigid universal prescription. The author documents earlier and simplified variants and notes that state names may adapt to business models once a team is experienced. Keep any variant visibly separate from the v5.0 standard form.",
+            "reason": "Attribution of the eight-state, seven-stimulus standard form and separation of variants now apply to Perception Flow Model v5.0."
+        },
+        {
+            "old_file": "references/background.md",
+            "old_sha256": "288ac2ab6d3d449ae780499f37fe44711146c7f8c489fd368c9d938c98cb2eeb",
+            "label": "references/background.md: Keep internal English audit codes (`INV1-INV7`, `D1-D21`) out of ",
+            "disposition": "mapped",
+            "new_file": "references/background.md",
+            "new_text": "Keep internal English audit codes out of reader-facing Japanese body prose; place verification logs in an optional collapsible footer (`<details><summary>検証メモ（任意）</summary>...</details>`).",
+            "reason": "The same reader-facing prose and collapsible audit-footer rule remains, without the retired example code ranges."
+        },
+        {
+            "old_file": "references/rules.md",
+            "old_sha256": "7441825a3354145a978aa40b628dded3b1cee9ac8a6b21f811de6e58a8e7e866",
+            "label": "references/rules.md: A run never changes it",
+            "disposition": "mapped",
+            "new_file": "references/rules.md",
+            "new_text": "A run never changes it. A change is a new template version with a new skill version. Template v1.5 (skill v0.3.0, verified against Perception Flow Model v5.0, book pp. 166-167, 177-178) has the SHA-256 `5e0d34da37ea621f76c341ceb71f103cafa90a6b42c1f261a138f46b6f5f97a2`. Template v1.4 (skill v0.2.10) had the SHA-256 `0d02b251d5f4d062a785b025bc469c54042fdc5f3d6bad9798bf60c394e122e3`. Template v1.2 (skill v0.2.8) had the SHA-256 `af914b4d922a3136222598614ae41341ab04fa84e24ebde2d17ff7d915ef8a9e` and is kept unchanged in its own archive. Template v1.1 (skill v0.2.7) had the SHA-256 `d8dbb84752c4e7e3b2cecb08eadf2b8de6c7fd22fe064d7f939942dd4c53da79` and is kept unchanged in its own archive. Template v1.0 (skill v0.2.6) had the SHA-256 `0c32a261b5cdd149b32b53bd90dfe5dbefe18aa3f8c74ae3b3c3387c4e7b715f` and is kept unchanged in its own archive. If the file does not match, use the right file before drawing anything.",
+            "reason": "Runs still cannot change the locked template; the template hash is now v1.5 and mismatched files are still rejected."
+        },
+        {
+            "old_file": "references/rules.md",
+            "old_sha256": "963826893707bbfb03b8e9d995e778ee11f70594c72852a78d8b929af89faee6",
+            "label": "references/rules.md: Governed by the Completion Condition and Dual-Mode Terminal Outpu",
+            "disposition": "mapped",
+            "new_file": "references/rules.md",
+            "new_text": "Governed by the Completion Condition and Dual-Mode Terminal Output rule above, using the locked sheet `template/perception-flow-sheet.html` (template v1.5, SHA-256 `5e0d34da37ea621f76c341ceb71f103cafa90a6b42c1f261a138f46b6f5f97a2`).",
+            "reason": "The terminal image gate still uses the locked sheet, now template v1.5."
+        },
+        {
+            "old_file": "template-spec.md",
+            "old_sha256": "f31f478c031a56d367d2e88e92826a7380f8fee44dac54d099c49a3af1488345",
+            "label": "template-spec.md: previous specification header for skill v0.2",
+            "disposition": "mapped",
+            "new_file": "template-spec.md",
+            "new_text": "For Perception Flow® Model （パーセプションフロー・モデル), skill v0.3.0. Date: 2026-12-29.",
+            "reason": "The specification header now identifies the current skill version."
+        },
+        {
+            "old_file": "template-spec.md",
+            "old_sha256": "72c57921d12424c00768fa1d6816df0c8ae6f4590b97eb1e95ec7c0be33d3a69",
+            "label": "template-spec.md:Template file",
+            "disposition": "mapped",
+            "new_file": "template-spec.md",
+            "new_text": "Template file: `template/perception-flow-sheet.html`, SHA-256 `5e0d34da37ea621f76c341ceb71f103cafa90a6b42c1f261a138f46b6f5f97a2` (template v1.5, skill v0.3.0).",
+            "reason": "The specification still pins the locked template file and its SHA-256, now template v1.5."
+        }
+    ]
+}
+
+EXPLICIT_RULE_DISPOSITIONS["objective-discovery"] = [
+    {
+        "old_file": "SKILL.md",
+        "old_sha256": "d0cc10eee45814c79f8a45c41dc3a5bf457fb6c73cdf99dfb4eba3e03efc36d2",
+        "label": "SKILL.md: v0.1.9 routing note",
+        "disposition": "mapped",
+        "new_file": "SKILL.md",
+        "new_text": "v0.1.9 (2026-12-29): added this routing note.",
+        "reason": "The same routing note remains after removal of its internal list label."
+    }
+]
+
+
+def active_file_lines(text: str) -> Set[str]:
+    lines: Set[str] = set()
+    excluded = False
+    for line in strip_frontmatter(text).splitlines():
+        if HEADING_RE.match(line):
+            excluded = bool(CHANGELOG_HEADING_RE.match(line)) or bool(NON_ENFORCED_HEADING_RE.match(line))
+            continue
+        if not excluded and not line.strip().startswith(FENCE):
+            n = normalize_line(line)
+            if n:
+                lines.add(n)
+    return lines
+
+
 def check_skill_preservation(
     skill: str,
     base_texts: Dict[str, str],
@@ -374,6 +490,35 @@ def check_skill_preservation(
                 "rule": norm,
                 "retirement": ret_desc,
             })
+            continue
+
+        # 3b. Reviewed mapping or waiver for this exact rule
+        handled = False
+        for entry in EXPLICIT_RULE_DISPOSITIONS.get(skill, []):
+            old_file = str(item["file"])
+            if old_file not in (entry["old_file"], f"skills/{skill}/" + entry["old_file"]):
+                continue
+            if hashlib.sha256(norm.encode("utf-8")).hexdigest() != entry["old_sha256"]:
+                continue
+            if entry["disposition"] == "mapped":
+                for path, text in new_texts.items():
+                    if path in (entry["new_file"], f"skills/{skill}/" + entry["new_file"]):
+                        if entry["new_text"] in active_file_lines(text):
+                            mapped += 1
+                            handled = True
+                            break
+            elif entry["disposition"] == "waived" and entry["reason"]:
+                retired += 1
+                retired_items.append({
+                    "file": item["file"],
+                    "line": item["line"],
+                    "rule": norm,
+                    "retirement": entry["reason"],
+                })
+                handled = True
+            if handled:
+                break
+        if handled:
             continue
 
         # 4. Unmapped
