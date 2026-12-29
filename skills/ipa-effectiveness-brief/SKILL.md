@@ -17,8 +17,8 @@ version: "0.1.8"
 
 ## F2 Source pin and evidence discipline
 
-- Pinned source: the Master above. Its source layer is Binet and Field, The Long and the Short of It (IPA, 2013), the complete report held locally and verified at settlement (84 pages; quotes and locators checked in the Master's settlement record). The brief schema the skill applies is AID design (Master Part A, Part 2), labelled [AID] wherever the distinction matters; the authors' findings are stated as findings with their conditions and locators.
-- Evidence labels: [A] the pinned report; [C] an author's documented case; [I] interpretation; [P] named practitioner material; [AID] a local design choice.
+- Pinned source: the Master above. Its source layer is Binet and Field, The Long and the Short of It (IPA, 2013), the complete report held locally and verified at settlement (84 pages; quotes and locators checked in the Master's settlement record). The brief schema the skill applies is the library design (Master Part A, Part 2), labelled [Local] wherever the distinction matters; the authors' findings are stated as findings with their conditions and locators.
+- Evidence labels: [A] the pinned report; [C] an author's documented case; [I] interpretation; [P] named practitioner material; [Local] a local design choice.
 - Every sourced rule carries its locator (report page). Evidence absent from the case facts or the Master is written "未評価" (not assessed), never filled in. No rule, quote, number, threshold or case may be used that is not in the Master.
 - Population discipline: the report's population is 996 IPA Effectiveness Awards campaign entries, 1980-2010, with smaller topic subsets (Master Part A, Part 0). Its findings are dated, observational associations, not current causal law; the skill carries that status into every output (F3 items 3, 10, 11). F12 output rule (Master section 14.1, item 12): every output states the evidence base with its limits in F3 item 3, at the evidence-scope element （根拠の範囲）, in this form: 「なお、この枠組みの根拠は、1980年から2010年までのIPA Effectiveness Awardsに応募されたキャンペーン996件であり、テーマごとの分析ではそれより小さい部分集合を用いているため、996件すべてに完全な財務記録がそろっているわけではない。」 The Master specifies the content but not a separate output position; item 3 is the output position chosen because it is where the output states the evidence base and its scope.
 
@@ -74,7 +74,7 @@ Before producing any final recommendation, diagnosis, or commitment with **IPA E
 - No default coefficient: the historical α ≈ 0.05 is never used as a forecast, and never defaulted when a category coefficient is unknown (Master Part A, Part 3 quantitative spine; Part 11 contract).
 - No universal multipliers or expiries: no 4× or 10× effect claims, no universal 2-year fame expiry, no universal 6-month (or any) horizon cutoff (Master invariants I1-I5; edges E4, E10).
 - No blending of other works: the 2007 Marketing in the Era of Accountability, the 2017 Media in Focus, and the 2018 Effectiveness in Context (with its 62:38 figure) are different works and are not this pin. The official IPA presentation companion is a condensed companion, not the report; its fame comparator (0.3) is HOLD SOURCE and is never harmonised with the report's (0.4) or substituted for it.
-- No native IPA brief claim: the output schema is AID design; it is never presented as an author-supplied IPA template or form.
+- No native IPA brief claim: the output schema is the library design; it is never presented as an author-supplied IPA template or form.
 - No individual-consumer probability model, and no conversion of top-box effect counts into profit amounts (Master edges E1, E8).
 - No other framework's terms, grids or moves: no JTBD job statements, no positioning statements, no Five Forces, no KPI trees. The framework's elements stay in the Master's own terms (Master Part A, Part 3).
 - No facts, numbers, cases or quotations beyond the case facts supplied for the run and the Master's own record.
@@ -157,7 +157,7 @@ Commercial objective and horizon; brand building; sales activation; prospect rea
 - v0.1.2 (2026-12-20): reader-order patch only. F8 now prescribes ① 3-line box, ② full framework output, ③ plain block, following Master v1.1; the F8 layer statements are swapped, their text unchanged. See gate-record-reader-order-2026-12-20.md.
 
 ## Solo-Owner Minimum Intake（最小入力・個人事業主向け）
-[AID] Solo owners almost never have category-wide advertising share or market share figures. Before running F3, collect four plain items (missing items are marked 「未確認／未評価」):
+[Local] Solo owners almost never have category-wide advertising share or market share figures. Before running F3, collect four plain items (missing items are marked 「未確認／未評価」):
 1. 何を伸ばしたいか（売上・新規客数・リピート率など1つ）と目標期間。
 2. いま使える月間の販促費とオーナーの作業時間。
 3. 「すぐ売る動き（割引・予約訴求）」と「覚えてもらう動き（店の特徴・世界観発信）」の今の比率（感覚で可、未計測なら未確認）。
@@ -165,7 +165,7 @@ Commercial objective and horizon; brand building; sales activation; prospect rea
 Plain-language guard: in ① まず3行 and ③ Plain-explanation block, never use bare English acronyms; explain "広告の声の割合と売上の割合の差" in everyday Japanese and never fabricate missing market-share numbers.
 
 ## Intake for a company or in-house marketing lead (added v0.1.7, 2026-12-28)
-[AID] The Solo-Owner Minimum Intake above stays for an owner working alone. When the reader is a company or an in-house marketing lead, collect these four plain items instead, before running F3 (missing items are marked 「未確認／未評価」):
+[Local] The Solo-Owner Minimum Intake above stays for an owner working alone. When the reader is a company or an in-house marketing lead, collect these four plain items instead, before running F3 (missing items are marked 「未確認／未評価」):
 1. 事業目標（売上・数量・シェア・価格・利益のどれか）と、短期と長期それぞれの期間。
 2. 使える年間または月間のマーケティング予算と、社内で動ける人数・時間。
 3. ブランドへの投資と、短期の販促への投資の今の比率（感覚で可、未計測なら未確認）。
@@ -173,29 +173,29 @@ Plain-language guard: in ① まず3行 and ③ Plain-explanation block, never u
 The plain-language guard of the solo-owner intake applies here too.
 
 
-## Amendment 2026-12-21 (name amendment: AID to MRKTR)
+## Amendment 2026-12-21 (name amendment: the library to MRKTR)
 
-This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill_v012_claude.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named AID when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name AID was dropped the same day. Under the amendment, AID becomes MRKTR wherever it names the project in this text (the [AID] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "AID Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 5 (AID 5, of which 2 are [AID] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/ipa-effectiveness-brief-amendment-verdict.md.
+This version (v0.1.2) differs from the settled version it amends (v0.1.1, file skill_v012_claude.md) only by the queue-wide name amendment of 2026-12-21 and the version bump that records it. The full amendment record is mrktr-name-amendment-2026-12-21.md in the fidelity queue. The project this skill belongs to was named the library when the line was built and judged; the owner renamed the project to MRKTR on 2026-12-21, and the Japanese name the library was dropped the same day. Under the amendment, the library becomes MRKTR wherever it names the project in this text (the [Local] evidence label, which names this line's own design layer, included), the dropped Japanese name is removed wherever it stood as the project name, and the plain layer label that carried the dropped name now reads MRKTR. Framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; one protected exception is the source title "Skills Map", which keeps naming the held document it cites. Name tokens replaced in this file: 5 (the library 5, of which 2 are [Local] labels; Japanese name 0). The judged and fixed versions in this folder are preserved untouched and their fidelity verdicts stand; this version carries a name-only re-check addendum verdict at work/judging/ipa-effectiveness-brief-amendment-verdict.md.
 
 ---
 
-## Amendment 2026-12-21 (credit revert: MRKTR to AID)
+## Amendment 2026-12-21 (credit revert: MRKTR to the library)
 
-This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill_v013_claude.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is AID, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say AID. Under the revert, MRKTR becomes AID wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "AID Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads AID. Name tokens replaced in this file: 5 (MRKTR 5, of which 2 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.
+This version (v0.1.3) differs from the version it reverts (v0.1.2, file skill_v013_claude.md) only by the credit revert of 2026-12-21 and the version bump that records it. The full record is aid-credit-revert-2026-12-21.md in the fidelity queue. The owner settled the structure on 2026-12-21: the project is the library, and MRKTR is the name of the flagship front door skill inside the project; he ruled the same day that credit lines say the library. Under the revert, MRKTR becomes the library wherever it names the project in this text (the [MRKTR] evidence label, which names this line's own design layer, included). The flagship skill's own name, framework content, framework names, authors' names, book titles, quoted source text, source citations and file paths are unchanged; the protected source title "Skills Map" is likewise unchanged. The dropped Japanese name is not restored; where the pre-amendment text carried it as the project name, the text now reads the library. Name tokens replaced in this file: 5 (MRKTR 5, of which 2 are [MRKTR] labels). The amendment note above and all judged and fixed versions in this folder are preserved untouched, and their fidelity verdicts stand.
 
 ## Amendment 2026-12-26 (Batch 1A solo-owner usability & fault fix: v0.1.4)
 Aligned the title version (previously v0.1.2) and header version (0.1.3) to v0.1.4, replaced bare English share acronyms in Japanese F3 item 7 with plain Japanese wording first, and added a 4-item Solo-Owner Minimum Intake handling missing market-share data honestly as unmeasured. All Master F3 rules and prior amendments are preserved untouched.
 ---
 
 ## Version note (2026-12-27)
-- v0.1.5 (2026-12-27): wired to the AID 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.1.5 (2026-12-27): wired to the 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `ipa-effectiveness-brief` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (249-framework slide library):**
 - **Framework:** IPA effectiveness brief / IPAエフェクティブネス・ブリーフ
 - **Subject:** What to say
 - **Core question:** How do we get sales this month and next year too?
@@ -204,13 +204,13 @@ A run of `ipa-effectiveness-brief` is **NOT complete** until the filled framewor
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
 **Template and field list (added v0.1.7, 2026-12-28, so the PNG gate above can be finished):**
 
-The template is the held AID framework slide for this line, `ipa-effectiveness-brief_IPA-effectiveness-brief_JA.pptx` (Japanese), in the AID framework slides set. It has 2 slides: slide 1 is the blank template to fill, slide 2 is the filled worked example (a rice farm that sells to homes). The "Template slide count: 3" above is kept as written; the held file has 2 slides. Fill slide 1. Every fill area on slide 1, with the F3 item it takes its content from:
+The template is the held the library framework slide for this line, `ipa-effectiveness-brief_IPA-effectiveness-brief_JA.pptx` (Japanese), in the the library framework slides set. It has 2 slides: slide 1 is the blank template to fill, slide 2 is the filled worked example (a rice farm that sells to homes). The "Template slide count: 3" above is kept as written; the held file has 2 slides. Fill slide 1. Every fill area on slide 1, with the F3 item it takes its content from:
 
 | Fill area on slide 1 (label on the slide) | What goes in | F3 item |
 |---|---|---|
@@ -232,7 +232,7 @@ F3 items 3 (evidence for each element), 6 (emotion, fame, creativity), 7 (share 
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
