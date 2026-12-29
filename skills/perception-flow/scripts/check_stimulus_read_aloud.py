@@ -4,7 +4,8 @@
 Usage:
   check_stimulus_read_aloud.py RECORD.json [SHEET-DATA.json] [--panel PANEL.json]
   check_stimulus_read_aloud.py --pair MAKER.json NONMAKER.json [SHEET-DATA.json] [--panel PANEL.json]
-  check_stimulus_read_aloud.py --form SHEET-DATA.json
+  check_stimulus_read_aloud.py --form SHEET-DATA.json [--capability-patterns PATTERNS.json]
+  check_stimulus_read_aloud.py --show RECORD.json [SHEET-DATA.json] [--panel PANEL.json]
 
 Exit 0 when all seven stimuli have ten distinct simulated readers from a
 schema v2 panel, every box meets the calibrated floors, and the sequence covers
@@ -28,6 +29,15 @@ part of the box that shows the result the action causes. A response judged
 reached on stimulus 7 records reached_basis box_result, or invitation_only, which
 does not count as reached. A skeptic judged reached or softened records
 moves_when_evidence, the reader's words that meet the cited moves_when.
+
+Blind reaction pretest (v0.2.28): the reaction that gates the build is scored by
+a separate blind pretester, recorded in blind_reaction_pretest with
+pretester_role, a blindness_attestation whose inputs_given is "final boxes only",
+and busy_one_read for stimuli 1 to 7. Every reaction reader records
+reaction_level 0 to 3. Levels 2 and 3 count as reacted. The record's own
+busy_one_read reaction is advisory. maker_blind_agreement is computed per reader
+per box and must be at least 80 percent. --show also requires
+real_reader_reaction, one real reader's reaction read by a non-maker, with quotes.
 
 The record is the free-text format documented in references/writing-stimuli.md,
 with the locked panel and rubric in references/reader-panel-and-rubric.md:
@@ -104,6 +114,31 @@ BUSY_READ_MIN = 8
 # the floor is 8 of 10.
 REACTION_MIN = 8
 DISTINCT_MIN = 7
+
+# Blind reaction pretest (v0.2.28). Objective: a box makes a busy reader react on
+# one read, through recognition, surprise or tension, and the pretest that gates
+# the build must predict blind readers' reaction.
+# Reaction levels: 0 flat, 1 understanding, agreement, reassurance or intention
+# to try, 2 recognition, 3 surprise or tension. Only 2 and 3 count as reacted.
+REACTED_LEVELS = (2, 3)
+AGREEMENT_MIN = 0.80
+BLIND_ROLE_WORDS = ("blind", "non-maker", "nonmaker")
+FINAL_BOXES_ONLY = "final boxes only"
+# Quote anchors. A quote that matches only a non-reaction anchor is not a reaction.
+NON_REACTION_ANCHORS = (
+    "納得", "安心", "試してみたい", "試そう", "試してみよう", "分かる", "わかる", "理解",
+    "そのとおり", "正しいと思う", "makes sense", "reassur", "understand", "agree", "want to try", "would try",
+)
+REACTION_ANCHORS = (
+    "まさにうち", "自分のこと", "心当たり", "耳が痛い", "驚", "意外", "刺さっ", "うちも", "あるある", "自分も",
+    "that's exactly us", "that's me", "that is me", "surpris", "recognis", "recogniz", "sting",
+)
+# Backstop only. A final clause that states a capability, permission or
+# availability is a likely flat ending. The primary method is a lived moment.
+CAPABILITY_ENDINGS = (
+    "できます", "試せます", "出せます", "不要です", "戻りました", "使えます", "頼めます",
+    "you can", "can try", "is available", "not needed", "no need",
+)
 
 
 def causal_connectors(text):
@@ -258,6 +293,9 @@ def check(record, sheet=None, panel=None):
         if filled(x.get("stimulus")):
             for problem in stimulus_form_errors(x["stimulus"]):
                 errors.append(f"stimulus {n}: form: {problem}")
+            flag = capability_ending(x["stimulus"])
+            if flag:
+                errors.append(f"stimulus {n}: capability-ending backstop: final clause ends with {flag}; write the box as a lived or witnessed moment in the reader's own work")
         if filled(x.get("stimulus")) and causal_connectors(x["stimulus"]) and not marked_as_example(x["stimulus"]):
             support = x.get("causal_support")
             evidence = x.get("causal_evidence")
@@ -412,11 +450,10 @@ def check(record, sheet=None, panel=None):
                         reacted += 1
             if reaction_missing:
                 errors.append(f"stimulus {n}: reaction test is missing: each busy reader needs reaction_words, the reader's quoted reaction, and reacted true or false")
-            elif reacted < REACTION_MIN:
-                errors.append(f"stimulus {n}: busy-reader reaction {reacted}/10, needs at least {REACTION_MIN}/10 (backstop: 7 of 10 or below fails)")
-                lines.append(f"stimulus {n}: busy-reader reaction {reacted}/10 FAIL")
             else:
-                lines.append(f"stimulus {n}: busy-reader reaction {reacted}/10 PASS")
+                lines.append(f"stimulus {n}: record reaction {reacted}/10 advisory only; the blind reaction pretest decides")
+            if not reaction_missing:
+                errors.extend(reaction_definition_errors(n, readers, "record"))
             if any(i.startswith("R") for i in ids):
                 errors.append(f"stimulus {n}: busy-reader one-read test must use fresh readers, not the locked panel")
             if len(set(ids)) != 10:
@@ -429,6 +466,7 @@ def check(record, sheet=None, panel=None):
         if seen != set(range(1, 8)):
             errors.append("busy-reader one-read test must cover stimuli 1 to 7")
     errors.extend(check_distinctness(record, lines))
+    errors.extend(check_blind_reaction(record, lines))
     if role == "maker" and total and restated * 2 > total:
         errors.append(f"maker pretest is invalid: {restated} of {total} answers are judged restated, more than half")
     if panel_info and panel_info.get("skeptics"):
@@ -500,6 +538,124 @@ def check_distinctness(record, lines):
     return errors
 
 
+
+def reaction_definition_errors(n, readers, label):
+    """Objective: reacted means recognition, surprise or tension, not understanding."""
+    errors = []
+    for reader in readers:
+        if not isinstance(reader, dict):
+            continue
+        level = reader.get("reaction_level")
+        who = reader.get("persona", "?")
+        if not isinstance(level, int) or isinstance(level, bool) or level not in (0, 1, 2, 3):
+            errors.append(f"stimulus {n}: {label} reader {who} needs reaction_level 0, 1, 2 or 3")
+            continue
+        counts = level in REACTED_LEVELS
+        if isinstance(reader.get("reacted"), bool) and reader["reacted"] != counts:
+            errors.append(f"stimulus {n}: {label} reader {who} has reacted {str(reader['reacted']).lower()} but reaction_level {level}; only levels 2 and 3 count as reacted")
+        words = reader.get("reaction_words")
+        if reader.get("reacted") is True and filled(words):
+            low = words.lower()
+            non = [a for a in NON_REACTION_ANCHORS if a.lower() in low]
+            hit = [a for a in REACTION_ANCHORS if a.lower() in low]
+            if non and not hit:
+                errors.append(f"stimulus {n}: {label} reader {who} is counted as reacted, but reaction_words matches only a non-reaction category ({non[0]}): understanding, agreement, reassurance or intention to try")
+    return errors
+
+
+def capability_ending(text, patterns=None):
+    patterns = CAPABILITY_ENDINGS if patterns is None else patterns
+    body = text.strip().rstrip("。．.！!？?」』 ")
+    clause = re.split(r"[。．！？!?、,]", body)[-1].strip().lower()
+    for pat in patterns:
+        q = pat.lower()
+        # Japanese capability endings close the clause. English equivalents open it.
+        if clause.endswith(q) or (q.isascii() and clause.startswith(q)):
+            return pat
+    return None
+
+
+def _reaction_map(items, label, errors):
+    """Return {(box, index): reacted} and validate the definition."""
+    out = {}
+    if not isinstance(items, list) or len(items) != 7:
+        errors.append(f"{label}: busy-reader reaction needs stimuli 1 to 7")
+        return None
+    seen = set()
+    for item in items:
+        if not isinstance(item, dict) or item.get("id") not in range(1, 8):
+            errors.append(f"{label}: stimulus without id 1 to 7")
+            continue
+        n = item["id"]
+        seen.add(n)
+        readers = item.get("readers")
+        if not isinstance(readers, list) or len(readers) != 10:
+            errors.append(f"stimulus {n}: {label} needs 10 readers")
+            continue
+        errors.extend(reaction_definition_errors(n, readers, label))
+        for k, reader in enumerate(readers):
+            if isinstance(reader, dict) and isinstance(reader.get("reacted"), bool):
+                level = reader.get("reaction_level")
+                reacted = reader["reacted"] and level in REACTED_LEVELS
+                out[(n, k)] = reacted
+    if seen != set(range(1, 8)):
+        errors.append(f"{label}: must cover stimuli 1 to 7")
+    return out
+
+
+def check_blind_reaction(record, lines):
+    errors = []
+    blind = record.get("blind_reaction_pretest")
+    if not isinstance(blind, dict):
+        return ["blind reaction pretest is missing: a maker-only reaction is advisory and cannot pass the gate; record blind_reaction_pretest from a separate blind pretester"]
+    role = blind.get("pretester_role")
+    if not filled(role) or not any(w in role.lower() for w in BLIND_ROLE_WORDS):
+        errors.append("blind reaction pretest: pretester_role must be a blind or non-maker role, recorded as a role")
+    att = blind.get("blindness_attestation")
+    if not isinstance(att, dict) or att.get("inputs_given") != FINAL_BOXES_ONLY or att.get("maker_intent_seen") is not False or att.get("draft_history_seen") is not False:
+        errors.append("blind reaction pretest: blindness_attestation must state inputs_given \"final boxes only\", maker_intent_seen false and draft_history_seen false")
+    blind_map = _reaction_map(blind.get("busy_one_read"), "blind reaction pretest", errors)
+    if blind_map is not None:
+        for n in range(1, 8):
+            got = sum(1 for (b, _), v in blind_map.items() if b == n and v)
+            if got < REACTION_MIN:
+                errors.append(f"stimulus {n}: blind busy-reader reaction {got}/10, needs at least {REACTION_MIN}/10 (backstop: 7 of 10 or below fails)")
+                lines.append(f"stimulus {n}: blind busy-reader reaction {got}/10 FAIL")
+            else:
+                lines.append(f"stimulus {n}: blind busy-reader reaction {got}/10 PASS")
+    maker_errors = []
+    maker_map = _reaction_map(record.get("busy_one_read"), "record", maker_errors)
+    if blind_map is None or maker_map is None:
+        errors.append("maker vs blind reaction agreement cannot be computed")
+        return errors
+    keys = sorted(set(blind_map) & set(maker_map))
+    if len(keys) != 70:
+        errors.append(f"maker vs blind reaction agreement cannot be computed for all 70 reader-box slots, found {len(keys)}")
+        return errors
+    same = sum(1 for k in keys if blind_map[k] == maker_map[k])
+    pct = same / len(keys)
+    mark = "PASS" if pct >= AGREEMENT_MIN else "FAIL"
+    lines.append(f"maker vs blind reaction agreement {same}/{len(keys)} ({pct:.0%}) {mark}")
+    if pct < AGREEMENT_MIN:
+        errors.append(f"maker vs blind reaction agreement {same}/{len(keys)} ({pct:.0%}), needs at least 80%")
+    return errors
+
+
+def check_show(record):
+    """Objective: before a lock goes to the owner, one real reader has reacted, read by a non-maker."""
+    errors = []
+    real = record.get("real_reader_reaction") if isinstance(record, dict) else None
+    if not isinstance(real, dict):
+        return ["show refused: real-reader reaction read is missing; one real reader's reaction, read by a non-maker, must be recorded with quotes"]
+    if real.get("reader_kind") != "real":
+        errors.append("show refused: real_reader_reaction.reader_kind must be real")
+    if real.get("read_by_role") != "non-maker":
+        errors.append("show refused: the real-reader reaction must be read by a non-maker")
+    quotes = real.get("quotes")
+    if not isinstance(quotes, list) or not quotes or not all(filled(q) for q in quotes):
+        errors.append("show refused: real_reader_reaction needs the real reader's quotes")
+    return errors
+
 def check_pair(maker, nonmaker, sheet=None, panel=None):
     errors, lines = [], []
     for label, rec in (("maker", maker), ("non-maker", nonmaker)):
@@ -524,9 +680,24 @@ def read_json(path):
 
 def main(argv):
     args = list(argv[1:])
+    patterns = None
+    if "--capability-patterns" in args:
+        i = args.index("--capability-patterns")
+        if i + 1 >= len(args):
+            print(__doc__, file=sys.stderr)
+            return 2
+        try:
+            patterns = read_json(args[i + 1])
+        except (OSError, ValueError) as e:
+            print(f"FAIL: {e}", file=sys.stderr)
+            return 2
+        if not isinstance(patterns, list) or not all(isinstance(x, str) for x in patterns):
+            print("FAIL: capability patterns must be a JSON list of strings", file=sys.stderr)
+            return 2
+        del args[i:i + 2]
     if args and args[0] == "--form":
         if len(args) != 2:
-            print("usage: check_stimulus_read_aloud.py --form SHEET-DATA.json", file=sys.stderr)
+            print("usage: check_stimulus_read_aloud.py --form SHEET-DATA.json [--capability-patterns PATTERNS.json]", file=sys.stderr)
             return 2
         try:
             data = read_json(args[1])
@@ -541,12 +712,19 @@ def main(argv):
         for i, item in enumerate(items, 1):
             text = item.get("stimulus") if isinstance(item, dict) else item
             problems = stimulus_form_errors(text)
+            flag = capability_ending(text, patterns) if isinstance(text, str) else None
+            if flag:
+                problems = problems + [f"capability-ending backstop: final clause ends with {flag}"]
             print(f"stimulus {i}: form " + ("PASS" if not problems else "FAIL"))
             for problem in problems:
                 print(f"  {problem}")
             bad += bool(problems)
         print("FORM RESULT: " + ("FAIL" if bad else "PASS"))
         return 1 if bad else 0
+    show = False
+    if args and args[0] == "--show":
+        show = True
+        args = args[1:]
     panel_path = None
     if "--panel" in args:
         i = args.index("--panel")
@@ -571,6 +749,8 @@ def main(argv):
             record = read_json(args[0])
             sheet = read_json(args[1]) if len(args) == 2 else None
             errors, lines = check(record, sheet, panel)
+            if show:
+                errors = errors + check_show(record)
     except (OSError, ValueError) as e:
         print(f"FAIL: {e}", file=sys.stderr)
         return 2
