@@ -9,7 +9,7 @@ description: "Measure how sales react to a price change and whether the first di
 
 - Framework: Price elasticity and psychological pricing thresholds, price-elasticity-and-thresholds
 - Authors: in the exact form the Master prescribes: Anderson and Simester (2003) and Thomas and Morwitz (2005) for the threshold research, with the elasticity apparatus from economics textbooks
-- Skill version: v0.1.4
+- Skill version: v0.1.8
 - Master: price-elasticity-and-thresholds Master v1.0 (settled 2026-12-20), local text at a working file. Master Doc ID: not held in the local record.
 - Source pin: held primary, the abstract of Anderson and Simester, "Effects of $9 Price Endings on Retail Sales: Evidence from Field Experiments", Quantitative Marketing and Economics 1, 93 to 110, 2003 [A], and the abstract of Thomas and Morwitz, "Heuristics in Numerical Cognition: Implications for Pricing" (SSRN, 2008) [A]; cross-checked secondary for the elasticity formula and midpoint form, the band reading, the five determinants, and the left-digit firing condition [SECONDARY]. Evidence labels used in this skill: [A] held primary, [C] author's documented case, [I] interpretation, [P] named practitioner material, [AID] local design choice. Absent evidence is written "not supplied", never filled in.
 
