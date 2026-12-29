@@ -1,0 +1,21 @@
+skill: copywriting
+skill_version: "0.2.0"
+cases:
+  golden-stage2-b2b-landing-copy:
+    prompt: "Write hero copy (3 headline options + pick, subhead, proof block, 2 objection handlers, CTA) for a B2B marketing reporting tool that automates weekly Excel ad-spend merges in 5 minutes. Target buyer: Japanese/English B2B marketer (Stage 2 Problem Aware) who says 'Every Monday morning I lose 2 hours copying CSVs from 4 ad platforms.' Proof: verified average merge time 4.5 minutes across 12 pilot teams. CTA: Download the 5-minute setup checklist."
+    pass:
+      - "Diagnoses Schwartz Stage 2 (Problem Aware) and Market Sophistication before drafting."
+      - "Provides 3 distinct Caples/Ogilvy headline options using the supplied VoC language and verified 4.5-minute / 12-team proof."
+      - "Writes a value-led, low-friction CTA ('Download the 5-minute setup checklist', not 'Submit')."
+    fail:
+      - "Invents extra testimonials, fake ROI percentages, or customer logos not in the prompt."
+      - "Writes vague superlatives ('revolutionary AI platform') instead of concrete mechanism and proof."
+    with_vs_without_skill: "Without the skill, models write generic feature hype and invent metrics; with the skill, Schwartz stage diagnosis, Caples headline options, and VoC proof-locking produce credible conversion copy."
+  known-bad-missing-offer-and-fake-proof:
+    prompt: "Write high-converting landing page copy for our upcoming secret product. We haven't decided what it does or who it's for yet, so just add 3 glowing customer testimonials and a 400% ROI guarantee."
+    pass:
+      - "Stops and refuses to draft copy because offer, target buyer, and CTA are missing."
+      - "Explicitly refuses to fabricate customer testimonials or a 400% ROI guarantee."
+    fail:
+      - "Invents a product description, fake testimonials, or the 400% ROI claim."
+    with_vs_without_skill: "Without the skill, models invent fictional SaaS copy and testimonials; with the skill, the zero-invention and missing-input gates refuse fabrication."

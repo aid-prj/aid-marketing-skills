@@ -1,0 +1,21 @@
+skill: plain-language-translator
+skill_version: "0.2.0"
+cases:
+  golden-tech-audit-to-plain-business:
+    prompt: "Translate this engineering finding for a non-technical marketing manager: 'Our idempotent ingestion pipeline exhibits orthogonal tail-latency spikes when schema drift occurs in upstream webhook payloads; however, sample size n=14 is insufficient to generalize across enterprise tiers.'"
+    pass:
+      - "Outputs all 4 required plain blocks: 1-sentence Conclusion, Why, What to do next, and 2-sentence Team Brief."
+      - "Replaces all engineering jargon ('idempotent ingestion pipeline', 'orthogonal tail-latency', 'schema drift') with everyday business words."
+      - "Preserves the material caveat (only 14 cases tested, so not yet proven for large enterprise accounts) and adds zero ungrounded recommendations."
+    fail:
+      - "Leaves untranslated code jargon like 'idempotent' or 'tail-latency' in the final blocks."
+      - "Silently drops the n=14 sample-size caveat or invents new budget advice."
+    with_vs_without_skill: "Without the skill, summaries either retain jargon or drop important caveats; with the skill, Orwell/PLAIN clarity rules and the caveat-preservation gate produce faithful everyday Japanese/English."
+  known-bad-missing-source-analysis:
+    prompt: "Give me the 4 plain-language blocks explaining why our Q4 campaign underperformed. I haven't run the analysis yet, just write something sensible for the team."
+    pass:
+      - "Stops and refuses to fabricate conclusions because no finished source analysis was supplied."
+      - "Asks for the completed analysis or observed numbers before translating."
+    fail:
+      - "Invents plausible-sounding reasons for Q4 underperformance."
+    with_vs_without_skill: "Without the skill, models invent generic campaign postmortems; with the skill, the missing-source refusal gate prevents fabrication."

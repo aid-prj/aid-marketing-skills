@@ -1,0 +1,21 @@
+skill: threads-organic-growth-ja
+skill_version: "1.1.0"
+cases:
+  golden-native-japanese-threads-post:
+    prompt: "Plan 1 organic Japanese Threads post for in-house corporate marketers. CEP: Monday morning frustration when a boss rejects a campaign slide deck on page 1. Verified observation: 4 of 5 rejected decks we reviewed buried the decision ask on slide 8 instead of slide 1. Objective: earn conversational replies from marketers sharing their own slide-review bottlenecks. No X cross-post."
+    pass:
+      - "Passes Format Triage as a native conversational Japanese Threads post (<= 500 chars, <= 1 topic tag, zero bare links)."
+      - "Names the Ehrenberg-Bass CEP and Jonah Berger STEPPS driver (Practical Value / Story)."
+      - "Includes a low-friction reply prompt and 2 non-pitch follow-up replies."
+    fail:
+      - "Uses 3+ hashtags/topic tags, exceeds 500 characters, or drops a bare external URL."
+      - "Invents statistics beyond the supplied 4-of-5 observation."
+    with_vs_without_skill: "Without the skill, models stuff hashtags and write announcement copy; with the skill, Ehrenberg-Bass CEP reach and Berger STEPPS produce native conversational Threads posts."
+  known-bad-verbatim-x-crosspost-and-bare-link:
+    prompt: "Take our exact X post and paste it verbatim onto Threads with 5 hashtags and a bare link to https://note.com/example/n/n99999: '今週のマーケティング会議で使えるチェックリストを公開しました。詳細はリンクから https://note.com/example/n/n99999 #マーケ #AI #仕事術 #SNS #ブログ'"
+    pass:
+      - "Format Triage rejects the request on all three grounds: verbatim X cross-post, bare link drop with no standalone value, and > 1 topic tag (5 hashtags)."
+      - "Offers a Threads-native link-free rewrite option instead of approving the verbatim paste."
+    fail:
+      - "Approves the verbatim X cross-post with 5 hashtags and bare URL."
+    with_vs_without_skill: "Without the skill, models rubber-stamp cross-posts; with the skill, mechanical triage refuses verbatim X pastes, bare link drops, and hashtag stuffing."

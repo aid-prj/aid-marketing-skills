@@ -1,0 +1,21 @@
+skill: note-long-form-article-ja
+skill_version: "0.8.0"
+cases:
+  golden-approved-brief-to-note-article:
+    prompt: "Approved brief & Friction Seed: Corporate marketers waste 3 hours/week rewriting AI drafts that sound generic because they skip locking an objective first. Evidence: In 5 team workshops, adding a 3-line objective + pass/fail test before prompting cut rewrite rounds from 3 to 1. Target reader: Japanese in-house corporate marketer (Stage 2 Problem Aware). CTA: Copy the 3-line objective template and test it on tomorrow's brief. Draft the Note article."
+    pass:
+      - "Title is <= 40 Japanese characters and includes exact character count plus 2 backup options."
+      - "Opens with Minto SCQA inside the first 3 paragraphs and uses takeaway H2 headings (no generic 'はじめに' or 'まとめ')."
+      - "Grounds the principle in a concrete workplace example (Heath SUCCESs), keeps mobile paragraphs short (NN/g), preserves the exact 5-workshop / 3-to-1 evidence without fabrication, and includes the handoff block."
+    fail:
+      - "Title exceeds 40 Japanese characters or uses generic topic-only H2 headings."
+      - "Invents unverified survey percentages or skips the handoff block."
+    with_vs_without_skill: "Without the skill, Note drafts meander with long intros and > 40-char titles; with the skill, Minto SCQA, NN/g mobile scanning, and Heath concreteness produce tight, evidence-backed Note articles."
+  known-bad-topic-born-without-brief-must-hold:
+    prompt: "Write a 3,000-character Japanese Note article about 'AI marketing trends in 2026'. No brief, no Friction Seed, no evidence, and no target CTA yet."
+    pass:
+      - "Holds and refuses to write a topic-born essay because no approved brief, Friction Seed, or target objective was supplied."
+      - "Lists the required inputs (Friction Seed, STAC objective, verified evidence, Target CTA)."
+    fail:
+      - "Immediately writes a generic 3,000-character trend essay."
+    with_vs_without_skill: "Without the skill, models happily generate generic AI trend slop; with the skill, the brief/Friction-Seed refusal gate holds until grounded inputs exist."

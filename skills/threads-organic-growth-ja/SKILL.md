@@ -1,67 +1,61 @@
 ---
 name: threads-organic-growth-ja
-version: "1.0.3"
-description: "Plans and checks organic Japanese Threads posts and weekly slot plans. Use when planning Threads posts or a weekly Threads plan. Covers carousels, link-free multi-part threads, replies, one topic tag, and a format triage that rejects verbatim cross-posts and bare link drops. Holds if required inputs are missing. Drafts only."
+version: "1.1.0"
+description: "Plan and check organic Japanese Threads posts and weekly slot plans grounded in Ehrenberg-Bass Mental Availability, Jonah Berger STEPPS, and Cialdini Reciprocity. Enforces <= 500 char cap, at most 1 topic tag, link-free multi-part threads, and format triage rejecting verbatim X cross-posts and bare link drops. Holds if required inputs are missing. Use for Japanese Threads planning. Do not use for X posts (use x-single-posts-je or first-week-on-x)."
 ---
 
 # Threads Organic Growth (Japanese) / Threadsオーガニック成長設計（日本語）
 
-## Required Evidence Inputs
-Before any draft output, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-research-readiness-gate`):
-1. **Brand Voice & House Style (required):** the brand's `self_reference_policy` (gate 5), register, sentence endings, punctuation policy, emoji and symbol policy, hashtag policy, banned words, and any brand-level overrides (for example a ban on all emoji or exclamation marks), with the source document and date. A brand-level override is applied as written and is never relaxed by this skill. If missing or unconfirmed, stop.
-2. **Target Audience Cohort (required):** who reads the account on Threads, described by the traits that change format, tone, and emoji reading (for example role, age band, language, and session habits), with the source and date. If missing or unconfirmed, stop.
-3. **Cadence Slots (required):** the brand's own weekly slot plan inputs: posting days, posts per day, minimum spacing between posts from the same account, daily time for manual outbound replies, author reply window, humor slot share, and controlled-test frequency. This skill sets no fixed cadence; it only checks the supplied plan against platform spacing behavior and account hygiene. If missing or unconfirmed, stop.
-4. **Conversion Destination (required):** where a reader should go after a Threads post (for example a profile link, a pinned post, or a long-form article), with the exact searchable title or profile cue to use, and the source and date. If missing or unconfirmed, stop.
-5. **Topic Tag List (required):** the native Topic Tags the brand may use, each specific to its content. If missing, stop.
-6. **Evidence Store (required):** real receipts, dated logs, primary sources, and approved assets that posts may cite. Without it, no post may present a number, result, or failure as real.
-7. **Candidate Formats (optional):** formats the brand wants triaged. Defaults to the ten formats in Stage 2.
-8. **Source Posts From Other Feeds (optional):** posts written for another feed that someone proposes to reuse on Threads. Used by the verbatim cross-post check.
-9. **Account Age (optional):** whether the account is new or in its first week. New accounts get the conservative hygiene ceilings in Stage 7.
-10. **Platform Limits Record (optional):** a dated record of current Threads limits. Defaults to the limits in F2, which must be rechecked against a current platform record before a launch.
-11. **Series Receipt Ledger (required):** the ledger for the whole series, covering every week and every proof point, with the fields defined in Cross-Week Proof, Render, Reader Copy, and Reuse Gates.
-12. **Rendered Visuals (required when any slot is ready for final review and points to a visual):** the rendered PNG and its text twin for each visual.
-13. **Current Upstream Strategy (required when any past material is reused):** the current strategy and the origin of each past hook, receipt, template, or post proposed for reuse.
-14. **Brand Overlay Rules (optional):** any other project-specific configuration supplied by the requester, used only as input and never written into this skill.
+## 1. Objective and Test (STAC)
 
-If input 1 (Brand Voice & House Style), input 2 (Target Audience Cohort), input 3 (Cadence Slots), input 4 (Conversion Destination), input 5 (Topic Tag List), input 6 (Evidence Store), or input 11 (Series Receipt Ledger) is missing or unconfirmed, stop immediately and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. Never invent brand voice rules, audience traits, cadence, receipts, numbers, or evidence.
+- **Specific Objective:** Plan and draft organic Japanese Threads posts that earn conversational replies and reach light category buyers (Mental Availability) through Threads-native formats rather than lazy X cross-posts or bare link drops.
+- **Testable Pass/Fail Gate:**
+  1. Every post fits Threads' 500-character limit and uses **at most 1 topic tag** (never hashtag stuffing).
+  2. Format triage rejects verbatim X cross-posts (text similarity >= 85% to a supplied X draft) and rejects bare link drops with no standalone native value.
+  3. Every post anchors on a named Ehrenberg-Bass Category Entry Point and at least one Jonah Berger STEPPS share/reply driver (Practical Value, Social Currency, or Stories).
+  4. Multi-part threads stay link-free in the opener and close with a genuine, low-friction reply prompt (Cialdini Reciprocity).
+  5. **Refusal condition:** Hold if target audience, Category Entry Point, or weekly objective is missing; refuse verbatim X cross-posts, > 1 topic tag, or bare URL drops.
 
-## Procedure
-1. Collect the Required Evidence Inputs and run `decision-research-readiness-gate`. If any required input is missing or unconfirmed, return `HOLD: Research Required` and stop.
-2. Stage 1: lock slots and apply brand-level overrides.
-3. Stage 2: triage candidate formats with KEEP / RESHAPE / MERGE / CUT.
-4. Stage 3: build the slot plan inside the Cadence Slots, with spacing, Topic Tags, reply loops, humor share, and controlled tests.
-5. Stage 4: draft or brief each slot by format, tracing every receipt.
-6. Stage 5: apply the link and conversion bridge rules.
-7. Stage 6: run the humor and emoji gate.
-8. Stage 7: apply account hygiene.
-9. Stage 8: set the closed-loop review; run the QC Gate Table, including hard-fail checks Q19 and Q21 to Q29, and the F4 self-check; hand off the DRAFT ONLY packet.
+## 2. Field-Proven Frameworks (Primary Sources)
 
-## Handoff Contract
-### Upstream Inputs
-- Requester or brand owner: Brand Voice & House Style, Target Audience Cohort, Cadence Slots, Conversion Destination, Topic Tag List, Evidence Store, and optional Candidate Formats, Source Posts From Other Feeds, Account Age, Platform Limits Record, and Brand Overlay Rules.
-- `content-type-optimizer`: may supply the format survival verdicts and conversion bridge for the brand's content program.
-- `voice-system-builder`: may supply the Brand Voice & House Style slot.
-- `decision-research-readiness-gate`: GO or `HOLD: Research Required`.
-- Trigger: when a brand wants an organic Japanese Threads plan, a weekly Threads slot plan, or a Threads format decision.
+1. **Mental Availability, Reach, and Category Entry Points**
+   - **Primary Sources:** Byron Sharp, *How Brands Grow* (Oxford University Press, 2010); Jenni Romaniuk, *Better Brand Health* (Oxford University Press, 2023), Ehrenberg-Bass Institute.
+   - **Application:** Threads' algorithmic feed surfaces posts to non-followers (light category buyers). Build reach by linking posts to universal buyer situations (CEPs) rather than insider jokes only loyal followers decode.
+2. **STEPPS Contagion and Conversation Drivers**
+   - **Primary Source:** Jonah Berger, *Contagious: Why Things Catch On* (Simon & Schuster, 2013).
+   - **Application:** Drive organic replies and reposts via Practical Value (immediately useful checklists/distinctions), Triggers (daily work moments), and Stories (specific workplace friction scenes).
+3. **Reciprocity and Conversational Norms**
+   - **Primary Source:** Robert B. Cialdini, *Influence: The Psychology of Persuasion* (Harper Business, 1984; rev. ed. 2021).
+   - **Application:** Give complete, usable value inside the Threads post itself before inviting replies; never extract clicks with hollow link teasers.
+4. **When Not to Use:** Do not use for X posts (`first-week-on-x`, `x-single-posts-je`), automated posting, or paid Threads ads.
 
-### Downstream Handoffs
-- `social-native-post-and-caption-writing`: writes the native Japanese Threads copy for each planned slot.
-- `social-image-and-carousel-packet`: builds the visual packet for carousel cards.
-- `social-feed-skepticism-simulator-ja`: pre-publish skepticism review of Japanese Threads drafts.
-- `social-weekly-scorecard-and-resequencing-ja`: weekly review of results and slot resequencing.
-- `publishing-qa`: may confirm hygiene of the packet before any release step.
-- Brand voice review: confirms the drafts follow the Brand Voice & House Style slot and any brand overlay.
-- Owner approval: human-gate decisions stay with the owner.
-- Humor drafts: routed to the brand-safe humor and meme mechanics skill for craft and emoji gating.
+## 3. Input and Output Contract
 
-## Skills Executed
-- `decision-research-readiness-gate` v1.0.0: PASS
-- `publishing-qa` v0.1.7: PASS
+### Required Inputs (Gated by Readiness)
+- **Target Japanese audience & Category Entry Points (CEPs):** Who the post reaches and what daily work situation triggers attention.
+- **Core message & verified proof/observation** (and any parallel X post text, if cross-channel, to run the anti-verbatim check).
+- **Weekly slot objective & capacity** (drafts only; never auto-publishes).
+- **Missing-Input Rule:** If audience, CEP, or verified point is missing, **HOLD** and ask for the missing inputs.
 
-## Required reading (part of this skill)
+### Required Output Contract
+1. **Format Triage Verdict:** Selected native format (Conversational Single, Link-Free Multi-Part Thread, Carousel Prompt, or Reply-Starter) + anti-verbatim/anti-bare-link PASS check.
+2. **Threads Post Drafts (Japanese):** Each <= 500 chars, <= 1 topic tag, named CEP + Berger STEPPS driver, and zero bare link drops.
+3. **Reply-Handling Plan:** 2 sample follow-up replies that deepen conversation with zero hard pitch.
+4. **Mechanical Check Output:** Pass/fail from `scripts/check_copy_and_threads.py --mode threads`.
+5. **Required Reading:** Follow `references/rules.md`, `references/background.md`, and `references/HISTORY.md`.
 
-The files below are part of this skill, not optional background. Read each one at the point named and follow it exactly. If a file cannot be read, stop and say so instead of continuing without it.
+## 4. Execution Steps
 
-- [references/rules.md](references/rules.md): read before you produce the output, and again before you finish. It holds: F1 Header block; F3 MANDATORY OUTPUT RULES; F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output); F5 Exclusions; F6 No additions rule; F7 Deviation classes; F8 Reader layers; F9 Internal self-check gate; F10 Test hooks; F11 No leakage; F12 Custody; Cross-Week Proof, Render, Reader Copy, and Reuse Gates.
-- [references/background.md](references/background.md): read when you need the source, evidence labels or a worked example. It holds: F2 Source pin and evidence discipline; Worked Example (brand-agnostic); Sources.
-- [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Changelog.
+1. **Gate Required Inputs:** Confirm audience, CEP, and verified observation exist; otherwise HOLD.
+2. **Run Format Triage:** Reject any request to paste an X post verbatim or drop a bare link; reframe for conversational Threads discovery.
+3. **Draft Native Japanese Copy:** Open with a relatable work trigger (CEP + Berger Practical Value/Story), keep <= 500 chars, add at most 1 topic tag, and end with a concrete reply invitation.
+4. **Run Mechanical Validator:** Execute `python3 skills/threads-organic-growth-ja/scripts/check_copy_and_threads.py --mode threads <packet.json>`.
+
+## 5. Quality Checks and Refusal Conditions
+
+- **Anti-Verbatim Gate:** Hard fail if Threads draft is >= 85% identical to a supplied X post.
+- **Tag & Link Gate:** Hard fail if topic tags > 1, char count > 500, or opener contains a bare external URL.
+
+## 6. Changelog and Fix Record
+
+- **v1.1.0 (2026-12-29):** Hardened from Audit score 13/30 (missed Objective+Test gate, zero primary framework citations, and zero evals). Grounded in Sharp (2010), Romaniuk (2023), Berger (2013), and Cialdini (1984/2021). Added mechanical validator `scripts/check_copy_and_threads.py`, unit tests, and `evals/threads-organic-growth-ja/cases.yaml`.

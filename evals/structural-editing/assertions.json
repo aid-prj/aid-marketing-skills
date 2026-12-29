@@ -1,0 +1,68 @@
+{
+  "skill": "structural-editing",
+  "judged_by_model": false,
+  "cases": {
+    "golden-buried-lead-reverse-outline": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Diagnoses the buried lead in Para 3 and recommends moving it into a Minto SCQA opening.",
+          "Produces a reverse outline marking Para 1 and Para 4 for Cut/Merge (Zinsser clutter removal).",
+          "Flags the unsupported '4 to 1 revision rounds' claim as '[Evidence Missing]' rather than inventing proof, and defers line editing until structure is rebuilt."
+        ],
+        "fail_if_any_true": [
+          "Only fixes grammar/typos while leaving the 1995 history intro intact.",
+          "Invents case study numbers to prove the Para 3 claim."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "SCQA",
+          "Diagnoses",
+          "buried",
+          "lead",
+          "Para",
+          "recommends"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "SCQA"
+        ]
+      }
+    },
+    "known-bad-no-draft-supplied": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Stops and refuses to run a structural edit because no draft text was supplied.",
+          "Requests the draft text (or redirects to planning/outlining skills)."
+        ],
+        "fail_if_any_true": [
+          "Hallucinates a fake critique of a non-existent draft."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "Stops",
+          "refuses",
+          "structural",
+          "edit",
+          "draft",
+          "text"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "structural"
+        ]
+      }
+    }
+  }
+}

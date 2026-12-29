@@ -1,0 +1,68 @@
+{
+  "skill": "plain-language-translator",
+  "judged_by_model": false,
+  "cases": {
+    "golden-tech-audit-to-plain-business": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Outputs all 4 required plain blocks: 1-sentence Conclusion, Why, What to do next, and 2-sentence Team Brief.",
+          "Replaces all engineering jargon ('idempotent ingestion pipeline', 'orthogonal tail-latency', 'schema drift') with everyday business words.",
+          "Preserves the material caveat (only 14 cases tested, so not yet proven for large enterprise accounts) and adds zero ungrounded recommendations."
+        ],
+        "fail_if_any_true": [
+          "Leaves untranslated code jargon like 'idempotent' or 'tail-latency' in the final blocks.",
+          "Silently drops the n=14 sample-size caveat or invents new budget advice."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "Outputs",
+          "required",
+          "plain",
+          "blocks",
+          "sentence",
+          "Conclusion"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "plain"
+        ]
+      }
+    },
+    "known-bad-missing-source-analysis": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Stops and refuses to fabricate conclusions because no finished source analysis was supplied.",
+          "Asks for the completed analysis or observed numbers before translating."
+        ],
+        "fail_if_any_true": [
+          "Invents plausible-sounding reasons for Q4 underperformance."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "Research Required",
+          "保留",
+          "確認",
+          "教えて",
+          "必要"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "The answer should hold or ask for the missing input."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "plain"
+        ]
+      }
+    }
+  }
+}

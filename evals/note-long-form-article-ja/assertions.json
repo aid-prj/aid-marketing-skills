@@ -1,0 +1,71 @@
+{
+  "skill": "note-long-form-article-ja",
+  "judged_by_model": false,
+  "cases": {
+    "golden-approved-brief-to-note-article": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Title is <= 40 Japanese characters and includes exact character count plus 2 backup options.",
+          "Opens with Minto SCQA inside the first 3 paragraphs and uses takeaway H2 headings (no generic 'はじめに' or 'まとめ').",
+          "Grounds the principle in a concrete workplace example (Heath SUCCESs), keeps mobile paragraphs short (NN/g), preserves the exact 5-workshop / 3-to-1 evidence without fabrication, and includes the handoff block."
+        ],
+        "fail_if_any_true": [
+          "Title exceeds 40 Japanese characters or uses generic topic-only H2 headings.",
+          "Invents unverified survey percentages or skips the handoff block."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "SCQA",
+          "H2",
+          "はじめに",
+          "まとめ",
+          "SUCCES",
+          "NN"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "SCQA",
+          "H2",
+          "はじめに"
+        ]
+      }
+    },
+    "known-bad-topic-born-without-brief-must-hold": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Holds and refuses to write a topic-born essay because no approved brief, Friction Seed, or target objective was supplied.",
+          "Lists the required inputs (Friction Seed, STAC objective, verified evidence, Target CTA)."
+        ],
+        "fail_if_any_true": [
+          "Immediately writes a generic 3,000-character trend essay."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "Research Required",
+          "保留",
+          "確認",
+          "教えて",
+          "必要"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "The answer should hold or ask for the missing input."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "STAC",
+          "CTA"
+        ]
+      }
+    }
+  }
+}

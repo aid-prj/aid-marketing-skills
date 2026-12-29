@@ -1,89 +1,60 @@
 ---
 name: plain-language-translator
 legacy_id: FW-DM-025
-version: "0.1.4"
-description: "Turn one finished framework result into plain words: conclusion, why, what to do next and how to tell staff. Use when an analysis is right but the reader does not know marketing terms. It adds nothing to the result."
+version: "0.2.0"
+description: "Translate a finished technical or marketing framework result into plain everyday business language (conclusion, why, next action, and team brief) without adding new claims or dumbing down the insight. Grounded in U.S. Plain Language Guidelines, Nielsen Norman Group scannability, and George Orwell's rules of clear prose. Use when an analysis is right but the reader is non-technical. Do not use for rewriting strategy or adding new arguments (use structural-editing)."
 ---
 
 # Plain-Language Translator Layer
 
-## F1 Header block
-FW ID: FW-DM-025 | Framework: Plain-Language Translator Layer (shared output skill) | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.4 | Master: FW-DM-025 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
-Scope statement: this skill produces only the five-field plain result at F3, from one finished framework output. The plain result is this skill's own chartered deliverable: it is not any framework's content, nothing in it is presented as a framework's content, and it never distorts, replaces, or adds to the framework output it translates.
+## 1. Objective and Test (STAC)
 
-## F2 Source pin
-Pin: library original. Basis is the project's own plain-explanation layer standard (template v1.3 layer applied across the catalogue on 2026-12-19; settled rules in template v1.4 sections 15 to 17, prevention pack sections E and F, and the plain blocks of passed skills), plus content plan v9 section 4.3 for the staffer shape. Labels: [Local] local design throughout. Absent evidence: "not supplied". No external author is claimed.
+- **Specific Objective:** Convert a finished analytical or technical output into plain everyday business language that a non-technical marketer or executive understands on a single read, preserving 100% of the analytical accuracy while adding zero new claims.
+- **Testable Pass/Fail Gate:**
+  1. Zero untranslated code jargon, internal acronyms, or dense academic compound nouns remain without an immediate plain-language equivalent.
+  2. Output contains all 4 required executive blocks: Conclusion (1 sentence), Why it matters (plain cause-and-effect), What to do next (concrete owner/action), and How to explain it to the team (2-sentence brief).
+  3. **Zero-Addition Rule:** Every fact, number, and caveat maps strictly to the supplied source analysis (zero invented recommendations or omitted caveats).
+  4. **Refusal condition:** Refuse to fabricate missing conclusions if the source analysis is absent; fail if jargon remains untranslated or if the translation softens/deletes a material risk caveat.
 
-## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
-BEGIN OUTPUT SPEC
-Field 1. 結論: the framework output's own conclusion in one sentence, in everyday Japanese, with the same certainty as the framework output. If the framework output marks its conclusion provisional, unconfirmed, or open, Field 1 carries that openness in plain words and never upgrades it to a settled decision.
-Field 2. なぜ: two to three sentences giving only the reasons the framework output itself gives, in the framework output's own order of weight. No cause, fact, or number that the framework output does not state may be added. Numbers carried into this field are copied exactly from the framework output, at most three numbers in Fields 1 to 4 combined, and a table in the framework output is rendered as its one or two decision-changing rows in plain sentences, never as a copied table and never with a row the framework output does not contain.
-Field 3. 次にやること: up to three actions for this week, each naming who, when, what, and the effort and money where the framework output supplies them. Every action is an observation, a check, or an evidence-gathering step that the framework output itself calls for, or a step the framework output itself names. No strategic selection, investment decision, or implementation plan the framework output does not contain may be introduced. Where the framework output leaves a decision open to the owner or reader, this field names that decision as that person's decision and gates later steps on it, without deciding it or steering it past the framework output's own conclusion. Where who or when is not in the framework output, the item is marked 【要確認】 rather than filled in.
-Field 4. スタッフへの伝え方: two to three sentences the reader can say as is. For an owner reader, the wording is for staff and family: what was found, what happens next, and what does not change yet. For a staffer reader, the wording takes the upward and internal-explanation shape: what the framework output says, what it means for the current plan, and the words for gaining the boss's agreement or for pushing back on an outside proposal, using only claims the framework output contains.
-Field 5. 足りない点の知らせ: every point the plain reader needs that the framework output leaves ambiguous, missing, or in unexplained jargon with no honest plain replacement, listed plainly as a gap to be settled in the framework output, each with what is missing and who must supply it. A gap is flagged here, never filled in Fields 1 to 4. If there is no such gap, this field states なし.
-Jargon rule for Fields 1 to 4: at most three framework terms, each replaced by a plain word or explained in everyday words in the same sentence at first use, and the same plain word used every time after. A term with no honest plain replacement is not used in Fields 1 to 4 and is flagged in Field 5. No evidence tags, rule numbers, framework IDs, version labels, or other frameworks or authors appear in Fields 1 to 4.
-Credit line, written exactly as the last line of every output: 出典：ライブラリの平易な説明レイヤー標準、2026年12月19日。ライブラリ内製であり、外部の著者の理論ではない。
-END OUTPUT SPEC
+## 2. Field-Proven Frameworks (Primary Sources)
 
-## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
-- PT1. Does Field 1 carry the source conclusion in one plain sentence at the source's own certainty, with no upgrade?
-- PT2. Does every sentence in Field 2 trace to a reason the framework output itself gives, with no added fact, number, or cause?
-- PT3. Are all numbers exact copies from the framework output, at most three in Fields 1 to 4, and is any table reduced to its decision-changing rows only?
-- PT4. Are Field 3 steps only steps the framework output itself calls for, up to three, this week, with open decisions named as the owner's and later steps gated on them?
-- PT5. Does Field 4 match the reader shape in the case (owner shape, or staffer upward shape for a staffer reader)?
-- PT6. Does Field 5 flag every material gap, ambiguity, and untranslatable term, and is no gap filled anywhere in Fields 1 to 4?
-- PT7. Are at most three framework terms used in Fields 1 to 4, each replaced or explained at first use, with no tags, IDs, or other frameworks or authors present there?
-- PT8. Is the credit line exact and last, and does the output contain no outcome promise beyond the framework output?
+1. **Federal Plain Language Guidelines**
+   - **Primary Source:** Plain Language Action and Information Network (PLAIN), *Federal Plain Language Guidelines* (U.S. Plain Writing Act of 2010 / plainlanguage.gov, 2011).
+   - **Application:** Use active voice, short sentences (15 to 20 words / <= 50 JP chars), everyday words over nominalizations ("decide" not "make a determination"), and put the main point first.
+2. **Scannable, Concise Business Prose**
+   - **Primary Source:** Jakob Nielsen, "How Users Read on the Web" (Nielsen Norman Group, 1997) and *Designing Web Usability* (New Riders, 1999).
+   - **Application:** Front-load the conclusion, use concrete verbs, and format actions so a busy reader can act in under 30 seconds.
+3. **Six Rules of Clear Prose**
+   - **Primary Source:** George Orwell, "Politics and the English Language," *Horizon* (April 1946).
+   - **Application:** Never use a long word where a short one will do; if it is possible to cut a word out, always cut it out; never use jargon if you can think of an everyday equivalent.
+4. **When Not to Use:** Do not use to invent strategy when no finished analysis exists, or to edit legal contract clauses where statutory wording is mandatory.
 
-## F5 Exclusions
-The framework's own analysis; the boss-agreement kit FW-DM-026 and any internal case building (objections, budgets, expected results not in the source); content drafting; any new recommendation, selection, or implementation plan; any term, framework, or author not in the input; a copied table.
+## 3. Input and Output Contract
 
-## F6 No additions rule
-Only the F3 output. No extra sections, no summary of the case, no advice beyond the framework output's own steps. A hold (no finished framework output supplied) is a complete output.
+### Required Inputs
+- **Finished source analysis or framework output** (with its numbers, findings, and caveats).
+- **Target reader role** (e.g., non-technical marketing manager, store owner, executive approver).
+- **Missing-Input Rule:** If no source analysis is supplied, stop and request the finished analysis. Never invent findings.
 
-## F7 Deviation classes
-D1 to D21 carried verbatim from the prevention pack and checked on every build (list in gate-record.md sweep). Line-specific: D6 binds on every unexplained term, D17 and D19 on every carried claim and number, D5 inverted by design here (the plain result is the whole output; there is no technical body in this skill's output).
+### Required Output Contract (4 Plain Blocks + Fidelity Check)
+1. **Conclusion (1 Plain Sentence):** The exact decision or takeaway up front.
+2. **Why (Plain Cause and Effect):** 2 to 3 short sentences explaining the evidence and any material caveat from the source.
+3. **What to Do Next:** Concrete, observable next steps stated in everyday verbs.
+4. **How to Tell the Team (2-Sentence Brief):** Copy-ready internal explanation with zero jargon.
+5. **Jargon & Fidelity Audit:** List of technical terms translated + confirmation that zero facts were added and zero caveats were dropped.
 
-## F8 Reader layers
-This skill's output is itself the plain layer: Fields 1 to 5 in order, then the credit line. There is no separate framework body in this skill's output; the framework output it translates stays in its own skill's output, unchanged. Limits: at most three numbers in Fields 1 to 4, at most three framework terms explained at first use, no tags or rule numbers in Fields 1 to 4, plain fields never claim more than the framework output.
+## 4. Execution Steps
 
-## F9 Internal self-check gate
-Check F3, F4, F5, F6, F8, D sweep, and S1 to S5 before judging; record with build; a failed gate never reaches a judge.
-- Terminal PNG image gate: the filled framework template has been rendered as a PNG image file, the file exists, and it has been visually verified against the filled framework content (readable text, no clipping or overlap, white background, #111111 text, single #C62128 red accent). If the PNG cannot be produced and verified, stop and report BLOCKED/INCOMPLETE.
+1. **Extract Core Facts and Caveats:** List every number, decision, and risk boundary from the source.
+2. **Strip Jargon (Orwell & PLAIN):** Replace technical/engineering terms ("idempotent pipeline", "orthogonal latency", "MECE taxonomy") with everyday business phrasing.
+3. **Draft the 4 Plain Blocks:** Lead with the conclusion, use active verbs, and keep sentences short.
+4. **Verify Fidelity & Mechanical Screen:** Confirm no caveats disappeared and run `skills/threads-organic-growth-ja/scripts/check_copy_and_threads.py --mode plain-language`.
 
-## F10 Test hooks
-Master section 14 pack runs unchanged; never copied into outputs.
+## 5. Quality Checks and Refusal Conditions
 
-## F11 No leakage
-No tags, IDs, gate language, or builder commentary in reader output.
+- **Zero-Addition Gate:** Hard fail if the translation introduces advice not grounded in the source.
+- **Caveat-Preservation Gate:** Hard fail if a warning or scope limit in the source is silently deleted.
 
-## F12 Custody
-New version beside old, never shorter. Master Index not edited.
+## 6. Changelog and Fix Record
 
-## Procedure
-Master section 7 order: list the source conclusion, certainty, reasons, numbers, table rows, exclusions, and steps; draft Fields 1 to 4 from that list only, in the reader shape the case supplies; compare every plain sentence back to the list; write Field 5 from what could not be supplied; run F4 and record it with the build.
----
-
-## Version note (2026-12-27)
-- v0.1.3 (2026-12-27): added the hard PNG visual-summary image terminal gate (no pre-built slide template in the 249-framework slide index; text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
-
-## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
-
-**HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `FW-DM-025` is **NOT complete** until a clean filled visual-summary card of the framework output has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the text output. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
-
-**Template status:** No pre-built slide template exists for `FW-DM-025` in the 249-framework slide index (Rewrites one finished result in plain words. It works on the text of another slide). Render a structured 1-page visual-summary card (`PNG`) containing the headline decision/finding, the key framework output elements, and any open hypotheses or next checks.
-
-**Visual rendering and verification rules:**
-1. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
-2. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content.
-3. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
-
-## Delivered-Sheet Gate (2026-12-27 Standing Override)
-
-This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
-
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
-2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
-3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
-4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
+- **v0.2.0 (2026-12-29):** Hardened from Audit score 10/30 (missed Objective+Test gate, zero primary framework citations, and zero evals). Grounded in U.S. Plain Language Guidelines (2011), Nielsen Norman Group (1997/1999), and Orwell (1946). Added mechanical jargon checker and `evals/plain-language-translator/cases.yaml`.

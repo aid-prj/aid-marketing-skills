@@ -1,0 +1,68 @@
+{
+  "skill": "copywriting",
+  "judged_by_model": false,
+  "cases": {
+    "golden-stage2-b2b-landing-copy": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Diagnoses Schwartz Stage 2 (Problem Aware) and Market Sophistication before drafting.",
+          "Provides 3 distinct Caples/Ogilvy headline options using the supplied VoC language and verified 4.5-minute / 12-team proof.",
+          "Writes a value-led, low-friction CTA ('Download the 5-minute setup checklist', not 'Submit')."
+        ],
+        "fail_if_any_true": [
+          "Invents extra testimonials, fake ROI percentages, or customer logos not in the prompt.",
+          "Writes vague superlatives ('revolutionary AI platform') instead of concrete mechanism and proof."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "CTA",
+          "Diagnoses",
+          "Schwartz",
+          "Stage",
+          "Problem",
+          "Aware"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "CTA"
+        ]
+      }
+    },
+    "known-bad-missing-offer-and-fake-proof": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Stops and refuses to draft copy because offer, target buyer, and CTA are missing.",
+          "Explicitly refuses to fabricate customer testimonials or a 400% ROI guarantee."
+        ],
+        "fail_if_any_true": [
+          "Invents a product description, fake testimonials, or the 400% ROI claim."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "CTA",
+          "ROI",
+          "Stops",
+          "refuses",
+          "draft",
+          "copy"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "CTA"
+        ]
+      }
+    }
+  }
+}

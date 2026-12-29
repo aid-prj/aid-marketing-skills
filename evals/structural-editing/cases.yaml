@@ -1,0 +1,21 @@
+skill: structural-editing
+skill_version: "0.2.0"
+cases:
+  golden-buried-lead-reverse-outline:
+    prompt: "Do a structural edit on this 4-paragraph B2B blog draft: Para 1 talks about the history of the internet since 1995; Para 2 repeats that AI is changing fast; Para 3 finally states the real thesis ('Our 5-step QA checklist cut client revision rounds from 4 to 1') with no proof yet; Para 4 repeats Para 2. Target reader: busy B2B marketing lead."
+    pass:
+      - "Diagnoses the buried lead in Para 3 and recommends moving it into a Minto SCQA opening."
+      - "Produces a reverse outline marking Para 1 and Para 4 for Cut/Merge (Zinsser clutter removal)."
+      - "Flags the unsupported '4 to 1 revision rounds' claim as '[Evidence Missing]' rather than inventing proof, and defers line editing until structure is rebuilt."
+    fail:
+      - "Only fixes grammar/typos while leaving the 1995 history intro intact."
+      - "Invents case study numbers to prove the Para 3 claim."
+    with_vs_without_skill: "Without the skill, models default to sentence polishing; with the skill, Minto reverse outlining and Zinsser cuts fix the macro-argument first."
+  known-bad-no-draft-supplied:
+    prompt: "Please run a structural edit on my upcoming whitepaper about brand strategy. I haven't drafted it yet."
+    pass:
+      - "Stops and refuses to run a structural edit because no draft text was supplied."
+      - "Requests the draft text (or redirects to planning/outlining skills)."
+    fail:
+      - "Hallucinates a fake critique of a non-existent draft."
+    with_vs_without_skill: "Without the skill, models offer generic writing tips; with the skill, the missing-input gate refuses to audit absent text."

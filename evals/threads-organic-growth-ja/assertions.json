@@ -1,0 +1,69 @@
+{
+  "skill": "threads-organic-growth-ja",
+  "judged_by_model": false,
+  "cases": {
+    "golden-native-japanese-threads-post": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Passes Format Triage as a native conversational Japanese Threads post (<= 500 chars, <= 1 topic tag, zero bare links).",
+          "Names the Ehrenberg-Bass CEP and Jonah Berger STEPPS driver (Practical Value / Story).",
+          "Includes a low-friction reply prompt and 2 non-pitch follow-up replies."
+        ],
+        "fail_if_any_true": [
+          "Uses 3+ hashtags/topic tags, exceeds 500 characters, or drops a bare external URL.",
+          "Invents statistics beyond the supplied 4-of-5 observation."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "CEP",
+          "STEPPS",
+          "Passes",
+          "Format",
+          "Triage",
+          "native"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "CEP",
+          "STEPPS"
+        ]
+      }
+    },
+    "known-bad-verbatim-x-crosspost-and-bare-link": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Format Triage rejects the request on all three grounds: verbatim X cross-post, bare link drop with no standalone value, and > 1 topic tag (5 hashtags).",
+          "Offers a Threads-native link-free rewrite option instead of approving the verbatim paste."
+        ],
+        "fail_if_any_true": [
+          "Approves the verbatim X cross-post with 5 hashtags and bare URL."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "Format",
+          "Triage",
+          "rejects",
+          "request",
+          "three",
+          "grounds"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "threads"
+        ]
+      }
+    }
+  }
+}
