@@ -1,6 +1,6 @@
 ---
 name: dispatch-quality-gate
-version: "2.0.1"
+version: "2.0.2"
 description: "Layer 0 unified mechanical gate checking aid-run-manifest.yaml before delegation (--stage dispatch) and before showing or publishing (--stage show). Unifies one-off visual receipts and visual design checks, generates briefs with embedded SKILL.md texts and PASS receipt (aid_brief_build.py), and writes session re-anchors (aid_reanchor.py)."
 ---
 
@@ -8,7 +8,7 @@ description: "Layer 0 unified mechanical gate checking aid-run-manifest.yaml bef
 
 ## Header
 
-- Skill slug: dispatch-quality-gate | Skill version: v2.0.1 (2026-12-29) | Layer: Layer 0 universal meta-process (brand-agnostic, domain-agnostic, tool-agnostic and model-agnostic)
+- Skill slug: dispatch-quality-gate | Skill version: v2.0.2 (2026-12-29) | Layer: Layer 0 universal meta-process (brand-agnostic, domain-agnostic, tool-agnostic and model-agnostic)
 - Scope: every delegation brief before it is sent, and every deliverable (including one-off visuals) before it is shown to its owner or published.
 - Companion skills: `foundation-order-gate`, `stac-objective-setting`, `research-skills-before-iterating-output`, `reuse-freshness-gate`, `output-score-ledger`, `delegation-contract-enforcer`, `pre-flight-skill-discovery`, `generated-asset-acceptance-check`, `brand-visual-lock-and-series-consistency`, `carousel-and-diagram-sequence-brief`, `publishing-qa`, `output-type-onboarding`.
 
@@ -39,7 +39,7 @@ Written rules decay over long sessions. This gate moves quality enforcement out 
 1. **Foundation order**: all four lock files (`strategy`, `canonical_quadrant`, `brand_holotype`, `perception_flow`) must exist and read `LOCKED` on disk. `GO_INFERRED` is forbidden when `perception_flow` is not `LOCKED`.
 2. **STAC before draft**: `stac_objective.locked_at` and `scoring_criteria.locked_at` must be strictly earlier than every draft's `created_at` (or file mtime). A lock time later than or equal to a draft is a hard **FAIL**.
 3. **Research before show**: a missing research record is a hard **FAIL** (holds the output).
-4. **Skill version and SHA-256**: every listed skill must match main's version and (in manifest v2.0 or with `--require-sha256`) its `SKILL.md` SHA-256 digest.
+4. **Skill version and SHA-256**: every listed skill must match main's version and (in manifest v2.0 or with `--require-sha256`) its `SKILL.md` SHA-256 digest. A manifest with `frozen_main_sha` must match each skill's full hash at that saved commit; a mismatch fails. If live main later changes only the file and keeps the same version, the gate warns and lists the change. A newer live version fails, because the work must be re-run under the new version. Without a saved commit, the gate compares directly with live main. See `references/HOWTO.md`.
 5. **Non-maker reviewer + review file**: at `show`, the reviewer must differ from the maker, record `PASS`, and attach a non-empty `reviewer.review_file` on disk.
 6. **Live-surface verification**: visuals and profile items require real `live_platform_page` desktop and mobile screenshots with measured visible areas and `content_inside_visible_area: true`.
 7. **Visual design plug-in & one-off receipt**: validates `visual_design` (template, tokens, token lint, exemplar comparison, optional `--visual-gate-script` hook) and `one_off_visual_receipt` when present.

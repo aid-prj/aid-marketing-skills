@@ -55,6 +55,34 @@ Write `{na: true, na_reason: <code>}`. The reason must be allowed for the field 
 - `--versions-file <json>` supplies versions directly, for tests and offline runs.
 - The version is read from frontmatter `version:`, or from a body line such as `Skill version: v1.0.1` or `**Version:** v0.8.1`.
 
+## Saved commits
+
+Use `frozen_main_sha` to record the main commit used when the work was locked. A single quoted commit ID applies to the public skill library:
+
+```yaml
+frozen_main_sha: "26825a8524b666d22c582dcb70d1f0d5815f6513"
+```
+
+When work uses both libraries, give each library its own commit:
+
+```yaml
+frozen_main_sha:
+  aid-marketing-skills: "<public commit ID>"
+  project-overlay-skills: "<private commit ID>"
+  locked_at: "2026-12-29 10:30 JST"
+```
+
+Use real Git commit IDs, quoted. The older plural field `frozen_main_shas`, with underscores in repository names, is also accepted. A library without a saved commit is checked against live main as before.
+
+1. Each recorded skill hash must match the full SHA-256 of that skill at the saved commit. The recorded version must also match. Otherwise the check fails.
+2. If current main has different file content under the same version, the gate lists each difference as a warning. The check can still pass.
+3. If current main has a newer version, the check fails: **skill upgraded since freeze, re-run under the new version**.
+4. If the manifest has no saved commit, the gate keeps its previous behavior and compares directly with current main.
+
+The gate reads saved commits from `--public-clone` or `--private-clone` when those folders are Git copies. Public skills can otherwise be read from GitHub. For offline or private checks, `--frozen-versions-file <json>` supplies saved records, grouped by commit ID, then library, then skill, with `version` and `sha256` for each skill. `DISPATCH_GATE_FROZEN_VERSIONS_FILE` sets the same file for all gate commands.
+
+As before, private skills are skipped with a warning when no private source is supplied. Supply the private library to verify those skills too.
+
 ## Lock status
 
 The script reads the `Status:` line in the first 40 lines of each lock file. `PARTIAL`, `NOT FILLED`, `NOT LOCKED`, `UNLOCKED`, `HOLD` or `DRAFT` means not locked.
