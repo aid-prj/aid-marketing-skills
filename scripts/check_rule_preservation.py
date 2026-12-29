@@ -107,6 +107,7 @@ def normalize_line(line: str) -> str:
     s = line.strip()
     s = re.sub(r"^\s*(?:[-*+]\s+|\d+[.)]\s+|>\s+)", "", s)
     s = s.replace("**", "").replace("__", "")
+    s = re.sub(r"Skill version:\s*v?\d+\.\d+\.\d+", "Skill version: <VER>", s, flags=re.IGNORECASE)
     s = re.sub(r"\s+", " ", s)
     return s.strip()
 
