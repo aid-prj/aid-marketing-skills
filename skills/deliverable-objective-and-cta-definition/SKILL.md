@@ -46,7 +46,7 @@ Evidence gate: decision-research-readiness-gate = GO | HOLD: Research Required
 
 Perception Flow Model stage: <stage name from pfm-lock.md> | declared / inferred (reason)
 Target perception change: <current perception -> intended perception, in the reader's words>
-Objective format: STAC, as defined by the STAC objective-setting skill
+Objective format: STAC, as defined by `stac-objective-setting` v1.0.0
 
 ## 2. Single Target CTA
 <Exactly one concrete, verifiable action the reader executes immediately after reading.>
@@ -85,7 +85,7 @@ Credit: AID
 ## Perception Flow Model stage, STAC format, and scoring criteria (v1.0.1)
 - **Objective:** the deliverable objective is one perception change at one stage of the Perception Flow Model, and the scoring criteria derived from it must be fixed before any draft exists, so the draft is tested against the objective rather than the objective being fitted to the draft.
 - Name the Perception Flow Model stage and the target perception change in the locked brief, read from `pfm-lock.md`.
-- Write the objective in the STAC format defined by the STAC objective-setting skill (planned slug stac-objective-setting). This skill does not define that format.
+- Write the objective in the STAC format defined by `stac-objective-setting` v1.0.0. This skill does not define that format.
 - **Scoring criteria locked before drafting:** before handing the brief to outlining or drafting, write each scoring dimension as observable reader evidence tied to the objective, meaning what the Target Reader would understand, believe, or do, with anchored levels, at least for 3, 4, and 5. The criteria are locked with the brief and are not rewritten after seeing the draft. If they cannot be written, return `HOLD: Research Required` naming the missing scoring criteria.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -168,7 +168,7 @@ Locked brief (abridged):
 5. Anti-Goals: will not ask for a demo booking; will not ask the reader to start a paid trial; will not argue for replacing the reader's whole scheduling system.
 
 ## Changelog
-- v1.0.1 (2026-12-29): Tied the objective to one Perception Flow Model stage read from pfm-lock.md, with declared or inferred marking; required the STAC objective format by reference to the STAC objective-setting skill; and required scoring criteria, written as observable reader evidence with anchored levels, to be locked before drafting.
+- v1.0.1 (2026-12-29): Tied the objective to one Perception Flow Model stage read from pfm-lock.md, with declared or inferred marking; required the STAC objective format by reference to `stac-objective-setting` v1.0.0; and required scoring criteria, written as observable reader evidence with anchored levels, to be locked before drafting.
 - v1.0.0 (2026-12-29): Initial release of the pre-draft objective and CTA definition gate, paired with `cta-achievement-reader-test`.
 
 ## Skills Executed
