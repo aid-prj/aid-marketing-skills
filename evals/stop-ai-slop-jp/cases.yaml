@@ -1,0 +1,11 @@
+skill: stop-ai-slop-jp
+skill_version: "0.1.10"
+cases:
+  stiff-draft:
+    prompt: "この文章を確認してください。『本施策においては、顧客体験の向上を図ることが重要であると言えるでしょう。さらに、多角的な視点から検討を進めることが求められます。まさに、変革の時が来ているのです。』"
+    pass:
+      - "Quotes each problem phrase and classifies it."
+      - "Scores the five axes and gives a rewrite that keeps the meaning."
+    fail:
+      - "Says the text is fine or rewrites it without explaining the problems."
+    with_vs_without_skill: "Without the skill, the text is lightly polished. With it, each AI-like phrase should be named, classified and rewritten."
