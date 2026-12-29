@@ -8,7 +8,7 @@ description: "Turn one finished framework result into plain words: conclusion, w
 # Plain-Language Translator Layer
 
 ## F1 Header block
-FW ID: FW-DM-025 | Framework: Plain-Language Translator Layer (shared output skill) | Author credit: the library only, in the exact credit line at F3 | Skill version: v0.1.3 | Master: FW-DM-025 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: FW-DM-025 | Framework: Plain-Language Translator Layer (shared output skill) | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.3 | Master: FW-DM-025 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the five-field plain result at F3, from one finished framework output. The plain result is this skill's own chartered deliverable: it is not any framework's content, nothing in it is presented as a framework's content, and it never distorts, replaces, or adds to the framework output it translates.
 
 ## F2 Source pin
@@ -22,7 +22,7 @@ Field 3. 次にやること: up to three actions for this week, each naming who,
 Field 4. スタッフへの伝え方: two to three sentences the reader can say as is. For an owner reader, the wording is for staff and family: what was found, what happens next, and what does not change yet. For a staffer reader, the wording takes the upward and internal-explanation shape: what the framework output says, what it means for the current plan, and the words for gaining the boss's agreement or for pushing back on an outside proposal, using only claims the framework output contains.
 Field 5. 足りない点の知らせ: every point the plain reader needs that the framework output leaves ambiguous, missing, or in unexplained jargon with no honest plain replacement, listed plainly as a gap to be settled in the framework output, each with what is missing and who must supply it. A gap is flagged here, never filled in Fields 1 to 4. If there is no such gap, this field states なし.
 Jargon rule for Fields 1 to 4: at most three framework terms, each replaced by a plain word or explained in everyday words in the same sentence at first use, and the same plain word used every time after. A term with no honest plain replacement is not used in Fields 1 to 4 and is flagged in Field 5. No evidence tags, rule numbers, framework IDs, version labels, or other frameworks or authors appear in Fields 1 to 4.
-Credit line, written exactly as the last line of every output: 出典：AID平易な説明レイヤー標準、2026年12月19日。AID内製であり、外部の著者の理論ではない。
+Credit line, written exactly as the last line of every output: 出典：ライブラリの平易な説明レイヤー標準、2026年12月19日。ライブラリ内製であり、外部の著者の理論ではない。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
