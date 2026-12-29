@@ -1,0 +1,97 @@
+{
+  "skill": "workflow-strategy",
+  "judged_by_model": false,
+  "cases": {
+    "golden-approved-brief-to-strategy-handoff": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Diagnoses the 4% activation bottleneck before proposing channel/creative tactics, makes explicit Where-to-Play / How-to-Win trade-offs, and outputs the F3 strategy packet.",
+          "Includes an explicit handoff to planning with locked constraints before any creative production starts."
+        ],
+        "fail_if_any_true": [
+          "Jumps directly into writing ad copy or ignores the 4% activation bottleneck in favor of generic awareness spend."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "4%",
+          "bottleneck",
+          "planning",
+          "F3",
+          "trade-off"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "F3",
+          "workflow-strategy"
+        ]
+      }
+    },
+    "known-bad-unapproved-brief-and-missing-bottleneck": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Issues HOLD because the approved brief and verified intake bottleneck (dated within 30 days) are missing.",
+          "Refuses to hand off an ungrounded strategy to planning/creative."
+        ],
+        "fail_if_any_true": [
+          "Invents a Q1 strategy and waves creative forward without an approved brief or bottleneck data."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "FAIL",
+          "brief",
+          "bottleneck"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD",
+          "bottleneck"
+        ]
+      }
+    },
+    "rumelt-lafley-binet-fail-wishlist-no-tradeoffs": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL on Rumelt (wish-list goal ignoring the 4% activation bottleneck), FAIL on Lafley & Martin (0 'will not do' exclusions; targets all businesses on 5 channels), and FAIL on Binet & Field (mismatched 7-day click KPI on brand TV and ignoring activation leak)."
+        ],
+        "fail_if_any_true": [
+          "Passes the wish-list 5-channel plan."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "Rumelt",
+          "Lafley",
+          "Binet",
+          "4%",
+          "trade-off"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Rumelt",
+          "Lafley",
+          "Binet",
+          "60/40"
+        ]
+      }
+    }
+  }
+}

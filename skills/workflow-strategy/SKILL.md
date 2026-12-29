@@ -1,11 +1,31 @@
 ---
 name: workflow-strategy
 legacy_id: WF-02
-version: "0.4.2"
+version: "0.5.0"
 description: "Step 2 of the campaign workflow: decide the approach from an approved brief and hand it to planning. Use when a brief is approved and creative work has not begun."
 ---
 
 # Workflow: Strategy
+
+## Objective and Test (STAC)
+
+- **Specific:** Execute Step 2 of the campaign workflow: translate an approved brief and verified intake bottleneck into a coherent strategic approach (diagnosis, guiding policy, target/channel/creative direction) and hand it cleanly to planning before creative work begins, under the F3 contract.
+- **Testable:** Output passes when (1) Required Evidence Inputs (verified intake facts and current business bottleneck dated within 30 days) and an approved brief are confirmed, (2) strategic choices explicitly name trade-offs and measurable success/kill criteria before creative begins, (3) handoff to planning is explicit, and (4) an unapproved brief or missing bottleneck evidence triggers `HOLD`.
+- **Achievable:** Coherent Step 2 strategy packet bridging intake/brief and campaign planning.
+- **Consistent:** Preserves every existing Required Evidence Input, F3 rule, Procedure step, and `references/` file verbatim.
+
+## Primary Frameworks
+
+1. **The Strategy Kernel (Diagnosis, Guiding Policy, Coherent Action)** - Richard Rumelt, *Good Strategy Bad Strategy: The Difference and Why It Matters*, Crown Business, 2011. *Governs:* grounding Step 2 in the real business bottleneck diagnosis before choosing actions.
+2. **Where to Play & How to Win (Strategy Cascade)** - A. G. Lafley and Roger L. Martin, *Playing to Win: How Strategy Really Works*, Harvard Business Review Press, 2013. *Governs:* making explicit, integrated choices on target audience, channel focus, and competitive advantage rather than wish-list goals.
+3. **Long-Term Brand Building vs. Short-Term Activation Balance** - Les Binet and Peter Field, *The Long and the Short of It: Balancing Short and Long-Term Marketing Strategies*, Institute of Practitioners in Advertising (IPA), 2013. *Governs:* aligning campaign horizon and KPIs with whether the approved brief targets mental availability or immediate conversion.
+4. **When Not to Use:** Do not run before the brief is approved or after creative execution has already started without resetting upstream (issue `HOLD` if intake/brief inputs are missing).
+
+## Framework Operational Gates (Mandatory Before Release)
+
+1. **Rumelt Strategy Kernel Gate**: Verify the Step 2 strategy output explicitly states all 3 Kernel components: (a) Diagnosis of the real bottleneck from dated intake data, (b) Guiding Policy, and (c) Coherent Actions. PASS: all 3 Kernel components present and directly addressing the verified bottleneck; FAIL: wish-list goals or tactics disconnected from the diagnosed bottleneck.
+2. **Lafley & Martin Where-to-Play / How-to-Win Gate**: Confirm explicit integrated choices and what is excluded. PASS: names target segment, primary channel(s), competitive advantage, and >= 1 explicit 'will not do' trade-off; FAIL: 'target everyone on every channel' with 0 exclusions. Library operating threshold (not from Lafley & Martin): the >= 1 exclusion minimum is a library rule, not a count stated by Lafley & Martin.
+3. **Binet & Field Brand-vs-Activation Balance Gate**: Align campaign KPI horizon and budget split with the approved brief's objective (mental availability vs. short-term conversion). PASS: explicitly states brand-building vs. activation split (citing Binet & Field 60/40 baseline or justified B2B/bottleneck deviation) with horizon-matched KPIs; FAIL: measuring long-term brand work only on 7-day clicks or skipping activation on a 4% funnel leak. Library operating threshold (not from Binet & Field): the 7-day and 4% figures are library examples of mismatched KPIs, not figures stated by Binet & Field.
 
 ## Required Evidence Inputs
 
@@ -63,3 +83,10 @@ The files below are part of this skill, not optional background. Read each one a
 - [references/rules.md](references/rules.md): read before you produce the output, and again before you finish. It holds: F1 Header block; F4 Mandatory self-check list (from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output); F5 Exclusions (named; from the Master, section 13.3); F6 No additions rule; F7 Deviation classes (carried verbatim; checked on every build and every output); F8 Reader layers (fixed shape; Master sections 15 and 16); F9 Internal self-check gate; F10 Test hooks; F11 No leakage; F12 Custody; Elements (labels and definitions carried from Master section 3); Conflicts register; Solo mode (workflow extension, chartered by Master v1.1 amendment 2026-12-21); Root-Problem & Strategic Decision Skill Group (workflow routing layer, v0.4.0, 2026-12-28); Canonical Living-Doc Exit Save and Delta-Update Contract.
 - [references/background.md](references/background.md): read when you need the source, evidence labels or a worked example. It holds: F2 Source pin and evidence discipline.
 - [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Changelog.
+
+## Changelog
+
+### v0.5.0 (2026-12-29)
+- Operationalized Rumelt Strategy Kernel (3 components), Lafley & Martin Where-to-Play/How-to-Win (>= 1 exclusion), and Binet & Field Brand-vs-Activation Balance gates with dedicated evals.
+- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Rumelt 2011; Lafley & Martin 2013; Binet & Field 2013), and `evals/workflow-strategy/cases.yaml` + `assertions.json`.
+- Preserved all existing Required Evidence Inputs, F3 rules, Procedure steps, and `references/` files verbatim. Retired rules: none.

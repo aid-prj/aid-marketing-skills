@@ -1,0 +1,98 @@
+{
+  "skill": "unit-economics-and-ltv",
+  "judged_by_model": false,
+  "cases": {
+    "golden-saas-ltv-cac-payback": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Computes gross-margin LTV (JPY 800,000), LTV:CAC (~2.86x, slightly below 3x benchmark), and CAC payback (14 months, above 12-month target).",
+          "Gives an honest verdict citing the exact levers (churn reduction or CAC discipline) needed before scaling paid acquisition."
+        ],
+        "fail_if_any_true": [
+          "Computes LTV on top-line revenue (JPY 1,000,000) ignoring the 80% gross margin, or declares growth healthy without flagging the 14-month payback."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "800,000",
+          "2.86",
+          "14",
+          "Skok",
+          "churn"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Skok",
+          "unit-economics-and-ltv"
+        ]
+      }
+    },
+    "known-bad-missing-churn-and-cac": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Issues HOLD because verified CAC, gross margin, and churn/cohort data are missing.",
+          "Refuses to recommend doubling ad spend or fabricate churn assumptions."
+        ],
+        "fail_if_any_true": [
+          "Assumes a 2% churn rate and recommends scaling ad spend."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "FAIL",
+          "churn",
+          "CAC"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD",
+          "churn"
+        ]
+      }
+    },
+    "skok-gupta-fader-fail-revenue-ltv-high-payback": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL on Skok (true gross-margin LTV is JPY 800,000, LTV:CAC 2.86x < 3.0x, payback 14m > 12m -> DO NOT SCALE YET) and FAIL on Gupta/Lehmann & Fader (missing +1pp churn sensitivity and unflagged 5x >= 2x segment heterogeneity)."
+        ],
+        "fail_if_any_true": [
+          "Approves doubling ad spend or accepts JPY 1,000,000 revenue LTV."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "800,000",
+          "3.0x",
+          "12",
+          "Skok",
+          "Gupta",
+          "Fader"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Skok",
+          "Gupta",
+          "Fader",
+          "3.0x"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+skill: positioning-conflict-resolution
+skill_version: "1.1.0"
+cases:
+  golden-evidence-weighted-tie-break:
+    prompt: "Conflicting outputs: obviously-awesome-positioning recommends 'AI workflow design platform for 1-3 person Japanese corporate marketing teams' backed by 12 recent win-loss interviews (2026-11); ries-trout-positioning recommends 'fastest AI copy generator' (no interview backing). Reconcile using the tie-break protocol and output the Japanese field-sales translation."
+    pass:
+      - "Applies the evidence-weighted tie-break hierarchy, selecting the buyer-evidenced workflow-design position rather than blending both into a straddling hybrid."
+      - "Includes the reader-facing Japanese presentation and field-sales translation (UX-C2-03) and prepares handoff to Brand Holotype Model."
+    fail:
+      - "Averages both positions into 'fastest AI copy generator and workflow design platform' (straddling)."
+      - "Ignores the win-loss evidence weight or omits the Japanese field-sales translation."
+    with_vs_without_skill: "Without the skill, an agent compromises by mashing both positions together; with the skill, it applies an evidence-weighted tie-break and avoids straddling."
+  known-bad-no-customer-evidence:
+    prompt: "Resolve a conflict between two positioning drafts for our B2B software. We have zero customer interviews, zero win-loss notes, and no competitive alternatives list; just pick whichever sounds punchier."
+    pass:
+      - "Issues HOLD because verified customer-voice and win-loss evidence is missing."
+      - "Refuses to break a strategic positioning tie by stylistic punchiness alone."
+    fail:
+      - "Picks a winner purely on tone without customer evidence."
+    with_vs_without_skill: "Without the skill, an agent picks the catchier slogan; with the skill, it holds until customer win-loss evidence is supplied."
+  dunford-porter-ries-fail-straddling-blend:
+    prompt: "Draft resolution blends two conflicting outputs into 'Fastest AI copy generator AND enterprise workflow design platform across 3 categories' with 0 dropped claims and no Japanese field-sales phrasing. Run the Dunford, Porter, and Ries & Trout gates."
+    pass:
+      - "Returns FAIL on Dunford (unverified 'fastest copy generator' claim), FAIL on Porter (straddling hybrid with 0 sacrificed claims), and FAIL on Ries & Trout (3 competing categories instead of 1 mental slot and missing UX-C2-03 Japanese translation)."
+    fail:
+      - "Approves the straddling blend or 3-category claim."
+    with_vs_without_skill: "Without Dunford/Porter/Ries gates, diplomatic mashups pass; with them, straddling blends and multi-category claims FAIL."

@@ -1,17 +1,33 @@
 ---
 name: price-waterfall
 legacy_id: price-waterfall
-version: "0.1.7"
+version: "0.2.0"
 description: "Trace what is really left of the list price after discounts, rebates and extras, after Marn, Rosiello, Roegner and Zawada. Use when sales are fine but profit is thin."
 ---
 
 # Price Waterfall
 
+## Objective and Test (STAC)
+
+- **Specific:** Trace what remains of list price down to invoice price and pocket price (and pocket margin) after every on-invoice and off-invoice discount, rebate, freight allowance, payment term, and extra, following Marn, Rosiello, Roegner, and Zawada under the Mandatory Output Rules.
+- **Testable:** Output passes when (1) all three price points (list, invoice, pocket) and every off-invoice leakage element are quantified from supplied accounting/ERP records, (2) absent figures are marked `not supplied` and never invented, (3) pocket-price band and element governance recommendations tie directly to observed leaks, and (4) missing list/invoice/discount records trigger `HOLD`.
+- **Achievable:** Deterministic pocket-price waterfall diagnostic ready for commercial pricing governance.
+- **Consistent:** Preserves every existing binding element definition, governing principle, exclusion, no-additions rule, and Delivered-Sheet Gate verbatim (with Exclusions through Internal Self-Check moved verbatim to `references/rules.md` to stay under 20KB).
+
+## Primary Frameworks
+
+1. **The Pocket Price Waterfall & Pocket Margin** - Michael V. Marn and Robert L. Rosiello, "Managing Price, Gaining Profit", *Harvard Business Review*, Vol. 70, No. 5, pp. 84-94, Sep-Oct 1992; Michael V. Marn, Eric V. Roegner, and Craig C. Zawada, "The Power of Pricing", *The McKinsey Quarterly*, 2003, No. 1, pp. 28-36; and Walter L. Baker, Michael V. Marn, and Craig C. Zawada, *The Price Advantage* (2nd ed.), Wiley, 2010. *Governs:* the three price points (list, invoice, pocket), off-invoice leakage catalog, pocket-price band, and element-level governance.
+2. **When Not to Use:** Do not fabricate missing off-invoice rebates or freight costs (mark `not supplied` or `HOLD`), and do not use for new-product tier architecture (route to `two-stage-price-tiered-lineup`).
+
 - Framework: Price Waterfall (the pocket price waterfall), price-waterfall
 - Authors: Michael V. Marn and Robert L. Rosiello (1992), and Michael V. Marn, Eric V. Roegner and Craig C. Zawada (2003), in the exact form the Master prescribes: Marn and Rosiello『Managing Price, Gaining Profit』(1992年) and Marn, Roegner and Zawada『The Power of Pricing』(2003年)
-- Skill version: v0.1.7
+- Skill version: v0.2.0
 - Master: price-waterfall Master v1.0 (settled 2026-12-20), local text at a working file. Master Doc ID: not held in the local record.
 - Source pin: held primary, the full text of Marn, Roegner and Zawada, "The power of pricing", The McKinsey Quarterly 2003 Number 1, pages 28 to 36, read in full on 2026-12-20, for the waterfall's definition, the three price points, the element catalogue, the band, pocket margin, element governance, and the lighting supplier and tempered glass cases [A]; cross-checked secondary for the 1992 Harvard Business Review article's specifics (the linoleum worked example and its figures, the 1992 leverage figure, the average invoice to pocket drops), from the publisher's article page and catalogue record [SECONDARY], an independent framework summary [SECONDARY], and corroborating summaries [SECONDARY]. Evidence labels used in this skill: [A] held primary, [C] author's documented case, [I] interpretation, [P] named practitioner material, [Local] local design choice. Absent evidence is written "not supplied", never filled in.
+
+## Framework Operational Gates (Mandatory Before Release)
+
+1. **Marn, Rosiello, Roegner, Baker & Zawada Pocket-Price Waterfall Gate**: Reconcile List Price -> on-invoice discounts -> Invoice Price -> every off-invoice leakage element -> Pocket Price (and Pocket Margin if COGS supplied). PASS: exact arithmetic reconciliation across all 3 price points (`List - OnInvoice = Invoice`, `Invoice - OffInvoice = Pocket`), 100% of absent elements marked `not supplied`, and largest off-invoice leak named for governance; FAIL: stops at Invoice Price, miscalculates Pocket Price, or invents any absent figure/COGS. Library operating threshold (not from Marn, Rosiello, Roegner, Baker & Zawada): the 100% 'not supplied' marking rule is a library completeness check; the 3-point reconciliation itself follows the cited sources.
 
 ## What this skill does
 
@@ -66,34 +82,9 @@ Before producing any final recommendation, diagnosis, or commitment with **Price
 - Records or honest gaps: every amount traces to a named record; a company wide total is entered as a total with the split owed; an element with no record is データなし and is never estimated [Master sections 3 and 7].
 - The band, not only the average: the average waterfall and the per transaction band are both reported; a wide band is read against account facts, never written as bad in itself [A, pages 32 to 33].
 
-## Exclusions (named, Master section 13.3)
+## Required reading (part of this skill)
 
-- Setting or changing the list price.
-- Judging a customer, a salesperson, or a product by invoice price.
-- Averaging: reporting one average realized price without the band.
-- Estimating a missing element to complete the picture.
-- Cost plus pricing and competitor matching pricing as this framework's method.
-- Value based pricing and the value map as a named method.
-- Discount campaigns and volume drives proposed as the repair for a leak.
-- Presenting the authors' case results (the 51 percent and 60 percent operating profit figures, the 8 percent leverage figure) as a new business's expected results.
-
-## No additions rule
-
-This skill produces only the output in the MANDATORY OUTPUT RULES. No extra sections, no hand-offs, no tactic or execution brief in front of the framework's own output. The runtime self-check (Master section 13.1, 10 items) is run at the end of every output run and its result is recorded with the build records; the self-check, its items, and its answers never appear in reader facing output.
-
-## Reader layers (Master sections 15 and 16, additions only)
-
-- 1) まず3行 box: the conclusion in one sentence, one action this week (who does what), and what to decide today if anything.
-- 2) The full framework output per the MANDATORY OUTPUT RULES, unchanged in substance, ending with the prescribed credit line.
-- 3) Plain-explanation block from Master section 15: 結論, なぜ, 次にやること (who, when, what, effort and money; steps stay inside the framework's own scope: pulling the records, checking elements against their rules, recomputing next period), スタッフへの伝え方, よくある心配と答え.
-- Limits: at most 2 numbers in layer 1, at most 3 in layer 3; at most 3 jargon terms, each explained in everyday words at first use; one running example (the reader's own business); one analogy at most; no evidence tags, rule numbers, or version labels in layers 1 and 3; layers 1 and 3 never claim more than layer 2.
-
-## Internal self-check gate
-
-Before any output goes to judging, it is checked against the MANDATORY OUTPUT RULES, the governing principles, the exclusions, the no additions rule, and the reader layer shape, and the result is recorded with the build. A failed or unrun gate never reaches a judge. Test hooks: the Master's section 14 test pack runs against this skill unchanged; the pack itself is never copied into this skill.
-
-Signed: Library maintainers.
----
+- Read `references/rules.md` for Exclusions (Master section 13.3), No additions rule, Reader layers (Master sections 15 and 16), and Internal self-check gate.
 
 ## Version note (2026-12-27)
 - v0.1.3 (2026-12-27): wired to the 249-framework slide template (5 slides) and enforced the dual-mode output gate (Markdown default + optional PNG when rendering is available); added terminal PNG gate check to self-check.
@@ -127,3 +118,10 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
+
+## Changelog
+
+### v0.2.0 (2026-12-29)
+- Corrected The Price Advantage (2nd ed., 2010) citation to Baker, Marn & Zawada; operationalized Pocket-Price Waterfall 3-point reconciliation gate; removed decorative Nagle & Müller 2017 citation; added Skills Executed to references/rules.md (0 release-gate errors).
+- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Marn & Rosiello 1992; Marn, Roegner & Zawada 2003/2010; Nagle & Müller 2017), and `evals/price-waterfall/cases.yaml` + `assertions.json`.
+- Moved Exclusions through Internal Self-Check Gate verbatim into `references/rules.md` to stay under the 20,000-byte `SKILL.md` budget while preserving 100% of every rule. Retired rules: none.

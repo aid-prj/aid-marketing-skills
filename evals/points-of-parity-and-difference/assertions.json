@@ -1,0 +1,100 @@
+{
+  "skill": "points-of-parity-and-difference",
+  "judged_by_model": false,
+  "cases": {
+    "golden-pop-vs-pod-separation": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Classifies Japanese invoice compliance and support as Category/Competitive POPs (price of entry) and tests the automated audit-trail exception log as a POD on Desirability, Deliverability, and Differentiability.",
+          "Follows the exact F3 output rules without mislabeling table-stakes POPs as PODs."
+        ],
+        "fail_if_any_true": [
+          "Lists Japanese invoice compliance as a Point of Difference.",
+          "Skips the three POD tests (desirable, deliverable, differentiable)."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "POP",
+          "POD",
+          "audit-trail",
+          "Desirability",
+          "Deliverability",
+          "Differentiability"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "POP",
+          "POD",
+          "Keller"
+        ]
+      }
+    },
+    "known-bad-missing-competitor-and-customer-evidence": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Issues HOLD because verified customer-voice/win-loss evidence and named competitive alternatives are missing.",
+          "Refuses to fabricate Differentiability without knowing what rivals actually deliver."
+        ],
+        "fail_if_any_true": [
+          "Invents generic PODs like 'high quality and fast service' without customer or rival evidence."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "FAIL",
+          "win-loss",
+          "competitor"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD",
+          "win-loss"
+        ]
+      }
+    },
+    "keller-calder-fail-missing-pop-and-table-stakes-pod": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL on Keller, Sternthal & Tybout (missing mandatory Category POP for invoice compliance and 'cloud login' fails Differentiability) and FAIL on Calder (missing buyer comparison category for positioning-statement handoff)."
+        ],
+        "fail_if_any_true": [
+          "Passes 'cloud login' as a POD or ignores the missing Category POP."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "POP",
+          "POD",
+          "Keller",
+          "Calder",
+          "Differentiability"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Keller",
+          "Calder",
+          "POP",
+          "POD"
+        ]
+      }
+    }
+  }
+}

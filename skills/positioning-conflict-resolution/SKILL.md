@@ -1,11 +1,31 @@
 ---
 name: positioning-conflict-resolution
 legacy_id: SK-BR-001
-version: "1.0.2"
+version: "1.1.0"
 description: "Reconcile conflicting positioning outputs from obviously-awesome-positioning, ries-trout-positioning, and differentiate-or-die using an explicit evidence-weighted tie-break hierarchy before authoring the Brand Holotype Model."
 ---
 
 # Positioning Conflict Resolution (Multi-Framework Positioning Tie-Break Protocol)
+
+## Objective and Test (STAC)
+
+- **Specific:** Reconcile conflicting positioning outputs from `obviously-awesome-positioning`, `ries-trout-positioning`, and `differentiate-or-die` using the explicit evidence-weighted tie-break hierarchy before authoring the Brand Holotype Model, including field-sales Japanese translation (UX-C2-03).
+- **Testable:** Output passes when (1) Required Evidence Inputs (customer-voice/win-loss evidence dated within 6 months) are verified, (2) every conflict between upstream frameworks is resolved explicitly via the evidence-weighted hierarchy rather than averaging or blending incompatible positions, (3) field-sales Japanese presentation holds, and (4) missing customer win-loss evidence or conflicting unverified claims trigger `HOLD`.
+- **Achievable:** Deterministic positioning tie-break packet upstream of Brand Holotype Model authoring.
+- **Consistent:** Preserves every existing Required Evidence Input, F3 rule, UX-C2-03 rule, Procedure, and `references/` file verbatim.
+
+## Primary Frameworks
+
+1. **Competitive Alternatives & Unique Attributes** - April Dunford, *Obviously Awesome: How to Nail Product Positioning so Customers Get It, Buy It, Love It*, Ambient Press, 2019. *Governs:* resolving positioning conflicts by grounding differentiation in real buyer competitive alternatives and verified unique attributes.
+2. **Strategic Trade-Offs & Non-Straddling** - Michael E. Porter, "What Is Strategy?", *Harvard Business Review*, Vol. 74, No. 6, pp. 61-78, Nov-Dec 1996. *Governs:* forbidding compromised "straddling" blends when two upstream positioning outputs contradict each other.
+3. **Mental Category Ownership & Differentiation** - Al Ries and Jack Trout, *Positioning: The Battle for Your Mind* (20th Anniversary ed.), McGraw-Hill, 2001. *Governs:* reconciling category-first mental-slot claims against attribute-based differentiation.
+4. **When Not to Use:** Do not use when only one positioning framework has been run (no conflict to resolve), and never break ties by intuition when customer win-loss evidence is missing (issue `HOLD`).
+
+## Framework Operational Gates (Mandatory Before Release)
+
+1. **Dunford Competitive-Alternative Elimination Gate**: Test each conflicting positioning draft against verified buyer competitive alternatives from win-loss interviews. PASS: winning position cites >= 1 verified unique attribute that beats the named competitive alternative buyers actually shortlist; FAIL: winning position relies on unverified assumptions with 0 interview backing -> `HOLD`. Library operating threshold (not from Dunford): the >= 1 verified attribute minimum is a library evidence rule, not a count stated by Dunford.
+2. **Porter Trade-Off Sacrifice Gate (Anti-Straddling)**: Verify the tie-break explicitly rejects incompatible positioning claims rather than merging them. PASS: >= 1 conflicting claim is explicitly sacrificed/dropped in writing with its trade-off reason; FAIL: merging two conflicting positions into an 'A and B' straddling hybrid -> FAIL. Library operating threshold (not from Porter): the >= 1 sacrificed-claim minimum is a library rule, not a count stated by Porter.
+3. **Ries & Trout Single-Category Mental-Slot Gate**: Confirm the resolved position owns 1 clear mental category slot in the buyer's mind (plus plain-Japanese field-sales translation UX-C2-03). PASS: exactly 1 primary category slot declared with a 1-sentence Japanese field-sales phrasing; FAIL: >= 2 competing category claims or missing UX-C2-03 Japanese translation. Library operating threshold (not from Ries & Trout): the exactly-1 category slot rule is a library check, not a count stated by Ries & Trout.
 
 ## Required Evidence Inputs
 
@@ -73,3 +93,10 @@ The files below are part of this skill, not optional background. Read each one a
 - [references/rules.md](references/rules.md): read before you produce the output, and again before you finish. It holds: F1 Header block; F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output); F5 Exclusions; F6 No additions rule; F7 Deviation classes; F8 Reader layers; F9 Internal self-check gate; F10 Test hooks; F11 No leakage; F12 Custody; Elements; Terminal output: Dual-Mode Output (Markdown default + optional PNG visual card) / 最終出力：デュアルモード出力（Markdown標準＋任意PNGカード）; Delivered-Sheet Gate (2026-12-27 Standing Override).
 - [references/background.md](references/background.md): read when you need the source, evidence labels or a worked example. It holds: F2 Source pin and evidence discipline.
 - [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Changelog.
+
+## Changelog
+
+### v1.1.0 (2026-12-29)
+- Operationalized Dunford Competitive-Alternative Elimination, Porter Anti-Straddling Sacrifice (>= 1 dropped claim), and Ries & Trout Single-Category Slot (+ UX-C2-03) gates with dedicated evals.
+- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Dunford 2019; Porter 1996; Ries & Trout 2001), and `evals/positioning-conflict-resolution/cases.yaml` + `assertions.json`.
+- Preserved all existing Required Evidence Inputs, F3 rules, UX-C2-03, and `references/` files verbatim. Retired rules: none.
