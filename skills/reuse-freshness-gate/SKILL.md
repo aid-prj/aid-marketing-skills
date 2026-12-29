@@ -1,7 +1,7 @@
 ---
 name: reuse-freshness-gate
 version: "1.0.0"
-description: "Layer 0 universal meta-process that checks anything decided or made in the past against the current upstream strategy at the moment it is about to be applied, reused, copied, or acted on. Returns Fresh, Possibly Stale, or HOLD: Research Required for each item, including previously approved or locked items. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic."
+description: "Layer 0 universal meta-process that checks anything decided or made in the past against the current upstream strategy at the moment it is about to be applied, reused, copied, or acted on. Returns Fresh, Possibly Stale, or HOLD: Research Required for each item, including previously approved or locked items. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic. Use before reusing anything decided or made in the past."
 ---
 
 # Reuse Freshness Gate

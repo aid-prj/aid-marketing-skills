@@ -1,7 +1,7 @@
 ---
 name: editorial-narrative-arc-ja
 version: "1.0.1"
-description: "Build a prose-first Japanese editorial story arc for Note and long-form marketing articles (Framework 4-beat Arc A or Case Study 5-beat Arc B). Bridges causal story structure, reader-as-hero guide stance, strategic critical-core logic, and case-study evidence limits into native Japanese H2 progression, concrete scene openers, single running examples, fabricated-scene labeling, and Monday-morning practice steps. Strictly model-agnostic and tool-agnostic."
+description: "Build a prose-first Japanese editorial story arc for Note and long-form marketing articles (Framework 4-beat Arc A or Case Study 5-beat Arc B). Bridges causal story structure, reader-as-hero guide stance, strategic critical-core logic, and case-study evidence limits into native Japanese H2 progression, concrete scene openers, single running examples, fabricated-scene labeling, and Monday-morning practice steps. Use when planning the story arc of a Japanese Note or long-form article."
 ---
 
 # Editorial Narrative Arc (Native Japanese)

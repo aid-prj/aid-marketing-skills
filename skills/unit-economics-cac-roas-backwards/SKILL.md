@@ -1,7 +1,7 @@
 ---
 name: unit-economics-cac-roas-backwards
 legacy_id: SK-EX-UNIT-ECONOMICS
-description: "Work backwards from commercial value and gross margin to maximum allowable CAC, CPL/cost-per-SQL, payback period, and break-even/target ROAS across corporate B2B pipeline, SaaS/subscription, e-commerce, and brand campaigns. Pairs with unit-economics-and-ltv for full cohort LTV analysis."
+description: "Work backwards from commercial value and gross margin to maximum allowable CAC, CPL/cost-per-SQL, payback period, and break-even/target ROAS across corporate B2B pipeline, SaaS/subscription, e-commerce, and brand campaigns. Pairs with unit-economics-and-ltv for full cohort LTV analysis. Use when setting the most a business can pay to win a customer."
 version: "1.0.3"
 ---
 

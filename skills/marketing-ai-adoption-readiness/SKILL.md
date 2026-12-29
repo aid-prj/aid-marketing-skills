@@ -2,7 +2,7 @@
 name: marketing-ai-adoption-readiness
 legacy_id: SK-AI-001
 version: "1.0.3"
-description: "Corporate marketing AI adoption diagnostic and workflow scoping for Japanese in-house teams. Starts from corporate-marketing-intake and Stage 0 root problem, audits marketing workflows to separate high-leverage AI tasks from high-risk or low-fit tasks, sets human-in-the-loop checkpoints, and blocks AI-for-AI's-sake rollouts. Strictly model-agnostic and tool-agnostic."
+description: "Corporate marketing AI adoption diagnostic and workflow scoping for Japanese in-house teams. Starts from corporate-marketing-intake and Stage 0 root problem, audits marketing workflows to separate high-leverage AI tasks from high-risk or low-fit tasks, sets human-in-the-loop checkpoints, and blocks AI-for-AI's-sake rollouts. Strictly model-agnostic and tool-agnostic. Use when a marketing team is deciding where AI fits in its work."
 ---
 
 # Marketing AI Adoption Readiness (Corporate Diagnostic and Workflow Scoping)

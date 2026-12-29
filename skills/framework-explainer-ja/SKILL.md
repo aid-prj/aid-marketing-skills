@@ -2,7 +2,7 @@
 name: framework-explainer-ja
 legacy_id: SK-W19-JA
 version: "1.1.2"
-description: "Explain one checked marketing framework in plain native Japanese for Japanese readers, written for in-house corporate marketing teams as well as other marketing teams. Flow: problem, structure, concrete B2B corporate example, common misuses, actionable takeaway, with a paired visual framework sheet and its clean Markdown twin; defaults to Arc A (4-beat prose story arc via editorial-narrative-arc-ja) for note and long-form articles while remaining strictly prose-first and model-agnostic. Distinct from framework-explainer-je (English written by a Japanese writer) and framework-explainer-en (native English)."
+description: "Explains one checked marketing framework in plain native Japanese: problem, structure, concrete business example, common misuses and a takeaway, with a paired visual sheet and Markdown twin. For English, use framework-explainer-en or framework-explainer-je. Use when explaining one marketing framework in plain Japanese."
 ---
 
 # Framework Explainers (Native Japanese)

@@ -2,7 +2,7 @@
 name: agency-upstream-capability-curriculum
 legacy_id: agency-upstream-capability-curriculum
 version: "1.1.0"
-description: "Trains in-house corporate marketers (and co-working partner teams) to move upstream from tactical order-taking to business-problem framing, Brand Holotype Model alignment, strategic proposal evaluation, and shared brand-equity stewardship in Japanese Markdown."
+description: "Trains in-house corporate marketers (and co-working partner teams) to move upstream from tactical order-taking to business-problem framing, Brand Holotype Model alignment, strategic proposal evaluation, and shared brand-equity stewardship in Japanese Markdown. Use when an in-house team wants to move from taking orders to framing business problems."
 ---
 
 # Agency Upstream Capability Curriculum (外部パートナー上流連携・戦略オリエン高度化カリキュラム)

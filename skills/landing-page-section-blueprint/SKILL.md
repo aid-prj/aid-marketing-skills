@@ -1,7 +1,7 @@
 ---
 name: landing-page-section-blueprint
 legacy_id: SK-EX-LP-BLUEPRINT
-description: "Produce either a surgical single-constraint landing-page fix specification (default for Chain C3 bottleneck fixes) or a complete 4-part hero plus 15-block landing-page blueprint for new corporate pages, complete with publishing-qa, Owner approval, and release/kill gate handoff."
+description: "Produce either a surgical single-constraint landing-page fix specification (default for Chain C3 bottleneck fixes) or a complete 4-part hero plus 15-block landing-page blueprint for new corporate pages, complete with publishing-qa, Owner approval, and release/kill gate handoff. Use when specifying a landing-page fix or a new page layout."
 version: "1.0.3"
 ---
 

@@ -2,7 +2,7 @@
 name: corporate-managing-up-and-alignment
 legacy_id: SK-MU-001
 version: "1.0.5"
-description: "Ongoing upward alignment, executive context mapping, mutual-expectations contracting, C11 measurement-to-budget-defense translation, and boundary/tradeoff playbooks for Japanese in-house corporate marketers. Wired into Chain C1 and Chain C11, with clean handoffs to one-page-memo, boss-agreement-kit, and rapid-daci-decision-roles. Strictly model-agnostic and tool-agnostic."
+description: "Ongoing upward alignment, executive context mapping, mutual-expectations contracting, C11 measurement-to-budget-defense translation, and boundary/tradeoff playbooks for Japanese in-house corporate marketers. Wired into Chain C1 and Chain C11, with clean handoffs to one-page-memo, boss-agreement-kit, and rapid-daci-decision-roles. Strictly model-agnostic and tool-agnostic. Use when a marketer needs agreement from executives or a boss."
 ---
 
 # Corporate Managing Up and Upward Alignment (Executive Context and Budget Defense)

@@ -2,7 +2,7 @@
 name: internal-brand-penetration-measurement
 legacy_id: internal-brand-penetration-measurement
 version: "1.1.0"
-description: "Designs an internal brand penetration measurement system built on the Empathy x Action 2x2 State Grid, including a 5-to-10-minute anonymous employee pulse survey, segment readout template, quarterly action rules, and outer-brand alignment handoff."
+description: "Designs an internal brand penetration measurement system built on the Empathy x Action 2x2 State Grid, including a 5-to-10-minute anonymous employee pulse survey, segment readout template, quarterly action rules, and outer-brand alignment handoff. Use when measuring how far the brand has spread among employees."
 ---
 
 # Internal Brand Penetration Measurement (社内ブランド浸透度測定・共感×行動グリッド設計)

@@ -2,7 +2,7 @@
 name: sns-pr-program-design
 legacy_id: sns-pr-program-design
 version: "1.1.0"
-description: "Guides corporate teams to design results-oriented SNS and PR programs covering target strategy, core concept, narrative/experience design, KPI tree, and a small-scale 4-week test-marketing playbook in tool-agnostic Japanese Markdown."
+description: "Guides corporate teams to design results-oriented SNS and PR programs covering target strategy, core concept, narrative/experience design, KPI tree, and a small-scale 4-week test-marketing playbook in tool-agnostic Japanese Markdown. Use when designing an SNS or PR program."
 ---
 
 # SNS and PR Program Design (成果につながる企業SNS広報・テストマーケティング設計モジュール)

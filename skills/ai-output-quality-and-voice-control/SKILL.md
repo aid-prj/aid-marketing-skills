@@ -2,7 +2,7 @@
 name: ai-output-quality-and-voice-control
 legacy_id: SK-AI-003
 version: "1.0.3"
-description: "Strictly model-agnostic, tool-agnostic corporate AI output quality and Japanese brand-voice control system. Prevents AI-sounding prose upstream (stance and primary-fact brief, 1 to 3 real company voice reference samples, negative-constraint list, uneven-weight skeleton, surface format rules) and runs separated downstream review passes (structure/facts via fact-checking-ja, fabricated-experience check, translationese pass, read-aloud rhythm and symmetric-block check, stock-phrase cleanup via stop-ai-slop-jp then line-editing-ja and publishing-qa) with findings-only human decisions and drift logging."
+description: "Keeps AI-written corporate text in the brand voice and free of AI-sounding prose: a stance and fact brief, real voice samples, a list of things to avoid, and separate review passes for facts, translationese, rhythm and stock phrases. Use when AI-written corporate text must match the brand voice."
 ---
 
 # AI Output Quality and Voice Control (Corporate Brand-Voice System)

@@ -1,6 +1,6 @@
 ---
 name: ipa-effectiveness-brief
-description: "Build an IPA Effectiveness Brief grounded in Binet & Field's evidence on long-term brand building and short-term activation."
+description: "IPA Effectiveness Brief after Binet & Field. Use when balancing long-term brand building and short-term sales activation."
 version: "0.1.8"
 ---
 

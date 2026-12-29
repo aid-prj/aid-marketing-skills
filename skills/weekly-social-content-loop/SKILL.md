@@ -2,7 +2,7 @@
 name: weekly-social-content-loop
 legacy_id: SK-SOCIAL-WEEKLY-LOOP
 version: "0.2.2"
-description: "Run a 4-step weekly social + long-form conversion loop: locked brand voice, outlier analysis, five hooks mapped to a long-form destination, and baseline + conversion review. Works for in-house corporate marketing teams and small businesses across X, LinkedIn, TikTok, Instagram, and long-form hubs."
+description: "Run a 4-step weekly social + long-form conversion loop: locked brand voice, outlier analysis, five hooks mapped to a long-form destination, and baseline + conversion review. Works for in-house corporate marketing teams and small businesses across X, LinkedIn, TikTok, Instagram, and long-form hubs. Use when running a weekly social and long-form content cycle."
 ---
 
 # 4-Step Weekly Social Content Loop

@@ -1,6 +1,6 @@
 ---
 name: see-think-do-care
-description: "Structure audience targeting, content, and KPIs across the See-Think-Do-Care marketing framework."
+description: "Structure audience targeting, content, and KPIs across the See-Think-Do-Care marketing framework. Use when matching audiences, content and measures to buying stages."
 version: "0.1.7"
 ---
 

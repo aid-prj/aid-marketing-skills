@@ -2,7 +2,7 @@
 name: marketer-development-plan
 legacy_id: marketer-development-plan
 version: "1.1.0"
-description: "Builds a practical role-based competency matrix, 90-day and 6-month OJT development milestones, and manager coaching cadence for Japanese corporate marketing teams, linking cleanly into C15 training curricula."
+description: "Builds a practical role-based competency matrix, 90-day and 6-month OJT development milestones, and manager coaching cadence for Japanese corporate marketing teams, linking cleanly into C15 training curricula. Use when planning how marketers on a team will develop their skills."
 ---
 
 # Marketer Development Plan (社内マーケター育成計画・コンピテンシー設計)

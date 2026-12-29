@@ -2,7 +2,7 @@
 name: employer-brand-and-recruiting-story
 legacy_id: employer-brand-and-recruiting-story
 version: "1.1.0"
-description: "Equips corporate marketing and HR teams to build empathy-based recruiting stories by connecting brand purpose, internal resources, and honest candidate value into recruiting message and experience prototypes in Japanese Markdown."
+description: "Equips corporate marketing and HR teams to build empathy-based recruiting stories by connecting brand purpose, internal resources, and honest candidate value into recruiting message and experience prototypes in Japanese Markdown. Use when writing recruiting stories or candidate messages."
 ---
 
 # Employer Brand and Recruiting Story (共感採用ブランディング・採用ストーリー設計モジュール)

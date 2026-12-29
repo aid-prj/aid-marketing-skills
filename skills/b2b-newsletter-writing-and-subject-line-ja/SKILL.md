@@ -1,7 +1,7 @@
 ---
 name: b2b-newsletter-writing-and-subject-line-ja
 version: "1.0.0"
-description: "Write and pre-send test concise Japanese B2B newsletter issues and subject lines that corporate marketers actually open, read at their desk in <= 3 minutes, and act on. Enforces front-loaded Japanese subject lines (24 to 30 full-width chars), preview-text pairing, plain-text parity, zero corporate spam triggers, and a mandatory 4-persona Japanese corporate marketer open/click simulation gate (>= 27/30). Complements b2b-newsletter-sequence-ja. Strictly model-agnostic, platform-agnostic, and tool-agnostic."
+description: "Writes and pre-send tests concise Japanese B2B newsletter issues and subject lines that readers open and act on: front-loaded subject lines, preview text, plain-text parity, no spam triggers, and a simulated open and click check. Use when writing or checking a Japanese B2B newsletter issue or its subject line."
 ---
 
 # B2B Newsletter Issue Writing and Subject-Line Gate (Japanese Corporate Inbox)

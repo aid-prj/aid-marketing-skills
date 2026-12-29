@@ -2,7 +2,7 @@
 name: marketing-organization-operating-model-design
 legacy_id: marketing-organization-operating-model-design
 version: "1.1.0"
-description: "Designs an in-house marketing operating model covering structure options, role boundaries, decision rights, cross-functional interfaces (sales, product, research, executives), and investment-based budget governance in copy-pasteable Japanese Markdown."
+description: "Designs an in-house marketing operating model covering structure options, role boundaries, decision rights, cross-functional interfaces (sales, product, research, executives), and investment-based budget governance in copy-pasteable Japanese Markdown. Use when designing how a marketing organization is structured and decides."
 ---
 
 # Marketing Organization Operating Model Design (マーケティング組織・オペレーティングモデル設計)

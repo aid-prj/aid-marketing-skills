@@ -1,7 +1,7 @@
 ---
 name: social-weekly-scorecard-and-resequencing-ja
 version: "1.0.2"
-description: "Run the deterministic Saturday Japanese X and Note performance scorecard and next-week calendar re-sequencing decision: computes X BM/L (>=1.0x provisional magnet threshold), profile-click-to-follow conversion, Note completion proxy split by GOOGLE SEARCH vs NOTE SUGGESTIONS, evaluates 6 Saturday re-sequencing triggers, maintains the cognitive-mechanics-only Live Outlier Swipe File, and gates Day 30+ monthly visibility checks, pinned-post swaps, and 3-run bottom-quartile kill/rework rules. Strictly model-agnostic and tool-agnostic."
+description: "Runs the Saturday scorecard for Japanese X and note results and decides how to re-sequence next week's calendar: bookmark and like ratios, profile-to-follow conversion, note completion by traffic source, re-sequencing triggers, and monthly checks. Use on the weekly review of X and note results."
 ---
 
 # Social Weekly Scorecard and Re-Sequencing (Japanese X and Note)

@@ -1,7 +1,7 @@
 ---
 name: social-image-and-carousel-packet
 version: "1.1.0"
-description: "Strictly model-agnostic, tool-agnostic vendor-neutral Execution Packet builder for social banners, single images, multi-slide carousels and swipe sequences, Story and Reel covers, and short-video thumbnails. Enforces Separate Picture from Text (never bake Japanese text into raster images; deterministic real-text layer + character-by-character proofing), phone-size readability checks, and Brand Visual Lock to prevent tone-and-manner collapse and uncanny food/product drift."
+description: " Enforces Separate Picture from Text (never bake Japanese text into raster images; deterministic real-text layer + character-by-character proofing), phone-size readability checks, and Brand Visual Lock to prevent tone-and-manner collapse and uncanny food/product drift. Use when preparing social banners, images, carousels, covers or thumbnails."
 ---
 
 # Social Image and Carousel Packet (Banners, Single Images, Carousels, Covers & Thumbnails)

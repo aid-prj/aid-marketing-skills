@@ -1,6 +1,6 @@
 ---
 name: sequential-testing-msprt
-description: "Apply Sequential Testing with Always-Valid P-Values (mSPRT) to monitor experiments continuously without inflating false positives."
+description: "Apply Sequential Testing with Always-Valid P-Values (mSPRT) to monitor experiments continuously without inflating false positives. Use when an experiment must be checked continuously while it runs."
 version: "0.1.7"
 ---
 

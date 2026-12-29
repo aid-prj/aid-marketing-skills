@@ -1,6 +1,6 @@
 ---
 name: hierarchy-of-effects
-description: "Diagnose and plan marketing communication across the stages of the Hierarchy of Effects model."
+description: "Diagnose and plan marketing communication across the stages of the Hierarchy of Effects model. Use when planning communication by the stages a buyer moves through."
 version: "0.1.7"
 ---
 

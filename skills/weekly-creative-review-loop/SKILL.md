@@ -1,7 +1,7 @@
 ---
 name: weekly-creative-review-loop
 legacy_id: SK-EX-CREATIVE-REVIEW
-description: "Run a production weekly corporate creative review and kill/scale decision loop across paid and owned channels: rank winners and losers, score all 8 dimensions, extract evidence-backed why, brief next week's iterations, and enforce Owner approval and Decision Journal handoff."
+description: "Run a weekly corporate creative review and kill/scale decision loop across paid and owned channels: rank winners and losers, score 8 dimensions, extract why, brief next iterations, and hand off to Owner approval. Use weekly to decide which creatives to stop, keep or scale."
 version: "1.0.2"
 ---
 

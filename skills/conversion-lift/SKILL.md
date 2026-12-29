@@ -1,6 +1,6 @@
 ---
 name: conversion-lift
-description: "Design and interpret a Conversion Lift experiment to measure true incremental conversions driven by advertising."
+description: "Design and interpret a Conversion Lift experiment to measure true incremental conversions driven by advertising. Use when measuring the extra conversions an ad really caused."
 version: "0.1.7"
 ---
 

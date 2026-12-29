@@ -1,7 +1,7 @@
 ---
 name: note-to-marketplace-bridge-ja
 version: "1.0.0"
-description: "Design a natural, non-pushy conversion bridge from a free educational Japanese Note article (or owned-hub mirror) to a verified, AI-disclosed fixed-scope marketplace offer (such as a Coconala Tier-A chain offer) without violating the library's calm tone, standalone completion rule, dropped closing line, 9-13 X link ban, or upfront AI-disclosure rules. Strictly model-agnostic and tool-agnostic."
+description: "Design a natural, non-pushy conversion bridge from a free educational Japanese Note article (or owned-hub mirror) to a verified, AI-disclosed fixed-scope marketplace offer (such as a Coconala Tier-A chain offer) without violating the library's calm tone, standalone completion rule, dropped closing line, 9-13 X link ban, or upfront AI-disclosure rules. Strictly model-agnostic and tool-agnostic. Use when a free note article should lead readers to a paid marketplace offer."
 ---
 
 # Note to Marketplace Bridge (Japanese Corporate Marketers)

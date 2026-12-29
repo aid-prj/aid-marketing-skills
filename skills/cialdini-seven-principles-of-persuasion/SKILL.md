@@ -1,6 +1,6 @@
 ---
 name: cialdini-seven-principles-of-persuasion
-description: "Apply Robert Cialdini's Seven Principles of Persuasion ethically to diagnose and strengthen marketing messaging and offers."
+description: "Apply Robert Cialdini's Seven Principles of Persuasion ethically to diagnose and strengthen marketing messaging and offers. Use when checking whether a message or offer persuades ethically."
 version: "0.1.7"
 ---
 

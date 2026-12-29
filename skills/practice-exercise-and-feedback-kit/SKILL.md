@@ -2,7 +2,7 @@
 name: practice-exercise-and-feedback-kit
 legacy_id: practice-exercise-and-feedback-kit
 version: "1.1.2"
-description: "Creates hands-on marketing training exercises, worked model answers, 4-level scoring rubrics, and structured facilitator feedback templates anchored to real corporate brand scenarios in Japanese Markdown."
+description: "Creates hands-on marketing training exercises, worked model answers, 4-level scoring rubrics, and structured facilitator feedback templates anchored to real corporate brand scenarios in Japanese Markdown. Use when building practice exercises for marketing training."
 ---
 
 # Practice Exercise and Feedback Kit (実務演習ワーク・模範解答・評価ルーブリック設計キット)

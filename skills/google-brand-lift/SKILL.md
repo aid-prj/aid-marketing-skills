@@ -1,7 +1,7 @@
 ---
 name: google-brand-lift
 legacy_id: google-brand-lift
-description: "Legacy alias pointer. This former vendor-named slug now resolves to brand-lift-study-design, the vendor-neutral Brand Lift study design skill."
+description: "Legacy alias pointer. This former vendor-named slug now resolves to brand-lift-study-design, the vendor-neutral Brand Lift study design skill. Use when an old request names this slug; it points to brand-lift-study-design."
 version: "0.1.9"
 ---
 
