@@ -7,7 +7,7 @@ description: "Count one group of customers through acquisition, activation, rete
 # AARRR (Pirate Metrics)
 
 ## F1 Header block
-Canonical slug: aarrr-pirate-metrics | Framework: AARRR (Pirate Metrics) | Author credit: Dave McClure, in the exact credit line at F3 | Skill version: v0.1.3 | Master: aarrr-pirate-metrics Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+Canonical slug: aarrr-pirate-metrics | Framework: AARRR (Pirate Metrics) | Author credit: Dave McClure, in the exact credit line at F3 | Skill version: v0.1.5 | Master: aarrr-pirate-metrics Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field AARRR lifecycle diagnosis and weakest step decision at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as counting and checking steps.
 
 ## F2 Source pin
