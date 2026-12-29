@@ -8,7 +8,7 @@ description: "Synthesize the-mom-test and discovery-interview transcripts plus w
 # Discovery Synthesis and Validation Threshold Gate
 
 ## F1 Header block
-Skill ID: this skill | Skill: Discovery Synthesis and Validation Threshold Gate | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: reusable pre-build discovery synthesis and validation-threshold gate for Japanese in-house corporate product marketing, new-business development, B2B/SaaS, and B2C launch teams operating Chain C4.
+Skill ID: this skill | Skill: Discovery Synthesis and Validation Threshold Gate | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28) | Scope: reusable pre-build discovery synthesis and validation-threshold gate for Japanese in-house corporate product marketing, new-business development, B2B/SaaS, and B2C launch teams operating Chain C4.
 Scope statement: this skill takes raw discovery records from `the-mom-test`, `discovery-interview`, sales call logs, and `monetizing-innovation` willingness-to-pay conversations, filters out compliments and hypothetical future promises, quantifies recurring past-behaviour pain and commercial commitment signals against explicit minimum evidence thresholds, and pre-registers numeric PASS and KILL thresholds for the next validation experiment (`validate-before-building` or `pretotyping`). It does NOT conduct interviews, write product specifications, or execute launch campaigns. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
