@@ -1,7 +1,7 @@
 ---
 name: content-type-optimizer
 legacy_id: content-type-optimizer
-version: "1.0.7"
+version: "1.0.8"
 description: "Run a top-down Mission -> Platform -> Audience/CEP/Whitespace -> Asset Inventory -> Content-Type Optimization -> Conversion Bridge -> Topic Prioritization -> Closed-Loop Feedback architecture for any brand or owned content program. Separates format survival (KEEP/RESHAPE/MERGE/CUT) from 100-point topic scoring. Use when deciding which content formats and topics a brand should keep, change or drop."
 ---
 
@@ -34,7 +34,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 ## When the result is a publishing plan
 
-Field 1 to 7 are the working method; the plan handed over also meets Router v6 Section 0S item 6: one story that makes people follow, recurring series, proof posts as the largest share, ten or more post kinds with verdicts, a story line per long piece, volume sized for AI drafting and a person checking, every slot of week one, and review and stop rules. Before Field 3, work backwards from real successful examples (Section 0S item 7), and read [references/content-kinds.md](references/content-kinds.md) line by line so that no kind is missed. The pacing caps below (questions per turn, pilot-sized lists) do not shrink a chain run: research and fill them yourself.
+Fields 1 to 7 are the working method; the plan handed over also follows Router v6 Section 0S. Nothing written in this skill (formats, platforms, mixes, examples, test cases) is an answer for a run. Before Field 3, write the questions Fields 1 to 3 need answered, study real successful examples widely to answer them, and take each content type, its verdict, the mix and the frequency from those finds and the requester's facts, citing them. The pacing caps below (questions per turn, pilot-sized lists) do not shrink a chain run: research and fill them yourself.
 
 ## Required Evidence Inputs
 
@@ -62,9 +62,9 @@ Field 1. Expanded Strategic Anchor (Step 1): lock six explicit anchors before ev
 4. **Top 8 to 10 Category Entry Points (CEPs):** concrete weekday work triggers when the audience experiences pain and looks for help (from `category-entry-points` if supplied, else marked provisional).
 5. **Competitive Whitespace:** what target platforms already over-supply (red ocean) contrasted with the brand's uncrowded, hard-to-copy proof edge.
 6. **Formal Two-Column Asset Inventory:**
-   - **Capability Assets:** executable tools, workflows, benchmarks, real outputs, and quality-control/failure-and-reproof records.
+   - **Capability Assets:** what the brand itself can make or show that others cannot, listed from its real records and material.
    - **Source Assets:** curated external cases, primary books/papers, researched needs maps, and community questions.
-   - **Hybrid Distribution Assets:** reusable visual formats (e.g., portrait carousels, side-by-side comparison cards) and machine-readable paired formats (e.g., clean Markdown twins for AI search citation).
+   - **Hybrid Distribution Assets:** reusable visual and machine-readable forms, chosen from what this run finds working on the planned platforms and what the brand can produce.
 If approved strategy or audience is missing, log the working hypothesis as `暫定 (Provisional)` in an Assumption Ledger so Solo/Pilot Mode can proceed without blocking today's work, and flag Chain 1 alignment as a parallel follow-up before final multi-quarter format lock.
 
 Field 2. Verified Platform Mechanics (Step 1.5): current-year empirical mechanics for each active and planned publishing platform, each with primary source and date (or marked "not supplied - live research required before final lock"):
@@ -100,7 +100,7 @@ Field 6. Asset Assembly, Independent Verification & Synchronized Release Protoco
 
 Field 7. Closed-Loop Feedback Cycle & Kill Criteria (Step 7): fixed 2-to-4-week review rhythm wired into `decision-journal-and-kill-criteria` and Chain 11 (`workflow-reporting`, `workflow-iteration`):
 1. **Track 3 Signal Layers:** short-form high-intent signals (bookmarks, quotes, copy-link shares, replies, negative signals), long-form depth (internal circulation vs. search views, saves, AI-answer citations), and **Primary Operating Measure conversions**.
-2. **Rebalancing Trigger & Kill Criteria:** if top-of-funnel reach rises while primary conversions lag for two consecutive cycles, shift weekly slots toward high-proof formats (side-by-side tests, failure-and-reproof logs, walkthroughs) and audit the Field 4 Conversion Bridge; specify concrete kill criteria to `RESHAPE` or `CUT` any format that fails conversion thresholds across two consecutive review cycles.
+2. **Rebalancing Trigger & Kill Criteria:** if top-of-funnel reach rises while primary conversions lag for two consecutive cycles, shift weekly slots toward the formats whose recorded results move the Primary Operating Measure, checked against what this run found working and audit the Field 4 Conversion Bridge; specify concrete kill criteria to `RESHAPE` or `CUT` any format that fails conversion thresholds across two consecutive review cycles.
 3. **Backlog & CEP Refresh:** feed top-converting CEP clusters into the 10-point Step 7 rubric bonus, and harvest recurring audience objections from replies to refresh Field 1 CEPs.
 
 Credit line, written exactly as the last line of the framework output:

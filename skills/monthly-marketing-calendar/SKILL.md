@@ -1,7 +1,7 @@
 ---
 name: monthly-marketing-calendar
 legacy_id: monthly-marketing-calendar
-version: "0.3.4"
+version: "0.3.5"
 description: "Plan a month of strategy-first, multi-channel marketing in seven steps with an AI assistant, from offer and strategy lock to a checked first week. Works for in-house corporate marketing teams managing external agencies as well as small businesses. Use when planning a month of marketing activity."
 ---
 
@@ -41,7 +41,7 @@ Status: v0.3.2 (2026-12-28), upgraded from v0.2 DRAFT (2026-12-21) to generalize
 - Skill ID: monthly-marketing-calendar
 - Framework name: Strategy-First Monthly Marketing Calendar with an AI Assistant (One File per Decision, Separate Planner and Builder Sessions, 7 Steps from Strategy and Offer Lock to a Checked First Week). Japanese working name: AIアシスタントで1か月分のマーケティングを計画する（意思決定ごとに1ファイル、計画と作成の分離、戦略起点の7ステップ）.
 - Author credit: Library maintainers only, in the exact credit line at F3.
-- Skill version: v0.3.4 (2026-12-28).
+- Skill version: v0.3.5 (2026-12-29).
 - Master equivalent: the held practitioner source pinned at F2, extended with [Local] strategy-first slotting and corporate multi-channel / external-agency governance rules (clearly labeled [Local]).
 - Last checked against sources: 2026-12-28.
 - Job of this skill: given one offer, product line, or brand initiative (for an in-house corporate marketing team managing external agencies and multi-channel calendars, or for a small business), plan a month of marketing using separate planner and builder AI sessions, one file per decision, strategy-first slotting, and the 7 steps from offer/strategy lock to a checked first week.
@@ -65,7 +65,7 @@ Core workflow in order:
 - Step 1. Lock the offer and strategy page (OFFER.md): what is offered, to whom (specific target buyer or corporate decision-maker and their CEPs), positioning and commercial terms (or conversion goal), what can be proven, and for corporate teams, internal/external agency ownership boundaries. Every unproven claim is tagged [NEEDS PROOF].
 - Step 2. Collect the words target buyers actually use (BUYER-WORDS.md): gather real market language from forums, reviews, interviews, support logs, or comments verbatim with source URLs or internal record locators; keep 3 to 5 phrases word for word.
 - Step 3. Propose 5 angles tied to real quotes, then have the marketing lead pick the angle in PICK.md (three lines) using business and strategic judgment.
-- Step 4. Write the brief and strategy-first multi-channel calendar (BRIEF.md and CALENDAR.md): include the active brand voice contract (from voice-system-builder), a "never use" list of unproven or banned phrases, the one belief to shift by a target date, channel role assignments (hub asset live first on Monday that social, email, and partner posts point to), external-agency brief handoffs where applicable, and a disciplined conversion cadence (for example, at most one direct ask per week, on Friday, or zero hard CTA where the brand voice contract forbids it).
+- Step 4. Write the brief and strategy-first multi-channel calendar (BRIEF.md and CALENDAR.md): include the active brand voice contract (from voice-system-builder), a "never use" list of unproven or banned phrases, the one belief to shift by a target date, channel role assignments (what goes live first, when, what points to it: from research), external-agency brief handoffs where applicable, and a disciplined conversion cadence (ask frequency from research; none where the contract forbids).
 - Step 5. Ground the hub asset in live search intent (SEARCH.md): use a live search-data tool (the practitioner source uses ChatSEO; teams record whichever search tool they use) to verify commercial query intent and the page type search engines reward, then specify or build one hub page for that query.
 - Step 6. Run a fresh builder session (WEEK1.md): read three files (BRIEF.md, CALENDAR.md, SEARCH.md) and draft week 1 pieces plus the hub page outline, citing the exact SEARCH.md or BRIEF.md line each piece relies on.
 - Step 7. Send fixes as a numbered list (FIXES.md), never ask for a blind redo: the builder applies only the numbered list and returns a before-and-after table.
@@ -103,7 +103,7 @@ Field 3. Buyer words record (Step 2). The 3 to 5 phrases kept verbatim with sour
 
 Field 4. Angle record (Step 3). The 5 angles proposed, each tied to a real verbatim quote from Field 3, and the angle the marketing lead picked in PICK.md in three lines. Any angle without a quote is recorded as unquoted.
 
-Field 5. Strategy-first brief and multi-channel calendar record (Step 4). The BRIEF.md summary: active brand voice contract carried (built with voice-system-builder, or marked not supplied), "never use" list of unproven or banned phrases, and the one belief to change by a target date. The CALENDAR.md strategy-first slotting record: hub/long-form asset live first on Monday (standing, or not), channel role map (owned long-form, social, email, and external-agency handoffs where applicable), and weekly ask cadence compliant with the active brand voice contract.
+Field 5. Strategy-first brief and multi-channel calendar record (Step 4). The BRIEF.md summary: active brand voice contract carried (built with voice-system-builder, or marked not supplied), "never use" list of unproven or banned phrases, and the one belief to change by a target date. The CALENDAR.md strategy-first slotting record: what goes live first, as researched (standing, or not), channel role map (owned long-form, social, email, and external-agency handoffs where applicable), and weekly ask cadence compliant with the active brand voice contract.
 
 Field 6. Search intent record (Step 5). The live search source used, named honestly as the team's chosen tool; the target commercial or category query, its intent ground from live data, and the page type search engines display; and the hub page specified or built (or marked not built).
 

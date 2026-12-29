@@ -2,7 +2,7 @@
 > **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
 
 ## F1 Header block
-Skill ID: content-type-optimizer | Skill: Content-Type Optimizer (7-Step Mission-to-Asset System) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.6 (2026-12-28) | Scope: reusable Stage 1 content-architecture skill for Chain 6 (Owned Content, SEO/GEO and Organic Distribution Engine) and any brand content-program build, audit, or rebuild.
+Skill ID: content-type-optimizer | Skill: Content-Type Optimizer (7-Step Mission-to-Asset System) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.8 (2026-12-29) | Scope: reusable Stage 1 content-architecture skill for Chain 6 (Owned Content, SEO/GEO and Organic Distribution Engine) and any brand content-program build, audit, or rebuild.
 Scope statement: this skill produces only the seven-field content-type architecture specified at F3 (expanded strategic anchor, verified platform mechanics, format-level survival verdict table, multi-platform conversion bridge and weekly portfolio mix, 100-point topic prioritization rubric, asset assembly and synchronized release protocol, closed-loop feedback and kill criteria). Its core operating law is strict separation: never mix format/type survival (Field 3) with individual topic/piece scoring (Field 5). It hands surviving content types and the conversion bridge downstream into `hero-hub-help`, `see-think-do-care`, `voice-system-builder`, `monthly-marketing-calendar`, and `decision-journal-and-kill-criteria`. It does not draft articles or social posts. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -38,7 +38,7 @@ Verify F3, F4 (CT1 to CT7), F5, F6, F8, and D1 to D6 before release. Record gate
 - Dual-mode output (Markdown default + optional PNG): deliver the copy-pasteable Japanese Markdown summary card (and optionally render a 1-page PNG when image rendering is available).
 
 ## F10 Test hooks
-- T1 (B2B SaaS owned media audit): 6 existing formats including thin news roundups and unverified listicles -> Step 2 issues `CUT` on thin roundups, `RESHAPE` on generic explainers into proof-backed walkthroughs, `KEEP` on benchmark teardowns, and defines the X -> Note -> demo Conversion Bridge.
+- T1 (two unrelated businesses): run the same request for two businesses with nothing in common. PASS only if every content type and verdict traces to a find or a fact of that business, and the two verdict tables could not be swapped.
 - T2 (Missing strategy anchor): requester asks for content types with no locked target audience or primary operating measure -> Field 1 marks "not supplied" and flags escalation to Chain 1 before locking Step 2 verdicts.
 
 ## F11 No leakage
