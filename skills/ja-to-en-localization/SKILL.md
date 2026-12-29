@@ -11,7 +11,7 @@ FW ID: SK-W18 | Framework: JA and EN Localization (Not Translation), JE only | A
 Scope statement: this skill produces only the Master's six-field term-and-register localization at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as term and checking steps. JE only: no EN variant material is in this file.
 
 ## F2 Source pin
-Pin: momong, Medium, December 7, 2026; エリカ, note, March 15, 2026; 保井崇志, note, May 9, 2026; each read first-hand in full, locators in Master source-gate. Labels: [A] primary, [AID] AID bilingual records (seed glossary entries only). Absent evidence: "not supplied". No dictionary or style guide is pinned; none is held.
+Pin: momong, Medium, December 7, 2026; エリカ, note, March 15, 2026; 保井崇志, note, May 9, 2026; each read first-hand in full, locators in Master source-gate. Labels: [A] primary, [Local] the library bilingual records (seed glossary entries only). Absent evidence: "not supplied". No dictionary or style guide is pinned; none is held.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 <!-- BEGIN OUTPUT SPEC -->
