@@ -1,5 +1,6 @@
 ---
 name: evidence-inference-hypothesis-rules
+version: "0.1.0"
 legacy_id: MT-001
 description: "Sort every claim in a plan into observed, inference, hypothesis or unknown, and test the chain from action to result. Use when a plan sounds sure and it is unclear what is really known."
 ---

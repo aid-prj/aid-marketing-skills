@@ -1,5 +1,6 @@
 ---
 name: expectation-setting
+version: "0.1.0"
 legacy_id: SK-B11
 description: "Check what an offer promises about results, time and scope, and write what the client can expect. Use before a job starts."
 ---
@@ -7,7 +8,7 @@ description: "Check what an offer promises about results, time and scope, and wr
 # Expectation Setting
 
 ## F1 Header block
-FW ID: SK-B11 | Framework: Expectation setting | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.3 | Master: SK-B11 Master v1.1 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-B11 | Framework: Expectation setting | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.0 | Master: SK-B11 Master v1.1 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field expectation check at F3 (offer intake, expectation inventory, promise check and verdict per element, the expectation text or the held notice, honesty check, decision and limits). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as checking and record-gathering steps. Boundaries: FW-OQA-027 (passed, P10) owns acceptance checking after delivery; this skill sets expectations BEFORE purchase or agreement. SK-W29 Landing page copy (passed) writes page copy; this skill supplies the expectation content a page or listing must carry. SK-B52 Marketplace rules compliance (in build) checks listings against held rules; this skill applies no marketplace rule. This skill never promises an outcome no held record supports, and it does not publish anything.
 
 ## F2 Source pin

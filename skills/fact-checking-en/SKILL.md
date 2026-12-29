@@ -1,5 +1,6 @@
 ---
 name: fact-checking-en
+version: "0.1.0"
 legacy_id: SK-W14-EN
 description: "Trace every claim, number and quotation in an English draft to its source and mark what fails. Use before publishing. If the draft came from Japanese, use SK-W14-JE."
 ---
@@ -7,7 +8,7 @@ description: "Trace every claim, number and quotation in an English draft to its
 # Fact-Checking and Citations (Native English)
 
 ## F1 Header block
-FW ID: SK-W14-EN | Framework: Fact-checking and citations, native-English variant | Author credit: AID only, in the exact credit line at F3, plus each checked framework's own credit line carried exactly in Field 4 | Skill version: v0.1.2 | Master: SK-W14-EN Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-W14-EN | Framework: Fact-checking and citations, native-English variant | Author credit: AID only, in the exact credit line at F3, plus each checked framework's own credit line carried exactly in Field 4 | Skill version: v0.1.0 | Master: SK-W14-EN Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field check record at F3, for a native English draft, plus the plain block at F8. It contains no translation-drift check points, no back-translation, and no cross-language material; that is SK-W14-JE, a separate line. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as checking steps.
 
 ## F2 Source pin
