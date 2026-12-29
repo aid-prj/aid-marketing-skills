@@ -1,0 +1,54 @@
+manifest_version: "2.0"
+run_id: example-article-01
+deliverable:
+  id: example-article-01
+  type: article
+  public_facing: true
+  shown_to_owner: true
+  maker: writer-seat
+foundation:
+  result: GO
+  checked_at: "2026-12-29 08:50 JST"
+  layers:
+    strategy: {path: ../pass_show_article/locks/strategy-lock.md, lock_status: locked}
+    canonical_quadrant: {path: ../pass_show_article/locks/canonical-quadrant-lock.md, lock_status: locked}
+    brand_holotype: {path: ../pass_show_article/locks/brand-holotype-lock.md, lock_status: locked}
+    perception_flow: {path: ../pass_show_article/locks/perception-flow-lock.md, lock_status: locked}
+stac_objective:
+  path: ../pass_show_article/records/STAC_objective.md
+  locked_at: "2026-12-29 09:00 JST"
+scoring_criteria:
+  path: ../pass_show_article/records/scoring_criteria.md
+  locked_at: "2026-12-29 09:00 JST"
+research:
+  status: done
+  date: "2026-12-29 08:55 JST"
+  sources:
+    - ../pass_show_article/records/research_receipt.md
+    - public best-practice guide on article openings
+skills_loaded:
+  - {name: foundation-order-gate, repository: aid-marketing-skills, version: "1.1.0", sha256: "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"}
+  - {name: stac-objective-setting, repository: aid-marketing-skills, version: "1.0.0", sha256: "aec8fc450198f2017fabf3c1ddca6b671b3ed8d22aef695115b1534ba91ad2bf"}
+  - {name: research-skills-before-iterating-output, repository: aid-marketing-skills, version: "1.2.0", sha256: "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"}
+  - {name: reuse-freshness-gate, repository: aid-marketing-skills, version: "1.0.0", sha256: "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"}
+reuse_freshness:
+  result: Fresh
+  checked_at: "2026-12-29 08:50 JST"
+drafts:
+  - {path: ../pass_show_article/drafts/draft_v1.md, created_at: "2026-12-29 10:00 JST"}
+reviewer:
+  name: independent-reviewer
+  verdict: PASS
+  review_file: ../pass_show_article/records/review_independent.md
+  reviewed_at: "2026-12-29 11:00 JST"
+live_surface:
+  na: true
+  na_reason: not_a_visual_or_profile_item
+score_ledger:
+  path: ../pass_show_article/ledgers/score_ledger.md
+  row_ref: example-article-01
+output_type:
+  name: article
+  registry: ../pass_show_article/output_type_registry.json
+  template_id: article-v1
+owner_questions: []

@@ -1,8 +1,16 @@
 # Changelog: dispatch-quality-gate
 
-## 1.0.0 - 2026-12-29
+## v2.0.1 (2026-12-29)
+- Read foundation lock state only from each record's explicit Status field, failing closed when that field is missing, unrecognized, or conflicting.
 
-- Initial release. Adds the run manifest `aid-run-manifest.yaml` and the script `scripts/aid_dispatch_gate.py` with two stages, `dispatch` and `show`.
-- Checks the foundation-order-gate result and the lock status of Strategy, Canonical Quadrant, Brand Holotype Model and Perception Flow Model; the STAC objective and scoring criteria locked before any draft; the research step; loaded skill versions against main; the reuse-freshness result; a non-maker reviewer; live-surface evidence for visuals and profile items; and the score ledger row.
-- N/A allowed only with a reason code allowed for the field and deliverable type.
-- Unit tests with pass and fail fixtures, including a reproduction of a profile banner run that skipped steps.
+## v2.0.0 (2026-12-29)
+- Unified entry point: integrated one-off visual receipt verification (`--receipt` / `one_off_visual_receipt`) and visual design gate plug-in (`visual_design` / `--visual-gate-script`) into `aid_dispatch_gate.py`.
+- Added `scripts/aid_brief_build.py` (generates delegation briefs from passing dispatch manifests with embedded full `SKILL.md` texts, SHA-256 digests, and `DISPATCH_GATE_RECEIPT: PASS`).
+- Added `scripts/aid_reanchor.py` (generates standing rules + open manifests re-anchoring file).
+- Hardened checks: required `reviewer.review_file` on disk, verified `SKILL.md` SHA-256 against main, enforced required skills per deliverable type (including `carousel`), made STAC lock time >= draft a hard FAIL, forbade `GO_INFERRED` when Perception Flow Model is unlocked.
+- Added append-only failure log (`--failure-log`) and summary (`--summarize-failures`).
+- Added the owner-question filter for manifests and approval packets, and the output-type registry check used with `output-type-onboarding`.
+- Expanded process regression suite and CI trigger paths to cover gate, router, and delegation contract changes.
+
+## v1.0.0 (2026-12-29)
+- Initial release of `dispatch-quality-gate` and `scripts/aid_dispatch_gate.py`.

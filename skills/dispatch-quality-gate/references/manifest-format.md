@@ -58,3 +58,9 @@ Write `{na: true, na_reason: <code>}`. The reason must be allowed for the field 
 ## Lock status
 
 The script reads the `Status:` line in the first 40 lines of each lock file. `PARTIAL`, `NOT FILLED`, `NOT LOCKED`, `UNLOCKED`, `HOLD` or `DRAFT` means not locked.
+
+## Owner Questions and Output Types
+
+Record planned questions to the owner under `owner_questions`. Each item is a question string or a mapping with `question`, optional `options`, and optional `category`. The gate classifies the question itself. Allowed categories are `strategy`, `money`, `legal`, and `irreversible`; `creative` fails. Unrecognized questions also fail closed. Attach approval packets with `approval_packet` or pass `--packet`.
+
+Creative deliverables must name an `output_type` registry entry with a registered template and an approved exemplar. `--output-registry` or `DISPATCH_GATE_OUTPUT_REGISTRY` supplies a project registry. See `skills/output-type-onboarding/SKILL.md`. Internal briefs, internal research, and skill changes are exempt unless they declare an `output_type`.

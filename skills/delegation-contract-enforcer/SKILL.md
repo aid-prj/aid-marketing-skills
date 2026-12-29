@@ -1,13 +1,13 @@
 ---
 name: delegation-contract-enforcer
-version: "1.1.0"
+version: "1.2.0"
 description: "Layer 0 universal meta-process that governs every handoff of work to a worker, subagent, teammate, or external agent. Requires every handoff brief to specify five parts: the objective and Target CTA, the exact SKILL.md paths to read and execute verbatim rather than hand-written summaries, the exact template paths, the mandatory quality and taste gates, and the Proof-of-Execution provenance manifest required on return. Checks the brief before dispatch, checks the returned manifest and artifact on return, and rejects and redirects any return that lacks its manifest or skipped a required skill, template, or gate. Eliminates execution drift in delegated work. Halts with HOLD: Research Required when required inputs are missing. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic."
 ---
 
 # Delegation Contract Enforcer
 
 ## F1 Header block
-Skill slug: delegation-contract-enforcer | Skill: Delegation Contract Enforcer | Skill version: v1.1.0 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, tool/model-agnostic) | Scope: every non-trivial handoff of work to any worker, subagent, teammate, contractor, or external agent, and the return of that work, in any domain.
+Skill slug: delegation-contract-enforcer | Skill: Delegation Contract Enforcer | Skill version: v1.2.0 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, tool/model-agnostic) | Scope: every non-trivial handoff of work to any worker, subagent, teammate, contractor, or external agent, and the return of that work, in any domain.
 Trigger: before dispatching any non-trivial delegation brief, and again when the delegated work is returned. Apply this skill before the brief is sent and before the returned artifact is shown to its owner or reviewer.
 Scope statement: this skill produces only the Delegation Contract Record at F3, which includes the checked handoff contract and the checked return manifest. It solves one problem: delegated work drifts when the worker receives a paraphrase of the governing skills, a vague goal, or no named templates and gates, and then improvises. Requiring exact skill and template paths, named gates, and a provenance manifest on return keeps the worker on the same instructions the delegator intended and makes skipped steps visible. This skill does not perform the delegated work, judge the craft of the returned artifact beyond the contract, or approve delivery; craft judgment belongs to the named gates, and delivery decisions stay with the Owner for confirmation. Every project, brand, or domain specific enters only through explicit generic input slots: Delegation Request, Deliverable Objective / Target CTA, Execution Manifest, Skill Library Inventory, Template Library Inventory, Required Quality and Taste Gates, Worker Access Conditions, Owner for confirmation, and Project Overlay Rules.
 Companion processes: the pre-flight skill discovery process produces the locked execution manifest of skills, templates, and gates that this contract carries; the first-glance taste and craft critique process and the domain taste and design gates are typical gates named in part (d); `handoffs` covers the transfer of a work item and its state between people and asks the receiver to confirm; the root-cause-before-action triage process uses the returned manifest as evidence when a delegated output is later flagged. This skill records their inputs and outputs but does not restate their rules.
@@ -257,11 +257,32 @@ Illustrative example only. Delegation Request: "Have a worker produce a comparis
 3. **Return Check.** The worker returns the chart image and a manifest. The manifest lists the chart and figures skill as read and applied, but lists the chart template as not used, and lists no result for the first-glance critique.
 4. **Return Decision.** REJECTED AND REDIRECTED. Missing or skipped items: chart template not used; first-glance critique not run. The worker receives the same contract with those items named. The chart is not shown to the reporting owner as ready.
 
-## Dispatch Quality Gate (v1.0.1)
+## Dispatch Quality Gate and Receiver Refusal Rule (v1.2.0)
 
-Before a brief is sent, attach an `aid-run-manifest.yaml` (see `dispatch-quality-gate` v1.0.0) and run `aid_dispatch_gate.py --stage dispatch`. When the work comes back, run `--stage show` before it is shown to its owner. A non-zero exit means the contract is not ready: return it with the missing steps named. Do not fill the manifest to make it pass; do the missing step.
+Before a brief is sent, build it with `dispatch-quality-gate`'s `scripts/aid_brief_build.py` from an `aid-run-manifest.yaml` that passes `aid_dispatch_gate.py --stage dispatch`. The orchestrator sends only generated briefs. The generated brief embeds the full current `SKILL.md` text of every listed skill and attaches a `DISPATCH_GATE_RECEIPT: PASS` block.
+
+**Receiver Refusal Rule (hard stop).** Any worker, subagent, or teammate receiving a delegation brief must check for the attached `DISPATCH_GATE_RECEIPT: PASS` block before starting work. If the receipt is missing, stale, or failed, the receiver refuses the brief with `REFUSED: MISSING_DISPATCH_GATE_PASS` and returns it to the orchestrator. Never start work from a hand-written brief.
+
+When the work comes back, run `aid_dispatch_gate.py --stage show` before it is shown to its owner. A non-zero exit means the work is not ready: return it with the missing steps named. Do not edit the manifest to fake a PASS; do the missing step.
+
+## Anti-Excuse Table
+
+| Excuse | Why it fails | Required action |
+|---|---|---|
+| "It is just a small one-off visual." | Profile headers, banners, and avatars are highly visible brand surfaces. | Route through Row 13A and pass `dispatch-quality-gate` in full. |
+| "The mock or upload preview is close enough to the live page." | Platforms crop and scale uploads, which can hide text. | Measure and capture the real page at desktop and mobile widths. |
+| "I already know the skill rules from memory." | Older copies silently drop later fixes. | Generate the brief with the current full skill texts. |
+| "The Perception Flow Model stage is obvious, so we can infer it before the sheet is locked." | Guessing invents strategy on the spot. | Hold until the Perception Flow Model sheet is locked. |
+| "We are in a hurry, so the maker can score it themselves." | Makers see what they intended, not what the reader sees. | Get a separate review file from a non-maker reviewer. |
+| "We can backfill the research record after showing the draft." | Post-hoc research justifies an existing draft instead of shaping it. | Record research first; a missing research record holds the output. |
+| "Let me just ask the owner which tagline or layout they prefer." | Creative choices can be tested with the target readers. | Decide with a reader test against the locked STAC criteria and a non-maker check. |
+
+## Questions to the Owner
+
+Bring the owner only decisions about strategy, money, legal matters, or irreversible actions. Never ask the owner to choose a tagline, sub-line, banner content, layout, or any other creative option. List every planned question under `owner_questions` in the run manifest or packet; `dispatch-quality-gate` rejects creative questions.
 
 ## Changelog
+- v1.2.0 (2026-12-29): Added generated briefs, the receiver refusal rule, the anti-excuse table, and the owner-question filter, on top of the v1.1.0 one-off handoff requirements.
 - v1.1.0 (2026-12-29): Required every brief for a reader-facing or visual deliverable to name `foundation-order-gate`, `research-skills-before-iterating-output`, and a non-maker final check (plus live visible-area measurement and live-render verification for platform visuals). Required the return manifest to record maker and final reviewer identities and reject any return whose final score was issued by the maker.
 - v1.0.1 (2026-12-29): Requires the dispatch-quality-gate run manifest at dispatch and at return.
 - v1.0.0 (2026-12-29): Initial release of the Layer 0 five-part delegation contract, dispatch check, return manifest check, and reject-and-redirect rule.

@@ -1,121 +1,111 @@
 #!/usr/bin/env python3
-"""aid_dispatch_gate.py: mechanical check that a piece of work carries its run manifest
-and that every required step in it is present, real, and in the right order.
+"""Unified dispatch quality gate (dispatch-quality-gate v2.0.1).
 
-Part of the dispatch-quality-gate skill, version 1.0.0 (2026-12-29).
-Standard library only. Python 3.9+.
+Checks one run manifest (aid-run-manifest.yaml) at two points:
+  --stage dispatch   before a delegation brief is sent to a worker
+  --stage show       before a deliverable is shown to the owner or published
 
-Usage:
-  python3 aid_dispatch_gate.py MANIFEST [MANIFEST ...] --stage dispatch|show [options]
+Also unifies:
+  - One-off visual receipt verification (--receipt <ONEOFF_VISUAL_RECEIPT.md> or
+    manifest field one_off_visual_receipt)
+  - Visual design gate plug-in interface (manifest section visual_design and
+    optional --visual-gate-script <path>)
+  - Append-only failure logging (--failure-log <path>) and step-miss summary
+    (--summarize-failures <path>)
 
-Stages:
-  dispatch  Before work starts (delegation brief). Requires: deliverable type and
-            public-facing flag, foundation-order-gate result with the four lock files,
-            locked STAC objective and scoring criteria, research plan or record,
-            skills loaded with versions, reuse-freshness result.
-  show      Before the result is shown to the owner or published. Requires everything
-            in dispatch, plus: research actually done, drafts listed, a non-maker
-            reviewer with a passing verdict, live-surface evidence for visuals and
-            profile items, and a score ledger row.
-
-Options:
-  --root DIR              Base for relative paths (default: the manifest's folder).
-  --versions-file FILE    JSON {"repo-name": {"skill": "1.2.3"}} used instead of the network
-                          or a clone (for tests and offline runs).
-  --private-clone DIR     Local clone of the private skill repository (default name project-overlay-skills).
-  --public-repo NAME      Public skill repository name (default aid-marketing-skills).
-  --private-repo NAME     Private skill repository name (default project-overlay-skills).
-  --public-raw URL        Raw base URL of the public repository main branch.
-  --offline               Do not use the network; public versions are then checked against
-                          --versions-file only, otherwise skipped with a warning.
-  --json                  Print a JSON result instead of text.
-
-Exit codes: 0 PASS (warnings allowed), 1 FAIL (something required is missing or wrong),
-2 usage or manifest unreadable.
+Exit 0: PASS. Exit 1: FAIL (lists every missing or invalid item in plain language).
+Exit 2: usage or unreadable file error.
+Standard library only (Python 3.8+).
 """
+
 import argparse
 import datetime as dt
+import hashlib
 import json
 import os
 import re
+import subprocess
 import sys
 import urllib.error
 import urllib.request
+from pathlib import Path
 
-VERSION = "1.0.0"
+VERSION = "2.0.1"
 JST = dt.timezone(dt.timedelta(hours=9))
+HEX64_RE = re.compile(r"^[0-9a-fA-F]{64}$")
 
-# ---------------------------------------------------------------- YAML subset
+# ---------------------------------------------------------------- minimal YAML
 
 class YamlError(Exception):
     pass
 
 
 def _strip_comment(s):
-    out, q = [], None
+    q = None
     for i, ch in enumerate(s):
         if q:
-            out.append(ch)
-            if ch == q:
+            if ch == q and (i == 0 or s[i - 1] != "\\"):
                 q = None
         elif ch in ("'", '"'):
             q = ch
-            out.append(ch)
-        elif ch == "#" and (i == 0 or s[i - 1] in " \t"):
-            break
-        else:
-            out.append(ch)
-    return "".join(out).rstrip()
+        elif ch == "#" and (i == 0 or s[i - 1].isspace()):
+            return s[:i].rstrip()
+    return s.rstrip()
 
 
 def _split_flow(s):
-    parts, depth, q, cur = [], 0, None, []
-    for ch in s:
+    out, buf, depth, q = [], [], 0, None
+    for i, ch in enumerate(s):
         if q:
-            cur.append(ch)
-            if ch == q:
+            buf.append(ch)
+            if ch == q and (i == 0 or s[i - 1] != "\\"):
                 q = None
-            continue
-        if ch in ("'", '"'):
+        elif ch in ("'", '"'):
             q = ch
+            buf.append(ch)
         elif ch in "[{":
             depth += 1
+            buf.append(ch)
         elif ch in "]}":
             depth -= 1
-        if ch == "," and depth == 0:
-            parts.append("".join(cur))
-            cur = []
+            buf.append(ch)
+        elif ch == "," and depth == 0:
+            out.append("".join(buf).strip())
+            buf = []
         else:
-            cur.append(ch)
-    if cur or parts:
-        parts.append("".join(cur))
-    return [p.strip() for p in parts if p.strip()]
+            buf.append(ch)
+    tail = "".join(buf).strip()
+    if tail:
+        out.append(tail)
+    return out
 
 
 def _scalar(v):
     v = v.strip()
-    if v == "":
+    if not v or v in ("null", "Null", "NULL", "~"):
         return None
-    if len(v) >= 2 and v[0] == v[-1] and v[0] in ("'", '"'):
-        inner = v[1:-1]
-        return inner.replace("''", "'") if v[0] == "'" else inner.replace('\\"', '"')
-    if v.startswith("[") and v.endswith("]"):
-        return [_scalar(p) for p in _split_flow(v[1:-1])]
-    if v.startswith("{") and v.endswith("}"):
-        d = {}
-        for p in _split_flow(v[1:-1]):
-            if ":" not in p:
-                raise YamlError("bad inline mapping item: " + p)
-            k, val = p.split(":", 1)
-            d[_scalar(k)] = _scalar(val)
-        return d
-    low = v.lower()
-    if low in ("true", "yes"):
+    if v in ("true", "True", "TRUE"):
         return True
-    if low in ("false", "no"):
+    if v in ("false", "False", "FALSE"):
         return False
-    if low in ("null", "~"):
-        return None
+    if len(v) >= 2 and v[0] == v[-1] and v[0] in ("'", '"'):
+        return v[1:-1]
+    if v.startswith("[") and v.endswith("]"):
+        inner = v[1:-1].strip()
+        return [] if not inner else [_scalar(x) for x in _split_flow(inner)]
+    if v.startswith("{") and v.endswith("}"):
+        inner = v[1:-1].strip()
+        if not inner:
+            return {}
+        d = {}
+        for part in _split_flow(inner):
+            k, val = _key_split(part)
+            d[k] = _scalar(val)
+        return d
+    if re.fullmatch(r"-?\d+", v):
+        return int(v)
+    if re.fullmatch(r"-?\d+\.\d+", v):
+        return float(v)
     return v
 
 
@@ -123,154 +113,141 @@ def _key_split(s):
     q = None
     for i, ch in enumerate(s):
         if q:
-            if ch == q:
+            if ch == q and (i == 0 or s[i - 1] != "\\"):
                 q = None
-        elif ch in ("'", '"') and i == 0:
+        elif ch in ("'", '"'):
             q = ch
-        elif ch == ":" and (i + 1 == len(s) or s[i + 1] in " \t"):
-            return s[:i].strip().strip("'\"'"), s[i + 1:].strip()
-    return None
+        elif ch == ":" and (i + 1 == len(s) or s[i + 1].isspace()):
+            return s[:i].strip().strip("'\""), s[i + 1:].strip()
+    raise YamlError("expected 'key: value', got: %r" % s)
 
 
 def parse_yaml(text):
-    lines = []
-    for n, raw in enumerate(text.splitlines(), 1):
-        if "\t" in raw[: len(raw) - len(raw.lstrip())]:
-            raise YamlError("tab in indentation on line %d" % n)
-        s = _strip_comment(raw)
-        if not s.strip() or s.strip() == "---":
+    raw = []
+    for lineno, line in enumerate(text.splitlines(), 1):
+        clean = _strip_comment(line)
+        if not clean.strip():
             continue
-        lines.append((n, len(s) - len(s.lstrip(" ")), s.strip()))
-    if not lines:
+        indent = len(line) - len(line.lstrip(" "))
+        if "\t" in line[:indent]:
+            raise YamlError("line %d: tabs are not allowed for indentation" % lineno)
+        raw.append((indent, clean.strip(), lineno))
+    if not raw:
         return {}
-    value, idx = _parse_block(lines, 0, lines[0][1])
-    if idx != len(lines):
-        raise YamlError("unexpected content on line %d" % lines[idx][0])
-    return value
+    val, idx = _parse_block(raw, 0, raw[0][0])
+    if idx != len(raw):
+        raise YamlError("line %d: unexpected indentation" % raw[idx][2])
+    return val
 
 
 def _parse_block(lines, i, indent):
-    if lines[i][2].startswith("- ") or lines[i][2] == "-":
+    if lines[i][1].startswith("- ") or lines[i][1] == "-":
         return _parse_list(lines, i, indent)
     return _parse_map(lines, i, indent)
 
 
 def _parse_list(lines, i, indent):
     out = []
-    while i < len(lines) and lines[i][1] == indent and (lines[i][2].startswith("- ") or lines[i][2] == "-"):
-        n, _, s = lines[i]
-        item = s[1:].strip()
+    while i < len(lines) and lines[i][0] == indent and (lines[i][1].startswith("- ") or lines[i][1] == "-"):
+        body = lines[i][1][2:].strip() if lines[i][1].startswith("- ") else ""
         i += 1
-        if item == "":
-            if i < len(lines) and lines[i][1] > indent:
-                v, i = _parse_block(lines, i, lines[i][1])
-                out.append(v)
+        if not body:
+            if i < len(lines) and lines[i][0] > indent:
+                item, i = _parse_block(lines, i, lines[i][0])
             else:
-                out.append(None)
+                item = None
+            out.append(item)
             continue
-        kv = None if item.startswith(("{", "[")) else _key_split(item)
-        if kv is None:
-            out.append(_scalar(item))
-            continue
-        # list item that starts a mapping: collect this key and following deeper lines
-        sub = [(n, indent + 2, item)]
-        while i < len(lines) and lines[i][1] > indent:
-            sub.append(lines[i])
-            i += 1
-        v, j = _parse_map(sub, 0, indent + 2)
-        if j != len(sub):
-            raise YamlError("unexpected content on line %d" % sub[j][0])
-        out.append(v)
+        if (body[0] not in "[{'\"" and ":" in body
+                and (body.endswith(":") or ": " in body)):
+            k, v = _key_split(body)
+            d = {}
+            if v:
+                d[k] = _scalar(v)
+            elif i < len(lines) and lines[i][0] > indent + 2:
+                d[k], i = _parse_block(lines, i, lines[i][0])
+            else:
+                d[k] = None
+            if i < len(lines) and lines[i][0] > indent:
+                extra, i = _parse_map(lines, i, lines[i][0])
+                d.update(extra)
+            out.append(d)
+        else:
+            out.append(_scalar(body))
     return out, i
 
 
 def _parse_map(lines, i, indent):
     out = {}
-    while i < len(lines) and lines[i][1] == indent:
-        n, _, s = lines[i]
-        if s.startswith("- "):
-            break
-        kv = _key_split(s)
-        if kv is None:
-            raise YamlError("expected 'key: value' on line %d" % n)
-        k, v = kv
-        if k in out:
-            raise YamlError("duplicate key '%s' on line %d" % (k, n))
+    while i < len(lines) and lines[i][0] == indent and not (lines[i][1].startswith("- ") or lines[i][1] == "-"):
+        k, v = _key_split(lines[i][1])
         i += 1
-        if v in ("|", ">", "|-", ">-"):
-            block = []
-            while i < len(lines) and lines[i][1] > indent:
-                block.append(lines[i][2])
-                i += 1
-            out[k] = ("\n" if v.startswith("|") else " ").join(block)
-        elif v == "":
-            if i < len(lines) and (lines[i][1] > indent or (lines[i][1] == indent and lines[i][2].startswith("- "))):
-                out[k], i = _parse_block(lines, i, lines[i][1])
-            else:
-                out[k] = None
-        else:
+        if v:
             out[k] = _scalar(v)
+        elif i < len(lines) and lines[i][0] > indent:
+            out[k], i = _parse_block(lines, i, lines[i][0])
+        else:
+            out[k] = None
     return out, i
 
-# ---------------------------------------------------------------- time helpers
+# ---------------------------------------------------------------- timestamps
 
 TS_RE = re.compile(
-    r"(20\d\d)-(\d\d)-(\d\d)(?:[T ]\s*(\d\d):(\d\d)(?::(\d\d))?)?\s*(Z|[+-]\d\d:?\d\d)?"
+    r"^(\d{4}-\d{2}-\d{2})(?:[ T](\d{2}:\d{2})(?::(\d{2}))?)?"
+    r"(?:\s*(Z|UTC|JST|[+-]\d{2}:?\d{2}))?$"
 )
 
 
 def parse_ts(value):
-    """Return (datetime, has_time) or None."""
+    """Return (aware datetime, has_time) or None."""
     if value is None:
         return None
-    if isinstance(value, dt.datetime):
-        return (value, True)
-    m = TS_RE.search(str(value))
+    s = str(value).strip().strip('"').strip("'")
+    m = TS_RE.match(s)
     if not m:
         return None
-    y, mo, d, hh, mm, ss, tz = m.groups()
-    try:
-        if hh is None:
-            return (dt.datetime(int(y), int(mo), int(d), tzinfo=JST), False)
-        zone = JST
-        if tz == "Z":
-            zone = dt.timezone.utc
-        elif tz:
-            tz = tz.replace(":", "")
-            sign = 1 if tz[0] == "+" else -1
-            zone = dt.timezone(sign * dt.timedelta(hours=int(tz[1:3]), minutes=int(tz[3:5])))
-        return (dt.datetime(int(y), int(mo), int(d), int(hh), int(mm), int(ss or 0), tzinfo=zone), True)
-    except ValueError:
-        return None
+    d_part, t_part, sec_part, tz_part = m.groups()
+    y, mo, d = (int(x) for x in d_part.split("-"))
+    has_time = t_part is not None
+    hh, mm = (int(x) for x in t_part.split(":")) if has_time else (0, 0)
+    ss = int(sec_part) if sec_part else 0
+    if not tz_part or tz_part == "JST":
+        tz = JST
+    elif tz_part in ("Z", "UTC"):
+        tz = dt.timezone.utc
+    else:
+        sign = 1 if tz_part[0] == "+" else -1
+        digits = tz_part[1:].replace(":", "")
+        tz = dt.timezone(dt.timedelta(hours=sign * int(digits[:2]), minutes=sign * int(digits[2:])))
+    return dt.datetime(y, mo, d, hh, mm, ss, tzinfo=tz), has_time
 
 
 def mtime_of(path):
-    return dt.datetime.fromtimestamp(os.path.getmtime(path), JST)
+    return dt.datetime.fromtimestamp(os.path.getmtime(path), tz=JST)
 
 
 def strictly_before(a, b):
-    """a and b are (datetime, has_time). True only if a is provably earlier than b."""
-    (ta, ha), (tb, hb) = a, b
-    if ha and hb:
-        return ta < tb
-    da, db = ta.astimezone(JST).date(), tb.astimezone(JST).date()
-    return da < db
+    """True when timestamp a is provably earlier than timestamp b."""
+    dt_a, ta = a
+    dt_b, tb = b
+    if ta and tb:
+        return dt_a < dt_b
+    return dt_a.astimezone(JST).date() < dt_b.astimezone(JST).date()
 
-# ---------------------------------------------------------------- rules
+# ---------------------------------------------------------------- schema rules
 
 TYPES = {
-    "profile_visual": {"visual_or_profile": True},
-    "visual": {"visual_or_profile": True},
-    "profile_text": {"visual_or_profile": True},
-    "social_post": {"visual_or_profile": False},
-    "article": {"visual_or_profile": False},
-    "brief": {"visual_or_profile": False},
-    "internal_research": {"visual_or_profile": False},
-    "skill_change": {"visual_or_profile": False},
+    "profile_visual": {"visual_or_profile": True, "creative": True, "visual": True},
+    "visual": {"visual_or_profile": True, "creative": True, "visual": True},
+    "carousel": {"visual_or_profile": True, "creative": True, "visual": True},
+    "profile_text": {"visual_or_profile": True, "creative": True, "visual": False},
+    "social_post": {"visual_or_profile": False, "creative": True, "visual": False},
+    "article": {"visual_or_profile": False, "creative": True, "visual": False},
+    "brief": {"visual_or_profile": False, "creative": False, "visual": False},
+    "internal_research": {"visual_or_profile": False, "creative": False, "visual": False},
+    "skill_change": {"visual_or_profile": False, "creative": False, "visual": False},
 }
 
-# Allowed N/A reasons per field. A reason is allowed for a type only if the type is listed,
-# or the list contains "*".
 NA_ALLOWED = {
     "foundation": {
         "not_reader_facing": {"internal_research", "skill_change"},
@@ -293,8 +270,11 @@ NA_ALLOWED = {
     },
     "live_surface": {
         "not_a_visual_or_profile_item": {t for t, v in TYPES.items() if not v["visual_or_profile"]},
-        "internal_only_not_for_a_platform": {"visual"},
-            },
+        "internal_only_not_for_a_platform": {"visual", "carousel"},
+    },
+    "visual_design": {
+        "not_a_visual_deliverable": {t for t, v in TYPES.items() if not v["visual"]},
+    },
     "score_ledger": {
         "brief_not_scored": {"brief"},
         "internal_research_not_scored": {"internal_research"},
@@ -308,12 +288,34 @@ FIELD_LABEL = {
     "stac_objective": "locked STAC objective",
     "scoring_criteria": "scoring criteria",
     "research": "research step",
-    "skills_loaded": "skills loaded with versions",
+    "skills_loaded": "skills loaded with versions and sha256",
     "reuse_freshness": "reuse-freshness check",
-    "reviewer": "non-maker reviewer",
+    "reviewer": "non-maker reviewer and review file",
     "live_surface": "live-surface verification",
+    "visual_design": "visual design standard check",
+    "one_off_visual_receipt": "one-off visual receipt",
     "score_ledger": "score ledger row",
     "drafts": "draft files",
+    "owner_questions": "questions planned for the owner",
+    "output_type": "registered output-type template and exemplar",
+}
+
+FIELD_TO_SKILL = {
+    "foundation": "foundation-order-gate",
+    "stac_objective": "stac-objective-setting",
+    "scoring_criteria": "stac-objective-setting",
+    "research": "research-skills-before-iterating-output",
+    "skills_loaded": "pre-flight-skill-discovery / delegation-contract-enforcer",
+    "reuse_freshness": "reuse-freshness-gate",
+    "reviewer": "generated-asset-acceptance-check / publishing-qa",
+    "live_surface": "generated-asset-acceptance-check / visual-copy-conciseness",
+    "visual_design": "brand-visual-lock-and-series-consistency",
+    "one_off_visual_receipt": "dispatch-quality-gate",
+    "score_ledger": "output-score-ledger",
+    "drafts": "dispatch-quality-gate",
+    "owner_questions": "delegation-contract-enforcer",
+    "output_type": "output-type-onboarding",
+    "deliverable": "front-door-triage",
 }
 
 LAYERS = [
@@ -324,6 +326,10 @@ LAYERS = [
 ]
 
 VERSION_RE = re.compile(r"^v?(\d+\.\d+\.\d+)$")
+PLACEHOLDER_RE = re.compile(
+    r"^\s*(|<.*>|none|n/?a|tbd|missing|not run|not supplied|-|none recorded)\s*$",
+    re.IGNORECASE,
+)
 
 
 def norm_version(v):
@@ -333,8 +339,17 @@ def norm_version(v):
     return m.group(1) if m else None
 
 
+def sha256_bytes(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def sha256_file(path):
+    with open(path, "rb") as f:
+        return sha256_bytes(f.read())
+
+
 def skill_version_from_text(text):
-    m = re.search(r"^version:\s*[\"']?v?(\d+\.\d+\.\d+)", text, re.M)
+    m = re.search(r'^version:\s*["\']?v?(\d+\.\d+\.\d+)', text, re.M)
     if m:
         return m.group(1)
     m = re.search(r"Skill version:\s*\**v?(\d+\.\d+\.\d+)", text)
@@ -348,23 +363,411 @@ def skill_version_from_text(text):
     return m.group(1) if m else None
 
 
+def _explicit_lock_parser():
+    import importlib.util
+    source = Path(__file__).resolve().parent / "aid_lock_status.py"
+    spec = importlib.util.spec_from_file_location("aid_lock_status", source)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
 def lock_status_from_text(text):
     """Read the lock status stated in a foundation record. Returns locked / partial / unlocked / unknown."""
-    head = "\n".join(text.splitlines()[:40])
-    m = re.search(r"^\s*[-*]?\s*\**Status\**:?\**\s*[:：]?\s*(.+)$", head, re.M | re.I)
-    line = m.group(1) if m else ""
-    up = line.upper()
-    if not line:
-        if re.search(r"\bLOCKED\b", head):
-            return "locked", "(no Status line; LOCKED found near the top)"
-        return "unknown", "(no Status line found)"
-    if "PARTIAL" in up or "NOT FILLED" in up or "NOT LOCKED" in up or "UNLOCKED" in up or "HOLD" in up or "DRAFT" in up:
-        return "partial" if "PARTIAL" in up else "unlocked", line.strip()
-    if "LOCKED" in up:
-        if re.search(r"NOT FILLED|未確認", head) and "PERCEPTION" in head.upper():
-            return "partial", line.strip()
-        return "locked", line.strip()
-    return "unknown", line.strip()
+    state, detail = _explicit_lock_parser().parse_lock_status(text)
+    if state == "LOCKED":
+        return "locked", detail
+    if state == "PARTIAL LOCK":
+        return "partial", detail
+    if state == "UNKNOWN":
+        return "unknown", detail
+    return "unlocked", detail
+
+
+def required_skills_for(dtype, manifest):
+    """Return the required skill slugs for a deliverable type."""
+    reqs = []
+    if not is_na(manifest.get("foundation")):
+        reqs.append("foundation-order-gate")
+    if not is_na(manifest.get("stac_objective")):
+        reqs.append("stac-objective-setting")
+    if dtype == "brief":
+        reqs.extend(["pre-flight-skill-discovery", "delegation-contract-enforcer"])
+    info = TYPES.get(dtype) or {}
+    if info.get("creative") and not is_na(manifest.get("research")):
+        reqs.append("research-skills-before-iterating-output")
+    if info.get("visual"):
+        reqs.extend([
+            "generated-asset-acceptance-check",
+            "brand-visual-lock-and-series-consistency",
+        ])
+    if dtype == "carousel":
+        reqs.append("carousel-and-diagram-sequence-brief")
+    seen, out = set(), []
+    for r in reqs:
+        if r not in seen:
+            seen.add(r)
+            out.append(r)
+    return out
+
+
+# ---------------------------------------------------------------- one-off visual receipt sub-check
+
+RECEIPT_NAME = "ONEOFF_VISUAL_RECEIPT.md"
+RECEIPT_SECTION_ALIASES = {
+    "foundation": ("foundation order record", "foundation-order-gate", "foundation gate"),
+    "research": ("research record", "research-skills-before-iterating-output", "pre-design research"),
+    "final": ("non-maker final check", "non-maker visual check", "generated-asset-acceptance-check", "final check"),
+    "visible": ("live visible-area measurement", "live visible area measurement", "visible-area measurement", "visible area measurement"),
+    "render": ("live-render verification", "live render verification", "live page verification"),
+}
+RECEIPT_UNLOCKED_RE = re.compile(
+    r"\b(PARTIAL\s+LOCK|UNLOCKED|NOT\s+LOCKED|HOLD\s*:|DRAFT|PROVISIONAL|PENDING|UNFILLED|STALE)\b",
+    re.IGNORECASE,
+)
+RECEIPT_LOCKED_RE = re.compile(r"\bLOCKED\b", re.IGNORECASE)
+
+
+def _r_parse_dt(value):
+    if not value:
+        return None
+    s = value.strip()
+    m = re.search(r"(\d{4}-\d{2}-\d{2})(?:[T ](\d{2}:\d{2})(?::(\d{2}))?)?", s)
+    if not m:
+        return None
+    d, hm, sec = m.group(1), m.group(2), m.group(3)
+    iso = f"{d}T{hm}:{sec or '00'}" if hm else f"{d}T00:00:00"
+    try:
+        return dt.datetime.fromisoformat(iso)
+    except ValueError:
+        return None
+
+
+def _r_split_sections(text):
+    sections = {"_head": []}
+    cur = "_head"
+    for line in text.splitlines():
+        m = re.match(r"^\s*#{1,4}\s+(.+?)\s*$", line)
+        if m:
+            heading = re.sub(r"^\d+[\.)]\s*", "", m.group(1)).strip().lower()
+            cur = f"_other:{heading}"
+            for key, aliases in RECEIPT_SECTION_ALIASES.items():
+                if any(a in heading for a in aliases):
+                    cur = key
+                    break
+            sections.setdefault(cur, [])
+        else:
+            sections.setdefault(cur, []).append(line)
+    return {k: "\n".join(v) for k, v in sections.items()}
+
+
+def _r_field(text, *names):
+    for name in names:
+        pat = rf"^\s*(?:[-*]\s*)?(?:\*\*)?{re.escape(name)}(?:\*\*)?\s*[:：]\s*(.+?)\s*$"
+        m = re.search(pat, text, re.IGNORECASE | re.MULTILINE)
+        if m:
+            val = m.group(1).strip().strip(chr(96)).strip("*").strip()
+            if val:
+                return val
+    return None
+
+
+def _r_table_rows(text):
+    lines = [ln.strip() for ln in text.splitlines() if ln.strip().startswith("|")]
+    if len(lines) < 3:
+        return []
+    headers = [c.strip().lower() for c in lines[0].strip("|").split("|")]
+    rows = []
+    for ln in lines[2:]:
+        cells = [c.strip() for c in ln.strip("|").split("|")]
+        if len(cells) < len(headers):
+            cells += [""] * (len(headers) - len(cells))
+        if all(set(c) <= {"-", ":", " "} for c in cells):
+            continue
+        rows.append(dict(zip(headers, cells)))
+    return rows
+
+
+def _r_col(row, *needles):
+    for k, v in row.items():
+        if all(n in k for n in needles):
+            return v.strip().strip(chr(96))
+    return ""
+
+
+def _r_is_blank(v):
+    return v is None or bool(PLACEHOLDER_RE.match(v))
+
+
+def _r_norm_id(v):
+    return re.sub(r"[^a-z0-9]+", "", (v or "").lower())
+
+
+def _r_resolve_path(p, base):
+    raw = Path(p.strip().strip(chr(96)))
+    return raw if raw.is_absolute() else (base / raw)
+
+
+def _r_status_of_record(path):
+    return _explicit_lock_parser().status_of_record(path)
+
+
+def _r_run_cascade(cascade_script, target, bc_dir, graph, lock):
+    if not cascade_script or not Path(cascade_script).is_file():
+        return 0, "cascade checker not present"
+    cmd = [sys.executable, str(cascade_script), "--check", "--target", target]
+    if bc_dir:
+        cmd += ["--brand-context-dir", str(bc_dir)]
+    if graph:
+        cmd += ["--graph", str(graph)]
+    if lock:
+        cmd += ["--lock-file", str(lock)]
+    proc = subprocess.run(cmd, capture_output=True, text=True)
+    return proc.returncode, (proc.stdout + proc.stderr).strip()
+
+
+def _r_platforms(sec):
+    out = {}
+    for r in _r_table_rows(sec):
+        p = _r_col(r, "platform")
+        if p and not _r_is_blank(p):
+            out[p.strip().lower()] = r
+    return out
+
+
+def evaluate_oneoff_receipt(deliverable_dir, receipt_path, bc_dir=None, cascade_opts=None):
+    """Evaluate ONEOFF_VISUAL_RECEIPT.md. Returns (errors, notes)."""
+    errors, notes = [], []
+    cascade_opts = cascade_opts or {}
+    if receipt_path is None and deliverable_dir is not None:
+        receipt_path = Path(deliverable_dir) / RECEIPT_NAME
+    elif receipt_path is not None:
+        receipt_path = Path(receipt_path)
+    if receipt_path is None or not receipt_path.is_file():
+        errors.append(f"ONEOFF_VISUAL_RECEIPT_MISSING: no receipt at {receipt_path}; a one-off or visual deliverable without the receipt fails closed")
+        return errors, notes
+
+    text = receipt_path.read_text(encoding="utf-8", errors="replace")
+    sections = _r_split_sections(text)
+    head = "\n".join(v for k, v in sections.items() if k == "_head" or k.startswith("_other:"))
+    receipt_dir = receipt_path.parent
+
+    # 1. Foundation
+    sec = sections.get("foundation")
+    if sec is None or not sec.strip():
+        errors.append("FOUNDATION_RECORD_MISSING: receipt has no Foundation Order Record (foundation-order-gate) section")
+    else:
+        verdict = _r_field(sec, "verdict", "foundation verdict", "gate verdict", "status")
+        if _r_is_blank(verdict) or not re.match(r"^GO\b", verdict, re.IGNORECASE):
+            errors.append(f"FOUNDATION_NOT_PASS: foundation-order-gate verdict must start with GO, got {verdict!r}")
+        if re.search(r"\binferred\b", verdict or "", re.IGNORECASE):
+            errors.append("FOUNDATION_PFM_INFERRED: inferred Perception Flow Model stage does not pass one-off visual gate; every foundation layer must be LOCKED")
+        rows = _r_table_rows(sec)
+        required_layers = [
+            ("strategy", "Strategy"),
+            ("quadrant", "Canonical Quadrant"),
+            ("holotype", "Brand Holotype Model"),
+            ("perception", "Perception Flow Model"),
+        ]
+        found_layers = {}
+        for row in rows:
+            lname = (_r_col(row, "layer") or _r_col(row, "artifact") or _r_col(row, "foundation")).lower()
+            for key, _ in required_layers:
+                if key in lname or (key == "perception" and "pfm" in lname):
+                    found_layers[key] = row
+        for key, label in required_layers:
+            if key not in found_layers:
+                errors.append(f"FOUNDATION_LAYER_MISSING: foundation table is missing required layer '{label}'")
+                continue
+            row = found_layers[key]
+            claimed = _r_col(row, "status") or _r_col(row, "lock")
+            rec_path_s = _r_col(row, "path") or _r_col(row, "record") or _r_col(row, "file")
+            if _r_is_blank(claimed) or RECEIPT_UNLOCKED_RE.search(claimed) or not RECEIPT_LOCKED_RE.search(claimed):
+                errors.append(f"FOUNDATION_LAYER_UNLOCKED: {label} status in receipt is {claimed!r}; must be LOCKED")
+            if _r_is_blank(rec_path_s):
+                errors.append(f"FOUNDATION_LAYER_PATH_MISSING: {label} has no record file path in receipt")
+            else:
+                rp = _r_resolve_path(rec_path_s, receipt_dir)
+                if not rp.is_file() and bc_dir is not None:
+                    alt = Path(bc_dir) / Path(rec_path_s).name
+                    if alt.is_file():
+                        rp = alt
+                disk_status = _r_status_of_record(rp)
+                if disk_status == "MISSING":
+                    errors.append(f"FOUNDATION_LAYER_FILE_NOT_FOUND: {label} record does not exist at {rp}")
+                elif disk_status != "LOCKED":
+                    errors.append(f"FOUNDATION_LAYER_UNLOCKED: {label} record on disk ({rp}) is {disk_status}, not LOCKED")
+                else:
+                    notes.append(f"foundation ok: {label} LOCKED ({rp.name})")
+        if not cascade_opts.get("skip_cascade"):
+            target = cascade_opts.get("target") or "one-off-visual"
+            rc, out = _r_run_cascade(
+                cascade_opts.get("cascade_script"),
+                target,
+                bc_dir,
+                cascade_opts.get("graph"),
+                cascade_opts.get("lock"),
+            )
+            if rc != 0:
+                errors.append("STALE_UPSTREAM_DEPENDENCY: " + (out.splitlines()[0] if out else f"cascade stale for {target}"))
+            else:
+                notes.append(out.splitlines()[0] if out else f"cascade clean for target '{target}'")
+
+    # 2. Research
+    rsec = sections.get("research")
+    if rsec is None:
+        errors.append("RESEARCH_RECORD_MISSING: receipt has no Research Record (research-skills-before-iterating-output) from before the first design iteration")
+    else:
+        if "research-skills-before-iterating-output" not in rsec.lower():
+            errors.append("RESEARCH_RECORD_MISSING: Research Record does not name research-skills-before-iterating-output")
+        first = _r_parse_dt(_r_field(head + "\n" + rsec, "first_design_iteration_at", "first design iteration", "first_design_iteration"))
+        if first is None:
+            errors.append("RESEARCH_ORDER_UNPROVEN: first design iteration timestamp is missing, so research cannot be shown to precede design")
+        rdate = _r_parse_dt(_r_field(rsec, "research_date", "research date", "researched_at", "receipt date"))
+        if rdate is None:
+            errors.append("RESEARCH_DATE_MISSING: Research Record has no research date")
+        elif first is not None and rdate >= first:
+            errors.append(f"RESEARCH_AFTER_DESIGN: research date {rdate:%Y-%m-%d %H:%M} is not before first design iteration {first:%Y-%m-%d %H:%M}")
+        sources = []
+        for r in _r_table_rows(rsec):
+            src = _r_col(r, "url") or _r_col(r, "source") or _r_col(r, "title")
+            if src and not _r_is_blank(src):
+                sources.append(r)
+        if not sources:
+            errors.append("RESEARCH_SOURCES_MISSING: Research Record cites no source (sources table with URL or publication)")
+        for r in sources:
+            d = _r_parse_dt(_r_col(r, "date") or _r_col(r, "accessed") or "")
+            label = (_r_col(r, "url") or _r_col(r, "source") or _r_col(r, "title") or "")[:80]
+            if d is None:
+                errors.append(f"RESEARCH_SOURCE_UNDATED: cited source '{label}' has no date")
+            elif first is not None and d > first:
+                errors.append(f"RESEARCH_SOURCE_AFTER_DESIGN: cited source '{label}' dated {d:%Y-%m-%d %H:%M} is after first design iteration {first:%Y-%m-%d %H:%M}")
+        if sources:
+            notes.append(f"research sources cited: {len(sources)}")
+
+    # 3. Non-maker final check
+    fsec = sections.get("final")
+    if fsec is None:
+        errors.append("NON_MAKER_CHECK_MISSING: receipt has no Non-Maker Final Check record")
+    else:
+        maker = _r_field(fsec, "maker_id", "maker") or _r_field(head, "maker_id", "maker")
+        reviewer = _r_field(fsec, "reviewer_id", "reviewer", "final checker", "checker")
+        if _r_is_blank(maker):
+            errors.append("MAKER_ID_MISSING: maker identity is not recorded")
+        if _r_is_blank(reviewer):
+            errors.append("NON_MAKER_CHECK_MISSING: no independent reviewer identity is recorded; a maker self-score never counts as the final check")
+        elif not _r_is_blank(maker) and _r_norm_id(maker) == _r_norm_id(reviewer):
+            errors.append(f"SELF_SCORE_NOT_FINAL: reviewer identity '{reviewer}' equals maker identity '{maker}'")
+        verdict = _r_field(fsec, "verdict", "final verdict", "result")
+        if _r_is_blank(verdict):
+            errors.append("FINAL_VERDICT_MISSING: Non-Maker Final Check has no verdict")
+        elif not verdict.strip().upper().startswith("PASS"):
+            errors.append(f"FINAL_CHECK_NOT_PASS: non-maker final check verdict is '{verdict}'")
+        if _r_parse_dt(_r_field(fsec, "review_date", "checked_at", "date")) is None:
+            errors.append("FINAL_CHECK_UNDATED: Non-Maker Final Check has no review date")
+
+    # 4. Live visible-area measurement
+    vsec = sections.get("visible")
+    measured = set()
+    if vsec is None:
+        errors.append("LIVE_VISIBLE_AREA_MISSING: receipt has no Live Visible-Area Measurement record (live page, desktop and mobile widths, per platform)")
+    else:
+        plats = _r_platforms(vsec)
+        if not plats:
+            errors.append("LIVE_VISIBLE_AREA_MISSING: Live Visible-Area Measurement has no per-platform rows")
+        for p, r in plats.items():
+            for label, needles in (
+                ("desktop visible width", ("desktop", "width")),
+                ("desktop visible height", ("desktop", "height")),
+                ("mobile visible width", ("mobile", "width")),
+                ("mobile visible height", ("mobile", "height")),
+            ):
+                v = _r_col(r, *needles)
+                if _r_is_blank(v) or not re.search(r"\d", v or ""):
+                    errors.append(f"LIVE_VISIBLE_AREA_INCOMPLETE: platform '{p}' lacks {label}")
+            if _r_parse_dt(_r_col(r, "measured")) is None:
+                errors.append(f"LIVE_VISIBLE_AREA_INCOMPLETE: platform '{p}' lacks a measured date")
+            url = _r_col(r, "url")
+            if _r_is_blank(url) or not re.match(r"https?://", url or ""):
+                errors.append(f"LIVE_VISIBLE_AREA_INCOMPLETE: platform '{p}' lacks the live source URL")
+            shot = _r_col(r, "screenshot") or _r_col(r, "evidence")
+            if _r_is_blank(shot):
+                errors.append(f"LIVE_VISIBLE_AREA_INCOMPLETE: platform '{p}' lacks a measurement screenshot path")
+            else:
+                for s in re.split(r"[;,]\s*", shot):
+                    if s.strip() and not _r_resolve_path(s, receipt_dir).is_file():
+                        errors.append(f"LIVE_VISIBLE_AREA_EVIDENCE_NOT_FOUND: platform '{p}' screenshot not on disk: {s.strip()}")
+        measured = set(plats)
+
+    # 5. Live-render verification
+    lsec = sections.get("render")
+    if lsec is None:
+        errors.append("LIVE_RENDER_VERIFICATION_MISSING: receipt has no Live-Render Verification record (final asset on the live page, desktop and mobile)")
+    else:
+        plats = _r_platforms(lsec)
+        if not plats:
+            errors.append("LIVE_RENDER_VERIFICATION_MISSING: Live-Render Verification has no per-platform rows")
+        for p in sorted(measured - set(plats)):
+            errors.append(f"LIVE_RENDER_VERIFICATION_MISSING: platform '{p}' was measured but has no live-render verification row")
+        for p, r in plats.items():
+            for label in ("desktop", "mobile"):
+                shot = _r_col(r, label, "screenshot") or _r_col(r, label)
+                if _r_is_blank(shot):
+                    errors.append(f"LIVE_RENDER_VERIFICATION_INCOMPLETE: platform '{p}' lacks the {label} live-render screenshot")
+                    continue
+                for s in re.split(r"[;,]\s*", shot):
+                    if s.strip() and not _r_resolve_path(s, receipt_dir).is_file():
+                        errors.append(f"LIVE_RENDER_EVIDENCE_NOT_FOUND: platform '{p}' {label} screenshot not on disk: {s.strip()}")
+            if _r_parse_dt(_r_col(r, "verified") or _r_col(r, "date")) is None:
+                errors.append(f"LIVE_RENDER_VERIFICATION_INCOMPLETE: platform '{p}' lacks a verification date")
+
+    return errors, notes
+
+
+# ---------------------------------------------------------------- failure log
+
+def append_failure_log(log_path, run_id, manifest_path, dtype, stage, rep):
+    if not log_path or not rep.missing:
+        return
+    p = Path(log_path)
+    p.parent.mkdir(parents=True, exist_ok=True)
+    ts = dt.datetime.now(JST).strftime("%Y-%m-%d %H:%M:%S JST")
+    with open(p, "a", encoding="utf-8") as fh:
+        for field, msg in rep.missing:
+            entry = {
+                "timestamp": ts,
+                "run_id": run_id or "",
+                "manifest": str(manifest_path),
+                "deliverable_type": dtype or "",
+                "stage": stage,
+                "field": field,
+                "skill_to_fix": FIELD_TO_SKILL.get(field, "dispatch-quality-gate"),
+                "message": msg,
+            }
+            fh.write(json.dumps(entry, ensure_ascii=False) + "\n")
+
+
+def summarize_failure_log(log_path):
+    p = Path(log_path)
+    if not p.is_file():
+        return f"No failure log found at {log_path}."
+    counts = {}
+    total = 0
+    for line in p.read_text(encoding="utf-8", errors="replace").splitlines():
+        if not line.strip():
+            continue
+        try:
+            row = json.loads(line)
+        except json.JSONDecodeError:
+            continue
+        field = row.get("field", "unknown")
+        counts[field] = counts.get(field, 0) + 1
+        total += 1
+    out = [f"Gate failure summary ({total} recorded misses in {log_path}):"]
+    for field, cnt in sorted(counts.items(), key=lambda kv: (-kv[1], kv[0])):
+        out.append(f"  - {field} ({FIELD_LABEL.get(field, field)}): {cnt} -> inspect {FIELD_TO_SKILL.get(field, 'dispatch-quality-gate')}")
+    return "\n".join(out)
+
 
 # ---------------------------------------------------------------- gate
 
@@ -397,12 +800,42 @@ def na_reason(value, parent, field):
     return None
 
 
+# ---------------------------------------------------------------- owner questions and output types
+
+def load_helper(name):
+    import importlib.util
+    here = Path(__file__).resolve().parent
+    candidates = [here / (name + ".py")]
+    if name == "output_type_registry":
+        candidates += [
+            here.parent.parent / "output-type-onboarding" / "scripts" / (name + ".py"),
+        ]
+    for c in candidates:
+        if c.is_file():
+            spec = importlib.util.spec_from_file_location("dispatch_helper_" + name, str(c))
+            mod = importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(mod)
+            return mod
+    raise FileNotFoundError("Required gate helper %s.py is not installed." % name)
+
+
+def check_owner_questions(rep, m, root, packets=()):
+    try:
+        helper = load_helper("owner_questions")
+    except FileNotFoundError as e:
+        rep.fail("owner_questions", str(e))
+        return []
+    errs, classified = helper.evaluate(m, root, parse_yaml, packets)
+    for e in errs:
+        rep.fail("owner_questions", e)
+    return classified
+
+
 class Gate:
     def __init__(self, opts):
         self.o = opts
-        self.version_cache = {}
+        self.skill_cache = {}
 
-    # ---- paths
     def resolve(self, p, root):
         if p is None:
             return None
@@ -413,16 +846,15 @@ class Gate:
         r = self.resolve(p, root)
         return r is not None and os.path.exists(r)
 
-    # ---- versions
-    def main_version(self, repo, skill):
+    def main_skill_info(self, repo, skill):
         key = (repo, skill)
-        if key in self.version_cache:
-            return self.version_cache[key]
-        res = self._main_version(repo, skill)
-        self.version_cache[key] = res
+        if key in self.skill_cache:
+            return self.skill_cache[key]
+        res = self._main_skill_info(repo, skill)
+        self.skill_cache[key] = res
         return res
 
-    def _main_version(self, repo, skill):
+    def _main_skill_info(self, repo, skill):
         vf = self.o.versions_file
         if vf:
             with open(vf, encoding="utf-8") as f:
@@ -430,32 +862,43 @@ class Gate:
             data = {(k.split("/", 1)[1] if "/" in k else k): v for k, v in data.items()}
             table = data.get(repo)
             if table is None:
-                return ("skip", "repository %s not in versions file" % repo)
+                return ("skip", "repository %s not in versions file" % repo, None)
             if skill not in table:
-                return ("missing", None)
-            return ("ok", norm_version(table[skill]) or table[skill])
+                return ("missing", None, None)
+            entry = table[skill]
+            if isinstance(entry, dict):
+                v = norm_version(entry.get("version")) or entry.get("version")
+                h = entry.get("sha256")
+                return ("ok", v, h.lower() if isinstance(h, str) else None)
+            return ("ok", norm_version(entry) or entry, None)
+        if repo == self.o.public_repo and getattr(self.o, "public_clone", None):
+            p = os.path.join(self.o.public_clone, "skills", skill, "SKILL.md")
+            if not os.path.isfile(p):
+                return ("missing", None, None)
+            raw = Path(p).read_bytes()
+            return ("ok", skill_version_from_text(raw.decode("utf-8", errors="replace")), sha256_bytes(raw))
         if repo == self.o.private_repo:
             if self.o.private_clone:
                 p = os.path.join(self.o.private_clone, "skills", skill, "SKILL.md")
                 if not os.path.isfile(p):
-                    return ("missing", None)
-                with open(p, encoding="utf-8") as f:
-                    return ("ok", skill_version_from_text(f.read()))
-            return ("skip", "no local clone of the private repository %s was given" % repo)
+                    return ("missing", None, None)
+                raw = Path(p).read_bytes()
+                return ("ok", skill_version_from_text(raw.decode("utf-8", errors="replace")), sha256_bytes(raw))
+            return ("skip", "no local clone of the private repository %s was given" % repo, None)
         if self.o.offline:
-            return ("skip", "offline mode and no versions file")
+            return ("skip", "offline mode and no versions file", None)
         url = self.o.public_raw.rstrip("/") + "/skills/%s/SKILL.md" % skill
         try:
             with urllib.request.urlopen(url, timeout=20) as r:
-                return ("ok", skill_version_from_text(r.read().decode("utf-8")))
+                raw = r.read()
+                return ("ok", skill_version_from_text(raw.decode("utf-8", errors="replace")), sha256_bytes(raw))
         except urllib.error.HTTPError as e:
             if e.code == 404:
-                return ("missing", None)
-            return ("skip", "could not read %s (HTTP %s)" % (url, e.code))
-        except Exception as e:  # network down
-            return ("skip", "could not reach %s (%s)" % (url, e.__class__.__name__))
+                return ("missing", None, None)
+            return ("skip", "could not read %s (HTTP %s)" % (url, e.code), None)
+        except Exception as e:
+            return ("skip", "could not reach %s (%s)" % (url, e.__class__.__name__), None)
 
-    # ---- N/A handling
     def check_na(self, rep, field, value, manifest, dtype):
         if not is_na(value):
             return False
@@ -477,7 +920,100 @@ class Gate:
             rep.fail(field, "non-maker reviewer is marked N/A, but the deliverable is shown to the owner.")
         return True
 
-    # ---- main
+    def _check_visual_design(self, rep, m, dtype, root):
+        vd = m.get("visual_design")
+        is_visual = dtype is not None and TYPES[dtype]["visual"]
+        if vd is None:
+            if getattr(self.o, "require_visual_design", False) and is_visual:
+                rep.fail("visual_design", "No visual_design block is recorded (template, tokens, token lint, exemplar comparison).")
+            return
+        if self.check_na(rep, "visual_design", vd, m, dtype):
+            return
+        if not isinstance(vd, dict):
+            rep.fail("visual_design", "The visual_design block is not a mapping.")
+            return
+        if not vd.get("template_id"):
+            rep.fail("visual_design", "visual_design.template_id is missing. Every brand visual must start from an approved template.")
+        for key, label in (
+            ("template_path", "approved template file"),
+            ("tokens_path", "design tokens file"),
+            ("exemplar_comparison_path", "exemplar comparison record"),
+        ):
+            p = vd.get(key)
+            if not p or not self.exists(p, root):
+                rep.fail("visual_design", "visual_design.%s (%s) is missing or does not exist: %s" % (key, label, p or "no path"))
+        lint_res = str(vd.get("token_lint_result") or "").strip().upper()
+        if not lint_res.startswith("PASS"):
+            rep.fail("visual_design", "visual_design.token_lint_result is '%s', not PASS." % (vd.get("token_lint_result") or "missing"))
+        ex_res = str(vd.get("exemplar_verdict") or "").strip().upper()
+        if not ex_res.startswith("PASS"):
+            rep.fail("visual_design", "visual_design.exemplar_verdict is '%s', not PASS." % (vd.get("exemplar_verdict") or "missing"))
+        hook = getattr(self.o, "visual_gate_script", None) or vd.get("gate_script")
+        if hook:
+            hp = self.resolve(hook, root)
+            if not os.path.isfile(hp):
+                rep.fail("visual_design", "Visual design gate plug-in script not found: %s" % hook)
+            else:
+                proc = subprocess.run([sys.executable, hp, "--manifest", rep.manifest, "--json"], capture_output=True, text=True)
+                if proc.returncode != 0:
+                    detail = (proc.stdout or proc.stderr).strip().splitlines()[0] if (proc.stdout or proc.stderr).strip() else "exit %d" % proc.returncode
+                    rep.fail("visual_design", "Visual design gate plug-in failed: %s" % detail)
+
+    def _check_output_type(self, rep, m, dtype, root, stage):
+        creative = bool(dtype and TYPES[dtype]["creative"])
+        block = m.get("output_type")
+        if not creative and block is None:
+            return
+        suffix = " Run output-type-onboarding before the first piece of a new output type ships."
+        if block is None:
+            block = {}
+        if not isinstance(block, dict) or is_na(block):
+            rep.fail("output_type", "output_type must name the registered output type and its registry; it cannot be N/A." + suffix)
+            return
+        cli = getattr(self.o, "output_registry", None)
+        declared = block.get("registry")
+        env = os.environ.get("DISPATCH_GATE_OUTPUT_REGISTRY")
+        registry = None
+        if cli:
+            registry = os.path.abspath(cli)
+            if declared and os.path.realpath(self.resolve(declared, root)) != os.path.realpath(registry):
+                rep.fail("output_type", "output_type.registry differs from the project registry given by --output-registry.")
+                return
+        elif declared:
+            registry = self.resolve(declared, root)
+        elif env:
+            registry = os.path.abspath(env)
+        if not registry:
+            rep.fail("output_type", "No registered template or exemplar: no output-type registry is named for deliverable type '%s'." % dtype + suffix)
+            return
+        try:
+            helper = load_helper("output_type_registry")
+        except FileNotFoundError as e:
+            rep.fail("output_type", str(e))
+            return
+        template_id = block.get("template_id")
+        vd = m.get("visual_design")
+        visual_id = vd.get("template_id") if isinstance(vd, dict) else None
+        if template_id and visual_id and template_id != visual_id:
+            rep.fail("output_type", "visual_design.template_id '%s' differs from output_type.template_id '%s'." % (visual_id, template_id))
+        first = block.get("first_piece") is True
+        if first and stage == "dispatch":
+            loaded = m.get("skills_loaded") or []
+            if isinstance(loaded, dict):
+                loaded = [loaded]
+            names = {x.get("name") if isinstance(x, dict) else x for x in loaded} if isinstance(loaded, list) else set()
+            if "output-type-onboarding" not in names:
+                rep.fail("skills_loaded", "Dispatching the first piece of a new output type requires the skill 'output-type-onboarding'.")
+        errs, entry = helper.check_registry(
+            registry,
+            dtype=dtype if creative else block.get("deliverable_type"),
+            name=block.get("name"),
+            template_id=template_id or visual_id,
+            allow_first_piece=first and stage == "dispatch",
+        )
+        for e in errs:
+            rep.fail("output_type", e)
+
     def run(self, manifest_path, stage):
         rep = Report(manifest_path)
         try:
@@ -490,6 +1026,8 @@ class Gate:
             rep.fail("manifest", "The manifest is not a mapping of fields.")
             return rep, None
         root = self.o.root or os.path.dirname(os.path.abspath(manifest_path))
+        mver = str(m.get("manifest_version") or "1.0").strip()
+        require_sha = bool(getattr(self.o, "require_sha256", False)) or mver.startswith("2.")
 
         # deliverable
         d = m.get("deliverable")
@@ -521,6 +1059,7 @@ class Gate:
                 elif res.startswith("HOLD") or not res.startswith("GO"):
                     rep.fail("foundation", "The foundation-order-gate result is '%s', not GO. Work cannot start or be shown on a held foundation." % fnd.get("result"))
                 layers = fnd.get("layers") if isinstance(fnd.get("layers"), dict) else fnd
+                pfm_locked = False
                 for key, label in LAYERS:
                     L = layers.get(key) if isinstance(layers, dict) else None
                     if not isinstance(L, dict) or not L.get("path"):
@@ -539,6 +1078,11 @@ class Gate:
                         rep.fail("foundation", "The %s is not locked. Its record says: %s" % (label, line[:160]))
                     elif claimed and claimed != "locked":
                         rep.fail("foundation", "The manifest records the %s as '%s', not locked." % (label, claimed))
+                    else:
+                        if key == "perception_flow":
+                            pfm_locked = True
+                if "INFERRED" in res and not pfm_locked:
+                    rep.fail("foundation", "foundation.result is '%s', but inferring a Perception Flow Model stage is forbidden when the Perception Flow Model sheet itself is not LOCKED." % fnd.get("result"))
 
         # drafts
         drafts = m.get("drafts") or []
@@ -583,13 +1127,9 @@ class Gate:
                 rep.fail("stac_objective", "The STAC objective has no locked_at timestamp with a date (and a time when drafts exist).")
             else:
                 stac_locked = lt
-                if stac.get("path") and os.path.isfile(p):
-                    fmt = mtime_of(p)
-                    if fmt < lt[0] - dt.timedelta(minutes=1) and lt[1]:
-                        rep.warn("The STAC locked_at %s is later than the file's own time %s." % (stac.get("locked_at"), fmt.strftime("%Y-%m-%d %H:%M")))
                 for t, dp in draft_times:
                     if not strictly_before(lt, t):
-                        rep.fail("stac_objective", "The STAC objective lock (%s) is not provably earlier than draft %s (%s). Record both times with hours and minutes." % (
+                        rep.fail("stac_objective", "The STAC objective lock (%s) is later than or equal to draft %s (%s). The objective must be locked before drafting." % (
                             stac.get("locked_at"), dp, t[0].strftime("%Y-%m-%d %H:%M")))
 
         # scoring criteria
@@ -631,7 +1171,7 @@ class Gate:
                         rep.fail("research", "The research record has no date.")
                 else:
                     if status != "done":
-                        rep.fail("research", "The research step is not recorded as done (status: %s)." % (status or "missing"))
+                        rep.fail("research", "The research step is not recorded as done (status: %s). A missing research record holds the output." % (status or "missing"))
                     if not sources:
                         rep.fail("research", "The research record lists no sources consulted.")
                     if not rs.get("date"):
@@ -641,7 +1181,7 @@ class Gate:
                         if rt and not strictly_before(rt, t) and rt[0].astimezone(JST).date() > t[0].astimezone(JST).date():
                             rep.fail("research", "The research date %s is after draft %s." % (rs.get("date"), dp))
 
-        # skills loaded
+        # skills loaded (versions + sha256 + required skills per deliverable type)
         sk = m.get("skills_loaded")
         if not sk:
             rep.fail("skills_loaded", "No loaded skills are listed.")
@@ -657,27 +1197,34 @@ class Gate:
                 if isinstance(repo, str) and "/" in repo:
                     repo = repo.split("/", 1)[1]
                 ver = norm_version(s.get("version"))
+                rec_sha = str(s.get("sha256") or "").strip().lower() or None
                 names.add(name)
                 if not name:
                     rep.fail("skills_loaded", "A skills_loaded entry has no name.")
                     continue
                 if not ver:
                     rep.fail("skills_loaded", "Skill %s has no version in MAJOR.MINOR.PATCH form." % name)
+                if require_sha and (not rec_sha or not HEX64_RE.match(rec_sha)):
+                    rep.fail("skills_loaded", "Skill %s has no valid 64-character sha256 of the SKILL.md file read." % name)
                 if repo not in (self.o.public_repo, self.o.private_repo):
                     rep.fail("skills_loaded", "Skill %s does not name its repository (%s or %s); its version cannot be checked against main." % (name, self.o.public_repo, self.o.private_repo))
                     continue
-                state, mainv = self.main_version(repo, name)
+                state, mainv, main_sha = self.main_skill_info(repo, name)
                 if state == "missing":
                     rep.fail("skills_loaded", "Skill %s is not on main of %s." % (name, repo))
                 elif state == "skip":
                     rep.warn("Version of %s (%s) not checked against main: %s." % (name, repo, mainv))
-                elif ver and mainv and ver != mainv:
-                    rep.fail("skills_loaded", "Skill %s is recorded as v%s, but main of %s has v%s. Load the latest version." % (name, ver, repo, mainv))
-                elif mainv is None:
-                    rep.warn("Skill %s on main of %s states no version; cannot compare." % (name, repo))
-            for req in ("foundation-order-gate", "stac-objective-setting"):
-                if req not in names and not is_na(m.get("foundation" if req == "foundation-order-gate" else "stac_objective")):
-                    rep.fail("skills_loaded", "The required skill %s is not in the list of loaded skills." % req)
+                else:
+                    if ver and mainv and ver != mainv:
+                        rep.fail("skills_loaded", "Skill %s is recorded as v%s, but main of %s has v%s. Load the latest version." % (name, ver, repo, mainv))
+                    elif mainv is None:
+                        rep.warn("Skill %s on main of %s states no version; cannot compare." % (name, repo))
+                    if rec_sha and main_sha and rec_sha != main_sha:
+                        rep.fail("skills_loaded", "Skill %s sha256 (%s...) does not match main of %s (%s...). Re-read the current SKILL.md." % (
+                            name, rec_sha[:12], repo, main_sha[:12]))
+            for req in required_skills_for(dtype, m):
+                if req not in names:
+                    rep.fail("skills_loaded", "The required skill '%s' for deliverable type '%s' is not in skills_loaded." % (req, dtype or "unknown"))
 
         # reuse freshness
         rf = m.get("reuse_freshness")
@@ -692,7 +1239,7 @@ class Gate:
                 rep.fail("reuse_freshness", "The reuse-freshness result is '%s', not Fresh. Stale or held items must be revalidated first." % res)
 
         if stage == "show":
-            # reviewer
+            # reviewer (requires reviewer-written review file)
             rv = m.get("reviewer")
             if rv is None:
                 rep.fail("reviewer", "No non-maker reviewer is recorded.")
@@ -711,6 +1258,17 @@ class Gate:
                     rep.fail("reviewer", "The reviewer verdict is missing.")
                 elif not verdict.upper().startswith("PASS"):
                     rep.fail("reviewer", "The reviewer verdict is '%s', not PASS." % verdict)
+                rfile = rv.get("review_file") or rv.get("path")
+                if not rfile:
+                    rep.fail("reviewer", "No reviewer-written review file (reviewer.review_file) is attached. A name and PASS alone are not enough.")
+                else:
+                    rp = self.resolve(rfile, root)
+                    if not os.path.isfile(rp):
+                        rep.fail("reviewer", "The reviewer-written review file does not exist: %s" % rfile)
+                    else:
+                        rtext = Path(rp).read_text(encoding="utf-8", errors="replace").strip()
+                        if len(rtext) < 20 or PLACEHOLDER_RE.match(rtext):
+                            rep.fail("reviewer", "The reviewer-written review file is empty or a placeholder: %s" % rfile)
 
             # live surface
             ls = m.get("live_surface")
@@ -748,6 +1306,18 @@ class Gate:
                     if it.get("content_inside_visible_area") is not True:
                         rep.fail("live_surface", "%s: it is not confirmed that all important content sits inside the measured visible area." % plat)
 
+            # visual design plug-in sub-check
+            self._check_visual_design(rep, m, dtype, root)
+
+            # one-off visual receipt sub-check (when referenced in manifest)
+            ov = m.get("one_off_visual_receipt")
+            if ov and not is_na(ov):
+                rp = self.resolve(ov.get("path") if isinstance(ov, dict) else ov, root)
+                bc = self.resolve(ov.get("brand_context_dir"), root) if isinstance(ov, dict) and ov.get("brand_context_dir") else None
+                errs, _ = evaluate_oneoff_receipt(os.path.dirname(rp), rp, bc_dir=bc, cascade_opts={"skip_cascade": True})
+                for e in errs:
+                    rep.fail("one_off_visual_receipt", e)
+
             # ledger
             lg = m.get("score_ledger")
             if lg is None:
@@ -766,6 +1336,14 @@ class Gate:
                         with open(p, encoding="utf-8", errors="replace") as fh:
                             if str(row) not in fh.read():
                                 rep.fail("score_ledger", "The ledger has no row matching '%s'." % row)
+
+        packets = getattr(self.o, "packet", None) or []
+        rep.owner_questions = check_owner_questions(rep, m, root, packets)
+        self._check_output_type(rep, m, dtype, root, stage)
+
+        log_path = getattr(self.o, "failure_log", None) or os.environ.get("DISPATCH_GATE_FAILURE_LOG")
+        if log_path and rep.missing:
+            append_failure_log(log_path, m.get("run_id"), manifest_path, dtype, stage, rep)
         return rep, m
 
 
@@ -783,18 +1361,82 @@ def format_text(path, stage, rep):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description="Check a run manifest before dispatch or before showing.")
-    ap.add_argument("manifests", nargs="+")
-    ap.add_argument("--stage", choices=["dispatch", "show"], required=True)
+    ap.add_argument("manifests", nargs="*")
+    ap.add_argument("--stage", choices=["dispatch", "show"])
+    ap.add_argument("--receipt", help="Check a standalone ONEOFF_VISUAL_RECEIPT.md file directly")
+    ap.add_argument("--brand-context-dir", help="Brand context directory for --receipt mode")
+    ap.add_argument("--cascade-script", help="Optional cascade checker script for --receipt mode")
+    ap.add_argument("--cascade-graph", help="Optional cascade graph JSON for --receipt mode")
+    ap.add_argument("--cascade-lock", help="Optional cascade lock JSON for --receipt mode")
+    ap.add_argument("--cascade-target", default="one-off-visual")
+    ap.add_argument("--skip-cascade", action="store_true")
     ap.add_argument("--root")
     ap.add_argument("--versions-file")
+    ap.add_argument("--public-clone")
     ap.add_argument("--private-clone")
     ap.add_argument("--public-repo", default="aid-marketing-skills")
     ap.add_argument("--private-repo", default="project-overlay-skills")
     ap.add_argument("--public-raw", default="https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main")
+    ap.add_argument("--require-sha256", action="store_true")
+    ap.add_argument("--require-visual-design", action="store_true")
+    ap.add_argument("--visual-gate-script", help="Optional external visual design gate script")
+    ap.add_argument("--failure-log", help="Append failed check rows to this JSONL file")
+    ap.add_argument("--summarize-failures", help="Print a summary of repeated misses from a failure log and exit")
+    ap.add_argument("--output-registry", help="Project output-type registry (JSON) of templates and approved exemplars")
+    ap.add_argument("--packet", action="append", help="Also check an approval packet (YAML, JSON, or Markdown) for owner questions")
+    ap.add_argument("--owner-packet", action="store_true", help="Check the listed files as standalone approval packets and exit")
     ap.add_argument("--offline", action="store_true")
     ap.add_argument("--json", action="store_true")
     ap.add_argument("--version", action="version", version=VERSION)
     a = ap.parse_args(argv)
+
+    if a.summarize_failures:
+        print(summarize_failure_log(a.summarize_failures))
+        return 0
+
+    if a.owner_packet:
+        packets = list(a.manifests) + list(a.packet or [])
+        if not packets:
+            ap.error("--owner-packet needs at least one packet file")
+        rep = Report(", ".join(packets))
+        classified = check_owner_questions(rep, {}, a.root or os.getcwd(), packets)
+        if a.json:
+            print(json.dumps({"result": "FAIL" if rep.missing else "PASS", "owner_questions": classified,
+                              "missing": [{"field": f, "message": msg} for f, msg in rep.missing]}, ensure_ascii=False, indent=2))
+        else:
+            print(format_text(rep.manifest, "owner-packet", rep))
+            for q in classified:
+                print("  %s: %s" % (q["category"], q["question"]))
+        return 1 if rep.missing else 0
+
+    if a.receipt:
+        rp = Path(a.receipt)
+        errs, notes = evaluate_oneoff_receipt(
+            rp.parent,
+            rp,
+            bc_dir=Path(a.brand_context_dir) if a.brand_context_dir else None,
+            cascade_opts={
+                "skip_cascade": a.skip_cascade,
+                "cascade_script": a.cascade_script,
+                "target": a.cascade_target,
+                "graph": a.cascade_graph,
+                "lock": a.cascade_lock,
+            },
+        )
+        verdict = "PASS" if not errs else "FAIL"
+        if a.json:
+            print(json.dumps({"receipt": str(rp), "verdict": verdict, "errors": errs, "notes": notes}, ensure_ascii=False, indent=2))
+        else:
+            print(f"{verdict}: {rp} (one-off visual receipt)")
+            for e in errs:
+                print(f"  [ERROR] {e}")
+            for n in notes:
+                print(f"  [NOTE] {n}")
+        return 0 if not errs else 1
+
+    if not a.manifests or not a.stage:
+        ap.error("provide one or more manifests with --stage {dispatch,show}, or use --receipt / --summarize-failures")
+
     gate = Gate(a)
     results, worst = [], 0
     for mp in a.manifests:
@@ -805,9 +1447,14 @@ def main(argv=None):
         rep, _ = gate.run(mp, a.stage)
         code = 1 if rep.missing else 0
         worst = max(worst, code)
-        results.append({"manifest": mp, "stage": a.stage, "result": "FAIL" if code else "PASS",
-                        "missing": [{"field": f, "message": msg} for f, msg in rep.missing],
-                        "warnings": rep.warnings})
+        results.append({
+            "manifest": mp,
+            "stage": a.stage,
+            "result": "FAIL" if code else "PASS",
+            "missing": [{"field": f, "message": msg} for f, msg in rep.missing],
+            "warnings": rep.warnings,
+                "owner_questions": getattr(rep, "owner_questions", []),
+        })
         if not a.json:
             print(format_text(mp, a.stage, rep))
     if a.json:

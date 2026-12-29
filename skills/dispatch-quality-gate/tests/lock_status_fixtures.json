@@ -1,0 +1,47 @@
+[
+  {
+    "name": "locked_with_draft_and_stale_mentions",
+    "text": "# Strategy Lock\n\n- Status: LOCKED\n- History: the earlier draft was stale.\n\n## Fields\n- HOLD: one field is waiting for review.\n",
+    "expected": "LOCKED"
+  },
+  {
+    "name": "locked_with_handoff_note",
+    "text": "# Canonical Quadrant Lock\n\n**Status:** LOCKED as a consolidation\n\nThis record no longer refers to a draft.\n",
+    "expected": "LOCKED"
+  },
+  {
+    "name": "hold",
+    "text": "# Perception Flow Model Lock\n\n- Status: HOLD: Research Required\n",
+    "expected": "HOLD"
+  },
+  {
+    "name": "partial",
+    "text": "# Perception Flow Model Lock\n\n- Status: PARTIAL LOCK. The sheet is NOT filled.\n",
+    "expected": "PARTIAL LOCK"
+  },
+  {
+    "name": "draft",
+    "text": "# Strategy Lock\n\n- Status: DRAFT\n",
+    "expected": "DRAFT"
+  },
+  {
+    "name": "stale",
+    "text": "# Brand Holotype Lock\n\n- Status: STALE\n",
+    "expected": "STALE"
+  },
+  {
+    "name": "missing_status",
+    "text": "# Strategy Lock\n\nAn older note says this document is LOCKED.\n\n## Details\n- Status: LOCKED\n",
+    "expected": "UNKNOWN"
+  },
+  {
+    "name": "conflicting_status",
+    "text": "# Strategy Lock\n\n- Status: LOCKED\n- Status: UNLOCKED\n",
+    "expected": "UNKNOWN"
+  },
+  {
+    "name": "unrecognized_status",
+    "text": "# Strategy Lock\n\n- Status: LOCKED or waiting\n",
+    "expected": "UNKNOWN"
+  }
+]
