@@ -1,0 +1,6 @@
+## F2 Source pin
+
+- Canonical source, held in full: Kevin Lane Keller, Brian Sternthal and Alice M. Tybout, "Three Questions You Need to Ask About Your Brand", Harvard Business Review, September 2002, reprint R0209F (local facsimile PDF, 8 pages; reprint pagination 3-8; journal pagination printed pp.80-86 per the Kellogg research page; the source sheet's pp.80-89 is not adopted). Verbatim quotes come only from this article and carry reprint-page locators.
+- Evidence labels: [A] author proposition from the pinned article; [C] author-reported case; [I] interpretation; [P] named secondary or unverified material; [Local] the library operational design. Absent evidence is written "not supplied", never filled in.
+- Separate sources, never merged: Keller's Strategic Brand Management textbook (no edition selected; body NOT retrieved; only [secondary]-marked structure and definitions per the Master's coverage list may be used, and the textbook deliverability triad is in discrepancy and never presented as verified text); Tybout and Sternthal, "Brand Positioning", Kellogg on Branding (Wiley, 2005), a separate chapter; Kotler and Keller's Marketing Management restatement, [secondary] only.
+- HOLD, never used as source evidence: the "Master v1.3" full text; all 2020 textbook body content beyond contents level.

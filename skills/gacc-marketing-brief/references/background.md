@@ -1,0 +1,6 @@
+## F2 Source pin and evidence discipline
+
+- Pin: originator's own published primary, free portion held. Emily Kramer, "The GACC Marketing Brief: The best framework we've created", MKT1 Newsletter, published 2021-07-27, newsletter.mkt1.co/p/the-gacc-marketing-brief-the-best, free portion read in full on 2026-12-20. Held: the expansion and order, the Asana origin, the trigger, the purpose, the two principles, and the order of operations. HOLD: the paid portion (acronym breakdown, GACCS explanation, official template with question prompts and examples) is not held and is never used or reconstructed.
+- Secondary cross checks, marked secondary: (S1) eChai MKT1 library summary; (S2) Ziflow creative brief guide (GACC elements in its own wider template); (S3) MKT1 fuel and engine newsletter free portion. They are used only where they agree with the held primary.
+- Evidence labels: [P] the held primary free portion, [S] marked secondary, [I] interpretation, [Local] local design. Every sourced rule carries its locator. Absent evidence is written "not supplied" (in Japanese reader text: 材料なし, or 要確認 where the owner can supply it), never filled in.
+- GACCS and its Stakeholders field are not a source for this skill (Master section 13.3).

@@ -1,0 +1,8 @@
+## F2 Source pin and evidence discipline
+Pin: April Dunford, Obviously Awesome: How to Nail Product Positioning so Customers Get It, Buy It, Love It, Ambient Press, 2019, as reported by the secondary basis; the book itself is NOT HELD and this pin is a secondary pin, marked as such wherever it matters. Evidence labels: [A] the pinned source (here: not held, so no [A] claim is made from the book), [C] a documented case in a source, [I] interpretation, [P] named practitioner material, [Local] local design choice; secondary material is marked SECONDARY with its source named (S1, S2, S3 as defined in source-gate-v2.md). Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No sales result, growth figure, or effect size is supplied by the basis as this skill's promise; figures inside reported cases stay reported case facts. Counts in a run come only from the case facts, except the framework's own reported theme range of one to four.
+
+
+### Question Pacing & C2 Fast-Track Spine (UX-C2-02)
+- **3-to-4 Plain-Japanese Questions/Turn Cap:** Ask at most **3 to 4 plain-Japanese questions per turn** (never dump all positioning components in one wall of questions).
+- **Missing-Data Skip Cue:** Offer `わからない・未調査（仮置きで進む）` on every turn so marketers without a completed switching study can receive a labeled provisional positioning draft (`[仮置き]`) plus the top 3 buyer checks needed to lock it.
+- **C2 Fast-Track Spine:** Inside Chain C2, default to 1 current-brand read + 1 competitive frame + 1 primary positioning skill unless a genuine internal collision triggers multi-framework tie-break.

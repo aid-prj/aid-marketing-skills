@@ -1,0 +1,2 @@
+## F2 Source pin
+Pin: Skills Map v0.3 (2026-12-15), Part C, entry S-13 (job and reason), and the five governing rules recorded in the Master's basis block as [Local]. The Map's named entrants (newsjacking, David Meerman Scott; social listening tools) are flagged UNVERIFIED by the Map itself; no entrant text is held, quoted, or relied on. Labels: [A] Map-held entry text, [Local] local design. Absent evidence: "not supplied". Unverified claim about an event: "unconfirmed".
