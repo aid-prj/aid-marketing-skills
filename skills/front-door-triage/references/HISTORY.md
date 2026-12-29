@@ -11,6 +11,7 @@
 - v0.1.3 / v0.1.4 (2026-12-27): Added the PNG visual-summary image terminal gate (superseded by UX-LIB-01 Dual-Mode Output) and Delivered-Sheet Gate.
 
 ## Changelog
+- v0.5.1 (2026-12-29): Connected the existing Row 13A one-off route to the unified `dispatch-quality-gate`, generated briefs, and `output-type-onboarding`. No second route was added.
 - v0.5.0 (2026-12-29): Added Row 13A for one-off and visual deliverables outside C1 to C21 so direct visual requests do not fall into the C1 default or skip gates. Extended the cross-chain Layer 0 and foundation gate scope to every deliverable (routed through a chain or a one-off route), and added `foundation-order-gate`, `research-skills-before-iterating-output`, and `generated-asset-acceptance-check` to the cross-chain table.
 - v0.4.4 (2026-12-29): Reordered Row 10A to start at `internal-brand-alignment-diagnosis` and follow C13 Stages 1 to 6, matching Chain 13 and C13-01 in Marketer Problem-Spectrum Chain Router v6.
 - v0.4.3 (2026-12-29): Synced with Router v6.0.9. Added Row 9A so a marketer whose existing tagline may be stale after a strategy or positioning change goes directly to `tagline` Revalidation Mode and the owner chooses among the options. Added locked taglines and customer-facing slogans as Tier 2 dependents in the living-doc cascade.

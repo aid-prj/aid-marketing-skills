@@ -1,6 +1,6 @@
 ---
 name: front-door-triage
-version: "0.5.0"
+version: "0.5.1"
 description: "Front-Door Router for marketing problems: screen live crises first, classify Cynefin domain (including Confused), check evidence via corporate-marketing-intake or little-data-intake, diagnose the binding constraint via constraint-closest-to-sales, and deterministically route into one of 21 pre-built Problem-Spectrum Chains (C1 to C21, including Row 2A for Solo Overload, Row 6A for Marketing AI Adoption, Rows 10A to 10C for Internal Brand/Purpose, Marketing Org/Leader Advisory, and Capability Building, and Rows 10D to 10I for Executive Memo/Deck QA, LP Trust Redesign, Owned Hub/Newsletter Launch, Anti-Slop Pre-Flight, Proof Packaging, and Visual/Manga QA) with a complete RouteRecord."
 ---
 
