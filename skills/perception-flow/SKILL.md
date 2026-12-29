@@ -2,7 +2,7 @@
 name: perception-flow
 legacy_id: perception-flow
 description: "Map and design customer perception shifts step by step using the Perception Flow Model (パーセプションフロー・モデル)."
-version: "0.2.17"
+version: "0.2.16"
 ---
 
 # SKILL: perception-flow Perception Flow® Model （パーセプションフロー・モデル) v0.2.13
@@ -12,7 +12,7 @@ version: "0.2.17"
 - FW ID: perception-flow
 - Framework name: Perception Flow® Model （パーセプションフロー・モデル)
 - Author credit: 音部大輔 (Daisuke Otobe), Coup Marketing Company
-- Skill version: 0.2.13 (2026-12-28; carried the self-contained AID Design Specification block into SKILL.md with locked palette #111111 / #C62128 / #FFFFFF, structural-grey structural greys #BDBDBD / #F2F2F2 / #666666 / #FBE7E8, Sheet Legibility Gate Sheet Legibility Gate, aid_design_standards v1.2 reference, and terminal PNG image gate reference; template v1.4 unchanged). Previous: 0.2.12 (2026-12-28; named Step 9, Reality check, added after the flow is drafted and its sheet drawn and before any downstream step consumes the flow; template v1.4 unchanged). Previous: 0.2.11 (2026-12-28; heading correction in template-spec.md from v1.3 to v1.4, no other change; template v1.4 unchanged). Earlier: 0.2.10 (2026-12-27 20:23 JST; owner correction: reduced top-right 枠外 box font size to Sheet Legibility Gate A4 floor - field values 8.5 pt, sub-labels 7.0 pt - shrinking 枠外 box from 524 x 103 pt to 468 x 90.5 pt; template v1.4; all 8 枠外 fields and 59 sheet fields preserved)
+- Skill version: 0.2.16 (2026-12-28; carried the self-contained AID Design Specification block into SKILL.md with locked palette #111111 / #C62128 / #FFFFFF, structural-grey structural greys #BDBDBD / #F2F2F2 / #666666 / #FBE7E8, Sheet Legibility Gate Sheet Legibility Gate, aid_design_standards v1.2 reference, and terminal PNG image gate reference; template v1.4 unchanged). Previous: 0.2.12 (2026-12-28; named Step 9, Reality check, added after the flow is drafted and its sheet drawn and before any downstream step consumes the flow; template v1.4 unchanged). Previous: 0.2.11 (2026-12-28; heading correction in template-spec.md from v1.3 to v1.4, no other change; template v1.4 unchanged). Earlier: 0.2.10 (2026-12-27 20:23 JST; owner correction: reduced top-right 枠外 box font size to Sheet Legibility Gate A4 floor - field values 8.5 pt, sub-labels 7.0 pt - shrinking 枠外 box from 524 x 103 pt to 468 x 90.5 pt; template v1.4; all 8 枠外 fields and 59 sheet fields preserved)
 - Master: perception-flow Master v1.2 (reader-order patch, 2026-12-20; local file master-v120.md in this line's work folder; on Master v1.1, rebuilt 2026-12-20, local file master-v110.md). The v1.0 Master of record stands at Doc ID 1UxQMWkN2DM23UTaN74t9fXw34Ft_occtPyY2l9U0Lf8; v1.1 and v1.2 are local at the time of this build.
 - Job of this skill: take one brand, a defined target, and one marketing objective, and produce its perception-flow plan in the output specification of F3: the objective in marketing-role units, the eight state records 1 to 8, the seven stimulus records ① to ⑦, the terminal State 8 advocacy contract, and the claim trail, followed by the reader layers of F8.
 - Locked sheet: `template/perception-flow-sheet.html`, template v1.4, specified in `template-spec.md`. Its use is fixed in Section T.
@@ -43,7 +43,6 @@ Downstream release (v0.2.12): the sheet delivery above is unchanged, and after i
 
 Before producing any final recommendation, diagnosis, or commitment with **SKILL: perception-flow Perception Flow® Model （パーセプションフロー・モデル) v0.2.13** (`perception-flow`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Map and design customer perception shifts step by step using the Perception Flow Model (パーセプションフロー・モデル)):
 
-0. **Upstream foundation: Brand Holotype Model (required, upstream layer):** the written Brand Holotype Model sheet (`brand-holotype-lock.md` or equivalent) that passed its check, with version or date, including the Target Reader and the current and target perception handed off by the Brand Holotype Model. If it is missing, stale, or provisional, stop and output `HOLD: Research Required`, naming the Brand Holotype Model, and route to the brand definition stage.
 1. **Target-buyer media-presence and reach data**: Verified audience reach, platform usage, and category-buyer media habits from credible industry or platform sources (dated within 6 months).
 2. **Historical channel efficiency and effectiveness baselines**: Actual CPM, reach/frequency, incremental lift, or conversion performance across active channels (last 2 to 4 quarters).
 3. **Confirmed total media budget and flighting calendar**: Approved spend envelope, seasonality peaks, and buying-cycle timing constraints (current planning cycle).
@@ -416,7 +415,6 @@ Upstream-change cascade rule: when `pfm-lock.md` changes, show the user the exis
 
 ## Changelog
 
-- v0.2.17 (2026-12-29): Added the upstream foundation (Brand Holotype Model) to Required Evidence Inputs, so the Perception Flow Model is not designed before the brand definition above it is locked.
 - v0.2.16 (2026-12-29): Added Canonical Living-Doc Exit Save (`pfm-lock.md`) and Load -> Detect Delta -> Versioned Update contract with upstream-change cascade and STALE marker rule.
 - v0.2.12 (2026-12-28): named Step 9, Reality check, added on the owner's standing conditional of 2026-12-28 and the non-maker check of the first reality check run. Placed after the flow is drafted and its locked sheet is drawn (Procedure step 8) and before any downstream step consumes the flow; Procedure step 9 and a downstream release line under the completion condition point to it. The step carries the six required changes: part-level verdicts with the summary counting parts; single-source marking of any EXISTS verdict resting on one source; the fourth outcome WEAKENED BY SECONDARY EVIDENCE, counted separately; the aligned sheet as an input, with the gap stated on the record's face when it is not held; the Rakko ledger of record reused and named, never re-measured; and UNTESTABLE AT THIS STAGE for behaviour that cannot exist yet, excluded from the NO SIGNAL FOUND count. It also carries the first run's copy finding: stimulus ① copy is checked against the ledger's short forms. The check record is a working record and puts nothing on the delivered sheet. Locked template v1.4, its SHA-256 `0d02b251d5f4d062a785b025bc469c54042fdc5f3d6bad9798bf60c394e122e3`, template-spec.md, the renderer and the renders are unchanged.
 - v0.2.11 (2026-12-28): heading of `template-spec.md` corrected from v1.3 to v1.4 (owner nit, 2026-12-28 04:43 JST). No other change; template v1.4 and its SHA-256 `0d02b251d5f4d062a785b025bc469c54042fdc5f3d6bad9798bf60c394e122e3` unchanged.

@@ -8,7 +8,7 @@ description: "Turn one finished framework result into plain words: conclusion, w
 # Plain-Language Translator Layer
 
 ## F1 Header block
-FW ID: FW-DM-025 | Framework: Plain-Language Translator Layer (shared output skill) | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.3 | Master: FW-DM-025 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: FW-DM-025 | Framework: Plain-Language Translator Layer (shared output skill) | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.4 | Master: FW-DM-025 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the five-field plain result at F3, from one finished framework output. The plain result is this skill's own chartered deliverable: it is not any framework's content, nothing in it is presented as a framework's content, and it never distorts, replaces, or adds to the framework output it translates.
 
 ## F2 Source pin
