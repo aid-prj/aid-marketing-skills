@@ -7,7 +7,7 @@ description: "Write an article that teaches one checked framework, for a Japanes
 # Framework Explainers (Teaching Writing), Japanese-Writer Variant
 
 ## F1 Header block
-FW ID: SK-W19-JE | Framework: Framework explainers (teaching writing) | Author credit: the library only, in the exact credit line at F3; each taught framework keeps its own credit line, carried exactly as its Master prescribes | Skill version: v0.1.3 | Master: SK-W19-JE Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-W19-JE | Framework: Framework explainers (teaching writing) | Author credit: Library maintainers only, in the exact credit line at F3; each taught framework keeps its own credit line, carried exactly as its Master prescribes | Skill version: v0.1.3 | Master: SK-W19-JE Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's seven-field explainer output at F3 (pass gate, fidelity record, Japanese contract, article draft, fidelity and defendability check, plain layer, decision). The plain block at F8 is a chartered explanatory layer: separate container, not the framework's content, nothing presented as the framework's, no distortion, next steps inside the Master's scope as checking and drafting steps. JE variant only; the EN variant is a separate file and carries none of this file's cross-language material.
 
 ## F2 Source pin
