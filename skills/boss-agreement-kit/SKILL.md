@@ -12,7 +12,7 @@ description: "Turn a finished result into the internal case for agreement, in on
 - Master: boss-agreement-kit Master v1.1 (catalogue entry 597; v1.0 with items 8, 9 and 12 of the output specification replaced on 2026-12-22)
 - Chain layer: execution
 - Job, one sentence: turn one completed framework result (or one front door result) into the internal case for agreement, carried in one of four formats, always with one page the reader can hand to the decider as it is, without changing the result.
-- Source basis: AID-original kit. Two formats are AID's own layouts: the one-page meeting paper (template T001) and the paper with a plan sheet. Two formats are live skills: the Pyramid Principle (pyramid-principle) and SCQA (scqa-opening), both from Barbara Minto, The Pyramid Principle (1987 text). Credit: AID for the kit and its two layouts. Nothing is claimed from any external author beyond what the two base skills already credit.
+- Source basis: library original kit. Two formats are the library's own layouts: the one-page meeting paper (template T001) and the paper with a plan sheet. Two formats are live skills: the Pyramid Principle (pyramid-principle) and SCQA (scqa-opening), both from Barbara Minto, The Pyramid Principle (1987 text). Credit: Library maintainers for the kit and its two layouts. Nothing is claimed from any external author beyond what the two base skills already credit.
 - What the author does not give: Minto's text covers the opening and the order of reasons. It gives no one-page paper for a decider, so that page is never presented as Minto's, or as any other author's or company's.
 - Files this skill depends on: pyramid-principle and scqa-opening only. If either one leaves the library, take its letter out of item 8. Formats (a) and (d) are written out in full below and need no other file.
 - What this skill is not for: running a framework, choosing a strategy, or deciding. The run comes first and stays upstream; the named decider decides.
@@ -68,9 +68,9 @@ The output specification below is the Master's, character for character. Produce
 10. 決める人と期限：決める人の名前または役職と、決めてほしい期限を書く。期限が分からなければ「要確認」と書く。
 11. 要確認リスト：分からないことを項目ごとに挙げ、誰が決めるか・確かめるかを添える。
 12. 出典行：最後に次の1行をそのまま書く。
-出典：AID「上司の合意キット」。1枚の打ち合わせ用紙と実施計画の別紙は、AIDが作った書式。ピラミッド原則とSCQAの形式は、Barbara Minto『The Pyramid Principle』（1987年テキスト）にもとづく。
+出典：ライブラリ管理者「上司の合意キット」。1枚の打ち合わせ用紙と実施計画の別紙は、AIDが作った書式。ピラミッド原則とSCQAの形式は、Barbara Minto『The Pyramid Principle』（1987年テキスト）にもとづく。
 
-Additions of v0.3.0 (AID design, not part of the Master v1.1 text; they add content to the fields above and never remove or reorder a field):
+Additions of v0.3.0 (the library design, not part of the Master v1.1 text; they add content to the fields above and never remove or reorder a field):
 
 A. 相手の気がかり（Blocker-Specific Concern Check）：項目1のあとに、合意を取る相手がこの件で何を心配しているかを、相手の言葉か、持ち主が聞いた相手の言葉で書く。相手が何を心配しているか分からないときは「要確認」と書き、持ち主が相手に聞く一言を添える。相手の立場ごとに、よくある気がかりの例を手がかりにする（決めつけない）：
    - 配偶者や家族（家計のお金を管理している人）：家のお金が減らないか、効果が分からないまま使わないか、前にも同じことがなかったか。
@@ -93,7 +93,7 @@ B. 上限つきの小さな試し（Bounded Small-Trial with Stop Rule）：も�
    【ここまで小さな試し】
    試しの案を出すのは、決める人の気がかり（A）が「効果が分からないまま使うこと」や「損の大きさ」にあるとき、または持ち主が試しを望んだとき。もとの結論が「やる」のときは、試しの案は出さない。
 
-C. オーナー委任事項（Owner Mandate slots, v1.0.0 Corporate Executive Alignment & Decision-Mandate Layer; corporate Chain 9 runs with an agency, vendor, or partner only; AID design, not part of the Master v1.1 text; adds content inside existing items and never adds, removes, or reorders an item）：
+C. オーナー委任事項（Owner Mandate slots, v1.0.0 Corporate Executive Alignment & Decision-Mandate Layer; corporate Chain 9 runs with an agency, vendor, or partner only; the library design, not part of the Master v1.1 text; adds content inside existing items and never adds, removes, or reorders an item）：
    - 項目1（件名と読み手と決めてほしいこと）：交渉を任される実行責任者（Driver, D）と、最終承認者（Approver, A）の役職を、`rapid-daci-decision-roles` で決めたとおりに書く。決まっていなければ「要確認」と書く。
    - 項目5（予算）：承認された予算の上限と、支払い・業務範囲の越えてはならない線（red lines）を書く。持ち主が金額を入れていないときは「要確認（持ち主が入れる）」と書き、金額を作らない。
    - 項目6（期待する結果）：契約に求める、最低限の効果測定・成果物の証明を書く。もとの実行に測り方がなければ「要確認」と書く。
@@ -172,7 +172,7 @@ Every output is delivered in this order: ① まず3行 box first (the conclusio
 
 ## Amendment 2026-12-22 (retired formats replaced)
 
-This version (v0.2.0) differs from v0.1.2 in these places only: the title and header lines, the last sentence of Inputs, items 8 and 9 and the credit line of the output specification, procedure steps 1 and 7, the last sentence of Reader layers, and self-check lines BK2, BK5 and BK9 (new). Everything else is unchanged and nothing was shortened. Reason: two of the four formats rested on skills retired in the cut program of 2026-12-21, which are not named here so that nobody follows them; the change record of 2026-12-22 names them. This skill was built on 2026-12-20, when all four had passed, and its two updates of 2026-12-21 changed names only. The two formats are replaced by AID's own layouts, which follow template T001 (One-page meeting paper v1.0). They are not versions of the retired skills and carry no author's or company's name. The two amendment notes above are kept as they were.
+This version (v0.2.0) differs from v0.1.2 in these places only: the title and header lines, the last sentence of Inputs, items 8 and 9 and the credit line of the output specification, procedure steps 1 and 7, the last sentence of Reader layers, and self-check lines BK2, BK5 and BK9 (new). Everything else is unchanged and nothing was shortened. Reason: two of the four formats rested on skills retired in the cut program of 2026-12-21, which are not named here so that nobody follows them; the change record of 2026-12-22 names them. This skill was built on 2026-12-20, when all four had passed, and its two updates of 2026-12-21 changed names only. The two formats are replaced by the library's own layouts, which follow template T001 (One-page meeting paper v1.0). They are not versions of the retired skills and carry no author's or company's name. The two amendment notes above are kept as they were.
 
 ---
 
@@ -198,18 +198,18 @@ Status: self-run simulated smoke test only (see the handoff note). Not judged fo
 **DUAL-MODE OUTPUT RULE (完了条件・デュアルモード出力ルール / UX-LIB-01):**
 A run of `boss-agreement-kit` operates in **Dual-Mode Output**:
 1. **Default Mode (Multi-Stage Chains & Text-Only Runtimes):** Deliver a clean, copy-pasteable Japanese Markdown executive memo and structured table ready for corporate ringi (稟議), chat/email alignment, or slide drafting. A text-only runtime completes cleanly in Default Mode and never aborts for lack of image rendering.
-2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the locked AID palette (white ground `#FFFFFF`, primary text `#111111`, single red accent `#C62128`) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
+2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the locked fixed palette (white ground `#FFFFFF`, primary text `#111111`, single red accent `#C62128`) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
 
-## AID Design Specification (Self-Contained; Certification Gate)
+## Design Specification (Self-Contained; Certification Gate)
 
 This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
 
@@ -226,8 +226,8 @@ This self-contained design specification governs every visual deliverable (frame
   - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
 
 ## Version note (2026-12-28)
-- v0.3.2 (2026-12-28): Applied standing AID design tokens, full-scale sheet legibility gate, and aid_design_standards v1.2.
-- v0.3.3 (2026-12-28): Corrected structural grey tokens in the AID Design Specification block to aid_design_standards v1.2 values with explicit roles.
+- v0.3.2 (2026-12-28): Applied standing design tokens, full-scale sheet legibility gate, and aid_design_standards v1.2.
+- v0.3.3 (2026-12-28): Corrected structural grey tokens in the Design Specification block to aid_design_standards v1.2 values with explicit roles.
 - v1.0.0 (2026-12-28): Promoted from working draft to production corporate executive alignment and decision-mandate kit; cleaned internal-ID/hygiene tokens, wired mandatory pairing with `rapid-daci-decision-roles` BEFORE `negotiation` or vendor signing in Chain 9, and wired `strategic-decision-check` -> Owner approval -> `decision-journal-and-kill-criteria`.
 - v1.0.0 patch (2026-12-28, C9-V3-003): added Owner Mandate slots as addition C inside the 出力仕様, mapping the named Approver (A) and Driver (D) into item 1, the approved budget ceiling and payment/scope red lines into item 5, and the minimum acceptable measurement/deliverable proof into item 6; clarified the mandatory output rule so the corporate mandate adds no extra section.
 
