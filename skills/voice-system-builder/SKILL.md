@@ -8,7 +8,7 @@ description: "Engineer a testable brand voice and writing-style system for any b
 # Voice System Builder
 
 ## F1 Header block
-Skill ID: voice-system-builder | Skill: Voice System Builder (generic reusable master skill) | Author credit: the library only, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: reusable voice and writing-style architecture for any company, brand, or in-house marketing team.
+Skill ID: voice-system-builder | Skill: Voice System Builder (generic reusable master skill) | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: reusable voice and writing-style architecture for any company, brand, or in-house marketing team.
 Scope statement: this skill produces only the six-field Voice System Contract and verification plan at F3. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope as voice definition, testing, and upgrade steps. This skill never generates published marketing copy; it builds the governing voice contract that drafting, line-editing, and release-gate skills enforce. It pairs with stop-ai-slop-jp and line-editing-ja for Japanese drafts, with humanizer and line-editing-en for English drafts, and with fact-checking-ja or fact-checking-en for claim verification.
 
 ## F2 Source pin and evidence discipline
@@ -63,7 +63,7 @@ Field 6. Closed-Loop Improvement Cadence (2 to 4 Week Cycle):
 - Upgrade rule: any editorial fix that recurs two or more times becomes a permanent rule update in Field 2 (parameters) or a new annotated entry in Field 3 (golden corpus or counter-example pair), bumped to a new minor version with a fresh blind cold test.
 - Open items and holds: every unsettled brand word, unpopulated golden corpus slot, and pending owner approval listed with its owner and next check.
 
-Credit line, written exactly as the last line of the Field 1 to Field 6 output: 出典：ライブラリ管理者「voice-system-builder Voice System Builder」v1.0.1、2026-12-28。AID内製であり、外部の著者の理論ではない。
+Credit line, written exactly as the last line of the Field 1 to Field 6 output: 出典：ライブラリ管理者「voice-system-builder Voice System Builder」v1.0.1、2026-12-28。ライブラリ内製であり、外部の著者の理論ではない。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
