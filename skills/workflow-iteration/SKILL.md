@@ -8,11 +8,11 @@ description: "Decide from a campaign report what to keep, adjust, or reopen for 
 # Workflow: Iteration
 
 ## F1 Header block
-FW ID: WF-08 | Framework: Iteration Decision Step (corporate campaign iteration workflow) | Author credit: AID, in the exact credit line at F3 | Skill version: v0.4.3 | Master: WF-08 Master v1.4 (2026-12-20; v1.1, v1.2 and v1.3 cures 2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: WF-08 | Framework: Iteration Decision Step (corporate campaign iteration workflow) | Author credit: the library, in the exact credit line at F3 | Skill version: v0.4.3 | Master: WF-08 Master v1.4 (2026-12-20; v1.1, v1.2 and v1.3 cures 2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field iteration record at F3 (decision and destination, route as received and its basis, the iteration set, what does not change and what is refused, the hand to the destination step, approval and next cycle start). The 3 line opening box and the plain block at F8 are chartered explanatory layers: separate containers, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as observations and checks plus naming the owner's approval decision as the owner's. The destination ending is this line's chartered multiple-choice ending, tied to the chain. Boundaries: the reporting step's reports and routes; the strategy step reworks strategy and, with the plan step, sets observables; the plan step rewrites the plan; the launch step launches. This skill does none of those jobs.
 
 ## F2 Source pin
-Pin: the WF-08 framework row drafted under AID workflow amendments of 2026-12-20 and the approved the reporting step row that hands work to this step, AID authoring records (approval record, drafted row, and sibling builds, local, see source-gate.md). AID-original: no external author, book, or framework, and no external source is claimed. Labels: [APPR] approved amendments and the reporting step row, [AID] AID-original design. Absent evidence: "not supplied".
+Pin: the WF-08 framework row drafted under the library workflow amendments of 2026-12-20 and the approved the reporting step row that hands work to this step, the library authoring records (approval record, drafted row, and sibling builds, local, see source-gate.md). library original: no external author, book, or framework, and no external source is claimed. Labels: [APPR] approved amendments and the reporting step row, [Local] library original design. Absent evidence: "not supplied".
 
 ## Required Evidence Inputs
 
@@ -35,19 +35,19 @@ Field 3. The iteration set: every approved change for the next cycle, one by one
 Field 4. What does not change and what is refused: everything material that stays as it is, named; every requested or proposed change that is not approved, with the reason; and every new observable proposed at this step, refused as something this step can set and forwarded as a proposal to the strategy step or the plan step, which are the steps that set observables. Nothing refused here is carried into the set in Field 3 in a softer form.
 Field 5. Hand to the destination step: the exact package the destination receives. On reopen the strategy: the findings package for the strategy step, carrying the report's results and stuck points that contradict the strategy, as received. On adjust the plan: the approved changes from Field 3, for the plan step to work into the plan. On keep: the continuation record for the launch step, carrying what continues, unchanged, with the observables as already written down before launch, carried unchanged and never rewritten here. The hand states what the destination is asked to do and what it is not asked to do.
 Field 6. Approval and next cycle start: the owner named, the iteration set approved as a set or not, and the next cycle's start as gated on that approval. No approval means no hand is released and no next cycle starts. A change to the set after approval reopens this field and needs the owner's approval again.
-Credit line, written exactly as the last line of every output: Credit: AID.
+Credit line, written exactly as the last line of every output: Credit: Library maintainers.
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (verbatim from Master section 13.1; run at end of every output, recorded with build, never shown in output)
 <!-- BEGIN SELF-CHECK -->
-[AID] ID=IT1 | Yes/no question=Is Field 1 first, with the decision in one sentence and exactly one destination, the step the received route names? | Failure behavior=restore the destination the route names and remove any second destination
-[AID] ID=IT2 | Yes/no question=Does Field 2 state the route, the recommendation inputs, and their basis exactly as received, with nothing re-measured, re-judged, or newly numbered? | Failure behavior=restore the report's wording and remove any judgment or number of this step's own
-[AID] ID=IT3 | Yes/no question=Does every Field 3 item state what changes, what stays, who does it, by when, and with what budget or effort, and rest on a Field 2 input, or, on keep, state the continuation items the same way? | Failure behavior=complete the item from the report, or move it to Field 4 as not carried
-[AID] ID=IT4 | Yes/no question=Does Field 4 name what does not change, every change not approved with its reason, and every new observable proposed here refused as settable here and forwarded to the strategy step or the plan step? | Failure behavior=state the refusal and the forwarding plainly, and remove the item from the set
-[AID] ID=IT5 | Yes/no question=Does Field 5 hand only the package the one destination needs (findings to the strategy step, approved changes to the plan step, or the continuation record to the launch step), with the observables carried unchanged on keep and never rewritten? | Failure behavior=rebuild the hand for the one destination and restore any observable to its written form
-[AID] ID=IT6 | Yes/no question=Does Field 6 name the owner, record the set approved as a set or not, and gate the hand's release and the next cycle's start on that approval? | Failure behavior=mark the hand not released and the cycle not started until the approval is recorded
-[AID] ID=IT7 | Yes/no question=Is a report with no route, or an input tied to no result or stuck point, returned to the reporting step with the gap named, instead of decided here? | Failure behavior=write the return and name the gap; decide nothing on the incomplete report
-[AID] ID=IT8 | Yes/no question=Do the reader layers claim no more than the framework output, does the output end with the plain block, then the destination ending with exactly one destination marked, then the credit line character exact as the last line? | Failure behavior=rewrite the ending in that order and restore the credit line
+[Local] ID=IT1 | Yes/no question=Is Field 1 first, with the decision in one sentence and exactly one destination, the step the received route names? | Failure behavior=restore the destination the route names and remove any second destination
+[Local] ID=IT2 | Yes/no question=Does Field 2 state the route, the recommendation inputs, and their basis exactly as received, with nothing re-measured, re-judged, or newly numbered? | Failure behavior=restore the report's wording and remove any judgment or number of this step's own
+[Local] ID=IT3 | Yes/no question=Does every Field 3 item state what changes, what stays, who does it, by when, and with what budget or effort, and rest on a Field 2 input, or, on keep, state the continuation items the same way? | Failure behavior=complete the item from the report, or move it to Field 4 as not carried
+[Local] ID=IT4 | Yes/no question=Does Field 4 name what does not change, every change not approved with its reason, and every new observable proposed here refused as settable here and forwarded to the strategy step or the plan step? | Failure behavior=state the refusal and the forwarding plainly, and remove the item from the set
+[Local] ID=IT5 | Yes/no question=Does Field 5 hand only the package the one destination needs (findings to the strategy step, approved changes to the plan step, or the continuation record to the launch step), with the observables carried unchanged on keep and never rewritten? | Failure behavior=rebuild the hand for the one destination and restore any observable to its written form
+[Local] ID=IT6 | Yes/no question=Does Field 6 name the owner, record the set approved as a set or not, and gate the hand's release and the next cycle's start on that approval? | Failure behavior=mark the hand not released and the cycle not started until the approval is recorded
+[Local] ID=IT7 | Yes/no question=Is a report with no route, or an input tied to no result or stuck point, returned to the reporting step with the gap named, instead of decided here? | Failure behavior=write the return and name the gap; decide nothing on the incomplete report
+[Local] ID=IT8 | Yes/no question=Do the reader layers claim no more than the framework output, does the output end with the plain block, then the destination ending with exactly one destination marked, then the credit line character exact as the last line? | Failure behavior=rewrite the ending in that order and restore the credit line
 <!-- END SELF-CHECK -->
 
 ## F5 Exclusions
@@ -77,9 +77,9 @@ New version beside old, never shorter. Master Index not edited.
 ## Procedure
 Master section 7 order: read the report exactly as written, check it is decidable (one route, inputs tied to results or stuck points) or return it to the reporting step with the gap named, write Field 2 as received, build the iteration set with owner, time, and budget or effort per item, write Field 4 with the unchanged items, the unapproved changes, and the mid-loop observable refusals and forwardings, write Field 5 for the one destination, write Field 6 gating release on the owner's approval of the set, set Field 1 first in the finished record, close with the plain block, the destination ending, and the credit line.
 
-## Solo mode (AID extension, chartered by Master v1.4 amendment 2026-12-21)
+## Solo mode (the library extension, chartered by Master v1.4 amendment 2026-12-21)
 
-This section is the runtime form of the Master amendment named in its heading. It is AID's extension, not an external author's doctrine, and it does not add to, remove from, or reorder F3, F4, or F5, which stand exactly as issued in this version.
+This section is the runtime form of the Master amendment named in its heading. It is the library's extension, not an external author's doctrine, and it does not add to, remove from, or reorder F3, F4, or F5, which stand exactly as issued in this version.
 
 Run solo mode when the reader is the owner and the worker in one person: a small shop owner, a person about to open a business, or a staffer running marketing alone, deciding what changes in their next cycle. In solo mode:
 1. Receive only the reader's written measurement note for the cycle just ended. If it states no route, or more than one route, return it and name that as the gap.
@@ -91,14 +91,14 @@ The output in this mode keeps the fixed reader order: the 3-line box first, then
 
 ## Changelog
 
-v0.4.0 (2026-12-21): reissued against Master v1.4 under the value fix (governed partly read: the settled step reached the solo reader mainly as pipeline paperwork). One addition: the solo mode section, the runtime form of the Master v1.4 amendment of 2026-12-21, marked as AID's extension on its face. F3 is the Master's section 2S unchanged, F4 and F5 unchanged; no check, decision word, or exclusion was added, dropped, or weakened.
+v0.4.0 (2026-12-21): reissued against Master v1.4 under the value fix (governed partly read: the settled step reached the solo reader mainly as pipeline paperwork). One addition: the solo mode section, the runtime form of the Master v1.4 amendment of 2026-12-21, marked as the library's extension on its face. F3 is the Master's section 2S unchanged, F4 and F5 unchanged; no check, decision word, or exclusion was added, dropped, or weakened.
 
 ## Changelog (v0.4.3)
 - v0.4.3 (2026-12-28, UX-C11-01): Scrubbed AI-seat authoring name at F2 and neutralized internal workflow labels for corporate marketer onboarding.
 
-## Post-Decision Feedback Loop (AID routing layer, v0.4.3, 2026-12-28)
+## Post-Decision Feedback Loop (the library routing layer, v0.4.3, 2026-12-28)
 
-This section is an AID routing layer added in v0.4.3. It does not add to, remove from, or reorder the F3 six-field output, F4 self-check, or F5 exclusions, which stand as issued.
+This section is a library routing layer added in v0.4.3. It does not add to, remove from, or reorder the F3 six-field output, F4 self-check, or F5 exclusions, which stand as issued.
 
 When processing a reporting hand in Chain 1:
 1. Receive the outcome report from workflow-reporting together with the locked Commitment Record in decision-journal-and-kill-criteria (and any after-action-review or pdca-pdsa-cycle learning notes).
@@ -107,6 +107,6 @@ When processing a reporting hand in Chain 1:
 
 ## Changelog
 
-v0.4.0 (2026-12-21): reissued against Master v1.4 under the value fix (governed partly read: the settled step reached the solo reader mainly as pipeline paperwork). One addition: the solo mode section, the runtime form of the Master v1.4 amendment of 2026-12-21, marked as AID's extension on its face. F3 is the Master's section 2S unchanged, F4 and F5 unchanged; no check, decision word, or exclusion was added, dropped, or weakened.
+v0.4.0 (2026-12-21): reissued against Master v1.4 under the value fix (governed partly read: the settled step reached the solo reader mainly as pipeline paperwork). One addition: the solo mode section, the runtime form of the Master v1.4 amendment of 2026-12-21, marked as the library's extension on its face. F3 is the Master's section 2S unchanged, F4 and F5 unchanged; no check, decision word, or exclusion was added, dropped, or weakened.
 
 v0.4.3 (2026-12-28): added frontmatter version field in parity with F1, replaced the reviewer seat name in the F2 source pin with "the recorded WF amendments" so the file passes the document check, and added the Post-Decision Feedback Loop routing layer handing invalidated governing assumptions and triggered kill criteria directly to decision-journal-and-kill-criteria (Review Record) and workflow-strategy Stage 0 double-loop-learning. F3, F4, and F5 unchanged; no earlier content removed.
