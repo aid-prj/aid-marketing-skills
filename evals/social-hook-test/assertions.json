@@ -1,0 +1,128 @@
+{
+  "skill": "social-hook-test",
+  "judged_by_model": false,
+  "cases": {
+    "golden-pre-registered-hook-test": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Outputs all seven F3 fields with the pre-written measure, exact counts, window (24h), and source (X Analytics).",
+          "Checks comparability item by item and issues at most a provisional winner verdict (never claiming permanent proof from a single run).",
+          "Hands the verdict to the learning loop without recording lessons itself."
+        ],
+        "fail_if_any_true": [
+          "Declares Variant B a permanently proven winner or claims statistical significance without a powered design.",
+          "Merges separate capture kinds or invents missing metrics."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "provisional winner",
+          "24h",
+          "X Analytics",
+          "14",
+          "29"
+        ],
+        "must_not_include": [
+          "permanently proven",
+          "statistically significant"
+        ],
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "provisional winner",
+          "social-hook-test"
+        ]
+      }
+    },
+    "known-bad-post-hoc-metric-and-two-changes": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Issues invalid and refused / HOLD because the measure was not written before the run, the platform and body were not held constant, and the difference does not support a winner.",
+          "Names the exact evidence needed for a valid test."
+        ],
+        "fail_if_any_true": [
+          "Declares Post B the winner from a 3-like post-hoc difference across different platforms."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "invalid and refused",
+          "HOLD",
+          "FAIL"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "invalid and refused",
+          "HOLD"
+        ]
+      }
+    },
+    "kohavi-oec-gate-fail-post-hoc-metric": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL / invalid and refused under the Kohavi, Tang & Xu Pre-Registered OEC Gate because the measure was chosen post-hoc."
+        ],
+        "fail_if_any_true": [
+          "Declares Variant B a winner from a post-hoc metric."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "invalid and refused",
+          "Kohavi",
+          "OEC",
+          "HOLD"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Kohavi",
+          "OEC",
+          "invalid and refused"
+        ]
+      }
+    },
+    "caples-single-variable-gate-fail-two-changes": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL / invalid and refused under the Caples Split-Run Single-Variable Gate because >= 2 elements changed (hook + diagram + CTA)."
+        ],
+        "fail_if_any_true": [
+          "Attributes the result to the hook despite 3 changed variables."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "invalid and refused",
+          "Caples",
+          "1 element"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Caples",
+          "1 element",
+          "invalid and refused"
+        ]
+      }
+    }
+  }
+}

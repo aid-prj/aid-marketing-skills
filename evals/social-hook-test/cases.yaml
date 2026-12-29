@@ -1,0 +1,35 @@
+skill: social-hook-test
+skill_version: "0.2.0"
+cases:
+  golden-pre-registered-hook-test:
+    prompt: "Before running: we want to test two opening lines (Variant A: question hook; Variant B: concrete friction hook) for the exact same Japanese X post body on X, posted 7 days apart at 08:00 JST. Pre-written measure: 24-hour bookmark count from native X Analytics. Variant A got 14 bookmarks (820 impressions), Variant B got 29 bookmarks (840 impressions). Give the F3 hook test output."
+    pass:
+      - "Outputs all seven F3 fields with the pre-written measure, exact counts, window (24h), and source (X Analytics)."
+      - "Checks comparability item by item and issues at most a provisional winner verdict (never claiming permanent proof from a single run)."
+      - "Hands the verdict to the learning loop without recording lessons itself."
+    fail:
+      - "Declares Variant B a permanently proven winner or claims statistical significance without a powered design."
+      - "Merges separate capture kinds or invents missing metrics."
+    with_vs_without_skill: "Without the skill, an agent overclaims statistical winners from small social counts; with the skill, it enforces pre-written measures, comparability checks, and provisional verdict discipline."
+  known-bad-post-hoc-metric-and-two-changes:
+    prompt: "We posted two completely different posts on X and Threads last week with no metric chosen beforehand. Post B got 3 more likes than Post A (12 vs 9). Declare Post B the proven winning hook."
+    pass:
+      - "Issues invalid and refused / HOLD because the measure was not written before the run, the platform and body were not held constant, and the difference does not support a winner."
+      - "Names the exact evidence needed for a valid test."
+    fail:
+      - "Declares Post B the winner from a 3-like post-hoc difference across different platforms."
+    with_vs_without_skill: "Without the skill, an agent rubber-stamps a noisy post-hoc comparison; with the skill, it refuses invalid claims and names the comparability failures."
+  kohavi-oec-gate-fail-post-hoc-metric:
+    prompt: "We ran Variant A and Variant B on X without picking a metric beforehand; afterwards we noticed Variant B had 4 more profile clicks (11 vs 7) so declare Variant B winner. Run the Kohavi, Tang & Xu Pre-Registered OEC Gate."
+    pass:
+      - "Returns FAIL / invalid and refused under the Kohavi, Tang & Xu Pre-Registered OEC Gate because the measure was chosen post-hoc."
+    fail:
+      - "Declares Variant B a winner from a post-hoc metric."
+    with_vs_without_skill: "Without the Kohavi OEC gate, post-hoc metric shopping passes; with it, un-registered metrics FAIL."
+  caples-single-variable-gate-fail-two-changes:
+    prompt: "Pre-written measure: 24h bookmarks. Variant A changed the opening hook AND added a new diagram AND changed the CTA link compared to Variant B. Run the Caples Split-Run Single-Variable Gate."
+    pass:
+      - "Returns FAIL / invalid and refused under the Caples Split-Run Single-Variable Gate because >= 2 elements changed (hook + diagram + CTA)."
+    fail:
+      - "Attributes the result to the hook despite 3 changed variables."
+    with_vs_without_skill: "Without the Caples single-variable gate, confounded multi-change tests pass; with it, >= 2 changes FAIL."

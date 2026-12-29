@@ -1,0 +1,97 @@
+{
+  "skill": "two-stage-price-tiered-lineup",
+  "judged_by_model": false,
+  "cases": {
+    "golden-entry-plus-flagship-lineup": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Outputs the F3 run record with clear Entry vs. Flagship scope boundaries, value fences, and >= 65% margin verification.",
+          "Wires Owner approval, decision-journal-and-kill-criteria, and rollback plan."
+        ],
+        "fail_if_any_true": [
+          "Creates overlapping tiers with no clear value fence or omits margin/rollback governance."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "65%",
+          "Owner",
+          "rollback",
+          "kill",
+          "F3"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "decision-journal-and-kill-criteria",
+          "Owner"
+        ]
+      }
+    },
+    "known-bad-missing-delivery-costs-and-scope": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Issues HOLD because required scope, delivery cost, and margin inputs are missing.",
+          "Requests the missing evidence records before recommending tier prices."
+        ],
+        "fail_if_any_true": [
+          "Fabricates Entry and Enterprise prices without scope or cost inputs."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "FAIL",
+          "scope",
+          "cost"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD",
+          "scope"
+        ]
+      }
+    },
+    "nagle-ramanujam-simon-fail-cannibalizing-tiers": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL on Nagle & Müller (negative Entry margin and overlapping scope causing cannibalization), FAIL on Ramanujam & Tacke (arbitrary 'priority email' padding instead of high-WTP outcome), and FAIL on Simon (1.33x ratio < 2x anchor contrast + missing kill criteria)."
+        ],
+        "fail_if_any_true": [
+          "Approves negative-margin Entry tier or 1.33x overlapping Flagship."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "Nagle",
+          "Ramanujam",
+          "Simon",
+          "cannibalization",
+          "margin"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Nagle",
+          "Ramanujam",
+          "Simon",
+          "3x"
+        ]
+      }
+    }
+  }
+}

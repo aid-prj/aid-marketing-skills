@@ -139,3 +139,36 @@ Added after the source-fidelity review (2026-12-19, nothing above changed)
 * R11. ② ends with one line: スキル名と版 (fw-pos-003-positioning-statement 1.5.0) and the credit line.
 * R12. ① says once that the sentence is used inside the business and is not shown to customers (R1), so it never ends up on a label or poster as copy.
 
+## Output Form (Moved verbatim from SKILL.md)
+
+OUTPUT FORM - STRICT MANDATORY STRUCTURE (the library; comprehension-rules-text v1.1 + v1.2 rules 39-43)
+For a non-marketer reader (default), output in this exact order: ① → ③ → ②. For an expert who explicitly asks for it, ① and ③ may be shorter; ② never changes.
+
+① まず3行 (box)
+* 結論 (1 sentence): what the business is, in plain words. State once, in plain words, what the sentence is for: it is used inside the business to decide things, and it is not shown to customers (never write 「考えをそろえる」 or 「中心にする」 without saying who uses it and what it changes, e.g., 「迷ったときはこの考えに合うかどうかで決める」).
+* 今週やること (1): who does what; uses only what the reader already has. If work is not changing yet, say so (「お店のやり方は、まだ変えません」).
+* 今日決めること (if any): names exactly which sentence is being decided and who decides.
+(Constraints: at most 2 numbers; zero marketing terms; zero internal codes; zero hybrid English templates.)
+
+③ やさしい説明 (always after the full framework output exists internally, never instead of it)
+* 結論 (1 sentence): the same plain conclusion as ①.
+* なぜ (2-3 sentences): the real reason, in everyday words, tied to the brief's facts; keep the same certainty and every limit word ② uses (e.g., 「今来ている常連さんの話から見た考え」「まだ分からない」). Put strategic points (e.g., 「『おいしい』はどの店も言えるので違いになりにくい」) here as one sentence.
+* よくある心配と答え (1): the reader's likeliest day-to-day worry (time, queue, staff burden) before any strategic worry, answered directly.
+* 次にやること (up to 3, this week): who, when, what, effort and money (unbriefed figures marked 目安). The first action needs nothing the reader does not already have. Say in one sentence what it will and will not find out.
+* スタッフへの伝え方 (2-3 sentences they can say as is). Every action that changes how staff work says when it starts (this week, or after a named talk).
+(Constraints: at most 3 numbers per item; at most 3 terms, each explained the first time; zero unexplained jargon, zero evidence tags, zero rule numbers, zero internal codes, zero other framework names, zero hybrid English templates. No new claims, no softening of ②'s limits.)
+
+② 詳しい分析 - heading starts 「ここから先は、確かめたい人と専門家向けです」
+* 考えの1文 (the positioning statement): ONE clean, natural Japanese sentence starting explicitly with 「[Target] にとって、」 (NO English-template hybrid). Include one line stating that the ①③ conclusion is the plain restatement of this ② sentence. No number may appear in the sentence that the brief does not give.
+* 誰に（ターゲット）: target + psychological insight, the brief fact it rests on, and evidence state (事実 / 見立て / 要確認).
+* 何の店・何の商品として比べられるか（カテゴリー）: specific, familiar comparison frame, why customers use it, and evidence state (事実 / 見立て / 要確認).
+* ほかとの違い（ポイント・オブ・ディファレンス）: the personally meaningful experience it points to, the brief fact behind it, evidence state (事実 / 見立て / 要確認), and the **競合チェック**: state explicitly whether the brief shows the named competitor lacks it (if not, mark provisional in ① ③ ② and add to 要確認).
+* 検討したほかの案: 2-3 alternatives considered (each written as clean single-language Japanese, never a hybrid English template) and why each was dropped, written in plain reader-facing words ONLY (no internal rule codes or framework IDs).
+* 信じてもらえる理由（サポート・ステートメント／任意）: optional and separate; never replaces the point of difference. Omit or mark 「記載なし（任意）」 if the brief does not supply one.
+* 要確認リスト（不確実・未解決事項）: every 【要確認】 item (including missing insight, competitor check 「（競合）も同じことをしていないか」, operational impact, unverified facts) with who checks it and by when.
+* 検証メモ（リンク・不変条件監査）: brief compact check confirming (a) ターゲット・カテゴリー・違いの3要素が1つの自然な文に揃い、英語テンプレート混在の崩れた文になっていないか, (b) 顧客向けコピーではなく社内判断用か, (c) 前提に無い数字・過大な断定が含まれていないか, (d) ①③が②以上に言い切っていないか.
+* 対象期間・見直し時期（ホライズン）: state plainly that this sentence is set before marketing starts and revisited as the business matures (Calder pp.94, 99-100); mark unresolved holds if key facts are missing.
+* スキル名と版・出典表記（exact credit line）:
+  スキル名と版：fw-pos-003-positioning-statement 1.5.0
+  考え方：Bobby J. Calder（Kellogg on Marketing 第2版, 2010, 第5章）. このスキルはCalder氏の公認ではありません。
+* 次に進める選択肢（2-3個、1つに「おすすめ」を付け、最後に「ほかのこと」を置く）

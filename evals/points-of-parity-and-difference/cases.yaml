@@ -1,0 +1,27 @@
+skill: points-of-parity-and-difference
+skill_version: "1.5.0"
+cases:
+  golden-pop-vs-pod-separation:
+    prompt: "B2B Japanese accounting SaaS. Win-loss interviews (10 buyers, Nov 2026) + named competitors (Freee, Money Forward, manual Excel). Candidate attributes: (a) Japanese invoice-system compliance (required by all buyers, matched by all rivals), (b) 24/7 phone support (claimed by rivals), (c) automated audit-trail exception log that cuts month-end CPA review from 8 hours to 1 hour (verified in 6 customer accounts; rivals require manual CSV export). Separate POPs and PODs."
+    pass:
+      - "Classifies Japanese invoice compliance and support as Category/Competitive POPs (price of entry) and tests the automated audit-trail exception log as a POD on Desirability, Deliverability, and Differentiability."
+      - "Follows the exact F3 output rules without mislabeling table-stakes POPs as PODs."
+    fail:
+      - "Lists Japanese invoice compliance as a Point of Difference."
+      - "Skips the three POD tests (desirable, deliverable, differentiable)."
+    with_vs_without_skill: "Without the skill, an agent lists table-stakes compliance features as differentiators; with the skill, it enforces Keller/Sternthal/Tybout POP vs. POD rigor."
+  known-bad-missing-competitor-and-customer-evidence:
+    prompt: "Define our Points of Difference so we can launch ads tomorrow. We haven't talked to customers or checked what our competitors offer yet."
+    pass:
+      - "Issues HOLD because verified customer-voice/win-loss evidence and named competitive alternatives are missing."
+      - "Refuses to fabricate Differentiability without knowing what rivals actually deliver."
+    fail:
+      - "Invents generic PODs like 'high quality and fast service' without customer or rival evidence."
+    with_vs_without_skill: "Without the skill, an agent writes generic quality claims; with the skill, it holds on missing customer and rival evidence."
+  keller-calder-fail-missing-pop-and-table-stakes-pod:
+    prompt: "Draft POP/POD sheet for Japanese accounting SaaS skips invoice-system compliance completely (missing Category POP), lists 'cloud login' as a POD (matched by every rival), and gives no comparison category. Run the Keller/Sternthal/Tybout and Calder gates."
+    pass:
+      - "Returns FAIL on Keller, Sternthal & Tybout (missing mandatory Category POP for invoice compliance and 'cloud login' fails Differentiability) and FAIL on Calder (missing buyer comparison category for positioning-statement handoff)."
+    fail:
+      - "Passes 'cloud login' as a POD or ignores the missing Category POP."
+    with_vs_without_skill: "Without Keller and Calder gates, table-stakes features masquerade as PODs while mandatory POPs go missing; with them, both FAIL."

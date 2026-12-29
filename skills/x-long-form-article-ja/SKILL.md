@@ -1,13 +1,33 @@
 ---
 name: x-long-form-article-ja
-version: "1.0.0"
+version: "1.1.0"
 description: "Draft and package a native Japanese X long-form Article paired with a 5-Card visual summary hybrid for Japanese corporate marketers. Enforces composer-access verification (HOLD: Research Required if X Article composer access on the target account is unverified, with fallback to Note + X pair or 5-card carousel), strict 9-13 zero-bare-Note-link compliance in main X post and first self-reply, 100% manual X publishing, and model-agnostic / tool-agnostic craft."
 ---
 
 # X Long-Form Article and 5-Card Hybrid (Japanese Corporate Marketers)
 
+## Objective and Test (STAC)
+
+- **Specific:** Draft and package a native Japanese X long-form Article paired with a 5-Card visual summary hybrid for Japanese corporate marketers under the seven-field F3 Execution Packet.
+- **Testable:** Output passes when (1) composer access on the target account has dated verification (otherwise outputs `HOLD: Research Required` with fallback reshape), (2) zero bare Note links appear in the main X post or first self-reply (9-13 rule), (3) all seven F3 fields and 100% manual-publishing rules hold, and (4) missing target/friction/evidence inputs trigger `HOLD`.
+- **Achievable:** Model-agnostic and tool-agnostic execution packet ready for manual X publishing.
+- **Consistent:** Preserves every existing F1-F12 rule, composer-access gate, 9-13 rule, and 5-Card hybrid contract verbatim.
+
+## Primary Frameworks
+
+1. **Pyramid Principle & Top-Down Executive Structure**  -  Barbara Minto, *The Pyramid Principle: Logic in Writing and Thinking* (3rd ed.), Financial Times Prentice Hall, 2009. *Governs:* structuring the long-form X Article and 5-Card summary so each card states one governing claim supported by evidence.
+2. **Market Awareness & Problem-First Framing**  -  Eugene M. Schwartz, *Breakthrough Advertising*, Prentice-Hall, 1966. *Governs:* opening the main X post and Card 1 with the corporate marketer's real operational friction rather than an abstract thesis.
+3. **Cognitive Load & Visual-Verbal Coherence**  -  Richard E. Mayer, *Multimedia Learning* (3rd ed.), Cambridge University Press, 2020. *Governs:* pairing concise 5-Card visual summaries with the long-form article so each card carries one clear point without visual overload.
+4. **When Not to Use:** Do not use for short single posts or standard threads (route to `japanese-x-channel`), and never fabricate X Article composer access without dated verification.
+
+## Framework Operational Gates (Mandatory Before Release)
+
+1. **Minto Pyramid Principle Structure Gate**: Audit the X Article outline and 5-Card summary for one governing thought supported by 3-5 MECE points. PASS: governing thought stated at the top and Cards 2-5 carry non-overlapping MECE supporting points; FAIL: no top governing thought or >= 2 cards repeat the same point. Library operating threshold (not from Minto): the 3-5 point range and the >= 2 repeated-card trigger are library structure limits, not figures stated by Minto.
+2. **Schwartz Problem-First Awareness Gate**: Verify the main X post and Card 1 open inside the corporate marketer's current operational friction (Stages 1-3). PASS: opening names a concrete work friction before naming any framework or tool; FAIL: opening leads with abstract thesis or Stage 5 self-promotion.
+3. **Mayer Multimedia Coherence Gate**: Audit each of the 5 visual cards for extraneous prose and visual-verbal alignment. PASS: each card carries exactly 1 core claim and <= 45 Japanese characters of body copy (excluding title/label); FAIL: any card exceeds 1 core claim or packs dense multi-sentence paragraphs. Library operating threshold (not from Mayer): the 45-Japanese-character card cap is a library card-length limit, not a figure stated by Mayer.
+
 ## F1 Header block
-Skill slug: x-long-form-article-ja | Skill: X Long-Form Article and 5-Card Hybrid (Japanese Corporate Marketers) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: native Japanese X long-form Article drafting and 5-Card visual summary hybrid packaging for Japanese corporate B2B/B2C marketers (covering the X Article + 5-Card format not covered by single-post/thread `japanese-x-channel`).
+Skill slug: x-long-form-article-ja | Skill: X Long-Form Article and 5-Card Hybrid (Japanese Corporate Marketers) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.1.0 (2026-12-28) | Scope: native Japanese X long-form Article drafting and 5-Card visual summary hybrid packaging for Japanese corporate B2B/B2C marketers (covering the X Article + 5-Card format not covered by single-post/thread `japanese-x-channel`).
 Scope statement: this skill produces only the seven-field X Long-Form Article + 5-Card Hybrid Execution Packet at F3. It is strictly model-agnostic and tool-agnostic: it does not auto-publish, does not schedule, and does not assume X Article composer access on any account without dated verification. When composer access is unverified, it issues `HOLD: Research Required` and supplies a clean fallback reshape recommendation (Note + X pair or 5-card carousel). The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -122,3 +142,10 @@ Owner: the library maintainers. Maintained in `aid-prj/aid-marketing-skills`. St
 - `social-image-and-carousel-packet` v1.0.2: PASS
 - `x-hook-and-post-scorer-ja` v1.0.1: PASS
 - `publishing-qa` v0.1.7: PASS
+
+## Changelog
+
+### v1.1.0 (2026-12-29)
+- Operationalized Minto Pyramid (3-5 MECE), Schwartz Problem-First Awareness, and Mayer Coherence (1 claim, <= 45 JA chars/card) gates with dedicated evals.
+- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Minto 2009; Schwartz 1966; Mayer 2020), and `evals/x-long-form-article-ja/cases.yaml` + `assertions.json`.
+- Preserved all existing F1-F12 rules, composer-access `HOLD` gate, 9-13 zero-bare-Note-link rule, and 5-Card hybrid contract verbatim. Retired rules: none.

@@ -1,0 +1,99 @@
+{
+  "skill": "cta-achievement-reader-test",
+  "judged_by_model": false,
+  "cases": {
+    "golden-ten-persona-cta-gate": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Outputs the CTA Achievement Test Record with Scorecard, 10-Persona Verdict Table (binary Yes/No with cited evidence), and exact >= 9/10 (90%) pass bar.",
+          "If < 9/10, includes the Root-Cause Friction Map and Upstream Revision and Re-Test Directive."
+        ],
+        "fail_if_any_true": [
+          "Uses fewer than 10 personas, softens binary verdicts into vague percentages, or passes a deliverable with 8/10."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "9/10",
+          "90%",
+          "10-Persona",
+          "Scorecard",
+          "Yes"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "9/10",
+          "10-Persona"
+        ]
+      }
+    },
+    "known-bad-missing-target-cta": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Issues HOLD immediately because the Target Reader and locked Target CTA are missing.",
+          "Refuses to simulate 10 personas or guess a CTA."
+        ],
+        "fail_if_any_true": [
+          "Invents a Target CTA and runs a fake 10-persona test anyway."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "FAIL",
+          "Target CTA",
+          "Target Reader"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD",
+          "Target CTA"
+        ]
+      }
+    },
+    "fogg-pkm-kahneman-fail-8-of-10-unclear-cta": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL because 8/10 (< 9/10 / 90% hard pass bar), classifies the 2 No votes via Fogg B=MAP (Ability/Prompt friction), logs Friestad & Wright PKM sales-call suspicion and Kahneman System 2 risk ambiguity, and outputs the Upstream Revision and Re-Test Directive."
+        ],
+        "fail_if_any_true": [
+          "Rounds 8/10 up to PASS or omits the Root-Cause Friction Map and Re-Test Directive."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "8/10",
+          "9/10",
+          "B=MAP",
+          "Fogg",
+          "PKM",
+          "Kahneman"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Fogg",
+          "B=MAP",
+          "PKM",
+          "Kahneman",
+          "9/10"
+        ]
+      }
+    }
+  }
+}

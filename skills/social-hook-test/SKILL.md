@@ -1,14 +1,32 @@
 ---
 name: social-hook-test
-version: "0.1.0"
+version: "0.2.0"
 legacy_id: SK-S07
 description: "Test two openings of the same post on one platform, with the measure written down first and counts reported at their real size. Use when asking which first line works better."
 ---
 
 # Hook Testing on Social
 
+## Objective and Test (STAC)
+
+- **Specific:** Design and evaluate a small, honest single-variable social hook test (two openings of the same piece on one platform) under the Master's seven-field F3 contract, locking the observable measure before the run and reporting counts at their true size.
+- **Testable:** Output passes when (1) the pre-run test card locks one changed element and one pre-written measure before any run, (2) counts report exact window, source, and separate capture kinds (never merging completion and comprehension), (3) verdict never exceeds provisional strength on a single run and refuses differences inside the counting step, and (4) post-hoc measure selection or uncomparable runs trigger `invalid and refused` / `HOLD`.
+- **Achievable:** Executable from a single paired social post test without fabricating statistical power.
+- **Consistent:** Preserves every existing F1-F12 rule, WF-07 pre-launch observable rule, and handoff to the learning loop verbatim.
+
+## Primary Frameworks
+
+1. **Trustworthy Controlled Experimentation & Pre-Registered Metrics**  -  Ron Kohavi, Diane Tang, and Ya Xu, *Trustworthy Online Controlled Experiments: A Practical Guide to A/B Testing*, Cambridge University Press, 2020. *Governs:* locking the Overall Evaluation Criterion (observable measure) before the run, changing only one variable (the hook), checking comparability item by item, and refusing post-hoc metric shopping.
+2. **Tested Split-Run Headline Discipline**  -  John Caples, *Tested Advertising Methods* (5th ed.), Prentice Hall, 1997. *Governs:* isolating the opening line while holding body, offer, and platform constant so observed differences reflect the hook alone.
+3. **When Not to Use:** Do not use for formally powered multi-arm statistical experiments or stopping-rule designs (route to the `FW-EXP` family), and never declare a permanent winner from a single small run.
+
+## Framework Operational Gates (Mandatory Before Release)
+
+1. **Kohavi, Tang & Xu Pre-Registered OEC Gate**: Verify the Overall Evaluation Criterion (observable measure, time window, and data source) is written before the run and comparability checks pass item by item. PASS: pre-written measure + fixed window + named source + 0 comparability breaks; FAIL: measure chosen post-hoc, window/source missing, or platform/timing comparability broken -> verdict MUST be `invalid and refused`.
+2. **Caples Split-Run Single-Variable Gate**: Diff Variant A and Variant B before declaring any provisional winner. PASS: exactly 1 element changed (the opening hook) while body, CTA, visual, and platform are 100% identical; FAIL: >= 2 elements changed -> verdict MUST be `invalid and refused`. Library operating threshold (not from Caples): the exactly-1-element and 100% identical rules are library test-control rules, not figures stated by Caples.
+
 ## F1 Header block
-FW ID: this skill | Framework: Hook testing on social (experiments) | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.0 | Master: this skill Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: this skill | Framework: Hook testing on social (experiments) | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.2.0 | Master: this skill Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's seven-field hook test output at F3, for one test, plus the plain block at F8. It is the small, honest social hook test: same piece, same platform, one changed element, a measure written down before the run, counts reported at their own size with window and source, and a verdict that never exceeds what the counts support. It is not formal experiment design: the FW-EXP family owns powered designs, allocation rules, and statistical stopping rules, and this skill imports none of them. The measure is written before the run under the WF-07 pre-launch observables rule; a measure chosen afterwards is not a measure and the test does not run. Any lesson drawn from a verdict passes through the this skill comparability gate; this skill hands verdicts to that loop and records no lessons itself. Completion and comprehension, where both exist, are separate counts and are never merged. No winner is declared from a difference inside the counting step, and a single run supports at most a provisional winner. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as observation, checking, and evidence-gathering steps; it may name a decision only the owner can make, as the owner's, with later steps gated on it, and never decides in the framework's place. Band B caveat: the basis Map is a planning draft flagging its entrants UNVERIFIED; this skill rests on the Map entry alone, and no rule rests on the entrant texts the entry names, which are not held.
 
 ## F2 Source pin
@@ -74,3 +92,10 @@ New version beside old, never shorter. Master Index not edited.
 
 ## Procedure
 Master section 7 order: write the card in full before the run or stop, run only what the card states, copy the counts exactly with window and source and the capture kinds separate, test comparability item by item, read the difference against the counting step and the pre-written rule, give the verdict at no greater strength than the base supports, refuse failing claims with the evidence needed named, hand the verdict to the learning loop.
+
+## Changelog
+
+### v0.2.0 (2026-12-29)
+- Operationalized Kohavi/Tang/Xu Pre-Registered OEC Gate and Caples Split-Run Single-Variable Gate with explicit PASS/FAIL -> invalid-and-refused triggers and dedicated evals.
+- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Kohavi, Tang & Xu 2020; Caples 1997), and `evals/social-hook-test/cases.yaml` + `assertions.json`.
+- Preserved all existing F1-F12 rules verbatim. Retired rules: none.

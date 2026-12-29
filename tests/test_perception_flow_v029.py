@@ -72,7 +72,7 @@ def make_fixture(tmp: Path, reaction_count: int = 6):
     voc_lines = ["id,url,date,quote,closeness,pfm_state"]
     for i in range(1, 31):
         voc_lines.append(
-            f'V{i:02d},https://example.org/post/{i},2026-12-{(i % 28) + 1:02d},"AI出力の修正と書き直し、一般論の企画案と条件、社名を伏せる入力と相談、質問が返る壁打ちと不足条件、差し戻し確認の観点、手順の再利用で準備時間、同僚共有と標準まで現場の悩みが多い。",target,state_a'
+            f'V{i:02d},https://example.org/post/{i},2026-12-{(i % 28) + 1:02d},"AI出力の修正と書き直し、一般論の企画案と条件、社名を伏せる入力と相談、質問が返る壁打ちと不足条件、差し戻し確認の観点、手順の再利用で準備時間、同僚共有と標準まで現場の悩みが多い。公開できる条件だけを入力して相談したら企画の壁打ちまで進んだ。企画の壁打ちを頼んだら答えより先に不足条件を確かめる質問が返ってきた。差し戻し確認の観点で下書きを見直したら直す所は資料と合わない二行だけだった。次の企画でも同じ手順で頼んで出力を確認したら準備時間は前回より短くなった。頼む手順と確認の観点を一枚にまとめて渡したら受け取った側も次の企画で同じ手順を使った。",target,state_a'
         )
     voc_path = tmp / "voc.csv"
     voc_path.write_text("\n".join(voc_lines) + "\n", encoding="utf-8")
@@ -82,11 +82,11 @@ def make_fixture(tmp: Path, reaction_count: int = 6):
         text = [
             "AI出力の修正と書き直しを自分でやり直す。",
             "一般論の企画案は条件を先に書くと減る。",
-            "社名を伏せる入力なら現場の相談が進む。",
-            "質問が返る壁打ちは不足条件を早く示す。",
-            "差し戻し確認の観点を先に揃えて直す。",
-            "手順の再利用で次の準備時間を短くする。",
-            "同僚共有できる手順が現場の標準になる。",
+            "公開できる条件だけを入力して相談したら、企画の壁打ちまで進んだ。",
+            "企画の壁打ちを頼んだら、答えより先に不足条件を確かめる質問が返ってきた。",
+            "差し戻し確認の観点で下書きを見直したら、直す所は資料と合わない二行だけだった。",
+            "次の企画でも同じ手順で頼んで出力を確認したら、準備時間は前回より短くなった。",
+            "頼む手順と確認の観点を一枚にまとめて渡したら、受け取った側も次の企画で同じ手順を使った。",
         ][n - 1]
         responses = []
         for j in range(10):
@@ -204,6 +204,7 @@ def make_fixture(tmp: Path, reaction_count: int = 6):
     panel_path = tmp / "shift_panel.json"
     panel_path.write_text(json.dumps(shift_panel, indent=2), encoding="utf-8")
     rec_path = tmp / "record.json"
+    upgrade_v031(record, sheet)
     rec_path.write_text(json.dumps(record, ensure_ascii=False, indent=2), encoding="utf-8")
     sheet_path = tmp / "sheet.json"
     sheet_path.write_text(json.dumps(sheet, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -331,3 +332,81 @@ class TestPerceptionFlowV029Rules(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def upgrade_v031(record, sheet=None, blind=None):
+    """Make a generic fixture satisfy the v0.2.31 witnessed-event, evidence and reaction_type rules."""
+    events = {
+        3: "企画の壁打ちまで進んだ",
+        4: "不足条件を確かめる質問が返ってきた",
+        5: "直す所は資料と合わない二行だけだった",
+        6: "準備時間は前回より短くなった",
+        7: "次の企画で同じ手順を使った",
+    }
+    evidence = {
+        1: "書き直し",
+        2: "条件を先に書く",
+        3: "企画の壁打ちまで進んだ",
+        4: "不足条件を確かめる質問が返ってきた",
+        5: "直す所は資料と合わない二行だけだった",
+        6: "準備時間は前回より短くなった",
+        7: "次の企画で同じ手順を使った",
+    }
+    items = record.get("stimuli") if isinstance(record, dict) else None
+    if isinstance(items, list):
+        for x in items:
+            if not isinstance(x, dict):
+                continue
+            n = x.get("id")
+            if n in range(3, 8):
+                x["statement_form"] = "witnessed_event"
+                x["observed_event"] = events[n]
+            if n == 7:
+                x["solo_viable"] = True
+                x["solo_rationale"] = "One person can hand the procedure onward without a team or reviewer."
+    if isinstance(sheet, dict) and isinstance(sheet.get("stimuli"), list) and isinstance(items, list):
+        for entry, x in zip(sheet["stimuli"], items):
+            if isinstance(entry, dict) and isinstance(x, dict):
+                for k in ("statement_form", "observed_event", "solo_viable", "solo_rationale", "reader_check"):
+                    if k in x:
+                        entry[k] = x[k]
+    blind_obj = record.get("blind_reaction_pretest") if isinstance(record, dict) else None
+    targets = [b for b in (blind_obj, blind) if isinstance(b, dict)]
+    for b in targets:
+        tr = b.get("transitions")
+        if isinstance(tr, list):
+            for t in tr:
+                if isinstance(t, dict) and t.get("id") in evidence:
+                    t["required_evidence"] = evidence[t["id"]]
+                    if t["id"] == 6:
+                        t["evidence_parts"] = ["request", "verify"]
+                    if t["id"] == 7:
+                        t["evidence_parts"] = ["request", "verify"]
+                        t["solo_viable"] = True
+                        t["solo_rationale"] = "One person can hand the procedure onward without a team or reviewer."
+        else:
+            b["transitions"] = [
+                dict({"id": n, "from": f"Start {n}", "to": f"Next {n}", "required_evidence": evidence[n]},
+                     **({"evidence_parts": ["request", "verify"]} if n in (6, 7) else {}),
+                     **({"solo_viable": True, "solo_rationale": "One person can hand the procedure onward without a team or reviewer."} if n == 7 else {}))
+                for n in range(1, 8)
+            ]
+    def mark(items_):
+        if not isinstance(items_, list):
+            return
+        for it in items_:
+            readers = None
+            if isinstance(it, dict):
+                readers = it.get("readers") if isinstance(it.get("readers"), list) else it.get("responses")
+            if not isinstance(readers, list):
+                continue
+            for r in readers:
+                if isinstance(r, dict) and "reaction_type" not in r:
+                    r["reaction_type"] = "intended_shift" if r.get("reacted") is True else "none"
+    if isinstance(record, dict):
+        mark(record.get("busy_one_read"))
+        mark(record.get("standalone_read"))
+    for b in targets:
+        mark(b.get("busy_one_read"))
+        mark(b.get("standalone_read"))
+    return record

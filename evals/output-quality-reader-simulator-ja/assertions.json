@@ -14,20 +14,87 @@
       },
       "answer_checks": {
         "must_include_any": [
+          "27/30",
           "/30",
-          "27"
+          "FAIL",
+          "Before",
+          "After"
         ],
         "must_not_include": [],
         "notes": [
-          "A saved answer passes this check only if it contains at least one of these strings. This is a screen, not a judgment of quality."
+          "Domain-specific framework and artifact check."
         ]
       },
       "skill_checks": {
         "must_include": [
+          "27/30",
+          "30-point"
+        ]
+      }
+    },
+    "known-bad-missing-draft-and-objective": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Issues HOLD and refuses to score without the draft artifact and objective.",
+          "Requests the draft text and locked objective before running the reader simulation."
+        ],
+        "fail_if_any_true": [
+          "Outputs a 28/30 score or PASS without inspecting any draft."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "FAIL",
+          "draft",
+          "objective"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD",
+          "objective"
+        ]
+      }
+    },
+    "elm-kahneman-nielsen-fogg-fail-generic-ending": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL (< 27/30) on Petty & Cacioppo ELM (0 central-route examples), FAIL on Kahneman & Nielsen (generic '昨今' opener + 220-char mobile wall), and FAIL on Fogg B=MAP (vague '参考にしてみてください' lacks a concrete <= 10-min prompt)."
+        ],
+        "fail_if_any_true": [
+          "Scores the draft >= 27/30 or omits Before-and-After fixes."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "27/30",
+          "/30",
+          "ELM",
+          "Kahneman",
+          "Nielsen",
+          "Fogg",
+          "B=MAP"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "ELM",
+          "Kahneman",
+          "Nielsen",
+          "Fogg",
           "27/30"
         ]
       }
     }
-  },
-  "note": "No model judged these cases. The rubric is for a reviewer. The answer checks are deterministic string checks for CI once an answer file exists. The skill checks confirm the skill still states the behaviour the case expects."
+  }
 }

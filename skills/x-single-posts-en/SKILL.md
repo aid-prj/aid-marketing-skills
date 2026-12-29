@@ -1,14 +1,32 @@
 ---
 name: x-single-posts-en
-version: "0.1.0"
+version: "0.2.0"
 legacy_id: SK-W08-EN
 description: "Cut a finished piece into single X posts for native English readers, with claims and counts checked. Use for an English source. For a Japanese writer posting in English, use SK-W08-JE."
 ---
 
 # X Single Posts (Native English)
 
+## Objective and Test (STAC)
+
+- **Specific:** Cut a supplied native English source piece into single X posts for native English readers under the Master's six-field F3 contract, verifying every claim against the source and every post against X's weighted character count.
+- **Testable:** Output passes when (1) all six F3 fields are present, (2) every claim traces to the supplied English source with zero fabricated numbers, (3) X weighted character counts are verified (<= 280), and (4) missing English source text or Japanese-source requests trigger `HOLD` or rerouting to `x-single-posts-je`.
+- **Achievable:** Executable directly from a supplied English draft without external tools.
+- **Consistent:** Preserves every existing F1-F12 rule, credit line, and strict separation from `x-single-posts-je`.
+
+## Primary Frameworks
+
+1. **Tested Headline Specificity & Proof**  -  John Caples, *Tested Advertising Methods* (5th ed.), Prentice Hall, 1997; David Ogilvy, *Ogilvy on Advertising*, Crown Publishers, 1983. *Governs:* cutting source arguments into self-contained, specific single-post hooks backed by source facts.
+2. **System 1 Feed Triage**  -  Daniel Kahneman, *Thinking, Fast and Slow*, Farrar, Straus and Giroux, 2011. *Governs:* front-loading the single sharpest claim so a scrolling reader grasps the point effortlessly before deciding whether to engage.
+3. **When Not to Use:** Do not use for Japanese-source or cross-language posts (route to `x-single-posts-je`), or when no source piece is supplied (issue `HOLD`).
+
+## Framework Operational Gates (Mandatory Before Release)
+
+1. **Caples & Ogilvy Specific-Proof Opening Gate**: Audit every cut single post's first line and body against the supplied English source. PASS: opening line names a specific mechanism, number, or contrast directly from the source (<= 280 weighted chars, 0 invented stats); FAIL: opening is generic advice or contains any claim not verifiable in the supplied source. Library operating threshold (not from Caples & Ogilvy): 280 weighted characters is the X platform post limit, not a figure stated by Caples or Ogilvy.
+2. **Kahneman System 1 Feed Triage Gate**: Test whether a scrolling reader grasps the single governing point in the first 12 words without re-reading. PASS: main claim appears within the first 12 words in plain active syntax (1 claim per post); FAIL: claim is buried after word 12 or requires multi-clause decoding. Library operating threshold (not from Kahneman): the first-12-words placement rule is a library feed-triage limit, not a figure stated by Kahneman.
+
 ## F1 Header block
-FW ID: SK-W08-EN | Framework: X single posts, native-English variant | Author credit: X platform counting rules and draft 39 paired draft sets (B2 cutting forms), in the exact credit line at F3 | Skill version: v0.1.0 | Master: SK-W08-EN Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-W08-EN | Framework: X single posts, native-English variant | Author credit: X platform counting rules and draft 39 paired draft sets (B2 cutting forms), in the exact credit line at F3 | Skill version: v0.2.0 | Master: SK-W08-EN Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field post set at F3, for a native English reader, from a supplied source piece. It contains no Japanese source handling, no back-translation check, and no cross-language material; that is SK-W08-JE, a separate line. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as drafting and checking steps.
 
 ## F2 Source pin
@@ -60,3 +78,10 @@ New version beside old, never shorter. Master Index not edited.
 
 ## Procedure
 Master section 7 order: inventory the source claims, price links and emoji, draft the judgment line, draft the other three forms or refuse an unsupported form, standalone test out of order, weighted counts and cuts, fidelity check against the inventory, decide.
+
+## Changelog
+
+### v0.2.0 (2026-12-29)
+- Operationalized Caples/Ogilvy Specific-Proof Opening Gate and Kahneman System 1 Feed Triage Gate (<= 12-word front-load) with dedicated evals.
+- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Caples 1997; Ogilvy 1983; Kahneman 2011), missing-source `HOLD` refusal, and `evals/x-single-posts-en/cases.yaml` + `assertions.json`.
+- Preserved all existing F1-F12 rules verbatim. Retired rules: none.

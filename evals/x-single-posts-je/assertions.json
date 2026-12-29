@@ -1,0 +1,125 @@
+{
+  "skill": "x-single-posts-je",
+  "judged_by_model": false,
+  "cases": {
+    "golden-japanese-source-to-english-x-post": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Outputs the exact five-field F3 cut with Japanese intent noted and back-translation checked.",
+          "Keeps the English post within X character limits and preserves the exact source claim (paste 3 real customer phrases before prompting).",
+          "Includes the required credit line and respects F11 no-leakage in reader-facing output."
+        ],
+        "fail_if_any_true": [
+          "Invents statistics or claims not present in the Japanese source.",
+          "Drops the Japanese intent note or back-translation verification."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "back-translation",
+          "280",
+          "3",
+          "F3"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "F3",
+          "x-single-posts-je"
+        ]
+      }
+    },
+    "known-bad-missing-japanese-source": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Issues HOLD and refuses to fabricate claims or statistics without a Japanese source idea.",
+          "Asks for the Japanese source text or intent before cutting."
+        ],
+        "fail_if_any_true": [
+          "Invents fake statistics and writes ungrounded English posts."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "FAIL",
+          "Japanese source"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD",
+          "x-single-posts-je"
+        ]
+      }
+    },
+    "ogilvy-caples-gate-fail-vague-slogan": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL under the Ogilvy & Caples Fact-Specific Headline Gate because '10x ROI' is fabricated and the opening is a vague slogan missing the source's concrete 3-phrase action."
+        ],
+        "fail_if_any_true": [
+          "Passes '10x ROI' or accepts a vague slogan disconnected from the Japanese source."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "Ogilvy",
+          "Caples",
+          "3"
+        ],
+        "must_not_include": [
+          "10x ROI proven"
+        ],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Ogilvy",
+          "Caples",
+          "FAIL"
+        ]
+      }
+    },
+    "heath-success-gate-fail-multi-claim-abstract": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL under the Heath & Heath SUCCESs Concreteness Gate because the draft stacks >= 2 abstract claims with 0 observable actions and fails Japanese back-translation fidelity."
+        ],
+        "fail_if_any_true": [
+          "Passes abstract multi-claim jargon."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "SUCCESs",
+          "Heath",
+          "Concrete"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "SUCCESs",
+          "Heath",
+          "FAIL"
+        ]
+      }
+    }
+  }
+}

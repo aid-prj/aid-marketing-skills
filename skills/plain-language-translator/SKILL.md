@@ -1,14 +1,34 @@
 ---
 name: plain-language-translator
 legacy_id: FW-DM-025
-version: "0.1.4"
+version: "0.2.0"
 description: "Turn one finished framework result into plain words: conclusion, why, what to do next and how to tell staff. Use when an analysis is right but the reader does not know marketing terms. It adds nothing to the result."
 ---
 
 # Plain-Language Translator Layer
 
+## Objective and Test (STAC)
+
+- **Specific:** Translate one finished marketing framework output into plain, everyday language (conclusion, why, what to do next, and how to tell staff) under the five-field F3 contract without adding, distorting, or replacing any part of the underlying framework result.
+- **Testable:** Output passes when (1) all five F3 fields appear in plain language free of unexplained marketing or technical jargon, (2) zero new claims, recommendations, or numbers are added beyond the supplied framework output, (3) every absent source fact is labeled `not supplied`, and (4) missing or unfinished source framework output triggers `HOLD` rather than inventing an analysis.
+- **Achievable:** Pure translation layer executable directly on any single completed framework output.
+- **Consistent:** Preserves every existing F1-F12 rule, Visual Summary Card PNG gate, and Delivered-Sheet Gate verbatim.
+
+## Primary Frameworks
+
+1. **Federal Plain Language Guidelines** - U.S. Plain Language Action and Information Network (PLAIN), *Federal Plain Language Guidelines*, plainlanguage.gov, 2011. *Governs:* active voice, everyday words, short sentences, and stripping unexplained jargon while preserving exact meaning.
+2. **Six Rules of Clear Prose** - George Orwell, "Politics and the English Language", *Horizon*, 1946. *Governs:* cutting stale buzzwords and pretentious compounds in favor of concrete, honest phrasing.
+3. **Scannable Reader Comprehension** - Jakob Nielsen, "How Users Read on the Web", *Nielsen Norman Group*, 1997. *Governs:* front-loading the conclusion and structuring next steps so non-specialist staff can act immediately.
+4. **When Not to Use:** Do not use to perform a new marketing analysis or add recommendations absent from the source framework output (if no finished framework output is supplied, issue `HOLD`).
+
+## Framework Operational Gates (Mandatory Before Release)
+
+1. **PLAIN Federal Plain Language Gate**: Audit all five F3 fields for active voice, everyday words, and sentence length. PASS: 0 unexplained marketing/technical acronyms (e.g., bare CEP, CAC, RFP, LTV without plain explanation) and average sentence length <= 25 English words (<= 60 Japanese chars); FAIL: >= 1 unexplained acronym or dense multi-clause sentence > 40 words / > 100 Japanese chars. Library operating threshold (not from PLAIN): the <= 60 and > 100 Japanese-character caps and the > 40-word cap are library limits; PLAIN advises short sentences without these caps.
+2. **Orwell Six Rules Prose Gate**: Scan the translated output for stale buzzwords, pretentious compounds, and passive evasion. PASS: 0 buzzword fillers ('synergy', 'paradigm', 'leverage', '喫緊の課題', '一助となる') and 0 new claims added beyond the source framework; FAIL: >= 1 buzzword cliché or any added claim not in the source. Library operating threshold (not from Orwell): the >= 1 buzzword trigger is a library rule, not a count stated by Orwell.
+3. **Nielsen Scannable Comprehension Gate**: Check whether non-specialist staff can read the conclusion and first action in <= 10 seconds. PASS: Conclusion stated in line 1 (<= 2 sentences) and next actions numbered with who + what; FAIL: conclusion buried below background prose. Library operating threshold (not from Nielsen): the <= 10 seconds and <= 2 sentences limits are library scan limits, not figures stated by Nielsen.
+
 ## F1 Header block
-FW ID: FW-DM-025 | Framework: Plain-Language Translator Layer (shared output skill) | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.4 | Master: FW-DM-025 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: FW-DM-025 | Framework: Plain-Language Translator Layer (shared output skill) | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.2.0 | Master: FW-DM-025 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the five-field plain result at F3, from one finished framework output. The plain result is this skill's own chartered deliverable: it is not any framework's content, nothing in it is presented as a framework's content, and it never distorts, replaces, or adds to the framework output it translates.
 
 ## F2 Source pin
@@ -87,3 +107,10 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
+
+## Changelog
+
+### v0.2.0 (2026-12-29)
+- Operationalized PLAIN (0 unexplained acronyms, <= 25w / <= 60 JA chars), Orwell (0 buzzwords, 0 added claims), and Nielsen (Line-1 conclusion <= 2 sentences) gates with dedicated evals.
+- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (PLAIN 2011; Orwell 1946; Nielsen 1997), and `evals/plain-language-translator/cases.yaml` + `assertions.json`.
+- Preserved all existing F1-F12 rules, PNG gate, and Delivered-Sheet Gate verbatim. Retired rules: none.

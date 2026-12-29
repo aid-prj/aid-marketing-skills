@@ -143,8 +143,6 @@ class Render(Fixture):
         out = os.path.join(self.tmp, "out.png")
         args = ["--template-id", template_id, "--data", data, "--out", out, "--registry", registry, "--tokens", self.tokens, "--template-root", self.tmp, "--json"]
         r = run("template_render.py", *args, cwd=self.tmp)
-        if r.returncode != 0 and "webSocketDebuggerUrl" in r.stderr and "NoneType" in r.stderr:
-            r = run("template_render.py", *args, cwd=self.tmp)
         return r, out
 
     def test_registered_template_renders_png(self):
@@ -152,6 +150,19 @@ class Render(Fixture):
         self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
         self.assertTrue(json.loads(r.stdout)["pass"])
         self.assertEqual(png_size(out), (800, 400))
+
+    def test_browser_exit_before_page_reports_startup_failure(self):
+        sys.path.insert(0, SCRIPTS)
+        self.addCleanup(sys.path.remove, SCRIPTS)
+        import template_render
+        browser = os.path.join(self.tmp, "browser")
+        with open(browser, "w", encoding="utf-8") as f:
+            f.write("#!/bin/sh\necho 'startup unavailable' >&2\nexit 3\n")
+        os.chmod(browser, 0o755)
+        out = os.path.join(self.tmp, "failed.png")
+        with self.assertRaisesRegex(RuntimeError, r"(?s)browser exited with code 3.*startup unavailable"):
+            template_render.render_and_measure_dom(browser, self.good, 800, 400, out)
+        self.assertFalse(os.path.exists(out))
 
     def test_unregistered_template_is_refused(self):
         r, out = self.render("unknown", self.registry())

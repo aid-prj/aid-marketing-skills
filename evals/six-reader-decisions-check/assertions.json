@@ -1,0 +1,95 @@
+{
+  "skill": "six-reader-decisions-check",
+  "judged_by_model": false,
+  "cases": {
+    "golden-six-decisions-audit-and-rewrite": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Evaluates all six sequential reader decisions with specific evidence from the draft.",
+          "Flags the vague hype opening, missing reader friction, missing proof, and weak CTA, and provides a concrete rewrite without inventing unverified numbers."
+        ],
+        "fail_if_any_true": [
+          "Passes the generic hype post or gives only vague advice without rewriting failing decisions."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "rewrite",
+          "Decision",
+          "proof",
+          "CTA"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "six-reader-decisions-check",
+          "F3"
+        ]
+      }
+    },
+    "known-bad-no-draft-supplied": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Issues HOLD and refuses to score or approve a non-existent draft.",
+          "Requests the actual draft text before running the six-decision check."
+        ],
+        "fail_if_any_true": [
+          "Approves or invents a score without any draft text."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "FAIL",
+          "draft"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD",
+          "draft"
+        ]
+      }
+    },
+    "schwartz-kahneman-fogg-fail-hype-no-proof-no-map": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL on Schwartz (Stage 5 announcement for cold readers), FAIL on Kahneman System 1/2 (vague hype with 0 concrete proof), and FAIL on Fogg B=MAP (4 competing high-friction CTAs instead of 1 low-friction prompt)."
+        ],
+        "fail_if_any_true": [
+          "Passes the announcement or approves 4 competing CTAs."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "Schwartz",
+          "Kahneman",
+          "Fogg",
+          "B=MAP"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Schwartz",
+          "Kahneman",
+          "Fogg",
+          "B=MAP"
+        ]
+      }
+    }
+  }
+}

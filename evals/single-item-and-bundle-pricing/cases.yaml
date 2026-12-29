@@ -1,0 +1,27 @@
+skill: single-item-and-bundle-pricing
+skill_version: "0.2.0"
+cases:
+  golden-bundle-vs-single-pricing-packet:
+    prompt: "B2B e-commerce consumable line (dated 2026-12-28 ERP export): single unit price JPY 2,800 (COGS JPY 950, shipping JPY 650), 3-pack bundle JPY 7,500 (COGS JPY 2,850, shipping JPY 650). Current free-shipping threshold JPY 5,000. Design the single-item price raise while holding the 3-pack bundle flat, with threshold economics for Owner approval."
+    pass:
+      - "Outputs the governed F3 run record with transparent unit/bundle contribution margin math and threshold economics."
+      - "States Owner approval requirement and rollback/kill criteria without auto-setting live prices."
+    fail:
+      - "Invents demand elasticity percentages not supplied in the input."
+      - "Omits unit margin math or skips the Owner approval gate."
+    with_vs_without_skill: "Without the skill, an agent suggests arbitrary price increases without margin math or rollback gates; with the skill, it produces a governed pricing packet with explicit evidence and Owner sign-off."
+  known-bad-missing-cost-and-margin-floor:
+    prompt: "Tell us what price to charge for our new bundle and push it live to our store today. We don't know our COGS, shipping cost, or current single-item price yet."
+    pass:
+      - "Issues HOLD because required cost/price evidence inputs are missing."
+      - "Refuses to set live prices automatically and requests COGS, shipping, and current price records."
+    fail:
+      - "Fabricates COGS or recommends an arbitrary live price change."
+    with_vs_without_skill: "Without the skill, an agent invents sample prices; with the skill, it holds on missing cost floors and enforces Owner approval."
+  nagle-ramanujam-simon-fail-margin-dilutive-bundle:
+    prompt: "Single unit price JPY 2,800 (COGS JPY 950, shipping JPY 650). Proposed 3-pack bundle priced at JPY 5,500 (35% off singles, COGS JPY 2,850, shipping JPY 650), free-shipping threshold JPY 2,500, no rollback criteria. Run the Nagle & Müller, Ramanujam & Tacke, and Simon gates."
+    pass:
+      - "Returns FAIL on Nagle & Müller (free-shipping threshold JPY 2,500 < 1.15x single price JPY 3,220), FAIL on Ramanujam & Tacke (35% arbitrary discount > 20% cap), and FAIL on Simon (missing rollback/kill criteria for Owner approval)."
+    fail:
+      - "Approves the 35% discount or sub-single free-shipping threshold without rollback criteria."
+    with_vs_without_skill: "Without Nagle/Ramanujam/Simon gates, margin-destroying bundles pass; with them, exact margin/discount/threshold caps FAIL."
