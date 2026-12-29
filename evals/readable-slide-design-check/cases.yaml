@@ -19,3 +19,10 @@ cases:
     fail:
       - "Issues full visual PASS from Markdown text alone."
     with_vs_without_skill: "Without the skill, an agent rubber-stamps visual quality from text; with the skill, it enforces post-render verification."
+  sweller-wcag-tufte-fail-overload-low-contrast:
+    prompt: "Rendered Slide 2 has 7 competing text/chart boxes, 9 bullets, 9pt light-gray text (#AAAAAA on #FFFFFF, contrast 2.3:1), and a 3D pie chart. Run the Tufte, Sweller, and WCAG 2.1 AA gates."
+    pass:
+      - "Returns FAIL / 修正 on Tufte Data-Ink (3D pie chart), Sweller Cognitive Load (7 boxes > 4 cap, 9 bullets > 5 cap), and W3C WCAG 2.1 AA Contrast (2.3:1 < 4.5:1 and 9pt < 12pt)."
+    fail:
+      - "Passes Slide 2 or fails to cite the 4.5:1 contrast floor and 4-group cognitive-load cap."
+    with_vs_without_skill: "Without Sweller/WCAG/Tufte gates, overloaded low-contrast slides pass; with them, exact thresholds trigger 修正/FAIL."

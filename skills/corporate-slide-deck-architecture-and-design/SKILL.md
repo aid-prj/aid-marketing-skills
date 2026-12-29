@@ -21,6 +21,12 @@ description: "Plans and designs corporate marketing slide decks with logic befor
 3. **Storytelling with Data** - Cole Nussbaumer Knaflic, *Storytelling with Data: A Data Visualization Guide for Business Professionals*, Wiley, 2015. *Governs:* standalone conclusion lines on data, pricing, comparison, and schedule slides.
 4. **When Not to Use:** Do not use to audit already-rendered visual defects (route to `readable-slide-design-check` and `slide-visual-qa-loop-ja`).
 
+## Framework Operational Gates (Mandatory Before Release)
+
+1. **Minto Pyramid Principle Action-Title Gate**: Audit the Executive Summary and Slide 1..Sn titles. PASS: 1 governing thought stated first, supported by 3-5 MECE sections, and 100% of body slides use assertive action titles chaining with `だから` / `なぜなら`; FAIL: any slide uses a bare topic label (e.g., 'Q1 Results', '市場動向') or > 5 ungrouped sections.
+2. **Tufte Data-Ink Ratio Gate**: Inspect every slide's layout specification for non-data decoration. PASS: 0 decorative 3D effects, 0 redundant borders/gridlines, and <= 1 chart or structured visual per slide; FAIL: any decorative chartjunk or >= 2 competing visuals on one slide.
+3. **Knaflic Storytelling-with-Data Takeaway Gate**: Audit every data, pricing, comparison, or schedule slide. PASS: 100% of quantitative slides carry a standalone conclusion line naming the single focal metric and highlight color; FAIL: any data slide presents a table/chart without a standalone takeaway line.
+
 ## Procedure
 1. **Intake (max 3-4 plain-Japanese questions/turn)**: capture deck type, final approver, single decision ask, reading mode, and available evidence (or enter Provisional Estimate Mode).
 2. **Lock 3 Pre-Design Decisions & 5 Premises**: define approver criteria, standalone pages, 1 factual champion line, scope, and "will not do" list.
@@ -44,5 +50,6 @@ The files below are part of this skill, not optional background. Read each one a
 ## Changelog
 
 ### v1.1.0 (2026-12-29)
+- Operationalized Minto Pyramid (3-5 MECE + 100% action titles), Tufte Data-Ink (0 chartjunk, <= 1 visual/slide), and Knaflic Takeaway (100% standalone conclusion lines) gates with dedicated evals.
 - Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Minto 2009; Tufte 2001; Knaflic 2015), and `evals/corporate-slide-deck-architecture-and-design/cases.yaml` + `assertions.json`.
 - Preserved all existing Procedure steps and `references/` files verbatim. Retired rules: none.

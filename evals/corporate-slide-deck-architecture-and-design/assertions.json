@@ -16,21 +16,21 @@
       },
       "answer_checks": {
         "must_include_any": [
-          "Locks",
-          "pre-design",
-          "decisions",
-          "emits",
-          "plain-text",
-          "skeleton"
+          "だから",
+          "MECE",
+          "Assumption Ledger",
+          "readable-slide-design-check",
+          "JPY 18,000"
         ],
         "must_not_include": [],
         "notes": [
-          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+          "Domain-specific framework and artifact check."
         ]
       },
       "skill_checks": {
         "must_include": [
-          "corporate"
+          "MECE",
+          "readable-slide-design-check"
         ]
       }
     },
@@ -46,21 +46,80 @@
       },
       "answer_checks": {
         "must_include_any": [
-          "ROI",
-          "Refuses",
-          "fabricate",
-          "numbers",
-          "either",
-          "focused"
+          "Provisional",
+          "Assumption Ledger",
+          "HOLD",
+          "FAIL"
         ],
         "must_not_include": [],
         "notes": [
-          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+          "Domain-specific framework and artifact check."
         ]
       },
       "skill_checks": {
         "must_include": [
-          "ROI"
+          "Provisional Estimate Mode",
+          "Assumption Ledger"
+        ]
+      }
+    },
+    "minto-pyramid-fail-topic-titles": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL under the Minto Pyramid Principle Action-Title Gate because titles are bare topic labels and exceed 5 ungrouped sections with no governing thought."
+        ],
+        "fail_if_any_true": [
+          "Passes topic-label slide titles."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "Minto",
+          "MECE",
+          "action title",
+          "だから"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Minto",
+          "MECE",
+          "FAIL"
+        ]
+      }
+    },
+    "tufte-knaflic-fail-chartjunk-no-takeaway": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL on the Tufte Data-Ink Ratio Gate (3D chartjunk and 2 competing visuals) and FAIL on the Knaflic Storytelling-with-Data Takeaway Gate (missing standalone conclusion line)."
+        ],
+        "fail_if_any_true": [
+          "Approves the 3D pie chart or omits the missing conclusion line."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "Tufte",
+          "Knaflic",
+          "3D",
+          "conclusion"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Tufte",
+          "Knaflic",
+          "FAIL"
         ]
       }
     }

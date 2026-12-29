@@ -21,6 +21,13 @@ description: "Mandatory three-layer visual QA loop and Japanese business slide r
 4. **Verification Checklists** - Atul Gawande, *The Checklist Manifesto: How to Get Things Right*, Metropolitan Books, 2009. *Governs:* the 14 user-visible defect checks and re-inspection loop until zero critical defects remain.
 5. **When Not to Use:** Never declare visual QA passed from source code, XML, or Markdown alone; render every slide to an image first.
 
+## Framework Operational Gates (Mandatory Before Release)
+
+1. **Tufte One-Hero & Data-Ink Gate**: Inspect every rendered slide image (`[RENDER]`). PASS: exactly 1 hero visual/focal element per slide and 0 chartjunk/decorative clutter; FAIL: >= 2 competing hero elements or non-data clutter -> must re-render before PASS.
+2. **Vignelli Grid & Rhythm Gate**: Verify alignment, margins, and Strong/Medium/Quiet page-strength pacing across consecutive rendered slides. PASS: consistent grid margins (>= 5% safe margin), 0 overlapping elements, and no 3 consecutive identically dense slides; FAIL: misaligned grid, border overlap, or monotonous density -> re-render required.
+3. **W3C WCAG 2.1 AA Contrast Gate**: Verify rendered text legibility on every PNG. PASS: contrast ratio >= 4.5:1 for normal text (>= 3.0:1 for large text) and 0 small-gray-text footnotes (< 12pt and < 4.5:1); FAIL: any low-contrast gray text or font-substitution overflow -> critical defect.
+4. **Gawande 14-Defect Verification Loop Gate**: Run all 14 user-visible defect checks on rendered PNGs. PASS: 0 critical defects remaining and score >= 27/30 on the re-rendered set; FAIL: >= 1 critical defect or score < 27/30 -> loop back and re-render.
+
 ## F1 Header block
 Skill: Slide Visual QA Loop and Japanese Page Rhythm | Canonical slug: slide-visual-qa-loop-ja | Author credit: shared skill library, in the exact credit line at F3 | Skill version: v1.1.0 (2026-12-29) | Scope: mandatory pre-delivery quality assurance loop for Japanese business slide decks (.pptx, PDF-exported decks, and HTML slide decks).
 Scope statement: this skill produces only the seven-field Slide Visual QA Loop Record specified at F3. It enforces a three-layer inspection: (1) Content & Japanese Page-Strength Rhythm QA, (2) File, Typography & Japanese Font-Substitution QA, and (3) Rendered-Image Visual Defect Loop: and requires fixing and re-inspecting rendered slide images until zero critical visual defects remain and the deck clears this skill's 30-point bar (>= 27/30). It complements `readable-slide-design-check` and `corporate-slide-deck-architecture-and-design`. For any diagram, architecture map, or data chart placed on a slide, also run the clarity, honesty, and visual taste checks of `diagram-clarity-and-taste-gate-ja` on that graphic. It is strictly model-agnostic and tool-agnostic: it never names, ranks, or recommends specific AI models or vendor presentation tools, and works with any deck builder capable of exporting slide images for visual inspection.
@@ -93,40 +100,9 @@ Field 7. Release Verdict and Handoff:
 Credit line, written exactly as the last line of the Field 1 to Field 7 output: 出典：「slide-visual-qa-loop-ja Slide Visual QA Loop and Japanese Page Rhythm」v1.0.0、2026-12-28。このスキルライブラリ独自の手法であり、外部の著者の理論ではない。
 END OUTPUT SPEC
 
-## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
-- SV1. Does Field 1 lock deck format, brand/palette, one-sentence promise, governing contrast, and full-deck image render status?
-- SV1b. Palette QC: is the palette taken only from the `Brand Voice & House Style` slot, with `HOLD: Brand Palette Missing` returned and the palette check stopped whenever that slot omits a palette, and with no substitute palette used?
-- SV2. Does Field 2 map `強 / 中 / 静` page rhythm across every slide, check the never-two-consecutive-`強` rule, and audit the one-hero and anti-small-gray-text rules?
-- SV3. Does Field 3 explicitly verify Japanese font stack, font-substitution slack (~10%), minimum sizes, weights, and contrast?
-- SV4. Does Field 4 inspect rendered images against all 14 defect classes, checking overflow/clipping first and number-unit splits explicitly?
-- SV5. Does Field 5 log every fix -> re-render -> re-inspect pass until 0 critical defects remain?
-- SV6. Does Field 6 score all 6 dimensions on the 30-point rubric (>= 27/30, no dimension < 4/5, at least three at 5/5)?
-- SV7. Does Field 7 block `PASS` whenever rendered images were not inspected, and end with the exact credit line?
+## Required reading (part of this skill)
 
-## F5 Exclusions
-Building slide decks before locking the one-page text persuasion flow (enforce `one-page-memo` Text-First Slide Gate first); certifying visual QA solely from PPTX XML, Markdown, or HTML code without inspecting rendered slide images; verifying external business claims (use `fact-checking-ja`); installing or coupling to vendor-specific slide SaaS plugins; sending or presenting the deck on the user's behalf.
-
-## F6 No additions rule
-Only the F3 output in F8 layers. No generic design theory essays or unsolicited rewrites of unrelated decks.
-
-## F7 Deviation classes
-D1 to D21 carried from the prevention pack and checked on every build. Slide-QA-specific: D9 binds on F5; D10 and D11 on the seven fields; D17 on claiming visual pass without rendered-image proof; D19 on every slide number and defect location.
-
-## F8 Reader layers
-Order: layer 1 (three plain Japanese lines: QA verdict + score, critical visual defects fixed or remaining, today's decision, at most 2 numbers), layer 2 (Fields 1 to 7 in order, credit line exact and last), layer 3 (plain block: 結論 / なぜ / 次にやること up to 3 steps / チームへの伝え方). At most 3 jargon terms in layers 1 and 3, explained at first use.
-
-## F9 Internal self-check gate
-Check F3, F4, F5, F6, F8, and the D sweep before handoff; record with build; a failed gate never advances to release.
-
-## F10 Test hooks
-- T1: Inspect a 10-slide Japanese deck with three consecutive `強` slides, `26` / `億円` split across lines, and 18px gray card descriptions -> confirm Field 2 flags rhythm + small-gray-text, Field 4 catches the unit split, and Field 7 returns `REWORK - RE-RENDER REQUIRED` until re-rendered clean.
-- T2: Inspect a deck where only PPTX text was supplied with zero rendered PNGs -> confirm Field 1 marks `RENDER_PENDING` and Field 7 issues `BLOCKED - IMAGES NOT RENDERED`.
-
-## F11 No leakage
-No internal queue IDs, gate chatter, or builder commentary in reader output.
-
-## F12 Custody
-New version beside old, never shorter. Current version v1.0.6 (2026-12-29; removed the hardcoded palette fallback and returns `HOLD: Brand Palette Missing` when the `Brand Voice & House Style` slot omits a palette). Previous version v1.0.5 (2026-12-29; replaced brand-specific names with generic wording). Previous version v1.0.4 (2026-12-29; routed QA failures to the delete and rebuild rule). Previous version v1.0.3 (2026-12-29; added cross-reference to `diagram-clarity-and-taste-gate-ja` for diagrams and charts on slides, and removed an internal skill reference from Skills Executed for the public repo boundary). Previous version v1.0.1 (2026-12-28; removed external AI vendor repository name from Apache-2.0 `pptx` QA attribution for strict model/vendor agnosticism, `C16-V1-001`). Initial release v1.0.0 (2026-12-28).
+- Read `references/rules.md` for F4 mandatory self-check, F5 exclusions, F6 no-additions rule, F7 deviation classes, F8 reader layers, F9 internal self-check gate, F10 test hooks, F11 no-leakage rule, and F12 custody.
 
 ## Procedure
 1. Lock deck scope, brand/palette, one-sentence promise, governing contrast, and image render status (Field 1).
@@ -140,6 +116,7 @@ New version beside old, never shorter. Current version v1.0.6 (2026-12-29; remov
 ## Changelog
 
 ### v1.1.0 (2026-12-29)
+- Operationalized Tufte One-Hero, Vignelli Grid/Rhythm, W3C WCAG 2.1 AA Contrast (>= 4.5:1), and Gawande 14-Defect Loop (0 critical, >= 27/30) gates; moved F4-F12 verbatim to references/rules.md to stay under 20KB.
 - Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Tufte 2001; Vignelli 2010; W3C WCAG 2.1 2018; Gawande 2009), and `evals/slide-visual-qa-loop-ja/cases.yaml` + `assertions.json`.
 - Preserved all existing F1-F12 rules, 3-layer QA loop, and >= 27/30 bar verbatim. Retired rules: none.
 

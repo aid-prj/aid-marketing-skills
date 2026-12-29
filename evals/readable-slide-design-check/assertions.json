@@ -16,22 +16,21 @@
       },
       "answer_checks": {
         "must_include_any": [
-          "FIX",
           "修正",
-          "Runs",
-          "Hard",
-          "Gate",
-          "logic"
+          "論理ゲート",
+          "視認ゲート",
+          "4.5:1",
+          "Credit: Library maintainers"
         ],
         "must_not_include": [],
         "notes": [
-          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+          "Domain-specific framework and artifact check."
         ]
       },
       "skill_checks": {
         "must_include": [
-          "FIX",
-          "修正"
+          "論理ゲート",
+          "視認ゲート"
         ]
       }
     },
@@ -47,24 +46,51 @@
       },
       "answer_checks": {
         "must_include_any": [
-          "HOLD",
-          "Research Required",
+          "論理合格・描画後確認待ち",
           "保留",
-          "確認",
-          "教えて",
-          "必要",
-          "PASS",
-          "合格"
+          "HOLD",
+          "FAIL"
         ],
         "must_not_include": [],
         "notes": [
-          "The answer should hold or ask for the missing input."
+          "Domain-specific framework and artifact check."
         ]
       },
       "skill_checks": {
         "must_include": [
-          "PASS",
           "論理合格・描画後確認待ち"
+        ]
+      }
+    },
+    "sweller-wcag-tufte-fail-overload-low-contrast": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL / 修正 on Tufte Data-Ink (3D pie chart), Sweller Cognitive Load (7 boxes > 4 cap, 9 bullets > 5 cap), and W3C WCAG 2.1 AA Contrast (2.3:1 < 4.5:1 and 9pt < 12pt)."
+        ],
+        "fail_if_any_true": [
+          "Passes Slide 2 or fails to cite the 4.5:1 contrast floor and 4-group cognitive-load cap."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "修正",
+          "FAIL",
+          "4.5:1",
+          "WCAG",
+          "Sweller",
+          "Tufte"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "WCAG",
+          "4.5:1",
+          "Sweller",
+          "Tufte"
         ]
       }
     }

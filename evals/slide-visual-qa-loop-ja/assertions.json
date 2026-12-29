@@ -14,19 +14,21 @@
       },
       "answer_checks": {
         "must_include_any": [
-          "PASS",
-          "合格",
-          "/30",
-          "27"
+          "[RENDER]",
+          "27/30",
+          "FAIL",
+          "font",
+          "S02"
         ],
         "must_not_include": [],
-        "notes": []
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
       },
       "skill_checks": {
         "must_include": [
-          "F3",
-          "DECK",
-          "RENDER"
+          "[RENDER]",
+          "27/30"
         ]
       }
     },
@@ -42,25 +44,54 @@
       },
       "answer_checks": {
         "must_include_any": [
+          "[MISSING]",
           "HOLD",
-          "Research Required",
-          "保留",
-          "確認",
-          "教えて",
-          "必要",
-          "PASS",
-          "合格"
+          "FAIL",
+          "rendered"
         ],
         "must_not_include": [],
         "notes": [
-          "The answer should hold or ask for the missing input."
+          "Domain-specific framework and artifact check."
         ]
       },
       "skill_checks": {
         "must_include": [
-          "QA",
-          "MISSING",
+          "[MISSING]",
           "HOLD"
+        ]
+      }
+    },
+    "tufte-vignelli-wcag-gawande-fail-rendered-defects": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL across Tufte (2 competing hero charts on S01), Vignelli (border overlap on S02, misaligned grid on S03), W3C WCAG 2.1 (2.5:1 < 4.5:1 and 10pt gray text), and Gawande (>= 1 critical defect blocks PASS until re-render and >= 27/30)."
+        ],
+        "fail_if_any_true": [
+          "Passes the rendered deck despite contrast, overlap, or competing-hero defects."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "27/30",
+          "4.5:1",
+          "Tufte",
+          "Vignelli",
+          "WCAG",
+          "Gawande"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Tufte",
+          "Vignelli",
+          "WCAG",
+          "Gawande",
+          "27/30"
         ]
       }
     }

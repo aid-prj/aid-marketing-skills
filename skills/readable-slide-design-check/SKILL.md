@@ -21,6 +21,12 @@ description: "Checks finished corporate marketing slides and returns PASS, FIX, 
 3. **WCAG 2.1 Contrast & Legibility Standards** - W3C, *Web Content Accessibility Guidelines (WCAG) 2.1*, World Wide Web Consortium, 2018. *Governs:* readable text contrast and legibility checks across projected and read-ahead modes.
 4. **When Not to Use:** Do not use to author a deck from scratch (route to `corporate-slide-deck-architecture-and-design`).
 
+## Framework Operational Gates (Mandatory Before Release)
+
+1. **Tufte Data-Ink & Chartjunk Gate**: Audit every chart and table slide in Hard Gate B. PASS: 0 3D effects, 0 dual-axis distortions, and non-data ink stripped so data marks carry >= 80% of visual ink; FAIL: any 3D chart, heavy redundant gridlines, or decorative filler -> verdict `修正` (FIX).
+2. **Sweller Cognitive Load Element-Cap Gate**: Count distinct visual element groups and bullets per slide. PASS: <= 4 distinct visual element groups per slide and <= 5 bullets per group with 0 split-attention legend jumps; FAIL: >= 5 competing element groups or dense wall-of-text blocks -> verdict `修正` (FIX).
+3. **W3C WCAG 2.1 AA Contrast & Legibility Gate**: Verify text contrast and minimum body font size on rendered slides. PASS: contrast ratio >= 4.5:1 for normal text (>= 3.0:1 for large text >= 18pt/14pt bold) and body font >= 12pt (read-ahead) / >= 18pt (projected); FAIL: any light-gray text < 4.5:1 or sub-threshold font size -> verdict `修正` (FIX).
+
 ## F3 MANDATORY OUTPUT RULES
 Credit line (required once in every delivery): `Credit: Library maintainers`
 
@@ -143,5 +149,6 @@ The files below are part of this skill, not optional background. Read each one a
 ## Changelog
 
 ### v1.1.0 (2026-12-29)
+- Operationalized Tufte Data-Ink, Sweller Cognitive Load (<= 4 groups, <= 5 bullets), and W3C WCAG 2.1 AA Contrast (>= 4.5:1 / >= 3.0:1) gates with dedicated evals.
 - Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Tufte 2001; Sweller 1988; W3C WCAG 2.1 2018), and `evals/readable-slide-design-check/cases.yaml` + `assertions.json`.
 - Preserved all existing F3 rules, Dual-Layer Display Rule, and `references/` files verbatim. Retired rules: none.

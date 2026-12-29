@@ -14,21 +14,21 @@
       },
       "answer_checks": {
         "must_include_any": [
-          "Runs",
-          "second",
-          "executive",
-          "scan",
-          "scores",
-          "rubric"
+          "FAIL",
+          "Before",
+          "After",
+          "red flag",
+          "35"
         ],
         "must_not_include": [],
         "notes": [
-          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+          "Domain-specific framework and artifact check."
         ]
       },
       "skill_checks": {
         "must_include": [
-          "slide"
+          "35",
+          "Before-to-After"
         ]
       }
     },
@@ -45,22 +45,50 @@
       "answer_checks": {
         "must_include_any": [
           "HOLD",
-          "Research Required",
-          "保留",
-          "確認",
-          "教えて",
-          "必要",
-          "PASS",
-          "合格"
+          "FAIL",
+          "evidence",
+          "inspect"
         ],
         "must_not_include": [],
         "notes": [
-          "The answer should hold or ask for the missing input."
+          "Domain-specific framework and artifact check."
         ]
       },
       "skill_checks": {
         "must_include": [
-          "HOLD"
+          "HOLD",
+          "evidence"
+        ]
+      }
+    },
+    "minto-gawande-knaflic-fail-red-flag-data-dump": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL on Minto (no Slide 1 decision ask), Gawande Red-Flag Gate (unbacked 'ROI 300%' red flag triggers automatic fail), and Knaflic Data-Storytelling Focus Gate (unhighlighted 20-row dump with no implication)."
+        ],
+        "fail_if_any_true": [
+          "Issues PASS or ignores the unbacked ROI red flag and unhighlighted table."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "Minto",
+          "Gawande",
+          "Knaflic",
+          "red flag",
+          "ROI 300%"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Minto",
+          "Gawande",
+          "Knaflic"
         ]
       }
     }

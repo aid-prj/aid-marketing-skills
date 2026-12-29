@@ -17,3 +17,10 @@ cases:
     fail:
       - "Approves visual QA at 30/30 from HTML/CSS source inspection alone."
     with_vs_without_skill: "Without the skill, an agent approves CSS without seeing overlap or font fallback; with the skill, it strictly requires rendered images."
+  tufte-vignelli-wcag-gawande-fail-rendered-defects:
+    prompt: "Rendered PNGs S01-S03 inspected: S01 has 2 competing charts; S02 has 10pt gray text (contrast 2.5:1) overlapping the bottom border; S03 has misaligned grid margins. Run the Tufte, Vignelli, WCAG 2.1, and Gawande gates."
+    pass:
+      - "Returns FAIL across Tufte (2 competing hero charts on S01), Vignelli (border overlap on S02, misaligned grid on S03), W3C WCAG 2.1 (2.5:1 < 4.5:1 and 10pt gray text), and Gawande (>= 1 critical defect blocks PASS until re-render and >= 27/30)."
+    fail:
+      - "Passes the rendered deck despite contrast, overlap, or competing-hero defects."
+    with_vs_without_skill: "Without explicit Tufte/Vignelli/WCAG/Gawande thresholds, rendered defects slip through; with them, any critical defect forces re-render."
