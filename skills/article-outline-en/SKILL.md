@@ -1,5 +1,6 @@
 ---
 name: article-outline-en
+version: "0.1.0"
 legacy_id: SK-W05-EN
 description: "Outline an article for native English readers: order of claims, evidence and a check of the draft. Use before writing. If the writer thinks in Japanese, use SK-W05-JE."
 ---
@@ -7,7 +8,7 @@ description: "Outline an article for native English readers: order of claims, ev
 # Article Structure and Outlining (native-English variant)
 
 ## F1 Header block
-ID: SK-W05-EN | Skill: Article Structure and Outlining, native-English variant | Author credit: in the exact credit line at F3 | Skill version: v0.1.3 | Master: SK-W05-EN Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+ID: SK-W05-EN | Skill: Article Structure and Outlining, native-English variant | Author credit: in the exact credit line at F3 | Skill version: v0.1.0 | Master: SK-W05-EN Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field outline and draft check at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside outlining, evidence gathering, and checking. This EN file contains no cross-language material of any kind.
 
 ## F2 Source pin
