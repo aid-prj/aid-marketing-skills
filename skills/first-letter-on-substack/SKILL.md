@@ -1,5 +1,6 @@
 ---
 name: first-letter-on-substack
+version: "0.1.0"
 legacy_id: SK-GROWTH-SUBSTACK
 description: "Start a letter on Substack that people want to read, for a small business or one person: an honest word on whether it fits, the promise, the About page, the welcome mail, the first issue written out, three Notes, and a rhythm one can keep. Use for 'start our Substack', 'should we write a newsletter there?' or 'what do I write first?'. Substackの最初の1通を、出せる形まで仕上げる。"
 ---
