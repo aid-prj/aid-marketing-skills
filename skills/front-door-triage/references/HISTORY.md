@@ -11,6 +11,7 @@
 - v0.1.3 / v0.1.4 (2026-12-27): Added the PNG visual-summary image terminal gate (superseded by UX-LIB-01 Dual-Mode Output) and Delivered-Sheet Gate.
 
 ## Changelog
+- v0.5.13 (2026-12-29): Objective: a chain run shows each framework sheet with its reasons. Added the pointer to Router v6 Section 0S. Routing rows are unchanged.
 - v0.5.11 (2026-12-29): Objective: routed work uses the current dispatch gate. Synced the Front Door, Field 5 and Field 8 pins to dispatch-quality-gate v2.5.9, and set the rules header skill version to v0.5.11. Fix record: the pins moved while front-door-triage remained at v0.5.10. Routing rows are unchanged.
 - v0.5.10 (2026-12-29): Objective: routed work uses the current dispatch gate. Synced the Front Door, Field 5 and Field 8 pins to dispatch-quality-gate v2.5.7, and set the rules header skill version to v0.5.10. Routing rows are unchanged.
 - v0.5.9 (2026-12-29): Objective: routed work uses the current dispatch gate. Synced the Front Door, Field 5 and Field 8 pins to dispatch-quality-gate v2.5.6. Routing rows are unchanged.

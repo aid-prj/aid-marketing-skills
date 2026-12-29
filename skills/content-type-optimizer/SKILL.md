@@ -1,7 +1,7 @@
 ---
 name: content-type-optimizer
 legacy_id: content-type-optimizer
-version: "1.0.6"
+version: "1.0.7"
 description: "Run a top-down Mission -> Platform -> Audience/CEP/Whitespace -> Asset Inventory -> Content-Type Optimization -> Conversion Bridge -> Topic Prioritization -> Closed-Loop Feedback architecture for any brand or owned content program. Separates format survival (KEEP/RESHAPE/MERGE/CUT) from 100-point topic scoring. Use when deciding which content formats and topics a brand should keep, change or drop."
 ---
 
@@ -31,6 +31,10 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 **Failure behaviour**
 - If mission or audience is missing, stop before choosing formats.
 - Do not mix format survival with topic scoring.
+
+## When the result is a publishing plan
+
+Field 1 to 7 are the working method; the plan handed over also meets Router v6 Section 0S item 6: one story that makes people follow, recurring series, proof posts as the largest share, ten or more post kinds with verdicts, a story line per long piece, volume sized for AI drafting and a person checking, every slot of week one, and review and stop rules. Before Field 3, work backwards from real successful examples (Section 0S item 7), and read [references/content-kinds.md](references/content-kinds.md) line by line so that no kind is missed. The pacing caps below (questions per turn, pilot-sized lists) do not shrink a chain run: research and fill them yourself.
 
 ## Required Evidence Inputs
 
