@@ -1,5 +1,6 @@
 ---
 name: hyper-specific-local-landing-pages
+version: "0.1.0"
 legacy_id: SK-EX-LOCAL-PAGES
 description: "Build pages for each service and area so that a local business is found for specific searches. Use when a homepage aims at one broad term. Draft."
 ---
