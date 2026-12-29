@@ -4,6 +4,8 @@ This list covers the library as a whole. The newest version is at the top.
 
 ## Unreleased - 2026-12-29
 
+- Router v6.0.35 pins [dispatch-quality-gate](./skills/dispatch-quality-gate/SKILL.md) v2.5.4. perception-flow v0.2.32 compares control items on normalised text and resolves every selected or locked candidate id. Objective: a control item can never become a winner, selection or lock, whatever it is renamed or re-punctuated to.
+
 - Router v6.0.34 pins [perception-flow](./skills/perception-flow/SKILL.md) v0.2.32 in the router's nine handoffs and in two places in the research gate wiring note. Objective: current routing refers to the current perception-flow rules. Fix record: those pins previously named v0.2.30 and v0.2.19. perception-flow v0.2.32 verifies evidence ids and spans, reads fenced json transitions, and adds control items that calibrate the panel and cannot be selected or locked.
 
 - perception-flow v0.2.32 requires each transition's required_evidence to name the observable cause that produces the to perception, never the literal act or end state in the to text. Objective: when the evidence describes the end state, every candidate reads as a report of that end state, and readers it does not apply to have nothing to react to. Fix record: a final box failed a blind test (best 5/10) because the evidence was the procedure being passed on, every candidate read as a handover report, and solo readers had no one to hand it to. Backstop `REQUIRED_EVIDENCE_RESTATES_TARGET` flags a description whose key verb or noun mirrors the to clause.

@@ -63,5 +63,5 @@ The files below are part of this skill, not optional background. Read each one a
 
 ## Control items for panel calibration (v0.2.32)
 
-- Objective: a known past item calibrates the panel without becoming a candidate.
+- Objective: a known past item calibrates the panel without becoming a candidate. A control item can never become a winner, selection or lock, whatever it is renamed or re-punctuated to; the checker and renderer match controls on normalised text and resolve candidate ids through the candidate pool.
 - A candidate or extra box item with `control: true` skips the form and lexicon lints. It can never be selected or locked (`CONTROL_ITEM_SELECTED`). Its reactions do not count toward box floors or agreement; its blind reactions appear in the separate panel calibration section. See references/writing-stimuli.md.

@@ -30,7 +30,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-VERSION = "2.5.3"
+VERSION = "2.5.4"
 JST = dt.timezone(dt.timedelta(hours=9))
 HEX64_RE = re.compile(r"^[0-9a-fA-F]{64}$")
 
@@ -2548,6 +2548,11 @@ def check_perception_flow_show(rep, m, root, stage, resolve_fn):
         return
 
     def refuse(code, msg):
+        # Objective: the refusal names the actual cause, so a selected control is not reported as a missing reader read.
+        if "CONTROL_ITEM_SELECTED:" in str(msg):
+            code = "PF_CONTROL_SELECTED"
+        elif "CANDIDATE_ID_UNRESOLVED:" in str(msg):
+            code = "PF_CHECK_FAILED"
         rep.fail(field, "[%s] %s" % (code, msg))
 
     block = m.get(field)

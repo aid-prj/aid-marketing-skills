@@ -1,4 +1,4 @@
-# Run manifest format (dispatch-quality-gate v2.5.3)
+# Run manifest format (dispatch-quality-gate v2.5.4)
 
 One file named `aid-run-manifest.yaml` per delegation brief and per deliverable, saved beside the brief or output.
 
@@ -102,7 +102,7 @@ Manifests at `manifest_version: "2.1"` (or any manifest carrying `objective_casc
 - `fix_record`: required for fix work (`work_kind: fix` or when present), naming `serves_objective_ref` / `parent_objective_ref`, `observable_test`, `missed_objective_id`, and `missed_stage`.
 - `backstop_rules`: optional list of mechanical backstop entries (`label: backstop`, `rule`). Rules or bans without a declared objective are refused.
 
-## Marketing brief (v2.5.3)
+## Marketing brief (v2.5.4)
 
 | Field | Content | dispatch | show |
 |---|---|---|---|
@@ -185,4 +185,5 @@ At `--stage dispatch`, this check does not run. At `--stage show`, the gate impo
 | `PF_MISSING_BLIND_PRETEST` | The record or its blind reaction pretest is missing. |
 | `PF_FAILED_BLIND_PRETEST` | The blind reaction pretest fails the perception-flow checker. |
 | `PF_CHECK_FAILED` | The sheet or panel is missing, or the perception-flow checker reports another failure. |
+| `PF_CONTROL_SELECTED` | A winner, selection, lock or final box is a control item, including a renamed copy whose normalised text matches a control. |
 | `PF_CHECKER_UNAVAILABLE` | The current perception-flow checker is not installed. |

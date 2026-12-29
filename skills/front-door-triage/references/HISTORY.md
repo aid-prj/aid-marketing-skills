@@ -11,6 +11,7 @@
 - v0.1.3 / v0.1.4 (2026-12-27): Added the PNG visual-summary image terminal gate (superseded by UX-LIB-01 Dual-Mode Output) and Delivered-Sheet Gate.
 
 ## Changelog
+- v0.5.7 (2026-12-29): Synced the Field 8 and routing pins to `dispatch-quality-gate` v2.5.4, and set the rules header skill version to v0.5.7.
 - v0.5.6 (2026-12-29): Synced the Field 8 and routing pins to `dispatch-quality-gate` v2.5.3, and set the rules header skill version to v0.5.6.
 - v0.5.5 (2026-12-29): Synced the Field 8 and routing pins to `marketing-brief` v1.1.2 and `dispatch-quality-gate` v2.5.2, and set the rules header skill version to v0.5.5.
 - v0.5.4 (2026-12-29): Synced the Field 8 and routing pins to `marketing-brief` v1.1.1 and `dispatch-quality-gate` v2.5.1, and set the rules header skill version to v0.5.4.

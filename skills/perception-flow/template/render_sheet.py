@@ -2,7 +2,10 @@
 """Fill the locked Perception Flow sheet and save it as a PNG.
 
   python3 render_sheet.py run.json out.png      the filled sheet
+  python3 render_sheet.py run.json out.png [--candidates candidates.json] [--record record.json] [--lock lock.json]
   python3 render_sheet.py --blank ja out.png    the empty sheet (ja or en)
+
+The renderer also reads candidates.json, record.json and lock.json beside the sheet when they exist.
 
 Exit 0: the picture exists. Exit 1: the data breaks the template, nothing was saved, every fault is listed.
 Exit 2: no browser could be started, so the run is BLOCKED/INCOMPLETE.
@@ -18,10 +21,50 @@ def main():
     else:
         data, out = json.loads(pathlib.Path(sys.argv[1]).read_text(encoding="utf-8")), sys.argv[2]
         # Objective: a known past item calibrates the panel without becoming part of the locked sheet.
-        if isinstance(data, dict) and isinstance(data.get("stimuli"), list):
-            controls = [x for x in data["stimuli"] if isinstance(x, dict) and x.get("control") is True]
-            if controls:
-                print("NO SHEET SAVED. CONTROL_ITEM_SELECTED: a control calibrates the panel and can never be locked or rendered as a locked sheet.")
+        import importlib.util
+        checker_path = here.parent / "scripts" / "check_stimulus_read_aloud.py"
+        spec = importlib.util.spec_from_file_location("perception_flow_render_checker", str(checker_path))
+        checker = importlib.util.module_from_spec(spec)
+        previous = sys.dont_write_bytecode
+        sys.dont_write_bytecode = True
+        try:
+            spec.loader.exec_module(checker)
+        finally:
+            sys.dont_write_bytecode = previous
+
+        context = {"sheet": data}
+        source = pathlib.Path(sys.argv[1]).resolve()
+        files = {}
+        for key, filename in (("candidates", "candidates.json"), ("record", "record.json"), ("lock", "lock.json")):
+            sibling = source.parent / filename
+            if sibling.is_file() and sibling.resolve() != source:
+                files[key] = sibling
+        rest = sys.argv[3:]
+        if len(rest) % 2:
+            sys.exit(__doc__)
+        for i in range(0, len(rest), 2):
+            flag, value = rest[i], rest[i + 1]
+            if flag not in ("--candidates", "--record", "--lock"):
+                sys.exit(__doc__)
+            files[flag[2:]] = pathlib.Path(value)
+        for key, path in files.items():
+            try:
+                context[key] = json.loads(pathlib.Path(path).read_text(encoding="utf-8"))
+            except (OSError, ValueError) as e:
+                print(f"NO SHEET SAVED. CONTROL_CONTEXT_UNREADABLE: {path}: {e}")
+                sys.exit(1)
+
+        if isinstance(data, dict):
+            flagged = isinstance(data.get("stimuli"), list) and any(
+                isinstance(x, dict) and x.get("control") is True for x in data["stimuli"])
+            _, control_errors, _, _ = checker.prepare_controls(context)
+            blocking = [e for e in control_errors
+                        if e.startswith("CONTROL_ITEM_SELECTED:") or e.startswith("CANDIDATE_ID_UNRESOLVED:")]
+            if flagged or blocking:
+                if flagged or any(e.startswith("CONTROL_ITEM_SELECTED:") for e in blocking):
+                    print("NO SHEET SAVED. CONTROL_ITEM_SELECTED: a control calibrates the panel and can never be locked or rendered as a locked sheet.")
+                for e in blocking:
+                    print(e)
                 sys.exit(1)
         block = json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")
         html, n = re.subn(r'(<script id="data" type="application/json">)null(</script>)', lambda m: m[1] + block + m[2], html)

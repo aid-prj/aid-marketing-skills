@@ -65,6 +65,7 @@ scores or a pending status instead of these responses is not a read-aloud record
 Each response persona starts with its panel persona id, such as R01.
 judgment is one of reached, softened, restated, other. pass is true only for reached.
 """
+import contextvars
 import copy
 import csv
 import functools
@@ -72,6 +73,7 @@ import inspect
 import datetime
 import hashlib
 import json
+import unicodedata
 import sys
 from pathlib import Path
 
@@ -2512,6 +2514,64 @@ SELECTION_KEYS = (
 )
 
 
+_CONTROL_QUOTES = "\"'‘’‚‛“”„‟′″‵‶‹›«»＂" + chr(96)
+_CONTROL_OPEN = "([{（［｛〈《「『【〔〖〘〚"
+_CONTROL_CLOSE = ")]}）］｝〉》」』】〕〗〙〛"
+_CONTROL_TRANSLATION = {}
+for _ch in _CONTROL_QUOTES:
+    _CONTROL_TRANSLATION[ord(_ch)] = '"'
+for _ch in _CONTROL_OPEN:
+    _CONTROL_TRANSLATION[ord(_ch)] = "("
+for _ch in _CONTROL_CLOSE:
+    _CONTROL_TRANSLATION[ord(_ch)] = ")"
+
+
+def normalise_control_text(value):
+    """Shared comparison form for checker and renderer.
+
+    Objective: changing only the punctuation, width, whitespace, quotes or brackets
+    must not turn a control item into a selectable candidate.
+    """
+    if not isinstance(value, str):
+        return ""
+    s = unicodedata.normalize("NFKC", value)
+    s = "".join(ch for ch in s if unicodedata.category(ch) != "Cf")
+    s = s.translate(_CONTROL_TRANSLATION)
+    s = " ".join(s.split())
+
+    def edge(ch):
+        return ch.isspace() or unicodedata.category(ch).startswith("P")
+
+    start, end = 0, len(s)
+    while start < end and edge(s[start]):
+        start += 1
+    while end > start and edge(s[end - 1]):
+        end -= 1
+    return s[start:end]
+
+
+REFERENCE_KEYS = ("candidate_id", "selected_id", "selected_candidate_id", "winner_id",
+                  "chosen_candidate_id", "locked_candidate_id")
+DERIVED_KEYS = ("derived_from", "derived_from_id", "source_control_id", "copied_from", "control_ref")
+
+
+def _ref_key(v):
+    if isinstance(v, bool):
+        return None
+    if isinstance(v, int):
+        return str(v)
+    if isinstance(v, str):
+        return v.strip()
+    return None
+
+
+def _control_texts(item):
+    if not isinstance(item, dict):
+        return []
+    return [item[k] for k in ("text", "stimulus", "selected_text")
+            if isinstance(item.get(k), str) and item[k].strip()]
+
+
 def _is_control(x):
     return isinstance(x, dict) and x.get("control") is True
 
@@ -2607,6 +2667,26 @@ def prepare_controls(data):
             if c.get(pk) is not None:
                 pools.append((label + " candidates", c[pk]))
 
+    # Nested checks receive only part of the outer check's inputs.
+    for outer in _CONTROL_CONTEXT.get():
+        inherited = []
+        if outer.get("candidates") is not None:
+            inherited.append(outer["candidates"])
+        for key in ("record", "sheet", "blind_data"):
+            for _, c in _containers(key, outer.get(key)):
+                for pk in ("candidates", "candidate_pool"):
+                    if c.get(pk) is not None:
+                        inherited.append(c[pk])
+                extra = []
+                for dk in CONTROL_DEDICATED_LISTS + CONTROL_ITEM_LISTS:
+                    if isinstance(c.get(dk), list):
+                        extra.extend(x for x in c[dk] if _is_control(x))
+                if extra:
+                    inherited.append({"controls": extra})
+        for pool in inherited:
+            if not any(pool is existing for _, existing in pools):
+                pools.append(("candidates", pool))
+
     controls = []
 
     def add(c, label, blind=False):
@@ -2642,11 +2722,122 @@ def prepare_controls(data):
 
     ids = set()
     texts = set()
-    for c, _, _ in controls:
+    control_text_names = {}
+    for i, (c, _, _) in enumerate(controls, 1):
         ids.update(_control_ids(c))
-        tx = _item_text(c)
-        if tx:
-            texts.add(tx.strip())
+        got = _control_ids(c)
+        for tx in _control_texts(c):
+            norm = normalise_control_text(tx)
+            if norm:
+                texts.add(norm)
+                control_text_names.setdefault(norm, got[0] if got else f"control {i}")
+
+    # Index every candidate, including controls, by the id used to select it.
+    pool_candidates = []
+    for _, pool in pools:
+        pl = _pool_list(pool)
+        if isinstance(pl, list):
+            for box in pl:
+                if isinstance(box, dict) and isinstance(box.get("candidates"), list):
+                    pool_candidates.extend(c for c in box["candidates"] if isinstance(c, dict))
+        if isinstance(pool, dict):
+            for dk in CONTROL_DEDICATED_LISTS:
+                if isinstance(pool.get(dk), list):
+                    pool_candidates.extend(c for c in pool[dk] if isinstance(c, dict))
+
+    index = {}
+
+    def index_item(c, control=False):
+        keys = ("id", "candidate_id", "control_id") if control else ("id", "candidate_id")
+        for key in keys:
+            k = _ref_key(c.get(key))
+            if k:
+                bucket = index.setdefault(k, [])
+                if not any(c is old for old in bucket):
+                    bucket.append(c)
+
+    for c in pool_candidates:
+        index_item(c, _is_control(c))
+    for c, _, _ in controls:
+        index_item(c, True)
+
+    def text_control(v):
+        norm = normalise_control_text(v)
+        return control_text_names.get(norm) if norm else None
+
+    alias_ids = set()
+
+    def direct_control(c):
+        if not isinstance(c, dict):
+            return None
+        if _is_control(c):
+            got = _control_ids(c)
+            return got[0] if got else "control"
+        for tx in _control_texts(c):
+            hit = text_control(tx)
+            if hit:
+                return hit
+        for k in DERIVED_KEYS:
+            v = _ref_key(c.get(k))
+            if v and (v in ids or v in alias_ids):
+                return v
+        return None
+
+    changed = bool(controls)
+    while changed:
+        changed = False
+        for c in pool_candidates:
+            if _is_control(c):
+                continue
+            if direct_control(c):
+                k = _ref_key(c.get("id") if c.get("id") is not None else c.get("candidate_id"))
+                if k and k not in ids and k not in alias_ids:
+                    alias_ids.add(k)
+                    changed = True
+    ids.update(alias_ids)
+
+    def resolves(v):
+        k = _ref_key(v)
+        return index.get(k, []) if k else []
+
+    resolution_errors = []
+
+    def resolve_check(v, where, key):
+        """Resolve selected candidate references. Returns a matched control name or None."""
+        hit = None
+        for one in (v if isinstance(v, list) else [v]):
+            k = _ref_key(one)
+            found = resolves(one)
+            if k and k in ids:
+                hit = hit or k
+            for c in found:
+                dc = direct_control(c)
+                if dc:
+                    hit = hit or dc
+            usable = [c for c in found if any(normalise_control_text(t) for t in _control_texts(c))]
+            if not usable:
+                msg = (f"CANDIDATE_ID_UNRESOLVED: {where} {key} {one!r} does not resolve to a candidate text "
+                       f"in the candidate pool")
+                if msg not in resolution_errors:
+                    resolution_errors.append(msg)
+        return hit
+
+    def final_refs(x, where, final=False):
+        hit = None
+        for k in REFERENCE_KEYS + ("candidate_ids", "selected_ids"):
+            if k in x and x[k] is not None:
+                h = resolve_check(x[k], where, k)
+                hit = hit or h
+        if x.get("control_id") is not None:
+            h = resolve_check(x["control_id"], where, "control_id")
+            hit = hit or h
+        # Integer ids name boxes. A string id in a selection or lock can name a candidate.
+        if not final and isinstance(x.get("id"), str):
+            sid = x["id"].strip()
+            if sid in index or sid in ids or not _control_texts(x):
+                h = resolve_check(sid, where, "id")
+                hit = hit or h
+        return hit
 
     # Individual reactions that mark themselves as control reactions.
     nested = False
@@ -2672,8 +2863,59 @@ def prepare_controls(data):
                 scan_lock_controls(child)
 
     scan_lock_controls(lock)
+    reference_hits = []
+
+    def inspect_references(v, where, container=False):
+        if isinstance(v, list):
+            for child in v:
+                inspect_references(child, where)
+        elif isinstance(v, dict):
+            hit = final_refs(v, where)
+            if not hit and controls:
+                hit = direct_control(v)
+            if hit:
+                reference_hits.append((where, hit))
+            for k, child in v.items():
+                if k in ("evidence_judgement", "evidence_judgment", "evidence_judgements",
+                         "readers", "responses", "reactions", "blind_reactions"):
+                    continue
+                if isinstance(child, (dict, list)):
+                    inspect_references(child, where)
+                elif isinstance(child, str) and k in ("winner", "selected", "selected_candidate", "candidate") + SELECTION_KEYS:
+                    inspect_references(child, where)
+        elif isinstance(v, str):
+            k = v.strip()
+            if k and (k in index or k in ids):
+                hit = resolve_check(k, where, "id")
+                if hit:
+                    reference_hits.append((where, hit))
+
+    for label, c in conts:
+        for k in SELECTION_KEYS:
+            if c.get(k) is not None and not isinstance(c.get(k), bool):
+                inspect_references(c[k], f"{label} {k}")
+        for k in ("lock", "locked"):
+            if isinstance(c.get(k), (dict, list)):
+                inspect_references(c[k], f"{label} {k}")
+    if data.get("selection") is not None:
+        inspect_references(data["selection"], "selection")
+    if lock is not None:
+        inspect_references(lock, "lock")
+
+    final_reference_hits = []
+    for label in ("record", "sheet"):
+        obj = data.get(label)
+        if isinstance(obj, dict) and isinstance(obj.get("stimuli"), list):
+            for i, x in enumerate(obj["stimuli"], 1):
+                if isinstance(x, dict) and not _is_control(x):
+                    n = _list_box(x) or i
+                    where = f"{label} stimulus {n}"
+                    hit = final_refs(x, where, final=True)
+                    if hit:
+                        final_reference_hits.append((label, i - 1, n, hit))
+
     if not controls and not nested and not lock_controls:
-        return data, [], [], set()
+        return data, resolution_errors, [], set()
 
     errors = []
 
@@ -2750,32 +2992,36 @@ def prepare_controls(data):
         for rem in removals:
             if rem[0] is container and rem[1] == "stimuli" and len(rem) == 3:
                 ex = rem[2]
-        kept = [x for i, x in enumerate(items) if i not in ex]
-        for i, x in enumerate(kept, 1):
-            if not isinstance(x, dict):
+        for orig_i, x in enumerate(items):
+            if orig_i in ex or not isinstance(x, dict):
                 continue
-            n = _list_box(x) or i
-            tx = _item_text(x).strip()
-            refs = [x.get(k) for k in ("candidate_id", "control_id", "selected_id")]
-            refhit = next((v for v in refs if isinstance(v, str) and v in ids), None)
-            if _is_control(x) or tx in texts or refhit:
+            kept_pos = sum(1 for j in range(orig_i) if j not in ex) + 1
+            n = _list_box(x) or kept_pos
+            hit = direct_control(x)
+            for l, oi, _, h in final_reference_hits:
+                if l == label and oi == orig_i:
+                    hit = hit or h
+            if hit:
                 final_boxes.add(n)
-                fail(f"{label} stimulus {n}", refhit or control_name.get(tx) or name_of(x))
+                fail(f"{label} stimulus {n}", hit)
 
     check_final("record", data.get("record"))
     check_final("sheet", data.get("sheet"))
 
     def scan_selection(v, where, top=False):
         if isinstance(v, str):
-            s = v.strip()
-            if s in ids or s in texts:
-                fail(where, control_name.get(s, s))
+            st = v.strip()
+            if st in ids:
+                fail(where, control_name.get(st, st))
+            elif text_control(st):
+                fail(where, text_control(st))
         elif isinstance(v, list):
             for child in v:
                 scan_selection(child, where)
         elif isinstance(v, dict):
-            if _is_control(v):
-                fail(where, name_of(v))
+            hit = direct_control(v)
+            if hit:
+                fail(where, name_of(v) if _is_control(v) else hit)
             for k, child in v.items():
                 if k in ("evidence_judgement", "evidence_judgment", "evidence_judgements"):
                     continue
@@ -2793,28 +3039,20 @@ def prepare_controls(data):
     if data.get("selection") is not None:
         scan_selection(data["selection"], "selection")
 
-    def scan_lock(v, label):
-        if isinstance(v, str):
-            s = v.strip()
-            if s in ids or s in texts:
-                fail(label, control_name.get(s, s))
-        elif isinstance(v, list):
-            for child in v:
-                scan_lock(child, label)
-        elif isinstance(v, dict):
-            if _is_control(v):
-                fail(label, name_of(v))
-            for child in v.values():
-                scan_lock(child, label)
-
     if lock is not None:
-        scan_lock(lock, "lock")
+        scan_selection(lock, "lock")
     for label, c in conts:
         for k in ("lock", "locked"):
             if isinstance(c.get(k), (dict, list)):
-                scan_lock(c[k], f"{label} {k}")
+                scan_selection(c[k], f"{label} {k}")
 
-    for c, label, _ in controls:
+    for where, hit in reference_hits:
+        fail(where, control_name.get(hit, hit))
+
+    status_items = [(c, label) for c, label, _ in controls]
+    status_items += [(c, "candidates") for c in pool_candidates
+                     if not _is_control(c) and direct_control(c)]
+    for c, label in status_items:
         status = str(c.get("status") or "").strip().lower()
         if any(c.get(k) is True for k in ("selected", "winner", "locked", "chosen")) or status in ("selected", "winner", "locked", "chosen"):
             fail(label, name_of(c))
@@ -2908,7 +3146,7 @@ def prepare_controls(data):
         if isinstance(pl, list):
             for box in pl:
                 if isinstance(box, dict) and isinstance(box.get("candidates"), list):
-                    box["candidates"] = [c for c in box["candidates"] if not _is_control(c)]
+                    box["candidates"] = [c for c in box["candidates"] if not _is_control(c) and not direct_control(c)]
         if isinstance(pool, dict):
             for dk in CONTROL_DEDICATED_LISTS:
                 pool.pop(dk, None)
@@ -2939,7 +3177,13 @@ def prepare_controls(data):
                             if n in final_boxes:
                                 x["_control_final_box"] = True
 
+    for e in resolution_errors:
+        if e not in errors:
+            errors.append(e)
     return bundle, errors, _calibration_lines(reports), final_boxes
+
+
+_CONTROL_CONTEXT = contextvars.ContextVar("perception_flow_control_context", default=())
 
 
 def _control_wrapper(fn, first):
@@ -2960,8 +3204,17 @@ def _control_wrapper(fn, first):
         if cleaned is not data:
             for k, arg in keymap.items():
                 a[arg] = cleaned[k]
-        result = fn(*bound.args, **bound.kwargs)
+        token = _CONTROL_CONTEXT.set(_CONTROL_CONTEXT.get() + (data,))
+        try:
+            result = fn(*bound.args, **bound.kwargs)
+        finally:
+            _CONTROL_CONTEXT.reset(token)
         if cleaned is data:
+            if cerrors:
+                if isinstance(result, tuple):
+                    errors, lines = result
+                    return cerrors + [e for e in errors if e not in cerrors], lines
+                return cerrors + [e for e in result if e not in cerrors]
             return result
 
         def keep(msg):

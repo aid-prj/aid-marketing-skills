@@ -92,7 +92,10 @@ class ControlItemTests(unittest.TestCase):
         for lint in ("STIMULUS_NARRATION", "GENERAL_CLAIM_IN_EVENT_BOX", "COMPANY_NAME_HIDDEN", "LEXICON_BACKSTOP"):
             self.assertNotIn(lint, out)
 
+        # An unflagged item with different text still runs the ordinary lints.
         self.fx["candidates_pool"][2]["candidates"][-1]["control"] = False
+        self.fx["candidates_pool"][2]["candidates"][-1]["text"] = PAST_TEXT + "また別の話です。"
+        self.fx["candidates_pool"][2]["candidates"][-1]["id"] = "c3_8"
         code, out = self.run_check()
         self.assertEqual(code, 1, out)
         self.assertIn("STIMULUS_NARRATION", out)
