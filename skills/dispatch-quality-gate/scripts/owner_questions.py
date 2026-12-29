@@ -44,6 +44,8 @@ IRREVERSIBLE = [
     r"\bdelete (?:the |this |our )?(?:account|repository|database|archive|all)\b",
     r"\bclose (?:the |our )?account\b", r"\bmerge (?:the |this )?(?:pull request|branch)\b",
     r"元に戻せ", r"永久", r"取り消せ",
+    # Objective: the owner keeps the manual, per-post decision to publish, which is irreversible.
+    r"\bpublish", r"\bpublication approval\b", r"APPROVE\s*/\s*EDIT\s*/\s*HOLD", r"公開", r"投稿",
 ]
 MONEY = [
     r"\bbudget", r"\bspend", r"\bpurchas", r"\bpay(?:ment|ments|ing|s)?\b", r"\bprices?\b",
@@ -85,6 +87,9 @@ def classify(question, declared=None):
         creative_selection = creative_selection or re.search(
             r"\b(?:tag[ -]?lines?|slogans?|sub[ -]?lines?|subtitles?|headlines?|layouts?|colou?rs?|fonts?|banner content)\b.{0,100}\b(?:or|prefer|choose|drop|remove|keep|use)\b",
             text, re.I)
+        creative_selection = creative_selection or re.search(
+            r"(?:どの|どちらの|どれの).{0,20}(?:見出し|タグライン|キャッチコピー|スローガン|サブコピー|サブタイトル|レイアウト|配色|フォント|デザイン案)",
+            text)
         if creative_selection and not substantive_rights:
             return "creative"
         if substantive_rights and not (choice and re.search(r"\b(?:prefer|looks better|do you like)\b", text, re.I)):

@@ -49,6 +49,28 @@ class OwnerQuestionTests(unittest.TestCase):
             with self.subTest(question=question):
                 self.assertEqual(oq.classify(question), expected)
 
+    def test_per_post_publication_approvals_are_irreversible(self):
+        from aid_dispatch_gate import parse_yaml
+        field = "\n".join(
+            "Post %d: APPROVE / EDIT / HOLD" % i for i in range(1, 32)
+        )
+        errs, classified = oq.evaluate({"owner_questions": [field]}, ".", parse_yaml)
+        self.assertEqual(errs, [])
+        self.assertEqual([q["category"] for q in classified], ["irreversible"])
+        lines = field.splitlines()
+        self.assertEqual(len(lines), 31)
+        errs, classified = oq.evaluate({"owner_questions": lines}, ".", parse_yaml)
+        self.assertEqual(errs, [])
+        self.assertEqual([q["category"] for q in classified], ["irreversible"] * 31)
+
+    def test_headline_choice_for_publication_is_creative(self):
+        from aid_dispatch_gate import parse_yaml
+        for question in ("which headline should we publish?", "どの見出しで投稿しますか"):
+            with self.subTest(question=question):
+                errs, classified = oq.evaluate({"owner_questions": [question]}, ".", parse_yaml)
+                self.assertTrue(errs)
+                self.assertEqual(classified[0]["category"], "creative")
+
     def test_packet_modes(self):
         with tempfile.TemporaryDirectory() as td:
             td = Path(td)

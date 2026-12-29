@@ -1,5 +1,9 @@
 # Changelog: dispatch-quality-gate
 
+## v2.5.9 (2026-12-29)
+- Objective: the owner keeps the manual, per-post decision to publish (APPROVE / EDIT / HOLD), because publishing is irreversible, while creative choices still fail.
+- Fix record: at the approval packet check, the owner-question classifier treated a 31-slot per-post publication approval field as a creative question and blocked the packet.
+
 ## v2.5.8 (2026-12-29)
 - Objective: Note checks fail closed, so a Japanese Note cannot skip the SEO and title checks through a missing platform or an unknown language value, and Japanese output-type names receive the same skills check.
 - Fix record: at the brief dispatch and show stages, any language value other than a few Japanese forms skipped the Japanese Note checks, a missing platform was accepted, and Japanese output-type names did not require `SKILLS_USED`.
