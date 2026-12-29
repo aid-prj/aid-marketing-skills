@@ -71,7 +71,7 @@ FORMAT = "the documented free-text format: each stimulus needs a responses list 
 # catch likely narration or wording that is hard to take in on one read.
 import re
 
-MAX_SENTENCE_CHARS = 60
+MAX_SENTENCE_CHARS = 52
 MAX_COMMAS_PER_SENTENCE = 2
 FIRST_READ_MIN = 8
 
@@ -81,6 +81,19 @@ INNER_STATE = (
     "と感じ", "と思った", "と思っている", "と思い", "実感した", "納得した", "腑に落ち",
 )
 NARRATION_ENDINGS = ("ている", "でいる", "ていた", "でいた")
+
+
+CAUSAL_MARKERS = ("ので", "だから", "そのため", "したがって", "ゆえに")
+EXAMPLE_MARKERS = ("たとえば", "例えば")
+BUSY_READ_MIN = 8
+
+
+def causal_connectors(text):
+    return [m for m in CAUSAL_MARKERS if m in text]
+
+
+def marked_as_example(text):
+    return any(m in text for m in EXAMPLE_MARKERS)
 
 
 def sentences(text):
@@ -134,6 +147,7 @@ def load_panel(panel):
     skeptic_ids = {}
     nonskeptic_ids = set()
     designed = {}
+    moves = {}
     for j, p in enumerate(personas, 1):
         if not isinstance(p, dict):
             errors.append(f"panel persona {j} must be an object")
@@ -151,6 +165,8 @@ def load_panel(panel):
             skeptical_personas += 1
             skeptic_ids[pid] = st.strip()
             mw = p.get("moves_when")
+            if filled(mw):
+                moves[pid] = mw.strip()
             if not filled(mw):
                 errors.append(f"panel persona {pid or j}: skeptic has no moves_when falsification condition")
             elif any(flag in mw.lower() for flag in UNFALSIFIABLE):
@@ -175,6 +191,7 @@ def load_panel(panel):
         "skeptics": skeptic_ids,
         "nonskeptics": nonskeptic_ids,
         "designed": designed,
+        "moves": moves,
     }, errors
 
 
@@ -223,6 +240,11 @@ def check(record, sheet=None, panel=None):
         if filled(x.get("stimulus")):
             for problem in stimulus_form_errors(x["stimulus"]):
                 errors.append(f"stimulus {n}: form: {problem}")
+        if filled(x.get("stimulus")) and causal_connectors(x["stimulus"]) and not marked_as_example(x["stimulus"]):
+            support = x.get("causal_support")
+            evidence = x.get("causal_evidence")
+            if support != "supported_in_statement" or not filled(evidence) or evidence.strip() not in x["stimulus"]:
+                errors.append(f"stimulus {n}: causation: a so/therefore claim must be supported inside the statement or marked as an example")
         for k in ("from", "to", "stimulus"):
             if not filled(x.get(k)):
                 errors.append(f"stimulus {n}: {k} is missing")
@@ -264,6 +286,12 @@ def check(record, sheet=None, panel=None):
             elif r.get("understood") is True:
                 first_read[n] = first_read.get(n, 0) + 1
             judgment = r.get("judgment")
+            pid_now = persona_id(name) if filled(name) else ""
+            if panel_info and pid_now in panel_info.get("skeptics", {}) and judgment in ("reached", "softened"):
+                cited = r.get("moves_when_cited")
+                expected = panel_info.get("moves", {}).get(pid_now, "")
+                if r.get("moves_when_met") is not True or not filled(cited) or (expected and expected not in cited and cited.strip() not in expected):
+                    errors.append(f"stimulus {n}: {pid_now} is judged {judgment} without applying that skeptic's moves_when literally")
             total += 1
             if judgment not in JUDGMENTS:
                 errors.append(f"stimulus {n}: response {j} needs a judgment of reached, softened, restated or other")
@@ -315,6 +343,41 @@ def check(record, sheet=None, panel=None):
             lines.append(f"stimulus {n}: first-read comprehension {got}/10 FAIL")
         else:
             lines.append(f"stimulus {n}: first-read comprehension {got}/10 PASS")
+    busy = record.get("busy_one_read")
+    if not isinstance(busy, list) or len(busy) != 7:
+        errors.append("busy-reader one-read test is missing: record busy_one_read for stimuli 1 to 7, with 10 fresh busy readers each")
+    else:
+        seen = set()
+        for item in busy:
+            if not isinstance(item, dict) or item.get("id") not in range(1, 8):
+                errors.append("busy-reader one-read test has a stimulus without id 1 to 7")
+                continue
+            n = item["id"]
+            seen.add(n)
+            readers = item.get("readers")
+            if not isinstance(readers, list) or len(readers) != 10:
+                errors.append(f"stimulus {n}: busy-reader one-read test needs 10 fresh readers")
+                continue
+            ids = []
+            got = 0
+            for reader in readers:
+                if not isinstance(reader, dict) or not filled(reader.get("persona")) or not filled(reader.get("paraphrase")) or not isinstance(reader.get("understood"), bool):
+                    errors.append(f"stimulus {n}: each busy reader needs a persona, a paraphrase, and understood true or false")
+                    continue
+                ids.append(reader["persona"].strip().split()[0])
+                if reader.get("understood") is True:
+                    got += 1
+            if any(i.startswith("R") for i in ids):
+                errors.append(f"stimulus {n}: busy-reader one-read test must use fresh readers, not the locked panel")
+            if len(set(ids)) != 10:
+                errors.append(f"stimulus {n}: busy-reader one-read test needs 10 distinct readers")
+            if got < BUSY_READ_MIN:
+                errors.append(f"stimulus {n}: busy-reader one-read comprehension {got}/10, needs at least {BUSY_READ_MIN}/10")
+                lines.append(f"stimulus {n}: busy-reader one-read {got}/10 FAIL")
+            else:
+                lines.append(f"stimulus {n}: busy-reader one-read {got}/10 PASS")
+        if seen != set(range(1, 8)):
+            errors.append("busy-reader one-read test must cover stimuli 1 to 7")
     if role == "maker" and total and restated * 2 > total:
         errors.append(f"maker pretest is invalid: {restated} of {total} answers are judged restated, more than half")
     if panel_info and panel_info.get("skeptics"):

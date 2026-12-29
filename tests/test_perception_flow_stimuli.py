@@ -50,6 +50,9 @@ def record(role="maker", judgments=None):
                 "understood": True,
                 "restatement": "The rider braked hard and the bike took longer to stop.",
             })
+            if j in SKEPTICS and judgment in ("reached", "softened"):
+                responses[-1]["moves_when_met"] = True
+                responses[-1]["moves_when_cited"] = "moves when the box shows the condition that answers this objection"
         items.append({
             "id": n,
             "from": "The brake noise is normal.",
@@ -58,7 +61,16 @@ def record(role="maker", judgments=None):
             "responses": responses,
         })
     sheet = {"stimuli": [{"stimulus": x["stimulus"]} for x in items]}
-    return {"method": "test fixture", "panel_id": "panel-test-1", "role": role, "stimuli": items}, sheet
+    busy = []
+    for n in range(1, 8):
+        busy.append({
+            "id": n,
+            "readers": [
+                {"persona": f"B{k:02d} busy reader", "paraphrase": "The brakes need checking.", "understood": True}
+                for k in range(1, 11)
+            ],
+        })
+    return {"method": "test fixture", "panel_id": "panel-test-1", "role": role, "stimuli": items, "busy_one_read": busy}, sheet
 
 
 class StimulusReadAloudTest(unittest.TestCase):
@@ -269,8 +281,8 @@ class StimulusFormTest(unittest.TestCase):
         self.assertTrue(any("inner-state" in e for e in mod.stimulus_form_errors("課題のずれに気づいたはずです。")))
 
     def test_long_sentence_fails(self):
-        text = "あ" * 61 + "。"
-        self.assertTrue(any("over 60" in e for e in mod.stimulus_form_errors(text)))
+        text = "あ" * 53 + "。"
+        self.assertTrue(any("over 52" in e for e in mod.stimulus_form_errors(text)))
 
     def test_record_fails_when_stimulus_is_narration(self):
         r, s = record()
@@ -294,3 +306,45 @@ class StimulusFormTest(unittest.TestCase):
             resp["understood"] = False
         errors = mod.check(r, s, panel())[0]
         self.assertTrue(any("stimulus 3: first-read comprehension 7/10" in e for e in errors))
+
+
+V18_BOX4 = "売上の相談では案より先に問いが返るので、課題は新規ではなく既存客の離れだと見えてきます。"
+
+
+class PrePanelGateTest(unittest.TestCase):
+    def test_v18_box4_unsupported_cause_fails_without_support(self):
+        r, s = record()
+        r["stimuli"][3]["stimulus"] = V18_BOX4
+        s["stimuli"][3]["stimulus"] = V18_BOX4
+        errors = mod.check(r, s, panel())[0]
+        self.assertTrue(any("stimulus 4: causation" in e for e in errors), errors)
+
+    def test_v18_box4_passes_causation_when_marked_example(self):
+        text = "たとえば、" + V18_BOX4
+        r, s = record()
+        r["stimuli"][3]["stimulus"] = text
+        s["stimuli"][3]["stimulus"] = text
+        errors = mod.check(r, s, panel())[0]
+        self.assertFalse(any("stimulus 4: causation" in e for e in errors), errors)
+
+    def test_missing_busy_one_read_fails(self):
+        r, s = record()
+        r.pop("busy_one_read")
+        errors = mod.check(r, s, panel())[0]
+        self.assertTrue(any("busy-reader one-read test is missing" in e for e in errors))
+
+    def test_busy_one_read_below_floor_fails(self):
+        r, s = record()
+        for reader in r["busy_one_read"][3]["readers"][:3]:
+            reader["understood"] = False
+        errors = mod.check(r, s, panel())[0]
+        self.assertTrue(any("stimulus 4: busy-reader one-read comprehension 7/10" in e for e in errors))
+
+    def test_skeptic_shift_without_moves_when_citation_fails(self):
+        r, s = record()
+        for resp in r["stimuli"][0]["responses"]:
+            if resp["persona"].startswith("R08"):
+                resp.pop("moves_when_cited", None)
+                resp.pop("moves_when_met", None)
+        errors = mod.check(r, s, panel())[0]
+        self.assertTrue(any("R08 is judged reached without applying" in e for e in errors), errors)
