@@ -4,6 +4,8 @@ This list covers the library as a whole. The newest version is at the top.
 
 ## Unreleased - 2026-12-29
 
+- Router v6.0.26 makes [marketing-brief](./skills/marketing-brief/SKILL.md) v1.0.0 the required per-piece brief and gate in every chain that produces or reviews reader-facing work, updates the Brief Reconciliation Rule, and adds Section 7.12 handoff contracts to [dispatch-quality-gate](./skills/dispatch-quality-gate/SKILL.md) v2.2.0. [front-door-triage](./skills/front-door-triage/SKILL.md) v0.5.2 routes to the same brief.
+
 - New skill: Marketing Brief ([marketing-brief](./skills/marketing-brief/SKILL.md), v1.0.0). An objective-first brief for one piece of creative work, with twelve sections that each state the objective they serve, a template, a checker, tests with a known-bad brief, and evals. [dispatch-quality-gate](./skills/dispatch-quality-gate/SKILL.md) v2.2.0 requires reader-facing work to name `marketing_brief.path` and checks the brief's required sections.
 
 - [dispatch-quality-gate](./skills/dispatch-quality-gate/SKILL.md) v2.0.3 lets a reviewed first piece of a new output type be shown before it becomes the approved example, and requires private skills to be verified before showing.

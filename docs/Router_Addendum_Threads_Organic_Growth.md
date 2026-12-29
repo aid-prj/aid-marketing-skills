@@ -1,5 +1,7 @@
 # Router Addendum: Threads Organic Growth
 
+**Update for Router v6.0.26 (2026-12-29):** Objective: every reader-facing piece starts from one locked, objective-linked brief. The inputs in this addendum feed `marketing-brief` v1.0.0, the required per-piece brief; passing the checks described in this addendum is not, by itself, permission to start drafting. Test: before outlining or drafting, the brief passes `check_marketing_brief.py`, its receiver has accepted it, and `dispatch-quality-gate` v2.2.0 has passed. See [Router v6 Section 7.12](Marketer_Problem_Spectrum_Chain_Router_v6.md#712-stage-level-contracts-for-the-per-piece-marketing-brief-v6026) for the handoffs and HOLD paths, and the Brief Reconciliation Rule in C5 Stage 2.
+
 **Document:** Router_Addendum_Threads_Organic_Growth
 **Date:** 2026-12-29 (JST)
 **Applies to:** [Marketer Problem-Spectrum Chain Router v6](Marketer_Problem_Spectrum_Chain_Router_v6.md), which this addendum extends and does not replace. The same insertions apply to the corresponding stages of Router v6.1 when that version is present.
