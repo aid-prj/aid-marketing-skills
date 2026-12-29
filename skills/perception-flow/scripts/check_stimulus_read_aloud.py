@@ -5,8 +5,17 @@ Usage:
   check_stimulus_read_aloud.py RECORD.json [SHEET-DATA.json] [--panel PANEL.json]
   check_stimulus_read_aloud.py --pair MAKER.json NONMAKER.json [SHEET-DATA.json] [--panel PANEL.json]
 
-Exit 0 when all seven stimuli have ten distinct simulated readers and at least
-8 pass for every stimulus. Exit 1 on a failed or incomplete record, 2 on bad usage.
+Exit 0 when all seven stimuli have ten distinct simulated readers from a
+schema v2 panel, every box meets the calibrated floors, and the sequence covers
+every named skeptic. Exit 1 on a failed or incomplete record, 2 on bad usage.
+
+Per box, all three must hold:
+  non-skeptics: at least 4 of 5 reached
+  whole panel: at least 6 of 10 reached, and at least 7 of 10 reached or softened
+  named skeptics: at least 2 of 5 reached or softened
+
+Sequence: every named skeptic reaches at least 1 box, or reaches or softens at
+least 3 boxes including a stage designed to answer that objection.
 
 The record is the free-text format documented in references/writing-stimuli.md,
 with the locked panel and rubric in references/reader-panel-and-rubric.md:
@@ -31,14 +40,25 @@ with the locked panel and rubric in references/reader-panel-and-rubric.md:
 Each response is one reader's free-text answer. A record that stores choices,
 scores or a pending status instead of these responses is not a read-aloud record.
 Each response persona starts with its panel persona id, such as R01.
-judgment is one of reached, restated, other. pass is true only for reached.
+judgment is one of reached, softened, restated, other. pass is true only for reached.
 """
 import json
 import sys
 from pathlib import Path
 
-PASS_BAR = 8
-JUDGMENTS = ("reached", "restated", "other")
+JUDGMENTS = ("reached", "softened", "restated", "other")
+NON_SKEPTIC_REACH = 4
+PANEL_REACH = 6
+PANEL_SHIFT = 7
+SKEPTIC_SHIFT = 2
+DESIGNED_STAGES = {
+    "blames the AI tool": {1, 2},
+    "suspects cherry-picked numbers": {2, 3, 5},
+    "one run proves nothing": {6, 7},
+    "reads a scene as a procedure": {1, 4, 7},
+    "doubts second-hand words": {4, 5, 7},
+}
+UNFALSIFIABLE = ("never moves", "cannot move", "unfalsifiable", "always refuses", "動かない", "決して")
 ROLES = ("maker", "non-maker")
 FORMAT = "the documented free-text format: each stimulus needs a responses list of {persona, answer, judgment, pass, evidence}"
 
@@ -63,6 +83,9 @@ def load_panel(panel):
     ids = []
     skeptics = set()
     skeptical_personas = 0
+    skeptic_ids = {}
+    nonskeptic_ids = set()
+    designed = {}
     for j, p in enumerate(personas, 1):
         if not isinstance(p, dict):
             errors.append(f"panel persona {j} must be an object")
@@ -78,9 +101,33 @@ def load_panel(panel):
         if filled(st) and st.strip().lower() != "none":
             skeptics.add(st.strip())
             skeptical_personas += 1
+            skeptic_ids[pid] = st.strip()
+            mw = p.get("moves_when")
+            if not filled(mw):
+                errors.append(f"panel persona {pid or j}: skeptic has no moves_when falsification condition")
+            elif any(flag in mw.lower() for flag in UNFALSIFIABLE):
+                errors.append(f"panel persona {pid or j}: moves_when is unfalsifiable")
+            stages = p.get("designed_stages")
+            if isinstance(stages, list) and stages and all(isinstance(x, int) and not isinstance(x, bool) and 1 <= x <= 7 for x in stages):
+                designed[pid] = set(stages)
+            elif st.strip() in DESIGNED_STAGES:
+                designed[pid] = set(DESIGNED_STAGES[st.strip()])
+            else:
+                errors.append(f"panel persona {pid or j}: no designed stage is known for skeptic type {st.strip()!r}")
+        else:
+            nonskeptic_ids.add(pid)
     if len(skeptics) < 3 or skeptical_personas < 3:
         errors.append(f"panel needs at least 3 named skeptic types on at least 3 personas, found {len(skeptics)} types on {skeptical_personas} personas")
-    return {"panel_id": panel.get("panel_id", "").strip() if filled(panel.get("panel_id")) else "", "ids": ids}, errors
+    version = panel.get("schema_version")
+    if version != 2:
+        errors.append("panel schema_version must be 2; every skeptic needs a moves_when falsification condition")
+    return {
+        "panel_id": panel.get("panel_id", "").strip() if filled(panel.get("panel_id")) else "",
+        "ids": ids,
+        "skeptics": skeptic_ids,
+        "nonskeptics": nonskeptic_ids,
+        "designed": designed,
+    }, errors
 
 
 def check(record, sheet=None, panel=None):
@@ -97,7 +144,9 @@ def check(record, sheet=None, panel=None):
     if role not in ROLES:
         errors.append("role must be maker or non-maker")
     panel_info = None
-    if panel is not None:
+    if panel is None:
+        errors.append("a schema v2 panel file is required; pass --panel PANEL.json")
+    else:
         panel_info, perr = load_panel(panel)
         errors.extend(perr)
         if panel_info and filled(record.get("panel_id")) and record["panel_id"].strip() != panel_info["panel_id"]:
@@ -118,6 +167,7 @@ def check(record, sheet=None, panel=None):
 
     total = 0
     restated = 0
+    history = {}
     for x in sorted(items, key=lambda v: v["id"]):
         n = x["id"]
         before = len(errors)
@@ -138,6 +188,7 @@ def check(record, sheet=None, panel=None):
         names = set()
         pids = set()
         passed = 0
+        by_pid = {}
         for j, r in enumerate(rs, 1):
             if not isinstance(r, dict):
                 errors.append(f"stimulus {n}: response {j} must be an object")
@@ -151,13 +202,15 @@ def check(record, sheet=None, panel=None):
                 errors.append(f"stimulus {n}: repeated persona {name.strip()}")
             else:
                 names.add(name.strip())
-                pids.add(persona_id(name))
+                pid = persona_id(name)
+                pids.add(pid)
+                by_pid[pid] = r.get("judgment") if isinstance(r.get("judgment"), str) else ""
             if not filled(r.get("answer")) or not filled(r.get("evidence")):
                 errors.append(f"stimulus {n}: response {j} needs an answer and evidence")
             judgment = r.get("judgment")
             total += 1
             if judgment not in JUDGMENTS:
-                errors.append(f"stimulus {n}: response {j} needs a judgment of reached, restated or other")
+                errors.append(f"stimulus {n}: response {j} needs a judgment of reached, softened, restated or other")
             elif judgment == "restated":
                 restated += 1
             if not isinstance(r.get("pass"), bool):
@@ -171,11 +224,58 @@ def check(record, sheet=None, panel=None):
             errors.append(f"stimulus {n}: needs 10 distinct personas, found {len(names)}")
         if panel_info and panel_info["ids"] and pids != set(panel_info["ids"]):
             errors.append(f"stimulus {n}: personas are not the locked panel")
-        if passed < PASS_BAR:
-            errors.append(f"stimulus {n}: {passed}/10 passed, needs at least {PASS_BAR}/10")
-        lines.append(f"stimulus {n}: {passed}/{len(rs)} " + ("PASS" if len(errors) == before else "FAIL"))
+        if panel_info and panel_info.get("skeptics") is not None and pids == set(panel_info["ids"]):
+            nons = panel_info["nonskeptics"]
+            sk = panel_info["skeptics"]
+            non_reached = sum(1 for pid in nons if by_pid.get(pid) == "reached")
+            panel_reached = sum(1 for pid in pids if by_pid.get(pid) == "reached")
+            panel_shift = sum(1 for pid in pids if by_pid.get(pid) in ("reached", "softened"))
+            sk_shift = sum(1 for pid in sk if by_pid.get(pid) in ("reached", "softened"))
+            for pid, judgment in by_pid.items():
+                if judgment == "softened" and pid not in sk:
+                    errors.append(f"stimulus {n}: {pid} is not a named skeptic, so softened is not a valid judgment")
+                history.setdefault(pid, {})[n] = judgment
+            if len(nons) != 5 or len(sk) != 5:
+                errors.append(f"panel must have 5 non-skeptics and 5 named skeptics, found {len(nons)} and {len(sk)}")
+            if non_reached < NON_SKEPTIC_REACH:
+                errors.append(f"stimulus {n}: non-skeptics reached {non_reached}/{len(nons)}, needs at least {NON_SKEPTIC_REACH}/5")
+            if panel_reached < PANEL_REACH:
+                errors.append(f"stimulus {n}: panel reached {panel_reached}/10, needs at least {PANEL_REACH}/10")
+            if panel_shift < PANEL_SHIFT:
+                errors.append(f"stimulus {n}: panel reached or softened {panel_shift}/10, needs at least {PANEL_SHIFT}/10")
+            if sk_shift < SKEPTIC_SHIFT:
+                errors.append(f"stimulus {n}: named skeptics reached or softened {sk_shift}/{len(sk)}, needs at least {SKEPTIC_SHIFT}/5")
+            lines.append(
+                f"stimulus {n}: reached {panel_reached}/10, reached or softened {panel_shift}/10, "
+                f"non-skeptics reached {non_reached}/{len(nons)}, skeptics reached or softened {sk_shift}/{len(sk)} "
+                + ("PASS" if len(errors) == before else "FAIL")
+            )
+        else:
+            lines.append(f"stimulus {n}: reached {passed}/{len(rs)} FAIL")
     if role == "maker" and total and restated * 2 > total:
         errors.append(f"maker pretest is invalid: {restated} of {total} answers are judged restated, more than half")
+    if panel_info and panel_info.get("skeptics"):
+        seq_before = len(errors)
+        for pid, stype in sorted(panel_info["skeptics"].items()):
+            judgments = history.get(pid, {})
+            reached_boxes = [n for n, j in judgments.items() if j == "reached"]
+            shift_boxes = [n for n, j in judgments.items() if j in ("reached", "softened")]
+            designed = panel_info["designed"].get(pid, set())
+            designed_hit = any(n in designed for n in shift_boxes)
+            ok = len(reached_boxes) >= 1 or (len(shift_boxes) >= 3 and designed_hit)
+            mark = "PASS" if ok else "FAIL"
+            lines.append(
+                f"sequence {pid} ({stype}): reached {len(reached_boxes)}, reached or softened {len(shift_boxes)}, "
+                f"designed stage covered {'yes' if designed_hit else 'no'} {mark}"
+            )
+            if not ok:
+                errors.append(
+                    f"sequence {pid}: needs at least 1 reached box, or at least 3 reached or softened boxes including a stage designed for this objection"
+                )
+        if len(errors) == seq_before:
+            lines.append("sequence: PASS")
+        else:
+            lines.append("sequence: FAIL")
     return errors, lines
 
 

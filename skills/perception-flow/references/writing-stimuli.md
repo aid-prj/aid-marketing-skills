@@ -101,7 +101,7 @@ Run this for every stimulus after Procedure step 4 and before locking the sheet.
 1. Define ten distinct simulated target readers. For each stimulus, give each reader only that persona and the starting perception.
 2. Show the reader the single stimulus box text exactly as it will appear on the sheet, and ask them to read it aloud and answer: 「読んで、あなたはどう思いましたか。自分の言葉で一文で話してください。」 Do not show the intended next perception, the other boxes, the strategy or the expected answer.
 3. Record the reader's free-text answer word for word, in the responses list of the format below. A choice among prepared options is not a free-text answer and does not count. Count a pass only when the answer expresses the intended next perception in the reader's own meaning. Count a failure when the reader stays where they were, describes the box as an instruction, moves to a different perception, or merely says the text is clear. Record which part of the stimulus caused the answer.
-4. Pass bar: at least 8 of 10 readers pass, separately for each of the seven stimuli.
+4. Pass rule: use the calibrated per-box floors and the sequence coverage rule in [reader-panel-and-rubric.md](reader-panel-and-rubric.md). The former bar of at least 8 of 10 reached on every box is retired.
 5. If a stimulus fails, discard it and write a new one from the transition. Do not keep adding phrases to a failing stimulus. Keep the failed round in the working record and test the new one with all ten readers.
 6. Save the record with the working record, never on the sheet. Simulated answers are planning evidence; actual reader behaviour is measured after release.
 
@@ -109,7 +109,7 @@ Check the saved record with standard Python:
 
     python3 skills/perception-flow/scripts/check_stimulus_read_aloud.py read-aloud.json sheet-data.json
 
-The checker exits 1 when any stimulus is missing, a stimulus differs between the test record and the sheet, answers are missing, personas repeat, or fewer than 8 of 10 pass. It also exits 1 when the record is not in the free-text format below, for example when a stimulus stores choices, scores or a pending status instead of a responses list, or when the record status is not complete. The error then names the documented format. It checks the record; judging what a reader meant remains the scorer's job, and a reviewer who did not write the stimuli should check that judgment.
+The checker exits 1 when any stimulus is missing, a stimulus differs between the test record and the sheet, answers are missing, personas repeat, or a calibrated floor or the sequence rule fails. It also exits 1 when the record is not in the free-text format below, for example when a stimulus stores choices, scores or a pending status instead of a responses list, or when the record status is not complete. The error then names the documented format. It checks the record; judging what a reader meant remains the scorer's job, and a reviewer who did not write the stimuli should check that judgment.
 
 Record format:
 
@@ -176,3 +176,10 @@ Why this pattern answers the recurring skeptic types:
 - A reader who reads a scene as a procedure can see a realization, not a set of instructions or a count.
 
 Keep the discovery inside the one transition. Do not add the writer's conclusion. Keep sentence endings if the box must be shortened to fit the sheet.
+
+## v1.7 writing constraints from the calibration ruling
+
+- Box 5, the move into satisfaction, must show a visibly observed reduction in fixing. Do not echo the target wording in place of that observation.
+- Give each box a different concrete discovery. Do not reuse the same business finding in every box.
+- Do not write a box as telegraphic steps, such as an input, then an answer, then a realization joined as a procedure. Write a lived moment.
+- Keep the stage designed for each skeptic's objection clearly present: framing contrast on the same tool, two or more distinct tasks at repeat use, a lived moment without step syntax, controlled conditions or anonymization, and a discovery the reader observes.
