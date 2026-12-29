@@ -1,14 +1,14 @@
 ---
 name: insight-definition
 legacy_id: MT-008
-version: "0.1.7"
+version: "0.1.6"
 description: "Explain why people keep behaving in a certain way through tension, friction and contradiction, and state an insight at its true strength. Use when research exists but no insight has been put into words."
 ---
 
 # Insight definition (tension, friction, contradiction)
 
 ## F1 Header block
-FW ID: MT-008 (twin identifier TT-08) | Framework: Insight definition (tension, friction, contradiction) | Author credit: in the exact form of the credit line prescribed in the Master section 2 (Methods Index TT-08; definition text from the installed Marketer's 企画GPT foundation document, references/originals/kikaku/08_Marketing_Foundation.md, section 2; 作成：ライブラリ管理者) | Skill version: v0.1.7 | Master: MT-008 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: MT-008 (twin identifier TT-08) | Framework: Insight definition (tension, friction, contradiction) | Author credit: in the exact form of the credit line prescribed in the Master section 2 (Methods Index TT-08; definition text from the installed Marketer's 企画GPT foundation document, references/originals/kikaku/08_Marketing_Foundation.md, section 2; 作成：ライブラリ管理者) | Skill version: v0.1.6 | Master: MT-008 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: [A] held primary. The method's name, group, and question are held in Methods Index row TT-08; the definition of insight is held in 08_Marketing_Foundation.md section 2, final paragraph, bounded by its section 1 discipline. Row TT-08 carries no Notes text and names no original file; that gap is recorded in the lane's source-gate.md and on the Master's face, and no rule in this skill rests on text that is not held.
 Scope statement, on the skill's face: this skill produces only the Master's own output, an explanation of one continuing behaviour: the material separated into observed fact, interpretation, and unconfirmed; the seven elements examined in order; the three questions answered; an insight statement or competing hypotheses at their true strength; the rejected readings; and the next material to gather. It does not write empathy copy, does not state how common a motive is, does not invent a pre-purchase problem, and does not decide a strategy, product, price, or campaign; those are later acts outside this skill. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, presents nothing as the Master's content, and its next steps stay inside the Master's scope as the observations, checks, and material gathering the framework itself calls for. There is no other addition layer in this skill.
 
@@ -106,12 +106,3 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
-
-## Broad vs Narrow Insight Rule (Additive, 2026-12-29)
-
-Source: 『ブランディングの文法』 (Daisuke Otobe, Sendenkaigi, 2026), pp. 291, 293.
-
-- **Distinguish Broad vs Brief-Level Narrow Insight:** Objective: stop teams from pasting raw survey quotes into creative briefs. **Broad insight** names an unspoken consumer truth; **brief-level narrow insight** names the dominant motive that drives the target action in a specific transition.
-- **Marketers Develop Insights (Backstop):** Consumers rarely volunteer a usable brief insight verbatim in surveys. Reject raw survey-quote copy-pastes in the brief's Insight slot; synthesize the underlying motive from observed behavior and tension first.
-
-*Changelog v0.1.7 (2026-12-29): Added broad vs narrow insight distinction and marketer-developed insight backstop (pp. 291, 293). All prior rules unchanged.*

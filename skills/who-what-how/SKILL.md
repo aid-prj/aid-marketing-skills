@@ -1,13 +1,13 @@
 ---
 name: who-what-how
-version: "0.1.6"
+version: "0.1.5"
 description: "Settle who the brand is for, what it promises and how it delivers, in P&G's order, and name every item that does not follow the promise. Use for a one-page brand plan or before a product or package change."
 ---
 
 # P&G Who, What, and How
 
 ## F1 Header block
-Canonical slug: who-what-how | Framework: P&G Who, What, and How | Author credit: in the exact form of the credit line prescribed in the Master section 2 (the framework is a P&G company practice; no personal author is credited) | Skill version: v0.1.6 | Master: who-what-how Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: who-what-how | Framework: P&G Who, What, and How | Author credit: in the exact form of the credit line prescribed in the Master section 2 (the framework is a P&G company practice; no personal author is credited) | Skill version: v0.1.5 | Master: who-what-how Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY, cross-checked. The triad is settled from three independent published accounts read in full (Japan Inc; AlleyWatch, 2016, a former P&G brand manager; a report of Marc Pritchard, P&G Chief Brand Officer, on the WARC podcast The Effective CMO). A held primary (Lafley and Charan, The Game-Changer, 2008, Chapter 3) supports the Who element's depth rules only, labelled [A] in the Master. No element is presented as P&G's verbatim internal wording, and no single author is claimed for the framework.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a settled Who, What, How set for one named brand, specified at F3. It settles the target consumer first, then the equity and benefit, then the delivery across product, packaging, communication, and retail experience, and it names every delivery item that does not trace to the promise. It does not choose media before the Who and What are settled; it does not set price, portfolio, or company strategy; it never imports the Playing to Win cascade or OGSM. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the definitions and matching checks the framework itself calls for. There is no other addition layer in this skill.
 
@@ -118,12 +118,3 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
-
-## Brand Syntax Model Extension: WHERE and WHAT-Not-Product Rule (Additive, 2026-12-29)
-
-Source: 『ブランディングの文法』 (Daisuke Otobe, Sendenkaigi, 2026), pp. 86-92.
-
-- **Add WHERE (Market Creation):** Classic Who-What-How delivers WHAT to WHO through HOW; when the category's definition of a "good product" must shift to raise the relative value of WHAT, extend the triad with WHERE using `brand-syntax-model` and `market-creation-attribute-rank-shift`.
-- **Hard Rule - Ban on `WHAT = Physical Product / SKU` (pp. 91-92):** Objective: let the brand outlive its first-generation product lifecycle. Backstop: reject any sheet that writes a physical product or SKU in the WHAT slot; rewrite WHAT as consumer-side Meaning or Benefit before approving.
-
-*Changelog v0.1.6 (2026-12-29): Added WHERE cross-link to `brand-syntax-model` and hard ban on `WHAT = Product` (pp. 86-92). All prior rules unchanged.*

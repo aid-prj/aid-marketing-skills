@@ -1,7 +1,7 @@
 ---
 name: workflow-strategy
 legacy_id: WF-02
-version: "0.5.1"
+version: "0.5.0"
 description: "Step 2 of the campaign workflow: decide the approach from an approved brief and hand it to planning. Use when a brief is approved and creative work has not begun."
 ---
 
@@ -90,11 +90,3 @@ The files below are part of this skill, not optional background. Read each one a
 - Operationalized Rumelt Strategy Kernel (3 components), Lafley & Martin Where-to-Play/How-to-Win (>= 1 exclusion), and Binet & Field Brand-vs-Activation Balance gates with dedicated evals.
 - Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Rumelt 2011; Lafley & Martin 2013; Binet & Field 2013), and `evals/workflow-strategy/cases.yaml` + `assertions.json`.
 - Preserved all existing Required Evidence Inputs, F3 rules, Procedure steps, and `references/` files verbatim. Retired rules: none.
-
-## Branding Grammar Cross-Links (Additive, 2026-12-29)
-
-- **Strategic Syntax Model (`strategic-syntax-model`):** Before locking Step 2 campaign choices from a monetary business objective, verify the objective has been reinterpreted into consumer units (Benefit Attractiveness x Target Headcount x Frequency) and grounded in verifiable Resource Advantage rather than jumping directly from Objective to 4P (『ブランディングの文法』, Daisuke Otobe, Sendenkaigi, 2026, pp. 136-156).
-- **Market Creation Diagnosis (`market-creation-attribute-rank-shift`):** When intake shows a mature category in flat growth or price erosion, run the 10-year cycle diagnostic and three-lens competition map (Product Category, Benefit, and Time/Stomach/Wallet Cross-Category Competition) before committing to a leader-matching policy (pp. 58-70).
-
-### v0.5.1 (2026-12-29)
-- Added cross-links to `strategic-syntax-model` (pp. 136-156) and `market-creation-attribute-rank-shift` (pp. 58-70). Preserved all existing rules and references verbatim.

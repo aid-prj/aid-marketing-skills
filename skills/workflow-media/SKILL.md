@@ -2,14 +2,14 @@
 name: workflow-media
 legacy_id: WF-05
 description: "Step 5 of the library campaign workflow: decide where finished pieces will run and hand the set to launch. Use when files are ready. To compare media by reach and effect, use MT-018."
-version: "0.3.5"
+version: "0.3.4"
 ---
 
 # Workflow: Media
 
 ## F1 Header block
 
-FW ID: WF-05 | Framework: 05 Media (Agency Workflow, step 5 of 8) | Author credit: Library maintainers only, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.3.5 | Master: WF-05 Master v1.2 (settled 2026-12-20; section 2S amended 2026-12-20), basis the WF-05 framework row drafted to the approved workflow specification (2026-12-20) | Master template of record: Framework Study Master v1.4.
+FW ID: WF-05 | Framework: 05 Media (Agency Workflow, step 5 of 8) | Author credit: Library maintainers only, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.3.4 | Master: WF-05 Master v1.2 (settled 2026-12-20; section 2S amended 2026-12-20), basis the WF-05 framework row drafted to the approved workflow specification (2026-12-20) | Master template of record: Framework Study Master v1.4.
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the one media placement set specified at F3. The Master limits this step to deciding placements from the finished production assets and the plan's channel intent, and handing the set to WF-06 Launch; it defines no new framework, and the media choice method it calls (MT-018, Reach × Efficiency × Effectiveness) is a method this step uses, never a framework it redefines, scores, or restates. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside this step's scope. The multiple-choice next steps at the end of every output are this step's chartered deliverable layer under the WF amendments: they sit in their own bounded section after the plain block, state the chain choices only, and present nothing as the Master's framework content. There is no other addition layer in this skill.
 
@@ -183,7 +183,10 @@ Run solo mode when the reader is the owner and the worker in one person: a small
 
 The output in this mode keeps the fixed reader order: the 3-line box first, then the full framework output at F3, then the plain block (conclusion, why, next steps up to 3 this week, how to tell the staff), with the credit line exact and last.
 
-## Touchpoint Catalog & History (2026-12-29)
+## Changelog
 
-- **50-Touchpoint Catalog & Orchestration:** Read [references/touchpoint-catalog.md](references/touchpoint-catalog.md) (50 touchpoints incl. AI advice, symphony-not-unison, count optimization; 『ブランディングの文法』 pp. 298-299).
-- **Version history:** See [references/HISTORY.md](references/HISTORY.md) (current: v0.3.5).
+v0.1.0 (2026-12-20): first compiled skill for WF-05, built against Master v1.0 (settled 2026-12-20). F3 spliced programmatically from the Master's section 2S block and re verified by extraction comparison; F4 is the Master's section 13.1 list in full, in order.
+
+v0.2.0 (2026-12-20): reissued against Master v1.1 under the standard workflow review-substitute authoring approval of 2026-12-20 (recorded in lane-record.md). F3 re-spliced from Master v1.1's section 2S: the field Exclusions surfaced is added second, immediately after Media decision, so every output states the step's exclusions early as guidance (shape rule S2). F4 is unchanged (Master section 13.1 is unchanged in v1.1). The case outputs are reissued as v1.1 with the new field present in all three outputs.
+
+v0.3.0 (2026-12-21): reissued against Master v1.2 under the value fix (governed partly read: the settled step reached the solo reader mainly as pipeline paperwork). One addition: the solo mode section, the runtime form of the Master v1.2 amendment of 2026-12-21, marked as the library's extension on its face. F3 is the Master's section 2S unchanged, F4 and F5 unchanged; no check, decision word, or exclusion was added, dropped, or weakened.
