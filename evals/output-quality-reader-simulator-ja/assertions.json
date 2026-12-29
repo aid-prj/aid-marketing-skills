@@ -110,12 +110,17 @@
       },
       "answer_checks": {
         "must_include_any": [
-          "26/30",
-          "26"
+          "26/30"
         ],
         "must_not_include": [],
         "notes": [
-          "The diagnostic note does not change scores."
+          "The final score line must be exactly 26/30. The diagnostic note does not change scores."
+        ],
+        "must_match_regex": [
+          "^Final score: 26/30$"
+        ],
+        "must_not_match_regex": [
+          "^Final score: (?!26/30$)[^\\r\\n]*$"
         ]
       },
       "skill_checks": {

@@ -1,7 +1,7 @@
 ---
 name: note-long-form-article-ja
 legacy_id: SK-W07
-version: "0.8.0"
+version: "0.8.1"
 description: "Writes the full text of a long Japanese article for note, using the editorial story arc and the note channel specification, checking the title length, and handing off to the note editing and publishing checks. Use when writing a long Japanese article for note."
 ---
 
@@ -76,6 +76,9 @@ The files below are part of this skill, not optional background. Read each one a
 - [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Changelog (v0.4.0).
 
 ## Changelog
+
+### v0.8.1 (2026-12-29)
+- Objective: a failed article is handed to the current failure-handling rule. Updated the active failure handoff in references/rules.md to delete-and-rebuild-rule v1.0.1. Fix record: the handoff still named v1.0.0.
 
 ### v0.8.0 (2026-12-29)
 - Operationalized Schwartz Opening (<= 200 JA chars friction), Minto Arc A/B MECE, and Nielsen/Zinsser Phone-Width Scannability (<= 160 JA chars/para) gates; moved Required Evidence Inputs verbatim into references/rules.md to keep SKILL.md under 20KB.

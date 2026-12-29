@@ -143,7 +143,7 @@ These rules govern the reader-facing Note body in Field 2. They are universal an
 - J1 Body length inside the brief's range; default 3,500 to 5,500 Japanese characters excluding the starter block and headings. An article over the range FAILS regardless of quality scores. A shorter depth floor set elsewhere in this skill applies only when the brief explicitly selects that range.
 - J2 Reader-simulation scores and internal review scores are not Ship evidence. Ship requires Sections A to I all PASS, the numeral collation (F1) signed, and the verbatim collation (F3) signed, each naming its method.
 - J3 Any FAIL found after a PASS verdict reopens the article and is recorded against the skill rule that should have caught it, so the rule set, not only the article, is fixed.
-- J4 Hard rule (v0.7.4): whenever the article or any of its visuals fails a QA gate or receives substantive feedback, apply the Layer 0 delete and rebuild rule (delete-and-rebuild-rule) v1.0.0 instead of editing the failed output in place. This skill is maintained separately from this library's main branch and is named in prose here; its rules are not restated here.
+- J4 Hard rule (v0.7.4): whenever the article or any of its visuals fails a QA gate or receives substantive feedback, apply the Layer 0 delete and rebuild rule (delete-and-rebuild-rule) v1.0.1 instead of editing the failed output in place. This skill is maintained separately from this library's main branch and is named in prose here; its rules are not restated here.
 - Ship verdict line recorded in Field 7: `SHIP: PASS` only when J2 is met; otherwise `STOP: FAIL` with every failed rule ID.
 
 ### QC Gate additions (recorded with the build, never shown in output)

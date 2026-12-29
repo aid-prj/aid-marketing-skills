@@ -1,7 +1,7 @@
 ---
 name: corporate-slide-deck-architecture-and-design
 legacy_id: SK-SD-001
-version: "1.1.0"
+version: "1.1.1"
 description: "Plans and designs corporate marketing slide decks with logic before visuals: storyline, action titles, conclusion lines on data pages, executive summary first, proof per slide, and layout chosen by logic. Outputs a slide-by-slide packet in Japanese Markdown. Use when planning or reviewing the structure of a corporate slide deck."
 ---
 
@@ -48,6 +48,9 @@ The files below are part of this skill, not optional background. Read each one a
 - [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Changelog.
 
 ## Changelog
+
+### v1.1.1 (2026-12-29)
+- Objective: a failed deck is handed to the current failure-handling rule. Updated the active failure handoff in references/rules.md to delete-and-rebuild-rule v1.0.1. Fix record: the handoff still named v1.0.0.
 
 ### v1.1.0 (2026-12-29)
 - Operationalized Minto Pyramid (3-5 MECE + 100% action titles), Tufte Data-Ink (0 chartjunk, <= 1 visual/slide), and Knaflic Takeaway (100% standalone conclusion lines) gates with dedicated evals.
