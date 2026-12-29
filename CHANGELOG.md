@@ -4,7 +4,8 @@ This list covers the library as a whole. The newest version is at the top.
 
 ## Unreleased - 2026-12-29
 
-- [perception-flow](./skills/perception-flow/SKILL.md) v0.2.22 says not to use a fix count as the main proof of a stimulus, and to show the discovery the reader made because of the order of asking.
+- Added a judging rubric and deterministic checks for all 34 eval cases. CI confirms each case has a rubric, an answer check, and a skill check. No model judged the cases.
+- Split the 20 largest oversized public skills with progressive disclosure. Each SKILL.md is now within the 20,000-byte budget, and the moved text stays in references/. Skills that are no longer over budget were removed from the size baseline.
 - Added an Inputs / Outputs / Failure behaviour section to the 20 public chain skills named most often by the chain router. Three of those skills were split with progressive disclosure so they stay within the size budget, and headers-thumbnails-social-cards was removed from the size baseline.
 - Added tests for the three shared visual helper scripts (token_lint.py, visual_gate.py, template_render.py), including failure and usage-error cases and a real render. CI installs Pillow so the render tests run there.
 - Added a top-level version field (1.3.12) to ficc-strategy-quadrant, which kept its version only under metadata.
@@ -13,6 +14,7 @@ This list covers the library as a whole. The newest version is at the top.
 - Fixed 21 skill descriptions whose pointer to a neighbouring skill named the skill itself or an old code ID. Each now names the right neighbouring skill, so the description routes to the intended skill.
 - [perception-flow](./skills/perception-flow/SKILL.md) v0.2.20 locks a fixed reader panel and a judging rubric before stimuli are drafted, requires the maker pretest and the non-maker review to use the same panel and rubric, and makes the read-aloud checker enforce the same panel_id in both records.
 - [perception-flow](./skills/perception-flow/SKILL.md) v0.2.21 states what one stimulus box must do versus the sequence, adds a writing pattern for each skeptic type, and clarifies judging against a hedged next perception. The pass bar stays at least 8 of 10.
+- [perception-flow](./skills/perception-flow/SKILL.md) v0.2.22 says not to use a fix count as the main proof of a stimulus, and to show the discovery the reader made because of the order of asking.
 - Added a runnable eval harness, scripts/run_evals.py. It builds prompts with and without each skill, runs them against a model when one is configured, and otherwise writes a reviewable transcript. Added eval cases for the 11 of the 20 most-used chain skills that had none, so all 20 now have cases. evals/README.md explains how to run them.
 - Progressive disclosure, batch 3: 20 more long skills, the next most often named in the chain documents, now keep a short SKILL.md with their other sections moved word for word into references/. The size baseline was trimmed to the 153 skills still over 20,000 bytes.
 - Progressive disclosure, batch 2: 20 more long chain skills, including perception-flow, japanese-note-channel, x-hook-and-post-scorer-ja and the slide and reader review skills, now keep a short SKILL.md with their other sections moved word for word into references/. The size baseline was trimmed to the skills still over 20,000 bytes.
