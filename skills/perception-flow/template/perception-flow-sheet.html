@@ -5,7 +5,7 @@
 <script id="data" type="application/json">null</script>
 <script>
 "use strict";
-// LOCKED TEMPLATE v1.4 (Owner correction 2026-12-27 20:23 JST: reduced top-right 枠外 box font size to AQ8d A4 floor - field values 8.5pt, sub-labels 7.0pt - shrinking 枠外 box from 524x103pt to 468x90.5pt; all 8 枠外 fields and 59 sheet fields preserved; skill v0.2.10). A run fills the data block above. It never changes anything below this line.
+// LOCKED TEMPLATE v1.5 (skill v0.3.0, 2026-12-29: verified against Perception Flow Model v5.0, 『ブランディングの文法』 chart 4-1, pp. 166-167, 177-178; updated eight canonical state labels to 現状/課題認知/興味/購入/第一印象/使用体験/愛着/発信 and updated source credit; layout and 59-field schema preserved). A run fills the data block above. It never changes anything below this line.
 const W=842,H=595,S=3508/842,INK="#111111",RED="#C62128",PAPER="#FFFFFF",LINE="#BDBDBD",SOFT="#F2F2F2",MUTE="#666666";
 const ROLE={state:INK,behavior:LINE,perception:INK,stimulus:RED,kpi:SOFT,media:SOFT};
 const FF='"Noto Sans JP","Noto Sans CJK JP","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif';
@@ -13,15 +13,15 @@ const BODY=9.0,LEAD=11.4,SMALL=7.4,SLEAD=9.2;
 const NUM="①②③④⑤⑥⑦",ABC="abcdefgh",ROM=["i","ii","iii","iv","v","vi","vii"];
 const L={ja:{title:"パーセプションフロー・モデル",sub:"Perception Flow® Model",date:"作成日",
  frame:"枠外（この計画の目的と範囲）",f:{brand:"ブランド名\n（ID／版）",campaign:"キャンペーン名\n（期間）",strategy:"戦略",area:"地域",purpose:"目的",objective:"目的（人数、回数\nなどの単位で）",target:"対象となる\n人たち",learning:"学習の目的"},
- h:["状態","行動","パーセプション（認識）","","知覚刺激","KPI（確認指標）","メディア／媒体"],s:["現状","認知","興味","購入","試用","満足","再購入","発信"],base:"分母：",win:"期間：",unk:"未確認",
- credit:"パーセプションフロー・モデル（標準型）：音部大輔 (Daisuke Otobe), Coup Marketing Company　『The Art of Marketing マーケティングの技法』（宣伝会議、2021年）§2-2、図表2-6",
+ h:["状態","行動","パーセプション（認識）","","知覚刺激","KPI（確認指標）","メディア／媒体"],s:["現状","課題認知","興味","購入","第一印象","使用体験","愛着","発信"],base:"分母：",win:"期間：",unk:"未確認",
+ credit:"パーセプションフロー・モデル（ver. 5.0 標準型）：音部大輔 (Daisuke Otobe), Coup Marketing Company　『The Art of Branding : beyond Marketing ブランディングの文法』（宣伝会議、2026年）図表4-1、pp. 166-167",
  hint:{brand:"何のブランド？ 番号と版は？",campaign:"施策の名前と、いつからいつまで？",strategy:"どの戦略にもとづく？",area:"どこで？",purpose:"誰が、何から何へ変わればよい？",objective:"売上の額だけにしない。何人が、何回？",target:"どんな場面の、どんな人たち？",learning:"この計画で何を確かめたい？",
   b:["今は何をしている？","自分の課題に気づいて、何をする？","解き方をどう調べる？","買う、申しこむとは、どの行動？","最初にどう使う？","使ってみて、何をする？","また買うのは、どんな時？","誰に、どう勧める？"],p:["今、どう思っている？ 本人の言葉で","自分の課題だと、どう気づく？ 商品名を知ることではない","何がよさそうで、何が心配？","なぜ、これを選んだ？ 何を期待？","期待とくらべて、どうだった？","期待を超えたのは、どこ？","続ける価値を、どう感じる？","勧めたくなるのは、なぜ？"],
   st:["何を見せると、自分の課題だと気づく？ 媒体の名前だけは不可","何を見せると、自分の毎日がよくなると分かる？","何を見せると、値段や選び方の心配が消える？","最初に使う時、何を体験してもらう？","何があると、期待より良かったと分かる？","何があると、続ける価値に気づく？","何があると、勧める理由と機会に気づく？"],k:"何が、何人・何回？",m:"どこで届ける？"}},
 en:{title:"Perception Flow® Model",sub:"パーセプションフロー・モデル",date:"Made on",
  frame:"Outside the frame: purpose and scope of this plan",f:{brand:"Brand name\n(ID / version)",campaign:"Campaign\n(period)",strategy:"Strategy",area:"Area",purpose:"Purpose",objective:"Objective, in\npeople or counts",target:"Target\npopulation",learning:"Learning\npurpose"},
- h:["State","Behavior","Perception","","Perceptual stimulus","KPI","Media"],s:["Current\nstate","Recognition","Interest","Purchase","Trial","Satisfaction","Repeat\npurchase","Advocacy"],base:"Out of: ",win:"Period: ",unk:"Not assessed",
- credit:"Perception Flow® Model (standard form): 音部大輔 (Daisuke Otobe), Coup Marketing Company. The Art of Marketing マーケティングの技法 (宣伝会議, 2021), section 2-2 and chart 2-6",
+ h:["State","Behavior","Perception","","Perceptual stimulus","KPI","Media"],s:["Current\nstate","Problem\nrecognition","Interest","Purchase","First\nimpression","Usage\nexperience","Attachment","Advocacy"],base:"Out of: ",win:"Period: ",unk:"Not assessed",
+ credit:"Perception Flow® Model (ver. 5.0 standard form): 音部大輔 (Daisuke Otobe), Coup Marketing Company. The Art of Branding : beyond Marketing ブランディングの文法 (宣伝会議, 2026), chart 4-1, pp. 166-167",
  hint:{brand:"Which brand? ID, version?",campaign:"Name, from when to when?",strategy:"Based on which strategy?",area:"Where?",purpose:"Who should change, from what to what?",objective:"Not sales alone. How many people, how often?",target:"Which people, in which situation?",learning:"What do we want to find out?",
   b:["What do they do today?","What do they do on noticing it?","How do they look for a way?","Which act counts as buying?","How do they first use it?","What do they do after trying?","When do they buy again?","Whom do they tell, and how?"],p:["What do they think now, in their words?","How do they see it as their own problem?","What looks good? What worries them?","Why this one? What do they expect?","How was it against that?","Where did it beat it?","Why keep going?","What makes them want to tell?"],
   st:["What shows them the problem is theirs? A channel name alone is no answer","What shows them their own day could be better?","What settles the doubt about price, choice or risk?","What do they go through on first use?","What shows them it beat what they expected?","What shows them it is worth going on?","What gives them a true reason and a moment to tell?"],k:"What, how many?",m:"Where?"}}};
