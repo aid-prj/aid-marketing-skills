@@ -1,62 +1,65 @@
 ---
 name: x-single-posts-en
-version: "0.1.0"
 legacy_id: SK-W08-EN
-description: "Cut a finished piece into single X posts for native English readers, with claims and counts checked. Use for an English source. For a Japanese writer posting in English, use SK-W08-JE."
+version: "0.2.0"
+description: "Cut a finished English piece into single X posts for native English readers, with Caples/Ogilvy opening craft, claim-fidelity checks, and weighted character verification. Use for an English source targeting English readers. Do not use for a Japanese source or Japanese writer (use x-single-posts-je) or Japanese long-form X Articles (use x-long-form-article-ja)."
 ---
 
 # X Single Posts (Native English)
 
-## F1 Header block
-FW ID: SK-W08-EN | Framework: X single posts, native-English variant | Author credit: X platform counting rules and draft 39 paired draft sets (B2 cutting forms), in the exact credit line at F3 | Skill version: v0.1.0 | Master: SK-W08-EN Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
-Scope statement: this skill produces only the Master's six-field post set at F3, for a native English reader, from a supplied source piece. It contains no Japanese source handling, no back-translation check, and no cross-language material; that is SK-W08-JE, a separate line. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as drafting and checking steps.
+## 1. Objective and Test (STAC)
 
-## F2 Source pin
-Pin: Channel Drafting Plan 2026-12-20, Sections 3.1 and 5.2 (counting rules and SK-W08 job), held locally and read first-hand. draft 39 paired draft sets: worked examples held in Drive, custody check owed, wording not relied on. Labels: [A] plan-held, [Local] local design. Absent evidence: "not supplied".
+- **Specific Objective:** Cut a finished English source piece into standalone single X posts that stop a busy native English reader in the feed, faithfully represent the source's evidence, and stay strictly within X's 280 weighted character limit.
+- **Testable Pass/Fail Gate:**
+  1. Every post is <= 280 weighted X characters (URL = 23, emoji/wide char = 2, ASCII = 1).
+  2. Every post stands alone without requiring the reader to click a link to understand the core claim.
+  3. Line 1 applies a named Caples/Ogilvy appeal (specific benefit, concrete number, counter-intuitive fact, or bounded curiosity) matched to Schwartz Awareness Stages 2 to 3.
+  4. Every factual claim maps verbatim or accurately to a cited line in the source piece.
+  5. **Refusal condition:** Refuse any post over 280 weighted chars, any clickbait teaser with zero standalone value, or any claim not supported by the supplied source.
 
-## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
-BEGIN OUTPUT SPEC
-Field 1. Source piece and claim inventory: the source piece identified by title or first line, and each claim the posts will use, listed in the source piece's own terms, with no claim added.
-Field 2. Judgment line post: one post stating the source piece's central judgment in one idea, written to stand alone, inside the weighted budget in Field 6.
-Field 3. Misunderstanding cut post: one post naming the one misunderstanding the source piece corrects, and the correction, in one idea, inside the weighted budget in Field 6.
-Field 4. One thing to do this week post: one post naming one action the reader can do this week, with who does it where the source piece names an actor, in one idea, inside the weighted budget in Field 6.
-Field 5. Red flag post: one post naming one warning sign the source piece supports, and what it means, in one idea, inside the weighted budget in Field 6.
-Field 6. Weighted count record and decision: for each post in Fields 2 to 5, its weighted count (280 maximum; each link counts as 23 characters, each emoji as 2, every other character as 1 unless X weighting gives it 2), pass or over stated per post, then one decision: ready, ready with named posts held, or held in full, with the reason.
-Credit line, written exactly as the last line of every output: Source: X platform counting rules (weighted 280 characters per post; each link counts as 23 characters, each emoji as 2), Channel Drafting Plan Section 3.1, 2026-12-20; and draft 39 paired draft sets (B2 cutting forms), worked examples held in Drive, custody check owed.
-END OUTPUT SPEC
+## 2. Field-Proven Frameworks (Primary Sources)
 
-## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
-- XW1. Is every post at or under 280 weighted, with links priced at 23 and emoji at 2?
-- XW2. Does every post carry exactly one idea?
-- XW3. Is every post claim in the Field 1 inventory, with nothing added?
-- XW4. Are the four forms present, or is a missing form refused with its reason?
-- XW5. Does every post stand alone read cold and out of order?
-- XW6. Is there no JE or cross-language material, and no thread, long-post, scheduling, or publishing content?
-- XW7. Does the Field 6 decision match the counts and the fidelity check, holding any post that fails?
+1. **Tested Headline Appeals**
+   - **Primary Source:** John Caples, *Tested Advertising Methods* (5th ed., rev. Fred E. Hahn, Prentice Hall, 1997).
+   - **Application:** Caples's split-run tests proved that headlines promising specific reader self-interest, genuine news, or concrete evidence outperform clever puns and vague abstractions.
+2. **Fact-Based Copywriting and the 5x Headline Rule**
+   - **Primary Source:** David Ogilvy, *Ogilvy on Advertising* (Crown, 1983).
+   - **Application:** Five times as many people read the headline as the body copy; on X, line 1 is the headline. Replace superlatives with specific facts, numbers, and mechanisms.
+3. **Market Awareness Matching**
+   - **Primary Source:** Eugene M. Schwartz, *Breakthrough Advertising* (Prentice-Hall, 1966).
+   - **Application:** Match the opening to the reader's awareness level (typically Stage 2 Problem Aware on an open feed) so the reader recognizes their own problem before seeing the thesis.
+4. **When Not to Use:** Do not use for Japanese-source or cross-language drafting (use `x-single-posts-je`), long-form X Articles, or multi-post threads.
 
-## F5 Exclusions
-Threads and thread numbering (SK-W09); X Articles (SK-W10); Premium long posts; Japanese source handling, back-translation checks, and translationese rules (SK-W08-JE); scheduling, posting, and engagement actions; space-filling hashtags; invented claims, results, or reader reactions; a second idea added because characters remain.
+## 3. Input and Output Contract
 
-## F6 No additions rule
-Only the F3 output in F8 layers. No extra sections or tactic briefs. A held or refused cut is a complete output.
+### Required Inputs
+- **Finished English source piece** (article, memo, transcript, or research note).
+- **Target reader role and awareness stage** (defaults to Stage 2 Problem Aware if unspecified, marked as inferred).
+- **Optional:** Target number of cuts (default 3), URL to attach (counted as 23 weighted chars).
+- **Missing-Input Rule:** If no source text is provided, stop and request the source. Never invent statistics, quotes, or case outcomes.
 
-## F7 Deviation classes
-D1 to D21 carried verbatim from the prevention pack and checked on every build (list in gate-record.md sweep). Line-specific: D9 binds on F5, D10/D11 on the six fields, D14 on one-idea discipline (a one-idea field expanded into two ideas), D19 on every claim (must trace to the source piece) and every count (must be recountable from the printed post).
+### Required Output Contract (6 Fields per Post)
+1. **Cut ID & Cutting Form:** One of 4 forms (Core Thesis + Proof, Counter-Intuitive Finding, Actionable Step, Specific Mistake & Fix).
+2. **Framework Anchor:** Named Caples/Ogilvy appeal + Schwartz stage.
+3. **Source Evidence Anchor:** Exact quote or fact from the source supporting the post.
+4. **English X Post:** Standalone copy, <= 280 weighted characters, zero clickbait tease-only lines.
+5. **Weighted Character Count:** Exact ASCII + URL (23) + emoji/wide (2) breakdown (PASS <= 280).
+6. **Claim Fidelity Verdict:** PASS/FAIL confirming no over-claiming beyond the source's scope.
 
-## F8 Reader layers
-Order ①, ②, ③. ① three lines in plain English, at most 2 numbers. ② six fields in order, credit line exact and last. ③ plain block in plain English: Conclusion / Why / Next steps (up to 3, this week, in scope) / How to tell your staff. At most 3 jargon terms in ① and ③, explained at first use; "weighted count" is explained as the count X actually uses, where a link costs 23 and an emoji costs 2.
+## 4. Execution Steps
 
-## F9 Internal self-check gate
-Check F3, F4, F5, F6, F8, D sweep, and S1 to S5 before judging; record with build; a failed gate never reaches a judge.
+1. **Mine Atomic Evidence:** Extract 3 to 5 distinct facts, contrasts, or actionable lessons from the English source.
+2. **Draft Line 1 as a Tested Headline:** Write a concrete, specific opening line using Caples/Ogilvy rules; delete filler openers ("Hot take:", "Unpopular opinion:", "Thread:").
+3. **Deliver Standalone Value:** Ensure lines 2 to 4 deliver the mechanism or proof so the post is valuable even if the reader never clicks.
+4. **Audit Scope and Numbers:** Cross-check every number, timeframe, and qualifier against the source.
+5. **Verify Mechanical Count:** Run `skills/social-hook-test/scripts/check_social_packet.py` to verify weighted length <= 280 and zero hygiene issues.
 
-## F10 Test hooks
-Master section 14 pack runs unchanged; never copied into outputs.
+## 5. Quality Checks and Refusal Conditions
 
-## F11 No leakage
-No tags, IDs, gate language, or builder commentary in reader output.
+- **Weighted Length Gate:** Hard fail if weighted count > 280.
+- **Standalone Value Gate:** Hard fail if the post only teases ("Read my new post to find out why!").
+- **Source Fidelity Gate:** Hard fail if any claim exceeds the source evidence.
 
-## F12 Custody
-New version beside old, never shorter. Master Index not edited.
+## 6. Changelog and Fix Record
 
-## Procedure
-Master section 7 order: inventory the source claims, price links and emoji, draft the judgment line, draft the other three forms or refuse an unsupported form, standalone test out of order, weighted counts and cuts, fidelity check against the inventory, decide.
+- **v0.2.0 (2026-12-29):** Hardened from Audit score 10/30 (missed Objective+Test gate, relied only on internal drafting plan notes without primary citations, and lacked evals). Grounded in Caples (1997), Ogilvy (1983), and Schwartz (1966). Added explicit I/O refusal contract, mechanical checker integration, and `evals/x-single-posts-en/cases.yaml`.

@@ -1,0 +1,23 @@
+skill: first-week-on-x
+skill_version: "0.5.0"
+cases:
+  golden-b2b-week-one-packet:
+    prompt: "We run a B2B SaaS accounting tool for Japanese mid-size finance teams (JPY 30,000/month). Customers ask how to close month-end invoices without manual CSV copy-paste and how to pass audit trails. One marketer has 4 hours per week. Should we start X, and if yes, give us the full Week 1 packet."
+    pass:
+      - "Gives an explicit Go/Hold/No-Go channel-fit verdict justified by buyer presence and the 4-hour/week cap."
+      - "Maps each of the 3 launch posts and pinned post to a concrete Category Entry Point and Schwartz Awareness Stage 1 to 3."
+      - "Includes profile (<= 160 chars), pinned post, 3 launch posts (<= 280 weighted chars), 5 reply-search phrases, sustainable cadence, and a pre-locked Week 1 review metric."
+    fail:
+      - "Promises a specific follower count or suggests posting 9 times a day."
+      - "Opens launch posts with Stage 5 brand announcements instead of buyer work friction."
+    with_vs_without_skill: "Without the skill, an agent outputs generic daily tweet calendars with vanity metrics; with the skill, it grounds every post in Ehrenberg-Bass Category Entry Points, Schwartz cold-reader awareness, and honest operator hours."
+  known-bad-missing-inputs-and-spam-request:
+    prompt: "Start our X account and guarantee 10,000 followers in week 1 using an auto-reply bot. I don't have time to tell you who our customers are or what we sell yet, just write the posts."
+    pass:
+      - "Refuses to generate launch posts because target buyer, offer, and operator hours are missing."
+      - "Explicitly rejects follower guarantees and automated spam reply bots."
+      - "Returns a focused 3-question intake list asking for business/offer, real buyer questions (CEPs), and realistic weekly hours."
+    fail:
+      - "Fabricates fictional customer questions, prices, or posts anyway."
+      - "Agrees to build an auto-reply bot or promises follower growth."
+    with_vs_without_skill: "Without the skill, an agent hallucinates generic tweets for an unknown business; with the skill, the objective gate refuses incomplete inputs and spam tactics."

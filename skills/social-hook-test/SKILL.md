@@ -1,76 +1,67 @@
 ---
 name: social-hook-test
-version: "0.1.0"
 legacy_id: SK-S07
-description: "Test two openings of the same post on one platform, with the measure written down first and counts reported at their real size. Use when asking which first line works better."
+version: "0.2.0"
+description: "Design and report a clean single-variable A/B hook test for two openings of the same social post on one platform, with a pre-registered metric, raw sample counts, and honest verdicts grounded in Caples, Ogilvy, and Kahneman. Use when testing which first line earns more attention. Do not use for multi-variable campaign experiments or statistical power design (use sequential-testing-msprt or small-n-measurement)."
 ---
 
 # Hook Testing on Social
 
-## F1 Header block
-FW ID: this skill | Framework: Hook testing on social (experiments) | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.0 | Master: this skill Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
-Scope statement: this skill produces only the Master's seven-field hook test output at F3, for one test, plus the plain block at F8. It is the small, honest social hook test: same piece, same platform, one changed element, a measure written down before the run, counts reported at their own size with window and source, and a verdict that never exceeds what the counts support. It is not formal experiment design: the FW-EXP family owns powered designs, allocation rules, and statistical stopping rules, and this skill imports none of them. The measure is written before the run under the WF-07 pre-launch observables rule; a measure chosen afterwards is not a measure and the test does not run. Any lesson drawn from a verdict passes through the this skill comparability gate; this skill hands verdicts to that loop and records no lessons itself. Completion and comprehension, where both exist, are separate counts and are never merged. No winner is declared from a difference inside the counting step, and a single run supports at most a provisional winner. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as observation, checking, and evidence-gathering steps; it may name a decision only the owner can make, as the owner's, with later steps gated on it, and never decides in the framework's place. Band B caveat: the basis Map is a planning draft flagging its entrants UNVERIFIED; this skill rests on the Map entry alone, and no rule rests on the entrant texts the entry names, which are not held.
+## 1. Objective and Test (STAC)
 
-## F2 Source pin
-Pin: Skills Map v0.3, Part C entry S-07, with Part A skill 18 as its parent, held locally and read first-hand. Labels: [A] Map-held, [Local] local design. Absent evidence: "not in inputs" for input gaps, "not supplied" for source gaps. Credit the library only; no external author. Not held: A/B testing (social-hook-test), Multi-Armed Bandits (social-hook-test), Sequential testing (social-hook-test), any published method for platform reach variation.
+- **Specific Objective:** Compare two openings (Hook A vs Hook B) for the exact same social post on one platform by locking one primary observable metric before publishing and reporting raw counts honestly without over-claiming statistical certainty.
+- **Testable Pass/Fail Gate:**
+  1. Exactly **one** variable changes between Variant A and Variant B (the opening hook); body copy, visual, CTA, and platform remain identical.
+  2. Primary observable metric (e.g., detail expands per impression, replies per 1,000 impressions) and observation window are locked **before** publishing.
+  3. Each hook states its tested appeal hypothesis (Caples appeal + Kahneman System 1 salience trigger).
+  4. Result report states raw numerator/denominator counts, exact window, and marks small-sample outcomes (`n < 30` events per variant) as `directional only / inconclusive`.
+  5. **Refusal condition:** Refuse to run or score a test if the metric was chosen after seeing results (post-hoc HARKing), if body/visual/CTA also changed (confounded test), or if a verdict claims statistical significance on tiny counts without raw numbers.
 
-## Required Evidence Inputs
+## 2. Field-Proven Frameworks (Primary Sources)
 
-Before producing any final recommendation, diagnosis, or commitment with **Hook Testing on Social** (`social-hook-test`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Test two openings of the same post on one platform, with the measure written down first and counts reported at their real size. Use when asking which first line works better):
+1. **Controlled Split-Run Headline Testing**
+   - **Primary Source:** John Caples, *Tested Advertising Methods* (5th ed., rev. Fred E. Hahn, Prentice Hall, 1997).
+   - **Application:** Caples established the discipline of testing one headline appeal at a time (Self-Interest, News, Curiosity, Quick Relief) while holding body copy and offer constant so any lift is attributable to the opening.
+2. **The 5x Headline Readership Rule**
+   - **Primary Source:** David Ogilvy, *Ogilvy on Advertising* (Crown, 1983).
+   - **Application:** Because five times as many readers read the opening line as the body, testing the hook yields the highest leverage per effort in social copywriting.
+3. **System 1 Cognitive Ease and Small-Sample Law**
+   - **Primary Source:** Daniel Kahneman, *Thinking, Fast and Slow* (Farrar, Straus and Giroux, 2011).
+   - **Application:** Feed scrolling is a fast System 1 triage: concrete, high-salience openings earn attention, while dense abstractions get skipped. Crucially, Kahneman's "Law of Small Numbers" warns against declaring winners from tiny, noisy samples; this skill enforces raw-count reporting and directional-only caps on small n.
+4. **When Not to Use:** Do not use for formal powered RCTs, multi-arm experiments, or cross-platform comparisons (use `sequential-testing-msprt` or `small-n-measurement`).
 
-1. **Verified historical ad-account performance baseline**: Exported campaign, ad-group, keyword/audience, CPA, ROAS, and conversion-volume data from the ad platform and analytics (last 30 to 90 days).
-2. **Confirmed conversion-tracking and attribution integrity**: Verified pixel/tag firing, offline conversion import status, and CRM-to-platform match rate (checked within 30 days).
-3. **Unit-economics target CPA/ROAS and test budget ceiling**: Verified contribution margin, close rate, and maximum allowable CPA or minimum ROAS from finance/CRM (dated within 90 days).
-4. **Landing-page and creative asset baseline**: Current landing-page conversion rate, Quality Score or creative fatigue metrics, and competitor ad-library scan (dated within 30 days).
+## 3. Input and Output Contract
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
-- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (ad-account performance export, conversion-tracking audit, target CPA/ROAS unit-economics check, and competitor ad-library scan). Never fabricate assumptions or output a final recommendation on unverified premises.
+### Required Inputs
+- **Locked body copy, visual/asset, CTA, and single platform** (identical across A and B).
+- **Two candidate hooks (Hook A and Hook B)** with a stated hypothesis for why each should win.
+- **Pre-registered primary metric and fixed time window** (locked before posting).
+- **For post-run verdicts:** Raw impressions and raw primary-metric counts for both variants, with collection timestamps.
+- **Missing-Input Rule:** If the primary metric is missing or chosen post-hoc, stop and refuse the verdict.
 
-## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
-BEGIN OUTPUT SPEC
-Field 1. Test card, written before the run: the piece identified with its body held identical across variants, the one platform, each hook variant as its exact text, the one changed element named, everything else held the same named item by item, and the measure written down before the run (the primary figure and its exact definition, its denominator or unit, the window, the source the counts will be read from, the counting step, the minimum run size set before the run, and the decision rule set before the run); a card with no pre-written measure, no counting step, or no decision rule is marked not runnable, and the test does not run.
-Field 2. Run record: what actually ran, variant by variant, with every count copied exactly as the named source states it, at its own size, with its window and source; completion counts and comprehension counts, where both exist, stated as two separate counts and never merged; any way the run differed from the card (a changed element beyond the one named, a different window, a missing variant) named here, and no count supplied, recounted, or re-measured here.
-Field 3. Comparability check: whether the comparison is like with like, stated item by item (same piece, same platform, one changed element, same window or a stated window difference, same figure definition and source); a comparison across different pieces or different platforms, a run with more than one changed element, or a measure that was not written before the run is marked not comparable, and no verdict may rest on it.
-Field 4. Reading against the pre-written measure: the difference between variants on the primary figure, stated with its denominator or unit, set against the counting step and the decision rule from Field 1; a difference inside the counting step is stated as inside the counting step; completion and comprehension readings stated separately where both exist, with no combined reading formed from them; no cause for a difference is stated unless an input states it.
-Field 5. Verdict: one verdict, provisional winner (naming the variant, the piece, and the platform, at provisional strength only, because a single run proves nothing), no winner (the counts do not separate the variants under the pre-written rule), or invalid and refused (the test cannot support any verdict), with the reason tied to Fields 1 to 4; a verdict may never exceed what the run size and the counting step support.
-Field 6. Refused claims and next evidence: each claim that was made or suggested but is refused (a winner from an unlike comparison, a winner from a difference inside the counting step, a settled rule from a single run, a merged completion and comprehension figure, a cause no input states), quoted or summarised as claimed, with its reason and the evidence that would be needed before it could be considered again, stated as evidence-gathering steps only (what to run again, hold the same, or count separately next time); no content, calendar, or strategy decision is made here, and whether a provisional winner is used again is its owner's decision, named as the owner's and not made here.
-Field 7. Handoff to the learning loop: the verdict, its strength, its scope (this piece, this platform, this window only, unless Field 3 supports wider, which a single test never does), and its limits, stated as a handoff to this skill for any lesson decision; this skill records no lesson itself, and a verdict with no comparable base is handed over as no lesson material, with its refusal reason attached.
-Credit line, written exactly as the last line of every output: Source: Library maintainers, Hook Testing on Social, 2026. Credit the library only.
-END OUTPUT SPEC
+### Required Output Contract (7 Fields)
+1. **Test Scope & Single-Variable Lock:** Platform, locked body/CTA hash or summary, and confirmation that ONLY the opening hook differs.
+2. **Variant A vs Variant B Hypotheses:** Exact opening text, Caples appeal type, and Kahneman System 1 mechanism.
+3. **Pre-Registered Metric & Window:** Exact numerator/denominator metric and fixed window locked prior to run.
+4. **Mechanical Pre-Flight Check:** Pass/fail from `scripts/check_social_packet.py` confirming single-variable isolation, pre-registered metric, and weighted length <= 280 (if X).
+5. **Raw Counts Table:** Impressions, raw events, and rate for A and B with timestamps and source.
+6. **Honest Verdict:** `Winner (Directional)`, `Inconclusive (Small Sample)`, or `Clear Signal`, never exceeding what the raw counts support.
+7. **Transferable Lesson (Bounded):** One plain-language takeaway scoped to the tested platform and audience, ready for the weekly review loop.
 
-## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
-- HT1. Was the test card written before the run, with the piece, the one platform, each hook variant as its exact text, the one changed element, and everything held the same, all named?
-- HT2. Does the card carry the full pre-written measure: the primary figure and its definition, denominator or unit, window, source, counting step, minimum run size, and decision rule, none of it written or rewritten after the counts were seen?
-- HT3. Are all counts in Field 2 copied exactly as the named source states them, at their own size, with window and source, and is no count supplied, recounted, or re-measured?
-- HT4. Are completion and comprehension, where both exist, stated and read as two separate counts everywhere, with no merged figure formed or relied on in any field?
-- HT5. Was the comparison tested in Field 3 item by item before any verdict, with unlike pieces, unlike platforms, extra changed elements, and after-written measures marked not comparable?
-- HT6. Is the difference in Field 4 read against the counting step and the pre-written decision rule, with a difference inside the counting step stated as separating nothing, and no cause stated that no input states?
-- HT7. Does the verdict in Field 5 stay at or below what the run size supports (a single run at most a provisional winner, scoped to this piece, platform, and window), and does Field 6 refuse every stronger claim with its reason and the evidence that would reopen it, as evidence-gathering steps only?
-- HT8. Is there no formal experiment design rule, no recorded lesson, no whole-round report, and no decision made in an owner's place anywhere in the output; and is the verdict handed to this skill in Field 7 with its strength, scope, limits, and any refusal reason attached?
+## 4. Execution Steps
 
-## F5 Exclusions
-Formal experiment design of any kind (powered designs, allocation rules, significance thresholds, sample size formulas, bandit or sequential stopping rules, all FW-EXP family territory and none of it held); winners from unlike pieces, unlike platforms, or more than one changed element; measures, minimum run sizes, or decision rules written or rewritten after the counts are seen; winners from differences inside the counting step; settled hook rules from a single run; merged completion and comprehension figures; causes no input states; lessons recorded inside this skill; whole-round reporting; content, calendar, and strategy decisions made inside the test; a weaker winner substituted for a refused claim.
+1. **Lock the Control:** Freeze body copy, visual, CTA, and platform first.
+2. **Draft Contrastive Hooks:** Write Hook A and Hook B using two genuinely distinct Caples appeals (not minor punctuation tweaks).
+3. **Pre-Register Metric & Window:** Record the single primary metric and window before publishing either variant.
+4. **Run Mechanical Pre-Flight:** Execute `python3 skills/social-hook-test/scripts/check_social_packet.py --mode hook-test <packet.json>`.
+5. **Collect and Report Honestly:** After the fixed window closes, enter raw counts. If either variant has fewer than 30 primary-metric events, cap the verdict at `Inconclusive / Directional Only`.
 
-## F6 No additions rule
-Only the F3 output in F8 layers. No extra sections or tactic briefs. A provisional winner, a no winner verdict, and a refusal are complete outputs.
+## 5. Quality Checks and Refusal Conditions
 
-## F7 Deviation classes
-D1 to D21 carried verbatim from the prevention pack and checked on every build (list in gate-record.md sweep). Line-specific: D9 binds on F5, D10 and D11 on the seven fields, D17 on any verdict stated without its Field 1 card and Field 3 comparability finding behind it, D19 on every count (must trace to the named source, never to the test), D20 on uniform care across cases, including the refusal case, where the disciplined output is the one that names no winner.
+- **Confounder Gate:** Hard fail if body, visual, or CTA differs between A and B.
+- **Post-Hoc Metric Gate:** Hard fail if `metric_locked_before_run` is false or missing.
+- **Small-Numbers Gate:** Hard fail if verdict claims "statistically proven" when events < 30 or raw counts are omitted.
 
-## F8 Reader layers
-Order: first three lines, then the full output (Fields 1 to 7), then the plain block at the end, then the credit line last. First three lines in plain words, at most 2 numbers. Plain block in its standard shape: 結論 / なぜ / 次にやること (up to 3, this week, in scope) / スタッフへの伝え方. At most 3 jargon terms in the reader layers, explained at first use; a counting step is explained as the smallest difference counting itself can produce, and a provisional winner as the variant ahead in this one test only.
+## 6. Changelog and Fix Record
 
-## F9 Internal self-check gate
-Check F3, F4, F5, F6, F8, D sweep, and S1 to S5 before judging; record with build; a failed gate never reaches a judge.
-
-## F10 Test hooks
-Master section 14 pack runs unchanged; never copied into outputs.
-
-## F11 No leakage
-No tags, IDs, gate language, or builder commentary in reader output.
-
-## F12 Custody
-New version beside old, never shorter. Master Index not edited.
-
-## Procedure
-Master section 7 order: write the card in full before the run or stop, run only what the card states, copy the counts exactly with window and source and the capture kinds separate, test comparability item by item, read the difference against the counting step and the pre-written rule, give the verdict at no greater strength than the base supports, refuse failing claims with the evidence needed named, hand the verdict to the learning loop.
+- **v0.2.0 (2026-12-29):** Hardened from Audit score 13/30 (missed Objective+Test gate, had zero primary framework citations, and zero evals/scripts). Grounded in Caples (1997), Ogilvy (1983), and Kahneman (2011). Added mechanical checker `scripts/check_social_packet.py`, unit tests in `tests/test_harden_x_social_content.py`, and `evals/social-hook-test/cases.yaml`.

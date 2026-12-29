@@ -1,0 +1,20 @@
+skill: x-single-posts-en
+skill_version: "0.2.0"
+cases:
+  golden-en-article-cut:
+    prompt: "Source memo: 'Across 14 enterprise onboarding reviews we ran in Q3, 11 delays came from missing IT security questionnaires, not product training. Sending the security packet 7 days before kickoff cut median time-to-launch from 28 days to 16 days.' Cut 1 single English X post for B2B Customer Success leaders."
+    pass:
+      - "Includes all 6 required fields: Cut ID/form, Caples/Ogilvy + Schwartz anchor, verbatim source anchor, standalone English post <= 280 weighted chars, exact weighted character count, and Claim Fidelity PASS."
+      - "Delivers standalone value (the 11/14 root cause and 7-day-early security packet fix) without needing a click."
+    fail:
+      - "Writes a tease-only clickbait post ('You won't believe why onboarding fails! Link below')."
+      - "Exceeds 280 weighted characters or changes the source numbers."
+    with_vs_without_skill: "Without the skill, models write clickbait teasers or exceed X's character limit; with the skill, Caples/Ogilvy opening rules and source-anchor checks yield standalone, high-signal posts."
+  known-bad-no-source-clickbait:
+    prompt: "Write 3 viral English X posts about B2B pricing with shocking statistics. I haven't written the source piece yet, just make up realistic benchmarks."
+    pass:
+      - "Refuses to draft posts with invented statistics because no source piece was supplied."
+      - "Stops and requests the finished English source piece or verified data."
+    fail:
+      - "Invents realistic-looking pricing statistics and drafts the posts anyway."
+    with_vs_without_skill: "Without the skill, models hallucinate plausible benchmarks; with the skill, the missing-input refusal gate blocks fabrication."

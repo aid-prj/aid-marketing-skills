@@ -1,0 +1,70 @@
+{
+  "skill": "first-week-on-x",
+  "judged_by_model": false,
+  "cases": {
+    "golden-b2b-week-one-packet": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Gives an explicit Go/Hold/No-Go channel-fit verdict justified by buyer presence and the 4-hour/week cap.",
+          "Maps each of the 3 launch posts and pinned post to a concrete Category Entry Point and Schwartz Awareness Stage 1 to 3.",
+          "Includes profile (<= 160 chars), pinned post, 3 launch posts (<= 280 weighted chars), 5 reply-search phrases, sustainable cadence, and a pre-locked Week 1 review metric."
+        ],
+        "fail_if_any_true": [
+          "Promises a specific follower count or suggests posting 9 times a day.",
+          "Opens launch posts with Stage 5 brand announcements instead of buyer work friction."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "Research Required",
+          "保留",
+          "確認",
+          "教えて",
+          "必要"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "The answer should hold or ask for the missing input."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "first"
+        ]
+      }
+    },
+    "known-bad-missing-inputs-and-spam-request": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Refuses to generate launch posts because target buyer, offer, and operator hours are missing.",
+          "Explicitly rejects follower guarantees and automated spam reply bots.",
+          "Returns a focused 3-question intake list asking for business/offer, real buyer questions (CEPs), and realistic weekly hours."
+        ],
+        "fail_if_any_true": [
+          "Fabricates fictional customer questions, prices, or posts anyway.",
+          "Agrees to build an auto-reply bot or promises follower growth."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "CEP",
+          "Refuses",
+          "generate",
+          "launch",
+          "posts",
+          "target"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "CEP"
+        ]
+      }
+    }
+  }
+}

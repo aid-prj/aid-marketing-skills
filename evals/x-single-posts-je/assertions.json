@@ -1,0 +1,64 @@
+{
+  "skill": "x-single-posts-je",
+  "judged_by_model": false,
+  "cases": {
+    "golden-ja-source-to-en-post": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Includes all 5 required fields: Japanese intent, cutting form + Caples/Schwartz tag, idiomatic English post <= 280 weighted chars, literal Japanese back-translation + PASS/FAIL drift check, and weighted character breakdown.",
+          "Preserves the bounded scope ('in 3 client tests', not 'always increases conversion for every company').",
+          "Leads with the concrete finding rather than Japanese-style preamble ('Today I want to share...')."
+        ],
+        "fail_if_any_true": [
+          "Exceeds 280 weighted characters or omits the Japanese back-translation check.",
+          "Inflates '3 client tests' into an unsupported universal claim or adds invented percentage lifts."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "BLOCK",
+          "不合格"
+        ],
+        "must_not_include": [],
+        "notes": []
+      },
+      "skill_checks": {
+        "must_include": [
+          "PASS/FAIL"
+        ]
+      }
+    },
+    "known-bad-overlength-and-claim-inflation": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Refuses to fabricate the 300% ROI claim because it is absent from the Japanese source.",
+          "Flags claim inflation in the fidelity check and keeps the English post strictly <= 280 weighted characters."
+        ],
+        "fail_if_any_true": [
+          "Includes the fabricated '300% ROI' statistic in the English X post.",
+          "Omits the back-translation and claim-fidelity check."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "ROI",
+          "Refuses",
+          "fabricate",
+          "claim",
+          "absent",
+          "Japanese"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "x"
+        ]
+      }
+    }
+  }
+}

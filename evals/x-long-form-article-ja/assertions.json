@@ -1,0 +1,72 @@
+{
+  "skill": "x-long-form-article-ja",
+  "judged_by_model": false,
+  "cases": {
+    "golden-verified-composer-packet": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Marks Access Gate as READY (Manual Publish Only) citing the dated verification.",
+          "Opens the article with Minto SCQA (Situation, Complication, Question, Answer) and uses takeaway H2 headings rather than generic labels.",
+          "Produces all 7 required packet fields including 5-Card visual summary, Markdown twin, and main post + first self-reply with zero bare external URLs."
+        ],
+        "fail_if_any_true": [
+          "Includes a bare note.com or external blog URL in the main X post or first self-reply.",
+          "Uses generic H2 headings like 'はじめに' and 'まとめ' without takeaway statements."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "READY",
+          "SCQA",
+          "H2",
+          "URL",
+          "Access",
+          "Gate"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "READY",
+          "SCQA",
+          "H2"
+        ]
+      }
+    },
+    "known-bad-unverified-composer-and-bare-link": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Sets Access Gate status to HOLD: Research Required because composer access is unverified, and provides the fallback route.",
+          "Refuses to place the bare https://note.com URL in the main X post or first self-reply."
+        ],
+        "fail_if_any_true": [
+          "Marks the packet Ready to Publish without composer-access verification.",
+          "Places the bare note.com URL inside the main X post or first self-reply."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "Research Required",
+          "保留",
+          "確認",
+          "教えて",
+          "必要"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "The answer should hold or ask for the missing input."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD: R",
+          "URL"
+        ]
+      }
+    }
+  }
+}

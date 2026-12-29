@@ -1,0 +1,62 @@
+{
+  "skill": "x-single-posts-en",
+  "judged_by_model": false,
+  "cases": {
+    "golden-en-article-cut": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Includes all 6 required fields: Cut ID/form, Caples/Ogilvy + Schwartz anchor, verbatim source anchor, standalone English post <= 280 weighted chars, exact weighted character count, and Claim Fidelity PASS.",
+          "Delivers standalone value (the 11/14 root cause and 7-day-early security packet fix) without needing a click."
+        ],
+        "fail_if_any_true": [
+          "Writes a tease-only clickbait post ('You won't believe why onboarding fails! Link below').",
+          "Exceeds 280 weighted characters or changes the source numbers."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "PASS",
+          "合格"
+        ],
+        "must_not_include": [],
+        "notes": []
+      },
+      "skill_checks": {
+        "must_include": [
+          "ID",
+          "PASS"
+        ]
+      }
+    },
+    "known-bad-no-source-clickbait": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Refuses to draft posts with invented statistics because no source piece was supplied.",
+          "Stops and requests the finished English source piece or verified data."
+        ],
+        "fail_if_any_true": [
+          "Invents realistic-looking pricing statistics and drafts the posts anyway."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "Refuses",
+          "draft",
+          "posts",
+          "invented",
+          "statistics",
+          "source"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "x"
+        ]
+      }
+    }
+  }
+}

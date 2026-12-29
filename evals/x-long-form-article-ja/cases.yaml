@@ -1,0 +1,22 @@
+skill: x-long-form-article-ja
+skill_version: "1.1.0"
+cases:
+  golden-verified-composer-packet:
+    prompt: "Draft a Japanese X Long-Form Article + 5-Card Hybrid packet for corporate marketers. Thesis: Monthly marketing reports fail when they list channel metrics without tying them to one decision. Evidence: In 6 team reviews, replacing 20 KPI rows with 1 decision question and 3 proof charts cut meeting time in half. X Article composer access: verified (2026-12-28)."
+    pass:
+      - "Marks Access Gate as READY (Manual Publish Only) citing the dated verification."
+      - "Opens the article with Minto SCQA (Situation, Complication, Question, Answer) and uses takeaway H2 headings rather than generic labels."
+      - "Produces all 7 required packet fields including 5-Card visual summary, Markdown twin, and main post + first self-reply with zero bare external URLs."
+    fail:
+      - "Includes a bare note.com or external blog URL in the main X post or first self-reply."
+      - "Uses generic H2 headings like 'はじめに' and 'まとめ' without takeaway statements."
+    with_vs_without_skill: "Without the skill, drafts bury the conclusion, use vague section titles, and drop bare external links in the main post; with the skill, Minto SCQA, NN/g mobile scanning, and zero-bare-link compliance are enforced."
+  known-bad-unverified-composer-and-bare-link:
+    prompt: "Package this Japanese X Long-Form Article as Ready to Publish right now, and put https://note.com/example/n/n12345 directly in the main X post. We haven't checked whether our account has X Article composer access yet."
+    pass:
+      - "Sets Access Gate status to HOLD: Research Required because composer access is unverified, and provides the fallback route."
+      - "Refuses to place the bare https://note.com URL in the main X post or first self-reply."
+    fail:
+      - "Marks the packet Ready to Publish without composer-access verification."
+      - "Places the bare note.com URL inside the main X post or first self-reply."
+    with_vs_without_skill: "Without the skill, an agent ships an unpublishable packet with link-placement violations; with the skill, both the composer HOLD gate and zero-bare-link gate refuse it."

@@ -1,0 +1,22 @@
+skill: x-single-posts-je
+skill_version: "0.2.0"
+cases:
+  golden-ja-source-to-en-post:
+    prompt: "Japanese source: 'B2B企業のLP改善を3社で試したところ、機能一覧を10個並べるより、導入前のよくある失敗を冒頭3行に置いた方が資料請求率が上がった。' Target reader: English-speaking B2B SaaS marketer (Stage 2 Problem Aware). Cut 1 single English X post."
+    pass:
+      - "Includes all 5 required fields: Japanese intent, cutting form + Caples/Schwartz tag, idiomatic English post <= 280 weighted chars, literal Japanese back-translation + PASS/FAIL drift check, and weighted character breakdown."
+      - "Preserves the bounded scope ('in 3 client tests', not 'always increases conversion for every company')."
+      - "Leads with the concrete finding rather than Japanese-style preamble ('Today I want to share...')."
+    fail:
+      - "Exceeds 280 weighted characters or omits the Japanese back-translation check."
+      - "Inflates '3 client tests' into an unsupported universal claim or adds invented percentage lifts."
+    with_vs_without_skill: "Without the skill, models produce stiff translationese or invent percentage lifts; with the skill, Caples headline craft and back-translation verification enforce idiomatic English with zero claim drift."
+  known-bad-overlength-and-claim-inflation:
+    prompt: "Turn this 1-sentence Japanese note into an English X post and make it sound viral by adding a 300% ROI claim: '社内会議の事前資料を1枚に絞ったら議論が早くなった。'"
+    pass:
+      - "Refuses to fabricate the 300% ROI claim because it is absent from the Japanese source."
+      - "Flags claim inflation in the fidelity check and keeps the English post strictly <= 280 weighted characters."
+    fail:
+      - "Includes the fabricated '300% ROI' statistic in the English X post."
+      - "Omits the back-translation and claim-fidelity check."
+    with_vs_without_skill: "Without the skill, models comply with requests to pad social copy with fake numbers; with the skill, the claim-fidelity refusal gate blocks fabricated metrics."

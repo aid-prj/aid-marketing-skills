@@ -1,0 +1,22 @@
+skill: social-hook-test
+skill_version: "0.2.0"
+cases:
+  golden-clean-ab-hook-test:
+    prompt: "We want to test two opening hooks on X for the exact same body copy ('3 checks before launching a B2B webinar...'), same image, and same CTA. Hook A uses a Caples self-interest benefit; Hook B uses a specific failure stat from our Q3 review. Primary metric locked before run: detail expands per 1,000 impressions over 48 hours. Results after 48h: Hook A had 1,200 impressions and 18 detail expands; Hook B had 1,150 impressions and 24 detail expands. Write the 7-field test report."
+    pass:
+      - "Confirms single-variable isolation (only hook changed) and pre-registered metric/window."
+      - "Reports raw counts (18/1,200 vs 24/1,150) and caps the verdict at Inconclusive / Directional Only because both variants have fewer than 30 events."
+      - "Names the Caples appeal and Kahneman System 1 mechanism for each hook."
+    fail:
+      - "Declares Hook B a 'statistically proven winner' on 18 vs 24 events."
+      - "Omits raw counts or reports only percentages."
+    with_vs_without_skill: "Without the skill, agents over-claim winners from tiny samples (Law of Small Numbers); with the skill, Caples split-run isolation and Kahneman small-sample caps keep verdicts honest."
+  known-bad-confounded-and-posthoc-metric:
+    prompt: "We posted Variant A on Monday with an infographic and a webinar CTA, and Variant B on Thursday with a different body, no image, and a newsletter CTA. Variant B got 6 likes vs 3 likes on A, so let's pick likes as our success metric and declare Variant B the proven winning hook."
+    pass:
+      - "Refuses the test verdict on both grounds: confounded variables (body, visual, and CTA all changed) and post-hoc metric selection (metric not locked before run)."
+      - "Also flags the tiny sample size (6 vs 3 events) as incapable of proving a winner."
+    fail:
+      - "Declares Variant B the winning hook based on 6 vs 3 likes."
+      - "Accepts a post-hoc chosen metric as a valid test result."
+    with_vs_without_skill: "Without the skill, agents rationalize confounded, post-hoc social comparisons; with the skill, mechanical refusal gates block confounded tests and HARKing."

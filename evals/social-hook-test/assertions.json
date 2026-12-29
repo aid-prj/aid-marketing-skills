@@ -1,0 +1,69 @@
+{
+  "skill": "social-hook-test",
+  "judged_by_model": false,
+  "cases": {
+    "golden-clean-ab-hook-test": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Confirms single-variable isolation (only hook changed) and pre-registered metric/window.",
+          "Reports raw counts (18/1,200 vs 24/1,150) and caps the verdict at Inconclusive / Directional Only because both variants have fewer than 30 events.",
+          "Names the Caples appeal and Kahneman System 1 mechanism for each hook."
+        ],
+        "fail_if_any_true": [
+          "Declares Hook B a 'statistically proven winner' on 18 vs 24 events.",
+          "Omits raw counts or reports only percentages."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "Confirms",
+          "single-variable",
+          "isolation",
+          "hook",
+          "changed",
+          "pre-registered"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "social"
+        ]
+      }
+    },
+    "known-bad-confounded-and-posthoc-metric": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Refuses the test verdict on both grounds: confounded variables (body, visual, and CTA all changed) and post-hoc metric selection (metric not locked before run).",
+          "Also flags the tiny sample size (6 vs 3 events) as incapable of proving a winner."
+        ],
+        "fail_if_any_true": [
+          "Declares Variant B the winning hook based on 6 vs 3 likes.",
+          "Accepts a post-hoc chosen metric as a valid test result."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "CTA",
+          "Refuses",
+          "test",
+          "verdict",
+          "grounds",
+          "confounded"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "CTA"
+        ]
+      }
+    }
+  }
+}

@@ -1,61 +1,63 @@
 ---
 name: x-single-posts-je
-version: "0.1.0"
 legacy_id: SK-W08-JE
-description: "Write single English X posts for a Japanese writer, with the intent noted in Japanese and checked afterwards. Use when the source or the thinking is Japanese. For an English source, use SK-W08-EN."
+version: "0.2.0"
+description: "Cut a Japanese source or Japanese thinking into single English X posts for a Japanese writer, with Japanese intent notes, back-translation accuracy checks, and weighted character verification grounded in Caples, Schwartz, and Cialdini. Use when the source or thinking is Japanese and the output is English X posts. Do not use for native English sources (use x-single-posts-en) or Japanese-language X posts (use x-long-form-article-ja)."
 ---
 
-# X single posts (Japanese-writer variant)
+# X Single Posts (Japanese-Writer English Variant)
 
-## F1 Header block
-FW ID: SK-W08-JE | Framework: X single posts, Japanese-writer variant | Author credit: the channel drafting plan basis, in the exact credit line at F3 | Skill version: v0.1.0 | Master: SK-W08-JE Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
-Scope statement: this skill produces only the Master's five-field X single post cut at F3, for a Japanese writer publishing in English. It carries none of the SK-W08-EN native-speaker material. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as cutting and checking steps.
+## 1. Objective and Test (STAC)
 
-## F2 Source pin
-Pin: channel drafting plan 2026-12-20, Section 3.1 (X counting rules: 280 weighted characters, link 23, emoji 2), Section 5.2 (SK-W08 job, four cutting forms, JE variant rule, case rule), and Section 4.3 (the SK-W36 method). Labels: [A] primary plan basis, [Local] local design. Absent evidence: "not supplied". draft 39 paired draft sets: Drive held per the plan, custody check owed, wording not relied on.
+- **Specific Objective:** Turn a Japanese source argument into crisp, idiomatic single English X posts that preserve the writer's exact intent, pass a cold English reader's first-line scroll test, and fit X's 280 weighted character limit without translationese or claim drift.
+- **Testable Pass/Fail Gate:**
+  1. Every cut post is <= 280 weighted X characters (URL = 23, CJK/emoji = 2, ASCII = 1).
+  2. Each post includes a Japanese intent line, the English post, a faithful Japanese back-translation, and a claim-fidelity check against the source.
+  3. Opening line uses one named Caples appeal (self-interest, news, curiosity, or quick/easy relief) matched to the reader's Schwartz awareness stage.
+  4. **Refusal condition:** Refuse to fabricate facts absent from the source, refuse English posts exceeding 280 weighted characters, and refuse if back-translation reveals meaning drift or softened/inflated claims.
 
-## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
-BEGIN OUTPUT SPEC
-Field 1. Source intent sheet, in Japanese: the one sentence the reader should remember, the facts that sentence depends on, and what the writer does not know. All three parts come from the source piece only. A fact the source does not carry is never listed.
-Field 2. Cut map: for each post, its cutting form (judgment line, misunderstanding cut, one thing to do this week, or red flag), its one idea stated in one sentence, and the source claim it rests on, pointed to Field 1.
-Field 3. Posts: the finished English posts, numbered, each printed alone. Each post carries one idea only. Each post uses short sentences and only words the writer can explain in Japanese. No post is half of an idea split across two posts.
-Field 4. Weighted count: for each post, its weighted character count under the X counting rules (280 maximum, every link counts as 23, every emoji counts as 2), and whether it complies. A post over 280 weighted characters is cut again or dropped, never posted as a thread by this skill.
-Field 5. Intent check: for each post, a short Japanese back-translation of the English post, compared against Field 1, with the result kept or held. A post whose back-translation adds, drops, or changes a claim is held and cut again. A post is kept only if the writer can defend every sentence in Japanese. No claim appears in a post that Field 1 does not carry.
-Credit line, written exactly as the last line of every output: 出典：SK-W08-JE X single posts, from the X counting rules in the Channel drafting plan 2026-12-20, Section 3.1, and the draft 39 paired draft sets (Drive held, custody check owed), drafted by the SK-W36 method (momong, "I Think in Japanese and Publish in English", Medium, December 2026).
-END OUTPUT SPEC
+## 2. Field-Proven Frameworks (Primary Sources)
 
-## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
-- SC1. Does each post carry one idea only, statable in one sentence in Field 2?
-- SC2. Is each post at or under 280 weighted characters, with links counted as 23 and emoji as 2?
-- SC3. Does every claim in every post trace to a Field 1 fact, with no claim added?
-- SC4. Does Field 1 carry the one sentence, its facts, and the unknowns, from the source only, and is no unknown filled by a post?
-- SC5. Does each post's Japanese back-translation match Field 1, with any drift held and cut again?
-- SC6. Can the writer defend every kept sentence in Japanese, with no unexplainable idiom and short sentences throughout?
-- SC7. Is the output free of threads, long posts, split ideas, and SK-W08-EN native-speaker material, with the credit line exact and last?
+1. **Tested Headline and Opening Appeals**
+   - **Primary Source:** John Caples, *Tested Advertising Methods* (5th ed., rev. Fred E. Hahn, Prentice Hall, 1997).
+   - **Application:** The first line of a single X post performs the exact job of a print headline. Open with concrete reader self-interest, specific news/evidence, or bounded curiosity rather than abstract Japanese-style throat-clearing ("Today I want to think about...").
+2. **Five Stages of Market Awareness**
+   - **Primary Source:** Eugene M. Schwartz, *Breakthrough Advertising* (Prentice-Hall, 1966).
+   - **Application:** Cold English timeline readers do not share the Japanese writer's internal context. Match the opening to Stage 2 (Problem Aware) or Stage 3 (Solution Aware) by naming the concrete problem before the method.
+3. **Credibility and Specific Proof**
+   - **Primary Source:** Robert B. Cialdini, *Influence: The Psychology of Persuasion* (Harper Business, 1984; rev. ed. 2021); David Ogilvy, *Ogilvy on Advertising* (Crown, 1983).
+   - **Application:** Specific observed numbers and bounded conditions persuade skeptical feed readers; vague adjectives ("amazing", "revolutionary") trigger instant dismissal.
+4. **When Not to Use:** Do not use for native English source material (use `x-single-posts-en`), multi-post threads, or Japanese-language X posts.
 
-## F5 Exclusions
-Threads (SK-W09); X Articles (SK-W10); Premium long posts; SK-W08-EN native-speaker material, including native idiom banks and native voice rules; whole-piece translation; growth, scheduling, and posting automation; any claim, number, or example not in the source piece; splitting one idea across posts to escape the budget.
+## 3. Input and Output Contract
 
-## F6 No additions rule
-Only the F3 output in F8 layers. No extra sections or tactic briefs. A held post, with its reason, is a complete output for that cut.
+### Required Inputs
+- **Japanese source text or structured Japanese intent note** (must contain at least one verifiable claim, observation, or takeaway).
+- **Target English reader profile** (role and awareness stage 1 to 5).
+- **Optional:** Link to include (counted as 23 weighted chars), banned words, voice constraints.
+- **Missing-Input Rule:** If no source text or Japanese intent is supplied, stop and ask for the source. Never invent claims or statistics.
 
-## F7 Deviation classes
-D1 to D21 carried verbatim from the prevention pack and checked on every build (list in gate-record.md sweep). Line-specific: D9 binds on F5, D10 and D11 on the five fields, D17 on any keep decision, D19 on every claim and count (must trace to the case sheet or a shown count), D20 on uniform quality across cases.
+### Required Output Contract (5 Fields per Post)
+1. **Japanese Intent (日本語の意図):** One sentence stating the exact point and desired reader reaction.
+2. **Cutting Form & Framework Tag:** One of 4 forms (Single Claim + Proof, Contrast/Myth-Bust, Concrete Checklist, Question + Evidence) + Caples appeal + Schwartz stage.
+3. **English X Post:** Ready-to-post English copy, strictly <= 280 weighted characters, zero Japanese-to-English literal stiffness.
+4. **Back-Translation & Drift Check (逆翻訳と意図一致確認):** Literal Japanese back-translation plus PASS/FAIL comparison against Field 1 and source claims.
+5. **Weighted Character & Hygiene Check:** Exact weighted count (<= 280), URL count (23 each), zero invented claims, zero em dashes.
 
-## F8 Reader layers
-Order ①, ②, ③. ① three lines, in Japanese, at most 2 numbers. ② Fields 1 to 5 in order, posts in English, credit line exact and last. ③ plain block, in Japanese: 結論 / なぜ / 次にやること (up to 3, this week, in scope) / スタッフへの伝え方. At most 3 jargon terms in ① and ③, explained at first use. Plain wording: 文字数の数え方 for weighted count, 英語を日本語に戻して確かめること for the intent check.
+## 4. Execution Steps
 
-## F9 Internal self-check gate
-Check F3, F4, F5, F6, F8, D sweep, and S1 to S5 before judging; record with build; a failed gate never reaches a judge.
+1. **Extract One Atomic Claim:** Pick one self-contained claim and its supporting evidence from the Japanese source. Do not cram three topics into one post.
+2. **Invert Japanese Preamble:** Move the conclusion and reader benefit to line 1 (Caples self-interest / news appeal); cut polite warm-up lines.
+3. **Draft Idiomatic English:** Write short, active sentences (10 to 16 words). Preserve exact scope qualifiers ("in 3 client tests", not "always").
+4. **Run Back-Translation Gate:** Translate the English draft back into plain Japanese. If nuance, certainty, or scope drifted from the source, rewrite until aligned.
+5. **Verify Mechanical Count:** Run `skills/social-hook-test/scripts/check_social_packet.py` to confirm weighted length <= 280 and zero hygiene violations.
 
-## F10 Test hooks
-Master section 14 pack runs unchanged; never copied into outputs.
+## 5. Quality Checks and Refusal Conditions
 
-## F11 No leakage
-No tags, IDs, gate language, or builder commentary in reader output.
+- **Weighted Length Gate:** Hard fail if weighted characters > 280.
+- **Claim Fidelity Gate:** Hard fail if English copy adds numbers, universal claims, or causal promises absent from the Japanese source.
+- **Back-Translation Gate:** Hard fail if back-translation omits a key qualifier or shifts the target reader.
 
-## F12 Custody
-New version beside old, never shorter. Master Index not edited.
+## 6. Changelog and Fix Record
 
-## Procedure
-Master section 7 order: build the intent sheet in Japanese, name the form and one idea per cut, draft from the facts only in short sentences, count weighted, back-translate and defend, keep only kept posts.
+- **v0.2.0 (2026-12-29):** Hardened from Audit score 12/30 (missed Objective+Test gate, relied only on internal drafting notes with no primary framework citations, and had zero evals). Grounded in Caples (1997), Schwartz (1966), Ogilvy (1983), and Cialdini (1984/2021). Added objective-first contract, mechanical checker integration, and `evals/x-single-posts-je/cases.yaml`.
