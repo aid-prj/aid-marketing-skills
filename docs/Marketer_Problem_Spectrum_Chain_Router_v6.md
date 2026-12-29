@@ -1,7 +1,7 @@
 # Marketer Problem-Spectrum Chain Router and Pre-Built Chain Library v6
 
 **Document:** Marketer_Problem_Spectrum_Chain_Router_v6
-**Version:** 6.0.23 (previous version: 6.0.22)
+**Version:** 6.0.24 (previous version: 6.0.23)
 **Date:** 2026-12-29 (JST)
 **Supersedes:** Marketer_Problem_Spectrum_Chain_Router_v5 (kept unchanged in this repository at docs/Marketer_Problem_Spectrum_Chain_Router_v5.md)
 **Type:** Router and chain library revision on feature branch feat/chains-c13-to-c18-router-20261228, branched from aid-marketing-skills main bab4fc3. main was not touched. Nothing was published. The six new chains are built but not yet dry-run verified (Section 9).
@@ -50,6 +50,8 @@ This subsection records a post-v6 wiring on the same v6 file. It does not create
 Stage 4L is named 4L so it stays distinct from any later Stage 4A insertion after Stage 4. The skill is on main at v1.0.0 (PR #44). This wiring is built and is not yet dry-run verified.
 
 ### 0V6.5 Changelog
+
+- v6.0.24 (2026-12-29): Objective: every output and every fix traces cleanly to the objective it serves, inherited step by step from Strategy, so nothing gets made or fixed by rule-patching. Added Section 4E (Objective cascade down the chain), referencing the canonical objective cascade schema in `dispatch-quality-gate` v2.1.0 (`references/objective-cascade.md`), `stac-objective-setting`, `reuse-freshness-gate`, `delegation-contract-enforcer` v1.2.1, `root-cause-before-action` v1.0.1, and `feedback-to-system-loop` v1.0.2. No chain, stage number, or routing row is renumbered.
 
 - v6.0.23 (2026-12-29): Objective: downstream copy and briefs start only from stimuli proven to move the target reader. Updated perception-flow to v0.2.19 and required a matching read-aloud record, with at least 8 of 10 target readers passing each of the seven stimuli, before any Perception Flow is handed downstream (Sections 7.8 and 7.11); a failed check returns to the perception-flow read-aloud step to write the failing stimulus anew. No chain, stage number, or routing row is renumbered.
 
@@ -948,6 +950,14 @@ Mandatory ordered impact listing and top-down confirmation: on any upstream Stra
 7. **Exemplar comparison (`visual-template-and-token-gate` v1.0.0):** Objective: the reader sees a piece that matches approved work of the same type, so series quality does not drift. Before the non-maker final check, compare the candidate side by side with 2 to 3 approved exemplars. On a first-of-type run with no prior exemplar, continue to gate 8 with that gap recorded, then promote the first passing piece to the approved exemplar.
 8. **Non-maker final check (`generated-asset-acceptance-check` v1.0.5):** Objective: a person who did not make the visual confirms the reader can use it. Pass the shared visual final check by a named reviewer who is not the maker. A maker self-check or self-score is never the final gate for release.
 9. **Five-field visual manifest (`visual-template-and-token-gate` v1.0.0) and show gate (`dispatch-quality-gate` v2.0.1):** Objective: nothing is shown until the mechanical record is complete. Pass the show-stage visual manifest (`template_id`, `exemplars_compared`, `token_lint_pass`, `safe_zone_evidence`, `non_maker_review`). The fifth field is the gate 8 review, so this manifest closes after the non-maker check and before `publishing-qa`. Then pass `dispatch-quality-gate` v2.0.1 `--stage show`, including the owner-question filter and the output-type registry check. Hand cleared work to `publishing-qa`. Owner approval, when required, is the irreversible release decision.
+
+## 4E. Objective cascade down the chain (v6.0.24)
+
+- **Objective:** Every output and every fix can be traced to the objective it serves, inherited step by step from Strategy, so nothing gets made or fixed by rule-patching.
+- **Cascade order:** `Strategy` -> `Canonical Quadrant` -> `Brand Holotype Model` -> `Perception Flow Model` -> `brief` -> `output`.
+- **Single schema reference:** Each stage declares a STAC objective block (`objective_id`, `stac_objective` per `stac-objective-setting`, `parent_objective_ref` with upstream ID plus version or SHA-256, and `serves_parent`). The canonical schema and refusal codes live once in `skills/dispatch-quality-gate/references/objective-cascade.md` (`dispatch-quality-gate` v2.1.0) and are not copied into individual skills.
+- **Enforcement and staleness:** `aid_dispatch_gate.py` refuses any stage or output whose objective breaks its parent link or becomes stale after an upstream lock changes (version, SHA-256, or lock timestamp). Pair this check with `reuse-freshness-gate` and the Layer 0 upstream-change dependency cascade so upstream edits flow top-down before downstream work is dispatched or shown.
+- **Lead with the objective:** Every delegation brief (`delegation-contract-enforcer` v1.2.1) and every skill-fix pull request opens with the chain objective it serves, the observable test proving it is met, and (for fixes) which objective was missed and at which stage (the mandatory first step of `root-cause-before-action` v1.0.1 and `feedback-to-system-loop` v1.0.2). Mechanical rules are permitted only as labelled backstops.
 
 ## 5. Coverage check
 
