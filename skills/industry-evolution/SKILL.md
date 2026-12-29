@@ -1,7 +1,7 @@
 ---
 name: industry-evolution
 version: "0.1.5"
-description: "Forecast how an industry's structure may change, after chapter 8 of Porter's Competitive Strategy, and list the signs to watch. Use for questions about where a trade is heading. For how profit is shared today, use porters-five-forces."
+description: "Forecast how an industry's structure may change, after Porter, and list the signs to watch. Use for questions about where a trade is heading. For how profit is shared today, use porters-five-forces."
 ---
 
 # Industry Evolution

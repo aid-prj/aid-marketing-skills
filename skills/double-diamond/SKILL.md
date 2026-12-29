@@ -1,7 +1,7 @@
 ---
 name: double-diamond
 version: "0.1.6"
-description: "Run and record a design project through discover, define, develop and deliver, after the Design Council. Use for a whole project with research and tests. For one quick prototype test, use design-thinking."
+description: "Run and record a design project through discover, define, develop and deliver, Use for a whole project with research and tests. For one quick prototype test, use design-thinking."
 ---
 
 # Double Diamond
