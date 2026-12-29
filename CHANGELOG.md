@@ -58,7 +58,7 @@ No skill has changed.
 
 No skill has changed.
 
-- The front door skill has a new name. It was MRKTR before. Its address is the same. The README and the fault form use the new name.
+- The front door skill has a new name. Its address is the same. The README and the fault form use the new name.
 - The README now speaks to people with a product, a service, an app or a company as well as to shops.
 
 ## 0.1.1, 25 December 2026
@@ -71,7 +71,7 @@ No skill has changed.
 
 The first version with a number. The skills are the same as on 24 December.
 
-- The README now leads to MRKTR, the front door skill, on its own page. The old pointer led to a folder that does not exist.
+- The README now leads to the front door skill, on its own page. The old pointer led to a folder that does not exist.
 - New: this list of changes, and a form for reporting a fault.
 
 ## Before version numbers

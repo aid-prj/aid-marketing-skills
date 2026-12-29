@@ -47,8 +47,8 @@ This addendum wires the three Layer 0 skills as cross-chain stage gates (`L0-G6`
 | `root-cause-before-action` | `skills/root-cause-before-action/SKILL.md` | Exists (v1.0.0), wired as `L0-G4` | Referenced as gate `L0-G4` |
 | `objective-first-rule-refactoring` | `skills/objective-first-rule-refactoring/SKILL.md` | Exists (v1.0.0) | Wired as gate `L0-G8` |
 | `delete-and-rebuild-rule` | `skills/delete-and-rebuild-rule/SKILL.md` | Exists (v1.0.0) | Referenced as the failed-output handling step |
-| Meta-layer skill abstraction process | `skills/meta-layer-skill-abstraction/SKILL.md` | **Not present on `main`** | Not referenced as a skill path. `L0-G6` Step 4 applies the layer rules written in `feedback-to-system-loop` Step 4 directly |
-| Upstream-change dependency cascade process | `skills/upstream-change-dependency-cascade/SKILL.md` | **Not present on `main`** | Not referenced as a skill path. `L0-G6` Step 6 applies the Tier 1, Tier 2, Tier 3 cascade rules written in `feedback-to-system-loop` Step 6 directly |
+| Meta-layer skill abstraction process | `meta-layer-skill-abstraction` (skill not on `main`) | **Not present on `main`** | Not referenced as a skill path. `L0-G6` Step 4 applies the layer rules written in `feedback-to-system-loop` Step 4 directly |
+| Upstream-change dependency cascade process | `upstream-change-dependency-cascade` (skill not on `main`) | **Not present on `main`** | Not referenced as a skill path. `L0-G6` Step 6 applies the Tier 1, Tier 2, Tier 3 cascade rules written in `feedback-to-system-loop` Step 6 directly |
 
 If either missing companion is later merged on `main`, `L0-G6` Steps 4 and 6 call that skill by its path, and the step rules in `feedback-to-system-loop` remain the fallback.
 
