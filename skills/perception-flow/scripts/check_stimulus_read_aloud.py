@@ -1,14 +1,20 @@
 #!/usr/bin/env python3
 """Check the free-text read-aloud test record for Perception Flow Model stimuli.
 
-Usage: check_stimulus_read_aloud.py RECORD.json [SHEET-DATA.json]
+Usage:
+  check_stimulus_read_aloud.py RECORD.json [SHEET-DATA.json] [--panel PANEL.json]
+  check_stimulus_read_aloud.py --pair MAKER.json NONMAKER.json [SHEET-DATA.json] [--panel PANEL.json]
+
 Exit 0 when all seven stimuli have ten distinct simulated readers and at least
 8 pass for every stimulus. Exit 1 on a failed or incomplete record, 2 on bad usage.
 
-The record is the free-text format documented in references/writing-stimuli.md:
+The record is the free-text format documented in references/writing-stimuli.md,
+with the locked panel and rubric in references/reader-panel-and-rubric.md:
 
     {
       "method": "who or what simulated the readers, and the date",
+      "panel_id": "id of the locked reader panel",
+      "role": "maker or non-maker",
       "stimuli": [
         {
           "id": 1,
@@ -16,7 +22,7 @@ The record is the free-text format documented in references/writing-stimuli.md:
           "to": "next perception",
           "stimulus": "exact box text",
           "responses": [
-            {"persona": "reader 1", "answer": "reader's own words", "pass": true, "evidence": "part of the stimulus that caused it"}
+            {"persona": "R01 reader 1", "answer": "reader's own words", "judgment": "reached", "pass": true, "evidence": "part of the stimulus that caused it"}
           ]
         }
       ]
@@ -24,20 +30,60 @@ The record is the free-text format documented in references/writing-stimuli.md:
 
 Each response is one reader's free-text answer. A record that stores choices,
 scores or a pending status instead of these responses is not a read-aloud record.
+Each response persona starts with its panel persona id, such as R01.
+judgment is one of reached, restated, other. pass is true only for reached.
 """
 import json
 import sys
 from pathlib import Path
 
 PASS_BAR = 8
-FORMAT = "the documented free-text format: each stimulus needs a responses list of {persona, answer, pass, evidence}"
+JUDGMENTS = ("reached", "restated", "other")
+ROLES = ("maker", "non-maker")
+FORMAT = "the documented free-text format: each stimulus needs a responses list of {persona, answer, judgment, pass, evidence}"
 
 
 def filled(v):
     return isinstance(v, str) and bool(v.strip())
 
 
-def check(record, sheet=None):
+def persona_id(name):
+    return name.strip().split()[0] if filled(name) else ""
+
+
+def load_panel(panel):
+    errors = []
+    if not isinstance(panel, dict):
+        return None, ["panel must be an object"]
+    if not filled(panel.get("panel_id")):
+        errors.append("panel_id is missing from the panel file")
+    personas = panel.get("personas")
+    if not isinstance(personas, list) or len(personas) != 10:
+        return None, errors + ["panel must list exactly ten personas"]
+    ids = []
+    skeptics = set()
+    skeptical_personas = 0
+    for j, p in enumerate(personas, 1):
+        if not isinstance(p, dict):
+            errors.append(f"panel persona {j} must be an object")
+            continue
+        for k in ("id", "industry", "role", "ai_stance"):
+            if not filled(p.get(k)):
+                errors.append(f"panel persona {j}: {k} is missing")
+        pid = p.get("id", "").strip() if filled(p.get("id")) else ""
+        if pid in ids:
+            errors.append(f"panel repeats persona id {pid}")
+        ids.append(pid)
+        st = p.get("skeptic_type")
+        if filled(st) and st.strip().lower() != "none":
+            skeptics.add(st.strip())
+            skeptical_personas += 1
+    if len(skeptics) < 3 or skeptical_personas < 3:
+        errors.append(f"panel needs at least 3 named skeptic types on at least 3 personas, found {len(skeptics)} types on {skeptical_personas} personas")
+    return {"panel_id": panel.get("panel_id", "").strip() if filled(panel.get("panel_id")) else "", "ids": ids}, errors
+
+
+def check(record, sheet=None, panel=None):
     errors, lines = [], []
     if not isinstance(record, dict):
         return ["record must be an object"], lines
@@ -45,6 +91,17 @@ def check(record, sheet=None):
         errors.append("method is missing")
     if "status" in record and str(record.get("status")).strip().upper() not in ("", "COMPLETE"):
         errors.append(f"record status is {record.get('status')!r}; only a complete free-text record can pass")
+    if not filled(record.get("panel_id")):
+        errors.append("panel_id is missing; the record must name the locked reader panel")
+    role = record.get("role")
+    if role not in ROLES:
+        errors.append("role must be maker or non-maker")
+    panel_info = None
+    if panel is not None:
+        panel_info, perr = load_panel(panel)
+        errors.extend(perr)
+        if panel_info and filled(record.get("panel_id")) and record["panel_id"].strip() != panel_info["panel_id"]:
+            errors.append(f"record panel_id {record['panel_id'].strip()!r} differs from the locked panel {panel_info['panel_id']!r}")
     items = record.get("stimuli")
     if not isinstance(items, list):
         return errors + ["stimuli must be a list"], lines
@@ -59,6 +116,8 @@ def check(record, sheet=None):
             errors.append("sheet data must contain seven stimuli")
             sheet_items = None
 
+    total = 0
+    restated = 0
     for x in sorted(items, key=lambda v: v["id"]):
         n = x["id"]
         before = len(errors)
@@ -77,6 +136,7 @@ def check(record, sheet=None):
             lines.append(f"stimulus {n}: no free-text responses FAIL")
             continue
         names = set()
+        pids = set()
         passed = 0
         for j, r in enumerate(rs, 1):
             if not isinstance(r, dict):
@@ -91,31 +151,85 @@ def check(record, sheet=None):
                 errors.append(f"stimulus {n}: repeated persona {name.strip()}")
             else:
                 names.add(name.strip())
+                pids.add(persona_id(name))
             if not filled(r.get("answer")) or not filled(r.get("evidence")):
                 errors.append(f"stimulus {n}: response {j} needs an answer and evidence")
+            judgment = r.get("judgment")
+            total += 1
+            if judgment not in JUDGMENTS:
+                errors.append(f"stimulus {n}: response {j} needs a judgment of reached, restated or other")
+            elif judgment == "restated":
+                restated += 1
             if not isinstance(r.get("pass"), bool):
                 errors.append(f"stimulus {n}: response {j} pass must be true or false")
-            elif r["pass"]:
-                passed += 1
+            else:
+                if judgment in JUDGMENTS and r["pass"] != (judgment == "reached"):
+                    errors.append(f"stimulus {n}: response {j} pass disagrees with judgment {judgment}")
+                if r["pass"]:
+                    passed += 1
         if len(rs) != 10 or len(names) != 10:
             errors.append(f"stimulus {n}: needs 10 distinct personas, found {len(names)}")
+        if panel_info and panel_info["ids"] and pids != set(panel_info["ids"]):
+            errors.append(f"stimulus {n}: personas are not the locked panel")
         if passed < PASS_BAR:
             errors.append(f"stimulus {n}: {passed}/10 passed, needs at least {PASS_BAR}/10")
         lines.append(f"stimulus {n}: {passed}/{len(rs)} " + ("PASS" if len(errors) == before else "FAIL"))
+    if role == "maker" and total and restated * 2 > total:
+        errors.append(f"maker pretest is invalid: {restated} of {total} answers are judged restated, more than half")
     return errors, lines
 
 
+def check_pair(maker, nonmaker, sheet=None, panel=None):
+    errors, lines = [], []
+    for label, rec in (("maker", maker), ("non-maker", nonmaker)):
+        e, l = check(rec, sheet, panel)
+        lines.append(f"[{label}]")
+        lines.extend(l)
+        errors.extend(f"{label}: {x}" for x in e)
+        if isinstance(rec, dict) and rec.get("role") not in (None, label):
+            errors.append(f"{label}: record role is {rec.get('role')!r}")
+    a = maker.get("panel_id") if isinstance(maker, dict) else None
+    b = nonmaker.get("panel_id") if isinstance(nonmaker, dict) else None
+    if not filled(a) or not filled(b) or a.strip() != b.strip():
+        errors.append(f"maker and non-maker records must use the same locked panel: maker panel_id {a!r}, non-maker panel_id {b!r}")
+    else:
+        lines.append(f"panel_id match: {a.strip()}")
+    return errors, lines
+
+
+def read_json(path):
+    return json.loads(Path(path).read_text(encoding="utf-8"))
+
+
 def main(argv):
-    if len(argv) not in (2, 3):
-        print(__doc__, file=sys.stderr)
-        return 2
+    args = list(argv[1:])
+    panel_path = None
+    if "--panel" in args:
+        i = args.index("--panel")
+        if i + 1 >= len(args):
+            print(__doc__, file=sys.stderr)
+            return 2
+        panel_path = args[i + 1]
+        del args[i:i + 2]
     try:
-        record = json.loads(Path(argv[1]).read_text(encoding="utf-8"))
-        sheet = json.loads(Path(argv[2]).read_text(encoding="utf-8")) if len(argv) == 3 else None
+        panel = read_json(panel_path) if panel_path else None
+        if args and args[0] == "--pair":
+            if len(args) not in (3, 4):
+                print(__doc__, file=sys.stderr)
+                return 2
+            maker, nonmaker = read_json(args[1]), read_json(args[2])
+            sheet = read_json(args[3]) if len(args) == 4 else None
+            errors, lines = check_pair(maker, nonmaker, sheet, panel)
+        else:
+            if len(args) not in (1, 2):
+                print(__doc__, file=sys.stderr)
+                return 2
+            record = read_json(args[0])
+            sheet = read_json(args[1]) if len(args) == 2 else None
+            errors, lines = check(record, sheet, panel)
     except (OSError, ValueError) as e:
         print(f"FAIL: {e}", file=sys.stderr)
         return 2
-    errors, lines = check(record, sheet)
     print("\n".join(lines + [f"FAIL: {e}" for e in errors]))
     print("RESULT: " + ("FAIL" if errors else "PASS"))
     return 1 if errors else 0

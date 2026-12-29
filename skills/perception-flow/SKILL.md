@@ -2,14 +2,14 @@
 name: perception-flow
 legacy_id: perception-flow
 description: "Map and design customer perception shifts step by step using the Perception Flow Model (パーセプションフロー・モデル)."
-version: "0.2.19"
+version: "0.2.20"
 ---
 
-# SKILL: perception-flow Perception Flow® Model （パーセプションフロー・モデル) v0.2.19
+# SKILL: perception-flow Perception Flow® Model （パーセプションフロー・モデル) v0.2.20
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **SKILL: perception-flow Perception Flow® Model （パーセプションフロー・モデル) v0.2.19** (`perception-flow`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Map and design customer perception shifts step by step using the Perception Flow Model (パーセプションフロー・モデル)):
+Before producing any final recommendation, diagnosis, or commitment with **SKILL: perception-flow Perception Flow® Model （パーセプションフロー・モデル) v0.2.20** (`perception-flow`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Map and design customer perception shifts step by step using the Perception Flow Model (パーセプションフロー・モデル)):
 
 0. **Upstream foundation: Brand Holotype Model (required, upstream layer):** the written Brand Holotype Model sheet (`brand-holotype-lock.md` or equivalent) that passed its check, with version or date, including the Target Reader and the current and target perception handed off by the Brand Holotype Model. If it is missing, stale, or provisional, stop and output `HOLD: Research Required`, naming the Brand Holotype Model, and route to the brand definition stage.
 1. **Target-buyer media-presence and reach data**: Verified audience reach, platform usage, and category-buyer media habits from credible industry or platform sources (dated within 6 months).
@@ -25,7 +25,7 @@ Before producing any final recommendation, diagnosis, or commitment with **SKILL
 1. Pin the scope: the canonical-source boundary, the objective interpreted into marketing-role units (people, counts, usage, not a revenue figure alone), the target, geography, time and learning purpose; collect the actual current evidence. Hold on missing decisive scope (Master section 7, step 1).
 2. Set the anchors first, in the source's design order: current state, then the purchase recognition anchor, then satisfaction, repeat purchase and advocacy motives; fill the middle logically (Master section 7, step 2; S1, satisfaction section).
 3. Write the eight state records of F3: behavior and perception separately, actual versus intended distinct, evidence and owner or uncertainty per state; a state with no evidence is Not assessed, never invented.
-4. For each stimulus ① to ⑦ derive the perception change (letter to letter) first, then the concrete stimulus (any of the 4P), then the carrier chosen for that stimulus, then a construct-valid KPI (numerals (i) to (vii)) and an owner (Master section 7, step 3). A channel label alone in a stimulus field is a failed record. Write each stimulus as the concrete thing the reader meets, not a description of it, apply the stimulus anatomy in [references/writing-stimuli.md](references/writing-stimuli.md) to every box, and run the read-aloud test in the same file: ten simulated target readers, each starting in the from-perception, read only that box; at least 8 of 10 must report the to-perception in their own words. Hold the stimulus and write a new one if it fails.
+4. For each stimulus ① to ⑦ derive the perception change (letter to letter) first, then the concrete stimulus (any of the 4P), then the carrier chosen for that stimulus, then a construct-valid KPI (numerals (i) to (vii)) and an owner (Master section 7, step 3). A channel label alone in a stimulus field is a failed record. Write each stimulus as the concrete thing the reader meets, not a description of it, apply the stimulus anatomy in [references/writing-stimuli.md](references/writing-stimuli.md) to every box, and run the read-aloud test in the same file, with the reader panel locked before drafting and the judging rubric in [references/reader-panel-and-rubric.md](references/reader-panel-and-rubric.md), used by both the maker pretest and the non-maker review: ten simulated target readers, each starting in the from-perception, read only that box; at least 8 of 10 must report the to-perception in their own words. Hold the stimulus and write a new one if it fails.
 5. Complete the terminal State 8 contract of F3: content, recipient, motive, occasion, channel, behavior, KPI, window, method, owner, evidence, uncertainty, each defined or explicitly unknown; outgoing stimulus not applicable; recipient effects scoped as a separate journey.
 6. Check the plan against invariants INV1-INV7 (Master section 6): any no or unknown is repaired or held, with the reversing observation named.
 7. Assemble the output in the F3 order, then the reader layers of F8, then run the F4 self-check in full and the F9 gate. Record the gate result with the build.
