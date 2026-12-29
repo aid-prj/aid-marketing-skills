@@ -9,7 +9,7 @@ description: "Direct one design piece by Massimo Vignelli's Canon: discipline, f
 
 ## F1 Header block
 
-FW ID: FW-AD-022 | Framework: The Vignelli Canon | Author credit: Massimo Vignelli, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.3 (first compiled skill for this line) | Master: FW-AD-022 Master v1.0 (settled 2026-12-20), Drive Doc ID recorded in the lane build record after upload | Master template of record: Framework Study Master v1.4 (the Framework Study Master template).
+FW ID: FW-AD-022 | Framework: The Vignelli Canon | Author credit: Massimo Vignelli, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.4 (first compiled skill for this line) | Master: FW-AD-022 Master v1.0 (settled 2026-12-20), Drive Doc ID recorded in the lane build record after upload | Master template of record: Framework Study Master v1.4 (the Framework Study Master template).
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the Canon direction for one piece specified at F3, plus the chartered plain layer at F8. The Master limits the framework to that scope. The plain-explanation layer is a chartered explanatory layer under the 2026-12-20 plain-layer ruling: it sits in its own bounded container after the full framework output in the reader order at F8, it is not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as layout, production, and checking steps. There is no other addition layer in this skill.
 
