@@ -8,7 +8,7 @@ description: "Own up to a mistake with a specific apology, a checked fix and pre
 # Error Recovery and Apology
 
 ## F1 Header block
-FW ID: SK-B37 | Framework: Error recovery and apology | Author credit: the library only, in the exact credit line at F3 | Skill version: v0.1.3 | Master: SK-B37 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-B37 | Framework: Error recovery and apology | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.3 | Master: SK-B37 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's seven-field recovery record at F3. The plain block at F8 is a chartered explanatory layer: separate container, after the full framework output, not the Master's content, nothing presented as the Master's, no distortion, and its next steps stay inside the Master's scope as checking, recording, and evidence-gathering steps. Boundaries on the face of this skill: SK-B21 Complaint handling and de-escalation is a separate catalogue line (not yet built) and owns the complainant's complaint process; this skill owns only the issuing organization's verified own-error recovery (`organization_name` supplied in the run or from `incident-fact-base` Field 1). SK-S17 Moderation (passed) owns hostile material; an operational error the issuing organization made is not moderation material. SK-B35 Self-checking (passed) catches errors before delivery; this skill runs only after one got through.
 
 ## F2 Source pin
