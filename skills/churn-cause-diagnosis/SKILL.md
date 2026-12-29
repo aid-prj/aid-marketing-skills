@@ -10,9 +10,9 @@ description: "Isolate why corporate B2B, B2C, or SaaS customers leave, downgrade
 
 - Skill ID: churn-cause-diagnosis
 - Skill name: Churn-Cause Diagnosis (Corporate B2B/B2C/SaaS Root-Cause Isolation). Japanese working name: 解約・離脱原因の特定診断.
-- Author credit: AID only, in the exact credit line at F3.
+- Author credit: the library only, in the exact credit line at F3.
 - Skill version: v1.0.2 (2026-12-28).
-- Master equivalent: AID original corporate synthesis combining Bob Moesta and Chris Spiek's Switch Interview Four Forces (`switch-interview-four-forces`), Rob Fitzpatrick's Mom Test evidence discipline (`the-mom-test`), operational complaint records (`complaint-handling`), and CRM/renewal cohort evidence (`evidence-inference-hypothesis-rules`).
+- Master equivalent: library original corporate synthesis combining Bob Moesta and Chris Spiek's Switch Interview Four Forces (`switch-interview-four-forces`), Rob Fitzpatrick's Mom Test evidence discipline (`the-mom-test`), operational complaint records (`complaint-handling`), and CRM/renewal cohort evidence (`evidence-inference-hypothesis-rules`).
 - Last checked against sources: 2026-12-28.
 - Job of this skill: given a corporate business (B2B annual contract, SaaS subscription, distributor account base, or repeat B2C service) experiencing elevated churn, non-renewal, or contraction, isolate the verified primary and secondary causes of departure before any retention loop, win-back sequence, or pricing change is designed.
 - Scope statement: sits in Chain 7 (Retention, Churn, and Customer Expansion) strictly AFTER cohort/renewal identification ("who is leaving") and strictly BEFORE `three-part-retention-loop`, `four-email-win-back-sequence`, or `renewals-and-expansion`. Does not design retention emails or offers itself; routes price-driven churn to Chain 8 and structural product/market-fit churn to Chain 1.
@@ -45,7 +45,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Churn
 
 ## F3 MANDATORY OUTPUT RULES
 
-Every run of this skill MUST output the following 7 numbered fields in order, with zero omitted fields and zero fabricated numbers. Credit line at the end of the sheet: `AID | Churn-Cause Diagnosis (churn-cause-diagnosis)`.
+Every run of this skill MUST output the following 7 numbered fields in order, with zero omitted fields and zero fabricated numbers. Credit line at the end of the sheet: `the library | Churn-Cause Diagnosis (churn-cause-diagnosis)`.
 
 Field 1. Churn scope and decomposition (`kpi-tree` split):
 - Period, segment, and contract model (B2B annual contract, multi-year enterprise, monthly SaaS, distributor account, or repeat B2C).
@@ -136,7 +136,7 @@ Never expose F4 self-check notes, internal build instructions, or raw prompt tex
 
 ## F12 Custody
 
-Canonical AID standalone skill `churn-cause-diagnosis` (`churn-cause-diagnosis`), created 2026-12-28 to close the Chain 7 Stage 1 causal gap identified in the C7–C11 meta-audit. New version beside old, never shorter.
+Canonical the library standalone skill `churn-cause-diagnosis` (`churn-cause-diagnosis`), created 2026-12-28 to close the Chain 7 Stage 1 causal gap identified in the C7–C11 meta-audit. New version beside old, never shorter.
 
 ## Procedure
 
