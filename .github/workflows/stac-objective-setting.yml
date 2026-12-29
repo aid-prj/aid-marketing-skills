@@ -1,0 +1,42 @@
+name: stac-objective-setting checks
+
+on:
+  pull_request:
+    paths:
+      - "skills/stac-objective-setting/**"
+      - ".github/workflows/stac-objective-setting.yml"
+  push:
+    branches: [main]
+    paths:
+      - "skills/stac-objective-setting/**"
+      - ".github/workflows/stac-objective-setting.yml"
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Check skill frontmatter
+        run: |
+          python3 - <<'PY'
+          import sys, pathlib
+          p = pathlib.Path("skills/stac-objective-setting/SKILL.md")
+          text = p.read_text(encoding="utf-8")
+          assert text.startswith("---\n"), "SKILL.md must start with YAML frontmatter"
+          fm = text.split("---\n", 2)[1]
+          fields = dict(line.split(":", 1) for line in fm.strip().splitlines() if ":" in line)
+          name = fields.get("name", "").strip().strip('"')
+          desc = fields.get("description", "").strip().strip('"')
+          assert name == p.parent.name, f"name {name!r} must equal folder name"
+          assert desc and len(desc) <= 1024, "description missing or longer than 1024 characters"
+          print("frontmatter ok:", name, len(desc))
+          PY
+      - name: Run validator tests
+        working-directory: skills/stac-objective-setting
+        run: python3 -m unittest discover -s tests -v
+      - name: Validate passing fixtures
+        working-directory: skills/stac-objective-setting
+        run: python3 scripts/validate_stac_objective.py tests/fixtures/pass_good_declared.md tests/fixtures/pass_inferred.md

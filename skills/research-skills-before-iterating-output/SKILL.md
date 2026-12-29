@@ -1,13 +1,13 @@
 ---
 name: research-skills-before-iterating-output
-version: "1.0.0"
+version: "1.0.1"
 description: "Layer 0 universal meta-process, run as a periodic step in every creative output chain (articles, slides, social posts, copy, taglines, visuals, offers). Before a creative stage drafts, and again after its QA and reader tests, it checks whether the skills behind the output need a craft research refresh, using objective triggers: a result below its release bar, repeated rework of the same output, repeated shortfalls on the same score dimension in the output score ledger, or new reader or user feedback. A missing or stale research receipt only adds the skill to the weekly rotation queue, and the chain carries on. When an inline refresh is due, it stops rewording the output, inventories the skills behind it, researches best practice from three source families, rebuilds the skill brand-agnostically, regenerates the output from scratch, and writes a dated research receipt next to the skill. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic."
 ---
 
 # Research Skills Before Iterating Output (Craft Research Refresh)
 
 ## F1 Header block
-Skill slug: research-skills-before-iterating-output | Skill: Research Skills Before Iterating Output (Craft Research Refresh) | Skill version: v1.0.0 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, tool/model-agnostic) | Scope: every chain stage that produces or scores a creative output, in any domain.
+Skill slug: research-skills-before-iterating-output | Skill: Research Skills Before Iterating Output (Craft Research Refresh) | Skill version: v1.0.1 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, tool/model-agnostic) | Scope: every chain stage that produces or scores a creative output, in any domain.
 Core objective: quality should compound from one chain run to the next. When an output falls short, the cause is usually the skill that produced it, not the wording of the latest draft. This step improves the skill, so every later output of that skill gets better, not only the one in front of us.
 Scope statement: this skill produces only the Refresh Decision Record and, when a refresh runs, the dated Research Receipt at F3. It decides whether the skills behind a creative output need new craft research, runs that research when they do, and records the result so the next run can see it. Every project or domain specific enters only through explicit generic input slots: Creative Output and its Objective Anchor, Producing Skills and their versions, QA and reader-test results, Output Score Ledger rows, Feedback Items, Research Receipts, Freshness Window, and Project Overlay Rules.
 
@@ -173,7 +173,11 @@ No internal framework IDs, private file paths, client names, personal names, or 
 ### Downstream Handoffs
 - The upgraded skill, through the library's review path; then `delete-and-rebuild-rule` for the output; then the same QA and reader tests; then the ledger row.
 
+## Requires STAC objective (v1.0.1)
+- Before a refresh regenerates an output, confirm the output has a STAC Objective Record from `stac-objective-setting` v1.0.0, with the objective in STAC form and the rubric locked before drafting. If it has none, write it first, so the regenerated output is judged against a locked objective. A refresh never loosens a locked rubric to let an output pass.
+
 ## Changelog
+- v1.0.1 (2026-12-29): Requires a STAC Objective Record from `stac-objective-setting` v1.0.0 before a refreshed output is regenerated; a refresh never loosens a locked rubric.
 - v1.0.0 (2026-12-29): Initial shared-library release of the Layer 0 process as a periodic step in every creative chain, with pre-draft and post-QA check points, six objective triggers, dated research receipts beside each skill, and the link to the output score ledger.
 
 ## Skills Executed

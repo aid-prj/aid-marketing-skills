@@ -1,0 +1,10 @@
+# STAC Objective Setting: sources
+
+- SMAC as a goal-setting check in Japanese marketing: Daisuke Otobe, DIGIDAY Japan, 1 March 2017, https://digiday.jp/brands/smac-otobe/ . Specific, Measurable, Achievable, Consistent; Consistent means lining up with the higher-level vision, strategy, or current situation. Otobe notes variants (Methodological for M; Attainable or Agreed for A).
+- SMART: George T. Doran, "There's a S.M.A.R.T. way to write management's goals and objectives", Management Review, November 1981, pp. 35-36, https://archive.org/details/doran_1981_s.m.a.r.t-way-management-review . Specific, Measurable, Assignable, Realistic, Time-related; presented as a guideline.
+- OKRs: What Matters, "How to write OKRs with examples", https://www.whatmatters.com/faqs/okr-examples-and-how-to-write-them . Separates the objective from the key results that show it was achieved.
+- Acceptance tests written before the work: PMI Disciplined Agile, "Acceptance Test-Driven Development", https://www.pmi.org/disciplined-agile/how-to-start-with-acceptance-test-driven-development/acceptance-test-driven-development
+- Eval-driven development: Eugene Yan, "Product Evals in Three Simple Steps", https://eugeneyan.com/writing/eval-process/
+- Anchored rating scales: Smith and Kendall (1963); explainer at https://www.ppsinternational.net/resources/articles/behaviorally-anchored-rating-scale
+- Criteria drift: Shreya Shankar and co-authors, "Who Validates the Validators?", UIST 2024, https://arxiv.org/abs/2404.12272
+- Binary judgements and eval practice: Hamel Husain, "Frequently Asked Questions (And Answers) About AI Evals", https://hamelhusain.substack.com/p/evals-faq
