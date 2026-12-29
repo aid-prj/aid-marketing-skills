@@ -10,7 +10,7 @@ description: "Break one problem into an issue tree with a hypothesis for each br
 
 - Canonical slug: issue-tree-hypotheses
 - Framework: Hypothesis-driven problem solving and issue trees, a consulting practice form with no single inventor, as recorded in the Master source pin: Ethan M. Rasiel, The McKinsey Way (McGraw-Hill, 1999), Chapter 1 excerpt, and McKinsey and Company, McKinsey Podcast transcript with Charles Conn and Hugo Sarrazin (2019). Elements marked [SECONDARY] in the Master rest on secondary accounts cross-checked against those two descriptions.
-- Skill version: v0.1.5 (2026-12-20)
+- Skill version: v0.1.8 (2026-12-20)
 - Master: issue-tree-hypotheses Master v1.1 (settled 2026-12-20); Master Doc ID recorded at upload in the build record.
 
 ## F2. Source pin

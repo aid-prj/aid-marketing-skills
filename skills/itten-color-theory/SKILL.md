@@ -8,7 +8,7 @@ description: "Audit the colours of one piece or one shared palette with Johannes
 # Itten Color Theory (The Art of Color)
 
 ## F1 Header block
-FW ID: FW-AD-021 | Framework: Itten Color Theory (The Art of Color) | Author credit: Johannes Itten, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.3 | Master: FW-AD-021 Master v1.0 (settled 2026-12-20), template of record Framework Study Master v1.4 (the Framework Study Master template)
+FW ID: FW-AD-021 | Framework: Itten Color Theory (The Art of Color) | Author credit: Johannes Itten, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.4 | Master: FW-AD-021 Master v1.0 (settled 2026-12-20), template of record Framework Study Master v1.4 (the Framework Study Master template)
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the seven field color audit for one piece or one set of pieces sharing one palette, specified at F3. The Master limits the framework to that scope, and its harmony claims are the book's doctrine, not measured effects. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as checks and observations. There is no other addition layer in this skill.
 

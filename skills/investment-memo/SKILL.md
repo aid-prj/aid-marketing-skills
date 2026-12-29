@@ -10,7 +10,7 @@ description: "Write a memo that recommends an investment or spending: what it so
 
 - Canonical slug: investment-memo
 - Framework: Investment Memo. A practitioner form with no single inventor. The structure is pinned to Bessemer Venture Partners' published investment memos (bvp.com/memos); the small business field completions are AID's and are labelled as such. No person or firm is credited as the form's inventor.
-- Skill version: v0.1.4 (2026-12-20)
+- Skill version: v0.1.5 (2026-12-20)
 - Master: investment-memo Master v1.0 (settled 2026-12-20); Master Doc ID recorded at upload in the build record.
 
 ## F2. Source pin
