@@ -1,5 +1,6 @@
 ---
 name: competitor-ad-creative-research
+version: "0.1.0"
 legacy_id: SK-EX-AD-CREATIVE-RESEARCH
 description: "Collect a brand's or rival's longest-running Meta ads and real customer quotes to learn hooks and angles. Use before writing new ads. Draft."
 ---
@@ -13,7 +14,7 @@ Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Batch 2, Row 
 - FW ID: this skill
 - Framework name: Competitor Top-Ad and Customer-Quote Creative Research Prompt. Japanese working name: 競合の勝ち広告とお客様の声 調べプロンプト.
 - Author credit: AID only, in the exact credit line at F3.
-- Skill version: v0.1.1 DRAFT (2026-12-28; v0.1 built 2026-12-21).
+- Skill version: v0.1.0 DRAFT (2026-12-28; v0.1 built 2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post carrying one exact prompt, held in the discovery Doc export, and the prompt is carried character for character.
 - Last checked against sources: 2026-12-21.
 - Job of this skill: given one brand or competitor the reader wants to learn from, run the source's research-only prompt in an AI assistant with an ad-library research tool connected (or in the manual fallback form at F2), and produce the research record of F3: five top active Meta ads with their copy, format, run time, and source links; the hooks and angles read from them; three short customer quotes with links; and three creative ideas based on those examples, which the reader then approves or edits.

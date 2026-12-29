@@ -1,5 +1,6 @@
 ---
 name: cold-email-scripts
+version: "0.1.0"
 legacy_id: SK-EX-COLD-EMAIL
 description: "Write one short cold email from a clear list and one real offer, with a ten-point check. Use for business-to-business outreach. Check consent rules first with SK-B34. Draft."
 ---
