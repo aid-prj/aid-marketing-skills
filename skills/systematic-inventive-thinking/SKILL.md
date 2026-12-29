@@ -8,7 +8,7 @@ description: "Create new versions of an existing product or service with Boyd an
 
 - Framework: Systematic Inventive Thinking (SIT), systematic-inventive-thinking
 - Authors: Drew Boyd and Jacob Goldenberg, in the exact form the Master prescribes: Drew Boyd and Jacob Goldenberg『Inside the Box』(2013年)
-- Skill version: v0.1.4
+- Skill version: v0.1.5
 - Master: systematic-inventive-thinking Master v1.0 (settled 2026-12-20), local text at a working file. Master Doc ID: not held in the local record.
 - Source pin: held primary, the Introduction of Inside the Box (Profile Books, 2013, ISBN 978 1 84668 624 5), printed pages 1 to 7 as retrieved from the publisher preview PDF, for the five technique definitions, the lineage, and the documented cases [A]; cross-checked secondary for the working sequence, the filter order, and per technique handling, from the authors' HBR 2003 abstract (PubMed PMID 12632810) [SECONDARY], Drew Boyd's own step articles on drewboyd.com [P], and page referenced reading notes on the book [SECONDARY]. Evidence labels used in this skill: [A] held primary, [C] author's documented case, [I] interpretation, [P] named practitioner material, [AID] local design choice. Absent evidence is written "not supplied", never filled in.
 

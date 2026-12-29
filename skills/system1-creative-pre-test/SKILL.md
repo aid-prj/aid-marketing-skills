@@ -9,7 +9,7 @@ description: "Record a pre-test and launch decision for one finished ad in one v
 
 ## F1 Header block
 
-FW ID: system1-creative-pre-test | Framework: System1 Creative Pre-Test (Test Your Ad method) | Author credit: System1 Group, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.5 (first compiled skill for this line; no prior skill exists) | Master: system1-creative-pre-test Master v1.0 (settled 2026-12-20), Drive Doc ID recorded with the build after upload | Master template of record: Framework Study Master v1.4.
+FW ID: system1-creative-pre-test | Framework: System1 Creative Pre-Test (Test Your Ad method) | Author credit: System1 Group, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.8 (first compiled skill for this line; no prior skill exists) | Master: system1-creative-pre-test Master v1.0 (settled 2026-12-20), Drive Doc ID recorded with the build after upload | Master template of record: Framework Study Master v1.4.
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the pre-test record and launch decision for one creative piece in one version specified at F3. The Master limits the framework to that scope. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as observation, check, and evidence gathering steps. There is no other addition layer in this skill.
 
