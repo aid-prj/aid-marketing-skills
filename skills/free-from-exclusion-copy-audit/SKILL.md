@@ -12,7 +12,7 @@ Status: DRAFT v0.2, built 2026-12-21 from the execution discovery (Batch B, Row 
 
 - FW ID: SK-EX-EXCLUSION-COPY
 - Framework name: Free-From Exclusion Copy (Audit What Competitors Include, Then State the Absence). Japanese working name: 「入っていない」ことを書くコピー.
-- Author credit: AID only, in the exact credit line at F3.
+- Author credit: the library only, in the exact credit line at F3.
 - Skill version: v0.2 DRAFT (2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every step below carries that pin.
 - Last checked against sources: 2026-12-21.
@@ -51,7 +51,7 @@ Field 3. Copy record (source step 2). The headline and the supporting copy stati
 Field 4. Hold and open line. Every audit finding not established, every unsupplied fact, and any stop at Field 2, listed plainly.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「SK-EX-EXCLUSION-COPY 「入っていない」ことを書くコピー」v0.2、2026-12-21。土台はXの実務投稿1件（DTC Midas @DTCMidas、2026-11-16、保存218件）であり、外部の著者の理論ではない。手順と例は投稿のままに記し、真実性のルールは発見記録の注意として明記した。内容は2026-12-21時点の記録であり、使用前に再確認する。
+出典：ライブラリ管理者「SK-EX-EXCLUSION-COPY 「入っていない」ことを書くコピー」v0.2、2026-12-21。土台はXの実務投稿1件（DTC Midas @DTCMidas、2026-11-16、保存218件）であり、外部の著者の理論ではない。手順と例は投稿のままに記し、真実性のルールは発見記録の注意として明記した。内容は2026-12-21時点の記録であり、使用前に再確認する。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
