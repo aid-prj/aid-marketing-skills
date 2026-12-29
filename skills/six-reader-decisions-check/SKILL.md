@@ -12,7 +12,7 @@ Status: DRAFT v0.2, built 2026-12-21 from the execution discovery (Batch B, Row 
 
 - FW ID: SK-EX-READER-DECISIONS
 - Framework name: Six Reader Decisions Check and Rewrite (Stop, Care, Keep Reading, Remember, Feel Easy, Come Back). Japanese working name: 読者の6つの決断チェックと書き直し.
-- Author credit: AID only, in the exact credit line at F3.
+- Author credit: the library only, in the exact credit line at F3.
 - Skill version: v0.2 DRAFT (2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X Article, held in full in the discovery Doc export, and every decision below carries that pin.
 - Last checked against sources: 2026-12-21.
@@ -54,7 +54,7 @@ Field 3. Rewrite record. For each decision that failed: the rewrite as made. Whe
 Field 4. Hold and open line. Every unproven proof point, every unsupplied fact, and every decision left failing with its reason, listed plainly.
 
 出典行：最後に次の1行をそのまま書く。
-出典：AID「SK-EX-READER-DECISIONS 読者の6つの決断チェックと書き直し」v0.2、2026-12-21。土台はX記事1件（Jay Yang @Jayyanginspires、2026-12-18、保存154件）であり、外部の著者の理論ではない。6つの決断と2つの練習は記事の順序と形のままに記した。記事が挙げる成果は著者自身の投稿のものであり、期待値としては記していない。内容は2026-12-21時点の記録であり、使用前に再確認する。
+出典：ライブラリ管理者「SK-EX-READER-DECISIONS 読者の6つの決断チェックと書き直し」v0.2、2026-12-21。土台はX記事1件（Jay Yang @Jayyanginspires、2026-12-18、保存154件）であり、外部の著者の理論ではない。6つの決断と2つの練習は記事の順序と形のままに記した。記事が挙げる成果は著者自身の投稿のものであり、期待値としては記していない。内容は2026-12-21時点の記録であり、使用前に再確認する。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
