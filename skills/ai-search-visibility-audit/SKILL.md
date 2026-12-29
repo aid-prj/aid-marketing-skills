@@ -1,0 +1,87 @@
+---
+name: ai-search-visibility-audit
+version: "1.0.0"
+description: "Layer 1 brand-agnostic audit of how AI search engines retrieve and cite a brand's owned and off-site pages. Separates retrieved (found) pages from cited (linked) pages per engine, logs unpersonalized fresh-chat check conditions (date, location, personalization/memory state), and matches audited pages to reader intent (explanation vs. action). Returns HOLD: Research Required when target queries or engine scope are missing."
+---
+
+# AI Search Visibility Audit (Retrieved vs. Cited and Unpersonalized Check)
+
+## F1 Header block
+Skill slug: ai-search-visibility-audit | Skill: AI Search Visibility Audit | Skill version: v1.0.0 (2026-12-29) | Layer: Layer 1 brand-agnostic domain capability (brand-agnostic, model-agnostic, tool-agnostic) | Scope: auditing how AI search engines retrieve and cite a brand's owned and off-site pages for target buyer queries, and inspecting agency or vendor AI visibility reports before acting on them.
+
+Core objective: a marketing team measures AI search visibility honestly by separating pages an engine merely retrieved from pages it actually cited, running checks under clean unpersonalized conditions so conclusions do not rest on logged-in chat history or inflated agency metrics.
+
+### Boundaries with neighboring skills
+| Skill | What it does | Boundary with this skill |
+|---|---|---|
+| `geo-writing-for-ai-answers` | Shapes an individual page so AI answers can quote it (definition, direct answer, claim ledger, measured moves) | That skill explicitly excludes citation measurement. This skill runs the visibility audit and hands priority rewrite targets to `geo-writing-for-ai-answers`. |
+| `content-type-optimizer` | Decides format survival and content architecture across channels | Receives the audit's owned vs. off-site citation gap to decide which answers must live on owned pages. |
+| `stac-objective-setting` | Defines and locks the STAC objective record before work begins | Supplies the locked objective record that anchors the audit scope and pass criteria. |
+| `dispatch-quality-gate` | Checks the run manifest before dispatch and before showing or releasing deliverables | Verifies this audit's inputs and outputs when run inside a delegated workflow. |
+
+## STAC objective
+Before running an audit or interpreting an external AI visibility report, confirm or write a STAC Objective Record using `stac-objective-setting` (Specific, Testable, Achievable, Consistent), naming the target buyer queries, the decision the audit informs (such as which pages to rewrite or whether to renew a visibility retainer), and the pass criteria.
+
+## Required Evidence Inputs
+Before producing an AI Search Visibility Audit Record, confirm every required input is supplied and dated:
+1. **Target buyer query set (required):** the exact buyer questions to check, grouped by reader intent (explanation/how-to vs. action/application/selection).
+2. **Engine scope (required):** the specific AI search engines or answer surfaces being checked.
+3. **Brand and competitor entity list (required):** the exact brand name(s), owned domain(s), off-site profile pages, and named comparison competitors, grounded in the Brand Holotype Model sheet (`brand-holotype`) when available.
+4. **Check environment log (required for live checks, or requested from the vendor when auditing an external report):** check date, geographic location/region, account/personalization state, memory state, and whether each query ran in a fresh unpersonalized or temporary session.
+
+If input 1, 2, or 3 is missing, stop and return `HOLD: Research Required`, naming each missing input. Do not invent query sets, guess engine counts, or treat a logged-in personalized chat as a clean baseline.
+
+## F2 Source pin and evidence discipline
+- Basis: practitioner evidence on AI search reporting discrepancies (pages retrieved in answer generation versus pages linked/cited to the user) and platform search documentation on ranking factors (relevance, recency, intent) and query personalization (memory, prior turns, custom instructions, location).
+- Evidence labels (working record only): `[MEASURED]` observed in a logged fresh check; `[VENDOR_CLAIM]` reported by a third-party tool or agency without raw check logs; `[NOT_SHOWN]` metric not exposed by the engine.
+- Never extrapolate one engine's retrieval-to-citation ratio to another engine, and never claim authority or any unpublished ranking weight as fact.
+
+## F3 MANDATORY OUTPUT RULES
+
+### Rule 1: Separate retrieved pages from cited pages
+- **Objective:** Prevent teams from confusing behind-the-scenes retrieval with clickable reader citations.
+- **Requirement:** For every engine and query group, report **Retrieved (found)** and **Cited (linked)** in separate columns. Where an engine does not expose retrieval counts, write `not shown` rather than copying the citation count or estimating it.
+- Flag any agency or vendor report that merges retrieval and citation into a single "AI visibility" or "mention" score as incomplete until split.
+
+### Rule 2: Standardize and log unpersonalized check conditions
+- **Objective:** Prevent chat history, memory, custom instructions, or account context from biasing brand-visibility checks.
+- **Requirement:** Run each live query in a fresh, unpersonalized or temporary session with memory disabled where the engine supports it. Log for every check run: date (YYYY-MM-DD), geographic location/region, session mode (fresh/temporary vs. standard), personalization/memory state, and whether connected apps or custom instructions were active.
+- Any check run with memory or personalization active must be labelled `PERSONALIZED - NOT BASELINE` and cannot be used to claim trend changes.
+
+### Rule 3: Audit owned vs. off-site citation split and reader intent
+- **Objective:** Focus rewrites on pages that match what the buyer is trying to do and keep core answers on owned properties.
+- **Requirement:**
+  1. Separate citations going to **owned website pages** from citations going to **off-site social/profile pages**. When off-site pages are retrieved frequently but rarely cited, recommend publishing the full, structured answer on an owned page too.
+  2. Classify each target query's primary **reader intent** (explanation/guide vs. action/tool/form) and record whether the brand's target page matches that intent and is up to date (recency). Hand pages needing structural rewrites to `geo-writing-for-ai-answers`.
+
+### Mandatory Structured Output Contract: AI Search Visibility Audit Record
+1. **Audit Scope and STAC Anchor:** target query count, engine scope, brand/owned domains, and locked STAC Objective Record reference.
+2. **Check Environment Log:** date, location/region, session mode, memory/personalization state per engine (or `NOT SUPPLIED` if auditing an external report lacking logs).
+3. **Engine Visibility Table:** columns = `Query / Intent` | `Engine` | `Retrieved (found)` | `Cited (linked)` | `Owned vs. Off-Site Split` | `Evidence Label`.
+4. **Intent and Recency Gap List:** pages whose format mismatches reader intent (explanation vs. action) or whose content is stale, with handoff to `geo-writing-for-ai-answers`.
+5. **External Report Verification Verdict (when auditing a vendor/agency report):** `VERIFIED`, `INCOMPLETE (SPLIT OR LOGS MISSING)`, or `HOLD: Research Required`.
+
+## F4 Mandatory self-check
+1. Are Retrieved (found) and Cited (linked) reported in separate columns, with `not shown` used whenever an engine hides retrieval counts?
+2. Are date, location/region, session mode, and memory/personalization state logged for every check?
+3. Is every personalized check labelled `PERSONALIZED - NOT BASELINE`?
+4. Are owned pages separated from off-site pages, and is reader intent (explanation vs. action) checked per query?
+5. Are zero vendor/creator/agency names, zero em dashes (U+2014) or horizontal bars (U+2015), and full "Brand Holotype Model" spelling enforced?
+
+## F5 Exclusions
+- Does not rewrite page copy (hands off to `geo-writing-for-ai-answers`).
+- Does not promise or guarantee AI search citations or traffic gains.
+- Does not fabricate ranking weights or cite unpublished platform algorithms as fact.
+
+## Procedure
+1. Confirm Required Evidence Inputs; return `HOLD: Research Required` if target queries, engine scope, or entity list are missing.
+2. Confirm or create the STAC Objective Record (`stac-objective-setting`).
+3. Log check conditions (date, location, fresh/unpersonalized session, memory state) before running or evaluating checks.
+4. Record Retrieved vs. Cited counts in separate columns per engine, using `not shown` where unavailable.
+5. Separate owned vs. off-site citations, check intent match (explanation vs. action) and recency, and emit the AI Search Visibility Audit Record.
+
+## Behaviour evals
+See [evals/evals.md](evals/evals.md).
+
+## Changelog
+- v1.0.0 (2026-12-29): Initial release of Layer 1 AI Search Visibility Audit separating retrieved vs. cited pages, logging unpersonalized fresh-chat check conditions, and checking owned vs. off-site split and reader intent.

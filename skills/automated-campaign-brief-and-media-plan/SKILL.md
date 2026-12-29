@@ -1,0 +1,85 @@
+---
+name: automated-campaign-brief-and-media-plan
+version: "1.0.0"
+description: "Layer 1 brand-agnostic, platform-agnostic campaign brief and media plan template for automated and algorithm-driven ad campaigns. Separates customer mindset and intent, exclusions with explicit reasons, hard brand and offer rules (always/never and exact brand spelling) vs. directional preferences, and isolated budget and bidding guardrails. Returns HOLD: Research Required when brand sheet or commercial inputs are missing."
+---
+
+# Automated Campaign Brief and Media Plan
+
+## F1 Header block
+Skill slug: automated-campaign-brief-and-media-plan | Skill: Automated Campaign Brief and Media Plan | Skill version: v1.0.0 (2026-12-29) | Layer: Layer 1 brand-agnostic domain capability (brand-agnostic, model-agnostic, tool-agnostic) | Scope: writing the structured campaign brief and companion media plan section for automated or algorithm-driven paid ad campaigns, whether executed in-house or handed to an agency.
+
+Core objective: automated ad systems and agencies target the right buyers and protect brand boundaries because customer intent, exclusions with reasons, hard brand rules, and budget limits are written in separate, unambiguous sections rather than mixed into bare keyword lists or vague adjectives.
+
+### Boundaries with neighboring skills
+| Skill | What it does | Boundary with this skill |
+|---|---|---|
+| `brand-holotype` | Defines the written Brand Holotype Model sheet (voice, visual identity, do's and don'ts, target) | Supplies the exact brand spelling, positioning boundaries, and non-negotiable brand rules required here. |
+| `gacc-marketing-brief` | Writes a one-page content brief (Goals, Audience, Creative, Channels) for one piece of content | Covers single-asset content briefs; this skill covers paid automated-campaign briefs and media-plan separation. |
+| `ipa-effectiveness-brief` | Sets strategic balance between long-term brand building and short-term activation | Operates upstream at strategy/portfolio level; this skill translates an approved campaign into an executable brief. |
+| `google-ads-campaign-consolidation` | Consolidates fragmented campaigns into 1 to 2 main campaigns | Covers account restructuring; this skill writes the campaign brief and media-plan guardrails. |
+| `stac-objective-setting` | Defines and locks the STAC objective record before creative or media work starts | Supplies the locked campaign objective record. |
+| `dispatch-quality-gate` | Verifies the run manifest before dispatch and before showing or releasing deliverables | Verifies inputs and gates when the brief is delegated. |
+
+## STAC objective
+Before drafting the brief, confirm or write a STAC Objective Record using `stac-objective-setting` (Specific, Testable, Achievable, Consistent) naming the Target Reader, the Perception Flow Model stage served, the single Target CTA, and measurable pass criteria.
+
+## Required Evidence Inputs
+Before writing a campaign brief and media plan, verify these inputs are supplied and dated:
+1. **Locked Brand Holotype Model sheet (required):** written brand sheet (`brand-holotype`) containing exact legal/canonical brand spelling, target customer definition, voice, and explicit brand do's and don'ts.
+2. **Offer and landing destination (required):** verified product/service scope, eligible segments, ineligible segments, and destination page URL(s).
+3. **Budget, flight dates, and commercial guardrails (required for the Media Plan section):** total budget, flight window, target CPA/ROAS or efficiency ceiling, and measurement window.
+4. **Locked STAC Objective Record (required):** from `stac-objective-setting`.
+
+If input 1, 2, or 4 is missing, stop and return `HOLD: Research Required`, naming every missing item. If input 3 is missing, the brief sections (Sections 1 to 3 below) may be drafted as `PROVISIONAL - MEDIA PLAN HELD`, while Section 4 (Budget and Bidding Settings) stays held until commercial guardrails are supplied.
+
+## F2 Source pin and evidence discipline
+- Basis: official platform guidance for instructing automated ad-campaign systems using natural-language briefs: describe buyer mindset and intent in plain words, explain why inclusions and exclusions apply, separate mandatory rules from directional preferences, avoid bare keyword lists and subjective filler adjectives, and keep bidding/budget constraints out of the targeting brief.
+- Model-agnostic and platform-agnostic: applies to any automated search, social, or display ad platform without naming a specific tool or vendor.
+
+## F3 MANDATORY OUTPUT RULES
+
+### Section 1: Customer Mindset and Intent (Targeting Brief)
+- **Objective:** Give the ad system or agency buyer-intent context so it matches real purchase situations instead of literal keyword noise.
+- Write in plain, concrete language describing who the buyer is, what problem triggers the search or scroll, and what outcome they want.
+- **Forbidden here:** bare keyword dumps without intent context, subjective filler adjectives ("best-in-class", "premium", "innovative"), bidding goals, budget caps, or promised/guaranteed performance outcomes.
+
+### Section 2: Exclusions with Explicit Reasons
+- **Objective:** Prevent wasted spend on adjacent searches or audiences that share vocabulary with the offer but cannot buy.
+- List every excluded audience, query intent, geography, or use case paired with a **one-line reason** explaining why it must not match (for example: "Exclude consumer/personal-use queries because the product is sold only under corporate annual contracts").
+
+### Section 3: Exact Brand and Offer Rules (Hard Rules vs. Directional Preferences)
+- **Objective:** Make mandatory brand boundaries unmistakably distinct from flexible creative guidance.
+- State the **exact canonical brand name spelling** (including capitalization, spacing, and Japanese/English form from the Brand Holotype Model sheet).
+- Split rules into two explicit lists:
+  1. **Hard rules (`ALWAYS` / `NEVER`):** non-negotiable legal, brand-safety, spelling, claim, or offer-scope constraints. Use explicit `ALWAYS` or `NEVER` wording.
+  2. **Directional preferences:** softer guidance on tone, emphasis, or seasonal framing where the system or agency has room to optimize. Never write a preference as `ALWAYS`/`NEVER`, and never soften a hard rule into a preference.
+
+### Section 4: Media Plan, Budget, and Bidding Settings (Isolated Section)
+- **Objective:** Keep commercial controls separate from audience and brand intent so neither corrupts the other.
+- Record in this separate section only: total budget and pacing, flight dates, channel/placement split, bidding objective and efficiency guardrail (target CPA/ROAS or cap), conversion event definition, and measurement/holdout plan (cross-reference `presenting-results` and `incrementality`).
+- Never promise guaranteed conversion volumes, ROAS, or revenue inside the brief.
+
+## F4 Mandatory self-check
+1. Are Sections 1 to 4 strictly separated, with zero budget or bidding targets inside Sections 1 to 3?
+2. Does Section 1 describe customer mindset and intent in plain words, with zero bare keyword lists and zero subjective filler adjectives?
+3. Does every exclusion in Section 2 carry an explicit reason?
+4. Does Section 3 state exact brand spelling from the Brand Holotype Model sheet and separate `ALWAYS`/`NEVER` hard rules from directional preferences?
+5. Are zero guaranteed performance promises, zero brand/agency/creator names, zero em dashes (U+2014) or horizontal bars (U+2015), and full "Brand Holotype Model" and "Perception Flow Model" spelling enforced?
+
+## F5 Exclusions
+- Does not set account bids, launch live campaigns, or guarantee ad performance.
+- Does not replace `brand-holotype` for brand definition or `gacc-marketing-brief` for single-piece editorial content briefs.
+
+## Procedure
+1. Verify Required Evidence Inputs; return `HOLD: Research Required` if brand sheet, offer scope, or STAC objective is missing.
+2. Draft Section 1 (Customer Mindset and Intent) in plain language.
+3. Draft Section 2 (Exclusions with Explicit Reasons).
+4. Draft Section 3 (Exact Brand Spelling, Hard `ALWAYS`/`NEVER` Rules, and Directional Preferences).
+5. Draft Section 4 (Isolated Media Plan, Budget, and Bidding Settings) and run the F4 self-check.
+
+## Behaviour evals
+See [evals/evals.md](evals/evals.md).
+
+## Changelog
+- v1.0.0 (2026-12-29): Initial release of Layer 1 Automated Campaign Brief and Media Plan separating customer intent, exclusions with reasons, hard brand rules vs. directional preferences, and isolated budget/bidding settings.

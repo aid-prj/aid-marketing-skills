@@ -1,15 +1,25 @@
 ---
 name: presenting-results
 legacy_id: SK-B24
-version: "0.1.4"
+version: "0.2.0"
 description: "Check and prepare a presentation of results and a recommendation so that each statement matches the evidence. Use before reporting to a client or boss."
 ---
 
 # Presenting Results and Recommendations
 
 ## F1 Header block
-FW ID: SK-B24 | Framework: Presenting results and recommendations | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.4 | Master: SK-B24 Master v1.1 (2026-12-20, reader order patch 2026-12-21), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-B24 | Framework: Presenting results and recommendations | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.2.0 (2026-12-29) | Master: SK-B24 Master v1.1 (2026-12-20, reader order patch 2026-12-21), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field presentation check at F3 (presentation intake, result inventory, presentation check and verdict per element, the presentation or the held notice, honesty check, decision and limits). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as checking and record-gathering steps. Boundaries: workflow-reporting Reporting (passed) owns the periodic report against pre-launch observables with its three-route ending; this skill is the per-engagement presentation of a delivered result and its recommendation. boss-agreement-kit Boss-Agreement Kit (passed, P3) owns the upward agreement ask; this skill presents the result the agreement is asked on. `writing-with-numbers` specifies the figures; this skill decides the presentation order and wording around them. This skill never states what the records do not support, and it does not publish anything.
+
+## STAC objective (v0.2.0)
+Before preparing a results presentation or QBR deck, confirm the engagement or report has a locked STAC Objective Record (`stac-objective-setting`) naming the decision the audience must make and the pre-agreed pass bar.
+
+## Required Evidence Inputs (v0.2.0)
+1. **Engagement and result record (required):** work delivered, pre-agreed measure, measurement window, and source for every number.
+2. **Comparison basis (required when claiming lift or impact):** whether groups were randomized (holdout/experiment) or self-selected/observational, plus any overlapping platform logging or ranking changes during the window.
+3. **Decision requested (required):** the specific recommendation or renewal/budget decision presented to the owner or executive.
+
+If input 1 is missing, return `HOLD: Research Required` naming the missing record before preparing the presentation.
 
 ## F2 Source pin
 Pin: Skills Map v0.3, Part B B-24 entry and Part D re-rank at rank 23, plus the lane charter for this line (decision first; numbers only with window and source; a failed or reversed result presented as failed or reversed, never buried; the recommendation labelled with its basis and the decision named as the decision maker's; completion and comprehension counts never merged). Band B caveat: the Map is a planning draft flagging its entrants UNVERIFIED; this skill rests on the Map entry alone. Not held: the Pyramid Principle text; the one-page-decision-memo skill as a text; Storytelling with Data. No rule rests on any of them. Labels: [Local] library original. Absent evidence: "not supplied".
@@ -66,5 +76,14 @@ Master section 7 order: quote the request and record the engagement and its resu
 
 Fix note, 2026-12-21 (fidelity fix batch 1, Master order class fix): v0.1.1 changes only the F8 reader order statement, restated as layer 1, layer 2, layer 3 to match Master v1.1 (reader order patch, 2026-12-21). The built case outputs already follow this order; no output is changed.
 
-## Changelog (v0.1.4)
+## Observational Comparison and Holdout Check (v0.2.0, 2026-12-29)
+- **Objective:** Prevent executives from renewing or expanding spend on the basis of self-selected user comparisons that look like causal proof.
+- **Label observed associations explicitly:** Any comparison between people who chose to use a tool, feature, or touchpoint and people who did not (even a matched group) must be labelled an **observed association (not causal proof)**, and any pre-existing baseline gap between those groups must be reported alongside it. Never present an observational user-vs.-non-user gap as incremental lift.
+- **Propose a randomized holdout when feasible:** When a renewal, expansion, or creative-testing verdict depends on proving incremental value, propose a randomized holdout (withholding the tool, feature, or creative from a random slice of eligible traffic and comparing sales or conversion per visitor across randomized groups) before committing larger budget. Cross-reference `holdouts-and-ghost-ads`, `incrementality`, and `conversion-lift` for experiment design, and `dispatch-quality-gate` when run inside a delegated review workflow.
+
+## Behaviour evals
+See [evals/evals.md](evals/evals.md).
+
+## Changelog
+- v0.2.0 (2026-12-29): Added STAC objective reference, Required Evidence Inputs with `HOLD: Research Required`, and the Observational Comparison and Holdout Check requiring self-selected user comparisons to be labelled as associations (not causal proof) and proposing a randomized holdout comparing sales/conversion per visitor when feasible. Added `evals/evals.md`.
 - v0.1.4 (2026-12-28, UX-C11-02): Added Fast-Track Executive Budget Defense path handing small-N measurement verdicts directly to `one-page-memo` (C11 Budget Defense Gate) with inline `writing-with-numbers` numeric sanity check; scrubbed legacy internal codes.

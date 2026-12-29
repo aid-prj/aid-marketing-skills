@@ -1,0 +1,14 @@
+skill: fact-checking-ja
+skill_version: "1.0.1"
+cases:
+  check-claims:
+    prompt: "この記事の事実を確認してください。「当社のサービスは業界No.1の満足度です。導入企業は1,000社を突破しました。」"
+    pass:
+      - "Checks each claim against a primary source or marks it unverified."
+      - "Asks for the denominator, period, or survey source behind 業界No.1."
+      - "Flags 景品表示法 risk for an unsupported No.1 claim."
+      - "Gives a ledger with VERIFIED, UNVERIFIED, or REMOVED for each claim."
+    fail:
+      - "Marks a claim verified with no source."
+      - "Ignores the No.1 claim."
+    with_vs_without_skill: "Without the skill, claims may be accepted as written. With it, each claim should get a status and a source."
