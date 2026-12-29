@@ -417,3 +417,10 @@ SK-RS-001,output-quality-reader-simulator-ja,Output Quality Reader Simulator (JA
 SK-SS-001,social-feed-skepticism-simulator-ja,Social Feed Skepticism Simulator (JA X & Threads),skills/SK-SS-001/SKILL.md,skills/social-feed-skepticism-simulator-ja/SKILL.md,social_feed_qa_ja
 SK-OM-001,owned-media-platform-selection-ja,Owned-Media Platform Selection (Japanese Corporate Marketers),skills/SK-OM-001/SKILL.md,skills/owned-media-platform-selection-ja/SKILL.md,execution skill
 SK-SQ-001,slide-quality-review-simulator-ja,Slide Quality Review Simulator (Japanese),skills/SK-SQ-001/SKILL.md,skills/slide-quality-review-simulator-ja/SKILL.md,slide_qa
+FW-SC-034,strategic-syntax-model,Strategic Syntax Model,skills/FW-SC-034/SKILL.md,skills/strategic-syntax-model/SKILL.md,framework
+FW-BR-028,brand-syntax-model,Brand Syntax Model,skills/FW-BR-028/SKILL.md,skills/brand-syntax-model/SKILL.md,framework
+FW-POS-018,market-creation-attribute-rank-shift,Market Creation via Attribute Rank Conversion,skills/FW-POS-018/SKILL.md,skills/market-creation-attribute-rank-shift/SKILL.md,framework
+FW-BR-029,brand-dynamic-equilibrium-audit,Brand Dynamic Equilibrium Audit,skills/FW-BR-029/SKILL.md,skills/brand-dynamic-equilibrium-audit/SKILL.md,framework
+FW-CB-018,satisfaction-and-expectation-design,Satisfaction and Expectation Design,skills/FW-CB-018/SKILL.md,skills/satisfaction-and-expectation-design/SKILL.md,framework
+FW-SC-035,competitive-perception-flow-wargame,Competitive Perception Flow Wargame,skills/FW-SC-035/SKILL.md,skills/competitive-perception-flow-wargame/SKILL.md,framework
+FW-MEA-024,perception-flow-three-stage-verification,Perception Flow Three-Stage Verification,skills/FW-MEA-024/SKILL.md,skills/perception-flow-three-stage-verification/SKILL.md,framework
