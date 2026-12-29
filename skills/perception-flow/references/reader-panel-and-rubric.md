@@ -111,6 +111,19 @@ Every box must meet all three floors:
 2. Whole panel: at least 6 of 10 reached, and at least 7 of 10 reached or softened.
 3. Named skeptics: at least 2 of 5 reached or softened.
 
+
+## First-read comprehension
+
+Before judging the perception shift, check that the reader understood the message.
+
+After one read, each simulated reader restates what the stimulus says, in their own words. Record that restatement and understood true or false on the response. understood is true only when the restatement matches the message in the box. A reader who cannot say what the line is about has not understood it, however the shift is judged.
+
+Every box needs at least 8 of 10 readers with understood true. This item is separate from the calibrated floors. A box that shifts readers but is not understood on first read does not pass.
+
+The checker also refuses a stimulus whose form is a narration: first-person markers, inner-state markers, a sentence-final narration ending, a sentence over 40 characters, or three or more commas in one sentence. Run the form check on the sheet before the read-aloud test:
+
+    python3 skills/perception-flow/scripts/check_stimulus_read_aloud.py --form SHEET-DATA.json
+
 ## Sequence coverage
 
 Across the seven boxes, every named skeptic must reach at least 1 box, or reach or soften at least 3 boxes including a stage designed to answer that objection.

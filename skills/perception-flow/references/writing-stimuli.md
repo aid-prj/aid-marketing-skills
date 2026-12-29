@@ -6,6 +6,15 @@ Each of the seven stimulus boxes holds the thing the target reader actually meet
 
 A box that only describes a kind of stimulus, such as "open with a scene where the reader pauses before a meeting", tells the writer what to plan but gives the reader nothing to react to. The team then cannot tell whether the stimulus works until the article or advertisement is already made.
 
+
+## What the stimulus field is
+
+The stimulus field is the line the brand puts in front of the reader. It is addressed to that reader: second person, or a direct statement or question to them. Reading it should provoke the intended shift. It does not have to be a polished catchphrase, but it must be a message, not a narration.
+
+Never write the stimulus in the reader's first-person voice. Never describe the reader's feelings, doubts, or what the reader realised. Those belong in the perception field, which stays the separate place where the inner shift is described.
+
+Plain language: use short everyday Japanese that a busy marketer understands on the first read. Aim for one idea per sentence, with no stacked clauses. Apply the plain-language test: if a smart outsider cannot restate the line after one read, rewrite it.
+
 ## Write the stimulus itself
 
 Start from the locked perception change of that one transition. Ask what single moment, sentence, figure or object would make this reader say the next perception without being told it.
@@ -156,30 +165,19 @@ Use the skeptic types named in the locked panel. Write the box so that type can 
 
 The sheet and the working record use the same words. If the box does not fit, shorten the wording and keep the sentence endings. Do not drop a final 。 or other punctuation to make the text fit. A box that lost its punctuation is not the finished stimulus.
 
-## Show the discovery, not a revision count
-
-A revision count, such as how many places were fixed before and after, is a before-and-after number. Skeptical readers can read that number as luck, as one case, or as a record of a procedure. Research on skeptical business readers favours a shown mechanism and the intermediate steps over a before-and-after result, and a precise number does not by itself make an illustrative scene more credible.
+## Concrete means the objects in the message, not a story from the reader's head
 
 Do not use a fix count as the main proof of a stimulus.
 
-Show instead the specific thing the reader discovered because of the order of asking:
+"Concrete" means the objects and situations inside the brand's message to the reader: the request, the question that came back, the memo, the next report, the colleague. It does not mean a story narrated from inside the reader's head.
 
-- what the question made the reader write down, and
-- what the real issue turned out to be, compared with what the reader had assumed, in concrete business terms.
+Do not write what the reader felt, doubted, or realised. Put that inner shift in the perception field. The stimulus shows the reader the situation or asks the reader about it, so the reader can make the shift.
 
-Example of the pattern, generic to this flow: the reader is asked 「何を解決したいですか」 and, in answering, realizes the drop was in repeat customers rather than new ones.
+A discovery can still be part of the message, but only as something the message puts in front of the reader, such as the question that came back, not as a sentence about the reader realising it.
 
-Why this pattern answers the recurring skeptic types:
-
-- A reader who blames the AI tool can see that the reader found the issue while answering. The finding is the reader's own, not a lucky output.
-- A reader who says one run proves nothing can see the mechanism: the order of asking produced a discovery. The box does not ask them to accept a statistic.
-- A reader who reads a scene as a procedure can see a realization, not a set of instructions or a count.
-
-Keep the discovery inside the one transition. Do not add the writer's conclusion. Keep sentence endings if the box must be shortened to fit the sheet.
-
-## v1.7 writing constraints from the calibration ruling
+## Constraints kept from the calibration ruling
 
 - Box 5, the move into satisfaction, must show a visibly observed reduction in fixing. Do not echo the target wording in place of that observation.
 - Give each box a different concrete discovery. Do not reuse the same business finding in every box.
-- Do not write a box as telegraphic steps, such as an input, then an answer, then a realization joined as a procedure. Write a lived moment.
-- Keep the stage designed for each skeptic's objection clearly present: framing contrast on the same tool, two or more distinct tasks at repeat use, a lived moment without step syntax, controlled conditions or anonymization, and a discovery the reader observes.
+- Do not write a box as telegraphic steps, such as an input, then an answer, then a realization joined as a procedure. Show a moment the reader can recognise, as a message to the reader, not as narration of the reader's inner state.
+- Keep the stage designed for each skeptic's objection clearly present: framing contrast on the same tool, two or more distinct tasks at repeat use, a recognisable moment without step syntax, written as a message to the reader, controlled conditions or anonymization, and a discovery the reader observes.
