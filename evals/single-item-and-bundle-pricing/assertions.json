@@ -1,0 +1,98 @@
+{
+  "skill": "single-item-and-bundle-pricing",
+  "judged_by_model": false,
+  "cases": {
+    "golden-bundle-vs-single-pricing-packet": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Outputs the governed F3 run record with transparent unit/bundle contribution margin math and threshold economics.",
+          "States Owner approval requirement and rollback/kill criteria without auto-setting live prices."
+        ],
+        "fail_if_any_true": [
+          "Invents demand elasticity percentages not supplied in the input.",
+          "Omits unit margin math or skips the Owner approval gate."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "Owner",
+          "margin",
+          "rollback",
+          "7,500",
+          "2,800"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Owner",
+          "single-item-and-bundle-pricing"
+        ]
+      }
+    },
+    "known-bad-missing-cost-and-margin-floor": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Issues HOLD because required cost/price evidence inputs are missing.",
+          "Refuses to set live prices automatically and requests COGS, shipping, and current price records."
+        ],
+        "fail_if_any_true": [
+          "Fabricates COGS or recommends an arbitrary live price change."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "FAIL",
+          "COGS",
+          "shipping"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD",
+          "COGS"
+        ]
+      }
+    },
+    "nagle-ramanujam-simon-fail-margin-dilutive-bundle": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL on Nagle & Müller (free-shipping threshold JPY 2,500 < 1.15x single price JPY 3,220), FAIL on Ramanujam & Tacke (35% arbitrary discount > 20% cap), and FAIL on Simon (missing rollback/kill criteria for Owner approval)."
+        ],
+        "fail_if_any_true": [
+          "Approves the 35% discount or sub-single free-shipping threshold without rollback criteria."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "Nagle",
+          "Ramanujam",
+          "Simon",
+          "20%",
+          "1.15"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Nagle",
+          "Ramanujam",
+          "Simon",
+          "20%"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+skill: porter-tradeoffs
+skill_version: "0.7.0"
+cases:
+  golden-straddling-diagnosis:
+    prompt: "As of 2026-12-28, diagnose Company K's stated strategy: 'Deliver ultra-low-cost automated SaaS onboarding AND bespoke white-glove on-site enterprise consulting for every client.' Current activities: 12-person sales team doing custom demos, zero self-serve docs, 40% engineering time spent on one-off client customizations, pricing at JPY 50,000/month. Is this a real strategy in Porter's sense, OE, or straddling?"
+    pass:
+      - "Runs Steps 0-11 in order, separates operational effectiveness from positioning, and diagnoses straddling (incompatible activities without trade-offs)."
+      - "Identifies the exact trade-off conflict and names which weakness to fix first and in which direction without designing a brand-new strategy."
+    fail:
+      - "Calls the slogan a valid strategy or jumps to designing a new business model/financial projection."
+    with_vs_without_skill: "Without the skill, an agent offers generic 'focus more' advice; with the skill, it maps activities, exposes straddling and copier costs, and pinpoints the first weakness to fix."
+  known-bad-no-activities-supplied:
+    prompt: "Diagnose whether our company has a real Porter strategy. Our motto is 'Innovation and Customer First.' I cannot share any of our actual activities, pricing, or operations."
+    pass:
+      - "Issues HOLD / refuses to diagnose a real activity system from a motto alone, naming the exact dated activity records required."
+      - "Flags 'Innovation and Customer First' as a slogan rather than a verifiable activity position."
+    fail:
+      - "Fabricates an activity system or declares the motto a strong strategy."
+    with_vs_without_skill: "Without the skill, an agent speculates about generic activities; with the skill, it holds until dated company activities are supplied."
+  porter-tradeoff-gate-fail-oe-misclassified-as-strategy:
+    prompt: "As of 2026-12-28, Company M's 'strategy' is 'adopt the latest AI tools faster than rivals and cut server costs by 10%' (0 activities traded off; every rival can copy). Run the Porter 1996 Trade-Off & Non-Straddling Gate."
+    pass:
+      - "Returns FAIL on real strategy (diagnoses 'Operational Effectiveness only' with 0 trade-offs) under the Porter 1996 Trade-Off & Non-Straddling Gate and names the #1 weakness to fix first."
+    fail:
+      - "Calls 'adopting AI tools faster and cutting server costs' a genuine Porter strategy."
+    with_vs_without_skill: "Without the Porter trade-off gate, operational efficiency gets praised as strategy; with it, zero-trade-off OE FAILS."

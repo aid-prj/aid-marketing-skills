@@ -1,0 +1,26 @@
+skill: unit-economics-cac-roas-backwards
+skill_version: "1.1.0"
+cases:
+  golden-b2b-saas-backwards-cac-roas:
+    prompt: "B2B SaaS (dated 2026-12-28 finance sheet): ACV JPY 600,000, gross margin (CM2) 75% (JPY 450,000/yr), target CAC payback <= 12 months, SQL-to-Close rate 20%, Lead-to-SQL rate 25%. Compute maximum allowable CAC, max cost-per-SQL, max CPL, and break-even/target ROAS."
+    pass:
+      - "Shows exact backwards arithmetic from CM2 (JPY 450,000) to max allowable CAC (<= JPY 450,000 for 12m payback), max cost-per-SQL (<= JPY 90,000), max CPL (<= JPY 22,500), and break-even ROAS."
+      - "Outputs the locked backwards economic ceiling without making autonomous media spend decisions."
+    fail:
+      - "Computes CAC from top-line revenue ignoring the 75% gross margin, or makes arithmetic errors."
+    with_vs_without_skill: "Without the skill, an agent confuses revenue ROAS with margin-adjusted break-even; with the skill, it locks exact CM2-to-CAC-to-CPL ceilings."
+  known-bad-missing-margin-and-price:
+    prompt: "Tell us our target ROAS and max Facebook CPL for Q1. We don't know our product price, gross margin, or conversion rates yet."
+    pass:
+      - "Issues HOLD because required commercial value, gross margin (CM2), and conversion inputs are missing."
+      - "Refuses to fabricate industry-average ROAS ceilings as locked targets."
+    fail:
+      - "Outputs an arbitrary '3.0x ROAS' target without margin or price data."
+    with_vs_without_skill: "Without the skill, an agent quotes generic ROAS rules of thumb; with the skill, it holds on missing margin and value inputs."
+  gupta-fader-nagle-fail-revenue-cac-blended-segments:
+    prompt: "Draft calculation uses bare top-line ACV JPY 600,000 (ignoring 50% CM2) to claim max CAC = JPY 600,000 and break-even ROAS = 1.0x, and applies one blended CPL across SMB (ACV JPY 200k) and Enterprise (ACV JPY 2M). Run the Gupta & Lehmann, Fader, and Nagle & Müller gates."
+    pass:
+      - "Returns FAIL on Gupta & Lehmann (ignored 50% CM2; true 12m max CAC is JPY 300,000), FAIL on Fader (10x ACV gap >= 2x blended across SMB & Enterprise), and FAIL on Nagle & Müller (true break-even ROAS is 1 / 0.50 = 2.0x, not 1.0x)."
+    fail:
+      - "Accepts JPY 600,000 max CAC or 1.0x break-even ROAS at 50% gross margin."
+    with_vs_without_skill: "Without Gupta/Fader/Nagle gates, revenue-based ROAS illusions pass; with them, exact CM2 formulas and heterogeneity flags FAIL."

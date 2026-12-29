@@ -1,11 +1,31 @@
 ---
 name: two-stage-price-tiered-lineup
-version: "0.1.0"
+version: "0.2.0"
 legacy_id: two-stage-price-tiered-lineup
 description: "Design a production corporate tiered pricing lineup (Entry/Core Offer + High-Ticket Flagship/Enterprise Anchor) for B2B, SaaS, distributor, or B2C lines, paired with good-better-best-tiering and wired into Owner approval, decision-journal-and-kill-criteria, and rollback. Use when designing an entry offer and a higher-priced flagship."
 ---
 
 # Two-Stage Price-Tiered Product Lineup (Entry + High-Ticket Anchor)
+
+## Objective and Test (STAC)
+
+- **Specific:** Design a governed corporate two-stage tiered pricing lineup (Entry/Core Offer + High-Ticket Flagship/Enterprise Anchor) paired with `good-better-best-tiering` and wired into Owner approval, `decision-journal-and-kill-criteria`, and rollback under the F3 contract.
+- **Testable:** Output passes when (1) Required Evidence Inputs carry explicit source and date (or documented provisional status), (2) Entry and Flagship tiers have clear value fences, non-cannibalizing scope boundaries, and margin math, (3) Owner approval, kill criteria, and rollback plan are present, and (4) missing offer scope/cost inputs trigger `HOLD`.
+- **Achievable:** Decision-ready pricing architecture packet (sets no live price itself).
+- **Consistent:** Preserves every existing Required Evidence Input, F3 rule, Procedure, and `references/` file verbatim.
+
+## Primary Frameworks
+
+1. **Tiered Value Fences & Good-Better-Best Architecture** - Thomas T. Nagle and Georg Müller, *The Strategy and Tactics of Pricing: A Guide to Growing More Profitably* (6th ed.), Routledge, 2017. *Governs:* designing clean value fences between Entry/Core and Flagship/Enterprise tiers so high-WTP buyers self-select up without cannibalizing core margin.
+2. **Willingness-to-Pay Packaging** - Madhavan Ramanujam and Georg Tacke, *Monetizing Innovation: How Smart Companies Design the Product Around the Price*, Wiley, 2016. *Governs:* mapping specific buyer value drivers to the Flagship anchor rather than stuffing random features.
+3. **Price Anchoring & Tier Contrast** - Hermann Simon, *Confessions of the Pricing Man: How Price Affects Everything*, Springer, 2015. *Governs:* using the High-Ticket Flagship to anchor perceived value and strengthen conversion on the Core offer.
+4. **When Not to Use:** Never publish live tier prices without Owner sign-off and kill criteria, and never fabricate buyer WTP or cost data (issue `HOLD`).
+
+## Framework Operational Gates (Mandatory Before Release)
+
+1. **Nagle & Müller Tier Fence & Non-Cannibalization Gate**: Verify clear value fences separating Entry/Core and Flagship/Enterprise tiers. PASS: >= 2 explicit, verifiable scope/SLA fences separate tiers AND both tiers clear the target gross margin floor (e.g., >= 65%); FAIL: overlapping scope that lets Enterprise buyers downgrade to Entry or either tier misses margin floor. Library operating threshold (not from Nagle & Müller): the >= 2 fences minimum and >= 65% margin floor are library pricing rules, not figures stated by Nagle & Müller.
+2. **Ramanujam & Tacke WTP-Driven Flagship Gate**: Confirm every Flagship add-on maps to a documented high-WTP buyer outcome rather than random feature stuffing. PASS: 100% of Flagship deliverables cite a buyer outcome/risk-reduction driver and delivery-hour cost; FAIL: uncosted or arbitrary feature padding. Library operating threshold (not from Ramanujam & Tacke): the 100% outcome-mapping rule is a library completeness check, not a figure stated by Ramanujam & Tacke.
+3. **Simon Price-Anchor Contrast Gate**: Verify the Flagship price establishes a credible high-ticket anchor relative to Entry. PASS: Flagship-to-Entry price ratio >= 3x (or justified by verified delivery-cost ratio) AND `decision-journal-and-kill-criteria` + rollback are attached for Owner approval; FAIL: compressed ratio (< 2x) with no anchor contrast or missing kill criteria. Library operating threshold (not from Simon): the >= 3x anchor ratio and < 2x compressed-ratio trigger are library pricing rules, not figures stated by Simon.
 
 Status: PRODUCTION v1.0.0 (2026-12-28; upgraded from v0.1 DRAFT built 2026-12-21 from execution discovery Row 7, queue entry Q07-02). Execution layer: weekly update applies (Section W). This skill sets no live price itself; it produces the governed run record of F3 and the corporate production layer below for Owner approval.
 
@@ -61,3 +81,10 @@ The files below are part of this skill, not optional background. Read each one a
 - [references/rules.md](references/rules.md): read before you produce the output, and again before you finish. It holds: F1 Header block; F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output); F5 Exclusions; F6 No additions rule; F7 Deviation classes; F8 Reader layers; F9 Internal self-check gate; F10 Test hooks; F11 No leakage; F12 Custody; Section W: weekly update (execution layer); Corporate In-House Marketer Production Layer (v1.0.0, 2026-12-28); Terminal output: Visual summary card (Dual-Mode: Markdown Default + Optional PNG) / 最終出力：ビジュアル要約カード（デュアルモード：Markdown標準＋任意PNG）; Delivered-Sheet Gate (2026-12-27 Standing Override).
 - [references/background.md](references/background.md): read when you need the source, evidence labels or a worked example. It holds: F2 Source pin and evidence discipline.
 - [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Changelog.
+
+## Changelog
+
+### v0.2.0 (2026-12-29)
+- Operationalized Nagle & Müller Tier Fence (>= 2 fences + margin floor), Ramanujam & Tacke WTP Flagship, and Simon Price-Anchor Contrast (>= 3x ratio + kill criteria) gates with dedicated evals.
+- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Nagle & Müller 2017; Ramanujam & Tacke 2016; Simon 2015), and `evals/two-stage-price-tiered-lineup/cases.yaml` + `assertions.json`.
+- Preserved all existing Required Evidence Inputs, F3 rules, and `references/` files verbatim. Retired rules: none.
