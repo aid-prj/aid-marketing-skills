@@ -140,6 +140,17 @@ class RouterMarketingBriefV2FixTests(Base):
         self.assertEqual(pins, {gate_ver}, "router dispatch-quality-gate pins")
         for p in ADDENDA + [FDT_SKILL, FDT_RULES, MANIFEST_FORMAT, DQG_TEMPLATE]:
             t = p.read_text(encoding="utf-8")
+            if p in ADDENDA:
+                # Historical pin records keep their versions; operative instructions are still checked.
+                current_router = text.split("**Version:** ", 1)[1].split(" ", 1)[0]
+                kept = []
+                for line in t.splitlines(keepends=True):
+                    if line.startswith("**Update for Router v"):
+                        v = line[len("**Update for Router v"):].split(" ", 1)[0]
+                        if v != current_router and ("Router v%s pins " % v) in line:
+                            continue
+                    kept.append(line)
+                t = "".join(kept)
             found = set(re.findall(r"dispatch-quality-gate`? v(\d+\.\d+\.\d+)", t))
             found |= set(re.findall(r"manifest format \(dispatch-quality-gate v(\d+\.\d+\.\d+)\)", t))
             found |= set(re.findall(r"template, dispatch-quality-gate v(\d+\.\d+\.\d+)", t))

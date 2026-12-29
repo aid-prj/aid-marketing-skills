@@ -1,5 +1,11 @@
 # Changelog: dispatch-quality-gate
 
+## v2.5.7 (2026-12-29)
+- Objective: a content brief records which skills shaped it, and Japanese Note articles do not skip the SEO and title gates.
+- Fix record: at the brief dispatch stage, a Note brief went out without `seo-writing-ja` and the title-length and front-loading gate, because no one ran pre-flight skill discovery and the gate did not check for it.
+- At dispatch and show, content briefs now need `SKILLS_USED` (`SKILLS_USED_MISSING`). Japanese Note articles need `seo_lock` or a reasoned `not supplied` record (`SEO_LOCK_MISSING`) and a passing `title_gate` (`TITLE_GATE_MISSING`).
+- Updated the manifest template and format docs, and added `tests/test_content_skills_gate.py`.
+
 ## v2.5.6 (2026-12-29)
 - Objective: the dispatch show gate applies the same reader checks as perception-flow v0.3.2, and internal Perception Flow Model and Brand Holotype Model foundation sheets do not need the marketing brief that comes after them. Added `deliverable.foundation_sheet`; reader-facing pieces still require a marketing brief. Added refusal codes `PANEL_OVERRIDE_REFUSED`, `AI_PROXY_TIER_A_REFUSED`, and `AI_PROXY_NOT_INTERNAL`.
 

@@ -30,7 +30,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-VERSION = "2.5.6"
+VERSION = "2.5.7"
 JST = dt.timezone(dt.timedelta(hours=9))
 HEX64_RE = re.compile(r"^[0-9a-fA-F]{64}$")
 
@@ -301,6 +301,9 @@ FIELD_LABEL = {
     "output_type": "registered output-type template and exemplar",
     "objective_cascade": "objective cascade and parent links",
     "marketing_brief": "marketing brief with its required sections",
+    "SKILLS_USED": "skills that shaped the content brief",
+    "seo_lock": "SEO lock for a Japanese Note article",
+    "title_gate": "title gate for a Japanese Note article",
     "fix_record": "fix record objective and missed stage",
     "visual_identity": "visual-identity option-generation packet",
     "perception_flow_packet": "Perception Flow Model show packet",
@@ -2327,6 +2330,7 @@ class Gate:
             rep.fail("objective_cascade", "[OBJ_CASCADE_MISSING_OBJECTIVE] --require-objective-cascade is set, but manifest has no objective_cascade or fix_record block.")
         check_objective_cascade(rep, m, dtype, root, stage, self.resolve)
         check_marketing_brief(rep, m, dtype, root, stage, self.resolve, getattr(self.o, "require_marketing_brief", False), getattr(self.o, "marketing_brief_checker", None))
+        check_content_skills(rep, m, dtype, stage)
         if getattr(self.o, "require_visual_identity", False) and stage == "show" and m.get("visual_identity") is None:
             rep.fail("visual_identity", "[VI_MISSING_RESEARCH] --require-visual-identity is set, but manifest has no visual_identity block.")
         check_visual_identity(rep, m, dtype, root, stage, self.resolve)
@@ -2336,6 +2340,92 @@ class Gate:
         if log_path and rep.missing:
             append_failure_log(log_path, m.get("run_id"), manifest_path, dtype, stage, rep)
         return rep, m
+
+
+# ---------------------------------------------------------------- content skills record (v2.5.7)
+
+CONTENT_TYPES = {"article", "social_post", "carousel", "brief"}
+CONTENT_OUTPUT_RE = re.compile(r"(?:^|[-_ ])(article|note|slides?|slide[-_ ]deck|post|carousel)(?:$|[-_ ])", re.I)
+
+
+def _recorded(v):
+    if v is None or isinstance(v, (bool, dict, list)):
+        return False
+    t = str(v).strip()
+    return bool(t) and not re.fullmatch(r"<[^>]*>", t)
+
+
+def _is_japanese_note_article(m, dtype):
+    """Detect a Japanese Note article from deliverable.platform and deliverable.language,
+    the existing live_surface platform, or a Japanese Note output type."""
+    d = m.get("deliverable") if isinstance(m.get("deliverable"), dict) else {}
+    out = m.get("output_type") if isinstance(m.get("output_type"), dict) else {}
+    target = dtype
+    if dtype == "brief" and out.get("deliverable_type"):
+        target = out.get("deliverable_type")
+    if target not in ("article", "brief"):
+        return False
+
+    platforms = [d.get("platform")]
+    ls = m.get("live_surface")
+    if isinstance(ls, dict):
+        items = ls.get("items") or []
+        if isinstance(items, dict):
+            items = [items]
+        platforms += [it.get("platform") for it in items if isinstance(it, dict)]
+    on_note = any(str(x or "").strip().lower() in ("note", "note.com") for x in platforms)
+
+    out_name = str(out.get("name") or "").strip().lower()
+    japanese_note_output = bool(re.search(r"(?:^|[-_ ])note(?:$|[-_ ])", out_name)) and bool(
+        re.search(r"(?:^|[-_ ])ja(?:$|[-_ ])", out_name))
+
+    language = str(d.get("language") or "").strip().lower()
+    # A Note article with no declared language still needs the Japanese Note checks,
+    # so leaving the language out cannot skip them. An explicit other language opts out.
+    if language and language not in ("ja", "ja-jp", "japanese"):
+        return False
+    return on_note or japanese_note_output
+
+
+def check_content_skills(rep, m, dtype, stage):
+    """Objective: a content brief records which skills shaped it, and a Japanese Note
+    article passes the SEO and title gates before it is dispatched or shown."""
+    if stage not in ("dispatch", "show"):
+        return
+    d = m.get("deliverable") if isinstance(m.get("deliverable"), dict) else {}
+    if d.get("foundation_sheet") in ("perception-flow", "brand-holotype") and d.get("public_facing") is False \
+            and not (dtype in TYPES and TYPES[dtype]["creative"]):
+        return
+    out = m.get("output_type") if isinstance(m.get("output_type"), dict) else {}
+    content = dtype in CONTENT_TYPES
+    if not content and dtype in TYPES and TYPES[dtype]["creative"]:
+        content = bool(CONTENT_OUTPUT_RE.search(str(out.get("name") or "")))
+
+    if content:
+        used = m.get("SKILLS_USED")
+        if not isinstance(used, list) or not used:
+            rep.fail("SKILLS_USED", "[SKILLS_USED_MISSING] A content brief needs a SKILLS_USED list of {slug, version, step} recording the skills that shaped it. Run pre-flight skill discovery and record each skill.")
+        else:
+            for i, entry in enumerate(used, 1):
+                missing = [k for k in ("slug", "version", "step") if not isinstance(entry, dict) or not _recorded(entry.get(k))]
+                if missing:
+                    rep.fail("SKILLS_USED", "[SKILLS_USED_MISSING] SKILLS_USED entry %d lacks %s." % (i, ", ".join(missing)))
+
+    if _is_japanese_note_article(m, dtype):
+        seo = m.get("seo_lock")
+        seo_ok = False
+        if isinstance(seo, dict):
+            seo_ok = seo.get("slug") == "seo-writing-ja" and _recorded(seo.get("version")) and (
+                _recorded(seo.get("lock_id")) or _recorded(seo.get("path")))
+        elif isinstance(seo, str):
+            ns = re.fullmatch(r"not supplied:\s*(.+)", seo.strip(), re.S)
+            seo_ok = bool(ns and _recorded(ns.group(1)))
+        if not seo_ok:
+            rep.fail("seo_lock", "[SEO_LOCK_MISSING] A Japanese Note article needs seo_lock with slug seo-writing-ja, its version, and a lock_id or path, or \"not supplied: <reason>\" with a reason.")
+        title = m.get("title_gate")
+        if not (isinstance(title, dict) and _recorded(title.get("version"))
+                and str(title.get("result") or "").strip().lower() == "pass"):
+            rep.fail("title_gate", "[TITLE_GATE_MISSING] A Japanese Note article needs title_gate with the japanese-note-channel version and result PASS, showing the title was checked against its Field 2 gate (title length and front-loading).")
 
 
 # ---------------------------------------------------------------- marketing brief (v2.2.0)

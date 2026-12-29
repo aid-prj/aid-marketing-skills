@@ -75,14 +75,18 @@ FOUNDATION_OK = """foundation:
     perception_flow: {path: locks/perception-flow-lock.md, lock_status: locked}
 """
 
-SKILLS_ARTICLE_OK = f"""skills_loaded:
+SKILLS_ARTICLE_OK = f"""SKILLS_USED:
+  - {{slug: marketing-brief, version: "1.2.0", step: brief}}
+skills_loaded:
   - {{name: foundation-order-gate, repository: aid-marketing-skills, version: "1.1.0", sha256: "{SAMPLE_SHA}"}}
   - {{name: stac-objective-setting, repository: aid-marketing-skills, version: "1.0.0", sha256: "{SAMPLE_SHA}"}}
   - {{name: research-skills-before-iterating-output, repository: aid-marketing-skills, version: "1.2.0", sha256: "{SAMPLE_SHA}"}}
   - {{name: reuse-freshness-gate, repository: aid-marketing-skills, version: "1.0.0", sha256: "{SAMPLE_SHA}"}}
 """
 
-SKILLS_BRIEF_OK = f"""skills_loaded:
+SKILLS_BRIEF_OK = f"""SKILLS_USED:
+  - {{slug: marketing-brief, version: "1.2.0", step: brief}}
+skills_loaded:
   - {{name: foundation-order-gate, repository: aid-marketing-skills, version: "1.1.0", sha256: "{SAMPLE_SHA}"}}
   - {{name: stac-objective-setting, repository: aid-marketing-skills, version: "1.0.0", sha256: "{SAMPLE_SHA}"}}
   - {{name: pre-flight-skill-discovery, repository: aid-marketing-skills, version: "1.0.0", sha256: "{SAMPLE_SHA}"}}

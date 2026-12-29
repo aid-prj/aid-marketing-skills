@@ -3,7 +3,7 @@
 Run these commands from the `skills/dispatch-quality-gate` folder, or from the folder where the gate is installed.
 
 1. Check the starting point. Read the strategy, target priorities, brand definition, and reader journey in order, then the brief. Do the research and lock the objective and scoring criteria before drafting.
-2. Copy `assets/aid-run-manifest.template.yaml` to the task folder as `aid-run-manifest.yaml`. Record each skill's library, version, and SHA-256, and name a reviewer who did not make the work.
+2. Copy `assets/aid-run-manifest.template.yaml` to the task folder as `aid-run-manifest.yaml`. For a content brief, record `SKILLS_USED`; for a Japanese Note article, also record the platform, language, `seo_lock` and `title_gate`. Record each skill's library, version, and SHA-256, and name a reviewer who did not make the work.
 3. If the work is locked to a saved commit, record that commit in `frozen_main_sha`. The gate checks each skill against that commit first.
    - A hash that differs from the saved commit fails.
    - A changed file on current main with the same version produces a warning listing the change.

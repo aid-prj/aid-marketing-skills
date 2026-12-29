@@ -1,4 +1,4 @@
-# Run manifest format (dispatch-quality-gate v2.5.6)
+# Run manifest format (dispatch-quality-gate v2.5.7)
 
 One file named `aid-run-manifest.yaml` per delegation brief and per deliverable, saved beside the brief or output.
 
@@ -9,6 +9,7 @@ The parser reads a subset of YAML: mappings, lists, lists of mappings, inline li
 | Field | Content | dispatch | show |
 |---|---|---|---|
 | `deliverable.type` | One of `profile_visual`, `visual`, `profile_text`, `social_post`, `article`, `brief`, `internal_research`, `skill_change` | required | required |
+| `deliverable.platform`, `deliverable.language` | Platform and language of the deliverable. A Japanese Note article has `platform: note` and `language: ja`. See below. | required for Japanese Note articles | required for Japanese Note articles |
 | `deliverable.public_facing` | `true` or `false` | required | required |
 | `deliverable.foundation_sheet` | Objective: the foundation sheet can be completed before its downstream brief. Set to `perception-flow` or `brand-holotype` only when the internal deliverable is that foundation sheet itself. With a non-creative type and `public_facing: false`, no marketing brief is required. Reader-facing pieces still require a marketing brief. | optional | optional |
 | `deliverable.shown_to_owner` | `true` or `false` | optional | optional |
@@ -29,6 +30,18 @@ The parser reads a subset of YAML: mappings, lists, lists of mappings, inline li
 | `reviewer.name`, `reviewer.verdict` | Reviewer other than the maker, and verdict | not checked | required |
 | `live_surface.items[]` | Per platform: `evidence_source: live_platform_page`, `desktop_screenshot`, `mobile_screenshot`, `measured_visible_area.desktop`, `measured_visible_area.mobile`, `content_inside_visible_area: true` | not checked | required for `profile_visual`, `visual`, `profile_text` |
 | `score_ledger.path`, `score_ledger.row_ref` | Ledger file and text identifying the row | not checked | required |
+
+## Skills used, SEO lock and title gate (v2.5.7)
+
+Objective: a content brief records which skills shaped it, and Japanese Note articles do not skip the SEO and title gates. These checks run at both `--stage dispatch` and `--stage show`.
+
+| Field | Content | Refusal |
+|---|---|---|
+| `SKILLS_USED` | A non-empty list for every `article`, `social_post` and `carousel`, for slides (a creative deliverable whose `output_type.name` names slides), and for every `brief`. Each entry is `{slug, version, step}`: the skill that shaped the brief, its version, and the step where it was used. All three fields are required. This record is separate from `skills_loaded`, which verifies the files loaded for the run. | `SKILLS_USED_MISSING` |
+| `seo_lock` | Japanese Note articles only: `{slug: seo-writing-ja, version: "<x.y.z>", lock_id: <lock id>}`, or `path` in place of `lock_id`. Alternatively, the string `"not supplied: <reason>"` with a non-empty reason. | `SEO_LOCK_MISSING` |
+| `title_gate` | Japanese Note articles only: `{version: "<x.y.z>", result: PASS}`, with the `japanese-note-channel` version used to check the title against its Field 2 gate (title length and front-loading). | `TITLE_GATE_MISSING` |
+
+An article or brief is a Japanese Note article when `deliverable.platform` is `note` (or an existing `live_surface.items[]` entry has `platform: note`), or when `output_type.name` names a Japanese Note output such as `note-long-form-article-ja`. Declare `deliverable.language: ja`. A Note article with no language is checked as Japanese; an explicitly different language skips the two Japanese Note checks. Internal foundation sheets that need no marketing brief are exempt.
 
 ## N/A
 

@@ -11,6 +11,7 @@
 - v0.1.3 / v0.1.4 (2026-12-27): Added the PNG visual-summary image terminal gate (superseded by UX-LIB-01 Dual-Mode Output) and Delivered-Sheet Gate.
 
 ## Changelog
+- v0.5.10 (2026-12-29): Objective: routed work uses the current dispatch gate. Synced the Front Door, Field 5 and Field 8 pins to dispatch-quality-gate v2.5.7, and set the rules header skill version to v0.5.10. Routing rows are unchanged.
 - v0.5.9 (2026-12-29): Objective: routed work uses the current dispatch gate. Synced the Front Door, Field 5 and Field 8 pins to dispatch-quality-gate v2.5.6. Routing rows are unchanged.
 - v0.5.8 (2026-12-29): Objective: the triage version identifies which brief and gate versions the routing names, so routed work uses the current ones. Synced the Front Door, Field 5 and Field 8 pins to marketing-brief v1.2.0 and dispatch-quality-gate v2.5.5, and set the rules header skill version to v0.5.8. Routing rows are unchanged. Fix record: at the brief and gate version update, those pins moved to the new versions, but front-door-triage stayed at v0.5.7; an independent review found the mismatch.
 - v0.5.7 (2026-12-29): Synced the Field 8 and routing pins to `dispatch-quality-gate` v2.5.4, and set the rules header skill version to v0.5.7.
