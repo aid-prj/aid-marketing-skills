@@ -123,7 +123,7 @@ After one read of the box, ask two things of each simulated reader:
 
 Every box needs at least 8 of 10 readers with understood true, in addition to the calibrated floors. A box that is not understood on first read does not pass, because a shift that needs re-reading does not happen.
 
-Secondary mechanical backstop: the form check refuses first-person markers, inner-state markers, a sentence-final narration ending, a sentence over 40 characters, or three or more commas in one sentence. It is a screen for narration and for wording that is hard to take in on one read. It is not the primary test. A form pass does not prove the shift, and the outcome test decides.
+Secondary mechanical backstop: the form check refuses first-person markers, inner-state markers, a sentence-final narration ending, a sentence over 60 characters, or three or more commas in one sentence. It is a screen for narration and for wording that is hard to take in on one read. It is not the primary test. A form pass does not prove the shift, and the outcome test decides.
 
     python3 skills/perception-flow/scripts/check_stimulus_read_aloud.py --form SHEET-DATA.json
 

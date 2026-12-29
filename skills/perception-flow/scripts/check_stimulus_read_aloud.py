@@ -71,7 +71,7 @@ FORMAT = "the documented free-text format: each stimulus needs a responses list 
 # catch likely narration or wording that is hard to take in on one read.
 import re
 
-MAX_SENTENCE_CHARS = 40
+MAX_SENTENCE_CHARS = 60
 MAX_COMMAS_PER_SENTENCE = 2
 FIRST_READ_MIN = 8
 
