@@ -27,7 +27,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Miles
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (dated competitor offer/pricing audit, primary industry-data verification, and internal win-loss/capability review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：対象の組織または事業の名前、業種、比べる相手となる同じ業種の範囲、決める人の名前、適用を始める日。
@@ -41,7 +41,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Miles
 9. やらないこと：この類型で扱わないものを名前で挙げる（例：タイプ名だけで施策を決めること、別の戦略フレームワークを持ち込むこと、人や部門の評価に使うこと）。
 10. 出典行：最後に次の行をそのまま置く。
 出典：Raymond E. Miles、Charles C. Snow『Organizational Strategy, Structure, and Process』（McGraw-Hill、1978年）。組織が環境に適応する3つの問題への答えの組み合わせで、戦略タイプを読み解く類型である。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

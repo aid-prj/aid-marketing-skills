@@ -26,7 +26,7 @@ Before producing any final recommendation, diagnosis, or commitment with **ZMOT,
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (CRM/transaction cohort pull, qualitative buyer-need interviews, and segment size/profitability verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Zero Moments identified: the specific pre purchase research moments for this product, category, and brand, stated as the questions shoppers actually ask and the places they ask them, from evidence supplied, or "not supplied".
 Field 2. Mental model placement: where this case sits in the sequence stimulus, then Zero Moment of Truth, then First Moment of Truth at the shelf, then Second Moment of Truth in experience, with the experience feeding the next person's Zero Moment of Truth. The Ultimate Moment of Truth is recorded separately as a secondary addition, never as part of the 2011 core.
 Field 3. ZMOT evidence and sources: the sources shoppers use at the Zero Moment of Truth for this case (search, ratings and reviews, brand and retailer sites, friends and family, video, and other supplied sources), what the shopper finds for this brand in each, and the evidence state per source, or "not supplied".
@@ -34,7 +34,7 @@ Field 4. Presence and answer fit: whether the brand is present where the Zero Mo
 Field 5. Break point and what not to do: the earliest point where the Zero Moment of Truth fails for this case, and the named moves this framework says not to do here, including answering a different question from the one asked, and treating the Zero Moment of Truth as an afterthought beside stimulus, shelf, and product plans.
 Field 6. Planning decision: one decision (win this Zero Moment first, fix presence or answer fit first, or hold for evidence), the owner for the Zero Moment of Truth work, what will be checked next, and one sentence on what this reading does not show.
 Credit line, written exactly as the last line of every output: 出典：Jim Lecinski, "Winning the Zero Moment of Truth", Google, 2011.
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - ZM1. Is ZMOT placed between stimulus and the shelf, with FMOT as shelf and SMOT as experience?

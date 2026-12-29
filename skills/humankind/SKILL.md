@@ -33,7 +33,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Human
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 1. People record: the people this brand serves, named as people (never as consumers, customers, purchasers or patrons), with what is supplied about their behaviour, their beliefs, their biggest fears and their greatest loves, and the things they need and the things that make them need them. Each point is marked supplied or not supplied. A point that is not supplied is written as not supplied, never filled in from imagination.
 2. Human Purpose statement: one sentence stating what the brand means, what it believes and stands for, and why, in human terms. The statement is checked on the line under it: it is not a promise, not a position and not a benefit; if it names a product feature, a price or a claim against a rival, it is rewritten or the output holds on this item.
 3. Behaviour change target: the change the work aims at, stated as how the named people think, feel and ultimately behave now, and how they would think, feel and behave if the Act worked. Each of the three is tied to a case fact or marked not supplied. No behaviour change may be claimed as already achieved; the target is a target.
@@ -43,7 +43,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Human
 7. Exclusions and hold line: the moves this framework refuses for this case, named one by one (at minimum, any message only proposal and any purpose written as a promise, a position or a benefit that the run rejected); then every point whose evidence is not supplied, named in a hold line; and the whole output marked settled or provisional accordingly.
 出典行：最後に次の1行をそのまま書く。
 出典：HumanKind（Leo Burnett、Tom Bernardin と Mark Tutssel、2010年）。本スキルは Leo Burnett の公表資料に基づく。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 The items are produced in the block's order: the People record; the Human Purpose statement with its check line; the behaviour change target; the Act specification; the four pillar audit; the scale score and verdict; the exclusions and hold line; and the credit line as the output's last element, character exact.
 

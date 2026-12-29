@@ -23,7 +23,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Worki
 
 ## F3 MANDATORY OUTPUT RULES
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 The output is one unit-economics calculation record with the following fields in this order, followed by the credit line as the last line. A figure not supplied is recorded as not supplied and the calculation stops there, never estimated.
 
 Field 1. Step 1, Average Order Value. The reader's AOV, as the reader's real figure in the reader's currency, and the ground it rests on as the reader states it (for example, the reader's own sales over their own period), or as not supplied.
@@ -40,7 +40,7 @@ Field 6. Hold and open line. Every figure not supplied, the step the calculation
 
 出典行：最後に次の1行をそのまま書く。
 出典：ライブラリ管理者「this skill 1件あたりの経済から逆算する広告の物差し」v0.1、2026-12-21。土台はXの実務投稿1件（DTC Midas @DTCMidas、2026-01-07、保存140件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[Local]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## Procedure
 

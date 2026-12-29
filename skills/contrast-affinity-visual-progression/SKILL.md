@@ -16,7 +16,7 @@ Scope statement, on the skill's face: this skill produces only the Master's own 
 Pin: Bruce Block, The Visual Story: Creating the Visual Structure of Film, TV, and Digital Media, Routledge, third edition, 2021 (first edition Focal Press 2001; second edition 2008; ISBN 9781315794839 ebook); text layer read 2026-12-20 from two publisher side PDFs saved (the publisher preview carrying Chapters 1 and 2; Routledge's own Chapter 9 download). Confirmation [P]: Routledge's catalogue page for the third edition, read 2026-12-20. Evidence labels: [A] the pinned book, [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material, [Local] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No numeric threshold, contrast ratio, or effect size for visual intensity is supplied by the pinned source, and no run states one; counts in a run come only from the case facts.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：対象の作品または画像の並びの名前、媒体（チラシ、ページ、写真の並び、短い動画など）、作る人と決める人の名前、適用を始める日。
@@ -30,7 +30,7 @@ Pin: Bruce Block, The Visual Story: Creating the Visual Structure of Film, TV, a
 9. 確かめ方：物語のグラフと成分ごとのグラフを上下に並べて描くこと、変化する成分すべてに物語側の理由があること、変えていない成分の一覧があること。この3つで確かめる、と書く。
 10. 出典行：最後に次の行をそのまま置く。
 出典：Bruce Block『The Visual Story: Creating the Visual Structure of Film, TV, and Digital Media』（Routledge、第3版、2021年）。コントラストは視覚の強さを高め、アフィニティは視覚の強さを弱める。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

@@ -15,7 +15,7 @@ Scope statement: this skill produces only the five-field plain result at F3, fro
 Pin: library original. Basis is the project's own plain-explanation layer standard (template v1.3 layer applied across the catalogue on 2026-12-19; settled rules in template v1.4 sections 15 to 17, prevention pack sections E and F, and the plain blocks of passed skills), plus content plan v9 section 4.3 for the staffer shape. Labels: [Local] local design throughout. Absent evidence: "not supplied". No external author is claimed.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. 結論: the framework output's own conclusion in one sentence, in everyday Japanese, with the same certainty as the framework output. If the framework output marks its conclusion provisional, unconfirmed, or open, Field 1 carries that openness in plain words and never upgrades it to a settled decision.
 Field 2. なぜ: two to three sentences giving only the reasons the framework output itself gives, in the framework output's own order of weight. No cause, fact, or number that the framework output does not state may be added. Numbers carried into this field are copied exactly from the framework output, at most three numbers in Fields 1 to 4 combined, and a table in the framework output is rendered as its one or two decision-changing rows in plain sentences, never as a copied table and never with a row the framework output does not contain.
 Field 3. 次にやること: up to three actions for this week, each naming who, when, what, and the effort and money where the framework output supplies them. Every action is an observation, a check, or an evidence-gathering step that the framework output itself calls for, or a step the framework output itself names. No strategic selection, investment decision, or implementation plan the framework output does not contain may be introduced. Where the framework output leaves a decision open to the owner or reader, this field names that decision as that person's decision and gates later steps on it, without deciding it or steering it past the framework output's own conclusion. Where who or when is not in the framework output, the item is marked 【要確認】 rather than filled in.
@@ -23,7 +23,7 @@ Field 4. スタッフへの伝え方: two to three sentences the reader can say 
 Field 5. 足りない点の知らせ: every point the plain reader needs that the framework output leaves ambiguous, missing, or in unexplained jargon with no honest plain replacement, listed plainly as a gap to be settled in the framework output, each with what is missing and who must supply it. A gap is flagged here, never filled in Fields 1 to 4. If there is no such gap, this field states なし.
 Jargon rule for Fields 1 to 4: at most three framework terms, each replaced by a plain word or explained in everyday words in the same sentence at first use, and the same plain word used every time after. A term with no honest plain replacement is not used in Fields 1 to 4 and is flagged in Field 5. No evidence tags, rule numbers, framework IDs, version labels, or other frameworks or authors appear in Fields 1 to 4.
 Credit line, written exactly as the last line of every output: 出典：ライブラリの平易な説明レイヤー標準、2026年12月19日。ライブラリ内製であり、外部の著者の理論ではない。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - PT1. Does Field 1 carry the source conclusion in one plain sentence at the source's own certainty, with no upgrade?

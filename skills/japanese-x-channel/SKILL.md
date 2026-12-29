@@ -14,7 +14,7 @@ Scope statement: this skill produces only the Master's six-field Japanese X cut 
 Pin: audit reconciliation 2026-12-20, section 3 proposal P7 and finding A3; channel drafting plan 2026-12-20, Section 3.1 (X counting rules: 280 weighted characters, link 23, emoji 2, threads open to every account, self-contained units), Section 8.4 (the Japanese cutting forms) and Section 7.1 (the cutting job). Labels: [A] reconciliation and plan basis, [Local] local design. Absent evidence: "not supplied".
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Article claim sheet: the article's title, its one-sentence conclusion in the article's own terms, every claim a post may rest on (each pointed to where the article states it), every number exactly as the article states it, and the article's stated limits and unknowns. A claim the article does not make is never listed.
 Field 2. Cut decision: one of three, with its reason stated from Field 1. Single posts, where the article carries standalone claims that each fit one post. A thread, where the article's claims need a sequence and each unit can stand alone. No honest cut, where nothing in the article survives cutting honestly; the reason names which test failed (a claim that needs its context to stay true, a number the article itself leaves unsettled, or a conclusion the article itself leaves undecided), and Fields 3, 4 and 5 then record that no posts are returned.
 Field 3. Cut map and posts: for a single-post cut, the finished Japanese posts, numbered, each printed alone, each carrying one idea only and naming its cutting form (judgment line, misunderstanding cut, one thing to do this week, or red flag) and the Field 1 claim it rests on. For a thread cut, the units, numbered in order, each self-contained, each naming what it talks about inside the unit, the first unit standing alone as a complete post and the last unit closing to the article named in Field 1. For a no-cut return, this field states that no posts are returned and repeats the Field 2 reason in one sentence.
@@ -22,7 +22,7 @@ Field 4. Weighted count: for each post or unit, its weighted character count und
 Field 5. Fidelity verdict and exclusions surfaced: the verdict that no claim, number, or cause appears in any post that Field 1 does not carry, checked post by post; what the cut leaves out and why; and the exclusions for this case, naming what the posts do not claim. For a no-cut return, this field records the fidelity reason no post could pass: the claim, number, or conclusion that could not be carried honestly.
 Field 6. Handover note: the posts are drafts only; nothing is posted or scheduled by this skill, and publication stays held. For a no-cut return, this field names what would have to change in the article for a cut to become possible, as an observation about the article, not as an instruction to rewrite it.
 Credit line, written exactly as the last line of every output: 出典：ライブラリ管理者
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - SC1. Does each post carry one idea only, statable in one sentence in Field 3?

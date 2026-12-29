@@ -8,7 +8,7 @@ description: "Keeps AI-written corporate text in the brand voice and free of AI-
 # AI Output Quality and Voice Control (Corporate Brand-Voice System)
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Voice Reference Pack (`voice_reference`):
 - Collect **1 to 3 real company-published approved texts** per active surface (taken from `voice-system-builder` golden corpus where it exists, otherwise supplied directly by the marketing owner).
 - Explicitly forbid vague mood-word instructions (such as 「人間らしく」, 「自然な日本語で」, 「親しみやすく」) as standalone style direction; real company prose is the anchor.
@@ -71,7 +71,7 @@ Field 8. Sample Set, Drift Logging, and Continuous Refresh Loop (`sample_set`, D
 
 Credit line, written exactly as the last line of the framework output:
 出典：ai-output-quality-and-voice-control「AI出力品質・ブランドボイス統制システム（社内テキスト品質基準と推敲プロトコル）」はライブラリの独自メソッドです。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## Procedure
 1. Verify Stage 3 Locked AI Governance Mandate and collect 1 to 3 real company-published reference texts per active surface (Field 1, using `voice-system-builder` golden corpus where available).

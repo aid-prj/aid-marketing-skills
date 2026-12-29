@@ -27,7 +27,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Five 
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (core-business financial and bottleneck audit, dated market/competitor evidence sweep, and internal capability/resource review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：対象の組織または事業の名前、読み取る期間、決める人の名前、適用を始める日。
@@ -41,7 +41,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Five 
 9. やらないこと：この読み取りで扱わないものを名前で挙げる（例：次に採るべき戦略の選択、業績の良し悪しの判定、別の戦略フレームワークによる分析）。
 10. 出典行：最後に次の行をそのまま置く。
 出典：Henry Mintzberg「The Strategy Concept I: Five Ps for Strategy」（California Management Review、1987年、30巻1号、11-24頁）。戦略は計画・策略・パターン・位置・見方の5つの意味で読む。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

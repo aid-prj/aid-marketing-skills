@@ -15,7 +15,7 @@ Scope statement: this skill produces only the Master's seven-field structural ed
 Pin: Skills Map v0.3, Part C entry W-27, held locally and read first-hand. Labels: [A] Map-held, [Local] local design. Absent evidence: "not in inputs" for input gaps, "not supplied" for source gaps. Credit the library only; no external author. Not held: developmental editing guides (unnamed in the entry); the Senior editor (simulated) seat (not a text).
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Draft inventory: the draft identified by its exact title, its channel and language, its intended reader, and its sections listed in their supplied order, each with a one line summary taken only from the draft as supplied; any part of that account that is not in the inputs is marked not in inputs, and the draft is not altered, completed, or summarised from memory in this field.
 Field 2. One point and title clarity: the one point the draft makes, stated in one sentence drawn only from the draft as supplied, or a statement that no one point can be drawn from it and why; and the title clarity check, from the title alone a first reader can say what the piece teaches, stated as pass or fail with the reason, a fail recorded here and returned to the title owner, never fixed by retitling inside this run.
 Field 3. Structure map: every section of the draft, in its supplied order, with one verdict per section, keep in place, move (with the position it moves to), cut, split, or merge (with the section it merges into), and the reason for each verdict tied to the one point in Field 2 and to the intended reader; a section whose verdict depends on a part marked not in inputs is held, not decided by guess.
@@ -24,7 +24,7 @@ Field 5. Claim support at the structure level: each central claim of the draft, 
 Field 6. Edit instruction set and scope record: the structural changes as an ordered instruction set for the writer, in the order the writer should make them, covering only moves, cuts, splits, merges, and the missing parts to be supplied, with no rewritten section text, no line edits, and no finishing checklist; and each request inside the run that fell outside this skill's scope, named with where it belongs (line editing, the style guide, or the final gate), including any finishing checklist request, which is recorded as out of scope because that skill was retired.
 Field 7. Structural decision: one decision, ready for line editing, ready with holds, refused, or stopped, with the reason; a draft whose central claim is marked not supported in Field 5 is never marked ready in any form, a draft too thin to edit structurally is stopped with what is missing named in Field 4, and a draft whose one point cannot be drawn in Field 2 is never marked ready until that is settled.
 Credit line, written exactly as the last line of every output: Source: Library maintainers, Structural Editing, 2026. Credit the library only.
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - ST1. Was Field 1 written before any verdict, with the draft identified and its sections listed in supplied order from the draft as supplied only, and gaps marked not in inputs?

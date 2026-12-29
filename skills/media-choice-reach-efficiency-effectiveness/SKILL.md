@@ -33,7 +33,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Media
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 見出しは「媒体・接点の選定」とする。次の項目を、この順番で、すべて1回ずつ書く。
 目的：この選定が仕える目的を1文で書く。あわせて、必要なパーセプション（お客さんに生まれてほしい受け取り方）と、望ましい行動（続けてほしい行動）を、ケースにある言葉で書く。ケースにない目的を足さない。
 候補：ケースに出てくる媒体・接点だけを、ケースの名前のまま挙げる。ケースにない媒体・接点を足さない。
@@ -43,7 +43,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Media
 まだ決めないこと：この選定で決めていないことと、足りない材料を書く。
 出典行：最後に次の1行をそのまま書く。
 出典：Marketer originals（Brand Holotype Model / Perception Flow）「Channel Selection：Reach × Efficiency × Effectiveness」、Methods Index TT-18。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 The items are produced in the block's order, each exactly once, and the credit line (出典行) is the framework output's last element, character-exact.
 

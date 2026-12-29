@@ -32,7 +32,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Conte
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (90-day owned-channel performance pull, buyer-question/search-demand audit, competitor whitespace scan, and editorial capacity check). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Intake Pacing & Solo/Pilot Mode (会話ペースと暫定スタート規約):
 - **Turn-Pacing Cap (質問上限):** Ask at most 3 to 4 plain-Japanese questions per turn. Never dump all six strategic anchors, 10 CEPs, and a full two-column asset matrix in a single turn.
 - **Solo / Pilot Mode (1人マーケ・初回パイロットモード):** When the marketer has limited time (e.g., before a weekly sync) or lacks a formal approved strategy document, unlock Pilot Mode: lock only (1) one business outcome, (2) 3 core weekday Category Entry Points (CEPs), and (3) top 3 existing assets, accepting an informal verbal brief tagged `暫定 (Provisional)` in an Assumption Ledger. Defer the full 8-10 CEP list and 100-point topic rubric to the next backlog cycle so the team can move into drafting a first flagship piece immediately.
@@ -87,7 +87,7 @@ Field 7. Closed-Loop Feedback Cycle & Kill Criteria (Step 7): fixed 2-to-4-week 
 
 Credit line, written exactly as the last line of the framework output:
 出典：content-type-optimizer「コンテンツタイプ・オプティマイザー（7ステップ Mission-to-Asset 設計）」はライブラリの独自メソッドです。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## Procedure
 1. Lock the six Step 1 Strategic Anchors from approved strategy, audience/CEP inputs, and real asset records (Field 1).

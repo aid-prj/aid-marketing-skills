@@ -33,7 +33,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Inves
 
 ## F3. MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。日本語で書く。
 
 1. 件名行：何への投資か、金額、決める人の名前、日付を1行で書く。
@@ -48,7 +48,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Inves
 10. 決めたあとの記録：決めたあと、いつ、何の数字を、4のどの数字と比べて見るかを書く。見る日を日付か区切り（例：3か月後の月末）で書く。
 11. 出典行：最後に次の行をそのまま置く。
 出典：投資メモの進め方は、Bessemer Venture Partnersが公開した投資メモ（Shopify、2010年10月12日／Twitch、2012年7月7日。bvp.com/memos）で共通する形をもとに、ライブラリが小さな事業の支出の判断向けに組み立てたものです。特定の会社や人物が作った方法ではありません。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 Reader layers (Master sections 15 and 16, additions only, never replacing the rules above): every output is presented in the order ① まず3行 box, ② the framework output exactly as specified above, ③ plain-explanation block. The plain layers are a chartered explanatory layer of the slide template, not the Master's framework content, and they claim no more than ②. Limits: at most 2 numbers in ①, at most 3 in ③; at most 3 jargon terms, each explained in the same sentence at first use; no evidence tags, rule numbers, or other frameworks in ① and ③; the plain block's next steps are only the memo's own checks and scheduled review, or a decision named as the owner's own open decision with later steps gated on it.
 

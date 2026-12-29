@@ -33,7 +33,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Brand
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 1. Scope and branch decision: the dated brand or business question, the audience or scene it concerns, the evidence available, and the branch selected (Communication Boost, Fan Boost, Future Boost, one or more, or none, with the route away named), with the reason for the selection stated from the evidence. Where the decisive evidence for every branch is missing, the output is a hold naming the missing evidence, and the run does not proceed past this item.
 2. Evidence ledger: every piece of evidence the run uses, with its kind (observed customer language, community or stakeholder account, future, society or brand record), its date or period, its scope, and its uncertainty. An item the case does not supply is written as not supplied, never filled in.
 3. Branch work, only for the branches selected in item 1, each in its own block:
@@ -46,7 +46,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Brand
 6. State line: the output marked settled or provisional, with the reason.
 出典行：最後に次の1行をそのまま書く。
 出典：Brand Boost Method（ADKマーケティング・ソリューションズ、2024年）。原典は同社の公開資料（2024年7月22日発表資料と2024年8月28日開発者インタビュー）に基づく。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 The items are produced in the block's order: the scope and branch decision; the evidence ledger; the branch blocks for the selected branches only, with unselected branches recorded as not assessed; the fact sheet and claim gate; the alternatives, exclusions and holds; the state line; and the credit line as the output's last element, character exact.
 

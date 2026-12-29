@@ -28,7 +28,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Insig
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (prior-feedback audit, decision-question and kill-criteria sign-off, and verified participant screening frame). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：説明する行動（続いている選択、または続いている不選択）を一文で書く。誰の行動か、材料の出所（誰の、どんな記録か）と件数、決める人の名前、実施する日を書く。
@@ -42,7 +42,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Insig
 9. やらないこと：この方法で扱わないものを名前で挙げる（例：共感文の作成、動機の割合や順位の主張、購入直前の困りごとの発明、施策そのものの決定）。
 10. 出典行：最後に次の行をそのまま置く。
 出典：Methods Index TT-08「インサイトの定義（緊張・摩擦・矛盾）」。定義の本文は、インストール済みMarketerの企画GPT基礎資料（references/originals/kikaku/08_Marketing_Foundation.md）第2節による。作成：ライブラリ管理者。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

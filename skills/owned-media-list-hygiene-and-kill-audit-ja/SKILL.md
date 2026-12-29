@@ -29,7 +29,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Owned
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (monthly metrics export, operator time-log pull, monthly cost record, pre-committed trigger lookup, and consent-record check). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Every execution of this skill MUST output exactly these seven fields in order, with zero extra sections and zero omitted fields.
 
 ### Field 1. Audit Window and Signal-Quality Calibration
@@ -117,7 +117,7 @@ Gate rule:
 - Author credit: Library maintainers
 - Handoff targets: `owned-media-platform-selection-ja` (if `ROLLBACK` triggered), `b2b-newsletter-deliverability-and-compliance-ja` (if `PAUSE` triggered), `b2b-newsletter-writing-and-subject-line-ja` (if click-to-trial needs copy tightening).
 - Exact skills executed in this run.
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - Verify all 7 fields exist in order.

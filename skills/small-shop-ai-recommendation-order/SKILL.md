@@ -58,7 +58,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Small
 
 ## F3 MANDATORY OUTPUT RULES
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 The output is one run record with the following fields in this order, followed by the credit line as the last line. The record states which parts ran in this run and in the source's order; a part not run is recorded as not run, never skipped silently, and a later part run before an earlier one is recorded as out of order, in those words.
 
 Field 1. Basics record (source part 1). Name, address and phone listed identically across sites: checked site by site (each site named, identical or not identical as found). Instagram linked with Google Maps (linked, or not). Pages answering customers' likely questions: published (each page identified, with the question it answers), or none published. Any inconsistency found is recorded as found, not corrected silently.
@@ -75,7 +75,7 @@ Field 6. Hold and open line. Every part not run, every basic not yet uniform, an
 
 出典行：最後に次の1行をそのまま書く。
 出典：ライブラリ管理者「this skill AIにすすめられる店になるための、小さな店の仕事の順番」v0.1、2026-12-21。土台はXの実務投稿1件（なつゆめ @hatsu_note、2026-11-30、保存358件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[Local]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
 

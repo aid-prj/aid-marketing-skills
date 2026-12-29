@@ -20,7 +20,7 @@ Scope statement: this skill produces only the seven-field Diagram Clarity and Ta
 - Missing source data or missing paired Markdown twin is recorded as "not supplied" (in Japanese reader text: 材料なし) and blocks a PASS verdict until resolved.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Deliver the seven fields in exact order. Every check must end with an explicit status (`PASS`, `FIX`, or `BLOCK`) and a concrete one-line remediation when not `PASS`.
 
 Field 1. Asset intake and style-token lock:
@@ -84,7 +84,7 @@ Field 7. Gate score and pass/fix disposition:
 - Output exact disposition: `PASS (ready to publish)` or `FIX REQUIRED` with an ordered list of exact edits to apply before re-rendering.
 
 Credit: Library maintainers
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - Rendered image was visually inspected (not inferred from source text alone).

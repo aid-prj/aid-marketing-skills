@@ -23,7 +23,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Traff
 
 ## F3 MANDATORY OUTPUT RULES
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 The output is one diagnosis record with the following fields in this order, followed by the credit line as the last line.
 
 Field 1. The situation as the reader states it. The landing page; the search-ad traffic arriving at it and the read state (visitors arrive and read but do not convert), each as the reader reports them. The branch check from the caution: if traffic itself is near zero, the record stops here and names discovery (the Row 1 and Row 29 lines) as the prior job, and no table is built.
@@ -42,7 +42,7 @@ Field 7. Hold and open line. Every step not performed, every count not yet in, a
 
 出典行：最後に次の1行をそのまま書く。
 出典：ライブラリ管理者「this skill アクセスはあるのに売れないLP診断」v0.1、2026-12-21。土台はXの実務投稿1件（大澤 @osawa_FlyEdge、2024-06-25、保存145件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[Local]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## Procedure
 

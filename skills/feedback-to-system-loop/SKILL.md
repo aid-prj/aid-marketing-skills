@@ -22,7 +22,7 @@ Before any decision output, verify that all required inputs are supplied, specif
 Run `decision-research-readiness-gate` on these inputs. If input 1, 2, 3, or 4 is missing or unconfirmed, stop immediately and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. If input 5 or 6 is missing, return `HOLD: Research Required` for Steps 2, 4, 5, and 6; the signal may still be captured in the ledger. If input 8 is missing, return `HOLD: Research Required` for verification and closure. Never invent feedback, root causes, objectives, owner decisions, pull request links, or verification results.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 
 ### Stage 0: Evidence gate
 Run `decision-research-readiness-gate` on the Required Evidence Inputs. On a missing or unconfirmed required input, output `HOLD: Research Required` with each gap named, as specified in Required Evidence Inputs.
@@ -125,7 +125,7 @@ Verifier: <role> | Checks run: <list> | Result: PASS / FAIL / HOLD: Research Req
 - To maintainer: <ledger entry and changed skills>
 ```
 
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## Procedure
 1. Collect the Required Evidence Inputs and run `decision-research-readiness-gate`. Stop on any missing input required to start.

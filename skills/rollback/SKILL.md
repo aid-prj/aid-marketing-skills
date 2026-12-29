@@ -8,7 +8,7 @@ description: "Prepare how to undo a change: last good state, trigger, who decide
 # Rollback (変更を元に戻す手順)
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：対象の変更の名前、変更する仕組みや仕事の名前、決める人の名前、変更の日時（実施する時間帯）を書く。
@@ -22,7 +22,7 @@ description: "Prepare how to undo a change: last good state, trigger, who decide
 9. 戻ったことの確かめと記録：戻した後に行う確かめを書く（仕事の中心の作業が最後まで通ること、データの件数や金額が変更前と合うこと、数字が変更前の水準に戻ること）。ツールの成功表示だけでは「戻った」としない。誰が「戻った」と受け入れるかを書く。記録する項目（合図が起きた時刻、決めた時刻と決めた人、実行の時刻、確かめの結果、残っている問題とその担当）も書く。
 10. 出典行：最後に次の行をそのまま置く。
 出典：Rollback（変更を元に戻す手順）は二次資料に基づく。ITserva『What Is a Rollback Plan?』、ITILigence『Rollback Planning: Controls, Risks and Recovery』、Ovoco『How to Configure Rollback Plans and Impact Reports in Any Change Management System』を照合してライブラリが作成した。[SECONDARY basis, see Master section 0.]
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## Procedure (Master section 7 order)

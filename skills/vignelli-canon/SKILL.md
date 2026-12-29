@@ -23,7 +23,7 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 [Local] Table=Output specification | Field=Piece and reader | Type=what the piece is, its format or size and production method if known, who reads it and where, and what the reader must be able to do after reading | Allowed unknowns=format or production method may be not supplied | Dependencies=brief | Next decision=fixes the frame every later field serves
 [Local] Table=Output specification | Field=Meaning | Type=the semantic search result in brief: what this piece must mean and make understood, stated as the one message in the sender's own terms, what the reader must take away, and any element the piece carries that has no meaning, named for removal | Allowed unknowns=the message itself may not be supplied, in which case this field holds the run | Dependencies=brief | Next decision=every tangible choice is traced to this field or removed
 [Local] Table=Output specification | Field=Appropriateness | Type=whether the medium, material, scale, and expression fit this problem, each answered from the case facts with the change required where one does not fit; style preference is never the reason given | Allowed unknowns=a property that cannot be judged from the brief is written as to be checked on the produced piece | Dependencies=Meaning field | Next decision=settles the kind of piece before its layout is fixed
@@ -38,7 +38,7 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 [Local] Item=Decision trail | Value=Keep the direction compact and in field order. Every tangible decision names the Canon rule it follows and the printed page locator. No effect on sales, attention, response, or beauty is stated or implied anywhere in the output. A deliberate break of a Canon preference is recorded in the field it belongs to, as a decision with its reason, never left silent.
 出典行：最後に次の1行をそのまま書く。
 出典：Massimo Vignelli『The Vignelli Canon』（著者自身の小冊子、RIT Vignelli Center for Design Studies所蔵の無償PDF、2009年）
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The fields are produced in the block's order: Piece and reader; Meaning; Appropriateness; Grid; Typefaces; Type sizes and alignment; Color; White space and order; Identity keeping; What not to do in this piece; Missing information and hold; and the credit line (出典行) as the output's last element, character-exact.
 
 ## F4 Mandatory self-check (from the Master, section 13.1)

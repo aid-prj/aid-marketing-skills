@@ -27,7 +27,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Ries 
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer win-loss or switch interviews, buyer-validated competitive alternatives audit, and internal proof-point verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：対象（商品、サービス、会社、人のどれか）、見込み客は誰か、決める人の名前、適用を始める日。
@@ -41,7 +41,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Ries 
 9. 裏づけと続ける力：ねらう位置を支える事実（見込み客の側から見て本当だと言えること）を書く。その位置を築いて守るのに足るお金と範囲（地域や客層を絞る場合はその範囲）か、基本の言い方を何年続けるかを書く。足りない場合は、範囲を絞った形で書き直す。
 10. やらないこと：この枠組みで扱わないものと、位置を弱めるのでやらない手を名前で挙げる（例：今の名前を別の種類の商品に広げること、先行者と同じ土俵での正面攻撃、「一番です」とだけ言う言い方、位置と合わない宣伝や見た目）。最後に次の出典行をそのまま置く。
 出典：Al Ries、Jack Trout『Positioning: The Battle for Your Mind』（McGraw-Hill、2001年）。ポジショニングは商品にするものではなく、見込み客の心にするものである。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

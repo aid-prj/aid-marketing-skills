@@ -32,7 +32,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Synec
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 1. Problem as understood: the problem restated after analysis, in one short paragraph, naming the problem owner, the facts the restatement rests on, and what a solution would have to accomplish. Where the owner's first statement and the restated problem differ, both are given and the difference is named. Any fact the restatement needs but the case does not supply is marked not supplied, and the output is provisional on that point.
 2. Excursion record: one entry for each of the four analogy mechanisms, in this order: direct analogy, personal analogy, symbolic analogy, fantasy analogy. Each entry names the analogy the group actually used (the parallel case, the identification, the compressed phrase, or the wished-for working), the domain it came from, and what it suggested for the problem, or records that the mechanism was attempted and yielded nothing usable. An entry may record not run only where the case itself prevents the mechanism, with the reason named; a silent omission is incomplete.
 3. Viewpoints: the new viewpoints the excursion produced, each stated in one or two sentences as a way of looking at the problem, and each traced to the excursion entry that produced it. A viewpoint that cannot be traced to an entry is not listed. Viewpoints are ranked by the problem owner, with the owner's reason for the ranking stated in one line each; a ranking the case does not supply is marked owner decision pending.
@@ -41,7 +41,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Synec
 6. Hold line and state: every point whose evidence is not supplied (a fact, the owner's ranking, the test result) named in one hold line, and the whole output marked settled or provisional accordingly. A viewpoint is never marked settled before its first test result exists.
 出典行：最後に次の1行をそのまま書く。
 出典：シネクティクス（William J. J. Gordon『Synectics: The Development of Creative Capacity』、Harper and Row、1961年）。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 The items are produced in the block's order: the problem as understood; the excursion record; the viewpoints; the force-back and first test; the what-will-not-be-done list; the hold line and state; and the credit line as the output's last element, character exact.
 

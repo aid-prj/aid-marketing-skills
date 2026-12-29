@@ -29,7 +29,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Objec
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (prior-feedback audit, decision-question and kill-criteria sign-off, and verified participant screening frame). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1 Diagnosis before objectives: what research and diagnosis found, each fact labelled observed, inference, hypothesis, or not supplied. No objective is proposed before this field.
 Field 2 Candidate objectives: a small number, each written in the basic form Increase X by Y within Z months, and each carrying all five items: (a) measured object X, (b) width Y with baseline, target, and unit or denominator, (c) period Z in months with start point, (d) causal hypothesis naming the customer behaviour or perception change that would drive X, (e) measurability naming how X is counted, from what record, and whether that counting can start now.
 Field 3 First draft objective: one candidate named as the first draft, with every assumption it rests on stated explicitly. It is complete even though the owner has not yet chosen.
@@ -38,11 +38,11 @@ Field 5 Owner choice: the owner is asked only to choose, rank, or correct the ca
 Field 6 Measurement check: for the first draft, baseline source, counting owner, counting interval, and the evidence that would show the causal hypothesis is wrong.
 Credit line: the last line of the output, character exact:
 出典：Brand Holotype & Perception Flow Operating Framework §6 Objective Discovery（Marketer所収 native ファイル）。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The six fields are produced in this order, and the credit line is the output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in output)
-<!-- BEGIN SELFCHECK -->
+BEGIN SELFCHECK
 SC1 Is diagnosis stated before any candidate, with facts labelled?
 SC2 Is every candidate written in the form Increase X by Y within Z months?
 SC3 Does every candidate carry all five items: measured object, width with baseline and unit, period, causal hypothesis, measurability?
@@ -51,7 +51,7 @@ SC5 Are tactics and wishes refused as objectives in Field 4, each with its faile
 SC6 Is the owner asked only to choose, rank, or correct, with no from zero writing blank?
 SC7 Does the measurement check name baseline source, counting owner, interval, and the evidence that would show the hypothesis is wrong?
 SC8 Is any uncountable or baseline missing candidate kept provisional, with nothing invented?
-<!-- END SELFCHECK -->
+END SELFCHECK
 
 ## F5 Exclusions (named, from the Master section 13.3)
 SMART or SMAC acronym expansions from outside this source. OKRs and KPI setting methods as frameworks. Perception Flow stage design. Brand Holotype Model eight element analysis. Tactic lists, channel plans, and posting plans. Awareness as a default objective with no measured object. Vanity counts as final objectives.

@@ -23,7 +23,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Raisi
 
 ## F3 MANDATORY OUTPUT RULES
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Corporate MOV / Suite-Bundle Primary Path & Turn-Pacing Cap (法人標準パス・会話ペース・中間サマリー):
 - **Turn-Pacing Cap:** Ask at most 3 to 4 plain-Japanese questions per turn.
 - **Corporate MOV / Suite-Bundle Framing First (F3標準):** For corporate B2B, SaaS, distributor, and FMCG runs, lead Field 2 and Field 3 with **Minimum Order Value (MOV) / Freight-Prepaid Threshold / Multi-Module Suite Bundle** framing (最低発注額・送料条件・保守/複数モジュールバンドルの価格差設計), treating EC free-shipping threshold strictly as the B2C/DTC variant rather than the default corporate wording.
@@ -48,7 +48,7 @@ Corporate-run mapping (corporate runs only): monitor each lever change by order 
 
 出典行：最後に次の1行をそのまま書く。
 出典：ライブラリ管理者「Single-Item and Bundle Pricing（単品・バンドル価格および発注条件設計）」v1.0.1、2026-12-28。法人向けMOV/スイートバンドル標準パス、薄データ時のフォールバック規約、およびStage 6中間役員サマリーは[Local]による標準化設計である。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## Procedure
 

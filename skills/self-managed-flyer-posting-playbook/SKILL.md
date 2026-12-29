@@ -64,7 +64,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Self-
 
 ## F3 MANDATORY OUTPUT RULES
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 The output is one distribution record with the following fields in this order, followed by the credit line as the last line.
 
 Field 1. Distribution scope record. The business and its flyer (the offer it carries), the areas in scope, who distributes (the reader themselves, or an agency, with rule 6's price figure, about 80,000 yen per 10,000, stated as the author's figure beside the decision), and the planned monthly volume recorded against the source's baseline of 10,000 a month, with rule 4's warning (3,000 a month is too small for average response rates) carried unsoftened when the plan sits below the baseline. Each item as supplied or recorded as not supplied.
@@ -79,7 +79,7 @@ Field 5. Labour and permission record. The labour as it actually fell: drops per
 
 出典行：最後に次の1行をそのまま書く。
 出典：ライブラリ管理者「this skill 自分で配るポスティング10のルール」v0.1、2026-12-21。土台はXの実務投稿1件（宮下聖也 @miya_jusei、2024-06-25、保存130件）であり、外部の著者の理論ではない。10のルールは投稿の順序のままに記し、数値はすべて著者の実務の数値として記した。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
 

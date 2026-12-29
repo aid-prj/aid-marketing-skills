@@ -33,7 +33,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Behav
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 見出しは「KPIの設定」とする。次の項目を、この順番で、すべて1回ずつ書く。
 必要なパーセプションと望ましい行動：この測定が仕える、必要なパーセプション（お客さんに生まれてほしい受け取り方）と、望ましい行動（続けてほしい行動）を、ケースにある言葉で書く。ケースにない行動を足さない。
 最終KPI：望ましい行動が起きたこと、続いたことを示す行動指標を1つ、最終KPIとして書く。何が起きたら1件と数えるかと、数える期間を書く。期間がケースにない場合は「材料なし」と書き、足りない材料を名指しする。数値目標はケースにない限り書かない。
@@ -43,7 +43,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Behav
 まだ決めないこと：この設定で決めていないことと、足りない材料を書く。
 出典行：最後に次の1行をそのまま書く。
 出典：Marketer originals（Brand Holotype Model / Perception Flow）「メディア／媒体・接点とKPI：行動指標を優先するKPI規則」、Methods Index TT-19。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 The items are produced in the block's order, each exactly once, and the credit line (出典行) is the framework output's last element, character-exact.
 

@@ -27,7 +27,7 @@ Before producing any final recommendation, diagnosis, or commitment with **7Ps (
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (core-business financial and bottleneck audit, dated market/competitor evidence sweep, and internal capability/resource review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：対象のサービス（店や事業の名前と、対象にするサービス内容）、決める人の名前、適用を始める日。対象がサービスではなく物だけの商品である場合は、その旨を書き、この枠組みは使わないと明記して終わる。
@@ -41,7 +41,7 @@ Before producing any final recommendation, diagnosis, or commitment with **7Ps (
 9. やらないこと：この枠組みで扱わないものを名前で挙げる（例：狙うお客さんや立ち位置の選択、広告の文案づくり、値付けの計算式の決定）。
 10. 出典行：最後に次の行をそのまま置く。
 出典：Booms, B. H. and Bitner, M. J.「Marketing Strategies and Organization Structures for Service Firms」（『Marketing of Services』、American Marketing Association、1981年、pp. 47-51）に基づく7P（サービスのための拡張マーケティングミックス）。原典は未入手のため、本スキルは二次資料で相互確認した内容に基づく。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

@@ -26,7 +26,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Conve
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (baseline variance and power/MDE calculation, randomization/spillover audit, and pre-period instrumentation verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Campaign and conversion outcome: the campaign as a whole, the conversion outcome (purchase, registration, or key page view) with numerator, denominator, and measurement window, fixed before the run.
 Field 2. Study population and random assignment: the targeting rules that define the study set, the split proportion, assignment at the individual user level tied to identity so a user stays in one group, and the opportunity set (users in the study set for whom the focal campaign entered at least one auction).
 Field 3. Test, control, and counterfactual: test users are eligible to be shown the campaign; control users are never shown it; when the focal campaign would have won an auction for a control user, it is replaced at the last moment by the auction runner-up, so control users see the full distribution of ads they would have seen without the campaign.
@@ -34,7 +34,7 @@ Field 4. Estimands, stated separately: the intent-to-treat effect (test conversi
 Field 5. Design numbers and validity, fixed or checked before any decision: split, window, smallest lift worth acting on and the sample or power basis or "not supplied", balance and randomization checks, exposure rate in test, zero exposure in control, no sharing or spillover between groups, and no mid-run change that touches one group only.
 Field 6. Result and decision: each estimand with its uncertainty, the guardrail or cost figure if supplied, one decision (scale, do not scale, or hold and rerun), and one sentence on what the result does not show, including that it is conditional on the market conditions and other channels running during the study.
 Credit line, written exactly as the last line of every output: 出典：Gordon, Zettelmeyer, Bhargava and Chapsky, "A Comparison of Approaches to Advertising Measurement: Evidence from Big Field Experiments at Facebook", Marketing Science 2019 (Kellogg working paper, April 12, 2018).
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - CL1. Was assignment random at user level and identity-persistent?

@@ -25,7 +25,7 @@ Before producing any final recommendation, diagnosis, or commitment with **DAGMA
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (target-buyer channel-presence audit, historical channel efficiency/effectiveness review, and budget/creative-capacity check). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 1. Audience: one defined audience only, stated with the facts the case supplies (who, where, and any relevant characteristic). If the case supplies no usable audience definition, this field is not supplied and the output is a hold.
 2. Current communication state and benchmark: for each of the four stages, Awareness, Comprehension, Conviction, Action, in that order, the audience's current state as the case facts show it, and the benchmark figure for the chosen stage, stated as a number with its source in the case, or not supplied. No benchmark is invented, estimated, or borrowed from another business.
 3. Chosen communication task: one stage movement only, stated as from one named stage to the next named stage (for example, Awareness to Comprehension), with the reason this movement is the task, tied to the benchmark and the current state in field 2. A task stated as a sales increase alone is not a DAGMAR task and fails this field.
@@ -35,7 +35,7 @@ Before producing any final recommendation, diagnosis, or commitment with **DAGMA
 7. Hold and unresolved line: every element that is not supplied or only provisional is named here, and the whole output is marked settled or provisional accordingly. An objective with no benchmark, no time period, or no defined audience is a hold, not a settled objective.
 出典行：最後に次の1行をそのまま書く。
 出典：DAGMAR（Russell H. Colley、1961年、Association of National Advertisers）。原典は未所持で、本スキルは二次資料に基づく。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check list (from the Master, section 13; run at the end of every output, recorded with the build, never reproduced in any output)
 1. Is the audience one defined audience only, with no widening?

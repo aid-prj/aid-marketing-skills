@@ -27,7 +27,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Best-
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (prior-feedback audit, decision-question and kill-criteria sign-off, and verified participant screening frame). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1 Item list and decision: the items to be measured, each written as one single-idea statement a respondent can judge; the one scale named in the brief's own extreme words (for example most important and least important); the respondent group; and the one decision this ranking feeds. One item carrying two ideas is split or held and named. If the decision or the group is not supplied, it is recorded as not supplied and the ranking is reported as unowned.
 Field 2 Case check: object case confirmed, meaning single items judged inside each set. If the brief asks for attribute levels inside one profile, or for whole competing profiles, it is not this case: the output stops here, names the case it belongs to (profile case or multi-profile case), and routes it out. No scores are produced.
 Field 3 Design record: the sets actually used, each set holding three or more items; the design route named (balanced incomplete block design or orthogonal main-effect design, SECONDARY); and the balance check result: how many times each item was shown, and whether every pair of items appeared together about equally. Any item shown a different number of times from the rest is named here, and its Field 5 score is marked provisional wherever it appears.
@@ -38,7 +38,7 @@ Field 7 Ranking and decision: the items in score order, highest first. Ties and 
 Field 8 Hold and next evidence: what is unknown or unbalanced, what would change the ranking, and the one next check that resolves it (usually: rerun balanced sets for the items named in Field 3, or add the missing counts). No sales, visit, order, or market share claim is made in any field.
 Credit line: last, exactly as follows.
 出典：Best-Worst Scaling（MaxDiff）（best-worst-scaling-maxdiff）は Louviere、Flynn、Marley『Best-Worst Scaling: Theory, Methods and Applications』（Cambridge University Press、2015年）第1章に基づきます。集計と設計の実務部分は二次資料に基づきます。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The eight fields are produced in this order, and the credit line is the output last element, character exact.
 
 ## F4 Mandatory self-check list

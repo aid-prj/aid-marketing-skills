@@ -27,7 +27,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Means
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (prior-feedback audit, decision-question and kill-criteria sign-off, and verified participant screening frame). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：対象の商品またはサービスの名前、調べる購買層（誰を何人聞いたか、または聞く予定か）、決める人の名前、調査を始める日。
@@ -41,7 +41,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Means
 9. やらないこと：この調査で扱わないものを名前で挙げる（例：回答していない人の動機の推測、因果の証明、広告文案の作成、別の調査手法の混入）。
 10. 出典行：最後に次の行をそのまま置く。
 出典：Jonathan Gutman『A Means-End Chain Model Based on Consumer Categorization Processes』（Journal of Marketing、1982年、46巻2号、60-72頁）。手段と目的の連鎖は、属性、結果、価値のつながりとして描かれる。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

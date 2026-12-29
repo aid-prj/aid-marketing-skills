@@ -27,7 +27,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Strat
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (dated competitor offer/pricing audit, primary industry-data verification, and internal win-loss/capability review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：対象の市場または業界の名前、対象の買い手（まだ買っていない人も含む）、自社の提供、比べる相手の名前、決める人の名前、適用を始める日。
@@ -41,7 +41,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Strat
 9. やらないこと：この道具で扱わないものを名前で挙げる（例：六つのパスや買い手ユーティリティマップなどの別の道具の実施、価格や予算や発売計画の決定、相手を真似て全要因で上回ること）。
 10. 出典行：最後に次の行をそのまま置く。
 出典：W. Chan Kim、Renée Mauborgne『Blue Ocean Strategy』（Harvard Business Review Press、2005年、増補版2015年）。戦略キャンバスはブルーオーシャン戦略の中心的な診断ツールであり、バリューカーブはその基本要素である。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact. A factor a run keeps at its current level is recorded under item 6 as 現状維持 with its reason; that is a disposition of an existing factor, not a fifth action, and it never substitutes for an action the grid is missing.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

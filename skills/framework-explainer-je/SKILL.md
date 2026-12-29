@@ -15,7 +15,7 @@ Scope statement: this skill produces only the Master's seven-field explainer out
 Pin: channel drafting plan 2026-12-20, Section 5.5 (SK-W19 entry), read in full; SK-W36 Master v1.0 (passed) as the drafting route; FW-DM-025 (passed) for the plain layer no-new-claims rule where it applies; each taught framework's own Master and gate record, read in that framework's lane. Labels: [A] primary, [Local] local design. Absent evidence: "not supplied".
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Intake and pass gate: the framework's catalogue ID, its Master version, and its fidelity record (Gate 1 and Gate 3 results as recorded for that framework), plus the target channel form (Substack post, Medium story, X Article, X thread, or another named English channel form). If the framework has not passed, or its record cannot be shown, the output stops here as a refusal that names the gate (see Field 7); no article is drafted for an unpassed framework.
 Field 2. The fidelity record carried into the article: the framework's intended job in its Master's own terms, the parts the framework's Master defines (named, not summarised into different claims), the framework's plain layer source (its Master's plain explanation section), and the framework's own credit line, copied exactly as its Master prescribes, to be carried into the article unchanged.
 Field 3. The Japanese contract, drafted via SK-W36 before any English drafting: (a) the one sentence the reader should remember, written in Japanese first, (b) the facts that sentence depends on, taken only from the framework's Master and the case facts, listed one per line, (c) what is not known, listed one per line. Nothing is drafted before this field is complete; a missing part is written "not supplied" and drafting holds.
@@ -24,7 +24,7 @@ Field 5. The fidelity and defendability check: each main claim of the article co
 Field 6. The plain layer: a plain explanation of the same article content, drawn from the framework Master's plain explanation section, in the standard plain block shape that ends every output (see the output order below). The plain layer adds no new claim, number, cause, or promise beyond Field 4 and the framework output it explains; where the shared plain-language translator FW-DM-025 applies, its no-new-claims rule governs this field.
 Field 7. Result and decision: one decision (release as a draft, hold and fix, or refuse), the drift found and fixed in Field 5 stated in one line, what remains unknown from Field 3(c) stated as still unknown, whether this case is the framework's first English explainer and therefore doubles as that framework's English value check (stated on the case record), and one sentence on what this article does not claim.
 Credit lines, written exactly as the last lines of every output, in this order: first the framework's own credit line, copied exactly as its Master prescribes (Field 2); then this skill's credit line: Credit: Library maintainers, Framework Explainers SK-W19-JE. This skill is a library working build.
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - EX1. Was the pass gate run first, and is the framework's recorded pass shown in Field 1, or the output a refusal naming the gate?

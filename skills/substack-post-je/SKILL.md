@@ -15,7 +15,7 @@ Scope statement: this skill produces only the Master's seven-field Substack post
 Pin: Substack writer documentation and support pages, Yasui Takashi operating record, draft 38 and draft 39 drafts, all held via the channel plan Sections 3.3, 4.1, 5.3 (see Master source-gate). Labels: [A] held platform and operating record, [Local] local design. Absent evidence: "not supplied".
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Title: a drafted title field, written as its own field, naming the concept term the post teaches and the promise the body keeps. No title that describes only an effect without the concept term.
 Field 2. Subtitle: a drafted subtitle field, written deliberately as its own field, one sentence that states who the post is for and what changes for that reader. The subtitle is never copied from the first body sentence and never promises what the body does not deliver.
 Field 3. Section assignment: one named Section, the subscription promise that Section makes, and why this post fits that promise. A post is never filed to a Section it does not fit, and a new Section is proposed only with its promise written out.
@@ -24,7 +24,7 @@ Field 5. Notes companion set: at least two Notes written alongside the post as i
 Field 6. Pre-send check and send decision: the test-send result, the deliberate-error screen (subtitle promise against body, Section fit, links, names, numbers, and the rule that an emailed post cannot be fixed after sending), each planted or found error named with its fix, and one decision, send-ready or hold. A post with an uncaught or unfixed error is held, never sent.
 Field 7. JE setup and first-month record: for a Japanese writer, the subscribe versus follow distinction stated in plain words, the welcome email state (written, checked, or not supplied), the drafting route through SK-W36 (facts first, back-translation check, defendability pass) or not supplied where the brief does not use it, and the first-month discovery state. Native-speaker assumptions are never imported into this field.
 Credit line, written exactly as the last line of every output: 出典：Substack writer documentation and support pages (Sections, subtitles, and email delivery, held via channel plan Section 3.3, 2026-12-20); Yasui Takashi, Substack no susume operating record (note, held via channel plan Sections 3.3 and 4.1); draft 38 and draft 39 Substack drafts as worked examples (held).
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - SS1. Is the title a drafted field naming the concept term, with its promise kept by the body?

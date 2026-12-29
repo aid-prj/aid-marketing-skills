@@ -34,7 +34,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Simul
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 [Local] Table=Output specification | Field=Panel header | Type=creative name and version, the decision this panel informs, target audience in plain words, claim ceiling set before the run (one of the E6 ladder levels) | Allowed unknowns=any item may be not supplied; if the decision is not supplied the verdict is capped at level 0 | Dependencies=user-supplied facts only | Next decision=fixes what this session is allowed to conclude before it runs
 [Local] Table=Output specification | Field=Composition record | Type=each panel member type with its conditioning basis named (held audience material, identified by what it is, or invented, marked invented), the number of completions run per type, the sceptical or uninterested type included, and audience segments missing, marked not supplied | Allowed unknowns=missing segments stay not supplied; never silently dropped | Dependencies=Panel header audience | Next decision=shows whose reactions this panel can and cannot speak for
 [Local] Table=Output specification | Field=Session record | Type=model name and version, date, the creative shown exactly as the audience would meet it (form stated), the task wording used, one task per run, runs and completions per member type | Allowed unknowns=model version may be not supplied only when the tool does not disclose it, and then Criteria 1 and 4 are not assessed and no criterion counts as established beyond this session | Dependencies=Composition record | Next decision=lets a reader rerun or discount the session knowing exactly what produced it
@@ -47,7 +47,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Simul
 [Local] Item=Decision trail | Value=Keep the reaction summary separate from the verdict. Every number in the output is a count of model completions or a fact from the case; no number is a count of customers. The claim ceiling set before the run is never raised after the reactions are seen.
 出典行：最後に次の1行をそのまま書く。
 出典：Argyle ほか「Out of One, Many: Using Language Models to Simulate Human Samples」Political Analysis 31巻337-351頁（2023年）に基づく。模擬パネルの反応は人間の証拠ではない。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 The fields are produced in the block's order: Panel header; Composition record; Session record; Reaction summary; Fidelity screen; Verdict and claim level; Exclusions surfaced; Human check handoff; and the credit line as the output's last element, character-exact.
 

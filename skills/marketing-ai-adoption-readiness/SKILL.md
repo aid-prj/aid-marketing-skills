@@ -20,7 +20,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Marke
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (org/workload baseline audit, skill-gap work-sample assessment, and leadership mandate/budget confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Stage 0 root-problem and organizational context verification:
 - Restate the requester's pain and goal in plain language without jargon, anchored to the verified `corporate-marketing-intake` fact sheet and RouteRecord (`matched_row: 6A`).
 - Verify the Stage 0 business bottleneck before proposing any AI workflow: what concrete marketing work is currently slow, inconsistent, overloaded, or stalled, and what supplied evidence proves it.
@@ -79,7 +79,7 @@ Field 7. Boss-ready line and immediate next action:
 
 Credit line, written exactly as the last line of the framework output:
 出典：marketing-ai-adoption-readiness「マーケティングAI導入レディネス診断（社内ワークフロー棚卸しと導入可否判定）」はライブラリの独自メソッドです。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## Procedure
 1. Inspect the RouteRecord (`matched_row: 6A`) and verified `corporate-marketing-intake` fact sheet; confirm Stage 0 root problem and check for E1 (strategy problem -> C1) or thin facts (return to `corporate-marketing-intake`).

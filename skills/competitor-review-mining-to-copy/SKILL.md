@@ -54,7 +54,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Compe
 
 ## F3 MANDATORY OUTPUT RULES
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 The output is one run record with the following fields in this order, followed by the credit line as the last line. The copy table and the first copy accompany the record; the record is what is checked.
 
 Field 1. Ground record. The offer as supplied (what is sold, to whom), the competitors whose reviews were read, and the review sources used (from the source's named set: Amazon, Trustpilot, or Google Maps / Rakuten), each as supplied or recorded as not supplied. If no competitor reviews exist to mine, the run stops here and this field records that, under the F2 caution.
@@ -71,7 +71,7 @@ Field 6. Hold and open line. Every unfilled row, every unsupplied fact, and any 
 
 出典行：最後に次の1行をそのまま書く。
 出典：ライブラリ管理者「this skill 競合レビュー採掘とコピー表」v0.1、2026-12-21。土台はXの実務投稿1件（DTC Midas @DTCMidas、2026-09-08、保存385件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、例は出典の例として明記した。内容は2026-12-21時点の記録であり、使用前に再確認する。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
 

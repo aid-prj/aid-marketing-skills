@@ -34,7 +34,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Get, 
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 1. The one line, in this exact form, in English slot words with the case content in Japanese: GET [audience] WHO [current state] TO [desired shift] BY [core message]. One sentence. No fifth slot. No BECAUSE box.
 2. GET field: the audience in two parts, (a) who they are, stated as a role, life stage or demographic fact tied to the product or category, and (b) a behavioural or attitudinal descriptor that helps the maker picture the same people. Plus the evidence state of each part: case fact, or not supplied.
 3. WHO field: what those people think, feel and do now in relation to the product or category, and why they do it, stated as the current side of the shift. This field carries the insight. It is not a second audience description and not a demographic repeat. Plus its evidence state: case fact, provisional reading, or not supplied.
@@ -44,7 +44,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Get, 
 7. Hold and unresolved line: every slot or part whose evidence is not supplied or only provisional is named here, and the whole line is marked settled or provisional accordingly. A line with an empty or invented WHO is a hold, not a line.
 出典行：最後に次の1行をそのまま書く。
 出典：BBDO New York のブリーフ形式「Get, Who, To, By」（Martyn Straw、2004年から2005年頃）。原典は未所持で、本スキルは二次資料に基づく。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 The fields are produced in the block's order: the one line; GET; WHO; TO; BY; the coherence audit; the hold and unresolved line; and the credit line as the output's last element, character exact.
 

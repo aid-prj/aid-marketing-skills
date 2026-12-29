@@ -3,7 +3,7 @@ Skill ID: corporate-managing-up-and-alignment | Skill: Corporate Managing Up and
 Scope statement: this skill produces only the seven-field Upward Alignment and Managing-Up Record specified at F3 (executive and boss context map, mutual-expectations and early-involvement contract, upward translation table from C11 reporting to executive language and budget defense, boundary and tradeoff conversation playbook, alignment readiness verdict and scope boundaries, Chain C1/C11 wiring and decision-making handoff contract, and boss-ready opening line with immediate next action). It is strictly model-agnostic and tool-agnostic: it never names, ranks, compares, or recommends specific AI models or vendors, and works inside whatever tool or model the corporate marketer already uses. Boundary with decision-paper skills: `corporate-managing-up-and-alignment` builds and maintains the ongoing upward alignment rhythm; winning a specific approval, budget, pilot, or internal ringi decision hands off to `one-page-memo` and `boss-agreement-kit`, while formal multi-stakeholder decision-role assignment coordinates with `rapid-daci-decision-roles`. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Upward Alignment Context and Executive / Boss Context Map:
 - Anchor the run to the verified `corporate-marketing-intake` fact sheet. When no intake fact sheet exists (for example a mid-cycle C11 budget defense or a reactive sales request), anchor instead to the `corporate-small-n-measurement` / C11 record, the executive brief, or the review notes, and record the intake fact sheet as "not supplied". State the active chain context (`C1` pre-strategy stakeholder alignment and authority check, `C11` measurement reporting and budget defense, or `C1+C11`).
 - State the concrete alignment friction in plain language (for example: marketing brought in after launch or pricing decisions are already locked, unclear authority boundaries, reactive tactic requests, or executive skepticism toward marketing spend).
@@ -89,7 +89,7 @@ Field 7. Boss-Ready Opening Line and Immediate Next Action:
 
 Credit line, written exactly as the last line of the framework output:
 出典：corporate-managing-up-and-alignment「社内マネジメント・アラインメント（上司・経営層との合意形成と予算防衛）」は、John J. Gabarro & John P. Kotter (1980 / 2005)、Mary Abbajay (2018)、Melody Wilding (2025) の知見を基盤に、ライブラリが日本企業インハウスマーケティング向けに再構成したメソッドです。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - MU1. Does Field 1 anchor to verified `corporate-marketing-intake` facts (or, when no intake fact sheet exists, to the `corporate-small-n-measurement` / C11 record, executive brief, or review notes, with intake marked "not supplied"), name the active chain context (`C1`, `C11`, or `C1+C11`), and map executive KPIs, pressures, blind spots, workstyle (one of the four profiles), recipient logical criteria and emotional / sensory priorities, communication format, and the marketer-side check without inventing motives?

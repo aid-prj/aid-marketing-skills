@@ -27,7 +27,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Strat
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (core-business financial and bottleneck audit, dated market/competitor evidence sweep, and internal capability/resource review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：対象の組織または事業の名前、決める人の名前、インテントの期間（年数）を書く。
@@ -41,7 +41,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Strat
 9. 進み具合の確かめ方：判定基準に照らして進み具合をいつ、誰が見直すかを書く。手段の読み替えをしてよい条件と、インテント自体を疑う条件を分けて書く。判定基準で測れない状態が続く場合は「未判定」と書き、測れるようにする手順を置く。
 10. 出典行：最後に次の行をそのまま置く。
 出典：Gary Hamel and C. K. Prahalad「Strategic Intent」『Harvard Business Review』1989年5月から6月号（Reprint 89308）。長期の勝ちへの執着を、今の資源に合わせて縮めず、挑戦の積み重ねで実現する考え方である。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

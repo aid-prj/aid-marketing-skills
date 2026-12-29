@@ -15,7 +15,7 @@ Scope statement: this skill produces only the Master's six-field numbers check a
 Pin: Skills Map v0.3, Part C W-24 entry, plus the lane charter for this line (a number in prose keeps its source, its base, and its comparison; a number whose base or source is missing is flagged, never smoothed over). Band B caveat: the Map is a planning draft flagging its entrants UNVERIFIED; this skill rests on the Map entry alone. Not held: How Charts Lie (Cairo); The Art of Statistics (Spiegelhalter); Winton Centre communication guidance. No rule rests on any of them. Labels: [Local] library original. Absent evidence: "no source supplied", "no base supplied", "no comparison supplied", "no window supplied".
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Draft intake: the draft passage as supplied, quoted word for word; where the passage will appear and what it is for, as supplied or "not supplied"; and every number in the passage listed in order, exactly as written, including numbers written as words or as ratios.
 Field 2. Per-number record: one record per number from Field 1, in the same order, each stating: the value and unit as written; the source as supplied (who counted or measured it, and from what record), or "no source supplied"; the base (the whole the number is counted from: the denominator for a share, the starting value for a change, the group counted for a count), or "no base supplied"; the comparison (what the number is set against: an earlier period, another group, a target), or "no comparison supplied"; and the time window, or "no window supplied".
 Field 3. Verdict per number: exactly one verdict per number, in Field 1 order: publishable as written; publishable with a repair (the repair written out in full, using only facts from the supplied records); or withheld (the number may not be published as fact, with the reason named: no source, no base, or no comparison where the claim needs one). A withheld number is never repaired by inventing a source, a base, or a comparison, and never softened into a vaguer sentence that still reads as a finding.
@@ -23,7 +23,7 @@ Field 4. Rewritten passage: the passage rewritten using only the numbers that pa
 Field 5. Uncertainty and ties: every estimate, range, or rounded figure in the rewrite stated as a range or with its rounding named, never as an exact point the supplied records do not support; two compared values whose difference is no larger than the counting step stated in the supplied records written as the same or as a tie, never as a win for either side; where no counting step is supplied, both values and both bases are reported and no winner is declared.
 Field 6. Decision and limits: what was published, what was repaired and how, and what was withheld and why, each in one line; what remains unknown or unsupplied; and one sentence on what this run does not do (it does not invent a source, a base, or a comparison; it does not compute new statistics from records it was not given; it does not judge whether the underlying counting was done well, only whether the prose states what was supplied).
 Credit line, written exactly as the last line of every output: 出典：ライブラリ管理者、Writing with numbers, 2026-12-20. ライブラリ内製であり、外部の著者の理論ではない。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - N1. Is every number in the draft listed in Field 1, in order, exactly as written, word-form and ratio numbers included?

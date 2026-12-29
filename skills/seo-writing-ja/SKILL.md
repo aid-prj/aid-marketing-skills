@@ -8,7 +8,7 @@ description: "Plan and shape native Japanese SEO articles around verified Japane
 # SEO Writing, Search Intent and On-Page (Native Japanese)
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Intake Pacing & Provisional Search-Intent Mode (会話ペースと有料ツール不要の暫定モード):
 - **Turn-Pacing Cap:** Ask at most 3 to 4 plain-Japanese questions per turn.
 - **Provisional Search-Intent Mode (暫定検索意図モード):** When the team holds no paid keyword-volume tool, do NOT stall the run. Accept (a) real customer/sales inquiry logs (営業・CSへの実際の質問文) plus (b) live search-bar autocomplete suggestions (検索窓のサジェスト観察メモ) with observation date. Mark monthly search volume `暫定（有料ツール未計測 / not supplied）` without inventing any number, and default Field 3 door routing safely to `pain door (痛み入口)` so drafting proceeds cleanly.
@@ -52,7 +52,7 @@ Field 5. Native Japanese SEO Shaping Verdict and Verified Editing Handoff:
 
 Credit line, written exactly as the last line of the framework output:
 出典：seo-writing-ja「日本語SEOライティング・検索意図設計（ネイティブ日本語版）」はライブラリの独自メソッドです。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## Procedure
 1. Record the exact Japanese query, held demand record (with date, or `not supplied`), observed SERP pattern, and current AI-answer presence (Field 1).

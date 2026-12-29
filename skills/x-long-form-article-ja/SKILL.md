@@ -23,7 +23,7 @@ Before drafting a native X long-form Article + 5-Card hybrid, verify all four in
 4. **Active brand voice contract and 9-13 channel policy:** plain peer Japanese register, zero clickbait, 100% manual X publishing, and zero bare Note links in the main X post or first self-reply.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Deliver all seven fields in exact order.
 
 Field 1. Composer-Access Gate and Topic Lock:
@@ -66,7 +66,7 @@ Field 7. Disposition and Fallback Option:
 - Issue exact disposition: `READY FOR QA CHAIN` (only when composer access is verified and all fields pass) or `HOLD: Research Required` (when composer access or primary sources are unverified, explicitly naming the reshape path to a Note + X pair or 5-card carousel).
 
 Credit: Library maintainers
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 1. X Article composer access on target account verified within 30 days (else `HOLD: Research Required` issued with fallback reshape)?

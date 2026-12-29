@@ -26,7 +26,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Servi
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (core-business financial and bottleneck audit, dated market/competitor evidence sweep, and internal capability/resource review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Scope and customer segment: the service process or sub-process to be blueprinted, the one customer segment the blueprint follows, and where the service starts and stops from the customer's point of view. One segment and one process per blueprint; a different segment gets its own blueprint.
 Field 2. Customer actions: every step the customer takes, in chronological order, laid out first as the foundation of the blueprint, from the start to the stop fixed in Field 1. No organisation step is placed in this row.
 Field 3. Onstage and backstage contact employee actions, with the lines: onstage or visible contact employee actions above the line of visibility, separated from customer actions by the line of interaction, with every crossing of the line of interaction marked as a moment of truth; backstage or invisible contact employee actions below the line of visibility, including non-visible contact with the customer and preparation done to serve the customer. An action is placed by whether the customer sees it, never by department.
@@ -34,7 +34,7 @@ Field 4. Support processes and the line of internal interaction: every activity 
 Field 5. Physical evidence: for each customer action and each moment of truth, the tangibles the customer comes in contact with at that step, placed at the top of the blueprint and added last. A step with no evidence, or with evidence that contradicts the intended service, is named as an evidence gap.
 Field 6. Fail points and decision: each fail point (a step where the service can fail the customer), each wait, and each evidence gap from Fields 2 to 5, in blueprint order; then one decision (fix the first fail point first, redesign the named step, or hold and gather the named missing evidence), and one sentence on what the blueprint does not show. No fail point is ranked first without a stated basis in the case facts.
 Credit line, written exactly as the last line of every output: 出典：Bitner, Ostrom and Morgan, "Service Blueprinting: A Practical Technique for Service Innovation", California Management Review 50, no. 3 (2008): 66-94.
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - SB1. Is there one process and one segment, with start and stop from the customer's point of view?

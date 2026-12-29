@@ -27,7 +27,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Outco
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (prior-feedback audit, decision-question and kill-criteria sign-off, and verified participant screening frame). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：市場の定義（用事を片づけようとしている人の集まりと、その用事そのもの）、用事をする人、決める人の名前、適用を始める日。市場の定義は、製品や技術の名前では書かない。
@@ -41,7 +41,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Outco
 9. やらないこと：この方法で扱わないものを名前で挙げる（例：解法や機能そのものの決定、お客さまへの解法の質問、人口や地域による分け方、効果の約束）。
 10. 出典行：最後に次の行をそのまま置く。
 出典：Anthony W. Ulwick「Turn Customer Input into Innovation」（Harvard Business Review、2002年1月号）。お客さまに解法ではなく成果を聞き、重要度と満足度から機会を数える。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

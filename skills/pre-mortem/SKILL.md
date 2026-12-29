@@ -27,7 +27,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Pre-M
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (primary fact-base verification, stakeholder/decision-rights mapping, and multi-option risk/kill-criteria review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1 Plan under test: project name, goal, named horizon date, plan owner, scope and budget or time limit as given in the brief. Unknowns are written as not supplied.
 Field 2 Failure premise: one sentence stating, in the past tense, that by the horizon date the project has failed spectacularly. No causes are listed in this field.
 Field 3 Failure reasons ledger: every reason generated, in the words of the person who gave it, with that person's role. Reasons are collected one at a time in turn until no new reason remains. No reason is invented, merged, or debated in this field.
@@ -38,7 +38,7 @@ Field 7 Decision: proceed with the changed plan, proceed and watch only, hold, o
 Field 8 Unresolved and excluded: reasons not ranked in the top set, unknowns that stay unknown, what this premortem does not decide, and a credit to Mitchell, Russo, and Pennington (1989) for prospective hindsight, noting the 30 percent figure applies only to generating reasons.
 Credit line: the last element of every output is the exact credit line below.
 出典：Gary Klein「Performing a Project Premortem」Harvard Business Review, September 2007, Reprint F0709A.
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The eight fields are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

@@ -26,7 +26,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Dual 
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (CRM/transaction cohort pull, qualitative buyer-need interviews, and segment size/profitability verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Two interests, separated: for this case, state separately (a) product interest, interest in the product, service, or brand experience itself, and (b) communication interest, interest in the communication around it, such as a participatory campaign, a viral video, or a co-creation promotion. Never merge the two into one interest figure, and never infer product interest from communication interest alone.
 Field 2. The buy flow, AISAS: Attention, Interest, Search, Action, Share, in that order, for the product interest group. For each stage state the case evidence, or "not supplied". The Share here is sharing of product, service, or brand experience information.
 Field 3. The spread flow, A+ISAS: Activate, then the loop Interest, Share, Accept, Spread, in that order, for the communication interest group. For each element state the case evidence, or "not supplied". Accept is a third party receiving the shared information together with the sharer's emotion and finding it unignorable; Spread is that third party becoming a new sender into their own network. Activate is not a loop stage.
@@ -34,7 +34,7 @@ Field 4. The Activate link: state whether a working link from the communication 
 Field 5. Gap and misreading: state where each flow stops on the evidence, and name the specific misreading this case risks, in particular treating buzz, reach, or shares in the spread flow as product interest or as sales. State what the evidence does not show.
 Field 6. Decision and next check: one decision (build the Activate link first, strengthen a named buy flow stage, or hold and gather the named missing evidence), tied to Fields 1 to 5, plus the one next evidence check that would change the decision. No tactic list replaces this decision.
 Credit line, written exactly as the last line of every output: 出典：Dentsu Inc. Promotion Design Bureau, "Strategies for Selling More, Considered Through 'Dual AISAS'", Dentsu Ho, 2015. Model conceived by Yuichi Arisono (Atara LLC) and developed with Dentsu Inc. Promotion Design Bureau.
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - DA1. Are product interest and communication interest stated separately, with neither inferred from the other?

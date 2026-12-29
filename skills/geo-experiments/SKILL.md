@@ -33,7 +33,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Geo E
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, §2S)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Decision question and response metric: the channel and the spend change to be tested (start, stop, increase, or decrease, with its size), the one response metric the decision rests on with its numerator, denominator or unit, and measurement window, and the direction of effect that would change the decision. One spend change only; campaign structure, bids, and creative stay the same in both groups unless one of them is the change named here.
 Field 2. Geos and assignment: the non-overlapping geos that partition the market, confirmation of the two geo requirements (ads can be served by geography with reasonable accuracy, and spend and the response metric can be tracked at the geo level), and the assignment of geos to treatment and control, naming the method used: randomized assignment, constrained randomized assignment grouped by pretest size, or a matched markets assignment for a time-based regression design with the reason randomization alone was not used. Cross-boundary travel or shared media between treatment and control geos is named here as a spillover risk, or ruled out with its reason.
 Field 3. Periods: the pretest period (no campaign differences across geos, all geos at the same baseline), the test period (only the treatment geos' campaigns change, producing the spend differential), and the cooldown extension, the number of days the reading window runs past the end of the spend change to capture delayed response, or zero with the reason no delay is expected.
@@ -41,7 +41,7 @@ Field 4. Precision prediction, completed before launch: the predicted confidence
 Field 5. Validity checks: the assignment was realized as designed (the spend differential actually appeared in the treatment geos and not in the control geos), no campaign difference other than the named change appeared in either group, spend and response were tracked at the geo level for both groups for all periods, and spillover into control geos was checked. Any failure voids the result.
 Field 6. Result and decision: the estimated incremental effect and the return on the changed spend, each with its confidence interval, the incremental cost and the incremental response stated separately, and one decision, scale, stop, keep current spend, or hold and rerun, plus one sentence on what the result does not show.
 Credit line, written exactly as the last line of every output: 出典：Geo Experiments は Vaver and Koehler (2011)、Kerman, Wang and Vaver (2017)、Au (2018) の地域実験の研究に基づく（Master §0 参照）。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 The six fields are produced in the block's order, inside layer ②, and the credit line is the output's last element, character exact.
 

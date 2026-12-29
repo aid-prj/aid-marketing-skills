@@ -16,7 +16,7 @@ Scope statement, on the skill's face: this skill produces only the Master's own 
 Pin: secondary basis as stated at F1. Evidence labels: [A] the pinned supplied document (none is pinned in this line; the label is unused for framework rules), [C] a documented case in a source, [I] interpretation, [P] named secondary or practitioner material, [Local] local design choice. Every framework rule in this skill is [P] or [Local] as marked in the Master, and the Master marks which is which, element by element. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No numeric threshold, defect rate, or effect size for poka-yoke is supplied by the basis, and no run states one; counts in a run come only from the case facts. The device verification cycle (Master E7) is an [Local] operationalisation and is marked as such wherever it binds.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：対象の工程または作業の名前、場所、決める人の名前、適用を始める日。
@@ -30,7 +30,7 @@ Pin: secondary basis as stated at F1. Evidence labels: [A] the pinned supplied d
 9. 記録の項目：ミスの内容、段取り、仕掛け、見つけ方、働き、確かめた日と結果、ごまかしが見つかった場合はその内容、未対応のミスと見直しの日。この項目で記録する、と書く。
 10. 出典行：最後に次の行をそのまま置く。
 出典：Shigeo Shingo『Zero Quality Control: Source Inspection and the Poka-Yoke System』（Productivity Press、1986年）。ポカヨケは、人のミスが不良品になる前に、その場で止めるための仕掛けである。本スキルは二次資料にもとづく。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

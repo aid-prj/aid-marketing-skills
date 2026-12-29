@@ -19,7 +19,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Strat
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (core-business financial and bottleneck audit, dated market/competitor evidence sweep, and internal capability/resource review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：決めることの名前、決める人の名前と事業、判定する日、決める期限（材料にあれば）。扱うのは、その1つの決定だけであることを書く。
@@ -33,7 +33,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Strat
 9. 最も弱い要素と先に直すこと：6要素のうち最も弱い要素を1つ名指しし（同点の場合は、直す順番として先に置く要素を1つ選ぶ）、それを十分にするために必要な材料または作業、担当する人、もう一度判定する日を書く。全体の判定は最も弱い要素で決まること、平均でごまかさないことを明記する。
 10. 出典行：最後に次の行をそのまま置く。
 出典：Carl Spetzler、Hannah Winter、Jennifer Meyer『Decision Quality: Value Creation from Better Business Decisions』（Wiley、2016年）。良い決定は6つの要素すべてに質が必要で、全体の質は最も弱い要素で決まる。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## Procedure (Master section 7 order)

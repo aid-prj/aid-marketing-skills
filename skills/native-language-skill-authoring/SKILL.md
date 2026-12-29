@@ -20,7 +20,7 @@ Before any decision output, verify that all required inputs are supplied, specif
 If input 1 (Target Operators & Native Language) or input 2 (Distribution Scope) is missing or unconfirmed, stop immediately and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. If input 6 or input 7 is missing when a language is about to be locked, or whenever a language-performance advantage is claimed without a logged head-to-head run, return **`HOLD: Research Required`** for the lock decision; a provisional candidate outcome may still be recorded, clearly marked provisional. Never invent operator languages, scopes, briefs, or measurements.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 
 ### Stage 0: Evidence gate
 Run `decision-research-readiness-gate` on the Required Evidence Inputs. If Target Operators & Native Language or Distribution Scope is missing or unconfirmed, output `HOLD: Research Required` with each gap named, and stop.
@@ -123,7 +123,7 @@ Locked outcome: <outcome> | Basis: <matrix plus trade-off table> | Unvalidated l
 ```
 
 Credit: Library maintainers
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## Procedure
 1. Collect the Required Evidence Inputs and run `decision-research-readiness-gate`. If Target Operators & Native Language or Distribution Scope is missing or unconfirmed, return `HOLD: Research Required` and stop.

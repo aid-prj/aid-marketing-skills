@@ -19,7 +19,7 @@ Scope statement: this skill produces only the seven-field Japanese Owned-Media D
 - Missing brand tokens default to the locked library editorial baseline (`#111111` primary ink, `#FFFFFF` / `#FAFAFA` paper, restrained single editorial accent) and are labeled `[Local: default]`.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Deliver the seven fields in exact order as an implementation-ready, platform-agnostic design-system specification (CSS custom properties + concrete layout rules).
 
 Field 1. Publication intake and platform-agnostic token contract:
@@ -83,7 +83,7 @@ Field 7. Semantic HTML, dual-audience readability, and release checklist:
   - **Passing bar & exact disposition token:** emit **`PASS`** only when total `>= 27/30`, zero dimension `< 4/5`, at least three dimensions at `5/5`, and all 10 checklist items pass; otherwise emit **`HOLD`** with ordered fixes before handing off to downstream CRO/design QA.
 
 Credit: Library maintainers
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - Desktop Japanese measure locked strictly at `36 to 42` full-width characters per line.

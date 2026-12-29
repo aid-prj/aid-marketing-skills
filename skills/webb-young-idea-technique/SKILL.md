@@ -33,7 +33,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Webb 
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 1. Problem line: the one problem this run is producing an idea for, in one sentence, copied from the case or marked not supplied. No problem line, no run.
 2. Principle check: the old elements this run will combine, named as two lists, (a) specific elements, facts about the product and the people in this case, and (b) general elements, knowledge about life and events the person holds or will gather. An idea in this framework is a new combination of old elements, so a run with an empty list on either side is marked provisional here.
 3. Step 1 record, gathering raw material: the specific material gathered, item by item, each marked case fact, gathered record, or not supplied; the general material gathered or drawn on, item by item, with the same marks; the storage method used or assigned (cards, one item per card, for specific material; a scrapbook or file for general material); and the gaps, named. Gathering is not complete while a named gap that the case itself can fill is left unfilled without a reason.
@@ -45,7 +45,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Webb 
 9. Hold and unresolved line: every step not yet done, every material gap, and every shaping condition not yet fitted is named here, and the whole run is marked by its furthest completed step (for example: run stands at step 2, idea not yet born). A run that claims a finished idea while any of items 3 to 7 is missing or invented is a hold, not a finished output.
 出典行：最後に次の1行をそのまま書く。
 出典：James Webb Young『A Technique for Producing Ideas』（McGraw-Hill、初版は1940年代、所持版は2003年版）。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 The fields are produced in the block's order: problem line; principle check; step 1 record; step 2 record; step 3 record; step 4 record; step 5 record; order audit; hold and unresolved line; and the credit line as the output's last element, character exact.
 

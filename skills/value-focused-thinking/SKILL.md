@@ -34,7 +34,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Value
 
 ## F3. MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 決める場面の行：何の場面か（決める文脈）、決める人の名前、きっかけになった出来事。最初から机の上にあった選択肢は、評価せずにそのまま名前で挙げる。
@@ -49,7 +49,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Value
 10. 次の確認：選ぶ段階に進む前に確かめることを書く（大事なことの測り方を決める作業は次の段階であり、この出力ではしない、と明記する）。材料にない事実は「未確認」と書く。
 11. 出典行：最後に次の行をそのまま置く。
 出典：Ralph L. Keeney『Value-Focused Thinking: A Path to Creative Decisionmaking』（Harvard University Press、1992年）。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 Reader layers (Master sections 15 and 16, additions only, never replacing the rules above): every output is presented in the order ① まず3行 box, ② the framework output exactly as specified above, ③ plain-explanation block. The plain layers are a chartered explanatory layer of the slide template, not the Master's framework content, and they claim no more than ②. Limits: at most 2 numbers in ①, at most 3 in ③; at most 3 jargon terms, each explained in the same sentence at first use; no evidence tags, rule numbers, or other frameworks in ① and ③; the plain block's next steps are only observations, counts, and checks the framework output itself calls for, or a decision named as the owner's own open decision with later steps gated on it.
 

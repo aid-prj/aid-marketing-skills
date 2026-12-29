@@ -26,7 +26,7 @@ Before producing any final recommendation, diagnosis, or commitment with **See-T
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (CRM/transaction cohort pull, qualitative buyer-need interviews, and segment size/profitability verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Business and qualified audience: the business, what it sells, and its largest addressable qualified audience defined by behaviour that shares the relevant intent, not by demographics or psychographics alone; the qualification (the Q) stated specifically, neither too wide nor too narrow, or "not supplied" with the reading held.
 Field 2. Four audience intent clusters, each defined in its own row: See is the largest addressable qualified audience with no commercial intent; Think is that audience displaying weak commercial intent through behaviour; Do is that audience with strong commercial intent, close to a purchase; Care is existing customers who have purchased multiple times or renewed, not people who purchased once only. A person is placed by intent shown in behaviour, never by channel, age, or job title alone, and a cluster with no case evidence is marked "not supplied".
 Field 3. Content per cluster: for each cluster, the content or engagement point that meets that cluster's intent, built before marketing for that cluster; content made only for Do is named as a gap for the other clusters, and no cluster is assigned content written for a different cluster's intent.
@@ -34,7 +34,7 @@ Field 4. Marketing per cluster: for each cluster, how that cluster is reached (o
 Field 5. Measurement per cluster: for each cluster, one or two success measures aligned to what that cluster was asked to do, with cost effectiveness considered per cluster; See and Think are never judged by an immediate conversion rate alone, Do is judged on its transaction measures, and Care is judged on its own measures including lifetime value read as a Care measure; a measure with no case evidence is "not supplied".
 Field 6. Coverage reading and decision: which clusters are genuinely served across content, marketing, and measurement together, which cluster is the earliest genuine gap, and one decision (proceed on the plan as read, repair the earliest gap first, or hold and gather cluster evidence), with one sentence on what this reading does not show, including that it does not show movement of people between clusters or any sales result.
 Credit line, written exactly as the last line of every output: 出典：Avinash Kaushik, "See-Think-Do: A Content, Marketing, Measurement Business Framework", Occam's Razor, kaushik.net, 2013; and "See, Think, Do, Care Winning Combo: Content + Marketing + Measurement!", Occam's Razor, kaushik.net, 2015.
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - ST1. Is the qualified audience defined by behaviour, with a specific Q?

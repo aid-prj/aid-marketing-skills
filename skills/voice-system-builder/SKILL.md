@@ -17,7 +17,7 @@ Scope statement: this skill produces only the six-field Voice System Contract an
 - Absent evidence is written "not supplied" (in Japanese reader text: 材料なし), never invented. Open brand decisions (such as unsettled brand words or unapproved golden examples) are marked [OPEN: OWNER DECISION REQUIRED] and block production sign-off until settled.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Operating Mode Selector & Turn-Pacing Cap (運用モードと会話ペース):
 - **Turn-Pacing Cap:** Ask at most 3 to 4 plain-Japanese questions per turn.
 - **Mode A: Fast-Start Voice Card (初回クイック版  -  15分で記事執筆へ接続):** Default for first-time runs, solo marketers, and time-boxed pilots. Lock only (1) 3 plain-Japanese Do / Don't voice rules (例: 断定しすぎない・具体数値を先に置く・専門用語に日本語補足を添える), (2) 1 approved reference paragraph (社内で「このトーンならOK」と合意された1段落、未整備なら仮作成して`暫定`マーク), and (3) a 5-item banned-phrase list. This unlocks Stage 6 drafting immediately without waiting for a full corpus.
@@ -64,7 +64,7 @@ Field 6. Closed-Loop Improvement Cadence (2 to 4 Week Cycle):
 - Open items and holds: every unsettled brand word, unpopulated golden corpus slot, and pending owner approval listed with its owner and next check.
 
 Credit line, written exactly as the last line of the Field 1 to Field 6 output: 出典：ライブラリ管理者「voice-system-builder Voice System Builder」v1.0.1、2026-12-28。ライブラリ内製であり、外部の著者の理論ではない。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - VS1. Does Field 1 lock the current strategy, target audience with CEPs, explicit exclusions, and all active surfaces, holding the run if strategy or audience is missing?

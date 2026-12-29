@@ -49,7 +49,7 @@ Drops, with reasons: the source's sales framing (above) is dropped as technique 
 
 ## F3 MANDATORY OUTPUT RULES
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 The output is one run record with the following fields in this order, followed by the credit line as the last line.
 
 Field 1. Stage 1 record (trend scout). The items scouted, and the three sources checked (TikTok Creative Center, Amazon Movers & Shakers, AliExpress order counts), each checked or not checked. The items kept, being the ones climbing week over week, or the stage recorded as not applicable with the reader's reason (for example: the reader sells their own goods and scouts no outside items).
@@ -70,7 +70,7 @@ Field 8. Hold and open line. Every stage or item not performed, and the run's st
 
 出典行：最後に次の1行をそのまま書く。
 出典：ライブラリ管理者「SK-EX-EC-LAUNCH 小さなEC店舗の開店7段階チェック」v0.1、2026-12-21。土台はXの実務投稿1件（Frogify @0xFrogify、2026-11-27、保存979件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[Local]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
 

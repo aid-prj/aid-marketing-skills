@@ -33,7 +33,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Legit
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 見出しは「正当なNOによる企画の見直し」とする。入力で挙がったNOは、すべて取り上げ、一つも落とさない。
 1. 対象の企画と目的：企画の名前と、何を決めてほしいのかを書く。
 2. NOを言った人と役割：誰が、どの立場から言ったかを書く。言った人が分からない場合は、その旨を書く。まだ聞いていない必要な関係者がいる場合は、その役割もここに書く。
@@ -46,7 +46,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Legit
 9. 今頼む決定：進める、変えて進める、確かめてから決める、別案か調査に戻る、中止を勧める、のどれを誰に頼むかを書く。決めるのは企画の責任者であり、この出力が決めるのではないことを書く。
 出典行：最後に次の1行をそのまま書く。
 出典：Marketer 方法索引 TT-10「正当なNOがあれば企画そのものを変える」（Logic Checks）。作成：ライブラリ管理者。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 The nine items are produced in that order inside the framework output, and the credit line is the framework output's last element, character-exact.
 

@@ -25,7 +25,7 @@ Before any decision output, verify that all required inputs are supplied, specif
 Run `decision-research-readiness-gate` on these inputs. If a required input for the current stage is missing or unconfirmed, stop and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. While on hold, the affected output does not advance to release and is not edited. A copy-level correction needs only inputs 1, 2, 3, 6, 9, 10, and 11. Never invent failures, causes, source facts, upstream fixes, or provenance.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 
 ### Stage 0: Evidence gate
 Run `decision-research-readiness-gate` on the Required Evidence Inputs. On a missing or unconfirmed required input, output `HOLD: Research Required` with each gap named, as specified in Required Evidence Inputs.
@@ -142,7 +142,7 @@ Independent verification: <verifier, result, date>
 - To Owner for confirmation: <open questions, or none>
 ```
 
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## Procedure
 1. Collect the Required Evidence Inputs and run `decision-research-readiness-gate`. Stop on any missing input required for the stage.

@@ -29,7 +29,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Doubl
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (brand-tracking or share-of-search pull, CRM/panel penetration analysis, and category entry point / distinctive-asset audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 [Local] Table=Output specification | Field=Pattern diagnosis | Type=where the brand sits against the double jeopardy pattern for this case (on pattern, niche deviation, change-of-pace deviation, or below pattern), stated first, or HOLD when penetration or a loyalty figure is not supplied on a matched category and period basis | Allowed unknowns=HOLD is written, never filled in with an estimate | Dependencies=whole brief | Next decision=fixes every later field
 [Local] Table=Output specification | Field=Measurement basis check | Type=the category definition, the period, the buyer base the penetration is counted on, the loyalty measure or measures used, and whether every brand's figures rest on the same category, period, and measures, with any mismatch named and the mismatched figure marked not used for this judgment | Allowed unknowns=a basis not supplied stays not supplied | Dependencies=brief facts | Next decision=decides whether a pattern reading may be made at all
 [Local] Table=Output specification | Field=Pattern reading | Type=the brand's penetration and loyalty figures set against the rival brands' figures in size order, stating the penetration gap and the loyalty gap separately, and whether the loyalty figure is about what the brand's size predicts, above it, or below it, as a direction and size relation only, never as an invented numeric benchmark | Allowed unknowns=not supplied when either figure is not supplied, never estimated | Dependencies=measurement basis check | Next decision=states the gaps every later field reads
@@ -43,7 +43,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Doubl
 [Local] Item=Decision trail | Value=Keep the pattern diagnosis first. Every framework claim is marked SECONDARY, because no primary is held. The expected loyalty reading is a direction and a size relation only; no numeric Dirichlet benchmark is invented for a case. A mismatched input is marked not used for this judgment, never quietly averaged in.
 出典行：最後に次の1行をそのまま書く。
 出典：double-jeopardy Double Jeopardy（二重の不利）（McPhee、1963；Ehrenberg、Goodhardt and Barwise、1990）。一次資料は保持しておらず、全ての内容は二次資料に基づく（SECONDARY）。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The nine fields are produced in the block's order: Pattern diagnosis; Measurement basis check; Pattern reading; Deviation check; Growth reading; Fairness and target check; Exclusions; Evidence ledger; Review trigger; and the credit line as the output's last element of the framework layer, character exact.
 
 ## F4 Mandatory self-check list (from the Master, section 13.1; run at the end of every output, recorded with the build, never printed in an output)

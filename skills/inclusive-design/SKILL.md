@@ -28,7 +28,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Inclu
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 [Local] Table=Output specification | Field=Offering and interaction point | Type=the offering named, and the one interaction point this record reviews (opening, booking, watching, paying, asking, entering) | Allowed unknowns=none: a record without a named interaction point is not a record | Dependencies=the brief | Next decision=fixes what the whole record is about
 [Local] Table=Output specification | Field=Exclusion points found | Type=each mismatch stated as an interaction that does not fit a person or group: who is excluded, at which interaction, and what happens instead (they struggle, they use a workaround, they rely on another person, they give up) | Allowed unknowns=not supplied, and then no further field may be filled | Dependencies=the offering as it actually is, not as intended | Next decision=sets the candidates for solving
 [Local] Table=Output specification | Field=Evidence state per exclusion point | Type=one of: observed with the person; reported by the person; reported secondhand; not supplied | Allowed unknowns=not supplied is allowed and keeps the record provisional | Dependencies=what the brief actually contains; imagination is not evidence | Next decision=decides whether the record can settle or stays HOLD
@@ -41,7 +41,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Inclu
 [Local] Item=Decision trail | Value=Every mismatch traces to the offering as it is; every insight traces to an evidence state; every extension traces to the spectrum row. A change to the offering or the interaction point reopens the whole record; a change to the evidence state of the chosen mismatch reopens the insight, the solve-for-one choice, and the status.
 出典行：最後に次の1行をそのまま書く。
 出典：Microsoft Design「Inclusive 101 Guidebook」（『Inclusive: A Microsoft Design Toolkit』の一部、© Microsoft 2016、CC BY-NC-ND）に基づく。本スキルはその方法の運用であり、Microsoft の公式手順ではない。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 Reader order for every output, fixed: ① まず3行 box first (conclusion in one sentence; one action this week, who does what; what to decide today if anything); ② the full framework output in the F3 field order, unchanged in substance, ending with the prescribed credit line; ③ the plain-explanation block from the Master's section 15, plus よくある心配と答え and 次にやること written as who, when, what, effort and money. Limits: at most 2 numbers in ①, at most 3 in ③, at most 3 jargon terms each explained in everyday words at first use, one running example from the reader's own business, one analogy at most, no evidence tags, rule numbers, or hand-off fields in ① and ③, and ① and ③ never claim more than ②.
 

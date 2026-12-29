@@ -8,7 +8,7 @@ description: "Build a native Japanese article outline with Japanese reader claim
 # Article Structure and Outlining (Native Japanese)
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Japanese Intake Lock (completed before any outlining):
 - **Target Japanese reader & situation:** who the reader is and their exact weekday work trouble in the reader's own Japanese words, plus the reader's common misconception if supplied (or "not supplied").
 - **One-sentence core takeaway (結論1文):** the single judgment or practical move the reader should remember, stated at the exact certainty level the supplied evidence supports.
@@ -53,7 +53,7 @@ Field 5. Outline Readiness Verdict:
 
 Credit line, written exactly as the last line of the framework output:
 出典：article-outline-ja「日本語記事構成・アウトライン設計（ネイティブ日本語版）」はライブラリの独自メソッドです。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## Procedure
 1. Complete the Field 1 Japanese Intake Lock (reader, takeaway, upstream SEO/framework locks, fact ledger, unknowns). Hold if takeaway or facts are missing.

@@ -29,7 +29,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Decis
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (primary fact-base verification, stakeholder/decision-rights mapping, and multi-option risk/kill-criteria review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Decision identity and scope (Commitment Record): the approved strategy decision in one line, the decision owner, the date of strategic-decision-check clearance and Owner approval, the business scope, and the decision horizon. If approval or decision details are missing, write "not supplied" and hold.
 
 Field 2. Pre-commitment prediction and target observables (Commitment Record): what the team predicts will happen if this strategy executes as planned, stated with concrete observable metrics, units, baseline or comparator, and target measurement window. Predictions must be falsifiable and locked before launch.
@@ -49,7 +49,7 @@ Field 8. Assumption audit and Stage 0 return routing (Review Record; marked "pen
 - If any load-bearing governing assumption is broken or any kill criterion fired: route straight back to Stage 0 double-loop-learning (inside workflow-strategy) with the broken assumption and observed evidence attached, so the team rewrites the governing rule one layer up instead of patching symptoms.
 
 Credit line, written exactly as the last line of the Field 1 to Field 8 output: Source: Annie Duke, Thinking in Bets (Portfolio, 2018) and Quit (Portfolio, 2022); Farnam Street Decision Journal practice; the library closed-loop routing design.
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - CR1. Does Field 1 name the approved decision, owner, approval date, scope, and horizon, with "not supplied" if missing?

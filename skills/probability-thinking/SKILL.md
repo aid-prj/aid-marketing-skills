@@ -27,7 +27,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Proba
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (metric-definition and CRM/finance reconciliation, multi-period time-series export, and tracking-gap audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：対象の意思決定の名前、決める人の名前、問いの判定日、適用を始める日。
@@ -42,7 +42,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Proba
 10. やらないこと：この見積もりで扱わないものを名前で挙げる（例：戦略そのものの選択、目標の数字の設定、結果の保証）。
 11. 出典行：最後に次の行をそのまま置く。
 出典：Philip E. Tetlock and Dan Gardner『Superforecasting: The Art and Science of Prediction』（Crown、2015年）。予測は、まず似た事例の割合から始め、根拠に合わせて少しずつ直し、結果が出たら振り返る。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The eleven items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

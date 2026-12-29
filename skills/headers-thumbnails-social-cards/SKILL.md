@@ -21,7 +21,7 @@ description: "Specify one header image, thumbnail or social card: what it shows,
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 [Local] Table=Output specification | Field=Surface request check | Type=the surface requested (header, thumbnail, or social card), the piece it belongs to, the platform slot named, and each gap named, or none | Allowed unknowns=a gap is named and stops or limits the specification, never filled by inventing a title, a term, a size, or a result | Dependencies=the finished piece and its title as handed over | Next decision=a piece with no finished title is not specified; the output is a stop specification naming what is missing
 [Local] Table=Output specification | Field=Decision | Type=one line: specify, refuse, or stop, with the reason in the same line | Allowed unknowns=none: where the words or the image cannot be honest, the decision is refuse or stop, never a weakened specify | Dependencies=surface request check | Next decision=the renderer works only from a specify decision, and only through the owner presentation gate recorded below
 [Local] Table=Output specification | Field=Surface and size status | Type=the surface type, the platform slot, and the size status for that slot: either the size as stated in a held official platform source named here, or the words not held, with the instruction that the size is confirmed from the official platform document before rendering | Allowed unknowns=the size itself may be not held; its status may never be unstated | Dependencies=surface request check | Next decision=no size is invented, remembered, or copied from another platform; a not held size is confirmed before any rendering starts
@@ -34,7 +34,7 @@ description: "Specify one header image, thumbnail or social card: what it shows,
 [Local] Table=Output specification | Field=Handoff to renderer | Type=the instruction the renderer follows: render exactly this specification, set exactly these words, change no word, term, hierarchy, figure, or credit, confirm any not held size from the official platform document first, and return any impossibility to this skill instead of solving it in the rendering | Allowed unknowns=none | Dependencies=whole specification | Next decision=rendering starts only from this handoff, and the rendered form returns for the owner presentation gate
 [Local] Item=Decision trail | Value=Every word traces to the finished piece or reads not supplied. A change to the piece title, the connecting term, the figure, or any claimed result reopens this specification; a change to layout alone does not, unless it changes the reading order.
 Credit: Library maintainers.
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 The ten fields are produced in the block's order: Surface request check; Decision; Surface and size status; Words on the image; Visual hierarchy and composition; Image source and rendering route; Figure and credit inheritance; Honesty and claim check; Owner presentation gate; Handoff to renderer. Every output opens with the decision in one line, then carries the framework output in that field order, then the plain explanation block, and the credit line as the output's last element, character exact.
 

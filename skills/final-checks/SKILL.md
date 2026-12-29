@@ -21,7 +21,7 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 ブランド戦略・コミュニケーション設計の詳細計画を回答する前に、内部で次の12項目をすべて確認する。確認は回答の前に行い、直せる問題は回答の前に直す。確認の過程そのものは通常は出さない。出すのは確認の記録だけとし、項目ごとの判定と根拠、総合判定を書く。
 項目は次の12個を、この順番で、1回ずつ使う。言い換えたり、まとめたり、省いたりしない。
 目的は事業成果とつながっているか
@@ -40,7 +40,7 @@ KPIは目的に近く、意思決定に使えるか
 方法論を聞かれた場合も、特定の固有体系の権威を主張せず、一般的なマーケティング原則として簡潔に説明する。
 出典行：最後に次の1行をそのまま書く。
 出典：Marketer originals（familiar mainstream_brand_strategy_operating_guide.md）第18節「最終品質確認」。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 The 12 items are produced in the block's order, each exactly once, and the credit line (出典行) is the output's last element, character-exact.
 

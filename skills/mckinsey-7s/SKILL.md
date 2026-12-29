@@ -27,7 +27,7 @@ Before producing any final recommendation, diagnosis, or commitment with **McKin
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (core-business financial and bottleneck audit, dated market/competitor evidence sweep, and internal capability/resource review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1 Unit and question: the bounded organisation or unit, the stated problem or proposed change, the horizon, and the owner, as given in the brief. Anything not given is written as not supplied.
 Field 2 Seven element readings: one reading per element, in this fixed order: Structure, Strategy, Systems, Style, Staff, Skills, Superordinate Goals. Each reading states the current state in the case facts only, then its evidence state: supported, provisional, or not supplied. No reading is invented, and no numeric score is given to any element.
 Field 3 Fit map: every consequential misfit named as the elements it joins, what does not match, and for each side what must change, what must be rechecked, and what stays fixed. A run with no misfit found must say so and name the pairs it checked.
@@ -37,7 +37,7 @@ Field 6 Decision for the owner: the diagnosis conclusion stated as what is out o
 Field 7 Unresolved: elements or pairs whose evidence is not supplied, unknowns that stay unknown, and what this diagnosis does not decide.
 Credit line: the last element of every output is the exact credit line below.
 出典：Robert H. Waterman Jr., Thomas J. Peters and Julien R. Phillips「Structure Is Not Organization」Business Horizons, June 1980, pp.14-26.
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The seven fields are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

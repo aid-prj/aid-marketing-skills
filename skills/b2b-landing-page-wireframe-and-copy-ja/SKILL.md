@@ -29,7 +29,7 @@ Before producing any final recommendation, diagnosis, or commitment with **B2B L
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (current page capture in desktop and mobile views, upstream CRO diagnosis and analytics export, dated proof-receipt check, and visitor-friction or inquiry-log review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Every execution of this skill MUST output exactly these seven fields in order, with zero extra sections and zero omitted fields.
 
 ### Field 1. Page Job, Traffic Context, and 5-Second Above-the-Fold Test
@@ -106,7 +106,7 @@ Gate rule:
 - Author credit: Library maintainers
 - Handoff targets: `jp-owned-media-design-system` (typography & color tokens), `responsive-theme-customization-and-a11y-ja` (CSS implementation & WCAG AA), `landing-page-cro-and-design-qa-ja` (7-layer CRO & design-taste QA), `web-page-ux-and-trust-simulator-ja` (4-persona trust simulation).
 - Exact skills executed in this run.
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - Verify all 7 fields exist in order.

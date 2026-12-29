@@ -74,7 +74,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Plan 
 
 ## F3 MANDATORY OUTPUT RULES
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 The output is one monthly plan record with the following eight fields in this order, followed by the credit line as the last line. One record covers one month's planning run for one offer or brand initiative.
 
 Intake Pacing (会話ペース): Ask at most 3 to 4 plain-Japanese questions per turn. Default immediately to the **1-Page Japanese Monthly Content Plan Table (1枚月間コンテンツ計画表)** so corporate and solo marketers do not need developer-style multi-file setups.
@@ -97,7 +97,7 @@ Field 8. Weekly routine, downstream handoff, and hold line. The Monday weekly ro
 
 出典行：最後に次の1行をそのまま書く。
 出典：ライブラリ管理者「Monthly Marketing Calendar (Plan a Month of Marketing)」v0.3.1、2026-12-28。戦略起点の月間スロット設計、1枚月間コンテンツ計画表、および企業マーケティングチーム・外部パートナー連携対応ルールは[Local]による標準化設計である。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 

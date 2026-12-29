@@ -23,7 +23,7 @@ Before producing a Note editorial brief from a research paper or industry study,
 4. **Active brand voice and hygiene constraints:** corporate-marketer-only examples (zero bakery/SMB/local-shop drift), zero Markdown pipe tables, zero unverified duration/percentage stats, and full `Brand Holotype Model` naming where applicable.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Deliver all seven fields in exact order. **ZERO Markdown pipe tables anywhere in this brief** (render all structured data strictly as H3 headings + bullet lists so the brief is 100% Note-safe).
 
 Field 1. Primary Source Verification Gate and Citation Block:
@@ -64,7 +64,7 @@ Field 7. Downstream Sequence N Handoff:
 - Hand off the locked brief into Sequence N: `seo-writing-ja` -> `editorial-narrative-arc-ja` -> `article-outline-ja` -> `japanese-note-channel` Mode 1 -> `note-long-form-article-ja` (Long-Form Writer Seat) -> `geo-writing-for-ai-answers` -> `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `output-quality-reader-simulator-ja` (`>= 27/30`) -> `publishing-qa` -> Owner approval.
 
 Credit: Library maintainers
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 1. Primary full text or official primary data table confirmed opened for every figure (else `HOLD: Research Required` issued)?

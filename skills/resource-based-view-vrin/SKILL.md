@@ -25,7 +25,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Resou
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (dated competitor offer/pricing audit, primary industry-data verification, and internal win-loss/capability review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Every run produces exactly one output, in this reader order: (1) the plain conclusion box first, (2) the full framework output second, (3) the plain-explanation block third. No other order, no other sections in the reader-facing output.
 (1) Plain conclusion box: at most 3 lines. Line 1: the firm-level verdict for the one resource or bundle judged, in plain words. Line 2: the weakest of the four conditions, in plain words. Line 3: the one next check, in plain words. No framework initials, no evidence tags, no numbers the framework output does not state.
 (3) Plain-explanation block: four headed parts only, in this order: Conclusion (plain restatement of the verdict), Why (only reasons the framework output states), Next steps this week (at most 3, each an observation, a count, or a check inside the framework scope; a decision that belongs to the owner is named as the owner's, never made by the block), How to tell the staff (one short passage the owner can say aloud). No unexplained term; the four conditions are written out as events, never as initials. The block claims no more than the framework output.
@@ -41,7 +41,7 @@ F8 Non-substitutability judgment: Yes (no strategically equivalent substitute), 
 F9 Firm-level verdict, exactly one: all four conditions Yes, with heterogeneity and immobility holding, gives sustained competitive advantage potential. Value Yes and Rareness No gives competitive parity. Value Yes, Rareness Yes, and either imitability No or non-substitutability No gives competitive advantage at most, not sustained. Value No gives no advantage, and the attribute is not counted as a resource for advantage purposes. Any Unknown judgment or assumption makes the verdict provisional and names the missing evidence; no verdict is upgraded past an Unknown.
 F10 Weakest condition and next check: the earliest condition in the order Value, Rareness, Imperfect imitability, Non-substitutability whose judgment is No or Unknown and that decides the verdict, plus the assumptions if either fails, and one next check that is an observation, a count, or an evidence check inside the framework scope. No outcome is promised.
 Final element of every output, character exact: Framework: Resource-Based View, VRIN (Wernerfelt 1984; Barney 1991). Source: Birger Wernerfelt, A Resource-Based View of the Firm, Strategic Management Journal 5(2), 1984, pp. 171-180; Jay B. Barney, Firm Resources and Sustained Competitive Advantage, Journal of Management 17(1), 1991, pp. 99-120.
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check list (from the Master, section 13.1; run at the end of every output, recorded with the build, never printed in an output)
 - INV1 One resource or bundle only is judged, the competitor set is named or marked not supplied, and the resource view sorts only case facts into the three categories.

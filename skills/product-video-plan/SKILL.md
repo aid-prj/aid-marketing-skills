@@ -27,7 +27,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Produ
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (demand/pilot validation review, fulfillment-readiness check, channel-cost benchmark scan, and launch threshold sign-off). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：対象の商品名、動画を置く場所（掲載先）、決める人の名前、作り始める日。
@@ -41,7 +41,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Produ
 9. 公開前の確かめと、公開後の測り方：公開前に確かめる項目（台本と画面が合っているか、字幕が正しいか、音なしで伝わるか、次の一歩が1つか）を書き、公開後に測るものを書く（どこで見る人が離れたか、次の一歩が押されたか）。直す場合は1度に1つの要素だけを変えると書く。
 10. 出典行：最後に次の行をそのまま置く。
 出典：ライブラリ管理者、Product Video Skill。本出力の方法は二次資料の相互確認に基づき、特定の著者の原文ではない。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

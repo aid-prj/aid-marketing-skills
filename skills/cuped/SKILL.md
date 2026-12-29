@@ -26,7 +26,7 @@ Before producing any final recommendation, diagnosis, or commitment with **CUPED
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (baseline variance and power/MDE calculation, randomization/spillover audit, and pre-period instrumentation verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Metric, experiment, and windows: the experiment as a whole, the outcome metric Y with its analysis unit, numerator and denominator or unit where the metric is a ratio, the experiment window, and the pre-experiment window, all fixed before the adjusted result is read.
 Field 2. Covariate and coverage: the covariate X, stated as the same metric measured in the pre-experiment period unless another pre-treatment covariate is justified, the pre-experiment period length, the share of experiment users with pre-experiment data (coverage), the handling of users with no pre-experiment data (a presence indicator covariate with missing values set to a constant), and the correlation rho between X and Y or "not supplied".
 Field 3. Theta, stated exactly: the control-variate mean for one group is Ycv = Ybar - theta times Xbar + theta times E(X), equation (3); theta is chosen as theta = cov(Y, X) / var(X), equation (4); the same theta, estimated from the pooled treatment and control population, is used in both groups, and the same functional form is used in both groups for a nonlinear adjustment.
@@ -34,7 +34,7 @@ Field 4. Adjusted estimate and variance, stated separately: the unadjusted delta
 Field 5. Validity, checked before any decision: the covariate satisfies E(X in treatment) = E(X in control); the covariate is not affected by the treatment and is built only from pre-experiment data or from information established before the user triggers the experiment feature; no post-triggering or in-experiment covariate is used; theta and functional form match across groups; for a non-user metric the delta method is combined with the adjustment; and any covariate or coverage fact that fails is named with its effect on the decision.
 Field 6. Result and decision: the unadjusted and CUPED estimates each with uncertainty, the variance reduction achieved (rho squared as a share, or "not supplied"), one decision (ship, do not ship, or hold and rerun or extend), and one sentence on what the result does not show, including that the variance reduction at Bing reported in the paper does not guarantee the same reduction for this metric.
 Credit line, written exactly as the last line of every output: 出典：Deng, Xu, Kohavi and Walker, "Improving the Sensitivity of Online Controlled Experiments by Utilizing Pre-Experiment Data", Proceedings of the Sixth ACM International Conference on Web Search and Data Mining (WSDM 2013).
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - CU1. Is X built only from pre-experiment or pre-triggering data and unaffected by treatment, with E(X treatment) = E(X control)?

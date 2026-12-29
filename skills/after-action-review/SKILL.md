@@ -27,7 +27,7 @@ Before producing any final recommendation, diagnosis, or commitment with **After
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (org/workload baseline audit, skill-gap work-sample assessment, and leadership mandate/budget confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1 Event and intent: the event reviewed (name, dates), what was supposed to happen (the objective, the plan, and the standard or target set before the event, with its source: plan document, brief, or not supplied), and who took part in the event and in the review.
 Field 2 What happened: a summary of the event in the order it happened, facts only, each fact tied to a record (sales record, post log, booking book, or a named participant's observation). Opinions and reasons do not appear in this field.
 Field 3 Key issues: for each important difference between Field 1 and Field 2, the difference stated plainly, why it happened as the discussion established it (marked as agreed, or as one view where the discussion did not agree), and whether it is a strength to sustain or a weakness to improve. Differences with no established reason are written as reason not established.
@@ -36,7 +36,7 @@ Field 5 Improve list: each weakness to fix, stated as the specific change, with 
 Field 6 Excluded and unresolved: points raised but not established, facts not supplied, and what this review does not decide (including any grading of a person, which an AAR never produces).
 Credit line: the last element of every output is the exact credit line below.
 出典：United States Army, Training Circular 25-20, A Leader's Guide to After-Action Reviews, 30 September 1993.
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The six fields are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

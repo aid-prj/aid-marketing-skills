@@ -40,7 +40,7 @@ Evidence discipline: the competitor finding and the reader's own absence are bot
 
 ## F3 MANDATORY OUTPUT RULES
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 The output is one run record with the following fields in this order, followed by the credit line as the last line. The headline and copy accompany the record; the record is what is checked.
 
 Field 1. Audit record (source step 1). What standard competitors in the reader's category include, as actually found and recorded (the element or process, and where it was found); and the ground for the source's second condition, that customers do not realise it is there and would not want it, recorded as the reader's evidence or as not established. An element not found in the audit is never claimed.
@@ -53,7 +53,7 @@ Field 4. Hold and open line. Every audit finding not established, every unsuppli
 
 出典行：最後に次の1行をそのまま書く。
 出典：ライブラリ管理者「SK-EX-EXCLUSION-COPY 「入っていない」ことを書くコピー」v0.2、2026-12-21。土台はXの実務投稿1件（DTC Midas @DTCMidas、2026-11-16、保存218件）であり、外部の著者の理論ではない。手順と例は投稿のままに記し、真実性のルールは発見記録の注意として明記した。内容は2026-12-21時点の記録であり、使用前に再確認する。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
 

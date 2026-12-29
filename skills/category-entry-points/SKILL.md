@@ -28,7 +28,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Categ
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (brand-tracking or share-of-search pull, CRM/panel penetration analysis, and category entry point / distinctive-asset audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：対象の品目（カテゴリー）とブランドの名前、決める人の名前、適用を始める日。
@@ -42,7 +42,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Categ
 9. 記録の項目：候補CEPとその出どころ、落としたCEPと理由（3つのCのどれか）、優先CEPのリスト、CEPごとに使った接点と時期、次回の測定の時期と結果。この項目で記録する、と書く。
 10. 出典行：最後に次の行をそのまま置く。
 出典：Jenni Romaniuk『Category Entry Points in a B2B World』（The B2B Institute at LinkedIn、2022年）。カテゴリー・エントリー・ポイントは、買い手が買う場面で記憶を引き出す手がかりである。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

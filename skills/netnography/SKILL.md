@@ -27,7 +27,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Netno
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (prior-feedback audit, decision-question and kill-criteria sign-off, and verified participant screening frame). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：知りたい問い（一文で）、対象のオンラインコミュニティの名前と種類、調べた期間、決める人の名前、実施する日。
@@ -41,7 +41,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Netno
 9. やらないことと記録：この方法で扱わないものを名前で挙げる（例：身分を隠した参加、許可のない直接引用、コミュニティの外への一般化、個人の監視）。記録の項目は、問い、コミュニティと期間、倫理の記録、材料の3種類の一覧、テーマと根拠、解釈文、メンバーチェックの結果、残った分からないこと。この項目で記録する、と書く。
 10. 出典行：最後に次の行をそのまま置く。
 出典：Robert V. Kozinets のネットノグラフィー（Netnography）に由来する方法。この説明は二次資料で確認した方法にもとづき、原著の引用は含まない。作成：ライブラリ管理者。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

@@ -20,7 +20,7 @@ Scope statement: this skill produces a generation-ready, vendor-neutral Executio
 - Evidence labels (working record only): [SUPPLIED] Brand Holotype Model guardrails, approved source brief/article, verified product facts, real product/logo/spokesperson reference assets; [Local] 6-30s story-arc structure, beat timing, continuity lock, safe zones, and retake protocol.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Video Envelope and Hybrid Capture Decision (`video_envelope_and_capture`):
 - Platform(s) (Reels, TikTok, Shorts), aspect ratio (`9:16`, `1080x1920` target), total target duration (6 to 30 seconds; state exact length and note clip-segment sweet spot of roughly 6 to 10 seconds per continuous shot to reduce unplanned cuts and drift), campaign goal, and audience.
 - **Hybrid Real-vs-Generated Decision:** explicitly declare whether the human spokesperson/performer whom viewers identify with, the real product, and the exact logo are filmed/composited for real, reserving generation strictly for backgrounds, conceptual metaphors, or non-product atmospheric B-roll.
@@ -80,7 +80,7 @@ Field 9. Acceptance & Chain Handoff (`acceptance_and_handoff`):
 
 Credit line (verbatim at bottom of working record):
 `Source: Library maintainers Short-Form Vertical Video Packet (v1.0.1) | Track C Execution Output`
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 1. First-2-second hook locked (visual action + spoken/on-screen line + promise match) before any generation instructions?

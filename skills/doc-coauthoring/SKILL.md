@@ -22,7 +22,7 @@ description: "Write a document together with the user in three stages, after Ant
 
 ## F3. MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 文書の行：文書の種類、主な読み手、読み手に起こしたい変化、決める人の名前を書く。
@@ -34,7 +34,7 @@ description: "Write a document together with the user in three stages, after Ant
 7. 読者テスト：新しい読み手（この文書作りの話を知らない読み手）による確認について、予想した読み手の質問、合っていた点と間違っていた点、曖昧な点・前提にしている知識・食い違いの確認結果、直して戻った節を書く。まだ行っていない場合は「読者テストは未実施」と書き、合格したとは書かない。
 8. 出典行：最後に次の行をそのまま置く。
 Credit: Library maintainers.
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 Reader layers (Master sections 15 and 16, additions only, never replacing the rules above): every output is presented in the order ① まず3行 box, ② the framework output exactly as specified above, ③ plain-explanation block. The plain layers are a chartered explanatory layer of the slide template, not the Master's framework content, and they claim no more than ②. Limits: at most 2 numbers in ①, at most 3 in ③; at most 3 jargon terms, each explained in the same sentence at first use; no evidence tags, rule numbers, or other frameworks in ① and ③; the plain block's next steps are only observations, checks, and evidence gathering the framework output itself calls for, or a decision named as the owner's own open decision with later steps gated on it.
 

@@ -26,7 +26,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Hiera
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (target-buyer channel-presence audit, historical channel efficiency/effectiveness review, and budget/creative-capacity check). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Audience, offer, and scope: the audience as defined in the brief, the single offer in scope, the alternatives the audience can choose instead (including doing nothing), and the time window for the reading. One offer and one audience per output.
 Field 2. Stage placement, all six stages in order, each with its evidence state: awareness (the audience knows the offer exists), knowledge (the audience know what the product has to offer), liking (the audience holds a favourable attitude toward the offer), preference (that favourable attitude has developed to preference over all other possibilities), conviction (preference is coupled with a desire to buy and the conviction that the purchase would be wise), purchase (the attitude is translated into an actual purchase). For each stage: the evidence supplied, or "not supplied", and whether the stage is supported, weak, or not assessed. The starting point before awareness, completely unaware, is recorded where the evidence shows it; it is not counted as a seventh stage.
 Field 3. Grouping and bottleneck: the six stages grouped as cognitive (awareness, knowledge), affective (liking, preference), and conative (conviction, purchase), and the single lowest stage where the evidence first breaks or is missing, named as the bottleneck. A later stage is never treated as the bottleneck while an earlier stage in the same output is weak or not assessed on the evidence supplied.
@@ -34,7 +34,7 @@ Field 4. Stage objective and measurement for the bottleneck: the objective state
 Field 5. Limits and exclusions check: what this reading does not show, including that movement is not guaranteed to be linear or one-way for every buyer, that a stage measure is not a sales result, and that no stage from AIDA, DAGMAR, or any later variant has been substituted, merged, or added. Any stage assessed from a proxy that does not match Field 4 is named here and the dependent placement is held.
 Field 6. Plan decision and next reading: one decision (work on the bottleneck stage, hold and collect the missing stage evidence, or proceed to the next stage because the bottleneck stage is supported), the owner of the next evidence step, and the condition that reopens this reading. A decision to work on a later stage while the bottleneck is an earlier weak or unassessed stage is never issued.
 Credit line, written exactly as the last line of every output: 出典：Lavidge and Steiner, "A Model for Predictive Measurements of Advertising Effectiveness", Journal of Marketing 25(6), 1961, pp. 59-62.
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - HE1. Are all six stages named exactly and in order, with the unaware starting point never counted as a stage?

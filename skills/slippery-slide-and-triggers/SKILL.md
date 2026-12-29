@@ -22,7 +22,7 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 [Local] Table=Output specification | Field=対象の文章 | Type=監査する文章1点（媒体、読み手、最後に取ってほしい行動）、文章の出所（下書きか、公開済みか） | Allowed unknowns=読み手や行動が材料にない場合はその旨を書く | Dependencies=依頼者の材料 | Next decision=監査の範囲が決まる
 [Local] Table=Output specification | Field=入口の確認 | Type=見出し、サブ見出し、写真とその説明文など、本文の前に置かれた要素を順に挙げ、それぞれが「最初の一文を読みたくさせるか」を判定する。要素がない場合は「なし」と書く | Allowed unknowns=レイアウトが材料にない要素は「材料にない」と書く | Dependencies=対象の文章 | Next decision=入口で直す場所が決まる
 [Local] Table=Output specification | Field=最初の一文 | Type=実際の一文をそのまま引用し、短さと読みやすさを判定する。直しが必要な場合は、材料の事実だけで作った直し案を書く | Allowed unknowns=なし（本文がある限り必ず書く） | Dependencies=対象の文章 | Next decision=文章の出発点が決まる
@@ -33,7 +33,7 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 [Local] Table=Output specification | Field=この案件でやらないこと | Type=この枠組みの除外のうち、この案件に触れるものを具体的に書く | Allowed unknowns=なし（必ず書く） | Dependencies=セクション13.3の除外一覧 | Next decision=やってはいけない直しを先に消す
 出典行：最後に次の1行をそのまま書く。
 出典：Joseph Sugarman『The Adweek Copywriting Handbook』（Wiley、2007年）第8章「The Slippery Slide」と第19章「The Psychological Triggers」。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 The eight fields are produced in the block's order: 対象の文章; 入口の確認; 最初の一文; 滑りの穴; 段落のつなぎ; 働いている引き金; 使わない引き金; この案件でやらないこと; and the credit line (出典行) as the output's last element, character-exact.
 

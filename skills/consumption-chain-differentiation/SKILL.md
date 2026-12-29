@@ -27,7 +27,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Consu
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer win-loss or switch interviews, buyer-validated competitive alternatives audit, and internal proof-point verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：対象のお客さんの層（セグメント）の名前、対象の商品またはサービスの名前、決める人の名前、適用を始める日。
@@ -41,7 +41,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Consu
 9. 確かめること：未確認のリンクごとに、次に確かめること、担当、期限を書く。地図を作り直すきっかけ（新しい競合の動き、選んだリンクでの変化）も書く。
 10. 出典行：最後に次の行をそのまま置く。
 出典：Ian C. MacMillan and Rita Gunther McGrath「Discovering New Points of Differentiation」（Harvard Business Review、1997年7月から8月号、Reprint 97408）。消費連鎖とは、必要に気づく時から処分する時までの、お客さんの体験の全体である。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

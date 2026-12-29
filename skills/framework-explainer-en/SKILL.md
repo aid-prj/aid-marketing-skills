@@ -15,7 +15,7 @@ Scope statement: this skill produces only the Master's six-field explainer packa
 Pin: channel plan Section 5.5 (SK-W19) held; the carried framework's own Master, passed skill, and gate record, read first-hand in the run; template v1.4 sections 15 to 17; FW-DM-025 (passed) for the plain layer's no-new-claims rule. Labels: [A] plan, template, and framework Master facts, [Local] local craft design. Absent evidence: "not supplied".
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Framework and pass record: the framework's name and ID, the version of its passed skill and Master that the explainer carries, its fidelity record in one line (what was passed, and any limit the record states), and a pass check that confirms the framework has passed; if the framework has not passed, the output is the refusal in Field 6 and no explainer is drafted.
 Field 2. Channel form and title: the named channel form the article is written in (Substack hub post, Medium hub article, X Article, or another named English channel form), the title carrying the framework's name as the connecting term, and the channel fields that form requires (for Substack, a subtitle as a drafted field and a Section; for Medium, a searched phrase in the title, up to 5 tags chosen as part of the draft, and a publication target where one is named).
 Field 3. Explainer body: the complete article, or its complete structured draft, teaching the framework exactly as its Master states it: the framework's own job, its elements in the Master's order and under the Master's names, the relationships between the elements the Master states, the exclusions the Master states, and one worked example carried through the elements; nothing is simplified into a different claim, no element is dropped, renamed, merged, or added, and no claim appears that the framework's Master does not carry.
@@ -23,7 +23,7 @@ Field 4. Fidelity record for this article: each teaching claim in Field 3 traced
 Field 5. Plain layer carried: the framework's plain explanation, drawn from its Master's plain section, restated in the article's closing plain block with no new claim, no added fact, number, or cause, no promised outcome, and no certainty beyond Field 3, following the no-new-claims rule of the shared plain layer (FW-DM-025).
 Field 6. Close, credit, or refusal: the article's closing line, then the framework's own credit line exactly as its Master prescribes, then the credit line of this skill exactly as the last line of the full output; or, where Field 1's pass check fails, a refusal that names the framework, states that it has not passed, names the gate that stops the explainer, and states what would have to change before an explainer could be built, with no part of the explainer drafted.
 Credit line, written exactly as the last line of the full output in every output: Credit: Library maintainers. Framework Explainers (SK-W19-EN) is a library skill; no individual is credited for it, and each framework carried by an explainer keeps its own credit line exactly as its Master prescribes.
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - SB1. Was the pass check run first, and, if the framework has not passed, is the output a refusal naming the gate, with nothing drafted?

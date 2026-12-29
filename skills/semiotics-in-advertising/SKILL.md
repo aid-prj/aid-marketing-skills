@@ -33,7 +33,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Semio
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 [Local] Table=Output specification | Field=Piece, intended reader and intended meaning | Type=the piece (flyer, sign, post, page, package or brochure), who is meant to read it, and the one meaning the maker wants that reader to take, in one sentence | Allowed unknowns=intended meaning may be not supplied; if so the run holds at this field | Dependencies=brief and the piece itself | Next decision=fixes what every later field is checked against
 [Local] Table=Output specification | Field=Sign inventory | Type=one row per sign in the piece: the signifier (the form seen or heard: image, word, colour, typeface, layout, sound or object shown), its denotative signified (what it plainly shows), its connotative signified (the added cultural meaning), and the code that carries the connotation | Allowed unknowns=a connotation the analyst cannot support is written not supplied, never guessed | Dependencies=Piece field and the piece itself | Next decision=shows which signs carry the intended meaning and which carry another meaning
 [Local] Table=Output specification | Field=Orders and myth | Type=for each load bearing sign, whether its work is denotative (first order) or connotative (second order), and any myth: a connotation presented as if it were natural fact | Allowed unknowns=myth may be none present | Dependencies=Sign inventory | Next decision=stops a cultural association being treated as a product fact
@@ -44,7 +44,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Semio
 [Local] Item=Decision trail | Value=Keep the inventory in signifier order as the signs appear in the piece. Every connotation names its code. Every decision traces to an inventory row. No reader reaction, sales effect or preference is stated unless the brief supplies it.
 出典行：最後に次の1行をそのまま書く。
 出典：記号論（広告の意味の読み解き）。二次資料に基づく：Daniel Chandler「Semiotics for Beginners」（Aberystwyth University）、Gillian Rose「Visual Methodologies」第3章（Judith Williamson「Decoding Advertisements」1978年の整理を含む）。原典は保持していない。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 The fields are produced in the block's order: Piece, intended reader and intended meaning; Sign inventory; Orders and myth; Code and reader fit; Anchorage, paradigm and syntagm; Meaning transfer check; Decision and hold; and the credit line as the output's last element, character exact.
 

@@ -2,7 +2,7 @@
 
 **Document:** Marketer_Problem_Spectrum_Chain_Router_v5
 **Date:** 2026-12-28 (JST)
-**Supersedes:** Marketer_Problem_Spectrum_Chain_Router_v4 (kept unchanged at /workspace/cha68-router-v4-c12/Marketer_Problem_Spectrum_Chain_Router_v4.md)
+**Supersedes:** Marketer_Problem_Spectrum_Chain_Router_v4 (kept unchanged at Marketer_Problem_Spectrum_Chain_Router_v4.md)
 **Type:** Pre-stage architecture blueprint only. No repository change was made for this document. main was not touched (aid-marketing-skills main stays at 47acd74). This file is staged beside Router v4 and is not yet committed to any repository branch. No marketing content was generated and nothing was published.
 **Locked design rule:** Chain 1 is the default chain. Every other problem spectrum gets its own pre-built chain, so the Marketer routes an incoming problem to one existing chain and never builds a chain from scratch.
 
@@ -30,8 +30,8 @@ All verified C1 to C12 chain definitions, defect closures (Sections 0V4, 0.1, an
 
 | Source | Ref | What was read |
 |---|---|---|
-| Router v4 | /workspace/cha68-router-v4-c12/Marketer_Problem_Spectrum_Chain_Router_v4.md | Full text, used as the base; left unchanged |
-| Chain 1 V4 UX simulation | /workspace/aid-chain-verifier/Chain1_V4_UX_Simulation_2026-12-28.md | UX-C1-RV-001: add Row 2A and C1 Stage 0S so router-led runs match front-door-triage |
+| Router v4 | Marketer_Problem_Spectrum_Chain_Router_v4.md | Full text, used as the base; left unchanged |
+| Chain 1 V4 UX simulation | Chain1_V4_UX_Simulation_2026-12-28.md | UX-C1-RV-001: add Row 2A and C1 Stage 0S so router-led runs match front-door-triage |
 | front-door-triage v0.3.2 and solo-marketer-capacity-triage v1.0.4 | Chain 1 verification snapshot | Row 2A wording and placement before Row 2; Stage 0S placement inside C1; C9 entry check |
 | C13 to C15 verification | C13 to C15 V1 to V4 verification report dated 2026-12-28 (aid-chain-verifier records) | 20-skill inventory with stage labels; shared C14/C15 Stage 1; external router item for C13 to C15 |
 | C13 to C15 skill files | aid-marketing-skills C13 to C15 feature branch at 292378b7 | Chain home and stage labels, inbound and outbound handoffs of all 20 skills |
@@ -61,10 +61,10 @@ All verified C1 to C11 chain definitions, defect closures (Section 0.1 and Secti
 
 | Source | Ref | What was read |
 |---|---|---|
-| Router v3 | /workspace/cha66-router-v3-c3-c5-pass/Marketer_Problem_Spectrum_Chain_Router_v3.md | Full text, used as the base |
+| Router v3 | Marketer_Problem_Spectrum_Chain_Router_v3.md | Full text, used as the base |
 | Keyword cluster report | keyword cluster report dated 2026-12-28 (keyword-clusters-to-chains records) and classified_nonzero_terms.csv | Cluster P17: 9 terms, 12,240 monthly searches. Volume source credit: keyword research service |
-| C7 to C11 final V3 sign-off | /workspace/aid-chain-verifier/C7_to_C11_V3_Reverified_2026-12-28.md, Section 6 (commit 3cf20b6) | C7-V3-002, C9-V3-R02, C7-V3-R01 closed; 0 Blocker, 0 Major across C7 to C11 |
-| C3 to C5 V3 reverification | /workspace/cha66-router-v3-c3-c5-pass/C3_to_C5_V3_Reverified_2026-12-28.md | C3, C4, C5 PASS on branch versions |
+| C7 to C11 final V3 sign-off | C7_to_C11_V3_Reverified_2026-12-28.md, Section 6 (commit 3cf20b6) | C7-V3-002, C9-V3-R02, C7-V3-R01 closed; 0 Blocker, 0 Major across C7 to C11 |
+| C3 to C5 V3 reverification | C3_to_C5_V3_Reverified_2026-12-28.md | C3, C4, C5 PASS on branch versions |
 | aid-marketing-skills | All remote branches, including the C12 marketing AI adoption feature branch dated 20261228 (still at 47acd74, no C12 skill committed yet) | marketing-ai-adoption-readiness, corporate-ai-marketing-guidelines and ai-output-quality-and-voice-control are not present on any branch at inspection |
 | aid-marketing-skills | main 47acd74 | platform-disclosure-rules v0.1.3, stop-ai-slop-jp v0.1.8, publishing-qa v0.1.2, fact-checking-ja v1.0.1, line-editing-ja v1.0.1 (the English-scoped editing and fact-check pair on main is reserved for English written by Japanese writers) |
 
@@ -94,9 +94,9 @@ All verified C1 to C11 chain definitions, defect closures (Section 0.1 and Secti
 
 | Source | Ref | What was read |
 |---|---|---|
-| Router v2 | /workspace/cha61-router-v2-c1-v3/Marketer_Problem_Spectrum_Chain_Router_v2.md | Full text, used as the base |
-| C2 to C5 V3 verification | /workspace/cha65-c2-c5-v3-verify/C2_to_C5_V3_Verification_2026-12-28.md | Verdicts and fix list for C2 to C5 |
-| C7 to C11 V3 verification | /workspace/aid-chain-verifier/C7_to_C11_V3_Verification_2026-12-28.md | Defects C8-V3-002, C9-V3-001, C10-V3-001 and status drift |
+| Router v2 | Marketer_Problem_Spectrum_Chain_Router_v2.md | Full text, used as the base |
+| C2 to C5 V3 verification | C2_to_C5_V3_Verification_2026-12-28.md | Verdicts and fix list for C2 to C5 |
+| C7 to C11 V3 verification | C7_to_C11_V3_Verification_2026-12-28.md | Defects C8-V3-002, C9-V3-001, C10-V3-001 and status drift |
 | aid-marketing-skills | C2 to C5 skill branch, b27d012 | positioning-conflict-resolution, funnel-measurement-trust-check, discovery-synthesis-and-validation v1.0.0; landing-page-conversion-diagnosis, landing-page-section-blueprint, validate-before-building, unit-economics-cac-roas-backwards, weekly-creative-review-loop (three patched to v1.0.1) |
 | aid-marketing-skills | C7 to C11 skill branch, d4a2534 | churn-cause-diagnosis, corporate-crisis-communication, incident-fact-base, corporate-small-n-measurement v1.0.0; three-part-retention-loop, four-email-win-back-sequence, two-stage-price-tiered-lineup, single-item-and-bundle-pricing, boss-agreement-kit v1.0.0 |
 | aid-marketing-skills | router skill branch, 78b8519 | front-door-triage v0.2.1, corporate-marketing-intake v1.0.0, content-type-optimizer, article-outline-ja, seo-writing-ja v1.0.0 |
@@ -118,10 +118,10 @@ All verified C1 to C11 chain definitions, defect closures (Section 0.1 and Secti
 
 | Source | Ref | What was read |
 |---|---|---|
-| Router v1 | /workspace/cha55-chain-router/Marketer_Problem_Spectrum_Chain_Router_v1.md | Full text |
-| C2 to C6 meta-audit | /workspace/cha57-meta-audit-c2-c6/meta_audit_c2_c6_2026-12-28.md | Verdicts, Bucket A and B lists, upgraded sequences C2 v2 to C6 v2 |
-| Router and C7 to C11 meta-audit | /workspace/cha58-meta-audit-c7-c11/meta_audit_c7_c11_router_2026-12-28.md | Verdicts, upgraded router sequence v1.1, upgraded sequences C7 to C11, patch list |
-| Chain 1 V3 dry-run | /workspace/cha60-chain1-v3-benchmark/Chain1_V3_DryRun_and_OneShot_Benchmark_2026-12-28.md | Handoff table H1 to H16, defects D1 to D5 |
+| Router v1 | Marketer_Problem_Spectrum_Chain_Router_v1.md | Full text |
+| C2 to C6 meta-audit | meta_audit_c2_c6_2026-12-28.md | Verdicts, Bucket A and B lists, upgraded sequences C2 v2 to C6 v2 |
+| Router and C7 to C11 meta-audit | meta_audit_c7_c11_router_2026-12-28.md | Verdicts, upgraded router sequence v1.1, upgraded sequences C7 to C11, patch list |
+| Chain 1 V3 dry-run | Chain1_V3_DryRun_and_OneShot_Benchmark_2026-12-28.md | Handoff table H1 to H16, defects D1 to D5 |
 | aid-marketing-skills | feat/router-and-c6-verified-skills-20261228 (da6f6f3) | front-door-triage v0.2.0, corporate-marketing-intake v1.0.0, content-type-optimizer v1.0.0, article-outline-ja v1.0.0, seo-writing-ja v1.0.0 |
 | aid-marketing-skills | feat/root-problem-strategy-skill-group-20261228 (4f78747) | workflow-strategy v0.4.0, cynefin-problem-routing v1.0.0, decision-journal-and-kill-criteria v1.0.0, ficc-strategy-quadrant v1.3.8, current-reality-tree, double-loop-learning, meadows-leverage-points v1.0.0 |
 | aid-marketing-skills | main (47acd74) | None of the branch-only skills above is on main |

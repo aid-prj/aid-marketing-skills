@@ -29,7 +29,7 @@ Before running the test, verify that all required inputs are supplied, specific,
 If the Target Reader from the Brand Holotype Model is missing, generic, or unconfirmed, or the locked Target CTA is missing, ambiguous, or split across several CTAs, stop immediately and return **`HOLD: Research Required`**, naming each missing input and its source (the Brand Holotype Model living doc, or `deliverable-objective-and-cta-definition` for the locked Target CTA). Never infer a Target CTA from the draft.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 
 ### 1. Evidence gate
 Record the inputs, their sources and dates, and the `decision-research-readiness-gate` result. On `HOLD: Research Required`, output only the hold, the missing inputs, and the sources that must supply them.
@@ -96,7 +96,7 @@ PASS: <next QA gate, for example output-quality-reader-simulator-ja where applic
 ```
 
 Credit: Library maintainers
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ### Objective anchor, score ledger, and research refresh (v1.0.1)
 - **Objective:** a score is meaningful only against what the output is meant to do for its reader. Score every dimension by how well it moves this reader toward this output's perception change and Target CTA, not by generic craft.

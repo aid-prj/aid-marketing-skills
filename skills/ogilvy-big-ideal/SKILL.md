@@ -33,7 +33,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Ogilv
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 1. The big ideaL statement: one statement only, in the paper's exact form, "(brand or company name) believes the world would be a better place if (completion)." The scope word may narrow to the part of the world the case supports (a town, a trade, a part of life) where the case facts support the narrower scope. If either input in items 2 or 3 is not supplied, the statement is marked provisional draft, or the output is a hold naming the missing input; an unevidenced completion is never presented as settled.
 2. Cultural tension: the tension named in one sentence; the case evidence for it, quoted or paraphrased from the brief; and one line stating why it is a tension (two pulls in conflict, or a trend colliding with a counter-pull) and not a trend, a fad, or a complaint. Where the brief supplies no usable tension evidence, this item reads not supplied and item 1 cannot be settled.
 3. Brand's best self: what uniquely makes, or could make, this brand great, named in one or two sentences; the evidence for it from the case, under the paper's own evidence kinds (heritage, loyal users' own words, consumption rituals, visual identity, communications history, current strengths); and, where the best self is drawn from the brand's past, the reinterpretation for the present day stated in one line. Where the brief supplies no such evidence, this item reads not supplied and item 1 cannot be settled.
@@ -43,7 +43,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Ogilv
 7. Hold line: every point that is not supplied, named one by one; and the whole output marked settled, provisional, or hold. Settled requires both inputs evidenced, a fit that is not weak, and no evaluation line left at not supplied.
 出典行：最後に次の1行をそのまま書く。
 出典：The big ideaL（Mitchell & Shaw『What's The big ideaL?』、Ogilvy & Mather、The Red Papers 第3号、2010年10月）。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 The items are produced in the block's order: the statement; the cultural tension; the brand's best self; the fit check; the evaluation; guidance and exclusions for this case; the hold line and marking; and the credit line as the output's last element, character exact.
 

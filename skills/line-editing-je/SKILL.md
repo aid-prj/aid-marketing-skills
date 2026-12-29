@@ -15,7 +15,7 @@ Scope statement: this skill produces only the Master's six-field editing output 
 Pin: channel drafting plan 2026-12-20, Section 5.5, line-editing entry; Natural Japanese Gate, a working file; english-from-japanese-thinking lane files (passed); ja-to-en-localization master.md (passed); all read first-hand in this lane, passages in Master source-gate. Labels: [A] primary, [Local] local design. Absent evidence: "not supplied".
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Source and claims record: the draft as received, copied in full, and, where a source text exists (the writer's Japanese note or an earlier draft), that source copied beside it. Every claim in the draft is listed with its strength as written (settled, cautious, or unsure), every number and date, and every commitment (a promise, a price, a date, a quantity). Where no source text exists, the source is written "not supplied" and the draft itself is the claim record. Nothing is edited before this field is complete.
 Field 2. Tell and drift inventory: every candidate edit listed before any edit is made, each tied to its line and classified as one of: AI tell (generic hype, empty transition, over-smooth parallelism, filler intensifier, vague booster with no named source, stock closing), translationese drift (strength upgrade, generalization, invented detail, subject shift, register shift, referenced from english-from-japanese-thinking and ja-to-en-localization and not rebuilt here), or wording only (meaning, strength, and subject unchanged). An item that fits no class is not edited.
 Field 3. The edited text: AI tells removed or rewritten in plain words, translationese drift restored to the Field 1 source wording, wording-only edits made. Claims are never changed by an edit: strength, numbers, dates, and commitments stay exactly as Field 1 records them. A sentence whose only clean edit would change its claim is left in its source wording and carried to Field 5 as a flag.
@@ -23,7 +23,7 @@ Field 4. Claim preservation check: the edited text compared with Field 1 claim b
 Field 5. Defendability pass and flags: each remaining sentence is one the writer can defend, meaning the writer can say in Japanese where it came from (their own experience or a checked source) and what it does and does not claim (the pass referenced from english-from-japanese-thinking, not rebuilt here). A sentence the writer cannot defend, and every sentence carried from Field 3 or Field 4 whose clean edit would change its claim, is flagged here for the writer with the reason and the exact wording at stake. A flagged sentence is never edited silently, sharpened, softened, or cut by this skill; the writer decides.
 Field 6. Result and decision: one decision (release, release with flags for the writer to settle, or return to the writer), the tells removed and the drift restored stated in one line, the flags from Field 5 listed or stated as none, and one sentence on what this edit did not change.
 Credit line, written exactly as the last line of every output: 出典：ライブラリ管理者
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - LE1. Is Field 1 complete (draft copied, claims with strengths, numbers, dates, commitments; source copied or "not supplied") before any editing?

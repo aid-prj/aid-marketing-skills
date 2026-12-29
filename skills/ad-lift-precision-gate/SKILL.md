@@ -26,7 +26,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Ad-li
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (baseline variance and power/MDE calculation, randomization/spillover audit, and pre-period instrumentation verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Study claim and decision: the campaign or campaign group, the one conversion outcome with numerator, denominator and window, the smallest lift worth acting on stated both as an absolute difference and as a relative lift on the baseline, and the decision the result will inform (launch the study, scale, hold, or stop), fixed before any power figure is read.
 Field 2. Design identification: user-level randomised or geo-level, the randomisation unit in one line, the split or holdback share, the number of units per arm (users per arm, or geos per arm and periods), and the estimand (intent-to-treat over all assigned, or the geo-level average effect); a design whose unit cannot be named is held.
 Field 3. Precision inputs, each stated or marked not supplied: baseline rate or baseline mean and its variance, alpha and sidedness, target power, expected exposure share in the test arm if the claim is about the exposed, and for a geo design the between-geo variance, the number of geos, the pre-period length and the pre-period fit or correlation, or the simulation basis.
@@ -34,7 +34,7 @@ Field 4. Computation matched to the design: for a user-level binary outcome, req
 Field 5. Feasibility verdict, one of three, with the gap stated as a number: PASS TO LAUNCH (the design detects the Field 1 smallest lift at the stated power, and the platform feasibility signal, where one exists, is at or above the level the brief requires), REDESIGN (a named lever in Field 6 closes the gap within the stated window and budget), or DO NOT LAUNCH (the detectable effect exceeds the smallest lift worth acting on, or a Field 3 input is missing and cannot be supplied before launch); post-hoc power on an observed result is never a verdict.
 Field 6. Redesign levers and limits: levers ranked by precision gained per cost (longer window, larger holdback or more geos, broader campaign scope or a more frequent outcome, better geo matching or a longer pre-period, a larger smallest lift worth acting on only if the decision in Field 1 still makes sense), each with its cost, and the limits line: what this gate does not show, including that passing the gate does not show the campaign works, only that the study can detect the stated effect if it is there.
 Credit line, written exactly as the last line of every output: 出典：ライブラリによる編集, "Ad-lift precision and power gate", built from Google Ads Help, "Set up Conversion Lift based on users" (feasibility and study power), standard statistical power analysis after Cohen (1988), and geo-experiment design sources marked secondary in the Master; no single author text.
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - PG1. Is the smallest lift stated absolute and relative, and was it fixed before the computation?

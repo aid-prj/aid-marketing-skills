@@ -40,7 +40,7 @@ If input 1 (Brand Voice & House Style), input 2 (Target Audience Cohort), or inp
   9. **Model-agnostic and tool-agnostic.** Any drafting or checking method the requester chooses may be used; the packet never names or requires a specific AI model, vendor, platform tool, or script.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 
 ### Stage 0: Evidence gate
 Run `decision-research-readiness-gate` on the Required Evidence Inputs. If Brand Voice & House Style, Target Audience Cohort, or required Cohort Emoji and Symbol Evidence is missing or unconfirmed, output `HOLD: Research Required` with each gap named, and stop. Do the same if Platform or Punch Targets is missing.
@@ -148,7 +148,7 @@ Receipt status: real (source, date) | made example | none
 - To pre-publish review: <draft packet>
 - To owner approval: <human-gate decisions>
 ```
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ### QC Gate Table
 | # | Check | Type | Pass condition |

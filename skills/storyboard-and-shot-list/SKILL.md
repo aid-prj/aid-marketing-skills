@@ -16,7 +16,7 @@ Scope statement, on the skill's face: this skill produces only the Master's own 
 Pin: Steven D. Katz, Film Directing: Shot by Shot: Visualizing from Concept to Screen, Michael Wiese Productions in conjunction with Focal Press, first printing June 1991, ISBN 0-941188-10-8; full text layer read 2026-12-20 through the Internet Archive record, chapters 1, 2, 3, and 5 in the parts listed in source-gate-v2.md. Cross-checks [P], SECONDARY: StudioBinder, "What is a Shot List?" and EnsembleWriter, "Shot List Example", both read 2026-12-20, used only for the shot list's working columns. Evidence labels: [A] the pinned book, [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material, [Local] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No number of shots, panels, or seconds per scene is supplied by the pinned source, and no run states one as a rule; numbers in a run come only from the case facts or are marked as the planner's estimate in the duration column.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：対象の作品または企画の名前、場面の名前または番号、台本または企画書の版、決める人の名前、作る日。
@@ -30,7 +30,7 @@ Pin: Steven D. Katz, Film Directing: Shot by Shot: Visualizing from Concept to S
 9. 撮影への渡し方：絵コンテとショットリストは物語の順序でそろえること、撮影順に並べ替えた表は別表として分け、物語順の表を正とすること、変更が出たら版を上げて差し替える箇所を明記することを書く。
 10. 出典行：最後に次の行をそのまま置く。
 出典：Steven D. Katz『Film Directing: Shot by Shot: Visualizing from Concept to Screen』（Michael Wiese Productions、1991年）。絵コンテは、撮影前に映像を試し、撮影班全員に伝えるためのものである。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

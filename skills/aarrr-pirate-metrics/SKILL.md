@@ -26,7 +26,7 @@ Before producing any final recommendation, diagnosis, or commitment with **AARRR
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (metric-definition and CRM/finance reconciliation, multi-period time-series export, and tracking-gap audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Product, cohort, and lifecycle hypothesis: the product, the cohort (who enters, and the entry event), the measurement window, and the hypothesized customer lifecycle written as the ordered conversion steps the team will measure, about 5 to 10 steps, each step owned by a named person. A step with no owner is recorded as unowned.
 Field 2. Acquisition: users come to the site from various channels. For each channel used, its volume, its cost, and its conversion rate deeper in the funnel, not only to the landing page; the channels selected for focus are those with high volume, low cost, or high conversion, with the basis stated.
 Field 3. Activation: users enjoy the first visit, a happy experience, stated as operational criteria fixed before reading results (for example time on site, pages viewed, clicks, and one key feature used), the share of the cohort meeting them, and the signup steps (email or account signup) stated separately. Criteria written after seeing results are marked as revised, never as the original test.
@@ -34,7 +34,7 @@ Field 4. Retention: users come back and visit or use the product multiple times,
 Field 5. Referral: users like the product enough to refer others, stated as two separate steps, referred users who visit and referred users who activate, each as a share of the cohort. Referral is encouraged only after a happy user experience (in the deck, an average score of at least 8 out of 10); a referral step reported before that condition is met is flagged, and no referral result is read as sustainable.
 Field 6. Revenue, weakest step, and decision: users conduct some monetization behavior, stated as the minimum revenue step and the break-even revenue step, each as a share of the cohort with its estimated value where supplied. Then one decision: the single weakest conversion step (the step whose share falls furthest against the plan's own hypothesis, with the comparison shown), its owner, the next iteration test for that step, and what will not be done next. McClure's example percentages are illustrative only and are never used as the comparison, a target, or a result.
 Credit line, written exactly as the last line of every output: 出典：Dave McClure, "Startup Metrics for Pirates: AARRR!!! (Startup Metrics for Product Marketing & Product Management)", SlideShare deck, Dave McClure, Master of 500 Hats (500hats), first presented 2007; version read: the SlideShare deck as published on slideshare.net/dmc500hats.
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - AA1. Are the five stages in the deck's order, with the deck's meanings?

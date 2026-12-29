@@ -26,7 +26,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Imple
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer-friction observation/interviews, existing-solution audit, and feasibility/evaluation-criteria confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Goal intention served: the goal intention in its own form (the end point the actor intends to reach, a behavior or an outcome), who holds it, and its commitment as supplied. An implementation intention is subordinate to a goal intention; with no goal intention supplied, Field 1 says "not supplied" and the plan is held.
 Field 2. Critical situation (the if part): one anticipated critical situation, a good opportunity to act or an anticipated obstacle, specified concretely enough that the actor can detect it when it occurs: when it arises and where, in observable terms. A situation that cannot be noticed when it happens fails this field.
 Field 3. Goal-directed response (the then part): one concrete response that serves the goal intention, that the actor can initiate at once when the situation in Field 2 is encountered, stated as what the actor will do first. A response that needs a further decision in the moment, or that does not serve Field 1, fails this field.
@@ -34,7 +34,7 @@ Field 4. The if-then plan, stated in full: one sentence linking Field 2 to Field
 Field 5. Plan quality and validity, checked before any adoption: the underlying goal intention is present and the plan is subordinate to it; the situation is specific, anticipated, and detectable; the response is instrumental to the goal, concrete, and immediately initiable; the cue and the response are linked in one plan (one situation, one response); and the actor's commitment to the goal intention is as supplied, never invented. Any failed check is named and the decision in Field 6 is revise or hold.
 Field 6. Follow-through, decision, and limits: whether the situation was encountered and the response initiated, if a result is supplied (otherwise "not supplied"); one decision (adopt as written, revise the situation or the response, or hold); and one sentence on what the plan does not show, including that the meta-analytic average effect reported for implementation intentions (d = .65, Gollwitzer and Sheeran, 2006, 94 independent tests) is an average across studies and is not a promise, a percentage, or a success rate for this plan.
 Credit line, written exactly as the last line of every output: 出典：Gollwitzer, P. M., "Implementation Intentions: Strong Effects of Simple Plans", American Psychologist, 54(7), 1999, pp. 493-503; and Gollwitzer, P. M., and Sheeran, P., "Implementation Intentions and Goal Achievement: A Meta-Analysis of Effects and Processes", Advances in Experimental Social Psychology, 38, 2006, pp. 69-119.
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - II1. Is a goal intention present, and is the plan subordinate to it?

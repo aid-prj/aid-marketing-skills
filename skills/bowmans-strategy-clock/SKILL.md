@@ -27,7 +27,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Bowma
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (dated competitor offer/pricing audit, primary industry-data verification, and internal win-loss/capability review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：対象の品物やサービスの名前、買う人の集まり（どのお客さんか）、決める人の名前、適用を始める日。
@@ -41,7 +41,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Bowma
 9. 確かめる日と再判定：位置を判定し直す日、その日に集める買う側の根拠、判定し直す担当を書く。価格、相手の動き、お客さんの感じ方のどれかが変わったら、その日を待たずに判定し直すと書く。
 10. 出典行：最後に次の行をそのまま置く。
 出典：Faulkner and Bowman『The Essence of Competitive Strategy』（1995年）と Bowman and Faulkner『Competitive and Corporate Strategy』（1997年）による Strategy Clock。お客さんが感じる価値と価格の組み合わせで、競争の位置を8つに分ける。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

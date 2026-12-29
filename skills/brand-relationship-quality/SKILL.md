@@ -33,7 +33,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Fourn
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 1. Brand and relationship line: the brand as customers name it, the customer group whose relationship is being evaluated, and the evidence base the case supplies (whose words and records, how many, when), each copied from the case or marked not supplied. No brand line, no diagnosis.
 2. Love and passion record: the affective attachment customers show toward the brand, stated from customers' own words and behaviour, including whether the brand is felt as irreplaceable or unique, whether something is felt as missing when the brand has not been used for a while, and whether separation concern on withdrawal is shown, each with its evidence state (case fact, customer record, or not supplied). Frequent purchase alone is never recorded here; it belongs to item 4.
 3. Self-connection record: the degree to which the brand delivers on important identity concerns, tasks, or themes for these customers, and thereby expresses a significant aspect of self, stated across past, current, and future or desired selves where the case supplies them, each with its evidence state or not supplied. A product benefit customers merely approve of is not a self-connection; the record requires the customer's own identity link, in the customer's words or behaviour, or it is not supplied.
@@ -45,7 +45,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Fourn
 9. Weakest facet and evidence line: the weakest or least evidenced facet, named as the point where the relationship is thinnest; what evidence would settle that facet, named as a gathering action; and the implication stated only at that facet's level (what later planning may work on next, in the framework's own terms), with every other open facet listed. A diagnosis that names no weakest facet, or that recommends relationship building aimed at a facet above the weakest one, is a hold, not a finished output.
 出典行：最後に次の1行をそのまま書く。
 出典：Susan Fournier『Consumers and Their Brands: Developing Relationship Theory in Consumer Research』（Journal of Consumer Research、第24巻第4号、1998年、343～373ページ）。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 The fields are produced in the block's order: brand and relationship line; love and passion record; self-connection record; interdependence record; commitment record; intimacy record; brand partner quality record; facet audit; weakest facet and evidence line; and the credit line as the output's last element, character exact.
 

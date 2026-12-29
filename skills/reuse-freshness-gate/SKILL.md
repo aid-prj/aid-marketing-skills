@@ -50,7 +50,7 @@ If a required input is missing or unconfirmed, stop and return **`HOLD: Research
 - If dates alone cannot show which came first, compare recorded versions or content. If the order is still unknown, treat the item as Possibly Stale.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 
 ### Rule 1: Check every past item before applying it
 - **Objective:** Current work reflects current decisions.
@@ -103,7 +103,7 @@ If a required input is missing or unconfirmed, stop and return **`HOLD: Research
 
 Verdict is one of `Fresh`, `Possibly Stale`, or `HOLD: Research Required`. Write "none" under Revalidation Handoff when every item is Fresh.
 
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 | # | Check | Type | Pass condition |

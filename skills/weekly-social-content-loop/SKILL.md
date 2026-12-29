@@ -56,7 +56,7 @@ Before producing any final recommendation, diagnosis, or commitment with **4-Ste
 
 ## F3 MANDATORY OUTPUT RULES
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 The output is one weekly loop run record with the following five fields in this order, followed by the credit line as the last line. One record covers one week's social + long-form loop for one brand or product line.
 
 Field 1. Brand voice lock record (Step 1). The active brand voice contract carried forward (slug/version from voice-system-builder, surface register, banned words, and formatting guardrails), or the structured voice interview summary if this is a first-week bootstrap run (with voice-system-builder flagged as an open prerequisite). Confirmation that the target audience CEPs and explicit audience exclusions are locked.
@@ -73,7 +73,7 @@ Field 5. QC handoff, open items, and hold line. Confirmation that drafted pieces
 
 出典行：最後に次の1行をそのまま書く。
 出典：ライブラリ管理者「this skill 4-Step Weekly Social Content Loop」v0.2.0、2026-12-28。土台はXの実務投稿1件（jaffa @dsqjaffa、2026-11-21、保存789件）であり、企業マーケティングチーム対応・複数SNSおよび長文コンバージョン連動・voice-system-builder連携は[Local]による汎用化拡張である。ツール名とプラットフォーム仕様は2026-12-28時点の記録であり、使用前に各プラットフォームの現在の案内で再確認する。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 

@@ -61,7 +61,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Googl
 
 ## F3 MANDATORY OUTPUT RULES
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 The output is one consolidation plan and scaling record with the following fields in this order, followed by the credit line as the last line.
 
 Field 1. Intake record. The account, the period audited (the source's last 30 days), the total daily spend as supplied, and the reader's break-even ROAS as supplied or recorded as not supplied. Without the break-even figure, the consolidation fields still run and the scaling fields are recorded as waiting on it, in those words.
@@ -82,7 +82,7 @@ Field 8. Review trigger record. The next structure review date on the source's 9
 
 出典行：最後に次の1行をそのまま書く。
 出典：ライブラリ管理者「this skill Google広告 キャンペーン集約と2段階の拡大」v0.1、2026-12-21。土台はXの実務投稿1件（Shri Kanase @EcomShri、2026-11-27、保存110件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、小さなアカウントへの読み替えは[Local]の読みとして明記した。著者の極端な事例は成果の約束ではない。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
 

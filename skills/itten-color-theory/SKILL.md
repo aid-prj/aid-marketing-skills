@@ -16,7 +16,7 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 Pin: Johannes Itten, The Art of Color, translated by Ernst van Haagen, Van Nostrand Reinhold; original German Kunst der Farbe, copyright 1961; ISBN 0-442-24037-6; full text held in the lane (itten.txt, retrieved from archive.org 2026-12-20, title page and contents verified). Coverage is limited to the chapters recorded in the Master settlement record; material outside that coverage is HOLD and never used. Evidence labels follow the Master: [A] the pinned book, [C] the book's documented cases, [I] interpretation, [P] practitioner material, [Local] local design. Absent evidence is written not supplied, in Japanese reader text as 材料なし, never filled in. No wording is presented as the author's verbatim words beyond short located terms; rules are paraphrased with printed page locators in the Master.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1 Palette inventory: one row per color actually used or proposed. Each row states: the color in plain words; its position on the 12-hue circle (primary, secondary, tertiary, or neutral such as black, white, gray, and not on the circle); its light-dark value relative to the other colors in the set (lightest to darkest, by eye on a neutral gray ground where the case allows); its saturation state (pure, or dulled, and if dulled, by what: white, black, gray, or its complementary, where known, otherwise not supplied); its temperature side (warm side toward red-orange, cold side toward blue-green, or neutral); and its approximate share of the visible area (largest, middle, smallest, or a stated fraction from the case facts). A color whose facts are not given is written not supplied in that column, never guessed.
 Field 2 Circle relations: the relations the set forms on the circle, named from the book's set only: complementary dyad (two hues opposite on the circle), triad (three hues forming a triangle on the circle, equilateral or isosceles), tetrad (four hues forming a square or rectangle on the circle), neighbouring hues (hues adjacent on the circle), or no named relation. Each claimed relation names its hues. A relation the set does not form is not claimed.
 Field 3 Seven contrasts audit: one line per contrast, in the book's order (hue, light-dark, cold-warm, complementary, simultaneous, saturation, extension). Each line states: present or absent; strength (strong, middle, weak, judged from the inventory); and intended or accidental for this piece, with the case fact or owner statement it rests on, or not supplied. Extension is completed in Field 4 and cross referenced here.
@@ -26,7 +26,7 @@ Field 6 Decision: per color or per pair, keep, adjust, or remove, each with the 
 Field 7 Hold and next evidence: what is unknown (areas, materials, lighting, proof), what would change a decision, and the one check that resolves it. No sales, response, or preference claim is made in any field, and harmony is never stated as a measured effect.
 Credit line: last, exactly as follows.
 出典：ヨハネス・イッテン『The Art of Color』（1961年、英訳 Ernst van Haagen、Van Nostrand Reinhold）に拠ります。調和の主張は同書の教義であり、測定された効果ではありません。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The seven fields are produced in the block's order, and the credit line is the output's last element, character exact.
 
 ## F4 Mandatory self-check list

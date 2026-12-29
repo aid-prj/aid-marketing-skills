@@ -28,7 +28,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Littl
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (intake fact-base verification, upstream-artifact inventory, and capacity/deadline constraint check). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1 Input and scope: the business name, location, and trade as given by the reader; the problem in the reader's own words, exactly as given; the run this sheet feeds, if named; the date of gathering. Anything not given is written as not supplied.
 Field 2 Facts from the business's own presence: one entry per fact, in this order: map listing facts (name, address, trade category, hours, phone or site as listed); review facts (how many reviews the supplied material carries, the rating it shows, and what reviewers actually say, in short paraphrase, with the review window the material covers). Every entry states its source in the form: source, listing or reviews as supplied in the case or gathered record. A fact with no source shown is not written here; it goes to Field 5.
 Field 3 Competitor visible presence: one entry per competitor named in the supplied material, stating only what is visibly shown of that competitor (its listing facts and what its reviewers say, in short paraphrase), each entry with its source stated as in Field 2. Where no competitor material is supplied, this field is written as not supplied, in full.
@@ -40,7 +40,7 @@ Field 8 Handoff: which fields the front door (little-data-intake) and any framew
 Plain explanation block: after Field 8, a separate bounded block in exactly this order: 結論, なぜ, 次にやること (up to 3, this week, each an observation or a gathering step only), スタッフへの伝え方. The block is explanatory and is not the procedure's own content; it adds no fact, number, cause, or promised outcome the fields do not state.
 Credit line: the last element of every output is the exact credit line below.
 出典：ライブラリ管理者「Little-Data Intake（少ない情報からの入口調査）」ライブラリ 内製手順（2026年）。本スキルは the library の内製手順であり、外部の著者の理論ではない。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The eight fields are produced in that order inside the fact sheet, followed by the plain explanation block, and the credit line is the output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

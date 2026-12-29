@@ -27,7 +27,7 @@ Before producing any final recommendation, diagnosis, or commitment with **M-For
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (CRM/transaction cohort pull, qualitative buyer-need interviews, and segment size/profitability verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。すべての項目は二次資料に基づく要約であることを前提とし、著者の原文の引用はしない。
 
 1. 対象行：対象のブランドと商品、カテゴリ、市場の範囲、決める人の名前、使うデータの期間と出典を書く。
@@ -42,7 +42,7 @@ Before producing any final recommendation, diagnosis, or commitment with **M-For
 10. やらないこと：この分析で扱わないものを名前で挙げる（例：媒体や広告文の設計、価格の決定、一人の話だけで市場全体を断定すること）。
 11. 出典行：最後に次の行をそのまま置く。
 出典：西口一希『たった一人の分析から事業は成長する 実践 顧客起点マーケティング』（翔泳社、2019年）とM-Force株式会社の9segs公開資料に基づく二次資料の要約。著者の原文そのものではない。ライブラリ
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The eleven items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

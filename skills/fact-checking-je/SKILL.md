@@ -15,7 +15,7 @@ Scope statement: this skill produces only the Master's six-field checking output
 Pin: channel drafting plan 2026-12-20, Section 5.5, SK-W14 entry; SK-W19-JE lane files (passed); SK-W36 lane files (passed); SK-W18 master.md (passed); project copyright stance record (the owner, 2026-12-20); all read first-hand in this lane, passages in Master source-gate. Labels: [A] primary, [Local] local design. Absent evidence: "not supplied".
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Draft and source record: the English draft as received, copied in full, and the record it must answer to, named and copied beside it. For a hub piece the record is the framework's Master and its fidelity record. For an essay the record is the writer's own facts under the SK-W36 contract (the one-sentence point, the facts that sentence depends on, and what the writer does not know). Every factual claim in the draft is listed and numbered here, with every number, date, name, and quotation marked. Nothing is checked before this field is complete.
 Field 2. Claim trace: each numbered claim traced to the exact place in the Field 1 record it came from (a Master section, a fidelity record item, or a contract fact), or recorded as untraced. A claim that restates its record at a different strength, a wider scope, or with an added cause is recorded as changed, with the record wording quoted beside the draft wording.
 Field 3. Numbers and names check: every number, date, name, and price in the draft compared character for character with the Field 1 record. In this JE variant the check also runs the cross-language drift classes referenced from SK-W18 (strength upgrade, generalization, invented detail, subject shift, register shift, referenced and not rebuilt here), because a number or a name that drifted in translation fails this field even when the English reads naturally. Every mismatch is listed with the record form and the draft form side by side.
@@ -23,7 +23,7 @@ Field 4. Quotation and citation check: every quotation compared word for word wi
 Field 5. Flags, cuts, and marks: every claim recorded as untraced or changed in Field 2, and every quotation marked unverifiable in Field 4, is listed here. An untraced claim is cut from the checked text or marked in the checked text as unverified, and the writer chooses which; a cut is recorded here with the exact wording cut, and the checked text is never the original draft published around a cut claim. A changed claim is restored to its record wording. A number or name mismatch from Field 3 is restored to the record form.
 Field 6. Result and decision: one decision (release, release after the corrections recorded in Field 5 are made, or hold), the corrections and cuts stated in one line, the marks that remain in the checked text listed or stated as none, and one sentence on what this check did not verify.
 Credit line, written exactly as the last line of every output: 出典：ライブラリ管理者
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - FC1. Is Field 1 complete (draft copied, record named and copied, claims numbered, numbers, dates, names, and quotations marked) before any checking?

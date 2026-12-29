@@ -32,7 +32,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Strat
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (internal proof-point and employee-narrative interviews, customer perception-gap review, and competitor claim audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Strategic anchor and narrative mandate (上位戦略との接続・ナラティブの射程):
 - Record the locked inbound anchors: Chain C1 strategy lock (strategic positioning and value quadrant from `ficc-strategy-quadrant`, and Stage 0 Root-Problem diagnosis), Chain C2 Stage 5 Brand Holotype Model core (`brand-holotype`, after `brand-holotype-check`), and verified organizational facts from `corporate-marketing-intake`.
 - Entry point: run this skill after Chain C2 Stage 5 Brand definition. For an executive or movement narrative only, it may run after the Chain C1 strategy lock; in that case record the Brand Holotype Model as "not supplied" until Chain C2 Stage 5 locks it, and do not invent brand definition content.
@@ -112,7 +112,7 @@ Field 10. Chain wiring, handoff contracts, and readiness verdict (チェーン�
   - **HOLD return and resume**: `HOLD` returns the missing-anchor list to `corporate-marketing-intake`; the narrative resumes when intake Field 6 is `READY FOR ROUTING` or `READY WITH PROVISIONAL GAPS` and the Chain C1 strategy lock (and the Chain C2 Stage 5 Brand Holotype Model where required) is locked. If intake Field 6 is `TOO THIN TO ROUTE`, the narrative stays on `HOLD`.
 
 Credit: Andy Raskin (2016-2018), Strategic Narrative architecture; Japanese Corporate Public Relations practice (社会課題・時流接続); the library Corporate Production Layer v1.0.0 (2026-12-28).
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Stop-and-ask and escalation gates
 - Missing or unverified Chain C1 strategy lock (no locked positioning or Stage 0 Root-Problem): stop, issue `HOLD - MISSING EVIDENCE OR UNVERIFIED STRATEGY`, and fire **E5** to Chain C1.

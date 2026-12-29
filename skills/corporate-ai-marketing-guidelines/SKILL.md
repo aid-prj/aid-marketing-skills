@@ -20,7 +20,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Corpo
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (org/workload baseline audit, skill-gap work-sample assessment, and leadership mandate/budget confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Scope, covered teams, and permitted vs. prohibited use tiers:
 - Anchor directly to the Stage 1 `AI Adoption Readiness Record` from `marketing-ai-adoption-readiness` (verify `readiness_verdict` is `GO TO GUIDELINES` or `PILOT ONLY (PROBE FIRST)`; if Stage 1 returned `HOLD / NO-GO`, stop and return to Stage 1).
 - Define who the guideline covers (in-house marketing staff, contractors, and agency partners handling company assets under company rules).
@@ -79,7 +79,7 @@ Field 8. Handoff contract, boss-ready line, and next action:
 
 Credit line, written exactly as the last line of the framework output:
 出典：corporate-ai-marketing-guidelines「コーポレートAIマーケティング・ガイドライン（社内利用ルールとガバナンス設計）」はライブラリの独自メソッドです。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## Procedure
 1. Verify Stage 1 `AI Adoption Readiness Record` (`GO TO GUIDELINES` or `PILOT ONLY`) and existing company legal/security policies.

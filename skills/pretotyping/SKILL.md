@@ -25,7 +25,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Preto
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (prior-feedback audit, decision-question and kill-criteria sign-off, and verified participant screening frame). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Every run produces exactly one output, in this reader order: (1) the 3-line box first, (2) the full framework output second, (3) the plain-explanation block third. No other order, no other sections in the reader-facing output.
 (1) 3-line box: at most 3 lines. Line 1: the decision for this idea in plain words (proceed to the next step, change it and test again, stop, or not yet decidable). Line 2: the one measured result the decision rests on, in plain words. Line 3: the one next check, in plain words. At most 2 numbers. No framework jargon unexplained, no evidence tags, no numbers the framework output does not state.
 (3) Plain-explanation block: four headed parts only, in this order: Conclusion (plain restatement of the decision), Why (only reasons the framework output states), Next steps this week (at most 3, each an observation, a count, or a check inside the framework scope; a decision that belongs to the owner is named as the owner's, never made by the block), How to tell the staff (one short passage the owner can say aloud). No unexplained term. The block claims no more than the framework output.
@@ -40,7 +40,7 @@ F7 Ongoing interest: where success depends on repeat purchase, return visits or 
 F8 Decision: exactly one of proceed to the next step, tweak the idea and retest, stop, or not decidable yet. The decision must follow F5 to F7 against the threshold set before the run. If no threshold was set before the run, the decision is "not decidable yet" or "tweak and retest" at most, never proceed. No outcome is promised.
 F9 Next check: one next test or evidence check inside the framework scope, naming who runs it, when, and what count it will produce. No marketing tactic, pricing change, or product build instruction.
 Final element of every output, character exact: Framework: Pretotyping (Savoia). Source: Alberto Savoia, Pretotype It, Second Pretotype Edition, October 2011.
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check list (from the Master, section 13.1; run at the end of every output, recorded with the build, never printed in an output)
 - INV1 One idea only is judged, the customer group is named, and any missing header item is written as not supplied.

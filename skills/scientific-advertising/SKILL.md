@@ -33,7 +33,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Scien
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 1. Reader and sale task: the one reader the message addresses, described as one person with one situation, never as a crowd or a market segment in the abstract, and the one sale or response the message exists to make, stated as an observable action. Plus the evidence state of each: case fact, provisional reading, or not supplied.
 2. Reason-why claim set: every claim the message will make, listed one by one, each with the specific fact or reason under it that the case supplies, and its state, case fact or not supplied. A claim with no specific fact under it is listed as unsupported and is not used. General praise, superlatives and platitudes are named here as removed, with the specific fact that replaces each one where the case supplies one, or marked not supplied where it does not.
 3. Headline audit: the headline, or the headline task where no headline is supplied, checked on one point only, whether it picks out the one reader in item 1 by the interest or reason that reader has, and does not merely attract a wider crowd. A headline that could address anyone is marked as failing this audit.
@@ -44,7 +44,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Scien
 8. Hold and unresolved line: every item whose evidence is not supplied or only provisional is named here, and the whole output is marked settled or provisional accordingly. An output with no specific fact under its main claim, or with no traceable test plan, is a hold for scaling, even where the message itself may be drafted.
 出典行：最後に次の1行をそのまま書く。
 出典：『Scientific Advertising』（writing AI assistant C. Hopkins、1923年、Lord & Thomas刊）。原典に基づく。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 The items are produced in the block's order: the reader and sale task; the reason-why claim set; the headline audit; the full story check; the service and offer; the specificity audit; the test plan; the hold and unresolved line; and the credit line as the output's last element, character exact.
 

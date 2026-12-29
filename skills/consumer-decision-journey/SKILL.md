@@ -34,7 +34,7 @@ Before producing any final recommendation, diagnosis, or commitment with **The C
 
 ## F3. MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：店・会社、商品・サービス、お客さんが買う場面を書く。
@@ -49,7 +49,7 @@ Before producing any final recommendation, diagnosis, or commitment with **The C
 10. やらないこと：この枠組みで見て、今回やらないことを名前で挙げ、理由を一言添える。特に、勝負どころでない段階への投資と、惰性の固定客を強い結びつきとみなす読み違いを、該当する場合はここで止める。
 11. 出典行：最後に次の行をそのまま置く。
 出典：Court、Elzinga、Mulder、Vetvik「The consumer decision journey」McKinsey Quarterly、2009年。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 Reader layers (Master sections 15 and 16, additions only, never replacing the rules above): every output is presented in the order ① まず3行 box, ② the framework output exactly as specified above, ③ plain-explanation block. The plain layers are a chartered explanatory layer of the slide template, not the Master's framework content, and they claim no more than ②. Limits: at most 2 numbers in ①, at most 3 in ③; at most 3 jargon terms, each explained in the same sentence at first use; no evidence tags, rule numbers, or other frameworks in ① and ③; the plain block's next steps are only observations, counts, and checks the framework output itself calls for, or a decision named as the owner's own open decision with later steps gated on it.
 

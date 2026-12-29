@@ -28,7 +28,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Marke
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (prior-feedback audit, decision-question and kill-criteria sign-off, and verified participant screening frame). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1 Scope: the organization audited; the market and the customers in scope; the relevant processes named as the unit of analysis; the decision this audit feeds; the period. Anything not given is written as not supplied.
 Field 2 Market-sensing audit: one entry for each of the four steps, in this order: open-minded inquiry; synergistic information distribution; mutually informed interpretations; accessible memory. Each entry states what the case facts show happening, or that nothing is shown, and carries its evidence state: case fact, documented record, or not supplied. An entry with no evidence is written as not supplied here and also appears in Field 5.
 Field 3 Customer-linking audit: one entry for each of the four activities, in this order: choosing which customers are served collaboratively, decided broadly across functions and not left to the sales function alone; close communication and joint problem solving with those customers; coordinating activities with those customers (joint planning and scheduling, information system links, mutual commitments to quality and reliability); continuity work (analysing which customers are more loyal or easier to retain, and keeping continuity with them through adapted services or incentives). Each entry states what the case facts show, with its evidence state, as in Field 2.
@@ -38,7 +38,7 @@ Field 6 Audit conclusion: at most five lines. For each of the two capabilities, 
 Field 7 Unresolved and excluded: unknowns that stay unknown, what evidence would settle them, and what this audit does not decide, including that anticipating future capability needs, redesign, and any investment allocation are separate later steps, and that channel bonding and technology monitoring are separate capabilities not audited here.
 Credit line: the last element of every output is the exact credit line below.
 出典：George S. Day「The Capabilities of Market-Driven Organizations」Journal of Marketing 58(4), 1994, pp.37-52 に基づく。市場の変化を感じ取る力と、お客さんとつながり続ける力の点検。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The seven fields are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

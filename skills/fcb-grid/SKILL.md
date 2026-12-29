@@ -33,7 +33,7 @@ Before producing any final recommendation, diagnosis, or commitment with **FCB G
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 1. Placement record: the purchase being placed (product or service, and the buyer group whose decision it is), the involvement call (high or low) with the case evidence for it (what is at stake, what is lost if the choice is wrong, how much thought the decision takes), and the think or feel call (which leads) with the case evidence for it (whether the decision rests mainly on checkable features and facts, or mainly on feeling, identity, taste and the senses). Each axis carries its evidence state: case fact, provisional reading, or not supplied. A position note states whether the purchase sits clearly inside one quadrant, near the centre, or split across buyer groups.
 2. Quadrant decision: exactly one of Quadrant 1 Informative (high involvement, thinking), Quadrant 2 Affective (high involvement, feeling), Quadrant 3 Habitual (low involvement, thinking), Quadrant 4 Satisfaction (low involvement, feeling), or HOLD where the evidence cannot place the purchase. Where buyer groups split, one primary quadrant is named for the purchase as briefed and the split is recorded in item 1 and item 6, never averaged away.
 3. Response sequence: the quadrant's order of learn, feel and do, stated in full: Quadrant 1 learn, then feel, then do. Quadrant 2 feel, then learn, then do. Quadrant 3 do, then learn, then feel. Quadrant 4 do, then feel, then learn. The sequence is stated as what the advertising must produce in that order.
@@ -42,7 +42,7 @@ Before producing any final recommendation, diagnosis, or commitment with **FCB G
 6. Hold and unresolved line: every axis or part whose evidence is not supplied or only provisional is named here, the check that would settle it is named, and the whole placement is marked settled or provisional accordingly. A placement with an invented axis is a hold, not a placement.
 出典行：最後に次の1行をそのまま書く。
 出典：FCBグリッド（Richard Vaughn、Foote, Cone & Belding、「How Advertising Works: A Planning Model」、Journal of Advertising Research、1980年。1986年の再訪論文に基づく）
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 The fields are produced in the block's order: the placement record; the quadrant decision; the response sequence; the advertising approach; the coherence audit; the hold and unresolved line; and the credit line as the output's last element, character exact.
 

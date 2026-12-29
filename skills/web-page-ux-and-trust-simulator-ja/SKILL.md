@@ -20,7 +20,7 @@ Scope statement: this skill produces only the seven-field Japanese Web Page UX a
 - If desktop or mobile visual evidence is missing, mark the missing viewport as "not supplied" (in Japanese reader text: 材料なし) and cap the disposition at `HOLD / INCOMPLETE` rather than guessing layout quality.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Deliver the seven fields in exact order. Be constructively skeptical: the simulator exists to catch weak trust signals and hidden friction BEFORE real corporate marketers bounce.
 
 Field 1. Page intake and viewport evidence lock:
@@ -67,7 +67,7 @@ Field 7. Pass/fail disposition:
 - Output exact disposition: `PASS (launch-ready)`, `FIX AND RE-SIMULATE` (scores `< 27/30` or any condition unmet), or `HOLD (missing viewport evidence)`.
 
 Credit: Library maintainers
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - Both Desktop and Mobile viewports checked (or missing viewport explicitly marked `HOLD`).

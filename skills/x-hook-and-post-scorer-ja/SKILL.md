@@ -7,7 +7,7 @@ description: "Generate non-clickbait Japanese B2B X hooks and score X posts or t
 # X Hook Generator and Post Scorer (Japanese B2B)
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Deliver the seven fields in exact order. Every hook and rewritten line must honor the active voice contract.
 
 Field 1. Post intake and channel lock:
@@ -71,7 +71,7 @@ Field 7. Publish disposition:
 - Output exact disposition: `PASS (ready for human approval)` or `REVISE BEFORE PUBLISH` with the top 1 to 3 fixes required. If gate 1 or gate 9 requires it, return **`HOLD: Research Required`** instead.
 
 Credit: x-hook-and-post-scorer-ja
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## Procedure
 1. Lock Field 1 from the submitted draft, target reader, voice contract, and evidence mode.

@@ -20,7 +20,7 @@ Scope statement: this skill produces finished, native Japanese social copy for t
 - Evidence labels (working record only): [SUPPLIED] writer's first-hand facts, approved source article, voice reference samples, Brand Holotype Model positioning; [Local] platform constraints, series variation caps, and audit rubric.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. First-Hand Fact Sheet (Facts-First Gate) (`primary_fact_sheet`):
 - MUST be completed before drafting a single line of copy. Ask the marketer at most 3 to 4 plain-Japanese questions at a time (never a wall of questions) to capture:
   1. **What actually happened / was done** (concrete action, date, number, or verified source fact).
@@ -73,7 +73,7 @@ Field 7. Canonical QA Handoff and Disclosure Wiring (`qa_handoff`):
 
 Credit line (verbatim at bottom of working record):
 `Source: Library maintainers Social Native Post and Caption Writing (v1.0.2) | Track A Execution Output`
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 1. First-Hand Fact Sheet completed before drafting, with zero invented facts, impressions, or examples?

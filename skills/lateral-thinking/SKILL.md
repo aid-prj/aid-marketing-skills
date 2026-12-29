@@ -32,7 +32,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Later
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 1. Focus: the problem, design task or situation worked on, in one sentence, from case facts only. Plus its evidence state: case fact, or not supplied.
 2. Current pattern: how the focus is currently seen, stated plainly; the dominant idea named in one sentence; and the crucial factors, the parts of the current pattern that everything else hangs on. Plus the evidence state of each: case fact, provisional reading, or not supplied.
 3. Assumptions challenged: at least 2 assumptions inside the current pattern, each named as a statement, and for each, what becomes possible if it does not hold. An assumption the case facts already disprove is not a challenge; it is a correction, and is marked as such.
@@ -41,7 +41,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Later
 6. Carry-forward and hold line: which candidates the owner or maker is to take into ordinary checking next, stated as a carry-forward for checking and never as a recommendation or a decision; every part of the run whose evidence is not supplied or only provisional; and any operation that could not be run honestly on the case facts, named with the reason.
 出典行：最後に次の1行をそのまま書く。
 出典：Edward de Bono『Lateral Thinking』（1970年、Penguin Books版）の手法に基づく。原典テキスト所持済み。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 The fields are produced in the block's order: the focus; the current pattern with the dominant idea and crucial factors; the assumptions challenged; the operations run with workings; the candidate ideas; the carry-forward and hold line; and the credit line as the output's last element, character exact.
 

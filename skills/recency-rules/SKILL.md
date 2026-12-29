@@ -32,7 +32,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Recen
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (target-buyer channel-presence audit, historical channel efficiency/effectiveness review, and budget/creative-capacity check). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3. MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 Every run produces exactly these parts, in this order, and no other parts.
 Part 1, the 3-line box (reader layer): three lines only. Line 1, the conclusion for this case, in plain words, at the same certainty as Part 2. Line 2, one action this week, naming who does what. Line 3, what the reader decides today, or the words: today, nothing new is decided.
@@ -47,7 +47,7 @@ Field 7, Minimal data request: the smallest set of additional data that would mo
 Field 8, What this method says not to do here: the exclusions from the Master's section 13.3 that apply to this case, named as guidance for this case.
 Credit line, printed once at the end of Part 2, exactly: Method: Recency rules (18/36 months, ±20% sensitivity), from Research, Evidence, and Uncertainty in the Brand Holotype Model and Perception Flow framework in the installed Marketer (references/originals/native/brand_holotype_perception_flow_framework.md), Methods Index TT-03.
 Part 3, the plain-explanation block (reader layer): five headed parts in this order, with these Japanese headings: 結論. なぜ. 次にやること, at most 3 steps, each an observation, a check, or an evidence-gathering step this method itself calls for, naming who, when, and what. スタッフへの伝え方. よくある心配と答え, the reader's most likely worry in the reader's words, and the answer. This block is explanatory only. It is not the framework's own content, and it claims nothing Part 2 does not state.
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4. Runtime self-check (verbatim from the Master, section 13.1; run at the end of every output; the result is recorded with the build and is NEVER shown in an output)
 1. Every time-dependent item the decision rests on is in the inventory, with its date and age, or written as undated.

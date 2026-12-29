@@ -30,7 +30,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Landi
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (desktop and mobile page capture, brief confirmation of page goal and traffic source, page analytics export, visitor-friction or inquiry-log review, and dated proof check). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Page Context, Job, and Mode Lock:
 - Page type (Start Here hub, B2B service LP, lead-magnet / newsletter signup page, pricing page, or owned-media article page).
 - Surface Mode (from `impeccable`): explicitly lock either `Persuade` (conversion/action-first page) or `Read` (long-form comprehension and trust-building page).
@@ -88,7 +88,7 @@ Field 7. Handoff and Scope Boundary:
 - One sentence stating what this pass did not do (it did not deploy code, did not run live traffic A/B tests, and did not fabricate testimonials or analytics).
 
 Credit line, written exactly as the last line of the Field 1 to Field 7 output: 出典：ライブラリ管理者「landing-page-cro-and-design-qa-ja Landing Page CRO and Design QA (Japanese B2B Owned Hubs)」v1.0.2、2026-12-29。ライブラリ内製であり、外部の著者の理論ではない。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - LP1. Does Field 1 lock page type, Persuade vs. Read mode, primary conversion job, and traffic context?

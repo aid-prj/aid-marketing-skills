@@ -9,7 +9,7 @@ description: "Review a Japanese draft and remove the marks of AI writing, after 
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, §2S)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 [Local] Table=Output specification | Field=判定 | Type=5軸（立場、リズム、主体性、具体性、削減）の各1から10点、合計、35/50未満は書き直しの判定 | Allowed unknowns=採点できない軸は「材料なし」と書き、合計は出さない | Dependencies=下書き全文とクイックチェックの結果 | Next decision=出す、直す、書き直すのどれかを決める
 [Local] Table=Output specification | Field=指摘リスト | Type=指摘ごとに、問題箇所の引用、分類（立場、主体、構造、語彙、記号のどれか）、なぜ臭いか、直し方。並びは修正の優先順位（立場、主体、構造、語彙、記号）の順 | Allowed unknowns=書き手の立場や体験が下書きにない箇所は、直し方を「書き手が決める」とし、立場を作らない | Dependencies=コアルールAからCとクイックチェック | Next decision=直す順番を決める
 [Local] Table=Output specification | Field=クイックチェック結果 | Type=クイックチェック5群（構造レベル、文・段落レベル、記号レベル、語彙レベル、強度と立場）の群ごとの、引っかかった項目名と件数 | Allowed unknowns=なし（全群を確認する） | Dependencies=SKILL.mdクイックチェック全35項目 | Next decision=指摘リストの抜けを確認する
@@ -18,7 +18,7 @@ description: "Review a Japanese draft and remove the marks of AI writing, after 
 [Local] Item=Decision trail | Value=採点と指摘は下書きの実文に結びつける。書き手の立場、体験、事実を新たに作らない。意味を変える直しは書き換え文に入れず、指摘リストの直し方に「意味が変わる直し」として分けて書く。
 出典行：最後に次の1行をそのまま書く。
 出典：Daichi Nagashima「stop-ai-slop-jp」（GitHub公開版、MIT、2026年6月11日版）
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 The five fields are produced in the block's order: 判定； 指摘リスト; クイックチェック結果; 書き換え文; 主な変更点; and the credit line （出典行） as the output's last element, character-exact.
 

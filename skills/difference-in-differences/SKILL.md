@@ -26,7 +26,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Diffe
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (baseline variance and power/MDE calculation, randomization/spillover audit, and pre-period instrumentation verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Design classification: single timing (one treatment date for all treated units) or staggered adoption (units first treated at different times, treatment absorbing unless stated otherwise), the treated group, the comparison group (never treated or not yet treated), the unit of assignment, and the outcome with its unit and measurement window.
 Field 2. Data and identifying assumptions: pre and post outcome values or panel structure for treated and comparison groups; the parallel trends assumption stated for this case (without treatment, the treated group would have followed the comparison group's trend); pre-treatment trend evidence reported as a diagnostic only, never as proof; no anticipation stated or flagged; spillover and composition change checked or marked not supplied.
 Field 3. Estimand: the average treatment effect on the treated for the stated outcome and window; in the single timing case the 2x2 contrast (treated post minus treated pre) minus (comparison post minus comparison pre); in the staggered case the group-time effects ATT(g,t) for each cohort g and time t, or cohort by relative time effects, with the aggregation weights stated before any headline number.
@@ -34,7 +34,7 @@ Field 4. Estimator selection: single timing uses the 2x2 contrast or its regress
 Field 5. Computation and diagnostics: every number traced to the case facts or a shown derivation, the weights behind any aggregated staggered estimate, pre-treatment trend figures, the Goodman-Bacon decomposition result where a two-way fixed effects number is shown at all, uncertainty or "not supplied", and clustering at the assignment level or "not supplied".
 Field 6. Result and decision: one decision (claim the effect as stated, hold pending named evidence, or reject the causal claim), the estimate with its estimand and window, and one sentence on what the result does not show, including that parallel trends is untestable and the estimate is conditional on the comparison group and window used.
 Credit line, written exactly as the last line of every output: 出典：Card and Krueger (1994); Goodman-Bacon (2021); Callaway and Sant'Anna (2021); Sun and Abraham (2021), Difference-in-Differences and staggered adoption designs, Journal of Econometrics and American Economic Review.
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - DD1. Is the design classified, with groups, timing, outcome, and window stated?

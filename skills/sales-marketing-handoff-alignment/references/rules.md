@@ -3,7 +3,7 @@ Skill: Sales and Marketing Handoff Alignment | Canonical slug: sales-marketing-h
 Scope statement: this skill produces only the Handoff Alignment Pack specified at F3 for the selected mode (shared Step 1 AlignmentStageRecord, mode-specific operational agreements in Steps 2 to 4, shared Step 5 ExecutiveSignOffRecord when leadership sign-off is required, and Field 7 chain handoff contract with readiness verdict). It is strictly model-agnostic and tool-agnostic: it names no AI model, recommends no AI model or vendor, and depends on no CRM, SFA, marketing automation, retail-audit, spreadsheet, or messaging product. Every record can be maintained in whatever system the company already uses, including a shared sheet or existing lead and trade records. It does not re-audit funnel tracking (`funnel-measurement-trust-check`), re-diagnose landing page or response-time mechanics (`landing-page-conversion-diagnosis` Branch C), judge one individual inquiry (`lead-qualification`), relocate the funnel constraint (`constraint-closest-to-sales`), or replace the named executive decider. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Mode Selection and Step 1 Alignment Stage Diagnosis (`AlignmentStageRecord`, shared by Mode A and Mode B):
 - **Mode selection at Intake** (select exactly one; if both B2B lead handoff and B2C/FMCG trade alignment exist in separate business units, run one mode per unit):
   - **Mode A (B2B Lead-to-Revenue Handoff)**: Conditional Stage 5H inside Chain C3. Runs only when Stage 2 `funnel-measurement-trust-check` verdict is `TRUSTED` or `PROVISIONAL` (hard stop if `UNTRUSTED`), Stage 4 or `landing-page-conversion-diagnosis` Branch C confirms the binding drop sits between inquiry/lead and meeting/deal, and at least one **Handoff Trigger** fires:
@@ -114,7 +114,7 @@ Field 7. Chain Wiring and Handoff Contract (Field 10 Compliance):
 - **Readiness verdict precedence** (apply in this order and select exactly one): (1) `HOLD - STOP OR ESCALATE` if Stage 2 is `UNTRUSTED`, the Kotler caution stops the run, or the root cause belongs in Chain C1/C2; (2) otherwise `HYPOTHESIS DRAFT - AWAITING SALES OWNER INPUT` if sales owner input is missing in Mode A, or `HYPOTHESIS DRAFT - AWAITING FIELD-SALES AGREEMENT` if field-sales input is missing in Mode B, even if Step 5 will later be required; (3) otherwise `READY FOR EXECUTIVE SIGN-OFF (ONE-PAGE-MEMO + BOSS-AGREEMENT-KIT)` if a Step 5 trigger is true; (4) otherwise `READY FOR STAGE 6 / FIELD DEPLOYMENT`.
 
 Credit: Kotler, Rackham and Krishnaswamy (2006), "Ending the War Between Sales and Marketing", Harvard Business Review (R0607E); Forrester B2B Revenue Waterfall principles (2021); Japanese corporate revenue-handoff practice (2019); the library Corporate Production Layer v1.0.0 (2026-12-28).
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Stop-and-ask and escalation gates
 - **Stage 2 UNTRUSTED (Mode A)**: hard stop. Do not run Mode A until `funnel-measurement-trust-check` reaches `TRUSTED` or `PROVISIONAL`.

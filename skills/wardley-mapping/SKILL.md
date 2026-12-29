@@ -34,7 +34,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Wardl
 
 ## F3. MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 範囲と起点：地図の範囲（どの事業、どの仕組みか）、利用者、その利用者の必要なことを書く。必要なことが材料にない場合は「利用者の必要なことは未確認」と書き、利用者に直接聞く手順を置く。自分たちの売りたいものや利益を、利用者の必要なこととして書かない。
@@ -46,7 +46,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Wardl
 7. やらないこと：この範囲で自分で作らない部品を名前で挙げ、理由を一言添える。たとえば、当たり前になっている部品を自分で一から作ること。逆に、生まれたてや手作りの部品を、定義が固まった前提で扱うことも挙げる。
 8. 見直しの進め方と出典行：地図を見直す日と、見直しを始める合図（部品の進み具合が変わったと分かる出来事）を決める。最後に次の行をそのまま置く。
 出典：Simon Wardley "Wardley Maps"（Creative Commons Attribution-ShareAlike 4.0 International、CC BY-SA 4.0）。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 Reader layers (Master sections 15 and 16, additions only, never replacing the rules above): every output is presented in the order 1. plain conclusion box, 2. the framework output exactly as specified above, 3. plain-explanation block. The plain layers are a chartered explanatory layer of the template, not the Master's framework content, and they claim no more than layer 2. Limits: at most 2 numbers in layer 1, at most 3 in layer 3; at most 3 jargon terms, each explained in the same sentence at first use; no evidence tags, rule numbers, or other frameworks in layers 1 and 3; the plain block's next steps are only observations, market checks, splits, and map checks the framework output itself calls for, or a decision named as the owner's own open decision with later steps gated on it.
 

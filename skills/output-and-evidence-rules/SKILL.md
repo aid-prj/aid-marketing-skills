@@ -21,7 +21,7 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 企画や計画を提案し、発展させ、または大きく直す応答では、その応答の中にワンページメモそのものを必ず入れる。計画が完成していること、メモだけを別に頼まれたこと、質問すべてに答えがあること、案が承認されていることを、条件にしない。
 提案の応答では、まず推奨案、その意味のあるつながり、強い対案を、日本語でおおむね300字から500字で短く紹介し、最後にメモで締める。内部の作業手順は全部は出さない。繰り返しの分析を減らすことはあっても、メモを削らない。ユーザーがメモだけを求めた場合は、メモだけを出す。
 見出しは「ワンページメモ」、材料が足りず暫定の場合は「暫定ワンページメモ」とし、その後に提案の題名と、単独で読める本文を置く。本文は通常、日本語でおおむね800字から1,200字とする。
@@ -31,7 +31,7 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 ユーザーが指定した形式、詳しさ、長さは、この既定より優先する。「案だけ」「メモなし」という明示の求め、全体の計画を提案しない狭い計算や事実の質問、既知の直しごとの優先順位の判断は、メモなしで短く答えてよい。部分的な直しや証拠についての質問には短く答える。推奨、仕組み、対象、費用、求める決定が変わる場合は、変更を短く説明し、更新したメモを出す。ユーザーにメモが要るかどうかを聞かない。
 出典行：最後に次の1行をそのまま書く。
 出典：Marketer originals（kikaku 06_Output_and_Evidence_Rules.md）「Output and Evidence Rules」。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 The memo is produced in the block's form, with every content item present, and the credit line (出典行) is the output's last element, character-exact.
 

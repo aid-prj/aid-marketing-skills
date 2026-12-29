@@ -19,7 +19,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Perso
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (CRM/transaction cohort pull, qualitative buyer-need interviews, and segment size/profitability verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：対象の製品またはサービスの名前、設計の対象となる画面または接点、決める人の名前、適用を始める日。
@@ -33,7 +33,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Perso
 9. やらないこと：この出力で扱わないものを名前で挙げる（例：属性だけの市場区分、平均的な利用者像の作成、別の製品への流用、機能や画面の設計そのもの）。
 10. 出典行：最後に次の行をそのまま置く。
 出典：Alan Cooper、Robert Reimann『About Face 2.0: The Essentials of Interaction Design』（Sams Publishing、2003年）。ペルソナは実際の利用者の観察から作る複合的な典型像であり、各画面の設計は1つの主要ペルソナに向けて行う。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## Procedure (Master section 7 order)

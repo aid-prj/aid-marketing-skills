@@ -28,7 +28,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Custo
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (CRM/finance cohort reconciliation, verified margin and CAC/LTV calculation, and current budget/hurdle-rate confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：商品またはサービス、対象の顧客と場面、材料の出所（誰の、どんな記録か）と件数、決める人の名前、実施する日を書く。
@@ -42,7 +42,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Custo
 9. やらないこと：この方法で扱わないものを名前で挙げる（例：不満がないことを選びたいこととして書くこと、障壁の解消だけで企画にすること、事業者の主張を顧客の動機の事実にすること、価格や商品そのものの決定）。
 10. 出典行：最後に次の行をそのまま置く。
 出典：Methods Index TT-09「顧客価値の5分類」。本文は、インストール済みMarketerの企画GPT基礎資料（references/originals/kikaku/08_Marketing_Foundation.md）第2節「欲求・便益、能力、根拠、障壁を分ける」による。作成：ライブラリ管理者。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

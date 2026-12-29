@@ -29,7 +29,7 @@ Scope statement: this skill defines and assembles the vendor-neutral Execution P
 - Absent evidence is never invented: missing brand invariants, primary facts, or reference assets are marked "not supplied" (材料なし) in the working record and routed to open-item resolution before production.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Packet Envelope and Routing Header (`packet_envelope`):
 - Packet ID (deterministic slug + date + sequence), source asset reference, chain and stage (`C5 Stage 6`, `C6 Stage 9`, or `C2 Stage 5 -> C5/C6`), target platform and placement, single campaign goal, target audience, and output track (`copy`, `image_carousel`, or `short_video`).
 
@@ -94,7 +94,7 @@ Field 10. Acceptance Checklist and Chain Handoff (`acceptance_and_handoff`):
 
 Credit line (verbatim at bottom of working record):
 `Source: Library maintainers Social Execution Packet Spec (v1.0.2) | Vendor-Neutral Output Contract`
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 1. Zero AI model, engine, vendor, or seat names anywhere in the packet?

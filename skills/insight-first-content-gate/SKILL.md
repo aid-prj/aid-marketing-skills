@@ -21,7 +21,7 @@ Before any verdict is produced, verify that all required inputs are supplied, sp
 Run `decision-research-readiness-gate` on these inputs. If the Friction Seed Record is missing or incomplete, return **HOLD** and send the request back to the Friction Seed Stage Zero skill. If input 2, 3, 4, 5, 6, or 8 is missing or unconfirmed, stop immediately and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. Never invent the Friction Seed Record, evidence, the reader's next action, or owner decisions.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 
 ### Stage 1a: Evidence gate and seed intake
 Run `decision-research-readiness-gate` on the Required Evidence Inputs. If the Friction Seed Record is missing or incomplete, output HOLD and return the request to the Friction Seed Stage Zero skill. On any other missing or unconfirmed required input, output `HOLD: Research Required` with each gap named.
@@ -94,7 +94,7 @@ Evidence gate: decision-research-readiness-gate = GO | HOLD: Research Required
 - On HOLD: to the Friction Seed Stage Zero skill or the Owner for confirmation: <failed rule and what must change>
 ```
 
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## Procedure
 1. Collect the Required Evidence Inputs, including the Friction Seed Record, and run `decision-research-readiness-gate`. Stop on a missing seed record or any other missing required input.

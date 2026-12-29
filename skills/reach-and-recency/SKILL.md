@@ -29,7 +29,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Erwin
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (target-buyer channel-presence audit, historical channel efficiency/effectiveness review, and budget/creative-capacity check). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 [Local] Table=Output specification | Field=Reach decision | Type=the weekly reach goal and the number of weeks on air this schedule will run, stated first, as percentages of the named target where audience data is supplied and as a pattern decision where it is not | Allowed unknowns=HOLD when budget or weight, target, or current schedule shape is not supplied; a numeric reach goal is not supplied when no audience measurement is supplied, never estimated | Dependencies=whole brief | Next decision=fixes every later field
 [Local] Table=Output specification | Field=Recency diagnosis | Type=how the case's current schedule sits against the recency model: which weeks carry no advertising, where repetition concentrates on the same people, and which purchases in the silent weeks the schedule cannot remind | Allowed unknowns=a point not supplied stays not supplied, never filled in | Dependencies=brief facts | Next decision=shows what the current shape misses
 [Local] Table=Output specification | Field=Frequency check | Type=the average frequency where supplied, where repetition concentrates, and the trade stated plainly: at fixed weight, frequency bought for people already reached is reach not bought for people not yet reached | Allowed unknowns=not supplied when no frequency figure is supplied, never estimated | Dependencies=brief facts | Next decision=shows what the repetition costs in reach
@@ -42,7 +42,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Erwin
 [Local] Item=Decision trail | Value=Keep the reach decision first. Every figure from the Letter carries its page locator in the framework layer. The TV reach goals of the Letter are never restated as goals for another medium. The Philadelphia examples are the author's documented examples, never predictions for a case. Every provisional point stays marked provisional in every layer.
 出典行：最後に次の1行をそのまま書く。
 出典：reach-and-recency Erwin Ephron『Reach Trumps Frequency』（The Ephron Letter、2005年6月）。本スキルは原典に基づく。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The eight fields are produced in the block's order: Reach decision; Recency diagnosis; Frequency check; Dispersion plan; Cost per reach check; Exclusions; Evidence ledger; Review trigger; and the credit line as the output's last element, character exact.
 
 ## F4 Mandatory self-check list (from the Master, section 13.1; run at the end of every output, recorded with the build, never printed in an output)

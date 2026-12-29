@@ -15,7 +15,7 @@ Scope statement: this skill produces only the Master's six-field check record at
 Pin: Channel Drafting Plan 2026-12-20, Section 5.5 (SK-W14 job, priority with SK-W19) and Section 1 (variant rule), held locally and read first-hand; the FICC record (FW-SC-001, passed) as recorded in the SK-W19-EN case sheets; the library's 2026-12-20 copyright stance for this project (quotations used with credit under the quotation doctrine; the check verifies the credit is present and exact, and does not strip quotations for caution). Labels: [A] plan-held or record-held, [Local] local design. Absent evidence: "not supplied". Credit the library only; no external author.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Draft and source records: the draft identified by title or first line, and every record it is checked against named exactly (for a hub piece, the framework's Master and fidelity record; for an essay, the writer's supplied facts), with any record not supplied named as not supplied.
 Field 2. Claim trace: every factual claim in the draft listed, each matched to the record it came from with that record's wording or locator, and each given one verdict: traced, mismatch (the draft differs from its record), or untraceable (no held record supports it).
 Field 3. Number and quotation check: every number in the draft compared character for character against its record, with each mismatch named digit by digit and the record's number restored in Field 4; every quotation compared word for word against the held primary, with each quotation recorded as verified at its exact wording, corrected to the primary's exact wording, or marked unverifiable where no primary is held.
@@ -23,7 +23,7 @@ Field 4. Checked draft with citations placed: the full draft after the check, wi
 Field 5. Flags, cuts, and marks: every mismatch, untraceable claim, incomplete credit, and unverifiable quotation, each with the action taken (restored, completed, cut, or marked) and the record behind the action; a cut is recorded with the cut text quoted, so the writer can see exactly what was removed and why, or none.
 Field 6. Decision: one decision, passes, passes after corrections, or held, with the reason; a draft whose central claim is untraceable, or whose records were not supplied, is held, and a draft is never passed around an untraceable claim that was silently kept.
 Credit line, written exactly as the last line of every output: Source: Library maintainers, Fact-Checking and Citations, native-English variant, 2026. Credit the library only.
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - FC1. Was every factual claim in the draft inventoried before any verdict, including claims inside subordinate clauses and captions?

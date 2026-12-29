@@ -34,7 +34,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Ratio
 
 ## F3. MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。あてはまらない過程は飛ばさず、「該当なし」と理由を書く。
 
 1. 状況の仕分け：抱えている心配ごとを1つずつに分け、それぞれについて、いまの影響と先への影響と期限から優先順位をつける。心配ごとごとに、次に使う過程（原因を探す、選び方を決める、計画を守る、のどれか、または様子を見る）と、担当する人を書く。解き方そのものはここでは書かない。
@@ -44,7 +44,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Ratio
 5. 決めたことと次の一手：心配ごとごとに、決まったこと、まだ決まっていないこと（決める人と期限つき）、次にやることを書く。
 6. 出典行：最後に次の行をそのまま置く。
 出典：Charles H. Kepner、Benjamin B. Tregoe『The New Rational Manager』（Princeton Research Press、1981年。初版『The Rational Manager』1965年）と、Kepner-Tregoe, Inc.が公開するRational Processの説明による。四つのプロセスはSituation Appraisal、Problem Analysis、Decision Analysis、Potential Problem Analysisである。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 Reader layers (Master sections 15 and 16, additions only, never replacing the rules above): every output is presented in the order ① まず3行 box, ② the framework output exactly as specified above, ③ plain-explanation block. The plain layers are a chartered explanatory layer of the slide template, not the Master's framework content, and they claim no more than ②. Limits: at most 2 numbers in ①, at most 3 in ③; at most 3 jargon terms, each explained in the same sentence at first use; no evidence tags, rule numbers, process names, or other frameworks in ① and ③; the plain block's next steps are only observations, counts, checks, and confirmations the framework output itself calls for, or a decision named as the owner's own open decision with later steps gated on it.
 

@@ -29,7 +29,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Curre
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (core-business financial and bottleneck audit, dated market/competitor evidence sweep, and internal capability/resource review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. System and scope: the system being examined (the business, team, funnel, or process), its goal as stated by the owner, and the boundary of the tree. If the goal is not supplied, write "not supplied" and do not invent one.
 
 Field 2. Undesirable Effects (UDEs): 5 to 10 concrete, observable effects that exist today and are bad relative to the goal. Each UDE is written as a present-tense statement of fact, not a cause, not a missing solution ("we lack X" is rewritten as the effect that absence produces), and carries the record or observation that shows it exists. Fewer than 5 or more than 10 is allowed only with the reason stated.
@@ -47,7 +47,7 @@ Field 7. Root causes: the 1 or 2 causes at the bottom of the tree that, through 
 Field 8. Handoff: the root causes passed to double-loop-learning to surface and test the governing variables behind them and rewrite the rule one layer up; where a root cause is a bottleneck in capacity or flow, also to theory-of-constraints. Then Stage 0 continues to meadows-leverage-points before any entry into ficc-strategy-quadrant.
 
 Credit line, written exactly as the last line of the Field 1 to Field 8 output: Source: Eliyahu M. Goldratt, It's Not Luck (North River Press, 1994), Theory of Constraints Thinking Processes.
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - CR1. Does Field 1 name the system, its goal as stated or "not supplied", and the boundary?

@@ -33,7 +33,7 @@ Before producing any final recommendation, diagnosis, or commitment with **PrOAC
 
 ## F3. MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 決めること：決める問題を一文で書く。誰が、いつまでに決めるか、決めない場合に何が起きるかも同じ行に書く。最初に思いついた聞き方と違う言い方も1つ書く。
@@ -45,7 +45,7 @@ Before producing any final recommendation, diagnosis, or commitment with **PrOAC
 7. 決めたこと：選んだ案を1つ書き、5で書いた譲ることをそのまま理由に含める。選ばなかった案とその理由、次に決めることと期限も書く。
 8. 出典行：最後に次の行をそのまま置く。
 出典：John S. Hammond、Ralph L. Keeney、Howard Raiffa『Smart Choices』（Harvard Business School Press、1999年）。PrOACTはProblem、Objectives、Alternatives、Consequences、Tradeoffsの頭文字である。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 Reader layers (Master sections 15 and 16, additions only, never replacing the rules above): every output is presented in the order ① まず3行 box, ② the framework output exactly as specified above, ③ plain-explanation block. The plain layers are a chartered explanatory layer of the slide template, not the Master's framework content, and they claim no more than ②. Limits: at most 2 numbers in ①, at most 3 in ③; at most 3 jargon terms, each explained in the same sentence at first use; no evidence tags, rule numbers, or other frameworks in ① and ③; the plain block's next steps are only observations, counts, and checks the framework output itself calls for, or a decision named as the owner's own open decision with later steps gated on it.
 

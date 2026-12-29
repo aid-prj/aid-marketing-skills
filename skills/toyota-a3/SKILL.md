@@ -33,7 +33,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Toyot
 
 ## F3. MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。全体をA3判1枚に収まる分量に絞る。
 
 1. 題名と担当行：問題・テーマ・課題を名付ける題名、担当者（オーナー）の名前、最新の改訂日。
@@ -47,7 +47,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Toyot
 9. 合意の状態：関係者から合意を得たか、まだか。まだなら、誰の合意が残っているかを書く。
 10. 出典行：最後に次の行をそのまま置く。
 出典：John Shook『Managing to Learn』（Lean Enterprise Institute、2008年）。A3はトヨタで生まれた実践で、固定された様式ではない。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 Reader layers (Master sections 15 and 16, additions only, never replacing the rules above): every output is presented in the order ① まず3行 box, ② the framework output exactly as specified above, ③ plain-explanation block. The plain layers are a chartered explanatory layer of the slide template, not the Master's framework content, and they claim no more than ②. Limits: at most 2 numbers in ①, at most 3 in ③; at most 3 jargon terms, each explained in the same sentence at first use; no evidence tags, rule numbers, or other frameworks in ① and ③; the plain block's next steps are only observations, counts, and checks the framework output itself calls for, or a decision named as the owner's own open decision with later steps gated on it.
 

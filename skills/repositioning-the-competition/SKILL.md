@@ -27,7 +27,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Repos
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer win-loss or switch interviews, buyer-validated competitive alternatives audit, and internal proof-point verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：対象の品目（カテゴリ）、競合の名前、自社の商品の名前、決める人の名前、適用を始める日。
@@ -41,7 +41,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Repos
 9. 記録の項目：対象の品目、競合の名前、今の思い込み、崩す事実とその材料、新しい思い込み、自社の入る場所、保留にした事実とその理由、始める日。この項目で記録する、と書く。
 10. 出典行：最後に次の行をそのまま置く。
 出典：Al Ries、Jack Trout『Positioning: The Battle for Your Mind』（McGraw-Hill、2001年、20周年記念版）第8章「Repositioning the Competition」。競合への思い込みを動かすことで、自分の入る場所を作る。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

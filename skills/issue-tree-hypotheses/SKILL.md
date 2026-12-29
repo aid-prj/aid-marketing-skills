@@ -34,7 +34,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Hypot
 
 ## F3. MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 問題の文：解く問題を、決める人が誰か、範囲、ものさしの数字（何を、何件・いくらで見るか）、期限、動かせない条件と一緒に、問いのかたちで1文に書く。材料にないものは「要確認」と書く。渡された問題が本当の問題かどうかを一度だけ疑い、別の言い方があれば、その言い方と、どちらを採るかと理由を書く。
@@ -47,7 +47,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Hypot
 8. やらないこと：この問題で使わない進め方を名前で挙げ、理由を一言添える。たとえば、仮説なしに材料を集め始めること、仮説を答えとして扱うこと、全ての枝を同じ重さで調べること。
 9. 出典行：最後に次の行をそのまま置く。
 出典：Hypothesis-driven problem solving and issue trees（単一の発明者を持たないコンサルティングの実務形式）。Rasiel『The McKinsey Way』（McGraw-Hill、1999年）第1章抜粋と、McKinsey公式ポッドキャストにおけるConnらの七段階の説明（2019年）に基づく。[SECONDARY] の印のある要素は二次資料による。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 Reader layers (Master sections 15 and 16, additions only, never replacing the rules above): every output is presented in the order 1. plain conclusion box, 2. the framework output exactly as specified above, 3. plain-explanation block. The plain layers are a chartered explanatory layer of the template, not the Master's framework content, and they claim no more than layer 2. Limits: at most 2 numbers in layer 1, at most 3 in layer 3; at most 3 jargon terms, each explained in the same sentence at first use; no evidence tags, rule numbers, or other frameworks in layers 1 and 3; the plain block's next steps are only observations, splits, and checks the framework output itself calls for, or a decision named as the owner's own open decision with later steps gated on it. A hypothesis is always written as a guess to be checked in the plain layers, never as a settled cause.
 

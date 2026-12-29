@@ -17,7 +17,7 @@ Scope statement: this skill produces only the seven-field Executive Memo Critica
 - Zero invention rule: never invent costs, conversion rates, benchmarks, competitor actions, or executive quotes. When external premise checks (`somosomo`) reveal a gap, specify only the *type* of evidence needed to close the question, leaving both the evidence and the conclusion to the author.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Review Lock, Mode, and Approver Profile:
 - Target document type (`稟議書`, `予算申請書`, `提案書`, `企画書`, `経営報告書`) and named approver role (for example: `マーケティング部長`, `事業部長`, `CFO`, `役員会`; if not supplied, mark "not supplied" and state default Japanese corporate approver lens).
 - Review mode selected (default `full`):
@@ -70,7 +70,7 @@ Field 7. Handoff and Next-Step Contract:
 - One sentence stating what this pass did not do (it did not verify external numbers against accounting records, did not speak for the approver, and did not send or submit the memo).
 
 Credit line, written exactly as the last line of the Field 1 to Field 7 output: 出典：ライブラリ管理者「executive-memo-critical-review-ja Executive Memo Critical Review (Approver Perspective, Native Japanese)」v1.0.0、2026-12-28。ライブラリ内製であり、外部の著者の理論ではない。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - EM1. Does Field 1 lock document type, approver lens, mode, and preserve the original document untouched?

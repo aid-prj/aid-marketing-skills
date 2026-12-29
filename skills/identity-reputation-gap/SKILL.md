@@ -40,7 +40,7 @@ Before producing any final recommendation, diagnosis, or commitment with **de Ch
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 1. Brand and stakeholder line: the brand as stakeholders name it, and each stakeholder group whose view of the brand is being diagnosed (for example customers, staff, suppliers, the local community), copied from the case or marked not supplied. No brand and stakeholder line, no diagnosis.
 2. Vision record: the better future the brand is trying to bring about, as the owner and managers state it, with its evidence state (stated in the case, shown in the shop's own materials, or not supplied). A vision the case does not state is not supplied, never written from what the shop sells.
 3. Culture record: the values staff actually believe in and act on, and whether managers share a common view of how their market works and how the brand must be developed, each with its evidence state. Culture is recorded from behaviour and staff accounts in the case, never from a values poster alone; a poster is recorded as the stated claim, and behaviour is recorded separately.
@@ -53,7 +53,7 @@ Before producing any final recommendation, diagnosis, or commitment with **de Ch
 10. Largest gap and fine-tuning line: the single largest gap, internal or against reputation, named with the component it belongs to; the component to fine-tune first; what evidence would settle each component still marked not supplied, named as a gathering action; and the planning implication stated only at that component's level (what a plan may work on next, in the framework's own terms), with every other open gap listed. A diagnosis that names no largest gap, or that proposes restating the whole brand when only one component is gapped, is a hold, not a finished output.
 出典行：最後に次の1行をそのまま書く。
 出典：Leslie de Chernatony『From Brand Vision to Brand Evaluation』第2版（Butterworth-Heinemann、2006年）第2章。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 The fields are produced in the block's order: brand and stakeholder line; vision record; culture record; positioning record; personality record; relationships record; presentation record; reputation record; coherence and gap audit; largest gap and fine-tuning line; and the credit line as the output's last element, character exact.
 

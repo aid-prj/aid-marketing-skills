@@ -34,7 +34,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Kanba
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, §2S)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 [Local] Table=Output specification | Field=1 対象と現状 | Type=the service, who its customer is (internal or external), the work item types that actually arrive, the current workflow as it really is, and the sources of dissatisfaction named by the people doing the work and by the customer | Allowed unknowns=a work type or a dissatisfaction not yet confirmed is written 材料なし／未確認 | Dependencies=the case facts; STATIK steps 1 to 3 | Next decision=fixes what the board must show
 [Local] Table=Output specification | Field=2 ボード設計 | Type=columns equal to the real workflow activities in order, the commitment point (where work is agreed to start) and the delivery point, lanes only where work types truly differ | Allowed unknowns=a step whose existence is unconfirmed stays out, marked 要確認 | Dependencies=field 1 | Next decision=fixes where work becomes visible
 [Local] Table=Output specification | Field=3 進行中の上限と引き取りルール | Type=a WIP limit number for the whole system and for any column that piles up, and the pull rule: new work starts only when a slot is free under the limit, and push is named as excluded | Allowed unknowns=the first limit may be provisional （仮） if no history exists, and is marked 仮 with its review date | Dependencies=fields 1 and 2, current WIP count | Next decision=fixes how much work may be started
@@ -46,7 +46,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Kanba
 [Local] Item=Decision trail | Value=Keep the eight fields in this order. Every number in field 4 points to its counting window; every limit in field 3 points to the pile up or dissatisfaction it answers; every cadence in field 6 names its purpose. Alternatives considered and rejected stay visible in field 8's problem statement.
 出典行：最後に次の1行をそのまま書く。
 出典：Kanban University「The Official Guide to the Kanban Method」（2022年版、David J. Anderson の2010年の本に基づく公式ガイド）／Agile Marketing Manifesto（agilemarketingmanifesto.org、2026年12月20日取得）。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The eight fields are produced in the block's order: 1 対象と現状； 2 ボード設計； 3 進行中の上限と引き取りルール; 4 進み具合の数字； 5 仕事の種類と扱いの区分； 6 定期確認の組み立て; 7 明文化した決めごと; 8 次の改善実験； and the credit line （出典行） as the output's last element, character exact.
 
 ## F4 Mandatory self-check list (from the Master, §13.1; run at the end of every output, recorded with the build, never printed in an output)

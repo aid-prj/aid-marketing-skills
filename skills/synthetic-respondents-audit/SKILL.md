@@ -29,7 +29,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Synth
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (prior-feedback audit, decision-question and kill-criteria sign-off, and verified participant screening frame). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 1. Decision line: one of three only, stated first in the framework output: USE AS PRELIMINARY ONLY, HOLD THE HUMAN CLAIM, or NOT ASSESSED. The decision states what the synthetic result may and may not be used for in this case.
 2. Estimand and population lock: the exact question, product category, target population, time, stated preference or observed behaviour, and quantity to be estimated. Unknown target is a hold.
 3. Simulation specification record: model name and version, prompt, settings including temperature if supplied, date, number of generated responses, parsing and exclusion rules. Missing items are written as not supplied. A generated response count is never written as a human sample size.
@@ -39,7 +39,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Synth
 7. Next evidence line: the one human evidence step that would reopen or strengthen the decision, or the statement that no further step is supplied in the case.
 Credit line: the last line of the framework output, character exact, is:
 出典：Brand、Israeli、Ngwe「Using LLMs for Market Research」Harvard Business School Working Paper 23-062（2026年4月30日改訂版）。合成回答は人間の証拠ではない。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never reproduced in any output)
 - INV1: Are synthetic outputs and actual human observations kept separate, with no generated count written as a human sample size?

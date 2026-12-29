@@ -27,7 +27,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Disru
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (dated competitor offer/pricing audit, primary industry-data verification, and internal win-loss/capability review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1 Convention inventory: every convention the case facts support, one per line, each marked by the author's kind (marketing convention, consumer convention, or advertising convention, book chapter 5) and by evidence state (case fact, owner report, or not supplied). A convention is a ready-made idea: an opinion or belief widely shared and unchallenged in this market, not a fact, and not one group's view; it is something users and non-users alike share, and a single rival's tactic is not a convention. If no convention can be evidenced, this field holds and states what observation is missing.
 Field 2 Convention chosen and conventions kept: the one convention this run will break, with the case fact that shows it blocks the business, and, on separate lines, the conventions or strengths this run keeps, with the reason each is kept. Breaking everything at once is not allowed.
 Field 3 Vision: the ideal state in one sentence, describing how the market or the customer's experience would be if the chosen convention were dismantled, plus one line naming whose experience changes most. The vision names a state, not a tactic and not a sales figure.
@@ -36,7 +36,7 @@ Field 5 Break test: three checks, each answered yes, no, or not supplied, with o
 Field 6 Hold and next evidence: what is unknown, what would change the chosen convention, the vision, or the idea, and the one observation or check that resolves it. No sales, growth, or response claim is made in any field.
 Credit line: last, exactly as follows.
 出典：Disruption（disruption）は Jean-Marie Dru（TBWA）が提唱した方法です。著書『Disruption』（1996年、第4章から第7章を原典で確認）と TBWA 公式の Disruption 解説に基づきます。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The six fields are produced in the block's order, and the credit line is the output's last element, character exact.
 
 ## F4 Mandatory self-check list

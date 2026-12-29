@@ -23,7 +23,7 @@ Before producing any final recommendation, diagnosis, or commitment with **834-W
 
 ## F3 MANDATORY OUTPUT RULES
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 The output is one run record with the following fields in this order, followed by the credit line as the last line. The page copy itself accompanies the record; the record is what is checked.
 
 Field 1. Offer record. The offer as supplied: what is sold, to whom, at what price, and the one action the page exists to produce. Each as supplied or recorded as not supplied. No offer record, no run.
@@ -38,7 +38,7 @@ Field 5. Hold and open line. Every block not filled, every fact not supplied, an
 
 出典行：最後に次の1行をそのまま書く。
 出典：ライブラリ管理者「this skill LPセクション設計図」v0.1、2026-12-21。土台はXの実務投稿1件（DTC Midas @DTCMidas、2026-07-31、保存1,447件）であり、外部の著者の理論ではない。セクションの順序と見出しの型は投稿のままに記し、発見記録の注意（人工的な希少性の扱い）は出典の手順ではなく適用ルールとして明記した。内容は2026-12-21時点の記録であり、使用前に再確認する。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## Procedure
 

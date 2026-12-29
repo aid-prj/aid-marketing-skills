@@ -17,7 +17,7 @@ Scope statement: this skill produces only the seven-field Slide Visual QA Loop R
 - Never declare visual QA passed from source code or XML/HTML inspection alone. Every slide must be rendered to an image and inspected with fresh eyes.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Deck Scope, Brand Lock, and One-Sentence Promise (adapted from `natural-slides`):
 - Deck format (.pptx / HTML / PDF), total slide count, and target audience.
 - Brand & palette lock confirmed. Objective: a palette that isn't the brand's own produces visuals the brand can't use. Read the brand palette only from the `Brand Voice & House Style` slot. If that slot omits a palette, return `HOLD: Brand Palette Missing`, stop the palette check, and do not substitute any other palette until the slot is filled.
@@ -76,7 +76,7 @@ Field 7. Release Verdict and Handoff:
 - One sentence stating what this pass did not do (it did not verify external business data sources, did not rewrite the upstream persuasion strategy from `one-page-memo`, and did not distribute the deck).
 
 Credit line, written exactly as the last line of the Field 1 to Field 7 output: 出典：「slide-visual-qa-loop-ja Slide Visual QA Loop and Japanese Page Rhythm」v1.0.0、2026-12-28。このスキルライブラリ独自の手法であり、外部の著者の理論ではない。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - SV1. Does Field 1 lock deck format, brand/palette, one-sentence promise, governing contrast, and full-deck image render status?

@@ -27,7 +27,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Desig
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer-friction observation/interviews, existing-solution audit, and feasibility/evaluation-criteria confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1 Challenge and users: the design challenge as first given, the specific users this work is for, and the setting where their problem happens, each from the case facts or written not supplied. No mode work begins before this field is written.
 Field 2 Empathy evidence: what was observed, what users said in engagement or interviews, and what was learned by immersion, kept separate. Each item is a case fact with its source in the case (observed, said, or experienced), or written not supplied. No need or insight is stated here that the evidence does not show.
 Field 3 Point of View and How Might We: one Point of View statement in the form, a specific user needs a need because an insight, where user, need and insight each trace to Field 2, followed by one to three How Might We questions that the Point of View generates. If Field 2 cannot support a Point of View, the output holds here and says what empathy work is missing.
@@ -38,7 +38,7 @@ Field 7 Refusals: every tempting move refused for this case, named with its reas
 Field 8 Hold and next evidence: what is unknown, what would change the Point of View or the selection, and the one empathy or test step that resolves it. No adoption, sales, satisfaction, or outcome claim is made in any field.
 Credit line: last, exactly as follows.
 出典：Design Thinking（design-thinking）は Stanford d.school「Design Thinking Bootleg」（2018）に基づきます。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The eight fields are produced in the block's order, and the credit line is the output's last element, character exact.
 
 ## F4 Mandatory self-check list

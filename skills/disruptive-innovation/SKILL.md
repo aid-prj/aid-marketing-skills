@@ -26,7 +26,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Disru
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (dated competitor offer/pricing audit, primary industry-data verification, and internal win-loss/capability review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Situation and evidence base: the incumbent or incumbents, the entrant and offering examined, the market as bounded in the brief, the facts supplied (first customers, performance, price, incumbent response, business model, trajectory), and every point the brief does not supply written as "not supplied".
 Field 2. Foothold test: whether the offering began in a low-end foothold (incumbents overshooting the performance needs of their least demanding customers, who accept a good enough offering, frequently at a lower price), or in a new-market foothold (turning nonconsumers, people who lacked the money, skill, or access to consume, into consumers, competing against nonconsumption), or in neither. The evidence state is stated. An offering that began in neither foothold is not on a disruptive path under this framework, whatever else it is.
 Field 3. Performance position at entry: whether the offering was initially considered inferior by most of the incumbent's mainstream customers on the performance they value, while offering more suitable functionality on another axis (simpler, cheaper, more convenient, or more accessible), with the evidence state. An offering mainstream customers rated better from the start fails this test.
@@ -36,7 +36,7 @@ Field 6. Business model difference: whether the entrant's business model differs
 Field 7. Trajectory and stage: the entrant's improvement trajectory against what customers in each tier can absorb, whether quality has caught up or is catching up to mainstream standards, and the current stage of the process stated as a stage (foothold only, moving upmarket, mainstream adoption in volume, or not on a disruptive trajectory). Disruption is a process over time; no output declares disruption complete from entry facts alone, and no output uses the entrant's success or failure so far as the classification test.
 Field 8. Classification and decision: one classification (disruptive path via a named foothold, sustaining path, or not classifiable on the supplied facts with the missing evidence named); what is explicitly not concluded (no success prediction, no timing promise, no label for an offering the tests fail); one decision (act on the classification, hold for named evidence, or reject the disruptive label); and the next evidence step, inside this framework's scope, that the decision depends on.
 Credit line, written exactly as the last line of every output: 出典：Clayton M. Christensen, Michael Raynor, and Rory McDonald, "What Is Disruptive Innovation?", Harvard Business Review, December 2015, pp. 44-53.
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - DI1. Is the foothold test run first, naming low-end, new-market, or neither, with its evidence state?

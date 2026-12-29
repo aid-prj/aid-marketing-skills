@@ -23,7 +23,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Two-S
 
 ## F3 MANDATORY OUTPUT RULES
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 The output is one lineup record with the following fields in this order, followed by the credit line as the last line.
 
 Intake Pacing & Corporate Primary Path (会話ペースと法人標準出力):
@@ -48,7 +48,7 @@ Corporate-run mapping (corporate runs only): record, per tier, the contracts, su
 
 出典行：最後に次の1行をそのまま書く。
 出典：ライブラリ管理者「Two-Stage Price-Tiered Lineup（松竹梅・二段階価格ラインナップ設計）」v1.0.1、2026-12-28。法人B2B/FMCG/SaaS向けGood-Better-Best・チャネル配分設計および営業本部向け確認カード形式は[Local]による標準化設計である。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## Procedure
 
