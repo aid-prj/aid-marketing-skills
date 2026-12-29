@@ -6,17 +6,6 @@ description: "Decides what happens when a deliverable fails a quality gate or ge
 
 # Delete and Rebuild Rule
 
-## Inputs / Outputs / Failure behaviour
-
-**Inputs**
-- The failed deliverable, the failure or feedback, and the upstream skill or framework that produced it.
-
-**Outputs**
-- An upstream fix, an archived failed output, and a regenerated deliverable, with provenance for the release gate.
-
-**Failure behaviour**
-- If the failed deliverable or the cause is unknown, hold and ask. Do not patch the failed output in place.
-
 ## Required Evidence Inputs
 Before any decision output, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-research-readiness-gate`):
 1. **Failure Signal (required):** the exact QA gate result or feedback, quoted verbatim where possible, with its source and date. For a proposed copy-level correction, the exact text and the verified source that shows the correct text.

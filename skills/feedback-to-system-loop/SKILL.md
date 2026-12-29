@@ -6,17 +6,6 @@ description: "Turns feedback or an output flaw into a lasting system upgrade ins
 
 # Feedback-to-System Loop
 
-## Inputs / Outputs / Failure behaviour
-
-**Inputs**
-- The feedback or flaw, the output it concerns, and the skill or chain that produced it.
-
-**Outputs**
-- A system change wired through a pull request, rebuilt affected outputs, and a ledger entry after independent verification.
-
-**Failure behaviour**
-- If the feedback or the responsible skill is missing, hold. Do not close the loop on an unverified fix.
-
 ## Required Evidence Inputs
 Before any decision output, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-research-readiness-gate`):
 1. **Feedback Signal (required):** the exact feedback or flaw, quoted verbatim where possible, with its source, date, and the context in which it was given. If missing, stop. Content-led and open-source products have far more free readers and users than paid clients, so most real-world friction evidence comes from people who do not pay. Treat feedback from free readers and open-source users as first-class primary evidence, on equal footing with paid client feedback. Examples are article comments, social replies and quote-posts, repository issues and discussions, and short feedback forms. Give special weight to cases where free users got stuck while running a starter prompt or a skill, because those points stop users at the start. A free-user signal meets the same source-quality bar as any other source: record its locator and date, and verify it through a pattern across several independent users or by reproducing the stuck point. A single anonymous comment that is not yet verified stays `[PROVISIONAL]` in the Feedback Ledger until it is corroborated; it is never excluded just because the person did not pay.

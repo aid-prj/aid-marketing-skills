@@ -7,17 +7,6 @@ description: "Fact-check native Japanese articles, social posts, and marketing m
 
 # Fact-Checking and Citations (Native Japanese)
 
-## Inputs / Outputs / Failure behaviour
-
-**Inputs**
-- The Japanese article, post, or marketing material, and the sources available.
-
-**Outputs**
-- A ledger with VERIFIED, UNVERIFIED, or REMOVED for each claim, and regulatory flags where relevant.
-
-**Failure behaviour**
-- A claim with no source is not marked verified. English material goes to the matching English fact-checking skill.
-
 ## F1 Header block
 Skill ID: SK-W14-JA | Skill: Fact-Checking and Citations for Native Japanese Content | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: claim-by-claim factual, numeric, quotation, and Japan regulatory awareness verification for Japanese articles, short-form social posts, and marketing materials.
 Scope statement: this skill produces only the six-field Japanese fact-checking output at F3. It verifies Japanese drafts for Japanese readers and is explicitly distinct from fact-checking-je (which checks English text written from Japanese for translation drift) and fact-checking-en (which checks native English drafts). This skill never invents a missing source, never guesses an unheld quotation, and never provides formal legal advice; regulatory flags route to legal or compliance review as explicit holds.

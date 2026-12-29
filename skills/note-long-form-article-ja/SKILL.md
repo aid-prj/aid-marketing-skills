@@ -7,17 +7,6 @@ description: "Writes the full text of a long Japanese article for note, using th
 
 # note Long-Form Articles (JA)
 
-## Inputs / Outputs / Failure behaviour
-
-**Inputs**
-- The approved brief, the editorial story arc, and the note channel specification.
-
-**Outputs**
-- The full Japanese article text, a title length check, and a handoff to note editing and publishing checks.
-
-**Failure behaviour**
-- If the brief or channel specification is missing, stop before drafting.
-
 ## F3 MANDATORY OUTPUT RULES
 BEGIN OUTPUT SPEC
 Field 1. Craft lock: evidence grounding by article track: (a) for a framework-backed piece (`pain-door` or `framework hub`), carry the completed framework run (framework name, its conclusion, and its certainty label exactly as supplied); (b) for a non-framework Japanese corporate owned-media piece (thought leadership, case study, product/category explainer), NO framework run is required; instead carry the verified source facts, dated numbers, scope limits, and hard claim ceiling supplied from `article-outline-ja` and `seo-writing-ja`; the active brand voice contract carried (built with `voice-system-builder`, locking pronoun, verb register, bold permission or ban, CTA permission or ban, and banned words, or explicitly marked "not supplied"); the article form, opening 120-character lock, and final title exactly as supplied by `japanese-note-channel` Mode 1 (Pre-Draft Channel Spec), unchanged, plus the reconciled two-tier Japanese title-length check (recording exact character count, confirming primary search-intent query front-load within 28 to 32 full-width characters for mobile SERP AND total Note display headline length <=45 Japanese characters, and flagging a Mode 1 specification return note if either tier is exceeded or the primary query is buried); the reader and their situation in the reader's own words as supplied; the reader's misconception in the reader's own words as supplied, or not supplied; the story mode and governing order chosen for this body via `editorial-narrative-arc-ja` v1.0.0: (i) `Arc A: Framework 4-beat` (Frustration with a concrete plain-AI output issue -> Framework research -> Reverse-engineering into a skill -> Working deliverable), (ii) `Arc B: Case Study 5-beat` (Excitement about a recent marketing case -> Question on why it worked -> Framework research -> Reverse-engineering into a skill -> Explanation of how the case worked within recorded facts), or (iii) `Non-narrative` (`結論先行型` conclusion first, or `手順・思考順型` linear work-order for institutional statements, FAQs, or checklists), with the one-sentence reason the article's job chose it and the carried `editorial-narrative-arc-ja` Field 3 beat table when Arc A or Arc B is selected (preserving any headings already locked by `japanese-note-channel` Mode 1 without silently overwriting them); the one running example chosen to carry the body, named; the length target in characters and the center of gravity section, as supplied or as set in this field from the brief; and every supplied point that is not supplied, named. Hold rule: for a framework-backed piece, an incomplete framework run or missing certainty label holds the output; for a non-framework corporate owned-media piece, missing verified source facts holds the output; in both tracks, a missing Mode 1 final title or missing frozen/verified facts holds the output in this field and no body is written.
