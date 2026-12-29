@@ -27,7 +27,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Value
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer win-loss or switch interviews, buyer-validated competitive alternatives audit, and internal proof-point verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：対象の顧客層を1つだけ名前で書く（混ぜている場合は分割した層の名前）、対象の商品やサービスの名前、決める人の名前、適用を始める日。企業向けで関係者が複数いる場合は、主に対象とする関係者を書き、別の関係者は別のキャンバスが要る旨を書く。
@@ -40,7 +40,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Value
 8. 記録の項目：顧客層、版の日付、項目ごとの根拠の状態、順位、応えた項目と応えなかった項目、適合の段階、検証の結果。この項目で記録する、と書く。
 9. 出典行：最後に次の行をそのまま置く。
 出典：Alexander Osterwalder、Yves Pigneur、Greg Bernarda、Alan Smith『Value Proposition Design: How to Create Products and Services Customers Want』（Wiley、2014年）。Value Proposition Canvasは、顧客プロファイルとバリューマップの適合を確かめるための道具である。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The nine items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

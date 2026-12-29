@@ -5,7 +5,7 @@ Scope statement: this skill produces only the Threads Organic Growth Packet at F
 Complement rule: this skill plans and gates Threads format choices. It does not replace the Japanese social copy skill that writes native Threads copy, the visual packet skill that specifies carousel cards, or the pre-publish skepticism review for Japanese Threads posts. It hands off to them (see Handoff Contract).
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 
 ### Stage 0: Evidence gate
 Run `decision-research-readiness-gate` on the Required Evidence Inputs. If any required input is missing or unconfirmed, output `HOLD: Research Required` with each gap named, and stop. Before reusing any past hook, receipt, template, or post, including Source Posts From Other Feeds, run the reuse freshness check (gate 4 of Cross-Week Proof, Render, Reader Copy, and Reuse Gates). Before selecting any receipt or proof point, check the Series Receipt Ledger (gate 1). Before drafting, confirm that every cited long-form source exists and is verified (gate 9).
@@ -123,7 +123,7 @@ Evidence gate: decision-research-readiness-gate = GO | HOLD: Research Required
 - To pre-publish review: <draft packet>
 - To owner approval: <human-gate decisions>
 ```
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ### QC Gate Table
 | # | Check | Type | Pass condition |

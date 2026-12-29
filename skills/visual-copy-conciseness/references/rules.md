@@ -6,7 +6,7 @@ Scope statement: this skill produces only the Visual Copy Conciseness Record at 
 Authoring method: every principle below was written with the objective-first rule refactoring method, which rewrites mechanical rules as Objective, Why It Matters, Guiding Principle, and Example Implementation, and keeps mechanical wording only for true hard invariants, each labeled with why it is non-negotiable. Examples are illustrations, never quotas.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 
 ### Stage 0: Evidence gate
 Run `decision-research-readiness-gate` on the Required Evidence Inputs. On a missing or unconfirmed required input, output `HOLD: Research Required` with each gap named, as specified above.
@@ -122,7 +122,7 @@ Full verbatim grounding: <structured text>
 - To visual quality review: <record and proof>
 ```
 
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 QC gate table:

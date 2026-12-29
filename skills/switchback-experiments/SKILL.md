@@ -26,7 +26,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Switc
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (baseline variance and power/MDE calculation, randomization/spillover audit, and pre-period instrumentation verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Unit, interference, and outcome: the single experimental unit (a market, city, platform, store network, or other whole system) named explicitly, the shared resource or channel through which units or users would interfere under a user-level split, and the one outcome with numerator, denominator or unit, and measurement window, fixed before the run.
 Field 2. Horizon, period length, and carryover: the total horizon T and the period length, the assumed carryover order m stated as a length of time with its basis (domain knowledge, prior data, or not supplied), and the washout rule that follows from m (which periods after a switch are excluded or never counted as sustained exposure). A design with no stated m, or with periods shorter than m and no washout rule, is held and no effect is claimed.
 Field 3. Randomization schedule: the randomization points fixed before the run, a fair coin flip (probability one half) at each randomization point with the assignment held constant between points, the resulting assignment path recorded in full, and balance of treated and control time across times of day and days of week checked. Deterministic alternation is not a switchback schedule.
@@ -34,7 +34,7 @@ Field 4. Estimand and estimator, stated separately: the average lag-p causal eff
 Field 5. Design numbers, inference, and validity, fixed or checked before any decision: number of randomization points and assignments (precision is governed by the number of assignments, not by the number of users or orders), the inference method (exact randomization based p-values, or the finite population central limit theorem with conservative intervals), non-anticipation, no second version of the treatment and no non-compliance, time trends and seasonality handled by the randomized schedule and stated checks, carryover misspecification stated as raising variance and reopening the design if m may be larger, and no mid-run change to the schedule, period length, or outcome.
 Field 6. Result and decision: the estimand with its uncertainty, the guardrail or cost figure if supplied, one decision (deploy, do not deploy, or hold and rerun), and one sentence on what the result does not show, including that it estimates the effect of sustained deployment over this horizon and these conditions, not a per-user effect and not an effect under different carryover or market conditions.
 Credit line, written exactly as the last line of every output: 出典：Bojinov, Simchi-Levi and Zhao, "Design and Analysis of Switchback Experiments", Harvard Business School Working Paper 21-034 (2020).
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - SB1. Is the whole unit on one arm at a time, with the interference named?

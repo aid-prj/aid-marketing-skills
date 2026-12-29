@@ -26,7 +26,7 @@ Before running the Saturday scorecard or issuing any re-sequencing trigger, veri
 If Inputs 1, 2, or 3 are missing or older than 7 days, stop immediately and return **`HOLD: Research Required`** listing the exact missing metric records before scoring or re-sequencing.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Deliver all seven fields in exact order. Every number must trace directly to supplied dated records.
 
 Field 1. Weekly Measurement Window and Evidence Readiness Lock:
@@ -70,7 +70,7 @@ Field 7. Next-Week Calendar Handoff and Owner Approval Note:
 - Confirm all recommendations are draft operational adjustments pending Owner approval; nothing is auto-scheduled or auto-published.
 
 Credit: Library maintainers
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 1. Inputs 1 to 3 supplied and dated within 7 days (else `HOLD: Research Required`)?

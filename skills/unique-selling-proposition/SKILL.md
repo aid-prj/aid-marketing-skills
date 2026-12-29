@@ -32,7 +32,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Uniqu
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 1. The proposition, one sentence only, in this form: Buy [product or offer], and you will get [specific benefit]. In Japanese case content the form is: 「[商品・サービス]を選ぶと、[具体的な得られること]が得られます。」 One proposition only. Two benefits joined together are two propositions and fail.
 2. Proposition field: the specific benefit promised, stated as something the buyer gets, not as words, product puffery, or a display of the product. Plus the product fact that makes the benefit true, and the evidence state of each: case fact, provisional reading, or not supplied.
 3. Uniqueness field: which kind of uniqueness is claimed, (a) a uniqueness of the brand, or (b) a claim not otherwise made in that particular field of advertising, and whether the competition cannot, or does not, offer it. Plus the competitor check actually done (which competitors, which claims, checked when), or not supplied.
@@ -43,7 +43,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Uniqu
 8. Hold and unresolved line: every part whose evidence is not supplied or only provisional is named here, with the check that would settle it. A verdict of USP is never given while uniqueness rests on an unchecked competitor field.
 出典行：最後に次の1行をそのまま書く。
 出典：Rosser Reeves『Reality in Advertising』（Alfred A. Knopf、1961年）。USPの3条件は「The Copy Leverage」の章に基づく。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 The fields are produced in the block's order: the proposition; the proposition field; the uniqueness field; the strength field; the truth and differential audit; the pre-emption and durability line; the verdict; the hold and unresolved line; and the credit line as the output's last element, character exact.
 

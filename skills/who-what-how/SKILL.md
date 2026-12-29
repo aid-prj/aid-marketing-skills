@@ -27,7 +27,7 @@ Before producing any final recommendation, diagnosis, or commitment with **P&G W
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer win-loss or switch interviews, buyer-validated competitive alternatives audit, and internal proof-point verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：対象のブランドまたは商品の名前、決める人の名前、適用を始める日。
@@ -41,7 +41,7 @@ Before producing any final recommendation, diagnosis, or commitment with **P&G W
 9. 記録の項目：決めた日、決める人、Who、What、How、そろい方の確かめの結果、直した項目。この項目で記録する、と書く。
 10. 出典行：最後に次の行をそのまま置く。
 出典：P&Gのブランドづくりの考え方「Who, What, How」に基づく。Whoは対象となる消費者、Whatはブランドが表すものと提供する便益、Howはそれを届ける実行である。本資料はライブラリが作成した。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

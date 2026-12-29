@@ -15,7 +15,7 @@ Scope statement: this skill produces only the Master's six-field Substack post p
 Pin: Substack writer documentation and support pages held via channel plan Section 3.3 (2026-12-20); worked examples draft 38 and draft 39 Substack drafts (held). Labels: [A] platform facts, [Local] local craft design. Absent evidence: "not supplied".
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Title and subtitle, as drafted fields: a title that states what the post teaches or argues, and a subtitle written deliberately as its own field (not metadata, not a repeat of the title) that adds the reader, the situation, or the payoff the title leaves out; neither field carries a claim the body does not keep.
 Field 2. Section assignment: the named Section the post belongs to, the subscription promise that Section makes, why this post keeps that promise, and the email consequence (subscribers who opted out of that Section do not receive it by email).
 Field 3. Post body, email-final: the complete post text or its complete structured draft (opening that earns the read, headed body in claim order, one running example, closing), written in the writer's own voice, with every factual claim traceable to the brief facts; no claim is added for effect.
@@ -23,7 +23,7 @@ Field 4. Email-final pre-send check, completed and recorded in the output: test-
 Field 5. Notes written alongside the post: two or three Substack Notes drafted with the post as its discovery surface, each standing alone, each carrying one idea from the post and no claim the post does not carry, ending with a plain invitation to read or subscribe.
 Field 6. Recommendation and close: any publication recommendation named only where the writer can vouch for it from their own reading, with no reciprocal promise stated or implied as fact, the post's closing line, and the credit line exactly as the last line.
 Credit line, written exactly as the last line of every output: Source: Substack writer documentation and support pages (held via channel plan Section 3.3, 2026-12-20); worked examples: draft 38 and draft 39 Substack drafts (held).
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - SB1. Is the subtitle a separate drafted field that adds reader, situation, or payoff, and not a repeat of the title?

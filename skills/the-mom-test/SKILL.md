@@ -28,7 +28,7 @@ Before producing any final recommendation, diagnosis, or commitment with **The M
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (prior-feedback audit, decision-question and kill-criteria sign-off, and verified participant screening frame). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：決めることの対象（何を判断したいのかを一文で）、話を聞く相手（どんな立場の人か）、決める人の名前、実施する日、まだ話を聞いていない場合はそのことを書く。
@@ -42,7 +42,7 @@ Before producing any final recommendation, diagnosis, or commitment with **The M
 9. 記録の項目：相手が話した事実（過去の出来事、試したこと、かかった費用）、褒め言葉、あいまいな話、相手からの提案、終わりに得た約束または断り。この項目で分けて記録する、と書く。
 10. 出典行：最後に次の行をそのまま置く。
 出典：ロブ・フィッツパトリック『The Mom Test』に由来するお客さんへの聞き方。この説明は二次資料で確認した方法にもとづき、原文の引用は含まない。作成：ライブラリ管理者。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

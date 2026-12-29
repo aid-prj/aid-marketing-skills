@@ -9,7 +9,7 @@ Placement:
 Scope statement: this skill produces only the ten-field SoloMarketerCapacityRecord specified at F3. It is strictly model-agnostic and tool-agnostic: it never names, ranks, compares, or recommends specific AI models or software products, and every record it produces can be kept in whatever system the company already uses (the company's task list, a shared sheet, or paper). An assistant may help fill the records, but all stop, defer, outsource, and sign-off decisions stay with the marketer and the named decider. This skill does not audit external vendor quotes (`quote-and-proposal-audit`), design kanban boards (`kanban-agile-marketing`), diagnose upstream marketing strategy (`current-reality-tree`, `porter-tradeoffs`), write boss-facing persuasion prose (`corporate-managing-up-and-alignment`, `one-page-memo`), or give health/medical advice. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Emit one complete **SoloMarketerCapacityRecord** containing all ten fields below in order. When outputting in Japanese for Japanese corporate users, show key terms in both languages on first use: やめることリスト（Stop-Doing List）, 確認待ち（confirmation wait）, 内製・外注の線引き（Core / Context split）, 最小限の定例報告（Minimum-Viable Reporting Cadence）, ひとり判断チェック（Solo Decision Sanity-Check）.
 
 **Interactive Pacing Rule (mandatory for live turns):** Ask at most **3 to 4 plain-Japanese questions per turn**. Never dump the full inventory request in one turn. Start with these three:
@@ -135,7 +135,7 @@ Field 10. Chain C1 / Chain C9 Handoff Contract and Verdict (チェーン連携�
   - `RETURN TO STAGE 0` = 目標の確認に戻る
   - `HANDOFF C9` = 外注見積の確認へ進む
 - **Optional metadata footer:** place the English verdict tokens and mode tokens (`TRIAGED`, `DECIDER CONFIRMATION NEEDED`, `CAPACITY STILL OVER`, `RETURN TO STAGE 0`, `HANDOFF C9`, `Solo-Marketer Mode`, `SoloMarketerCapacityRecord`) only in an optional metadata footer kept separate from user-facing output. Never place that footer on a delivered sheet.
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 Credit: Goldratt (Theory of Constraints), Collins ("How Do You Do Stop Doing?"), Porter (1996, "What Is Strategy?"), Moore (2005, *Dealing with Darwin*, adapted), Klein (2007, "Performing a Project Premortem"), Kanban University (WIP limits and pull rule), and Japanese corporate solo-marketer working practice; the library Corporate Production Layer v1.0.0 (2026-12-28).
 

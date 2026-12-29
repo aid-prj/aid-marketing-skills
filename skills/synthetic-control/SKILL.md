@@ -32,7 +32,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Synth
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, §2S)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Treated unit and intervention: the one aggregate unit, the intervention, and its date, with the pre window and the post window stated in periods. One treated unit, one intervention.
 Field 2. Donor pool and exclusions: every donor unit considered, and every exclusion with its reason, namely a similar intervention of its own, a large idiosyncratic shock of its own, possible spillover from the treated unit, or characteristics too dissimilar to the treated unit.
 Field 3. Outcome and predictors: the one outcome series with its unit and source, the predictors used (pre-intervention outcome values and other predictors of the outcome, all unaffected by the intervention), and the predictor weights choice or "not supplied".
@@ -41,7 +41,7 @@ Field 5. Feasibility verdict: effect size against the outcome's unit-specific vo
 Field 6. Diagnostics: the in-space placebo distribution (the same method applied to every donor as if treated, with the treated unit's post/pre RMSPE ratio ranked against the donors' ratios, and ill-fitting placebo runs handled as the Master prescribes), the in-time placebo or backdating result, the leave-one-out result, and any donor pool or predictor robustness result, or "not supplied" for a diagnostic not run, with the claim in field 7 limited accordingly.
 Field 7. Effect and decision: the post-intervention gap per period and its average, in the outcome's unit, with numerator, denominator or base where the outcome is a rate; the placebo rank from field 6; one decision, claim, do not claim, or hold; and one sentence on what the estimate does not show.
 Credit line, written exactly as the last line of every output: 出典：Synthetic Control は Abadie and Gardeazabal (2003)、Abadie, Diamond and Hainmueller (2010)、Abadie (2021) に基づく（Master §0 参照）。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 The seven fields are produced in the block's order, inside layer ②, and the credit line is the output's last element, character exact.
 

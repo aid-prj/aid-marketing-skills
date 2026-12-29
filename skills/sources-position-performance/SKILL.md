@@ -33,7 +33,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Sourc
 
 ## F3. MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：事業（または事業の単位）、市場、比べる相手（競合の範囲）、対象期間を書く。どれかが材料にない場合は「未確認」と書き、推測で埋めない。
@@ -51,7 +51,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Sourc
 8. 次に確かめること：状態が「材料なし」または「混ざっている」環について、次に何を確かめれば読みが変わるかを書く。お客さん側の確かめ方と比較相手側の確かめ方を、偏らないように両方入れる。
 9. 出典行：最後に次の行をそのまま置く。
 出典：George S. Day and Robin Wensley, "Assessing Advantage: A Framework for Diagnosing Competitive Superiority", Journal of Marketing, Vol. 52, No. 2 (April 1988), pp. 1-20.
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 Reader layers (Master sections 15 and 16, additions only, never replacing the rules above): every output is presented in the order ① まず3行 box, ② the framework output exactly as specified above, ③ plain-explanation block. The plain layers are a chartered explanatory layer of the slide template, not the Master's framework content, and they claim no more than ②. Limits: at most 2 numbers in ①, at most 3 in ③; at most 3 jargon terms, each explained in the same sentence at first use; no evidence tags, rule numbers, or other frameworks in ① and ③; the plain block's next steps are only observations and checks the framework output itself calls for, or a decision named as the owner's own open decision with later steps gated on it. The plain layers never turn an unattributed outcome into a success story or an unconverted source into an advantage.
 

@@ -22,7 +22,7 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, §2S)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 [Local] Table=Output specification | Field=Artifact and audience | Type=the one artifact, where it is seen, the named lay audience | Allowed unknowns=audience or setting not supplied is written as such | Dependencies=the brief | Next decision=fixes the unit of analysis
 [Local] Table=Output specification | Field=Qualification | Type=three characteristics, symbolic action, human intervention, presence of an audience, each marked evidenced, not evidenced, or not supplied, with the feature that evidences it | Allowed unknowns=a characteristic may be not evidenced; the output then holds as description only | Dependencies=the artifact itself | Next decision=whether the framework applies
 [Local] Table=Output specification | Field=Nature, presented elements | Type=the major physical features: space and size, medium, shapes and forms, color, content shown | Allowed unknowns=a feature the artifact does not show is written as absent, not filled in | Dependencies=the artifact itself | Next decision=grounds every later field
@@ -33,7 +33,7 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 [Local] Table=Output specification | Field=Fix list | Type=element changes only: each entry names the presented element, the change, and the suggested element and function it serves; or the single line that no change is ordered | Allowed unknowns=none; an entry without a presented element is not a fix | Dependencies=evaluation A and evaluation B | Next decision=the art direction instruction handed to whoever remakes the artifact
 出典行：最後に次の1行をそのまま書く。
 出典：Sonja K. Foss「Theory of Visual Rhetoric」（Handbook of Visual Communication 第9章、2005年）および「Framing the Study of Visual Rhetoric」（Defining Visual Rhetorics 第14章、2004年）に基づく。二次資料の扱いは Master に記録。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 The eight fields are produced in the block's order: Artifact and audience; Qualification; Nature, presented elements; Nature, suggested elements; Function; Evaluation A, accomplishment; Evaluation B, legitimacy; Fix list; and the credit line (出典行) as the output's last element, character-exact.
 

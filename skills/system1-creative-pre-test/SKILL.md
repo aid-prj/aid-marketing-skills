@@ -35,7 +35,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Syste
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 [Local] Field=Test header | Content=the one named creative piece and its exact version, the brand, the production stage (script, storyboard, animatic, draft, or finished, from case facts only), the medium and length or size, the audience it was or will be shown to, and the date of the showing or "not shown yet" | Unknowns=any item not supplied is written not supplied | Next decision=fixes which version the measured states cover
 [Local] Field=Emotion row | Content=what the audience felt, from an actual showing only: the emotions named (from happiness, surprise, sadness, fear, anger, disgust, contempt, or neutral), which emotion was largest, how strong the feeling was reported, and the audience's own stated reasons where supplied; the source and date of the showing and how many people saw it, from case facts only | Unknowns=no showing is written Not measured, no score; team opinion, likes, clicks, and follower counts are never the emotion state | Next decision=states whether feeling supports launch, revision, or stopping this version
 [Local] Field=Emotional journey row | Content=for pieces with a sequence (video, audio, a multi-page piece): the moments where feeling rose and where it fell, as recorded in a second-by-second or moment-by-moment account supplied by the case, including what an opening surprise turned into (happiness, another feeling, or nothing) where recorded | Unknowns=no moment account supplied is written Not measured; a journey is never reconstructed from the maker's intention | Next decision=names the exact moment a revision must fix, or states that no moment is indicted
@@ -45,7 +45,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Syste
 [Local] Field=Pre-test decision | Content=one of: launch this version as it is; revise and retest, with the named fix; hold for the named measurement; or do not launch this version; the owner of the next step; the observation that would reverse the decision | Unknowns=hold and do not launch are valid decisions and are never hidden | Next decision=closes the run
 出典行：最後に次の1行をそのまま書く。
 出典：System1 Group「Test Your Ad（広告テストの仕組み）」「Fame, Feeling and Fluency」「The Four New Habits of Highly Effective Advertising」System1 Group 公式サイト（2026年12月20日取得）。評価の計算方法と基準値は公開されていないため、数値スコアは作っていません。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 The seven fields are produced in the block's order: Test header; Emotion row; Emotional journey row; Branding row; Published metric row; Exclusions for this piece; Pre-test decision; and the credit line as the output's last element, character exact.
 

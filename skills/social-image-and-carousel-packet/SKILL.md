@@ -32,7 +32,7 @@ Scope statement: this skill produces a complete, vendor-neutral visual Execution
 - Evidence labels (working record only): [SUPPLIED] Brand Holotype Model visual/positioning record, approved source copy, real product/brand reference photos, locked template specs; [W] carousel sequencing, text-separation protocol, phone-size check, and brand visual lock.
 
 ## F3 MANDATORY OUTPUT RULES
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Format, Placement, and Asset Inventory (`format_and_placement`):
 - Deliverable type: `banner`, `single_image`, `carousel_swipe`, `story_reel_cover`, or `short_video_thumbnail`.
 - Target platform(s), aspect ratio (`1:1`, `4:5`, `9:16`, `16:9`), pixel dimensions, slide count (for carousels, typically 4 to 8 slides), and editable-source requirement (keep text, logo, and colour layers editable so a one-word change never triggers image regeneration).
@@ -80,7 +80,7 @@ Field 7. Retake Criteria and Chain Handoff (`retake_and_handoff`):
 
 Credit line (verbatim at bottom of working record):
 `Source: Social Image and Carousel Packet (v1.0.4) | Track B Execution Output`
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 1. Separate Picture from Text enforced (zero Japanese text baked into raster generation; real editable text layer specified)?

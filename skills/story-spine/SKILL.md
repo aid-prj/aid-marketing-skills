@@ -16,7 +16,7 @@ Scope statement, on the skill's face: this skill produces only the Master's own 
 Pin: SECONDARY basis as stated at F1, sources S1 to S4 as pinned in the Master section 0 and source-gate-v2.md. Evidence labels: [A] a pinned primary (none is claimed for the spine's text in this line), [C] a documented case in a source, [I] interpretation, [P] named practitioner or creator material (the Adams interview), [Local] local design choice. Every framework element in the Master is marked SECONDARY, [P], or [Local] on its face. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No effect size, success rate, or quality threshold for the spine is supplied by any pinned source, and no run states one; numbers in a run come only from the case facts.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：物語の名前、誰の物語か（自社・ブランドか、顧客・担当者か）、使う場所、決める人の名前、適用を始める日。
@@ -29,7 +29,7 @@ Pin: SECONDARY basis as stated at F1, sources S1 to S4 as pinned in the Master s
 8. やらないこと：この型で扱わないものを名前で挙げる（例：長い文章や投稿そのものの執筆、物語の効果の約束、許可のないお客さんの物語の使用、別の物語の型の持ち込み）。
 9. 出典行：最後に次の行をそのまま置く。
 出典：Kenn Adams「Story Spine（ストーリー・スパイン）」（『How to Improvise a Full-Length Play: The Art of Spontaneous Theater』Allworth Press 所収）。8文の型はKenn Adamsが作ったものである。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The nine items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

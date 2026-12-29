@@ -20,7 +20,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Switc
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, §2S)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 [Local] Table=Output specification | Field=Episode/eligibility | Type=actor, recent actual decision, date and scope | Allowed unknowns=near-switch may have no purchase; explicit | Dependencies=recruitment/evidence | Next decision=sets valid reconstruction
 [Local] Table=Output specification | Field=Timeline | Type=first thought, passive/active looking, events 1/2, decision/purchase/use | Allowed unknowns=unobserved stage/date stays unknown; not fabricated | Dependencies=event testimony/records | Next decision=distinguishes chronology
 [Local] Table=Output specification | Field=Four forces | Type=separate push/pull/anxiety/habit with event/utterance links | Allowed unknowns=unknown force allowed | Dependencies=episode and timeline | Next decision=supports grounded interpretation
@@ -31,7 +31,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Switc
 [Local] Item=Decision trail | Value=Keep compact chronology/force map separate from transcript/evidence appendix. Every inferred force points to an event/utterance and confidence; alternative interpretations, gaps and changes remain visible.
 出典行：最後に次の1行をそのまま書く。
 出典：Bob Moesta and Chris Spiek「The Four Forces of Progress」「The Timeline: From First Thought to Purchase」Jobs to be Done 公式サイト（jobstobedone.org、2026年12月20日取得）。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 The six fields are produced in the block's order: Episode/eligibility; Timeline; Four forces; Mental/actual consumption; Evidence ledger; Synthesis/action hypothesis; and the credit line (出典行) as the output's last element, character-exact.
 

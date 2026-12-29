@@ -59,7 +59,7 @@ Before producing any final recommendation, diagnosis, or commitment with **3-Par
 
 ## F3 MANDATORY OUTPUT RULES
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Corporate Primary Path & Turn-Pacing Cap (法人マーケター標準パス・会話ペース):
 - **Turn-Pacing Cap:** Ask at most 3 to 4 plain-Japanese questions per turn.
 - **Corporate B2B / B2C Primary Path (F3標準):** For corporate marketing and lifecycle teams, run the 3 retention steps directly in corporate framing: (1) **Onboarding-to-First-Value Education Sequence (導入初期の成果到達フォロー)**, (2) **Pre-Renewal / Pre-Cancel Diagnostic Survey & Pre-Approved Flexibility Buffer (更新・解約前の原因把握と一時休止／規模調整オプション)**, and (3) **Margin-Checked Non-Cash Value-Add / Milestone Recognition (粗利確認済みの非値引き付加価値施策)**. Small-shop/DTC physical-order examples remain solely as historical origin context in F2 and never override corporate B2B/B2C deliverables.
@@ -75,7 +75,7 @@ Field 4. Hold and open line. Every step not set, every element not performed, an
 
 出典行：最後に次の1行をそのまま書く。
 出典：ライブラリ管理者「Three-Part Retention Loop（解約を減らす3つの仕掛け）」v1.0.1、2026-12-28。法人B2B/B2C向け本番レイヤーおよびツール非依存の標準化設計は[Local]による。利用するメール・メッセージ配信基盤の機能仕様は使用前に各基盤の最新案内で確認する。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
 

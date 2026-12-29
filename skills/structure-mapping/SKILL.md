@@ -27,7 +27,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Struc
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer-friction observation/interviews, existing-solution audit, and feasibility/evaluation-criteria confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1 Base and target: the base domain and the target domain, each named in plain words, with the reason the base is the better known one, from the case facts or written not supplied. No mapping work begins before this field is written.
 Field 2 Object correspondences: one entry for every object carried into the mapping, pairing one base object with one target object. Each object appears in at most one pairing. Any base object whose pairing would break a relation in Field 4 is flagged as a cross-mapping risk here, with its reason.
 Field 3 Predicate sorting: every predicate named in the case is sorted into one of three kinds, with its kind stated: object attribute (one argument, discarded from the mapping), first-order relation (two or more object arguments, a candidate for mapping), or higher-order relation (takes propositions as arguments, the kind that can connect relations into a system). No attribute is carried into Field 4.
@@ -37,7 +37,7 @@ Field 6 Comparison classification: the comparison is classified as exactly one o
 Field 7 Refusals and hold: every tempting move refused for this case, named with its reason. This field always names, where they were tempting in the case, carrying an object attribute across as if it were a relation, projecting an inference from an isolated relation, and treating a candidate inference as an established fact about the target. What is unknown, what would break the mapping, and the one check that resolves it are stated here. No claim that the target actually has a projected property is made in any field.
 Credit line: last, exactly as follows.
 出典：Structure-Mapping（structure-mapping）は Gentner「Structure-Mapping: A Theoretical Framework for Analogy」Cognitive Science 7, 1983, pp.155-170 に基づきます。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The seven fields are produced in the block's order, and the credit line is the output's last element, character exact.
 
 ## F4 Mandatory self-check list

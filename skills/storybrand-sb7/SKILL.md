@@ -33,7 +33,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Story
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 1. The one sentence story line, in this order and no other: A CHARACTER [one customer who wants one thing] HAS A PROBLEM [the problem below] AND MEETS A GUIDE [the brand] WHO GIVES THEM A PLAN [the plan below] AND CALLS THEM TO ACTION [the direct call below] THAT HELPS THEM AVOID FAILURE [the failure below] AND ENDS IN SUCCESS [the success below]. One story, one customer, one want.
    Japanese template, used when the output is written in Japanese, in the same seven part order and no other: ［一人の顧客が望む一つのこと］を望む［一人の顧客］は、［下の問題］という問題を抱えているが、［ブランド］という案内役に出会い、［下の計画］を受け取り、［下の直接の呼びかけ］に応えることで、［下の失敗］を避け、［下の成功］にたどり着く。
    The story line is written in one language only, either the English template or the Japanese template, never a hybrid of the two (D1). The bracketed slots are filled with the content of the fields below; the slot brackets themselves are template notation and do not appear in the finished story line.
@@ -48,7 +48,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Story
 10. Hold and unresolved line: every part whose evidence is not supplied or only provisional is named here, and the whole BrandScript is marked settled or provisional accordingly. A script whose character want or internal problem is invented is a hold, not a script.
 出典行：最後に次の1行をそのまま書く。
 出典：Donald Miller『Building a StoryBrand』（2017年）の StoryBrand（SB7）フレームワーク。原典の本は未所持で、本スキルは二次資料に基づく。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 The fields are produced in the block's order: the story line; CHARACTER; PROBLEM; GUIDE; PLAN; CALL TO ACTION; FAILURE; SUCCESS; the coherence audit; the hold and unresolved line; and the credit line as the output's last element, character exact.
 

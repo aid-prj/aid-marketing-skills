@@ -27,7 +27,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Theor
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (core-business financial and bottleneck audit, dated market/competitor evidence sweep, and internal capability/resource review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：対象の仕組み（店、工房、工程、仕事の流れのどれか）の名前と範囲、決める人の名前、適用を始める日。
@@ -52,7 +52,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Theor
    - この並びは、どれを残し、どれを値上げし、どれを減らし、どれをやめるかを決める材料であり、それだけで決めない。家賃、資金繰り、常連のお客さんなど、変えるときの条件は、項目5で書く。
    - 残す、値上げする、減らす、やめる、の具体的な案と、先に行う小さな試しまで出すときは、続けて「オーナー1時間あたりの利益と、忙しいのに残らない商品の見直し」（作業用の下書き、ID未割り当て）を使う。そのスキルがこの会話で読めないときは、上の並びと、項目5の変えるときの条件までを書き、次に使うスキルの名前を1行で書く。
 制約が本人の時間でないとき、または商品や売り方が1つのときは、追加Mは使わず、「効く」の根拠を観察で書く。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

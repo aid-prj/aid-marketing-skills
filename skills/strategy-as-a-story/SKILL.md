@@ -27,7 +27,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Compe
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (core-business financial and bottleneck audit, dated market/competitor evidence sweep, and internal capability/resource review). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 出力は次の順序と項目で構成する。
 
 1. 対象行：対象の事業の名前、場所、決める人の名前、適用を始める日。
@@ -42,7 +42,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Compe
 10. 確かめること：ストーリーが成り立っているかを後で確かめる観察項目（どのつながりが実際に起きているか）と、まだ決まっていない点（未確定のまま残すもの）を書く。
 11. 出典行：最後に次の行をそのまま置く。
 出典：楠木建『ストーリーとしての競争戦略：優れた戦略の条件』（東洋経済新報社、2010年）。戦略とは、違いをつくり、因果の論理でつなげ、長期利益へ至るストーリーとして描くことである。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 The eleven items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

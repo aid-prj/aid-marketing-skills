@@ -25,7 +25,7 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 1. The metaphor statement, one only, in this form: [target] IS [source], written with the case's own names for both terms, followed by the same statement in one plain Japanese sentence. One metaphor per output. A second metaphor in the same output is two outputs and fails.
 2. Target field: what is being promoted in the case (the product, service or place), stated as the case names it, plus the evidence state: case fact, or not supplied. In an advertisement the target is the promoted thing; a statement whose target is anything else is not this framework's output.
 3. Attribute field: the one attribute or connotation the visual exists to emphasize, stated in the case's words, plus the case fact that makes it true of the target, or not supplied. Two attributes joined together fail this field; the one the case facts support best is chosen and the other is recorded as not chosen.
@@ -39,7 +39,7 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 11. Hold and unresolved line: every field or feature whose evidence is not supplied or only provisional is named here, and the whole specification is marked settled or provisional accordingly. A specification with no true attribute fact, or with a failed audit check, is a hold, not a specification.
 出典行：最後に次の1行をそのまま書く。
 出典：視覚的メタファー（広告の絵のたとえ）の方法。土台はCharles Forcevilleの広告メタファー研究（著者公表原稿を所持）と、PhillipsとMcQuarrieの見せ方3分類（二次資料）。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 The fields are produced in the block's order: the metaphor statement; target; attribute; source; mapped features; unmapped features; co-presence scenario; visual structure; cueing plan; the identification audit; the hold and unresolved line; and the credit line as the output's last element, character exact.
 

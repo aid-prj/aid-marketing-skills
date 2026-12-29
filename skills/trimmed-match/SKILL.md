@@ -26,7 +26,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Trimm
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (baseline variance and power/MDE calculation, randomization/spillover audit, and pre-period instrumentation verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 Field 1. Strategy, response, and spend: the advertising strategy as a whole, the response metric (sales, orders, or sign-ups) and ad spend, each counted per geo over the same measurement window, fixed before the run, with numerator, denominator, and window stated.
 Field 2. Pairing and random assignment: the geos matched into pairs before the run on pre-period size and response behaviour, one geo in each pair randomly assigned to the strategy and the other to control, the number of pairs, and the assignment record. Pairing or assignment changed after seeing results voids the design.
 Field 3. Pair differences and residuals: for each pair, the spend difference (treatment minus control) and the response difference (treatment minus control), and the pair residual, defined as the response difference minus the candidate iROAS times the spend difference. Trimming is judged on these residuals, never on response or spend differences alone.
@@ -34,7 +34,7 @@ Field 4. Trimmed Match estimate: the iROAS value that sets the trimmed mean of t
 Field 5. Assumptions and validity, checked before any decision: Assumption 0 (each geo's uninfluenced response, its response apart from its own ad spend effect, does not depend on its own or other geos' assignment; budget interference is allowed only in the forms the design specifies, such as pre-specified control spend), Assumption 1 (one common iROAS across geos, with any sensitivity check stated), spillover between paired geos checked and treated as ignorable only with larger clustered geos, pairs remaining after trimming, and no mid-run change that touches one side of pairs only.
 Field 6. Result and decision: the Trimmed Match iROAS with its interval (built from the studentized trimmed mean, with the warning that a data-driven trim rate can make the interval too narrow), the pairs trimmed, one decision (scale, do not scale, or hold and rerun) against the needed-return threshold if supplied, and one sentence on what the result does not show, including that it is one overall iROAS and says nothing about any single geo's return.
 Credit line, written exactly as the last line of every output: 出典：Chen and Au, "Robust Causal Inference for Incremental Return on Ad Spend with Randomized Paired Geo Experiments", The Annals of Applied Statistics, 16(1), 2022, pp. 1-20. DOI: 10.1214/21-AOAS1493 (arXiv:1908.02922).
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - TM1. Were geos paired before the run, on pre-period data?

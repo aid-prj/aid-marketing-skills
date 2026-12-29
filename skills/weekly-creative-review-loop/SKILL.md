@@ -57,7 +57,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Weekl
 
 ## F3 MANDATORY OUTPUT RULES
 
-<!-- BEGIN OUTPUT SPEC -->
+BEGIN OUTPUT SPEC
 The output is one weekly review record with the following fields in this order, followed by the credit line as the last line. A piece not reviewed is recorded as not reviewed, never skipped silently.
 
 Field 1. Week and pieces record. The week reviewed, and every ad and post the reader ran that week, listed each as winner or loser as the review judged it, in the review's order: winners first, then losers. A piece run but not reviewed is recorded as not reviewed, with the review's furthest point stated in Field 5.
@@ -72,7 +72,7 @@ Field 5. Hold and open line. Every piece not reviewed, every dimension not score
 
 出典行：最後に次の1行をそのまま書く。
 出典：ライブラリ管理者「this skill 毎週の広告・投稿ふり返り（8つの物差し）」v0.1、2026-12-21。土台はXの実務投稿1件（DTC Midas @DTCMidas、2025-08-28、保存646件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[Local]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
-<!-- END OUTPUT SPEC -->
+END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
 
