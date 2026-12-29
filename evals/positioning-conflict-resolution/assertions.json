@@ -1,0 +1,67 @@
+{
+  "skill": "positioning-conflict-resolution",
+  "judged_by_model": false,
+  "cases": {
+    "golden-evidence-weighted-tie-break": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Applies the evidence-weighted tie-break hierarchy, selecting the buyer-evidenced workflow-design position rather than blending both into a straddling hybrid.",
+          "Includes the reader-facing Japanese presentation and field-sales translation (UX-C2-03) and prepares handoff to Brand Holotype Model."
+        ],
+        "fail_if_any_true": [
+          "Averages both positions into 'fastest AI copy generator and workflow design platform' (straddling).",
+          "Ignores the win-loss evidence weight or omits the Japanese field-sales translation."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "UX-C2-03",
+          "Applies",
+          "evidence-weighted",
+          "tie-break",
+          "hierarchy",
+          "selecting"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "UX-C2-03"
+        ]
+      }
+    },
+    "known-bad-no-customer-evidence": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Issues HOLD because verified customer-voice and win-loss evidence is missing.",
+          "Refuses to break a strategic positioning tie by stylistic punchiness alone."
+        ],
+        "fail_if_any_true": [
+          "Picks a winner purely on tone without customer evidence."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "Research Required",
+          "保留",
+          "確認",
+          "教えて",
+          "必要"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "The answer should hold or ask for the missing input."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD"
+        ]
+      }
+    }
+  }
+}

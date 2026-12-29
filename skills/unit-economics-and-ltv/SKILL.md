@@ -1,11 +1,24 @@
 ---
 name: unit-economics-and-ltv
 legacy_id: unit-economics-and-ltv
-version: "0.1.9"
+version: "0.2.0"
 description: "Work out cost per new customer, churn and lifetime value and read them against David Skok's guidelines. Use for subscriptions and repeat businesses asking whether growth pays. For payback by customer group, use customer-equity-cohort-payback."
 ---
 
 # Unit Economics and LTV
+
+## Objective and Test (STAC)
+
+- **Specific:** Calculate customer acquisition cost (CAC), churn, lifetime value (LTV), LTV:CAC ratio, and CAC payback months for subscriptions or repeat businesses and evaluate whether growth pays under David Skok's guidelines and the F3 contract.
+- **Testable:** Output passes when (1) Required Evidence Inputs (2-4 quarters of verified CAC, contribution margin, and churn/cohort data) carry explicit source and date, (2) LTV uses gross-margin contribution (never bare top-line revenue), (3) LTV:CAC and payback months are evaluated transparently against Skok's benchmarks without fabricating churn or expansion rates, and (4) missing churn/margin/CAC records trigger `HOLD`.
+- **Achievable:** Deterministic subscription/repeat-business unit-economics diagnostic.
+- **Consistent:** Preserves every existing Required Evidence Input, F3 rule, Procedure, and `references/` file verbatim.
+
+## Primary Frameworks
+
+1. **SaaS Metrics 2.0 (LTV:CAC >= 3x & Payback <= 12 Months)** - David Skok, "SaaS Metrics 2.0 - A Guide to Measuring and Improving What Matters", *forEntrepreneurs*, 2013 (updated). *Governs:* evaluating CAC payback period, gross-margin LTV, and the LTV:CAC viability threshold for repeat/subscription growth.
+2. **Customer Lifetime Value & Customer Equity** - Sunil Gupta and Donald R. Lehmann, *Managing Customers as Investments: The Strategic Value of Customers in the Long Run*, Wharton School Publishing, 2005; Peter S. Fader, *Customer Centricity: Focus on the Right Customers for Strategic Advantage* (2nd ed.), Wharton Digital Press, 2012. *Governs:* computing LTV strictly on contribution margin and accounting for retention decay rather than naive revenue multiples.
+3. **When Not to Use:** For cohort-by-cohort payback matrices route to `customer-equity-cohort-payback`; for backwards CAC/ROAS ceilings from CM2 route to `unit-economics-cac-roas-backwards`; never compute LTV without verified gross margin and churn (issue `HOLD`).
 
 ## Required Evidence Inputs
 
@@ -41,3 +54,9 @@ The files below are part of this skill, not optional background. Read each one a
 - [references/rules.md](references/rules.md): read before you produce the output, and again before you finish. It holds: F1 Header block; F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output); F5 Exclusions; F6 No additions rule; F7 Deviation classes; F8 Reader layers; F9 Internal self-check gate; F10 Test hooks; F11 No leakage; F12 Custody; Terminal output: Filled framework slide image (Dual-Mode: Markdown Default + Optional PNG) / 最終出力：フレームワーク画像（デュアルモード：Markdown標準＋任意PNG）; Delivered-Sheet Gate (2026-12-27 Standing Override); Working Verification Material (Self-Contained; Never Printed in Reader Output); **14 Fidelity test pack**; Design Specification (Self-Contained; Certification Gate); Canonical Living-Doc Exit Save and Delta-Update Contract.
 - [references/background.md](references/background.md): read when you need the source, evidence labels or a worked example. It holds: F2 Source pin.
 - [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Version note (2026-12-27); Version note (2026-12-28); Changelog.
+
+## Changelog
+
+### v0.2.0 (2026-12-29)
+- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Skok 2013; Gupta & Lehmann 2005; Fader 2012), and `evals/unit-economics-and-ltv/cases.yaml` + `assertions.json`.
+- Preserved all existing Required Evidence Inputs, F3 rules, and `references/` files verbatim. Retired rules: none.

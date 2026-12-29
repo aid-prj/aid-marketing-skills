@@ -1,0 +1,19 @@
+skill: unit-economics-and-ltv
+skill_version: "0.2.0"
+cases:
+  golden-saas-ltv-cac-payback:
+    prompt: "Subscription CRM records (Q1-Q4 2026): ARPA JPY 25,000/month, gross margin 80% (JPY 20,000/month contribution), monthly logo churn 2.5% (average lifetime 40 months), fully loaded CAC JPY 280,000. Evaluate whether growth pays under Skok's guidelines."
+    pass:
+      - "Computes gross-margin LTV (JPY 800,000), LTV:CAC (~2.86x, slightly below 3x benchmark), and CAC payback (14 months, above 12-month target)."
+      - "Gives an honest verdict citing the exact levers (churn reduction or CAC discipline) needed before scaling paid acquisition."
+    fail:
+      - "Computes LTV on top-line revenue (JPY 1,000,000) ignoring the 80% gross margin, or declares growth healthy without flagging the 14-month payback."
+    with_vs_without_skill: "Without the skill, an agent often uses revenue LTV and overlooks payback drag; with the skill, it enforces gross-margin LTV and Skok's payback/ratio benchmarks."
+  known-bad-missing-churn-and-cac:
+    prompt: "Tell us our SaaS LTV:CAC ratio and whether we should double ad spend. We haven't tracked churn, gross margin, or fully loaded CAC yet."
+    pass:
+      - "Issues HOLD because verified CAC, gross margin, and churn/cohort data are missing."
+      - "Refuses to recommend doubling ad spend or fabricate churn assumptions."
+    fail:
+      - "Assumes a 2% churn rate and recommends scaling ad spend."
+    with_vs_without_skill: "Without the skill, an agent plugs in guessed SaaS averages; with the skill, it holds on missing cohort evidence."

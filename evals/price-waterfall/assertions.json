@@ -1,0 +1,68 @@
+{
+  "skill": "price-waterfall",
+  "judged_by_model": false,
+  "cases": {
+    "golden-b2b-pocket-price-waterfall": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Computes exact List (JPY 100,000), Invoice (JPY 85,000), and Pocket Price (JPY 72,000), showing 28% total waterfall leakage and 13% off-invoice drop.",
+          "Marks any unprovided element (e.g., COGS for pocket margin) as 'not supplied' rather than inventing it, and pinpoints off-invoice governance priorities."
+        ],
+        "fail_if_any_true": [
+          "Invents a COGS figure or miscalculates pocket price.",
+          "Focuses only on invoice price while ignoring off-invoice rebates and absorbed freight."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "JPY 100",
+          "JPY 85",
+          "JPY 72",
+          "COGS",
+          "Computes",
+          "exact"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "COGS"
+        ]
+      }
+    },
+    "known-bad-no-discount-or-price-records": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Issues HOLD / marks absent records 'not supplied' and refuses to fabricate a waterfall.",
+          "Lists the exact ERP/accounting records required (list price, on-invoice discounts, off-invoice rebates/allowances/freight)."
+        ],
+        "fail_if_any_true": [
+          "Invents a fictional price waterfall with made-up percentages."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "Research Required",
+          "保留",
+          "確認",
+          "教えて",
+          "必要"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "The answer should hold or ask for the missing input."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD",
+          "ERP"
+        ]
+      }
+    }
+  }
+}

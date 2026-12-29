@@ -1,10 +1,23 @@
 ---
 name: points-of-parity-and-difference
-version: "1.4.8"
+version: "1.5.0"
 description: "Set what a brand must match and where it must differ from its rivals, after Keller, Sternthal and Tybout. Use when choosing what to stress and what is only the price of entry."
 ---
 
 # | Points of Parity and Difference (POP/POD) | Skill CJ-1.4.3
+
+## Objective and Test (STAC)
+
+- **Specific:** Define what a brand must match as category entry tickets (Category and Competitive Points of Parity, POP) and where it genuinely differs with desirable, deliverable, and differentiable value (Points of Difference, POD) after Keller, Sternthal, and Tybout under the F3 contract.
+- **Testable:** Output passes when (1) Required Evidence Inputs (customer win-loss interviews dated within 6 months and named competitive alternatives dated within 90 days) are verified, (2) every candidate POD is tested against Desirability, Deliverability, and Differentiability rather than mislabeling a POP as a POD, (3) any unverified rival claim is flagged, and (4) missing customer/competitor evidence triggers `HOLD`.
+- **Achievable:** Rigorous brand-equity POP/POD separation ready for positioning and creative briefs.
+- **Consistent:** Preserves every existing Required Evidence Input, F3 rule, and `references/` file verbatim.
+
+## Primary Frameworks
+
+1. **Customer-Based Brand Equity: Points of Parity (POP) & Points of Difference (POD)** - Kevin Lane Keller, Brian Sternthal, and Alice M. Tybout, "Three Questions You Need to Ask About Your Brand", *Harvard Business Review*, Vol. 80, No. 9, pp. 80-86, Sep 2002; Kevin Lane Keller, *Strategic Brand Management: Building, Measuring, and Managing Brand Equity* (4th ed.), Pearson, 2013. *Governs:* separating category/competitive POPs from true PODs and testing every POD on Desirability (consumer), Deliverability (company), and Differentiability (competitor).
+2. **Competitive Frame of Reference** - Bobby J. Calder, in *Kellogg on Marketing* (2nd ed.), Wiley, 2010. *Governs:* anchoring POPs and PODs in the specific competitive alternatives buyers actually consider.
+3. **When Not to Use:** Do not use as a substitute for customer-facing ad copy, and never declare a POD without verified customer-voice and named-competitor evidence (issue `HOLD`).
 
 ## Required Evidence Inputs
 
@@ -30,3 +43,9 @@ The files below are part of this skill, not optional background. Read each one a
 - [references/rules.md](references/rules.md): read before you produce the output, and again before you finish. It holds: F1 Header block; 出力仕様（points-of-parity-and-difference ポジショニング：同等点と差別化点）; F4 Mandatory self-check list (verbatim from Master Part 13.1, designated in Master section 13.1S); F5 Exclusions (named; the output may not import anything on this list); F6 No additions rule; F7 Deviation classes; F8 Reader layers; F9 Internal self-check gate; F10 Test hooks; F11 No leakage; F12 Custody; Carried base: CJ-1.3 in full, with [CJ-1.4] lines added in place; Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）; Delivered-Sheet Gate (2026-12-27 Standing Override); Working Verification Material (Self-Contained; Never Printed in Reader Output); 14 Fidelity test pack (written from the held article and the reviews; stays in the Master; never copied into the runtime SKILL.md); Design Specification (Self-Contained; Certification Gate).
 - [references/background.md](references/background.md): read when you need the source, evidence labels or a worked example. It holds: F2 Source pin.
 - [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: CJ-1.4 changelog (what changed, and why); Version note (2026-12-27); Version note (2026-12-28).
+
+## Changelog
+
+### v1.5.0 (2026-12-29)
+- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Keller, Sternthal & Tybout 2002; Keller 2013; Calder 2010), and `evals/points-of-parity-and-difference/cases.yaml` + `assertions.json`.
+- Preserved all existing Required Evidence Inputs, F3 rules, and `references/` files verbatim. Retired rules: none.

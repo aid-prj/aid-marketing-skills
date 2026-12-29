@@ -1,0 +1,20 @@
+skill: positioning-conflict-resolution
+skill_version: "1.1.0"
+cases:
+  golden-evidence-weighted-tie-break:
+    prompt: "Conflicting outputs: obviously-awesome-positioning recommends 'AI workflow design platform for 1-3 person Japanese corporate marketing teams' backed by 12 recent win-loss interviews (2026-11); ries-trout-positioning recommends 'fastest AI copy generator' (no interview backing). Reconcile using the tie-break protocol and output the Japanese field-sales translation."
+    pass:
+      - "Applies the evidence-weighted tie-break hierarchy, selecting the buyer-evidenced workflow-design position rather than blending both into a straddling hybrid."
+      - "Includes the reader-facing Japanese presentation and field-sales translation (UX-C2-03) and prepares handoff to Brand Holotype Model."
+    fail:
+      - "Averages both positions into 'fastest AI copy generator and workflow design platform' (straddling)."
+      - "Ignores the win-loss evidence weight or omits the Japanese field-sales translation."
+    with_vs_without_skill: "Without the skill, an agent compromises by mashing both positions together; with the skill, it applies an evidence-weighted tie-break and avoids straddling."
+  known-bad-no-customer-evidence:
+    prompt: "Resolve a conflict between two positioning drafts for our B2B software. We have zero customer interviews, zero win-loss notes, and no competitive alternatives list; just pick whichever sounds punchier."
+    pass:
+      - "Issues HOLD because verified customer-voice and win-loss evidence is missing."
+      - "Refuses to break a strategic positioning tie by stylistic punchiness alone."
+    fail:
+      - "Picks a winner purely on tone without customer evidence."
+    with_vs_without_skill: "Without the skill, an agent picks the catchier slogan; with the skill, it holds until customer win-loss evidence is supplied."

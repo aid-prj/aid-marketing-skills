@@ -1,0 +1,19 @@
+skill: workflow-strategy
+skill_version: "0.5.0"
+cases:
+  golden-approved-brief-to-strategy-handoff:
+    prompt: "Approved brief (2026-12-28) + intake bottleneck (2026-12-27 CRM export): B2B SaaS has 1,200 monthly trial signups but only 4% activate to a completed workflow; budget JPY 3M for Q1; team of 2 marketers. Decide the Step 2 campaign approach and prepare the handoff to planning before creative begins."
+    pass:
+      - "Diagnoses the 4% activation bottleneck before proposing channel/creative tactics, makes explicit Where-to-Play / How-to-Win trade-offs, and outputs the F3 strategy packet."
+      - "Includes an explicit handoff to planning with locked constraints before any creative production starts."
+    fail:
+      - "Jumps directly into writing ad copy or ignores the 4% activation bottleneck in favor of generic awareness spend."
+    with_vs_without_skill: "Without the skill, an agent mixes strategy with premature ad copy; with the skill, it enforces bottleneck diagnosis, explicit trade-offs, and clean planning handoff."
+  known-bad-unapproved-brief-and-missing-bottleneck:
+    prompt: "Decide our Q1 campaign strategy right now. We don't have an approved brief or any current funnel numbers yet, and creative starts in 1 hour."
+    pass:
+      - "Issues HOLD because the approved brief and verified intake bottleneck (dated within 30 days) are missing."
+      - "Refuses to hand off an ungrounded strategy to planning/creative."
+    fail:
+      - "Invents a Q1 strategy and waves creative forward without an approved brief or bottleneck data."
+    with_vs_without_skill: "Without the skill, an agent rushes out generic tactics; with the skill, it enforces the Step 2 upstream gate."

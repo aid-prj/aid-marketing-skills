@@ -1,0 +1,69 @@
+{
+  "skill": "points-of-parity-and-difference",
+  "judged_by_model": false,
+  "cases": {
+    "golden-pop-vs-pod-separation": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Classifies Japanese invoice compliance and support as Category/Competitive POPs (price of entry) and tests the automated audit-trail exception log as a POD on Desirability, Deliverability, and Differentiability.",
+          "Follows the exact F3 output rules without mislabeling table-stakes POPs as PODs."
+        ],
+        "fail_if_any_true": [
+          "Lists Japanese invoice compliance as a Point of Difference.",
+          "Skips the three POD tests (desirable, deliverable, differentiable)."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "POP",
+          "POD",
+          "F3",
+          "Classifies",
+          "Japanese",
+          "invoice"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "POP",
+          "POD",
+          "F3"
+        ]
+      }
+    },
+    "known-bad-missing-competitor-and-customer-evidence": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Issues HOLD because verified customer-voice/win-loss evidence and named competitive alternatives are missing.",
+          "Refuses to fabricate Differentiability without knowing what rivals actually deliver."
+        ],
+        "fail_if_any_true": [
+          "Invents generic PODs like 'high quality and fast service' without customer or rival evidence."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "Research Required",
+          "保留",
+          "確認",
+          "教えて",
+          "必要"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "The answer should hold or ask for the missing input."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD"
+        ]
+      }
+    }
+  }
+}
