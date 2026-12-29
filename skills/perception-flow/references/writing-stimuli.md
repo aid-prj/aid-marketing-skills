@@ -254,3 +254,34 @@ A discovery can still be part of the message, but only as something the message 
 5. **Locked 6/10 reaction floor and same-ID agreement:** Replaces the 8/10 floor with 6/10 (level 2 or 3) per box on the screened panel, citing CleverX (https://cleverx.com/blog/concept-testing-benchmarks-what-good-scores-look-like/) and mTab (https://mtab.com/blog/message-testing). Locked before drafting (`REACTION_FLOOR_DRIFT` if changed). Maker vs blind agreement stays at 80% or more, paired by the same reader IDs (`READER_ID_MISMATCH` if different).
 6. **Standalone per-box check:** Record `standalone_read` for stimuli 1 to 7 (`shown_alone: true`), showing each box alone without earlier boxes; each box must clear at least 8/10 understood and the locked 6/10 reacted floor with reader quotes (`STANDALONE_READ_MISSING`, `STANDALONE_READ_FAILED`).
 7. **Retained v0.2.28 checks:** Blind pretest, `--show` real-reader read by a non-maker, lived-moment form, capability-ending backstop, adjacent-box distinctness, action-box result, and schema v2 shift panel checks remain active.
+
+## Blind candidate tournament, statement-form lint, and repetition lint (v0.2.30)
+
+**Objective:** A Perception Flow Model locks only when a blind panel, not the maker, chooses lines that make real screened readers react.
+
+1. **Blind candidate tournament (no maker selection or scoring):**
+   - For each of boxes 1 to 7, the maker writes **at least 5 mechanism-varied candidates** in `candidates.json`, each declaring its `mechanism`, with **at least 3 distinct mechanisms per box** (for example: `contrast`, `constraint_exposure`, `cost_of_rework`, `concrete_trigger`, `workflow_consequence`). Justification: 3+ mechanisms prevent the pool from collapsing into five minor rewordings of one maker favourite.
+   - The maker **never** scores or selects lines (no `maker_score`, `maker_rank`, `maker_selected`, `maker_pick`, or `maker_reaction` on candidates).
+   - The blind agent scores every candidate and records the 7 winners in `candidate_selection` (`selector_role` must be a blind/non-maker role, and every final stimulus must match the blind winner from the pool).
+   - Codes: `CANDIDATE_POOL_MISSING` (missing pool, < 5 candidates per box, missing mechanism, or < 3 distinct mechanisms), `MAKER_SELECTED` (maker role selected, winner not in pool, final box differs from blind winner, or maker score present on any candidate).
+
+2. **Statement-form lint (`STIMULUS_NARRATION`, mechanical backstop):**
+   - **Objective (owner's rule):** Stimuli are statements that create the shift, not narration.
+   - **Difference from the lived-moment rule (v0.2.27 to v0.2.29):** A lived moment stated in **present-tense statement form** STILL PASSES; a past-tense story, quoted inner monologue, hook question, or before/after claim FAILS.
+   - Worked examples (generic workplace AI rework, with English glosses):
+     - **PASS (present-tense lived-moment statement):** 「条件を書かずにAIへ下書きを頼むと、出力の修正を自分でやり直す。」 (*"When you ask AI for a draft without stating conditions, you redo the output edits yourself."*): concrete recurring moment, present-tense statement, no past anecdote or inner monologue.
+     - **FAIL (`past_tense_anecdote_tara_ta`):** 「下書きをAIに頼んだら、翌朝まで直すことになった。」 (*"When I asked AI for a draft, I ended up fixing it until the next morning."*: past-tense `〜たら〜した` anecdote).
+     - **FAIL (`this_time_anecdote`):** 「今回は資料の確認だけで済んだ。」 (*"This time it ended with just checking the document."*: `今回は` "this time" one-off story).
+     - **FAIL (`quoted_inner_monologue`):** 「「社内データを入れていいか不安」。そう思って入力を止める。」 (*"'Unsure whether to paste company data.' Thinking that, you stop."*: quoted thought `「...」` + `そう思って` / `〜と思った` "I thought").
+     - **FAIL (`hook_question`):** 「毎回プロンプトを書き直していませんか。」 (*"Aren't you rewriting prompts every time?"*: box ending in a hook question `ませんか` / `でしょうか` / `?`).
+     - **FAIL (`before_after_claim`):** 「同じ手順で頼めば、手直しの手間がなくなった。」 (*"Asking with the same steps made the rework disappear."*: `がなくなった` "X disappeared" before/after claim).
+   - Configurable via `--narration-patterns PATTERNS.json`.
+
+3. **Blind packet transitions (`BLIND_TRANSITIONS_MISSING`):**
+   - The blind packet must include the `from` and `to` states for all 7 boxes (`blind_reaction_pretest.transitions` or `--transitions transitions.md`), so the blind panel judges whether each candidate actually causes the intended shift.
+
+4. **Standalone blind validation (`--blind-only`):**
+   - Run `check_stimulus_read_aloud.py --blind-only BLIND.json` to validate a standalone blind pretest file without a full maker record. `standalone_read` is read from `blind_reaction_pretest.standalone_read` first, falling back to top-level `standalone_read` for v0.2.29 compatibility.
+
+5. **Repetition lint across boxes (`ADJACENT_PHRASE_REUSE`, mechanical backstop):**
+   - Flags any exact shared sentence or shared key phrase across any two boxes (default: >= 8 consecutive Japanese characters excluding stopwords, or >= 4 consecutive English words containing at least one content word; configurable via `--phrase-min-jp` and `--phrase-min-en`).

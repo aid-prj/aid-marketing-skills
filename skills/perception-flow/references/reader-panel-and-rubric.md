@@ -171,3 +171,11 @@ Per-box floors stay, so a weak box cannot hide behind the sequence. An objection
   - **mTab**, *Message Testing* (https://mtab.com/blog/message-testing): in its worked monadic test (200 category buyers per message), the leading messages scored 52% to 63% on motivation to buy and 60% to 68% on believability (six-message average motivation 51.8%), and small gaps on small samples are noise.
 - Lock `reaction_floor: 6` before drafting; any record whose floor differs from the lock fails (`REACTION_FLOOR_DRIFT`).
 - Keep maker vs blind reaction agreement at **80% or more**, now paired strictly by the **same reader IDs** across all 70 `(box, reader_id)` slots.
+
+### Mechanical panel screening backstop (`PANEL_SCREEN_FAIL`, v0.2.30)
+- **Objective:** Reaction scores come only from readers who mechanically satisfy the panel's declared target criteria, so out-of-range personas never distort the reaction floor.
+- **Backstop checks:** When `screening_criteria` declares numeric ranges or enumerations on the reaction panel, the checker mechanically verifies every reader's:
+  - **Company size:** `company_size` (or employee count parsed from `industry`, e.g. `従業員260名` / `260 employees`) against `company_size_min` / `company_size_max` / `company_size_range` (or a range stated in `screening_criteria.source` / `icp`). Example: a reader at 520 employees fails a 20 to 300 range (`PANEL_SCREEN_FAIL`).
+  - **Role:** `role` / `role_category` against `allowed_roles` and `excluded_roles`.
+  - **AI use:** `ai_use` / `ai_stance` against `allowed_ai_use`.
+  - **Redo evidence:** `redo_evidence` / `problem_evidence` non-empty (and matching `redo_keywords` when declared).

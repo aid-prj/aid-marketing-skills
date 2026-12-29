@@ -1,5 +1,16 @@
 ## Changelog
 
+- **v0.2.30 (2026-12-29):**
+  - **Objective:** A Perception Flow Model locks only when a blind panel, not the maker, chooses lines that make real screened readers react.
+  - **Fix record:** Under v0.2.29, the v1.12 build failed its blind reaction pretest at 6/2/3/7/3/4/3 against the maker's self-scored 9/6/7/6/8/6/7 : the fourth consecutive miss driven by inflated maker self-scoring : and also shipped past-tense anecdotes/hook questions, a 520-employee reader inside a 20 to 300 range, a blind packet without box transitions, and a repeated phrase across boxes 1 and 2.
+  - **Added rules and checker support (`scripts/check_stimulus_read_aloud.py`):**
+    1. Blind candidate tournament (`CANDIDATE_POOL_MISSING`, `MAKER_SELECTED`): maker supplies >= 5 candidates with >= 3 distinct mechanisms per box in `candidates.json` with zero maker scores; blind panel scores all candidates and selects the 7 winners.
+    2. Statement-form narration backstop (`STIMULUS_NARRATION`, configurable via `--narration-patterns`): refuses past-tense anecdotes (`〜たら〜した`, `今回は`), quoted inner monologue (`「...」そう思って/と思った`), hook questions (`ませんか`/`でしょうか`/`?`), and before/after claims (`がなくなった`), while keeping present-tense lived-moment statements valid.
+    3. Mechanical panel screening backstop (`PANEL_SCREEN_FAIL`): checks each reaction reader's company size, role, AI use, and redo evidence against declared numeric ranges and enumerations in `screening_criteria`.
+    4. Blind packet transitions (`BLIND_TRANSITIONS_MISSING`): requires `from`-`to` transitions for all 7 boxes in `blind_reaction_pretest.transitions` or `--transitions`.
+    5. Standalone blind validation (`--blind-only`): validates a standalone blind pretest JSON file without the full maker record, reading `standalone_read` from inside `blind_reaction_pretest` first (falling back to top-level for v0.2.29 compatibility).
+    6. Cross-box repetition backstop (`ADJACENT_PHRASE_REUSE`, configurable via `--phrase-min-jp` / `--phrase-min-en`): flags shared sentences or shared key phrases (>= 8 JP chars or >= 4 EN words) across boxes.
+  - Retained all v0.2.29 checks unchanged.
 - **v0.2.29 (2026-12-29):**
   - **Objective:** Every Perception Flow Model box makes a real target reader think "that is me", because it is built from things real target readers actually said, and it is tested on readers who genuinely have the problem, against a pass mark grounded in real copy-testing norms.
   - **Fix record:** Three consecutive builds failed for reasons upstream of wording: (1) moments and vocabulary were invented by the maker (a key term used in the boxes appeared in 0 of 357 target-reader posts, while the word target readers actually use appeared in 62); (2) three readers reacted to 0 of 21 boxes across all three builds, making an 8/10 floor mathematically unreachable; (3) the blind pretest scored a different reader panel ID set from the maker's; and (4) 8/10 was stricter than published single-exposure copy-testing norms.
