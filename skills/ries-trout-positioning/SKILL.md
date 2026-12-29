@@ -169,7 +169,7 @@ F-f. The competitor to outgun is named with the position that competitor owns. [
 F-g. The name check is present and honest, covering the hook test and the generic and initials traps. [A, Ch. 9] (F)
 F-h. Money and scope are fitted to each other, and a staying period for the basic line is stated. [A, Ch. 24 Q4 and Q5]
 F-i. Exclusions are named, and no line extension under the same name into a new category is recommended. [A, Ch. 12; Master 13.3] (F)
-F-j. No number, share, or result appears that the case facts do not supply. [the library evidence discipline] (F)
+F-j. No number, share, or result appears that the case facts do not supply. [Local: evidence discipline] (F)
 F-k. The credit line closes the framework output, character exact. [Local]
 14.2 Answer key: the author's own worked programme is the six questions of Chapter 24, applied in section 5's cases: Avis (input, a No. 2 with 13 years of losses; author's output, admit No. 2 and relate to Hertz, Case 1), 7-Up (the uncola, Case 2), Volkswagen (the size creneau, Case 3). No worked example with a numeric input and output pair is supplied in the held text; NONE SUPPLIED beyond these case applications.
 14.3 Planted errors (one typical error each, applied to a known-good output):
