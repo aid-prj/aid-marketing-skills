@@ -12,7 +12,7 @@ Basis, on the skill's face: held primary, Osterwalder et al., Value Proposition 
 Scope statement, on the skill's face: this skill produces only the Master's own output, a focused Value Proposition Canvas for one named customer segment and one offer, specified at F3. It ranks the segment's jobs, pains, and gains, maps the offer's products and services, pain relievers, and gain creators against them item by item, states which top items are addressed and which are forgone, states the fit stage at the level its evidence supports, and names the customer tests still owed. It does not design a whole business model, write a slogan or positioning statement, set a price, or promise sales, revenue, or adoption. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the profile writing, ranking checks, fit checks, and customer tests the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
-Pin: Osterwalder, Pigneur, Bernarda, and Smith, Value Proposition Design, Wiley, 2014, ISBN 978-1-118-96805-5 (paper); text layer read 2026-12-20 through the retrieved book record, Introduction and sections 1.0 to 1.3 (printed pp. 6 to 51) in full. Cross-check [P]: Strategyzer AG, The Value Proposition Canvas Instruction Manual (assets.strategyzer.com), read 2026-12-20. Evidence labels: [A] the pinned book, [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material, [AID] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No numeric fit threshold, conversion rate, or effect size is supplied by the pinned source, and no run states one; ranks are ordinal only, and counts in a run come only from the case facts.
+Pin: Osterwalder, Pigneur, Bernarda, and Smith, Value Proposition Design, Wiley, 2014, ISBN 978-1-118-96805-5 (paper); text layer read 2026-12-20 through the retrieved book record, Introduction and sections 1.0 to 1.3 (printed pp. 6 to 51) in full. Cross-check [P]: Strategyzer AG, The Value Proposition Canvas Instruction Manual (assets.strategyzer.com), read 2026-12-20. Evidence labels: [A] the pinned book, [C] a documented case in a source, [I] interpretation, [P] named practitioner or owner material, [Local] local design choice. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, never filled in. No numeric fit threshold, conversion rate, or effect size is supplied by the pinned source, and no run states one; ranks are ordinal only, and counts in a run come only from the case facts.
 
 ## Required Evidence Inputs
 
@@ -89,14 +89,14 @@ Name the one segment and the one offer; if the brief mixes segments or, in B2B, 
 ---
 
 ## Version note (2026-12-27)
-- v0.1.3 (2026-12-27): wired to the AID 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+- v0.1.3 (2026-12-27): wired to the 249-framework slide template (5 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `value-proposition-canvas` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-**Designed template specification (AID 249-framework slide library):**
+**Designed template specification (249-framework slide library):**
 - **Framework:** Value Proposition Canvas / バリュー・プロポジション・キャンバス
 - **Subject:** Know your customers
 - **Core question:** Does what we sell fit what the customer struggles with?
@@ -105,7 +105,7 @@ A run of `value-proposition-canvas` is **NOT complete** until the filled framewo
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow AID visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clean white background (`#FFFFFF`), near-black primary text (`#111111`), and a single red accent (`#C62128`) reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (record unconfirmed points in the internal working record rather than inventing facts or stamping knowledge-state marks onto the delivered sheet).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
@@ -113,7 +113,7 @@ A run of `value-proposition-canvas` is **NOT complete** until the filled framewo
 
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record and Master-evidence rules intact.
 
-1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[AID]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
+1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, Master record codes, prompt mechanics, evidence tags (`[A]`, `[P]`, `[Local]`, `HOLD`), or internal workflow jargon onto a delivered framework sheet. Every heading, label, and entry on the delivered sheet must pass an outsider cold-read in plain client language.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `Not assessed`, `not checked`, knowledge-state labels, confidence badges, or caveat footnotes anywhere on a delivered framework sheet. All knowledge-state and evidence marks stay in internal working records only. Never stamp `未確認` on a delivered sheet. Where a delivered sheet uses a plan's working value, the internal working record still records that the value is not established.
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
@@ -163,12 +163,12 @@ F-a. One segment and one offer per canvas; B2B stakeholders unbundled. [A, pp. 2
 F-b. Jobs written in the customer's perspective and words, in the three kinds, with context and importance rank. [A, pp. 12 to 13, 20] (F)
 F-c. Pains written around the jobs (before, during, after), concrete in the customer's measure, ranked by severity. [A, pp. 14 to 15, 20] (F)
 F-d. Gains written in the four kinds, ranked by relevance. [A, pp. 16 to 17, 20] (F)
-F-e. Every profile item carries its evidence state; assumptions are 未確認 and enter the test list. [AID evidence discipline on A, pp. 20 to 21] (F)
+F-e. Every profile item carries its evidence state; assumptions are 未確認 and enter the test list. [the library evidence discipline on A, pp. 20 to 21] (F)
 F-f. Products and services list only this segment's bundle, present and future apart, ranked. [A, pp. 28 to 29; P] (F)
 F-g. Every pain reliever names its pain; every gain creator names its gain; no product items inside those fields. [A, pp. 30 to 33, 38 to 39] (F)
 F-h. Focus held: top items addressed extremely well or openly forgone; not everything claimed. [A, pp. 38 to 39, 42 to 43] (F)
 F-i. Fit stage stated at its evidence level; paper fit never presented as product-market or business model fit. [A, pp. 48 to 49] (F)
-F-j. The credit line closes the framework output, character exact. [AID]
+F-j. The credit line closes the framework output, character exact. [Local]
 14.2 Answer key: the author's own worked example is the business book reader application in section 5, Case 1 [C]: input, a profile built from interviews and workshop interactions (p. 18); author's output, the profile (pp. 18 to 19), the value map against it (pp. 34 to 35), and the fit check with check marks and crosses (pp. 44 to 45). No other worked example with a complete input and output pair is supplied in the held text; NONE SUPPLIED beyond Case 1.
 14.3 Planted errors (one typical error each, applied to a known-good output):
 P1. Two customer segments are averaged into one profile. (Breaks F-a.)
@@ -180,7 +180,7 @@ P5. A gain creator promises a coaching service that appears nowhere in the produ
 14.5 Pass bar: every checklist item present and correct on all 3 outputs; no fatal error; reviewer catches every planted error before its scores count. Second run only for a failed item. Plain AI output is shown beside the results for readers and is not the gate.
 14.6 Who runs it: per the coordinator route rule in force (owner, 2026-12-20), judging runs through the seats, not the paid APIs. The internal leg is run in this lane and recorded in gate-record.md; the Grok leg and the research AI assistant leg are recorded as OWED (seat route) in the gate record.
 
-## AID Design Specification (Self-Contained; Certification Gate)
+## Design Specification (Self-Contained; Certification Gate)
 
 This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
 
@@ -197,5 +197,5 @@ This self-contained design specification governs every visual deliverable (frame
   - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
 
 ## Version note (2026-12-28)
-- v0.1.5 (2026-12-28): specialist reviewer batch 1 class fix applied: Item 3 (verbatim S1-S5); Item 3 (verbatim D1-D21); Item 3 (verbatim Sec 14); Item 4 (AID design tokens + release-gate check + aid_design_standards v1.2).
-- v0.1.6 (2026-12-28): release-gate check one-line fix brief (2026-12-28): the structural grey line in the AID Design Specification block corrected to the aid_design_standards v1.2 release-gate check values, with their roles. No other change.
+- v0.1.5 (2026-12-28): specialist reviewer batch 1 class fix applied: Item 3 (verbatim S1-S5); Item 3 (verbatim D1-D21); Item 3 (verbatim Sec 14); Item 4 (design tokens + release-gate check + aid_design_standards v1.2).
+- v0.1.6 (2026-12-28): release-gate check one-line fix brief (2026-12-28): the structural grey line in the Design Specification block corrected to the aid_design_standards v1.2 release-gate check values, with their roles. No other change.
