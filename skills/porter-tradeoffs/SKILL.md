@@ -20,7 +20,7 @@ version: 0.6.8
 - **Author credit (exact):**
   Framework: Michael E. Porter, "What Is Strategy?", Harvard Business Review, November–December 1996. Applied by AID; not Porter's own tool.
   Japanese: フレームワーク：Michael E. Porter「What Is Strategy?」（Harvard Business Review, 1996年11–12月号）。AIDによる適用であり、Porter本人のツールではありません。
-- **Skill version:** 0.6.5 (base: v0.4 package; supersedes truncated v0.5 draft)
+- **Skill version:** 0.6.9 (base: v0.4 package; supersedes truncated v0.5 draft)
 - **Master Doc ID / Reference files:** No single Master Doc; pinned to `references/sources-and-credit.md` and `references/quote_check.md` (porter-tradeoffs v0.3) in folder an internal record.
 
 ## Job (read this first)

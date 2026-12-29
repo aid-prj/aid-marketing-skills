@@ -11,7 +11,7 @@ description: "Make one strategy choice through five linked questions, after A. G
 - Canonical slug: playing-to-win
 - Framework name: Playing to Win (the Strategy Choice Cascade)
 - Author credit: A. G. Lafley and Roger L. Martin, Playing to Win: How Strategy Really Works (Harvard Business Review Press, 2013)
-- Skill version: 0.5.1 (2026-12-26, working draft. Built on 0.4.2, the first skill built against a Master of record for this line, 2026-12-20, which replaced the article-based SKILL-v0.3)
+- Skill version: 0.5.3 (2026-12-26, working draft. Built on 0.4.2, the first skill built against a Master of record for this line, 2026-12-20, which replaced the article-based SKILL-v0.3)
 - Master: playing-to-win Master v1.1 (settled 2026-12-20)
 - Job of this skill: take one scoped competitive decision and produce one strategy choice record: five integrated choices (Winning Aspiration, Where to Play, How to Win, Must-Have Capabilities, Enabling Management Systems) with their evidence trail, fact sheet and decision status, in the output specification of F3, followed by the reader layers of F8.
 
