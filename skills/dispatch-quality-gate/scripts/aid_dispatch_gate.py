@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Unified dispatch quality gate (dispatch-quality-gate v2.0.0).
+"""Unified dispatch quality gate (dispatch-quality-gate v2.0.1).
 
 Checks one run manifest (aid-run-manifest.yaml) at two points:
   --stage dispatch   before a delegation brief is sent to a worker
@@ -30,7 +30,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-VERSION = "2.0.0"
+VERSION = "2.0.1"
 JST = dt.timezone(dt.timedelta(hours=9))
 HEX64_RE = re.compile(r"^[0-9a-fA-F]{64}$")
 
@@ -363,23 +363,25 @@ def skill_version_from_text(text):
     return m.group(1) if m else None
 
 
+def _explicit_lock_parser():
+    import importlib.util
+    source = Path(__file__).resolve().parent / "aid_lock_status.py"
+    spec = importlib.util.spec_from_file_location("aid_lock_status", source)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
 def lock_status_from_text(text):
     """Read the lock status stated in a foundation record. Returns locked / partial / unlocked / unknown."""
-    head = "\n".join(text.splitlines()[:40])
-    m = re.search(r"^\s*[-*]?\s*\**Status\**:?\**\s*[:：]?\s*(.+)$", head, re.M | re.I)
-    line = m.group(1) if m else ""
-    up = line.upper()
-    if not line:
-        if re.search(r"\bLOCKED\b", head):
-            return "locked", "(no Status line; LOCKED found near the top)"
-        return "unknown", "(no Status line found)"
-    if "PARTIAL" in up or "NOT FILLED" in up or "NOT LOCKED" in up or "UNLOCKED" in up or "HOLD" in up or "DRAFT" in up:
-        return "partial" if "PARTIAL" in up else "unlocked", line.strip()
-    if "LOCKED" in up:
-        if re.search(r"NOT FILLED|未確認", head) and "PERCEPTION" in head.upper():
-            return "partial", line.strip()
-        return "locked", line.strip()
-    return "unknown", line.strip()
+    state, detail = _explicit_lock_parser().parse_lock_status(text)
+    if state == "LOCKED":
+        return "locked", detail
+    if state == "PARTIAL LOCK":
+        return "partial", detail
+    if state == "UNKNOWN":
+        return "unknown", detail
+    return "unlocked", detail
 
 
 def required_skills_for(dtype, manifest):
@@ -507,14 +509,7 @@ def _r_resolve_path(p, base):
 
 
 def _r_status_of_record(path):
-    if not path.is_file():
-        return "MISSING"
-    head = "\n".join(path.read_text(encoding="utf-8", errors="replace").splitlines()[:40])
-    if RECEIPT_UNLOCKED_RE.search(head):
-        return "UNLOCKED"
-    if RECEIPT_LOCKED_RE.search(head):
-        return "LOCKED"
-    return "UNKNOWN"
+    return _explicit_lock_parser().status_of_record(path)
 
 
 def _r_run_cascade(cascade_script, target, bc_dir, graph, lock):

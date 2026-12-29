@@ -1,5 +1,8 @@
 # Changelog: dispatch-quality-gate
 
+## v2.0.1 (2026-12-29)
+- Read foundation lock state only from each record's explicit Status field, failing closed when that field is missing, unrecognized, or conflicting.
+
 ## v2.0.0 (2026-12-29)
 - Unified entry point: integrated one-off visual receipt verification (`--receipt` / `one_off_visual_receipt`) and visual design gate plug-in (`visual_design` / `--visual-gate-script`) into `aid_dispatch_gate.py`.
 - Added `scripts/aid_brief_build.py` (generates delegation briefs from passing dispatch manifests with embedded full `SKILL.md` texts, SHA-256 digests, and `DISPATCH_GATE_RECEIPT: PASS`).

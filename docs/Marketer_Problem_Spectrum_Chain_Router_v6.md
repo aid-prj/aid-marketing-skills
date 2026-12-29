@@ -1,7 +1,7 @@
 # Marketer Problem-Spectrum Chain Router and Pre-Built Chain Library v6
 
 **Document:** Marketer_Problem_Spectrum_Chain_Router_v6
-**Version:** 6.0.20 (previous version: 6.0.19)
+**Version:** 6.0.21 (previous version: 6.0.20)
 **Date:** 2026-12-29 (JST)
 **Supersedes:** Marketer_Problem_Spectrum_Chain_Router_v5 (kept unchanged in this repository at docs/Marketer_Problem_Spectrum_Chain_Router_v5.md)
 **Type:** Router and chain library revision on feature branch feat/chains-c13-to-c18-router-20261228, branched from aid-marketing-skills main bab4fc3. main was not touched. Nothing was published. The six new chains are built but not yet dry-run verified (Section 9).
@@ -51,6 +51,7 @@ Stage 4L is named 4L so it stays distinct from any later Stage 4A insertion afte
 
 ### 0V6.5 Changelog
 
+- v6.0.21 (2026-12-29): Corrected two references to the skill delete-and-rebuild-rule, which the dead-slug check had reported. No routing change.
 - v6.0.20 (2026-12-29): Objective: corporate marketers audit AI search visibility without confusing retrievals with citations, write clean briefs for automated ad campaigns, and avoid mistaking observational user comparisons for causal lift in executive reviews. Added ai-search-visibility-audit v1.0.0 to C6 (paired with geo-writing-for-ai-answers), added automated-campaign-brief-and-media-plan v1.0.0 to C5 (before automated paid campaign execution), and noted the observational-vs.-holdout check in presenting-results v0.2.0 at C11. No chain, stage number, or routing row is renumbered.
 
 - v6.0.19 (2026-12-29): Objective: every programmatic visual stays on the locked brand tokens and a registered template, remains readable in the live platform crop, and is compared with approved exemplars before a non-maker reviewer sees it, including the first piece of a new visual type. Wired `visual-template-and-token-gate` v1.0.0 into Section 4D (template and tokens locked before rendering; first-of-type onboarding; exemplar side-by-side before the non-maker final check; 5-field visual manifest closed after that review and before showing) and added a handoff line before the render or QA stage of the numbered chains that produce or review carousels, slides, diagrams, headers, OGP cards, or framework sheets. Creative options on those visuals are decided by simulated target-reader tests against the locked objective plus a non-maker check, and are not sent to the owner to choose. `stac-objective-setting` v1.0.0, `dispatch-quality-gate` v1.0.0, `research-skills-before-iterating-output` v1.1.0, and `output-score-ledger` v1.0.2 were already referenced where they belong. No chain, stage number, or routing row is renumbered.
