@@ -4,6 +4,8 @@ This list covers the library as a whole. The newest version is at the top.
 
 ## Unreleased - 2026-12-29
 
+- Router v6.0.34 pins [perception-flow](./skills/perception-flow/SKILL.md) v0.2.32 in the router's nine handoffs and in two places in the research gate wiring note. Objective: current routing refers to the current perception-flow rules. Fix record: those pins previously named v0.2.30 and v0.2.19. perception-flow v0.2.32 verifies evidence ids and spans, reads fenced json transitions, and adds control items that calibrate the panel and cannot be selected or locked.
+
 - Router v6.0.33 updates the nine current perception-flow pins in the router (the Stage 9 read-aloud handoff and rows PF-RA-01 to PF-RA-08) from v0.2.28 to [perception-flow](./skills/perception-flow/SKILL.md) v0.2.30, the version on main. Objective: the router routes to the current perception-flow rules on main.
 
 - Router v6.0.32 pins [dispatch-quality-gate](./skills/dispatch-quality-gate/SKILL.md) v2.5.3. Objective: when the owner has decided on one design, the show packet proves that decision with a dated owner record, shows exactly one design, and renders exact type by code, while the full-brief and complete-lockup checks still hold. `visual_identity.mode: single_design` waives the stylistic-range check only.
