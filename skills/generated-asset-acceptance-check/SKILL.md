@@ -7,17 +7,17 @@ description: "Strictly model-agnostic, tool-agnostic PASS / FIX / HOLD acceptanc
 # Generated Asset Acceptance Check (PASS / FIX / HOLD Pre-Release Gate)
 
 ## F1 Header block
-Skill: Generated Asset Acceptance Check (PASS / FIX / HOLD Pre-Release Gate) | Slug: generated-asset-acceptance-check | Author credit: AID, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28) | Scope: Post-generation asset acceptance gate for Chain C5 Stage 6 (finished-form check) and Stage 8 (pre-launch gate), and Chain C6 Stage 9 (before disclosure checks and owner approval), checking returned assets against `social-execution-packet-spec`, `social-image-and-carousel-packet`, and `short-form-vertical-video-packet`.
+Skill: Generated Asset Acceptance Check (PASS / FIX / HOLD Pre-Release Gate) | Slug: generated-asset-acceptance-check | Author credit: the library, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28) | Scope: Post-generation asset acceptance gate for Chain C5 Stage 6 (finished-form check) and Stage 8 (pre-launch gate), and Chain C6 Stage 9 (before disclosure checks and owner approval), checking returned assets against `social-execution-packet-spec`, `social-image-and-carousel-packet`, and `short-form-vertical-video-packet`.
 Scope statement: this skill inspects returned images, banners, carousels, covers, thumbnails, and short-form vertical video clips against their source Execution Packet and issues a single deterministic verdict: `PASS`, `FIX`, or `HOLD`. It is strictly model-agnostic and tool-agnostic: it evaluates the returned asset and its editable text/layout layers regardless of which engine or production workflow created them. It enforces human whole-composition judgment alongside structured checks because automated element-level checks (font size, contrast) can pass while an asset remains unusable or uncanny. It does not regenerate assets itself and does not replace legal counsel or final `publishing-qa`. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
-- Basis: [AID] AID Social Execution Output Skills Audit (2026-12-28) and Japanese Practitioner AI Social Output Quality Gaps Research (2026-12-28).
+- Basis: [Local] the library Social Execution Output Skills Audit (2026-12-28) and Japanese Practitioner AI Social Output Quality Gaps Research (2026-12-28).
 - Practitioner evidence addressed:
   1. Generated visuals with Japanese text frequently corrupt glyphs, alter commas/periods/digits, or silently add wording not in the brief; assets must never be released until every character is read back against source copy.
   2. Audiences reject uncanny food, products, faces, hands, and synthetic water/motion ("不自然で気持ち悪い") and notice mass-produced AI sameness ("量産型", "みんな同じ"), causing trust damage that spreads to the brand.
   3. Subtle brand drift (トンマナ崩壊) and product/logo alteration between cuts cannot be published even when an image looks superficially polished.
   4. Platforms increasingly require AI disclosure and allow viewers to filter synthetic content; rights, likeness consent, and honest disclosure are hard release gates.
-- Evidence labels (working record only): [SUPPLIED] returned asset(s), source Execution Packet, approved source copy, Brand Holotype Model invariants, rights/consent records; [AID] 6-dimension inspection checklist, verdict precedence rules, and retake patch format.
+- Evidence labels (working record only): [SUPPLIED] returned asset(s), source Execution Packet, approved source copy, Brand Holotype Model invariants, rights/consent records; [Local] 6-dimension inspection checklist, verdict precedence rules, and retake patch format.
 
 ## F3 MANDATORY OUTPUT RULES
 <!-- BEGIN OUTPUT SPEC -->
@@ -75,7 +75,7 @@ Field 8. Downstream Release Handoff (`release_handoff`):
 - On `FIX` / `HOLD`: block release, return Field 7 Patch List to production, and require re-inspection of the updated asset before any publishing gate.
 
 Credit line (verbatim at bottom of working record):
-`Source: AID Generated Asset Acceptance Check (v1.0.2) | Pre-Release Acceptance Gate`
+`Source: the library Generated Asset Acceptance Check (v1.0.2) | Pre-Release Acceptance Gate`
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -117,10 +117,10 @@ Credit line (verbatim at bottom of working record):
 - T3 (Clean editable pass): submit a 5-slide carousel with text-free visuals, exact deterministic Japanese text layer, faithful real product photo, on-brand palette, and prepared AI disclosure; confirm `PASS` routing to `publishing-qa`.
 
 ## F11 No leakage
-- Strip all internal working tags (`[SUPPLIED]`, `[AID]`, `材料なし`, `【要確認】`) from delivered client QA summary sheets.
+- Strip all internal working tags (`[SUPPLIED]`, `[Local]`, `材料なし`, `【要確認】`) from delivered client QA summary sheets.
 
 ## F12 Custody
-- Owner: AID Project. Maintained in `aid-prj/aid-marketing-skills`.
+- Owner: the library maintainers. Maintained in `aid-prj/aid-marketing-skills`.
 
 ## Procedure
 1. **Bind Asset to Packet:** Load the returned asset(s), source Execution Packet, approved source copy, and Brand Holotype Model invariants.
