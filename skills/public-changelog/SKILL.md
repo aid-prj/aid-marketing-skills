@@ -1,5 +1,6 @@
 ---
 name: public-changelog
+version: "0.1.0"
 legacy_id: SK-W34
 description: "Write public update notes that say what changed, for whom, and what does not work yet. Use when a product, page or tool gets a new version."
 ---
@@ -7,7 +8,7 @@ description: "Write public update notes that say what changed, for whom, and wha
 # Public Changelogs and Update Notes
 
 ## F1 Header block
-FW ID: SK-W34 | Framework: Public changelogs and update notes | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.3 | Master: SK-W34 Master v1.1 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-W34 | Framework: Public changelogs and update notes | Author credit: AID only, in the exact credit line at F3 | Skill version: v0.1.0 | Master: SK-W34 Master v1.1 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field changelog check at F3 (draft intake, per-change record, verdict per item, the finished note, honesty check, decision and limits). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as checking and record-gathering steps. This skill announces recorded changes, versions, and results; it does not decide what changes, run tests, fix defects, or publish anything.
 
 ## F2 Source pin
