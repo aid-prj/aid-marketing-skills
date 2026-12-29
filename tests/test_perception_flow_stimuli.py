@@ -114,6 +114,36 @@ class StimulusReadAloudTest(unittest.TestCase):
         errors = mod.check(r, s, panel())[0]
         self.assertFalse(any("sequence R05" in e for e in errors))
 
+    def test_sequence_reached_only_on_non_designed_box_fails(self):
+        # R05 is one run proves nothing, designed stages 6 and 7.
+        marks = {n: {5: "reached" if n == 5 else "other"} for n in range(1, 8)}
+        r, s = record(judgments=marks)
+        errors, lines = mod.check(r, s, panel())
+        self.assertEqual(len(errors), 1, errors)
+        self.assertTrue(errors[0].startswith("sequence R05:"), errors)
+        self.assertIn("sequence: FAIL", lines)
+
+        maker, _ = record(role="maker")
+        nonmaker, _ = record(role="non-maker", judgments=marks)
+        pair_errors = mod.check_pair(maker, nonmaker, s, panel())[0]
+        self.assertTrue(any(e.startswith("non-maker: sequence R05:") for e in pair_errors), pair_errors)
+
+    def test_sequence_reached_on_designed_box_passes(self):
+        marks = {n: {5: "reached" if n == 6 else "other"} for n in range(1, 8)}
+        r, s = record(judgments=marks)
+        self.assertEqual(mod.check(r, s, panel())[0], [])
+
+    def test_sequence_non_designed_reach_and_designed_softening_needs_three_boxes(self):
+        marks = {n: {5: {5: "reached", 6: "softened"}.get(n, "other")} for n in range(1, 8)}
+        r, s = record(judgments=marks)
+        errors = mod.check(r, s, panel())[0]
+        self.assertEqual(len(errors), 1, errors)
+        self.assertTrue(errors[0].startswith("sequence R05:"), errors)
+
+        marks[1][5] = "softened"
+        r, s = record(judgments=marks)
+        self.assertEqual(mod.check(r, s, panel())[0], [])
+
     def test_missing_moves_when_fails(self):
         r, s = record()
         self.assertTrue(any("moves_when" in e for e in mod.check(r, s, panel(moves=False))[0]))

@@ -113,7 +113,7 @@ Every box must meet all three floors:
 
 ## Sequence coverage
 
-Across the seven boxes, every named skeptic must reach at least 1 box, or reach or soften at least 3 boxes including a stage designed to answer that objection.
+Across the seven boxes, every named skeptic must meet at least one of two alternatives, and the designed-stage requirement applies to both: (1) reach at least 1 box, where at least one of the reached boxes is a stage designed to answer that objection, or (2) reach or soften at least 3 boxes, where at least one of those reached or softened boxes is a stage designed to answer that objection.
 
 Designed stages, unless the panel names designed_stages for that persona:
 
