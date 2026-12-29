@@ -7,7 +7,7 @@ description: "Line-edit native Japanese drafts for Japanese corporate readers wi
 # Line Editing (Native Japanese Prose Quality Pack)
 
 ## F1 Header block
-Skill: Line Editing (Native Japanese Prose Quality Pack) | Canonical slug: line-editing-ja | Author credit: the library only, in the exact credit line at F3 | Skill version: v1.3.0 (2026-12-29; added the Japanese punctuation spacing rule to the Note cleanup pass) | Scope: sentence-level and paragraph-level line editing of native Japanese drafts written for Japanese readers across long-form articles, business proposals, executive memos, and social posts.
+Skill: Line Editing (Native Japanese Prose Quality Pack) | Canonical slug: line-editing-ja | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v1.3.0 (2026-12-29; added the Japanese punctuation spacing rule to the Note cleanup pass) | Scope: sentence-level and paragraph-level line editing of native Japanese drafts written for Japanese readers across long-form articles, business proposals, executive memos, and social posts.
 Scope statement: this skill produces only the seven-field Japanese line-editing output at F3. It edits native Japanese prose for Japanese readers and is explicitly distinct from `line-editing-je` (which edits English drafts written by Japanese writers) and `line-editing-en` (which edits native English drafts). It is strictly model-agnostic and tool-agnostic: it never names, ranks, or recommends specific AI models or vendor tools, and works inside whatever tool or workflow the marketer already uses. This skill never changes factual meaning, never invents evidence or writer stance, never alters certainty calibration, and never replaces fact-checking (use `fact-checking-ja`) or whole-document structural rewriting (use `structural-editing`). It pairs directly with `stop-ai-slop-jp` (run `stop-ai-slop-jp` first to strip obvious AI writing tells, then run `line-editing-ja` to lock paragraph logic, cognitive rhythm, natural Japanese clarity, register, and brand voice contract compliance).
 
 ## F2 Source pin and evidence discipline
@@ -61,7 +61,7 @@ Field 4. Before-and-After Change Log: a numbered table of every substantive edit
 
 Field 5. Diagnostic Naturalness Score and 30-Point Quality Check:
 - Auxiliary Naturalness Diagnostic (0 to 100, from `natural-japanese`, before -> after): report sub-scores for (a) sentence naturalness & certainty fidelity, (b) paragraph logic & connector clarity, (c) rhythm & density wave variety, and (d) zero-slop / zero-jargon cleanliness. Explicitly note that this diagnostic score is an auxiliary check only and never substitutes for human reader verification.
-- the library 30-Point Prose Bar (6 dimensions x 5 points; passing bar >= 27/30, no dimension < 4/5, at least three at 5/5):
+- The library 30-Point Prose Bar (6 dimensions x 5 points; passing bar >= 27/30, no dimension < 4/5, at least three at 5/5):
   1. Paragraph Logic & Argument Tightness (1-5)
   2. Cognitive Rhythm & Mobile Readability (1-5)
   3. Natural Japanese & Certainty Fidelity (1-5)
@@ -73,7 +73,7 @@ Field 6. Compliance and Pairing Checklist Summary: pass/fail summary for (a) reg
 
 Field 7. Handoff and Release Readiness: one readiness verdict (`READY FOR FACT-CHECK` / `READY FOR RELEASE GATE` / `RETURN TO WRITER`), the exact remaining `【要確認：書き手の判断】` markers if any, and one sentence stating what this pass did not do (it did not verify factual accuracy, did not rewrite the overall document strategy, and did not publish or schedule anything).
 
-Credit line, written exactly as the last line of the Field 1 to Field 7 output: 出典：ライブラリ管理者「line-editing-ja Line Editing (Native Japanese Prose Quality Pack)」v1.3.0、2026-12-29。AID内製であり、外部の著者の理論ではない。
+Credit line, written exactly as the last line of the Field 1 to Field 7 output: 出典：ライブラリ管理者「line-editing-ja Line Editing (Native Japanese Prose Quality Pack)」v1.3.0、2026-12-29。ライブラリ内製であり、外部の著者の理論ではない。
 <!-- END OUTPUT SPEC -->
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -115,7 +115,7 @@ New version beside old, never shorter. Supersedes v1.0.1 with the modular Japane
 2. Run the eight-point Japanese Prose Quality Diagnosis against the draft and `stop-ai-slop-jp` output (Field 2).
 3. Produce the clean line-edited Japanese text without changing factual meaning or certainty strength (Field 3).
 4. Compile the before-and-after change log and separate meaning-changing suggestions (Field 4).
-5. Score the auxiliary naturalness diagnostic and the the library 30-point prose bar (Field 5).
+5. Score the auxiliary naturalness diagnostic and the library 30-point prose bar (Field 5).
 6. Verify all compliance checks including zero banned punctuation and formatting rules (Field 6).
 7. Issue the handoff verdict to `fact-checking-ja` or the release gate (Field 7) and run the F4 self-check.
 

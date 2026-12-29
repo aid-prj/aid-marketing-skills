@@ -8,7 +8,7 @@ version: "0.2.0"
 # Line Editing and AI-Tell Removal (Japanese-writer variant)
 
 ## F1 Header block
-Skill slug: line-editing-je | Framework: Line editing and AI-tell removal | Author credit: the library only, in the exact credit line at F3 | Skill version: v0.2.0 | Master: line-editing-je Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+Skill slug: line-editing-je | Framework: Line editing and AI-tell removal | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.2.0 | Master: line-editing-je Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field editing output at F3 (claims record, tell and drift inventory, edited text, claim preservation check, defendability pass and flags, decision). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as editing and checking steps. JE variant only: the translationese classes and the defendability pass live in this file; the EN variant is a separate line and file with none of that material. The drift classes and the defendability pass are referenced from english-from-japanese-thinking and ja-to-en-localization, both passed lines, and are not rebuilt here.
 
 ## F2 Source pin
