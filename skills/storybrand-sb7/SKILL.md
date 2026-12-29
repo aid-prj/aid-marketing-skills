@@ -9,7 +9,7 @@ description: "Structure a message as a story where the customer is the hero, wit
 
 ## F1 Header block
 
-Skill slug: storybrand-sb7 | Framework: StoryBrand (SB7) | Author credit: Donald Miller, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.5 (first compiled skill for this line; no prior skill exists) | Master: storybrand-sb7 Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
+Skill slug: storybrand-sb7 | Framework: StoryBrand (SB7) | Author credit: Donald Miller, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.6 (first compiled skill for this line; no prior skill exists) | Master: storybrand-sb7 Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the BrandScript specified at F3 with its fields, coherence audit and hold line. The Master limits the framework to structuring one message for one customer and one offer. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it sits in its own container in the reader order fixed by F8, the Master states it is explanatory and not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as checks of the facts the script rests on. There is no other addition layer in this skill.
 
