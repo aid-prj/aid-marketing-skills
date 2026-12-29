@@ -1,5 +1,6 @@
 ---
 name: case-study-writing
+version: "0.1.0"
 legacy_id: SK-W23
 description: "Write a case study only from recorded facts and permitted names, and list what was left out. Use when a finished job may be published. To ask for permission, use SK-B31."
 ---
@@ -7,7 +8,7 @@ description: "Write a case study only from recorded facts and permitted names, a
 # Case Studies
 
 ## F1 Header block
-FW ID: SK-W23 | Framework: Case studies | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.3 | Master: SK-W23 Master v1.1 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-W23 | Framework: Case studies | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.0 | Master: SK-W23 Master v1.1 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field case study run at F3 (case record intake, support check, verdict, the piece or the refusal or stop record, claims left out, decision and limits). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as checking and evidence-gathering steps. This skill writes a readable piece from a case record; it does not admit cases to the case bank (SK-A14), and it does not report or write up tournament results (SK-A01, SK-W04).
 
 ## F2 Source pin

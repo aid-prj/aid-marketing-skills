@@ -7,7 +7,7 @@ description: "Check before an ad lift study whether it can detect anything at it
 # Ad-lift precision and power gate
 
 ## F1 Header block
-Canonical slug: ad-lift-precision-gate | Framework: Ad-lift precision and power gate | Author credit: Library maintainers synthesis, in the exact credit line at F3 | Skill version: v0.1.3 | Master: ad-lift-precision-gate Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+Canonical slug: ad-lift-precision-gate | Framework: Ad-lift precision and power gate | Author credit: Library maintainers synthesis, in the exact credit line at F3 | Skill version: v0.1.5 | Master: ad-lift-precision-gate Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field precision and power gate at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as checking and redesign steps.
 
 ## F2 Source pin
