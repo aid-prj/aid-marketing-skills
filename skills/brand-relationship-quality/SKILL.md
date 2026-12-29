@@ -8,7 +8,7 @@ description: "Diagnose how strong one customer group's bond with a brand is on S
 
 ## F1 Header block
 
-Canonical slug: brand-relationship-quality | Framework: Brand Relationship Quality (BRQ) | Author credit: Susan Fournier, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.3 (first compiled skill for this line; no prior skill exists) | Master: brand-relationship-quality Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
+Canonical slug: brand-relationship-quality | Framework: Brand Relationship Quality (BRQ) | Author credit: Susan Fournier, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.5 (first compiled skill for this line; no prior skill exists) | Master: brand-relationship-quality Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the BRQ facet diagnosis specified at F3. The Master limits the framework to evaluating the strength of one customer group's existing relationship with one brand, facet by facet, and naming the weakest facet. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it sits in its own container, the Master states it is explanatory and not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as evidence gathering for the named facet. There is no other addition layer in this skill.
 
