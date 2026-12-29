@@ -1,10 +1,48 @@
 #!/usr/bin/env python3
-"""Fill the locked Brand Holotype Model sheet (v1.2) and save it as a PNG (3508 x 2480).
+"""Fill the locked Brand Holotype Model sheet (template v1.4) and save it as a PNG (3508 x 2480).
 
   python3 render_sheet.py run.json out.png
   python3 render_sheet.py --blank out.png
 """
 import base64, json, os, re, shutil, sys, tempfile, pathlib
+
+import unicodedata
+
+# Template v1.4 (2026-12-29): optional Purpose row inside 大義.
+# Objective: the delivered sheet states the brand's reason for existing. Vision, Mission and
+# Value usually do that together; when they do not, one Purpose sentence may be added as the
+# first row (book: 音部大輔『ブランディングの文法』 pp. 99-101). Role stays always rendered.
+PURPOSE_KEYS = ("purpose", "purpose_shown_because")
+
+
+def _blank(v):
+    return v is None or (isinstance(v, str) and not v.strip())
+
+
+def check_purpose_row(data):
+    """Return a list of faults for the optional Purpose row. Empty list means the data is acceptable."""
+    errs = []
+    if not isinstance(data, dict):
+        return errs
+    t = data.get("taigi")
+    if not isinstance(t, dict):
+        return errs
+    has_p = "purpose" in t and not _blank(t.get("purpose"))
+    has_why = "purpose_shown_because" in t and not _blank(t.get("purpose_shown_because"))
+    if "purpose" in t and _blank(t.get("purpose")):
+        errs.append("taigi.purpose: empty. Write the finished Purpose sentence, or leave the Purpose row out.")
+    if has_p and not has_why:
+        errs.append("taigi.purpose_shown_because: missing. A Purpose row is shown only when Vision, Mission and Value do not make the reason for existing clear; record why they do not (working record, not drawn).")
+    if has_why and not has_p:
+        errs.append("taigi.purpose_shown_because: given without taigi.purpose. Add the Purpose sentence or remove the reason.")
+    if has_p and isinstance(t.get("purpose"), str):
+        pv = unicodedata.normalize("NFKC", t["purpose"]).strip()
+        for k in ("vision", "mission", "value"):
+            o = t.get(k)
+            if isinstance(o, str) and unicodedata.normalize("NFKC", o).strip() == pv:
+                errs.append("taigi.purpose: repeats taigi." + k + ". A Purpose row summarises Vision, Mission and Value; it does not copy one of them.")
+    return errs
+
 
 def main():
     if len(sys.argv) < 3:
@@ -17,6 +55,11 @@ def main():
     else:
         data = json.loads(pathlib.Path(sys.argv[1]).read_text(encoding="utf-8"))
         out = sys.argv[2]
+        faults = check_purpose_row(data)
+        if faults:
+            print("NO SHEET SAVED. Mend these:")
+            print("\n".join(" - " + x for x in faults))
+            sys.exit(1)
         block = json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")
         html, n = re.subn(r'(<script id="data" type="application/json">)null(</script>)', lambda m: m[1] + block + m[2], html)
         if n != 1:

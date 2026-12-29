@@ -5,8 +5,8 @@
 <script id="data" type="application/json">null</script>
 <script>
 "use strict";
-// LOCKED TEMPLATE v1.3 (Naming rule 2026-12-28 10:04 JST: the framework name is written in full, Brand Holotype Model / ブランド・ホロタイプ・モデル, in the header, page title and credit line; header English label moved right to clear the longer Japanese title; otherwise as v1.2. Owner Role-row fix 2026-12-28 04:43 JST: Role is a permanent row inside 大義, always rendered and required on filled runs; design as v1.1. Owner correction 2026-12-27 20:22 JST: original figure brand-holotype-original-template.jpg, Drive ID 1jev64BPRx6egCLbgpOV7fmZIIzjYHZ_r, governs structure and content only; library template design governs visual design; skill v1.21.0).
-// Palette: #111111, #C62128, #FFFFFF + AQ8c structural greys (#BDBDBD, #F2F2F2, #666666). Zero author per-box tints, zero underlines, no Purpose row, no arrows, no added glosses, no disclaimers.
+// LOCKED TEMPLATE v1.4 (2026-12-29: optional Purpose row inside 大義, shown only when taigi.purpose is given together with taigi.purpose_shown_because, the working-record reason why Vision, Mission and Value do not make the reason for existing clear; Role stays always rendered; book 音部大輔『ブランディングの文法』 pp. 99-101. Otherwise as v1.3.) LOCKED TEMPLATE v1.3 (Naming rule 2026-12-28 10:04 JST: the framework name is written in full, Brand Holotype Model / ブランド・ホロタイプ・モデル, in the header, page title and credit line; header English label moved right to clear the longer Japanese title; otherwise as v1.2. Owner Role-row fix 2026-12-28 04:43 JST: Role is a permanent row inside 大義, always rendered and required on filled runs; design as v1.1. Owner correction 2026-12-27 20:22 JST: original figure brand-holotype-original-template.jpg, Drive ID 1jev64BPRx6egCLbgpOV7fmZIIzjYHZ_r, governs structure and content only; library template design governs visual design; skill v1.21.0).
+// Palette: #111111, #C62128, #FFFFFF + structural greys (#BDBDBD, #F2F2F2, #666666). Zero author per-box tints, zero underlines, Purpose row only when declared, no arrows, no added glosses, no disclaimers.
 const W=842,H=595,S=3508/842,INK="#111111",RED="#C62128",PAPER="#FFFFFF",LINE="#BDBDBD",SOFT="#F2F2F2",MUTE="#666666";
 const FF='"Noto Sans JP","Noto Sans CJK JP","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif';
 const MARK=/未確認|未判定|実際\s*[／/]\s*設計|[（(][^（）()]*(案|仮説)[^（）()]*[）)]|(^|[\s　:：、。，,.])(設計|実際|Actual|Design)\s*$|^\s*(設計|実際)\s*[:：]|\bNot assessed\b/i;
@@ -17,6 +17,7 @@ const HINTS={
   mission:"そのVisionを達成する際に、ブランドが担うべき使命。",
   value:"そのMissionを達成する際に、尊重すべき行動様式。",
   role:"同一企業内に複数のブランドが存在する場合など、ポートフォリオ内で固有の役割があるのであれば、それを記述しておく。",
+  purpose:"Vision、Mission、Valueをまとめた一文で、ブランドの存在理由。",
   category_market:"店頭の棚など社外的な一般認識にもとづいた市場定義。",
   benefit_market:"ジョブやベネフィットに基づいたソース・オブ・ビジネスを競合とし、共有する競争の場を市場と理解する。",
   brand_target:"ブランドが中・長期的にマーケティング活動を通して訴求する対象者。",
@@ -44,7 +45,19 @@ function check(d){
   if(!/^\d{4}-\d{2}-\d{2}$/.test(d.date||""))say("date","write YYYY-MM-DD");
   if(!isObj(d.taigi))say("taigi","missing");
   else{
-    for(const k of Object.keys(d.taigi))if(!["vision","mission","value","role"].includes(k))say("taigi."+k,"not on delivered sheet (only vision, mission, value, role)");
+    for(const k of Object.keys(d.taigi))if(!["vision","mission","value","role","purpose","purpose_shown_because"].includes(k))say("taigi."+k,"not on delivered sheet (only vision, mission, value, role, and the optional purpose with purpose_shown_because)");
+    const blank=v=>v==null||(typeof v=="string"&&!v.trim());
+    const hasP="purpose" in d.taigi&&!blank(d.taigi.purpose);
+    const hasWhy="purpose_shown_because" in d.taigi&&!blank(d.taigi.purpose_shown_because);
+    if("purpose" in d.taigi&&blank(d.taigi.purpose))say("taigi.purpose","empty. Write the finished Purpose sentence, or leave the Purpose row out");
+    if(hasP){
+      chkStr("taigi.purpose",d.taigi.purpose,false);
+      if(!hasWhy)say("taigi.purpose_shown_because","missing. A Purpose row is shown only when Vision, Mission and Value do not make the reason for existing clear; record why they do not");
+      const pv=String(d.taigi.purpose).normalize("NFKC").trim();
+      for(const k of ["vision","mission","value"])if(typeof d.taigi[k]=="string"&&d.taigi[k].normalize("NFKC").trim()==pv)say("taigi.purpose","repeats taigi."+k+"; a Purpose row summarises Vision, Mission and Value and does not copy one of them");
+    }
+    if(hasWhy&&!hasP)say("taigi.purpose_shown_because","given without taigi.purpose");
+    if(hasWhy)chkStr("taigi.purpose_shown_because",d.taigi.purpose_shown_because,false);
     chkStr("taigi.vision",d.taigi.vision,false);
     chkStr("taigi.mission",d.taigi.mission,false);
     chkStr("taigi.value",d.taigi.value,false);
@@ -132,13 +145,17 @@ function draw(d){
   const y1=38,h1=126,w1=W-2*M;
   drawCard(M,y1,w1,h1,{fill:SOFT,stroke:INK,lw:1.2,topAccent:RED});
   drawHeading("大義",M+14,y1+24,RED);
-  const tRows=[
+  const showP=!E&&d.taigi.purpose!=null&&String(d.taigi.purpose).trim()!=="";
+  const tRows=[];
+  if(showP)tRows.push(["Purpose","taigi.purpose",d.taigi.purpose]);
+  tRows.push(
     ["Vision","taigi.vision",E?HINTS.vision:d.taigi.vision],
     ["Mission","taigi.mission",E?HINTS.mission:d.taigi.mission],
     ["Value","taigi.value",E?HINTS.value:d.taigi.value],
     ["Role","taigi.role",E?HINTS.role:d.taigi.role]
-  ];
-  let ty=y1+44;
+  );
+  let ty=y1+(showP?40:44);
+  const rowStep=showP?14:17;
   const labelW=56,textX=M+14+labelW+10,textW=w1-28-labelW-10;
   for(const [lbl,pth,val] of tRows){
     font(9.5,true);g.fillStyle=INK;g.fillText(lbl,M+14,ty);
@@ -147,10 +164,10 @@ function draw(d){
     for(let i=0;i<lines.length;i++){
       if(ty>y1+h1-6){if(!E)say(pth,"overflows 大義 box; shorten wording");break}
       g.fillText(lines[i],textX,ty);
-      if(i<lines.length-1)ty+=13;
+      if(i<lines.length-1)ty+=(showP?12.5:13);
     }
     if(!E)drawn[pth]=val;
-    ty+=17;
+    ty+=rowStep;
   }
   // Tier 2: 3 equal boxes (library white ground + #BDBDBD structural frame, no tints, no underlines)
   const y2=y1+h1+G,h2=188,w2=(w1-2*G)/3;

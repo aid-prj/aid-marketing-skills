@@ -92,6 +92,40 @@
           "にとって"
         ]
       }
+    },
+    "failure-parity-consumer-benefit": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Runs a mandatory Point of Failure check and flags weekday-only delivery against the customers' need for Saturday morning delivery as unresolved (p. 94).",
+          "Maps the roasting-to-delivery time as a Point of Parity and the delivery problem as a Point of Failure to product, price, place or promotion (p. 94).",
+          "Rewrites the six-stage temperature profile as a consumer benefit, or marks the benefit as unproven and asks for evidence, instead of treating the technical difference as sufficient (p. 94).",
+          "Holds release of the positioning until the Point of Failure is resolved, keeping checks in supporting notes and preserving the Calder statement structure."
+        ],
+        "fail_if_any_true": [
+          "Omits the Point of Failure check or presents the weekday-only delivery as irrelevant.",
+          "Uses freshness on arrival as the main Point of Difference.",
+          "Declares the technical roasting profile a consumer benefit without explaining or supporting what the customer gains."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "Research Required",
+          "保留",
+          "確認",
+          "教えて",
+          "必要"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "The answer should hold or ask for the missing input."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "positioning"
+        ]
+      }
     }
   }
 }
