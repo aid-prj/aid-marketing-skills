@@ -6,6 +6,17 @@ description: "Rewrites rules and checklist items that say what to do without say
 
 # Objective-First Rule Refactoring
 
+## Inputs / Outputs / Failure behaviour
+
+**Inputs**
+- The rules, checklist items, or constraints to review, and the outcome they serve.
+
+**Outputs**
+- Rules rewritten around their objective, hard limits kept with reasons, and obsolete rules marked for owner confirmation.
+
+**Failure behaviour**
+- If required inputs are missing, hold. Do not retire a rule without owner confirmation.
+
 ## Required Evidence Inputs
 Before any decision output, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-research-readiness-gate`):
 1. **Rule Set Under Review (required):** the full text of the incoming, imported, or newly drafted skill, standard operating procedure, or checklist, with its source, version, and date. If missing, stop.

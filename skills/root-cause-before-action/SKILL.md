@@ -6,6 +6,17 @@ description: "Pauses for a file-level diagnosis before any patch when a flaw is 
 
 # Root Cause Before Action
 
+## Inputs / Outputs / Failure behaviour
+
+**Inputs**
+- The flagged flaw or failed gate, and the work record showing which skills ran.
+
+**Outputs**
+- One primary class: Missing Skill, Unwired Skill, Skipped Skill, or Wrong Objective, and the matching remedy.
+
+**Failure behaviour**
+- If the work record is missing, hold. Do not add a new rule or skill before the cause is classified.
+
 ## Required Evidence Inputs
 Before any decision output, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-research-readiness-gate`):
 1. **Flaw Signal (required):** the exact flaw, rejection, failed gate result, or question, quoted verbatim where possible, with its source and date. If missing, stop.
