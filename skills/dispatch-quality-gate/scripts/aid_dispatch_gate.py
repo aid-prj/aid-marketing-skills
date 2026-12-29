@@ -296,6 +296,8 @@ FIELD_LABEL = {
     "one_off_visual_receipt": "one-off visual receipt",
     "score_ledger": "score ledger row",
     "drafts": "draft files",
+    "owner_questions": "questions planned for the owner",
+    "output_type": "registered output-type template and exemplar",
 }
 
 FIELD_TO_SKILL = {
@@ -311,6 +313,8 @@ FIELD_TO_SKILL = {
     "one_off_visual_receipt": "dispatch-quality-gate",
     "score_ledger": "output-score-ledger",
     "drafts": "dispatch-quality-gate",
+    "owner_questions": "delegation-contract-enforcer",
+    "output_type": "output-type-onboarding",
     "deliverable": "front-door-triage",
 }
 
@@ -801,6 +805,37 @@ def na_reason(value, parent, field):
     return None
 
 
+# ---------------------------------------------------------------- owner questions and output types
+
+def load_helper(name):
+    import importlib.util
+    here = Path(__file__).resolve().parent
+    candidates = [here / (name + ".py")]
+    if name == "output_type_registry":
+        candidates += [
+            here.parent.parent / "output-type-onboarding" / "scripts" / (name + ".py"),
+        ]
+    for c in candidates:
+        if c.is_file():
+            spec = importlib.util.spec_from_file_location("dispatch_helper_" + name, str(c))
+            mod = importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(mod)
+            return mod
+    raise FileNotFoundError("Required gate helper %s.py is not installed." % name)
+
+
+def check_owner_questions(rep, m, root, packets=()):
+    try:
+        helper = load_helper("owner_questions")
+    except FileNotFoundError as e:
+        rep.fail("owner_questions", str(e))
+        return []
+    errs, classified = helper.evaluate(m, root, parse_yaml, packets)
+    for e in errs:
+        rep.fail("owner_questions", e)
+    return classified
+
+
 class Gate:
     def __init__(self, opts):
         self.o = opts
@@ -928,6 +963,61 @@ class Gate:
                 if proc.returncode != 0:
                     detail = (proc.stdout or proc.stderr).strip().splitlines()[0] if (proc.stdout or proc.stderr).strip() else "exit %d" % proc.returncode
                     rep.fail("visual_design", "Visual design gate plug-in failed: %s" % detail)
+
+    def _check_output_type(self, rep, m, dtype, root, stage):
+        creative = bool(dtype and TYPES[dtype]["creative"])
+        block = m.get("output_type")
+        if not creative and block is None:
+            return
+        suffix = " Run output-type-onboarding before the first piece of a new output type ships."
+        if block is None:
+            block = {}
+        if not isinstance(block, dict) or is_na(block):
+            rep.fail("output_type", "output_type must name the registered output type and its registry; it cannot be N/A." + suffix)
+            return
+        cli = getattr(self.o, "output_registry", None)
+        declared = block.get("registry")
+        env = os.environ.get("DISPATCH_GATE_OUTPUT_REGISTRY")
+        registry = None
+        if cli:
+            registry = os.path.abspath(cli)
+            if declared and os.path.realpath(self.resolve(declared, root)) != os.path.realpath(registry):
+                rep.fail("output_type", "output_type.registry differs from the project registry given by --output-registry.")
+                return
+        elif declared:
+            registry = self.resolve(declared, root)
+        elif env:
+            registry = os.path.abspath(env)
+        if not registry:
+            rep.fail("output_type", "No registered template or exemplar: no output-type registry is named for deliverable type '%s'." % dtype + suffix)
+            return
+        try:
+            helper = load_helper("output_type_registry")
+        except FileNotFoundError as e:
+            rep.fail("output_type", str(e))
+            return
+        template_id = block.get("template_id")
+        vd = m.get("visual_design")
+        visual_id = vd.get("template_id") if isinstance(vd, dict) else None
+        if template_id and visual_id and template_id != visual_id:
+            rep.fail("output_type", "visual_design.template_id '%s' differs from output_type.template_id '%s'." % (visual_id, template_id))
+        first = block.get("first_piece") is True
+        if first and stage == "dispatch":
+            loaded = m.get("skills_loaded") or []
+            if isinstance(loaded, dict):
+                loaded = [loaded]
+            names = {x.get("name") if isinstance(x, dict) else x for x in loaded} if isinstance(loaded, list) else set()
+            if "output-type-onboarding" not in names:
+                rep.fail("skills_loaded", "Dispatching the first piece of a new output type requires the skill 'output-type-onboarding'.")
+        errs, entry = helper.check_registry(
+            registry,
+            dtype=dtype if creative else block.get("deliverable_type"),
+            name=block.get("name"),
+            template_id=template_id or visual_id,
+            allow_first_piece=first and stage == "dispatch",
+        )
+        for e in errs:
+            rep.fail("output_type", e)
 
     def run(self, manifest_path, stage):
         rep = Report(manifest_path)
@@ -1252,6 +1342,10 @@ class Gate:
                             if str(row) not in fh.read():
                                 rep.fail("score_ledger", "The ledger has no row matching '%s'." % row)
 
+        packets = getattr(self.o, "packet", None) or []
+        rep.owner_questions = check_owner_questions(rep, m, root, packets)
+        self._check_output_type(rep, m, dtype, root, stage)
+
         log_path = getattr(self.o, "failure_log", None) or os.environ.get("DISPATCH_GATE_FAILURE_LOG")
         if log_path and rep.missing:
             append_failure_log(log_path, m.get("run_id"), manifest_path, dtype, stage, rep)
@@ -1293,6 +1387,9 @@ def main(argv=None):
     ap.add_argument("--visual-gate-script", help="Optional external visual design gate script")
     ap.add_argument("--failure-log", help="Append failed check rows to this JSONL file")
     ap.add_argument("--summarize-failures", help="Print a summary of repeated misses from a failure log and exit")
+    ap.add_argument("--output-registry", help="Project output-type registry (JSON) of templates and approved exemplars")
+    ap.add_argument("--packet", action="append", help="Also check an approval packet (YAML, JSON, or Markdown) for owner questions")
+    ap.add_argument("--owner-packet", action="store_true", help="Check the listed files as standalone approval packets and exit")
     ap.add_argument("--offline", action="store_true")
     ap.add_argument("--json", action="store_true")
     ap.add_argument("--version", action="version", version=VERSION)
@@ -1301,6 +1398,21 @@ def main(argv=None):
     if a.summarize_failures:
         print(summarize_failure_log(a.summarize_failures))
         return 0
+
+    if a.owner_packet:
+        packets = list(a.manifests) + list(a.packet or [])
+        if not packets:
+            ap.error("--owner-packet needs at least one packet file")
+        rep = Report(", ".join(packets))
+        classified = check_owner_questions(rep, {}, a.root or os.getcwd(), packets)
+        if a.json:
+            print(json.dumps({"result": "FAIL" if rep.missing else "PASS", "owner_questions": classified,
+                              "missing": [{"field": f, "message": msg} for f, msg in rep.missing]}, ensure_ascii=False, indent=2))
+        else:
+            print(format_text(rep.manifest, "owner-packet", rep))
+            for q in classified:
+                print("  %s: %s" % (q["category"], q["question"]))
+        return 1 if rep.missing else 0
 
     if a.receipt:
         rp = Path(a.receipt)
@@ -1346,6 +1458,7 @@ def main(argv=None):
             "result": "FAIL" if code else "PASS",
             "missing": [{"field": f, "message": msg} for f, msg in rep.missing],
             "warnings": rep.warnings,
+                "owner_questions": getattr(rep, "owner_questions", []),
         })
         if not a.json:
             print(format_text(mp, a.stage, rep))

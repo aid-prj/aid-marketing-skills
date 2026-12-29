@@ -7,7 +7,7 @@ description: "Layer 1 brand-agnostic gate that checks, before any brief, outline
 # Foundation Order Gate
 
 ## F1 Header block
-Skill slug: foundation-order-gate | Skill: Foundation Order Gate | Skill version: v1.1.0 (2026-12-29) | Layer: Layer 1 brand-agnostic gate | Scope: every chain stage AND every direct one-off deliverable (profile headers, banners, avatars, standalone visuals, bios, single-asset requests) that writes a brief, a locked deliverable objective, an outline, or a first draft of a reader-facing deliverable, in any project.
+Skill slug: foundation-order-gate | Skill: Foundation Order Gate | Skill version: v1.1.0 (2026-12-29) | Layer: Layer 1 brand-agnostic gate | Scope: every brief, locked deliverable objective, outline, or first draft of a reader-facing deliverable, including one-off and visual deliverables outside any numbered chain, in any project.
 Core objective: every brief and draft rests on the decisions that come before it, and carries an objective that can be tested on every draft before it ships. A draft made without its foundation invents strategy, audience, or intended perception change on the spot, and a score made without a locked objective can be argued after the fact.
 Scope statement: this skill checks order, presence, and objective quality. It does not build strategy, the Canonical Quadrant, the Brand Holotype Model, the Perception Flow Model, or the brief; it sends the work back to the stage that does. It does not define the STAC objective format; that format is defined by `stac-objective-setting` v1.0.0. Every project specific enters only through generic input slots: Foundation Records, Brief or Deliverable Request, Objective Record, Scoring Plan, and Owner for confirmation.
 
@@ -22,7 +22,7 @@ Scope statement: this skill checks order, presence, and objective quality. It do
 
 ## Required Evidence Inputs
 1. **Foundation Records (required):** the current saved records for each layer, each with its version or date and its status (locked, provisional, or marked stale): the Strategy record, the Canonical Quadrant, the Brand Holotype Model sheet and its check result, and the Perception Flow Model sheet.
-2. **Brief or Deliverable Request (required):** the deliverable type, channel and placement, and the chain and stage that is about to write the brief, outline, or draft.
+2. **Brief or Deliverable Request (required):** the deliverable type, channel and placement, and the chain and stage or one-off deliverable route that is about to write the brief, outline, or draft.
 3. **Objective Record (required when a brief or objective already exists):** the objective, the Perception Flow Model stage, the target perception change, the Target CTA, and the pass criteria.
 4. **Scoring Plan (required before drafting):** the scoring dimensions to be used after drafting, with their levels.
 5. **Owner for confirmation (required):** the role that confirms an inferred objective or decides a held case.
@@ -56,7 +56,7 @@ If input 1 cannot be inspected at all, return `HOLD: Research Required` and name
 - The objective is written in the STAC format defined by `stac-objective-setting` v1.0.0. This gate checks that the objective record follows that format and does not restate it.
 - In addition, the objective record names: the Target Reader from the Brand Holotype Model; the one Perception Flow Model stage the deliverable serves; the target perception change, from the current perception to the intended perception, in words the reader would use; exactly one Target CTA; and the pass criteria that a person, a simulated reader, or an AI judge can run on a draft with a clear pass or fail.
 - **Locked before drafting.** The objective and its pass criteria are written and locked before outlining or drafting. They are not rewritten after seeing the draft. If the objective must change, write a new dated version, and any draft built on the old version is discarded and made again from scratch.
-- **Declared or inferred (strict lock precondition, v1.1.0).** Inferring a Perception Flow Model stage is **strictly forbidden** when the Perception Flow Model sheet itself is not `LOCKED` (if the sheet is `PARTIAL`, `UNLOCKED`, `HOLD`, or missing, return `HOLD: Foundation Missing` immediately). Only when all four upstream foundation sheets — including the Perception Flow Model sheet — are already `LOCKED` on disk, and only the individual deliverable brief omitted naming which stage of that locked flow it serves, may you infer the stage from common sense, mark it `inferred` with a one-line reason, and continue. Hold whenever it is genuinely ambiguous.
+- **Declared or inferred.** If the objective or Perception Flow Model stage is not stated in the request but is obvious from common sense, given the deliverable type, placement, and surrounding chain or one-off route, infer it, mark it `inferred` with a one-line reason, and continue only when Layer 4 is locked. **No inference substitute for a locked record:** an inferred Perception Flow Model stage never substitutes for a locked Perception Flow Model record (Layer 4). If the Perception Flow Model record is missing, partial, provisional, or stale, return `HOLD: Foundation Missing` even when the stage seems obvious from context.
 
 ### Step 3: Check that scoring comes from the objective
 - Before drafting, each scoring dimension is written as observable reader evidence tied to the objective: what the Target Reader would understand, believe, or do. Examples: "can retell the point to their boss in one sentence", "copies the starter prompt". Vague adjectives such as "clear" or "engaging" are not evidence.
@@ -154,6 +154,7 @@ No internal framework IDs, private file paths, client names, personal names, or 
 - The stage that produces a missing layer, when held.
 
 ## Changelog
+- v1.1.0 (2026-12-29): Extended scope and Input 2 to cover one-off and visual deliverables outside numbered chains. Clarified that an inferred Perception Flow Model stage never substitutes for a locked Perception Flow Model record; a missing, partial, provisional, or stale Layer 4 record always returns `HOLD: Foundation Missing`.
 - v1.0.1 (2026-12-29): Points to `stac-objective-setting` v1.0.0 by slug now that it is in the library, replacing the "planned slug" wording. No change to the gate's checks.
 - v1.0.0 (2026-12-29): Initial release of the bottom-up foundation order gate with minimum valid artifacts per layer, the objective check in the STAC format defined by stac-objective-setting, declared or inferred marking, objective-derived scoring checks, and HOLD behavior for missing layers.
 

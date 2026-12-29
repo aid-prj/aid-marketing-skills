@@ -6,6 +6,7 @@
 - Added `scripts/aid_reanchor.py` (generates standing rules + open manifests re-anchoring file).
 - Hardened checks: required `reviewer.review_file` on disk, verified `SKILL.md` SHA-256 against main, enforced required skills per deliverable type (including `carousel`), made STAC lock time >= draft a hard FAIL, forbade `GO_INFERRED` when Perception Flow Model is unlocked.
 - Added append-only failure log (`--failure-log`) and summary (`--summarize-failures`).
+- Added the owner-question filter for manifests and approval packets, and the output-type registry check used with `output-type-onboarding`.
 - Expanded process regression suite and CI trigger paths to cover gate, router, and delegation contract changes.
 
 ## v1.0.0 (2026-12-29)

@@ -10,7 +10,7 @@ description: "Layer 0 unified mechanical gate checking aid-run-manifest.yaml bef
 
 - Skill slug: dispatch-quality-gate | Skill version: v2.0.0 (2026-12-29) | Layer: Layer 0 universal meta-process (brand-agnostic, domain-agnostic, tool-agnostic and model-agnostic)
 - Scope: every delegation brief before it is sent, and every deliverable (including one-off visuals) before it is shown to its owner or published.
-- Companion skills: `foundation-order-gate`, `stac-objective-setting`, `research-skills-before-iterating-output`, `reuse-freshness-gate`, `output-score-ledger`, `delegation-contract-enforcer`, `pre-flight-skill-discovery`, `generated-asset-acceptance-check`, `brand-visual-lock-and-series-consistency`, `carousel-and-diagram-sequence-brief`, `publishing-qa`.
+- Companion skills: `foundation-order-gate`, `stac-objective-setting`, `research-skills-before-iterating-output`, `reuse-freshness-gate`, `output-score-ledger`, `delegation-contract-enforcer`, `pre-flight-skill-discovery`, `generated-asset-acceptance-check`, `brand-visual-lock-and-series-consistency`, `carousel-and-diagram-sequence-brief`, `publishing-qa`, `output-type-onboarding`.
 
 ## Objective
 
@@ -44,6 +44,9 @@ Written rules decay over long sessions. This gate moves quality enforcement out 
 6. **Live-surface verification**: visuals and profile items require real `live_platform_page` desktop and mobile screenshots with measured visible areas and `content_inside_visible_area: true`.
 7. **Visual design plug-in & one-off receipt**: validates `visual_design` (template, tokens, token lint, exemplar comparison, optional `--visual-gate-script` hook) and `one_off_visual_receipt` when present.
 8. **Append-only failure log**: pass `--failure-log <path>` to log every missed step and `--summarize-failures <path>` to surface repeated misses and the skill to fix.
+
+9. **Owner-question filter**: every planned question to the owner in the manifest or an attached approval packet is classified as strategy, money, legal, irreversible, or creative. A creative question fails, even if it is labelled as another category. Decide it with a target-reader test against the locked STAC criteria and a non-maker check. Use `--owner-packet` to check a standalone approval packet.
+10. **Output-type library**: every creative deliverable names `output_type` with a project registry. No registered template or no approved exemplar is a hard **FAIL** until `output-type-onboarding` is complete. Dispatch may send the first piece only after research, live measurement, template registration, and the STAC lock are recorded; showing it still requires the approved exemplar.
 
 ## Failure Handling
 

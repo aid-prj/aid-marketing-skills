@@ -29,7 +29,9 @@ STANDING_RULES = [
     "3. Run pre-design research before the first draft. A missing research record holds the output.",
     "4. Generate every delegation brief with aid_brief_build.py from a PASSing dispatch manifest; never write briefs from memory. Receivers refuse briefs without an attached PASS receipt.",
     "5. Every deliverable shown to the owner or published requires a non-maker reviewer who writes a separate review file, plus live-page desktop and mobile verification for visuals.",
-    "6. Delete and rebuild from scratch on QA failure — fix the upstream skill first, never patch a failed output in place.",
+    "6. Delete and rebuild from scratch on QA failure: fix the upstream skill first, never patch a failed output in place.",
+    "7. Never ask the owner creative questions. Decide them with a target-reader test against locked STAC criteria and a non-maker check.",
+    "8. Onboard every new output type with output-type-onboarding before its first piece ships.",
 ]
 
 
@@ -107,6 +109,7 @@ def main(argv=None):
     ap.add_argument("--require-visual-design", action="store_true")
     ap.add_argument("--visual-gate-script")
     ap.add_argument("--failure-log")
+    ap.add_argument("--output-registry", help="Project output-type registry (JSON)")
     ap.add_argument("--offline", action="store_true")
     ap.add_argument("--version", action="version", version=VERSION)
     a = ap.parse_args(argv)

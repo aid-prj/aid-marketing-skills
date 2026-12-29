@@ -17,15 +17,16 @@ VERSIONS = {
     "aid-marketing-skills": {
         "foundation-order-gate": {"version": "1.1.0", "sha256": SAMPLE_SHA},
         "stac-objective-setting": {"version": "1.0.0", "sha256": SAMPLE_SHA},
-        "research-skills-before-iterating-output": {"version": "1.1.0", "sha256": SAMPLE_SHA},
+        "research-skills-before-iterating-output": {"version": "1.2.0", "sha256": SAMPLE_SHA},
         "reuse-freshness-gate": {"version": "1.0.0", "sha256": SAMPLE_SHA},
         "output-score-ledger": {"version": "1.0.2", "sha256": SAMPLE_SHA},
         "pre-flight-skill-discovery": {"version": "1.0.0", "sha256": SAMPLE_SHA},
-        "delegation-contract-enforcer": {"version": "1.1.0", "sha256": SAMPLE_SHA},
+        "delegation-contract-enforcer": {"version": "1.2.0", "sha256": SAMPLE_SHA},
         "generated-asset-acceptance-check": {"version": "1.0.3", "sha256": SAMPLE_SHA},
         "brand-visual-lock-and-series-consistency": {"version": "1.0.0", "sha256": SAMPLE_SHA},
         "carousel-and-diagram-sequence-brief": {"version": "1.0.0", "sha256": SAMPLE_SHA},
         "headers-thumbnails-social-cards": None,
+        "output-type-onboarding": {"version": "1.0.0", "sha256": SAMPLE_SHA},
     },
     "project-overlay-skills": {"example-voice-overlay": {"version": "0.8.1", "sha256": SAMPLE_SHA}},
 }
@@ -77,7 +78,7 @@ FOUNDATION_OK = """foundation:
 SKILLS_ARTICLE_OK = f"""skills_loaded:
   - {{name: foundation-order-gate, repository: aid-marketing-skills, version: "1.1.0", sha256: "{SAMPLE_SHA}"}}
   - {{name: stac-objective-setting, repository: aid-marketing-skills, version: "1.0.0", sha256: "{SAMPLE_SHA}"}}
-  - {{name: research-skills-before-iterating-output, repository: aid-marketing-skills, version: "1.1.0", sha256: "{SAMPLE_SHA}"}}
+  - {{name: research-skills-before-iterating-output, repository: aid-marketing-skills, version: "1.2.0", sha256: "{SAMPLE_SHA}"}}
   - {{name: reuse-freshness-gate, repository: aid-marketing-skills, version: "1.0.0", sha256: "{SAMPLE_SHA}"}}
 """
 
@@ -85,13 +86,13 @@ SKILLS_BRIEF_OK = f"""skills_loaded:
   - {{name: foundation-order-gate, repository: aid-marketing-skills, version: "1.1.0", sha256: "{SAMPLE_SHA}"}}
   - {{name: stac-objective-setting, repository: aid-marketing-skills, version: "1.0.0", sha256: "{SAMPLE_SHA}"}}
   - {{name: pre-flight-skill-discovery, repository: aid-marketing-skills, version: "1.0.0", sha256: "{SAMPLE_SHA}"}}
-  - {{name: delegation-contract-enforcer, repository: aid-marketing-skills, version: "1.1.0", sha256: "{SAMPLE_SHA}"}}
+  - {{name: delegation-contract-enforcer, repository: aid-marketing-skills, version: "1.2.0", sha256: "{SAMPLE_SHA}"}}
 """
 
 SKILLS_VISUAL_OK = f"""skills_loaded:
   - {{name: foundation-order-gate, repository: aid-marketing-skills, version: "1.1.0", sha256: "{SAMPLE_SHA}"}}
   - {{name: stac-objective-setting, repository: aid-marketing-skills, version: "1.0.0", sha256: "{SAMPLE_SHA}"}}
-  - {{name: research-skills-before-iterating-output, repository: aid-marketing-skills, version: "1.1.0", sha256: "{SAMPLE_SHA}"}}
+  - {{name: research-skills-before-iterating-output, repository: aid-marketing-skills, version: "1.2.0", sha256: "{SAMPLE_SHA}"}}
   - {{name: generated-asset-acceptance-check, repository: aid-marketing-skills, version: "1.0.3", sha256: "{SAMPLE_SHA}"}}
   - {{name: brand-visual-lock-and-series-consistency, repository: aid-marketing-skills, version: "1.0.0", sha256: "{SAMPLE_SHA}"}}
 """
@@ -319,6 +320,137 @@ def build():
     ))
 
 
+
+
+ORIGINAL_FIXTURES = {
+    "fail_banner_reproduction", "fail_foundation_missing_layer", "fail_ledger_row_missing",
+    "fail_missing_research", "fail_na_reason_not_allowed", "fail_na_without_reason",
+    "fail_profile_visual_mock_only", "fail_reuse_stale", "fail_reviewer_is_maker",
+    "fail_stac_locked_after_draft", "fail_stale_skill_version", "pass_dispatch_brief",
+    "pass_show_article", "pass_show_profile_visual",
+}
+ADDED_RECORDS = {
+    "records/design_tokens.json", "records/exemplar_comparison.md",
+    "records/review_independent.md", "records/template_header.html",
+}
+
+
+def finalize():
+    """Add one shared output-type registry and remove duplicate fixture support files."""
+    import sys
+    sys.path.insert(0, str(FIX.parent.parent / "scripts"))
+    import aid_dispatch_gate as gate
+
+    canon = FIX / "pass_show_article"
+    helper = gate.load_helper("output_type_registry")
+    h = lambda rel: helper.digest(canon / rel)
+
+    def entry(name, tid):
+        zone = {
+            "measurement_status": "measured",
+            "evidence_source": "live_platform_page",
+            "live_url": "https://example.com/profile",
+            "visible_area_px": "1440x240",
+            "measured_at": "2026-12-29 08:56 JST",
+        }
+        return {
+            "template_id": tid,
+            "output_type": name,
+            "gate_types": [name],
+            "status": "active",
+            "template_path": "records/template_header.html",
+            "research": {"date": "2026-12-29 08:55 JST", "sources": ["public best-practice guide"]},
+            "safe_zones": {"desktop": dict(zone), "mobile": dict(zone, visible_area_px="390x63")},
+            "stac": {
+                "id": name + "-stac-v1",
+                "status": "locked",
+                "locked_at": "2026-12-29 09:00 JST",
+                "path": "records/STAC_objective.md",
+                "sha256": h("records/STAC_objective.md"),
+                "dimensions": ["reader_understanding", "next_action"],
+            },
+            "exemplars": [{
+                "id": name + "-exemplar-1",
+                "path": "drafts/draft_v1.md",
+                "sha256": h("drafts/draft_v1.md"),
+                "status": "approved_exemplar",
+                "created_at": "2026-12-29 09:30 JST",
+                "maker": "fixture-maker",
+                "reader_test": {"verdict": "PASS", "path": "records/exemplar_comparison.md", "criteria_id": name + "-stac-v1"},
+                "non_maker_review": {"reviewer": "independent-reviewer", "verdict": "PASS", "path": "records/review_independent.md", "criteria_id": name + "-stac-v1"},
+                "scores": {"reader_understanding": 14, "next_action": 14},
+                "evidence": {"reader_understanding": "Test readers restated the main message.", "next_action": "Test readers named the intended next step."},
+            }],
+            "open_conflicts": [],
+        }
+
+    templates = []
+    for name in gate.TYPES:
+        if gate.TYPES[name]["creative"]:
+            templates.append(entry(name, "header-v1" if name == "profile_visual" else name.replace("_", "-") + "-v1"))
+    # Carousel fixtures share the visual fixture's header template id in visual_design;
+    # each fixture below points to the template registered for its own type.
+    reg = {"registry_version": "1.1.0", "templates": templates}
+    (canon / "output_type_registry.json").write_text(json.dumps(reg, indent=2) + "\n", encoding="utf-8")
+    by_type = {t["output_type"]: t["template_id"] for t in templates}
+
+    article = canon / "aid-run-manifest.yaml"
+    base_text = article.read_text(encoding="utf-8")
+    creative = FIX / "fail_creative_owner_question_x_header_subline"
+    visual = (FIX / "pass_show_profile_visual" / "aid-run-manifest.yaml").read_text(encoding="utf-8")
+    w(creative, "aid-run-manifest.yaml", visual +
+      "owner_questions:\n"
+      "  - question: \"Should the X header include a sub-line under the tagline, or use the tagline only?\"\n"
+      "    category: strategy\n")
+    w(FIX / "fail_unregistered_output_type", "aid-run-manifest.yaml",
+      base_text + "output_type:\n  name: short-video\n  registry: ../pass_show_article/output_type_registry.json\n")
+
+    for d in sorted(p for p in FIX.iterdir() if p.is_dir()):
+        mp = d / "aid-run-manifest.yaml"
+        if not mp.is_file():
+            continue
+        text = mp.read_text(encoding="utf-8")
+        m = gate.parse_yaml(text)
+        dtype = (m.get("deliverable") or {}).get("type")
+        if dtype in by_type and "output_type" not in m:
+            tid = by_type[dtype]
+            registry = "output_type_registry.json" if d == canon else "../pass_show_article/output_type_registry.json"
+            text += "output_type:\n  name: %s\n  registry: %s\n  template_id: %s\n" % (dtype, registry, tid)
+            text = text.replace("visual_design:\n  template_id: header-v1", "visual_design:\n  template_id: " + tid)
+
+        if d != canon:
+            for f in sorted(d.rglob("*")):
+                if not f.is_file() or f == mp:
+                    continue
+                rel = f.relative_to(d).as_posix()
+                original = d.name in ORIGINAL_FIXTURES and rel not in ADDED_RECORDS
+                if original:
+                    continue
+                shared = canon / rel
+                if shared.is_file() and shared.read_bytes() == f.read_bytes():
+                    import re
+                    text = re.sub(r"(?<![\w/.])" + re.escape(rel) + r"(?![\w/])", "../pass_show_article/" + rel, text)
+                    f.unlink()
+
+        if d.name in ("fail_creative_owner_question_x_header_subline", "fail_unregistered_output_type") or d.name not in ORIGINAL_FIXTURES:
+            # New fixtures are stored as a manifest only; point every support path at the shared fixture.
+            import re
+            for f in sorted(canon.rglob("*")):
+                if f.is_file() and f.name != "aid-run-manifest.yaml":
+                    rel = f.relative_to(canon).as_posix()
+                    if not (d / rel).exists():
+                        text = re.sub(r"(?<![\w/.])" + re.escape(rel) + r"(?![\w/])", "../pass_show_article/" + rel, text)
+
+        # Remove empty directories left in new fixtures.
+        for sub in sorted((p for p in d.rglob("*") if p.is_dir()), reverse=True):
+            if not any(sub.iterdir()):
+                sub.rmdir()
+
+        if "owner_questions:" not in text:
+            text += "owner_questions: []\n"
+        mp.write_text(text, encoding="utf-8")
+
 if __name__ == "__main__":
     build()
+    finalize()
     print("Built fixtures in", FIX)

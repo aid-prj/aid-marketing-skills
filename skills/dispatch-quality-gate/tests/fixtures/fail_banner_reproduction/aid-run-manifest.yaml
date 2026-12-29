@@ -38,3 +38,8 @@ live_surface:
 score_ledger:
   path: ledgers/score_ledger.md
   row_ref: example-article-01
+output_type:
+  name: profile_visual
+  registry: ../pass_show_article/output_type_registry.json
+  template_id: header-v1
+owner_questions: []

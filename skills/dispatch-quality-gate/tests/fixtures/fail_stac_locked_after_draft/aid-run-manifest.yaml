@@ -29,7 +29,7 @@ research:
 skills_loaded:
   - {name: foundation-order-gate, repository: aid-marketing-skills, version: "1.1.0", sha256: "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"}
   - {name: stac-objective-setting, repository: aid-marketing-skills, version: "1.0.0", sha256: "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"}
-  - {name: research-skills-before-iterating-output, repository: aid-marketing-skills, version: "1.1.0", sha256: "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"}
+  - {name: research-skills-before-iterating-output, repository: aid-marketing-skills, version: "1.2.0", sha256: "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"}
   - {name: reuse-freshness-gate, repository: aid-marketing-skills, version: "1.0.0", sha256: "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"}
 reuse_freshness:
   result: Fresh
@@ -39,7 +39,7 @@ drafts:
 reviewer:
   name: independent-reviewer
   verdict: PASS
-  review_file: records/review_independent.md
+  review_file: ../pass_show_article/records/review_independent.md
   reviewed_at: "2026-12-29 11:00 JST"
 live_surface:
   na: true
@@ -47,3 +47,8 @@ live_surface:
 score_ledger:
   path: ledgers/score_ledger.md
   row_ref: example-article-01
+output_type:
+  name: article
+  registry: ../pass_show_article/output_type_registry.json
+  template_id: article-v1
+owner_questions: []

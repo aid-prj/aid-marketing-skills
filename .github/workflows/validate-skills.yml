@@ -33,6 +33,9 @@ jobs:
       - name: Validate skills against the known-findings baseline
         run: python3 scripts/validate_skills.py . --legacy-ids --brand-boundary --evals --baseline scripts/validate_skills_baseline.json
 
+      - name: Check routing documents for dead skill slugs
+        run: python3 scripts/check_dead_slugs.py .
+
       - name: Report the full findings list (does not fail the run)
         if: always()
         run: python3 scripts/validate_skills.py . --legacy-ids --brand-boundary --evals || true

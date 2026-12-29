@@ -1,13 +1,13 @@
 ---
 name: research-skills-before-iterating-output
-version: "1.1.0"
-description: "Layer 0 meta-process run in every creative output chain (articles, slides, social posts, copy, taglines, visuals, offers). Before drafting and after QA, checks objective triggers for a craft research refresh: below release bar, repeated rework, repeated score-ledger shortfalls, or reader feedback. A missing research record holds the output (HOLD: Research Required) before design or show; a stale existing receipt queues for weekly rotation. When an inline refresh fires, stops patching the draft, researches best practice from three source families, upgrades the skill brand-agnostically, rebuilds from scratch, and writes a dated receipt."
+version: "1.2.0"
+description: "Layer 0 universal meta-process, run as a periodic step in every creative output chain (articles, slides, social posts, copy, taglines, visuals, offers). Before a creative stage drafts, and again after its QA and reader tests, it checks whether the skills behind the output need a craft research refresh, using objective triggers: a result below its release bar, repeated rework of the same output, repeated shortfalls on the same score dimension in the output score ledger, or new reader or user feedback. A missing research record holds the output (HOLD: Research Required) before showing it; a stale existing receipt may be queued for the weekly rotation. When an inline refresh is due, it stops rewording the output, inventories the skills behind it, researches best practice from three source families, rebuilds the skill brand-agnostically, regenerates the output from scratch, and writes a dated research receipt next to the skill. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic."
 ---
 
 # Research Skills Before Iterating Output (Craft Research Refresh)
 
 ## F1 Header block
-Skill slug: research-skills-before-iterating-output | Skill: Research Skills Before Iterating Output (Craft Research Refresh) | Skill version: v1.1.0 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, tool/model-agnostic) | Scope: every chain stage that produces or scores a creative output, in any domain.
+Skill slug: research-skills-before-iterating-output | Skill: Research Skills Before Iterating Output (Craft Research Refresh) | Skill version: v1.2.0 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, tool/model-agnostic) | Scope: every chain stage or one-off deliverable route that produces or scores a creative or visual output, in any domain.
 Core objective: quality should compound from one chain run to the next. When an output falls short, the cause is usually the skill that produced it, not the wording of the latest draft. This step improves the skill, so every later output of that skill gets better, not only the one in front of us.
 Scope statement: this skill produces only the Refresh Decision Record and, when a refresh runs, the dated Research Receipt at F3. It decides whether the skills behind a creative output need new craft research, runs that research when they do, and records the result so the next run can see it. Every project or domain specific enters only through explicit generic input slots: Creative Output and its Objective Anchor, Producing Skills and their versions, QA and reader-test results, Output Score Ledger rows, Feedback Items, Research Receipts, Freshness Window, and Project Overlay Rules.
 
@@ -31,7 +31,7 @@ Scope statement: this skill produces only the Refresh Decision Record and, when 
 7. **Freshness Window (optional):** a project setting for how long a receipt stays current. If none is set, staleness is judged only by the evidence conditions in Trigger 5.
 8. **Project Overlay Rules (optional):** project-specific settings such as rotation cadence or which feedback sources count, supplied as input and never written into this skill.
 
-If input 1 or 2 is missing, return `HOLD: Research Required`, naming what is missing. A missing ledger or receipt is not a hold: a missing receipt is Trigger 5, which only queues the skill for the weekly rotation.
+If input 1 or 2 is missing, return `HOLD: Research Required`, naming what is missing. **First-of-type rule:** when a deliverable type has no prior dated research receipt for its producing skills (for example, a profile header, banner, or new visual format), pre-design best-practice research with cited sources is required before the first design iteration (return `HOLD: Research Required` until that receipt is recorded). T5 queue-only behavior stays for repeat runs of a deliverable type that already has a receipt.
 
 ## F2 Source pin and evidence discipline
 - Basis: the Layer 0 meta-process first used on 2026-12-29, when repeated tagline rounds kept producing lines that read like summaries. Research into open-source AI copywriting skills, classic copywriting, and Japanese copywriting practice found the missing stages, the copy skill was rebuilt, and the regenerated lines scored higher with cold readers.
@@ -44,8 +44,8 @@ If input 1 or 2 is missing, return `HOLD: Research Required`, naming what is mis
 ## F3 MANDATORY OUTPUT RULES
 
 ### Step 1: Place the check at two points in every creative chain
-- **Before drafting (pre-draft check).** Objective: do not spend a drafting round on a skill whose craft is already known to be stale or failing. Read the receipts and ledger rows of the skills the stage will use. If T1 to T4 fire, refresh the skill first, then draft. If only T5 fires, note the skill for the weekly rotation queue and draft with the current skill.
-- **After QA and reader tests (post-QA check).** Objective: learn from this run before the next one. Read this run's scores, ledger row, and any new feedback. If T1 to T4 fire, refresh the skill, then regenerate the output from scratch and score it again. If T5 fires, record the queued refresh in the ledger; T5 alone never discards or regenerates the output.
+- **Before drafting (pre-draft check).** Objective: do not spend a drafting or design round on a skill whose craft is unknown, stale, or failing. Read the receipts and ledger rows of the skills the stage or one-off route will use. If this deliverable type has no prior research receipt for its producing skills (first-of-type), run best-practice research with cited dated sources before the first design iteration and record the Research Receipt. If T1 to T4 fire, refresh the skill first, then draft. If only T5 fires on a repeat deliverable type that already has a prior receipt, note the skill for the weekly rotation queue and draft with the current skill.
+- **After QA and reader tests (post-QA check).** Objective: learn from this run before the next one. Read this run's scores, ledger row, and any new feedback. If T1 to T4 fire, refresh the skill, then regenerate the output from scratch and score it again. If T5 fires, record the queued refresh in the ledger; T5 alone never discards or regenerates the output. Before any output is shown or published, the run manifest must record completed research (status done, a date, and sources). A current existing receipt cited by the deliverable counts. If there is no research record, return `HOLD: Research Required`, complete the research, and do not show the output.
 - Both checks write a Refresh Decision Record, even when no refresh is due, so the next run can see that the check happened.
 
 ### Step 2: Decide with objective triggers
@@ -57,13 +57,10 @@ An inline refresh inside a live chain run is due for a producing skill only when
 | T2 | The same output has been reworked in two or more rounds and still falls short or still draws the same complaint | More rounds through the same skill produce polished versions of the same flaw. |
 | T3 | The output score ledger shows the same dimension below 5/5 on two or more scored outputs from the same skill since that skill's last receipt, or on two rounds of the same output | A repeated shortfall on one dimension, even above the release floor, means the skill is missing something that 30/30 needs. |
 | T4 | New feedback, from clients or from free readers and users, names a quality of this kind of output rather than a one-off fix | Readers are reporting a gap the skill does not yet handle. |
-| T5a (Missing) | The deliverable or producing skill has **no research record at all** (missing research record) | Craft has never been grounded in real sources. **HOLD: Research Required** before drafting or showing — never carry on without a research record. |
-| T5b (Stale) | An existing research receipt is older than the project's Freshness Window (and T1 to T4 did not fire) | The craft behind the skill has not been re-checked recently. Queue for the weekly rotation (unless `reuse-freshness-gate` returns HOLD). |
+| T5 | The skill has no research receipt, or its receipt is stale: older than the project's Freshness Window, older than new feedback on its outputs, older than a change to the upstream strategy, audience, or Perception Flow it serves, or marked Possibly Stale by `reuse-freshness-gate` | The craft behind the skill has not been checked recently against current knowledge. Queue only on repeat deliverable types that already have a prior receipt; for a first-of-type deliverable with no prior receipt, pre-design best-practice research is required before the first design iteration. |
 | T6 | A scheduled rotation set by the project reaches this skill, outside a live chain run | Periodic research keeps skills current even when no failure has been recorded yet. |
 
-**Missing research record (T5a — Hard HOLD).** Objective: no creative deliverable is designed or shown to its owner without grounded craft research. When no research record exists for the deliverable or producing skill, return `HOLD: Research Required` and complete the pre-design research step (with dated sources) before drafting or showing. Do not carry on without it; `dispatch-quality-gate` v2.0.0 rejects any creative output lacking a completed research record at `--stage show`.
-
-**Queued refresh for stale existing receipts (T5b).** When a valid prior research receipt exists and is merely older than the Freshness Window (with no T1 to T4 failure and no `reuse-freshness-gate` HOLD), write `refresh queued: stale receipt` and the skill name in the `Refresh triggered` column of the output score ledger so the weekly rotation refreshes it. If T1 to T4 also fire for the same skill, run the inline refresh; its new receipt also clears the queued item. A skill leaves the queue when a newer research receipt is written beside it. This queue does not change `reuse-freshness-gate`: a past item that no longer matches the upstream strategy is still checked there.
+**Queued refresh (T5).** Objective: a live chain run keeps moving, and research that no failure demands happens in the weekly rotation. Add the skill to the weekly rotation queue by writing `refresh queued: no/stale receipt` and the skill name in the `Refresh triggered` column of the output score ledger. If T5 was found before drafting, carry that note to the ledger row written after scoring. The ledger rows are the weekly rotation queue; the weekly rotation reads them and takes each skill once. The run then carries on with the current skill only if the deliverable cites an existing research receipt. If no research record exists, return `HOLD: Research Required` before showing or publishing it. If T1 to T4 also fire for the same skill, run the inline refresh; its new receipt also clears the queued item. A skill leaves the queue when a newer research receipt is written beside it. This queue does not change `reuse-freshness-gate`: a past item that no longer matches the upstream strategy is still checked there.
 
 If no trigger holds, record `No refresh due`, name the receipt date checked, and return control to the chain. Do not research for its own sake.
 
@@ -154,7 +151,7 @@ Confirm the receipt path, the trigger evidence, and the ledger update before han
 - T-B: Three tagline outputs from the same skill each score 28/30 but lose a point on the same dimension. T3 fires even though each cleared the release floor.
 - T-C: A skill has a current receipt, no shortfalls, and no new feedback. The record says `No refresh due`.
 - T-D: A free reader's comment says the starter prompt was confusing to try. T4 fires for the skill that writes starter prompts.
-- T-E: A skill has no research receipt, and none of T1 to T4 holds. The ledger records `refresh queued: no/stale receipt`, the skill joins the weekly rotation queue, and the chain carries on without an inline refresh.
+- T-E: A skill has no research receipt, and none of T1 to T4 holds. If the deliverable cites no research record either, return `HOLD: Research Required` and do not show the output. If the deliverable cites a current existing receipt, record that receipt and continue.
 
 ## F11 No leakage
 No internal framework IDs, private file paths, client names, personal names, or brand taglines.
@@ -167,7 +164,7 @@ No internal framework IDs, private file paths, client names, personal names, or 
 1. At the pre-draft check, gather inputs 1, 2, 6, and 7 and run Step 2.
 2. Draft and score as the chain requires, and write the ledger row (`output-score-ledger`).
 3. At the post-QA check, gather inputs 3, 4, and 5 and run Step 2 again.
-4. If T1 to T4 fired, run Step 3 and write the receipt. If only T5 fired, record the queued refresh in the ledger and carry on.
+4. If T1 to T4 fired, run Step 3 and write the receipt. If only T5 fired, record the queued refresh in the ledger. Carry on only when the deliverable records completed research or cites an existing receipt; otherwise hold before showing.
 5. Write the Refresh Decision Record and return control to the chain stage.
 
 ## Handoff Contract
@@ -180,6 +177,8 @@ No internal framework IDs, private file paths, client names, personal names, or 
 - Before a refresh regenerates an output, confirm the output has a STAC Objective Record from `stac-objective-setting` v1.0.0, with the objective in STAC form and the rubric locked before drafting. If it has none, write it first, so the regenerated output is judged against a locked objective. A refresh never loosens a locked rubric to let an output pass.
 
 ## Changelog
+- v1.2.0 (2026-12-29): A missing research record holds the deliverable before it is shown, matching `dispatch-quality-gate`. Queue-only behavior remains for stale existing receipts.
+- v1.1.0 (2026-12-29): Extended scope to one-off deliverable routes and added the first-of-type pre-design research rule: a deliverable type with no prior research receipt requires dated best-practice research with cited sources before the first design iteration, while T5 queue-only behavior stays for repeat runs of types that already have a receipt.
 - v1.0.1 (2026-12-29): Requires a STAC Objective Record from `stac-objective-setting` v1.0.0 before a refreshed output is regenerated; a refresh never loosens a locked rubric.
 - v1.0.0 (2026-12-29): Initial shared-library release of the Layer 0 process as a periodic step in every creative chain, with pre-draft and post-QA check points, six objective triggers, dated research receipts beside each skill, and the link to the output score ledger.
 

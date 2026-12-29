@@ -1,0 +1,78 @@
+{
+  "$comment": "Example structure. Values are placeholders; paths are relative to the project registry. Register a template before adding its first approved exemplar.",
+  "registry_version": "1.1.0",
+  "templates": [
+    {
+      "template_id": "article-v1",
+      "output_type": "article",
+      "gate_types": [
+        "article"
+      ],
+      "status": "active",
+      "template_path": "records/template_header.html",
+      "research": {
+        "date": "2026-12-29 08:55 JST",
+        "sources": [
+          "public best-practice guide"
+        ]
+      },
+      "safe_zones": {
+        "desktop": {
+          "measurement_status": "measured",
+          "evidence_source": "live_platform_page",
+          "live_url": "https://example.com/profile",
+          "visible_area_px": "1440x240",
+          "measured_at": "2026-12-29 08:56 JST"
+        },
+        "mobile": {
+          "measurement_status": "measured",
+          "evidence_source": "live_platform_page",
+          "live_url": "https://example.com/profile",
+          "visible_area_px": "390x63",
+          "measured_at": "2026-12-29 08:56 JST"
+        }
+      },
+      "stac": {
+        "id": "article-stac-v1",
+        "status": "locked",
+        "locked_at": "2026-12-29 09:00 JST",
+        "path": "records/STAC_objective.md",
+        "sha256": "a2e274b914163bb1beebf73c5675affd2f3fca8e3e73753501baf7add2aff1aa",
+        "dimensions": [
+          "reader_understanding",
+          "next_action"
+        ]
+      },
+      "exemplars": [
+        {
+          "id": "article-exemplar-1",
+          "path": "drafts/draft_v1.md",
+          "sha256": "b1cb36bc6cd93bc59a958eb3858e81b5e4f572354227f50a6d1b6ce9699dd108",
+          "status": "approved_exemplar",
+          "created_at": "2026-12-29 09:30 JST",
+          "maker": "fixture-maker",
+          "reader_test": {
+            "verdict": "PASS",
+            "path": "records/exemplar_comparison.md",
+            "criteria_id": "article-stac-v1"
+          },
+          "non_maker_review": {
+            "reviewer": "independent-reviewer",
+            "verdict": "PASS",
+            "path": "records/review_independent.md",
+            "criteria_id": "article-stac-v1"
+          },
+          "scores": {
+            "reader_understanding": 14,
+            "next_action": 14
+          },
+          "evidence": {
+            "reader_understanding": "Test readers restated the main message.",
+            "next_action": "Test readers named the intended next step."
+          }
+        }
+      ],
+      "open_conflicts": []
+    }
+  ]
+}

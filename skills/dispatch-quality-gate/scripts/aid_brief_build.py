@@ -84,6 +84,8 @@ def build_brief(manifest_path, opts):
         embedded.append((name, repo, ver, sha, text))
 
     show_cmd = f"python3 {SCRIPT_DIR / 'aid_dispatch_gate.py'} {os.path.abspath(manifest_path)} --stage show"
+    if getattr(opts, "output_registry", None):
+        show_cmd += f" --output-registry {os.path.abspath(opts.output_registry)}"
     if opts.versions_file:
         show_cmd += f" --versions-file {opts.versions_file}"
     if opts.private_repo != "project-overlay-skills":
@@ -171,6 +173,7 @@ def main(argv=None):
     ap.add_argument("--require-visual-design", action="store_true")
     ap.add_argument("--visual-gate-script")
     ap.add_argument("--failure-log")
+    ap.add_argument("--output-registry", help="Project output-type registry (JSON)")
     ap.add_argument("--offline", action="store_true")
     ap.add_argument("--version", action="version", version=VERSION)
     a = ap.parse_args(argv)
