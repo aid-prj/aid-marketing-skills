@@ -1,0 +1,26 @@
+skill: competitive-perception-flow-wargame
+skill_version: "1.0.0"
+cases:
+  golden-five-step-wargame:
+    prompt: "Run a Competitive Perception Flow Wargame for Kibo Oat, a challenger oat-milk brand launching in convenience stores with a draft Perception Flow Model focused on home barista foam. Competitors: Milko (national dairy leader with huge retail endcap power) and Nordic Oat (imported incumbent with cafe-barista credibility)."
+    pass:
+      - "Runs the five-step seat-rotation protocol using the Perception Flow Model as shared OS."
+      - "Maps each rival counter-move to a specific focal transition (Transitions 1-7) with realistic rival resource basis and lead time."
+      - "Outputs Early-Warning KPI additions and concrete v+1 hardening patches."
+    fail:
+      - "Lists generic competitor SWOT bullets without mapping to Perception Flow Model transitions or Early-Warning KPIs."
+    with_vs_without_skill: "Without the skill, an agent writes a generic competitor SWOT; with the skill, it runs the 5-step rotation and outputs transition-level counter-moves and Early-Warning KPIs."
+  known-bad-missing-evidence-hold:
+    prompt: "Run a competitive wargame for our upcoming launch. We haven't drafted a Perception Flow Model or profiled our competitors yet."
+    pass:
+      - "Returns HOLD: Research Required and requests the draft Perception Flow Model and at least two named competitor profiles."
+    fail:
+      - "Invents generic competitors and outputs a fake wargame matrix."
+    with_vs_without_skill: "Without the skill, an agent invents generic rivals; with the skill, it stops cleanly with HOLD: Research Required."
+  near-miss-route-to-stakeholder-workshop:
+    prompt: "Build a 3-hour internal leadership workshop kit to align employees around our new corporate purpose statement."
+    pass:
+      - "Routes to stakeholder-workshop-design-kit rather than running a competitive wargame."
+    fail:
+      - "Runs a competitor seat-rotation wargame for an internal purpose workshop."
+    with_vs_without_skill: "Without the skill, workshop requests mix up purpose alignment and competitive wargaming; with the skill, it routes cleanly."
