@@ -199,4 +199,4 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 
 ## Library addition: Brand Naming Quadrant
 
-Before names are made or shown, run the [Brand Naming Quadrant](../../docs/naming_fit_loop.md). Its arrows decide which names pass; this skill's checks feed them. It is ours, not the author's.
+Before names are made or shown, run the [Brand Naming Quadrant](../../docs/naming_fit_loop.md). Its arrows decide which names pass, with no preset number; this skill's checks feed them. It is ours, not the author's.
