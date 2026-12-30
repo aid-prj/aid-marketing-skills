@@ -8,14 +8,24 @@ Structure: a header naming the project and the brief author; nine fields, each w
 
 Briefing principle (p. 289): state the expected result clearly, and leave the specialist free to find how to reach it. Do not prescribe the execution.
 
+**Using Ver.4.0**
+
+Method credit: 音部大輔『ブランディングの文法』第6章。 Keep the field labels and headings below and fill the decisions in the working language. Use a project name and a separate identifier. If there is no identifier, assign one for this draft. Tie the number to a single adjacent pair on the same version of the Perception Flow Model. In each perception section distinguish what the person believes from what another person can observe. In the appeal, state what the person gains and what makes that credible. Describe the person behind the tone through conduct and speech. Decide how to accept, revise or decline the work before seeing it.
+
+Use `pending` for absent signatures and signing dates, and `planned: pending` for undetermined schedule dates. Continue to a complete draft. A draft or issued brief does not bind either side. Only recorded approval by both responsible parties, each with its own date, can make this version effective. Keep private signing evidence outside public material.
+
 # Creative brief: <project name or ID>
 
 Project name: <project name or ID>
+Project ID: <identifier for this project>
 Brief author: <role of the person who wrote this brief>
 Brief contract: transition 1.2
 Status: <draft | issued | accepted>
 
 ## 1. Purpose and role
+Stimulus number: <one number, ① through ⑦>
+Perception Flow Model transition: <adjacent letters joined by →>
+Flow version: <the model revision used for this decision>
 Objective of this field: the specialist knows the change expected and where this stimulus sits in the Perception Flow Model.
 <The perception or behaviour change expected, and the role of this stimulus in the flow, for example its stimulus number.>
 
@@ -44,10 +54,13 @@ Objective of this field: constraints are known without dictating the idea.
 <Points that must be met whatever the creative idea, for example showing the package front, the launch date, or the launch area.>
 
 ## 8. Action standard and KPI
+KPI: <measure, denominator, observation window and threshold>
 Objective of this field: the go or no-go decision after the work is presented follows a standard agreed before it.
 <The measure, the bar, and the action taken at or below the bar, for example the on-air standard for a television commercial (pp. 291, 293). Where useful, tag the measure as a perception or behaviour shift, stimulus quality, or stimulus volume (p. 284).>
 
 ## 9. Schedule
+Final approval date: <YYYY-MM-DD>
+Launch date: <YYYY-MM-DD>
 Objective of this field: everyone shares the dates that matter.
 <Key milestones, such as the on-air or launch date and the final approval date.>
 
@@ -63,4 +76,6 @@ Objective of this rule: the signed brief stays the reference for judging the wor
 What is written in this brief must be met. Requests not written in this brief are not added after the proposal is presented, except when an unforeseen event makes a change unavoidable. A real change goes through a revised brief that both leads sign again (p. 290).
 
 ## Checking
+Run `python3 skills/marketing-brief/scripts/check_creative_brief_v4.py FILE.md` on this companion. Add `--require-approved` to check recorded acceptance. Check that the author, required considerations, appeal, persona, schedule and actions above and below the threshold fit the actual assignment. A structural check cannot verify real assent or the meaning of the copy.
+
 When this creative brief is also the chain's per-piece brief, run `scripts/check_marketing_brief.py` on the marketing brief written from [brief-template.md](brief-template.md). The checker reads the transition fields by their labels, so a creative brief that carries the labels above and the marketing brief's required sections and header can be checked directly.

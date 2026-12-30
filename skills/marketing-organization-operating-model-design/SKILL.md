@@ -7,16 +7,14 @@ description: "Designs an in-house marketing operating model covering structure o
 
 # Marketing Organization Operating Model Design (マーケティング組織・オペレーティングモデル設計)
 
-## Run from whatever you are given (overrides every stop below)
+## Run from whatever you are given
 
-This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
-
-1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
-2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
-3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
-4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
-5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
-6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+1. Start with available material. On new work the front door confirms the problem once. Skip if answered, continuing or urgent. Then keep drafting without waiting for more answers or sign-off. Treat later intake prompts as research tasks. Derive output counts from the request and findings, overriding preset quotas for options, summaries and plans. Keep method structure, safety and evidence checks.
+2. Research before choosing. Use a product feature only when supplied or confirmed for this offer. Check it before the first suggestion too. A category pattern or competitor is not proof.
+3. Fill missing upstream work in order. Reuse approval only within its recorded scope. A new record or assumption is draft input, never approval or consent.
+4. Record estimates as 推定 with basis and verification steps. Leave unconfirmed claims out of copy and sheets.
+5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
+6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
@@ -49,10 +47,10 @@ Before locking any final formal recommendation, executive approval, or policy co
 ## F3 MANDATORY OUTPUT RULES
 
 ### 1. Intake Pacing and Provisional Estimate Mode (UX Guardrails)
-- **1ターン目即時ドラフト（Zero-Wall Intake / Direct-Run Bypass）**: ユーザーが初回入力で主要文脈（課題・対象部門・目的のいずれか2点以上）を提供した場合、またはスキップ合図を選んだ場合は、質問だけで1ターン目を止めず、**初回から実用ドラフトを即座に出力し、末尾に確認質問を最大3問だけ添える**。初回質問のみを返すのは、文脈が極端に乏しい場合（1行の曖昧な相談のみ）に限る。
-- **3-4 questions per turn cap**: Ask at most 3 to 4 plain-Japanese questions per turn. Never dump a 10+ field intake form at once.
+- **初回の下書き**　入口で困りごとを確認したら、短い回答でも資料を調べ、その場で下書きを進めます。確認済みの相談、続き、緊急時は聞き直しません。
+- **Intake research**: use available evidence without further intake questions. Never dump a 10+ field intake form at once.
 - **Skip cue on every turn**: Always offer `「わからない・未調査（仮置きで進む）」` so a busy corporate marketer can keep moving without stalling.
-- **Starter intake questions (first turn, max 4)**:
+- **Intake research**:
   1. 今回設計したい組織の範囲（全社横串／事業部内／ブランド単位）と、想定人数（現行および1年後の目安）を教えてください。
   2. 組織形態で悩んでいる点（例：機能別かブランド別か、営業部との役割境界、制作受託化からの脱却）は何ですか？（わからない・未調査（仮置きで進む）でも可）
   3. マーケティング予算の位置づけは現在どうなっていますか？（例：販管費のコスト扱い／事業投資としてROI説明が求められる）
@@ -67,7 +65,7 @@ Before locking any final formal recommendation, executive approval, or policy co
   - **③ 詳細記録のオンデマンド分離**: 仮置き前提台帳と次工程ハンドオフは既定では要点テーブル（3〜5行）に圧縮し、監査用の全量記録はユーザーが `「詳細記録を表示」` と指示したときのみ展開する。
 - **日本企業実務アンカー（コスト部門脱却の3バケット投資配分と営業・開発調停ルール）**: 役員会がマーケティングを「販促コスト部門」と見なす壁を破るため、予算を「基盤・検証・拡大」の3投資バケットで整理し、営業・開発と衝突した際のエスカレーション調停ルール（1週間以内決着）を明記する。
 Produce the following 6 copy-pasteable Japanese Markdown sections:
-1. **組織設計方針＆構造オプション比較（2〜3案）**:
+1. **組織設計方針＆構造オプション比較**:
    - 表形式（案：機能別／ブランド・事業別／ハイブリッド横串型 × 適する条件 × 強み × 詰まりやすい弱み × 推奨度）。
    - 推奨案の選定根拠を現在の人数・成熟度から明示。
 2. **中核役割と意思決定権限マトリクス（役割境界表）**:
@@ -99,7 +97,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 ```
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
-1. Did intake stay within 3-4 plain-Japanese questions per turn with an explicit `わからない・未調査（仮置きで進む）` skip cue?
+1. Did intake proceed without extra questions with an explicit `わからない・未調査（仮置きで進む）` skip cue?
 2. Are all unverified inputs tagged `【仮値・本人感覚】` and tracked in the 仮置き前提台帳 with zero fabricated metrics or quotes?
 3. Are all headings and verdict labels written in plain Japanese suitable for a corporate marketer and executive stakeholder?
 4. Is the human-led boundary clearly stated where live facilitation, interviews, HR policy, or executive sign-off is required?
@@ -116,7 +114,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 
 ## F7 Deviation classes
 - **重大逸脱 (Major)**: Fabricating employee quotes/survey data; issuing a hard stop when inputs are incomplete instead of using Provisional Estimate Mode; naming specific AI models, vendors, or agencies; omitting the human-led boundary for live interpersonal work.
-- **軽微逸脱 (Minor)**: Exceeding 4 questions in a single intake turn; leaving untranslated English jargon in main headings; omitting the Assumption Ledger verification owner.
+- **軽微逸脱 (Minor)**: Requiring another intake answer during drafting; leaving untranslated English jargon in main headings; omitting the Assumption Ledger verification owner.
 
 ## F8 Reader layers
 - **Layer 1（役員・部門長向け1画面稟議要約・60秒スキャン／600〜750字目安）**: 結論、案A vs 案Bまたは「やらないこと・工数トレードオフ」、Yes/No判断依頼文、事前根回しメモ2行、想定反論と切り返し、来週月曜の初手（担当・期限）。見出しは自然な日本語のみ。
@@ -141,7 +139,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 
 ## Procedure
 1. Gather scope, headcount, structural pain points, budget posture, and key decision bottlenecks (max 4 questions with skip cue).
-2. Compare 2-3 realistic structural models tailored to current headcount and maturity level.
+2. Compare realistic structural models tailored to current headcount and maturity level.
 3. Define explicit role boundaries including 'what marketing stops doing' to prevent becoming an internal print/request desk.
 4. Specify concrete handoff interfaces with Sales, Product/R&D, Research, and Executive Leadership.
 5. Frame budget governance around investment tiers (core/test/scale) and build a 12-month phased rollout plan.

@@ -6,16 +6,17 @@ description: "Writes short Japanese lines a reader meets at a glance: taglines, 
 
 # Copywriting Craft (Japanese-first short lines)
 
-## Run from whatever you are given (overrides every stop below)
+Check each implied claim in copy and buttons on every draft. Verify who can do or receive what, including ease and availability, for this offer. Omit unsupported promises. Use [run evidence](../../docs/run-evidence.md).
 
-This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
 
-1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
-2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
-3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
-4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
-5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
-6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+## Run from whatever you are given
+
+1. Start with available material. On new work the front door confirms the problem once. Skip if answered, continuing or urgent. Then keep drafting without waiting for more answers or sign-off. Treat later intake prompts as research tasks. Derive output counts from the request and findings, overriding preset quotas for options, summaries and plans. Keep method structure, safety and evidence checks.
+2. Research before choosing. Use a product feature only when supplied or confirmed for this offer. Check it before the first suggestion too. A category pattern or competitor is not proof.
+3. Fill missing upstream work in order. Reuse approval only within its recorded scope. A new record or assumption is draft input, never approval or consent.
+4. Record estimates as 推定 with basis and verification steps. Leave unconfirmed claims out of copy and sheets.
+5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
+6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
@@ -69,7 +70,7 @@ Record the run date and inputs 1 to 6 with their sources and dates. Run `decisio
 - Derived execution:
   1. Write what the reader already knows about the topic in one or two sentences. Any line that only says this is a description.
   2. Read the Reader Language Evidence and list the reader's own phrases, frustrations, and wishes.
-  3. Write three to five candidate discoveries, each as "The reader thinks ___, but ___." or "The reader has not noticed that ___."
+  3. Write distinct candidate discoveries supported by findings, each as "The reader thinks ___, but ___." or "The reader has not noticed that ___."
   4. Choose one discovery that is true to the Core Promise, specific to this audience, and not already obvious to them.
   5. Check the discovery against the brand boundaries. A discovery that needs an unprovable claim is dropped.
 - Failure modes: a discovery that is really the strategy sentence; a clever twist with no link to the promise; a discovery borrowed from another category.
@@ -88,7 +89,7 @@ Record the run date and inputs 1 to 6 with their sources and dates. Run `decisio
   7. **Plain naming:** the shortest plain statement of the one promise.
   8. **Rhythm-led:** a line built for how it sounds, such as a balanced pair or a familiar beat.
   9. **Question or address:** a line that speaks to the reader directly, when the Line Job allows it.
-- Working default: write about 30 lines or more, spread across at least five angles, with several lines per angle. For a small job such as a section heading, fewer lines are acceptable if the angles are still distinct. Record the angle of every line.
+- Explore different angles until fresh trials repeat existing mechanisms. Record the angle of every line.
 - Include the Incumbent Line and any Reference Lines in the candidate list, marked as such, unchanged.
 - Keep each line to the one promise. If a line needs a second idea to make sense, note the second idea for the sub-line instead of adding it to the line.
 - Output: the full candidate list with angle labels. No scores yet.
@@ -96,7 +97,7 @@ Record the run date and inputs 1 to 6 with their sources and dates. Run `decisio
 ### Stage 4: First cut before the reader test
 - Reader objective: fairness and focus. The reader test should spend its attention on lines that could really work.
 - Do: set the candidates aside, then review them fresh. Remove lines that break a brand boundary, state an unprovable claim, repeat another line with only a word changed, or clearly describe rather than discover. Keep lines from different angles so the shortlist is not one idea in many wordings. Keep the Incumbent and Reference Lines regardless, so they are judged on the same grid.
-- Working default: carry about 8 to 12 lines into the reader test.
+- Carry the strongest distinct surviving lines into the reader test.
 
 ### Stage 5: Cold reader test with 10 simulated target readers
 - Reader objective: truth to the reader. The line is judged by people who see it cold, not by the people who wrote it.
@@ -127,7 +128,7 @@ Record the run date and inputs 1 to 6 with their sources and dates. Run `decisio
   2. For each shortlisted line, write one sub-line that carries the most useful supporting idea or clears up a likely misreading. The sub-line explains; it does not add a second promise to the line itself.
   3. If a strong line works only beside its sub-line, say where it stands alone and where it needs the sub-line.
   4. If no line reaches a clear majority on got it, or most lines read as summaries, return to Stage 2, find a different discovery, and write a new set from scratch. Do not trim or patch failed lines.
-  5. Present up to three lines with a recommendation. The owner chooses. An Incumbent Line stays in use until the owner approves a replacement.
+  5. Present distinct passing lines with a recommendation. For taglines aim for about three without padding. The owner chooses. An Incumbent Line stays in use until the owner approves a replacement.
 - Reader-facing wording follows the Brand Voice / House Style and Project Overlay Rules supplied as inputs.
 
 ### Output template
@@ -171,7 +172,7 @@ END OUTPUT SPEC
 
 ### Objective anchor, score ledger, and research refresh (v1.0.1)
 - **Objective:** a score is meaningful only against what the output is meant to do for its reader. Score every dimension by how well it moves this reader toward this output's perception change and Target CTA, not by generic craft.
-- **Before scoring, write the objective anchor:** (1) the output's objective in one sentence; (2) the Perception Flow Model stage it serves, named as the project's Perception Flow names it (the book's standard form: 1 現状, 2 認知, 3 興味, 4 購入, 5 試用, 6 満足, 7 再購入, 8 発信); (3) the target perception change, in words the reader would use; (4) the Target CTA. Take the anchor from the locked deliverable objective brief or the calling stage when it exists.
+- **Before scoring, write the objective anchor:** (1) the output's objective in one sentence; (2) the Perception Flow Model stage it serves, named as the project's Perception Flow names it (the book's standard form (legacy): 1 現状, 2 認知, 3 興味, 4 購入, 5 試用, 6 満足, 7 再購入, 8 発信); (3) the target perception change, in words the reader would use; (4) the Target CTA. Take the anchor from the locked deliverable objective brief or the calling stage when it exists.
 - **Declared or inferred:** if the anchor was set upstream, mark it `declared`. If it was not declared but is obvious from common sense, given the output type, placement, and surrounding chain, infer it, apply it, and mark it `inferred` with a one-line reason. Only when the objective or Perception Flow Model stage is genuinely ambiguous and cannot be reasonably inferred, mark the score `invalid: objective anchor ambiguous`, name the ambiguity, and return the output to the stage that defines its objective.
 - **Judge against the anchor:** judge got it, drawn, one idea, and misreads by whether the line moves a cold reader toward the intended perception change and the Target CTA. The release floor of this skill is unchanged and stays the minimum to ship. The target is every dimension at 5/5. Name every dimension below 5/5, with a few words on why, tied to the anchor.
 - **Ledger write:** after scoring, append one row for this output to the project's output score ledger (`output-score-ledger`), with the anchor, declared or inferred marking, dimension scores, total and scale, reader-test result, dimensions short of 5/5, release-floor result, and the producing skill versions. Record got it, drawn, one idea, and misread counts as the reader-test result; if no 30-point score exists for the line, leave the dimension columns blank rather than inventing scores.

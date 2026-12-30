@@ -1,5 +1,5 @@
 
-> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+> **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
 ## F1 Header block
 Skill ID: seo-writing-ja | Skill: SEO Writing, Search Intent and On-Page (Native Japanese) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.5 (2026-12-28) | Scope: native Japanese SEO planning, query/SERP architecture, and on-page shaping for Note, corporate blogs, and Japanese owned media in Chain 6 (Owned Content, SEO/GEO and Organic Distribution Engine).
@@ -54,6 +54,8 @@ Every change is saved as a new semantic version with a changelog entry and is ne
 - Native Japanese title truncation (28 to 32 full-width chars), E-E-A-T primary-evidence slots, internal linking, GEO bridge, and locked `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` handoff.
 
 ## Terminal output: Visual summary card (Dual-Mode: Markdown Default + Optional PNG) / 最終出力：ビジュアル要約カード（デュアルモード：Markdown標準＋任意PNG）
+
+These modes cover the memo and any additional summary only. Each framework used still requires its filled picture inline. Text completion applies only to the memo. Continue urgent work even if image delivery remains open.
 
 **DUAL-MODE OUTPUT (Markdown default; PNG optional / デュアルモード出力：Markdown標準・PNG任意):**
 **Dual-mode delivery rule (デュアルモード出力ルール):** Deliver the complete, copy-pasteable structured Japanese Markdown summary table/card as the primary deliverable (always complete and valid in text-only runtimes; never mark a run `BLOCKED` or `INCOMPLETE` solely because image rendering is unavailable). When image rendering is available and requested, optionally also render a clean 1-page visual-summary `PNG` matching the Markdown output.

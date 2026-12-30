@@ -7,24 +7,22 @@ version: "0.3.7"
 
 # SKILL: perception-flow Perception Flow® Model （パーセプションフロー・モデル) v0.3.5
 
-## Run from whatever you are given (overrides every stop below)
+## Run from whatever you are given
 
-This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
-
-1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
-2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
-3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
-4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
-5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
-6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+1. Start with available material. On new work the front door confirms the problem once. Skip if answered, continuing or urgent. Then keep drafting without waiting for more answers or sign-off. Treat later intake prompts as research tasks. Derive output counts from the request and findings, overriding preset quotas for options, summaries and plans. Keep method structure, safety and evidence checks.
+2. Research before choosing. Use a product feature only when supplied or confirmed for this offer. Check it before the first suggestion too. A category pattern or competitor is not proof.
+3. Fill missing upstream work in order. Reuse approval only within its recorded scope. A new record or assumption is draft input, never approval or consent.
+4. Record estimates as 推定 with basis and verification steps. Leave unconfirmed claims out of copy and sheets.
+5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
+6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 **In this skill:** with no Brand Holotype Model, build it first. Fill every state and stimulus with your best design, and list what is assumed (budget and calendar too) in the working record instead of leaving `Not assessed` or stopping. The customer-voice file and reader panel are not entry conditions: use the real customer language you can find, however little, and carry on.
 
-## Chat sheet (where code cannot run)
+## Show the filled sheet in the conversation
 
-This section wins over lines that say to deliver text and report the picture missing, or that block a run without an image file, when the chat can show HTML. Open [template/chat-sheet.html](template/chat-sheet.html) (https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow/template/chat-sheet.html), replace only `null` with the sheet data (`template/sheet-data.example.json` plus `theme` per [theme rules](../../templates/theme.md)), change no other line, and show it as one HTML page. It counts as the drawn sheet for this run. It holds the same boxes, order, run theme and credit as the locked print template, which stays the one for a saved A4 image. The rules on finished values (no placeholders, no disclaimer marks) apply to its data. When the result is shown inside a chain, add under it what was decided, why, and what was not chosen.
+Fill `template/sheet-data.example.json` with finished values, preserve every field and credit, and use the run's [theme](../../templates/theme.md). Render the A4 PNG with `template/render_sheet.py`. For a browser copy, replace only `null` in [the chat template](template/chat-sheet.html) with the sheet data plus decision notes. Capture the filled result as an image. Check the actual picture and attach it inline with decisions, reasons, sources and rejected options beside it. An HTML page or text fallback alone leaves the picture outstanding. Keep the original A4 data free of chat-only fields.
 
 ## Required Evidence Inputs
 
@@ -38,9 +36,13 @@ Before producing any final recommendation, diagnosis, or commitment with **SKILL
 
 - **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (target-buyer channel-presence audit, historical channel efficiency/effectiveness review, and budget/creative-capacity check). Never fabricate assumptions or output a final recommendation on unverified premises.
-- **Run-on:** this stop does not stop the run. Do the listed research yourself, list what is still unknown as assumed, and deliver (see "Run from whatever you are given").
+- **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
 ## Procedure (how the skill runs)
+
+Apply the [brand sequence](../../docs/Marketer_Problem_Spectrum_Chain_Router_v6.md#0b-strategy-before-every-brand-sheet) first. Reuse current approved decisions. Resolve missing strategy → market → target → benefit → Brand Holotype Model in that order. Label estimates 推定 in the decision notes. Draft perceptions before actions. At purchase, prioritise a positive motive unless verified intent meets a concrete obstacle.
+
+Use [five steps](references/build.md) throughout steps 1 to 4.
 
 1. Pin the scope: the canonical-source boundary, the objective interpreted into marketing-role units (people, counts, usage, not a revenue figure alone), the target, geography, time and learning purpose; collect the actual current evidence. Hold on missing decisive scope (Master section 7, step 1).
 2. Follow the Perception Flow Model v5.0 two-pass build order (book pp. 251-269; [references/sources.md](references/sources.md)): first draft the four core anchor states from consumer research (`現状 -> 興味 -> 購入 -> 愛着`), then logically fill the four bridge states (`使用体験 -> 発信 -> 第一印象 -> 課題認知`). Apply the Elevator Model by recording who to avoid acquiring (`target_exclusion`, book p. 174).
@@ -67,7 +69,7 @@ The files below are part of this skill, not optional background. Read each one a
 - If any reaction reader reacts to 0 boxes across two builds, return `PANEL_REVIEW_REQUIRED` (exit 4) and review the panel instead of rewriting again.
 - If the blind reaction pretest is missing, fails the locked 6/10 (60%) screened-panel floor, drifts from the locked floor, disagrees with the maker pretest below 80 percent on the same reader IDs, or fails the per-box standalone read check, return to drafting; do not treat maker reaction scores as a pass.
 
-- If the candidate pool (`candidates.json`, >= 5 candidates and >= 3 distinct mechanisms per box) is missing or incomplete (`CANDIDATE_POOL_MISSING`), or if a maker role selected or scored candidates (`MAKER_SELECTED`), refuse the record.
+- If the candidate pool (`candidates.json`, evidence-based alternatives with declared mechanisms per box) is missing or incomplete (`CANDIDATE_POOL_MISSING`), or if a maker role selected or scored candidates (`MAKER_SELECTED`), refuse the record.
 - If the blind packet omits from-to transitions (`BLIND_TRANSITIONS_MISSING`), if a reaction reader fails mechanical screening criteria (`PANEL_SCREEN_FAIL` backstop), if a box uses narration/question form, declares a form the box policy does not allow (`GENERAL_CLAIM_IN_EVENT_BOX` or `STIMULUS_NARRATION` backstop), or if boxes reuse a sentence or key phrase (`ADJACENT_PHRASE_REUSE` backstop), return to drafting or panel screening before locking.
 - Use `--blind-only BLIND.json` to validate a standalone blind pretest file without a full maker record (`standalone_read` may live inside `blind_reaction_pretest` or at top level).
 

@@ -1,5 +1,5 @@
 
-> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+> **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
 ## F1 Header block
 Skill slug: plain-language-as-intelligence-test | Skill: Plain Language as Intelligence Test | Skill version: v1.0.1 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, language-agnostic, tool/model-agnostic) | Scope: the wording of any claim, strategy, plan, recommendation, explanation, or deliverable text, in any domain and any language, including prose, slide and diagram labels, briefs, and memos.

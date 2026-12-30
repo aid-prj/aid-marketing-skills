@@ -1,21 +1,23 @@
 ---
 name: editorial-narrative-arc-ja
 version: "1.0.1"
-description: "Build a prose-first Japanese editorial story arc for Note and long-form marketing articles (Framework 4-beat Arc A or Case Study 5-beat Arc B). Bridges causal story structure, reader-as-hero guide stance, strategic critical-core logic, and case-study evidence limits into native Japanese H2 progression, concrete scene openers, single running examples, fabricated-scene labeling, and Monday-morning practice steps. Use when planning the story arc of a Japanese Note or long-form article."
+description: "Build a prose-first Japanese editorial story arc for Note and long-form marketing articles (Framework 4-beat Arc A or Case Study 5-beat Arc B). Bridges causal story structure, reader-as-hero guide stance, strategic critical-core logic, and case-study evidence limits into native Japanese H2 progression, concrete scene openers, single running examples, fabricated-scene labeling, and practice steps tied to a real reader situation. Use when planning the story arc of a Japanese Note or long-form article."
 ---
 
 # Editorial Narrative Arc (Native Japanese)
 
+Follow [run evidence](../../docs/run-evidence.md). Continue the supported draft across gaps, preserve unverified claims outside the copy and keep holds open. A draft is never approval. Show filled frameworks inline as pictures.
+
 ## F1 Header block
-Skill slug: editorial-narrative-arc-ja | Skill: Editorial Narrative Arc (Native Japanese) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: prose-first Japanese editorial story-arc architecture for Note articles and long-form Japanese marketing explainers and case studies written for in-house corporate marketers.
+Skill slug: editorial-narrative-arc-ja | Skill: Editorial Narrative Arc (Native Japanese) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: prose-first Japanese editorial story-arc architecture for Note articles and long-form Japanese marketing explainers and case studies for the audience in the brief.
 Scope statement: this skill produces only the seven-field Japanese editorial narrative-arc blueprint at F3 (narrative intake and upstream locks, arc selection gate, beat-by-beat narrative blueprint, Japanese editorial craft and H2 mapping, evidence and fabrication audit, prose-first and visual-companion boundary, and downstream handoff contract). It translates general narrative and strategy frameworks (`story-spine`, `storybrand-sb7`, `strategy-as-a-story`, `strategic-narrative-and-pr-story`, `case-study-writing`) into native Japanese Note prose craft before `article-outline-ja`, `japanese-note-channel`, `framework-explainer-ja`, and `note-long-form-article-ja` execute. It is strictly model-agnostic and tool-agnostic: every rule is written as editorial craft and works in any writing environment without naming or requiring any AI model or vendor tool. It does not write the full article body, does not generate manga panels or images, and does not replace `line-editing-ja`, `fact-checking-ja`, or `publishing-qa`. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
 - Upstream framework and channel anchors executed:
   1. `story-spine` v0.1.6 (Kenn Adams): causal beat progression (each beat caused by the prior beat, no coincidences, opening-to-ending state contrast, fact-only spine discipline).
   2. `storybrand-sb7` v0.1.5 (Donald Miller): reader as hero, four-layer problem framing (villain, external, internal, philosophical), brand or narrator as peer guide with empathy and verifiable proof, simple plan, direct next step.
-  3. `strategy-as-a-story` v0.1.6 (Ken Kusunoki): irreversible causal sequence (order cannot be swapped without breaking meaning), critical core (turning a framework into a repeatable skill is the non-obvious consistency core), and explicit refusals.
-  4. `strategic-narrative-and-pr-story` v1.0.1: World Shift (Old Game of ad-hoc manual fixes vs. New Game of framework-backed reusable skills) and Structural Enemy (broken workflow premise, never a personal attack).
+  3. `strategy-as-a-story` v0.1.6 (Ken Kusunoki): irreversible causal sequence (order cannot be swapped without breaking meaning), critical core (identify the non-obvious choice that makes the strategy coherent in this case), and explicit refusals.
+  4. `strategic-narrative-and-pr-story` v1.0.1: World Shift (trace the actual shift from the prior situation to the emerging one) and Structural Enemy (evidenced obstacle, never a personal attack).
   5. `case-study-writing` v0.1.3: single-case evidence discipline (illustrates a mechanism, never proves a general causal law; list claims left out; zero invented results, quotes, or numbers).
   6. `article-outline-ja` v1.0.1, `japanese-note-channel` v0.2.0, `voice-system-builder`, and `content-type-optimizer` Step 2.5 (`SEEN` vs `INFERRED`, single-case observation caveat when studying an external Japanese serialized work-story source).
 - Evidence labels: `[SUPPLIED]` verified case facts, completed framework runs, primary sources with dates, and active brand voice contract; `[Local]` Japanese editorial narrative-arc rules in this skill.
@@ -26,41 +28,41 @@ BEGIN OUTPUT SPEC
 Credit line (required once, placed last in the Field output): `Credit: Library maintainers`
 
 Field 1. Narrative intake and upstream locks:
-- **Article track and reader lock:** declare the track (`framework article`, `case study`, or `non-narrative corporate owned-media`), the target reader (default: an in-house corporate marketer managing external partners, briefs, reports, or budgets), their exact weekday work trigger (CEP), and explicit exclusions when supplied.
+- **Article track and reader lock:** declare the track (`framework article`, `case study`, or `non-narrative corporate owned-media`), the target reader and real trigger (CEP) from the current brief, evidence source and date, and any explicit exclusions. Verify that the problem, example and next step suit that reader.
 - **Core takeaway (結論1文) and claim ceiling:** one plain Japanese sentence stating the judgment or practical move the reader gains, capped strictly at what the supplied facts or completed framework run establish.
-- **Upstream evidence lock:** (a) for a framework article, carry the completed framework run (full framework name such as Brand Holotype Model, source and version read, pass status, conclusion, certainty label, and open limits); (b) for a case study, carry the verified source facts, dated numbers, permitted names, and scope limits. Missing required grounding holds the output here and no arc is drafted.
-- **Active voice contract reference:** carry the surface register from `voice-system-builder` (Brand Voice & House Style slot) (for Note story surfaces: `わたし` or implied peer narrator, never `私たちは`; plain spoken `だ` register; zero bold text when banned; zero em dashes U+2014 and zero horizontal bars U+2015; the brand's approved tagline from the Brand Voice & House Style slot only where a closing line needs the brand line; retired closing lines never used), or mark "not supplied".
+- **Upstream evidence lock:** (a) for a framework article, carry the completed framework run (full framework name such as Brand Holotype Model, source and version read, pass status, conclusion, certainty label, and open limits); (b) for a case study, carry the verified source facts, dated numbers, permitted names, and scope limits. If grounding is missing, hold the affected claim, research and draft supported parts of the arc.
+- **Active voice contract reference:** carry the dated Brand Voice & House Style input from `voice-system-builder`. Check self-reference, pronouns, register, emphasis, prohibited wording, CTA permissions and any approved closing line in its agreed position. Reject retired wording. Research missing details from current approved material and record unresolved items without inventing a house rule.
 
 Field 2. Arc selection gate (hard gate before beat mapping):
-Choose exactly one editorial arc from the article track. Do not mix arcs, do not add extra beats, and do not force a narrative arc onto a piece whose job requires a plain reference structure.
-- **Arc A: Framework article (4 beats).** Use when teaching one checked marketing framework:
-  1. **Beat 1 (Frustration / 苛立ち):** The peer narrator (社内マーケター) faces a concrete, repeatable quality failure when fixing plain-AI output in a real weekday marketing task. Opens with an inner-thought or felt work moment before any framework term appears.
-  2. **Beat 2 (Research / 調べる):** The narrator investigates why that specific failure happens and identifies the checked marketing framework that addresses it, stating its parts and decision rule faithfully to its source.
-  3. **Beat 3 (Reverse-engineer / スキル化):** The narrator reverse-engineers the framework into a repeatable skill (explicit inputs, ordered steps, decision rules, and quality checks) without altering or inflating the framework's claims. This beat carries the strategic critical core.
-  4. **Beat 4 (Deliverable / 効いた):** The narrator shows the working deliverable produced through the skill (and what changed versus the plain output) within the supplied facts, closing on one concrete practice step for the reader's own work.
-- **Arc B: Case study article (5 beats).** Use when explaining one recent marketing case:
-  1. **Beat 1 (Excitement / わくわく):** The peer narrator opens on a recent marketing case and the concrete detail that sparked genuine curiosity, before any explanation or framework label appears.
+Choose the narrative method from the article’s job and findings. Record which finding supports the choice. For Arc A or B cover each causal function in order without mixing arcs. Beats are analysis steps, not a quota of sections, scenes or outputs. Derive the published structure from reader need. Use the non-narrative order when a story adds nothing.
+- **Arc A: Framework article (4 beats).** Use when teaching one checked framework:
+  1. **Beat 1 (Frustration / 苛立ち):** The narrator encounters the specific obstacle evidenced in the reader’s task. Establish why it matters before introducing a framework. Never invent inner thoughts or scenes for the opening.
+  2. **Beat 2 (Research / 調べる):** The narrator investigates why that specific failure happens and identifies the checked framework that addresses it, stating its parts and decision rule faithfully to its source.
+  3. **Beat 3 (Application / 当てはめる):** The narrator shows how to apply the framework to the actual decision (explicit inputs, ordered steps, decision rules, and quality checks) without altering or inflating the framework's claims. This beat carries the strategic critical core.
+  4. **Beat 4 (Deliverable / 効いた):** The narrator shows the working deliverable supported by that application (and what changed against the evidenced starting point) within the supplied facts, closing on one concrete practice step for the reader's own work.
+- **Arc B: Case study article (5 beats).** Use when explaining one documented case:
+  1. **Beat 1 (Excitement / わくわく):** The peer narrator opens on a documented case and the concrete detail that sparked genuine curiosity, before any explanation or framework label appears.
   2. **Beat 2 (Question / 知りたい):** The narrator states the single focused question the article will answer and names what cannot yet be explained from surface observation alone.
-  3. **Beat 3 (Research / 調べる):** The narrator researches candidate marketing frameworks and selects the checked framework that can test that question against the verified case record.
-  4. **Beat 4 (Reverse-engineer / スキル化):** The narrator turns the framework into a repeatable skill (inputs, steps, checks) so the analysis can be re-run on the reader's own work, not only admired as hindsight.
-  5. **Beat 5 (Explanation / 説明できた):** The narrator walks through the case using the skill to explain how the mechanism worked, staying strictly inside the verified case record and capping claims at single-case mechanism illustration.
+  3. **Beat 3 (Research / 調べる):** The narrator researches candidate frameworks and selects the checked framework that can test that question against the verified case record.
+  4. **Beat 4 (Application / 当てはめる):** The narrator applies the framework to the documented decision (inputs, steps, checks) so the analysis can be re-run on the reader's own work, not only admired as hindsight.
+  5. **Beat 5 (Explanation / 説明できた):** The narrator walks through the case using the method to explain how the mechanism worked, staying strictly inside the verified case record and capping claims at single-case mechanism illustration.
 - **Non-narrative governing order:** When the article is an institutional statement, FAQ, or pure checklist, record `Non-narrative` here and hand straight to `article-outline-ja` (`結論先行型` or `手順・思考順型`).
 
 Field 3. Beat-by-beat narrative blueprint (causal and role audit):
 Produce a beat table with one row per beat of the selected arc. Every row MUST specify:
 1. **Beat number and job:** the exact beat from Field 2.
 2. **Causal link from previous beat (`story-spine` check):** why this beat happens because of the prior beat (mark Beat 1 as `Opening trigger`; never insert coincidences; verify that the final beat resolves Beat 1's tension and contrasts with the starting state).
-3. **Hero-and-guide stance (`storybrand-sb7` check):** confirm the reader remains the hero of their own weekday work while the narrator acts as a peer guide (empathy + verifiable proof, never a boastful hero).
-4. **Structural role (`strategy-as-a-story` & `strategic-narrative-and-pr-story` check):** name which layer this beat serves (Old Game friction, Structural Enemy, Framework pivot, Critical Core skill-building, or New Game proof) and note why swapping its order breaks reader comprehension.
+3. **Hero-and-guide stance (`storybrand-sb7` check):** confirm the reader remains the hero of their own situation while the narrator acts as a peer guide (empathy + verifiable proof, never a boastful hero).
+4. **Structural role (`strategy-as-a-story` & `strategic-narrative-and-pr-story` check):** name which layer this beat serves (Old Game friction, Structural Enemy, Framework pivot, Critical Core choice, or New Game proof) and note why swapping its order breaks reader comprehension.
 5. **Evidence slot and fact state:** exact verified fact, completed framework field, or explicit `架空の例` marker. No beat may sit without an evidence slot or an explicit `架空の例` label.
 
 Field 4. Japanese editorial craft and H2 mapping:
 - **Opening 120-character hook lock:** draft the opening beat plan so it satisfies `japanese-note-channel` Mode 1 (statement, not a question; one concrete detail the reader can picture or check; reader's move visible in the first screen; zero greeting, zero topic announcement, zero definition-first opening).
-- **One locked running example (一貫した具体例):** name the single realistic Japanese corporate marketing scenario or case carried across all beats. Never introduce a second competing example.
+- **One locked running example (一貫した具体例):** name the realistic scenario or case grounded in the reader evidence carried across all beats. Never introduce a second competing example.
 - **Reconciliation with `article-outline-ja` governing order:** state whether the article body uses `手順・思考順型` (default for Arc A and Arc B narrative flow) or `結論先行型` (when a verdict-first summary paragraph sits in the opening 120 characters before the beats unfold) and explain the choice in one sentence.
-- **H2 mapping table:** map each beat to a plain-Japanese working H2 heading that states one concrete conclusion or named content.
+- **H2 mapping table:** associate each beat with the plain-Japanese heading or passage that carries it. Group beats when they answer the same reader question. Each heading names a concrete conclusion or content.
   - **Supplied-outline preservation rule:** if `japanese-note-channel` Mode 1 or `article-outline-ja` has already locked H2 headings, keep those headings intact and map the beats onto them. Never silently overwrite a supplied outline.
-- **Closing practice step (自分の仕事で試す):** specify one concrete action the reader can run this week, written as **verb + named object + small limit**, derived strictly from the framework or skill in the article.
+- **Closing practice step (自分の仕事で試す):** specify one concrete action the reader can take at the relevant moment, written as **verb + named object + small limit**, derived strictly from the framework or skill in the article.
 
 Field 5. Evidence, fabrication, and claim-ceiling audit:
 - **Created-scene ledger:** list every illustrative scene or before/after example created for teaching and confirm each is labeled `架空の例` at the point it appears. Zero invented company results, customer quotes, or statistics.
@@ -85,7 +87,7 @@ END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - Every beat in Field 3 passes the causal-link check (no coincidences, ending contrasts with opening).
-- Reader is hero; narrator is peer guide (no boastful brand-as-hero phrasing, no `私たちは` in Note story voice).
+- Reader is hero; narrator is peer guide (no boastful brand-as-hero phrasing, voice and self-reference match the dated contract).
 - Arc A has exactly 4 beats or Arc B has exactly 5 beats; arcs are never mixed.
 - Supplied H2 headings from `japanese-note-channel` Mode 1 are preserved, never silently replaced.
 - One locked running example only; every created scene labeled `架空の例`; zero invented numbers, quotes, or company outcomes.
@@ -112,13 +114,13 @@ No extra beats beyond Arc A (4 beats) or Arc B (5 beats), no unverified claims, 
 - D6: Leaking manga panel/shot instructions, AI model/vendor names, em dashes, or internal IDs into prose blueprints.
 
 ## F8 Reader layers
-Order ①, ②, ③. ① three-line plain summary (at most 2 numbers). ② Fields 1 to 7 in fixed order, ending with `Credit: Library maintainers`. ③ plain block: 結論 / なぜ / 次にやること (up to 3 steps, this week, in scope) / スタッフへの伝え方. At most 3 specialist terms in ① and ③, explained at first use.
+Order ①, ②, ③. ① brief plain summary. ② Fields 1 to 7 in fixed order, ending with `Credit: Library maintainers`. ③ plain block: 結論 / なぜ / 次にやること (relevant steps in scope) / スタッフへの伝え方. Explain necessary terms in ① and ③ at first use.
 
 ## F9 Internal self-check gate
 Check F3, F4, F5, F6, F7, and F8 before delivery; record pass/fail with build; a failed gate stops delivery until fixed.
 
 ## F10 Test hooks
-Verify (a) Arc A 4-beat causal chain and `架空の例` labeling on a B2B corporate framework explainer, (b) Arc B 5-beat single-case causal ceiling on a recent marketing case, (c) supplied-outline preservation when Mode 1 headings are provided, and (d) `aid_doc_check.py` v2.0 exit 0. Never copy test hooks into reader outputs.
+Verify (a) Arc A 4-beat causal chain and `架空の例` labeling on a B2B corporate framework explainer, (b) Arc B 5-beat single-case causal ceiling on a documented case, (c) supplied-outline preservation when Mode 1 headings are provided, and (d) `aid_doc_check.py` v2.0 exit 0. Never copy test hooks into reader outputs.
 
 ## F11 No leakage
 No internal tags, internal IDs, gate language, or builder commentary in reader output.
@@ -129,8 +131,8 @@ New version beside old, never shorter. Strictly model-agnostic and tool-agnostic
 ## Procedure
 1. Lock Field 1 from the supplied framework run or verified case record, reader CEP, core takeaway, and active voice contract; hold if required evidence grounding is missing.
 2. Select exactly one arc at Field 2 (Arc A 4-beat Framework, Arc B 5-beat Case Study, or Non-narrative).
-3. Build the Field 3 beat table, verifying causal links (`story-spine`), reader-hero / peer-guide roles (`storybrand-sb7`), irreversible sequence and critical-core skill step (`strategy-as-a-story`), and World Shift / Structural Enemy framing (`strategic-narrative-and-pr-story`).
-4. Lock Field 4 Japanese editorial craft: 120-char concrete opening plan, one running example, governing-order reconciliation, H2 mapping (preserving any supplied Mode 1 headings), and one closing Monday-morning practice step.
+3. Build the Field 3 beat table, verifying causal links (`story-spine`), reader-hero / peer-guide roles (`storybrand-sb7`), irreversible sequence and critical choice (`strategy-as-a-story`), and World Shift / Structural Enemy framing (`strategic-narrative-and-pr-story`).
+4. Lock Field 4 Japanese editorial craft: 120-char concrete opening plan, one running example, governing-order reconciliation, H2 mapping (preserving any supplied Mode 1 headings), and a closing practice step the reader can perform.
 5. Run the Field 5 evidence, `架空の例` fabrication, and single-case causal-ceiling audit, listing claims left out.
 6. Confirm the Field 6 prose-first and optional visual-companion boundary (`business-manga-explainer-ja` handoff only when requested).
 7. Record the Field 7 downstream handoff chain and run the F4 self-check before delivery.

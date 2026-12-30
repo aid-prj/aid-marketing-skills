@@ -2,9 +2,24 @@
 <style>/*__DESIGN_TOKENS_ROOT__*/
 @media print{.design-reason{display:none}}
 body{margin:0;background:var(--color-bg)}main{max-width:960px;margin:0 auto;padding:16px;background:var(--color-bg);color:var(--color-ink);font:13px/1.6 var(--font-primary)}h1{font-size:19px;margin:0}h2{font-size:14px;font-weight:500;margin:0 0 4px}small,dt{color:var(--color-secondary-label);font-size:11px}header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}section{border-top:1px solid var(--color-ink);padding:8px 0 6px}#t{border-top:3px solid var(--color-accent);margin:10px 0}#t h2{color:var(--color-accent)}#t dl{display:grid;grid-template-columns:64px 1fr;gap:2px 8px}dl,dd{margin:0}dd{margin-bottom:6px}.g{display:grid;gap:12px 18px;margin-bottom:12px}.c3{grid-template-columns:repeat(3,1fr)}.c4{grid-template-columns:repeat(4,1fr)}@media(max-width:640px){.c3,.c4{grid-template-columns:1fr}}</style>
+<style>
+main{overflow-wrap:anywhere}
+.evidence{font-size:1rem;line-height:1.6}
+.evidence dt{font-size:inherit;font-weight:600;color:inherit}
+@media screen and (max-width:48em){
+ main{font-size:1rem}main small,main dt,main .n{font-size:.9rem}
+ .f{grid-template-columns:minmax(0,1fr)}
+ .w table,.w tbody,.w tr,.w td{display:block;min-width:0;width:auto}
+ .w tr:first-child,.w td:empty{display:none}
+ .w td::before{display:block;content:attr(data-column);font-weight:600}
+ .w td.s,.w td.a{white-space:normal;text-align:start;font-size:inherit}
+}
+</style>
 <main id="m"></main><div class="design-reason" id="design-reason"></div>
 <!-- Chat copy of brand-holotype-sheet.html: same boxes, order, per-run theme, credit. Replace null below with the sheet data and change nothing else.
 Keys: optional theme (see resolveTheme), brand, date (YYYY-MM-DD), taigi{vision,mission,value,role}, market{category_market,benefit_market}, target{brand_target,promotion_target}, benefit, equity, personality, icon, function_performance. Finished values only, no placeholder or disclaimer marks. -->
+<!-- For chat add top-level decisions: [{field, choice, source, reason, rejected, impact}].
+     Use strings in the reader's language. For A4 use the original sheet data and show these notes beside the PNG in chat. -->
 <script id="data" type="application/json">null</script>
 <script>
 // Supply a fresh theme per sheet. Explain each choice from this brand's objective
@@ -57,5 +72,15 @@ box(g,"ターゲット消費者",[["ブランド・ターゲット",a.brand_targ
 box(g,"ベネフィット",[["",d.benefit]]);
 const f=el(m,"div",null,"g c4");
 for(const[n,v]of[["エクイティ",d.equity],["パーソナリティ",d.personality],["アイコン",d.icon],["機能・性能",d.function_performance]])box(f,n,[["",v]]);
+const fields = ["field","choice","source","reason","rejected","impact"];
+const captions = d.lang==="en" ? ["Field","Choice","Evidence","Why","Rejected","What changes"] :
+ ["項目","選んだ案","根拠","理由","見送った案","変えた場合の影響"];
+const decisions = Array.isArray(d.decisions) ? d.decisions : [];
+const evidenceRows = decisions.flatMap(item=>fields.map((key,j)=>[captions[j],String(item?.[key]??"").trim() || (d.lang==="en"?"Unverified":"未確認")]));
+if(evidenceRows.length){
+ const notes=box(m,d.lang==="en"?"Decisions":"判断の根拠",evidenceRows);
+ notes.classList.add("evidence");
+}
+
 el(m,"small","Brand Holotype Model：音部大輔 (Daisuke Otobe), Coup Marketing Company　『The Art of Marketing マーケティングの技法』（宣伝会議、2021年）に基づく");
 </script></html>

@@ -6,16 +6,14 @@ description: "Run the three-stage verification loop for a Perception Flow Model:
 
 # Perception Flow Three-Stage Verification
 
-## Run from whatever you are given (overrides every stop below)
+## Run from whatever you are given
 
-This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
-
-1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
-2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
-3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
-4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
-5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
-6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+1. Start with available material. On new work the front door confirms the problem once. Skip if answered, continuing or urgent. Then keep drafting without waiting for more answers or sign-off. Treat later intake prompts as research tasks. Derive output counts from the request and findings, overriding preset quotas for options, summaries and plans. Keep method structure, safety and evidence checks.
+2. Research before choosing. Use a product feature only when supplied or confirmed for this offer. Check it before the first suggestion too. A category pattern or competitor is not proof.
+3. Fill missing upstream work in order. Reuse approval only within its recorded scope. A new record or assumption is draft input, never approval or consent.
+4. Record estimates as 推定 with basis and verification steps. Leave unconfirmed claims out of copy and sheets.
+5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
+6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
@@ -67,6 +65,16 @@ If the request is only to choose between a customer journey map and a Perception
    - Backstop: every post-launch learning item must explicitly separate `Mechanism` (reusable consumer causality) from `Intervention` (repeatable or improvable team lever) and state the exact change for Cycle 2.
 
 ## Procedure
+
+### Evidence to collect for each phase
+
+Apply 音部大輔『ブランディングの文法』第7章 to the marketing activity. Keep the same model revision, learning objective and transition identifiers across phases. Start with available records and prepare the complete plan. For a phase that has not happened, specify what to observe, who will check it, when, the decision threshold and the action it would change. Never turn a plan into a measured finding or require a reply to finish the draft.
+
+- **Before.** Reconstruct the path of actual loyal users, from prior habit and the episode that started the search, through first interest, media encountered, purchase trigger, first impression and use, to satisfaction, attachment, what losing the brand would change and what they shared with whom. Compare the sequences across people. Look for a common perception change and the closest non-users by situation, motivation and desired benefit. Separate what people experienced from the stimuli the team must still design. Treat logs as observable behaviour and mark inferred motives. With no loyal users, specify the test and leave the hypothesis unverified. For a large commitment, pretest comprehension, change in intention, delayed recall and the relevant product, price and distribution experience. Before execution exists, test the proposed motive, benefit and price together.
+- **During.** Identify the earliest responders and compare their expected and observed path against the same denominator and time window. Separate delivery, quality and response before changing volume or clarity. Specify a warning threshold, the person acting on it and what to change. Check whether a local signal holds for later responders. Revisit the strategy if the objective or total available resources changed materially.
+- **After.** For each supported result, connect the stimulus actually delivered to the perception, observed action and outcome. Identify evidence for each link, plausible competing explanations and how to distinguish them. Do not infer causation from sequence alone. Compare delivery with the brief. Record the reusable mechanism separately from the team's intervention, then record what to keep, what to change, who will try it next and the next test. Feed lessons into procedures without assigning personal credit or blame.
+
+A campaign result, a reader simulation and an independent inspection of the artifact answer different questions. None substitutes for either of the others.
 
 1. **Validate inputs and select stage(s)** (`PRE_LAUNCH`, `IN_FLIGHT`, `POST_LAUNCH`, or `FULL_PLAN`). Return `HOLD: Research Required` if required evidence is missing.
 2. **If Pre-Launch:** check loyalist archetype fit, score 4P stimulus quality per transition against Action Standards, and issue Go / Fix-Stimulus / No-Go report.

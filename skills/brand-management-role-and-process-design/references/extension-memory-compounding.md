@@ -9,4 +9,6 @@ Source: 音部大輔『ブランディングの文法 意味と市場の創造�
 4. **Measure the investment:** compare the investment with the effect gained. Include measures of brand recognition and meaning, and judge changes over time against the brand's own previous results and against competitors (pp. 84-85).
 5. **Check meaning continuity:** apply [brand-holotype T5.4](../../brand-holotype/references/rules.md#t54-meaning-continuity-and-name-only-renewal) and include its result in the extension decision.
 
+For the message shared over time, check whether people recognise the same benefit and personality. At each touchpoint choose the content and wording for its particular perception change. No verbatim match across touchpoints is required. See [transition design](../../perception-flow/references/writing-stimuli.md#移行ごとの刺激と媒体) (音部大輔『ブランディングの文法』第6章).
+
 Hand off a short investment record: carried-over meaning, reused and new customer memories, connection to price and profit, activity cost, measurement plan, missing evidence, and the T5.4 result. Mark estimates and unknowns; do not invent financial figures.

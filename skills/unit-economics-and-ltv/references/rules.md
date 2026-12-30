@@ -1,5 +1,5 @@
 
-> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+> **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
 ## F1 Header block
 FW ID: unit-economics-and-ltv | Framework: Unit Economics and LTV | Author credit: David Skok, in the exact credit line at F3 | Skill version: v0.1.9 | Master: unit-economics-and-ltv Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
@@ -40,6 +40,8 @@ No tags, IDs, gate language, or builder commentary in reader output.
 New version beside old, never shorter. Master Index not edited.
 
 ## Terminal output: Filled framework slide image (Dual-Mode: Markdown Default + Optional PNG) / 最終出力：フレームワーク画像（デュアルモード：Markdown標準＋任意PNG）
+
+These modes cover the memo and any additional summary only. Each framework used still requires its filled picture inline. Text completion applies only to the memo. Continue urgent work even if image delivery remains open.
 
 **DUAL-MODE OUTPUT (Markdown default; PNG optional / デュアルモード出力：Markdown標準・PNG任意):**
 **Dual-mode delivery rule (デュアルモード出力ルール):** Deliver the complete, copy-pasteable structured Japanese Markdown summary table/card as the primary deliverable (always complete and valid in text-only runtimes; never mark a run `BLOCKED` or `INCOMPLETE` solely because image rendering is unavailable). When image rendering is available and requested, optionally also render a clean 1-page visual-summary `PNG` matching the Markdown output.

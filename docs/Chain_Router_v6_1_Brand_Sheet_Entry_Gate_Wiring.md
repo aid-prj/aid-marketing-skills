@@ -1,6 +1,6 @@
 # Chain Router v6.1 Brand Sheet Entry Gate Wiring (Additive Addendum to Router v6)
 
-> **Run-on rule (2026-12-29):** the stops, holds and approval waits below do not stop a run. See Section 0R of [the chain router](./Marketer_Problem_Spectrum_Chain_Router_v6.md).
+> **Run-on rule (2026-12-29):** continue the working draft. Preserve the status of every hold, authorization and consent check. See Section 0R of [the chain router](./Marketer_Problem_Spectrum_Chain_Router_v6.md).
 
 **Update for Router v6.0.48 (2026-12-29):** Objective: current wiring points to the current router. Router v6.0.48 rewrites Section 0S as method only: each framework sets its research questions and the reasons come from the run's finds. The per-piece brief contracts are unchanged.
 
@@ -226,6 +226,8 @@ HandoffContract
   reject_route: any verdict other than PASS: do not start Stage 4; follow C5-BS-03
   owner_gate: none
 ~~~
+
+For C5, C5-Lite and the Lightweight bridge, every C5-BS-03 return to C2 Stage 5 follows [Section 0B](Marketer_Problem_Spectrum_Chain_Router_v6.md#0b-strategy-before-every-brand-sheet). Check or complete the six strategy decisions first, then market, target, benefit, the written brand sheet and Perception Flow Model. Reuse approved work and mark estimates 推定. Preserve each formal hold through the draft. Check the current flow before handing it to the brief.
 
 ### 4.3 Contract C5-BS-03: missing or incomplete sheet, HOLD and route to C2 Stage 5
 

@@ -1,5 +1,5 @@
 
-> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+> **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
 ## F1 Header block
 
@@ -78,6 +78,8 @@ To prevent Chain C3 bottleneck fixes from turning into blind whole-page redesign
    - **Decision Journal Handoff:** Record the hypothesis, expected lift, evaluation date, and kill/rollback criterion in `decision-journal-and-kill-criteria` so Chain C11 can verify whether the fix worked or must be reverted.
 
 ## Terminal output: Dual-Mode Output (Markdown default + optional PNG visual card) / 最終出力：デュアルモード出力（Markdown標準＋任意PNGカード）
+
+These modes cover the memo and any additional summary only. Each framework used still requires its filled picture inline. Text completion applies only to the memo. Continue urgent work even if image delivery remains open.
 
 **DUAL-MODE OUTPUT RULE (完了条件・デュアルモード出力ルール / UX-LIB-01):**
 A run of `landing-page-section-blueprint` operates in **Dual-Mode Output**:

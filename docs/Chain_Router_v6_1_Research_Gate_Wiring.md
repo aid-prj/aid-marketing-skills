@@ -1,6 +1,6 @@
 # Chain Router v6.1 Research Gate Wiring (Additive Addendum to Router v6)
 
-> **Run-on rule (2026-12-29):** the stops, holds and approval waits below do not stop a run. See Section 0R of [the chain router](./Marketer_Problem_Spectrum_Chain_Router_v6.md).
+> **Run-on rule (2026-12-29):** continue the working draft. Preserve the status of every hold, authorization and consent check. See Section 0R of [the chain router](./Marketer_Problem_Spectrum_Chain_Router_v6.md).
 
 **Update for Router v6.0.48 (2026-12-29):** Objective: current wiring points to the current router. Router v6.0.48 rewrites Section 0S as method only: each framework sets its research questions and the reasons come from the run's finds. The per-piece brief contracts are unchanged.
 

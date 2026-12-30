@@ -30,7 +30,16 @@ jobs:
       - name: Install Pillow (used by the visual render script)
         run: python3 -m pip install --quiet pillow
 
+      - name: Enable browser-backed render checks
+        run: |
+          python3 -m pip install --quiet playwright
+          google-chrome --version
+
       - name: Run validator tests
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Run brief acceptance checks
+        working-directory: skills/marketing-brief
         run: python3 -m unittest discover -s tests -v
 
       - name: Run Japanese Note hedge disclaimer tests

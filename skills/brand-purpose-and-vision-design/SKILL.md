@@ -2,21 +2,19 @@
 name: brand-purpose-and-vision-design
 legacy_id: brand-purpose-and-vision-design
 version: "1.1.1"
-description: "Reinterprets an organization's past heritage, present buried strengths, future societal/customer aspiration, and stakeholder recognition to draft 3 differentiated Brand Purpose and Vision options in plain Japanese Markdown with Provisional Estimate Mode fallback. Use when drafting brand purpose or vision options."
+description: "Reinterprets an organization's past heritage, present buried strengths, future societal/customer aspiration, and stakeholder recognition to draft differentiated Brand Purpose and Vision options supported by the evidence and brief in plain Japanese Markdown with Provisional Estimate Mode fallback. Use when drafting brand purpose or vision options."
 ---
 
 # Brand Purpose and Vision Design (ブランドパーパス・ビジョン設計)
 
-## Run from whatever you are given (overrides every stop below)
+## Run from whatever you are given
 
-This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
-
-1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
-2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
-3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
-4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
-5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
-6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+1. Start with available material. On new work the front door confirms the problem once. Skip if answered, continuing or urgent. Then keep drafting without waiting for more answers or sign-off. Treat later intake prompts as research tasks. Derive output counts from the request and findings, overriding preset quotas for options, summaries and plans. Keep method structure, safety and evidence checks.
+2. Research before choosing. Use a product feature only when supplied or confirmed for this offer. Check it before the first suggestion too. A category pattern or competitor is not proof.
+3. Fill missing upstream work in order. Reuse approval only within its recorded scope. A new record or assumption is draft input, never approval or consent.
+4. Record estimates as 推定 with basis and verification steps. Leave unconfirmed claims out of copy and sheets.
+5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
+6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
@@ -49,14 +47,14 @@ Before locking any final formal recommendation, executive approval, or policy co
 ## F3 MANDATORY OUTPUT RULES
 
 ### 1. Intake Pacing and Provisional Estimate Mode (UX Guardrails)
-- **1ターン目即時ドラフト（Zero-Wall Intake / Direct-Run Bypass）**: ユーザーが初回入力で主要文脈（課題・対象部門・目的のいずれか2点以上）を提供した場合、またはスキップ合図を選んだ場合は、質問だけで1ターン目を止めず、**初回から実用ドラフトを即座に出力し、末尾に確認質問を最大3問だけ添える**。初回質問のみを返すのは、文脈が極端に乏しい場合（1行の曖昧な相談のみ）に限る。
-- **3-4 questions per turn cap**: Ask at most 3 to 4 plain-Japanese questions per turn. Never dump a 10+ field intake form at once.
-- **Skip cue on every turn**: Always offer `「わからない・未調査（仮置きで進む）」` so a busy corporate marketer can keep moving without stalling.
-- **Starter intake questions (first turn, max 4)**:
-  1. 自社（または対象ブランド）の創業の原点・これまで顧客から感謝されてきた強み（過去・現在）を、思いつく範囲で教えてください。
-  2. 3〜5年後に「社会や顧客にとってこういう存在でありたい」という未来像や、経営陣が気にかけている変化はありますか？（わからない・未調査（仮置きで進む）でも可）
-  3. このパーパス・ビジョンで最も心を動かしたい相手は誰ですか？（例：全社員、主要顧客、採用候補者、取引先）
-  4. 既存の理念・社是・ブランド定義（Brand Holotype Model 等）で残すべき要素や、変えたい違和感はありますか？
+- **初回の下書き**　入口で困りごとを確認したら、短い回答でも資料を調べ、その場で下書きを進めます。確認済みの相談、続き、緊急時は聞き直しません。
+- **Intake research**: use available evidence without further intake questions. Never dump a 10+ field intake form at once.
+- **Missing evidence**: For a gap, use the existing skip cue `「わからない・未調査（仮置きで進む）」` so a busy corporate marketer can keep moving without stalling.
+- **Intake research**: Resolve the following from the records without another interview.
+  1. 自社（または対象ブランド）の創業の原点・これまで顧客から感謝されてきた強み（過去・現在）を、確認できる範囲で整理する。
+  2. 3〜5年後に「社会や顧客にとってこういう存在でありたい」という未来像や、経営陣が気にかけている変化を確認する。（わからない・未調査（仮置きで進む）でも可）
+  3. このパーパス・ビジョンで最も心を動かしたい相手を確認する。（例：全社員、主要顧客、採用候補者、取引先）
+  4. 既存の理念・社是・ブランド定義（Brand Holotype Model 等）で残すべき要素や、変えたい違和感を整理する。
 - **Provisional Estimate Mode (`【仮値・本人感覚】`) + Assumption Ledger**: If the user lacks survey data, executive transcripts, or formal org charts, produce a complete working draft immediately using `【仮値・本人感覚】` tags and attach a **仮置き前提台帳** listing every provisional assumption, how to verify it in 1-2 weeks, and whether it changes the recommended action. Never issue a hard data-wall refusal.
 - **Plain-Japanese corporate-marketer headings**: Use clear, natural Japanese headings and plain-Japanese verdict labels (`合格` / `要修正` / `保留`, `優先度：高／中／低`). Move any English audit tokens or machine metadata into an optional collapsible metadata footer at the very end.
 
@@ -69,11 +67,11 @@ Before locking any final formal recommendation, executive approval, or policy co
 Produce the following 5 copy-pasteable Japanese Markdown sections:
 1. **過去・現在・未来の再解釈シート（資源棚卸し）**:
    - 4軸整理表：(a) 過去の原点・受け継ぐ資産、(b) 現在の埋もれた強み・顧客からの実評価、(c) 未来の社会・市場変化と果たすべき役割、(d) ステークホルダー認知（顧客・社員・取引先・社会が自社に期待する意味）。
-2. **パーパス／ビジョン候補3案（対比テーブル＋推奨1案）**:
+2. **根拠のあるパーパス／ビジョン候補（対比テーブル＋推奨1案）**:
    - 各案について「パーパス一文案」「3〜5年ビジョン案」「核となる独自性」「日々の業務判断で何を捨てるか（トレードオフ）」「強みと懸念点」を対比。
    - 推奨1案の選定理由を、固有性・現実根拠・現場での語りやすさの3点で明示。
 3. **ステークホルダー別意味づけマップ**: 顧客・社員・管理職・採用候補者それぞれにとって、推奨案が何を約束し、どう翻訳されるかを表で整理。
-4. **経営層・現場の合意論点リスト**: 役員会や部門長会議で人間が議論し決定すべき論点（3〜5項目）と、合意形成時の確認質問。
+4. **経営層・現場の合意論点リスト**: 役員会や部門長会議で人間が議論し決定すべき論点と、合意形成時の確認質問。
 5. **仮置き前提台帳（Assumption Ledger）＆次工程ハンドオフ**: `purpose-statement-validity-check`（妥当性検証ゲート）への引き継ぎブロック。
 
 ### 3. Inbound and Outbound Handoff Contracts
@@ -97,7 +95,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 ```
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
-1. Did intake stay within 3-4 plain-Japanese questions per turn with an explicit `わからない・未調査（仮置きで進む）` skip cue?
+1. Did intake proceed without extra questions with an explicit `わからない・未調査（仮置きで進む）` skip cue?
 2. Are all unverified inputs tagged `【仮値・本人感覚】` and tracked in the 仮置き前提台帳 with zero fabricated metrics or quotes?
 3. Are all headings and verdict labels written in plain Japanese suitable for a corporate marketer and executive stakeholder?
 4. Is the human-led boundary clearly stated where live facilitation, interviews, HR policy, or executive sign-off is required?
@@ -115,7 +113,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 
 ## F7 Deviation classes
 - **重大逸脱 (Major)**: Fabricating employee quotes/survey data; issuing a hard stop when inputs are incomplete instead of using Provisional Estimate Mode; naming specific AI models, vendors, or agencies; omitting the human-led boundary for live interpersonal work.
-- **軽微逸脱 (Minor)**: Exceeding 4 questions in a single intake turn; leaving untranslated English jargon in main headings; omitting the Assumption Ledger verification owner.
+- **軽微逸脱 (Minor)**: Requiring another intake answer during drafting; leaving untranslated English jargon in main headings; omitting the Assumption Ledger verification owner.
 
 ## F8 Reader layers
 - **Layer 1（役員・部門長向け1画面稟議要約・60秒スキャン／600〜750字目安）**: 結論、案A vs 案Bまたは「やらないこと・工数トレードオフ」、Yes/No判断依頼文、事前根回しメモ2行、想定反論と切り返し、来週月曜の初手（担当・期限）。見出しは自然な日本語のみ。
@@ -140,15 +138,15 @@ Place internal status tags only inside an optional collapsed block at the end of
 - All changes require passing `aid_doc_check.py` v2.0 (exit 0) and maintaining `LEGACY_ID_MAP.csv` sync with zero duplicates.
 
 ## Procedure
-1. Collect past/present/future context and target stakeholders via max 4 plain-Japanese questions with skip cue.
+1. Collect past/present/future context and target stakeholders via resolve from evidence and record gaps.
 2. Build the Past-Present-Future-Stakeholder reinterpretation table, marking missing heritage or customer facts as 【仮値・本人感覚】.
-3. Draft 3 genuinely distinct Purpose + Vision options (e.g., Customer-Transformation lens, Societal-Role lens, Craft/Capability lens) so executives can debate real strategic choices rather than cosmetic word swaps.
+3. Draft genuinely distinct Purpose + Vision options (e.g., Customer-Transformation lens, Societal-Role lens, Craft/Capability lens) so executives can debate real strategic choices rather than cosmetic word swaps.
 4. Define explicit 'what we will NOT do' decision boundaries for each option to prevent hollow slogans.
 5. Map stakeholder meaning and executive discussion points, then package the Assumption Ledger and handoff to purpose-statement-validity-check.
 
 ## Elements
 - 過去・現在・未来の再解釈シート
-- パーパス／ビジョン候補3案の対比テーブル＋推奨1案
+- 根拠のあるパーパス／ビジョン候補の対比テーブル＋推奨1案
 - ステークホルダー別意味づけマップ
 - 経営層・現場の合意論点リスト（人間決裁項目）
 - 仮置き前提台帳＆次工程ハンドオフ

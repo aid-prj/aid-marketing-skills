@@ -17,6 +17,7 @@ Checks:
 
 Exit codes: 0 PASS, 1 FAIL, 2 usage error.
 """
+import hashlib
 import argparse
 import json
 import os
@@ -129,6 +130,32 @@ def lint_file(path, tokens, mode="standard"):
                     "message": f"Primary font family not in approved {mode} tokens: {name}",
                 })
 
+    # Roles in the generated block must match the run, even through aliases.
+    palette = {"--color-" + key.replace("_", "-"): value for key, value in colors.items()}
+    for block in ROOT_BLOCK_RE.findall(text):
+        for key, val in re.findall(r"(--[\w-]+)\s*:\s*([^;{}]+)", block):
+            if key.startswith("--color-") and (
+                    not HEX_RE.fullmatch(val.strip()) or not isinstance(palette.get(key), str)
+                    or norm_hex(val.strip()) != norm_hex(palette[key])):
+                violations.append({"code": "COLOR_ROLE_MISMATCH", "message": f"Confirm {key} against the selected surface tokens."})
+    # A later declaration in another selector cannot validate an earlier override.
+    declarations = {}
+    for key, val in re.findall(r"(--[\w-]+)\s*:\s*([^;{}]+)", text):
+        declarations.setdefault(key, []).append(val.strip())
+    def check_binding(value, kind, trail):
+        use = re.fullmatch(r"var\(\s*(--[\w-]+)\s*\)", value.strip())
+        if not use:
+            return False
+        key = use[1]
+        if key in trail:
+            return False
+        if kind == "font" and key == "--font-primary":
+            return True  # Device default when no brand font is supplied.
+        if kind == "color" and key in palette:
+            return all(isinstance(palette[key], str) and HEX_RE.fullmatch(val)
+                       and norm_hex(val) == norm_hex(palette[key]) for val in declarations.get(key, []))
+        return key in declarations and all(check_binding(val, kind, trail | {key}) for val in declarations[key])
+
     has_token_usage = bool(TOKEN_MARKER_RE.search(text))
     if not has_token_usage:
         violations.append({
@@ -158,6 +185,29 @@ def lint_file(path, tokens, mode="standard"):
         })
     css = re.sub(r"<script\b.*?</script>", "", rules_only, flags=re.S | re.I)
     css = re.sub(r"""style\s*=\s*(["'])(.*?)\1""", r"{\2}", css, flags=re.S | re.I)
+    for kind, pattern in (("color", COLOR_DECL_RE), ("font", FONT_FAM_RE)):
+        for item in pattern.finditer(css):
+            value = item[item.lastindex]
+            if kind == "font" and item[1].lower() == "font":
+                value = re.sub(r"^.*?\b\d+(?:\.\d+)?(?:px|pt|em|rem|%)(?:/[^\s]+)?\s+", "", value)
+            for ref in CSS_VAR_RE.findall(value):
+                if not check_binding(ref, kind, set()):
+                    violations.append({"code": "UNRESOLVED_TOKEN", "message": f"Resolve {ref} to the current {kind} role."})
+    for border in re.findall(r"(?:^|[;{\s])(?:border(?:-(?:top|bottom|right|left))?|outline)\s*:\s*([^;}]+)", css, re.I):
+        for ref in CSS_VAR_RE.findall(border):
+            key = re.search(r"--[\w-]+", ref)[0]
+            # Border width and style are legitimate non-color variables.
+            if (not check_binding(ref, "color", set()) and not (
+                    key in declarations and all(re.fullmatch(
+                        r"0|(?:\d*\.)?\d+(?:px|rem|em|pt|vw|vh)|none|hidden|solid|dashed|dotted|double|groove|ridge|inset|outset|thin|medium|thick",
+                        val, re.I) for val in declarations[key]))):
+                violations.append({"code": "UNRESOLVED_TOKEN", "message": f"Check the border or outline token {ref}."})
+        value = CSS_VAR_RE.sub("", border)
+        words = re.findall(r"(?<![\w-])[a-z]+\b", value.lower())
+        if any(word not in {"none","hidden","solid","dashed","dotted","double","groove","ridge","inset","outset",
+                            "transparent","currentcolor","inherit","unset","initial","medium","thick","thin","important",
+                            "auto","calc","rem","px","em","pt"} for word in words):
+            violations.append({"code": "HARDCODED_COLOR", "message": "Resolve border and outline colors from the supplied tokens."})
     for match in COLOR_DECL_RE.finditer(css):
         value = re.sub(r"\s*!important\s*$", "", match[1].strip(), flags=re.I)
         if value.lower() in {"none", "inherit", "transparent", "currentcolor", "unset", "initial"}:
@@ -211,6 +261,7 @@ def lint_file(path, tokens, mode="standard"):
             })
 
     return {
+        "input_digest": hashlib.sha256(json.dumps([text, tokens, mode], sort_keys=True).encode()).hexdigest(),
         "file": path,
         "surface_mode": mode,
         "reason": reason,

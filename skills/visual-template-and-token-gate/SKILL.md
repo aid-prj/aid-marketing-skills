@@ -6,16 +6,14 @@ description: "Layer 1 brand-agnostic mechanical pipeline and quality gate that p
 
 # Visual Template and Token Gate
 
-## Run from whatever you are given (overrides every stop below)
+## Run from whatever you are given
 
-This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
-
-1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
-2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
-3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
-4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
-5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
-6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+1. Start with available material. On new work the front door confirms the problem once. Skip if answered, continuing or urgent. Then keep drafting without waiting for more answers or sign-off. Treat later intake prompts as research tasks. Derive output counts from the request and findings, overriding preset quotas for options, summaries and plans. Keep method structure, safety and evidence checks.
+2. Research before choosing. Use a product feature only when supplied or confirmed for this offer. Check it before the first suggestion too. A category pattern or competitor is not proof.
+3. Fill missing upstream work in order. Reuse approval only within its recorded scope. A new record or assumption is draft input, never approval or consent.
+4. Record estimates as 推定 with basis and verification steps. Leave unconfirmed claims out of copy and sheets.
+5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
+6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
@@ -45,7 +43,7 @@ Companion skills (referenced, not duplicated):
 - `visual-copy-conciseness` (copy density and aspect-ratio conventions)
 
 ## STAC Objective
-- **Specific:** Every programmatic visual is rendered exclusively from a registered template ID importing a single `design_tokens.json`, checked against measured live desktop and mobile safe zones, compared side by side with 2 to 3 approved exemplars, and verified by an independent non-maker reviewer before being shown.
+- **Specific:** Every programmatic visual is rendered exclusively from a registered template ID importing a single `design_tokens.json`, checked against measured live desktop and mobile safe zones, compared side by side with the relevant approved reference images registered for its template, and verified by an independent non-maker reviewer before being shown.
 - **Testable:** Four mechanical checks run with deterministic exit codes (0 PASS, 1 FAIL): `scripts/token_lint.py`, `scripts/template_render.py`, automated geometry/palette/mobile-legibility checks, and `scripts/visual_gate.py`.
 - **Achievable:** Uses standard-library Python 3.9+, Pillow, and headless Chromium; any brand supplies its own Layer 2 overlay (`design_tokens.json`, `template_registry.json`, templates, and exemplars).
 - **Consistent:** Shares the 5-field visual manifest contract (`template_id`, `exemplars_compared`, `token_lint_pass`, `safe_zone_evidence`, `non_maker_review`) with the dispatch quality gate and never contradicts the companion skills above.
@@ -76,8 +74,10 @@ Freehand HTML/CSS authoring is blocked. `template_render.py` refuses to run unle
 2. Runs `token_lint.py` and aborts on any violation.
 3. Renders the PNG at exact canvas dimensions in headless Chromium and measures every visible text and logo DOM bounding box.
 4. Auto-generates desktop and mobile crop previews with the measured safe zone and any avatar/UI exclusion zones overlaid.
-5. Auto-generates a side-by-side exemplar comparison sheet placing the candidate next to 2 to 3 registered approved exemplars.
+5. Auto-generates a side-by-side exemplar comparison sheet placing the candidate next to all registered approved exemplars.
 6. Runs automated checks: rendered PNG palette conformity, all text/logo bounding boxes inside the safe zone and outside exclusion zones, and minimum text size at mobile display width (default `>= 12px` at 390px viewport). Any failure exits 1.
+
+A single approved reference supports a real side-by-side comparison. Record every reference actually used. Never duplicate a reference to fill space. When no approved reference exists, keep the comparison open, continue the draft and use first-of-type onboarding. A draft cannot serve as its own approved exemplar.
 
 ### Stage 3: Independent Non-Maker Visual Check
 Pass the rendered PNG, the safe-zone crop previews, and the side-by-side exemplar comparison sheet to a reviewer who did not produce the visual, using `generated-asset-acceptance-check` v1.0.3. Self-scoring is rejected mechanically.
@@ -85,7 +85,7 @@ Pass the rendered PNG, the safe-zone crop previews, and the side-by-side exempla
 ### Stage 4: Manifest Gate (`scripts/visual_gate.py`)
 Run `visual_gate.py MANIFEST --stage dispatch|show --registry REG --tokens TOK`.
 - `--stage dispatch` verifies a valid active `template_id` is locked before work starts.
-- `--stage show` verifies all 5 required fields: `template_id`, `exemplars_compared` (>=2 exemplars + existing sheet), `token_lint_pass` (true + existing JSON report with `pass: true`), `safe_zone_evidence` (desktop and mobile measured, existing crop previews, no clipping, mobile text size pass), and `non_maker_review` (reviewer != maker, `is_maker != true`, verdict `PASS`).
+- `--stage show` verifies all 5 required fields: `template_id`, `exemplars_compared` (a nonempty list of distinct approved references and the actual comparison sheet), `token_lint_pass` (true + existing JSON report with `pass: true`), `safe_zone_evidence` (desktop and mobile measured, existing crop previews, no clipping, mobile text size pass), and `non_maker_review` (reviewer != maker, `is_maker != true`, verdict `PASS`).
 
 See `references/registry-schema.json` for the token and registry schemas and `references/dispatch-gate-wiring.md` for wiring into the dispatch quality gate manifest.
 

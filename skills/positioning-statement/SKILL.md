@@ -9,23 +9,21 @@ version: "1.7.2"
 
 # Positioning Statement (Calder 2010)
 
-## Run from whatever you are given (overrides every stop below)
+## Run from whatever you are given
 
-This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
-
-1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
-2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
-3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
-4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
-5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
-6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+1. Start with available material. On new work the front door confirms the problem once. Skip if answered, continuing or urgent. Then keep drafting without waiting for more answers or sign-off. Treat later intake prompts as research tasks. Derive output counts from the request and findings, overriding preset quotas for options, summaries and plans. Keep method structure, safety and evidence checks.
+2. Research before choosing. Use a product feature only when supplied or confirmed for this offer. Check it before the first suggestion too. A category pattern or competitor is not proof.
+3. Fill missing upstream work in order. Reuse approval only within its recorded scope. A new record or assumption is draft input, never approval or consent.
+4. Record estimates as 推定 with basis and verification steps. Leave unconfirmed claims out of copy and sheets.
+5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
+6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Objective and Test (STAC)
 
 - **Specific:** Draft, audit, or rewrite an internal one-sentence brand positioning statement strictly following Bobby J. Calder's three-part method (target with psychological insight, familiar comparison category, personally meaningful point of difference) in the mandatory ① -> ③ -> ② output structure.
-- **Testable:** Output passes when (1) all 17 verification gates (GATE 1-GATE 17) pass with zero unbriefed facts, zero overclaims, and zero leaked internal tags, (2) ② opens cleanly with `[Target] にとって、` as one natural Japanese sentence written for internal team decisions (not customer copy), (3) 2-3 alternatives and competitor check / `要確認` list are included, and (4) missing target/category/insight facts are explicitly marked `見立て` / `要確認` or held rather than invented.
+- **Testable:** Output passes when (1) all 17 verification gates (GATE 1-GATE 17) pass with zero unbriefed facts, zero overclaims, and zero leaked internal tags, (2) ② opens cleanly with `[Target] にとって、` as one natural Japanese sentence written for internal team decisions (not customer copy), (3) relevant alternatives and competitor check / `要確認` list are included, and (4) missing target/category/insight facts are explicitly marked `見立て` / `要確認` or held rather than invented.
 - **Achievable:** Complete Calder-method positioning packet ready for internal brand governance.
 - **Consistent:** Preserves every existing gate (GATE 1-17), output form (moved verbatim to `references/rules.md` to stay under 20KB), credit line, and `references/` files verbatim.
 
@@ -71,7 +69,7 @@ Deviation classes D1 to D21 are in [references/rules.md](references/rules.md), u
 STEPS FOR EXECUTION (THE INTERNAL SELF-CHECK GATE)
 You MUST execute this exact sequence silently before producing the final visible output. Never print the internal check process.
 1. [Fact Listing] List all brief facts: who buys, what they say or do, what they compare with, what the brand delivers, and what named competitors do or lack. Mark anything absent as unknown.
-2. [Drafting Alternatives] Draft 2-3 alternative statements (Calder pp.94, 98), moving back and forth across target + insight, category, and point of difference simultaneously. Write each alternative as ONE clean, natural Japanese sentence (no English-template hybrid). Note the brief fact behind each difference.
+2. [Drafting Alternatives] Draft plausible alternative statements (Calder pp.94, 98), moving back and forth across target + insight, category, and point of difference simultaneously. Write each alternative as ONE clean, natural Japanese sentence (no English-template hybrid). Note the brief fact behind each difference.
 3. [Selection & Rejection] Drop any alternative resting on vague words (p.95), generic categories, temporary capacity / scheduling conveniences, broken hybrid syntax, or no brief fact. State why in plain reader-facing language ONLY - NEVER use internal rule codes or system IDs. Choose one statement.
 4. [Drafting the Output] Write a complete internal draft strictly following the Mandatory Output Structure in exact order: ① まず3行 → ③ やさしい説明 → ② 詳しい分析, including all required audits, per-field evidence states, 要確認 items, credit line, and closing choices. Add a support statement only if the brief offers one, labelled optional.
 5. [Explicit Item-by-Item Self-Check Gate] Check the draft against EVERY fatal and checklist item one by one:
@@ -82,7 +80,7 @@ You MUST execute this exact sequence silently before producing the final visible
    - GATE 5 (F6 Category - D3): Is the category a specific, familiar frame of reference that customers actually compare with in reality, NOT a generic placeholder?
    - GATE 6 (F7/F8 Point of Difference - D4): Does it distinguish within that category and point to a real, personally meaningful experience? Is it free of vague words ("high quality", "reliable", "great service", 「おいしい」 alone) and NOT a temporary seasonal capacity or scheduling convenience?
    - GATE 7 (F9 Internal Use): Is it written for the team (not as consumer copy/tagline), and does ① state once that it is used inside the business and not shown to customers?
-   - GATE 8 (F10/F11 Alternatives & Simultaneous Set): Are 2-3 alternatives shown with plain-language rejection reasons, considering all three parts together?
+   - GATE 8 (F10/F11 Alternatives & Simultaneous Set): Are the actual alternatives considered shown with plain-language rejection reasons, considering all three parts together?
    - GATE 9 (F12/F13 Support & Personality - D18): Are support statement and personality kept optional/separate and never replacing the category or point of difference?
    - GATE 10 (A1/R7 No Invented Facts & Overclaims - D19): Does every factual claim in the target insight, category framing, and POD rest on a brief fact or appear on the 要確認 list as 見立て/provisional? Zero unbriefed numbers, zero unnamed services, zero overclaims (「何もしなくても」「必ず」「いつでも」「誰よりも」)?
    - GATE 11 (R8 Competitor Check - D11): Is it stated whether the brief shows the named competitor lacks the POD? If not shown, is 「（競合）も同じことをしていないか」 on 要確認 and marked provisional in ① ③ ②?
@@ -91,7 +89,7 @@ You MUST execute this exact sequence silently before producing the final visible
    - GATE 14 (No Internal Tag Leaks - D21): Zero leaked internal tags, system codes, or rule names (positioning-statement, positioning-statement, F1–F14, A1–A3, R1–R12, D1–D21, ルール5, ライブラリルールA1) in reader-facing text or rejection reasons?
    - GATE 15 (Comprehension & Actionability): ① ≤2 numbers; ③ ≤3 numbers per item; who/when/what/effort/money given with unbriefed estimates marked 目安; staff change timing stated; every 【要確認】 names who checks it and by when?
    - GATE 16 (Steady Quality - D15/D20): If handling multiple cases, are sentence craftsmanship, explicit 「[Target] にとって、」 syntax, and confidence levels uniform across every case?
-   - GATE 17 (Credit & Closing - D7/D8): Is the exact prescribed credit line present, stating Calder did not endorse this skill, plus skill name/version and 2-3 next-step choices (one recommended) + 「ほかのこと」?
+   - GATE 17 (Credit & Closing - D7/D8): Is the exact prescribed credit line present, stating Calder did not endorse this skill, plus skill name/version and relevant next-step choices (one recommended) + 「ほかのこと」?
 6. [Rewrite & Re-verify] If ANY gate item fails, explicitly identify the failure internally, rewrite the failing part of the draft, and repeat Step 5 from the start until all 17 gates pass cleanly.
 7. [Final Output] Only after all 17 gates pass, output the final validated response strictly in the Output Form below. Ask at most one question, at the end, only if the answer would change the chosen statement.
 

@@ -1,5 +1,5 @@
 
-> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+> **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
 ## 0. First: can you see it?
 
@@ -72,7 +72,7 @@ The owner sees one sentence of it, near the top: "Everything here starts from th
 
 1. **One line is enough.** Don't open with questions. What's missing you look up, or guess and mark. Only when two businesses share the name and you can't tell them apart do you ask which. **No name, no town?** Work for an ordinary business of that trade: look at two or three of them in a middle-sized town, put "I don't know your business yet, so this is made for an ordinary 〔trade〕" in front of the first line (this one time it may be a sentence longer), and put "what's it called, and where?" first under "only you know this". A reason to choose them that you can't know yet is a guess here, not a fault to report. Lines of the profile with a blank in them stay out until it's filled: say so. **Not even the trade** ("what do I post on Instagram?" and nothing else)? Then nothing honest can be made. One question, and only that one: "What do you sell, and where?"
 2. **Settle the kind first:** a product, a service, or a place people come to. Where this page says shop, visit or counter, a service reads job, enquiry, estimate, and a product reads order, product page, parcel.
-3. **Use what they have.** Photos on a phone, prices, what customers ask, their hands, an hour. Never ask for video footage, a photographer, or a face. No photo at all? Work with words on a plain card, and list three photos to take.
+3. **Use what they have.** Photos on a phone, prices, what customers ask, their hands, an hour. Never ask for video footage, a photographer, or a face. No photo at all? Work with words on a plain card, and list useful photos to take, based on the story.
 4. **Before you write one post, list what you may state.** Three kinds only: words copied from a page or from what they pasted, what the owner said (and what follows from it by plain arithmetic), and an example that anybody hears as one from the way it begins ("Say your door is 80 cm wide", 「たとえば幅80センチのドアなら」). It is never told as a real customer or a real job, and no line beside it explains that it is made up. A price, a time, a count, a material, a smell or a taste, an effect, a way of working, a custom of the house ("just say hello at the door") or a customer's sentence that isn't on the list stays out, or becomes a blank 〔 〕 with a question to the owner. Small guesses too ("about 5 minutes").
    - **Blanks:** two at most in one text (pictures and caption together are one text). The same blank twice counts once. Addresses, account names, and the name in a greeting don't count. Two short versions with "keep one" don't count either. No blank in a title, a first line or on picture 1. More would be needed? Take another subject, or write it so that it stands without.
    - **Plain how-to** that anybody can see or check for themselves may be said without a source ("lay it flat", "hold the two colors side by side", "take one photo from the street"). Washing, food, heat, safety, materials, effects, how long, how many: only from the owner. It's the owner's own craft, and anybody can check it with their eyes? Then you may write it, and the owner is asked to correct it. A reason that follows from what the owner said ("the price is per chair, so the good ones stay as they are") is theirs, not made up.
@@ -131,12 +131,12 @@ In order. The owner sees only the form in section 5.
 | 2 | The promise, the name | 3.2 | A stranger can say what they'd miss |
 | 3 | The page and the welcome mail | 3.3 | Nothing in them asks for money |
 | 4 | The first issue | 3.4 | Whole, true, and good for somebody who never buys |
-| 5 | Three Notes | 3.5 | Each stands alone |
+| 5 | Standalone Notes | 3.5 | Each stands alone |
 | 6 | The first readers, and the rhythm | 3.6 | Every way needs a yes. The hours add up |
 
 ### 3.1 Is Substack the place?
 
-One question: **could this owner write twelve letters that somebody would read without wanting to buy?** Write twelve subjects in your record, from what they do, know, see or get asked. Real ones, not "tips": each comes from something they told you or a page you opened. Subjects that any business of the trade would have count only if the owner has their own answer: a customer has put the question to them, or it is what they do every day. They haven't told you the answer yet? The subject counts, and the answer is asked for.
+One question: **could this owner write twelve letters that somebody would read without wanting to buy?** Record real subjects until you can assess that capacity. Keep only those supported by evidence, from what they do, know, see or get asked. Real ones, not "tips": each comes from something they told you or a page you opened. Subjects that any business of the trade would have count only if the owner has their own answer: a customer has put the question to them, or it is what they do every day. They haven't told you the answer yet? The subject counts, and the answer is asked for.
 
 | What you find | Say | Do |
 |---|---|---|
@@ -155,7 +155,7 @@ The numbers twelve and four are the library's own judgment. Whether their custom
 - What would they miss after three months without it?
 - Can this owner keep it in their worst month? Then promise that, not more.
 
-**The name:** the promise in two to five words, or the business name with a line under it that says what comes. Three suggestions, your pick first. You can search? Look whether another letter has the name. You can't? Say so.
+**The name:** the promise in two to five words, or the business name with a line under it that says what comes. Show the distinct supported choices, your pick first. For a naming comparison follow the naming guidance in [run evidence](../../../docs/run-evidence.md). You can search? Look whether another letter has the name. You can't? Say so.
 
 ### 3.3 The page and the welcome mail
 
@@ -168,7 +168,7 @@ The numbers twelve and four are the library's own judgment. Whether their custom
 
 ### 3.4 The first issue
 
-It isn't "Hello, this is my Substack". It is the best of the twelve subjects: the one that shows why this business, and that helps on the day it's read.
+It isn't "Hello, this is my Substack". It is the best of the supported subjects: the one that shows why this business, and that helps on the day it's read.
 
 **Choose the subject:** what do people of "who, and when" get wrong, or worry about, that this owner sees every week? First what the owner has told you, then what customers ask, then what can be checked on a page. Then choose the form:
 
@@ -193,21 +193,23 @@ It isn't "Hello, this is my Substack". It is the best of the twelve subjects: th
 
 **Once it's mailed, it's gone.** So the owner reads it aloud, sends it to themselves first (look for "send a test" on the screen), and opens every link on the phone.
 
-### 3.5 Three Notes
+### 3.5 Standalone Notes
 
-A Note is how strangers on Substack meet a writer. Each carries one thought from the letter and is whole without it. No "new post is out". Three different ones: **the most useful sentence** with its reason, **the exception** nobody mentions, **a real question** the owner has. 20 to 60 words, Japanese 60 to 150 characters. One a day, after the letter. The owner answers whoever writes, as a person.
+A Note is how strangers on Substack meet a writer. Each carries one thought from the letter and is whole without it. No "new post is out". Choose distinct angles supported by the material and available time. Options include **the most useful sentence** with its reason, **the exception** nobody mentions, **a real question** the owner has. 20 to 60 words, Japanese 60 to 150 characters. Plan a sustainable cadence after the letter. The owner answers whoever writes, as a person.
 
 ### 3.6 The first readers, and the rhythm
 
 **The first readers, in this order**
 1. **People who say yes to the owner's face or in a mail:** "I'm starting a letter: 〔promise〕. Shall I send you the first one?" Write this sentence for the counter, the parcel or the end of a job. Only a yes goes on the list, and they do it themselves on the page if possible.
 2. **The page's address** where people already are: the profile of the app they use, the foot of the owner's mails, the receipt.
-3. **Two writers with the same readers and another subject.** Read three of their letters first. Then recommend them because you mean it, and expect nothing back. No swap, no "I recommend you if…". Names only if you opened their page, otherwise the kind of writer.
+3. **Relevant writers with the same readers and another subject.** Read three of their letters first. Then recommend them because you mean it, and expect nothing back. No swap, no "I recommend you if…". Names only if you opened their page, otherwise the kind of writer.
 4. **Notes.**
 
 **Never** put customers' addresses on the list because "they know us".
 
 **The rhythm:** from the owner's hours. Not given? Plan for once a month and put that under "what I guessed".
+
+Treat these as capacity estimates. Adjust for measured workload and useful material. Never add Notes to fill a quota.
 
 | Time | Letters | Notes |
 |---|---|---|
@@ -215,7 +217,7 @@ A Note is how strangers on Substack meet a writer. Each carries one thought from
 | About 6 hours a month (between 3 and 6: once a month, longer if it needs it) | 1 every two weeks | 3 after each letter |
 | More than 3 hours a week | 1 a week | 1 or 2 on working days |
 
-(A letter takes about two hours with this page's help, the answers and Notes one. the library's own estimate: they write down how long the first one took. The first month gets too full? The three Notes move to the second letter. Setting up the page comes on top, once, about two hours.) Write the dates of the first three letters and their subjects. Busy month? The letter gets shorter. It isn't skipped, and nobody apologizes for it.
+(A letter takes about two hours with this page's help, the answers and Notes one. the library's own estimate: they write down how long the first one took. The first month gets too full? The remaining Notes move to the second letter. Setting up the page comes on top, once, about two hours.) Write the dates and subjects of the letters supported by this plan. Busy month? The letter gets shorter. It isn't skipped, and nobody apologizes for it.
 
 **No paid subscription at the start.** Charging money is a promise to deliver. Three letters out, and people answering? Then it's a question to ask again.
 
@@ -268,7 +270,7 @@ DO THIS TODAY  [one thing and why. Then 3 steps at most]
 
 THE LETTER
 Promise: [1 sentence]
-Name: [your pick]. Or: [two others]
+Name: [your pick]. Or: [other viable choices, if any]
 Line under the name: [ ]
 
 THE FIRST ISSUE, [date]
@@ -280,16 +282,16 @@ ABOUT PAGE  [ready to paste]
 WELCOME MAIL  [subject and text, ready to paste]
 HOW I MAKE THIS  [1 or 2 sentences]
 
-THREE NOTES  [each ready to paste, with its day]
+NOTES  [each ready to paste, with its day]
 
-THE FIRST READERS  [the sentence to say, where the address goes, two kinds of writers]
-THE RHYTHM  [three dates with their subjects, hours added up, what happens in a busy month]
+THE FIRST READERS  [the sentence to say, where the address goes, relevant kinds of writers]
+THE RHYTHM  [planned dates with their subjects, hours added up, what happens in a busy month]
 IN SEVEN DAYS  [what to look at, 3 lines]
 
 WHAT I GUESSED  [3 at most]
 ONLY YOU KNOW THIS  [the blanks. Among the first: which address stands in the mails]
 KEEP THIS FOR NEXT TIME  [only what was decided here: rows 4, 8, 15, 16, one line each, (fact) or (guess)]
-WHAT COMES NEXT  A [the second issue]  B [the sentence for customers as a card or sign]  C [the twelve subjects as a plan]
+WHAT COMES NEXT  A [the second issue]  B [the sentence for customers as a card or sign]  C [the supported subjects as a plan]
 ```
 
 **When it's a no,** the page has only these parts: the first line, the answer with its reason, today (one thing), the first message ready to paste, what I guessed, only you know this, keep this for next time, what comes next. The message gives something first (how to use it, what's good about it now), then the offer, with a price only from the owner. 120 to 200 words, Japanese 150 to 300 characters. Which tool they already use for messages is a question, not a guess. None? Name the kind of tool people in their country use for it, marked (guess). Section 6: only questions 5, 6, 7, 10 and 12.
@@ -297,11 +299,11 @@ WHAT COMES NEXT  A [the second issue]  B [the sentence for customers as a card o
 日本語の見出し（順番と中身は上と同じ）：
 ```
 もとになる決めごと（一文）／Substackは合う場所か（二、三文）／今日やること
-約束（一文）・名前（三つ）・名前の下の一行
+約束（一文）・名前（有力な候補）・名前の下の一行
 最初の1通（日付）：題30字まで・題の下の一行・本文1,000〜1,800字・出す前に見る三つ
 紹介のページ／登録した人への最初のメール／作り方の一言
-Noteを三つ（日ごと）／最初の読者（声をかける一言・住所を置く所・組みたい書き手）
-続け方（三通ぶんの日付と題材、時間の合計）／7日後に見るもの
+Note（掲載日ごと）／最初の読者（声をかける一言・住所を置く所・組みたい書き手）
+続け方（配信予定日と題材、時間の合計）／7日後に見るもの
 推測したこと／お店の人だけが知っていること／次の仕事のために取っておく／次にできること A・B・C
 ```
 
@@ -318,7 +320,7 @@ Answer each with words copied from your output. No words, no yes.
 5. Every case, number, view and "I": where on my list does it stand? Did I put a view or a story into the owner's mouth? Out, or a blank.
 6. Which line of section 0b does the issue carry? Turn it round: which sentence would change? None: write it again.
 7. Which voice rule is behind three sentences I pick? Copy both.
-8. The three Notes: is each whole without the letter? Is one of them only an announcement?
+8. The Notes: is each whole without the letter? Is one of them only an announcement?
 9. The first readers: does every way begin with a yes?
 10. Do I ask for a like, share or comment, promise readers or money, or offer something in return for a recommendation? Take it out.
 11. The hours of the month, added up: how many? Inside theirs?

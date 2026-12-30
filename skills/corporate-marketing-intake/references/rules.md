@@ -1,5 +1,5 @@
 
-> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+> **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
 ## F1 Header block
 Skill ID: corporate-marketing-intake | Skill: Corporate Marketing Intake (In-House B2B/B2C/SaaS Fact Sheet) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.8 (2026-12-28, Output Quality UX conciseness patch on v1.0.4) | Scope: reusable corporate pre-routing intake for Japanese in-house corporate marketing teams (B2B, B2C, SaaS, multi-product, and brand organizations).
@@ -55,6 +55,8 @@ Every update is saved as a new semantic version with a changelog entry and is ne
 - Strict separation from `little-data-intake` (local small business) and from R4 diagnosis (`constraint-closest-to-sales`).
 
 ## Terminal output: Dual-Mode Output (Markdown default + optional PNG visual card) / 最終出力：デュアルモード出力（Markdown標準＋任意PNGカード）
+
+These modes cover the memo and any additional summary only. Each framework used still requires its filled picture inline. Text completion applies only to the memo. Continue urgent work even if image delivery remains open.
 
 **DUAL-MODE OUTPUT RULE (完了条件・デュアルモード出力ルール / UX-LIB-01):**
 A run of `corporate-marketing-intake` operates in **Dual-Mode Output**:

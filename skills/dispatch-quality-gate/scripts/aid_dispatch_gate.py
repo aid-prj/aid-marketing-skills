@@ -211,6 +211,10 @@ def parse_ts(value):
     has_time = t_part is not None
     hh, mm = (int(x) for x in t_part.split(":")) if has_time else (0, 0)
     ss = int(sec_part) if sec_part else 0
+    try:
+        dt.datetime(y, mo, d, hh, mm, ss)
+    except ValueError:
+        return None
     if not tz_part or tz_part == "JST":
         tz = JST
     elif tz_part in ("Z", "UTC"):
@@ -218,6 +222,8 @@ def parse_ts(value):
     else:
         sign = 1 if tz_part[0] == "+" else -1
         digits = tz_part[1:].replace(":", "")
+        if int(digits[:2]) >= 24 or int(digits[2:]) >= 60:
+            return None
         tz = dt.timezone(dt.timedelta(hours=sign * int(digits[:2]), minutes=sign * int(digits[2:])))
     return dt.datetime(y, mo, d, hh, mm, ss, tzinfo=tz), has_time
 
@@ -1264,20 +1270,21 @@ def check_visual_identity(rep, m, dtype, root, stage, resolve_fn):
             rep.fail("visual_identity", "[VI_MISSING_RANGE_CHECK] Stylistic-range check must run before scoring (checked_before_scoring: true).")
         if str(rc.get("status", "")).strip().upper() != "PASS":
             rep.fail("visual_identity", "[VI_MISSING_RANGE_CHECK] Stylistic-range check status must be PASS (got %r)." % rc.get("status"))
-        min_dirs = rc.get("min_directions", 3)
-        try:
-            min_dirs = max(2, int(min_dirs))
-        except (TypeError, ValueError):
-            min_dirs = 3
+        # Count what passed. Only the brief may specify a minimum.
         dcount = rc.get("distinct_directions_count")
-        try:
-            if dcount is None or int(dcount) < min_dirs:
-                rep.fail("visual_identity", "[VI_MISSING_RANGE_CHECK] Option pool needs at least %d genuinely distinct directions (got %r)." % (min_dirs, dcount))
-        except (TypeError, ValueError):
-            rep.fail("visual_identity", "[VI_MISSING_RANGE_CHECK] distinct_directions_count must be an integer >= %d." % min_dirs)
+        min_dirs = rc.get("min_directions", 1)
+        if type(dcount) is not int or dcount < 1:
+            rep.fail("visual_identity", "[VI_MISSING_RANGE_CHECK] distinct_directions_count must be a positive integer.")
+        elif type(min_dirs) is not int or min_dirs < 1:
+            rep.fail("visual_identity", "[VI_MISSING_RANGE_CHECK] An explicit min_directions must be a positive integer.")
+        elif dcount < min_dirs:
+            rep.fail("visual_identity", "[VI_MISSING_RANGE_CHECK] Brief requests at least %d genuinely distinct directions (got %d)." % (min_dirs, dcount))
         axes = rc.get("distinct_axes")
-        if not isinstance(axes, list) or len(axes) < 2:
-            rep.fail("visual_identity", "[VI_MISSING_RANGE_CHECK] Range check must declare at least 2 visual differentiation axes (distinct_axes).")
+        # The brief and research determine which differences matter. Reject padding.
+        if (not isinstance(axes, list) or not axes
+                or any(not isinstance(a, str) or not a.strip() for a in axes)
+                or len({a.strip().casefold() for a in axes}) != len(axes)):
+            rep.fail("visual_identity", "[VI_MISSING_RANGE_CHECK] distinct_axes must be a nonempty list of unique, nonblank visual differentiation axes.")
         if rc.get("near_duplicate_detected") is True or rc.get("near_duplicates_rejected") is False:
             rep.fail("visual_identity", "[VI_MISSING_RANGE_CHECK] Option pool contains unrejected near-duplicates (e.g. one typeface hand at different weights).")
 
@@ -1413,6 +1420,37 @@ def private_commit_instruction(repo):
             'for example frozen_main_sha: {aid-marketing-skills: "<public 40-character commit SHA>", '
             '%s: "<private 40-character commit SHA>"}. Get the private ID with git -C <private clone> rev-parse origin/main. '
             'Do not use snapshot labels or file names.') % key
+
+
+def check_screen_record(rep, path, versions_file, label):
+    """Reject non-image evidence. A fixture inventory exercises wiring only."""
+    try:
+        with open(path, "rb") as stream:
+            data = stream.read(64)
+            size = os.fstat(stream.fileno()).st_size
+            stream.seek(max(0, size - 12))
+            tail = stream.read()
+    except OSError:
+        rep.fail("live_surface", f"Unreadable {label} screenshot.")
+        return
+    if size > 32 and (
+        data.startswith(b"\x89PNG\r\n\x1a\n") and data[12:16] == b"IHDR"
+        and size > 57 and tail == b"\0\0\0\0IEND\xaeB\x60\x82"
+        and all(int.from_bytes(data[i:i+4], "big") > 0 for i in (16, 20))
+        or data.startswith(b"\xff\xd8\xff") and tail.endswith(b"\xff\xd9")
+        or data.startswith((b"GIF87a", b"GIF89a")) and tail.endswith(b"\x00;")
+        or data[:4] == b"RIFF" and data[8:12] == b"WEBP" and int.from_bytes(data[4:8], "little") + 8 == size
+        or data[4:12] in (b"ftypavif", b"ftypheic") and 16 <= int.from_bytes(data[:4], "big") < size
+    ):
+        return
+    fixtures = Path(__file__).resolve().parents[1] / "tests" / "fixtures"
+    if (versions_file and (fixtures / "versions.json").is_file()
+            and Path(versions_file).is_file() and Path(versions_file).read_bytes() == (fixtures / "versions.json").read_bytes()
+            and any(item.name == Path(path).name and Path(path).read_bytes() == item.read_bytes()
+                    for item in fixtures.glob("*/evidence/*.png"))):
+        rep.warn(f"TEST ONLY: {label} uses fixture data. No live display has been verified.")
+        return
+    rep.fail("live_surface", f"The {label} record is not a recognized screenshot. Check the actual image.")
 
 
 class Gate:
@@ -1780,6 +1818,8 @@ class Gate:
     def _check_visual_design(self, rep, m, dtype, root):
         vd = m.get("visual_design")
         is_visual = dtype is not None and TYPES[dtype]["visual"]
+        if is_visual and vd is None and not getattr(self.o, "require_visual_design", False):
+            rep.fail("visual_design", "The visual output has no design record to check against its registered template.")
         if vd is None:
             if getattr(self.o, "require_visual_design", False) and is_visual:
                 rep.fail("visual_design", "No visual_design block is recorded (template, tokens, token lint, exemplar comparison).")
@@ -1800,9 +1840,13 @@ class Gate:
             if not p or not self.exists(p, root):
                 rep.fail("visual_design", "visual_design.%s (%s) is missing or does not exist: %s" % (key, label, p or "no path"))
         lint_res = str(vd.get("token_lint_result") or "").strip().upper()
+        if lint_res.startswith("PASS") and lint_res != "PASS":
+            rep.fail("visual_design", "The token lint result must be final. Record notes separately.")
         if not lint_res.startswith("PASS"):
             rep.fail("visual_design", "visual_design.token_lint_result is '%s', not PASS." % (vd.get("token_lint_result") or "missing"))
         ex_res = str(vd.get("exemplar_verdict") or "").strip().upper()
+        if ex_res.startswith("PASS") and ex_res != "PASS":
+            rep.fail("visual_design", "The comparison result must be final. Record notes separately.")
         if not ex_res.startswith("PASS"):
             rep.fail("visual_design", "visual_design.exemplar_verdict is '%s', not PASS." % (vd.get("exemplar_verdict") or "missing"))
         hook = getattr(self.o, "visual_gate_script", None) or vd.get("gate_script")
@@ -2009,6 +2053,8 @@ class Gate:
                     rep.fail("foundation", "The foundation-order-gate result is missing.")
                 elif res.startswith("HOLD") or not res.startswith("GO"):
                     rep.fail("foundation", "The foundation-order-gate result is '%s', not GO. Work cannot start or be shown on a held foundation." % fnd.get("result"))
+                if res.startswith("GO") and res not in {"GO", "GO_INFERRED"}:
+                    rep.fail("foundation", "Unrecognized foundation result. Confirm the decision before use.")
                 layers = fnd.get("layers") if isinstance(fnd.get("layers"), dict) else fnd
                 pfm_locked = False
                 for key, label in LAYERS:
@@ -2113,6 +2159,20 @@ class Gate:
                 sources = rs.get("sources") or rs.get("planned_sources") or []
                 if isinstance(sources, str):
                     sources = [sources]
+                if status == "done":
+                    consulted = rs.get("sources")
+                    if isinstance(consulted, str):
+                        consulted = [consulted]
+                    if not isinstance(consulted, list) or not any(
+                        not _r_is_blank(s) and str(s).strip().casefold() not in {"unknown", "未確認", "不明"}
+                        for s in consulted if isinstance(s, str) and not s.strip().startswith("<")
+                    ):
+                        rep.fail("research", "Cite a source actually used. Planned or placeholder sources cannot verify a decision.")
+                    when = parse_ts(rs.get("date"))
+                    if when is None:
+                        rep.fail("research", "The completed research has no valid date or time.")
+                    elif any(not strictly_before(when, time) for time, _ in draft_times):
+                        rep.fail("research", "Research must predate drafting. Supply times when both occurred on the same day.")
                 if stage == "dispatch":
                     if status not in ("planned", "done"):
                         rep.fail("research", "The research step has no status (planned or done).")
@@ -2219,6 +2279,8 @@ class Gate:
         elif not self.check_na(rep, "reuse_freshness", rf, m, dtype):
             res = rf.get("result") if isinstance(rf, dict) else rf
             r = str(res or "").strip().lower()
+            if r.startswith("fresh") and r != "fresh":
+                rep.fail("reuse_freshness", "Use a confirmed freshness result, with any notes in a separate field.")
             if not r:
                 rep.fail("reuse_freshness", "The reuse-freshness result is empty.")
             elif not r.startswith("fresh") and r not in ("revalidated", "current"):
@@ -2240,6 +2302,8 @@ class Gate:
                     rep.fail("reviewer", "The reviewer '%s' is the maker. The final check must be done by someone else." % name)
                 if rv.get("is_maker") is True:
                     rep.fail("reviewer", "The reviewer is marked as the maker.")
+                if verdict.upper().startswith("PASS") and verdict.upper() != "PASS":
+                    rep.fail("reviewer", "A partial or pending verdict cannot authorize delivery.")
                 if not verdict:
                     rep.fail("reviewer", "The reviewer verdict is missing.")
                 elif not verdict.upper().startswith("PASS"):
@@ -2253,6 +2317,18 @@ class Gate:
                         rep.fail("reviewer", "The reviewer-written review file does not exist: %s" % rfile)
                     else:
                         rtext = Path(rp).read_text(encoding="utf-8", errors="replace").strip()
+                        # Accept plain text, Markdown labels and Japanese equivalents.
+                        labels = re.findall(
+                            r"(?im)^[ \t>*#|+-]*(reviewer|確認者|審査者|verdict|decision|判定|最終判定)[* \t]*[:：|]([^\r\n]*)",
+                            rtext.replace("**", "").replace("__", "").replace("`", ""))
+                        for key, recorded in labels:
+                            recorded = recorded.strip(" \t*|")
+                            if key.lower() in ("reviewer", "確認者", "審査者"):
+                                if (recorded.casefold() != name.casefold()
+                                    and not any(k == "reviewer" for k, _ in rep.missing)):
+                                    rep.fail("reviewer", "The review file identifies a different reviewer than the manifest.")
+                            elif not re.fullmatch(r"(?:PASS|合格|承認)(?:\s*[(（]\d+(?:\.\d+)?\s*/\s*\d+(?:\.\d+)?[)）])?", recorded, re.I):
+                                rep.fail("reviewer", "The attached review does not confirm the declared pass.")
                         if len(rtext) < 20 or PLACEHOLDER_RE.match(rtext):
                             rep.fail("reviewer", "The reviewer-written review file is empty or a placeholder: %s" % rfile)
 
@@ -2282,11 +2358,16 @@ class Gate:
                             rep.fail("live_surface", "%s: the %s screenshot of the real platform page is missing (%s)." % (plat, label, sp or "no path"))
                         elif re.search(r"mock|crop|preview|simulat", os.path.basename(str(sp)), re.I):
                             rep.fail("live_surface", "%s: the %s image '%s' looks like a mock, crop or preview, not a screenshot of the live page." % (plat, label, sp))
+                        else:
+                            check_screen_record(rep, self.resolve(sp, root), self.o.versions_file, label)
                     area = it.get("measured_visible_area")
                     if not isinstance(area, dict) or not area.get("desktop") or not area.get("mobile"):
                         rep.fail("live_surface", "%s: the measured visible area (desktop and mobile) is missing." % plat)
                     else:
                         for k in ("desktop", "mobile"):
+                            dims = re.fullmatch(r"\s*(\d+)\s*[x×]\s*(\d+)\s*(?:px)?\s*", str(area.get(k)), re.I)
+                            if not dims or not all(n.strip("0") for n in dims.groups()):
+                                rep.fail("live_surface", f"{k} visible area requires a positive measured width and height.")
                             if not re.search(r"\d+\s*[x×]\s*\d+", str(area.get(k))):
                                 rep.fail("live_surface", "%s: the measured %s visible area '%s' has no width x height in pixels." % (plat, k, area.get(k)))
                     if it.get("content_inside_visible_area") is not True:

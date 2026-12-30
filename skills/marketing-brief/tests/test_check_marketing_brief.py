@@ -116,6 +116,35 @@ class BriefCheckerTests(unittest.TestCase):
         self.assertEqual(code, 1)
         self.assertIn("'Approved by' is missing", out)
 
+    def test_accepted_header_cannot_supply_the_approver(self):
+        # The first example is the draft instruction in SKILL.md.
+        for field, reason in (
+            ("Approved by: deferred to the finished result", "SIGNOFF_DEFERRED"),
+            ("- **Approver:** Strategy owner (approval pending)", "SIGNOFF_DEFERRED"),
+            ("承認者：最終成果物まで保留", "SIGNOFF_DEFERRED"),
+            ("Approved by: strategy owner\n承認者：未承認", "SIGNOFF_DEFERRED"),
+            ("Approved by: 2026-12-29", "SIGNOFF_ACTOR_MISSING"),
+            ("Approved by: accepted", "SIGNOFF_ACTOR_MISSING"),
+            ("Approved by: strategy owner", None),
+            ("承認者：山本（事業責任者）", None),
+        ):
+            with self.subTest(field=field):
+                text = GOOD.replace("Approved by: strategy owner", field)
+                code, out = run(text, extra=["--json", "--first-draft-at", DRAFT])
+                payload = json.loads(out)
+                self.assertEqual(code, 1 if reason else 0, out)
+                self.assertEqual(payload["result"], "FAIL" if reason else "PASS", out)
+                if reason:
+                    self.assertTrue(any(p.startswith(reason + ":") for p in payload["problems"]), out)
+
+    def test_dated_transition_still_needs_both_signers(self):
+        text = (FIX / "transition_brief.md").read_text(encoding="utf-8")
+        for actor in ("client marketing lead", "agency account lead"):
+            with self.subTest(actor=actor):
+                code, out = run(text.replace(actor, "deferred to the finished result"))
+                self.assertEqual(code, 1, out)
+                self.assertIn("SIGNOFF_DEFERRED", out)
+
     def test_undated_strategy_fails(self):
         code, out = run(replace_section(GOOD, "2. Upstream", "Strategy record: the strategy. Serves: growth."), extra=["--first-draft-at", DRAFT])
         self.assertEqual(code, 1)

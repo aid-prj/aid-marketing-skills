@@ -93,6 +93,28 @@ function draw(g,code,f,J,en){
 
  draw.ends=[];draw.ops=ops;draw.txt=[];g.fillStyle=theme.bg;g.fillRect(0,0,960,540);g.textBaseline="alphabetic";
  const T=ops.filter(p=>p[0]=="t"),model=p=>p[7][p[7].length-1],lead=(l,z)=>l<0?-l:l*1.205*z;
+ // Some layouts supply the topic and rationale as data but omit their text boxes.
+ // Recover the header and the gap below the title from the current layout.
+ if(!E){
+  const title=T.find(p=>p[8]==="_title"),header=title&&T.find(p=>p[2]<title[2]&&!p[8]);
+  if(title&&header){
+   const left=title[1],right=left+title[3],base=title[2]+title[4];
+   const gap=Math.min(...T.filter(p=>p[2]>base).map(p=>p[2]))-base;
+   const height=header[4],x=header[1]+header[3]+height;
+   const note=(key,a,y,width,h,align)=>{
+    if(!o[key]||T.some(p=>p[8]===key)||!(width>0&&h>0&&Number.isFinite(h)))return;
+    const size=Math.min(height,h)/1.35;
+    const lines=wrap(o[key],width,size,false,false);
+    g.save();g.textAlign=align;g.fillStyle=H("ink");font(size,false);
+    const step=Math.min(size*1.25,h/lines.length);
+    if(step<size)font(step/1.25,false);
+    lines.forEach((line,j)=>g.fillText(line,a,y+step*(j+.8),width));
+    g.restore();
+   };
+   note("_who",right,header[2],right-x,height,"right");
+   note("_how",left,base,title[3],gap,"left");
+  }
+ }
  // the height of the printed names above the reader's words
  const lines=(P,w)=>{const o=[];for(const [bef,l,runs,al] of P){let L=[[]],first=1;for(const r of runs){if(r[0]=="\n")L.push([]);else L[L.length-1].push(r)}if(J&&w)L=L.flatMap(x=>{if(x.reduce((s,r)=>s+wid(r[0],r[1],r[3]),0)<=w+1)return[x];const o=[[]];let W=0;for(const r of x)for(const u of units(r[0])){const q=wid(u.trimEnd(),r[1],r[3]);if(W&&W+q>w){o.push([]);W=0}o[o.length-1].push([u,...r.slice(1)]);W+=wid(u,r[1],r[3])}return o});for(const x of L){const z=Math.max(...x.map(r=>r[1]),1);o.push({x,h:lead(l,z),b:first?bef:0,z,al});first=0}}return o};
  // one size for all fields that had one size on the slide; smaller for all, if one of them needs it
@@ -139,6 +161,13 @@ const full=ok&&x[1].some(t=>t)&&x[1][0]!="blank",l=J&&!J.six&&J.k[J.k.length-1],
 // never somebody else's result: a known code gets its own slide with what arrived, anything else gets one plain line
 i.style.display=ok?"":"none";b.style.display=ok&&!SLIDE?"":"none";a.style.display="none";
 p.textContent=!ok?net?T.net:T.bad:cut?T.cut:T.hint;
+const notes=D("slide-context")||document.createElement("aside");
+notes.id="slide-context";notes.style.cssText="overflow-wrap:anywhere;line-height:1.6;margin:1em auto";
+w.after(notes);notes.replaceChildren();
+if(full)for(const value of x[1].slice(1,3)){
+ if(!value)continue;
+ const line=document.createElement("div");line.textContent=value;notes.appendChild(line);
+}
 const rationale=D("design-reason");
 rationale.textContent="";
 if(!ok)return;

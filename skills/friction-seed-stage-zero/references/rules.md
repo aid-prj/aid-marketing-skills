@@ -1,5 +1,5 @@
 
-> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+> **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
 ## F1 Header block
 Skill slug: friction-seed-stage-zero | Skill: Friction Seed Stage Zero | Skill version: v1.0.2 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, tool/model-agnostic) | Pair: Stage 0 of the two-step content entry pair; its output feeds the insight-first content gate (insight-first-content-gate), which is maintained separately from this library's main branch and is named in prose here. | Scope: the starting point of any content piece in any domain: long-form articles, slide decks, short social posts and threads, and carousels.

@@ -7,16 +7,14 @@ description: "Build a verified minimum corporate fact sheet for Japanese in-hous
 
 # Corporate Marketing Intake (In-House B2B/B2C/SaaS Fact Sheet)
 
-## Run from whatever you are given (overrides every stop below)
+## Run from whatever you are given
 
-This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
-
-1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
-2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
-3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
-4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
-5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
-6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+1. Start with available material. On new work the front door confirms the problem once. Skip if answered, continuing or urgent. Then keep drafting without waiting for more answers or sign-off. Treat later intake prompts as research tasks. Derive output counts from the request and findings, overriding preset quotas for options, summaries and plans. Keep method structure, safety and evidence checks.
+2. Research before choosing. Use a product feature only when supplied or confirmed for this offer. Check it before the first suggestion too. A category pattern or competitor is not proof.
+3. Fill missing upstream work in order. Reuse approval only within its recorded scope. A new record or assumption is draft input, never approval or consent.
+4. Record estimates as 推定 with basis and verification steps. Leave unconfirmed claims out of copy and sheets.
+5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
+6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
@@ -33,14 +31,14 @@ Before producing any final recommendation, diagnosis, or commitment with **Corpo
 
 - **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (intake fact-base verification, upstream-artifact inventory, and capacity/deadline constraint check). Never fabricate assumptions or output a final recommendation on unverified premises.
-- **Run-on:** this stop does not stop the run. Do the listed research yourself, list what is still unknown as assumed, and deliver (see "Run from whatever you are given").
+- **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
 ## F3 MANDATORY OUTPUT RULES
 BEGIN OUTPUT SPEC
 - **Entry Step Roadmap (directors, 1 line):** at the first intake turn, right after the opening and the Turn 1 provisional draft below, show busy directors the remaining path in one plain-Japanese line: 「上に、いまのご依頼だけで作った仮の下書きを置きました。このあと、下の3問の確認と戦略の整理を経て、1枚メモに仕上げます。」 Do not add steps, codes, or skill names to that line.
 - **Turn 1 provisional draft (first-turn value):** on Turn 1, when the requester asks for a deliverable, return a short provisional draft first, built only from the facts in the prompt, and mark every missing item `[要確認: <missing item>]`. Place the 3-question Fast-Track Core under that draft, so the marketer gets immediate draft value on the very first turn instead of questions alone. Keep the 3-question limit. The provisional draft restates the requested deliverable from prompt facts only: it does not diagnose a root cause, name a constraint, choose a tactic, or invent figures, and it never presents itself as a finished or approved deliverable. On later turns, update the same draft with the answers received and replace filled `[要確認: ...]` slots with supplied facts.
 
-**Interactive Pacing Rule (mandatory for live turns):** Never dump all sub-items of Fields 1 to 4 in one turn. Ask at most **3 to 4 plain-Japanese questions per turn**, starting with the **3-question Fast-Track Core**:
+**Interactive Pacing Rule (mandatory for live turns):** Never dump all sub-items of Fields 1 to 4 in one turn. use available evidence without further intake questions, starting with the **3-question Fast-Track Core**:
 1. 今回決めたいことと期限（いつまでに、誰の判断が必要か）
 2. 決める人とその人の気がかり（上司や関係者が気にしている点）
 3. 今わかる範囲の数字・感覚（正確な記録が手元になければ「おおよその感覚」でも可）

@@ -6,20 +6,26 @@ description: "Front-door router for marketing problems: screens live crises, cla
 
 # Front Door (Triage and Problem-Spectrum Chain Router)
 
-## Run from whatever you are given (overrides every stop below)
+At entry recover the active decision, route and resume point. Count a new record as stable for draft work only. Carry S6 and the exact row, including 9A or 13A. Preserve existing consent, crisis and release checks. See [run evidence](../../docs/run-evidence.md).
 
-This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
+## Run from whatever you are given
 
-1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
-2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
-3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
-4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
-5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
-6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+1. Start with available material. On new work the front door confirms the problem once. Skip if answered, continuing or urgent. Then keep drafting without waiting for more answers or sign-off. Treat later intake prompts as research tasks. Derive output counts from the request and findings, overriding preset quotas for options, summaries and plans. Keep method structure, safety and evidence checks.
+2. Research before choosing. Use a product feature only when supplied or confirmed for this offer. Check it before the first suggestion too. A category pattern or competitor is not proof.
+3. Fill missing upstream work in order. Reuse approval only within its recorded scope. A new record or assumption is draft input, never approval or consent.
+4. Record estimates as 推定 with basis and verification steps. Leave unconfirmed claims out of copy and sheets.
+5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
+6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
-**In this skill:** first ask the person one question, "What problem do you want to solve?" (解決したい困りごとは何ですか), even when their first message already hints at it (offer that as the first choice). It is the one stop, and it replaces items 1 and 2 above for this question only. Do not ask it again if the request already arrives with the answer to it from the front-door page. A live crisis is handled at once, without waiting for it. When they answer, route and run the chosen chain through to its exit with no further stops. While the chain runs, fill and show each framework sheet before the next stage, with what was decided, why, and what was not chosen (Router v6 Section 0S). This wins over the lines here and in `references/rules.md` that limit the output to the route record or keep framework work out of sight. This is for a new job only: when the chat or files already hold approved or finished work, ask nothing and continue at the first stage not done.
+**In this skill:** For a new job ask “What problem do you want to solve?” (解決したい困りごとは何ですか) once, offering the stated goal if given. An answer from the front-door page counts. Skip on an existing answer, continuation or urgency. Start urgent work immediately. After confirmation, run the chosen chain through its exit. Show each filled sheet as a picture inline, with decisions, reasons and rejected options before handing off. This applies even if a route record or optional summary is also required (Router v6 Section 0S).
+
+A direct statement of the problem to solve, including in the opening request, counts as the answer. A product name or medium alone does not. Use the [brand sequence](../../docs/Marketer_Problem_Spectrum_Chain_Router_v6.md#0b-strategy-before-every-brand-sheet) on any route that builds a brand sheet. Start with existing approvals and fill the gaps in order.
+
+For a purchase problem, check for a positive reason to choose and a reason to act now. Route to barrier removal only when evidence supports both existing intent and a specific obstruction. Missing sales alone establish neither. Record uncertain causes as competing hypotheses and keep working. See [transition ③](../perception-flow/references/writing-stimuli.md) (音部大輔『ブランディングの文法』第6章).
+
+For one requested line, heading or other specific piece outside the specialist chains, test row 13A before defaulting to diagnosis. An unknown cause does not erase a known deliverable. Carry the provisional strategy through the actual Brand Holotype and Perception Flow fields before copy. If either is still missing, fill it in this response. Do not substitute a status list for the two working drafts.
 
 `INTAKE FIRST` does not stop. Fill the intake yourself from what was given and what you find, pick the best-supported chain (Chain 1 when unsure), say which one, and start it in the same reply. The crisis screen and the harm check still apply; a harm finding is an answer to give, not a missing input.
 
@@ -35,7 +41,7 @@ When the routed work will produce a reader-facing piece, name the per-piece brie
 
 **Failure behaviour**
 - A live crisis is screened before routing.
-- If evidence is too thin to choose a chain, say what is missing rather than guessing a route.
+- If evidence is thin, investigate, explain the gap and draft from the best-supported provisional route.
 
 ## Required Evidence Inputs
 
@@ -48,7 +54,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Front
 
 - **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (intake fact-base verification, upstream-artifact inventory, and capacity/deadline constraint check). Never fabricate assumptions or output a final recommendation on unverified premises.
-- **Run-on:** this stop does not stop the run. Do the listed research yourself, list what is still unknown as assumed, and deliver (see "Run from whatever you are given").
+- **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
 ## Procedure
 Execute strictly in v0.2.1 router order (R0 to R8):

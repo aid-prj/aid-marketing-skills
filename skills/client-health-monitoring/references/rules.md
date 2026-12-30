@@ -1,5 +1,5 @@
 
-> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+> **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
 ## F1 Header block
 FW ID: client-health-monitoring | Framework: Client health monitoring | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.2.4 (2026-12-28; Mode 2 Corporate Account Health Portfolio View, portfolio scope wording aligned) | Master: client-health-monitoring Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
@@ -45,7 +45,7 @@ This production upgrade adds a second, corporate mode to `client-health-monitori
 ### Mode selection
 - **Mode 1, Single-Account Watch:** one existing client, one watch window, F3 Fields 1 to 6 exactly as written above.
 - **Mode 2, Corporate Account Health Portfolio View (Batch Triage Default):** two or more accounts in one watch window.
-  - **Turn-Pacing Cap (会話ペース):** Ask at most 3 to 4 plain-Japanese questions per turn.
+  - **Intake research (会話ペース):** use available evidence without further intake questions.
   - **Mode 2 Batch Triage Intake (一覧バッチ入力):** Do NOT stall the run by forcing separate 6-field Mode 1 loops across 30+ accounts when records live in separate Finance/CS/Sales spreadsheets. Accept a **Top-10 At-Risk Account Summary Table (要注意上位10社サマリー表)** or cohort-level extract directly. Any missing record family (e.g., finance payment status or CS ticket log) is flagged `要確認 (Not Supplied)` on that account's row so the portfolio grid and Tier 1-3 classification can proceed immediately, while full per-account Mode 1 deep watches run only on flagged Tier 1 accounts.
 
 ### Mode 2 output: portfolio record (corporate runs only)

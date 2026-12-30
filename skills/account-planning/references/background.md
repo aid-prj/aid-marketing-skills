@@ -9,4 +9,4 @@
 ### Chain C5 Profile Selector & Question Pacing (UX-C5-02)
 - **C5-Lite (Solo / SMB 4-Skill Path):** For solo marketers or tight-deadline tactical campaigns, run the streamlined 4-skill path (`get-who-to-by` -> `workflow-creative` -> `unit-economics-cac-roas-backwards` -> `weekly-creative-review-loop`) instead of all 18+ enterprise stages.
 - **C5-Full (Enterprise Multi-Channel Path):** Use the full multi-stage brief, creative pre-test, budgeting, and multi-channel media sequence when cross-functional or agency orchestration is required.
-- **3-to-4 Plain-Japanese Questions/Turn Cap:** Ask at most 3 to 4 plain-Japanese questions per turn, offering `わからない・未調査（仮置きで進む）` on every turn so rough estimates (e.g., 粗利45%前後) can advance immediately with an Assumption Ledger.
+- **Research prompts:** Resolve the questions from available sources. In a requested interview, use plain Japanese and offer `わからない・未調査（仮置きで進む）` on every turn so rough estimates (e.g., 粗利45%前後) can advance immediately with an Assumption Ledger.

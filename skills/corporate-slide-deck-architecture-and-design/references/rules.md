@@ -1,5 +1,5 @@
 
-> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+> **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
 For visuals, follow the [theme rules](../../../templates/theme.md). Show how colors, type and style fit the brand strategy, identity or user input. Use neutral grayscale only as fallback. Never copy slide colors into logos.
 
@@ -11,7 +11,7 @@ Scope statement: this skill designs the complete logical architecture, storyline
 Credit line (required once in every delivery): `Credit: corporate-slide-deck-architecture-and-design`
 
 ### 1. Intake Pacing and Provisional Estimate Mode (UX Guardrails)
-- **3 to 4 questions per turn cap**: never overwhelm a user with a long multi-field questionnaire. Ask at most 3 to 4 plain-Japanese questions per turn, prioritizing the final approver, the single decision ask, and the reading mode.
+- **Intake research**: never overwhelm a user with a long multi-field questionnaire. use available evidence without further intake questions, prioritizing the final approver, the single decision ask, and the reading mode.
 - **Plain Japanese in user dialogue**: keep internal codes, framework IDs, and English metadata tokens out of user-facing conversation (place optional metadata only in a clearly separated footer if requested).
 - **Dual-Layer Display Rule (plain-Japanese packet labels)**: every label in the delivered packet (Deck Brief Header, Text Skeleton, 10-Point Review Log, Slide-by-Slide Execution Packet, Assumption Ledger, handoff note) is written in plain Japanese so a Japanese approver can forward it as-is. Use `デッキ概要`, `最終決裁者`, `単体で通じるべきページ`, `事実ベースの一言勝負メッセージ`, `前提5項目`, `閲覧モード`, `テキスト骨子`, `横の論理テスト（だから / なぜなら）`, `10点レビュー記録`, `スライド番号`, `全体地図上の位置`, `論理関係`, `レイアウト型`, `アクションタイトル`, `縦の根拠`, `表示・密度メモ`, `話し手・配布メモ`, `判定`, `残す点`, `直す点`, `修正区分`, `前提・仮値台帳`, and `次の確認`. English keys (`Deck Brief Header`, `Action Title`, `Vertical Proof Body`, `Verdict`, `Keep`, `Remove / Change`, `Fix Classification`) appear only inside an optional collapsible English metadata footer placed after the Japanese packet, and only when requested or during team handoff.
 - **Provisional Estimate Mode (`【仮値・本人感覚】`) + Assumption Ledger (`前提・仮値台帳`)**: if exact figures, baselines, or stakeholder constraints are unavailable, do NOT block or refuse to draft. Proceed with clearly tagged provisional markers (`【仮値・本人感覚】` or `【要確認】`) and append an Assumption Ledger listing each assumption, impact if wrong, owner, and verification timing.

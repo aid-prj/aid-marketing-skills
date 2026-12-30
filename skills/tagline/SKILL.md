@@ -7,16 +7,16 @@ version: "0.1.5"
 
 # SKILL: SK-TAGLINE Brand Tagline Derivation (タグライン設計) v0.1.4
 
-## Run from whatever you are given (overrides every stop below)
+Before generating, compare successful examples and locate the connection each reader makes. Using the approved promise as a control, test the line and its support without the rationale. Have an independent reader state what it means and what is new. Retain the near misses and explain the lost meaning or discovery. Use the evidence to determine the number and range of viable options. See [run evidence](../../docs/run-evidence.md).
 
-This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
+## Run from whatever you are given
 
-1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
-2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
-3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
-4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
-5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
-6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+1. Start with available material. On new work the front door confirms the problem once. Skip if answered, continuing or urgent. Then keep drafting without waiting for more answers or sign-off. Treat later intake prompts as research tasks. Derive output counts from the request and findings, overriding preset quotas for options, summaries and plans. Keep method structure, safety and evidence checks.
+2. Research before choosing. Use a product feature only when supplied or confirmed for this offer. Check it before the first suggestion too. A category pattern or competitor is not proof.
+3. Fill missing upstream work in order. Reuse approval only within its recorded scope. A new record or assumption is draft input, never approval or consent.
+4. Record estimates as 推定 with basis and verification steps. Leave unconfirmed claims out of copy and sheets.
+5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
+6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
@@ -27,7 +27,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 - The customer's voice benefit, stated as "I can ___".
 
 **Outputs**
-- Five to eight tagline readings, then a lead challenger and two runners-up, with the craft screen result.
+- Aim for about three distinct, passing taglines in total, with a recommended lead and the craft screen result. Adapt to the brief and the quality of the work. Never pad the set. If none passes, report the failed checks and leave the incumbent in place.
 
 **Failure behaviour**
 - If the Brand Holotype Model or the benefit proposal is missing, stop. Do not invent the benefit.
@@ -61,10 +61,10 @@ Translate the Perception Flow benefit proposal into **one** positive, plain-lang
 Explicitly separate any upstream Stimulus 1 phrasing that is **problem-raising** (marketing copy) from the **positive benefit** it implies:
 - Log any problem-raising phrases in the Working Record as *"Marketing copy (not tagline)"* so they are preserved for campaign use without contaminating the tagline candidates.
 
-### Step 4: Derive 5 to 8 Focused Tagline Readings
+### Step 4: Derive Focused Tagline Readings
 Before writing or collecting lines, take the brand personality, voice, tone and manner already decided. Every candidate and every example line shown beside them stays inside it; say which direction filtered them. When none is decided yet, settle it first.
 
-Read 5 to 8 distinct tagline candidates directly off the locked `"I can ___"` benefit statement. Vary the **rhetorical compression** (not the underlying benefit):
+Read distinct tagline candidates directly off the locked `"I can ___"` benefit statement. Vary the **rhetorical compression** (not the underlying benefit):
 - **Direct Capability:** States plainly what the customer can now do.
 - **Concrete Outcome:** Names the specific positive state the customer reaches.
 - **Action / Imperative:** Invites the customer into the new capability with a positive verb.
@@ -79,10 +79,11 @@ Hard drafting constraints:
 ### Step 5: Run the Craft & Doctrine Screen (F6)
 Score every candidate (and the Incumbent, if present, judged honestly on the same grid) against all seven tests in F6. Eliminate any candidate that fails a hard gate (Positive Benefit, Customer Voice, Holotype Boundary, Cold-Read Clarity, One Idea per Line).
 
-### Step 6: Select the Lead Challenger and Top 2 Runners-Up
-Select:
-- **1 Lead Challenger** (the strongest single reading of the `"I can ___"` benefit)
-- **Up to 2 Distinct Alternatives** (different rhythm or angle, still passing every hard gate)
+### Step 6: Recommend the strongest passing line
+When a line qualifies, select
+
+- **Lead Challenger** (the strongest single reading of the `"I can ___"` benefit)
+- **Distinct alternatives worth comparing, if any** (different rhythm or angle, still passing every hard gate)
 - If an Incumbent exists, present the **Challenger vs. Incumbent** comparison plainly, noting that the Incumbent stands until independent verification confirms the Challenger wins.
 
 ## Required reading (part of this skill)

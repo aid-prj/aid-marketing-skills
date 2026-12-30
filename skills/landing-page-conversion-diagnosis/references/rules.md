@@ -1,5 +1,5 @@
 
-> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+> **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
 ## F1 Header block
 
@@ -101,6 +101,8 @@ To serve Japanese in-house corporate marketing teams (B2B, B2C, SaaS, enterprise
 4. **Handoff Contract to `landing-page-section-blueprint`:** Output the single diagnosed binding gap (never a wish-list of ten unrelated edits), the exact branch (A, B, or C), and the verified competitor/customer evidence anchor so `landing-page-section-blueprint` runs in **Mode A (Surgical Single-Constraint Fix Specification)** rather than a blind whole-page rewrite.
 
 ## Terminal output: Dual-Mode Output (Markdown default + optional PNG visual card) / 最終出力：デュアルモード出力（Markdown標準＋任意PNGカード）
+
+These modes cover the memo and any additional summary only. Each framework used still requires its filled picture inline. Text completion applies only to the memo. Continue urgent work even if image delivery remains open.
 
 **DUAL-MODE OUTPUT RULE (完了条件・デュアルモード出力ルール / UX-LIB-01):**
 A run of `landing-page-conversion-diagnosis` operates in **Dual-Mode Output**:

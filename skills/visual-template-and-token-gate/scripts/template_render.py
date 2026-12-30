@@ -262,9 +262,9 @@ def draw_safe_zone_overlay(png_path, safe_box, exclusions, label, out_path):
 
 def build_exemplar_comparison(render_png, exemplar_paths, out_path):
     imgs = [("CANDIDATE", Image.open(render_png).convert("RGB"))]
-    for ep in exemplar_paths[:3]:
-        if os.path.isfile(ep):
-            imgs.append((os.path.basename(ep), Image.open(ep).convert("RGB")))
+    used = [ep for ep in exemplar_paths if os.path.isfile(ep)]
+    for ep in used:
+        imgs.append((os.path.basename(ep), Image.open(ep).convert("RGB")))
     target_h = 420
     pad = 24
     hdr_h = 36
@@ -284,7 +284,7 @@ def build_exemplar_comparison(render_png, exemplar_paths, out_path):
         draw.rectangle([x, pad + hdr_h, x + im.size[0] - 1, pad + hdr_h + im.size[1] - 1], outline=(189, 189, 189), width=2)
         x += im.size[0] + pad
     canvas.save(out_path)
-    return [ep for ep in exemplar_paths[:3] if os.path.isfile(ep)]
+    return used
 
 
 def check_png_palette(png_path, allowed_hexes):
@@ -432,6 +432,8 @@ def main(argv=None):
     # Step 5: Side-by-side exemplar comparison sheet
     ex_paths = []
     for ex in t_entry.get("exemplars", []):
+        if ex.get("status") not in ("approved_reference", "approved_exemplar"):
+            continue
         p = ex.get("path", "")
         if p and not os.path.isabs(p):
             p = os.path.normpath(os.path.join(t_root, p))

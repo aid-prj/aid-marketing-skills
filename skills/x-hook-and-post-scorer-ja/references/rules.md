@@ -1,13 +1,13 @@
 
-> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+> **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
 ## F1 Header block
-Skill slug: x-hook-and-post-scorer-ja | Skill: X Hook Generator and Post Scorer (Japanese B2B) | Author credit: shared skill library, in the exact credit line at F3 | Skill version: v1.0.6 (2026-12-29) | Scope: pre-publish hook ideation, structural diagnosis, and 30-point publish-readiness scoring for Japanese corporate B2B X single posts and self-reply threads.
-Scope statement: this skill produces only the seven-field Japanese B2B X Hook and Post Scoring sheet at F3 (post intake and voice/channel lock, 6 non-clickbait Japanese hook variations, link-placement and platform-hygiene gate, 6-dimension 30-point score breakdown, anti-slop and jargon audit, concrete rewrite diff for any dimension below 5, and publish disposition). It is strictly model-agnostic and tool-agnostic: it requires no social scraping tool, no analytics API, and no specific AI vendor; optional historical top-post examples supplied by the user are separated clearly from editorial-only scoring. It does not publish posts automatically and does not replace legal or disclosure review. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
+Skill slug: x-hook-and-post-scorer-ja | Skill: X Hook Generator and Post Scorer (Japanese) | Author credit: shared skill library, in the exact credit line at F3 | Skill version: v1.0.6 (2026-12-29) | Scope: pre-publish hook ideation, structural diagnosis, and 30-point publish-readiness scoring for Japanese X single posts and self-reply threads.
+Scope statement: this skill produces only the seven-field Japanese X Hook and Post Scoring sheet at F3 (post intake and voice/channel lock, evidence-backed Japanese hooks, link-placement and platform-hygiene gate, 6-dimension 30-point score breakdown, anti-slop and jargon audit, concrete rewrite diff for any dimension below 5, and publish disposition). It is strictly model-agnostic and tool-agnostic: it requires no social scraping tool, no analytics API, and no specific AI vendor; optional historical top-post examples supplied by the user are separated clearly from editorial-only scoring. It does not publish posts automatically and does not replace legal or disclosure review. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
-- Exactly 6 distinct non-clickbait hooks generated in Field 2, each `<= 60` full-width characters.
-- Bare-link ban verified on BOTH main post and first self-reply in Field 3.
+- Every Field 2 hook is distinct, grounded and non-clickbait, each `<= 60` full-width characters.
+- Placement policy and any bare-link ban verified on BOTH main post and first self-reply in Field 3.
 - Field 3 items 5 to 8 verified: receipt ledger checked and updated, every visual slot has a rendered PNG and text twin or is text-only, reader copy has no unverifiable time claim or raw skill slug, and every reused item passed the reuse freshness check.
 - Field 3 items 9 to 14 verified: self-reference policy, internal QA leakage, verbatim quote integrity, distinct slots, verified long-form sources, and word and character counts.
 - All 6 dimensions scored on 1 to 5 scale; passing bar `>= 27/30` with zero `< 4/5` and at least three `5/5` enforced strictly.
@@ -21,24 +21,24 @@ Scope statement: this skill produces only the seven-field Japanese B2B X Hook an
 - Does not write long-form Note essays (handled by `note-long-form-article-ja`).
 
 ## F6 No additions rule
-No clickbait hooks, no bare URLs in main post or first self-reply, no hashtag blocks, no emoji clutter, and no vendor tool instructions.
+No clickbait hooks, no prohibited or unverified URLs in main post or first self-reply, no hashtag blocks, no emoji clutter, and no vendor tool instructions.
 
 ## F7 Deviation classes
 - D1: Generating clickbait or curiosity-gap hooks ("知らないと損", "保存必須").
-- D2: Allowing a bare URL in the main post or first self-reply.
+- D2: Allowing a prohibited or unverified URL in the main post or first self-reply.
 - D3: Passing a post scoring `< 27/30`, or with any dimension `< 4/5`, or with fewer than three `5/5` scores.
 - D4: Inventing historical performance data when none was supplied.
 - D5: Leaking AI model/vendor names, em dashes, or internal IDs into output.
 - D6: Passing a post that fails any of the Cross-Week Proof, Render, Reader Copy, and Reuse Gates.
 
 ## F8 Reader layers
-Order ①, ②, ③. ① three-line plain summary (at most 2 numbers). ② Fields 1 to 7 in fixed order, ending with `Credit: x-hook-and-post-scorer-ja`. ③ plain block: 結論 / なぜ / 次にやること (up to 3 edits before posting) / スタッフへの伝え方. At most 3 specialist terms in ① and ③, explained at first use.
+Order ①, ②, ③. ① brief plain summary. ② Fields 1 to 7 in fixed order, ending with `Credit: x-hook-and-post-scorer-ja`. ③ plain block: 結論 / なぜ / 次にやること (necessary edits before posting) / スタッフへの伝え方. Explain specialist terms in ① and ③ at first use.
 
 ## F9 Internal self-check gate
 Check F3 through F8 before delivery; a failed gate stops delivery until fixed.
 
 ## F10 Test hooks
-Verify (a) a draft with a bare URL in self-reply #1 is flagged `BLOCK` in Field 3, (b) a clickbait hook is rejected and replaced with 6 grounded Japanese B2B hooks, (c) a 24/30 draft returns `REVISE BEFORE PUBLISH` with concrete Before/After rewrites, and (d) `aid_doc_check.py` exits 0. Never copy test hooks into reader outputs.
+Verify (a) a forbidden URL in self-reply #1 triggers `BLOCK` while a permitted, verified URL still requires standalone value, (b) clickbait is rejected and rebuilt from the evidence, (c) a 24/30 draft returns `REVISE BEFORE PUBLISH` with concrete Before/After rewrites, and (d) `aid_doc_check.py` exits 0. Never copy test hooks into reader outputs.
 
 ## F11 No leakage
 No internal tags, internal IDs, gate language, or builder commentary in reader output.
@@ -51,7 +51,7 @@ Before Field 2 hook variations are generated, and before a post or thread is out
 
 ## Deterministic Red-Flag Auto-Fails and Must-Follow Rubric Anchors (v1.0.1, 2026-12-28)
 1. **Field 3 and Field 7 Deterministic Red-Flag Auto-Fails (Automatic `BLOCK` / `REVISE BEFORE PUBLISH`):**
-   - **(a) 9-13 Bare Note Link Violation:** Any bare Note URL in the main X post OR in the first self-reply triggers an immediate `BLOCK`.
+   - **(a) Link placement violation:** a prohibited or unverified URL in the main post or first self-reply triggers an immediate `BLOCK`. Check both against Field 3 item 1.
    - **(b) Engagement Bait or Rage Bait:** Any giveaway/reply-gate prompt (`いいねで配布`, `リプで特典`, `RTで送付`) or manufactured outrage bait triggers an immediate `BLOCK`.
    - **(c) Throat-Clearing Preamble on Line 1:** Any greeting, self-intro, or empty throat-clearing opener on line 1 triggers an automatic rewrite requirement.
    - **(d) Unverified Duration or Metric Claims:** Any unverified time-saving or lift claim lacking a dated primary source or verified measurement record triggers an immediate `BLOCK`. This includes any unverifiable duration or speed claim in reader copy, such as 「30秒で」. Run the pre-flight duration scan in gate 3 for `\d+分|\d+秒|数分`.
@@ -66,10 +66,10 @@ Before Field 2 hook variations are generated, and before a post or thread is out
    - **(m) Missing or Unverified Long-Form Source:** Any receipt cited from a long-form piece that does not exist or is not verified stops the run with **`HOLD: Research Required`**.
    - **(n) Incorrect Count:** Any stated word or character count that differs from the actual count triggers an immediate `BLOCK`.
 2. **Field 4 Bonus Rubric Anchors (5/5 Distinction Signals):**
-   - **CEP Workplace Specificity:** Hook and body anchor in a real corporate Japanese marketer moment (budget review, LP conversion drop, positioning debate, Brand Holotype Model alignment).
+   - **CEP specificity:** the hook and body describe an observed situation when this reader would need the offer.
    - **Trade-Off Framing Over Binary Dogma:** States explicit operating conditions and trade-offs rather than absolute slogans.
-   - **Model-Agnostic AI Mistake-to-Fix Clarity:** Demonstrates a concrete naive AI failure mode and its structural fix without naming any AI model or vendor tool.
-   - **Loss-Framed Diagnostic Precision and 140-Char Tightness:** Names a real conversion or decision leak calmly while keeping core single posts mobile-scannable near 140 full-width characters.
+   - **Model-Agnostic AI Mistake-to-Fix Clarity (when relevant):** Demonstrates a concrete naive AI failure mode and its structural fix without naming any AI model or vendor tool.
+   - **Diagnostic precision and brevity:** identify a verified consequence without alarmism. Check mobile readability and the actual channel limit.
 3. **Directional-Only Ranking Guardrail:**
    - Author-engaged replies, profile conversion, native dwell, and avoiding negative feedback are directional editorial principles only. Never cite 2023 X Heavy Ranker numeric weights as guaranteed live multipliers.
 

@@ -7,16 +7,14 @@ description: "Collect a brand's or rival's longest-running Meta ads and real cus
 
 # Competitor Top-Ad and Customer-Quote Creative Research
 
-## Run from whatever you are given (overrides every stop below)
+## Run from whatever you are given
 
-This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
-
-1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
-2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
-3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
-4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
-5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
-6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+1. Start with available material. On new work the front door confirms the problem once. Skip if answered, continuing or urgent. Then keep drafting without waiting for more answers or sign-off. Treat later intake prompts as research tasks. Derive output counts from the request and findings, overriding preset quotas for options, summaries and plans. Keep method structure, safety and evidence checks.
+2. Research before choosing. Use a product feature only when supplied or confirmed for this offer. Check it before the first suggestion too. A category pattern or competitor is not proof.
+3. Fill missing upstream work in order. Reuse approval only within its recorded scope. A new record or assumption is draft input, never approval or consent.
+4. Record estimates as 推定 with basis and verification steps. Leave unconfirmed claims out of copy and sheets.
+5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
+6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
@@ -30,7 +28,7 @@ Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Batch 2, Row 
 - Skill version: v0.1.1 DRAFT (2026-12-28; v0.1 built 2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post carrying one exact prompt, held in the discovery Doc export, and the prompt is carried character for character.
 - Last checked against sources: 2026-12-21.
-- Job of this skill: given one brand or competitor the reader wants to learn from, run the source's research-only prompt in an AI assistant with an ad-library research tool connected (or in the manual fallback form at F2), and produce the research record of F3: five top active Meta ads with their copy, format, run time, and source links; the hooks and angles read from them; three short customer quotes with links; and three creative ideas based on those examples, which the reader then approves or edits.
+- Job of this skill: given one brand or competitor the reader wants to learn from, run the source's research-only prompt in an AI assistant with an ad-library research tool connected (or in the manual fallback form at F2), and produce the research record of F3: top active Meta ads with their copy, format, run time, and source links; the hooks and angles read from them; available verified customer quotes with links, and viable creative ideas based on those examples, which the reader then approves or edits.
 - Scope statement: pre-writing research for ad creative, for Meta ads. Not copywriting (the ideas are starting points for the reader's own writing or a writing line), not campaign operation (the Row 8 platform lines), and not analytics or positioning research: the source's prompt itself forbids analytics reports and positioning reports, and that boundary is part of the technique. The prompt's own closing conditions bind every run: research only, no account changes, no paid collections.
 - Disposition of the other Row 8 entries: Q08-06 is this skill. The queue records it as one of the row's two research prompts (with Q08-03, which is operations learning, a different job); both convert separately. Q08-01, Q08-02, Q08-04, Q08-05 (inside this skill), and Q08-07 convert separately in this same batch.
 
@@ -45,7 +43,7 @@ The source's technique, in the source's own order (this is the whole of what thi
 1. Connect an ad-library research tool (the source uses the Superscale connector inside writing AI assistant, general AI assistant, or Grok).
 2. Run this exact research-only prompt before writing ad copy, with the brand name in the slot: "research [brand name] in Superscale using its ad library / show me 5 active Meta ads with the highest Winning Ad Score, with the ad copy, format, run time and source links / read the hooks and angles from those 5 ads / pull 3 short customer quotes from reviews or Reddit, with links / give me 3 creative ideas based on these examples / keep it short. use ad-list and review/Reddit tools only, not analytics reports or positioning reports. no account changes or paid collections."
 3. Review every source link yourself.
-4. Then approve or edit the 3 creative ideas.
+4. Then review the ideas returned. Treat counts in the source prompt as examples. Record approval only when the reviewer gives it.
 Tools the source names: writing AI assistant (or general AI assistant or Grok), the Superscale connector, the Meta Ad Library, Reddit and reviews.
 
 Manual fallback, carried from the queue's caution, labelled as the fallback it is: the automated ranking relies on the third-party Superscale connector. Without Superscale, a beginner can manually paste 5 long-running ads from the free Meta Ad Library and 3 customer reviews into the same prompt structure. In fallback runs the Winning Ad Score ranking does not exist; the record says the ads were chosen by run time in the Ad Library, in those words, and never presents a hand-picked set as score-ranked.
@@ -65,7 +63,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Compe
 
 - **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (dated competitor offer/pricing audit, primary industry-data verification, and internal win-loss/capability review). Never fabricate assumptions or output a final recommendation on unverified premises.
-- **Run-on:** this stop does not stop the run. Do the listed research yourself, list what is still unknown as assumed, and deliver (see "Run from whatever you are given").
+- **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
 ## F3 MANDATORY OUTPUT RULES
 
@@ -76,13 +74,13 @@ Field 1. Research target record. The brand named in the prompt's slot, as the re
 
 Field 2. Prompt record. The prompt as actually sent: the source's text character for character with the brand name in its slot, the filled slot shown. In a fallback run, the prompt as adapted to the pasted material is recorded beside the source text, with the adaptation visible (the score request cannot be put to pasted material, and the record says so).
 
-Field 3. Top ads record. The 5 active Meta ads returned, each with: the ad copy as returned, the format, the run time, and the source link. In a connector run, each ad's Winning Ad Score as returned is recorded with it. In a fallback run, the record states the ads were chosen by run time from the Ad Library and carries no score. Fewer than 5 ads is recorded as fewer, with the reason as returned; the set is never padded.
+Field 3. Top ads record. The active Meta ads returned, each with: the ad copy as returned, the format, the run time, and the source link. In a connector run, each ad's Winning Ad Score as returned is recorded with it. In a fallback run, the record states the ads were chosen by run time from the Ad Library and carries no score. Record any shortfall and the reason given. Never pad the set.
 
-Field 4. Hooks and angles record. The hooks and angles read from the 5 ads, as the run returned them, each tied to the ad or ads it was read from (by their order in Field 3). A hook that cannot be tied to an ad in Field 3 is recorded as untied and is not used in Field 6.
+Field 4. Hooks and angles record. The hooks and angles read from the ads, as the run returned them, each tied to the ad or ads it was read from (by their order in Field 3). A hook that cannot be tied to an ad in Field 3 is recorded as untied and is not used in Field 6.
 
-Field 5. Customer quotes record. The 3 short customer quotes, each with its source link (review or Reddit, as returned), quoted as returned. A quote without a link is marked unverified here and excluded from Field 6. Fewer than 3 linked quotes is recorded as fewer, never padded with invented or unsourced wording.
+Field 5. Customer quotes record. The short customer quotes, each with its source link (review or Reddit, as returned), quoted as returned. A quote without a link is marked unverified here and excluded from Field 6. Report the actual linked quotes without adding invented or unsourced wording.
 
-Field 6. Creative ideas record. The 3 creative ideas as returned, each tied to the ads and quotes it rests on (Fields 3 to 5). Then the reader's decision on each, in the source's closing step: approved as is, edited (with the edited form recorded), or rejected (with the reason in the reader's words). An idea with no recorded decision is an undecided idea, and the record says so.
+Field 6. Creative ideas record. Keep the quantities in the pinned prompt as source examples. Record only the viable ideas actually returned, each tied to the ads and quotes it rests on (Fields 3 to 5). Then the reader's decision on each, in the source's closing step: approved as is, edited (with the edited form recorded), or rejected (with the reason in the reader's words). An idea with no recorded decision is an undecided idea, and the record says so.
 
 Field 7. Link review record (source step 3). Every source link in Fields 3 and 5, marked reviewed (opened by the reader or the operating seat) or not reviewed. The record never marks a link reviewed that was not opened.
 
@@ -97,7 +95,7 @@ END OUTPUT SPEC
 - CL3. Does Field 3 carry copy, format, run time, and a source link for each ad, with scores present only in connector runs and short sets recorded as short?
 - CL4. Is every hook in Field 4 tied to an ad in Field 3, with untied hooks marked and unused?
 - CL5. Does Field 5 carry a source link for every quote used, with unlinked quotes marked unverified and excluded from Field 6?
-- CL6. Does Field 6 record the reader's decision (approved, edited, rejected) on each of the 3 ideas?
+- CL6. Does Field 6 record the reader's decision (approved, edited, rejected) on each idea actually considered?
 - CL7. Does Field 7 mark every link reviewed or not reviewed, honestly?
 - CL8. Is the credit line exact and last?
 

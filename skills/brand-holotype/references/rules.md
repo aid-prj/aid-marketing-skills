@@ -1,5 +1,5 @@
 
-> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+> **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
 **Sheet theme.** Follow the [theme rules](../../../templates/theme.md) for colors, fonts and style. Show the reason beside the sheet. Only neutral grayscale and system type may fill gaps. Do not transfer slide styling to logos. The optional top-level `theme` is rendering metadata, never an additional content field. Worked examples demonstrate the method only and supply no answers.
 
@@ -480,6 +480,12 @@ Upstream-change cascade rule: when `brand-holotype-lock.md` changes, show the us
 - **Objective:** the consumer must be able to perceive the benefit.
 - **Rule:** a Benefit, Equity or other box written as a "<modifier>価値" label (for example a functional, emotional or experiential value label) is rewritten as a benefit seen from the consumer's side before the sheet is locked. Source: 音部大輔『ブランディングの文法 意味と市場の創造』（宣伝会議, 2026）, pp. 115-116.
 - **Mechanical backstop:** `skills/value-proposition-canvas/scripts/check_value_language.py` flags the label form in a text export of the sheet. A flag is a prompt to rewrite, not a judgement that the rewrite is good.
+
+### Carry the benefit into each handoff
+
+音部大輔『ブランディングの文法』第2章。機能・性能はブランドが何をするか、ベネフィットはその結果、どんな状況で本人に何ができ、何を感じられるかで書き分ける。機能から具体的な使用場面をたどり、個人の能力を使う・温存する・高める喜び、人との関係で得る喜び、他者の体験を自分のことのように味わう喜びを検討する。分類名を答えにせず、本人が実感できる変化を選ぶ。
+
+認識の流れ、制作依頼、接点の表現に渡すときも、便益を指す「価値」はベネフィットと明記する。ブランドの価値観、金銭的評価、固有のモデル名や既存の項目名は保持する。ブランドの人格を保ちながら、各接点でどの認識を変えるかに応じて、伝える内容と表現を決める。
 
 ### T5.4 Meaning continuity and name-only renewal
 - **Objective:** brand meaning compounds in memory when it stays consistent, so spending works as investment.

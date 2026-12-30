@@ -6,16 +6,14 @@ description: "Find a big idea by joining the product's own world with a distant 
 
 # Bisociation
 
-## Run from whatever you are given (overrides every stop below)
+## Run from whatever you are given
 
-This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
-
-1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
-2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
-3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
-4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
-5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
-6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+1. Start with available material. On new work the front door confirms the problem once. Skip if answered, continuing or urgent. Then keep drafting without waiting for more answers or sign-off. Treat later intake prompts as research tasks. Derive output counts from the request and findings, overriding preset quotas for options, summaries and plans. Keep method structure, safety and evidence checks.
+2. Research before choosing. Use a product feature only when supplied or confirmed for this offer. Check it before the first suggestion too. A category pattern or competitor is not proof.
+3. Fill missing upstream work in order. Reuse approval only within its recorded scope. A new record or assumption is draft input, never approval or consent.
+4. Record estimates as 推定 with basis and verification steps. Leave unconfirmed claims out of copy and sheets.
+5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
+6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
@@ -38,12 +36,12 @@ Before producing any final recommendation, diagnosis, or commitment with **Bisoc
 
 - **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer-friction observation/interviews, existing-solution audit, and feasibility/evaluation-criteria confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
-- **Run-on:** this stop does not stop the run. Do the listed research yourself, list what is still unknown as assumed, and deliver (see "Run from whatever you are given").
+- **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
-## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
+## F3 MANDATORY OUTPUT RULES (from the Master, section 2, with scope set by evidence)
 BEGIN OUTPUT SPEC
 Field 1 Problem, message and home matrix: the business, the product or service, the one message the piece must carry in plain words naming its audience, and the home matrix (the familiar frame the audience and the business already think inside, with its code stated in one sentence as the rules, habits and expectations that govern it), each from the case facts or written not supplied. No bisociation work begins before this field is written.
-Field 2 Distant matrix candidates: at least three candidate distant matrices, each named in one sentence with its code stated in one sentence, its source in the case facts or in a world the named audience can be expected to know from the case facts, and a one sentence reason it is genuinely independent of and habitually incompatible with the home matrix. A candidate that is only a variation inside the home matrix is marked association only and is not carried forward.
+Field 2 Distant matrix candidates: independent candidate distant matrices, each named in one sentence with its code stated in one sentence, its source in the case facts or in a world the named audience can be expected to know from the case facts, and a one sentence reason it is genuinely independent of and habitually incompatible with the home matrix. A candidate that is only a variation inside the home matrix is marked association only and is not carried forward.
 Field 3 Bisociation trials: one entry for each candidate that passed Field 2, in the Field 2 order. Each entry states the link L (the one situation, object, word or event that belongs to both matrices at once) in one sentence, and the idea the collision produces in one sentence. A candidate with no statable link is marked non-fit with its reason and produces no idea.
 Field 4 Selected bisociation: the one trial carried forward, naming M1 (the home matrix), M2 (the distant matrix), L (the link), both codes, and the outcome mode for this piece (fusion into a new synthesis, collision held for comic or striking effect, or juxtaposition held in tension), in that order. If no trial carries Field 1, the output holds here and says so.
 Field 5 Fit checks: four checks on the selected bisociation, each stated pass or fail with its reason. Check 1, independence: M1 and M2 are genuinely separate frames, not two labels for one frame. Check 2, incompatibility and link: M1 and M2 are habitually incompatible, and L genuinely belongs to both. Check 3, message fidelity: the idea delivers Field 1 and no second message. Check 4, case fidelity: every element is a case fact or a frame the audience can be expected to know from the case facts; anything else is written not supplied.
@@ -64,7 +62,7 @@ Positioning and target selection; offer and price decisions; media planning and 
 The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no hand offs, no finished copy or artwork, no media brief in front of or instead of the framework's own output.
 
 ## F7 Deviation classes (carried verbatim; checked on every build and every output)
-D1 to D21 as listed in the prevention pack section B, checked in full on every build and every output. Line specific notes: D9 binds on importing Synectics, Boden, conceptual blending, lateral thinking, or Creativity Templates (F5); D10 and D11 bind on the seven F3 fields with at least three candidates and a trial per surviving candidate; D13 binds on drifting into finished copy, artwork, or a media brief; D19 binds on invented codes, links, audience knowledge, and study results applied to the case.
+D1 to D21 as listed in the prevention pack section B, checked in full on every build and every output. Line specific notes: D9 binds on importing Synectics, Boden, conceptual blending, lateral thinking, or Creativity Templates (F5); D10 and D11 bind on the seven F3 fields with independent candidates and a trial per surviving candidate; D13 binds on drifting into finished copy, artwork, or a media brief; D19 binds on invented codes, links, audience knowledge, and study results applied to the case.
 
 ## F8 Reader layers (fixed shape; Master sections 15 and 16)
 Order: first the plain conclusion box (まず3行), then the full framework output (Fields 1 to 7, ending with the credit line exactly), then the plain explanation block (結論, なぜ, 次にやること up to 3 this week, スタッフへの伝え方).
@@ -85,7 +83,7 @@ Every change is a new version saved as a new Doc beside the old; a new version i
 
 ## Procedure (Master section 7 order, with the section 11 contract)
 1. Write Field 1 from the case facts; if the message or home matrix code cannot be written, hold and name what is missing.
-2. List at least three distant candidates with codes and independence reasons; mark association only candidates as such.
+2. List independent distant candidates with codes and independence reasons; mark association only candidates as such.
 3. State L for each surviving candidate; run trials, select one with its mode, run the four fit checks, write refusals and the retained alternative, then Field 7.
 4. Run the F4 self-check. Any no returns the output to the step that item names.
 Element questions, decision policy (select, retain as alternative, or refuse), missing data behaviour (not supplied, affected candidate marked non-fit), and routing (no message routes back upstream; finished copy or artwork routes to production) are as stated in Master section 11, which this skill follows without paraphrasing its output specification.
@@ -101,14 +99,14 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `bisociation` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-- **Run-on:** a missing picture does not stop the run. Deliver the full text and say the picture is missing.
+- **Run-on:** Keep drafting. Retry rendering and show the filled picture inline. Text alone leaves image delivery open.
 
 **Designed template specification (249-framework slide library):**
 - **Framework:** Bisociation / 二元結合（バイソシエーション）
 - **Subject:** Ideas
 - **Core question:** Where does our work meet a completely different world?
 - **Template slide count:** 5
-- **Visual layout and drawing structure:** our world and three far worlds joined only where one thing belongs to both, the line is cut where nothing does; second drawing: two planes that cut through each other, the shared line with emphasis
+- **Visual layout and drawing structure:** our world and the selected distant worlds joined only where one thing belongs to both, the line is cut where nothing does; second drawing: two planes that cut through each other, the shared line with emphasis
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).

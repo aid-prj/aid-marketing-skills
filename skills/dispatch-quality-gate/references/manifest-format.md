@@ -21,6 +21,9 @@ The parser reads a subset of YAML: mappings, lists, lists of mappings, inline li
 | `stac_objective.locked_at` | Lock time, earlier than every draft | required | required |
 | `scoring_criteria.path` | Criteria file (may be the STAC record) | required | required |
 | `scoring_criteria.locked_at` | Lock time; defaults to the STAC lock time | optional | optional |
+| Evidence order | A completed record cites consulted sources. A plan alone cannot establish that a finding informed the draft. Record timestamps with time zones when dates coincide. | Check completed research | Check before earliest draft |
+| Release review | Match final status labels to the recorded decision, with notes stored separately. Check the attached review for contrary verdicts and reviewer identity. | Check applicable status fields | Recheck the actual deliverable |
+| Visual evidence | Include the visual design record for visual work and run the separate visual manifest check. Measured dimensions are positive. The screenshot header check cannot verify page origin, clipping or readability. Inspect the actual captures. Archived test images and their fixture versions inventory exercise wiring only. | Prepare evidence | Confirm on the intended surface |
 | `research.status` | `planned` or `done` | planned or done | done |
 | `research.date` | Date of the research | when done | required |
 | `research.sources` | Sources consulted (or `planned_sources` at dispatch) | required | required |
@@ -133,7 +136,7 @@ Deliverables of type `visual_identity` (or any visual manifest declaring a `visu
 
 - `visual_identity.research_record`: `path` (non-empty file on disk) and `sources_count >= 1` (refusal code `VI_MISSING_RESEARCH`).
 - `visual_identity.full_brief_record`: `path` (non-empty file on disk), `fragment_only: false`, `includes_full_wordmark: true`, `includes_logo_asset: true`, and `includes_tagline: true` (or `no_tagline_confirmed: true`) (refusal code `VI_FRAGMENT_ONLY`).
-- `visual_identity.range_check`: `path` (non-empty file on disk), `checked_before_scoring: true`, `status: PASS`, `distinct_directions_count >= 3`, `distinct_axes` with at least 2 axes, and no unrejected near-duplicates (refusal code `VI_MISSING_RANGE_CHECK`).
+- `visual_identity.range_check`: `path` (non-empty file on disk), `checked_before_scoring: true`, `status: PASS`, a positive integer `distinct_directions_count` reflecting actual survivors, `distinct_axes` as a nonempty list of unique, nonblank axes justified by the brief and research, and no unrejected near-duplicates (refusal code `VI_MISSING_RANGE_CHECK`). About three directions is a guide for open work. Document why the chosen axes matter to the comparison, what differs and why alternatives were excluded even if only one direction survives. Set `min_directions` only for an explicit minimum in the brief. An unmet request stays open, without padding.
 - `visual_identity.complete_lockup_evidence`: `path` (non-empty file on disk), `all_options_complete: true`, and empty `missing_assets` (refusal code `VI_INCOMPLETE_LOCKUP`).
 - `visual_identity.routing`: required `routing_config_path`, `image_class`, and `tool_used`; optional `routed_tool` (refusal code `VI_UNROUTED_TOOL`).
 

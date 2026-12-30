@@ -6,16 +6,16 @@ description: "Layer 1 brand-agnostic skill for generating and screening visual-i
 
 # Visual Identity Option Generation
 
-## Run from whatever you are given (overrides every stop below)
+Choose distinctive options from the actual strategy, identity and reference evidence. Separate any minimum comparison requirement of the release gate from the creative selection. Report a conflict with that gate rather than fabricating variants or passing an unsupported design. See [run evidence](../../docs/run-evidence.md).
 
-This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
+## Run from whatever you are given
 
-1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
-2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
-3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
-4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
-5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
-6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+1. Start with available material. On new work the front door confirms the problem once. Skip if answered, continuing or urgent. Then keep drafting without waiting for more answers or sign-off. Treat later intake prompts as research tasks. Derive output counts from the request and findings, overriding preset quotas for options, summaries and plans. Keep method structure, safety and evidence checks.
+2. Research before choosing. Use a product feature only when supplied or confirmed for this offer. Check it before the first suggestion too. A category pattern or competitor is not proof.
+3. Fill missing upstream work in order. Reuse approval only within its recorded scope. A new record or assumption is draft input, never approval or consent.
+4. Record estimates as 推定 with basis and verification steps. Leave unconfirmed claims out of copy and sheets.
+5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
+6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
@@ -37,7 +37,7 @@ Core objective: a visual-identity or logo-lockup option set that reaches the own
   2. Generator-Led Reference Research Record (current stylish references with dated sources).
   3. Full-Brief and Routed-Tool Record (confirming the routed tool received the complete brief and every real asset, with zero fragment-only prompts).
   4. Complete-Lockup Option Pool (every option rendered as a complete lockup with every required asset in place).
-  5. Pre-Scoring Stylistic-Range Check Record (explicitly verifying N distinct directions across declared visual axes and rejecting near-duplicates before scoring).
+  5. Pre-Scoring Stylistic-Range Check Record (recording the actual number of distinct directions across declared visual axes and rejecting near-duplicates before scoring).
   6. Live-Size Reader Test and Non-Maker Pick Record (live desktop and mobile test evidence and independent reviewer pick).
 
 **Failure behaviour**
@@ -67,7 +67,7 @@ Every option set inherits its purpose from the upstream chain so design choices 
 
 1. **Brand objective (parent):** what the brand must establish in the target reader's mind, linked by `parent_objective_ref` (objective ID plus locked version or SHA-256).
 2. **Lockup objective (STAC):** specific, testable, achievable, and consistent statement of what a cold target reader must recognize, read accurately, and feel when seeing the complete lockup on the live surface, plus `serves_parent` explaining how it serves the brand objective.
-3. **Acceptance criteria (locked before generation):** observable pass/fail rubric (readability as one word/unit, live-size legibility on phone and desktop, stylistic craft, guardrail compliance, and minimum stylistic-range floor) timestamped strictly before the first generation prompt runs.
+3. **Acceptance criteria (locked before generation):** observable pass/fail rubric (readability as one word/unit, live-size legibility on phone and desktop, stylistic craft, guardrail compliance, and meaningful stylistic differentiation) timestamped strictly before the first generation prompt runs.
 
 ## Procedure
 
@@ -104,14 +104,14 @@ Keep every reference and option inside the brand direction already decided upstr
 
 ### Step 6. Run the pre-scoring stylistic-range check
 - **Objective:** give the reviewer and owner genuine strategic choice across distinct, professionally stylish directions instead of minor variations of one look.
-- Require at least `N >= 3` clearly distinct directions (or the higher `N` specified in the brief). Declare how each direction differs across concrete visual axes:
+- Aim for about three genuinely distinct visual directions when supported. Adapt to the brief and evidence. Do not add weaker options to meet a number. Declare how each direction differs across concrete visual axes:
   1. **Type classification** grounded in the brand’s intended impression and reading context.
   2. **Construction** of the mark and its relationship to the name.
   3. **Weight and stroke contrast** appropriate for the intended size and audience.
   4. **Composition and negative space** in the actual placement.
   5. **Color and accent logic** from logo-specific evidence. Explain each color, font and style beside the work using brand goals and strategy, client identity or user input. Neutral grayscale is the only fallback. Never take logo colors from slides.
-- Run the **Range Check BEFORE scoring** any candidate. Reject near-duplicates (such as one typeface hand repeated at different weights or angles) and regenerate missing distinct directions before scoring starts.
-- *Labelled backstop:* an option pool with fewer than 3 genuinely distinct directions across at least 2 declared axes, or any unrejected near-duplicate pair, fails the range check and cannot be scored or shown.
+- Run the **Range Check BEFORE scoring** any candidate. Reject near-duplicates (such as one typeface hand repeated at different weights or angles) before scoring. Explore further where a credible strategic alternative is missing.
+- *Labelled backstop:* record the actual surviving directions and the visual axes that matter to this comparison. Explain how the brief and research justify each axis and how it distinguishes the work. A single meaningful axis can suffice. List each axis once and reject blank entries. Document why alternatives were excluded even if only one survives. An empty set, missing evidence or an unrejected near-duplicate fails the check. A lone survivor still needs the range record. Only an owner-decided design with the required dated record and exact-type code rendering qualifies for the separate `single_design` waiver.
 
 ### Step 7. Run live-size reader testing and a non-maker pick
 - **Objective:** confirm that cold target readers read the lockup accurately and perceive it as professionally stylish at real display sizes, without maker bias.

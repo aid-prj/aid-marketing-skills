@@ -1,5 +1,5 @@
 
-> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+> **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
 ## F1 Header block
 Skill: japanese-note-channel | Framework: Japanese Note Channel Skill (the library) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v0.3.4 (2026-12-29; added Note editor constraints for cover image spacing and caption fields, Mode 2 packaging checks for the 7-Point Asset Check, and packaging of the Optional Book Recommendation Card Module; 2026-12-29;2026-12-29; replaced the fixed launch set of the eyecatch plus a set number of core figures with the required 1280 by 670 eyecatch plus in-body media decided by the Objective-Driven Visual Decision Plan in `note-long-form-article-ja`, with no fixed in-body figure count) | Master: Japanese Note Channel Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4 | Catalogue entry: 600.
@@ -10,7 +10,7 @@ Scope statement: this skill produces only the Master's seven-field note draft sp
 - NT2. Does the final title pass the title-only test and the two-tier Japanese title-length gate (primary query front-loaded within 28 to 32 full-width characters for mobile SERP; total title <=45 characters for Note display), with qualifiers inside the title and a cut-down form no stronger than the full title?
 - NT3. Are the first 120 characters counted and quoted, with a statement, a frozen-fact detail, and the reader action in the first screen?
 - NT4. Does the headings-only outline tell the story in title order, and does the body pay the title in the first screen within the length budget?
-- NT5. Is the eyecatch specified at 1280 by 670 with ALT, are the in-body media assets exactly those included by the Objective-Driven Visual Decision Plan in `note-long-form-article-ja` (no fixed in-body figure count; a justified zero-media plan passes), and is every figure number traced or labelled 架空の例?
+- NT5. Is the eyecatch specified at 1280 by 670 with ALT, are the in-body media assets exactly those included by the Objective-Driven Visual Decision Plan in `note-long-form-article-ja` (no fixed in-body figure count; a justified zero-media plan passes), and is every figure number traced to verified evidence?
 - NT6. Is every table carried as a figure or plain text lines, with no raw pipe rows in the draft?
 - NT7. Are hashtags planned only, never stated as set, with the publication hold stated and the output a draft only?
 - NT8. Is every framework claim carried at its run certainty, with any form conflict resolved by the form giving way and the reason stated?
@@ -25,7 +25,7 @@ Only the F3 output in the F8 layers. No extra sections, no publication step, no 
 D1 to D21 carried verbatim from the prevention pack and checked on every build (list in gate-record.md sweep). Line-specific: D9 binds on F5, D10 and D11 on the seven fields, D17 on any settled claim the run leaves provisional, D19 on every number and detail (must trace to the case sheet or the run), D7 on the credit line.
 
 ## F8 Reader layers
-Order: ② Fields 1 to 7 in order, credit line exact and last in the Field output; then ③ plain block as the separate final container: 結論 / なぜ / 次にやること (up to 3, this week, in scope as draft checks) / スタッフへの伝え方. At most 3 numbers in the plain block and at most 3 jargon terms, each explained at first use. Plain wording: アイキャッチは最初に目に入る大きな画像, マガジンは記事をまとめる置き場所.
+Order: ② Fields 1 to 7 in order, credit line exact and last in the Field output; then ③ plain block as the separate final container: 結論 / なぜ / 次にやること (relevant draft checks) / スタッフへの伝え方. Keep numbers relevant and explain necessary terms at first use. Plain wording: アイキャッチは最初に目に入る大きな画像, マガジンは記事をまとめる置き場所.
 
 ## F9 Internal self-check gate
 Check F3, F4, F5, F6, F8, the D sweep, and S1 to S5 before judging; record with the build; a failed gate never reaches a judge.
@@ -45,18 +45,18 @@ New version beside old, never shorter. Master Index not edited.
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `japanese-note-channel` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-- **Run-on:** a missing picture does not stop the run. Deliver the full text and say the picture is missing.
+- **Run-on:** Keep drafting. Retry rendering and show the filled picture inline. Text alone leaves image delivery open.
 
 **Designed template specification (249-framework slide library):**
 - **Framework:** Article plan for note / noteの記事の設計
 - **Subject:** Media and budget
 - **Core question:** What headline should our article have?
-- **Template slide count:** 5
-- **Visual layout and drawing structure:** three titles with the end that a list cuts off de-emphasized, each held against three questions; then the article as a page, first screen and the rest
+- **Template scope:** cover the supported candidates and the article plan at readable size.
+- **Visual layout and drawing structure:** the supported titles with the end that a list cuts off de-emphasized, each held against three questions; then the article as a page, first screen and the rest
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow visual hierarchy: clear contrast and one accent from the brand (greys if unknown), reserved strictly for the core answer or key finding.
+2. Follow visual hierarchy: clear contrast and emphasis derived from the brand (greys if unknown), reserved strictly for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
@@ -72,18 +72,13 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 ## Must-Follow Discovery-Surface, Depth, and In-App Completion Rules (v0.2.1, 2026-12-28)
 1. **Discovery-Surface and Depth Rules (Mode 1 Lock):**
    - **Explicit discovery-surface declaration:** Declare `GOOGLE SEARCH` or `NOTE SUGGESTIONS` in Field 1 before drafting begins.
-   - **Self-contained depth floor:** For `NOTE SUGGESTIONS` case studies, teardowns, and experiment logs, enforce a **1,800 to 3,200 full-width Japanese character** self-contained depth floor so articles deliver complete in-app value rather than thin teasers.
-   - **Keyword Page 1-per-creator tag spread:** Respect Note's Keyword Page 1-per-creator cap by spreading practical corporate-marketing tags across articles in Field 6 rather than piling identical tags onto every piece.
-   - **Definition-explainer weekly cap:** Enforce a hard cap of **at most 2 `とは` definition explainers per week** so the feed stays balanced with teardowns, audits, and experiment logs.
-   - **Reader-utility creator bio alignment:** Keep creator-page bio framing centered on corporate Japanese marketers' Monday problems and top Magazine entry points, never company-history self-promotion.
-2. **In-App Completion, Branded Header, and Cross-Link Discipline (Mode 2 Lock):**
-   - **Zero off-platform funnel gates (Hard Ban):** Hard-ban off-platform gating lines (`続きはLINEで`, external registration gates, or forced off-Note paywall jumps that withhold the article's core promise). Every Note article must finish with complete standalone value inside Note.
-   - **Internal Note cross-links:** Place **1 to 2 internal Note cross-links** at the end of every article, each with a 1-line explicit next-read rationale extending in-app Note session depth.
-   - **Branded header consistency:** Require a consistent `1280 x 670` branded header image in the run-specific theme on every article for immediate recognition in Note recommendation cards.
-   - **Calm X follow invitation footer:** Include a calm 2-line footer inviting readers to follow the brand's X account for daily visual reference cards (distinct utility, zero funnel gating, obeying the active brand voice contract).
-3. **Days 31 to 90 Deferred Format Hooks (Gated on Month 1 Cadence Stability):**
-   - **Structured Workplace Question Note Companion (Kind 12):** Secondary Note format for focused corporate-marketer workplace questions; activate only after the core 4-flagship/week cadence stabilizes.
-   - **Opportunistic Official Note Themes (`公式お題`):** Participate only when an official Note theme genuinely fits corporate marketing craft; never force off-topic participation or disrupt launch slates.
+   - **Depth:** use the stated length budget when supplied. Otherwise cover the evidence, its limits, the reader’s actual question and the promised benefit. Verify the answer survives a cold read without a follow-up click. Cut padding.
+   - **Discovery and topic balance:** check current Note rules and the creator’s inventory. Match tags and bio entry points to the reader’s vocabulary and task. Check topic overlap and the usefulness of definition pieces against reader demand. Do not impose a posting mix, weekly cap or schedule.
+2. **Mode 2 completion and packaging**
+   - Deliver the full promise inside Note. Reject external registration gates, off-platform paywall jumps or prompts such as `続きはLINEで` that withhold core value.
+   - Add an internal link only if the verified destination answers a distinct next question. Explain each link’s value. Omit links when none qualify. Include a follow invitation only when authorized by the voice contract and consistent with the intended action. Verify any stated account benefit or frequency.
+   - Check the 1280 x 670 header against current Note guidance, the agreed identity and the live preview.
+3. **Additional formats:** select question-led articles or official themes only when reader evidence supports them and capacity allows. Retain the agreed priorities.
 
 ## Brand Voice & House Style Input and Note Image-Field Placement (v0.3.0, 2026-12-29)
 Brand-agnostic: this skill is reusable by any company or brand. Brand-specific voice lives only in the generic input slot below, never in this skill.
@@ -99,7 +94,7 @@ The **Brand Voice & House Style** specification is a generic, brand-supplied inp
 - Caption text goes ONLY into Note's own dedicated caption field. Alt text goes ONLY into Note's own dedicated alt field. Neither is ever printed inside the article body, and neither is pasted as a body line, footnote, or bracketed label.
 - Figure placement is a layout instruction kept outside the publish copy. The body never carries lines such as a figure marker, a caption label, an alt-text label, a file name, or an image path.
 - Mode 2 checks the drafted body for any inline caption, alt text, or figure-placement marker; any hit is removed from the body and moved to the matching Note field or the layout record before the packaging checklist passes.
-- An invented example number is not rescued by a label: if a figure number does not trace to the completed run or the verified primary sources, it is removed from the figure, its caption, and its alt text rather than marked as an example. This overrides the earlier Field 5 and NT5 wording that allowed an example label on a figure.
+- An invented example number is not rescued by a label: if a figure number does not trace to the completed run or the verified primary sources, it is removed from the figure, its caption, and its alt text rather than marked as an example. Check Field 5 and NT5 again after removing it.
 
 ### Note editor constraints and media packaging (v0.3.2, 2026-12-29)
 - The Note editor has no table block, and pasted Markdown tables do not convert. Tables go in as figures or plain text lines, never raw pipe rows.

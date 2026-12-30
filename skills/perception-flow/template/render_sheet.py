@@ -8,8 +8,9 @@
 The renderer also reads candidates.json, record.json and lock.json beside the sheet when they exist.
 
 Exit 0: the picture exists. Exit 1: the data breaks the template, nothing was saved, every fault is listed.
-Exit 2: no browser could be started, so the run is BLOCKED/INCOMPLETE.
-Needs: pip install playwright, and Chrome or Chromium."""
+Exit 2: no drawing backend completed the run.
+Use Playwright and Chrome or Chromium. Node with @napi-rs/canvas is an optional local fallback."""
+import subprocess
 import base64, json, os, re, shutil, sys, tempfile, pathlib
 
 def main():
@@ -76,16 +77,34 @@ def main():
         html, n = re.subn(r'(<script id="data" type="application/json">)null(</script>)', lambda m: m[1] + block + m[2], html)
         if n != 1: sys.exit("template damaged: the data block was not found once")
     if os.path.exists(out): sys.exit(f"{out} exists already. Choose a new name; an old sheet is never overwritten.")
+    launched = False
     try:
         from playwright.sync_api import sync_playwright
         with tempfile.TemporaryDirectory() as t, sync_playwright() as p:
             f = pathlib.Path(t) / "sheet.html"; f.write_text(html, encoding="utf-8")
             exe = next((x for x in map(shutil.which, ("google-chrome", "chromium", "chromium-browser", "chrome")) if x), None)
             b = p.chromium.launch(executable_path=exe) if exe else p.chromium.launch()
+            launched = True
             page = b.new_page(); page.goto(f.as_uri() + query); page.wait_for_function("window.RESULT", timeout=60000)
             r = page.evaluate("window.RESULT"); b.close()
     except Exception as e:
-        print("BLOCKED/INCOMPLETE: the sheet could not be drawn:", str(e).splitlines()[0]); sys.exit(2)
+        # A failed browser validation or page error must never trigger another verdict.
+        fallback = here.parent.parent.parent / "scripts" / "render_sheet_canvas.cjs"
+        node = shutil.which("node")
+        if launched or not node or not fallback.is_file():
+            print("BLOCKED/INCOMPLETE: the sheet could not be drawn:", (str(e) or type(e).__name__).splitlines()[0]); sys.exit(2)
+        try:
+            result = subprocess.run(
+                [node, str(fallback), here.parent.name],
+                input=json.dumps({"data": data, "query": query}), encoding="utf-8",
+                capture_output=True, timeout=60, check=True)
+            r = json.loads(result.stdout)
+        except (OSError, subprocess.SubprocessError, ValueError) as failure:
+            print("BLOCKED/INCOMPLETE:", (str(e) or type(e).__name__).splitlines()[0])
+            message = getattr(failure, "stderr", None) or str(failure)
+            print("Local Canvas failed:", message.splitlines()[0])
+            sys.exit(2)
+        print("Used local Canvas. Inspect type, wrapping and the actual inline attachment.")
     if not r["ok"]:
         print("NO SHEET SAVED. Mend these:"); print("\n".join(" - " + x for x in r["errors"])); sys.exit(1)
     pathlib.Path(out).write_bytes(base64.b64decode(r["png"].split(",")[1]))

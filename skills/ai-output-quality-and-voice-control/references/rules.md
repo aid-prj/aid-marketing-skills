@@ -1,5 +1,5 @@
 
-> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+> **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
 ## F1 Header block
 Skill ID: SK-AI-003 | Skill: AI Output Quality and Voice Control (Corporate Brand-Voice System) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.5 (2026-12-28) | Scope: Stage 4 of Chain C12 (Marketing AI Adoption, Governance and Output Quality) for Japanese corporate in-house marketing teams.
@@ -59,6 +59,8 @@ Every change is a new version saved beside the old, never shorter than the versi
 8. Sample Set, Drift Logging, and weekly C12 Refresh Loop
 
 ## Terminal output: Dual-Mode Markdown Default + Optional Visual Summary Card (PNG) / 最終出力：Markdown標準出力＋任意ビジュアル要約カード（PNG）
+
+These modes cover the memo and any additional summary only. Each framework used still requires its filled picture inline. Text completion applies only to the memo. Continue urgent work even if image delivery remains open.
 
 **DUAL-MODE OUTPUT RULE (TEXT-FIRST DEFAULT / 標準完了条件):**
 - **Default (Text-First Corporate Mode):** A run of `ai-output-quality-and-voice-control` is **complete** once the 8-field quality standard and review checklist are delivered in copy-pasteable Japanese Markdown ready for team handbook/ringi paste. Cap interactive intake at 3-4 plain-Japanese questions per turn.

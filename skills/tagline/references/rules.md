@@ -1,5 +1,5 @@
 
-> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+> **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
 ## F1 Header block
 
@@ -61,6 +61,9 @@ These five rules override any generic copywriting or tagline method:
 
 ## F6 Craft criteria and verification tests (JP and EN)
 
+Test the promise and the creative connection separately. Compare the independent reading with the plain benefit only after the reader responds. A comparison that repeats the benefit with different wording needs another idea. Choose the supported set before arranging it. Use the numeric formats where requested and show the reasons for close misses beside the credited sheet.
+
+
 Every candidate must pass all seven tests to reach the Delivered Sheet:
 
 | # | Test | Hard Gate? | Pass Standard | Fail Example / Disqualifier |
@@ -81,15 +84,15 @@ The **Delivered Sheet** is clean, outsider-readable, and carries finished values
 
 1. **Header:** Brand Name, Date, Deliverable Title (`Brand Tagline Derivation` / `タグライン提案`), and status label (`Challenger` if an incumbent exists, or `Initial Proposal` if greenfield).
 2. **Anchored Customer Benefit:** The single positive `"I can ___"` benefit statement read off the Perception Flow.
-3. **Lead Challenger (or Recommended Tagline):**
+3. **Lead Challenger (or Recommended Tagline), if one passes:**
    - The line itself, shown beside the brand name (placement preview).
    - Character / word count (JP chars or EN words).
    - One plain sentence explaining the benefit it delivers to the customer.
    - The paired bio or sub-line, when a supporting idea needs a place, kept separate from the tagline.
-4. **Alternative Readings (up to 2):**
+4. **Alternative Readings, when distinct lines pass:**
    - Each shown beside the brand name, with length count and the distinct angle it offers.
 5. **Incumbent Comparison (only when an Incumbent exists):**
-   - Side-by-side display of **Incumbent** vs. **Lead Challenger** on: positive benefit clarity, customer voice, specificity, and spoken cadence.
+   - When a challenger qualifies, compare **Incumbent** and **Lead Challenger** side by side on: positive benefit clarity, customer voice, specificity, and spoken cadence.
    - Explicit statement: *The incumbent remains in force until the challenger passes independent review and owner approval.*
 6. **Credit Line:** `Method: Brand-to-Copy Chain (Brand Holotype Model -> Perception Flow -> Tagline)`.
 
@@ -107,7 +110,7 @@ Every delivered sheet MUST satisfy all five standing deliverable conditions:
 Keep in the Working Record (never on the Delivered Sheet):
 - Exact upstream Brand Holotype Model and Perception Flow citations (version, date, alignment state)
 - Problem-raising phrases separated out as marketing copy
-- Full 5-to-8 candidate table with six-point F6 test pass/fail notes
+- Full candidate table with pass/fail notes for every F6 test
 - Rejected candidates and why they failed
 - Any working assumptions or open owner questions
 
@@ -126,7 +129,7 @@ A locked tagline is not exempt from a later upstream change. Run this mode when 
 3. Re-derive the customer-voice benefit ("I can ___") from the current upstream, not from the old one. Write the old benefit and the new benefit side by side and name what changed. If a newer upstream input arrives during the re-run, add it before scoring.
 4. Put the incumbent through the same tests (F6) as every new candidate, judged honestly. Add one test: Upstream Fit. Does the line carry the current core message, or only the earlier message? Upstream Fit is not a reason to pack every upstream point into one line. Choose the one core promise for the tagline and move the rest to the bio or sub-line.
 5. Keep the incumbent as the baseline and add challengers. A newly stated content edge becomes a tagline only if it is chosen as the one core promise and can be said as a positive benefit in the reader's voice; otherwise place it in the bio or sub-line. Record the one-idea check for every line. Score each with its plain meaning, test results, and a simulated or real reader check of "got the meaning" and "drawn to look further". Where a profile bio can carry the call to action, also check the bio carrying each of the top candidates.
-6. Deliver a ranked shortlist of 3 for the owner, each with a plain-language line and one recommendation. Never declare a winner. The owner chooses. The incumbent stands until independent review and owner approval.
+6. Aim for about three passing lines in total. Rank only viable choices, give each a plain-language explanation and recommend the strongest. If none passes, explain the failure without presenting a rejected line as an option. Never declare a winner. The owner chooses. The incumbent stands until independent review and owner approval.
 7. Until the owner chooses, the tagline stays on hold. Record it in the holds list with the phrase, hold date, and reason, and do not apply it to new deliverables.
 8. After the owner chooses, update the holds list, and list every rule or check that requires the old line (closing-line rules, bio rules, release checks) so they are updated together.
 

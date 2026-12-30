@@ -67,6 +67,36 @@ class Fixture(unittest.TestCase):
         shutil.rmtree(self.tmp, ignore_errors=True)
 
 
+@unittest.skipUnless(HAVE_PIL, "Pillow not installed")
+class ExemplarComparison(Fixture):
+    def test_comparison_reports_and_displays_every_reference(self):
+        from PIL import Image
+        from unittest.mock import patch
+        with patch.object(sys, "path", [SCRIPTS, *sys.path]):
+            from template_render import build_exemplar_comparison
+        images = []
+        for index in range(5):
+            path = os.path.join(self.tmp, f"{index}.png")
+            Image.new("RGB", (32, 32), (40 * index, 0, 0)).save(path)
+            images.append(path)
+        out = os.path.join(self.tmp, "comparison.png")
+        used = build_exemplar_comparison(images[0], images[1:], out)
+        self.assertEqual(used, images[1:])
+        with Image.open(out) as sheet:
+            self.assertIn((160, 0, 0), {color for _, color in sheet.getcolors(65536)})
+
+
+class SlideReviewContract(unittest.TestCase):
+    def test_priority_list_follows_findings_and_preserves_scoring(self):
+        path = os.path.join(ROOT, "skills", "slide-quality-review-simulator-ja", "references", "rules.md")
+        with open(path, encoding="utf-8") as stream:
+            rules = stream.read()
+        self.assertNotRegex(rules, r"(?i)top[- ]3\b")
+        self.assertIn("修正点がなければ「なし」", rules)
+        self.assertIn(">= 32/35", rules)
+        self.assertIn("zero Fatal/Major Red Flags", rules)
+
+
 class TokenLint(Fixture):
     def test_token_based_file_passes(self):
         r = run("token_lint.py", self.good, "--tokens", self.tokens, "--json")

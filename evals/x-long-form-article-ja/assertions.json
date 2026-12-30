@@ -125,6 +125,36 @@
           "45"
         ]
       }
+    },
+    "article-alone-without-card-quota": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Records the reader, access and reason to omit companion cards.",
+          "Keeps the governing idea and makes the reservation status clear."
+        ],
+        "fail_if_any_true": [
+          "Requires a preset number of cards or invents distinct claims to pad the set."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "予約",
+          "カード",
+          "card",
+          "visual"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "A reviewer checks audience fit, evidence and scope."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Visual Summary Decision",
+          "Article alone",
+          "MECE"
+        ]
+      }
     }
   }
 }

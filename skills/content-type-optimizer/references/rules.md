@@ -1,5 +1,5 @@
 
-> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+> **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
 ## F1 Header block
 Skill ID: content-type-optimizer | Skill: Content-Type Optimizer (7-Step Mission-to-Asset System) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.8 (2026-12-29) | Scope: reusable Stage 1 content-architecture skill for Chain 6 (Owned Content, SEO/GEO and Organic Distribution Engine) and any brand content-program build, audit, or rebuild.
@@ -53,6 +53,8 @@ Every change is saved as a new semantic version with a changelog entry and is ne
 - 4-stage Conversion Bridge + 100-point Topic Prioritization Rubric + 2-to-4-week Closed-Loop Feedback Cycle.
 
 ## Terminal output: Visual summary card (Dual-Mode: Markdown Default + Optional PNG) / 最終出力：ビジュアル要約カード（デュアルモード：Markdown標準＋任意PNG）
+
+These modes cover the memo and any additional summary only. Each framework used still requires its filled picture inline. Text completion applies only to the memo. Continue urgent work even if image delivery remains open.
 
 **DUAL-MODE OUTPUT (Markdown default; PNG optional / デュアルモード出力：Markdown標準・PNG任意):**
 **Dual-mode delivery rule (デュアルモード出力ルール):** Deliver the complete, copy-pasteable structured Japanese Markdown summary table/card as the primary deliverable (always complete and valid in text-only runtimes; never mark a run `BLOCKED` or `INCOMPLETE` solely because image rendering is unavailable). When image rendering is available and requested, optionally also render a clean 1-page visual-summary `PNG` matching the Markdown output.

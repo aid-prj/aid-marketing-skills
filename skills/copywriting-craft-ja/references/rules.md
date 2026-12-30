@@ -1,5 +1,5 @@
 
-> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+> **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
 ## F1 Header block
 Skill slug: copywriting-craft-ja | Skill: Copywriting Craft (Japanese-first short lines) | Skill version: v1.0.3 (2026-12-29) | Layer: Layer 1 domain capability (brand-agnostic copy craft for any brand, audience, language, and platform) | Scope: writing and choosing short reader-facing lines that must be understood, felt, and remembered in a glance.

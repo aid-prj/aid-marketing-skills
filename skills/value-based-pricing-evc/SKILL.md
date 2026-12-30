@@ -7,16 +7,14 @@ description: "Work out what an offer is worth to one customer compared with the 
 
 # Value-based pricing / Economic Value to the Customer (EVC)
 
-## Run from whatever you are given (overrides every stop below)
+## Run from whatever you are given
 
-This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
-
-1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
-2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
-3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
-4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
-5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
-6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+1. Start with available material. On new work the front door confirms the problem once. Skip if answered, continuing or urgent. Then keep drafting without waiting for more answers or sign-off. Treat later intake prompts as research tasks. Derive output counts from the request and findings, overriding preset quotas for options, summaries and plans. Keep method structure, safety and evidence checks.
+2. Research before choosing. Use a product feature only when supplied or confirmed for this offer. Check it before the first suggestion too. A category pattern or competitor is not proof.
+3. Fill missing upstream work in order. Reuse approval only within its recorded scope. A new record or assumption is draft input, never approval or consent.
+4. Record estimates as 推定 with basis and verification steps. Leave unconfirmed claims out of copy and sheets.
+5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
+6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
@@ -31,13 +29,13 @@ Before producing any final recommendation, diagnosis, or commitment with **Value
 
 - **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (cost/margin floor audit, dated competitor price benchmark sweep, and buyer willingness-to-pay or win-loss price interviews). Never fabricate assumptions or output a final recommendation on unverified premises.
-- **Run-on:** this stop does not stop the run. Do the listed research yourself, list what is still unknown as assumed, and deliver (see "Run from whatever you are given").
+- **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
 
 === OUTPUT SPECIFICATION BEGINS ===
 Intake Pacing & Provisional Rebate/EVC Range Mode (会話ペースと暫定EVCレンジモード):
-- **Turn-Pacing Cap (質問上限):** Ask at most 3 to 4 plain-Japanese questions per turn. Never dump all 9 English EVC fields at once.
+- **Intake research (質問上限):** use available evidence without further intake questions. Never dump all 9 English EVC fields at once.
 - **Plain-Japanese Executive Card (基準価格・差分価値・目安上限カード):** Present the core finding in plain Japanese first: (1) 比較対象となる基準価格（競合・代替手段の実勢価格）, (2) 自社ならではの差分価値（プラス要素・導入コスト等のマイナス要素）, (3) 経済価値の目安上限レンジ, and (4) 営業本部・管理部門へ確認する未確定項目.
 - **Provisional Rebate / EVC Range Mode (暫定レンジ出力):** When off-invoice rebates or one or more differentiation elements lack exact currency figures (e.g., pending sales-admin breakdown), do NOT stall the run on a blank HOLD. Compute a clearly labelled `暫定レンジ (Provisional Banded Estimate)` using supplied bounds, and log every unverified rebate or unmonetized element in Field 8 as a **Bounded Evidence Request (限定確認依頼)** with owner and due date.
 Field 1. Scope and pin set: the customer (named segment or account type), the application or use, the offer being valued, the reference alternative (the next-best alternative that customer would actually choose), the currency, the time basis (per purchase, per period, or per unit of use), and the unit of use. Every member is either stated from supplied facts or written "not supplied". No member is inferred.

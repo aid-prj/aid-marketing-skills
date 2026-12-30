@@ -1,5 +1,5 @@
 
-> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+> **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
 ## Required Evidence Inputs
 
@@ -12,9 +12,11 @@ Before producing any final recommendation, diagnosis, or commitment with **Posit
 
 - **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer win-loss or switch interviews, buyer-validated competitive alternatives audit, and internal proof-point verification). Never fabricate assumptions or output a final recommendation on unverified premises.
-- **Run-on:** this stop does not stop the run. Do the listed research yourself, list what is still unknown as assumed, and deliver (see "Run from whatever you are given").
+- **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
 ## Terminal output: Dual-Mode Output (Markdown default + optional PNG visual card) / 最終出力：デュアルモード出力（Markdown標準＋任意PNGカード）
+
+These modes cover the memo and any additional summary only. Each framework used still requires its filled picture inline. Text completion applies only to the memo. Continue urgent work even if image delivery remains open.
 
 **DUAL-MODE OUTPUT RULE (完了条件・デュアルモード出力ルール / UX-LIB-01):**
 A run of `positioning-statement` operates in **Dual-Mode Output**:
@@ -74,7 +76,7 @@ MANDATORY OUTPUT RULES (rebuild v1.5.0, strictly enforcing Master v1.0 & full sw
   * Unexplained marketing/English jargon in ① and ③ (ターゲット, カテゴリー, ポイント・オブ・ディファレンス, インサイト, サポート・ステートメント, エンゲージメント)
 - NO CUSTOM STRUCTURE & BOUNDARIES (F6 / D10/D12/D13/D14/D18): Use only the exact output fields prescribed. Keep actor/job and field boundaries strict (do not collapse actor and job, borrowed vs owned assets, or support vs point of difference). Keep short-sentence fields compact - never expand a one-sentence field into multiple lines or concepts. Do not let the output drift into a tactic/execution brief that displaces the positioning statement.
 - CREDIT RULE (D7/D8): Credit Bobby J. Calder exactly as prescribed, and state that he did not endorse this skill. Citations require short verbatim FOUND quotes and printed page numbers; no invented labels not in the source.
-- CLOSING RULE: End with 2-3 next-step choices, one marked recommended, plus 「ほかのこと」.
+- CLOSING RULE: End with relevant next-step choices, one marked recommended, plus 「ほかのこと」.
 
 
 
@@ -167,7 +169,7 @@ For a non-marketer reader (default), output in this exact order: ① → ③ →
 * 誰に（ターゲット）: target + psychological insight, the brief fact it rests on, and evidence state (事実 / 見立て / 要確認).
 * 何の店・何の商品として比べられるか（カテゴリー）: specific, familiar comparison frame, why customers use it, and evidence state (事実 / 見立て / 要確認).
 * ほかとの違い（ポイント・オブ・ディファレンス）: the personally meaningful experience it points to, the brief fact behind it, evidence state (事実 / 見立て / 要確認), and the **競合チェック**: state explicitly whether the brief shows the named competitor lacks it (if not, mark provisional in ① ③ ② and add to 要確認).
-* 検討したほかの案: 2-3 alternatives considered (each written as clean single-language Japanese, never a hybrid English template) and why each was dropped, written in plain reader-facing words ONLY (no internal rule codes or framework IDs).
+* 検討したほかの案: actual alternatives considered (each written as clean single-language Japanese, never a hybrid English template) and why each was dropped, written in plain reader-facing words ONLY (no internal rule codes or framework IDs).
 * 信じてもらえる理由（サポート・ステートメント／任意）: optional and separate; never replaces the point of difference. Omit or mark 「記載なし（任意）」 if the brief does not supply one.
 * 要確認リスト（不確実・未解決事項）: every 【要確認】 item (including missing insight, competitor check 「（競合）も同じことをしていないか」, operational impact, unverified facts) with who checks it and by when.
 * 検証メモ（リンク・不変条件監査）: brief compact check confirming (a) ターゲット・カテゴリー・違いの3要素が1つの自然な文に揃い、英語テンプレート混在の崩れた文になっていないか, (b) 顧客向けコピーではなく社内判断用か, (c) 前提に無い数字・過大な断定が含まれていないか, (d) ①③が②以上に言い切っていないか.
@@ -175,4 +177,4 @@ For a non-marketer reader (default), output in this exact order: ① → ③ →
 * スキル名と版・出典表記（exact credit line）:
   スキル名と版：fw-pos-003-positioning-statement 1.5.0
   考え方：Bobby J. Calder（Kellogg on Marketing 第2版, 2010, 第5章）. このスキルはCalder氏の公認ではありません。
-* 次に進める選択肢（2-3個、1つに「おすすめ」を付け、最後に「ほかのこと」を置く）
+* 次に進める選択肢（1つに「おすすめ」を付け、最後に「ほかのこと」を置く）

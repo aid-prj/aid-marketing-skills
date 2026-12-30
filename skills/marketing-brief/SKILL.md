@@ -6,20 +6,20 @@ description: "Write and check a single-minded, objective-first marketing brief f
 
 # Marketing Brief
 
-## Run from whatever you are given (overrides every stop below)
+Before writing, carry the current objective, audience, actual approval state, source revisions, voice and exclusions into the brief. Check the final sample against each. If a premise changes, reopen the dependent decision and keep unrelated approvals. See [run evidence](../../docs/run-evidence.md).
 
-This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
+## Run from whatever you are given
 
-1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
-2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
-3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
-4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
-5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
-6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+1. Start with available material. On new work the front door confirms the problem once. Skip if answered, continuing or urgent. Then keep drafting without waiting for more answers or sign-off. Treat later intake prompts as research tasks. Derive output counts from the request and findings, overriding preset quotas for options, summaries and plans. Keep method structure, safety and evidence checks.
+2. Research before choosing. Use a product feature only when supplied or confirmed for this offer. Check it before the first suggestion too. A category pattern or competitor is not proof.
+3. Fill missing upstream work in order. Reuse approval only within its recorded scope. A new record or assumption is draft input, never approval or consent.
+4. Record estimates as 推定 with basis and verification steps. Leave unconfirmed claims out of copy and sheets.
+5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
+6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
-**In this skill:** research the audience evidence and give its source and date. Write `Approved by: deferred to the finished result` and go on to drafting. A checker `HOLD` is a report to act on, not a stop.
+**In this skill:** Research the audience and give sources and dates. Preserve actual sign-offs. If pending, record the brief as a draft and the approval as deferred. Continue the working draft. Keep an unmet acceptance check open until real approval is recorded.
 
 ## Inputs / Outputs / Failure behaviour
 
@@ -101,6 +101,12 @@ If Before perception and After perception say the same thing, the checker fails 
 Layer note: these fields are Layer 1 and brand-agnostic. The personality text, the client and agency names, and any house brief format come from the project's Brand Holotype Model and project overlay (Layer 2).
 
 ## Procedure
+
+### Commissioning a creative stimulus
+
+Use [the Ver.4.0 companion](assets/creative-brief-template.md) for each commissioned stimulus (音部大輔『ブランディングの文法』第6章, 図表6-2). Keep the chain brief and its existing contract. Carry the same project ID, model version, stimulus number, adjacent perceptions and observable actions into both records. Verify the numbers and meaning against the source flow. A single purpose for one piece does not mandate identical wording at different touchpoints. Express the personality as how a person would behave and speak in this situation. Brief the outcome and constraints while leaving room for the specialist to choose the execution.
+
+Check the companion with `python3 skills/marketing-brief/scripts/check_creative_brief_v4.py FILE.md` from the repository root. Use `--require-approved` when checking for recorded acceptance. This checks structure only. Verify the actual approvals against their records. Keep the existing marketing brief checker and dispatch checks for the chain brief. Complete the draft with missing evidence or signatures recorded as pending. Neither the draft nor a structural pass gives permission to start commissioned work, send anything or promise payment.
 
 1. Confirm the upstream strategy record exists and is current. If not, hold.
 2. Write section 1 and section 2 first, so the brief starts from the problem and the strategy.

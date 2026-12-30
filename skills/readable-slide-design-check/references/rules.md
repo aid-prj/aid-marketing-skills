@@ -1,5 +1,5 @@
 
-> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+> **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
 ## F1 Header block
 Skill: Readable Slide Design Check (PASS / FIX / HOLD Slide Acceptance Gate) | Slug: readable-slide-design-check | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28) | Scope: Paired `PASS` / `FIX` / `HOLD` acceptance gate downstream of `corporate-slide-deck-architecture-and-design` and standalone pre-release audit for any finished corporate slide deck (executive/ringi approval, strategy readout, B2B/B2C sales briefing, monthly KPI review, campaign plan, external partner pitch).

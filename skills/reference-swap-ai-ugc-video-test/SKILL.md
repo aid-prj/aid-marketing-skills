@@ -2,21 +2,19 @@
 name: reference-swap-ai-ugc-video-test
 version: "0.1.1"
 legacy_id: reference-swap-ai-ugc-video-test
-description: "Make five short user-style videos with a changed person by AI, post them, and advertise only the best. Use for product videos where AI people are allowed and disclosed. Draft."
+description: "Plan short user-style videos with a changed person by AI, post them, and advertise only the best. Use for product videos where AI people are allowed and disclosed. Draft."
 ---
 
 # Reference-Swap AI UGC Video Test, Organic First, Paid Behind the Winner
 
-## Run from whatever you are given (overrides every stop below)
+## Run from whatever you are given
 
-This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
-
-1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
-2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
-3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
-4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
-5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
-6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+1. Start with available material. On new work the front door confirms the problem once. Skip if answered, continuing or urgent. Then keep drafting without waiting for more answers or sign-off. Treat later intake prompts as research tasks. Derive output counts from the request and findings, overriding preset quotas for options, summaries and plans. Keep method structure, safety and evidence checks.
+2. Research before choosing. Use a product feature only when supplied or confirmed for this offer. Check it before the first suggestion too. A category pattern or competitor is not proof.
+3. Fill missing upstream work in order. Reuse approval only within its recorded scope. A new record or assumption is draft input, never approval or consent.
+4. Record estimates as 推定 with basis and verification steps. Leave unconfirmed claims out of copy and sheets.
+5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
+6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
@@ -30,7 +28,7 @@ Status: DRAFT v0.1.2, built 2026-12-21 from the execution discovery (Row 4, shor
 - Skill version: v0.1.1 DRAFT (2026-12-28; decoupled from named video models and tools, see Changelog).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and the two steps below carry that pin.
 - Last checked against sources: 2026-12-21.
-- Job of this skill: given one reference UGC video and one character sheet, produce five short UGC videos with the person swapped by the source's prompt, post all five organically first, and run only the best-performing organic videos as paid ads on the reader's ad platform, producing the record of F3: the swap inputs and prompt as run, the five videos and their organic results, the paid selection, and the disclosure record.
+- Job of this skill: given one reference UGC video and one character sheet, produce the supported set of short UGC videos with the person swapped by the source's prompt, post the approved set organically first, and run only the best-performing organic videos as paid ads on the reader's ad platform, producing the record of F3: the swap inputs and prompt as run, the actual videos and their organic results, the paid selection, and the disclosure record.
 - Scope statement: the test-and-filter method, steps 1 and 2 of the source. The source's step 3 (connecting an external funnel-building service to build a web-to-app onboarding quiz funnel) is NOT part of this skill: it is a different job (an app onboarding funnel), app-specific in the queue's own caution, and is recorded here as a not-built part with its reason, at F2 and in the self-check, never silently dropped. The source's income claim ("$30k/month with $0.30 videos") is an unverified claim in the queue's caution; it is excluded from this skill's teaching and from every output, and survives only inside this caution record (F2) and the prohibition at F5.
 - Disposition of the other Row 4 entries: Q04-05 is this skill. The held block records that it also serves Row 8 (ads on a small budget); it is built once, here, in its home row, and no second Row 8 build of it is made. The queue records no near-duplicate cluster inside Row 4 and no silo pairing for this row, so nothing is folded or merged. The row's other entries convert separately in this same batch: Q04-01 (frame-1 title on short videos, the row's survivor, built as the frame-1 title skill), Q04-02 (character reference for generated images, built as the character reference skill), Q04-03 (real object and line-art composite photo prompt, built as the line-art composite skill), Q04-04 (one product photo to a listing image set, built as the listing image set skill).
 
@@ -40,7 +38,7 @@ Pinned source, held locally:
 
 1. X post by Simone Canc (@simonecanciello), 2026-11-27, https://x.com/simonecanciello/status/2126338658055676185. Popularity as read 2026-12-21: 101 saves, 2 reposts, 0 quotes, 55 likes, 6,171 views. Held text: the candidate block in the shared discovery Doc export (372,090 characters, the same export the build queue was compiled from). Queue entry: Q04-05.
 
-The source's technique, in the source's own order (this is the whole of what this skill may teach). Two steps:
+The source used five videos. This is a record of that example. Size the actual run from distinct test ideas, consent and approved budget. The source's technique, in the source's own order (this is the whole of what this skill may teach). Two steps:
 
 (1) Produce 5 short UGC videos using a reference video and a character sheet, with the prompt: "Replace the girl in {video} with the girl in {character sheet}. Keep the same movements, camera quality, voice tone, background sounds, and hand gestures."
 (2) Post all 5 organically first, then run only the best-performing organic videos as paid ads on the reader's ad platform.
@@ -59,7 +57,7 @@ Evidence discipline: "best-performing" is judged on the reader's own organic res
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **Reference-Swap AI UGC Video Test, Organic First, Paid Behind the Winner** (`reference-swap-ai-ugc-video-test`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Make five short user-style videos with a changed person by AI, post them, and advertise only the best. Use for product videos where AI people are allowed and disclosed. Draft):
+Before producing any final recommendation, diagnosis, or commitment with **Reference-Swap AI UGC Video Test, Organic First, Paid Behind the Winner** (`reference-swap-ai-ugc-video-test`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Plan short user-style videos with a changed person by AI, post them, and advertise only the best. Use for product videos where AI people are allowed and disclosed. Draft):
 
 1. **Verified historical ad-account performance baseline**: Exported campaign, ad-group, keyword/audience, CPA, ROAS, and conversion-volume data from the ad platform and analytics (last 30 to 90 days).
 2. **Confirmed conversion-tracking and attribution integrity**: Verified pixel/tag firing, offline conversion import status, and CRM-to-platform match rate (checked within 30 days).
@@ -69,11 +67,11 @@ Before producing any final recommendation, diagnosis, or commitment with **Refer
 5. **Written brand sheet**: The brand's written Brand Holotype Model sheet, as defined by [brand-holotype](../brand-holotype/SKILL.md), or an equivalent written brand sheet supplied by the brand owner (current cycle).
    - **Objective:** Every swapped video a viewer sees, organically or as a paid ad, is recognizably on-brand from the first version.
    - **Why It Matters:** Drafts made without a written brand sheet come out generic and off-brand, and have to be redone.
-   - **Guiding Principle:** Before preparing the swap prompt or producing any of the five videos, read the written brand sheet and confirm that it contains voice, visual identity, do's and don'ts, and target. A blank field, a placeholder, or an oral description counts as missing. If the sheet is absent or any field is missing, stop and return `HOLD: Research Required`, name every missing field, and point to `brand-holotype` to build or complete the sheet. Do not infer missing brand decisions. Neither the reference video nor the character sheet replaces the written brand sheet.
+   - **Guiding Principle:** Before preparing the swap prompt or producing any of the planned videos, read the written brand sheet and confirm that it contains voice, visual identity, do's and don'ts, and target. A blank field, a placeholder, or an oral description counts as missing. If the sheet is absent or any field is missing, stop and return `HOLD: Research Required`, name every missing field, and point to `brand-holotype` to build or complete the sheet. Do not infer missing brand decisions. Neither the reference video nor the character sheet replaces the written brand sheet.
 
 - **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (ad-account performance export, conversion-tracking audit, target CPA/ROAS unit-economics check, and competitor ad-library scan). Never fabricate assumptions or output a final recommendation on unverified premises.
-- **Run-on:** this stop does not stop the run. Do the listed research yourself, list what is still unknown as assumed, and deliver (see "Run from whatever you are given").
+- **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
 ## F3 MANDATORY OUTPUT RULES
 
@@ -82,9 +80,9 @@ The output is one swap test record with the following fields in this order, foll
 
 Field 1. Swap inputs record. The reference video (whose it is and that the reader holds the right to reuse it), the character sheet (whose persona it carries, and the rights and consent state for that persona), the generation tool used (the reader's chosen video generator, recorded by capability and name as the reader's choice), and the paid generation cost stated as the reader's. Each item as supplied or recorded as not supplied. A persona whose consent state is not supplied stops the run at this field; the record shows the stop.
 
-Field 2. Generation record. The five videos produced (step 1), each with the prompt exactly as run, quoted as entered, the source's prompt standing at F2 as the form; a prompt that departs from the source's is recorded as departing, with what differed. A run that produced fewer than five records the count it produced and does not pad the set.
+Field 2. Generation record. The actual videos produced (step 1), each with the prompt exactly as run, quoted as entered, the source's prompt standing at F2 as the form; a prompt that departs from the source's is recorded as departing, with what differed. Each run records the count it produced and does not pad the set.
 
-Field 3. Organic results record. All five posted organically first (step 2), each with its results as the platform displays them, with the read date and the period covered, or recorded as not measurable. No video enters the paid selection from this field without displayed results.
+Field 3. Organic results record. All approved videos posted organically first (step 2), each with its results as the platform displays them, with the read date and the period covered, or recorded as not measurable. No video enters the paid selection from this field without displayed results.
 
 Field 4. Paid selection and disclosure record. The videos selected to run as paid ads on the reader's ad platform, being only the best-performing organic videos from Field 3, with the figures the selection rests on; the spend, recorded as the reader's decision and amount; and the disclosure state: the persona consent carried from Field 1, and AI-generation disclosure for the posted and advertised videos, recorded as made, as not required on the rule the reader checked (named), or as open. A selection resting on an open disclosure state is recorded as held, not run, under this skill.
 
@@ -111,7 +109,7 @@ Only the F3 output, in the F8 layers. No [W] addition is admitted in this skill.
 
 ## F7 Deviation classes
 
-D1 to D21 carried from the prevention pack and checked on every build. Line-specific: D9 binds on F5; D17 on any number (save counts, the five videos, displayed organic figures, spend) stated without its locator; D19 on the step 1 prompt, on the organic-before-paid order, and on Field 4's disclosure record, which may not be dropped or softened in any output.
+D1 to D21 carried from the prevention pack and checked on every build. Line-specific: D9 binds on F5; D17 on any number (save counts, the actual video count, displayed organic figures, spend) stated without its locator; D19 on the step 1 prompt, on the organic-before-paid order, and on Field 4's disclosure record, which may not be dropped or softened in any output.
 
 ## F8 Reader layers
 
@@ -139,7 +137,7 @@ This skill sits on a paid AI video generator and an ad platform, both of which m
 
 ## Procedure
 
-Order of work: first run the written brand sheet check in Required Evidence Inputs and stop if it returns `HOLD: Research Required`; fix the reference video, the character sheet, their rights and consent states, the tool, and the cost (Field 1); produce the five videos with the prompt as quoted (Field 2); post all of them organically and read the displayed results (Field 3); select only the best-performing for paid ads on the reader's ad platform and record the spend and the disclosure state (Field 4); then run the F4 self-check and record it with the build.
+Order of work: first run the written brand sheet check in Required Evidence Inputs and stop if it returns `HOLD: Research Required`; fix the reference video, the character sheet, their rights and consent states, the tool, and the cost (Field 1); record the approved videos produced with the prompt as quoted (Field 2); record authorized organic posts and read the displayed results (Field 3); select only the best-performing for paid ads on the reader's ad platform and record the spend and the disclosure state (Field 4); then run the F4 self-check and record it with the build.
 
 ## Changelog
 

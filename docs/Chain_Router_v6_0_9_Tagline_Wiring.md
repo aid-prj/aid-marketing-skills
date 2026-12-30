@@ -1,6 +1,6 @@
 # Chain Router v6.0.9: Connecting Taglines to Brand Definition and Strategy Changes
 
-> **Run-on rule (2026-12-29):** the stops, holds and approval waits below do not stop a run. See Section 0R of [the chain router](./Marketer_Problem_Spectrum_Chain_Router_v6.md).
+> **Run-on rule (2026-12-29):** continue the working draft. Preserve the status of every hold, authorization and consent check. See Section 0R of [the chain router](./Marketer_Problem_Spectrum_Chain_Router_v6.md).
 
 **Document:** Chain_Router_v6_0_9_Tagline_Wiring
 **Date:** 2026-12-29 (JST)
@@ -18,12 +18,14 @@ This update solves two needs for corporate marketers:
 
 ## 2. Creating a tagline after defining the brand
 
+For creation and Row 9A revalidation, a return to C2 Stage 5 follows [Section 0B](Marketer_Problem_Spectrum_Chain_Router_v6.md#0b-strategy-before-every-brand-sheet). Reuse the current approved strategy, complete any missing strategy decisions, then establish market, target and benefit before the brand sheet and Perception Flow Model. Resume the brief and tagline checks with the updated evidence.
+
 Chain 2 Stage 9 now runs perception-flow, then `tagline` v0.1.5, before saving the brand records and handing them to campaign and content work. In the Brand-to-Copy Chain, this is Stage 3: brand-holotype -> perception-flow -> tagline.
 
 | Handoff part | What is passed or decided |
 |---|---|
 | Inputs | The completed Brand Holotype Model sheet that passed brand-holotype-check; the completed Perception Flow with its Stimulus 1 and underlying benefit proposal; the Perception Flow's Step 9 reality check record; the exact current tagline, if one exists |
-| Output | A **Tagline Derivation & Challenger Sheet** with a shortlist: the Lead Challenger (or Recommended Tagline) and up to 2 Alternative Readings. The owner approves one line, which is saved in `brand-voice-lock.md` for later campaign and content work |
+| Output | A **Tagline Derivation & Challenger Sheet** with a shortlist: the Lead Challenger (or Recommended Tagline) and distinct passing Alternative Readings. Aim for about three lines in total unless the brief asks otherwise. Never add lines to fill a quota. The owner approves one line, which is saved in `brand-voice-lock.md` for later campaign and content work |
 | One idea per line | Each tagline carries one positive promise in the customer's voice, because readers glance at it and need to remember it. Supporting ideas move to the bio or sub-line |
 | Missing or outdated brand sheet | Stop with `HOLD: Research Required`, name the problem, and return to Chain 2 Stage 5 to write or refresh the brand sheet. If the brand sheet is current but the Perception Flow needs work, return to perception-flow |
 
@@ -33,7 +35,7 @@ Front-door Row 9A handles the question about an existing tagline or customer-fac
 
 In the living-doc dependency cascade (Router Section 4C), locked taglines and customer-facing slogans are Tier 2 items that depend on `strategy-and-target-lock.md`, `brand-holotype-lock.md`, and `pfm-lock.md`. Their Originating Process is **`tagline` v0.1.5 Revalidation Mode**.
 
-This mode checks that the brand sheet and Perception Flow are current, compares the old and current customer benefits, and tests the existing line alongside new candidates. It gives the owner a ranked shortlist of 3 with one recommendation and never declares a winner. The owner chooses. Until the owner chooses, the tagline is on hold and is not used in new deliverables. An existing line is replaced only after independent review and owner approval.
+This mode checks that the brand sheet and Perception Flow are current, compares the old and current customer benefits, and tests the existing line alongside new candidates. It gives the owner a ranked shortlist of about three supported lines with one recommendation and never declares a winner. The owner chooses. Until the owner chooses, the tagline is on hold and is not used in new deliverables. An existing line is replaced only after independent review and owner approval.
 
 ## 4. Where the changes are
 

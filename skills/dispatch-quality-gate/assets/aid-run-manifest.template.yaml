@@ -52,6 +52,8 @@ SKILLS_USED:
 #   or {slug: seo-writing-ja, version: "<x.y.z>", path: <path to seo lock>}
 # title_gate: {version: "<japanese-note-channel x.y.z>", result: PASS}
 
+# Cite consulted sources in sources when done. Record time and zone if drafting the same day.
+# State which observation changed the decision in the research record.
 research:
   status: <planned | done>
   date: <YYYY-MM-DD HH:MM TZ>
@@ -63,6 +65,7 @@ skills_loaded:
   - {name: stac-objective-setting, repository: aid-marketing-skills, version: "<x.y.z>", sha256: "<64-hex-sha256>"}
   - {name: <other required skill>, repository: <aid-marketing-skills | project-overlay-skills>, version: "<x.y.z>", sha256: "<64-hex-sha256>"}
 
+# Use the exact decision labels in the fields below. Keep notes outside verdicts.
 reuse_freshness:
   result: <Fresh | Stale | Possibly Stale | Hold>
   checked_at: <YYYY-MM-DD HH:MM TZ>
@@ -86,6 +89,8 @@ live_surface:
       content_inside_visible_area: <true | false>
 
 # Optional for non-visuals; required for brand visuals when visual design gate is active:
+# For visual outputs include both the design record and the separate visual check.
+# Use real image files and positive measured dimensions. Test evidence cannot approve a release.
 visual_design:
   template_id: <approved template id>
   template_path: <path to approved template>
