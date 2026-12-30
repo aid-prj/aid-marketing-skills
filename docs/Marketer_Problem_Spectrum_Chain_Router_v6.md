@@ -12,6 +12,10 @@
 
 Before any stage, take stock of what this chat and the files already hold: research, decisions, sheets, records, the name, the look. Use it as it stands; it counts as found and locked in this run, and a finished stage is not skipped work. A request to move on builds only what is missing. Redo a finished stage only when a new fact contradicts it (that is what makes it stale) or the person asks, and say which and why. When one fact is missing, look up that one point only. This is the default entry behaviour: a bare next-step request continues straight from approved upstream work, with no special wording, and the run starts at the first stage not done.
 
+## 0D. Samples stay inside the decided direction (owner ruling 2026-12-30; applies to every chain, stage and skill that shows samples or options)
+
+Before collecting any sample, take the brand direction already decided upstream: strategy, brand definition and personality, voice, tone and manner, look, or whatever came before this step. A board carries only real examples that stay inside it, and the options made from them stay inside it too, so every choice the person can make is safe. Variety comes from different ways of building inside the direction. The board says in one line which direction filtered it. When nothing defines a voice yet, that is settled first, without stopping to ask.
+
 ## 0R. Run from whatever you are given (v6.0.46; overrides every stop below)
 
 This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, halt, return-if-missing, entry condition, owner approval between stages and ask-first line in this router, its wiring notes and addenda, and the skills it calls.
