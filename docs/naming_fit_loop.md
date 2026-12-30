@@ -169,6 +169,15 @@ Every naming answer shows its names together as logos, in **one landscape pictur
 - Look at the result before showing it. Check that the fonts loaded (a missing font falls back, and every logo looks alike), nothing is cut off and every name is spelt right. If fonts cannot load, draw the letterforms as shapes, or use an image tool and check the spelling.
 - Under the picture give each name's line, in the order of the grid. A sheet of logos is a first look, not a finished identity; full brand boards follow for the names that passed.
 
+### Checks on each logo and board
+
+Run these on the logo sheet and the brand boards before showing them, beside the gates above, and fix what fails.
+
+- The lettering itself works as the logo, and the order of reading (name, the line under it, the rest) is clear at a glance.
+- On boards, one and the same wordmark holds, unchanged, on every item this business would really use, small and large. Take the list of items from the business and the research.
+- On boards, show the brand in its real moment of use, the time and place where the buyer meets it, not only on a plain ground.
+- No disclaimer or provisional note on a board; leave out what is not confirmed.
+
 ## Sources
 
 - FICC Strategy Quadrant® (戦略クアドラント®): [ficc-strategy-quadrant](../skills/ficc-strategy-quadrant/SKILL.md).
