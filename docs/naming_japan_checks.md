@@ -18,7 +18,7 @@ Japanese does not keep apart some sounds that English does, such as r and l, b a
 
 ## 4. Hear it as Japanese only
 
-Read the kana as someone who does not know the source word. Ask what else it sounds like: something vulgar, an illness, death, an insult, or a known company, product, person or character. Search the kana spelling too, wherever these buyers search and shop.
+Read the kana as someone who does not know the source word. Ask what else it sounds like: something vulgar, an illness, death, an insult, or a known company, product, person or character. Search the kana spelling too, alone and with the category word, wherever these buyers search and shop. Finding nothing does not show the name is free.
 
 ## 5. Say it in sentences, then shorten it
 
@@ -28,8 +28,8 @@ Put the name into the sentences buyers would really say: where they found it, as
 
 Write the search lines for each finalist so the person can run them. Say that nothing has been cleared.
 
-- In J-PlatPat (free), trademark search: 称呼（類似検索） with each likely reading in full-width katakana, and 商標（検索用） for the letters. For a name of two words, also search each part on its own.
-- Find the 類似群コード for the goods or services with 商品・役務名検索 and narrow by it. Items sharing a code are presumed similar even across classes, so the class number alone does not show what conflicts.
+- In J-PlatPat (free), trademark search: 称呼（類似検索） with each likely reading in full-width katakana, and 商標（検索用） for the letters. For a name of more than one word, also search each part on its own.
+- Find the 類似群コード for the goods or services with 商品・役務名検索 and narrow by it. Items sharing a code are presumed similar even across classes, so the class number alone does not show what conflicts. One product can need several classes and codes; search each.
 - Similarity is judged from appearance, reading and meaning (外観・称呼・観念) together.
 - Japan is first-to-file (先願主義). Rights come from trademark registration, not from registering a company name; check the 法人番号公表サイト for company names as a separate step.
 - A mark that only describes quality, place, use and the like is refused (商標法3条1項3号).
