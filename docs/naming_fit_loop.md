@@ -69,7 +69,8 @@ Any element can be the seed: a sound aim, a written shape (a letter, a character
 Every candidate takes this gate, and fails the loop without it.
 
 - A reader who has seen neither the brief nor your reasons is given two things only: the name, and one plain line saying what it is sold as. They say what link they see, before any explanation.
-- It passes only when their answer reaches the meaning at the hub in one step. A name that needs a story is out, however good the story.
+- The product line says what the thing is and who it is for, never the benefit: a line that gives the meaning away passes any name. A candidate that holds the four arrows stays provisional until this gate.
+- It passes only when their answer reaches the meaning at the hub in one step, at once and not after working it out, for most of the readers. A name that needs a story is out, however good the story.
 - It is still not a plain description of the product, and not two words glued together.
 - Ask real people in the buyer group where you can. Otherwise use fresh readers that have seen nothing (a new session or a separate agent), and say which. Your own argument does not count. Where no fresh reader can be had, show the name as not yet tried on a stranger, with one line written from the name and the product line alone, and ask the person to try it on someone.
 - For each arrow, say what this sound, shape or setting adds to the meaning. "It does not clash" is not a pass.
