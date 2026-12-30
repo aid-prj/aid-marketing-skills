@@ -17,7 +17,7 @@ Judged before every other check, on every candidate, and again just before anyth
 
 - **Semantic-first gravity:** literal synonyms get blended before sound or visual form is considered.
 - **Meaning lost:** a name that sounds and looks good but says nothing about the thing until someone tells its story.
-- **Chat-language lock-in:** the name copies the word-building habits of whichever language the request was written in.
+- **Meaning restated:** a name that only says the benefit back, with no picture and no turn.- **Chat-language lock-in:** the name copies the word-building habits of whichever language the request was written in.
 - **Checklist averaging:** a linear scorecard rewards an inoffensive average across criteria, which gives safe, forgettable compounds.
 
 ## 1. Frameworks it draws on
@@ -44,7 +44,7 @@ The strategy quadrant locks only when a central purpose anchors four nodes joine
 | Node 2: 独自機能・資源 (unique functions and assets) | Node 2: sound and phonetics (音韻・リズム・口触り) | Which sounds, cadence, syllable weight and pronunciation across languages own this territory? |
 | Arrow 2 → 3: 提供可能にする (enables delivery) | Arrow 2 → 3: raises a sensory form (像と質感の立ち上げ) | Does the sound give a matching visual shape, texture and clean silhouette that reinforce the meaning? |
 | Node 3: ベネフィット (benefit) | Node 3: visual and mental imagery (視覚造形・心象風景) | Does the word look balanced as a mark and flash a concrete, tactile picture in the mind? |
-| Arrow 3 → 4: 欲求を刺激する (stimulates desire) | Arrow 3 → 4: unlocks the meaning (象徴・意味の喚起) | Does the picture it raises lead to the meaning in one step, without literally describing the product? |
+| Arrow 3 → 4: 欲求を刺激する (stimulates desire) | Arrow 3 → 4: unlocks the meaning (象徴・意味の喚起) | Does the picture it raises turn into the meaning in one step once the line under the name is read, without restating it? |
 | Node 4: ターゲット (target, defined by desire) | Node 4: the buyer and brand legs (買う人と拡張性) | Does it meet the buyer's desire, can it be protected, and does it stretch to future offers? |
 | Arrow 4 → 1: 購入・検討する (purchase and consideration) | Arrow 4 → 1: earns cultural currency (文化への定着・発話欲求) | Said aloud in real life ("Have you tried ___?"), does it feel natural, confer standing and redraw the category's code? |
 
@@ -66,15 +66,24 @@ Find, for this product: what it is and what kind of choice buying it is; who buy
 
 Any element can be the seed: a sound aim, a written shape (a letter, a character, a short core), a find from the category's culture, or the meaning itself (images, acts and things a stranger already links to it). Use several kinds of seed in each run. Whatever the seed, the name goes round the whole loop. Do not stop at synonyms of the meaning or blends of them.
 
-### The one-step gate
+### The one-jump gate
 
 Every candidate takes this gate, and fails the loop without it.
 
-- A reader who has seen neither the brief nor your reasons is given two things only: the name, and one plain line saying what it is sold as. They say what link they see, before any explanation.
-- The product line says what the thing is and who it is for, never the benefit: a line that gives the meaning away passes any name. A candidate that holds the four arrows stays provisional until this gate.
-- It passes only when their answer reaches the meaning at the hub in one step, at once and not after working it out, for most of the readers. A name that needs a story is out, however good the story.
-- It is still not a plain description of the product, and not two words glued together.
-- Ask real people in the buyer group where you can. Otherwise use fresh readers that have seen nothing (a new session or a separate agent), and say which. Your own argument does not count. Where no fresh reader can be had, show the name as not yet tried on a stranger, with one line written from the name and the product line alone, and ask the person to try it on someone.
+**First, fail restatement.** A name that only says the benefit back fails: the benefit word itself, a synonym or near-synonym, a form of it, or a plain phrase for it, in any language. So does a plain description of the product, and two words glued together.
+
+**Then require one jump.** The name shows something else: an image, a second meaning, a turn of the words. The line under the name makes that turn click in one step. The line completes the name; it neither explains the turn nor repeats what the name already says. For each candidate write what the name shows, what that turns into, and the line. No jump fails. Two jumps, or a story needed, fails.
+
+**Test with the line shown.**
+
+- Give a reader who has seen neither the brief nor your reasons the name alone, and ask what it makes them picture. Then show the line under it, and one plain line saying what it is sold as.
+- Ask what connects the name and the line, whether it clicked at once, and whether there was a small "ah", a little pleasure in getting it. That they understood is not enough.
+- It passes when most readers make the link at once and report the "ah". "It says the same thing" is restatement. "I had to work it out" or "I don't see it" is too far.
+- Ask real people in the buyer group where you can. Otherwise use fresh readers that have seen nothing (a new session or a separate agent), and say which. AI readers can report whether a link is there; they cannot settle whether it is elegant. Say so, and leave elegance to the person.
+- Where no fresh reader can be had, show the name as not yet tried on a stranger, and ask the person to try it on someone.
+
+**Judge the craft against real names.** Put on the board of real names, found at run time, names whose wordplay or image is well regarded: for each, what it shows, what that turns into, and the source that says it works. Ask the person which ones they find elegant. Set each passing name beside their picks, say where its turn is weaker, and rank by that. If they have not picked, go on with your own judgement and say they have not picked. Take the level of craft from those names, never a name or its parts.
+
 - For each arrow, say what this sound, shape or setting adds to the meaning. "It does not clash" is not a pass.
 
 ### A board of real names first
@@ -91,7 +100,7 @@ List, from research, the names this one will be read and said next to, and what 
 
 ### When one word cannot carry two ideas
 
-The meaning may hold two ideas that no single word reaches in one step. Then the name carries one and the line under it carries the other. Choose which from the strategy, say why, and show name and line together. The one-step gate then asks whether the name reaches its own idea.
+The meaning may hold two ideas that no single word reaches in one step. Then the name carries one and the line under it carries the other. Choose which from the strategy, say why, and show name and line together. The one-jump gate then asks whether the name, read with that line, turns into its own idea without restating it.
 
 ### More ways in, and two more tests
 
@@ -119,7 +128,7 @@ Besides the lanes below, try names drawn from what using the thing is like (expe
 - **Keller's six tests (Node 4):** memorable, meaningful, likable, transferable, adaptable, protectable.
 - **Protection (Node 4):** the Abercrombie scale is a United States measure of how protectable a kind of mark is. It and a clash search are not legal clearance; other countries have their own rules.
 - **Hear it and write it (Arrow 2 → 3):** have someone who has not seen the name hear it once and write it, and someone who has not heard it read it aloud. With no person to ask, list every spelling a hearer and every reading a reader in each buyer language would be likely to give. More than one likely answer means the arrow is broken until the name is respelled or the reading is fixed. A reading shown with the name (kana or a pronunciation) settles it. A spelling or reading only some would miss is a listed weakness, not a break.
-- **Unprompted association (Arrows 3 → 4, 4 → 1):** give the name alone, without the brief, and ask what comes to mind, then compare that with the core tension. Ask people where possible; otherwise a fresh session that has seen nothing, and say which it was. A model's answer is not a buyer's.
+- **Unprompted association (Arrows 3 → 4, 4 → 1):** give the name alone, without the brief, and ask what comes to mind, then check that it is the picture the name means to show and that nothing unwanted comes with it. Ask people where possible; otherwise a fresh session that has seen nothing, and say which it was. A model's answer is not a buyer's.
 - **How each buyer language handles names (Arrows 2 → 3, 4 → 1):** find how names are shortened, sounded and written there, from that language's own naming practitioners. For Japanese buyers, check the shortened form people will actually say, whether the characters have one reading, the register each script carries, and whether a sound with no meaning will be remembered without one to hang on (飯田朝子). These checks are about how a name is read. They never make that language a source of words (first gate).
 
 **When the buyers are Japanese,** also run the [Japan checks](naming_japan_checks.md): beats, sounds that become the same, what the kana sounds like, spoken sentences and nicknames, and the trademark search lines for finalists.
@@ -139,7 +148,7 @@ Each is passed or failed on its own. A good score elsewhere never outweighs one.
 
 ## 6. Show
 
-No preset number of names. Generate widely, in every terrain and lane, and run every candidate through the loop. Show first every name where all four arrows hold, ranked, with the pick marked, and say how many were tried and how many passed. Beside each name shown, give what the fresh readers guessed, in their words, or say that it has not been tried on a stranger. If none passes the one-step gate, say so plainly and show the closest. A number of names stated in a called skill does not cap this. For each: the language of its roots and sound, the name in its lettering as a picture (a rough lettering study, not a finished logo), one line per arrow saying why it holds, and the finds behind it. Then the near misses, grouped by the arrow or gate that broke, each with what broke and how it might be mended, so the person can pick one to mend. Before showing, reread the names alone as someone who has not seen the brief: one that fails the one-step gate, or sounds like two words stuck together, moves to the near misses. Show the core tension, the cliché blacklist and the terrains above them.
+No preset number of names. Generate widely, in every terrain and lane, and run every candidate through the loop. Show first every name where all four arrows hold, ranked, with the pick marked, and say how many were tried and how many passed. Beside each name shown, give what the fresh readers guessed, in their words, or say that it has not been tried on a stranger. If none passes the one-jump gate, say so plainly and show the closest. A number of names stated in a called skill does not cap this. For each: the language of its roots and sound, the name in its lettering as a picture (a rough lettering study, not a finished logo), one line per arrow saying why it holds, and the finds behind it, with what the name shows, what that turns into, the line under it and whether readers reported the "ah". Then the near misses, grouped by the arrow or gate that broke, each with what broke and how it might be mended, so the person can pick one to mend. Before showing, reread each name with its line as someone who has not seen the brief: one that restates the benefit, makes no jump, fails the gate or sounds like two words stuck together moves to the near misses. Show the core tension, the cliché blacklist and the terrains above them.
 
 Show the naming brief first and the longlist grouped by the way each name was made. To compare names that passed, set fit, distinctiveness, saying, spelling, memory, room to stretch and risk side by side; a score never passes a name. End with what is still to verify (domain, company-name register, trademark, language, the people who must say it) and the open risks.
 
