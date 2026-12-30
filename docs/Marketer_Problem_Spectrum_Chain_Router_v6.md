@@ -54,7 +54,7 @@ Applies to every chain whose result is content or a campaign that a reader choos
 
 ## 0N. Names (same force as Section 0S)
 
-Every chain or stage that makes or judges a brand, product or service name, or the look of one, also runs the loop in `docs/naming_fit_loop.md`, a library addition beside each naming author's method: language and register from research on the product and its buyers, never from the chat language; name, meaning, sound, lettering and cultural fit made and judged together and against the strategy; a broken link sends all of them round again; only candidates where all hold are shown, with why.
+Every chain or stage that makes or judges a brand, product or service name, or the look of one, also runs the Brand Naming Quadrant in `docs/naming_fit_loop.md`, a library addition beside each naming author's method: a brand core tension; category code, sound, visual form and meaning joined by four gate arrows; language and culture terrains from research, never from the chat language; a broken arrow is mended and all four are judged again; only names with all four holding are shown, with why.
 
 ## 0V6. What changed from v5
 

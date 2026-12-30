@@ -197,6 +197,6 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 3. **Condition 5 (No Clutter) and Bare-Label / No-Added-Gloss Gate:** Keep the delivered framework sheet strictly to the framework's own published elements and credits. QA compares every delivered sheet against the published original framework, never against the brief. Never add parenthetical glosses or non-original paraphrase labels to headings or fields on a delivered sheet; carry only the published original's bare labels, and hold unverified original labels open for referral rather than inventing glosses.
 4. **Palette Lock (2026-12-27 Standing Ruling):** Every delivered framework sheet uses `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key finding), and `#FFFFFF` (ground), with no split by surface.
 
-## Library addition: naming fit loop
+## Library addition: Brand Naming Quadrant
 
-Before names are made or shown, also run the [fit loop](../../docs/naming_fit_loop.md) and show its result. It is ours, not the author's.
+Before names are made or shown, run the [Brand Naming Quadrant](../../docs/naming_fit_loop.md). Its arrows decide which names pass; this skill's checks feed them. It is ours, not the author's.
