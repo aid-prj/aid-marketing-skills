@@ -39,6 +39,11 @@ class ControlFlagTests(unittest.TestCase):
         c = run_full(fx)
         sheet = d / "sheet.json"
         sheet.write_text(json.dumps(fx["sheet"], ensure_ascii=False), encoding="utf-8")
+        if "render_sheet" in fx:
+            # The checker fixture carries evidence metadata. The print template
+            # accepts only the public fields, with eight states and seven rows.
+            sheet = d / "render.json"
+            sheet.write_text(json.dumps(fx["render_sheet"], ensure_ascii=False), encoding="utf-8")
         render = subprocess.run(
             [sys.executable, str(RENDER), str(sheet), str(d / "never.png"),
              "--candidates", str(fx["cand_path"]), "--record", str(fx["rec_path"]),
@@ -125,6 +130,16 @@ class ControlFlagTests(unittest.TestCase):
         fx["candidates_pool"][2]["candidates"].append(ctl)
         winner_candidate = fx["candidates_pool"][2]["candidates"][0]
         winner_candidate["control"] = False
+        fields = json.loads((RENDER.parent / "sheet-data.example.json").read_text(encoding="utf-8"))
+        fields.update(lang="ja", date="2000-01-01")
+        fields["frame"] = {key: key for key in fields["frame"]}
+        for i, row in enumerate(fields["states"], 1):
+            row.update(behavior=f"b{i}", perception=f"p{i}")
+        self.assertEqual(len(fields["stimuli"]), len(fx["sheet"]["stimuli"]))
+        for i, row in enumerate(fields["stimuli"]):
+            row.update(stimulus=fx["sheet"]["stimuli"][i]["stimulus"],
+                       kpi=f"k{i}", base=f"b{i}", window=f"w{i}", media=f"m{i}")
+        fx["render_sheet"] = fields
         fx["record"]["blind_reaction_pretest"]["candidate_selection"]["winners"][2]["candidate_id"] = winner_candidate["id"]
         fx["lock"]["locked_stimuli"] = [{"id": 3, "candidate_id": winner_candidate["id"]}]
         code, out, rcode, rout = self.run_both(fx, d)

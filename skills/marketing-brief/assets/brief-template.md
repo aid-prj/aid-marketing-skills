@@ -87,6 +87,16 @@ Personality tone: <the Brand Holotype Model personality, written as a person, th
 Action standards: <the go or no-go standard agreed before the work is judged, with its measure and bar>
 Unbriefed rework: requests not written in this brief are not added after the proposal; a real change goes through a revised, re-signed brief
 
+### When commissioning creative work
+
+Carry these fields from the [Ver.4.0 companion](creative-brief-template.md) and reconcile them with sections 2, 6, 8, 11 and 13. One job per piece leaves the wording of each touchpoint free to serve its own transition.
+
+Project ID: <project identifier>
+Stimulus number: <one number from ① to ⑦ matching section 13>
+KPI: <measure, denominator, period and decision threshold>
+Final approval date: <planned date>
+Launch date: <planned date>
+
 ## Change log
 <Each change after issue: date, reason, and whether drafts were rebuilt.>
 
