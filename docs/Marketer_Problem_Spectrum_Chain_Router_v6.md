@@ -8,6 +8,10 @@
 **Locked design rule:** Chain 1 is the default chain. Every other problem spectrum gets its own pre-built chain, so the Marketer routes an incoming problem to one existing chain and never builds a chain from scratch.
 **Brand voice rule:** apply the active brand's locked voice and tagline from `brand-voice-lock.md`.
 
+## 0K. Take stock and reuse finished work first (owner ruling 2026-12-30; applies to every chain and stage below)
+
+Before any stage, take stock of what this chat and the files already hold: research, decisions, sheets, records, the name, the look. Use it as it stands; it counts as found and locked in this run, and a finished stage is not skipped work. A request to move on builds only what is missing. Redo a finished stage only when a new fact contradicts it (that is what makes it stale) or the person asks, and say which and why. When one fact is missing, look up that one point only.
+
 ## 0R. Run from whatever you are given (v6.0.46; overrides every stop below)
 
 This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, halt, return-if-missing, entry condition, owner approval between stages and ask-first line in this router, its wiring notes and addenda, and the skills it calls.
