@@ -6,6 +6,7 @@ description: "Measure how often and by how much invoices are wrong in one period
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Billing (請求の正確さの測定)
 

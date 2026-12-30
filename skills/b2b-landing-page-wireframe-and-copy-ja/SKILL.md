@@ -5,6 +5,7 @@ description: "Plans and writes wireframes and Japanese copy for B2B start-here h
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # B2B Landing Page Wireframe and Copy (Japanese Owned Hubs)
 

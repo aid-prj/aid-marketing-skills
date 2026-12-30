@@ -5,6 +5,7 @@ description: "Read a brand's strength in Kantar's three terms: meaningful, diffe
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Kantar MDS (Meaningful, Different, Salient)
 

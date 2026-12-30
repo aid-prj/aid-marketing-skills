@@ -5,6 +5,7 @@ description: "Checks a fixed-package marketplace deliverable before owner sign-o
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Marketplace Delivery and Revision QC Gate (JA) (マーケットプレイス納品・修正品質ゲート)
 

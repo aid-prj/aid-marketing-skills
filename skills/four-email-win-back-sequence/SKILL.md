@@ -6,6 +6,7 @@ description: "Design and govern a production corporate B2B, B2C, or SaaS 4-email
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # 4-Email Win-Back Sequence and Lapsed-Customer Angles
 

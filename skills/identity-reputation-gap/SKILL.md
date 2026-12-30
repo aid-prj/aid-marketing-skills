@@ -6,6 +6,7 @@ description: "Compare what a brand intends with how it is seen, after Leslie de 
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # de Chernatony, Brand Identity System (Identity to Reputation Gap)
 

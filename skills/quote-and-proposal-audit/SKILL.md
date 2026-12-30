@@ -6,6 +6,7 @@ description: "Check one quote, proposal or AI-made marketing plan before signing
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # 検収 (Audit of a Quote, Proposal, or AI Marketing Output)
 

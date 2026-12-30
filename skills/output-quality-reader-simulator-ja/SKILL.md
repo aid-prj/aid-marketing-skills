@@ -6,6 +6,7 @@ description: "Scores Note articles, explainers, X posts, and visual explainers w
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Output Quality Reader Simulator (日本語コンテンツ 読み手シミュレーション検証)
 

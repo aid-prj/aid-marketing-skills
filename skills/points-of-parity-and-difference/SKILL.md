@@ -5,6 +5,7 @@ description: "Set what a brand must match and where it must differ from its riva
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # | Points of Parity and Difference (POP/POD) | Skill CJ-1.4.3
 

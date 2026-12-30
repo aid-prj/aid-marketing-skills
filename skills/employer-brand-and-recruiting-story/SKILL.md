@@ -6,6 +6,7 @@ description: "Equips corporate marketing and HR teams to build empathy-based rec
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Employer Brand and Recruiting Story (共感採用ブランディング・採用ストーリー設計モジュール)
 

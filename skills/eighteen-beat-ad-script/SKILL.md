@@ -6,6 +6,7 @@ description: "Write a video ad script or long sales post in eighteen ordered bea
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # 18-Beat Problem-to-Offer Ad Script
 

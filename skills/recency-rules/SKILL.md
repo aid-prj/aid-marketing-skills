@@ -6,6 +6,7 @@ description: "Check whether the material behind a decision is too old (18 and 36
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Recency rules (18/36 months, ±20% sensitivity)
 

@@ -6,6 +6,7 @@ description: "Score a product on six points before you buy stock or list it onli
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # 6-Point Small-EC Product Selection Checklist
 

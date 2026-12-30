@@ -5,6 +5,7 @@ description: "Handles buyer intake for fixed-package marketplace orders. Use bef
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Marketplace Order Intake and Scope Guard (JA) (マーケットプレイス受注ヒアリングとスコープ管理)
 

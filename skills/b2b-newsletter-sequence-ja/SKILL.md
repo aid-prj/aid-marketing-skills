@@ -5,6 +5,7 @@ description: "Design and audit Japanese B2B corporate marketer newsletters and w
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # B2B Newsletter and Email Sequence Design (Japanese Corporate Inbox)
 

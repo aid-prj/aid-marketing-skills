@@ -5,6 +5,7 @@ description: "Diagnose why people would take on a product, as the progress they 
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Jobs to Be Done (JTBD): demand diagnosis - skill v0.9.9 (Blind-test Rebuild)
 

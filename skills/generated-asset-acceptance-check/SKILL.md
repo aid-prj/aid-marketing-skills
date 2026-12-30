@@ -5,6 +5,7 @@ description: "Strictly model-agnostic, tool-agnostic PASS / FIX / HOLD acceptanc
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Generated Asset Acceptance Check (PASS / FIX / HOLD Pre-Release Gate)
 

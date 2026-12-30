@@ -5,6 +5,7 @@ description: "Produce one idea for one stated problem with James Webb Young's fi
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Webb Young, A Technique for Producing Ideas
 

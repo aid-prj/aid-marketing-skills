@@ -5,6 +5,7 @@ description: "Customize any owned-media web theme with a minimal, upgrade-safe C
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Responsive Theme Customization and Accessibility QA (Japanese Owned Media)
 

@@ -6,6 +6,7 @@ description: "Turn a finished result into the internal case for agreement, in on
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Boss-Agreement Kit （上司の合意キット）, skill
 
