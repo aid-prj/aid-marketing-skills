@@ -163,7 +163,8 @@ Every naming answer shows its names together as logos, in **one landscape pictur
 
 - Names that passed every gate come first, marked as passed. If they do not fill the sheet, fill it with the closest and mark each as not passed, with what it broke in the list under the picture. Never present one as passed.
 - Each logo is made for its own name. Choose face, weight, case, width and spacing, and a drawn detail where it helps, from what the name shows and what that turns into. Do not repeat one face and layout across the grid. Use open-licensed type or drawn letterforms, legible when small, with room around each.
-- Draw it the first way the environment allows: a drawing or HTML and SVG tool in the reply, an artifact or canvas, code that saves a PNG, an image tool. No drive or file service is needed: the picture goes in the chat.
+- Design the letters and the picture as one thing: the drawn idea sits in the letters themselves, not a shape set beside a typeface.
+- Draw it the first way the environment allows: an image generation tool, given the researched references and each name's exact spelling; then a drawing or HTML and SVG tool in the reply, an artifact or canvas, or code that saves a PNG. No drive or file service is needed: the picture goes in the chat.
 - Look at the result before showing it. Check that the fonts loaded (a missing font falls back, and every logo looks alike), nothing is cut off and every name is spelt right. If fonts cannot load, draw the letterforms as shapes, or use an image tool and check the spelling.
 - Under the picture give each name's line, in the order of the grid. A sheet of logos is a first look, not a finished identity; full brand boards follow for the names that passed.
 
