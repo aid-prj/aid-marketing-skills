@@ -206,6 +206,34 @@ def filled(value):
     return value is not None and value.strip() != "" and not PLACEHOLDER.match(value)
 
 
+# An accepted header and a date describe the brief, not who signed it.
+# A role is sufficient under both contracts. This checks the record only.
+OPEN_SIGNOFF = re.compile(
+    r"\b(?:deferred|pending|unsigned|unapproved|awaiting|not (?:yet )?(?:signed|approved|accepted))\b"
+    r"|未承認|未署名|未受領|承認待ち|保留|承認予定|承認は後", re.I)
+SIGNOFF_METADATA = re.compile(
+    r"\b(?:accepted|approved|signed|confirmed|draft|unknown|none|tbd|yes|ok|jst|utc)\b"
+    r"|承認済み?|合意済み?|署名済み?|受領済み?|\d{4}年\d{1,2}月\d{1,2}日", re.I)
+
+
+def signoff_actor_problem(bodies, name, label):
+    """Inspect all aliases, including a later deferral after a named signer."""
+    for body in bodies:
+        for key, value in fields(body or ""):
+            if not any(re.fullmatch(p, key) for p in FIELD_LABELS[name]):
+                continue
+            if not filled(value):
+                continue  # The existing missing-field check owns empty values.
+            record = norm(re.sub(r"<!--.*?-->", "", value))
+            if OPEN_SIGNOFF.search(record):
+                return ("SIGNOFF_DEFERRED: '%s' is still open. Keep the brief as a draft "
+                        "until the signer confirms it." % label)
+            actor = SIGNOFF_METADATA.sub("", record)
+            if not any(c.isalpha() for c in actor):
+                return "SIGNOFF_ACTOR_MISSING: '%s' needs a person or role." % label
+    return None
+
+
 def meaningful_lines(body):
     out = []
     for ln in body.splitlines():
@@ -385,6 +413,9 @@ def transition_contract_problems(preamble, secs, found):
     if filled(before) and filled(after) and norm(before) == norm(after):
         problems.append("PERCEPTION_NO_SHIFT: 'Before perception' and 'After perception' are the same, so the transition asks for no change.")
     for who, sign, date in (("Client", "client_signoff", "client_signed_at"), ("Agency", "agency_signoff", "agency_signed_at")):
+        issue = signoff_actor_problem(bodies, sign, who + " sign-off")
+        if issue:
+            problems.append(issue)
         sv = _find_anywhere(sign, bodies)
         dv = _find_anywhere(date, bodies)
         if filled(sv) and parse_ts(dv) is None and parse_ts(sv) is None:
@@ -538,6 +569,9 @@ def check(text, first_draft_at=None, require_cascade=False, strategy_lock=None, 
     if "signoff" in found and meaningful_lines(found["signoff"]):
         body = found["signoff"]
         for name, label in (("issued_by", "Issued by"), ("approved_by", "Approved by"), ("accepted_by", "Accepted by")):
+            issue = signoff_actor_problem([body], name, label)
+            if issue:
+                problems.append(issue)
             if not filled(get_field(body, name)):
                 problems.append("SIGNOFF_MISSING: '%s' is missing. A brief counts as agreed only when the issuer, the approver and the receiver are recorded." % label)
         accepted_at = parse_ts(get_field(body, "accepted_at"))
