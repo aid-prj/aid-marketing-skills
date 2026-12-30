@@ -12,6 +12,8 @@
 
 Read [run evidence](run-evidence.md) before routing, on resumption and at each handoff. It applies to numbered, standalone and delegated work. Use the same library revision for the router and its dependencies. Keep the stage's original method and credit. Resolve shorthand through the detailed stage and this record.
 
+On every handoff and continuation, apply the opening checks in run evidence to the actual output. Compare implied offers and actions, including buttons, to evidence for this business. Compare the frameworks used to filled images visible inline. Carry missing proof and undelivered pictures forward explicitly alongside the draft.
+
 ## 0K. Take stock and reuse finished work first (owner ruling 2026-12-30; applies to every chain and stage below)
 
 Before any stage, take stock of what this chat and the files already hold: research, decisions, sheets, records, the name, the look. Preserve each item’s scope, version and evidence status. Completed work need not be repeated. Preparation or reuse never grants approval. A request to move on builds only what is missing. Redo a finished stage only when a new fact contradicts it (that is what makes it stale) or the person asks, and say which and why. When one fact is missing, look up that one point only. This is the default entry behaviour: a bare next-step request continues straight from approved upstream work, with no special wording, and the run starts at the first stage not done.

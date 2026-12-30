@@ -2,6 +2,10 @@
 
 Use this with Router v6, direct skills and delegated work. Reuse the route, brief, evidence and review records by reference. The person needs no form. Keep private records with the project and show only shareable reasons.
 
+Before each reply, reread every headline, supporting line, button and follow-up from the reader’s point of view. What can they do or receive? Remove unsupported implications about capabilities, who can act, ease of use or available materials. Invite only a supported action. Keep unresolved facts as research tasks and finish the draft without an extra question. For each implied promise write down the exact supporting observation and its scope. Remove a claim if replacing the business would leave only a category assumption. Repeat on the final draft, including working mockups. Compare a proposed action with what the business can actually deliver. A proposed new offer belongs in internal notes until verified.
+
+Use a single problem question without a second rephrasing. Check rendering and attachment capability at stage entry. Attach each filled framework inline as you use it. Reference photos and status lists do not count. For each missing picture record the cause and filled fields, then continue all supported text work. Save unfinished images as the next work to resume when rendering is available.
+
 ## Continue the right work
 
 Identify the business, output and audience. Recover each applicable decision's exact wording, revision, scope and approval. Preserve rejected and superseded items outside the options. A newer draft or similar filename does not replace an approved decision. “Locked” for calculation or drafting means stable input within the run. Only an actual recorded decision establishes approval or permission to act.

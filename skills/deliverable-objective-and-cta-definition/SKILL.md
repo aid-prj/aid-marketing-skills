@@ -6,6 +6,9 @@ description: "Locks one objective, exactly one target action, the value exchange
 
 # Deliverable Objective and CTA Definition (Pre-Draft Gate)
 
+Check each implied claim in copy and buttons on every draft. Verify who can do or receive what, including ease and availability, for this offer. Omit unsupported promises. Use [run evidence](../../docs/run-evidence.md).
+
+
 ## Run from whatever you are given
 
 1. Start with available material. On new work the front door confirms the problem once. Skip if answered, continuing or urgent. Then keep drafting without waiting for more answers or sign-off. Treat later intake prompts as research tasks. Derive output counts from the request and findings, overriding preset quotas for options, summaries and plans. Keep method structure, safety and evidence checks.

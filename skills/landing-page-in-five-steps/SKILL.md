@@ -7,6 +7,9 @@ description: "Make a landing page in five steps: purpose, finished image, code, 
 
 # LP in 5 Steps: Purpose, Finished Image, Then Code
 
+Check each implied claim in copy and buttons on every draft. Verify who can do or receive what, including ease and availability, for this offer. Omit unsupported promises. Use [run evidence](../../docs/run-evidence.md).
+
+
 Status: DRAFT v0.2, built 2026-12-21 from the execution discovery (Batch 1, Row 2, shop front online). Survivor source: queue entry Q02-01. Fidelity self-check written beside this file (fidelity-self-check-v0.1.md). v0.2 supersedes v0.1 with one correction only, from the independent fidelity verdict on v0.1 (fidelity-verdict-independent.md, disagreement D1): Field 6 and CL6 stated the source's phone view checks as five; the source lists four, and v0.2 states four, carrying the phone view framing as the field's subject instead of as a fifth check. Everything else is carried from v0.1 unchanged. The independent fidelity verdict on v0.2 is recorded in the same verdict file (PASS). The value read is still owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill publishes nothing and posts nothing; it produces a landing page draft and its run record.
 
 ## F1 Header block

@@ -6,6 +6,9 @@ description: "Plans and writes wireframes and Japanese copy for B2B start-here h
 
 # B2B Landing Page Wireframe and Copy (Japanese Owned Hubs)
 
+Check each implied claim in copy and buttons on every draft. Verify who can do or receive what, including ease and availability, for this offer. Omit unsupported promises. Use [run evidence](../../docs/run-evidence.md).
+
+
 ## Run from whatever you are given
 
 1. Start with available material. On new work the front door confirms the problem once. Skip if answered, continuing or urgent. Then keep drafting without waiting for more answers or sign-off. Treat later intake prompts as research tasks. Derive output counts from the request and findings, overriding preset quotas for options, summaries and plans. Keep method structure, safety and evidence checks.
@@ -37,7 +40,7 @@ Before producing any final recommendation, diagnosis, or commitment with **B2B L
 5. **Copy-paste starter workflow `[STARTER]`**: the verified starter workflow offered on the page, when the wireframe includes the starter block (current version for this case).
 
 - **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
-- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (current page capture in desktop and mobile views, upstream CRO diagnosis and analytics export, dated proof-receipt check, and visitor-friction or inquiry-log review). Never fabricate assumptions or output a final recommendation on unverified premises.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** clearance of the affected recommendation and output `HOLD: Research Required`. Continue supported draft sections in the same response. List the exact missing inputs and the concrete research checks to run first (current page capture in desktop and mobile views, upstream CRO diagnosis and analytics export, dated proof-receipt check, and visitor-friction or inquiry-log review). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
 ## F3 MANDATORY OUTPUT RULES
@@ -53,7 +56,7 @@ State:
   3. What is the single next step I can take in under 60 seconds?
 
 ### Field 2. Single-CTA Hierarchy and Section-by-Section Wireframe
-Lock ONE primary CTA for the entire page (zero competing buttons of equal visual weight). Single-CTA discipline against competing CTAs: the trial starter is the only primary action. Newsletter signup, file download, follow, booking, and a second "save the template" button must not appear as equal-weight actions anywhere on the page, including the hero and the closing section. The reusable next-time template is page content the reader can copy or bookmark; it is not a second CTA. A consent opt-in may appear only as a subordinate text link that restates, and never replaces, the same primary trial action. Present the full vertical wireframe as a table (maximum 6 to 7 sections):
+Lock ONE primary CTA for the entire page (zero competing buttons of equal visual weight). Single-CTA discipline against competing CTAs: when a trial starter is the verified goal, it is the only primary action. Otherwise use the actual supported goal and adapt the starter fields below to it. Never imply an unverified available offer. Newsletter signup, file download, follow, booking, and a second "save the template" button must not appear as equal-weight actions anywhere on the page, including the hero and the closing section. The reusable next-time template is page content the reader can copy or bookmark; it is not a second CTA. A consent opt-in may appear only as a subordinate text link that restates, and never replaces, the same primary trial action. Present the full vertical wireframe as a table (maximum 6 to 7 sections):
 | Order | Section Name | Reader Question Answered | Exact Structural Blocks | Max Word / Char Budget (JA) | CTA Role |
 |---|---|---|---|---|---|
 Required section sequence:
