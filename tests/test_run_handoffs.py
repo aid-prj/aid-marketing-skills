@@ -51,3 +51,47 @@ const getComputedStyle=()=>({getPropertyValue:()=>""});
                     "\nfor(const v of Object.values(input))assert(seen.includes(v),v);",
                     capture_output=True, text=True)
                 self.assertEqual(result.returncode, 0, result.stderr)
+
+
+class BrowserHandoffs(unittest.TestCase):
+    def test_real_template_output_at_phone_and_desktop_widths(self):
+        import importlib.util
+        if importlib.util.find_spec("playwright") is None:
+            self.skipTest("Playwright unavailable. No display claim.")
+        from playwright.sync_api import sync_playwright
+        exe = next((p for p in map(shutil.which, ("google-chrome", "chromium", "chromium-browser", "chrome")) if p), None)
+        keys = ("field", "choice", "source", "reason", "rejected", "impact")
+        decision = {key: key + "_evidence" for key in keys}
+        pages = [ROOT / "templates/chat-slide.html"]
+        pages.extend(ROOT / "skills" / name / "template/chat-sheet.html"
+                     for name in ("brand-holotype", "perception-flow"))
+        with sync_playwright() as pw:
+            browser = pw.chromium.launch(executable_path=exe)
+            try:
+                for path in pages:
+                    with self.subTest(path=path):
+                        page = browser.new_page()
+                        errors = []
+                        page.on("pageerror", lambda error: errors.append(str(error)))
+                        data = {"kind": "method", "title": "choice", "credit": "source",
+                                "fields": [["field", "value"]], "decisions": [decision]}
+                        raw = path.read_text(encoding="utf8")
+                        self.assertEqual(raw.count(">null</script>"), 1)
+                        page.set_content(raw.replace(">null</script>", ">" + json.dumps(data) + "</script>"))
+                        self.assertFalse(errors, errors)
+                        for width in (390, 1440):
+                            page.set_viewport_size({"width": width, "height": 900})
+                            self.assertTrue(page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
+                            for value in decision.values():
+                                cell = page.get_by_text(value, exact=True)
+                                self.assertTrue(cell.is_visible(), value)
+                                self.assertTrue(cell.evaluate(
+                                    "el => el.getBoundingClientRect().right <= innerWidth && el.scrollWidth <= el.clientWidth"))
+                            if path.name == "chat-slide.html":
+                                self.assertTrue(page.locator("img").evaluate("el=>el.complete && el.naturalWidth>0"))
+                            if path.parent.parent.name == "perception-flow":
+                                self.assertTrue(page.locator(".w").evaluate("el => el.scrollWidth <= el.clientWidth"))
+                            self.assertTrue(page.screenshot(full_page=True).startswith(b"\x89PNG"))
+                        page.close()
+            finally:
+                browser.close()
