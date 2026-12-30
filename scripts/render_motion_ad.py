@@ -112,7 +112,7 @@ def fit(wording, font, width, height, start, minimum, index):
     units = re.findall(r"[a-zA-Z0-9]+(?:[-'’][a-zA-Z0-9]+)*|[\s\S]", wording)
     clusters = []
     for unit in units:
-        if clusters and unicodedata.combining(unit):
+        if clusters and len(unit) == 1 and unicodedata.combining(unit):
             clusters[-1] += unit
         else:
             clusters.append(unit)
@@ -297,8 +297,15 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("input", type=Path)
     parser.add_argument("output", type=Path)
+    parser.add_argument("--record", type=Path, required=True)
+    parser.add_argument("--images", type=Path, required=True)
     args = parser.parse_args()
     try:
-        print(json.dumps(render(args.input, args.output), ensure_ascii=False))
+        if __package__:
+            from .produce_ad import produce
+        else:
+            from produce_ad import produce
+        record = json.loads(args.record.read_text(encoding="utf-8"))
+        print(json.dumps(produce(record, args.images, args.input, args.output), ensure_ascii=False))
     except (ValueError, KeyError, TypeError, OSError, wave.Error, subprocess.SubprocessError) as exc:
         parser.error(str(exc))

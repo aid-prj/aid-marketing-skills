@@ -3,16 +3,18 @@
 No networking, billing or publishing. Use only trusted local inputs.
 """
 import argparse
+import re
+from hashlib import sha256
 import json
 from pathlib import Path
 
 if __package__:
     from .check_creative import check
-    from .check_preflight import filled, require
+    from .check_preflight import check_preflight, filled, require
     from .render_motion_ad import render
 else:
     from check_creative import check
-    from check_preflight import filled, require
+    from check_preflight import check_preflight, filled, require
     from render_motion_ad import render
 
 
@@ -27,6 +29,18 @@ def bind(record, checked, spec):
     row, = [r for r in rows if r["id"] == selected]
     require(spec["options_key"] == evidence["options_key"] and spec["option"] == selected,
             "The selected concept changed")
+    if "preflight" in record:
+        report = check_preflight(record)
+        require(report["scores"][selected]["passed"] or
+                (report["selected"] is None and selected == report["preferred"] and
+                 not report["writing_issues"][selected]),
+                "Rebuild the selected writing and rescore before production")
+    if "text" in row:
+        # Preserve the exact words across shots while allowing line breaks.
+        compact = lambda v: re.sub(r"\s+", "", v)
+        actual = "".join(s["title"] + s.get("subtitle", "") for s in spec["scenes"])
+        require(compact(actual) == compact(row["text"]),
+                "Verify the exact on-screen copy as the selected text option")
     refs = {card["id"]: card["url"] for card in c["board"]["examples"]}
     chosen = {trace["ref"] for trace in row["trace"].values()}
     require(chosen and {key: value["url"] for key, value in spec["references"].items()} ==
@@ -51,6 +65,13 @@ def produce(record, folder, spec_path, output):
         prompts = [spec[k] for k in ("storyboard", "cast", "voice", "locations")]
         prompts += [s["prompt"] for s in spec["scenes"]] + [spec["edit"]]
         return dict(result, file_created=False, prompts=prompts)
+    protected = {card["recheck"]["digest"] for card in record["creative"]["board"]["examples"]}
+    for scene in spec["scenes"]:
+        if "artwork" in scene:
+            art = (spec_path.parent / scene["artwork"]).resolve()
+            require(spec_path.parent.resolve() in art.parents and art.is_file()
+                    and sha256(art.read_bytes()).hexdigest() not in protected,
+                    "Do not copy original reference assets into the film")
     render(spec_path, output)
     return dict(result, file_created=True, cut=str(output), review_required=True)
 

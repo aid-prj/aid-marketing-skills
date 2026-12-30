@@ -123,3 +123,7 @@ class MotionAd(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "overflow"):
             self.run_cut()
         self.assertFalse(self.output.exists())
+
+    def test_latin_runs_after_initial_cluster(self):
+        from scripts.render_motion_ad import fit
+        self.assertEqual(fit("ABC DEF", self.spec["font"], 300, 300, 32, 15, 0)[1], ["ABC DEF"])

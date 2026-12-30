@@ -372,6 +372,7 @@ if __name__ == "__main__":
     parser.add_argument("--images", type=Path, required=True)
     parser.add_argument("--stage", choices=["board", "choose", "finish"], required=True)
     parser.add_argument("--receipt", type=Path, help="Fresh private board receipt path")
+    parser.add_argument("--evidence-out", type=Path, help="Fresh private finish evidence file")
     args = parser.parse_args()
     try:
         obj = json.loads(args.record.read_text(encoding="utf-8"))
@@ -385,6 +386,9 @@ if __name__ == "__main__":
             if result["evidence"]["status"] != "supported":
                 import sys
                 print("Unproven evidence. Draft comparison only.", file=sys.stderr)
+            if args.evidence_out:
+                with args.evidence_out.open("x", encoding="utf-8") as handle:
+                    json.dump(result["evidence"], handle, ensure_ascii=False)
             print(json.dumps(result["sources"], ensure_ascii=False))
     except (OSError, TypeError, ValueError, KeyError) as error:
         parser.error(str(error))

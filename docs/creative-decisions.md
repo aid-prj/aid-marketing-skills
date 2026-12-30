@@ -10,6 +10,8 @@ Before choosing anything seen, read or heard, define audience, perception change
 
 Find work that succeeded with these readers. Open each original and independently recheck its result. Record brand, author, date, placement and precise observation. Inspect visuals for visual decisions and playback for motion and sound. Exclude snippets, illustrative samples, spec work and uninspected links. Try alternate publications then different works. State any shortfall, mark unproven and keep drafting. Without an attributable original continue preparation and research but never claim completion. Other brands cannot substantiate our claims.
 
+In a check, a missing destination limits invitations and release. Assess writing separately. If all three miss, rebuild three with a different angle or order and score each again in this response. Return to the cause and try another structure, including an approach independent of missing facts, before identifying the necessary factual gap. Never inflate scores. Show each score, numbered inspiration, figure or unknown and adaptation next to the option. Check and embed strategy, quadrant, brand, flow and comparison PNGs individually in the body.
+
 ### Qualification per decision
 
 Seek at least three distinct works from at least two independent brands per creative decision. Count mirrors, reposts and resizes once. State actual counts if short. Choose the method before ranking. Use like periods and units. Do not switch to rescue a failure.

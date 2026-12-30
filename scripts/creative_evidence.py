@@ -126,14 +126,27 @@ def _qualify(method, m, source, spec, today):
     signal = outcome["observation"]
     accessed = _day(source["recheck"]["accessed"])
     if method == "A":
-        start, end = _day(m["start"]), _day(m["end"])
-        require(start < end <= accessed and m["metric"] in ("sales", "share", "signups"),
+        if "period" in m:
+            period = filled(m["period"], "quoted reporting period")
+            require(period in signal and "start" not in m and "end" not in m
+                    and not re.search(r"[\r\n|<>]", period),
+                    "Use the publisher's actual period without inventing calendar dates")
+        else:
+            start, end = _day(m["start"]), _day(m["end"])
+            require(start < end <= accessed, "Invalid reporting dates")
+            period = f"{start} – {end}"
+        require(m["metric"] in ("sales", "share", "signups"),
                 "Record the published business metric and period")
         _number(m["change"], signal)
         unit = filled(m["unit"], "unit")
-        require(unit in signal and re.fullmatch(r"[\w%‰.\- /$€¥£]+", unit),
+        require(unit in signal and re.fullmatch(r"[\w%％‰.\- /$€¥£]+", unit),
                 "Keep the observed unit")
-        return m["change"] > 0, f'{m["change"]}{unit} ({start} – {end})'
+        if "index_base" in m:
+            require(m["index_base"] == 100 and unit in ("%", "％"), "Check the index base")
+            basis = filled(m["comparison"], "published comparison period")
+            require(basis + str(m["change"]) + unit in signal, "Keep the published index and comparison")
+            return m["change"] > 100, f'{basis}{m["change"]}{unit} ({period})'
+        return m["change"] > 0, f'{m["change"]}{unit} ({period})'
     if method == "B":
         return _response(m, source)
     if method == "C":

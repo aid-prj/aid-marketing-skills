@@ -275,3 +275,18 @@ class Handoff(unittest.TestCase):
         del self.c["evidence"]
         with self.assertRaises(ValueError):
             check(self.data, self.folder)
+
+
+class RelativeWindow(unittest.TestCase):
+    def test_no_guessed_dates_or_index_as_increase(self):
+        c, m = stage("A")
+        del m["start"], m["end"]
+        m.update(period="P", change=101, unit="%", index_base=100, comparison="Q")
+        outcome = c["board"]["examples"][0]["recheck"]["outcome"]
+        outcome["observation"] = "P Q101% Q99%"
+        self.assertTrue(assess(c)["decisions"]["D"]["enough"])
+        m.update(change=99)
+        self.assertFalse(assess(c)["decisions"]["D"]["enough"])
+        m.update(period="Z")
+        with self.assertRaises(ValueError):
+            assess(c)

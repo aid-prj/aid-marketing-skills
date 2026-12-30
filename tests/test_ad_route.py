@@ -41,3 +41,30 @@ class Agency(TestCase):
             changed["evidence"][k] = v
             with self.assertRaises(ValueError):
                 bind(record, changed, spec)
+
+    def test_secondary_cli_requires_research_before_encoding(self):
+        import subprocess
+        import sys
+        from tempfile import TemporaryDirectory
+        with TemporaryDirectory() as folder:
+            target = Path(folder) / "cut.mp4"
+            cmd = [sys.executable, str(ROOT/"scripts/render_motion_ad.py"), "in.json", str(target)]
+            result = subprocess.run(cmd, capture_output=True, text=True)
+            self.assertNotEqual(result.returncode, 0)
+            self.assertIn("--record", result.stderr)
+            self.assertIn("--images", result.stderr)
+            self.assertFalse(target.exists())
+
+    def test_scored_path_and_selected_words(self):
+        row = dict(id="I", text="XY", trace={"X": {"ref":"a"}})
+        record = dict(creative=dict(options=[row], selection=dict(id="I"),
+                                   board=dict(examples=[dict(id="a", url="u")])))
+        checked = dict(evidence=dict(status="unproven", choice="recommended", options_key="k", decisions={"X":{}}))
+        spec = dict(option="I", options_key="k", storyboard="s", cast="c", voice="v", locations="l", edit="e",
+                    scenes=[dict(title="X\nY", prompt="p", references=["a"])], references={"a": dict(url="u")})
+        bind(record, checked, spec)
+        with self.assertRaises(ValueError):
+            bind(dict(record, preflight=dict(rounds=[[row]])), checked, spec)
+        spec["scenes"][0]["title"] = "XZ"
+        with self.assertRaises(ValueError):
+            bind(record, checked, spec)
