@@ -251,6 +251,8 @@ def _check(record, draft, reply):
                 uses.extend(invitations)
             results[ident] = score(row, social, p["hub"], p["action"], bool(invitations))
     check_claims(record["offer"], record["events"] + uses)
+    if selected is None and p.get("fixable") is True:
+        raise ValueError("Rebuild from the failed decision before returning a hold")
     if len(rounds) == 1 and selected is None:
         require(p.get("fixable") is False,
                 "Correctable writing needs a second scored rebuild before a hold")
