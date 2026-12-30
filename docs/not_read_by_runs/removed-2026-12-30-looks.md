@@ -697,3 +697,19 @@ Light red = the answer
 ```
 "ink": "#111111", "accent": "#C62128", "accent_tint": "#FBE7E8"
 ```
+
+---
+
+<!-- skills/perception-flow/template-spec.md: old fixed-palette wording in a history note -->
+
+```
+foreground near-black updated to #111111 per the 2026-12-27 palette ruling (#111111 / #C62128 / #FFFFFF across all framework sheets).
+```
+
+---
+
+<!-- skills/brand-holotype/references/rules.md: old fixed-palette wording in a history note -->
+
+```
+the library's fixed palette (red accent #C62128, near-black #111111, white background #FFFFFF; no other accent colour; at most neutral light gray dividers or borders) written into
+```
