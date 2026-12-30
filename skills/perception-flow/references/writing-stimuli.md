@@ -437,3 +437,10 @@ Full bibliographic entry lives in [sources.md](sources.md).
 
 ### Foundation sheets before the brief
 - **Objective:** The Perception Flow Model sheet can be completed before the marketing brief, because the brief comes after Strategy, the Canonical Quadrant, the Brand Holotype Model, and the Perception Flow Model. When showing the internal foundation sheet itself through dispatch-quality-gate, set `deliverable.foundation_sheet` to `perception-flow`. Reader-facing pieces built from that sheet still need a marketing brief.
+
+### Transition 3 (Interest to Purchase): reasons to buy before reasons not to (book Chapter 6)
+
+- First strengthen the reason or the occasion to buy. Most people who do not buy simply have no reason to yet, and asking them why they did not buy tends to produce plausible answers that are not the cause.
+- Work on removing a barrier only where the intention to buy exists and something concrete stops it, such as availability, size or a constraint of the body.
+- A trigger borrowed from outside the brand (a discount, a star, a passing topic) can lift short-term sales. It does not by itself build attachment, so it is a tactic for a passing need, not the route.
+
