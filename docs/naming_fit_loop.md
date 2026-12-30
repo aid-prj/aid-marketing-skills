@@ -2,7 +2,7 @@
 
 A library addition that every naming skill and chain runs. It decides which names pass, as a closed loop in place of a flat checklist. The naming methods in this library stay whole and unchanged: their audits run as their authors wrote them and feed the loop as inputs and checks.
 
-The quadrant is FICC's Strategy Quadrant® (戦略クアドラント®). The naming adaptation below is this library's own; no study tests it as a whole. Where a skill allows no other parts in its output, the loop's result is still shown, under its own heading.
+The quadrant is FICC's Strategy Quadrant® (戦略クアドラント®). The naming adaptation below is this library's own; no study tests it as a whole. It puts meaning at the centre, where a node-for-node copy of the quadrant would put it fourth. Where a skill allows no other parts in its output, the loop's result is still shown, under its own heading.
 
 ## The first gate: where the words come from
 
@@ -16,6 +16,7 @@ Judged before every other check, on every candidate, and again just before anyth
 ## What it guards against
 
 - **Semantic-first gravity:** literal synonyms get blended before sound or visual form is considered.
+- **Meaning lost:** a name that sounds and looks good but says nothing about the thing until someone tells its story.
 - **Chat-language lock-in:** the name copies the word-building habits of whichever language the request was written in.
 - **Checklist averaging:** a linear scorecard rewards an inoffensive average across criteria, which gives safe, forgettable compounds.
 
@@ -33,25 +34,25 @@ Each captures one part; none works alone as a self-correcting system.
 
 ## 2. The quadrant
 
-The strategy quadrant locks only when a central purpose anchors four nodes joined by causal arrows. Naming uses the same structure and moves meaning to Node 4: instead of jumping to literal definitions, the name has to earn its meaning through breaking the category's habits, sound and visual form, and then loop back to prove it holds in real culture.
+The strategy quadrant locks only when a central purpose anchors four nodes joined by causal arrows. Naming uses the same structure with **the meaning at the hub**: the benefit and core tension the name must carry. Every node connects to it and every arrow is read against it, so sound, shape and culture have to add to that meaning, not merely avoid clashing with it. This departs from a node-for-node mapping of the FICC quadrant in one place: meaning is not left to the fourth node.
 
 | FICC Strategy Quadrant® | Brand Naming Quadrant | Gate question (if "no", the loop breaks) |
 |---|---|---|
-| Centre: 大義・ビジネス目的 (central purpose) | Centre: brand core tension (核心の緊張・約束) | Is the centre framed as a strategic tension, not a list of product keywords? |
+| Centre: 大義・ビジネス目的 (central purpose) | Centre, the hub: the meaning the name must carry, from the brand core tension (核心の緊張・約束) | Can the meaning be said in one plain sentence that comes from the strategy, not a list of product keywords? |
 | Node 1: 競合・収益源 (competitors and market) | Node 1: cultural and category code (文化・カテゴリー文脈) | What naming tropes, prefixes and suffixes, and language habits fill this category today? |
-| Arrow 1 → 2: 模倣できない (non-imitation) | Arrow 1 → 2: breaks the category cliché (文脈の逸脱・非模倣性) | Does the sound and language direction break the category's default pattern, so competitors cannot blend in? |
+| Arrow 1 → 2: 模倣できない (non-imitation) | Arrow 1 → 2: breaks the category cliché (文脈の逸脱・非模倣性) | Does the sound and language direction break the category's default pattern while pointing at the meaning? |
 | Node 2: 独自機能・資源 (unique functions and assets) | Node 2: sound and phonetics (音韻・リズム・口触り) | Which sounds, cadence, syllable weight and pronunciation across languages own this territory? |
-| Arrow 2 → 3: 提供可能にする (enables delivery) | Arrow 2 → 3: raises a sensory form (像と質感の立ち上げ) | Does the sound naturally give a matching visual shape, texture and clean typographic silhouette? |
+| Arrow 2 → 3: 提供可能にする (enables delivery) | Arrow 2 → 3: raises a sensory form (像と質感の立ち上げ) | Does the sound give a matching visual shape, texture and clean silhouette that reinforce the meaning? |
 | Node 3: ベネフィット (benefit) | Node 3: visual and mental imagery (視覚造形・心象風景) | Does the word look balanced as a mark and flash a concrete, tactile picture in the mind? |
-| Arrow 3 → 4: 欲求を刺激する (stimulates desire) | Arrow 3 → 4: unlocks a metaphor (象徴・意味の喚起) | Does that visual and sensory form carry an evocative metaphor without literally explaining the product? |
-| Node 4: ターゲット (target, defined by desire) | Node 4: meaning and brand legs (象徴的意味・拡張性) | Does the evoked meaning click with the audience's desire, can it be protected, and does it stretch to future offers? |
+| Arrow 3 → 4: 欲求を刺激する (stimulates desire) | Arrow 3 → 4: unlocks the meaning (象徴・意味の喚起) | Does the picture it raises lead to the meaning in one step, without literally describing the product? |
+| Node 4: ターゲット (target, defined by desire) | Node 4: the buyer and brand legs (買う人と拡張性) | Does it meet the buyer's desire, can it be protected, and does it stretch to future offers? |
 | Arrow 4 → 1: 購入・検討する (purchase and consideration) | Arrow 4 → 1: earns cultural currency (文化への定着・発話欲求) | Said aloud in real life ("Have you tried ___?"), does it feel natural, confer standing and redraw the category's code? |
 
 **Why it stops slop**
 
-- **No literal entry point:** the centre is a tension and Node 1 lists the clichés to ban, so a synonym mashup cannot be the default.
-- **Sound comes before meaning:** Node 2 treats sound as the brand's unique resource. As a business builds benefits out of its own resources, a name builds imagery and meaning out of its own sound.
-- **Neighbours pull against each other:** a clever meaning (Node 4) that sounds mushy (Node 2) or looks awkward where it is seen (Node 3) fails Arrows 2 → 3 and 3 → 4. A striking invented sound that looks sleek but feels pretentious said aloud in the buyers' culture fails Arrow 4 → 1. A culturally current word that sounds like its rivals fails Arrow 1 → 2.
+- **No literal entry point:** the hub is a meaning from a tension, not a product word, and Node 1 lists the clichés to ban, so a synonym mashup cannot be the default.
+- **Meaning holds the loop:** sound, shape and culture are each judged by what they add to it, so a pleasant sound cannot carry a name on its own.
+- **Neighbours pull against each other:** a name that carries the meaning but sounds mushy (Node 2) or looks awkward where it is seen (Node 3) fails Arrows 2 → 3 and 3 → 4. A striking invented sound that looks sleek but feels pretentious said aloud in the buyers' culture fails Arrow 4 → 1. A culturally current word that sounds like its rivals fails Arrow 1 → 2.
 
 Name, meaning, sound, lettering and culture move each other, so they are made and judged together. Do not settle the word first and fit the look to it later.
 
@@ -61,7 +62,18 @@ Find, for this product: what it is and what kind of choice buying it is; who buy
 
 ### Where a candidate can start
 
-Any element can be the seed: a sound aim, a written shape (a letter, a character, a short core), a find from the category's culture, or a meaning. Use several kinds of seed in each run. Whatever the seed, the name goes round the whole loop. Never list words from the meaning and then filter the list.
+Any element can be the seed: a sound aim, a written shape (a letter, a character, a short core), a find from the category's culture, or the meaning itself (images, acts and things a stranger already links to it). Use several kinds of seed in each run. Whatever the seed, the name goes round the whole loop. Do not stop at synonyms of the meaning or blends of them.
+
+### The one-step gate
+
+Every candidate takes this gate, and fails the loop without it.
+
+- A reader who has seen neither the brief nor your reasons is given two things only: the name, and one plain line saying what it is sold as. They say what link they see, before any explanation.
+- The product line says what the thing is and who it is for, never the benefit: a line that gives the meaning away passes any name. A candidate that holds the four arrows stays provisional until this gate.
+- It passes only when their answer reaches the meaning at the hub in one step, at once and not after working it out, for most of the readers. A name that needs a story is out, however good the story.
+- It is still not a plain description of the product, and not two words glued together.
+- Ask real people in the buyer group where you can. Otherwise use fresh readers that have seen nothing (a new session or a separate agent), and say which. Your own argument does not count. Where no fresh reader can be had, show the name as not yet tried on a stranger, with one line written from the name and the product line alone, and ask the person to try it on someone.
+- For each arrow, say what this sound, shape or setting adds to the meaning. "It does not clash" is not a pass.
 
 ### A board of real names first
 
@@ -72,7 +84,7 @@ Before any candidate, research real brand names and show them grouped by how eac
 1. **Ban the chat-language default at Node 1.** Before a single candidate, write down (a) a cliché blacklist: the roots, suffixes and metaphors already overused in this category, as the research found them; and (b) the language and culture terrains to draw from, chosen from the research and independent of the language of the chat. Terrains can include borrowed roots, everyday concrete nouns from outside the category, pure sound coinage, old or dialect words and play across scripts. A word from any language, local or foreign, needs a find that it suits what the product is and who buys it.
 
    **Cultural fit of the language comes before difference.** A language terrain brings a culture with it, and so does the buyers' own everyday language. Use a word from a culture's everyday or traditional vocabulary only when the product itself belongs to that culture, or the research shows such names succeeding for this kind of product. That the buyers speak it, that the request was written in it, or that it would stand out from the category is not enough. First list the names that succeed for this kind of product and among these buyers, count which languages they use, and start there; a terrain outside that needs its own find.
-2. **Run a blind sound pass at Node 2.** Define the target sound profile (length, opening and closing sounds, rhythm, how it carries into each buyer's language and script) from the tension and the research, before attaching any concept. This interrupts meaning-first generation.
+2. **Set the sound from the meaning.** Define the target sound profile (length, opening and closing sounds, rhythm, how it carries into each buyer's language and script) from the meaning at the hub and the research: what that meaning should sound like. Judge each candidate's sound by what it adds to the meaning.
 3. **Generate in separate lanes by distinctiveness.** Never all from one bucket: evocative or metaphorical (a concrete image with indirect meaning); arbitrary or repurposed (a familiar word placed in an unexpected category); sound coinage or new root (invented or altered forms, sound first).
 4. **Loop on broken arrows; never just "generate more".** Judge the four arrows, not the four nodes. If a name holds three arrows and breaks one, change only what breaks it (for example, only the cadence or cultural register when it feels stiff said aloud), keep the imagery and tension steady, then judge all four again. Go on until all four lock or the name is dropped. If nothing locks, go back to the research. This is how to mend a name; the first generation is wide.
 
@@ -107,7 +119,7 @@ Each is passed or failed on its own. A good score elsewhere never outweighs one.
 
 ## 6. Show
 
-No preset number of names. Generate widely, in every terrain and lane, and run every candidate through the loop. Show first every name where all four arrows hold, ranked, with the pick marked, and say how many were tried and how many passed. A number of names stated in a called skill does not cap this. For each: the language of its roots and sound, the name in its lettering as a picture (a rough lettering study, not a finished logo), one line per arrow saying why it holds, and the finds behind it. Then the near misses, grouped by the arrow or gate that broke, each with what broke and how it might be mended, so the person can pick one to mend. Before showing, reread the names alone as someone who has not seen the brief: one whose sound and look are not liked until the story is told (an indirect meaning that the story deepens is fine), or sounds like two words stuck together, moves to the near misses. Show the core tension, the cliché blacklist and the terrains above them.
+No preset number of names. Generate widely, in every terrain and lane, and run every candidate through the loop. Show first every name where all four arrows hold, ranked, with the pick marked, and say how many were tried and how many passed. Beside each name shown, give what the fresh readers guessed, in their words, or say that it has not been tried on a stranger. If none passes the one-step gate, say so plainly and show the closest. A number of names stated in a called skill does not cap this. For each: the language of its roots and sound, the name in its lettering as a picture (a rough lettering study, not a finished logo), one line per arrow saying why it holds, and the finds behind it. Then the near misses, grouped by the arrow or gate that broke, each with what broke and how it might be mended, so the person can pick one to mend. Before showing, reread the names alone as someone who has not seen the brief: one that fails the one-step gate, or sounds like two words stuck together, moves to the near misses. Show the core tension, the cliché blacklist and the terrains above them.
 
 For each name shown, also give: the gate results; which way it leans between easy to take in and distinctive, and what that costs; and a verdict. **Clicks:** four arrows and all gates hold. **Clicks with conditions:** four arrows hold, and a check still needs a person or a professional; name it. **Hold:** name the broken arrow or failed gate. Never fold ease and distinctiveness into one total score. Ease of saying helped judgement in a study of newly listed company shares (Alter and Oppenheimer), and in another, made-up names were recognised more often the longer they were while attitudes were best for short ones; count length in sounds, not syllables (Zee and others).
 
