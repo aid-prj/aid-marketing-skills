@@ -141,6 +141,45 @@ class Creative(unittest.TestCase):
             self.check()
 
 
+    def test_actual_board_message_needs_every_picture_and_link(self):
+        from unittest.mock import patch
+        from scripts.check_creative import present_board
+        del self.c["choice"]
+        self.data["preflight"]["rounds"] = []
+        with patch("scripts.render_chat_sheet.display_sheet") as show:
+            result = present_board(self.data, self.dir)
+            self.assertEqual([c.args[0].name for c in show.call_args_list], ["a.png", "b.png", "board.png"])
+            for bad in (result["message"].replace("![Z]", "[Z]"),
+                        result["message"].replace("https://example.org/A", ""),
+                        result["message"] + "\nQ?"):
+                with self.assertRaises(ValueError):
+                    present_board(self.data, self.dir, bad)
+            show.reset_mock()
+            show.side_effect = [ValueError("preview"), None, None]
+            with self.assertRaisesRegex(ValueError, "preview"):
+                present_board(self.data, self.dir)
+            self.assertEqual(show.call_count, 3)
+
+    def test_user_can_delegate_on_the_choice_turn(self):
+        self.c["choice"].update(source="delegated", response="D", automatic_note="N")
+        self.assertIn("N", self.check()["notes"])
+        self.c["choice"]["selected"] = ["B"]
+        with self.assertRaises(ValueError):
+            self.check()
+
+    def test_missing_images_in_partial_delivery_never_unlock_copy(self):
+        d = self.data
+        d.pop("creative")
+        (self.dir / "record").write_text(json.dumps(d))
+        (self.dir / "new").write_text("NEW")
+        for mode in ("--available", "--preflight"):
+            r = subprocess.run([sys.executable, ROOT / "scripts/chat_reply.py", "record",
+                                "--images", ".", "--draft", "new", mode], cwd=self.dir,
+                               text=True, capture_output=True)
+            self.assertNotEqual(r.returncode, 0)
+            self.assertNotIn("NEW", r.stdout)
+
+
 class Reach(unittest.TestCase):
     def test_each_skill_and_chain(self):
         from scripts.check_skill_size import ENTRY

@@ -189,6 +189,8 @@ def main():
         if args.claims_only:
             return
         draft = required(args.draft.read_text(encoding="utf-8")) if args.draft else None
+        if "creative" in data and "preflight" not in data and not draft:
+            raise ValueError("Use the board check before choice. Finished text requires --draft")
         if draft and not (args.preflight or "preflight" in data):
             if "creative" in data:
                 if __package__:

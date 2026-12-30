@@ -10,6 +10,14 @@ Use the existing [record](run-evidence.md) with offer, events, frameworks and pi
 - For every example give a unique id, label, original url, accessed (ISO date), location in the original, opened and inspected booleans, local picture filename, rights basis, kind (original or diagram), decisions covered, result (observed or unknown), evidence, limits, structure, mechanism, balance, fit and exclude. An observation describes an outcome with its basis. Explicitly flag unknowns. The board shows the mechanism and fit. Put the source links, limits and exclusions beside it. Diagrams can document a gap but do not clear the image check. Never reuse third-party material in new creative work.
 - In interactive mode include question, a single grouped selection ending in a question mark. Do not include options, rounds of rewrites or a choice yet. In delegated or unattended mode record delegation (the actual instruction or job basis) and automatic_note (plain disclosure of which recommendation the assistant used and why). Never infer delegation. Keep ordinary intake separate. For a review first research, then diagnose the untouched original. Show that verdict and the reason alongside the board. Do not send execution output to the person.
 
+For a notebook use the actual one-call presentation below. Execute now, within the current visible conversation, not in another process. This call reads each actual file and emits its bytes. Copy the returned message unchanged into the choice part of the reply. Keep the receipt private. To verify the planned text pass that exact part as the third argument. Do not print the dictionary or show the receipt.
+
+```python
+from scripts.check_creative import present_board
+presentation = present_board(record, folder)
+choice_text = presentation["message"]
+```
+
 Run in the project root, using the actual working directory and filenames:
 
 ```sh

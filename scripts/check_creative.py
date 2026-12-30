@@ -179,6 +179,47 @@ def check(record, folder, stage="finish"):
         raise ValueError(f"Missing or malformed creative evidence: {exc}") from exc
 
 
+def present_board(record, folder, reply=None):
+    """Display the full choice turn from actual files, without granting consent.
+
+    Run inside a visible notebook. Check the returned lines in the actual
+    final response. A partial preview must not yield a success receipt.
+    """
+    if __package__:
+        from .chat_reply import available_lines
+        from .render_chat_sheet import display_sheet
+    else:
+        from chat_reply import available_lines
+        from render_chat_sheet import display_sheet
+    folder = Path(folder)
+    check_claims(record["offer"], record["events"])
+    c = record["creative"]
+    title = c["board"]["title"]
+    names = [*record["frameworks"], title]
+    lines, errors = available_lines(names, {**record["pictures"], title: c["image"]}, folder)
+    # Validate the reference board before showing it. Still emit sound
+    # worksheets if an original is missing or the board has changed.
+    try:
+        prepared = check(record, folder, "board")
+    except (ValueError, OSError) as error:
+        prepared = None
+        errors.append(str(error))
+    for line in lines:
+        path = Path(line.rsplit("](sandbox:", 1)[1][:-1])
+        if path.name == c["image"] and prepared is None:
+            continue
+        try:
+            display_sheet(path)
+        except Exception as error:
+            errors.append(f"{path.name}: {error}")
+    if errors:
+        raise ValueError("\n".join(errors))
+    if reply is not None:
+        require(reply.strip() == prepared["message"],
+                "Keep each opened source, actual image, recommendation and decision prompt")
+    return prepared
+
+
 def check_draft(record, folder, draft, reply=None):
     result = check(record, folder)
     c = record["creative"]
