@@ -36,7 +36,7 @@ Before any QC verdict, run `decision-research-readiness-gate` with this list. If
 | E8 | Revision history and cap usage for this order | Order record | Current record |
 
 ## F2 Source pin and evidence discipline
-- Basis: [Local] quality bar (2026-12-28): >= 27/30 with no dimension below 4/5 and at least three dimensions at 5/5 for output quality passes; reader-simulation bar that real Japanese corporate marketers would actually try the output; Coconala listing package skill v0.3 delivery and revision templates and free-revision scope; existing partial QC skills (self-check of own work, fact-checking-ja, line-editing-ja, change requests and scope creep).
+- Basis: [Local] quality bar (2026-12-28): >= 27/30 with no dimension below 4/5 and at least three dimensions at 5/5 for output quality passes; reader-simulation bar that the actual intended buyers would use the output for the agreed task; Coconala listing package skill v0.3 delivery and revision templates and free-revision scope; existing partial QC skills (self-check of own work, fact-checking-ja, line-editing-ja, change requests and scope creep).
 - Evidence discipline:
   1. A skill counts as executed only when the execution record shows its slug, version, and output for this order. A skill merely named in a plan does not count.
   2. Every figure, claim, and quotation traces to a source. Untraceable items are removed or marked `【要確認】`; they are never left as stated facts.

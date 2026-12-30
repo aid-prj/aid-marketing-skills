@@ -49,7 +49,7 @@ Field 1. Weekly Measurement Window and Evidence Readiness Lock:
 Field 2. X Performance Scorecard (BM/L and Profile Conversion):
 - **Bookmark-to-Like Ratio (`BM/L`):** compute `bookmarks / likes` per X post (recording exact numerator and denominator; mark `N/A` when likes = 0). Flag posts at `BM/L >= 1.0x` as provisional reference-magnet winners (`仮説` threshold until account median stabilizes).
 - **Profile-Click-to-Follow Conversion Rate:** compute weekly `net_follows / profile_clicks` and compare against prior weeks when supplied.
-- **Bottleneck Separation Rule:** if impressions and profile clicks rise while net follows stall, diagnose a **profile-conversion leak** and trigger a bio, 3-pillar banner, and pinned-post audit FIRST before changing post topics.
+- **Bottleneck Separation Rule:** if impressions and profile clicks rise while net follows stall, diagnose a **profile-conversion leak** and trigger a bio, banner aligned to the actual editorial pillars, and pinned-post audit FIRST before changing post topics.
 
 Field 3. Note Completion Proxy Scorecard (Split by Discovery Surface):
 - Split every measured Note article by declared discovery surface: `GOOGLE SEARCH` vs `NOTE SUGGESTIONS`.
@@ -62,15 +62,15 @@ Field 4. Six Deterministic Saturday Re-Sequencing Triggers:
 Evaluate all 6 triggers explicitly (`FIRED` / `NOT FIRED` / `HOLD: Insufficient Runs`) and state the exact next-week calendar adjustment for the brand's editorial calendar orchestration workflow:
 1. **Trigger 1 (High-Save Magnet Repeat):** An X format or topic hits `BM/L >= 1.0x` with strong saves -> schedule a follow-on `RETURN` angle or companion worksheet in the next open slot (respecting `>= 7d` / `>= 21d` spacing).
 2. **Trigger 2 (Profile Conversion Leak):** Profile clicks rise week-over-week while net follows stall -> prioritize bio, banner, and pinned-post clarity audit before expanding reach volume.
-3. **Trigger 3 (Reply-to-Note Demand Signal):** A corporate-marketer X post generates substantive practitioner replies asking the same operational question -> promote that question into a scheduled Note flagship brief.
-4. **Trigger 4 (Note Search vs. Suggestions Imbalance):** Either `GOOGLE SEARCH` or `NOTE SUGGESTIONS` accounts for more than 75% of weekly Note slots or shows sustained completion lag -> rebalance next week's 4-flagship slate and verify the `<= 2` `とは`/week cap.
-5. **Trigger 5 (Magazine Follow Bottleneck):** Note article views grow while Magazine follows stay flat -> verify internal Note cross-links (1 to 2 per ending), top-pinned Magazine entry article fit, and Start-Here hub routing (zero off-platform funnel gates).
-6. **Trigger 6 (Hygiene or Link-Rule Drift):** Any published post leaked a bare Note link (9-13 breach), pipe table, unverified metric, or non-corporate example -> halt format expansion and enforce a pre-publish `publishing-qa` remediation pass.
+3. **Trigger 3 (Reply-to-Note Demand Signal):** An X post for the target audience generates substantive practitioner replies asking the same operational question -> promote that question into a scheduled Note flagship brief.
+4. **Trigger 4 (Note Search vs. Suggestions Imbalance):** Either `GOOGLE SEARCH` or `NOTE SUGGESTIONS` accounts for more than 75% of weekly Note slots or shows sustained completion lag -> rebalance next week's slate within the team's verified capacity and check the active calendar for any `とは` frequency limit.
+5. **Trigger 5 (Magazine Follow Bottleneck):** Note article views grow while Magazine follows stay flat -> verify internal Note cross-links (match each ending to the relevant next read), top-pinned Magazine entry article fit, and Start-Here hub routing (zero off-platform funnel gates).
+6. **Trigger 6 (Hygiene or Link-Rule Drift):** Any published post leaked a link that lacks permission or breaches the active account or platform rules, a pipe table, an unverified metric, or an example outside the intended audience -> halt format expansion and enforce a pre-publish `publishing-qa` remediation pass.
 
 Field 5. Live Outlier Swipe File Update (Cognitive Mechanics Only):
-- Log 1 to 3 observed Japanese or global corporate-marketing craft outliers from the week.
+- Log relevant, observed Japanese or global marketing craft outliers from the week.
 - Record **underlying cognitive mechanics only** (hook tension, dual-coded visual layout, trade-off structure, proof specificity, or save trigger).
-- **Zero Surface Copying Rule:** never copy headlines, templates, color schemes, or phrasing; specify how the mechanic adapts cleanly to the client's run-specific theme, corporate-marketer audience, and full `Brand Holotype Model` craft.
+- **Zero Surface Copying Rule:** never copy headlines, templates, color schemes, or phrasing; specify how the mechanic adapts cleanly to the client's run-specific theme, target audience, and full `Brand Holotype Model` craft.
 
 Field 6. Day 30+ Governance Gates (Gated Until Baseline Volume Exists):
 Evaluate each gate; return `HOLD: Pre-Day-30` or `HOLD: Insufficient Runs` whenever gating criteria are not yet met:
@@ -79,7 +79,7 @@ Evaluate each gate; return `HOLD: Pre-Day-30` or `HOLD: Insufficient Runs` whene
 3. **3-Run Bottom-Quartile Kill or Rework Rule:** Only after a format has **3 clean measured runs** in the bottom quartile on both `BM/L` and completion/reply quality, issue `KILL` or `REWORK` with the specific structural variable to change.
 
 Field 7. Next-Week Calendar Handoff and Owner Approval Note:
-- Summarize the top 1 to 3 concrete re-sequencing actions for the brand's editorial calendar orchestration workflow for next week (Monday to Sunday).
+- Summarize the highest-priority concrete re-sequencing actions supported by the results for the brand's editorial calendar orchestration workflow for next week (Monday to Sunday).
 - Confirm all recommendations are draft operational adjustments pending Owner approval; nothing is auto-scheduled or auto-published.
 
 Credit: Library maintainers
@@ -112,7 +112,7 @@ Only the F3 seven-field output in F8 reader layers. No vanity-impression hype, n
 - D5: Leaking AI model/vendor names, em dashes, or internal IDs.
 
 ## F8 Reader layers
-Order: (1) 3-line plain-Japanese weekly headline (at most 2 numbers), (2) Fields 1 to 7 in fixed order ending with `Credit: Library maintainers`, (3) plain-Japanese action block: 結論 / なぜ / 次にやること (up to 3 next-week calendar moves) / スタッフへの伝え方. At most 3 specialist terms in (1) and (3), explained at first use.
+Order: (1) concise plain-Japanese weekly headline with only decision-relevant numbers, (2) Fields 1 to 7 in fixed order ending with `Credit: Library maintainers`, (3) plain-Japanese action block: 結論 / なぜ / 次にやること (justified next-week calendar moves) / スタッフへの伝え方. At most 3 specialist terms in (1) and (3), explained at first use.
 
 ## F9 Internal self-check gate
 Verify F3 through F8 before delivery; any failed gate stops delivery until fixed.

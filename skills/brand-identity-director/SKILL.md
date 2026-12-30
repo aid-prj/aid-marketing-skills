@@ -26,6 +26,8 @@ Read [references/method-entry.md](references/method-entry.md) (scope, modes, wha
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+When the definition is missing, start the [brand sequence](../../docs/Marketer_Problem_Spectrum_Chain_Router_v6.md#0b-strategy-before-every-brand-sheet) with strategy. “First” below refers to the identity handoff. Resume it after the brand and flow drafts.
+
 **In this skill:** with no Brand Holotype or equivalent eight-element strategy, run [brand-holotype](../brand-holotype/SKILL.md) first, researching what is missing, then carry on.
 
 ## Library run rules (these win over the method's own lines)

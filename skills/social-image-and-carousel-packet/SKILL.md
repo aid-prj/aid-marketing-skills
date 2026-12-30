@@ -46,10 +46,10 @@ Scope statement: this skill produces a complete, vendor-neutral visual Execution
 BEGIN OUTPUT SPEC
 Field 1. Format, Placement, and Asset Inventory (`format_and_placement`):
 - Deliverable type: `banner`, `single_image`, `carousel_swipe`, `story_reel_cover`, or `short_video_thumbnail`.
-- Target platform(s), aspect ratio (`1:1`, `4:5`, `9:16`, `16:9`), pixel dimensions, slide count (for carousels, typically 4 to 8 slides), and editable-source requirement (keep text, logo, and colour layers editable so a one-word change never triggers image regeneration).
+- Target platform(s), aspect ratio (`1:1`, `4:5`, `9:16`, `16:9`), pixel dimensions, slide count (size carousels to the message and platform limit), and editable-source requirement (keep text, logo, and colour layers editable so a one-word change never triggers image regeneration).
 
 Field 2. Brand Visual Lock ("Preventing トンマナ崩壊 & Product Drift") (`brand_visual_lock`):
-- Exactly 3 to 5 locked invariants drawn from `brand-holotype` (Brand Holotype Model) and corporate guidelines:
+- Check every category below for locked invariants drawn from `brand-holotype` (Brand Holotype Model) and corporate guidelines:
   1. **Palette & Colour Role Lock:** exact ground, primary text, and single accent colour roles (zero drift toward generic saturated AI stock palettes).
   2. **Product, Packaging, & Logo Lock:** real product photo and vector logo MUST be composited deterministically; never let a generator redraw packaging, labels, food close-ups, or logos.
   3. **Human-Owned Template Lock:** fix margins, typography hierarchy, grid alignment, and recurring header/footer anchors across the series; name the exact variable slots (subject image, headline, body line) that swap per post.
@@ -96,7 +96,7 @@ END OUTPUT SPEC
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 1. Separate Picture from Text enforced (zero Japanese text baked into raster generation; real editable text layer specified)?
 2. Character-by-character proofing table included for every Japanese string, number, date, and price?
-3. Brand Visual Lock specifies 3 to 5 invariants including real product/logo compositing and uncanny-food/product guard?
+3. Brand Visual Lock specifies all relevant invariants including real product/logo compositing and uncanny-food/product guard?
 4. Visual brief written in observable conditions (zero standalone abstract adjectives)?
 5. Phone-size readability check and platform UI safe zones (including 1:1 grid crop for 4:5/9:16 covers) explicitly specified?
 6. For carousels, message and slide order fixed first with one fact per slide and zero added wording?
@@ -121,7 +121,7 @@ END OUTPUT SPEC
 
 ## F8 Reader layers
 - Full Visual Execution Packet (Fields 1 to 7): ready for image generation (text-free layer) and deterministic layout assembly.
-- Plain-Japanese Summary Block (separate container, no distortion): 3 to 5 bullet points summarizing the asset format, what stays real vs. generated, and the exact text-proofing and phone-size checks before release.
+- Plain-Japanese Summary Block (separate container, no distortion): concise bullet points summarizing the asset format, what stays real vs. generated, and the exact text-proofing and phone-size checks before release.
 
 ## F9 Internal self-check gate
 - Pass only when all 8 checks in F4 pass, every slide/text string is traceable to source copy, and safe zones plus Brand Visual Lock are complete.
@@ -138,7 +138,7 @@ END OUTPUT SPEC
 - Owner: the skill library maintainers. Maintained in the public marketing skills repository.
 
 ## Procedure
-1. **Lock Format & Brand Invariants:** First run the written brand sheet check in Required Evidence Inputs and stop if it returns `HOLD: Research Required`. Confirm deliverable type, aspect ratio, dimensions, and 3 to 5 Brand Visual Lock invariants from `brand-holotype` (Brand Holotype Model). Decide real-capture vs. generated elements.
+1. **Lock Format & Brand Invariants:** First run the written brand sheet check in Required Evidence Inputs and stop if it returns `HOLD: Research Required`. Confirm deliverable type, aspect ratio, dimensions, and all relevant Brand Visual Lock invariants from `brand-holotype` (Brand Holotype Model). Decide real-capture vs. generated elements.
 2. **Sequence Message First (for Carousels/Covers):** Fix the core promise, slide order, and one verified takeaway per slide before writing visual directions.
 3. **Split Picture from Text:** Write the observable-terms brief for the text-free visual layer with reserved negative space, then specify the deterministic real-text layer separately.
 4. **Build Proofing & Safe-Zone Checks:** Generate the character-by-character Japanese proofing table, safe-zone margins (including 1:1 crop check), and phone-width glance test.
@@ -158,7 +158,7 @@ END OUTPUT SPEC
 - v1.0.0 (2026-12-28): Initial release of vendor-neutral social image, banner, carousel, cover, and thumbnail Execution Packet skill.
 
 ## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
-When presenting a campaign visual series or carousel plan for approval, accompany the Markdown packet with a 1-page visual summary card (PNG) in this run’s theme (`ink`, `accent`, `bg`) showing the Brand Visual Lock (3 to 5 items), slide/asset map, and safe-zone/proofing gate.
+When presenting a campaign visual series or carousel plan for approval, accompany the Markdown packet with a 1-page visual summary card (PNG) in this run’s theme (`ink`, `accent`, `bg`) showing the Brand Visual Lock (all applicable items), slide/asset map, and safe-zone/proofing gate.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 1. **Condition 1 (No Internal Jargon / F11 No-Leakage):** Never leak internal project terms, skill IDs, or working tags onto a delivered sheet.
@@ -183,13 +183,13 @@ If any required input is missing or stale, stop and return **`HOLD: Research Req
 2. **Uniform Card Anatomy and Dual-Coded Spatial Layout:**
    - **Zero text walls:** pair every diagram or spatial structure with concise plain-Japanese labels (dual coding) inside the run-specific theme.
    - **Recurring series stamps (from Card 2 onward):** stamp account handle (locked brand handle from the Brand Voice & House Style slot) top-left, series code top-right, and page number (`1 / N`, `2 / N`, ...) bottom-right inside consistent template margins.
-   - **Corporate-marketer audience lock:** restrict all specimen examples and visual comparisons strictly to corporate B2B/B2C marketing craft (headlines, LP hero blocks, Brand Holotype Model sheets); zero bakery, local-shop, or SMB examples.
+   - **Audience fit:** check specimen examples and visual comparisons (headlines, LP hero blocks, Brand Holotype Model sheets) against the brief’s verified audience and task. Flag mismatches.
 3. **4-Card `1536 x 2048` Teardown Specimen Blueprint:**
-   - Standardize 4-card vertical teardown packets (`1536 x 2048`, 3:4 portrait) to:
+   - Size the packet to the task and platform. Combine or split these functions as needed. For a requested four-card vertical teardown (`1536 x 2048`, 3:4 portrait), use:
      - **Card 1:** Hook + 6-to-12 char deliverable-promise title + 1-line asset subtitle.
      - **Card 2:** Core constraint or diagnostic problem structure (visual diagram + short JA labels).
      - **Card 3:** Underlying mechanism or framework breakdown (filled Brand Holotype Model or structural comparison; zero text wall).
-     - **Card 4:** 3-step Monday corporate-marketer takeaway + calm attribution line (zero bare external URL baked into the image).
+     - **Card 4:** actionable takeaway for the intended reader + calm attribution line (zero bare external URL baked into the image).
 
 ## Changelog
 - v1.1.0 (2026-12-29): Required live visible-area measurement and desktop/mobile live-render verification before final check; help-page sizes are inputs, never proof.

@@ -54,7 +54,7 @@ If input 1 or 3 is missing, do not write a row; return `HOLD: Research Required`
 - Objective: a score means something only against what the output was meant to do. The same craft can be right for one Perception Flow Model stage and wrong for another.
 - Write down, before recording scores:
   1. **Objective:** what this output is for, in one sentence.
-  2. **Perception Flow Model stage:** the stage the output serves, named as the project's Perception Flow names it. The book's standard form uses eight states: 1 現状, 2 認知, 3 興味, 4 購入, 5 試用, 6 満足, 7 再購入, 8 発信. A project that uses a variant form names its own stages.
+  2. **Perception Flow Model stage:** the stage the output serves, named as the project's Perception Flow names it. The book's standard form (legacy) uses eight states: 1 現状, 2 認知, 3 興味, 4 購入, 5 試用, 6 満足, 7 再購入, 8 発信. A project that uses a variant form names its own stages.
   3. **Target perception change:** what the reader should think or feel after the output, compared with before, in words the reader would use.
   4. **Target CTA:** the one action the output should move the reader toward.
 - **Declared or inferred.** If the anchor was set upstream, mark it `declared`. If it was not declared but is obvious from common sense, given the output type, placement, and surrounding chain, the scorer infers it, applies it, and marks it `inferred` with a one-line reason.

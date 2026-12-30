@@ -198,7 +198,7 @@ class ControlItemTests(unittest.TestCase):
     def test_controls_do_not_fill_candidate_pool(self):
         self.add_control()
         pool = self.fx["candidates_pool"][2]["candidates"]
-        del pool[3]
+        pool[:] = [c for c in pool if c.get("control")]
         code, out = self.run_check()
         self.assertEqual(code, 1, out)
         self.assertIn("CANDIDATE_POOL_MISSING", out)

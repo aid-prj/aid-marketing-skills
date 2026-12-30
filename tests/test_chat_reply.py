@@ -130,6 +130,15 @@ class ChatReply(unittest.TestCase):
             with self.subTest(events=events):
                 self.assertNotEqual(self.run_check(events).returncode, 0)
 
+    def test_other_offer_and_later_unavailable_action(self):
+        self.assertNotEqual(self.run_check([self.fact, dict(self.use, offer="B")]).returncode, 0)
+        ready = dict(self.fact, available=True, destination="verified channel")
+        action = dict(self.use, surface="cta", text="Act")
+        closed = dict(self.fact, kind="opened", available=False, observation="Closed")
+        layout = dict(action, surface="layout")
+        for use in (action, layout):
+            self.assertNotEqual(self.run_check([ready, action, closed, use]).returncode, 0)
+
     def pictures(self):
         for i, name in enumerate(("a.png", "b.png")):
             im = Image.new("RGB", (80, 80), "white")
@@ -143,7 +152,8 @@ class ChatReply(unittest.TestCase):
         expected = "\n\n".join(f"![{k}](sandbox:{self.root.resolve() / v})" for k, v in pictures.items())
         self.assertEqual(result.stdout.strip(), expected, result.stderr)
         self.assertEqual(self.run_check([], pictures, "案\n\n" + expected).returncode, 0)
-        for wrong in (expected.replace("!", ""), "```md\n" + expected + "\n```",
+        for wrong in (expected.replace("\n\n", "\n"), "text\n" + expected,
+                      expected + "\ntext", expected.replace("!", ""), "```md\n" + expected + "\n```",
                       expected.splitlines()[0], expected.replace("a.png", "b.png"),
                       expected + "\n" + expected, "\n".join(expected.splitlines()[::-1])):
             self.assertNotEqual(self.run_check([], pictures, wrong).returncode, 0)

@@ -148,8 +148,6 @@ SHA256_RE = re.compile(r"^[0-9a-fA-F]{64}$")
 DATE_RE = re.compile(r"\b\d{4}(?:-\d{2}(?:-\d{2})?)?\b")
 
 # v0.2.30 constants
-CANDIDATE_MIN_PER_BOX = 5
-CANDIDATE_MIN_MECHANISMS = 3
 JP_PHRASE_MIN_CHARS = 8
 EN_PHRASE_MIN_WORDS = 4
 
@@ -1663,7 +1661,7 @@ def load_transitions_file(path):
 
 
 def check_candidate_tournament(record, sheet, candidates, selection, lines):
-    """Rule 1 (v0.2.30): >= 5 mechanism-varied candidates (>= 3 distinct mechanisms) per box, blind-selected only."""
+    """Rule 1 (v0.2.30): evidence-led candidate pool per box, blind-selected only."""
     errors = []
     pool_raw = candidates
     if pool_raw is None and isinstance(record, dict):
@@ -1673,7 +1671,7 @@ def check_candidate_tournament(record, sheet, candidates, selection, lines):
     else:
         pool_list = pool_raw
     if not isinstance(pool_list, list) or len(pool_list) != 7:
-        errors.append("CANDIDATE_POOL_MISSING: candidates.json with 5 or more mechanism-varied candidates for each of boxes 1 to 7 is missing")
+        errors.append("CANDIDATE_POOL_MISSING: candidates.json with plausible candidates and declared mechanisms for each of boxes 1 to 7 is missing")
         return errors
 
     by_box = {}
@@ -1684,8 +1682,8 @@ def check_candidate_tournament(record, sheet, candidates, selection, lines):
         if bid not in range(1, 8):
             continue
         cands = item.get("candidates")
-        if not isinstance(cands, list) or len(cands) < CANDIDATE_MIN_PER_BOX:
-            errors.append(f"stimulus {bid}: CANDIDATE_POOL_MISSING: box needs at least {CANDIDATE_MIN_PER_BOX} candidates, found {len(cands) if isinstance(cands, list) else 0}")
+        if not isinstance(cands, list) or not cands:
+            errors.append(f"stimulus {bid}: CANDIDATE_POOL_MISSING: empty or missing candidate pool")
             continue
         mechs = set()
         texts = set()
@@ -1704,8 +1702,8 @@ def check_candidate_tournament(record, sheet, candidates, selection, lines):
             for forbidden in ("maker_score", "maker_rank", "maker_selected", "maker_pick", "maker_reaction"):
                 if c.get(forbidden) is not None:
                     errors.append(f"stimulus {bid}: MAKER_SELECTED: candidate {ci} carries forbidden maker field {forbidden}; the maker never scores or selects lines")
-        if len(mechs) < CANDIDATE_MIN_MECHANISMS:
-            errors.append(f"stimulus {bid}: CANDIDATE_POOL_MISSING: box needs at least {CANDIDATE_MIN_MECHANISMS} distinct mechanisms, found {len(mechs)}")
+        if not mechs:
+            errors.append(f"stimulus {bid}: CANDIDATE_POOL_MISSING: no mechanism declared for the box")
         by_box[bid] = texts
     if set(by_box) != set(range(1, 8)):
         errors.append("CANDIDATE_POOL_MISSING: candidate pool must cover boxes 1 to 7")
@@ -1751,7 +1749,7 @@ def check_candidate_tournament(record, sheet, candidates, selection, lines):
         if filled(final_text) and str(final_text).strip() != win_by_box[n]:
             errors.append(f"stimulus {n}: MAKER_SELECTED: final stimulus does not match the blind panel's selected winner")
     if not errors:
-        lines.append("candidate tournament: 7 boxes x >=5 candidates (>=3 mechanisms), blind-selected PASS")
+        lines.append("candidate tournament: 7 boxes with declared mechanisms, blind-selected PASS")
     return errors
 
 

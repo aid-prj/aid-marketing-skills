@@ -250,8 +250,13 @@ class TestPerceptionFlowV030Rules(unittest.TestCase):
         r_ok = run_full(fx)
         self.assertEqual(r_ok.returncode, 0, r_ok.stdout + r_ok.stderr)
 
-        # Too few candidates (< 5) -> CANDIDATE_POOL_MISSING
-        fx["candidates_pool"][0]["candidates"] = fx["candidates_pool"][0]["candidates"][:3]
+        # Keep the actual winner. Evidence, not a quota, determines pool size.
+        pool = fx["candidates_pool"][0]["candidates"]
+        del pool[1:]
+        fx["cand_path"].write_text(json.dumps({"boxes": fx["candidates_pool"]}), encoding="utf-8")
+        result = run_full(fx)
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        pool.clear()
         fx["cand_path"].write_text(json.dumps({"boxes": fx["candidates_pool"]}, ensure_ascii=False), encoding="utf-8")
         r_few = run_full(fx)
         self.assertEqual(r_few.returncode, 1)

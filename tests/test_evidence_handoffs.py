@@ -118,6 +118,25 @@ class EvidenceTests(unittest.TestCase):
         good = json.dumps(record)
         path.write_text(good)
         self.check_cli(0, *args)
+        # A single registered image is enough to compare. The sheet must still be distinct.
+        references = registry["templates"][0]["exemplars"]
+        references[1]["status"] = "draft"
+        (self.root / "registry.json").write_text(json.dumps(registry))
+        single = json.loads(good)
+        single["exemplars_compared"]["exemplar_ids"] = ["a"]
+        path.write_text(json.dumps(single))
+        self.check_cli(0, *args)
+        for ids in ([], None, "a", ["b"], ["unknown"], ["a", "a"]):
+            with self.subTest(invalid_references=ids):
+                single["exemplars_compared"]["exemplar_ids"] = ids
+                path.write_text(json.dumps(single))
+                self.assertIn("exemplars_compared", self.check_cli(1, *args))
+        single["exemplars_compared"] = {"exemplar_ids": ["a"], "comparison_sheet_path": "a.png"}
+        path.write_text(json.dumps(single))
+        self.assertIn("exemplars_compared", self.check_cli(1, *args))
+        references[1]["status"] = "approved_reference"
+        (self.root / "registry.json").write_text(json.dumps(registry))
+        path.write_text(good)
         second = self.root / "b.png"
         for invalid in (pixel_png(0), b"GIF89a" + b"?" * 18, pixel_png(50)[:-12]):
             second.write_bytes(invalid)

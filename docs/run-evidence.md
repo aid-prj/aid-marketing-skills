@@ -2,6 +2,8 @@
 
 Use this with Router v6, direct skills and delegated work. Reuse the route, brief, evidence and review records by reference. The person needs no form. Keep private records with the project and show only shareable reasons.
 
+An explicit answer in the opening request counts immediately. A medium or a business name alone leaves the problem open. Never reconfirm a stated problem.
+
 After the problem is answered, show the filled pictures in this chat alongside the requested draft without waiting for another request. Before composing the reply, fill the fields at each stage, invoke the code tool to render the actual PNG and open it. Start with the first real sheet. Try Python and a suitable local font even without an image generator. Embed every successful picture immediately, even if another sheet fails.
 
 If the code tool cannot fetch the public files, use the Offline PNG renderer included at the end of run evidence. Run that source with the actual fields and embed each filled chat PNG. Label chat views separately when the dedicated A4 is unavailable. Leave its validation open.
@@ -13,6 +15,10 @@ Before each reply, reread every headline, supporting line, button and follow-up 
 Use a single problem question without a second rephrasing. Check rendering and attachment capability at stage entry. Attach each filled framework inline as you use it. Reference photos and status lists do not count. For each missing picture record the cause and filled fields, then continue all supported text work. Save unfinished images as the next work to resume when rendering is available.
 
 When moving copy into a layout, reuse only lines checked against the offer. Leave spare space empty. Never widen a single verified service to a whole category. Read each line with all caveats hidden. Exclude anything that then promises more than the evidence supports.
+
+## Keep the flow version through review
+
+Use the same stage names and transition as the actual sheet in every brief, objective, copy check, reader test and score ledger. For new work the [Perception Flow Model](../skills/perception-flow/references/build.md) by 音部大輔 uses 現状 → 課題認知 → 興味 → 購入 → 第一印象 → 使用体験 → 愛着 → 発信. Lists marked “legacy” belong only to an explicitly declared 2021 variant (`legacy_variant` set to true). Never silently apply those labels to a new sheet or change the meaning of an approved older one.
 
 ## Continue the right work
 
@@ -44,7 +50,7 @@ When Python is available run `python3 scripts/chat_reply.py record.json` using [
 
 - For each fact record `kind` (`supplied` by the person or `opened` for the exact offer), `offer`, `source` (message or opened location), the actual `observation`, a precise `feature` including its limits and `verified` (true only after checking). A search snippet, plan or competitor cannot verify this offer.
 - Before using a feature, append `kind` = `use`, that exact `feature` and the `surface` where it will appear. A stronger promise needs its own evidence. On contradiction record `kind` = `withdraw` with the affected `feature`. Hold the claim, trace dependent work and continue the supported draft. Keep a failed attempt separate from corrected uses. Never reorder the history to make a check pass.
-- For a button or invitation record the use with `surface` = `cta`. Require a prior observation for the exact action with `available` = true and the verified `destination` (where or how the customer can act). A goal, an approved direction or a note about checking later cannot supply either. Without both, omit even a draft button. On continuation, recheck inherited invitations from the observations rather than treating earlier wording or the request to continue as evidence. Keep unknown details as research tasks without further intake. Record the unresolved check internally and finish the rest of the text.
+- For a button or invitation record the use with `surface` = `cta`. Require a prior observation for the exact action with `available` = true and the verified `destination` (where or how the customer can act). A goal, an approved direction or a note about checking later cannot supply either. Without both, omit even a draft button. An explicit observation of unavailability invalidates the prior invitation and its checked layout copy. On continuation, recheck inherited invitations from the observations rather than treating earlier wording or the request to continue as evidence. Keep unknown details as research tasks without further intake. Record the unresolved check internally and finish the rest of the text.
 - When moving checked copy to a layout, include the exact customer-facing `text` on the earlier `use` and again on the `use` with `surface` = `layout` for each claim. Record a fresh supported copy use first for any new wording, including small print and optional lines. Check invitations as `cta` before layout. Never use a hypothetical line and ask the person to delete it later. Read the visible result back against this record.
 - This checks declared order and scope only. Read the actual text, verify the observation against the source and catch omitted or implied claims separately. Apply the same checks manually when the tool is unavailable.
 
@@ -87,6 +93,16 @@ Keep the filled model and its decision notes separate. For Brand Holotype and Pe
 When showing the A4 PNG, put the decision notes and source links directly beside it in the conversation. For a slide link or file, identify the sheet and include the same notes in the message so the reader can see why the choice was made even if the export omits it. Check that each note still names the matching field and choice.
 
 ### Put the images into the outgoing reply
+
+For each inspected sheet use the notebook’s visible output channel, then embed the same sheet in the reply. A path printed in a shell, an internal tool preview and the result of a Markdown check cannot establish display. Run this in the active notebook, with the verified PNG path from this run. Use the same function from the offline source below if necessary.
+
+```python
+from scripts.render_chat_sheet import display_sheet
+display_sheet(path)
+```
+
+Pass PNG bytes directly, one page at a time, before drafting the final message. Match actual rendered pages against the ordered list, including continuation pages. For a missing page, try the recovery below in the same response when possible. Preserve all successful pages. With no visible notebook, use native inline attachment and the same reply check. If the client view is inaccessible, report only the evidence actually observed. A user report of a missing page reopens delivery, never the intake question.
+
 
 Before drafting, keep the ordered display names of every framework used in this reply in `frameworks`. After rendering and visual inspection, add `pictures`, a mapping of those names to their distinct PNG filenames in this chat's attachment directory. Keep it outside the A4 inputs. Use Markdown-safe local filenames. Include the dedicated sheets as well as general sheets.
 
@@ -247,6 +263,22 @@ def render(data, target, font_file=None):
     return dict(png=str(target), title=title, fields=len(rows), notes=notes,
                 theme_reason=theme.get("reason") or "No identity supplied. Neutral grayscale and local type.",
                 next_step="Inspect and embed this actual image inline. Chat display is unverified.")
+
+
+def display_sheet(path):
+    """Emit the actual PNG bytes in a visible notebook, separately from Markdown."""
+    from IPython.display import Image as InlineImage, display
+    from io import BytesIO
+
+    payload = Path(path).read_bytes()
+    with Image.open(BytesIO(payload), formats=["PNG"]) as png:
+        png.verify()
+    with Image.open(BytesIO(payload), formats=["PNG"]) as png:
+        png.load()
+        paper = Image.new("RGBA", png.size, "white")
+        if Image.alpha_composite(paper, png.convert("RGBA")).getcolors(1) is not None:
+            raise ValueError("Blank picture")
+    display(InlineImage(data=payload, format="png", embed=True))
 
 
 if __name__ == "__main__":

@@ -38,6 +38,10 @@ Source basis: Daisuke Otobe, 『ブランディングの文法』 (Sendenkaigi, 
 
 If Target Consumer Evidence or Category Evaluation Criteria are missing, stop and output `HOLD: Research Required` stating which evidence is needed. Never guess a brand's consumer-side meaning solely from internal product specs.
 
+## Building a brand sheet
+
+For forward work, use the [brand sequence](../../docs/Marketer_Problem_Spectrum_Chain_Router_v6.md#0b-strategy-before-every-brand-sheet) (音部大輔『ブランディングの文法』). Start with the six strategy decisions. Define the market by category and competing ways of obtaining the benefit. Identify the target in that market, then express the benefit in the target’s words. Use those inputs for the checks below. Step 2 tests a proposed change to the market criteria already identified. Complete the Brand Holotype Model before mapping the activity through the Perception Flow Model. Keep the reverse-engineering procedure for diagnosis. Reuse approved decisions within scope and mark estimates 推定 with evidence and a test.
+
 ## Core Rules
 
 1. **Brand precedes Marketing; Brand is Meaning in the consumer's mind (pp. 71-74, 88).**

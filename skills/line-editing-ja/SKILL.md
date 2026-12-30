@@ -79,7 +79,7 @@ Field 5. Diagnostic Naturalness Score and 30-Point Quality Check:
   3. Natural Japanese & Certainty Fidelity (1-5)
   4. Concrete Clarity & Zero Empty Filler (1-5)
   5. Register, Voice & Formatting Compliance (1-5)
-  6. Reader Trial-Intent Readiness ("Would a real Japanese corporate marketer keep reading and act on this?") (1-5)
+  6. Reader Trial-Intent Readiness ("Would the intended reader keep reading and take the action this draft is meant to support?") (1-5)
 
 Field 6. Compliance and Pairing Checklist Summary: pass/fail summary for (a) register consistency across the whole text, (b) banned-word count = 0, (c) em dash U+2014 and horizontal bar U+2015 count = 0, (d) surface formatting compliance (bold, lists, hashtags, emoji, tables), (e) zero factual meaning or certainty drift, (f) `stop-ai-slop-jp` pairing status, and (g) 30-point bar result (>= 27/30 PASS or REWORK).
 

@@ -227,6 +227,8 @@ HandoffContract
   owner_gate: none
 ~~~
 
+For C5, C5-Lite and the Lightweight bridge, every C5-BS-03 return to C2 Stage 5 follows [Section 0B](Marketer_Problem_Spectrum_Chain_Router_v6.md#0b-strategy-before-every-brand-sheet). Check or complete the six strategy decisions first, then market, target, benefit, the written brand sheet and Perception Flow Model. Reuse approved work and mark estimates 推定. Preserve each formal hold through the draft. Check the current flow before handing it to the brief.
+
 ### 4.3 Contract C5-BS-03: missing or incomplete sheet, HOLD and route to C2 Stage 5
 
 | Field | Value |

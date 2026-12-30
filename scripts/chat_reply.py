@@ -27,6 +27,8 @@ def check_claims(offer, events):
         feature = required(event["feature"])
         kind = event["kind"]
         if kind == "use":
+            if "offer" in event and required(event["offer"]) != offer:
+                raise ValueError(f"Event {i} belongs to a different offer")
             required(event["surface"])
             if event["surface"].strip().casefold() in {"cta", "button", "invitation", "ボタン", "誘導文"}:
                 if feature not in actions:
@@ -49,6 +51,10 @@ def check_claims(offer, events):
                 if event.get("available") is True:
                     required(event["destination"])
                     actions.add(feature)
+                elif event.get("available") is False:
+                    # A later observation can invalidate an earlier invitation.
+                    actions.discard(feature)
+                    checked_lines = {line for line in checked_lines if line[0] != feature}
                 supported.add(feature)
         else:
             raise ValueError(f"Event {i} is not a product observation or use")
@@ -122,7 +128,8 @@ def available_lines(frameworks, pictures, folder):
 def check_reply(lines, reply):
     """Require the generated image lines outside Markdown code fences."""
     visible, fence = [], ""
-    for line in reply.splitlines():
+    body = reply.splitlines()
+    for index, line in enumerate(body):
         marker = re.match(r"^ {0,3}(`{3,}|~{3,})", line)
         if fence:
             if line.strip().startswith(fence) and set(line.strip()) == {fence[0]}:
@@ -130,6 +137,9 @@ def check_reply(lines, reply):
         elif marker:
             fence = marker.group(1)
         elif line in lines:
+            if ((index and body[index - 1].strip()) or
+                    (index + 1 < len(body) and body[index + 1].strip())):
+                raise ValueError("Each picture needs its own paragraph")
             visible.append(line)
     if visible != lines:
         raise ValueError("Insert each image line once in framework order outside code")

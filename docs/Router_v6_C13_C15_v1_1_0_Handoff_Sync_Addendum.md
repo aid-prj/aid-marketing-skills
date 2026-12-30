@@ -23,13 +23,13 @@ These four changes come from the skills themselves (v1.1.0). They apply to every
 ### 2.1 First-turn working draft (no blank intake wall)
 
 - **Objective:** a busy marketer who already gave real context should get something usable at once, not a list of questions first.
-- **Contract:** when the RouteRecord or the user's message already carries enough context, Stage 1 of each chain returns a working draft on the first turn and asks at most 3 targeted follow-up questions. The intake fact sheet is used only when context is thin.
+- **Contract:** when the RouteRecord or the user's message already carries enough context, Stage 1 of each chain returns a working draft on the first turn after the opening problem check. Skip that check if answered, continuing or urgent. Use targeted follow-up questions as research tasks and keep drafting. The intake fact sheet is used only when context is thin.
 - **Effect on rows C13-01, C14-01, C15-01:** "intake fact sheet when thin" now means the fact sheet is skipped when context is sufficient. The draft carries its open assumptions forward (see 2.3).
 
 ### 2.2 Two-layer output
 
 - **Objective:** the decision maker reads one screen; the practitioner keeps the working detail.
-- **Contract:** each stage output has (a) a one-screen plain-Japanese summary with two options and the trade-off, a yes or no decision ask, a short pre-alignment note for stakeholders, one expected objection with a counter, and a named owner for next week; and (b) the working worksheet. The full record is produced on request.
+- **Contract:** each stage output has (a) a one-screen plain-Japanese summary with the supported options and their trade-offs, a yes or no decision for review, a short pre-alignment note for stakeholders, likely objections with responses, and a named owner for the applicable period; and (b) the working worksheet. The full record is produced on request.
 - Apply the [run evidence procedure](run-evidence.md) to the summary. Compare the supported alternatives and real responsibilities. Use the example period and number only when the current decision warrants them. Keep an unknown assignment or deadline open.
 - **Effect on exit rows C13-08, C14-07, C15-06:** the exit pack includes the one-screen summary of the final stage, so the owner approval step reads the summary first.
 
@@ -37,7 +37,7 @@ These four changes come from the skills themselves (v1.1.0). They apply to every
 
 - **Objective:** let work start on honest estimates, but never let an estimate pass as approved fact.
 - **Contract:**
-  - **Working draft tier:** missing evidence is allowed. Every estimate is marked `【仮値・本人感覚】` and listed in an Assumption Ledger.
+  - **Working draft tier:** missing evidence is allowed. Every estimate is marked `【仮値・本人感覚】` and listed in an Assumption Ledger. Distinguish the person’s own estimates from the runner’s 推定 by recording the source, basis and verification step. Neither grants approval.
   - **Formal approval tier:** if any required evidence input is missing or stale, the stage returns `HOLD: Research Required` and does not pass to owner approval.
 - **Effect:** the owner approval and exit rows (C13-08, C14-07, C15-06) gain one more acceptance check: no open `【仮値・本人感覚】` item on a decision-critical field. A `HOLD: Research Required` result routes back to the stage that owns the missing evidence, not forward.
 

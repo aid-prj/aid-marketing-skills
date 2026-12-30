@@ -20,6 +20,8 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 **In this skill:** with no strategy or Canonical Quadrant, run those steps first. List the brand tracking, sales and trademark records you do not have as assumed or unchecked, and still write all eight elements. The delivered sheet carries no guess marks.
 
+Apply the [brand sequence](../../docs/Marketer_Problem_Spectrum_Chain_Router_v6.md#0b-strategy-before-every-brand-sheet) even on direct entry. Reuse approved work in scope. Complete [strategy](../strategic-syntax-model/SKILL.md) first, including deployment. Then establish market → target → benefit, fill this sheet and pass it to [Perception Flow](../perception-flow/references/build.md). Label estimates 推定 with grounds beside the image. Never infer a feature.
+
 ## Show the filled sheet in the conversation
 
 Fill `template/sheet-data.example.json` with finished values, preserve every field and credit, and use the run's [theme](../../templates/theme.md). Render the A4 PNG with `template/render_sheet.py`. For a browser copy, replace only `null` in [the chat template](template/chat-sheet.html) with the sheet data plus decision notes. Capture the filled result as an image. Check the actual picture and attach it inline with decisions, reasons, sources and rejected options beside it. An HTML page or text fallback alone leaves the picture outstanding. Keep the original A4 data free of chat-only fields.

@@ -52,14 +52,14 @@ Before producing any final recommendation, diagnosis, or commitment with **Conte
 ## F3 MANDATORY OUTPUT RULES
 BEGIN OUTPUT SPEC
 Intake Pacing & Solo/Pilot Mode (会話ペースと暫定スタート規約):
-- **Intake research (質問上限):** use available evidence without further intake questions. Never dump all six strategic anchors, 10 CEPs, and a full two-column asset matrix in a single turn.
-- **Solo / Pilot Mode (1人マーケ・初回パイロットモード):** When the marketer has limited time (e.g., before a weekly sync) or lacks a formal approved strategy document, unlock Pilot Mode: lock only (1) one business outcome, (2) 3 core weekday Category Entry Points (CEPs), and (3) top 3 existing assets, accepting an informal verbal brief tagged `暫定 (Provisional)` in an Assumption Ledger. Defer the full 8-10 CEP list and 100-point topic rubric to the next backlog cycle so the team can move into drafting a first flagship piece immediately.
+- **Intake research (質問上限):** use available evidence without further intake questions. Never dump all six strategic anchors, the full CEP list, and a full two-column asset matrix in a single turn.
+- **Solo / Pilot Mode (1人マーケ・初回パイロットモード):** When the marketer has limited time (e.g., before a weekly sync) or lacks a formal approved strategy document, unlock Pilot Mode: lock only (1) one business outcome, (2) core Category Entry Points (CEPs) justified by the target’s situation, and (3) the relevant existing assets, accepting an informal verbal brief tagged `暫定 (Provisional)` in an Assumption Ledger. Defer the full evidence-based CEP list and 100-point topic rubric to the next backlog cycle so the team can move into drafting a first flagship piece immediately.
 
-Field 1. Expanded Strategic Anchor (Step 1): lock six explicit anchors before evaluating any content type (in Solo/Pilot Mode, lock anchors 1, 2, 4 with 3 core CEPs, and 6 with top 3 assets; mark remaining fields `暫定`):
+Field 1. Expanded Strategic Anchor (Step 1): lock six explicit anchors before evaluating any content type (in Solo/Pilot Mode, lock anchors 1, 2, 4 with the supported core CEPs, and 6 with the available priority assets; mark remaining fields `暫定`):
 1. **Mission, Public Outer Value & Primary Operating Measure:** the real business/product outcome that counts as success (e.g., completed tool runs, qualified demos, activated trials, inbound inquiries - never raw vanity impressions).
 2. **Target Audience & Quality Gate:** exact decision-maker, real weekly bottlenecks, and explicit inclusion/exclusion quality gate (what level of work earns their time and budget, and which segments are excluded).
 3. **Objective Buckets (O1 to O4):** O1 Awareness & Category Entry, O2 Proof & Trust, O3 Product/Tool Adoption, O4 Retention & Community.
-4. **Top 8 to 10 Category Entry Points (CEPs):** concrete weekday work triggers when the audience experiences pain and looks for help (from `category-entry-points` if supplied, else marked provisional).
+4. **Priority Category Entry Points (CEPs):** concrete situational triggers when the audience experiences pain and looks for help (from `category-entry-points` if supplied, else marked provisional).
 5. **Competitive Whitespace:** what target platforms already over-supply (red ocean) contrasted with the brand's uncrowded, hard-to-copy proof edge.
 6. **Formal Two-Column Asset Inventory:**
    - **Capability Assets:** what the brand itself can make or show that others cannot, listed from its real records and material.

@@ -53,6 +53,8 @@ Scope statement: this skill checks order, presence, and objective quality. It do
 
 The linear order stays the default for new brands and strategy-change cascades. Two further modes, Annual Plan Mode and Upward Discovery Mode, each with an entry condition, a required record, a mode check script and test hooks T-F to T-J, are defined in [references/modes.md](references/modes.md). Read it before Step 1 whenever the brand already exists or a 4P breakthrough is reported.
 
+For a brand build, check [the six strategy decisions and market → target → benefit](../../docs/Marketer_Problem_Spectrum_Chain_Router_v6.md#0b-strategy-before-every-brand-sheet) before the sheet. A status label alone cannot pass.
+
 ## Required Evidence Inputs
 1. **Foundation Records (required):** the current saved records for each layer, each with its version or date and its status (locked, provisional, or marked stale): the Strategy record, the Canonical Quadrant, the Brand Holotype Model sheet and its check result, and the Perception Flow Model sheet.
 2. **Brief or Deliverable Request (required):** the deliverable type, channel and placement, and the chain and stage or one-off deliverable route that is about to write the brief, outline, or draft.

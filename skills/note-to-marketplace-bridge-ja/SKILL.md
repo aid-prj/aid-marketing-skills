@@ -1,7 +1,7 @@
 ---
 name: note-to-marketplace-bridge-ja
 version: "1.0.1"
-description: "Design a natural, non-pushy conversion bridge from a free educational Japanese Note article (or owned-hub mirror) to a verified, AI-disclosed fixed-scope marketplace offer (such as a Coconala Tier-A chain offer) without violating the library's calm tone, standalone completion rule, dropped closing line, 9-13 X link ban, or upfront AI-disclosure rules. Strictly model-agnostic and tool-agnostic. Use when a free note article should lead readers to a paid marketplace offer."
+description: "Design a natural, non-pushy conversion bridge from a free educational Japanese Note article (or owned-hub mirror) to a verified, AI-disclosed fixed-scope marketplace offer (such as a Coconala Tier-A chain offer) without violating the active brand's voice, standalone completion rule, agreed closing policy, X link restrictions, or upfront AI-disclosure rules. Strictly model-agnostic and tool-agnostic. Use when a free note article should lead readers to a paid marketplace offer."
 ---
 
 # Note to Marketplace Bridge (Japanese Corporate Marketers)
@@ -30,7 +30,7 @@ Scope statement: this skill produces only the seven-field Note-to-Marketplace Br
 Before drafting a Note-to-Marketplace conversion bridge, verify all four inputs are supplied and dated (gated by `decision-research-readiness-gate`):
 1. **Verified marketplace offer eligibility and scope record (dated within 30 days):** confirmed Tier-A eligibility (e.g., approved chains only; Tier-C HOLD chains strictly excluded), exact fixed-scope deliverables, explicit exclusions, current status (`DRAFT ONLY` vs. `OWNER-APPROVED LIVE`), and verified storefront URL (or explicit placeholder when `DRAFT ONLY`).
 2. **Matching free public skill reference:** exact canonical kebab-case slug and public repository pointer for the free self-serve the library skill paired with the Note article.
-3. **Active brand voice contract and closing-line policy:** explicit confirmation of whether CTAs are permitted in the Note article's ending, locked register, dropped-closing-line rule (never force hype sign-offs or pushy sales endings), and corporate-marketer audience lock.
+3. **Active brand voice contract and closing-line policy:** explicit confirmation of whether CTAs are permitted in the Note article's ending, locked register, dropped-closing-line rule (never force hype sign-offs or pushy sales endings), and the actual target audience for this offer.
 4. **Platform and AI-disclosure compliance record:** current rules from `platform-disclosure-rules` and `honesty-and-ai-disclosure` confirming exact upfront Japanese disclosure phrasing for AI-assisted fixed-scope deliverables (dated within 90 days).
 
 If any required input is missing, stale, or points to an ineligible/Tier-C HOLD offer, stop immediately and return **`HOLD: Research Required`** naming the missing verification or eligibility blocker before writing bridge copy.
@@ -49,27 +49,27 @@ Field 2. Standalone Completion Verification (Zero Funnel-Gating Audit):
 
 Field 3. Two-Tier Calm Activation Bridge (Note Ending Copy):
 Draft the exact Note-only bridge block (placed cleanly after the article's standalone conclusion and before or integrated with the calm footer, respecting the dropped-closing-line rule):
-- **Step 1 (Self-Serve Free Path First):** name the exact free the library skill on the public repository so corporate marketers who want to run it themselves can do so immediately at zero cost.
-- **Step 2 (Optional Fixed-Scope Execution Path):** in 2 to 3 calm, factual Japanese sentences, state who the fixed-scope marketplace offer fits (e.g., teams wanting a structured first-pass sheet reviewed under fixed scope without building the workflow internally), naming exact deliverable boundaries and exclusions.
+- **Step 1 (Self-Serve Free Path First):** name the exact free the library skill on the public repository so readers who want to run it themselves can do so immediately at zero cost.
+- **Step 2 (Optional Fixed-Scope Execution Path):** in concise, calm, factual Japanese, state who the fixed-scope marketplace offer fits (e.g., teams wanting a structured first-pass sheet reviewed under fixed scope without building the workflow internally), naming exact deliverable boundaries and exclusions.
 - **Status Tag:** if the offer is not yet Owner-approved live, lock `[DRAFT ONLY: 公開前にOwner承認・確定URL差替]` in the working record and never print unapproved live links.
 
 Field 4. Upfront AI-Disclosure and Transparency Block:
 - Include one clear, plain-Japanese upfront disclosure stating that the fixed-scope deliverable uses AI-assisted structured workflows paired with human quality verification, and stating what the buyer must supply (verified company facts/materials) plus what the offer does NOT guarantee (no fabricated revenue multipliers or unverified ROI claims).
 - Verify alignment with `platform-disclosure-rules` and `honesty-and-ai-disclosure`.
 
-Field 5. Channel Boundary and 9-13 X Compliance Lock:
+Field 5. Channel Boundary and Current X Link Policy:
 - Confirm marketplace mentions stay **strictly inside Note or the owned hub**.
-- Confirm ZERO marketplace links and ZERO bare Note links appear in main X posts or first self-replies (honoring the 9-13 rule and 100% manual X publishing).
+- Confirm ZERO marketplace links and ZERO unauthorized bare Note links appear in main X posts or first self-replies. Check dated account and platform rules, including any 9-13 no-link policy. Require a confirmed destination, explicit permission and 100% manual X publishing.
 
 Field 6. Tone, Hygiene, and Anti-Pushy Audit:
 Check every item (`PASS` / `BLOCK`):
 1. **Zero sales pressure:** zero urgency hype (`今だけ`, `先着`, `限定`), zero fear-mongering, zero pushy closing slogans.
 2. **Dropped-closing-line respect:** ending stays calm, factual, and peer-level without awkward corporate sign-off clichés.
-3. **Corporate-marketer audience lock:** examples and scope language fit Japanese corporate B2B/B2C marketers (zero bakery, local-shop, or SMB drift).
+3. **Audience fit:** check examples and scope language against the intended readers’ needs and the offer’s verified eligibility. Flag any mismatch.
 4. **Full hygiene lock:** full `Brand Holotype Model` naming where referenced, zero Markdown pipe tables, zero unverified duration/percentage stats, zero em dashes (U+2014) or horizontal bars (U+2015), strictly model-agnostic and tool-agnostic.
 
 Field 7. QA Handoff and Owner Approval Gate:
-- Route the finished bridge block alongside the Note draft to `platform-disclosure-rules` -> `honesty-and-ai-disclosure` -> `output-quality-reader-simulator-ja` (`>= 27/30`, verifying simulated corporate marketers do NOT flag pushy selling) -> `publishing-qa` -> Owner manual approval.
+- Route the finished bridge block alongside the Note draft to `platform-disclosure-rules` -> `honesty-and-ai-disclosure` -> `output-quality-reader-simulator-ja` (`>= 27/30`, verifying simulated readers from the specified audience do NOT flag pushy selling) -> `publishing-qa` -> Owner manual approval.
 
 Credit: Library maintainers
 END OUTPUT SPEC
@@ -80,7 +80,7 @@ END OUTPUT SPEC
 3. Free Note article verified 100% standalone with zero off-platform funnel gates?
 4. Free public skill path presented first, followed by calm, factual fixed-scope marketplace option?
 5. Upfront AI-assisted delivery disclosure included and aligned with `platform-disclosure-rules` and `honesty-and-ai-disclosure`?
-6. Channel boundary enforced (marketplace mentions strictly inside Note/hub; zero marketplace or bare Note links in X main post or first self-reply)?
+6. Channel boundary enforced (marketplace mentions strictly inside Note/hub; zero marketplace or unauthorized bare Note links in X main post or first self-reply)?
 7. Zero sales hype, zero Markdown pipe tables, zero unverified stats, full `Brand Holotype Model`, zero em dashes/horizontal bars, strictly model-agnostic and tool-agnostic, and `Credit: Library maintainers` last?
 
 ## F5 Exclusions
@@ -97,11 +97,11 @@ Only the F3 seven-field output in F8 reader layers. No urgency banners, no disco
 - D1: Bridging to a Tier-C HOLD offer or an offer with missing/stale scope and pricing records (must return `HOLD: Research Required`).
 - D2: Omitting upfront AI-assisted delivery disclosure.
 - D3: Withholding part of the Note article's promised method to force a marketplace click (off-platform funnel gate violation).
-- D4: Putting a marketplace URL or bare Note URL into an X post or first self-reply (9-13 violation).
-- D5: Using pushy sales hype, Markdown pipe tables, unverified stats, SMB/bakery examples, em dashes, or AI vendor/model names.
+- D4: Putting a marketplace URL or unauthorized bare Note URL into an X post or first self-reply in violation of the channel boundary or current link policy.
+- D5: Using pushy sales hype, Markdown pipe tables, unverified stats, examples outside the verified audience, em dashes, or AI vendor/model names.
 
 ## F8 Reader layers
-Order: (1) 3-line plain-Japanese summary (at most 2 numbers), (2) Fields 1 to 7 in fixed order ending with `Credit: Library maintainers`, (3) plain-Japanese action block: 結論 / なぜ / 次にやること (up to 3 Owner checks) / スタッフへの伝え方. At most 3 specialist terms in (1) and (3), explained at first use.
+Order: (1) concise plain-Japanese summary with only decision-relevant numbers, (2) Fields 1 to 7 in fixed order ending with `Credit: Library maintainers`, (3) plain-Japanese action block: 結論 / なぜ / 次にやること (relevant Owner checks) / スタッフへの伝え方. At most 3 specialist terms in (1) and (3), explained at first use.
 
 ## F9 Internal self-check gate
 Verify F3 through F8 before delivery; any failed check stops delivery until fixed.
@@ -119,7 +119,7 @@ Owner: the library maintainers. Maintained in `aid-prj/aid-marketing-skills`. St
 1. Check Required Evidence Inputs and Tier-A eligibility; issue `HOLD: Research Required` if any input is missing, stale, or ineligible.
 2. Verify voice-contract CTA permission in Field 1 and standalone Note completion in Field 2.
 3. Draft the free-skill-first + calm fixed-scope marketplace bridge in Field 3 and the upfront AI-disclosure block in Field 4.
-4. Lock the Note/hub-only channel boundary and 9-13 X compliance in Field 5.
+4. Lock the Note/hub-only channel boundary and compliance with the active X link policy in Field 5.
 5. Run the anti-pushy and hygiene audit in Field 6 and attach the disclosure + reader-simulation + `publishing-qa` handoff in Field 7; complete F4 self-check.
 
 ## Skills Executed

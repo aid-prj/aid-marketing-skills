@@ -50,7 +50,7 @@ Field 1. Page Context, Job, and Mode Lock:
 - Supplied material status (live URL/copy, desktop + mobile screenshots, or wireframe text). If no page copy or layout is supplied, hold in this field.
 
 Field 2. Seven-Layer Japanese B2B CRO Diagnosis (strictly in impact order, adapted from `cro`):
-1. Five-Second Value Proposition Clarity (Highest Impact): can a busy Japanese corporate marketer tell within 5 seconds what this page offers, who it is for, and why it matters in plain Japanese (zero internal jargon or abstract slogans)?
+1. Five-Second Value Proposition Clarity (Highest Impact): can the busy target visitor identified in the page brief tell within 5 seconds what this page offers, who it is for, and why it matters in plain Japanese (zero internal jargon or abstract slogans)?
 2. Headline Effectiveness & Traffic-Source Message Match: does the H1 state a concrete outcome or problem shift matching the visitor's entry post/search query, rather than a vague brand slogan?
 3. CTA Placement, Value-Based Copy & Visual Hierarchy: is there one unmistakable primary action visible above the fold on both desktop and mobile? Does button copy state the concrete value received (replacing weak `送信`, `登録する`, `詳しくはこちら`)?
 4. Visual Hierarchy & Mobile/Desktop Scannability: can a scanner grasp the argument from headings, lead lines, and visual anchors alone, with generous whitespace and zero wall-of-text traps?
@@ -77,7 +77,7 @@ Step back and review the page with fresh eyes against the library's 30-point bar
 3. Japanese B2B Trust & Proof Honesty (1-5)
 4. Visual Hierarchy, Rhythm & Anti-Slop Craft (1-5)
 5. Accessibility, Contrast & Multi-Width Integrity (1-5)
-6. Target Reader Action Intent ("Would a real Japanese corporate marketer trust this page enough to take the primary action?") (1-5)
+6. Target Reader Action Intent ("Would a real member of the audience in the page brief trust this page enough to take its stated primary action?") (1-5)
 
 Field 6. Recorded Sweep Verdict:
 Issue exactly ONE verdict with explicit exit condition:

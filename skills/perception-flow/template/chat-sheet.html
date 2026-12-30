@@ -64,7 +64,7 @@ reason.style.cssText="font-family:var(--font-primary);color:var(--color-ink);pad
 const el=(p,t,x,c)=>{const e=p.appendChild(document.createElement(t));if(x!=null)e.textContent=x;if(c)e.className=c;return e};
 el(m,"h1","パーセプションフロー・モデル");el(m,"small","Perception Flow® Model　"+(d.date||""));
 const f=el(m,"div",null,"f"),r=d.frame||{};
-for(const[k,n]of[["brand","ブランド名"],["campaign","キャンペーン名（期間）"],["strategy","戦略"],["area","地域"],["purpose","目的"],["objective","目的（数で）"],["target","対象となる人たち"],["learning","学習の目的"]]){const c=el(f,"div");el(c,"div",n,"n");el(c,"div",r[k]||"—")}
+for(const[k,n]of[["brand","ブランド名（ID／版）"],["campaign","キャンペーン名（期間）"],["strategy","戦略"],["area","地域"],["purpose","目的"],["objective","目的（数で）"],["target","対象となる人たち（状況・人数）"],["learning","学習の目的"]]){const c=el(f,"div");el(c,"div",n,"n");el(c,"div",r[k]||"—")}
 const t=el(el(m,"div",null,"w"),"table"),hr=el(t,"tr");
 for(const n of["状態","行動","パーセプション（認識）","知覚刺激","KPI（確認指標）","メディア／媒体"])el(hr,"th",n,n=="知覚刺激"?"r":"");
 const S=["現状","課題認知","興味","購入","第一印象","使用体験","愛着","発信"],N="①②③④⑤⑥⑦",A="abcdefgh";

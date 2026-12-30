@@ -63,16 +63,16 @@ Before locking any final formal recommendation, executive approval, or policy co
   - **① そのまま貼れる1画面エグゼクティブ・稟議要約（既定の先頭表示・600〜750字目安）**: 見出しに英語併記を使わず自然な日本語だけで構成し、(a) 結論と最優先アクション、(b) **案A vs 案B（または「やらないこと・工数トレードオフ」）**、(c) **Yes/No意思決定依頼文**、(d) **関係部門向け事前根回しメモ（2行）**、(e) **想定反論1つと切り返し**、(f) **来週月曜の最初の一手（担当・期限）** を収める。
   - **② 実務ワークシート本体**: 下掲のコア構成を自然な日本語見出し・コピー可能なMarkdown表で簡潔に出力する。
   - **③ 詳細記録のオンデマンド分離**: 仮置き前提台帳と次工程ハンドオフは既定では要点テーブル（3〜5行）に圧縮し、監査用の全量記録はユーザーが `「詳細記録を表示」` と指示したときのみ展開する。
-- **日本企業実務アンカー（兼務1名向け4週間スプリント週次表と反バズ撤退ライン）**: 兼務マーケターを燃え尽きさせる毎日投稿やバズ狙いを禁止し、週2〜3本・週次総工数上限明記の「4週間検証スプリント表」、事業接続KPIツリー（単なるインプレッション偏重禁止）、および4週目の継続／撤退判定ラインを必須出力する。
+- **日本企業実務アンカー（兼務1名向け4週間スプリント週次表と反バズ撤退ライン）**: 兼務マーケターを燃え尽きさせる毎日投稿やバズ狙いを禁止し、対象読者と使える時間から週の投稿本数を決め、週次総工数の上限を明記したの「4週間検証スプリント表」、事業接続KPIツリー（単なるインプレッション偏重禁止）、および4週目の継続／撤退判定ラインを必須出力する。
 Produce the following 5 copy-pasteable Japanese Markdown sections:
 1. **SNS広報戦略の骨格（ターゲット×コアコンセプト×体験設計）**:
    - 誰のどんな日常文脈（CEP）に入り込み、ブランドへの知覚をどう変えるかを1枚で定義。単なるフォロワー数追いから脱却する方針を明示。
-2. **編集方針・コンテンツ柱（3本柱）＆トンマナ固定ルール**:
-   - 「専門知見・顧客課題解決」「自社の開発・現場ストーリー」「対話・FAQ」の3本柱と、投稿前に必ず守る事実優先・過度な誇張禁止・炎上予防の3原則。
+2. **編集方針・コンテンツの柱＆トンマナ固定ルール**:
+   - 読者の課題と継続できる取材量から選ぶ柱（例は「専門知見・顧客課題解決」「自社の開発・現場ストーリー」「対話・FAQ」）と、投稿前に必ず守る事実優先・過度な誇張禁止・炎上予防の3原則。
 3. **成果接続KPIツリー（先行指標 -> 行動指標 -> 事業貢献）**:
    - いいね数だけの虚栄指標を避け、保存・プロフィール遷移・指名検索・問い合わせ／応募など次行動へつながる計測設計。
 4. **4週間スモール・テストマーケティング実践計画**:
-   - 少ない工数（週2〜3本）で2〜3パターンの切り口を比較検証する4週間スプリント表（仮説／検証投稿テーマ／判定指標／4週目の継続・撤退判断基準）。
+   - 使える時間の範囲で、仮説の違いがわかる切り口を比較検証する4週間スプリント表（仮説／検証投稿テーマ／判定指標／4週目の継続・撤退判断基準）。
 5. **仮置き前提台帳（Assumption Ledger）＆次工程ハンドオフ**: 具体的な投稿制作へ進む場合は `social-execution-packet-spec`・`social-native-post-and-caption-writing`・`social-image-and-carousel-packet`・`short-form-vertical-video-packet` へ接続する引き継ぎブロック。
 
 ### 3. Inbound and Outbound Handoff Contracts
@@ -80,7 +80,7 @@ Produce the following 5 copy-pasteable Japanese Markdown sections:
 - **Outbound to**: `social-execution-packet-spec`, `social-native-post-and-caption-writing`, `social-image-and-carousel-packet`, `short-form-vertical-video-packet`, `presenting-results`
 - Every outbound handoff block must specify: (1) carried-forward confirmed facts, (2) open provisional assumptions from the Assumption Ledger, and (3) the exact next decision or artifact requested from the downstream skill.
 
-- **標準ハンドオフ契約ブロック（必須5項目）**: 出力末尾の次工程ハンドオフには必ず (1) **判定トークン**（`合格` / `要修正` / `保留` / `HOLD: Research Required`）、(2) **確認済み事実（出典・時点付き）**、(3) **未確認の仮置き項目（確認担当・期限）**、(4) **次工程ルートと条件付きスキップ条件**（4週間スプリント設計が承認されたら、実制作は `social-execution-packet-spec` 等の SNS 実行スイート（C6 / C5 接続）へ渡す。）、(5) **差し戻しループ上限**（運用設計の負荷調整は最大2回まで。承認リードタイムや工数制約が週2本を下回る場合は人間オーナーがチャネルを1媒体に絞る。）を明記する。
+- **標準ハンドオフ契約ブロック（必須5項目）**: 出力末尾の次工程ハンドオフには必ず (1) **判定トークン**（`合格` / `要修正` / `保留` / `HOLD: Research Required`）、(2) **確認済み事実（出典・時点付き）**、(3) **未確認の仮置き項目（確認担当・期限）**、(4) **次工程ルートと条件付きスキップ条件**（4週間スプリント設計が承認されたら、実制作は `social-execution-packet-spec` 等の SNS 実行スイート（C6 / C5 接続）へ渡す。）、(5) **差し戻しループ上限**（運用設計の負荷調整は最大2回まで。承認にかかる時間と作業量から見て予定した本数を出せない場合は、本人が運用できる範囲に媒体を絞る。）を明記する。
 
 ### 4. Optional Collapsible Metadata Footer
 Place internal status tags only inside an optional collapsed block at the end of the deliverable:
@@ -136,15 +136,15 @@ Place internal status tags only inside an optional collapsed block at the end of
 - All changes require passing `aid_doc_check.py` v2.0 (exit 0) and maintaining `LEGACY_ID_MAP.csv` sync with zero duplicates.
 
 ## Procedure
-1. Clarify business purpose, target/channel format, realistic weekly bandwidth, and past friction (max 4 questions with skip cue).
+1. Clarify business purpose, target/channel format, realistic weekly bandwidth, and past friction (resolve from records and research, keep the skip cue and avoid further questions).
 2. Anchor the SNS PR core concept to brand meaning and audience context rather than vanity trends.
-3. Define 3 sustainable content pillars and practical guardrails for low-bandwidth corporate teams.
+3. Define sustainable content pillars from reader needs and available material and practical guardrails for low-bandwidth corporate teams.
 4. Build an honest KPI tree connecting social engagement to downstream business outcomes.
 5. Design a 4-week test-marketing sprint with explicit keep/pivot criteria, Assumption Ledger, and handoff to C5/C6 social execution skills.
 
 ## Elements
 - SNS広報戦略の骨格（ターゲット×コアコンセプト×知覚変化）
-- 3本柱の編集方針＆事実優先・炎上予防ガード
+- 読者に合わせた柱と編集方針＆事実優先・炎上予防ガード
 - 成果接続KPIツリー
 - 4週間スモール・テストマーケティング実践計画
 - 仮置き前提台帳＆実行スキル群へのハンドオフ

@@ -68,6 +68,10 @@ If any required evidence input is missing, undated, or contradicts the locked Br
    - Objective: ensure cross-functional teams understand and execute the same guideline, because reading a slide does not equal understanding or execution.
    - Cross-reference `coup-marketing-document-set` for the one-page strategy prose memo.
 
+## When a route needs a new or revised brand sheet
+
+Use the [brand sequence](../../docs/Marketer_Problem_Spectrum_Chain_Router_v6.md#0b-strategy-before-every-brand-sheet) even when the request gives no revenue goal. Credit 音部大輔『ブランディングの文法』. Reuse approved decisions within scope and complete only missing steps. Label working estimates 推定 with their basis and how to check them. No unsupported product claim, approval or consent can be estimated. Write the Step 5 paragraph as **one sentence**. In Step 6 specify roles, measures and participation before selecting market → target → benefit → Brand Holotype Model → Perception Flow Model. Keep diagnosis of an existing brand separate from making a new commitment.
+
 ## Procedure
 
 1. **Validate inputs and select mode** (New Brand, Annual Plan, or Upward Discovery). Flag any decision missing required evidence as `HOLD: Research Required` and proceed as above.

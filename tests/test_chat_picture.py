@@ -78,6 +78,23 @@ class ChatPicture(unittest.TestCase):
         self.assertEqual(out.read_bytes(), first)
         self.assertEqual(self.png.read_bytes(), untouched)
 
+    def test_notebook_embeds_verified_bytes_and_rejects_blank_pages(self):
+        from runpy import run_path
+        from unittest.mock import Mock, patch
+        show = run_path(str(SCRIPT))["display_sheet"]
+        notebook = Mock()
+        with patch.dict(sys.modules, {"IPython.display": notebook}):
+            image = Image.new("RGB", (12, 12), "white")
+            image.save(self.png)
+            with self.assertRaises(ValueError):
+                show(self.png)
+            notebook.display.assert_not_called()
+            image.putpixel((1, 1), (0, 0, 0))
+            image.save(self.png)
+            show(self.png)
+            notebook.Image.assert_called_once_with(data=self.png.read_bytes(), format="png", embed=True)
+            notebook.display.assert_called_once_with(notebook.Image.return_value)
+
     def test_empty_and_unfilled_fields(self):
         for fields in ([], [["A", ""]], [["A", "TBD"]], [["A"]]):
             with self.subTest(fields=fields):

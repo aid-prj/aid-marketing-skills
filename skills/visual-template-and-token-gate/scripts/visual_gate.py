@@ -7,7 +7,7 @@ Matches the CLI and JSON contract of dispatch-quality-gate (aid_dispatch_gate.py
 
 Required visual manifest fields checked:
   - template_id          Must exist in template_registry.json and not be blocked/deprecated.
-  - exemplars_compared   At show stage: >=2 registered approved exemplars + existing side-by-side sheet.
+  - exemplars_compared   At show stage: nonempty set of registered approved exemplars + existing side-by-side sheet.
   - token_lint_pass      At show stage: true, backed by an existing JSON lint report with pass: true.
   - safe_zone_evidence   At show stage: desktop & mobile measured visible areas (not unmeasured),
                          crop overlay preview file(s) existing, all_important_content_inside_safe_zone: true,
@@ -273,8 +273,8 @@ def check_visual_manifest(manifest, stage, registry, tokens, root):
     else:
         ids = ex.get("exemplar_ids") or []
         sheet = resolve_path(ex.get("comparison_sheet_path"), root)
-        if not isinstance(ids, list) or len(ids) < 2:
-            fail("exemplars_compared", f"Need at least 2 approved exemplars compared (found {len(ids) if isinstance(ids, list) else 0}).")
+        if not isinstance(ids, list) or not ids:
+            fail("exemplars_compared", "List the approved reference images actually compared. An empty comparison cannot pass.")
         approved = {e.get("id"): e for e in (t_entry or {}).get("exemplars", [])
                     if isinstance(e, dict) and e.get("status") in ("approved_reference", "approved_exemplar")}
         for key in ids if isinstance(ids, list) else []:

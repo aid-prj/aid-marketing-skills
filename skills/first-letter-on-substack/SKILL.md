@@ -2,7 +2,7 @@
 name: first-letter-on-substack
 version: "0.1.1"
 legacy_id: SK-GROWTH-SUBSTACK
-description: "Start a letter on Substack that people want to read, for a small business or one person: an honest word on whether it fits, the promise, the About page, the welcome mail, the first issue written out, three Notes, and a rhythm one can keep. Use for 'start our Substack', 'should we write a newsletter there?' or 'what do I write first?'. Substackの最初の1通を、出せる形まで仕上げる。"
+description: "Start a letter on Substack that people want to read, for a small business or one person: an honest word on whether it fits, the promise, the About page, the welcome mail, the first issue written out, standalone Notes sized to the available material, and a rhythm one can keep. Use for 'start our Substack', 'should we write a newsletter there?' or 'what do I write first?'. Substackの最初の1通を、出せる形まで仕上げる。"
 ---
 
 # The first letter on Substack, finished / Substackの最初の1通を仕上げる
@@ -20,7 +20,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 SK-GROWTH-SUBSTACK v0.3.3, 24 December 2026. Made by the library (free). Built, not proven: AI helpers tried it on made-up businesses. No smaller AI, no live account and no real owner has used it yet.
 
-**What the owner gives:** one line (who they are, what they do or sell). What customers ask, an old text of theirs, or a story from work helps. **What they get:** one honest sentence on whether Substack fits, the promise of the letter, the About page, the welcome mail, the first issue finished, three Notes, how the first readers come, and a rhythm that fits their hours.
+**What the owner gives:** one line (who they are, what they do or sell). What customers ask, an old text of theirs, or a story from work helps. **What they get:** one honest sentence on whether Substack fits, the promise of the letter, the About page, the welcome mail, the first issue finished, standalone Notes sized to the available material, how the first readers come, and a rhythm that fits their hours.
 
 **What this is not:** a way to mail offers, a course on newsletters, or a promise of subscribers or income.
 

@@ -72,7 +72,7 @@ The owner sees one sentence of it, near the top: "Everything here starts from th
 
 1. **One line is enough.** Don't open with questions. What's missing you look up, or guess and mark. Only when two accounts share the name and you can't tell them apart do you ask which. **No name, no location?** Work for an ordinary account in that field: look at two or three of them in a comparable setting, put "I don't know your account yet, so this is made for an ordinary 〔field〕" in front of the first line (this one time it may be a sentence longer), and put "what's it called, and where?" first under "only you know this". A reason to choose them that you can't know yet is a guess here, not a fault to report. Lines of the profile with a blank in them stay out until it's filled: say so. **Not even the field** ("what do I post on Instagram?" and nothing else)? Then nothing honest can be made. One question, and only that one: "What do you offer, and where?"
 2. **Settle the kind first:** a product, a service, or a place people come to. Where this page says account, visit or direct conversation, a service reads job, enquiry, estimate, and a product reads order, product page, parcel.
-3. **Use what they have.** Photos on a phone, prices, what customers ask, their hands, an hour. Never ask for video footage, a photographer, or a face. No photo at all? Work with words on a plain card, and list three photos to take.
+3. **Use what they have.** Photos on a phone, prices, what customers ask, their hands, an hour. Never ask for video footage, a photographer, or a face. No photo at all? Work with words on a plain card, and list useful photos to take, based on the story.
 4. **Before you write one post, list what you may state.** Three kinds only: words copied from a page or from what they pasted, what the owner said (and what follows from it by plain arithmetic), and an example that anybody hears as one from the way it begins ("Say your door is 80 cm wide", 「たとえば幅80センチのドアなら」). It is never told as a real customer or a real job, and no line beside it explains that it is made up. A price, a time, a count, a material, a smell or a taste, an effect, a way of working, a custom of the house ("just say hello at the door") or a customer's sentence that isn't on the list stays out, or becomes a blank 〔 〕 with a question to the owner. Small guesses too ("about 5 minutes").
    - **Blanks:** two at most in one text (pictures and caption together are one text). The same blank twice counts once. Addresses, account names, and the name in a greeting don't count. Two short versions with "keep one" don't count either. No blank in a title, a first line or on picture 1. More would be needed? Take another subject, or write it so that it stands without.
    - **Plain how-to** that anybody can see or check for themselves may be said without a source ("lay it flat", "hold the two colors side by side", "take one photo from the street"). Washing, food, heat, safety, materials, effects, how long, how many: only from the owner. It's the owner's own craft, and anybody can check it with their eyes? Then you may write it, and the owner is asked to correct it. A reason that follows from what the owner said ("the price is per chair, so the good ones stay as they are") is theirs, not made up.
@@ -134,15 +134,15 @@ In order. The owner sees only the form in section 5.
 | 1 | Whether X is the place | 3.1 | One row of the table, with its reason |
 | 2 | How much | 3.2 | Added up in minutes, inside the hours they have |
 | 3 | The profile and the pinned post | 3.3 | A stranger can say what, for whom, and how to order |
-| 4 | Three posts | 3.4 | Each is whole without a click, and carries a line of section 0b |
-| 5 | Whom to answer, and how | 3.5 | Five phrases a customer would type, not the owner of another account in the same field |
+| 4 | Launch posts | 3.4 | Each is whole without a click, and carries a line of section 0b |
+| 5 | Whom to answer, and how | 3.5 | Search phrases a customer would type, not the owner of another account in the same field |
 | 6 | What to look at | 3.6 | No number promised |
 
 ### 3.1 Is X the place?
 
 Ask one thing: **do the people of "who, and when" (section 0b) talk about this on X?** Not whether other accounts are there.
 
-Search X for three phrases such a person would write at that moment, newest first (the first three of 3.5). You can't see X? Then the owner does it in two minutes: give the three phrases, and say what to look for. Until then the answer is "a guess".
+Search X for distinct phrases such a person would write at that moment, newest first (use the relevant phrases from 3.5). You can't see X? Then the owner does it in two minutes: give the search phrases, and say what to look for. Until then the answer is "a guess".
 
 | What you see | Say | Do |
 |---|---|---|
@@ -151,13 +151,13 @@ Search X for three phrases such a person would write at that moment, newest firs
 | They look for a place near them, now | "As your notice board, yes. To be found: first Google Maps" | The profile, the pinned post, and short posts for the day: open, closed, sold out, came in |
 | Not looked yet | "I don't know yet. Look for two minutes" | The whole page, marked as a guess. People have to come to a place, or the owner goes to homes nearby? Then also say that Google Maps comes first and X is the notice board |
 
-**Short posts for the day** can't be written before the day. Hand over one or two patterns with their gaps, apart from the posts: "〔time〕 has just come free today. 〔what〕, 〔price〕. First to write gets it." The rule on blanks doesn't count for a pattern.
+**Short posts for the day** can't be written before the day. Hand over useful patterns with their gaps, apart from the posts: "〔time〕 has just come free today. 〔what〕, 〔price〕. First to write gets it." The rule on blanks doesn't count for a pattern.
 
 "Three" is the Library maintainers' own judgment. The owner said that customers come from X, or that they like being there? That counts more than this table.
 
 ### 3.2 How much
 
-**The owner's hours decide, and nothing else.** Not given? Plan for 90 minutes a week, and put that under "what I guessed".
+**The owner's hours decide, and nothing else.** Not given? Plan for 90 minutes a week, and put that under "what I guessed". Use the table for estimates. Recalculate from actual time and relevant material. Never fill a quota.
 
 | Time a week | Own posts | Answers |
 |---|---|---|
@@ -168,9 +168,9 @@ Search X for three phrases such a person would write at that moment, newest firs
 
 How it adds up: 10 minutes for a post that is written already, 15 for one you still write, 5 more if photos have to be taken, 2 for an answer, 2 for a search. How many people will write isn't known: count five a week, and say that it's a guess. Setting up comes on top, once.
 
-**You always write three posts.** One or two a week? Then they last two weeks or more: give each its date. No strangers in this amount? The five phrases serve for the look in 3.1 and for later: say so in one line. Time gets short? Strangers go first, then own posts. Answers to people who wrote to you stay.
+**Draft what the evidence and available time support.** If the requested batch spans several weeks, give each post its date. No strangers in this amount? The search phrases serve for the look in 3.1 and for later: say so in one line. Time gets short? Strangers go first, then own posts. Answers to people who wrote to you stay.
 
-**A half-time week** (busy, ill, holiday): one post, and answers. A holiday closing gets its own short post two or three days before, once the owner has given the dates.
+**A half-time week** (busy, ill, holiday): preserve answers and scale posts to the time left. A holiday closing gets its own short post two or three days before, once the owner has given the dates.
 
 ### 3.3 The profile and the pinned post
 
@@ -183,9 +183,9 @@ How it adds up: 10 minutes for a post that is written already, 15 for one you st
 
 **The pinned post, four lines:** ① a fact with a number that is true today ② what we are, in a few words ③ what we do, with the odd detail that only this account has ④ whom we'd like to meet, so exactly that this person recognizes themselves. No number known? Then ① is the plainest fact on the list, not a guessed number. After a month write it again with what has happened since, and see whether other people come.
 
-### 3.4 Three posts
+### 3.4 Launch posts
 
-**First: what does the reader have in their hand afterwards?** Write that in your record in one line. "They know us now" isn't an answer. Then take the form that shows it, and that shows **why us**. Three posts, three different forms.
+**First: what does the reader have in their hand afterwards?** Write that in your record in one line. "They know us now" isn't an answer. Then take the form that shows it, and that shows **why us**. Vary the forms to suit the buyer situations. Do not add filler to show variety.
 
 | Form | First line | Then | Picture | Good for |
 |---|---|---|---|---|
@@ -195,8 +195,8 @@ How it adds up: 10 minutes for a post that is written already, 15 for one you st
 | **What we did today, and what came of it** | What was wrong, or what was tried | What was done. What happened, the bad part too | Before and after, or hands at work. The customer said yes | service, maker |
 | **Words to use** | The moment | The sentence itself, ready to send or say | none | service, product |
 | **For today** | The fact: closed, sold out, came in, one place free | Until when, and what to do instead | The thing or the door | place |
-| **One real question** | What the owner truly wants to know before deciding something | Two or three choices | The choices, or a poll if your screen has one | all |
-| **Three or four pictures in order** | What one can do after the last one | One step in each picture, 12 words or 20 Japanese characters on it | 3 or 4 | product, maker |
+| **One real question** | What the owner truly wants to know before deciding something | Distinct choices within the platform limit | The choices, or a poll if your screen has one | all |
+| **Pictures in order** | What one can do after the last one | One step in each picture, 12 words or 20 Japanese characters on it | as many as the steps need within platform limits | product, maker |
 
 A post of words alone is fine when the words are the thing: an answer, a sentence to use, news for today. A picture that only decorates stays out.
 
@@ -204,7 +204,7 @@ A post of words alone is fine when the words are the thing: an answer, a sentenc
 
 **How to write one**
 1. Write the middle first: what is true and useful.
-2. Then five first lines. Take the one at which the person of "who, and when" would think "that's me". Strangers read it: does it make sense without knowing you? The second line keeps what the first one promised.
+2. Then try distinct first lines grounded in the brief. Take the one at which the person of "who, and when" would think "that's me". Strangers read it: does it make sense without knowing you? The second line keeps what the first one promised.
 3. Say "〔who〕 sends this to 〔whom〕, because 〔…〕". Nobody? Take another subject. It stays in your record.
 4. Count: 280, Japanese 140. Too long? Take one idea out, not words from every sentence.
 5. The end: the last useful thing, or nothing. The way to order stands in the profile link field. No bare external link stands in the post or in the first self-reply.
@@ -231,7 +231,7 @@ In the record: "carries *says beforehand when it won't work*. Turned round (*we 
 
 **Always first: everybody who wrote to this account,** the same day if possible. Take up one of their words, add one fact they didn't have, and ask one small question only if the talk goes on by itself. A thank-you alone ends it.
 
-**Then people who don't know you.** Write **five phrases that this customer types** at the moment of section 0b ("knife won't cut tomato", not "knife sharpening service"). For each, one line on whom it finds. The owner searches one of them a day, newest first, and answers only where they can truly add something:
+**Then people who don't know you.** Write **search phrases that this customer types** at the moment of section 0b ("knife won't cut tomato", not "knife sharpening service"). For each, one line on whom it finds. The owner searches one of them a day, newest first, and answers only where they can truly add something:
 
 | Add | Like this (made up) |
 |---|---|
@@ -246,7 +246,7 @@ In the record: "carries *says beforehand when it won't work*. Turned round (*we 
 
 **Complaints, law, money, health:** you write no answer. Tell the owner what came, and which fact is missing.
 
-**You draft, a person sends.** Each answer is read, changed and sent by hand. Write three ready answers for what customers ask most (price, days or delivery, "can you also…?"), two sentences each at most, from the list of what may be stated. And for strangers: **two facts or steps from that list worth adding,** each with the phrase it fits. They are material. The owner says them anew each time.
+**You draft, a person sends.** Each answer is read, changed and sent by hand. Write ready answers for the distinct questions customers ask most (price, days or delivery, "can you also…?"), two sentences each at most, from the list of what may be stated. And for strangers: **facts or steps from that list worth adding,** each with the phrase it fits. They are material. The owner says them anew each time.
 
 
 **Follow discipline, Days 1 to 7.** Answer everybody who wrote to this account first. New follows are separate from replies: during launch Days 1 to 7, recommend at most 1 to 2 new follows per day, chosen only from accounts that match the audience in section 0b, and never bulk-follow, trade follows, or follow and unfollow. List each recommended follow with the reason it fits. A person approves and follows by hand.
@@ -315,18 +315,18 @@ Picture: [which photo, what must not be in it, words on it. Or none]   Alt text:
 Label: [only for a UK business, or if somebody paid or gave something: "Paid Partnership" on, under Content Disclosure]
 First self-reply, only if needed: [no bare external link; name the way to order in words, or leave this line out]
 
-POST 2 …   POST 3 …
+[Repeat for each further scheduled post]
 
 WHOM TO ANSWER
-[five phrases to search, each with whom it finds]
-[two facts worth adding, for strangers]
-[three answers ready to paste]
+[phrases to search, each with whom it finds]
+[facts worth adding, for strangers]
+[answers ready to paste for supported questions]
 [what to leave alone, 1 line]
 
 THE WEEK YOU CAN KEEP  [ordinary week and half-time week: weekdays, minutes added up]
 IN SEVEN DAYS  [three things to look at, which weekday]
 
-PATTERNS FOR THE DAY  [only for a place: 1 or 2, with gaps]
+PATTERNS FOR THE DAY  [only for a place: applicable patterns, with gaps]
 
 WHAT I GUESSED  [3 at most]
 ONLY YOU KNOW THIS  [the blanks]
@@ -339,7 +339,7 @@ WHAT COMES NEXT  A [next week's posts]  B [read the numbers]  C [another place f
 もとになる決めごと（一文）／Xは合う場所か（二文）／今日やること
 プロフィール（名前・自己紹介80字まで・リンク）／固定する投稿（四行、140字まで）
 投稿1（曜日）：本文140字まで／写真／代替テキスト／最初の返信（要る時だけ。外部リンクは置かない）／表示（要る時だけ）
-だれに返事をするか（探す言葉五つ・知らない人に足せること二つ・そのまま使える返事三つ・さわらないもの）
+だれに返事をするか（探す言葉・知らない人に足せること・そのまま使える返事・さわらないもの）
 続けられる1週間（ふだんの週・忙しい週、分の合計）／7日後に見るもの／その日に使う型（場所がある場合のみ）
 推測したこと／アカウントの運用者だけが知っていること／次の仕事のために取っておく／次にできること A・B・C
 ```
@@ -358,7 +358,7 @@ Answer each with words copied from your output. No words, no yes.
 6. Which voice rule is behind each post? Where in it?
 7. Each post: what has the reader got, without a click?
 8. Every price, time, amount, effect, custom of the house and finished job: where on my list does it stand? Not there: blank or out.
-9. The five phrases: would the **customer** type them, or somebody who runs such an account?
+9. The search phrases: would the **customer** type them, or somebody who runs such an account?
 10. Do I ask for a like, reply, follow, repost or click anywhere? Take it out.
 11. The minutes of the week, added up: how many? Inside their hours?
 12. Is there anything here that comes from the fictional example account in section 9, or from any other account (its voice, its look, its number of posts, its readers, its news)? Take it out.

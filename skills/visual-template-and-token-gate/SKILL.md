@@ -43,7 +43,7 @@ Companion skills (referenced, not duplicated):
 - `visual-copy-conciseness` (copy density and aspect-ratio conventions)
 
 ## STAC Objective
-- **Specific:** Every programmatic visual is rendered exclusively from a registered template ID importing a single `design_tokens.json`, checked against measured live desktop and mobile safe zones, compared side by side with at least two approved reference images, and verified by an independent non-maker reviewer before being shown.
+- **Specific:** Every programmatic visual is rendered exclusively from a registered template ID importing a single `design_tokens.json`, checked against measured live desktop and mobile safe zones, compared side by side with the relevant approved reference images registered for its template, and verified by an independent non-maker reviewer before being shown.
 - **Testable:** Four mechanical checks run with deterministic exit codes (0 PASS, 1 FAIL): `scripts/token_lint.py`, `scripts/template_render.py`, automated geometry/palette/mobile-legibility checks, and `scripts/visual_gate.py`.
 - **Achievable:** Uses standard-library Python 3.9+, Pillow, and headless Chromium; any brand supplies its own Layer 2 overlay (`design_tokens.json`, `template_registry.json`, templates, and exemplars).
 - **Consistent:** Shares the 5-field visual manifest contract (`template_id`, `exemplars_compared`, `token_lint_pass`, `safe_zone_evidence`, `non_maker_review`) with the dispatch quality gate and never contradicts the companion skills above.
@@ -77,13 +77,15 @@ Freehand HTML/CSS authoring is blocked. `template_render.py` refuses to run unle
 5. Auto-generates a side-by-side exemplar comparison sheet placing the candidate next to all registered approved exemplars.
 6. Runs automated checks: rendered PNG palette conformity, all text/logo bounding boxes inside the safe zone and outside exclusion zones, and minimum text size at mobile display width (default `>= 12px` at 390px viewport). Any failure exits 1.
 
+A single approved reference supports a real side-by-side comparison. Record every reference actually used. Never duplicate a reference to fill space. When no approved reference exists, keep the comparison open, continue the draft and use first-of-type onboarding. A draft cannot serve as its own approved exemplar.
+
 ### Stage 3: Independent Non-Maker Visual Check
 Pass the rendered PNG, the safe-zone crop previews, and the side-by-side exemplar comparison sheet to a reviewer who did not produce the visual, using `generated-asset-acceptance-check` v1.0.3. Self-scoring is rejected mechanically.
 
 ### Stage 4: Manifest Gate (`scripts/visual_gate.py`)
 Run `visual_gate.py MANIFEST --stage dispatch|show --registry REG --tokens TOK`.
 - `--stage dispatch` verifies a valid active `template_id` is locked before work starts.
-- `--stage show` verifies all 5 required fields: `template_id`, `exemplars_compared` (>=2 exemplars + existing sheet), `token_lint_pass` (true + existing JSON report with `pass: true`), `safe_zone_evidence` (desktop and mobile measured, existing crop previews, no clipping, mobile text size pass), and `non_maker_review` (reviewer != maker, `is_maker != true`, verdict `PASS`).
+- `--stage show` verifies all 5 required fields: `template_id`, `exemplars_compared` (a nonempty list of distinct approved references and the actual comparison sheet), `token_lint_pass` (true + existing JSON report with `pass: true`), `safe_zone_evidence` (desktop and mobile measured, existing crop previews, no clipping, mobile text size pass), and `non_maker_review` (reviewer != maker, `is_maker != true`, verdict `PASS`).
 
 See `references/registry-schema.json` for the token and registry schemas and `references/dispatch-gate-wiring.md` for wiring into the dispatch quality gate manifest.
 

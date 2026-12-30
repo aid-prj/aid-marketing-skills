@@ -112,6 +112,22 @@ def render(data, target, font_file=None):
                 next_step="Inspect and embed this actual image inline. Chat display is unverified.")
 
 
+def display_sheet(path):
+    """Emit the actual PNG bytes in a visible notebook, separately from Markdown."""
+    from IPython.display import Image as InlineImage, display
+    from io import BytesIO
+
+    payload = Path(path).read_bytes()
+    with Image.open(BytesIO(payload), formats=["PNG"]) as png:
+        png.verify()
+    with Image.open(BytesIO(payload), formats=["PNG"]) as png:
+        png.load()
+        paper = Image.new("RGBA", png.size, "white")
+        if Image.alpha_composite(paper, png.convert("RGBA")).getcolors(1) is not None:
+            raise ValueError("Blank picture")
+    display(InlineImage(data=payload, format="png", embed=True))
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("source", type=Path)

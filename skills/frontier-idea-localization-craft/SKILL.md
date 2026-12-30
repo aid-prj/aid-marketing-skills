@@ -91,7 +91,7 @@ Record the run date and inputs 1 to 5 with their sources. Run `decision-research
 ### Stage 6: Give the idea a plain local name (Lever 5, KEEP and REFINE)
 - Reader objective: comprehension and retelling. The reader can remember the idea and say it to a boss or colleague.
 - Why it matters: imported labels whose meaning is unclear create friction, and a label can spread while understanding does not.
-- Do: propose two or three short names in plain words of the Target Language that say what the reader does. Keep the original term once beside the chosen name so readers can find the source. Reject names that add new foreign-sounding labels, hide the meaning, or distort the idea.
+- Do: propose only distinct, useful short names supported by the reader’s vocabulary in the Target Language that say what the reader does. Keep the original term once beside the chosen name so readers can find the source. Reject names that add new foreign-sounding labels, hide the meaning, or distort the idea.
 
 ### Stage 7: Credit the source honestly (Lever 6, KEEP and STRENGTHEN)
 - Reader objective: trust. The reader can see where the idea comes from and judge it.

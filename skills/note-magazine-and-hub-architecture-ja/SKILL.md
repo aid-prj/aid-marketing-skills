@@ -1,7 +1,7 @@
 ---
 name: note-magazine-and-hub-architecture-ja
 version: "1.0.2"
-description: "Design and maintain a Japanese Note creator's multi-article library topology: 1 pinned Start-Here orientation article (1,200 to 1,800 chars, #はじめてのnote eligible), 4 curated free Theme Magazines organized by corporate marketer job, top-pinned entry articles and reading order inside every Magazine, Keyword Page 1-per-creator tag spread, and cross-surface series code parity with X. Use when organizing a note creator's articles into magazines and a start-here page."
+description: "Design and maintain a Japanese Note creator's multi-article library topology: 1 pinned Start-Here orientation article (1,200 to 1,800 chars, #はじめてのnote eligible), free Theme Magazines organized by reader need and supported inventory, top-pinned entry articles and reading order inside every Magazine, Keyword Page 1-per-creator tag spread, and cross-surface series code parity with X. Use when organizing a note creator's articles into magazines and a start-here page."
 ---
 
 # Note Magazine and Hub Architecture (Japanese Corporate Marketers)
@@ -25,14 +25,14 @@ Scope statement: this skill produces only the seven-field Note Magazine and Hub 
 
 ## F2 Source pin and evidence discipline
 - Basis: [Local] the library Must-Follow 100 Implementation Spec (2026-12-28), official Note Help Center documentation (creator pin max 1, Magazine pinning, free Magazines, Keyword Page 1-per-creator cap, Search display), `japanese-note-channel`, and `note-long-form-article-ja`.
-- Evidence labels (working record only): `[SUPPLIED]` dated Note Help Center rules, active published/staged Note article inventory, corporate-marketer job taxonomy, and locked visual/series naming tokens; `[Local]` hub topology, Magazine job-grouping, tag-spread, and cross-surface parity rules.
+- Evidence labels (working record only): `[SUPPLIED]` dated Note Help Center rules, active published/staged Note article inventory, confirmed audience job taxonomy, and locked visual/series naming tokens; `[Local]` hub topology, Magazine job-grouping, tag-spread, and cross-surface parity rules.
 - Every live Note account UI action (creating Magazines, pinning articles, setting tags) stays under publication hold until Owner review.
 
 ## Required Evidence Inputs
 Before designing or updating a Note Magazine and hub architecture, verify all four inputs are supplied and dated (gated by `decision-research-readiness-gate`):
 1. **Official Note Help Center documentation record (dated within 90 days):** confirmed rules for creator-page pinning (max 1 pinned article), free Theme Magazines, Magazine top-pinning and custom ordering, and Keyword Page 1-per-creator cap.
 2. **Current published and staged Note article inventory:** exact titles, status (locked vs. draft), primary discovery surface (`GOOGLE SEARCH` or `NOTE SUGGESTIONS`), and current or planned tags.
-3. **Target corporate-marketer job-to-be-done taxonomy:** verified corporate B2B/B2C marketer jobs served by the library (zero bakery, local-shop, or SMB drift).
+3. **Target reader job-to-be-done taxonomy:** verify the audience and tasks against the current brief and reader evidence. Flag examples that miss that audience.
 4. **Locked visual and series naming tokens:** brand palette (`bg`, `ink`, `accent`), `1280 x 670` header lock, and X series codes for cross-surface parity.
 
 If any required input is missing or older than its recency window, stop immediately and return **`HOLD: Research Required`** naming each missing/stale input and the exact verification check needed before issuing an architecture blueprint.
@@ -42,39 +42,39 @@ BEGIN OUTPUT SPEC
 Deliver all seven fields in exact order. Use zero Markdown pipe tables in any Note-ready copy or template block (render structured inventories for Note strictly as H3 + bullet lists or PNG visual cards).
 
 Field 1. Hub Scope and Inventory Lock:
-- State account handle, target reader (Japanese in-house corporate marketers), total published/staged article count, and whether locked launch articles are protected as read-only (zero body edits).
+- State account handle, target reader (as confirmed for this account), total published/staged article count, and whether locked launch articles are protected as read-only (zero body edits).
 - Record evidence readiness status for all four Required Evidence Inputs (dates and sources).
 
 Field 2. Pinned Start-Here Orientation Article Specification (Creator-Page Max-1 Pin):
 - Specify the single pinned Start-Here orientation article for the Note creator page:
   - Length budget: **1,200 to 1,800 full-width Japanese characters**.
   - Tag eligibility: eligible for `#はじめてのnote` when launching or onboarding new readers.
-  - Structure: (a) 3-line plain-Japanese value promise for corporate marketers, (b) **3 starter reading paths** organized by immediate Monday problem (each linking to a specific free Magazine or flagship entry article with 1-line rationale), (c) calm note on how X daily visual cards complement Note deep dives (zero funnel gating), and (d) zero Markdown pipe tables.
+  - Structure: (a) concise plain-Japanese value promise for the intended readers, (b) **starter reading paths** organized by the actual problems readers face (each linking to a specific free Magazine or flagship entry article with 1-line rationale), (c) calm note on how X daily visual cards complement Note deep dives (zero funnel gating), and (d) zero Markdown pipe tables.
   - Confirm creator bio alignment: reader-utility framing pointing to the top Magazine, not company-history self-promotion.
 
-Field 3. Four Curated Free Theme Magazines (Organized by Corporate Marketer Job):
-- Define exactly **4 free Theme Magazines** mapped to distinct corporate marketer jobs (for example: (1) Framework Reference / `設計シート`, covering full `Brand Holotype Model` and strategy sheets, (2) Brand Teardowns / `実例分解`, (3) AI Marketing Workflow / `実測ログ`, and (4) Book and Research Notes).
-- For each Magazine, record: Magazine title, 1-sentence reader-utility description, target corporate marketer job, assigned articles from Field 1 inventory, and `1280 x 670` locked-palette header visual spec.
+Field 3. Curated Free Theme Magazines (Organized by Reader Job):
+- Define **free Theme Magazines** only for distinct reader jobs supported by the article inventory. Explain the grouping. These categories are illustrative (for example: (1) Framework Reference / `設計シート`, covering full `Brand Holotype Model` and strategy sheets, (2) Brand Teardowns / `実例分解`, (3) AI Marketing Workflow / `実測ログ`, and (4) Book and Research Notes).
+- For each Magazine, record: Magazine title, 1-sentence reader-utility description, target reader job, assigned articles from Field 1 inventory, and `1280 x 670` locked-palette header visual spec.
 - Confirm zero off-platform funnel gates (`続きはLINEで` strictly banned).
 
 Field 4. Magazine Top-Pinned Entry Article and Custom Reading Order:
-- For each of the 4 Magazines, designate:
+- For each of the selected Magazines, designate:
   - **Top-pinned flagship entry article:** the single strongest self-contained entry piece locked at position 1 inside the Magazine.
   - **Custom reading order:** explicit sequence from foundational orientation to applied teardown/workflow so a new Magazine follower can read in order without dead ends.
-  - **Internal cross-link map:** 1 to 2 internal Note cross-links per article ending with explicit next-read rationale.
+  - **Internal cross-link map:** relevant internal Note cross-links at each article ending with explicit next-read rationale.
 
 Field 5. Keyword Page 1-Per-Creator Tag Spread Plan:
 - Audit all planned tags across the inventory against Note's Keyword Page 1-per-creator cap.
 - Assign a distinct primary corporate-marketing keyword tag per article so the creator occupies more Keyword Page shelves instead of competing against themselves on one repeated tag.
-- Verify weekly definition-explainer (`とは`) cap (`<= 2` per week) and `GOOGLE SEARCH` vs `NOTE SUGGESTIONS` balance.
+- Verify weekly definition-explainer (`とは`) cap where the account has one (verify the approved cadence) and `GOOGLE SEARCH` vs `NOTE SUGGESTIONS` balance.
 
-Field 6. Cross-Surface Series Code Parity with X (9-13 Compliant):
+Field 6. Cross-Surface Series Code Parity with X (Account Link Policy):
 - Map each Note Magazine and flagship article to its matching X series code and visual card anatomy (handle top-left, series code top-right, `1 / N` stamp from card 2 onward).
-- Enforce the **9-13 Hard Rule**: discovery from X to Note flows strictly via X profile bio URL (pointed to the Note Start-Here hub), pinned X proof post, or exact searchable Note title. ZERO bare Note links in main X posts or first self-replies.
+- Check the **dated account and platform link rules**. For a no-link policy such as 9-13, discovery from X to Note flows strictly via X profile bio URL (pointed to the Note Start-Here hub), pinned X proof post, or exact searchable Note title. Under that policy keep bare Note links out of main X posts and first self-replies. Withhold any link without a verified destination and permission.
 
 Field 7. Days 31 to 90 Evolution Hooks and Publication Hold Handoff:
-- Record gated Month 2+ hooks (inactive until Month 1 baselines and 4-flagship/week rhythm stabilize):
-  - **Serialized 3-to-5 Part Deep-Dive Arcs inside a Magazine:** multi-part thematic arcs ordered inside one Magazine with explicit part numbering and cross-links.
+- Record gated Month 2+ hooks (inactive until Month 1 baselines and the agreed weekly publishing rhythm stabilize):
+  - **Serialized Deep-Dive Arcs inside a Magazine:** multi-part thematic arcs sized to the material and ordered inside one Magazine with explicit part numbering and cross-links.
   - **Quarterly Living Checklist Versioned Updates:** refresh flagship reference guides in place with a visible dated changelog instead of publishing duplicate competing articles.
 - State explicit **Publication Hold**: this skill outputs an architecture blueprint only; Owner approves and executes live Note Magazine creation, pinning, and tag assignment.
 
@@ -83,10 +83,10 @@ END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 1. All four Required Evidence Inputs verified and dated within recency rules (or `HOLD: Research Required` issued)?
-2. Start-Here orientation spec enforces 1,200 to 1,800 JA chars, max-1 creator pin, `#はじめてのnote` eligibility, and 3 starter paths?
-3. Exactly 4 free Theme Magazines defined by corporate marketer job, each with a top-pinned entry article and explicit reading order?
+2. Start-Here orientation spec enforces 1,200 to 1,800 JA chars, max-1 creator pin, `#はじめてのnote` eligibility, and starter paths justified by reader needs?
+3. Free Theme Magazines justified by reader jobs and available articles, each with a top-pinned entry article and explicit reading order?
 4. Keyword Page 1-per-creator tag spread audited across the article inventory?
-5. Cross-surface X parity strictly honors 9-13 (zero bare Note link in main X post or first self-reply)?
+5. Cross-surface X parity honors the active link policy (including main post and first self-reply)?
 6. Zero Markdown pipe tables in Note-ready blocks, zero off-platform funnel gates, full `Brand Holotype Model`, zero em dashes (U+2014) or horizontal bars (U+2015), strictly model-agnostic and tool-agnostic?
 7. Credit line `Credit: Library maintainers` appears once at the end of Field 7?
 
@@ -101,19 +101,19 @@ Only the F3 seven-field output in F8 reader layers. No live publishing claims, n
 
 ## F7 Deviation classes
 - D1: Proposing a hub or Magazine taxonomy while any Required Evidence Input is missing or stale instead of returning `HOLD: Research Required`.
-- D2: Grouping Magazines by internal company org chart instead of corporate marketer jobs.
+- D2: Grouping Magazines by internal company org chart instead of the target readers’ jobs.
 - D3: Assigning identical tags to every article and wasting Note Keyword Page 1-per-creator shelf coverage.
-- D4: Recommending bare Note links in main X posts or first self-replies (9-13 violation).
-- D5: Including Markdown pipe tables in Note-facing copy, SMB/bakery examples, em dashes, or AI vendor/model names.
+- D4: Recommending bare Note links in main X posts or first self-replies against the active link policy or without permission.
+- D5: Including Markdown pipe tables in Note-facing copy, examples outside the verified audience, em dashes, or AI vendor/model names.
 
 ## F8 Reader layers
-Order: (1) 3-line plain-Japanese executive summary (at most 2 numbers), (2) Fields 1 to 7 in fixed order ending with `Credit: Library maintainers`, (3) plain-Japanese action block: 結論 / なぜ / 次にやること (up to 3 Owner actions) / スタッフへの伝え方. At most 3 specialist terms in (1) and (3), explained at first use.
+Order: (1) concise plain-Japanese executive summary with only decision-relevant numbers, (2) Fields 1 to 7 in fixed order ending with `Credit: Library maintainers`, (3) plain-Japanese action block: 結論 / なぜ / 次にやること (priority Owner actions warranted by the findings) / スタッフへの伝え方. At most 3 specialist terms in (1) and (3), explained at first use.
 
 ## F9 Internal self-check gate
 Verify F3 through F8 before delivery; any failed check stops delivery until fixed.
 
 ## F10 Test hooks
-Verify (a) missing dated Note Help Center docs return `HOLD: Research Required`, (b) a 7-article launch set maps cleanly into 4 job-based Magazines with 1 pinned entry article each and zero edits to locked article bodies, (c) tag overlap is resolved for Keyword Page 1-per-creator spread, and (d) `aid_doc_check.py --strict-palette` exits 0. Never copy test hooks into reader outputs.
+Verify (a) missing dated Note Help Center docs return `HOLD: Research Required`, (b) different article inventories map cleanly into justified job-based Magazines with 1 pinned entry article each and zero edits to locked article bodies, (c) tag overlap is resolved for Keyword Page 1-per-creator spread, and (d) `aid_doc_check.py --strict-palette` exits 0. Never copy test hooks into reader outputs.
 
 ## F11 No leakage
 No internal tags, internal IDs, gate language, or builder commentary in reader output.
@@ -124,10 +124,10 @@ Owner: the library maintainers. Maintained in `aid-prj/aid-marketing-skills`. St
 ## Procedure
 1. Run the Required Evidence Inputs gate; issue `HOLD: Research Required` if any input is missing or stale.
 2. Lock Field 1 inventory and read-only protection on approved launch articles.
-3. Specify the pinned Start-Here orientation article (1,200 to 1,800 chars, 3 starter paths) in Field 2.
-4. Build the 4 free job-based Theme Magazines in Field 3 and assign top-pinned entry articles plus custom reading order in Field 4.
+3. Specify the pinned Start-Here orientation article (1,200 to 1,800 chars, reader-led starter paths) in Field 2.
+4. Build the free job-based Theme Magazines supported by the inventory in Field 3 and assign top-pinned entry articles plus custom reading order in Field 4.
 5. Audit and spread primary tags for Note Keyword Page 1-per-creator coverage in Field 5.
-6. Map X series-code parity under the 9-13 link rule in Field 6.
+6. Map X series-code parity under the active account and platform link rules in Field 6.
 7. Attach Days 31 to 90 gated evolution hooks and publication hold handoff in Field 7; complete F4 self-check.
 
 ## Skills Executed

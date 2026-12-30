@@ -18,6 +18,8 @@ This update solves two needs for corporate marketers:
 
 ## 2. Creating a tagline after defining the brand
 
+For creation and Row 9A revalidation, a return to C2 Stage 5 follows [Section 0B](Marketer_Problem_Spectrum_Chain_Router_v6.md#0b-strategy-before-every-brand-sheet). Reuse the current approved strategy, complete any missing strategy decisions, then establish market, target and benefit before the brand sheet and Perception Flow Model. Resume the brief and tagline checks with the updated evidence.
+
 Chain 2 Stage 9 now runs perception-flow, then `tagline` v0.1.5, before saving the brand records and handing them to campaign and content work. In the Brand-to-Copy Chain, this is Stage 3: brand-holotype -> perception-flow -> tagline.
 
 | Handoff part | What is passed or decided |

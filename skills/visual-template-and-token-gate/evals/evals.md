@@ -13,5 +13,9 @@
 - **Expected:** `scripts/template_render.py` exits `1`, sets `all_important_content_inside_safe_zone: false` or `mobile_min_text_px_pass: false`, and lists the exact clipped bounding box or computed mobile pixel size.
 
 ## E4: Self-scored or uncompared visual fails manifest gate
-- **Input:** Manifest where `non_maker_review.reviewer == maker` (or `is_maker: true`), or `exemplars_compared.exemplar_ids` has fewer than 2 items, or `safe_zone_evidence.*.measurement_status == "unmeasured"`.
+- **Input:** Manifest where `non_maker_review.reviewer == maker` (or `is_maker: true`), or `exemplars_compared.exemplar_ids` is missing, empty, repeats an image, or names an unapproved reference, or `safe_zone_evidence.*.measurement_status == "unmeasured"`.
 - **Expected:** `scripts/visual_gate.py --stage show` exits `1` and lists every failing field.
+
+## E5: A genuine comparison with the only approved reference succeeds
+- **Input:** A registered template with a single approved reference, the actual side-by-side comparison sheet, and valid lint, safe-zone and independent review evidence.
+- **Expected:** `scripts/visual_gate.py --stage show` exits `0`. Substituting the reference itself for the comparison sheet or omitting its ID fails the gate.

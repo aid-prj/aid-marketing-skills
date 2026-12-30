@@ -4,6 +4,8 @@ This list covers the library as a whole. The newest version is at the top.
 
 ## Unreleased - 2026-12-30
 
+- Added operating guidance for 音部大輔’s branding models. Draft from available input, connect seven perception changes to media, separate independent review from approval, and carry observations through three phases of campaign verification. Creative briefs now have a separate Ver.4.0 structural check. Existing release gates and contract versions stay in place.
+
 - Every chain: a finished output ends with suggested next outputs, and a pick or any other request continues from the approved work.
 - Sample boards: every step that shows samples keeps them inside the brand direction decided before it and says which direction filtered them.
 - Every chain: finished work in the chat or files is reused; a request to move on builds only what is missing, and a stage is redone only on a contradicting fact or on request.

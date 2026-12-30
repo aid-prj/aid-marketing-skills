@@ -423,6 +423,8 @@ This self-contained design specification governs every visual deliverable (frame
 
 ## Perception Flow Model v5.0 Rules (v0.3.0; book pp. 166-298)
 
+Apply the [five build steps](build.md) to the working record. Assemble the finished sheet in state order only after drafting all eight perceptions and then their observable actions. Keep the third-party walkthrough and the sales/profit owner's dated decision separate. The combined field `third_party_or_executive_review` does not establish both. Record missing checks and continue with a draft. Do not mark an unperformed check as passed.
+
 Full bibliographic entry and page map live in [sources.md](sources.md).
 
 ### 1. Canonical v5.0 eight-state split (book pp. 166-167, 177-178)

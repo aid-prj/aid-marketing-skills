@@ -40,6 +40,10 @@ Before producing any final recommendation, diagnosis, or commitment with **SKILL
 
 ## Procedure (how the skill runs)
 
+Apply the [brand sequence](../../docs/Marketer_Problem_Spectrum_Chain_Router_v6.md#0b-strategy-before-every-brand-sheet) first. Reuse current approved decisions. Resolve missing strategy → market → target → benefit → Brand Holotype Model in that order. Label estimates 推定 in the decision notes. Draft perceptions before actions. At purchase, prioritise a positive motive unless verified intent meets a concrete obstacle.
+
+Use [five steps](references/build.md) throughout steps 1 to 4.
+
 1. Pin the scope: the canonical-source boundary, the objective interpreted into marketing-role units (people, counts, usage, not a revenue figure alone), the target, geography, time and learning purpose; collect the actual current evidence. Hold on missing decisive scope (Master section 7, step 1).
 2. Follow the Perception Flow Model v5.0 two-pass build order (book pp. 251-269; [references/sources.md](references/sources.md)): first draft the four core anchor states from consumer research (`現状 -> 興味 -> 購入 -> 愛着`), then logically fill the four bridge states (`使用体験 -> 発信 -> 第一印象 -> 課題認知`). Apply the Elevator Model by recording who to avoid acquiring (`target_exclusion`, book p. 174).
 3. Write the eight state records of F3: behavior and perception separately, actual versus intended distinct, evidence and owner or uncertainty per state; a state with no evidence is Not assessed, never invented.
@@ -65,7 +69,7 @@ The files below are part of this skill, not optional background. Read each one a
 - If any reaction reader reacts to 0 boxes across two builds, return `PANEL_REVIEW_REQUIRED` (exit 4) and review the panel instead of rewriting again.
 - If the blind reaction pretest is missing, fails the locked 6/10 (60%) screened-panel floor, drifts from the locked floor, disagrees with the maker pretest below 80 percent on the same reader IDs, or fails the per-box standalone read check, return to drafting; do not treat maker reaction scores as a pass.
 
-- If the candidate pool (`candidates.json`, >= 5 candidates and >= 3 distinct mechanisms per box) is missing or incomplete (`CANDIDATE_POOL_MISSING`), or if a maker role selected or scored candidates (`MAKER_SELECTED`), refuse the record.
+- If the candidate pool (`candidates.json`, evidence-based alternatives with declared mechanisms per box) is missing or incomplete (`CANDIDATE_POOL_MISSING`), or if a maker role selected or scored candidates (`MAKER_SELECTED`), refuse the record.
 - If the blind packet omits from-to transitions (`BLIND_TRANSITIONS_MISSING`), if a reaction reader fails mechanical screening criteria (`PANEL_SCREEN_FAIL` backstop), if a box uses narration/question form, declares a form the box policy does not allow (`GENERAL_CLAIM_IN_EVENT_BOX` or `STIMULUS_NARRATION` backstop), or if boxes reuse a sentence or key phrase (`ADJACENT_PHRASE_REUSE` backstop), return to drafting or panel screening before locking.
 - Use `--blind-only BLIND.json` to validate a standalone blind pretest file without a full maker record (`standalone_read` may live inside `blind_reaction_pretest` or at top level).
 
