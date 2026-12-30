@@ -1,5 +1,7 @@
 # Review an exported ad
 
+**Ad generation takes precedence.** Apply [the model and connection rules](ad-models.md) for new assets, retakes, handoffs and final checks. Local motion files below are private previews only. Ask for any missing connection, then continue preparation. A technical pass cannot certify a provider delivery.
+
 Use this after actual rendering. Compare the file with the chosen concept, strategy, brand and perception sheets, current evidence, rights and placement requirements. Reopen [the decision rules](creative-decisions.md) when a repair changes an audience-facing decision. Keep the original and repaired cuts separately. Work locally with permitted materials. A storyboard, prompt list, project file or generation receipt cannot stand in for the export. When no file exists, report that plainly, give the ordered production prompts and continue all possible draft work without claiming a file review.
 
 ## Inspect and repair

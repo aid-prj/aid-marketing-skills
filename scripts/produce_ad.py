@@ -9,10 +9,12 @@ import json
 from pathlib import Path
 
 if __package__:
+    from .ad_access import plan
     from .check_creative import check
     from .check_preflight import check_preflight, filled, require
     from .render_motion_ad import render
 else:
+    from ad_access import plan
     from check_creative import check
     from check_preflight import check_preflight, filled, require
     from render_motion_ad import render
@@ -61,7 +63,12 @@ def produce(record, folder, spec_path, output):
     checked = check(record, folder, "finish")
     spec = json.loads(spec_path.read_text(encoding="utf-8"))
     result = bind(record, checked, spec)
-    if output is None:
+    access = spec.get("access", dict(photo=True, overlay=True, video=True))
+    require(access["video"] is True, "Check motion generation access")
+    status = plan(access)
+    result.update(ad_file_created=False, ask_to_connect=status["ask_to_connect"],
+                  connect=status["connect"], provider_generation_required=True)
+    if output is None or spec.get("private_preview") is not True:
         prompts = [spec[k] for k in ("storyboard", "cast", "voice", "locations")]
         prompts += [s["prompt"] for s in spec["scenes"]] + [spec["edit"]]
         return dict(result, file_created=False, prompts=prompts)
@@ -73,7 +80,7 @@ def produce(record, folder, spec_path, output):
                     and sha256(art.read_bytes()).hexdigest() not in protected,
                     "Do not copy original reference assets into the film")
     render(spec_path, output)
-    return dict(result, file_created=True, cut=str(output), review_required=True)
+    return dict(result, file_created=True, private_preview=True, cut=str(output), review_required=True)
 
 
 if __name__ == "__main__":

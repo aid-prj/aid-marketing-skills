@@ -1,5 +1,7 @@
 # Render a local motion ad
 
+**Ad generation takes precedence.** Apply [the model and connection rules](ad-models.md) for new assets, retakes, handoffs and final checks. Local motion files below are private previews only. Ask for any missing connection, then continue preparation. A technical pass cannot certify a provider delivery.
+
 Use this path for a concept expressed through animated type, optionally with cleared original still artwork. It can produce an actual MP4 on a machine with Pillow, FFmpeg including libx264 and FFprobe. It does not generate filmed action, people or voices. Preserve a chosen live-action treatment when it matters. If it cannot be produced, supply the ordered shot and edit prompts and identify what remains unmade.
 
 Follow [the creative procedure](creative-decisions.md) first, including the selected finished concept or a clearly identified unapproved recommendation. Record the decision, actual references, verified copy, brand requirements, medium, current delivery dimensions and safe areas. Obtain the requested spending authorization before any paid production. This local renderer makes no network request, purchase, release, upload or delivery to a third party.

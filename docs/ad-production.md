@@ -1,5 +1,9 @@
 # From ad request to reviewable file
 
+**Ad generation takes precedence.** Apply [the model and connection rules](ad-models.md) for new assets, retakes, handoffs and final checks. Local motion files below are private previews only. Ask for any missing connection, then continue preparation. A technical pass cannot certify a provider delivery.
+
+Use the access checker before generation. For a local study, set `private_preview` true explicitly in the spec and copy the checked access record to `access`. Otherwise the local command returns ordered prompts, the connection request if needed and no film. Use the connected provider for generation, then the [delivery check](ad-models.md#private-checks) for the actual edit.
+
 Apply to all channels and routes whenever an ad is requested or an existing piece becomes an ad. This is the production path within Campaign, Creative and Media Execution, including the light route. It takes precedence over one-off detours, waits for a missing approved strategy during drafting, and exits at a script, packet, storyboard or prompt.
 
 ## Intake and creative

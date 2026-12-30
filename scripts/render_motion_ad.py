@@ -290,7 +290,7 @@ def render(source, output):
                         "-f", "null", "-"], check=True)
         output.hardlink_to(dest)
     return {"file": str(output), "frames": sum(counts), "seconds": sum(counts)/rate,
-            "audio": bool(audio), "publication_authorized": False}
+            "audio": bool(audio), "publication_authorized": False, "private_preview": True, "ad_file_created": False}
 
 
 if __name__ == "__main__":
