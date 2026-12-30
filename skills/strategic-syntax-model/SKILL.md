@@ -75,10 +75,15 @@ If any required evidence input is missing, undated, or contradicts the locked Br
 1. **Validate inputs and select mode** (New Brand, Annual Plan, or Upward Discovery). Issue `HOLD: Research Required` if required evidence is missing.
 2. **Step 1 - Confirm SMAC Objective (pp. 129-130):** verify Specific, Measurable, Achievable, and Consistent criteria against higher-level corporate goals.
 3. **Step 2 - Reinterpret Objective into Consumer Units (pp. 130-131, 139-140):** generate at least two alternative consumer-unit paths (Benefit Attractiveness x Target Headcount x Frequency) plus any Market Creation shift (WHERE) that raises relative value.
+   - Ask: "The project succeeded and the goal was met. What happened?" Describe the future success as already done, then restate the goal in people, times of use or price. Each restatement is a candidate strategy; set out several (the book suggests three to five) so they can be compared (Chapter 3).
 4. **Step 3 - Search Three Resource Buckets (pp. 131-132, 143-145):** map internal and external assets across 4P, Brand Equity, and Target Consumers, noting overlooked assets that can be reframed.
+   - Count time, experience, technology, past work, channel relations, loyal users and even a competitor's activity as possible resources; a resource often does not look like one (Chapter 3).
 5. **Step 4 - Select Resource-Advantage Path (pp. 132-133, 146-149):** compare candidate reinterpretations against competitors using resource concentration and Lanchester First/Second Law dynamics. Pick one path and state why alternatives were rejected.
+   - If no candidate has a resource advantage, do not force one: go back to the reinterpretations, look for resources not yet seen, or build them (Chapter 3).
 6. **Step 5 - Draft Strategy Prose (pp. 133-134):** write a concise one-paragraph strategy statement connecting Objective, Consumer-Unit Reinterpretation, and Resource Advantage.
+   - A drafting shape from the book: "By [when], to achieve [higher purpose], to make [reinterpreted purpose] happen, concentrate on [the resource that gives the advantage]." It is a tool for drafting, not a substitute for thinking: if the sentence reads wrong, go back to the reinterpretation or the resources.
 7. **Step 6 - Define Deployment and 4P Handoff (pp. 134, 149-150, 155):** state how the strategy hands off to `brand-syntax-model`, `brand-holotype` (Concept and Target), and `perception-flow` (4P Embodiment), and name the cross-functional alignment checks.
+   - Deployment means people make the strategy their own: give each a role, tie their measures to evaluation, and involve them in making it. Sending or announcing it is not deployment (Chapter 3).
 
 ## Output Template
 
