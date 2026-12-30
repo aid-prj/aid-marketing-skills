@@ -1,0 +1,33 @@
+<meta charset="utf-8">
+<div id="aid-slides" style="max-width:960px;margin:0 auto;background:#fff"></div>
+<!-- Slide for a framework sheet that has no template of its own. Same look as the library's slides. Replace null below with one sheet, or a list of sheets, and change nothing else. Each sheet becomes one picture that can be saved.
+Keys: kind (framework name), title (what was decided, one sentence), why (one or two sentences), brand, date, fields [[box name, text], ...] or table {head:[...], rows:[[...]]}, cols (optional), answer_label, answer (the sheet's key answer), credit (who made the framework, and where). Use the framework's own box names. Finished values only, no placeholder or disclaimer marks. -->
+<script id="aid-data" type="application/json">null</script>
+<script>
+(()=>{const F='"Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif',W=960,M=44,IW=872,out=document.getElementById("aid-slides");
+const font=(g,z,b)=>g.font=(b?"700 ":"400 ")+z+"px "+F;
+const wrap=(g,t,w)=>{const o=[];for(const p of String(t??"").split("\n")){let l="";for(let u of p.match(/[「『（(【]*(?:[A-Za-z0-9¥$%.,'’+\-]+ ?|[\s\S])[、。，．！？」』）)】ー]*/g)||[""]){if(l&&g.measureText(l+u.trimEnd()).width>w){o.push(l);l=""}while(u.length>1&&g.measureText(u).width>w){let n=u.length;while(n>1&&g.measureText(u.slice(0,n)).width>w)n--;o.push(u.slice(0,n));u=u.slice(n)}l+=u}o.push(l)}return o};
+const text=(g,t,x,y,w,z,c,b)=>{font(g,z,b);g.fillStyle=c;const L=wrap(g,t,w);L.forEach((l,i)=>g.fillText(l,x,y+i*z*1.45+z));return L.length*z*1.45};
+const line=(g,x,y,w,c)=>{g.fillStyle=c;g.fillRect(x,y,w,1)};
+const draw=(g,d,z)=>{g.textBaseline="alphabetic";g.textAlign="left";
+ text(g,d.kind,M,22,560,12,"#111111");g.textAlign="right";text(g,[d.brand,d.date].filter(Boolean).join("　"),W-M,22,300,12,"#666666");g.textAlign="left";line(g,M,48,IW,"#111111");
+ let t=32;font(g,t,1);while(t>24&&wrap(g,d.title,IW).length>1)font(g,--t,1);
+ let y=60+text(g,d.title,M,60,IW,t,"#111111",1);
+ if(d.why)y+=4+text(g,d.why,M,y+4,IW,z,"#111111");
+ y+=18;
+ if(d.table){const H=d.table.head||[],R=d.table.rows||[],n=Math.max(H.length,...R.map(r=>r.length),1);font(g,z);
+  const need=[...Array(n)].map((_,i)=>Math.max(3*z,...[H,...R].map(r=>Math.min(22*z,g.measureText(String(r[i]??"")).width))));
+  const room=IW-12*(n-1),sum=need.reduce((a,b)=>a+b),cw=need.map(v=>v*room/sum);
+  const row=(r,s,c)=>{let x=M,h=0;cw.forEach((w,i)=>{h=Math.max(h,text(g,r[i]??"",x,y+4,w,s,c));x+=w+12});y+=h+10};
+  line(g,M,y,IW,"#111111");row(H,12,"#666666");line(g,M,y,IW,"#111111");for(const r of R){row(r,z,"#111111");line(g,M,y,IW,"#BDBDBD")}}
+ else{const B=d.fields||[],n=B.length,c=d.cols||(n<=4?n||1:n<=6?3:4),w=(IW-16*(c-1))/c;
+  for(let i=0;i<n;i+=c){let h=0;B.slice(i,i+c).forEach((b,j)=>{const x=M+j*(w+16);line(g,x,y,w,"#111111");let a=6+text(g,b[0],x,y+6,w,12,"#666666");a+=2+text(g,b[1]||"—",x,y+a+2,w,z,"#111111");h=Math.max(h,a)});y+=h+14}}
+ if(d.answer){y+=10;const s=z+3;font(g,s);const h=wrap(g,d.answer,IW-32).length*s*1.45+38;g.fillStyle="#FBE7E8";g.fillRect(M,y,IW,h);text(g,d.answer_label||"決めたこと",M+16,y+8,IW-32,12,"#111111");text(g,d.answer,M+16,y+28,IW-32,s,"#C62128");y+=h}
+ const foot=Math.max(y+14,502);return foot+text(g,d.credit,M,foot,IW,12,"#666666")+14};
+for(const d of [].concat(JSON.parse(document.getElementById("aid-data").textContent)||[])){
+ const c=document.createElement("canvas"),g=c.getContext("2d");c.width=W;c.height=2000;
+ let z=16,h=draw(g,d,z);while(z>11&&h>540)h=draw(g,d,--z);const H=Math.max(540,Math.ceil(h));
+ c.width=2*W;c.height=2*H;g.setTransform(2,0,0,2,0,0);g.fillStyle="#fff";g.fillRect(0,0,W,H);draw(g,d,z);
+ const i=out.appendChild(document.createElement("img"));i.src=c.toDataURL("image/png");i.alt=d.title||d.kind||"";i.style.cssText="display:block;width:100%;margin:0 0 16px;border:1px solid #ddd"}
+})();
+</script>
