@@ -158,6 +158,27 @@ class ChatReply(unittest.TestCase):
                       expected + "\n" + expected, "\n".join(expected.splitlines()[::-1])):
             self.assertNotEqual(self.run_check([], pictures, wrong).returncode, 0)
 
+    def test_draft_survives_partial_render_and_cannot_be_replaced_by_a_status(self):
+        data = dict(offer="A", events=[self.fact, self.use],
+                    frameworks=["戦略", "定義"], pictures=self.pictures())
+        draft = self.root / "draft.md"
+        draft.write_text("Checked text", encoding="utf-8")
+        args = ("--images", str(self.root), "--draft", str(draft))
+        full = self.run_mode(data, *args)
+        self.assertEqual(full.returncode, 0, full.stderr)
+        self.assertTrue(full.stdout.endswith("\n\nChecked text\n"))
+        reply = self.root / "reply.md"
+        reply.write_text(full.stdout, encoding="utf-8")
+        self.assertEqual(self.run_mode(data, *args, "--reply", str(reply)).returncode, 0)
+        reply.write_text(full.stdout.replace("Checked text", "Work pending"), encoding="utf-8")
+        self.assertNotEqual(self.run_mode(data, *args, "--reply", str(reply)).returncode, 0)
+        data["pictures"].clear()
+        partial = self.run_mode(data, *args, "--available")
+        self.assertNotEqual(partial.returncode, 0)
+        self.assertEqual(partial.stdout, "Checked text\n")
+        data["events"].reverse()
+        self.assertEqual(self.run_mode(data, *args, "--available").stdout, "")
+
     def test_incomplete_blank_broken_or_reused_file(self):
         pictures = self.pictures()
         self.assertNotEqual(self.run_check([], {"戦略": "a.png"}).returncode, 0)

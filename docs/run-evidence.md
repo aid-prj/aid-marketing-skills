@@ -20,6 +20,12 @@ When moving copy into a layout, reuse only lines checked against the offer. Leav
 
 Use the same stage names and transition as the actual sheet in every brief, objective, copy check, reader test and score ledger. For new work the [Perception Flow Model](../skills/perception-flow/references/build.md) by 音部大輔 uses 現状 → 課題認知 → 興味 → 購入 → 第一印象 → 使用体験 → 愛着 → 発信. Lists marked “legacy” belong only to an explicitly declared 2021 variant (`legacy_variant` set to true). Never silently apply those labels to a new sheet or change the meaning of an approved older one.
 
+## Resume on the answer itself
+
+When asking the one problem question, save the requested deliverable and return point. A reply, including a letter or a request to choose, immediately starts production. Use the evidence and strategy sequence, invoke the renderer and return the actual draft in this turn. A research update, a description of the intended audience or an incomplete display is never a reason to end the answer early. Keep delivery and permission pending independently.
+
+For a requested line, heading or other text, put the checked wording alone in `draft.md` after the evidence check. Run `python3 scripts/chat_reply.py record.json --images OUTPUT_DIRECTORY --draft draft.md` to assemble image paragraphs and the actual copy. Add decision notes and recheck with `--reply reply.md` and the same draft. If pictures fail, use `--available` with the draft instead of `--reply`. Return the checked text and the working images even when the command reports missing pictures. When Python is unavailable, perform the same comparison manually. Omit unsupported claims and hold protected actions in every mode.
+
 ## Continue the right work
 
 Identify the business, output and audience. Recover each applicable decision's exact wording, revision, scope and approval. Preserve rejected and superseded items outside the options. A newer draft or similar filename does not replace an approved decision. “Locked” for calculation or drafting means stable input within the run. Only an actual recorded decision establishes approval or permission to act.
@@ -111,6 +117,8 @@ If an individual sheet cannot be repaired in this turn, run `python3 scripts/cha
 On a host supporting sandbox image Markdown, use `python3 scripts/chat_reply.py record.json --images OUTPUT_DIRECTORY`. Insert each emitted line as its own paragraph in the answer, next to its decision notes. Do not wrap image lines in code. Add `--reply reply.md` to the same command to check the proposed response body in UTF-8 before returning that exact body. Repair missing, reused, blank, broken or fenced images at their source. With native image attachments, attach the inspected files in the same order. If a file is unavailable, still attach all working pictures and name the missing ones. Neither the exit status nor Markdown proves visibility. Inspect the posted pictures when possible. If only text is available, resume the missing images from the saved fields when the capability returns. Never repeat the problem question just to attach them.
 
 ### Recover a missing picture
+
+If you can inspect the conversation, scroll each picture in the actual reply into view so that delayed loading can finish. Check for the filled sheet itself. A preview above the reply can fail independently. Record that separately and do not regenerate a picture that is already visible in the answer. If you cannot inspect the client, leave display unverified and continue drafting.
 
 If only the label, file card or error appears, compare the posted pictures with the expected pages. Keep the visible ones. For the missing page, check the original PNG and fields first. Fix any rendering error at its source. For a correct PNG, make a fresh chat copy with additional outer space under a new name. Renaming alone can leave the same failure. Preserve every pixel of the sheet, including the credit. Leave the print original untouched.
 

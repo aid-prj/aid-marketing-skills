@@ -125,7 +125,7 @@ def available_lines(frameworks, pictures, folder):
     return lines, errors
 
 
-def check_reply(lines, reply):
+def check_reply(lines, reply, draft=None):
     """Require the generated image lines outside Markdown code fences."""
     visible, fence = [], ""
     body = reply.splitlines()
@@ -141,6 +141,12 @@ def check_reply(lines, reply):
                     (index + 1 < len(body) and body[index + 1].strip())):
                 raise ValueError("Each picture needs its own paragraph")
             visible.append(line)
+    if draft is not None:
+        # The commissioned wording must reach the answer, not just a filename,
+        # a plan to write it later, or the alternative text of a picture.
+        text = "\n".join(line for line in body if line not in lines)
+        if required(draft) not in text:
+            raise ValueError("The requested draft is missing from the reply")
     if visible != lines:
         raise ValueError("Insert each image line once in framework order outside code")
 
@@ -150,11 +156,15 @@ def main():
     parser.add_argument("record", type=Path)
     parser.add_argument("--images", type=Path, help="Current chat's attachment directory")
     parser.add_argument("--reply", type=Path, help="Check the proposed Markdown response")
+    parser.add_argument("--draft", type=Path,
+                        help="Include the checked draft text with the pictures or check it in --reply")
     parser.add_argument("--claims-only", action="store_true",
                         help="Check evidence before rendering, without checking any pictures")
     parser.add_argument("--available", action="store_true",
                         help="Emit available pictures and fail if the set is incomplete")
     args = parser.parse_args()
+    if args.draft and not args.images:
+        parser.error("--draft requires --images")
     if args.claims_only and (args.images or args.reply or args.available):
         parser.error("--claims-only cannot check images or a reply")
     if args.available and (not args.images or args.reply):
@@ -164,18 +174,19 @@ def main():
         check_claims(data["offer"], data["events"])
         if args.claims_only:
             return
+        draft = required(args.draft.read_text(encoding="utf-8")) if args.draft else None
         if args.available:
             lines, errors = available_lines(data["frameworks"], data.get("pictures", {}), args.images)
-            if lines:
-                print("\n\n".join(lines), flush=True)
+            if lines or draft:
+                print("\n\n".join(lines + ([draft] if draft else [])), flush=True)
             if errors:
                 parser.error("Incomplete picture set\n" + "\n".join(errors))
             return
         if args.images:
             lines = picture_lines(data["frameworks"], data["pictures"], args.images)
             if args.reply:
-                check_reply(lines, args.reply.read_text(encoding="utf-8"))
-            print("\n\n".join(lines))
+                check_reply(lines, args.reply.read_text(encoding="utf-8"), draft)
+            print("\n\n".join(lines + ([draft] if draft else [])))
         elif args.reply or data.get("frameworks") or data.get("pictures"):
             raise ValueError("Supply --images for the worksheet handoff")
     except (OSError, KeyError, ValueError, TypeError, SyntaxError) as error:
