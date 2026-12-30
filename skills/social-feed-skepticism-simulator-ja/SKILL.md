@@ -115,7 +115,7 @@ Every execution of this skill must output all 7 sections below in Japanese, in e
 
 ## Dual-Mode Terminal Output (Markdown Default + Optional Visual Summary)
 - **Default (always delivered in every text-only runtime):** output the complete 7-section Japanese Markdown simulation report directly. Never block when image rendering is unavailable.
-- **Optional visual summary:** only when requested in a rendering-capable runtime, optionally export a compact 1-page scorecard card using `#FFFFFF` canvas, `#111111` primary ink, and a single `#C62128` accent.
+- **Optional visual summary:** only when requested in a rendering-capable runtime, optionally export a compact 1-page scorecard card using the brand's chosen palette, or neutral greyscale,.
 
 ## Changelog
 

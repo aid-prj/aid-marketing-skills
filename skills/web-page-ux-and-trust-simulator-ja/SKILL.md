@@ -47,7 +47,7 @@ Scope statement: this skill produces only the seven-field Japanese Web Page UX a
 - Upstream references and anchors:
   1. `six-reader-decisions-check` (live the library skill): structured reader decision-point verification (attention, comprehension, trust, relevance, friction, action).
   2. `landing-page-conversion-diagnosis` and `landing-page-section-blueprint` (live the library skills): above-the-fold clarity, single-CTA hierarchy, objection handling, and friction removal.
-  3. `jp-owned-media-design-system` (companion the library design-system spec): Japanese reading measure (36 to 42 full-width chars/line), line-height (1.75 to 1.9), `#111111` ink discipline, and 100% Japanese UI chrome.
+  3. `jp-owned-media-design-system` (companion the library design-system spec): Japanese reading measure (36 to 42 full-width chars/line), line-height (1.75 to 1.9), ink discipline, and 100% Japanese UI chrome.
   4. `publishing-qa` (live the library skill): pre-release completeness gate.
 - Evidence labels: `[SUPPLIED]` the submitted page URL/HTML, desktop (1366x768 or 1440x900) and mobile (375px) screenshots, copy, and interactive flows; `[Local]` the 4-persona Japanese corporate marketer simulation rubric and `>= 27/30` quality bar in this skill.
 - If desktop or mobile visual evidence is missing, mark the missing viewport as "not supplied" (in Japanese reader text: 材料なし) and cap the disposition at `HOLD / INCOMPLETE` rather than guessing layout quality.
@@ -64,7 +64,7 @@ Field 2. Five-second first-impression trust check (Desktop + Mobile):
 Answer all 5 questions strictly from the above-the-fold screen (zero scrolling):
 1. **Instant identity:** can a first-time visitor tell in 5 seconds who this publication is for and what concrete workplace problem it solves?
 2. **Credible Japanese publication vs. unlocalized foreign template:** are typography, spacing, date format, navigation, and buttons 100% natural Japanese (zero leftover "Subscribe", "Sign in", "Read more", or cramped machine-translated labels)?
-3. **Visual calm and editorial authority:** does the page feel like a trustworthy Japanese business publication (`#111111` ink, generous whitespace, calm hierarchy) rather than an aggressive info-product sales page or cluttered startup template?
+3. **Visual calm and editorial authority:** does the page feel like a trustworthy Japanese business publication (calm ink, generous whitespace, calm hierarchy) rather than an aggressive info-product sales page or cluttered startup template?
 4. **Single clear next move:** is there one unmistakable primary action above the fold (zero competing popups, zero 4-button choice paralysis)?
 5. **Corporate safety signal:** does a risk-conscious corporate employee feel safe opening this page on a company laptop or sharing the URL in a team chat channel?
 
@@ -79,7 +79,7 @@ Field 4. Six-dimension 30-point UX and trust rubric:
 Score the page from 1 to 5 on each dimension (max 30), citing exact page evidence for every score:
 1. **5-Second Value Clarity and Audience Fit (1-5):** immediately clear who it is for and why it matters to a Japanese corporate marketer.
 2. **Japanese Editorial Trust and Zero Unlocalized-Template Smell (1-5):** 100% native Japanese UI chrome, credible tone, transparent authorship, zero hype or info-product aura.
-3. **Japanese Web Typography and Reading Ergonomics (1-5):** desktop `36 to 42` full-width chars/line, `1.75 to 1.9` line-height, clean `#111111` ink hierarchy, comfortable mobile 375px reading with zero overflow.
+3. **Japanese Web Typography and Reading Ergonomics (1-5):** desktop `36 to 42` full-width chars/line, `1.75 to 1.9` line-height, clean ink hierarchy, comfortable mobile 375px reading with zero overflow.
 4. **Proof Quality and Honesty (1-5):** concrete side-by-side receipts or verified examples, clear `架空の例` labels where illustrative, zero exaggerated claims or unverified numbers.
 5. **Low-Friction Action and Corporate Safety (< 30s Trial) (1-5):** single clear CTA, one-click copy-paste starter or low-friction signup, explicit NDA/confidentiality reminder ("社外秘データは伏せて試してください"), zero intrusive popups.
 6. **Trial Intent and Internal-Share Readiness (Primary Bar) (1-5):** would a skeptical Japanese corporate marketer actually try a skill this week AND feel comfortable sharing the URL with a colleague?

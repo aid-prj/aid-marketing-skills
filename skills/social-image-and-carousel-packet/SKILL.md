@@ -160,18 +160,18 @@ END OUTPUT SPEC
 - v1.0.0 (2026-12-28): Initial release of vendor-neutral social image, banner, carousel, cover, and thumbnail Execution Packet skill.
 
 ## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
-When presenting a campaign visual series or carousel plan for approval, accompany the Markdown packet with a 1-page visual summary card (PNG) in the locked palette (`#111111`, `#C62128` accent, `#FFFFFF` ground) showing the Brand Visual Lock (3 to 5 items), slide/asset map, and safe-zone/proofing gate.
+When presenting a campaign visual series or carousel plan for approval, accompany the Markdown packet with a 1-page visual summary card (PNG) in the brand's chosen palette showing the Brand Visual Lock (3 to 5 items), slide/asset map, and safe-zone/proofing gate.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 1. **Condition 1 (No Internal Jargon / F11 No-Leakage):** Never leak internal project terms, skill IDs, or working tags onto a delivered sheet.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks):** Never place `（案）`, `（仮説）`, `未確認`, `材料なし`, or `【要確認】` on a delivered sheet.
 3. **Condition 5 (No Clutter):** Keep delivered sheets strictly to the visual brief, text layer, and proofing table.
-4. **Palette Lock:** `#111111` (foreground), `#C62128` (accent), `#FFFFFF` (ground).
+4. **Look from the brand:** colours and type from what the person gives, the client's identity or the brand's strategy, with the reason; neutral greyscale if none.
 
 ## Required Evidence Inputs
 Before building a visual Execution Packet, verify the following inputs are supplied and dated (gated by `decision-research-readiness-gate`):
 1. **Approved source copy and verified claim sheet:** exact Japanese headlines, body points, numbers, and dates traceable to an approved source draft.
-2. **Locked Brand Holotype Model and palette specification:** exact ground (`#FFFFFF`), primary foreground (`#111111`), single accent (`#C62128`), typography hierarchy, and real product/logo asset references.
+2. **Locked Brand Holotype Model and palette specification:** the brand's exact ground, foreground and accent, typography hierarchy, and real product/logo asset references.
    - **Objective:** Every social image, carousel, cover, or thumbnail a reader sees is recognizably on-brand from the first version.
    - **Why It Matters:** Drafts made without a written brand sheet come out generic and off-brand, and have to be redone.
    - **Guiding Principle:** Before choosing brand visual lock invariants or writing any visual direction or text layer, read the written Brand Holotype Model sheet, as defined by [brand-holotype](../brand-holotype/SKILL.md), or an equivalent written brand sheet supplied by the brand owner, and confirm that it contains voice, visual identity, do's and don'ts, and target. A blank field, a placeholder, or an oral description counts as missing. If the sheet is absent or any field is missing, stop and return `HOLD: Research Required`, name every missing field, and point to `brand-holotype` to build or complete the sheet. Do not infer missing brand decisions from the approved source copy or from product photos alone.
@@ -183,7 +183,7 @@ If any required input is missing or stale, stop and return **`HOLD: Research Req
 1. **Card 1 Deliverable-Promise Title:**
    - Card 1 MUST carry a **6-to-12 full-width character bold Japanese headline** paired with a **1-line concrete asset subtitle** naming the exact deliverable (checklist, teardown, matrix, or worksheet) rather than an abstract essay title.
 2. **Uniform Card Anatomy and Dual-Coded Spatial Layout:**
-   - **Zero text walls:** pair every diagram or spatial structure with concise plain-Japanese labels (dual coding) inside the locked `#FFFFFF` / `#111111` / `#C62128` palette.
+   - **Zero text walls:** pair every diagram or spatial structure with concise plain-Japanese labels (dual coding) inside the palette chosen for this brand.
    - **Recurring series stamps (from Card 2 onward):** stamp account handle (locked brand handle from the Brand Voice & House Style slot) top-left, series code top-right, and page number (`1 / N`, `2 / N`, ...) bottom-right inside consistent template margins.
    - **Corporate-marketer audience lock:** restrict all specimen examples and visual comparisons strictly to corporate B2B/B2C marketing craft (headlines, LP hero blocks, Brand Holotype Model sheets); zero bakery, local-shop, or SMB examples.
 3. **4-Card `1536 x 2048` Teardown Specimen Blueprint:**

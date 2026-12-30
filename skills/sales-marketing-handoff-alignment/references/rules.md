@@ -169,7 +169,7 @@ Before releasing any output, verify every gate:
 - Zero AI model names, zero CRM/SFA/MA/retail-tool vendor names, and zero fabricated counts, deadlines, or lift figures.
 - **Delivered-Sheet Gate** (whenever a 1-page visual summary or Trade Pitch Sheet PNG is produced):
   1. Visual hierarchy fits one clean sheet with readable Japanese text and zero clipping or overlap.
-  2. Exact locked palette: `#FFFFFF` ground, `#111111` text, and single `#C62128` accent.
+  2. Palette from the brand (the person's input, existing identity or strategy, with the reason); neutral greyscale if none.
   3. Zero internal skill IDs, evidence labels, or builder commentary on the delivered sheet.
   4. **Resolved facts only / zero open unknowns on delivered sheet**: every figure, owner, deadline, and guardrail shown on a delivered sheet is resolved and verified; unresolved items stay in the working `HOLD` list until verified.
 - Terminal PNG image gate (when a visual sheet is requested): the PNG exists on disk and passes visual inspection; if rendering fails, stop and report `BLOCKED/INCOMPLETE`.

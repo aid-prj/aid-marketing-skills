@@ -52,7 +52,7 @@ Scope statement: this skill produces only the seven-field X Long-Form Article + 
 Before drafting a native X long-form Article + 5-Card hybrid, verify all four inputs are supplied and dated (gated by `decision-research-readiness-gate`):
 1. **Verified X Article composer access record for the target account (dated within 30 days):** explicit confirmation that the target X account has active native X Article composer access and knows current cover-image and formatting constraints. **If this input is missing, unverified, or stale, STOP immediately and return `HOLD: Research Required`** (and note the safe fallback: reshape into a Note + X pair or a standalone 5-card X carousel until composer access is verified).
 2. **Verified source claim sheet and primary citations:** every fact, figure, case detail, and scope limit dated and traceable to primary sources (zero unverified duration or lift claims; unverified figures labeled `未確認` and excluded from settled claims).
-3. **Locked Brand Holotype Model and palette specification:** `#FFFFFF` ground, `#111111` foreground, `#C62128` single accent, handle/series stamps, and corporate-marketer audience lock (zero bakery, local-shop, or SMB examples).
+3. **Locked Brand Holotype Model and palette specification:** ground, foreground and one accent chosen for the brand, handle/series stamps, and corporate-marketer audience lock (zero bakery, local-shop, or SMB examples).
 4. **Active brand voice contract and 9-13 channel policy:** plain peer Japanese register, zero clickbait, 100% manual X publishing, and zero bare Note links in the main X post or first self-reply.
 
 ## F3 MANDATORY OUTPUT RULES
@@ -65,7 +65,7 @@ Field 1. Composer-Access Gate and Topic Lock:
 
 Field 2. Native X Article Structure and Full Japanese Body:
 - **Title:** concise, non-clickbait Japanese title pairing the corporate-marketer task tension with the concrete deliverable (zero throat-clearing, zero hype).
-- **Cover Visual Spec:** `16:9` locked-palette (`#FFFFFF` / `#111111` / `#C62128`) clean header brief adhering to Separate Picture from Text (real editable Japanese text layer, zero baked raster text).
+- **Cover Visual Spec:** `16:9` brand-palette clean header brief adhering to Separate Picture from Text (real editable Japanese text layer, zero baked raster text).
 - **Opening (First 3 Lines):** concrete weekday corporate marketing tension, core judgment, and explicit reader fit; zero greetings or preambles.
 - **Structured Sections (3 to 5 H2/H3 blocks):** short phone-readable paragraphs (3 to 5 mobile lines max), explicit Fact vs. Reconstruction separation, trade-off framing over binary dogma, and full `Brand Holotype Model` naming where applicable.
 - **Plain-Text Copyable Takeaway Box:** one directly usable checklist or diagnostic structure at the end of the X Article (strictly model-agnostic and tool-agnostic).
