@@ -58,6 +58,18 @@ class ChatReply(unittest.TestCase):
         withdrawn = dict(kind="withdraw", feature=use["feature"])
         self.assertNotEqual(self.run_check([ready, withdrawn, self.fact, use]).returncode, 0)
 
+    def test_layout_cannot_widen_copy_or_revive_a_withdrawn_line(self):
+        copy = dict(self.use, text="Leave a comment.")
+        layout = dict(copy, surface="layout")
+        checked = [self.fact, copy]
+        self.assertEqual(self.run_check(checked + [layout]).returncode, 0)
+        withdrawn = dict(kind="withdraw", feature=copy["feature"])
+        for events in ([self.fact, layout], checked + [dict(layout, text="Manage all feedback.")],
+                       checked + [withdrawn, self.fact, layout],
+                       checked + [dict(layout, text="")]):
+            with self.subTest(events=events):
+                self.assertNotEqual(self.run_check(events).returncode, 0)
+
     def pictures(self):
         for i, name in enumerate(("a.png", "b.png")):
             im = Image.new("RGB", (80, 80), "white")

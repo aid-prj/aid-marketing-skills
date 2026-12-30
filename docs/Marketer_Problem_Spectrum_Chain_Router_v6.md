@@ -12,6 +12,8 @@
 
 Read [run evidence](run-evidence.md) before routing, on resumption and at each handoff. It applies to numbered, standalone and delegated work. Use the same library revision for the router and its dependencies. Keep the stage's original method and credit. Resolve shorthand through the detailed stage and this record.
 
+When moving copy into a layout, reuse only lines checked against the offer. Leave spare space empty. Never widen a single verified service to a whole category. Read each line with all caveats hidden. Exclude anything that then promises more than the evidence supports.
+
 Independently verify that the business accepts an action and that the reader has a real destination for it before writing an invitation. A goal or prepublication caveat cannot qualify a button. Leave an unsupported action out even in a mockup.
 
 Before the first helpful reply, follow [the first-use check](run-evidence.md#check-the-first-use-of-a-feature) for the exact offer. In each reply, [match the outgoing image lines](run-evidence.md#put-the-images-into-the-outgoing-reply) to the frameworks used. No approved feature is inferred from a goal. No approval is inferred from a draft.

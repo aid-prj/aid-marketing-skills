@@ -21,6 +21,7 @@ def check_claims(offer, events):
     if not isinstance(events, list):
         raise ValueError("Supply ordered observations and uses, even if empty")
     actions = set()
+    checked_lines = set()
     supported = set()
     for i, event in enumerate(events, 1):
         feature = required(event["feature"])
@@ -32,7 +33,13 @@ def check_claims(offer, events):
                     raise ValueError(f"Event {i} needs a verified action and destination")
             if feature not in supported:
                 raise ValueError(f"Event {i} has no earlier evidence for this offer")
+            if event["surface"].strip().casefold() == "layout":
+                if (feature, required(event["text"])) not in checked_lines:
+                    raise ValueError(f"Event {i} changes copy without an earlier check")
+            elif "text" in event:
+                checked_lines.add((feature, required(event["text"])))
         elif kind == "withdraw":
+            checked_lines = {line for line in checked_lines if line[0] != feature}
             actions.discard(feature)
             supported.discard(feature)
         elif kind in ("supplied", "opened"):

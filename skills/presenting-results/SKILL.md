@@ -9,6 +9,8 @@ description: "Check and prepare a presentation of results and a recommendation s
 
 After the requested output, show the related next outputs and recommend the one that addresses the remaining decision. Continue from the accepted work on a plain reply. For each framework show its actual filled picture, the reasons, rejected alternatives and the consequence of changing a field. Keep the credited sheet separate from the decision notes. See [run evidence](../../docs/run-evidence.md).
 
+When moving copy into a layout, reuse only lines checked against the offer. Leave spare space empty. Never widen a single verified service to a whole category. Read each line with all caveats hidden. Exclude anything that then promises more than the evidence supports.
+
 Match the ordered framework list to the proposed reply itself using [the image handoff](../../docs/run-evidence.md#put-the-images-into-the-outgoing-reply). Insert actual image paragraphs outside code. Keep render success, attachment, visibility and legibility separate.
 
 ## Run from whatever you are given

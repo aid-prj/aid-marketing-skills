@@ -6,6 +6,8 @@ Before each reply, reread every headline, supporting line, button and follow-up 
 
 Use a single problem question without a second rephrasing. Check rendering and attachment capability at stage entry. Attach each filled framework inline as you use it. Reference photos and status lists do not count. For each missing picture record the cause and filled fields, then continue all supported text work. Save unfinished images as the next work to resume when rendering is available.
 
+When moving copy into a layout, reuse only lines checked against the offer. Leave spare space empty. Never widen a single verified service to a whole category. Read each line with all caveats hidden. Exclude anything that then promises more than the evidence supports.
+
 ## Continue the right work
 
 Identify the business, output and audience. Recover each applicable decision's exact wording, revision, scope and approval. Preserve rejected and superseded items outside the options. A newer draft or similar filename does not replace an approved decision. “Locked” for calculation or drafting means stable input within the run. Only an actual recorded decision establishes approval or permission to act.
@@ -35,6 +37,7 @@ When Python is available run `python3 scripts/chat_reply.py record.json` using [
 - For each fact record `kind` (`supplied` by the person or `opened` for the exact offer), `offer`, `source` (message or opened location), the actual `observation`, a precise `feature` including its limits and `verified` (true only after checking). A search snippet, plan or competitor cannot verify this offer.
 - Before using a feature, append `kind` = `use`, that exact `feature` and the `surface` where it will appear. A stronger promise needs its own evidence. On contradiction record `kind` = `withdraw` with the affected `feature`. Hold the claim, trace dependent work and continue the supported draft. Keep a failed attempt separate from corrected uses. Never reorder the history to make a check pass.
 - For a button or invitation record the use with `surface` = `cta`. Require a prior observation for the exact action with `available` = true and the verified `destination` (where or how the customer can act). A goal, an approved direction or a note about checking later cannot supply either. Without both, omit even a draft button. On continuation, recheck inherited invitations from the observations rather than treating earlier wording or the request to continue as evidence. Keep unknown details as research tasks without further intake. Record the unresolved check internally and finish the rest of the text.
+- When moving checked copy to a layout, include the exact customer-facing `text` on the earlier `use` and again on the `use` with `surface` = `layout` for each claim. Record a fresh supported copy use first for any new wording, including small print and optional lines. Check invitations as `cta` before layout. Never use a hypothetical line and ask the person to delete it later. Read the visible result back against this record.
 - This checks declared order and scope only. Read the actual text, verify the observation against the source and catch omitted or implied claims separately. Apply the same checks manually when the tool is unavailable.
 
 ## Choose values for this run
