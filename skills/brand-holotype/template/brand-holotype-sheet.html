@@ -47,7 +47,7 @@ function resolveTheme(theme, host, en=false) {
 const W=842,H=595,S=3508/842;
 let INK,ACCENT,PAPER,LINE,SOFT,MUTE,FF;
 // Working copies label uncertainty in place. Final print still requires evidence.
-const draft=window.chatDraft===true || new URLSearchParams(location.search).get("chat")==="1";
+const draft=(typeof window!=="undefined" && window.chatDraft===true) || (typeof location!=="undefined" && new URLSearchParams(location.search).get("chat")==="1");
 const provisional=/未確認|未判定|推定|仮説|^不明$|^未定$|^(?:not assessed|unknown|estimated?|unconfirmed)(?:$|[ :：（(])/i;
 const MARK=/未確認|未判定|実際\s*[／/]\s*設計|[（(][^（）()]*(案|仮説)[^（）()]*[）)]|(^|[\s　:：、。，,.])(設計|実際|Actual|Design)\s*$|^\s*(設計|実際)\s*[:：]|\bNot assessed\b/i;
 const PLACE=/[〈〉]|\bTBD\b|\bTODO\b|^[\-–.…?？]+$/i;

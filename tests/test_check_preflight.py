@@ -145,7 +145,7 @@ class Preflight(unittest.TestCase):
         self.invalid()
 
     def test_inaccessible_action_can_be_diagnosed_without_simulating_a_route(self):
-        self.p.update(action="intent", selected=None, preferred="A",
+        self.p.update(action="intent", selected=None, fixable=False, preferred="A",
                       gap="missing destination", hold="missing destination")
         del self.p["skip_action"]
         self.assertFalse(check_preflight(self.data)["scores"]["A"]["passed"])
@@ -196,8 +196,15 @@ class Preflight(unittest.TestCase):
         self.p["count_reason"] = "requested scope"
         check_preflight(self.data)
 
+    def test_channel_hold_cannot_mask_a_correctable_first_round(self):
+        self.p.update(channel="unknown", selected=None, preferred="A",
+                      gap="placement", hold="missing placement", fixable=True)
+        self.invalid()
+        self.p["fixable"] = False
+        check_preflight(self.data)
+
     def test_hold_is_explicit_and_cannot_select_a_stale_text(self):
-        self.p.update(samples=[], selected=None)
+        self.p.update(samples=[], selected=None, fixable=False)
         self.invalid()
         self.p.update(hold="missing comparative evidence", preferred="A", gap="comparative evidence")
         self.invalid(self.draft, self.reply)
@@ -223,7 +230,7 @@ class Preflight(unittest.TestCase):
         del sample["opened"]
         self.invalid()
         sample["opened"] = True
-        self.p.update(selected=None, preferred="A", hold="insufficient proof")
+        self.p.update(selected=None, fixable=False, preferred="A", hold="insufficient proof")
         for r in self.rows:
             r["votes"] = "nnnn"
         self.invalid()
@@ -240,7 +247,7 @@ class Preflight(unittest.TestCase):
         check_preflight(self.data)
 
     def test_exhausted_rounds_require_an_explanation_but_no_made_up_gap(self):
-        self.p.update(selected=None, preferred="E")
+        self.p.update(selected=None, fixable=False, preferred="E")
         self.p["rounds"].append([row(i) for i in "DEF"])
         for batch in self.p["rounds"]:
             for r in batch:
@@ -250,7 +257,7 @@ class Preflight(unittest.TestCase):
         check_preflight(self.data)
 
     def test_no_safe_copy_or_no_rebuild_needed(self):
-        self.p.update(rounds=[], selected=None, hold="missing evidence", samples=[])
+        self.p.update(rounds=[], selected=None, fixable=False, hold="missing evidence", samples=[])
         self.data["events"] = []
         check_preflight(self.data)
         self.p.update(samples=record()["preflight"]["samples"], selected="O", hold=None)

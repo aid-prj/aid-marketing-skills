@@ -81,7 +81,7 @@ class PublicReply(unittest.TestCase):
         self.assertNotIn("![X1]", out)
 
     def test_hold_shows_specific_gap(self):
-        self.p.update(selected=None, preferred="A", hold="G", gap="G")
+        self.p.update(selected=None, fixable=False, preferred="A", hold="G", gap="G")
         self.assertIn("\n\nG\n\nP  A  27/30", self.check())
 
 

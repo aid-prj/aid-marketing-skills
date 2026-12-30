@@ -1,5 +1,31 @@
 # Carry a decision from one stage to the next
 
+**Pre-release work begins with an actual tool call.** Open the supplied piece and evidence, then use the current chat's Python notebook before composing the response. Prepare the first real sheet and call the following function immediately. Repeat as each framework is used. If imports are missing, load render and display_sheet from the Offline PNG renderer at the end of this page into the same notebook first. Use the complete model renderer for the dedicated layouts, passing its saved path with no second rendering. No image-generation tool or external write is needed.
+
+```python
+from pathlib import Path
+
+def render_and_display(path, sheet=None, font_file=None):
+    from PIL import Image as PillowImage
+    target = Path(path)
+    if sheet is not None:
+        if "render" in globals():
+            draw = globals()["render"]
+        else:
+            from scripts.render_chat_sheet import render as draw
+        draw(sheet, target, font_file)
+    with PillowImage.open(target, formats=["PNG"]) as saved:
+        saved.load()
+    if "display_sheet" in globals():
+        show = globals()["display_sheet"]
+    else:
+        from scripts.render_chat_sheet import display_sheet as show
+    show(target)
+    return target
+```
+
+Pass a fresh attachment path and a filled general sheet containing title, ordered fields as label/value pairs, source, reason, rejected, impact and credit. Inspect the emitted PNG itself and embed it again as a separate image paragraph. Repair a failed page independently. When Python is genuinely unavailable try a native inline picture with the full original fields, split over legible pages if necessary. Identify the working format. Never treat a summary chart as a sheet, or another format as a PNG.
+
 **Before-release review, any channel.** Open [rebuild and comparison](preflight-rebuild.md) first at this revision. Research real successful work for that reader before scoring. Score the untouched original and about three distinct full rewrites on the same 30-point reader scale. Rebuild and retest failures within the stage limits. Recommend one or state the precise gap. Keep the record private. Show only judgment, reasons, scored copy, filled pictures and the next artifact the assistant can make. This projection takes precedence over generic handoff formats.
 
 **Start rendering in the current chat now.** Use the first actual filled sheet to test Python, a local font and inline attachment. If files cannot be fetched by the code tool, execute the source under Offline PNG renderer below in that tool. Do not stop at reading or listing the files. For chat drafts mark unverified cells explicitly, render every field and attach each inspected PNG. Strict print eligibility never gates the working view.

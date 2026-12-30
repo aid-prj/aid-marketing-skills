@@ -205,6 +205,11 @@ def _check(record, draft, reply):
                 uses.extend(invitations)
             results[ident] = score(row, social, p["hub"], p["action"], bool(invitations))
     check_claims(record["offer"], record["events"] + uses)
+    if len(rounds) == 1 and selected is None:
+        require(p.get("fixable") is False,
+                "Correctable writing needs a second scored rebuild before a hold")
+        gap = filled(p.get("gap"), "specific evidence preventing further improvement")
+        require(gap in p["hold"], "State what prevents a second rebuild")
     if selected is None and len(rounds) < 2 and not unknown:
         facts = set()
         for event in record["events"]:
