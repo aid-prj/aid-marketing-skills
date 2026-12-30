@@ -20,20 +20,28 @@ def check_claims(offer, events):
     offer = required(offer)
     if not isinstance(events, list):
         raise ValueError("Supply ordered observations and uses, even if empty")
+    actions = set()
     supported = set()
     for i, event in enumerate(events, 1):
         feature = required(event["feature"])
         kind = event["kind"]
         if kind == "use":
             required(event["surface"])
+            if event["surface"].strip().casefold() in {"cta", "button", "invitation", "ボタン", "誘導文"}:
+                if feature not in actions:
+                    raise ValueError(f"Event {i} needs a verified action and destination")
             if feature not in supported:
                 raise ValueError(f"Event {i} has no earlier evidence for this offer")
         elif kind == "withdraw":
+            actions.discard(feature)
             supported.discard(feature)
         elif kind in ("supplied", "opened"):
             required(event["source"])
             required(event["observation"])
             if required(event["offer"]) == offer and event.get("verified") is True:
+                if event.get("available") is True:
+                    required(event["destination"])
+                    actions.add(feature)
                 supported.add(feature)
         else:
             raise ValueError(f"Event {i} is not a product observation or use")

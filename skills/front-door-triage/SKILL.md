@@ -21,6 +21,8 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 **In this skill:** For a new job ask “What problem do you want to solve?” (解決したい困りごとは何ですか) once, offering the stated goal if given. An answer from the front-door page counts. Skip on an existing answer, continuation or urgency. Start urgent work immediately. After confirmation, run the chosen chain through its exit. Show each filled sheet as a picture inline, with decisions, reasons and rejected options before handing off. This applies even if a route record or optional summary is also required (Router v6 Section 0S).
 
+For one requested line, heading or other specific piece outside the specialist chains, test row 13A before defaulting to diagnosis. An unknown cause does not erase a known deliverable. Carry the provisional strategy through the actual Brand Holotype and Perception Flow fields before copy. If either is still missing, fill it in this response. Do not substitute a status list for the two working drafts.
+
 `INTAKE FIRST` does not stop. Fill the intake yourself from what was given and what you find, pick the best-supported chain (Chain 1 when unsure), say which one, and start it in the same reply. The crisis screen and the harm check still apply; a harm finding is an answer to give, not a missing input.
 
 ## Inputs / Outputs / Failure behaviour

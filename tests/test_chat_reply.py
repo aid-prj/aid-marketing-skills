@@ -19,7 +19,7 @@ class ChatReply(unittest.TestCase):
         self.record = self.root / "record.json"
         self.fact = dict(kind="supplied", offer="A", feature="annotation",
                          observation="Can leave comments", source="brief", verified=True)
-        self.use = dict(kind="use", feature="annotation", surface="button")
+        self.use = dict(kind="use", feature="annotation", surface="headline")
 
     def run_check(self, events, pictures=None, reply=None):
         data = dict(offer="A", events=events)
@@ -47,6 +47,16 @@ class ChatReply(unittest.TestCase):
                            dict(source=""), dict(observation="未確認"), dict(verified="true")))):
             with self.subTest(events=events):
                 self.assertNotEqual(self.run_check(events).returncode, 0)
+
+    def test_goal_or_product_fact_does_not_make_an_action_available(self):
+        use = dict(self.use, surface="cta")
+        ready = dict(self.fact, available=True, destination="verified channel")
+        for fact in (self.fact, dict(ready, destination="未確認"), dict(ready, available=False),
+                     dict(ready, verified=False), dict(ready, offer="B")):
+            self.assertNotEqual(self.run_check([fact, use]).returncode, 0)
+        self.assertEqual(self.run_check([ready, use]).returncode, 0)
+        withdrawn = dict(kind="withdraw", feature=use["feature"])
+        self.assertNotEqual(self.run_check([ready, withdrawn, self.fact, use]).returncode, 0)
 
     def pictures(self):
         for i, name in enumerate(("a.png", "b.png")):
