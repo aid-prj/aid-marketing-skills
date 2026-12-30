@@ -52,6 +52,10 @@ Applies to every chain whose result is content or a campaign that a reader choos
 8. **Nothing dull goes out:** every title and piece is one the reader opens and keeps reading for its own sake. Before delivery, read them again as a reader who does not know the business (a separate agent or person where possible), note for each whether they would open it and where they would stop, and rewrite from better research or replace what fails. No preset opening formulas. Titles read as a list do not share one repeated shape, each is understood on one reading, and each body gives more than its title without repeating, over-proving or bolting on another subject.
 9. **The result shows** what that reread replaced, the asset list, the map, the kept titles with sources and examples of what was cut. Kinds, series and calendar carry only kept titles, and the calendar spreads across the map unless the person asked for one theme.
 
+## 0N. Names (same force as Section 0S)
+
+Every chain or stage that makes or judges a brand, product or service name, or the look of one, also runs the loop in `docs/naming_fit_loop.md`, a library addition beside each naming author's method: language and register from research on the product and its buyers, never from the chat language; name, meaning, sound, lettering and cultural fit made and judged together and against the strategy; a broken link sends all of them round again; only candidates where all hold are shown, with why.
+
 ## 0V6. What changed from v5
 
 ### 0V6.1 Changes in v6
