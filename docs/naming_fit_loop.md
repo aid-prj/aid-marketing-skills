@@ -60,6 +60,8 @@ Name, meaning, sound, lettering and culture move each other, so they are made an
 
 Find, for this product: what it is and what kind of choice buying it is; who buys and who uses it, and the languages and cultures they read it in; where the name is seen and said; the strategy already decided (who, against what, why they choose); the names and lettering already in the category and in neighbouring ones, which of them work and why; the markets it may enter later. The core tension comes from these finds.
 
+**Write the naming brief before generating, and show it.** Besides the above, it states what is being named and its category; values and personality; the meanings the name must carry and the associations it must not; languages and markets; competitors' names; and how much it should sound like its category.
+
 ### Where a candidate can start
 
 Any element can be the seed: a sound aim, a written shape (a letter, a character, a short core), a find from the category's culture, or the meaning itself (images, acts and things a stranger already links to it). Use several kinds of seed in each run. Whatever the seed, the name goes round the whole loop. Do not stop at synonyms of the meaning or blends of them.
@@ -90,6 +92,10 @@ List, from research, the names this one will be read and said next to, and what 
 ### When one word cannot carry two ideas
 
 The meaning may hold two ideas that no single word reaches in one step. Then the name carries one and the line under it carries the other. Choose which from the strategy, say why, and show name and line together. The one-step gate then asks whether the name reaches its own idea.
+
+### More ways in, and two more tests
+
+Besides the lanes below, try names drawn from what using the thing is like (experiential) and from what it does (descriptive; a plain description still fails, but it shows what the others must beat). Two more tests for finalists: **search it**, and see what already comes up under that name, since a name buried under other things is a weakness; and **mishear it**, listing what a hearer might take it for.
 
 ## 4. Four guardrails
 
@@ -132,6 +138,8 @@ Each is passed or failed on its own. A good score elsewhere never outweighs one.
 ## 6. Show
 
 No preset number of names. Generate widely, in every terrain and lane, and run every candidate through the loop. Show first every name where all four arrows hold, ranked, with the pick marked, and say how many were tried and how many passed. Beside each name shown, give what the fresh readers guessed, in their words, or say that it has not been tried on a stranger. If none passes the one-step gate, say so plainly and show the closest. A number of names stated in a called skill does not cap this. For each: the language of its roots and sound, the name in its lettering as a picture (a rough lettering study, not a finished logo), one line per arrow saying why it holds, and the finds behind it. Then the near misses, grouped by the arrow or gate that broke, each with what broke and how it might be mended, so the person can pick one to mend. Before showing, reread the names alone as someone who has not seen the brief: one that fails the one-step gate, or sounds like two words stuck together, moves to the near misses. Show the core tension, the cliché blacklist and the terrains above them.
+
+Show the naming brief first and the longlist grouped by the way each name was made. To compare names that passed, set fit, distinctiveness, saying, spelling, memory, room to stretch and risk side by side; a score never passes a name. End with what is still to verify (domain, company-name register, trademark, language, the people who must say it) and the open risks.
 
 For each name shown, also give: the gate results; which way it leans between easy to take in and distinctive, and what that costs; and a verdict. **Clicks:** four arrows and all gates hold. **Clicks with conditions:** four arrows hold, and a check still needs a person or a professional; name it. **Hold:** name the broken arrow or failed gate. Never fold ease and distinctiveness into one total score. Ease of saying helped judgement in a study of newly listed company shares (Alter and Oppenheimer), and in another, made-up names were recognised more often the longer they were while attitudes were best for short ones; count length in sounds, not syllables (Zee and others).
 
