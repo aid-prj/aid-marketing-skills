@@ -34,6 +34,17 @@ class ChatReply(unittest.TestCase):
         self.record.write_text(json.dumps(data), encoding="utf-8")
         return subprocess.run(cmd, text=True, capture_output=True, timeout=30)
 
+    def test_unknown_does_not_support_zero_or_a_change_of_scope_on_a_sheet(self):
+        negative = dict(self.fact, absence=True, scope="period A", observation="Zero in period A")
+        use = dict(self.use, surface="sheet", absence=True, scope="period A")
+        for events in ([use], [self.fact, use], [dict(negative, verified=False), use],
+                       [negative, dict(use, scope="period B")], [negative, self.use],
+                       [negative, dict(use, scope="")], [negative, self.fact, self.use]):
+            self.assertNotEqual(self.run_check(events).returncode, 0)
+        self.assertEqual(self.run_check([negative, use]).returncode, 0)
+        withdraw = dict(kind="withdraw", feature=negative["feature"])
+        self.assertEqual(self.run_check([negative, withdraw, self.fact, self.use]).returncode, 0)
+
     def test_no_features_and_then_only_the_scoped_observation(self):
         for events in ([], [self.fact, self.use], [dict(self.fact, kind="opened"), self.use]):
             result = self.run_check(events)

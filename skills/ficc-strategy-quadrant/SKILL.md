@@ -22,6 +22,8 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 **In this skill:** with no diagnosis supplied, run the root-problem and market steps yourself first, then walk the loop. Every box gets its best-supported choice.
 
+Before drawing the quadrant, distinguish a possible source of future growth from documented results. An unknown record stays 未確認. Claim absence or zero only within the scope of explicit evidence. Apply corrections to the field itself and re-render any affected sheets before delivery.
+
 ## Required Evidence Inputs
 
 Before producing any final recommendation, diagnosis, or commitment with **FICC Strategy Quadrant (戦略クアドラント)** (`ficc-strategy-quadrant`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: From a brand's diagnosis, build its marketing strategy as FICC's Strategy Quadrant® (戦略クアドラント®): a purpose at the centre and four connected choices (source of sales growth,...):

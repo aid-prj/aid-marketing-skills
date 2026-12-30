@@ -23,9 +23,14 @@ def check_claims(offer, events):
     actions = set()
     checked_lines = set()
     supported = set()
+    negatives = {}
     for i, event in enumerate(events, 1):
         feature = required(event["feature"])
         kind = event["kind"]
+        absence = event.get("absence", False)
+        if type(absence) is not bool:
+            raise ValueError(f"Event {i} needs a boolean absence flag")
+        scope = required(event.get("scope")) if absence else None
         if kind == "use":
             if "offer" in event and required(event["offer"]) != offer:
                 raise ValueError(f"Event {i} belongs to a different offer")
@@ -35,6 +40,8 @@ def check_claims(offer, events):
                     raise ValueError(f"Event {i} needs a verified action and destination")
             if feature not in supported:
                 raise ValueError(f"Event {i} has no earlier evidence for this offer")
+            if negatives.get(feature) != scope:
+                raise ValueError(f"Event {i} changes the observed absence or its scope")
             if event["surface"].strip().casefold() == "layout":
                 if (feature, required(event["text"])) not in checked_lines:
                     raise ValueError(f"Event {i} changes copy without an earlier check")
@@ -44,10 +51,15 @@ def check_claims(offer, events):
             checked_lines = {line for line in checked_lines if line[0] != feature}
             actions.discard(feature)
             supported.discard(feature)
+            negatives.pop(feature, None)
         elif kind in ("supplied", "opened"):
             required(event["source"])
             required(event["observation"])
             if required(event["offer"]) == offer and event.get("verified") is True:
+                if feature in supported and negatives.get(feature) != scope:
+                    raise ValueError(f"Event {i} needs withdrawal of the earlier observation")
+                if absence:
+                    negatives[feature] = scope
                 if event.get("available") is True:
                     required(event["destination"])
                     actions.add(feature)
