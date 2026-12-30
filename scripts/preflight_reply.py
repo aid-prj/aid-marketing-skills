@@ -12,6 +12,13 @@ def clean(value):
     value = filled(value, "public judgment or note")
     visible = re.sub(r"\[([^\]\n]+)\]\(https?://[^\s)]+\)", r"\1", value)
     require(not re.search(
+        r"(?:専用|印刷用|A4|画像|描画|レイアウト|自動).{0,20}(?:検査|検証|チェック|テスト)"
+        r".{0,18}(?:未(?:実施|完|確認)|でき(?:ず|ていません)|していません|終えていません|保留)|"
+        r"(?:A4|print|layout|render(?:er|ing)?|image) (?:checks?|validation|tests?)"
+        r".{0,16}(?:not run|not performed|not completed|pending|incomplete)|"
+        r"(?:^|\s)(?:check_creative|chat_reply|check_preflight|render_chat_sheet)\.py",
+        visible, re.I), "Keep renderer and internal check status private")
+    require(not re.search(
         r"https?://|www\.|sandbox:|!\[|[|｜]|\x60|(?:^|\s)#{1,6}\s|"
         r"\b(?:preflight|C19|Chain\s*\d+|RouteRecord|SKILL\.md|record\.json|"
         r"v\d+\.\d+|run[ -]?log)\b|(?:チェーン|連鎖|工程)\s*\d+|"
@@ -56,6 +63,12 @@ def assemble(record, lines, draft=None, reply=None):
 
     parts = [clean(public["verdict"]), scored(public["original_label"], original), clean(public["why"])]
     notes = bundle["notes"]
+    # The source annotations and choice disclosure are also visible text.
+    # Only the actual board paragraph is allowed to contain image markup.
+    clean(record["creative"]["board"]["title"])
+    for i, note in enumerate(notes):
+        if i != 1:
+            clean(note)
     parts.extend(notes[:-1] if record["creative"]["mode"] == "interactive" else notes)
     if result["hold"]:
         parts.append(clean(result["hold"]))
@@ -64,12 +77,18 @@ def assemble(record, lines, draft=None, reply=None):
         if row["id"] == best:
             label = clean(public["pick_label"]) + "  " + label
         parts.extend([scored(label, row), clean(row["text"])])
+        clean(bundle["sources"][row["id"]])
         parts.append(bundle["sources"][row["id"]])
     for name, line in zip(record["frameworks"], lines):
         clean(name)
         parts.extend([line, clean(public["notes"][name])])
     parts.append(clean(public["next"]))
     output = "\n\n".join(parts)
+    if __package__:
+        from .chat_reply import check_reply
+    else:
+        from chat_reply import check_reply
+    check_reply([notes[1], *lines], output)
     check_preflight(record, draft, output)
     if reply is not None:
         require(output == reply.strip(), "Reply changed after assembly. Recheck copy, scores and pictures")
@@ -105,4 +124,74 @@ def show_review(record, folder, draft=None, reply=None):
         raise ValueError("\n".join(errors))
     output = assemble(record, lines, draft, reply)
     check_reply(lines, output)
+    return output
+
+
+def _emit_png(path):
+    """Publish a PNG-only notebook result, retrying a missing or text-only payload."""
+    from base64 import b64decode
+    from IPython.display import Image, display
+    from IPython.utils.capture import capture_output
+    if __package__:
+        from .render_chat_sheet import display_sheet
+    else:
+        from render_chat_sheet import display_sheet
+
+    expected = path.read_bytes()
+    for direct in (False, True):
+        try:
+            # Inspect the MIME bundle before emitting it. Never accept an
+            # object repr, an HTML file card or a different page as a picture.
+            with capture_output() as trial:
+                if direct:
+                    display(Image(data=expected, format="png", embed=True))
+                else:
+                    display_sheet(path)
+            require(len(trial.outputs) == 1, "Need one inline image per page")
+            encoded = trial.outputs[0].data.get("image/png")
+            require(encoded and b64decode(encoded) == expected,
+                    "Notebook omitted or changed the PNG")
+            require(not path.is_symlink() and path.read_bytes() == expected,
+                    "Attachment changed during display")
+            display({"image/png": encoded}, raw=True)
+            return
+        except Exception:
+            if direct:
+                raise
+
+
+def show_first_reply(record, folder, draft=None, reply=None):
+    """Deliver the reviewed board and all sheets together in a visible notebook.
+
+    Return the complete checked Markdown. A successful notebook display still
+    cannot certify the end user's chat client. Never change a selection receipt.
+    """
+    from pathlib import Path
+    if __package__:
+        from .chat_reply import available_lines, check_claims
+    else:
+        from chat_reply import available_lines, check_claims
+
+    check_claims(record["offer"], record["events"])
+    folder = Path(folder)
+    lines, errors = available_lines(record["frameworks"], record.get("pictures", {}), folder)
+    pages = list(lines)
+    if not errors:
+        try:
+            output = assemble(record, lines, draft, reply)
+            # Only emit a board attached to this exact verified selection.
+            pages = [line for line in output.splitlines() if line.startswith("![")]
+            require(len(pages) == len(lines) + 1 and pages[1:] == lines,
+                    "Keep one checked comparison followed by all sheets")
+        except (ValueError, KeyError, TypeError, OSError) as error:
+            errors.append(str(error))
+            pages = lines
+    for line in pages:
+        path = Path(line.rsplit("](sandbox:", 1)[1][:-1])
+        try:
+            _emit_png(path)
+        except Exception as error:
+            errors.append(f"{path.name}: {error}")
+    if errors:
+        raise ValueError("\n".join(errors))
     return output

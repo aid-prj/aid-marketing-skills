@@ -165,6 +165,77 @@ def proof_uses(row, cuts):
     return uses
 
 
+def writing_issues(row, totals):
+    """Keep the original rubric and votes. Routing and CTA cannot fix weak text."""
+    failures = [name for name in ("line", "reader", "hook", "feed", "hub")
+                if name in totals and (totals[name] < 27 or min(row[name]) < 4)]
+    if not votes_pass(row["votes"], "votes"):
+        failures.append("votes")
+    if "feed" in totals and not votes_pass(row["feed_votes"], "feed_votes"):
+        failures.append("feed_votes")
+    if row.get("discovery") is False:
+        failures.append("discovery")
+    if row["blocks"]:
+        failures.append("blocks")
+    return failures
+
+
+def check_restarts(p, writing):
+    """Two local attempts per decision. A new decision keeps the full history."""
+    rounds = p["rounds"]
+    resets = p.get("restarts", [])
+    require(isinstance(resets, list) and len(resets) == max(0, (len(rounds) - 1) // 2),
+            "Rebuild upstream after two misses and keep prior attempts")
+    changes = set()
+    for after, reset in enumerate(resets, 1):
+        boundary = 2 * after
+        require(type(reset["after"]) is int and reset["after"] == boundary,
+                "Bind each approach change to its two local attempts")
+        previous = {row["id"] for row in rounds[boundary - 1]}
+        require(reset["row"] in previous and reset["test"] in writing[reset["row"]],
+                "Use an actual failed writing test from the last batch")
+        change = key(filled(reset["change"], "changed upstream decision"))
+        require(change and change not in changes, "Do not repeat a failed approach")
+        changes.add(change)
+        old = {key(row["angle"]) for batch in rounds[:boundary] for row in batch}
+        require(all(key(row["angle"]) not in old for row in rounds[boundary]),
+                "Replace the failed angle when starting a new comparison")
+
+
+def check_writing_hold(record, writing, final):
+    """A release-only gap never justifies an unexamined writing failure."""
+    p = record["preflight"]
+    gap = filled(p.get("gap"), "decision-changing fact")
+    require(gap in p["hold"], "State the missing fact in the reason")
+    if not final:
+        final = [p["original"]]
+    preferred = p["preferred"] if p["rounds"] else p["original"]["id"]
+    if any(not writing[r["id"]] for r in final) and (p["rounds"] or not p["cuts"]):
+        require(not writing[preferred], "Prefer a writing pass even when release is held")
+        return
+    barrier = p.get("barrier")
+    require(p.get("fixable") is False and isinstance(barrier, dict),
+            "Rebuild and rescore. A missing route alone cannot explain a writing miss")
+    require(barrier["row"] == preferred and barrier["test"] in writing[preferred],
+            "Bind the unavailable fact to a failed test on the preferred text")
+    require(barrier["kind"] in ("offer", "rights", "reader_test"),
+            "Release conditions alone cannot end a rewrite")
+    checked = filled(barrier["checked"], "source already checked for that constraint")
+    active = set()
+    for event in record["events"]:
+        if event["kind"] == "withdraw":
+            active.discard(event["feature"])
+        elif (event["kind"] in ("supplied", "opened") and event["offer"] == record["offer"]
+              and event["source"] == checked and event.get("verified") is True):
+            active.add(event["feature"])
+    require(active or
+            any(s["source"] == checked for s in p["samples"]),
+            "Check the evidence gap against an actual recorded source")
+    impact = key(filled(barrier["impact"], "why another structural change cannot resolve this"))
+    require(impact and impact not in (key(gap), key(p["hold"])),
+            "Explain why the missing fact prevents a writing fix")
+
+
 def _check(record, draft, reply):
     # Import here so chat_reply can call this module without a startup cycle.
     if __package__:
@@ -213,7 +284,12 @@ def _check(record, draft, reply):
     for span in sorted(cuts, key=len, reverse=True):
         remainder = remainder.replace(span, "")
     rounds = p["rounds"]
+    if isinstance(rounds, list) and len(rounds) > 2 and p.get("restarts"):
+        # Apply the local pass limit to the current decision. Check every
+        # boundary below, after rescoring the entire retained comparison.
+        rounds = rounds[2 * len(p["restarts"]):]
     require(isinstance(rounds, list) and len(rounds) <= 2, "At most two rebuild rounds")
+    rounds = p["rounds"]
     if rounds and len(rounds[-1]) != 3:
         filled(p.get("count_reason"), "reason for candidate count")
     if selected is not None and not rounds:
@@ -251,6 +327,9 @@ def _check(record, draft, reply):
                 uses.extend(invitations)
             results[ident] = score(row, social, p["hub"], p["action"], bool(invitations))
     check_claims(record["offer"], record["events"] + uses)
+    writing = {r["id"]: writing_issues(r, results[r["id"]])
+               for batch in [[original], *rounds] for r in batch}
+    check_restarts(p, writing)
     if selected is None and p.get("fixable") is True:
         raise ValueError("Rebuild from the failed decision before returning a hold")
     if len(rounds) == 1 and selected is None:
@@ -277,6 +356,10 @@ def _check(record, draft, reply):
         require(p.get("preferred", selected) == selected, "Conflicting recommendations")
     elif final:
         require(p["preferred"] in ids, "Choose a provisional direction from the last round")
+    # Keep historical diagnosis possible. Every real delivery, including a
+    # creative record before assembly, must resolve the writing decision.
+    if selected is None and ("creative" in record or draft is not None or reply is not None):
+        check_writing_hold(record, writing, final)
     for row in final:
         for surface in (draft, reply):
             if surface is not None:
@@ -288,6 +371,7 @@ def _check(record, draft, reply):
         expected = Counter(results[r["id"]]["reader"] for r in [original, *final])
         require(not (expected - public), "Show original and final reader scores out of 30")
     return {"scores": results, "selected": selected, "preferred": p.get("preferred"),
+            "writing_issues": writing,
             "hold": p.get("hold")}
 
 

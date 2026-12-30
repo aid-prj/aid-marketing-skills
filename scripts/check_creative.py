@@ -9,11 +9,14 @@ from hashlib import sha256
 import json
 from pathlib import Path
 import re
+import unicodedata
 if __package__:
+    from .render_reference_board import _source
     from .chat_reply import picture_lines, check_claims
     from .check_preflight import filled, key, require
     from .render_reference_board import verify
 else:
+    from render_reference_board import _source
     from chat_reply import picture_lines, check_claims
     from check_preflight import filled, key, require
     from render_reference_board import verify
@@ -24,6 +27,54 @@ def plain(value):
     require(not re.search(r"[\n\r|｜\x60]|(?:https?://|sandbox:|www\.|!\[)", s, re.I),
             "Use plain text and named sources")
     return s
+
+
+def quantities(text):
+    """Require the same numbers and percent units in the original observation."""
+    normalized = unicodedata.normalize("NFKC", text)
+    normalized = re.sub(r"(?<=\d),(?=\d{3}(?!\d))", "", normalized)
+    return set(re.findall(r"[+-]?\d+(?:[.,]\d+)?[%‰]?", re.sub(r"\s+(?=[%‰])", "", normalized)))
+
+
+def recheck_source(card, folder):
+    """Bind the second inspection to the work and, separately, its outcome.
+
+    All artifacts remain local. A consistency check cannot certify a tool call,
+    permission, a match in meaning or the authenticity of a supplied source.
+    """
+    read = card.get("recheck")
+    require(isinstance(read, dict), "Reopen the original or find another relevant source")
+    first = filled(read.get("first"), "first source observation")
+    second = filled(read.get("second"), "independent source observation")
+    require(first != second and card["url"] not in (first, second),
+            "Record two distinct inspections, not just the link")
+    require(read.get("url") == card["url"] and read.get("location") == card["location"],
+            "Recheck the actual piece and passage")
+    require(date.fromisoformat(filled(read.get("accessed"), "recheck date")) >=
+            date.fromisoformat(card["accessed"]), "Recheck after opening the original")
+    # verify() has already validated the local basename, size and image/text.
+    path = Path(folder) / card["picture"]
+    require(read.get("digest") == sha256(path.read_bytes()).hexdigest(),
+            "Reinspect the actual picture or text used on the board")
+    if "excerpt" in card:
+        require(card["excerpt"] in filled(read.get("passage"), "reopened passage"),
+                "Find the exact excerpt in the second reading")
+    if card["result"] == "unknown":
+        require("outcome" not in read, "Remove unsupported outcomes from unknown results")
+        return None
+    outcome = read.get("outcome")
+    require(isinstance(outcome, dict) and outcome.get("work") == card["url"],
+            "Reopen evidence for this piece or mark the outcome unknown")
+    filled(outcome.get("location"), "response location")
+    signal = filled(outcome.get("observation"), "observed response in the original")
+    require(outcome.get("evidence") == card["evidence"] and
+            quantities(card["evidence"]) <= quantities(signal),
+            "Use only the response supported by the observation or mark it unknown")
+    if outcome.get("url") != card["url"]:
+        # Reuse the renderer's URL validation and named-link escaping rules.
+        return _source(dict(id=card["id"], label=filled(outcome.get("label"), "response source"),
+                            url=filled(outcome.get("url"), "response source URL")))
+    return None
 
 
 def prepare(record, folder):
@@ -45,10 +96,14 @@ def prepare(record, folder):
             "An example board is separate from the filled sheets")
     lines = picture_lines([*sheets, title], {**files, title: c["image"]}, folder)
     info = verify(board, folder, folder / c["image"])
+    outcome_links = {}
     for card in board["examples"]:
         date.fromisoformat(card["accessed"])
         for field in ("location", "limits", "exclude"):
             plain(card[field])
+        link = recheck_source(card, folder)
+        if link:
+            outcome_links[card["id"]] = link
     refs = {v["id"]: v for v in board["examples"]}
     mode = c["mode"]
     require(mode in ("interactive", "delegated", "unattended"), "Select an explicit mode")
@@ -62,6 +117,8 @@ def prepare(record, folder):
         require(not c.get("question"), "Do not ask on an authorized automatic choice")
     notes = [plain(c["exclude"]), lines[-1]]
     for v, link in zip(board["examples"], info["links"]):
+        if v["id"] in outcome_links:
+            link += "  " + outcome_links[v["id"]]
         notes.append(link + "  " + plain(v["exclude"]) + "  " + plain(v["limits"]))
     notes.append(plain(c["question"] if mode == "interactive" else c["automatic_note"]))
     parts = [*lines[:-1], *notes]
@@ -115,6 +172,11 @@ def trace_options(record, prepared, picks, folder):
                 and c["board"]["goal"] == p["objective"], "Changed comparison scope")
         require(p["samples"] and {r["source"] for r in p["samples"] if r["opened"] is True} ==
                 {v["url"] for v in refs.values()}, "Score against the opened pieces")
+        samples = {s["source"]: s for s in p["samples"]}
+        require(len(p["samples"]) == len(refs) and all(
+            (samples[v["url"]]["date"], samples[v["url"]]["signal"], samples[v["url"]]["fit"])
+            == (v["accessed"], v["evidence"], v["fit"]) for v in refs.values()),
+            "Score against the same dated observation and fit shown on the board")
         batches = p["rounds"]
     else:
         batches = [c["options"]]

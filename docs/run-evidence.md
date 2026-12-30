@@ -38,6 +38,15 @@ Pass a fresh attachment path and a filled general sheet containing title, ordere
 
 For a review in a notebook, call [show_review](../scripts/preflight_reply.py) with the complete record, attachment directory and exact draft and reply strings before handing off. It sends each validated image to the notebook display and returns the checked response. Inspect the actual final conversation separately. One failing image cannot suppress other working pictures or the safe draft. If direct file access is unavailable run the offline path below for each page.
 
+**Final handoff for a scored review.** The worksheet-only preview above does not cover the comparison picture. After the choice and scoring, use this complete call instead of a second worksheet preview. Use the record, directory and exact strings checked by the command line. Keep the return value in a variable. Do not print a filename, a Python representation or an internal report to the reader.
+
+```python
+from scripts.preflight_reply import show_first_reply
+checked = show_first_reply(record, folder, draft, reply)
+```
+
+The function checks the single comparison paragraph and every sheet, verifies the notebook image payload against the PNG and retries a text-only or failed preview from the verified bytes before emitting the picture. Use the returned Markdown unchanged in the first answer, including all independent image paragraphs. A successful notebook result does not establish that the chat viewer has loaded the pictures. Inspect the delivered reply when possible. Follow the recovery steps below only for missing pages. With no module access, reopen every saved PNG, call the offline display function for each and use the same image paragraphs. Separate any internal print or renderer checks from the reader's verdict, source notes and next step. Preserve the factual reason for an unresolved decision.
+
 **Before-release review, any channel.** Open [rebuild and comparison](preflight-rebuild.md) first at this revision. Research real successful work for that reader before scoring. Score the untouched original and about three distinct full rewrites on the same 30-point reader scale. Rebuild and retest failures within the stage limits. Recommend one or state the precise gap. Keep the record private. Show only judgment, reasons, scored copy, filled pictures and the next artifact the assistant can make. This projection takes precedence over generic handoff formats.
 
 **Start rendering in the current chat now.** Use the first actual filled sheet to test Python, a local font and inline attachment. If files cannot be fetched by the code tool, execute the source under Offline PNG renderer below in that tool. Do not stop at reading or listing the files. For chat drafts mark unverified cells explicitly, render every field and attach each inspected PNG. Strict print eligibility never gates the working view.

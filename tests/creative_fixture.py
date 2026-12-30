@@ -1,5 +1,6 @@
 """Synthetic test-only shapes and identifiers. No campaign material."""
 from pathlib import Path
+from hashlib import sha256
 import sys
 from PIL import Image
 
@@ -20,6 +21,13 @@ def attach_comparison(data, folder, mode="interactive"):
                           picture="ref" + n + ".png", kind="original", exclude="X", limits="Y",
                           structure="S", mechanism="M", balance="B", fit="F", decisions=["D"],
                           result="observed" if n == "A" else "unknown", evidence="E"))
+    for card in cards:
+        card["recheck"] = dict(first="1-" + card["id"], second="2-" + card["id"],
+                               url=card["url"], location=card["location"], accessed=card["accessed"],
+                               digest=sha256((folder / card["picture"]).read_bytes()).hexdigest())
+        if card["result"] == "observed":
+            card["recheck"]["outcome"] = dict(work=card["url"], url=card["url"], location="L",
+                                              observation="E", evidence=card["evidence"])
     board = dict(title="Z", goal=p["objective"], brand="B", decisions=["D"],
                  examples=cards, recommended=["A"], reason="R", language="en")
     c = data["creative"] = dict(board=board, stage="S", reader=p["reader"], placement=p["channel"],

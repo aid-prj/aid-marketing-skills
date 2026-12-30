@@ -75,6 +75,8 @@ class Handoff(unittest.TestCase):
         card.update(picture="excerpt.txt", text_only=True, quote_permitted=True, verbatim=True,
                     excerpt="QX7")
         (self.folder / "excerpt.txt").write_text("XX QX7 ZZ", encoding="utf-8")
+        from hashlib import sha256
+        card["recheck"].update(passage="QX7", digest=sha256((self.folder / "excerpt.txt").read_bytes()).hexdigest())
         self.c["image"] = "text.png"
         render(b, self.folder / "text.png")
         self.c["choice"]["receipt"] = prepare(self.data, self.folder)["receipt"]
