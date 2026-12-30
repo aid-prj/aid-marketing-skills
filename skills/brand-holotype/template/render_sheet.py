@@ -3,7 +3,10 @@
 
   python3 render_sheet.py run.json out.png
   python3 render_sheet.py --blank out.png
+
+Use Playwright and Chrome or Chromium. Node with @napi-rs/canvas is an optional local fallback.
 """
+import subprocess
 import base64, json, os, re, shutil, sys, tempfile, pathlib
 
 import unicodedata
@@ -49,6 +52,7 @@ def main():
         sys.exit(__doc__)
     here = pathlib.Path(__file__).resolve().parent
     html = (here / "brand-holotype-sheet.html").read_text(encoding="utf-8")
+    query = ""
     data = None
     if sys.argv[1] == "--blank":
         out = sys.argv[2]
@@ -66,6 +70,7 @@ def main():
             sys.exit("template damaged: data block not found once")
     if os.path.exists(out):
         sys.exit(f"{out} exists already. Choose a new name.")
+    launched = False
     try:
         from playwright.sync_api import sync_playwright
         with tempfile.TemporaryDirectory() as t, sync_playwright() as p:
@@ -73,14 +78,31 @@ def main():
             f.write_text(html, encoding="utf-8")
             exe = next((x for x in map(shutil.which, ("google-chrome", "chromium", "chromium-browser", "chrome")) if x), None)
             b = p.chromium.launch(executable_path=exe) if exe else p.chromium.launch()
+            launched = True
             page = b.new_page()
             page.goto(f.as_uri())
             page.wait_for_function("window.RESULT", timeout=60000)
             r = page.evaluate("window.RESULT")
             b.close()
     except Exception as e:
-        print("BLOCKED/INCOMPLETE:", str(e).splitlines()[0])
-        sys.exit(2)
+        # A failed browser validation or page error must never trigger another verdict.
+        fallback = here.parent.parent.parent / "scripts" / "render_sheet_canvas.cjs"
+        node = shutil.which("node")
+        if launched or not node or not fallback.is_file():
+            print("BLOCKED/INCOMPLETE:", (str(e) or type(e).__name__).splitlines()[0])
+            sys.exit(2)
+        try:
+            result = subprocess.run(
+                [node, str(fallback), here.parent.name],
+                input=json.dumps({"data": data, "query": query}), encoding="utf-8",
+                capture_output=True, timeout=60, check=True)
+            r = json.loads(result.stdout)
+        except (OSError, subprocess.SubprocessError, ValueError) as failure:
+            print("BLOCKED/INCOMPLETE:", (str(e) or type(e).__name__).splitlines()[0])
+            message = getattr(failure, "stderr", None) or str(failure)
+            print("Local Canvas failed:", message.splitlines()[0])
+            sys.exit(2)
+        print("Used local Canvas. Inspect type, wrapping and the actual inline attachment.")
     if not r["ok"]:
         print("NO SHEET SAVED. Mend these:")
         print("\n".join(" - " + x for x in r["errors"]))
