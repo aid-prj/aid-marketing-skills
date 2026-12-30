@@ -4,6 +4,15 @@ A library addition that every naming skill and chain runs. It decides which name
 
 The quadrant is FICC's Strategy Quadrant® (戦略クアドラント®). The naming adaptation below is this library's own; no study tests it as a whole. Where a skill allows no other parts in its output, the loop's result is still shown, under its own heading.
 
+## The first gate: where the words come from
+
+Judged before every other check, on every candidate, and again just before anything is shown.
+
+- The language of the chat or request is never a source for the name's words. It is allowed only when research shows the product itself belongs to that language's culture (where the thing comes from and the field it is part of), or the person asks. Buyers speaking it, successful names in it, or standing out in the category are not reasons.
+- Every candidate declares the language its roots and sound come from. Writing it in another script does not change the language. A part of a word, half of a blend, a pun or a sound borrowing that only works in that language all count. A candidate whose meaning needs a chat-language word to explain it is a chat-language word.
+- The word territories are set from research on the category and buyers, with reasons, before any word is generated.
+- A candidate from outside them breaks Arrow 4 → 1 and is dropped before showing.
+
 ## What it guards against
 
 - **Semantic-first gravity:** literal synonyms get blended before sound or visual form is considered.
@@ -57,7 +66,7 @@ Find, for this product: what it is and what kind of choice buying it is; who buy
    **Cultural fit of the language comes before difference.** A language terrain brings a culture with it, and so does the buyers' own everyday language. Use a word from a culture's everyday or traditional vocabulary only when the product itself belongs to that culture, or the research shows such names succeeding for this kind of product. That the buyers speak it, that the request was written in it, or that it would stand out from the category is not enough. First list the names that succeed for this kind of product and among these buyers, count which languages they use, and start there; a terrain outside that needs its own find.
 2. **Run a blind sound pass at Node 2.** Define the target sound profile (length, opening and closing sounds, rhythm, how it carries into each buyer's language and script) from the tension and the research, before attaching any concept. This interrupts meaning-first generation.
 3. **Generate in separate lanes by distinctiveness.** Never all from one bucket: evocative or metaphorical (a concrete image with indirect meaning); arbitrary or repurposed (a familiar word placed in an unexpected category); sound coinage or new root (invented or altered forms, sound first).
-4. **Loop on broken arrows; never just "generate more".** Judge the four arrows, not the four nodes. If a name holds three arrows and breaks one, change only what breaks it (for example, only the cadence or cultural register when it feels stiff said aloud), keep the imagery and tension steady, then judge all four again. Go on until all four lock or the name is dropped. If nothing locks, go back to the research.
+4. **Loop on broken arrows; never just "generate more".** Judge the four arrows, not the four nodes. If a name holds three arrows and breaks one, change only what breaks it (for example, only the cadence or cultural register when it feels stiff said aloud), keep the imagery and tension steady, then judge all four again. Go on until all four lock or the name is dropped. If nothing locks, go back to the research. This is how to mend a name; the first generation is wide.
 
 ## 5. Checks used at the gates
 
@@ -72,7 +81,7 @@ Find, for this product: what it is and what kind of choice buying it is; who buy
 
 ## 6. Show
 
-Show only names where all four arrows hold, aiming for three; if fewer hold, go round again. For each: the name in its lettering as a picture (a rough lettering study, not a finished logo), one line per arrow saying why it holds, and the finds behind it. Then a short list of dropped names with the arrow that broke. Show the core tension, the cliché blacklist and the terrains above them.
+No preset number of names. Generate widely, in every terrain and lane, and run every candidate through the loop. Show every name where all four arrows hold, ranked, with the pick marked, and say how many were tried and how many passed. A number of names stated in a called skill does not cap this. For each: the language of its roots and sound, the name in its lettering as a picture (a rough lettering study, not a finished logo), one line per arrow saying why it holds, and the finds behind it. Then a short list of dropped names with the arrow that broke. Show the core tension, the cliché blacklist and the terrains above them.
 
 ## Sources
 
