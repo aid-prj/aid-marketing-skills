@@ -141,6 +141,23 @@ class Creative(unittest.TestCase):
             self.check()
 
 
+    def test_foundations_are_independent_of_research_without_authorizing_a_draft(self):
+        from unittest.mock import patch
+        from scripts.check_creative import present_foundations
+        self.data.pop("creative")
+        with patch("scripts.render_chat_sheet.display_sheet") as show:
+            lines = present_foundations(self.data, self.dir)
+            self.assertEqual([c.args[0].name for c in show.call_args_list], ["a.png", "b.png"])
+            self.assertEqual(len(lines), 2)
+            with self.assertRaises(ValueError):
+                self.check()
+            show.reset_mock()
+            (self.dir / "a.png").unlink()
+            with patch("builtins.print") as output, self.assertRaises(ValueError):
+                present_foundations(self.data, self.dir)
+            output.assert_called_once_with(lines[1])
+            self.assertEqual(show.call_args.args[0].name, "b.png")
+
     def test_actual_board_message_needs_every_picture_and_link(self):
         from unittest.mock import patch
         from scripts.check_creative import present_board

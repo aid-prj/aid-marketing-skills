@@ -13,6 +13,12 @@ Use the existing [record](run-evidence.md) with offer, events, frameworks and pi
 For a notebook use the actual one-call presentation below. Execute now, within the current visible conversation, not in another process. This call reads each actual file and emits its bytes. Copy the returned message unchanged into the choice part of the reply. Keep the receipt private. To verify the planned text pass that exact part as the third argument. Do not print the dictionary or show the receipt.
 
 ```python
+# Earlier, before researching examples, with just the current filled sheets:
+from scripts.check_creative import present_foundations
+sheet_lines = present_foundations(record, folder)
+print("\n\n".join(sheet_lines))
+
+# After research, check the complete board turn. Attach each sheet once.
 from scripts.check_creative import present_board
 presentation = present_board(record, folder)
 choice_text = presentation["message"]

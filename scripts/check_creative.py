@@ -179,6 +179,30 @@ def check(record, folder, stage="finish"):
         raise ValueError(f"Missing or malformed creative evidence: {exc}") from exc
 
 
+def present_foundations(record, folder):
+    """Show filled sheets before research, without issuing a choice receipt."""
+    if __package__:
+        from .chat_reply import available_lines
+        from .render_chat_sheet import display_sheet
+    else:
+        from chat_reply import available_lines
+        from render_chat_sheet import display_sheet
+    check_claims(record["offer"], record["events"])
+    lines, errors = available_lines(record["frameworks"], record["pictures"], Path(folder))
+    shown = []
+    for line in lines:
+        try:
+            display_sheet(Path(line.rsplit("](sandbox:", 1)[1][:-1]))
+            shown.append(line)
+        except Exception as error:
+            errors.append(str(error))
+    if errors:
+        # Preserve usable attachment paragraphs even with a missing sibling.
+        print("\n\n".join(shown))
+        raise ValueError("\n".join(errors))
+    return shown
+
+
 def present_board(record, folder, reply=None):
     """Display the full choice turn from actual files, without granting consent.
 
