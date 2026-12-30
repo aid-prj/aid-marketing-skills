@@ -4,6 +4,8 @@ version: "0.1.9"
 description: "Turn opportunities, threats, strengths and weaknesses into strategy options with Heinz Weihrich's TOWS matrix. Use when a SWOT list exists and nobody knows what to do with it."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # TOWS Matrix
 
 ## Run from whatever you are given

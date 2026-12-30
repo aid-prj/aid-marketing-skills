@@ -301,8 +301,19 @@ if __name__ == "__main__":
     parser.add_argument("record", type=Path)
     parser.add_argument("--draft", type=Path)
     parser.add_argument("--reply", type=Path)
+    parser.add_argument("--images", type=Path, help="Current stage artifacts for creative delivery")
     args = parser.parse_args()
     try:
+        # Scoring alone is diagnostic. A proposed draft or reply must carry
+        # the actual choice and opened examples even on a release hold.
+        if args.draft or args.reply:
+            if not args.images:
+                raise ValueError("Supply --images for creative delivery")
+            if __package__:
+                from .check_creative import check
+            else:
+                from check_creative import check
+            check(json.loads(args.record.read_text(encoding="utf-8")), args.images)
         report = check_preflight(json.loads(args.record.read_text(encoding="utf-8")),
                                   args.draft and args.draft.read_text(encoding="utf-8"),
                                   args.reply and args.reply.read_text(encoding="utf-8"))

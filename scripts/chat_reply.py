@@ -189,6 +189,24 @@ def main():
         if args.claims_only:
             return
         draft = required(args.draft.read_text(encoding="utf-8")) if args.draft else None
+        if draft and not (args.preflight or "preflight" in data):
+            if "creative" in data:
+                if __package__:
+                    from .check_creative import check_draft
+                else:
+                    from check_creative import check_draft
+                print(check_draft(data, args.images, draft,
+                                  args.reply.read_text(encoding="utf-8") if args.reply else None))
+                return
+            if not (data.get("verbatim") == draft and any(
+                    e.get("kind") == "supplied" and e.get("verified") is True
+                    and e.get("observation") == draft for e in data["events"])):
+                raise ValueError("Require a stage board for newly authored drafts")
+        if args.available and (args.preflight or "preflight" in data):
+            # Recovery may show valid pictures but cannot deliver an unchecked rewrite.
+            good, bad = available_lines(data["frameworks"], data.get("pictures", {}), args.images)
+            print("\n\n".join(good), flush=True)
+            parser.error("Partial preview only. Complete the checked review. " + " ".join(bad))
         if args.available:
             lines, errors = available_lines(data["frameworks"], data.get("pictures", {}), args.images)
             if lines or draft:

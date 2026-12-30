@@ -5,6 +5,8 @@ version: "1.1.1"
 description: "Equips corporate marketing and HR teams to build empathy-based recruiting stories by connecting brand purpose, internal resources, and honest candidate value into recruiting message and experience prototypes in Japanese Markdown. Use when writing recruiting stories or candidate messages."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Employer Brand and Recruiting Story (共感採用ブランディング・採用ストーリー設計モジュール)
 
 ## Run from whatever you are given

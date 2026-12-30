@@ -5,6 +5,8 @@ version: "0.2.1"
 description: "Turn one finished framework result into plain words: conclusion, why, what to do next and how to tell staff. Use when an analysis is right but the reader does not know marketing terms. It adds nothing to the result."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Plain-Language Translator Layer
 
 ## Run from whatever you are given

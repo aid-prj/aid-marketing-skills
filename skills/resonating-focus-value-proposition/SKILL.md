@@ -4,6 +4,8 @@ version: "0.3.7"
 description: "Build a business-to-business value proposition after Anderson, Narus and van Rossum: the customer's next best alternative, points of parity and difference, and the one or two that matter most. Use when selling to another company and listing every benefit does not work."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Resonating-focus value proposition (B2B)
 
 ## Run from whatever you are given

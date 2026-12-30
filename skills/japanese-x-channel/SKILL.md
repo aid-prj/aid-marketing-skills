@@ -4,6 +4,8 @@ version: "0.1.7"
 description: "Cut a finished Japanese note article into Japanese X posts, with a claim sheet and character count. Use after the article is finished. For English posts, use x-single-posts-en or x-single-posts-je."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Japanese X channel skill
 
 ## Run from whatever you are given

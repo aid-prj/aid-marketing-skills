@@ -5,6 +5,8 @@ version: "0.1.7"
 description: "Write only the opening of a document as situation, complication, question and answer, after Barbara Minto. Use when a proposal or one-page plan starts badly and the reader does not see why it matters. For the whole structure, use FW-DM-005."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # SCQA (導入の型)
 
 ## Run from whatever you are given

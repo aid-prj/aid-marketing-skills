@@ -5,6 +5,8 @@ version: "1.0.5"
 description: "Build a native Japanese article outline with Japanese reader claim-order, H2/H3 structure, evidence slots, a locked running example, and a clean title-first handoff into japanese-note-channel before note-long-form-article-ja drafts the body."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Article Structure and Outlining (Native Japanese)
 
 ## Run from whatever you are given

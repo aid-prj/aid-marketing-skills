@@ -5,6 +5,8 @@ version: "0.2.2"
 description: "Write or improve marketing copy for a page, unit by unit, after Corey Haines's copywriting skill: diagnosis, claims that can be supported, headline and button options. Use for web pages, ads and product text. To correct a finished text, use copy-editing."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Copywriting, skill
 
 Check each implied claim in copy and buttons on every draft. Verify who can do or receive what, including ease and availability, for this offer. Omit unsupported promises. Use [run evidence](../../docs/run-evidence.md).

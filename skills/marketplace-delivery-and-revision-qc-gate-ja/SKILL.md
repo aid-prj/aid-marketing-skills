@@ -4,6 +4,8 @@ version: "1.0.2"
 description: "Checks a fixed-package marketplace deliverable before owner sign-off. Use before delivery or when a revision arrives. Confirms the backing skills ran, the 27/30 bar, no fabricated claims, and fit to the buyer brief, and separates in-scope from out-of-scope revisions. Returns Ship, Revise, or Hold. Nothing is delivered without owner sign-off."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Marketplace Delivery and Revision QC Gate (JA) (マーケットプレイス納品・修正品質ゲート)
 
 ## Run from whatever you are given

@@ -4,6 +4,8 @@ version: "0.1.7"
 description: "Write a long-term ambition that stretches the organisation and the steps toward it, after Gary Hamel and C. K. Prahalad. Use when goals only follow last year's results."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Strategic Intent
 
 ## Run from whatever you are given

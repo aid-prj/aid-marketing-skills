@@ -5,6 +5,8 @@ version: "0.1.9"
 description: "Write a one-page brief for one piece of content with Emily Kramer's GACC: goals, audience, creative, channels. Use before making a blog post, video, page or email, so it has a purpose and a place to go."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # GACC (The GACC Marketing Brief)
 
 ## Run from whatever you are given

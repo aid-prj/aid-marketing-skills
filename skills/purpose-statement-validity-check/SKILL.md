@@ -5,6 +5,8 @@ version: "1.1.1"
 description: "6-criteria acceptance gate (合格 / 要修正 / 保留) that stress-tests draft brand purpose and vision statements for distinctiveness, credibility, decision utility, employee translatability, observable stakeholder value, and plain language. Outputs actionable rewrites in Japanese Markdown. Use when checking a draft purpose or vision statement."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Purpose Statement Validity Check (パーパス・理念文の妥当性検証ゲート)
 
 ## Run from whatever you are given

@@ -5,6 +5,8 @@ legacy_id: SK-B04
 description: "Prepare and record a first conversation with a client: opening, questions, what was said, gaps and follow-up. Use at the start of a client job."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Discovery Interviews (Asking the Right Questions)
 
 ## Run from whatever you are given

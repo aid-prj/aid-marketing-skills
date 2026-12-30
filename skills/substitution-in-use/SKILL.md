@@ -4,6 +4,8 @@ version: "1.0.6"
 description: "Define a market by which products customers would swap in a given situation, after Day, Shocker and Srivastava. Use to draw the boundary of a market from use situations and customer judgment."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Substitution in Use
 
 ## Run from whatever you are given

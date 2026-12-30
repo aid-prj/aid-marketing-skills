@@ -4,6 +4,8 @@ version: "0.1.6"
 description: "Audit a service on product, price, place, promotion, people, process and physical evidence, after Booms and Bitner, and find where they contradict each other. Use for shops, clinics, schools and other services."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # 7Ps (extended marketing mix for services)
 
 ## Run from whatever you are given

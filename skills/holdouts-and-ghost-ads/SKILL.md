@@ -5,6 +5,8 @@ version: "0.1.11"
 description: "Measure what ads add by keeping a random group from seeing them and logging who would have seen them, after Johnson, Lewis and Nubbemeyer. Use for retargeting or display ads on a platform that can record ghost ads."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Holdouts and Ghost Ads
 
 ## Run from whatever you are given

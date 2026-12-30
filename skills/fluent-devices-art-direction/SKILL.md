@@ -5,6 +5,8 @@ version: "0.1.7"
 description: "Direct how a recurring character, scene or phrase should look and act across a campaign, after System1 and Orlando Wood's fluent devices. Use when a brand has or wants a mascot, running scenario or repeated line and needs a treatment for each candidate."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Fluent Devices (Art Direction)
 
 ## Run from whatever you are given

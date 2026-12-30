@@ -5,6 +5,8 @@ version: "1.2.1"
 description: "Defines the in-house Brand Manager role charter, annual brand planning and review cycle, ownership of brand definition (Brand Holotype Model) and activity blueprint, and personnel handover continuity rules in copy-pasteable Japanese Markdown. Use when defining the brand manager role or its yearly planning cycle."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Brand Management Role and Process Design (ブランドマネジメント役割・年間運用プロセス設計)
 
 ## Run from whatever you are given

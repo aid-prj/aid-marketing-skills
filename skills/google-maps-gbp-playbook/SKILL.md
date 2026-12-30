@@ -5,6 +5,8 @@ legacy_id: SK-GBP-PLAYBOOK
 description: "Improve a shop's Google Business Profile in five parts: baseline, profile, reviews, weekly posts and website. Use when a local business wants to be found on Google Maps. Draft."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Google Maps Playbook: Baseline, Profile, Reviews, Weekly Posts, Website
 
 ## Run from whatever you are given

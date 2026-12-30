@@ -5,6 +5,8 @@ legacy_id: SK-EX-AD-META-TEST
 description: "Plan a small test of Facebook and Instagram ads by seven rules, scaled to the budget. Use for a first Meta campaign of a shop or service. Draft."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Meta Ads Small-Test Playbook
 
 ## Run from whatever you are given

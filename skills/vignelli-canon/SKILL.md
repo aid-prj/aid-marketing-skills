@@ -5,6 +5,8 @@ version: "0.1.6"
 description: "Direct one design piece by Massimo Vignelli's Canon: discipline, few typefaces, clear hierarchy, grid and restraint. Use when a layout has too many fonts, sizes or decorations and needs a simple, timeless direction."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # The Vignelli Canon
 
 ## Run from whatever you are given

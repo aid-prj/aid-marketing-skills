@@ -36,6 +36,9 @@ class PublicReply(unittest.TestCase):
             im.save(self.root / name)
         (self.root / "draft.md").write_text("\n\n".join(r["text"] for r in rows), encoding="utf-8")
 
+        from creative_fixture import attach_comparison
+        attach_comparison(self.data, self.root)
+
     def check(self, *args, ok=True):
         (self.root / "record.json").write_text(json.dumps(self.data), encoding="utf-8")
         r = subprocess.run([sys.executable, ROOT / "scripts/chat_reply.py", "record.json",
@@ -101,6 +104,8 @@ class NotebookDelivery(unittest.TestCase):
                 im = Image.new("RGB", (32, 32), "white")
                 im.putpixel((n, 0), (0, 0, 0))
                 im.save(path)
+            from creative_fixture import attach_comparison
+            attach_comparison(data, Path(tmp))
             reply = show_review(data, tmp, draft)
             self.assertEqual([call.args[0] for call in show.call_args_list], paths)
             self.assertIn("P  B  27/30", reply)

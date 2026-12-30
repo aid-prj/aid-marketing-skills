@@ -4,6 +4,8 @@ version: "1.0.7"
 description: "Strictly model-agnostic, tool-agnostic PASS / FIX / HOLD acceptance gate for returned social images, carousels, and short-form video clips. Runs character-by-character Japanese text proofing against source copy, uncanny-valley and physical-discomfort inspection, timing/continuity/brand-drift checks, rights and real-person likeness checks, and AI disclosure verification before publishing-qa and owner approval."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Generated Asset Acceptance Check (PASS / FIX / HOLD Pre-Release Gate)
 
 ## Run from whatever you are given

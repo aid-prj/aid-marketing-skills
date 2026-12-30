@@ -4,6 +4,8 @@ version: "0.1.6"
 description: "Test whether people want something with the cheapest possible imitation of it, after Alberto Savoia. Use before building, to get real behaviour rather than opinions."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Pretotyping (Savoia)
 
 ## Run from whatever you are given

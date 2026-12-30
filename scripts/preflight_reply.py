@@ -17,6 +17,9 @@ def clean(value):
         r"v\d+\.\d+|run[ -]?log)\b|(?:チェーン|連鎖|工程)\s*\d+|"
         r"実行(?:ログ|記録)|作業(?:ログ|記録)|版番号|\d+\s*[/／]\s*30(?!\d)",
         visible, re.I), "Keep process details, raw links, tables and manual scores out of the reply")
+    require(not re.search(r"(?:検査|テスト)(?:状況|記録)|(?:自動|専用|印刷用).{0,20}検査.{0,12}未完|"
+                          r"check(?:s|ing)? (?:pending|incomplete)|run[ -]?history|stage [0-9]+",
+                          visible, re.I), "Remove internal progress reports")
     return value
 
 
@@ -24,6 +27,15 @@ def assemble(record, lines, draft=None, reply=None):
     """Bind each score to its own immutable text, then check the actual response."""
     result = check_preflight(record, draft)
     p, public = record["preflight"], record["delivery"]
+    if __package__:
+        from .check_creative import check
+    else:
+        from check_creative import check
+    from pathlib import Path
+    require(lines and "](sandbox:" in lines[0], "Missing actual sheet paths")
+    folder = Path(lines[0].rsplit("](sandbox:", 1)[1][:-1]).parent
+    bundle = check(record, folder)
+    require(bundle["sheets"] == lines, "Verify all sheet paths against the board")
     original = p["original"]
     rows = p["rounds"][-1] if p["rounds"] else []
     if rows:
@@ -43,6 +55,8 @@ def assemble(record, lines, draft=None, reply=None):
         return f'{label}  {scores[row["id"]]["reader"]}/30'
 
     parts = [clean(public["verdict"]), scored(public["original_label"], original), clean(public["why"])]
+    notes = bundle["notes"]
+    parts.extend(notes[:-1] if record["creative"]["mode"] == "interactive" else notes)
     if result["hold"]:
         parts.append(clean(result["hold"]))
     for row in sorted(rows, key=lambda r: r["id"] != best):
@@ -50,6 +64,7 @@ def assemble(record, lines, draft=None, reply=None):
         if row["id"] == best:
             label = clean(public["pick_label"]) + "  " + label
         parts.extend([scored(label, row), clean(row["text"])])
+        parts.append(bundle["sources"][row["id"]])
     for name, line in zip(record["frameworks"], lines):
         clean(name)
         parts.extend([line, clean(public["notes"][name])])

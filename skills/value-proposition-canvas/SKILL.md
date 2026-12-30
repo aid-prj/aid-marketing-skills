@@ -4,6 +4,8 @@ version: "0.1.10"
 description: "Match one customer group's jobs, pains and gains with what an offer does for them, after Osterwalder, Pigneur, Bernarda and Smith. Use to check whether an offer fits before writing about it."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Value Proposition Canvas
 
 ## Run from whatever you are given

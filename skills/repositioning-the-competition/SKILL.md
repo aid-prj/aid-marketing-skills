@@ -4,6 +4,8 @@ version: "0.1.6"
 description: "Decide whether and how to change what people believe about a rival with one fact they can check, after Ries and Trout. Use when no open position is left. It keeps to true, checkable statements."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Repositioning the Competition
 
 ## Run from whatever you are given

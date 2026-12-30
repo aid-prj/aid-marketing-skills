@@ -4,6 +4,8 @@ version: "0.1.7"
 description: "Improve one work process in small steps after Masaaki Imai: standard, waste seen on site, small cycles, new standard. Use for daily operations that are slow, wasteful or uneven."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Kaizen
 
 ## Run from whatever you are given

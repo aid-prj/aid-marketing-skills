@@ -5,6 +5,8 @@ legacy_id: churn-cause-diagnosis
 description: "Isolate why corporate B2B, B2C, or SaaS customers leave, downgrade, or fail to renew by synthesising switch-interview-four-forces, the-mom-test, complaint records, and cohort/CRM evidence before designing any retention or win-back intervention."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Churn-Cause Diagnosis (Corporate B2B/B2C/SaaS Root-Cause Isolation)
 
 ## Run from whatever you are given

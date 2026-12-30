@@ -1,0 +1,217 @@
+#!/usr/bin/env python3
+"""Check a reference turn, scoped selection and provenance. No external actions.
+
+Validates artifacts and declarations, not human choices, real visibility or rights.
+"""
+import argparse
+from datetime import date
+from hashlib import sha256
+import json
+from pathlib import Path
+import re
+if __package__:
+    from .chat_reply import picture_lines, check_claims
+    from .check_preflight import filled, key, require
+    from .render_reference_board import verify
+else:
+    from chat_reply import picture_lines, check_claims
+    from check_preflight import filled, key, require
+    from render_reference_board import verify
+
+
+def plain(value):
+    s = filled(value, "decision evidence")
+    require(not re.search(r"[\n\r|｜\x60]|(?:https?://|sandbox:|www\.|!\[)", s, re.I),
+            "Use plain text and named sources")
+    return s
+
+
+def prepare(record, folder):
+    folder = Path(folder)
+    check_claims(record["offer"], record["events"])
+    c = record.get("creative")
+    require(isinstance(c, dict), "A creative stage requires an opened reference board")
+    board = c["board"]
+    require(isinstance(c.get("placement"), str) and c["placement"].strip(),
+            "Supply the placement, marking an unresolved one explicitly")
+    for field in ("stage", "reader", "exclude"):
+        plain(c[field])
+    sheets, files = record["frameworks"], record["pictures"]
+    names = [c["strategy"], c["brand"]]
+    require(len(set(names)) == 2 and set(names) <= set(sheets),
+            "Draft and render strategy and brand before research")
+    title = board["title"]
+    require(title not in sheets and c["image"] not in files.values(),
+            "An example board is separate from the filled sheets")
+    lines = picture_lines([*sheets, title], {**files, title: c["image"]}, folder)
+    info = verify(board, folder, folder / c["image"])
+    for card in board["examples"]:
+        date.fromisoformat(card["accessed"])
+        for field in ("location", "limits", "exclude"):
+            plain(card[field])
+    refs = {v["id"]: v for v in board["examples"]}
+    mode = c["mode"]
+    require(mode in ("interactive", "delegated", "unattended"), "Select an explicit mode")
+    if mode == "interactive":
+        question = plain(c["question"])
+        require(len(re.findall(r"[?？]", question)) == 1 and question.endswith(("?", "？")),
+                "One question for the whole board")
+        require(not c.get("delegation"), "Conflicting decision modes")
+    else:
+        plain(c["delegation"])
+        require(not c.get("question"), "Do not ask on an authorized automatic choice")
+    notes = [plain(c["exclude"]), lines[-1]]
+    for v, link in zip(board["examples"], info["links"]):
+        notes.append(link + "  " + plain(v["exclude"]) + "  " + plain(v["limits"]))
+    notes.append(plain(c["question"] if mode == "interactive" else c["automatic_note"]))
+    parts = [*lines[:-1], *notes]
+    scope = {k: c[k] for k in ("stage", "reader", "placement", "exclude", "strategy",
+                               "brand", "mode", "board", "image")}
+    data = [record["offer"], c.get("manifest"), scope, parts, c.get("delegation"),
+            [sha256((folder / name).read_bytes()).hexdigest()
+             for name in [*(files[k] for k in sheets), c["image"]]]]
+    receipt = sha256(json.dumps(data, sort_keys=True, allow_nan=False).encode()).hexdigest()
+    return dict(receipt=receipt, message="\n\n".join(parts), refs=refs,
+                notes=notes, info=info, sheets=lines[:-1])
+
+
+def choose(c, prepared):
+    event = c.get("choice")
+    require(isinstance(event, dict) and event.get("receipt") == prepared["receipt"],
+            "Missing or stale board choice. Stop before drafting")
+    require(event.get("shown") is True, "Show actual linked pictures before selection")
+    picks = event["selected"]
+    require(isinstance(picks, list) and picks and len(set(picks)) == len(picks)
+            and set(picks) <= set(prepared["refs"]), "Choose only opened references")
+    if c["mode"] == "interactive":
+        if event["source"] == "delegated":
+            require(picks == c["board"]["recommended"], "Use the recommended selection")
+            plain(event["automatic_note"])
+        else:
+            require(event["source"] == "user", "Wait for a response to this board")
+        plain(event["response"])
+    else:
+        require(event["source"] == c["mode"] and picks == c["board"]["recommended"],
+                "Use and disclose the recommendation in automatic mode")
+    require(not prepared["info"]["diagrams"], "Find displayable originals for restricted examples")
+    covered = {d for i in picks for d in prepared["refs"][i]["decisions"]}
+    require(covered == set(c["board"]["decisions"]), "Unresolved creative decision")
+    return picks
+
+
+def trace_options(record, prepared, picks, folder):
+    """Check all rows including those discarded on a retry."""
+    c = record["creative"]
+    refs = prepared["refs"]
+    p = record.get("preflight")
+    if p:
+        require(c["reader"] == p["reader"] and c["placement"] == p["channel"]
+                and c["board"]["goal"] == p["objective"], "Changed comparison scope")
+        require(p["samples"] and {r["source"] for r in p["samples"] if r["opened"] is True} ==
+                {v["url"] for v in refs.values()}, "Score against the opened pieces")
+        batches = p["rounds"]
+    else:
+        batches = [c["options"]]
+        require(batches[0], "Missing creative options")
+    observed = {d for i in picks if refs[i]["result"] == "observed" for d in refs[i]["decisions"]}
+    if observed != set(c["board"]["decisions"]):
+        plain(c["provisional"])
+        if p:
+            require(p["selected"] is None and c["provisional"] in p["hold"],
+                    "Unknown effectiveness must remain on hold")
+    links = dict(zip(refs, prepared["info"]["links"]))
+    public, seen = {}, set()
+    for batch in batches:
+        if len(batch) != 3:
+            plain((p or c).get("count_reason"))
+        angles = set()
+        for row in batch:
+            ident = plain(row["id"])
+            require(ident not in public, "Repeated option ID")
+            angle = key(plain(row["angle"]))
+            require(angle and angle not in angles, "Repeated option strategy")
+            angles.add(angle)
+            if "file" in row:
+                require(not p and re.fullmatch(r"[\w.-]+", row["file"]), "Unsafe option filename")
+                f = Path(folder) / row["file"]
+                require(f.is_file() and not f.is_symlink() and f.stat().st_size, "Missing option")
+                sig = sha256(f.read_bytes()).hexdigest()
+                require(sig == row["digest"] and all(
+                    sig != sha256((Path(folder) / v["picture"]).read_bytes()).hexdigest()
+                    for v in refs.values()), "Changed option or copied asset")
+            else:
+                sig = key(filled(row["text"], "exact option text"))
+            require(sig and sig not in seen, "Duplicate or superficial variant")
+            seen.add(sig)
+            trace = row["trace"]
+            require(set(trace) == set(c["board"]["decisions"]), "Trace each decision in each option")
+            parts = []
+            for decision, source in trace.items():
+                ref = source["ref"]
+                require(ref in picks and decision in refs[ref]["decisions"],
+                        "Unchosen source or wrong decision")
+                require(source.get("original") is True, "Check independence from the original")
+                parts.append(links[ref] + "  " + plain(source["change"]))
+            public[ident] = "\n".join(parts)
+    if not p:
+        require(c["preferred"] in public, "Recommend one current option")
+    return public
+
+
+def check(record, folder, stage="finish"):
+    try:
+        result = prepare(record, folder)
+        c = record["creative"]
+        if stage == "board":
+            require(not c.get("choice") and not c.get("options") and
+                    not record.get("preflight", {}).get("rounds"),
+                    "Present one choice before generating options")
+        elif stage in ("choose", "finish"):
+            picks = choose(c, result)
+            if c["mode"] == "interactive" and c["choice"]["source"] == "delegated":
+                result["notes"].insert(-1, plain(c["choice"]["automatic_note"]))
+            if stage == "finish":
+                result["sources"] = trace_options(record, result, picks, folder)
+        else:
+            raise ValueError("Unknown decision stage")
+        return result
+    except (KeyError, TypeError, IndexError, AttributeError) as exc:
+        raise ValueError(f"Missing or malformed creative evidence: {exc}") from exc
+
+
+def check_draft(record, folder, draft, reply=None):
+    result = check(record, folder)
+    c = record["creative"]
+    require("preflight" not in record, "Use the scored review path")
+    require(draft.strip() == "\n\n".join(r["text"].strip() for r in c["options"]),
+            "Only deliver the exact traced texts")
+    notes = result["notes"][:-1] if c["mode"] == "interactive" else result["notes"]
+    if c.get("provisional"):
+        notes = [*notes, plain(c["provisional"])]
+    parts = result["sheets"] + notes + [plain(c["recommendation"])]
+    for row in sorted(c["options"], key=lambda r: r["id"] != c["preferred"]):
+        parts += [row["text"], result["sources"][row["id"]]]
+    out = "\n\n".join(parts + [plain(c["next"])])
+    require(reply is None or reply.strip() == out, "Recheck the exact final reply")
+    return out
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("record", type=Path)
+    parser.add_argument("--images", type=Path, required=True)
+    parser.add_argument("--stage", choices=["board", "choose", "finish"], required=True)
+    parser.add_argument("--receipt", type=Path, help="Fresh private board receipt path")
+    args = parser.parse_args()
+    try:
+        obj = json.loads(args.record.read_text(encoding="utf-8"))
+        result = check(obj, args.images, args.stage)
+        if args.stage == "board":
+            if args.receipt:
+                with args.receipt.open("x", encoding="utf-8") as handle:
+                    handle.write(result["receipt"] + "\n")
+            print(result["message"])
+        elif args.stage == "finish":
+            print(json.dumps(result["sources"], ensure_ascii=False))
+    except (OSError, TypeError, ValueError, KeyError) as error:
+        parser.error(str(error))

@@ -4,6 +4,8 @@ version: "0.1.6"
 description: "Look for ways to differ at every step a customer goes through, from noticing a need to throwing the product away, after MacMillan and McGrath. Use when the product itself is like everyone else's."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Consumption-chain differentiation
 
 ## Run from whatever you are given

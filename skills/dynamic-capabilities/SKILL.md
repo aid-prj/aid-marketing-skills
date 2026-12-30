@@ -4,6 +4,8 @@ version: "0.1.7"
 description: "Judge how one business should respond to one change by sensing, seizing and reconfiguring, after Teece, Pisano and Shuen. Use when technology, rules or customers change and old strengths may not be enough."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Dynamic Capabilities
 
 ## Run from whatever you are given

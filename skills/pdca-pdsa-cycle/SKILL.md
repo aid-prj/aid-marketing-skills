@@ -4,6 +4,8 @@ version: "0.1.6"
 description: "Run one plan, do, study, act cycle for one change, after W. Edwards Deming, with a prediction written first. Use to try an improvement small and decide to adopt, adapt or drop it."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # PDCA / PDSA cycle
 
 ## Run from whatever you are given

@@ -5,6 +5,8 @@ legacy_id: SK-B33
 description: "Decide whether an inquiry fits what you can deliver and write a yes or a kind no. Use when a new inquiry comes in."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Lead Qualification and Fit (Saying No Well)
 
 ## Run from whatever you are given

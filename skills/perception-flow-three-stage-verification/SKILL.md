@@ -4,6 +4,8 @@ version: "1.0.1"
 description: "Run the three-stage verification loop for a Perception Flow Model: Pre-Launch (loyalist archetype and 4P stimulus quality tests), In-Flight ('1st Fish' early-signal reading and two-pillar Objective/Resource VUCA triage), and Post-Launch ('Mechanism vs Intervention' learning for the second repetition). Use across launch and post-launch review, or to choose between a customer journey map and a Perception Flow Model. For agency workflow step-8 post-report routing only, see workflow-iteration."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Perception Flow Three-Stage Verification
 
 ## Run from whatever you are given

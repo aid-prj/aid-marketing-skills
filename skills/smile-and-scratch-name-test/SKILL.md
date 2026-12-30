@@ -5,6 +5,8 @@ version: "0.1.5"
 description: "Test candidate names with Alexandra Watkins's SMILE and SCRATCH: five qualities a good name has and seven faults that rule it out. Use when a shortlist of names exists and you must choose or drop."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # SMILE and SCRATCH name tests
 
 ## Run from whatever you are given

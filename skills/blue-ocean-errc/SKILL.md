@@ -4,6 +4,8 @@ version: "0.1.6"
 description: "Design an offer by eliminating, reducing, raising and creating factors, after W. Chan Kim and Renée Mauborgne, and check focus, divergence and message. Use to leave head-on competition. To map the market first, use strategy-canvas."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Blue Ocean Strategy and ERRC
 
 ## Run from whatever you are given

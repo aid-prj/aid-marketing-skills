@@ -5,6 +5,8 @@ legacy_id: SK-W08-JE
 description: "Write single English X posts for a Japanese writer, with the intent noted in Japanese and checked afterwards. Use when the source or the thinking is Japanese. For an English source, use SK-W08-EN."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # X single posts (Japanese-writer variant)
 
 ## Run from whatever you are given

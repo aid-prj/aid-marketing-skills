@@ -4,6 +4,8 @@ version: "1.0.1"
 description: "Turns past rejected drafts, failed quality runs, and review findings into checks that catch the same defect again. Use when past failures should become guardrails. Clusters repeat defects by cause, and accepts a check only after it fails on the defect and passes on a corrected example. Holds if past defect records are missing."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Regression Guardrail Mining
 
 ## Run from whatever you are given

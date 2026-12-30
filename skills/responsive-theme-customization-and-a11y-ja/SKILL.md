@@ -4,6 +4,8 @@ version: "1.0.2"
 description: "Customize any owned-media web theme with a minimal, upgrade-safe CSS override layer, mobile-first Japanese corporate reading layout for social referral traffic, WCAG 2.1 AA accessibility, and Core Web Vitals speed budgets. Avoids fragile theme forks and complements jp-owned-media-design-system. Includes a >= 27/30 theme and a11y QA gate. Strictly model-agnostic, platform-agnostic, and tool-agnostic. Use when adjusting an owned-media web theme for mobile, accessibility or speed."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Responsive Theme Customization and Accessibility QA (Japanese Owned Media)
 
 For visuals, follow the [theme rules](../../templates/theme.md). Show how colors, type and style fit the brand strategy, identity or user input. Use neutral grayscale only as fallback. Never copy slide colors into logos.

@@ -4,6 +4,8 @@ version: "1.0.2"
 description: "Design information architecture, Japanese UI localization, and canonical SEO rules for a Japanese B2B owned hub. Structures Start Here front doors, proof libraries, and problem-spectrum archive taxonomies, eliminates unlocalized foreign UI strings, and prevents search cannibalization with discovery platforms. Includes a >= 27/30 architecture and localization gate. Strictly model-agnostic, platform-agnostic, and tool-agnostic. Use when designing the structure of a Japanese owned hub."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Owned-Hub Information Architecture and Japanese Localization (B2B)
 
 ## Run from whatever you are given

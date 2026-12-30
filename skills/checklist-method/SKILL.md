@@ -5,6 +5,8 @@ version: "0.1.5"
 description: "Write a short checklist for one recurring task, after Atul Gawande: pause points, only the vital items, and a trial. Use when experienced people still forget steps."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Checklist Method (Gawande)
 
 ## Run from whatever you are given

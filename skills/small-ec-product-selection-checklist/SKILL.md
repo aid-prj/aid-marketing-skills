@@ -5,6 +5,8 @@ legacy_id: SK-EX-PRODUCT-SELECTION
 description: "Score a product on six points before you buy stock or list it online. Use when choosing what to sell. Draft."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # 6-Point Small-EC Product Selection Checklist
 
 ## Run from whatever you are given

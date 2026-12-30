@@ -5,6 +5,8 @@ legacy_id: SK-B20
 description: "Give bad news early and plainly, with facts, effect and options. Use for delays, price rises, refusals or endings. If you made the mistake, use SK-B37; if the customer complains, use SK-B21."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Difficult Conversations and Bad News
 
 ## F1 Header block

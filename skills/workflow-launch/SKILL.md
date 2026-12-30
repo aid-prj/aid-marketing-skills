@@ -5,6 +5,8 @@ description: "Step 6 of the library campaign workflow: prepare, check, start or 
 version: "0.2.5"
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Workflow: Launch
 
 ## Run from whatever you are given

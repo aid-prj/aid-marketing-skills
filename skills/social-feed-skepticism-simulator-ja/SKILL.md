@@ -5,6 +5,8 @@ version: "1.1.2"
 description: "Strictly model-agnostic, tool-agnostic Japanese X and Threads adversarial feed-skepticism simulator. Stress-tests any Japanese X post, X thread, or Threads post through 4 simulated perspectives from the target audience (cynical X quote-tweeter, mobile thumb-scroller, credibility skeptic, and Threads-native conversational peer) using a 6-dimension 30-point rubric and a mandatory 'Would I Actually Try It?' trial-intent gate before publishing."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Social Feed Skepticism Simulator (日本語X・Threads 批判的タイムライン検証シミュレーター)
 
 For a [preflight rebuild](../../docs/preflight-rebuild.md), check comparable feed evidence first. Run four independent skeptics from this audience on the original and each complete alternative. Recheck the reason to stop and the strongest objection after every edit. Apply all six scores and trial and fatal gates afresh. Never average away a failed gate. Keep full fields and credits internal. Give the drafting assistant the objection and a verified basis to rebuild.

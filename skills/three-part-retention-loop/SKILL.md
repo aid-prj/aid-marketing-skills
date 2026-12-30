@@ -5,6 +5,8 @@ legacy_id: three-part-retention-loop
 description: "Design and run a production corporate B2B, B2C, or SaaS 3-part retention loop (onboarding-to-first-value education, pre-cancel/pre-renewal survey with flexible pause or buffer, and margin-checked value-add recognition) wired strictly after churn-cause-diagnosis."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # 3-Part Retention Loop: Post-Purchase Education, Pre-Cancel Pause Email, Mystery Gift
 
 ## Run from whatever you are given

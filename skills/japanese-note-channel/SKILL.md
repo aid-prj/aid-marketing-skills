@@ -4,6 +4,8 @@ version: "0.3.4"
 description: "Specify and package a Japanese article for note in two non-circular modes: Mode 1 (Pre-Draft Channel Spec: form/reader, two-tier title lock, counted 120-char opening, headings outline before note-long-form-article-ja drafts the body) and Mode 2 (Post-Draft Packaging & Publish Checklist: eyecatch/figures, magazine/hashtag plan, verification record after drafting). For writing the full text, use note-long-form-article-ja."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Japanese Note Channel Skill
 
 ## Run from whatever you are given

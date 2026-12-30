@@ -5,6 +5,8 @@ legacy_id: MT-026
 description: "Check a finished detailed plan against twelve fixed questions before it is handed over. Use as the last step of planning. It makes no plan of its own."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Final checks （最終品質確認）
 
 ## F1 Header block

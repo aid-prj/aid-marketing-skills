@@ -5,6 +5,8 @@ legacy_id: SK-EX-AD-CONSOLIDATE
 description: "Merge many small Google Ads campaigns into one main campaign, then raise the budget in two phases. Use when a budget is split too thin across campaigns. Draft."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Google Ads Campaign Consolidation and Two-Phase Scaling
 
 ## Run from whatever you are given

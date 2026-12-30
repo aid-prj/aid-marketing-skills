@@ -4,6 +4,8 @@ version: "0.1.9"
 description: "Test whether a strength gives a lasting advantage with Barney's VRIO: valuable, rare, hard to imitate, and organised to use it. Use when asking which strengths really matter. For the test without the organisation question, use resource-based-view-vrin."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # VRIO (Barney 1995)
 
 ## Run from whatever you are given

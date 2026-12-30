@@ -5,6 +5,8 @@ legacy_id: SK-EX-EXCLUSION-COPY
 description: "Find what rivals' products contain that customers would not want, confirm yours is free of it and write that plainly. Use for food, cosmetics and household products. Draft."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Free-From Exclusion Copy Audit
 
 Status: DRAFT v0.2, built 2026-12-21 from the execution discovery (Batch B, Row 6, writing that sells). Source: queue entry Q06-07. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-EXCLUSION-COPY-v0.1.md). Independent fidelity judging and the value read are still owed before this line is offered through the front door (F12). Execution layer: the weekly update applies (Section W). This skill publishes nothing and posts nothing; it produces one truthful free-from headline and its supporting copy, with the audit behind it, and its run record.

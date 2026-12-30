@@ -4,6 +4,8 @@ version: "0.9.12"
 description: "Diagnose why people would take on a product, as the progress they want in a situation, after Christensen and colleagues. Use when asking what customers are really buying. To reconstruct one real switch from an interview, use switch-interview-four-forces."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Jobs to Be Done (JTBD): demand diagnosis - skill v0.9.9 (Blind-test Rebuild)
 
 ## Run from whatever you are given

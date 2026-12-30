@@ -4,6 +4,8 @@ version: "0.1.7"
 description: "Judge and set up a pay-what-you-want offer with its conditions and measurement. Use when an event, museum, café or creator thinks of letting people choose the price."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Pay What You Want
 
 ## Run from whatever you are given

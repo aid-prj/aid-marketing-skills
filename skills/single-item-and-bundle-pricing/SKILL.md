@@ -5,6 +5,8 @@ legacy_id: single-item-and-bundle-pricing
 description: "Design production corporate single-offer vs. bundle pricing and order/volume-threshold economics for B2B, SaaS, distributor, or B2C lines, including a thin-data pricing fallback when survey and price-history records are absent."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Raising the Single-Item Price While Holding the Bundle Price Flat, with a Free-Shipping Threshold
 
 ## Run from whatever you are given

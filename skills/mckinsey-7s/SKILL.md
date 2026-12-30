@@ -4,6 +4,8 @@ version: "0.1.8"
 description: "Diagnose whether an organisation's strategy, structure, systems, style, staff, skills and shared values fit together, after Waterman, Peters and Phillips. Use when a plan is right on paper but the team cannot carry it out."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # McKinsey 7S
 
 ## Run from whatever you are given

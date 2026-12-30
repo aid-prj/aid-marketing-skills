@@ -4,6 +4,8 @@ version: "0.1.6"
 description: "Find who buys because of a contact and who would buy anyway, with uplift models. Use when choosing whom to send coupons or calls, if data from a randomised campaign exist."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Uplift Modeling
 
 ## Run from whatever you are given

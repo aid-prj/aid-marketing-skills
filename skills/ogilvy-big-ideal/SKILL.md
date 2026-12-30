@@ -4,6 +4,8 @@ version: "0.1.6"
 description: "State and test a brand's big ideaL in Ogilvy's form, where a cultural tension meets the brand's best self: the brand believes the world would be a better place if. Use when a brand or company needs a point of view. It writes no brief, campaign or tagline."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Ogilvy Big IdeaL
 
 ## Run from whatever you are given

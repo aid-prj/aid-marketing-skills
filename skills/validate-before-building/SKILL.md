@@ -5,6 +5,8 @@ description: "Run a pre-launch corporate demand-validation gate before investing
 version: "1.0.3"
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Validate Before Building (Sell via PDF, Test via Landing Page)
 
 ## Run from whatever you are given

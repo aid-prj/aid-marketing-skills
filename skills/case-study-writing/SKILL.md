@@ -5,6 +5,8 @@ legacy_id: SK-W23
 description: "Write a case study only from recorded facts and permitted names, and list what was left out. Use when a finished job may be published. To ask for permission, use SK-B31."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Case Studies
 
 ## Run from whatever you are given

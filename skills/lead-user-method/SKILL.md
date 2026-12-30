@@ -4,6 +4,8 @@ version: "0.1.6"
 description: "Find people who are ahead of a trend and already solve the problem for themselves, after Eric von Hippel, and develop ideas with them. Use when looking for new product ideas outside the company."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Lead-user research / Lead User Method
 
 ## Run from whatever you are given

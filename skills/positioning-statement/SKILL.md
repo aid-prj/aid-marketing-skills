@@ -7,6 +7,8 @@ metadata:
 version: "1.7.2"
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Positioning Statement (Calder 2010)
 
 ## Run from whatever you are given

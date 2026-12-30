@@ -4,6 +4,8 @@ version: "1.1.2"
 description: " Enforces Separate Picture from Text (never bake Japanese text into raster images; deterministic real-text layer + character-by-character proofing), phone-size readability checks, and Brand Visual Lock to prevent tone-and-manner collapse and uncanny food/product drift. Use when preparing social banners, images, carousels, covers or thumbnails."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Social Image and Carousel Packet (Banners, Single Images, Carousels, Covers & Thumbnails)
 
 ## Run from whatever you are given

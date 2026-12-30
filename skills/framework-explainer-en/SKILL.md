@@ -5,6 +5,8 @@ legacy_id: SK-W19-EN
 description: "Write an article that teaches one checked marketing framework to native English readers without distorting it. Use for educational posts. For a Japanese writer, use SK-W19-JE."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Framework Explainers (Teaching Writing), Native-English Variant
 
 ## F1 Header block

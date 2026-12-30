@@ -4,6 +4,8 @@ version: "0.1.7"
 description: "Describe one brand on the six sides of Jean-Noël Kapferer's identity prism (physique, personality, culture, relationship, reflection, self-image) and find where they do not fit together. Use when a brand's look, voice and values seem inconsistent."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Brand Identity Prism
 
 ## Run from whatever you are given

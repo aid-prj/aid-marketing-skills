@@ -1,5 +1,7 @@
 # Carry a decision from one stage to the next
 
+**All creative work starts with [the stage board](creative-decisions.md).** It supersedes immediate drafting and no-wait language here, in the front door and in individual skills, including rewrites inside checks. Use this revision through all links. Prepare the governing sheets, open relevant successful work and show one illustrated comparison with named links. Ask one grouped choice question with a recommendation and wait before writing options unless the user delegated that choice or the job is explicitly unattended. Carry the selected sources into every option and retry. Keep all execution notes private.
+
 **Pre-release work begins with an actual tool call.** Open the supplied piece and evidence, then use the current chat's Python notebook before composing the response. Prepare the first real sheet and call the following function immediately. Repeat as each framework is used. If imports are missing, load render and display_sheet from the Offline PNG renderer at the end of this page into the same notebook first. Use the complete model renderer for the dedicated layouts, passing its saved path with no second rendering. No image-generation tool or external write is needed.
 
 ```python

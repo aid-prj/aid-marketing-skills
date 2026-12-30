@@ -5,6 +5,8 @@ description: "Edit English written by a Japanese writer: signs of AI, translated
 version: "0.2.1"
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Line Editing and AI-Tell Removal (Japanese-writer variant)
 
 ## Run from whatever you are given

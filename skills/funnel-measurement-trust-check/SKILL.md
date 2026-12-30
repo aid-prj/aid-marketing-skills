@@ -5,6 +5,8 @@ version: "1.0.5"
 description: "Audit funnel tracking integrity, attribution comparability, denominator definitions, and statistical sample power BEFORE running funnel bottleneck diagnosis, page fixes, or A/B tests."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Funnel Measurement Trust Check (Pre-Diagnosis Tracking, Denominator & Power Audit)
 
 ## Run from whatever you are given

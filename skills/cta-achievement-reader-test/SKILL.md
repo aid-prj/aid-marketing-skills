@@ -4,6 +4,8 @@ version: "1.1.1"
 description: "Checks a finished deliverable with 10 skeptical target readers and records whether each would take the locked target action now. Use after a draft, before release. Pass needs at least 9 of 10. On failure it maps the friction to the upstream gap and requires a fresh re-test. Holds if the reader or the locked action is missing."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # CTA Achievement Reader Test (10-Persona Binary Conversion Gate)
 
 For a [preflight rebuild](../../docs/preflight-rebuild.md), read references/rules.md first. Keep the target fixed and retest every action-bearing alternative independently. Keep the detailed scorecards internal.

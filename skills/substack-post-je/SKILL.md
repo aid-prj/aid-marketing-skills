@@ -5,6 +5,8 @@ legacy_id: SK-W11-JE
 description: "Prepare an English Substack post for a Japanese writer, with a check before sending and account set-up. Use when the writer works from Japanese. For native English writers, use SK-W11-EN."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Substack Posts (Japanese-Writer Variant)
 
 ## F1 Header block

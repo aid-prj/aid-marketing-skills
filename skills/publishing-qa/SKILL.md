@@ -5,6 +5,8 @@ version: "0.1.16"
 description: "Check one piece just before publishing: right version, images, links, credits, numbers and search fields. Use as the last gate for an article or page. For a queue of scheduled posts, use scheduled-queue-qa."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Publishing QA and Operations
 
 For a [preflight rebuild](../../docs/preflight-rebuild.md), match every applicable check to the exact text and assets under review. Verify that the original and each alternative used the same applicable rubrics. Reopen affected checks on any edit. Recommend one passing draft with its decisive reason. When none qualifies, identify the specific unresolved fact or failed condition and mark the strongest supported direction provisional. A copy score cannot clear a release hold.

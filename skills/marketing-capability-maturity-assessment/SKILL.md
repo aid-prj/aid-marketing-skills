@@ -5,6 +5,8 @@ version: "1.1.1"
 description: "Assesses an in-house corporate marketing organization across 6 capability pillars on a 5-level maturity scale, surfacing the top 3 structural bottlenecks and a 90-day capability roadmap in copy-pasteable Japanese Markdown with Provisional Estimate Mode fallback. Use when assessing how capable a marketing organization is."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Marketing Capability Maturity Assessment (マーケティング組織・ケイパビリティ成熟度診断)
 
 ## Run from whatever you are given

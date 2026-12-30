@@ -4,6 +4,8 @@ version: "0.1.7"
 description: "Design how marketing work flows: a board, limits on work in progress and regular reviews, after the Official Guide to the Kanban Method. Use when a team starts many things and finishes few."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Kanban / Agile Marketing Sprints
 
 ## Run from whatever you are given

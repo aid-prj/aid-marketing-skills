@@ -5,6 +5,8 @@ version: "1.0.4"
 description: "Build a live corporate incident fact sheet separating confirmed operational facts, unconfirmed claims, chronological timeline, impact scope, and legal/PR holds BEFORE any public crisis statement or apology is drafted."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Incident Fact Base (Live Operational Verification Sheet)
 
 ## Run from whatever you are given

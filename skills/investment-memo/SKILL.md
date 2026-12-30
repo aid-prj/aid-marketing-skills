@@ -4,6 +4,8 @@ version: "0.1.6"
 description: "Write a memo that recommends an investment or spending: what it solves, numbers with sources, alternatives, risks and what to check before deciding. Use when asking a boss, bank or partner for money."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Investment Memo
 
 ## Run from whatever you are given

@@ -5,6 +5,8 @@ legacy_id: SK-W15-JE
 description: "Shape an English article by a Japanese writer to search demand: intent, where it should be published, title and opening. Use when planning from Japanese. For native English writers, use SK-W15-EN."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # SEO Writing, Search Intent and On-Page (Japanese-writer variant)
 
 ## Run from whatever you are given

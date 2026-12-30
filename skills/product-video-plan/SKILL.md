@@ -4,6 +4,8 @@ version: "0.1.9"
 description: "Plan one product video that can be shot: viewer, problem, what to show, support for claims, timed script and shot list. Use to show how a product or service works."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Product Video Skill
 
 ## Run from whatever you are given

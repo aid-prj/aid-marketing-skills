@@ -5,6 +5,8 @@ legacy_id: SK-EX-LOCAL-PAGES
 description: "Build pages for each service and area so that a local business is found for specific searches. Use when a homepage aims at one broad term. Draft."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Hyper-Specific Local Landing Pages
 
 ## Run from whatever you are given

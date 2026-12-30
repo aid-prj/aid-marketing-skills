@@ -5,6 +5,8 @@ legacy_id: SK-W05-JE
 description: "Outline an article for a Japanese writer: claims, places for evidence, outline, draft check. Use before writing from Japanese notes. For native English writers, use SK-W05-EN."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Article Structure and Outlining (Japanese-writer variant)
 
 ## F1 Header block

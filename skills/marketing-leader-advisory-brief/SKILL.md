@@ -5,6 +5,8 @@ version: "1.1.1"
 description: "Prepares a structured executive sounding-board and second-opinion brief for newly appointed or stretched marketing leaders, framing tough decisions, options with trade-offs, blind-spot checklists, and confidential dialogue questions in Japanese Markdown. Use when a marketing leader wants a second opinion on a hard decision."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Marketing Leader Advisory Brief (マーケティング責任者向け壁打ち・セカンドオピニオン整理ブリーフ)
 
 ## Run from whatever you are given

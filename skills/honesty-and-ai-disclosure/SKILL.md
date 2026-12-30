@@ -5,6 +5,8 @@ description: "Check a text for promises, hidden facts and undisclosed AI use, an
 version: "0.1.1"
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Safety, Honesty and AI Disclosure
 
 ## F1 Header block

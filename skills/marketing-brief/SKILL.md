@@ -4,6 +4,8 @@ version: "1.2.1"
 description: "Write and check a single-minded, objective-first marketing brief for one reader-facing piece before drafting. Links business, behaviour, and communication objectives to locked upstream strategy and Perception Flow Model records, requires dated audience evidence (HOLD: Research Required if missing), locks success criteria before drafting, and requires receiver acceptance."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Marketing Brief
 
 Before writing, carry the current objective, audience, actual approval state, source revisions, voice and exclusions into the brief. Check the final sample against each. If a premise changes, reopen the dependent decision and keep unrelated approvals. See [run evidence](../../docs/run-evidence.md).

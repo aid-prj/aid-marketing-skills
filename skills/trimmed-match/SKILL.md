@@ -4,6 +4,8 @@ description: "Run a Trimmed Match geo-experiment to estimate incremental marketi
 version: "0.1.9"
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Trimmed Match
 
 ## Run from whatever you are given

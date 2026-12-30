@@ -4,6 +4,8 @@ version: "0.1.7"
 description: "Check whether the reasons a brand gives really support its promise, after Alice M. Tybout and Brian Sternthal. Use when a claim needs support customers will accept."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Reason to Believe (RTB) audit
 
 ## Run from whatever you are given

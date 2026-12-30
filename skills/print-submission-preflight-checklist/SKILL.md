@@ -5,6 +5,8 @@ legacy_id: SK-EX-PRINT-PREFLIGHT
 description: "Check a flyer or business card file before printing: colour mode, resolution, bleed, overprint, image links and QR code. Use just before sending a file to a printer. Draft."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # 5+1 Print-Submission Mistake-Prevention Checklist
 
 Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 17, print production; the thin rows batch under gap inventory item A10). Source: queue entry Q17-01, the row's only candidate (296 saves). Fidelity self-check written beside this file (fidelity-self-check-SK-EX-PRINT-PREFLIGHT-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill changes nothing in any tool itself; it produces the check record of F3, and the reader runs the checks and fixes the file by their own hand.

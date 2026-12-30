@@ -5,6 +5,8 @@ version: "1.1.3"
 description: "Plans and designs corporate marketing slide decks with logic before visuals: storyline, action titles, conclusion lines on data pages, executive summary first, proof per slide, and layout chosen by logic. Outputs a slide-by-slide packet in Japanese Markdown. Use when planning or reviewing the structure of a corporate slide deck."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Corporate Slide Deck Architecture and Design (Universal Corporate Deck System)
 
 ## Run from whatever you are given

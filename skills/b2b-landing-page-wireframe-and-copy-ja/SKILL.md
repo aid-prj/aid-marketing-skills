@@ -4,6 +4,8 @@ version: "1.0.3"
 description: "Plans and writes wireframes and Japanese copy for B2B start-here hubs and landing pages before visual styling. Use when a B2B landing page needs a clear first screen, one call to action, a copy-paste starter block, proof cards, and a reusable next-time template. Includes a 27/30 wireframe and copy gate."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # B2B Landing Page Wireframe and Copy (Japanese Owned Hubs)
 
 Check each implied claim in copy and buttons on every draft. Verify who can do or receive what, including ease and availability, for this offer. Omit unsupported promises. Use [run evidence](../../docs/run-evidence.md).

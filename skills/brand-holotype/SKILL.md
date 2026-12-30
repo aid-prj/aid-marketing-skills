@@ -5,6 +5,8 @@ description: "Define a brand's Brand Holotype Model (ブランド・ホロタイ
 version: "1.22.4"
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Brand Holotype Model (ブランド・ホロタイプ・モデル)
 
 ## Run from whatever you are given

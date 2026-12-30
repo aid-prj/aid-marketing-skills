@@ -5,6 +5,8 @@ legacy_id: SK-B35
 description: "Check a finished output before handing it over: numbers recalculated, claims traced, promises and form checked. Use as the maker's own last check."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Self-checking and Verification of Its Own Work
 
 ## F1 Header block

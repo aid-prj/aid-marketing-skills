@@ -4,6 +4,8 @@ version: "0.3.6"
 description: "Design two or three versions of one offer at different prices, after Rafi Mohammed, with clear reasons to choose each. Use for service plans, menus and packages."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Good-Better-Best tiering / versioning (Mohammed)
 
 ## Run from whatever you are given

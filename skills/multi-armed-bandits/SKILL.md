@@ -4,6 +4,8 @@ version: "0.1.7"
 description: "Plan a test that shifts traffic to better versions while it runs, after Scott and Russo. Use when there are several versions and you want to lose less during the test. For a clean comparison, use ab-testing."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Multi-Armed Bandits
 
 ## Run from whatever you are given

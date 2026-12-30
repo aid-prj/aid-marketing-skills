@@ -4,6 +4,8 @@ version: "0.1.6"
 description: "Test one stated strategy on Tsuyoshi Morioka's four points: selective, sufficient, sustainable and synchronized with the company's strengths. Use as a quick check before resources are committed."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Morioka 4S
 
 ## Run from whatever you are given

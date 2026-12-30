@@ -4,6 +4,8 @@ version: "0.1.6"
 description: "Read what is linked to a brand's name in David A. Aaker's five categories: loyalty, awareness, perceived quality, associations and other assets such as trademarks. Use for an overview of what a brand owns and where it is weak. It gives no money value."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Aaker Brand Equity Model
 
 ## Run from whatever you are given

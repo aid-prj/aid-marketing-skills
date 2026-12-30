@@ -4,6 +4,8 @@ version: "0.1.8"
 description: "Choose a big idea by trying the creativity templates of Goldenberg, Mazursky and Solomon (such as pictorial analogy, extreme situation or consequence) on one product and one message. Use when an ad needs an idea and the message is already fixed."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Creativity Templates
 
 ## Run from whatever you are given

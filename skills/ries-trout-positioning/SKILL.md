@@ -4,6 +4,8 @@ version: "0.1.9"
 description: "Decide which position in the customer's mind an offer should own, after Al Ries and Jack Trout: present position, ladder, target concept, route and name. Use when a business is not remembered for anything."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Ries and Trout, Positioning
 
 ## Run from whatever you are given

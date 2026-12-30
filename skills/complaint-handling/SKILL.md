@@ -5,6 +5,8 @@ legacy_id: SK-B21
 description: "Answer one complaint calmly: what was heard, what the record shows, what is still being checked and what can be offered. Use when an upset customer writes or calls."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Complaint Handling and De-escalation
 
 ## F1 Header block

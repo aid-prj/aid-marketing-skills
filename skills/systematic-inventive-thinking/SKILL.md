@@ -4,6 +4,8 @@ version: "0.1.7"
 description: "Create new versions of an existing product or service with Boyd and Goldenberg's five techniques: subtraction, division, multiplication, task unification and attribute dependency. Use when you want new ideas from what you already have."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Systematic Inventive Thinking (SIT)
 
 ## Run from whatever you are given

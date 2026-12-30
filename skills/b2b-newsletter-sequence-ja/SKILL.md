@@ -4,6 +4,8 @@ version: "1.0.3"
 description: "Design and audit Japanese B2B corporate marketer newsletters and welcome/nurture email sequences. Adapts lifecycle sequence craft (one email, one job; value before ask; clear subject lines) into Japanese corporate-inbox reality: spam-filter safety, plain-text and HTML desk readability, consent and opt-out hygiene under Japan's Specified Electronic Mail Act, and a pre-send quality gate. Strictly model-agnostic and tool-agnostic."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # B2B Newsletter and Email Sequence Design (Japanese Corporate Inbox)
 
 For visuals, follow the [theme rules](../../templates/theme.md). Show how colors, type and style fit the brand strategy, identity or user input. Use neutral grayscale only as fallback. Never copy slide colors into logos.

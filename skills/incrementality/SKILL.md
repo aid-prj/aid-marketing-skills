@@ -5,6 +5,8 @@ version: "0.1.10"
 description: "Measure what an activity really added compared with doing nothing, with its cost per extra result. Use when reports show many sales from ads but some would have come anyway."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Incrementality
 
 ## Run from whatever you are given

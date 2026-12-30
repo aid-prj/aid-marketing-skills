@@ -4,6 +4,8 @@ version: "0.1.7"
 description: "Put what one person says, does, thinks and feels in one situation on a page, after Dave Gray, with facts apart from guesses. Use to share an understanding of a customer quickly."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Empathy Map
 
 ## Run from whatever you are given

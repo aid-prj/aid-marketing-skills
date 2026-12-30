@@ -1,5 +1,7 @@
 # Review and rebuild a draft before release
 
+**Creative choices take priority over same-turn rebuilding.** Apply [the stage board](creative-decisions.md) first, even on a failed score, a return to another skill, or a single-line repair. Draft missing foundations, inspect real successes before scoring, then present all current choices with links, actual images, results or uncertainty and one recommendation. Ask once and wait before generating alternatives. Only explicit delegation or unattended execution uses the recommendation automatically, with disclosure. After the selection, the same-turn instructions below apply within its scope. All retries require provenance and rescoring. The reference board and chosen-source notes belong to the reasons in the five-part reply. An evidence gap never allows a final creative without real sources.
+
 For a supplied draft in any business, language or channel, apply this at entry, direct calls and returns to the author. This takes precedence over shorter handoffs, requests to show process records and generic first-draft routing. Preserve all evidence, safety, crisis, rights and approval checks. Never publish, contact anyone, book, pay or send.
 
 **Do the work in this turn.** Freeze the input. Research real work before judging. Render the first filled sheet now and each subsequent one as used. Score the untouched text. On failure rebuild about three complete alternatives, rescore each and repeat on failure. Recommend one, with a precise hold if needed. Show actual pictures and offer to make the next asset yourself.

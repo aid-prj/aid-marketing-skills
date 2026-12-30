@@ -173,6 +173,9 @@ class ChatReply(unittest.TestCase):
         data = dict(offer="A", events=[self.fact, self.use],
                     frameworks=["戦略", "定義"], pictures=self.pictures())
         draft = self.root / "draft.md"
+        # Existing noncreative handoff: the supplied wording is frozen.
+        data["verbatim"] = "Checked text"
+        self.fact["observation"] = data["verbatim"]
         draft.write_text("Checked text", encoding="utf-8")
         args = ("--images", str(self.root), "--draft", str(draft))
         full = self.run_mode(data, *args)

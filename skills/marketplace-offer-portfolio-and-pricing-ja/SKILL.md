@@ -4,6 +4,8 @@ version: "1.0.2"
 description: "Decides which verified chains become fixed service packages on Japanese skill marketplaces, scores each candidate into a safety tier, and sets low, AI-transparent prices that clear fee floors. Use when choosing marketplace offers and prices. Outputs a portfolio table and a Hold or Launch gate."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Marketplace Offer Portfolio and Pricing (JA) (マーケットプレイス出品ポートフォリオと価格設計)
 
 ## Run from whatever you are given

@@ -5,6 +5,8 @@ legacy_id: SK-EX-EC-LAUNCH
 description: "Take one product through seven stages to an online launch: scouting, saturation, supplier, shop set-up, copy, full-cost price and test order. Use when opening an online shop. Draft."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # 7-Stage EC Store Launch & QA Checklist
 
 Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 14, selling online). Source: queue entry Q14-01, the row's survivor. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-EC-LAUNCH-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill changes nothing in any store or tool itself; it produces the run record of F3, and the reader does each stage in their own accounts by their own hand.

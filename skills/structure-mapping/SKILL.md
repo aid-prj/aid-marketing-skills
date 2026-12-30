@@ -4,6 +4,8 @@ version: "0.1.6"
 description: "Check one proposed analogy or comparison with Gentner's structure-mapping: which relations really carry over, which are only surface likeness, and what it wrongly implies. Use before explaining a product by saying it is like something else."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Structure-Mapping
 
 ## Run from whatever you are given

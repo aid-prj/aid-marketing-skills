@@ -5,6 +5,8 @@ version: "0.1.6"
 description: "Plan how the pictures of a scene or series build and release intensity through contrast and affinity, after Bruce Block. Use for videos, slide shows or image series that feel flat."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Contrast, Affinity and Visual Progression
 
 ## Run from whatever you are given

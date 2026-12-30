@@ -5,6 +5,8 @@ description: "Step 5 of the library campaign workflow: decide where finished pie
 version: "0.3.5"
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Workflow: Media
 
 ## Run from whatever you are given

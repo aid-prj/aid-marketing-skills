@@ -4,6 +4,8 @@ version: "1.0.1"
 description: "Decides whether a frontier idea from outside a market is worth bringing to that market because readers lack the applied understanding, not just a translation. Use when considering an outside idea for local readers. Gathers sources, rates the local gap, and hands the diagnosis to frontier-idea-localization-craft. Holds if the evidence is missing or stale."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Frontier Idea Understanding Gap Bridge
 
 ## Run from whatever you are given

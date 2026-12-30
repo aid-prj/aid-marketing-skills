@@ -4,6 +4,8 @@ version: "0.1.7"
 description: "Trace from a product's features to what people value in life by asking why it matters, after Jonathan Gutman. Use with interviews, to find the deeper reason behind a preference."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Means-End Chain and Laddering
 
 ## Run from whatever you are given

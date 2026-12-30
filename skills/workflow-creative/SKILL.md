@@ -5,6 +5,8 @@ description: "Step 3 of the campaign workflow: turn an approved strategy into dr
 version: "0.4.9"
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Workflow: Creative
 
 ## Run from whatever you are given

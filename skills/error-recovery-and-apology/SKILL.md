@@ -5,6 +5,8 @@ version: "0.1.3"
 description: "Own up to a mistake with a specific apology, a checked fix and prevention. Use when you or your business made the error."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Error Recovery and Apology
 
 ## F1 Header block

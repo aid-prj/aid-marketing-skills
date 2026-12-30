@@ -4,6 +4,8 @@ version: "0.5.13"
 description: "Front-door router for marketing problems: screens live crises, classifies the problem type, checks evidence, finds the binding constraint, and routes to one of 21 pre-built chains (C1 to C21) with a complete route record. Use when a marketing problem arrives and the right chain is not yet known."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Front Door (Triage and Problem-Spectrum Chain Router)
 
 For review of supplied copy before publication, distribution or sending, apply [the rebuild procedure](../../docs/preflight-rebuild.md) first. Review intent selects 10G across channels before generic creation, one-off or catch-all routes. Preserve incident, team-system and specialist safety boundaries.

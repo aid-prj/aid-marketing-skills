@@ -4,6 +4,8 @@ version: "1.0.2"
 description: "Repurpose each flagship Japanese discovery article (such as a Note long-form piece) into three synchronized owned-hub assets without duplicating writing effort: an owned-hub canonical or differentiated mirror edition, a standalone scannable proof receipt card, and a 3-minute work-inbox newsletter digest. Enforces strict canonical anti-cannibalization rules and a <= 45-minute repurposing time ceiling. Includes a >= 27/30 gate. Use when turning a flagship article into owned-hub assets."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Flagship Discovery Article to Owned-Hub Repurposing (JA)
 
 In a [preflight rebuild](../../docs/preflight-rebuild.md), run this step only for a planned package. Check comparable work in each destination before judging. The package's different formats do not count as alternatives for one placement. Rebuild failed copy from approved source facts and the reader discovery, preserving attribution and canonical boundaries. Keep unsupported actions out. Rerun Field 6 and dependent checks for each revised package. A missing required source or destination holds the package, while work on supported copy continues.

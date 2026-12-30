@@ -4,6 +4,8 @@ version: "0.1.6"
 description: "Decide whether one message should persuade by strong arguments or by simple cues, with Petty and Cacioppo's elaboration likelihood model. Use when judging how much an audience will think about a message and what to show them."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Elaboration Likelihood Model (ELM)
 
 ## Run from whatever you are given

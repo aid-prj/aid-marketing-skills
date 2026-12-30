@@ -4,6 +4,8 @@ version: "1.0.1"
 description: "Build a prose-first Japanese editorial story arc for Note and long-form marketing articles (Framework 4-beat Arc A or Case Study 5-beat Arc B). Bridges causal story structure, reader-as-hero guide stance, strategic critical-core logic, and case-study evidence limits into native Japanese H2 progression, concrete scene openers, single running examples, fabricated-scene labeling, and practice steps tied to a real reader situation. Use when planning the story arc of a Japanese Note or long-form article."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Editorial Narrative Arc (Native Japanese)
 
 Follow [run evidence](../../docs/run-evidence.md). Continue the supported draft across gaps, preserve unverified claims outside the copy and keep holds open. A draft is never approval. Show filled frameworks inline as pictures.

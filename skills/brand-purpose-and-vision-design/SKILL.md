@@ -5,6 +5,8 @@ version: "1.1.1"
 description: "Reinterprets an organization's past heritage, present buried strengths, future societal/customer aspiration, and stakeholder recognition to draft differentiated Brand Purpose and Vision options supported by the evidence and brief in plain Japanese Markdown with Provisional Estimate Mode fallback. Use when drafting brand purpose or vision options."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Brand Purpose and Vision Design (ブランドパーパス・ビジョン設計)
 
 ## Run from whatever you are given
