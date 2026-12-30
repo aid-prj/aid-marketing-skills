@@ -2,41 +2,39 @@
 name: output-quality-reader-simulator-ja
 legacy_id: SK-RS-001
 version: "1.1.3"
-description: "Scores Note articles, explainers, X posts, and visual explainers with simulated Japanese corporate marketer readers on mobile. Use before publishing Japanese content. Uses a 30-point reader rubric, with a passing bar of 27/30, and gives before-and-after fixes until the draft passes."
+description: "Scores Note articles, explainers, X posts, and visual explainers with simulated members of the intended audience on mobile. Use before publishing Japanese content. Uses a 30-point reader rubric, with a passing bar of 27/30, and gives before-and-after fixes until the draft passes."
 ---
 
 # Output Quality Reader Simulator (日本語コンテンツ 読み手シミュレーション検証)
 
-## Run from whatever you are given (overrides every stop below)
+## Run from whatever you are given
 
-This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
-
-1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
-2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
-3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
-4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
-5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
-6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+1. Start with available material. On new work the front door confirms the problem once. Skip if answered, continuing or urgent. Then keep drafting without waiting for more answers or sign-off. Treat later intake prompts as research tasks. Derive output counts from the request and findings, overriding preset quotas for options, summaries and plans. Keep method structure, safety and evidence checks.
+2. Research before choosing. Use a product feature only when supplied or confirmed for this offer. Check it before the first suggestion too. A category pattern or competitor is not proof.
+3. Fill missing upstream work in order. Reuse approval only within its recorded scope. A new record or assumption is draft input, never approval or consent.
+4. Record estimates as 推定 with basis and verification steps. Leave unconfirmed claims out of copy and sheets.
+5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
+6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Objective and Test (STAC)
 
-- **Specific:** Score Note articles, explainers, X posts/threads, and rendered visual explainers through simulated Japanese corporate marketer readers on mobile against the 30-point reader rubric (passing bar >= 27/30, target 30/30) anchored to the deliverable's locked objective, returning concrete before-and-after fixes until PASS.
+- **Specific:** Score Note articles, explainers, X posts/threads, and rendered visual explainers through simulated members of the intended audience on mobile against the 30-point reader rubric (passing bar >= 27/30, target 30/30) anchored to the deliverable's locked objective, returning concrete before-and-after fixes until PASS.
 - **Testable:** Output passes when (1) every dimension score cites observable reader evidence from the supplied draft, (2) scoring is anchored to the locked objective (or explicitly marked inferred when obvious), (3) failing drafts (< 27/30) receive concrete before-and-after fixes rather than vague impressions, and (4) missing draft text or genuinely ambiguous objectives trigger `HOLD`.
 - **Achievable:** Pre-publish simulated reader gate across Japanese text and visual deliverables.
-- **Consistent:** Preserves every existing Input/Output/Failure contract and `references/` rubric verbatim.
+- **Consistent:** Preserve every scoring dimension, verdict and release floor across reader contexts.
 
 ## Primary Frameworks
 
-1. **Elaboration Likelihood Model (Reader Scrutiny & Value Perception)** - Richard E. Petty and John T. Cacioppo, *Communication and Persuasion: Central and Peripheral Routes to Attitude Change*, Springer-Verlag, 1986. *Governs:* judging whether a busy corporate marketer sees substantive, actionable value rather than surface polish.
+1. **Elaboration Likelihood Model (Reader Scrutiny & Value Perception)** - Richard E. Petty and John T. Cacioppo, *Communication and Persuasion: Central and Peripheral Routes to Attitude Change*, Springer-Verlag, 1986. *Governs:* judging whether the intended reader sees substantive, actionable value rather than surface polish.
 2. **System 1 Mobile Scanning & Comprehension** - Daniel Kahneman, *Thinking, Fast and Slow*, Farrar, Straus and Giroux, 2011; Jakob Nielsen, "How Users Read on the Web", *Nielsen Norman Group*, 1997. *Governs:* mobile first-screen readability, cognitive friction, and immediate relevance checks.
 3. **Behavior Model (B = MAP)** - BJ Fogg, *Tiny Habits: The Small Changes That Change Everything*, Houghton Mifflin Harcourt, 2019. *Governs:* testing whether the reader is motivated and able to try the next step after reading.
 4. **When Not to Use:** Do not score an unsupplied draft or wing scores without citing specific text/visual evidence (issue `HOLD`).
 
 ## Framework Operational Gates (Mandatory Before Release)
 
-1. **Petty & Cacioppo ELM Central-Value Gate**: Verify whether simulated Japanese corporate marketers cite concrete central-route value (usable steps, verified numbers, decision clarity) vs. hollow peripheral polish. PASS: >= 4/5 on substance/value dimensions backed by quoted draft lines; FAIL: generic summary prose with 0 actionable mechanism -> score < 27/30 (FAIL). Library operating threshold (not from Petty & Cacioppo): the >= 4/5 dimension score and 27/30 floor are library scoring rules, not figures stated by Petty & Cacioppo.
+1. **Petty & Cacioppo ELM Central-Value Gate**: Verify whether the simulated target readers cite concrete central-route value (usable steps, verified numbers, decision clarity) vs. hollow peripheral polish. PASS: >= 4/5 on substance/value dimensions backed by quoted draft lines; FAIL: generic summary prose with 0 actionable mechanism -> score < 27/30 (FAIL). Library operating threshold (not from Petty & Cacioppo): the >= 4/5 dimension score and 27/30 floor are library scoring rules, not figures stated by Petty & Cacioppo.
 2. **Kahneman & Nielsen Mobile First-Screen Gate**: Check the first mobile screen (first ~150 JA chars / 3-4 lines) for immediate relevance and scannability. PASS: target reader recognizes their own problem on screen 1 with 0 dense wall-of-text paragraphs (> 160 JA chars); FAIL: generic '昨今' opener or dense prose block -> FAIL and rewrite. Library operating threshold (not from Kahneman & Nielsen): the ~150 JA char, 3-4 line and > 160 JA char limits are library first-screen limits, not figures stated by Kahneman or Nielsen.
 3. **Fogg B=MAP Trial-Intent Gate**: Audit the closing step for Motivation, Ability, and Prompt. PASS: reader states a concrete next action they can try in <= 10 minutes with existing tools; FAIL: vague ending ('参考にしてみてください') with no concrete prompt -> score < 27/30. Library operating threshold (not from Fogg): the <= 10 minutes trial limit and 27/30 floor are library rules, not figures stated by Fogg.
 

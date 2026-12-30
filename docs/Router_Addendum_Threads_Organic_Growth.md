@@ -1,6 +1,6 @@
 # Router Addendum: Threads Organic Growth
 
-> **Run-on rule (2026-12-29):** the stops, holds and approval waits below do not stop a run. See Section 0R of [the chain router](./Marketer_Problem_Spectrum_Chain_Router_v6.md).
+> **Run-on rule (2026-12-29):** continue the working draft. Preserve the status of every hold, authorization and consent check. See Section 0R of [the chain router](./Marketer_Problem_Spectrum_Chain_Router_v6.md).
 
 **Update for Router v6.0.48 (2026-12-29):** Objective: current wiring points to the current router. Router v6.0.48 rewrites Section 0S as method only: each framework sets its research questions and the reasons come from the run's finds. The per-piece brief contracts are unchanged.
 
@@ -89,7 +89,7 @@ C19 Stage 3 keeps x-hook-and-post-scorer-ja for X and Threads. For Japanese Thre
 
 If the same unchanged packet already passed C6 Stage 9a or C5 Stage 6a under v1.0.2 and its inputs are still current, with the Series Receipt Ledger matching the version that packet returned, C19 Stage 3a reuses that record after a passing reuse freshness check. If any text, visual, or input changed, or the earlier PASS came from an older version of the skill, it runs again.
 
-Where Section 0S excludes a preset scorer, preserve the opening, reaction and format checks using current platform evidence. Compare before and after the format change with the same target and outcome. Record what a reader saw and would do. Mark unavailable required scoring as unresolved. See [run evidence](run-evidence.md).
+Run the named scorer with current audience and platform evidence for the opening, reaction and format checks. Apply the Threads-specific placement rules to Threads, with no inherited X-only restrictions. Compare before and after the format change with the same target and outcome. Record what a reader saw and would do. Mark unavailable required scoring as unresolved. See [run evidence](run-evidence.md).
 
 The C19 exit artifact AntiSlopPreflightPack carries the Threads Organic Growth Packet and its attached Threads Gate Record when Stage 3a ran, and returns both to the owning chain.
 

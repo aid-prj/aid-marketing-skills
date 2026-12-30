@@ -2,21 +2,19 @@
 name: weekly-social-content-loop
 legacy_id: SK-SOCIAL-WEEKLY-LOOP
 version: "0.2.3"
-description: "Run a 4-step weekly social + long-form conversion loop: locked brand voice, outlier analysis, five hooks mapped to a long-form destination, and baseline + conversion review. Works for in-house corporate marketing teams and small businesses across X, LinkedIn, TikTok, Instagram, and long-form hubs. Use when running a weekly social and long-form content cycle."
+description: "Run a 4-step weekly social + long-form conversion loop: locked brand voice, outlier analysis, distinct hooks mapped to a long-form destination, and baseline + conversion review. Works for in-house corporate marketing teams and small businesses across X, LinkedIn, TikTok, Instagram, and long-form hubs. Use when running a weekly social and long-form content cycle."
 ---
 
 # 4-Step Weekly Social Content Loop
 
-## Run from whatever you are given (overrides every stop below)
+## Run from whatever you are given
 
-This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
-
-1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
-2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
-3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
-4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
-5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
-6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+1. Start with available material. On new work the front door confirms the problem once. Skip if answered, continuing or urgent. Then keep drafting without waiting for more answers or sign-off. Treat later intake prompts as research tasks. Derive output counts from the request and findings, overriding preset quotas for options, summaries and plans. Keep method structure, safety and evidence checks.
+2. Research before choosing. Use a product feature only when supplied or confirmed for this offer. Check it before the first suggestion too. A category pattern or competitor is not proof.
+3. Fill missing upstream work in order. Reuse approval only within its recorded scope. A new record or assumption is draft input, never approval or consent.
+4. Record estimates as 推定 with basis and verification steps. Leave unconfirmed claims out of copy and sheets.
+5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
+6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
@@ -25,12 +23,12 @@ Status: v0.2.0 (2026-12-28), upgraded from v0.1 DRAFT (2026-12-21) to generalize
 ## F1 Header block
 
 - Skill ID: this skill
-- Framework name: 4-Step Weekly Social + Long-Form Content Loop (Brand Voice Lock, Outlier Watch, 5 Hooks with Conversion Bridge, Baseline and Conversion Review). Japanese working name: 週1回まわすSNS・長文連動コンテンツの4ステップ.
+- Framework name: 4-Step Weekly Social + Long-Form Content Loop (Brand Voice Lock, Outlier Watch, Hooks with Conversion Bridge, Baseline and Conversion Review). Japanese working name: 週1回まわすSNS・長文連動コンテンツの4ステップ.
 - Author credit: Library maintainers only, in the exact credit line at F3.
 - Skill version: v0.2.3 (2026-12-29).
 - Master equivalent: the held practitioner source pinned at F2, extended with [Local] corporate multi-surface and social-to-long-form conversion loop rules (clearly labeled [Local]).
 - Last checked against sources: 2026-12-28.
-- Job of this skill: given an in-house corporate marketing team (managing internal channels and/or external agency partners) or a small business that publishes on social platforms (X, LinkedIn, TikTok, Instagram, Threads) to drive awareness and long-form conversion (note, blog, hub page, or offer asset), run the four steps as a weekly closed loop and produce the run record of F3: the locked brand voice carried forward, this week's niche outliers, 5 hooks with the one picked and its long-form bridge, and the comparison of published pieces against both the account's own social baseline and downstream long-form conversion signals.
+- Job of this skill: given an in-house corporate marketing team (managing internal channels and/or external agency partners) or a small business that publishes on social platforms (X, LinkedIn, TikTok, Instagram, Threads) to drive awareness and long-form conversion (note, blog, hub page, or offer asset), run the four steps as a weekly closed loop and produce the run record of F3: the locked brand voice carried forward, this week's niche outliers, viable hooks with the one picked and its long-form bridge, and the comparison of published pieces against both the account's own social baseline and downstream long-form conversion signals.
 - Scope statement: the weekly social + long-form iteration loop for one brand or product line. Not a posting-time table, not a reply-day playbook, and not a monthly calendar system (use monthly-marketing-calendar for monthly planning). This skill drafts hooks with an AI assistant against a locked brand voice contract; downstream Japanese drafts pass through stop-ai-slop-jp, line-editing-ja, and fact-checking-ja before human approval and posting.
 - Related sibling techniques (kept separate, not merged here): peak posting-time windows, post-publish comment reply windows, customer-question sourcing, latent-need lead lines, AI-assisted visual production routines, and monthly marketing calendars (monthly-marketing-calendar).
 
@@ -50,14 +48,14 @@ Core four steps in order:
 
 - Step 1, brand voice lock (run once, refreshed every 2 to 4 weeks). Load the brand's locked voice contract from voice-system-builder (or, if none exists yet, run a structured brand voice interview with an AI assistant and flag voice-system-builder as an open prerequisite) so every hook matches the locked register, banned words, and target audience CEPs.
 - Step 2, outlier watch. Monitor the target category and peer accounts weekly to collect genuine outlier posts on the brand's active social platforms (X, LinkedIn, TikTok, Instagram) that outperform their author's normal baseline, recording the URL, why it outperformed, and which target audience CEP it triggered.
-- Step 3, 5 hooks and long-form bridge. Have the AI assistant draft 5 hooks modeled on the structural mechanics (not copied text) of this week's outliers while strictly obeying the Step 1 voice contract; the marketing lead picks one (or one per planned slot), assigns its long-form destination or conversion bridge (for example, a note article or hub page, or native awareness with no link), and routes the draft through editorial QC before production.
+- Step 3, hooks and long-form bridge. Have the AI assistant draft distinct hooks modeled on the structural mechanics (not copied text) of this week's outliers while strictly obeying the Step 1 voice contract; the marketing lead picks one (or one per planned slot), assigns its long-form destination or conversion bridge (for example, a note article or hub page, or native awareness with no link), and routes the draft through editorial QC before production.
 - Step 4, baseline and conversion review. After human approval and publishing, compare each piece's performance against the account's own rolling baseline (never against another account's vanity numbers) plus downstream long-form conversion signals; log what beat baseline, what fell below, and what rule should feed back into next week's hooks or the 2 to 4 week voice-system-builder review.
 
 Evidence discipline: every outlier entry requires an observable URL or archived record and a plain note on why it outperformed its own author's baseline. Every baseline comparison uses the team's own recorded historical numbers (or marks "first week, no baseline yet"). Never fabricate engagement metrics or conversion lifts.
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **4-Step Weekly Social Content Loop** (`weekly-social-content-loop`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Run a 4-step weekly social + long-form conversion loop: locked brand voice, outlier analysis, five hooks mapped to a long-form destination, and baseline + conversion review....):
+Before producing any final recommendation, diagnosis, or commitment with **4-Step Weekly Social Content Loop** (`weekly-social-content-loop`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Run a 4-step weekly social + long-form conversion loop: locked brand voice, outlier analysis, distinct hooks mapped to a long-form destination, and baseline + conversion review....):
 
 1. **Verified audience content consumption and search/topic demand**: Dated analytics, search/social topic data, customer questions, or reader feedback showing what the target buyer actually seeks (dated within 90 days).
 2. **Baseline owned-channel performance and conversion bridge**: Actual reach, engagement, click-through, and inquiry/lead conversion rates by format over the last 90 days.
@@ -66,7 +64,7 @@ Before producing any final recommendation, diagnosis, or commitment with **4-Ste
 
 - **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (90-day owned-channel performance pull, buyer-question/search-demand audit, competitor whitespace scan, and editorial capacity check). Never fabricate assumptions or output a final recommendation on unverified premises.
-- **Run-on:** this stop does not stop the run. Do the listed research yourself, list what is still unknown as assumed, and deliver (see "Run from whatever you are given").
+- **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
 ## F3 MANDATORY OUTPUT RULES
 
@@ -77,7 +75,7 @@ Field 1. Brand voice lock record (Step 1). The active brand voice contract carri
 
 Field 2. Outlier watch record (Step 2). This week's collected niche outlier posts across the brand's active social surfaces (X, LinkedIn, TikTok, Instagram), each entry carrying: platform, source URL or archived locator, observable metric vs. that author's typical baseline, the structural mechanic that worked (hook pattern, framing, or visual structure), and the target audience CEP it maps to. Unverified or unsourced outlier claims are recorded as excluded.
 
-Field 3. Five hooks, selection, and long-form bridge record (Step 3). The 5 hooks drafted by the AI assistant obeying Field 1's voice contract (numbered 1 to 5, citing which Field 2 outlier mechanic each adapts without copying text); the marketing lead's selected hook(s) with one-line reason; the assigned long-form conversion bridge (exact target note article, blog, or hub page and how the social piece connects to it, or explicitly marked "native awareness, no link"); and the production owner (in-house team or external agency partner).
+Field 3. Hooks, selection, and long-form bridge record (Step 3). The hooks drafted by the AI assistant obeying Field 1's voice contract (numbered in order, citing which Field 2 outlier mechanic each adapts without copying text); the marketing lead's selected hook(s) with one-line reason; the assigned long-form conversion bridge (exact target note article, blog, or hub page and how the social piece connects to it, or explicitly marked "native awareness, no link"); and the production owner (in-house team or external agency partner).
 
 Field 4. Baseline and conversion review record (Step 4). Performance of the prior week's published pieces compared against the account's own rolling baseline (impressions, saves/bookmarks, replies, engagement rate) plus downstream long-form conversion signals (hub visits, read-throughs, or inquiries where tracked, or marked "not instrumented"). Clear classification per piece (ABOVE BASELINE / AT BASELINE / BELOW BASELINE) with one concrete takeaway carried into next week's Step 2 and Step 3, plus any recurring voice or guardrail fix queued for the 2 to 4 week voice-system-builder upgrade cycle. If this is week 1, record "Week 1: baseline establishment run, no prior week to compare."
 
@@ -93,7 +91,7 @@ END OUTPUT SPEC
 
 - CL1. Does Field 1 lock the active brand voice contract (or record a first-week interview with voice-system-builder flagged as prerequisite) and target audience CEPs?
 - CL2. Does Field 2 record only sourced outliers with URLs/locators, structural mechanics, and CEP mapping?
-- CL3. Does Field 3 list 5 voice-compliant hooks without copying outlier text, record the marketing lead's pick, name the long-form conversion bridge (or native awareness), and assign the production owner?
+- CL3. Does Field 3 list voice-compliant hooks without copying outlier text, record the marketing lead's pick, name the long-form conversion bridge (or native awareness), and assign the production owner?
 - CL4. Does Field 4 compare published pieces strictly against the account's own rolling baseline plus long-form conversion signals (or mark Week 1 baseline run), and queue recurring voice fixes for voice-system-builder?
 - CL4a. Does Field 4 record the brand-name masking test on the last 10 published posts, with each post labeled discovery or decision and the masking result and action recorded?
 - CL5. Does Field 5 confirm downstream editorial QC handoff, list all open items, and keep the publication hold intact?
@@ -109,7 +107,7 @@ Only the F3 output in F8 layers. For monthly strategy-first calendar planning, u
 
 ## F7 Deviation classes
 
-D1 to D21 carried from the prevention pack and checked on every build. Line-specific: D9 binds on F5; D17 on any metric or conversion claim without a recorded baseline; D19 on the four steps and five hooks.
+D1 to D21 carried from the prevention pack and checked on every build. Line-specific: D9 binds on F5; D17 on any metric or conversion claim without a recorded baseline; D19 on the four steps and the source’s five-hook example. Size the actual hook set to the supported angles.
 
 ## F8 Reader layers
 
@@ -121,7 +119,7 @@ Check F3, F4, F5, F6, F8, the D sweep, and the F2 pin before delivery; record wi
 
 ## F10 Test hooks
 
-Verify with a worked weekly run for an in-house corporate marketing team running X + note conversion loops, confirming voice contract lock, sourced outliers, 5 compliant hooks with conversion bridge, and baseline review.
+Verify with a worked weekly run for an in-house corporate marketing team running X + note conversion loops, confirming voice contract lock, sourced outliers, compliant hooks with conversion bridge, and baseline review.
 
 ## F11 No leakage
 
@@ -137,7 +135,7 @@ This skill sits on social platforms (X, LinkedIn, TikTok, Instagram) and AI assi
 
 ## Procedure
 
-Lock or carry forward the brand voice contract and target CEPs (Field 1); collect this week's sourced category outliers and extract their structural mechanics (Field 2); draft 5 voice-compliant hooks with an AI assistant, record the lead's selection, and assign the long-form conversion bridge and owner (Field 3); after human-approved publishing, compare performance against the account's own rolling baseline and long-form conversion signals and feed recurring fixes back to voice-system-builder (Field 4); close with downstream editorial QC handoff and hold line (Field 5); run the F4 self-check.
+Lock or carry forward the brand voice contract and target CEPs (Field 1); collect this week's sourced category outliers and extract their structural mechanics (Field 2); draft voice-compliant hooks with an AI assistant, record the lead's selection, and assign the long-form conversion bridge and owner (Field 3); after human-approved publishing, compare performance against the account's own rolling baseline and long-form conversion signals and feed recurring fixes back to voice-system-builder (Field 4); close with downstream editorial QC handoff and hold line (Field 5); run the F4 self-check.
 
 ## Changelog
 - v0.2.2 (2026-12-29): Added the brand-name masking test to Field 4. The last 10 published posts are labeled discovery or decision, brand and product names and the logo are hidden, and each post is checked for a remaining reason to read.

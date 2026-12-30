@@ -1,5 +1,5 @@
 
-> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+> **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
 ## F1 Header block
 Canonical slug: obppc | Framework: OBPPC (Occasion, Brand, Package, Price, Channel) | Author credit: The Coca-Cola Company origin, Coca-Cola Hellenic (2011), in the exact form of the credit line prescribed in the Master section 2S | Skill version: v0.1.7 | Master: obppc Master v1.1 (v1.0 settled 2026-12-20; presentation amendment 2026-12-21); upload owed) | Master template of record: Framework Study Master v1.4.
@@ -99,7 +99,7 @@ Occasion: a specific consumption moment, defined tightly (held primary for the d
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `obppc` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-- **Run-on:** a missing picture does not stop the run. Deliver the full text and say the picture is missing.
+- **Run-on:** Keep drafting. Retry rendering and show the filled picture inline. Text alone leaves image delivery open.
 
 **Designed template specification (249-framework slide library):**
 - **Framework:** OBPPC (occasion, brand, pack, price, channel) / OBPPC（場面・ブランド・容器・価格・売り場）

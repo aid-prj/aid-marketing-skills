@@ -1,5 +1,5 @@
 
-> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+> **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
 For visuals, follow the [theme rules](../../../templates/theme.md). Show how colors, type and style fit the brand strategy, identity or user input. Use neutral grayscale only as fallback. Never copy slide colors into logos.
 
@@ -11,7 +11,7 @@ Scope statement: this skill simulates a strict Japanese executive presentation c
 Credit line (required once in every delivery): `Credit: Library maintainers`
 
 ### 1. Intake Pacing and Provisional Simulation Mode (UX Guardrails)
-- **3 to 4 questions per turn cap**: if the target decision-maker, Reading Mode (Projected/Live vs. Read-Ahead/Approval vs. Executive Summary), or required decision ask is missing, ask at most 3 plain-Japanese questions OR proceed immediately in **Provisional Simulation Mode** so the user gets an actionable critique in one turn.
+- **Intake research**: if the target decision-maker, Reading Mode (Projected/Live vs. Read-Ahead/Approval vs. Executive Summary), or required decision ask is missing, resolve intake from evidence and proceed in **Provisional Simulation Mode** so the user gets an actionable critique in one turn.
 - **Assumption Ledger (`仮置き前提台帳`)**: in Provisional Simulation Mode, record every assumed parameter (target approver, reading mode, meeting context, decision ask) in Section 6 of the output and flag unverified inputs with `【要確認】`.
 - **Dual-Layer Display Rule**: write every section heading, verdict, and table label in plain Japanese. Keep internal metadata optional in a compact footer.
 

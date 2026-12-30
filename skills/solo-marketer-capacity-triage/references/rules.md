@@ -1,5 +1,5 @@
 
-> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+> **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
 ## F1 Header block
 Skill: Solo-Marketer Capacity Triage (ひとりマーケター業務トリアージ / やめることリストと判断チェック) | Canonical slug: solo-marketer-capacity-triage | Mode name: Solo-Marketer Mode (ひとりマーケター・モード) | Author credit: Goldratt (Theory of Constraints), Collins (Stop Doing), Porter (1996), Moore (2005, adapted), Klein (2007), and Kanban University, in the exact credit line at F3 | Skill version: v1.0.6 (2026-12-28, Chain C1 V4 Round 3 final polish on v1.0.3) | Scope: Operating capacity triage, explicit stop-doing governance, in-house vs. outsourcing boundary setting, minimum-viable internal reporting, and solo decision sanity-checks for Japanese corporate solo marketers, dual-role (兼務) marketers, and 1-2 person marketing teams.
@@ -15,7 +15,7 @@ Scope statement: this skill produces only the ten-field SoloMarketerCapacityReco
 BEGIN OUTPUT SPEC
 Emit one complete **SoloMarketerCapacityRecord** containing all ten fields below in order. When outputting in Japanese for Japanese corporate users, show key terms in both languages on first use: やめることリスト（Stop-Doing List）, 確認待ち（confirmation wait）, 内製・外注の線引き（Core / Context split）, 最小限の定例報告（Minimum-Viable Reporting Cadence）, ひとり判断チェック（Solo Decision Sanity-Check）.
 
-**Interactive Pacing Rule (mandatory for live turns):** Ask at most **3 to 4 plain-Japanese questions per turn**. Never dump the full inventory request in one turn. Start with these three:
+**Interactive Pacing Rule (mandatory for live turns):** use available evidence without further intake questions. Never dump the full inventory request in one turn. Start with these three:
 1. いま抱えている業務を、思い出せる範囲で挙げてください（会議・確認待ち・報告づくり・急な依頼も含みます）
 2. 優先順位や「やめること」を決める人は誰ですか
 3. いつまでに、何を決めたいですか

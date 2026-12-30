@@ -1,6 +1,6 @@
 # Chain Router v6 Addendum: Brand-Safe Humor Gate for Chain 19 (C19 ユーモア投稿の安全ゲート追加)
 
-> **Run-on rule (2026-12-29):** the stops, holds and approval waits below do not stop a run. See Section 0R of [the chain router](./Marketer_Problem_Spectrum_Chain_Router_v6.md).
+> **Run-on rule (2026-12-29):** continue the working draft. Preserve the status of every hold, authorization and consent check. See Section 0R of [the chain router](./Marketer_Problem_Spectrum_Chain_Router_v6.md).
 
 **Document:** Chain_Router_v6_C19_Humor_Gate_Addendum
 **Date:** 2026-12-29 (JST)
@@ -47,7 +47,7 @@ Chain 19 exists to stop posts that read as AI-made or that draw cold, cynical, o
 **Stage 1H, humor safety gate (conditional: the draft is a humor, dry-wit, meme-format, or 大喜利 post for X, Threads, or another short social feed).** brand-safe-humor-and-meme-mechanics runs its Stage 0 evidence gate and its checking Stages 3 to 7 on the edited draft: Punch-Up-Only and off-limits check, Never Explain the Joke gate (including any self-reply), Word Economy and brand voice check, Evidence-Backed Emoji/Symbol Gate, and receipt and slot cap check. Skipped for every non-humor post, Note article, and page.
 
 - When the draft has not been written yet, the author may use the skill's Stage 1 and Stage 2 to draft candidates first, inside the owning chain (C5 or C6), and then enter C19 with the chosen draft. C19 itself still never drafts from nothing.
-- The skill's Brand Voice & House Style input is a generic slot. It is filled by the brand's own voice rules (for example from voice-system-builder). No brand-specific rule is written into this chain.
+- The skill's Brand Voice & House Style input is a generic slot. It is filled by the brand's own voice rules (for example from voice-system-builder). Carry the audience, voice and permitted targets from the accepted brief and dated evidence. Use the same audience in the reader and feed simulations. Test the actual references and language against the off-limits list, and omit symbols with unverified readings.
 
 ## 4. Handoff contracts
 

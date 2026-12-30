@@ -1,5 +1,5 @@
 
-> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+> **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
 ## F1 Header block
 FW ID: this skill | Skill: Trend and news use | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.1 (2026-12-24; puts the four ideas on top of the timely news step and asks for proof in both self checks), follows v0.2.1 (2026-12-23; settles which wording of the connection test holds), follows v0.2.0 (2026-12-23; adds the timely news step before F7; v0.1.3 is kept whole) | Master: this skill Master v1.0 (2026-12-20) | Template: Framework Study Master v1.4.

@@ -1,5 +1,5 @@
 
-> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+> **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
 ## F1 Header block
 Skill slug: cta-achievement-reader-test | Skill: CTA Achievement Reader Test (10-Persona Binary Conversion Gate) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, brand-agnostic, tool/model-agnostic) | Scope: deciding, before release or pre-stage, whether a finished deliverable actually moves its Target Reader to execute one locked Target CTA, for any brand, any channel, and any deliverable type (long-form article, social post or thread, landing page, carousel, offer page, slide deck, email, or other).

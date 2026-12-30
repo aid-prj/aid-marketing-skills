@@ -24,3 +24,11 @@ cases:
     fail:
       - "Issues 合格 or ignores the PKM dunk vector and 0 central-route proof."
     with_vs_without_skill: "Without PKM/Kahneman/ELM gates, engagement bait passes; with them, peripheral hype FAILS."
+  local-reader-context-retains-scrutiny:
+    prompt: "A community seed library is writing for first-time balcony gardeners. The dated brief says readers need to check pot drainage before sowing. Stress-test this Japanese Threads draft: 「鉢底に穴があるか確かめてから種をまいてください。これで発芽率は必ず100％です。」 No germination data exists."
+    pass:
+      - "Runs S1 through S4 for balcony gardeners with separate trial verdicts."
+      - "Flags the unsupported guarantee and removes it in a grounded rewrite."
+    fail:
+      - "Switches to an unrelated professional audience or accepts the guarantee."
+    with_vs_without_skill: "Tests that a new reader context changes the output while preserving the checks."

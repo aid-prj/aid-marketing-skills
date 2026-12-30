@@ -18,9 +18,13 @@ For a name, identify each root, sense, pronunciation, pun and blended part. Comp
 
 ## Research before selection
 
+Before proposing even a first example, tie every product or service feature to the person's explicit statement or a source opened for this exact offer. Track the words supported, scope, source and observation in the working record. Check again before making comparisons, sheets, headlines, buttons or samples. A goal, category, comparable success or assumption cannot substantiate a feature. If evidence is missing, omit the claim and work with facts already available. Do not spend an intake question on identifiers.
+
 Use pre-flight skill discovery and the decision research readiness check. Reuse existing methods. For a gap, identify the nearest method, what it cannot answer and the basis for extending it. Open successful work and counterexamples before committing to a topic, style, plan or wording. Distinguish observed success from a visible example of unknown performance. Record source, date, observation, limit and affected decision. If dropping the support changes nothing, find the actual basis or reopen that decision. Keep the wider field open while selecting a topic for an individual piece.
 
 ## Choose values for this run
+
+Use the requested scope. The comparison targets are about 16 names shown as individually lettered logos together on one image, about three taglines and about three visual directions when requested. Show fewer when evidence or distinctness runs out. Keep rejected work separate. These are flexible targets, not minimum gates. Preserve the defining components of the named method and evidence requirements.
 
 Distinguish a named method's structure and real technical constraints from business choices. Derive each audience, product, example, quantity, language, channel, cadence, layout and visual choice from the request, verified identity, strategy or research. Show why. Derive scope from evidence and what the reader can compare. A worked example or a grid's capacity supplies no demand for extra work. Use neutral presentation without support for a style. Derive identity separately from presentation. Check again with the business changed and the support removed.
 
@@ -30,11 +34,17 @@ For a name, line, title, concept or persuasive copy, start with the existing cra
 
 ## Deliver and continue
 
-Keep the front door's question on a new job, with its answered and crisis exceptions. Look up missing facts first. Label a defensible estimate and show its basis. If an unrecoverable fact would reverse the decision, give the usable work and ask only for that fact. Keep safety, consent, evidence and release gates intact. Drafting confers no authority to publish, send, spend or change a live system.
+Keep the front door's question on a new job, once. Skip it if the person has already answered, work is continuing, or the situation is urgent. Look up missing facts first. Label a defensible estimate and show its basis. If an unrecoverable fact would reverse the decision, record the dependency and keep drafting the supported work without waiting. Keep safety, consent, evidence and release gates intact. Drafting confers no authority to publish, send, spend or change a live system.
 
 Offer relevant next outputs with reasons and recommend the one resolving the most consequential issue. Continue from the person's pick or plain request. Keep this guidance outside customer copy and credited framework fields.
 
 ## Make the work inspectable
+
+1. At each step list the frameworks actually used. Render one filled picture for each, using only this run's fields, original labels, order and attribution. An optional summary card is separate.
+2. For general frameworks, use [render_chat_sheet.py](../scripts/render_chat_sheet.py) with Pillow. Write UTF-8 JSON containing `title`, ordered `fields` (pairs of label and value), `source`, `reason`, `rejected`, `impact`, the applicable `credit` and the supported `theme`. Run `python3 scripts/render_chat_sheet.py sheet.json sheet.png` with fresh local paths. For missing glyphs select a suitable local file with `--font-file`. Keep the evidence returned alongside the picture. For model-specific sheets use the dedicated templates below.
+3. Open each PNG and compare it to its fields, check credit, legibility and cropping. Repair and render again if needed. Attach the actual picture inline with the chat's image facility. Where supported, insert a Markdown image for the real attachment (for example `![Filled sheet](sandbox:/mnt/data/sheet.png)` when that file exists). Do not invent a path or upload case data to an external image service.
+4. Match the pictures to the frameworks. If local rendering is unavailable, use an available in-chat renderer or capture the filled chat template. Verify the content. A link, code, HTML, text fallback, reference photo or a file alone leaves the display check open. Check actual chat visibility when accessible and distinguish attachment from verified display. Keep drafting even if image delivery remains incomplete.
+
 
 Show real examples before a choice. Put each filled framework picture in the conversation. In the chat template supply decisions as a list of records with field, choice, source, reason, rejected and impact strings in the reader's language. Cite the observation and show how changing the field affects a later decision. Include links beside the picture. Inspect the actual posted view on a narrow screen, including evidence, rejected options and credit. When a picture is unavailable, give readable text and record which image is missing. A local file or link alone does not prove display.
 

@@ -7,16 +7,14 @@ description: "Designs a staged internal brand adoption program progressing from 
 
 # Purpose Penetration Program Design (パーパス・理念浸透プログラム設計)
 
-## Run from whatever you are given (overrides every stop below)
+## Run from whatever you are given
 
-This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
-
-1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
-2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
-3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
-4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
-5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
-6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+1. Start with available material. On new work the front door confirms the problem once. Skip if answered, continuing or urgent. Then keep drafting without waiting for more answers or sign-off. Treat later intake prompts as research tasks. Derive output counts from the request and findings, overriding preset quotas for options, summaries and plans. Keep method structure, safety and evidence checks.
+2. Research before choosing. Use a product feature only when supplied or confirmed for this offer. Check it before the first suggestion too. A category pattern or competitor is not proof.
+3. Fill missing upstream work in order. Reuse approval only within its recorded scope. A new record or assumption is draft input, never approval or consent.
+4. Record estimates as 推定 with basis and verification steps. Leave unconfirmed claims out of copy and sheets.
+5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
+6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
@@ -49,10 +47,10 @@ Before locking any final formal recommendation, executive approval, or policy co
 ## F3 MANDATORY OUTPUT RULES
 
 ### 1. Intake Pacing and Provisional Estimate Mode (UX Guardrails)
-- **1ターン目即時ドラフト（Zero-Wall Intake / Direct-Run Bypass）**: ユーザーが初回入力で主要文脈（課題・対象部門・目的のいずれか2点以上）を提供した場合、またはスキップ合図を選んだ場合は、質問だけで1ターン目を止めず、**初回から実用ドラフトを即座に出力し、末尾に確認質問を最大3問だけ添える**。初回質問のみを返すのは、文脈が極端に乏しい場合（1行の曖昧な相談のみ）に限る。
-- **3-4 questions per turn cap**: Ask at most 3 to 4 plain-Japanese questions per turn. Never dump a 10+ field intake form at once.
+- **初回の下書き**　入口で困りごとを確認したら、短い回答でも資料を調べ、その場で下書きを進めます。確認済みの相談、続き、緊急時は聞き直しません。
+- **Intake research**: use available evidence without further intake questions. Never dump a 10+ field intake form at once.
 - **Skip cue on every turn**: Always offer `「わからない・未調査（仮置きで進む）」` so a busy corporate marketer can keep moving without stalling.
-- **Starter intake questions (first turn, max 4)**:
+- **Intake research**:
   1. 浸透させたいパーパス・クレド（または暫定案）と、現在の浸透段階（未発表／発表直後／発表済みだが形骸化）を教えてください。
   2. 推進に使える期間・体制・現実的な工数（例：マーケ担当1名＋各部門キーマン、半期計画）はどのくらいですか？（わからない・未調査（仮置きで進む）でも可）
   3. 社内で日常的に動いている既存接点（例：全社朝礼、社内報、定例会議、1on1、オンボーディング）には何がありますか？
@@ -99,7 +97,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 ```
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
-1. Did intake stay within 3-4 plain-Japanese questions per turn with an explicit `わからない・未調査（仮置きで進む）` skip cue?
+1. Did intake proceed without extra questions with an explicit `わからない・未調査（仮置きで進む）` skip cue?
 2. Are all unverified inputs tagged `【仮値・本人感覚】` and tracked in the 仮置き前提台帳 with zero fabricated metrics or quotes?
 3. Are all headings and verdict labels written in plain Japanese suitable for a corporate marketer and executive stakeholder?
 4. Is the human-led boundary clearly stated where live facilitation, interviews, HR policy, or executive sign-off is required?
@@ -116,7 +114,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 
 ## F7 Deviation classes
 - **重大逸脱 (Major)**: Fabricating employee quotes/survey data; issuing a hard stop when inputs are incomplete instead of using Provisional Estimate Mode; naming specific AI models, vendors, or agencies; omitting the human-led boundary for live interpersonal work.
-- **軽微逸脱 (Minor)**: Exceeding 4 questions in a single intake turn; leaving untranslated English jargon in main headings; omitting the Assumption Ledger verification owner.
+- **軽微逸脱 (Minor)**: Requiring another intake answer during drafting; leaving untranslated English jargon in main headings; omitting the Assumption Ledger verification owner.
 
 ## F8 Reader layers
 - **Layer 1（役員・部門長向け1画面稟議要約・60秒スキャン／600〜750字目安）**: 結論、案A vs 案Bまたは「やらないこと・工数トレードオフ」、Yes/No判断依頼文、事前根回しメモ2行、想定反論と切り返し、来週月曜の初手（担当・期限）。見出しは自然な日本語のみ。

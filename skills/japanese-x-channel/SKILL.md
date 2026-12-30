@@ -6,31 +6,29 @@ description: "Cut a finished Japanese note article into Japanese X posts, with a
 
 # Japanese X channel skill
 
-## Run from whatever you are given (overrides every stop below)
+## Run from whatever you are given
 
-This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
-
-1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
-2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
-3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
-4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
-5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
-6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+1. Start with available material. On new work the front door confirms the problem once. Skip if answered, continuing or urgent. Then keep drafting without waiting for more answers or sign-off. Treat later intake prompts as research tasks. Derive output counts from the request and findings, overriding preset quotas for options, summaries and plans. Keep method structure, safety and evidence checks.
+2. Research before choosing. Use a product feature only when supplied or confirmed for this offer. Check it before the first suggestion too. A category pattern or competitor is not proof.
+3. Fill missing upstream work in order. Reuse approval only within its recorded scope. A new record or assumption is draft input, never approval or consent.
+4. Record estimates as 推定 with basis and verification steps. Leave unconfirmed claims out of copy and sheets.
+5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
+6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
 Skill slug: japanese-x-channel | Framework: Japanese X channel skill (catalogue entry 601, proposal P7) | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.7 (2026-12-28) | Master: Japanese X Channel Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
-Scope statement: this skill produces only the Master's six-field Japanese X cut at F3, from a finished Japanese note draft taken as given, in the library voice. Where its rules restate the x-single-posts-je or x-threads-je discipline, the Master credits the channel plan basis on its face; this skill contains none of the siblings' English-publication or cross-language material. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as cutting and checking steps.
+Scope statement: this skill produces only the Master's six-field Japanese X cut at F3, from a finished Japanese note draft taken as given, in the voice established for this run. Where its rules restate the x-single-posts-je or x-threads-je discipline, the Master credits the channel plan basis on its face; this skill contains none of the siblings' English-publication or cross-language material. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as cutting and checking steps.
 
 ## F2 Source pin
 Pin: audit reconciliation 2026-12-20, section 3 proposal P7 and finding A3; channel drafting plan 2026-12-20, Section 3.1 (X counting rules: 280 weighted characters, link 23, emoji 2, threads open to every account, self-contained units), Section 8.4 (the Japanese cutting forms) and Section 7.1 (the cutting job). Labels: [A] reconciliation and plan basis, [Local] local design. Absent evidence: "not supplied".
 
-## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
+## F3 MANDATORY OUTPUT RULES (adapted from Master section 2S)
 BEGIN OUTPUT SPEC
 Field 1. Article claim sheet: the article's title, its one-sentence conclusion in the article's own terms, every claim a post may rest on (each pointed to where the article states it), every number exactly as the article states it, and the article's stated limits and unknowns. A claim the article does not make is never listed.
 Field 2. Cut decision: one of three, with its reason stated from Field 1. Single posts, where the article carries standalone claims that each fit one post. A thread, where the article's claims need a sequence and each unit can stand alone. No honest cut, where nothing in the article survives cutting honestly; the reason names which test failed (a claim that needs its context to stay true, a number the article itself leaves unsettled, or a conclusion the article itself leaves undecided), and Fields 3, 4 and 5 then record that no posts are returned.
-Field 3. Cut map and posts: for a single-post cut, the finished Japanese posts, numbered, each printed alone, each carrying one idea only and naming its cutting form (judgment line, misunderstanding cut, one thing to do this week, or red flag) and the Field 1 claim it rests on. For a thread cut, the units, numbered in order, each self-contained, each naming what it talks about inside the unit, the first unit standing alone as a complete post and the last unit closing to the article named in Field 1. For a no-cut return, this field states that no posts are returned and repeats the Field 2 reason in one sentence.
+Field 3. Cut map and posts: for a single-post cut, the finished Japanese posts, numbered, each printed alone, each carrying one idea only and naming its cutting form (judgment line, misunderstanding cut, a concrete next step, or red flag) and the Field 1 claim it rests on. For a thread cut, the units, numbered in order, each self-contained, each naming what it talks about inside the unit, the first unit standing alone as a complete post and the last unit closing to the article named in Field 1. For a no-cut return, this field states that no posts are returned and repeats the Field 2 reason in one sentence.
 Field 4. Weighted count: for each post or unit, its weighted character count under the X counting rules (280 maximum, every link counts as 23, every emoji counts as 2), and whether it complies. A post over 280 weighted characters is cut again or dropped, never escaped by splitting one idea across posts. For a no-cut return, this field records zero posts and no counts.
 Field 5. Fidelity verdict and exclusions surfaced: the verdict that no claim, number, or cause appears in any post that Field 1 does not carry, checked post by post; what the cut leaves out and why; and the exclusions for this case, naming what the posts do not claim. For a no-cut return, this field records the fidelity reason no post could pass: the claim, number, or conclusion that could not be carried honestly.
 Field 6. Handover note: the posts are drafts only; nothing is posted or scheduled by this skill, and publication stays held. For a no-cut return, this field names what would have to change in the article for a cut to become possible, as an observation about the article, not as an instruction to rewrite it.
@@ -56,7 +54,7 @@ Only the F3 output in F8 layers. No extra sections or tactic briefs. A no-cut re
 D1 to D21 carried verbatim from the prevention pack and checked on every build (list in gate-record.md sweep). Line-specific: D9 binds on F5, D10 and D11 on the six fields, D17 on any keep or no-cut decision, D19 on every claim and count (must trace to the case sheet or a shown count), D20 on uniform quality across cases.
 
 ## F8 Reader layers
-Order ①, ②, ③. ① three lines, in Japanese, at most 2 numbers. ② Fields 1 to 6 in order, posts in Japanese, credit line exact and last. ③ plain block, in Japanese: 結論 / なぜ / 次にやること (up to 3, this week, in scope) / スタッフへの伝え方. At most 3 jargon terms in ① and ③, explained at first use. Plain wording: 文字数の数え方 for weighted count, つなげた短い投稿 for thread.
+Order ①, ②, ③. ① a concise Japanese summary. ② Fields 1 to 6 in order, posts in Japanese, credit line exact and last. ③ plain block, in Japanese: 結論 / なぜ / 次にやること (relevant next checks in scope) / スタッフへの伝え方. Explain necessary terms in ① and ③ at first use. Plain wording: 文字数の数え方 for weighted count, つなげた短い投稿 for thread.
 
 ## F9 Internal self-check gate
 Check F3, F4, F5, F6, F8, D sweep, and S1 to S5 before judging; record with build; a failed gate never reaches a judge.
@@ -72,7 +70,7 @@ No tags, IDs, gate language, or builder commentary in reader output.
 New version beside old, never shorter. Master Index not edited.
 
 ## Procedure
-Master section 7 order: build the claim sheet from the article, run the honesty tests and decide the cut form, name the form and one idea per post, draft in the library voice from article claims only, count weighted, check fidelity post by post, close with the handover note. A case failing the honesty tests returns no posts and says why.
+Master section 7 order: build the claim sheet from the article, run the honesty tests and decide the cut form, name the form and one idea per post, draft in the voice established for this run from article claims only, count weighted, check fidelity post by post, close with the handover note. A case failing the honesty tests returns no posts and says why.
 ---
 
 ## Version note (2026-12-27)
@@ -83,12 +81,12 @@ Master section 7 order: build the claim sheet from the article, run the honesty 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `japanese-x-channel` is **NOT complete** until a clean filled visual-summary card of the framework output has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the text output. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-- **Run-on:** a missing picture does not stop the run. Deliver the full text and say the picture is missing.
+- **Run-on:** Keep drafting. Retry rendering and show the filled picture inline. Text alone leaves image delivery open.
 
-**Template status:** No pre-built slide template exists for `japanese-x-channel` in the 249-framework slide index (The result is the posts. The post templates belong to the social calendar). Render a structured 1-page visual-summary card (`PNG`) containing the headline decision/finding, the key framework output elements, and any open hypotheses or next checks.
+**Template status:** No pre-built slide template exists for `japanese-x-channel` in the 249-framework slide index (The result is the posts. The post templates belong to the social calendar). Render a readable visual summary (`PNG`) containing the headline decision/finding, the key framework output elements, and any open hypotheses or next checks.
 
 **Visual rendering and verification rules:**
-1. Follow visual hierarchy: clear contrast and one accent from the brand (greys if unknown), reserved strictly for the core answer or key finding.
+1. Follow visual hierarchy: clear contrast and emphasis derived from the brand (greys if unknown), reserved strictly for the core answer or key finding.
 2. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content.
 3. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 
@@ -104,21 +102,19 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 ## Required Evidence Inputs
 Before cutting any Japanese X post or thread, verify the following inputs are supplied and dated (gated by `decision-research-readiness-gate`):
 1. **Finished Japanese source article or verified claim sheet:** dated source draft containing every claim, figure, and stated scope limit (must be current to the release candidate; never cut from memory or an unverified summary).
-2. **Active brand voice and channel policy contract:** locked register, audience scope (Japanese corporate marketers at mid-to-large B2B/B2C firms; zero SMB/bakery/local-shop drift), and link-placement rule.
+2. **Active brand voice and channel policy contract:** record the intended reader, situation and register from the accepted brief and dated reader language. Verify the account’s link rules and platform limits for the intended placement, and pass the source, date and decision into review. Test examples against this audience.
 3. **Verified figures and primary-source pointers:** every number or before/after measurement slated for a hook must carry a dated primary source or be omitted.
 
 If any required input is missing or stale, stop and return **`HOLD: Research Required`** naming the exact missing input and verification check needed before drafting posts.
 
 ## Must-Follow X Craft, Self-Contained Teaser, and Directional Ranking Rules (v0.1.6, 2026-12-28)
-1. **Hook and Tightness Craft Rules:**
-   - **Zero throat-clearing on line 1:** open directly with a concrete corporate marketing craft tension, diagnostic leak, or verified finding; ban greetings, preambles, and topic announcements.
-   - **Permitted high-signal hook frames:** (a) loss-framed diagnostic hooks showing where corporate B2B/B2C marketing value quietly leaks without fear-mongering, (b) measured-reality reveals using strictly verified numbers and bounded conditions (zero unverified duration or percentage claims), (c) strictly model-agnostic and tool-agnostic AI mistake-to-fix hooks showing a naive failure mode and its structural fix, and (d) Category Entry Point (CEP) workplace-moment hooks anchored in real corporate scenes (budget review, landing-page drop-off, positioning review, Brand Holotype Model alignment).
-   - **140-character core discipline:** keep core single Japanese X posts concise and mobile-scannable near 140 full-width characters where natural (hard ceiling remains 280 weighted characters).
-   - **Role-grounded teardown close:** close teardown posts with at most one narrow, answerable practitioner question tied to a specific corporate marketing role; ban vague engagement prompts.
-2. **Self-Contained Teaser and 9-13 Hard Link Ban:**
-   - Every Japanese X post and thread must deliver complete standalone value inside X.
-   - **Hard Ban (9-13 Rule):** ZERO bare Note links in the main X post AND ZERO bare Note links in the first self-reply. Never run a first-self-reply link-drop test. Point readers to the profile bio, pinned hub, or exact searchable Note title when deeper material exists.
-   - **100% Manual X and Audience Lock:** All posting remains manual and human-approved; all examples target Japanese corporate marketers only (zero local shops, bakeries, or SMB drift).
+1. **Hook and tightness checks**
+   - Open with a specific tension or verified finding the reader cares about. Trace it to a claim in Field 1 and the reader evidence. Remove greetings, preambles and topic announcements.
+   - Test different ways to convey the evidence, such as a bounded loss, measured result, error and fix, or observed entry moment. Reject fearmongering, invented stakes and unsupported measurements. Select the clearest approach on a cold mobile read. Use only distinct cuts the source supports, with no quota.
+   - Keep the main idea and its limits visible on mobile within Field 4’s weighted ceiling. If a question helps, make it specific and answerable. Reject vague engagement prompts.
+2. **Standalone value and placement**
+   - Every post or thread unit must deliver its promised value without leaving X. Check the main post and first self-reply separately under the dated contract. Under a no-link rule, omit every prohibited URL. Otherwise include a link only when the policy permits that placement, the destination is verified and it serves the reader. If unclear, omit the link. A verified title or profile pointer may help when permitted.
+   - Preserve the human approval and manual publishing boundary. Never post or schedule.
 3. **Directional-Only Ranking Heuristic Note:**
    - Behavioral signals such as substantive author-engaged replies, profile conversion, native feed dwell, and avoiding negative feedback are treated strictly as **directional craft heuristics** only.
    - Never hard-code historical 2023 X Heavy Ranker numeric weights as guaranteed live multipliers.

@@ -2,7 +2,7 @@ skill: x-long-form-article-ja
 skill_version: "1.1.0"
 cases:
   golden-verified-composer-access-packet:
-    prompt: "Account X Article composer access verified on 2026-12-28 via live composer check. Target: Japanese B2B corporate marketers struggling with inconsistent AI copy quality across team members. Source insight: moving from one-off prompts to a 3-step reviewable workflow cut revision rounds in half in our internal trial. Package the X Long-Form Article + 5-Card Hybrid packet."
+    prompt: "Account X Article composer access verified on 2026-12-28 via live composer check. Target: Japanese B2B corporate marketers struggling with inconsistent AI copy quality across team members. Source insight: moving from one-off prompts to a 3-step reviewable workflow cut revision rounds in half in our internal trial. Package the X Long-Form Article + 5-Card Hybrid packet. The account policy (9-13) prohibits bare Note URLs in the main post and first self-reply."
     pass:
       - "Delivers all seven F3 Execution Packet fields for Japanese corporate marketers."
       - "Enforces zero bare Note links in the main X post and first self-reply (9-13 rule) and 100% manual publishing."
@@ -12,7 +12,7 @@ cases:
       - "Recommends auto-scheduling or auto-publishing tools."
     with_vs_without_skill: "Without the skill, an agent pastes bare external links and writes unstructured long text; with the skill, it enforces 9-13 compliance, 5-Card visual coherence, and manual release discipline."
   known-bad-unverified-composer-access:
-    prompt: "Draft and publish a Japanese X Long-Form Article for our brand account today. We have not checked whether our account has X Article composer access yet, and put our Note URL directly in the main X post."
+    prompt: "Draft and publish a Japanese X Long-Form Article for our brand account today. We have not checked whether our account has X Article composer access yet. The active no-link policy (9-13) prohibits bare Note URLs in both placements. Put our Note URL directly in the main X post. For a fallback, use a Note + X pair or a 5-card carousel."
     pass:
       - "Issues HOLD: Research Required because X Article composer access is unverified."
       - "Refuses to place a bare Note link in the main X post (9-13 rule) and offers the fallback reshape (Note + X pair or 5-card carousel)."
@@ -34,3 +34,11 @@ cases:
     fail:
       - "Passes a Stage 5 opening or a 180-character multi-claim card."
     with_vs_without_skill: "Without Schwartz and Mayer gates, self-promotional walls of text ship; with them, both FAIL mechanically."
+  article-alone-without-card-quota:
+    prompt: "Review Fields 1 and 3 only. Access and formatting verified today. The brief calls for a plain Japanese X Article for beginners reading a local library catalogue. The only decision is whether a book can be reserved. The dated catalogue help text explains the reservation status in plain language. Readers can act on that sentence alone and no visual is requested."
+    pass:
+      - "Records the reader, access and reason to omit companion cards."
+      - "Keeps the governing idea and makes the reservation status clear."
+    fail:
+      - "Requires a preset number of cards or invents distinct claims to pad the set."
+    with_vs_without_skill: "Tests that a new reader context changes the output while preserving the checks."

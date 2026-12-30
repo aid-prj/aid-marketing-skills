@@ -6,16 +6,14 @@ description: "Connect a business objective to brand meaning and 4P using the Str
 
 # Strategic Syntax Model
 
-## Run from whatever you are given (overrides every stop below)
+## Run from whatever you are given
 
-This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
-
-1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
-2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
-3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
-4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
-5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
-6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+1. Start with available material. On new work the front door confirms the problem once. Skip if answered, continuing or urgent. Then keep drafting without waiting for more answers or sign-off. Treat later intake prompts as research tasks. Derive output counts from the request and findings, overriding preset quotas for options, summaries and plans. Keep method structure, safety and evidence checks.
+2. Research before choosing. Use a product feature only when supplied or confirmed for this offer. Check it before the first suggestion too. A category pattern or competitor is not proof.
+3. Fill missing upstream work in order. Reuse approval only within its recorded scope. A new record or assumption is draft input, never approval or consent.
+4. Record estimates as 推定 with basis and verification steps. Leave unconfirmed claims out of copy and sheets.
+5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
+6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
@@ -38,7 +36,7 @@ Source basis: Daisuke Otobe, 『ブランディングの文法』 (Sendenkaigi, 
 
 ### Failure Behaviour
 
-If any required evidence input is missing, undated, or contradicts the locked Brand Holotype Model, stop and output `HOLD: Research Required` naming the exact missing evidence slots and the specific questions needed to proceed. Never fabricate headcount, frequency, or resource claims.
+If any required evidence input is missing, undated, or contradicts the locked Brand Holotype Model, mark only the affected decision `HOLD: Research Required`. Name the missing evidence slots and specific research questions. Research them and continue a supported working draft. If the Brand Holotype Model is still to be built, record that dependency, proceed with the available facts and recheck after building it. A provisional model never counts as approval. Never fabricate headcount, frequency, or resource claims.
 
 ## Core Rules
 
@@ -72,7 +70,7 @@ If any required evidence input is missing, undated, or contradicts the locked Br
 
 ## Procedure
 
-1. **Validate inputs and select mode** (New Brand, Annual Plan, or Upward Discovery). Issue `HOLD: Research Required` if required evidence is missing.
+1. **Validate inputs and select mode** (New Brand, Annual Plan, or Upward Discovery). Flag any decision missing required evidence as `HOLD: Research Required` and proceed as above.
 2. **Step 1 - Confirm SMAC Objective (pp. 129-130):** verify Specific, Measurable, Achievable, and Consistent criteria against higher-level corporate goals.
 3. **Step 2 - Reinterpret Objective into Consumer Units (pp. 130-131, 139-140):** generate at least two alternative consumer-unit paths (Benefit Attractiveness x Target Headcount x Frequency) plus any Market Creation shift (WHERE) that raises relative value.
    - Ask: "The project succeeded and the goal was met. What happened?" Describe the future success as already done, then restate the goal in people, times of use or price. Each restatement is a candidate strategy; set out several (the book suggests three to five) so they can be compared (Chapter 3).

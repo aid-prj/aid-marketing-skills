@@ -1,5 +1,5 @@
 
-> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+> **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
 ## F1 Header block
 
@@ -97,6 +97,8 @@ Aligned the title version (previously stale v0.1.0) to v0.1.4 and added a 3-item
 ---
 
 ## Terminal output: Dual-Mode Markdown Default + Optional Visual Summary Card (PNG) / 最終出力：Markdown標準出力＋任意ビジュアル要約カード（PNG）
+
+These modes cover the memo and any additional summary only. Each framework used still requires its filled picture inline. Text completion applies only to the memo. Continue urgent work even if image delivery remains open.
 
 **DUAL-MODE OUTPUT RULE (TEXT-FIRST DEFAULT / 標準完了条件):**
 - **Default (Text-First Editorial Mode):** A run of `stop-ai-slop-jp` is **complete** once the repaired Japanese draft and findings log are delivered in copy-pasteable Japanese Markdown.

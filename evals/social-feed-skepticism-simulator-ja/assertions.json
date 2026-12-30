@@ -95,6 +95,36 @@
           "Petty"
         ]
       }
+    },
+    "local-reader-context-retains-scrutiny": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Runs S1 through S4 for balcony gardeners with separate trial verdicts.",
+          "Flags the unsupported guarantee and removes it in a grounded rewrite."
+        ],
+        "fail_if_any_true": [
+          "Switches to an unrelated professional audience or accepts the guarantee."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "発芽",
+          "100",
+          "差し戻し",
+          "要修正"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "A reviewer checks audience fit, evidence and scope."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Audience check",
+          "S1",
+          "S4"
+        ]
+      }
     }
   }
 }

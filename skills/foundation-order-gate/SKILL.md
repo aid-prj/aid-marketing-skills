@@ -8,20 +8,18 @@ description: "Checks, before any brief, outline, or draft, that the foundation e
 
 When a layer is missing, save the paused step and produce that layer in this reply, using current evidence and preserving accepted fields. Show the filled working sheet, what supports it and what remains open. Recheck and resume the requested work where permitted. A list of missing documents alone leaves this step unfinished. Distinguish approval of a direction from approval of related details, wording or release. See [run evidence](../../docs/run-evidence.md).
 
-## Run from whatever you are given (overrides every stop below)
+## Run from whatever you are given
 
-This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
-
-1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
-2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
-3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
-4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
-5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
-6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+1. Start with available material. On new work the front door confirms the problem once. Skip if answered, continuing or urgent. Then keep drafting without waiting for more answers or sign-off. Treat later intake prompts as research tasks. Derive output counts from the request and findings, overriding preset quotas for options, summaries and plans. Keep method structure, safety and evidence checks.
+2. Research before choosing. Use a product feature only when supplied or confirmed for this offer. Check it before the first suggestion too. A category pattern or competitor is not proof.
+3. Fill missing upstream work in order. Reuse approval only within its recorded scope. A new record or assumption is draft input, never approval or consent.
+4. Record estimates as 推定 with basis and verification steps. Leave unconfirmed claims out of copy and sheets.
+5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
+6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
-**In this skill:** build a missing, stale or provisional layer now by running that layer's own skill, in order (Strategy, Canonical Quadrant, Brand Holotype Model, Perception Flow Model, brief), with no approval between layers. Write the objective and scoring anchors yourself before drafting. Then return `GO` and name what was built and assumed. This replaces the line that says never to invent a missing layer.
+**In this skill:** Build each missing, stale or provisional layer with its own skill in order (Strategy, Canonical Quadrant, Brand Holotype Model, Perception Flow Model, brief). Write the objective and scoring anchors before drafting. Report what was built and assumed. Assess GO on the actual evidence. Continue drafting separately from clearance.
 
 ## Inputs / Outputs / Failure behaviour
 
@@ -32,7 +30,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 - A pass or fail for the foundation order, and whether the brief carries one STAC objective tied to a Perception Flow stage and exactly one Target CTA.
 
 **Failure behaviour**
-- If an upstream layer is missing or out of order, stop before the brief, outline, or draft.
+- For a missing or out-of-order layer, build the prerequisite first and resume working drafts. Keep actual clearance pending.
 - If the objective is missing or not testable, fail the gate and name the missing part.
 
 ## F1 Header block
@@ -104,7 +102,7 @@ BEGIN OUTPUT SPEC
 |---|---|---|
 | GO | Layers 1 to 4 present and current, and the brief objective meets Step 2 and Step 3 | The brief or drafting stage proceeds. |
 | GO (objective inferred) | As GO, but the objective was inferred | Proceeds, with the inferred objective and its reason recorded in the brief and passed to scoring. |
-| HOLD: Foundation Missing | A layer is missing, stale, or provisional | No brief, outline, or draft is written. Name the missing layer, the record that should hold it, and the stage that produces it. Resume at the paused stage once the layer is locked. |
+| HOLD: Foundation Missing | A layer is missing, stale, or provisional | Record the missing layer, its record and producing stage. Build it and resume a working draft. Hold release until verified and approved. |
 | HOLD: Objective Not Testable | The foundation is present, but the objective cannot be put in the required format, names no Perception Flow Model stage, or has no pass criteria, and cannot be inferred | Return to the brief stage to write the objective. |
 | HOLD: Scoring Criteria Not Locked | Dimensions or anchored levels are not written before drafting | Write and lock them before drafting. |
 

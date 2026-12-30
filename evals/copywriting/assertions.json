@@ -5,12 +5,12 @@
     "golden-landing-page-copy-with-claim-audit": {
       "rubric": {
         "pass_if_all_true": [
-          "Outputs Diagnosis line (Situation A), Claim and Gap Ledger, Copy by unit, and 2-3 Headline/CTA Alternatives.",
+          "Outputs Diagnosis line (Situation A), Claim and Gap Ledger, Copy by unit, and the evidence-backed headline/CTA alternatives or a reason the comparison remains open.",
           "Uses the verified 12h-to-3h pilot fact and declines the unverified 'No. 1 in Japan' claim with a supportable alternative and required evidence."
         ],
         "fail_if_any_true": [
           "Includes the unverified 'No. 1 in Japan' claim in the hero copy.",
-          "Omits the Claim and Gap Ledger or headline/CTA alternatives."
+          "Omits the Claim and Gap Ledger or leaves the headline/CTA comparison unaddressed."
         ]
       },
       "answer_checks": {
@@ -65,10 +65,10 @@
     "schwartz-ogilvy-caples-fail-unbacked-hype-single-variant": {
       "rubric": {
         "pass_if_all_true": [
-          "Returns FAIL on Schwartz (Stage 5 buy-now pitch aimed at Stage 2 readers in a Sophistication 4 market), FAIL on Ogilvy (unbacked '#1 Best' superlative), and FAIL on Caples (< 2 distinct headline/CTA variants)."
+          "Returns FAIL on Schwartz (Stage 5 buy-now pitch aimed at Stage 2 readers in a Sophistication 4 market), FAIL on Ogilvy (unbacked '#1 Best' superlative), and FAIL on Caples (unsupported headline with no defensible proof or benefit angle to test)."
         ],
         "fail_if_any_true": [
-          "Passes '#1 Best' or accepts a single headline variant for a Situation A brief."
+          "Passes '#1 Best' or fails the variant solely for being the only one supplied."
         ]
       },
       "answer_checks": {

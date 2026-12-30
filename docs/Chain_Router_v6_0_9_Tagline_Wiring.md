@@ -1,6 +1,6 @@
 # Chain Router v6.0.9: Connecting Taglines to Brand Definition and Strategy Changes
 
-> **Run-on rule (2026-12-29):** the stops, holds and approval waits below do not stop a run. See Section 0R of [the chain router](./Marketer_Problem_Spectrum_Chain_Router_v6.md).
+> **Run-on rule (2026-12-29):** continue the working draft. Preserve the status of every hold, authorization and consent check. See Section 0R of [the chain router](./Marketer_Problem_Spectrum_Chain_Router_v6.md).
 
 **Document:** Chain_Router_v6_0_9_Tagline_Wiring
 **Date:** 2026-12-29 (JST)
@@ -33,7 +33,7 @@ Front-door Row 9A handles the question about an existing tagline or customer-fac
 
 In the living-doc dependency cascade (Router Section 4C), locked taglines and customer-facing slogans are Tier 2 items that depend on `strategy-and-target-lock.md`, `brand-holotype-lock.md`, and `pfm-lock.md`. Their Originating Process is **`tagline` v0.1.5 Revalidation Mode**.
 
-This mode checks that the brand sheet and Perception Flow are current, compares the old and current customer benefits, and tests the existing line alongside new candidates. It gives the owner a ranked shortlist of 3 with one recommendation and never declares a winner. The owner chooses. Until the owner chooses, the tagline is on hold and is not used in new deliverables. An existing line is replaced only after independent review and owner approval.
+This mode checks that the brand sheet and Perception Flow are current, compares the old and current customer benefits, and tests the existing line alongside new candidates. It gives the owner a ranked shortlist of about three supported lines with one recommendation and never declares a winner. The owner chooses. Until the owner chooses, the tagline is on hold and is not used in new deliverables. An existing line is replaced only after independent review and owner approval.
 
 ## 4. Where the changes are
 

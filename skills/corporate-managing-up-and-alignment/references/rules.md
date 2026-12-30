@@ -1,5 +1,5 @@
 
-> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+> **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
 For visuals, follow the [theme rules](../../../templates/theme.md). Show how colors, type and style fit the brand strategy, identity or user input. Use neutral grayscale only as fallback. Never copy slide colors into logos.
 
@@ -29,7 +29,7 @@ Field 2. Mutual-Expectations and Early-Involvement Contract:
   - Alignment cadence: specify the recurring upward review rhythm (frequency, length, format calibrated to Field 1 workstyle, pre-read lead time, and separation of FYI updates from decision items).
   - Upward visibility item (Wilding, visibility without boasting): name which verified results are reported upward, at what rhythm, credited to the team and tied to the executive KPIs in Field 1, so budget reviews rest on results the executive has already seen.
   - Pre-meeting sequence (事前相談 / nemawashi): (1) align the peer nemawashi targets named in Field 1, (2) hold the alignment or decision meeting, (3) circulate the ringi via `one-page-memo` when a formal decision is required. Name who is consulted at step 1 and when each step happens.
-  - "No surprises" early-warning protocol: define the exact variance threshold or risk trigger that requires an immediate heads-up to the boss, the maximum reporting delay, and the rule that every risk alert arrives with at least two recovery options rather than bare bad news.
+  - "No surprises" early-warning protocol: define the exact variance threshold or risk trigger that requires an immediate heads-up to the boss, the maximum reporting delay, and the rule that every risk alert arrives with feasible recovery options or a clear reason none is available.
 
 Field 3. Upward Translation Table (C11 Reporting -> Executive Language and Budget Defense):
 - Convert supplied marketing metrics and `corporate-small-n-measurement` / C11 findings into management's business language so executive reviews build budget trust rather than inviting arbitrary cuts.
@@ -45,7 +45,7 @@ Field 4. Boundary and Tradeoff Conversation Playbook:
 - Provide structured, non-defensive conversation options for handling reactive tactic requests, mid-cycle priority shifts, late-stage additions, or unfunded mandates:
   - Trigger scenario: name the concrete upward request or scope shift from supplied facts (or the top recurring friction from Field 1)
   - Capacity-honest tradeoff statement: explicitly name what existing priority stops, slows, or drops in quality/scope if the new request is absorbed (never absorb silently and never give a flat defensive refusal)
-  - Structured executive choices (2 to 3 options):
+  - Structured executive choices (include feasible options):
     - Option A (Reprioritize): execute the new request now by pausing or deferring a named current deliverable
     - Option B (Queue): protect the committed plan and schedule the new request for the next agreed cycle
     - Option C (Bounded test): run a narrow-scope probe inside stated time/budget limits with explicit stop/go criteria

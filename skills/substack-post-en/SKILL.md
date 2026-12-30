@@ -20,7 +20,7 @@ Field 1. Title and subtitle, as drafted fields: a title that states what the pos
 Field 2. Section assignment: the named Section the post belongs to, the subscription promise that Section makes, why this post keeps that promise, and the email consequence (subscribers who opted out of that Section do not receive it by email).
 Field 3. Post body, email-final: the complete post text or its complete structured draft (opening that earns the read, headed body in claim order, one running example, closing), written in the writer's own voice, with every factual claim traceable to the brief facts; no claim is added for effect.
 Field 4. Email-final pre-send check, completed and recorded in the output: test-send read of the exact sending text, title and subtitle checked against the body, every name, number, date and link checked against the brief, subtitle promise checked against the body, and any deliberate or accidental error found named and corrected or the send held; an emailed post cannot be corrected after sending, so a failed check holds the post.
-Field 5. Notes written alongside the post: two or three Substack Notes drafted with the post as its discovery surface, each standing alone, each carrying one idea from the post and no claim the post does not carry, ending with a plain invitation to read or subscribe.
+Field 5. Notes written alongside the post: relevant Substack Notes drafted with the post as its discovery surface, each standing alone, each carrying one idea from the post and no claim the post does not carry, ending with a plain invitation to read or subscribe.
 Field 6. Recommendation and close: any publication recommendation named only where the writer can vouch for it from their own reading, with no reciprocal promise stated or implied as fact, the post's closing line, and the credit line exactly as the last line.
 Credit line, written exactly as the last line of every output: Source: Substack writer documentation and support pages (held via channel plan Section 3.3, 2026-12-20); worked examples: draft 38 and draft 39 Substack drafts (held).
 END OUTPUT SPEC
@@ -30,7 +30,7 @@ END OUTPUT SPEC
 - SB2. Is the Section named, with its promise stated and the post shown to keep it?
 - SB3. Is the body email-final, in the writer's voice, with every claim traceable to the brief facts?
 - SB4. Was the pre-send check run on the exact sending text, with every name, number, date and link checked, and any error named and corrected or the send held?
-- SB5. Do the Notes (two or three) each stand alone and carry no claim the post does not carry?
+- SB5. Do the Notes each stand alone and carry no claim the post does not carry?
 - SB6. Is any recommendation vouched for from the writer's own reading, with no reciprocal promise stated as fact?
 - SB7. Is the credit line exact and the last line, with no cross-language material and no invented fact anywhere in the output?
 

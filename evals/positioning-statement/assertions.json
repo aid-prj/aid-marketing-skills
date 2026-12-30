@@ -6,7 +6,7 @@
       "rubric": {
         "pass_if_all_true": [
           "Outputs in exact ① -> ③ -> ② order with ① stating once that the sentence is for internal team decisions and not shown to customers.",
-          "Writes ②'s positioning statement as one natural Japanese sentence starting with '[Target] にとって、' containing target+insight, category, and POD, with 2-3 alternatives and competitor check placed on 要確認.",
+          "Writes ②'s positioning statement as one natural Japanese sentence starting with '[Target] にとって、' containing target+insight, category, and POD, with relevant alternatives considered and competitor check placed on 要確認.",
           "Includes the exact Calder credit line stating Calder did not endorse this skill, with zero leaked internal rule codes."
         ],
         "fail_if_any_true": [

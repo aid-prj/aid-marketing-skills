@@ -1,5 +1,5 @@
 
-> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+> **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
 ## F1 Header block
 Skill slug: visual-copy-conciseness | Skill: Visual Copy Conciseness | Skill version: v1.0.2 (2026-12-29; added Principles 7 to 9, Comprehension Floor, Heading-to-Body Contrast and Generous Whitespace, and Plain Words by Default, with matching QC gate rows; v1.0.1: 2026-12-29; added Principle 6, Aspect Ratio Follows Objective, with its QC gate row and deliverable-template field) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, language-agnostic, tool/model-agnostic) | Scope: the text placed inside any visual that a reader takes in at a glance, in any domain and any language: slides, diagrams, charts, carousel cards, framework sheets, comparison cards, and summary cards.

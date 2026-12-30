@@ -144,6 +144,30 @@ class VisualIdentityGateTests(unittest.TestCase):
         rep = self._run_show(run_dir, mpath)
         self.assertEqual(rep.missing, [], f"Expected PASS, got: {rep.missing}")
 
+    def test_actual_viable_range_without_padding(self):
+        for count in (1, 2, 5):
+            with self.subTest(count=count):
+                run_dir, mpath = self._make_run(_valid_vi_block(distinct_directions_count=count))
+                (run_dir / "records/vi_range_check.md").write_text(
+                    f"{count} surviving directions across three axes. Weight-only repeats removed before scoring.")
+                (run_dir / "records/vi_complete_lockups.md").write_text(
+                    f"All {count} surviving options include the real logo, wordmark and tagline.")
+                self.assertEqual(self._run_show(run_dir, mpath).missing, [])
+
+    def test_range_still_requires_evidence_and_respects_explicit_brief(self):
+        for block in (
+            _valid_vi_block(distinct_directions_count=0),
+            _valid_vi_block(distinct_directions_count="true"),
+            _valid_vi_block(distinct_directions_count=1.5),
+            _valid_vi_block(distinct_directions_count=1, distinct_axes="[type, Type]"),
+            _valid_vi_block(distinct_directions_count=2, near_duplicate_detected=True),
+            _valid_vi_block(distinct_directions_count=2).replace("  range_check:", "  range_check:\n    min_directions: 4"),
+        ):
+            with self.subTest(block=block):
+                run_dir, mpath = self._make_run(block)
+                rep = self._run_show(run_dir, mpath)
+                self.assertTrue(any("VI_MISSING_RANGE_CHECK" in m for m in self._codes(rep)), rep.missing)
+
     def test_fragment_only_output_refused(self):
         run_dir, mpath = self._make_run(_valid_vi_block(fragment_only=True))
         rep = self._run_show(run_dir, mpath)

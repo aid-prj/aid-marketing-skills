@@ -7,16 +7,14 @@ description: "Plan a month of strategy-first, multi-channel marketing in seven s
 
 # Plan a Month of Marketing
 
-## Run from whatever you are given (overrides every stop below)
+## Run from whatever you are given
 
-This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
-
-1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
-2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
-3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
-4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
-5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
-6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+1. Start with available material. On new work the front door confirms the problem once. Skip if answered, continuing or urgent. Then keep drafting without waiting for more answers or sign-off. Treat later intake prompts as research tasks. Derive output counts from the request and findings, overriding preset quotas for options, summaries and plans. Keep method structure, safety and evidence checks.
+2. Research before choosing. Use a product feature only when supplied or confirmed for this offer. Check it before the first suggestion too. A category pattern or competitor is not proof.
+3. Fill missing upstream work in order. Reuse approval only within its recorded scope. A new record or assumption is draft input, never approval or consent.
+4. Record estimates as 推定 with basis and verification steps. Leave unconfirmed claims out of copy and sheets.
+5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
+6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
@@ -63,8 +61,8 @@ Core workflow in order:
 - Core split: the planner session locks the strategy/offer, reads real buyer or stakeholder words, proposes angles, and builds the brief and calendar, and never drafts posts; the marketing lead picks the angle; the builder session reads the brief and writes week 1 deliverables, and never alters the strategy or plan; the planner (or non-maker reviewer) checks the builder against the brief and sends fixes as a numbered list; the builder applies only the list and touches nothing else.
 - Setup: one project folder with notes.md (raw offer and strategy notes), OFFER.md, BUYER-WORDS.md, PICK.md (written by the marketing lead), BRIEF.md (including voice contract reference and agency/channel boundaries), CALENDAR.md, SEARCH.md, WEEK1.md, FIXES.md; each step runs in a fresh AI session reading only the files it needs.
 - Step 1. Lock the offer and strategy page (OFFER.md): what is offered, to whom (specific target buyer or corporate decision-maker and their CEPs), positioning and commercial terms (or conversion goal), what can be proven, and for corporate teams, internal/external agency ownership boundaries. Every unproven claim is tagged [NEEDS PROOF].
-- Step 2. Collect the words target buyers actually use (BUYER-WORDS.md): gather real market language from forums, reviews, interviews, support logs, or comments verbatim with source URLs or internal record locators; keep 3 to 5 phrases word for word.
-- Step 3. Propose 5 angles tied to real quotes, then have the marketing lead pick the angle in PICK.md (three lines) using business and strategic judgment.
+- Step 2. Collect the words target buyers actually use (BUYER-WORDS.md): gather real market language from forums, reviews, interviews, support logs, or comments verbatim with source URLs or internal record locators; keep relevant phrases word for word.
+- Step 3. Propose distinct angles tied to real quotes, then have the marketing lead pick the angle in PICK.md (three lines) using business and strategic judgment.
 - Step 4. Write the brief and strategy-first multi-channel calendar (BRIEF.md and CALENDAR.md): include the active brand voice contract (from voice-system-builder), a "never use" list of unproven or banned phrases, the one belief to shift by a target date, channel role assignments (what goes live first, when, what points to it: from research), external-agency brief handoffs where applicable, and a disciplined conversion cadence (ask frequency from research; none where the contract forbids).
 - Step 5. Ground the hub asset in live search intent (SEARCH.md): use a live search-data tool (the practitioner source uses ChatSEO; teams record whichever search tool they use) to verify commercial query intent and the page type search engines reward, then specify or build one hub page for that query.
 - Step 6. Run a fresh builder session (WEEK1.md): read three files (BRIEF.md, CALENDAR.md, SEARCH.md) and draft week 1 pieces plus the hub page outline, citing the exact SEARCH.md or BRIEF.md line each piece relies on.
@@ -86,22 +84,22 @@ Before producing any final recommendation, diagnosis, or commitment with **Plan 
 
 - **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (90-day owned-channel performance pull, buyer-question/search-demand audit, competitor whitespace scan, and editorial capacity check). Never fabricate assumptions or output a final recommendation on unverified premises.
-- **Run-on:** this stop does not stop the run. Do the listed research yourself, list what is still unknown as assumed, and deliver (see "Run from whatever you are given").
+- **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
 ## F3 MANDATORY OUTPUT RULES
 
 BEGIN OUTPUT SPEC
 The output is one monthly plan record with the following eight fields in this order, followed by the credit line as the last line. One record covers one month's planning run for one offer or brand initiative.
 
-Intake Pacing (会話ペース): Ask at most 3 to 4 plain-Japanese questions per turn. Default immediately to the **1-Page Japanese Monthly Content Plan Table (1枚月間コンテンツ計画表)** so corporate and solo marketers do not need developer-style multi-file setups.
+Intake Pacing (会話ペース): use available evidence without further intake questions. Default immediately to the **1-Page Japanese Monthly Content Plan Table (1枚月間コンテンツ計画表)** so corporate and solo marketers do not need developer-style multi-file setups.
 
 Field 1. Single-Page Monthly Plan Setup (Default Corporate Path). Confirm the single 1-page Japanese Monthly Content Plan table (週次テーマ・チャネル・担当者／外注区分・公開予定日・確認ステータス) as the primary working record, with missing inputs flagged `暫定` instead of blocking. *(Optional Power-User Appendix: teams that prefer file-based automation may split the plan into nine Markdown files  -  notes.md through FIXES.md  -  and separate planner/builder sessions, but this split is strictly optional and never required for standard marketing runs.)*
 
 Field 2. Offer, strategy, and ownership lock (Step 1). The OFFER.md summary: what is offered, to whom (target audience, CEPs, and explicit exclusions), commercial terms or conversion goal, what can be proven, and for corporate teams, which channels or deliverables sit in-house versus with external agencies. Step 1 checks with results: buyer is a concrete imaginable person/role; scope and exclusions are explicit; every number or quote is proven or tagged [NEEDS PROOF] (any untagged unproven claim recorded as untagged).
 
-Field 3. Buyer words record (Step 2). The 3 to 5 phrases kept verbatim with source URLs or verified internal record locators. Any phrase without a verifiable locator is recorded as not kept.
+Field 3. Buyer words record (Step 2). The phrases kept verbatim with source URLs or verified internal record locators. Any phrase without a verifiable locator is recorded as not kept.
 
-Field 4. Angle record (Step 3). The 5 angles proposed, each tied to a real verbatim quote from Field 3, and the angle the marketing lead picked in PICK.md in three lines. Any angle without a quote is recorded as unquoted.
+Field 4. Angle record (Step 3). The angles proposed, each tied to a real verbatim quote from Field 3, and the angle the marketing lead picked in PICK.md in three lines. Any angle without a quote is recorded as unquoted.
 
 Field 5. Strategy-first brief and multi-channel calendar record (Step 4). The BRIEF.md summary: active brand voice contract carried (built with voice-system-builder, or marked not supplied), "never use" list of unproven or banned phrases, and the one belief to change by a target date. The CALENDAR.md strategy-first slotting record: what goes live first, as researched (standing, or not), channel role map (owned long-form, social, email, and external-agency handoffs where applicable), and weekly ask cadence compliant with the active brand voice contract.
 
@@ -119,8 +117,8 @@ END OUTPUT SPEC
 
 - CL1. Does Field 1 establish the 1-page Japanese Monthly Content Plan table as the default working record (or, if the optional power-user appendix was chosen, record the split cleanly)?
 - CL2. Does Field 2 carry the offer/strategy lock, target audience CEPs, external-agency ownership boundaries (if corporate), and all three Step 1 checks with untagged unproven claims named?
-- CL3. Does Field 3 keep only verbatim phrases with source URLs or verified internal locators, at 3 to 5, with unkept phrases recorded as not kept?
-- CL4. Does Field 4 record the 5 angles each tied to a quote, and the marketing lead's own pick in PICK.md in three lines?
+- CL3. Does Field 3 keep only verbatim phrases with source URLs or verified internal locators, with unkept phrases recorded as not kept?
+- CL4. Does Field 4 record the proposed angles each tied to a quote, and the marketing lead's own pick in PICK.md in three lines?
 - CL5. Does Field 5 carry the active brand voice contract reference, "never use" list, dated belief, strategy-first multi-channel calendar with Monday hub asset, and contract-compliant ask cadence?
 - CL6. Does Field 6 name the search source used, the chosen query, its intent ground and page type, and the hub page built or not built?
 - CL7. Does Field 7 record the Week 1 draft and numbered fixes on the default 1-Page Japanese Monthly Content Plan Table, with its citations, the fixes as a numbered list, and the before-and-after table applying only the list (checking the builder's three files only when the optional power-user multi-file appendix was chosen)?
@@ -138,7 +136,7 @@ Only the F3 output in F8 layers. Where a team needs voice definition, run voice-
 
 ## F7 Deviation classes
 
-D1 to D21 carried from the prevention pack and checked on every build. Line-specific: D9 binds on F5; D17 on any number or popularity figure stated without its F2 locator; D19 on the nine files, 7 steps, 3 to 5 phrases, 5 angles, and three lines of PICK.md.
+D1 to D21 carried from the prevention pack and checked on every build. Line-specific: D9 binds on F5; D17 on any number or popularity figure stated without its F2 locator; D19 on the nine files, 7 steps, the source’s examples of phrase and angle counts, and three lines of PICK.md. Use only supported angles and actual buyer language in the work.
 
 ## F8 Reader layers
 
@@ -166,4 +164,4 @@ This skill relies on AI assistant session workflows and live search-data tools, 
 
 ## Procedure
 
-Start from the 1-Page Japanese Monthly Content Plan Table (1枚月間コンテンツ計画表) as the default working record (Field 1), treating the nine-file split with separate planner and builder sessions as an optional power-user appendix only; lock the offer, strategy, CEPs, and agency boundaries (Field 2); collect 3 to 5 verbatim buyer phrases with locators (Field 3); propose 5 quote-tied angles and record the lead's pick in PICK.md (Field 4); write the voice-contract-aligned brief and strategy-first multi-channel calendar (Field 5); ground the hub page in live search intent (Field 6); run a fresh builder session for week 1 and apply numbered fixes only (Field 7); close with the weekly routine, editorial handoff, and hold line (Field 8); run the F4 self-check.
+Start from the 1-Page Japanese Monthly Content Plan Table (1枚月間コンテンツ計画表) as the default working record (Field 1), treating the nine-file split with separate planner and builder sessions as an optional power-user appendix only; lock the offer, strategy, CEPs, and agency boundaries (Field 2); collect relevant verbatim buyer phrases with locators (Field 3); propose distinct quote-tied angles and record the lead's pick in PICK.md (Field 4); write the voice-contract-aligned brief and strategy-first multi-channel calendar (Field 5); ground the hub page in live search intent (Field 6); run a fresh builder session for week 1 and apply numbered fixes only (Field 7); close with the weekly routine, editorial handoff, and hold line (Field 8); run the F4 self-check.

@@ -6,16 +6,14 @@ description: "Drafts short, brand-safe humor, dry wit, meme, and 大喜利 posts
 
 # Brand-Safe Humor and Meme Mechanics
 
-## Run from whatever you are given (overrides every stop below)
+## Run from whatever you are given
 
-This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
-
-1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
-2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
-3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
-4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
-5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
-6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+1. Start with available material. On new work the front door confirms the problem once. Skip if answered, continuing or urgent. Then keep drafting without waiting for more answers or sign-off. Treat later intake prompts as research tasks. Derive output counts from the request and findings, overriding preset quotas for options, summaries and plans. Keep method structure, safety and evidence checks.
+2. Research before choosing. Use a product feature only when supplied or confirmed for this offer. Check it before the first suggestion too. A category pattern or competitor is not proof.
+3. Fill missing upstream work in order. Reuse approval only within its recorded scope. A new record or assumption is draft input, never approval or consent.
+4. Record estimates as 推定 with basis and verification steps. Leave unconfirmed claims out of copy and sheets.
+5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
+6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
@@ -61,7 +59,7 @@ Drafting steps:
 2. Pick one format.
 3. Write the ordinary version first, then shift exactly one thing.
 4. Turn any explanation into a scene.
-5. Write at least three candidates and choose one.
+5. Write distinct supported candidates and choose one.
 6. Put the punch last, with a line break before it as the beat when the format allows.
 
 ### Stage 3: Punch-Up-Only and off-limits check
@@ -149,7 +147,7 @@ END OUTPUT SPEC
 | # | Check | Type | Pass condition |
 |---|---|---|---|
 | Q1 | Evidence gate | checkable | Brand Voice & House Style, Target Audience Cohort, and required Cohort Emoji and Symbol Evidence present and dated; otherwise `HOLD: Research Required` |
-| Q2 | Candidate count | checkable | At least three candidates written before choosing |
+| Q2 | Candidate range | checkable | Distinct alternatives examined against the same criteria before choosing |
 | Q3 | Post-punchline sentence check | checkable | Zero non-empty lines, sentences, or clauses after the punchline in the post body; any moral, commentary, or explanation after the punchline FAILS |
 | Q4 | Explanation markers | checkable, then judgment | No line after the setup that states a lesson or meaning (for example a closing line that restates the twist); flagged lines reviewed by judgment |
 | Q5 | Word economy | judgment | No clause can be cut without losing the punch; the scene the reader needs is kept |
@@ -165,7 +163,7 @@ END OUTPUT SPEC
 ## Procedure
 1. Collect the Required Evidence Inputs and run `decision-research-readiness-gate`. If Brand Voice & House Style, Target Audience Cohort, or required Cohort Emoji and Symbol Evidence is missing or unconfirmed, return `HOLD: Research Required` and stop.
 2. Stage 1: lock slots and apply brand-level overrides.
-3. Stage 2: pick one punch target and one format; write the ordinary version, shift one thing, turn explanation into a scene, write at least three candidates, and choose one.
+3. Stage 2: pick one punch target and one format; write the ordinary version, shift one thing, turn explanation into a scene, write distinct supported candidates, and choose one.
 4. Stage 3: run the Punch-Up-Only and off-limits check.
 5. Stage 4: run the Never Explain the Joke gate, including the self-reply rule.
 6. Stage 5: apply Word Economy and the brand voice and platform rules.

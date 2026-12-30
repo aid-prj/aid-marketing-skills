@@ -1,5 +1,5 @@
 
-> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+> **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
 ## Header Block (F1)
 - **FW ID:** porter-tradeoffs
@@ -31,7 +31,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Porte
 
 - **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (dated competitor offer/pricing audit, primary industry-data verification, and internal win-loss/capability review). Never fabricate assumptions or output a final recommendation on unverified premises.
-- **Run-on:** this stop does not stop the run. Do the listed research yourself, list what is still unknown as assumed, and deliver (see "Run from whatever you are given").
+- **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
 ## MANDATORY OUTPUT RULES (F3 - verbatim from Master references)
 ### Exact Credit Line (use wherever this skill's output is shown)
@@ -332,7 +332,7 @@ Bumped from 0.6.4 to 0.6.5. Aligned the title version and the four part banners 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
 A run of `porter-tradeoffs` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
-- **Run-on:** a missing picture does not stop the run. Deliver the full text and say the picture is missing.
+- **Run-on:** Keep drafting. Retry rendering and show the filled picture inline. Text alone leaves image delivery open.
 
 **Designed template specification (249-framework slide library):**
 - **Framework:** Trade-offs and activity fit / トレードオフと活動のつながり

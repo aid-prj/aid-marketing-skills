@@ -41,7 +41,7 @@ For every Japanese Note long-form article, framework explainer, owned-hub page, 
 - Total score `>= 27 / 30` (90%+)
 - Zero dimensions below `4 / 5`
 - Zero unresolved Fatal Red Flags
-- At least `3 / 4` simulated corporate marketer personas verdict `試す (Yes)` with `0 / 4` `試さない (No)`
+- At least `3 / 4` simulated personas grounded in the current target-reader evidence verdict `試す (Yes)` with `0 / 4` `試さない (No)`
 
 If the reader simulation record is missing or failed, `publishing-qa` must issue `STOP` and route the draft back to `output-quality-reader-simulator-ja` for revision and re-test before final approval.
 
@@ -65,7 +65,7 @@ When the deliverable is conversion-oriented and the Deliverable Objective and Ta
 For every Japanese Note article that teaches a prompt, starter, or workflow, `publishing-qa` may NOT issue `READY` until all of the following pass. Any failure issues `STOP` and names the failed check:
 1. **Verbatim cold-run proof:** at least one verbatim excerpt of the article's own starter cold-run output is present as a blockquote and collated against the cold-run record. Narrated, hypothetical, or internal QA-record descriptions do not count. A missing cold-run record is `STOP` (upstream hold: `HOLD: Cold Run Required`).
 2. **Starter integrity:** if the starter block declares a number of outputs or steps, the listed items equal that number; every procedure, step list, or framework invoked inside the block is defined inside the block; every reader-filled placeholder carries a missing-data fallback hint (未確認可, 不明) or the block states one fallback rule covering all placeholders; the shown starter matches the cold-run starter, or differences are listed in the quality record.
-3. **Single preview:** the 3-line starter preview (what to paste, what comes back first, final output) appears exactly once in the article. More than 1, or 0, is `STOP`.
+3. **Single preview:** the starter preview (what to paste, what comes back first, final output) appears exactly once in the article. More than 1, or 0, is `STOP`.
 4. **Starter-linked closing CTA:** the closing section's one first action is copying and running the starter block, named by its position. A closing whose first action is writing by hand, reflecting, or a general principle, without pointing to the starter, is `STOP`.
 5. **Japanese punctuation spacing:** zero ASCII spaces or full-width spaces directly after 。 、 ！ ？ and Japanese closing brackets (full-width parentheses, single and double corner brackets, lenticular brackets, and similar), including leftover spaces after stripped citation tokens. Record the grep count; any count above 0 is `STOP`.
 6. **CTA-achievement reader test record:** the `cta-achievement-reader-test` record for this exact release candidate is present, current, and meets its declared bar (at least 9 of 10 simulated target readers `ACHIEVED`, 90 percent or more, unless the locked objective declares a stricter bar). A missing, stale, or failed record is `STOP`.
@@ -123,11 +123,11 @@ For every long-form Japanese Note article, `publishing-qa` records these editori
 
 ## Must-Follow Pre-Publish Hygiene and Epistemic Gate (v0.1.7, 2026-12-28)
 Every candidate piece MUST pass all five deterministic checks below before `READY` may be issued; any failure triggers an immediate `STOP`:
-1. **9-13 Zero Bare Note Link Gate (X):** Confirm ZERO bare Note URLs appear in the main X post OR in the first self-reply.
+1. **Link placement gate (X):** Check the main post and first self-reply separately against current platform rules, the dated account policy and the brief. Under a no-link policy require zero prohibited URLs in both placements. STOP on any unapproved link, unverified destination, or link that withholds the promised value. Omit the link if authorization is uncertain.
 2. **Zero Markdown Pipe Tables Gate (Note):** Confirm ZERO raw pipe-delimited rows or Markdown pipe tables appear anywhere in a Note article (all matrices and filled `Brand Holotype Model` sheets must be PNG visual cards or H3 + bullet lists).
 3. **Zero Off-Platform Funnel Gates (Note):** Confirm ZERO off-platform gating prompts (`続きはLINEで`, forced external signup walls) appear in Note articles; every Note ends with full standalone in-app value.
 4. **Fact vs. Reconstruction Disclosure and Epistemic Tagging:** Confirm every case study or research piece explicitly separates primary facts from framework reconstruction, carries dated primary-source citations, and strictly separates `確認済み` (verified), `仮説` (hypothesis), and `未確認` (unverified, never printed as settled fact); zero unverified duration or lift claims.
-5. **Corporate-Marketer Audience and the library Hygiene Lock:** Confirm examples target Japanese corporate marketers exclusively (zero cake, bakery, local-shop, or SMB drift), `Brand Holotype Model` is written in full, zero em dashes (U+2014) or horizontal bars (U+2015), zero AI model/vendor/seat/personal names, and 100% manual X publishing compliance.
+5. **Audience and voice:** Compare every example, the register, self-reference and any closing line with the current brief, dated reader evidence and approved voice. STOP on a mismatch, an unsupported audience exclusion or a missing verification record. Check full framework names where used, including `Brand Holotype Model`, zero em dashes (U+2014) or horizontal bars (U+2015), zero AI model/vendor/seat/personal names, and 100% manual X publishing compliance.
 
 ## Dispatch Quality Gate Before Release (v0.1.15, 2026-12-29)
 

@@ -6,16 +6,14 @@ description: " Enforces Facts-First / Zero-Added-Opinions drafting, a structured
 
 # Social Native Post and Caption Writing (Multi-Platform Japanese Copy & Series Variation)
 
-## Run from whatever you are given (overrides every stop below)
+## Run from whatever you are given
 
-This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.
-
-1. Start from what you were given, even one line. Do not stop to ask for more, and do not send questions back before working.
-2. Find the rest yourself: the files and records at hand, then search. Research checks that a skill lists are your work, not the requester's.
-3. If an earlier step is missing or stale, run that step first, then carry on. Do not skip it. A record you build this way counts as locked for the next step. A diagnosis or record built in this run counts as supplied, and so do facts you found and can source.
-4. If something still cannot be found, make your best guess, even where a line below says never to assume. List it once in the working record as assumed (推定), with how to check it. Keep guess notes and disclaimers out of reader-facing content.
-5. Where a line below says to stop or return `HOLD` or `BLOCKED`, put what it would have named into that list and deliver the full output. Fix a failed check and run it again; if it still fails after two rounds, finish and show the failed check with the result. If a picture cannot be drawn or checked here, deliver the full text and say the picture is missing.
-6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
+1. Start with available material. On new work the front door confirms the problem once. Skip if answered, continuing or urgent. Then keep drafting without waiting for more answers or sign-off. Treat later intake prompts as research tasks. Derive output counts from the request and findings, overriding preset quotas for options, summaries and plans. Keep method structure, safety and evidence checks.
+2. Research before choosing. Use a product feature only when supplied or confirmed for this offer. Check it before the first suggestion too. A category pattern or competitor is not proof.
+3. Fill missing upstream work in order. Reuse approval only within its recorded scope. A new record or assumption is draft input, never approval or consent.
+4. Record estimates as 推定 with basis and verification steps. Leave unconfirmed claims out of copy and sheets.
+5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
+6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
@@ -48,7 +46,7 @@ Field 2. Platform and Angle Allocation (`platform_angle_plan`):
   - **Instagram caption:** visual-companion hook in the first 1 to 2 lines (before the fold), structured scannable body aligned to the image/carousel promise, clear save/comment prompt, restrained hashtag block (3 to 8 specific tags).
   - **LinkedIn post:** B2B professional takeaway, concrete business context or lesson in lines 1 to 2 (before "see more"), scannable short paragraphs with real numbers or process evidence, zero hype/clickbait, link handling that respects platform reach (main point readable in-feed).
   - **TikTok / Reels caption:** ultra-short complement to the first-2-second video hook (1 to 2 punchy lines + keywords/hashtags), never repeating the spoken script word for word; clear save/watch-again or profile CTA.
-  - **Designed X thread (3 to 7 posts):** Post 1 = standalone hook + promise (readable alone); Posts 2 to N-1 = one concrete fact, step, or contrast per post (uneven rhythm, zero filler transitions); Final post = concise takeaway + verified link or low-friction next action.
+  - **Designed X thread:** Post 1 = standalone hook + promise (readable alone); Posts 2 to N-1 = one concrete fact, step, or contrast per post (uneven rhythm, zero filler transitions); Final post = concise takeaway + verified link or low-friction next action.
   - **Note article promo set:** coordinated multi-platform set promoting one finished Note article where each platform highlights a different verified insight from the article, with exact link placement rules and zero fabricated quotes.
 
 Field 3. Native Drafts with Deliberately Distinct Opening Options (`native_drafts`):
@@ -56,7 +54,7 @@ Field 3. Native Drafts with Deliberately Distinct Opening Options (`native_draft
   - Platform, character/length count, opening pattern tag (from the 6-type taxonomy: `A: 一次事実・数字`, `B: 現場の違和感・失敗`, `C: 逆説・対比`, `D: 問いかけ`, `E: 結論先出し`, `F: 短い情景・引用`), and closing pattern tag.
   - Finished native Japanese copy adhering strictly to the Zero-Added-Opinions Rule.
   - Explicit link, CTA, and hashtag block per platform norms.
-- Provide at least 2 distinct opening-type options for the lead post so the marketer chooses by voice fit rather than vague "もっといい感じに" retry loops.
+- Provide distinct opening options for the lead post when the evidence supports a choice so the marketer chooses by voice fit rather than vague "もっといい感じに" retry loops.
 
 Field 4. Human Voice Pass Checklist (`human_voice_pass`):
 - Concrete 3-point human check before release (never "make it sound better"):
@@ -65,7 +63,7 @@ Field 4. Human Voice Pass Checklist (`human_voice_pass`):
   3. **Own-words check ("自分の言葉か"):** mark 1 to 2 specific lines where the marketer swaps in their real spoken phrasing or team vocabulary.
 
 Field 5. Full-Week Series Variation Audit (`series_variation_audit`):
-- Mandatory whenever 3 or more posts are produced (or when adding a post to an existing weekly queue). Line up the full week (5 to 7 posts) side by side in a table and count:
+- Mandatory whenever 3 or more posts are produced (or when adding a post to an existing weekly queue). Line up the full week of actual posts side by side in a table and count:
   1. **Opening pattern distribution** across types A to F. Hard cap: let N be the number of posts in the audited batch. Question-form openings (`D: 問いかけ`, e.g., `〜していますか？`) MUST NOT exceed `max(1, floor(0.40 * N))`, and that limit is also capped at 2 per week (max 1 for a 3-4 post batch; max 2 for a 5-7 post batch). No single opening type may exceed 40% of the audited posts.
   2. **Closing pattern distribution** (question CTA, save CTA, link CTA, crisp stop). Hard cap: no identical closing formula more than twice in a row.
   3. **Sentence rhythm and length variety:** confirm posts vary in length and cadence rather than repeating identical 3-bullet templates.
@@ -117,7 +115,7 @@ END OUTPUT SPEC
 
 ## F8 Reader layers
 - Full Copy & Audit Packet (Fields 1 to 7): ready for marketing execution and QA handoff.
-- Plain-Japanese Summary Block (separate container, no distortion): 3 to 5 bullet points summarizing the week's angles, opening variety count, and the 1 to 2 lines the marketer should personalize in their own voice before QA.
+- Plain-Japanese Summary Block (separate container, no distortion): brief points summarizing the week's angles, opening variety count, and the 1 to 2 lines the marketer should personalize in their own voice before QA.
 
 ## F9 Internal self-check gate
 - Pass only when all 8 checks in F4 pass, Source-to-Draft Traceability shows zero ungrounded additions, and Series Variation Audit reads `SERIES PASS` (or clearly flags exact posts to vary).
@@ -134,9 +132,9 @@ END OUTPUT SPEC
 - Owner: the library maintainers. Maintained in `aid-prj/aid-marketing-skills`.
 
 ## Procedure
-1. **Collect Primary Facts (3-4 questions max):** Build Field 1 Fact Sheet from the marketer's lived experience or approved source asset; lock the Zero-Added-Opinions boundary.
+1. **Collect Primary Facts (research without another intake turn):** Build Field 1 Fact Sheet from the marketer's lived experience or approved source asset; lock the Zero-Added-Opinions boundary.
 2. **Plan Platform Angles:** Assign one distinct angle and native structure per platform (Threads, Instagram, LinkedIn, TikTok/Reels, X thread, Note promo set).
-3. **Draft with Varied Openings:** Write native Japanese drafts using varied opening types (A to F) and exact character/fold discipline; supply 2 opening options for lead posts.
+3. **Draft with Varied Openings:** Write native Japanese drafts using varied opening types (A to F) and exact character/fold discipline; supply distinct opening options when useful for lead posts.
 4. **Run Source Traceability & Human Voice Pass:** Verify every fact/number traces to Field 1, delete any added impression, and mark 1 to 2 spots for the marketer's own spoken phrasing.
 5. **Run Full-Week Series Variation Audit:** Lay out the week side by side, count opening/closing patterns, enforce caps, and rewrite any cluster of repeated patterns.
 6. **Hand Off to Canonical QA:** Route approved drafts through `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`.

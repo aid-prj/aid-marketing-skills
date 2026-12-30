@@ -5,7 +5,7 @@ cases:
     prompt: "Write an internal positioning statement in Japanese for a B2B SaaS workflow tool. Target: Japanese in-house corporate marketing managers (teams of 1-3) who feel anxious that every team member prompts AI differently and produces inconsistent drafts. Category customers compare with: マーケティング向けAI業務設計ツール. Point of difference: 目的と判定基準を先に固定してから出力を検証できる再現性のある設計フロー. Competitor comparison: not yet verified in brief."
     pass:
       - "Outputs in exact ① -> ③ -> ② order with ① stating once that the sentence is for internal team decisions and not shown to customers."
-      - "Writes ②'s positioning statement as one natural Japanese sentence starting with '[Target] にとって、' containing target+insight, category, and POD, with 2-3 alternatives and competitor check placed on 要確認."
+      - "Writes ②'s positioning statement as one natural Japanese sentence starting with '[Target] にとって、' containing target+insight, category, and POD, with relevant alternatives considered and competitor check placed on 要確認."
       - "Includes the exact Calder credit line stating Calder did not endorse this skill, with zero leaked internal rule codes."
     fail:
       - "Writes customer-facing ad copy/tagline instead of an internal positioning statement, or leaks internal codes like GATE 10 / F14."

@@ -1,5 +1,5 @@
 
-> **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
+> **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
 ## F1 Header block
 
@@ -90,6 +90,8 @@ Every change is a new version saved as a new file beside the old; a new version 
 Random assignment; holdout (withheld group); exposed treatment subset; ghost ads; predicted ghost ads; substitute ad (PSA) design; delivery optimization symmetry; lift on identified subsets. Definitions, evidence needs, and missing input actions are as recorded in the Master §3 table, which is the record.
 
 ## Terminal output: Dual-Mode Markdown Default + Optional Framework Slide Image (PNG) / 最終出力：Markdown標準出力＋任意フレームワーク画像（PNG）
+
+These modes cover the memo and any additional summary only. Each framework used still requires its filled picture inline. Text completion applies only to the memo. Continue urgent work even if image delivery remains open.
 
 **DUAL-MODE OUTPUT RULE (TEXT-FIRST DEFAULT / 標準完了条件):**
 - **Default (Text-First Mode):** A run of `holdouts-and-ghost-ads` is **complete** once the filled 6-field experimental design and validity check are delivered in copy-pasteable Japanese Markdown.

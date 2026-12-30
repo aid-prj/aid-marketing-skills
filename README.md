@@ -10,9 +10,9 @@ For a direct run, include [the shared handoff procedure](docs/run-evidence.md) a
 1. Open the skill you need.
 2. Paste the contents of its `SKILL.md` into the AI chat you already use.
 3. Describe your product, service, app, shop, company, organization, or work situation.
-4. Read the first answer, then add whatever it asks for.
+4. Confirm the problem once on a new job. Skip this if already answered, continuing or urgent. Review the draft and the filled pictures in chat.
 
-There is nothing to install and nothing to configure. Pasting is how you start.
+Paste the instructions to start. For inline framework pictures use a chat that can actually render and display images. See [drawing and attachment](docs/run-evidence.md#make-the-work-inspectable) for the local option.
 
 Start with the front door skill, [Marketer](https://github.com/aid-prj/marketer). It has its own page: open its [SKILL.md](https://github.com/aid-prj/marketer/blob/main/SKILL.md) and paste it the same way. It is there in English too: [SKILL.en.md](https://github.com/aid-prj/marketer/blob/main/SKILL.en.md). Give it a name, a website, a photo or one sentence. It looks up what it can, works out which step of the marketing work is actually missing, and routes you to the one skill that fits, with the reason in plain words. If you already know the skill you want, open it directly.
 

@@ -1270,19 +1270,17 @@ def check_visual_identity(rep, m, dtype, root, stage, resolve_fn):
             rep.fail("visual_identity", "[VI_MISSING_RANGE_CHECK] Stylistic-range check must run before scoring (checked_before_scoring: true).")
         if str(rc.get("status", "")).strip().upper() != "PASS":
             rep.fail("visual_identity", "[VI_MISSING_RANGE_CHECK] Stylistic-range check status must be PASS (got %r)." % rc.get("status"))
-        min_dirs = rc.get("min_directions", 3)
-        try:
-            min_dirs = max(2, int(min_dirs))
-        except (TypeError, ValueError):
-            min_dirs = 3
+        # Count what passed. Only the brief may specify a minimum.
         dcount = rc.get("distinct_directions_count")
-        try:
-            if dcount is None or int(dcount) < min_dirs:
-                rep.fail("visual_identity", "[VI_MISSING_RANGE_CHECK] Option pool needs at least %d genuinely distinct directions (got %r)." % (min_dirs, dcount))
-        except (TypeError, ValueError):
-            rep.fail("visual_identity", "[VI_MISSING_RANGE_CHECK] distinct_directions_count must be an integer >= %d." % min_dirs)
+        min_dirs = rc.get("min_directions", 1)
+        if type(dcount) is not int or dcount < 1:
+            rep.fail("visual_identity", "[VI_MISSING_RANGE_CHECK] distinct_directions_count must be a positive integer.")
+        elif type(min_dirs) is not int or min_dirs < 1:
+            rep.fail("visual_identity", "[VI_MISSING_RANGE_CHECK] An explicit min_directions must be a positive integer.")
+        elif dcount < min_dirs:
+            rep.fail("visual_identity", "[VI_MISSING_RANGE_CHECK] Brief requests at least %d genuinely distinct directions (got %d)." % (min_dirs, dcount))
         axes = rc.get("distinct_axes")
-        if not isinstance(axes, list) or len(axes) < 2:
+        if not isinstance(axes, list) or len({a.strip().casefold() for a in axes if isinstance(a, str) and a.strip()}) < 2:
             rep.fail("visual_identity", "[VI_MISSING_RANGE_CHECK] Range check must declare at least 2 visual differentiation axes (distinct_axes).")
         if rc.get("near_duplicate_detected") is True or rc.get("near_duplicates_rejected") is False:
             rep.fail("visual_identity", "[VI_MISSING_RANGE_CHECK] Option pool contains unrejected near-duplicates (e.g. one typeface hand at different weights).")
