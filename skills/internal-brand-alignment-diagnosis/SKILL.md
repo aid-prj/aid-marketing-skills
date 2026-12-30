@@ -1,6 +1,6 @@
 ---
 name: internal-brand-alignment-diagnosis
-legacy_id: internal-brand-alignment-diagnosis
+legacy_id: SK-IB-001
 version: "1.1.1"
 description: "Diagnoses gaps between stated brand purpose, department missions, management signals, and daily employee behavior for Japanese corporate marketers. Produces an Alignment Gap Map, Department Misalignment Table, and Prioritized Intervention Shortlist in copy-pasteable Japanese Markdown with Provisional Estimate Mode fallback. Use when checking whether departments live the stated brand purpose."
 ---
@@ -16,7 +16,7 @@ description: "Diagnoses gaps between stated brand purpose, department missions, 
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
 - **Skill**: Internal Brand Alignment Diagnosis (社内ブランド整合・理念浸透ギャップ診断)
@@ -41,7 +41,7 @@ Before locking any final formal recommendation, executive approval, or policy co
 3. **社員意識・経営シグナルの実態記録**: 直近12か月以内のES調査、社内アンケート、経営会議・全社朝礼での発信記録（未実施の場合は仮置き対象として明記）。
 4. **今回の意思決定者と共有先**: 診断結果を受け取る役員・部門長の役割と、合意したい判断事項・期限。
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any formal commitment to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any formal commitment to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Two-tier gate (Final Commitment vs. Working Draft):** If any required evidence input above is missing, unverified, or stale beyond its recency window, emit `HOLD: Research Required` as the formal decision disposition and list the exact missing inputs plus concrete 1-2 week verification checks (理念文書と各部門KPIの突合、部門長3名への15分ヒアリング、直近ES調査の自由記述確認). Never fabricate facts or ship an unverified final approval. At the same time, when the user supplies partial context or chooses `「わからない・未調査（仮置きで進む）」`, immediately deliver a Turn-1 provisional working draft tagged `【仮値・本人感覚】` + `仮置き前提台帳` so the marketer has a usable discussion artifact while keeping formal sign-off explicitly `HOLD: Research Required` until verified.
 
 ## F3 MANDATORY OUTPUT RULES
@@ -71,14 +71,14 @@ Produce the following 5 copy-pasteable Japanese Markdown sections:
    - 対象4層：(1) 経営の掲げるパーパス・理念、(2) 部門ミッションとKPI、(3) 管理職の翻訳と評価・称賛シグナル、(4) 現場の日次業務と顧客接点。
 3. **部門別ズレ要因テーブル**: 主要部門ごとに「自社ブランドをどう語っているか（現状）」「本来接続すべき価値」「現場の阻害要因（KPI衝突・時間不足・言葉の抽象度）」を整理。
 4. **優先介入ショートリスト（優先施策）**: 各施策について「対象層」「狙う行動変化」「30日以内の初手」「人間が担う合意・対話ステップ」「想定リスクと回避策」を記載。
-5. **仮置き前提台帳（Assumption Ledger）＆次工程ハンドオフ**: 未確認項目・確認担当・確認手段（例：部門長15分ヒアリング）・判断への影響度を一覧化し、次スキル（`brand-purpose-and-vision-design` または `stakeholder-workshop-design-kit`）への引き継ぎブロックを出力。
+5. **仮置き前提台帳（Assumption Ledger）＆次工程ハンドオフ**: 未確認項目・確認担当・確認手段（例：部門長15分ヒアリング）・判断への影響度を一覧化し、次スキル（`brand-purpose-and-vision-design` または `internal-brand-workshop-planning`）への引き継ぎブロックを出力。
 
 ### 3. Inbound and Outbound Handoff Contracts
-- **Inbound from**: `front-door-triage`, `corporate-marketing-intake`, `brand-ideals`
-- **Outbound to**: `brand-purpose-and-vision-design`, `stakeholder-workshop-design-kit`, `purpose-penetration-program-design`, `corporate-managing-up-and-alignment`, `one-page-memo`, `internal-brand-penetration-measurement`
+- **Inbound from**: `marketing-problem-triage`, `corporate-marketing-intake`, `brand-ideals`
+- **Outbound to**: `brand-purpose-and-vision-design`, `internal-brand-workshop-planning`, `brand-purpose-employee-adoption-plan`, `manager-alignment-and-budget-discussion`, `ficc-one-page-memo`, `empathy-action-state-grid`
 - Every outbound handoff block must specify: (1) carried-forward confirmed facts, (2) open provisional assumptions from the Assumption Ledger, and (3) the exact next decision or artifact requested from the downstream skill.
 
-- **標準ハンドオフ契約ブロック（必須5項目）**: 出力末尾の次工程ハンドオフには必ず (1) **判定トークン**（`合格` / `要修正` / `保留` / `HOLD: Research Required`）、(2) **確認済み事実（出典・時点付き）**、(3) **未確認の仮置き項目（確認担当・期限）**、(4) **次工程ルートと条件付きスキップ条件**（理念再設計が必要なら `brand-purpose-and-vision-design`、部門間合意形成が優先なら `stakeholder-workshop-design-kit`、既存理念の浸透施策に直行するなら `purpose-penetration-program-design` へ渡す。）、(5) **差し戻しループ上限**（診断の差し戻しは最大2回まで。2回目で合意しない場合は人間オーナー（経営・ブランド責任者）が優先介入層を確定する。）を明記する。
+- **標準ハンドオフ契約ブロック（必須5項目）**: 出力末尾の次工程ハンドオフには必ず (1) **判定トークン**（`合格` / `要修正` / `保留` / `HOLD: Research Required`）、(2) **確認済み事実（出典・時点付き）**、(3) **未確認の仮置き項目（確認担当・期限）**、(4) **次工程ルートと条件付きスキップ条件**（理念再設計が必要なら `brand-purpose-and-vision-design`、部門間合意形成が優先なら `internal-brand-workshop-planning`、既存理念の浸透施策に直行するなら `brand-purpose-employee-adoption-plan` へ渡す。）、(5) **差し戻しループ上限**（診断の差し戻しは最大2回まで。2回目で合意しない場合は人間オーナー（経営・ブランド責任者）が優先介入層を確定する。）を明記する。
 
 ### 4. Optional Collapsible Metadata Footer
 Place internal status tags only inside an optional collapsed block at the end of the deliverable:
@@ -103,7 +103,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 ## F5 Exclusions
 - Does not conduct live employee interviews or run live facilitation sessions.
 - Does not redesign statutory HR compensation or labor regulations.
-- Does not replace external brand positioning work (route external brand definition to Brand Holotype Model via brand-holotype).
+- Does not replace external brand positioning work (route external brand definition to Brand Holotype Model via brand-holotype-model).
 
 ## F6 No additions rule
 - Do not add unrequested external vendor recommendations, named software stacks, agency pitches, or decorative filler sections.

@@ -1,5 +1,5 @@
 {
-  "skill": "slide-visual-qa-loop-ja",
+  "skill": "slide-display-and-readability-check-ja",
   "judged_by_model": false,
   "cases": {
     "golden-rendered-slide-qa-loop": {

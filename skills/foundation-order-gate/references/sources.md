@@ -1,4 +1,4 @@
-# foundation-order-gate: sources
+# creative-brief-prerequisite-check: sources
 
 ## Page-cite verification
 

@@ -395,8 +395,8 @@ class PerceptionFlowShowGateTests(unittest.TestCase):
         self.assertIn("check_stimulus_read_aloud.py", loaded)
 
     def test_non_perception_flow_packet_unaffected(self):
-        # Every manifest cites the upstream perception-flow foundation lock.
-        # That alone must not turn a downstream article into a perception-flow packet.
+        # Every manifest cites the upstream perception-flow-model foundation lock.
+        # That alone must not turn a downstream article into a perception-flow-model packet.
         rep = self.show()
         self.assertEqual(rep.missing, [])
         # The same packet becomes subject to the gate when the lock itself is shown.

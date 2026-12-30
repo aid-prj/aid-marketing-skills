@@ -1,6 +1,6 @@
 # How to use the dispatch quality gate (2.0.3)
 
-Run these commands from the `skills/dispatch-quality-gate` folder, or from the folder where the gate is installed.
+Run these commands from the `skills/delegation-and-release-quality-check` folder, or from the folder where the gate is installed.
 
 1. Check the starting point. Read the strategy, target priorities, brand definition, and reader journey in order, then the brief. Do the research and lock the objective and scoring criteria before drafting.
 2. Copy `assets/aid-run-manifest.template.yaml` to the task folder as `aid-run-manifest.yaml`. For a content brief, record `SKILLS_USED`; for a Japanese Note article, also record the platform, language, `seo_lock` and `title_gate`. Record each skill's library, version, and SHA-256, and name a reviewer who did not make the work.
@@ -44,7 +44,7 @@ output_type:
     criteria_id: <locked STAC criteria ID from the template registry>
 ```
 
-Also record a passing `reviewer` block from someone who did not make the work, including the review file. At `--stage show`, the gate then reports: **exemplar pending: this piece will be registered on approval**. The gate does not register the piece. After approval, register it as `approved_exemplar` through `output-type-onboarding`, then omit `first_piece` or set it to `false` for later pieces.
+Also record a passing `reviewer` block from someone who did not make the work, including the review file. At `--stage show`, the gate then reports: **exemplar pending: this piece will be registered on approval**. The gate does not register the piece. After approval, register it as `approved_exemplar` through `creative-template-and-example-development`, then omit `first_piece` or set it to `false` for later pieces.
 
 Every other piece still needs an approved exemplar. The gate refuses `first_piece: true` at both dispatch and show if the template, or another template of the same output type, already has an approved exemplar. Historical reference files that were never registered as approved exemplars do not prevent the first reviewed piece.
 

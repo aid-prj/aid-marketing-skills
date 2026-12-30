@@ -2,7 +2,7 @@
 > **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
 ## F1 Header block
-Skill slug: objective-first-rule-refactoring | Skill: Objective-First Rule Refactoring | Skill version: v1.0.1 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, tool/model-agnostic) | Scope: reviewing and rewriting the rules of any skill, standard operating procedure, playbook, checklist, or instruction document, in any domain.
+Skill slug: skill-rule-revision-by-objective | Skill: Objective-First Rule Refactoring | Skill version: v1.0.1 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, tool/model-agnostic) | Scope: reviewing and rewriting the rules of any skill, standard operating procedure, playbook, checklist, or instruction document, in any domain.
 Trigger: whenever an agent encounters, imports, or drafts a rule, checklist item, quota, or constraint that states what to do without stating why (no explicit objective or reader/system outcome). Apply this skill before importing or adopting such a rule.
 Scope statement: this skill produces only the Objective-First Rule Refactoring Record at F3. It solves one problem: an agent given only a mechanical instruction treats the instruction itself as the goal. It then fills quotas, repeats outdated workarounds, or fails in situations the original author did not foresee. Restoring the objective lets the agent judge new situations by the outcome the rule exists to produce. This skill does not adopt, publish, or approve the refactored rule set. Every project, brand, or domain specific enters only through explicit generic input slots: Rule Set Under Review, Deliverable Objective / Target CTA, Owner for confirmation, Origin Evidence, Current Binding Constraints, Edge-Case Test Set, and Project Overlay Rules.
 Relationship to the ablation and determinism audit: the skill prose ablation and determinism audit tags rules as checkable, judgment, or human-gate and ablates prose to measure whether it improves results. This skill runs first and restores missing objectives. The ablation and determinism audit then decides how the restored rules should be enforced and which prose can be removed. Ablation must not remove the objective or the reason that makes a refactored rule understandable.
@@ -12,7 +12,7 @@ QC gate table:
 
 | # | Check | Pass condition |
 |---|---|---|
-| 1 | Evidence gate | `decision-research-readiness-gate` run; Rule Set Under Review, Deliverable Objective / Target CTA, and Owner for confirmation supplied; otherwise `HOLD: Research Required` |
+| 1 | Evidence gate | `decision-evidence-check` run; Rule Set Under Review, Deliverable Objective / Target CTA, and Owner for confirmation supplied; otherwise `HOLD: Research Required` |
 | 2 | Coverage | Every original rule has a row; extracted count equals row count |
 | 3 | Evidence | Every reconstructed objective cites evidence; unreconstructable objectives are marked unknown |
 | 4 | Objective-derived format | Every objective-derived rule has Objective, Why It Matters, Guiding Principle, and Example Implementation; no arbitrary quota remains |
@@ -61,4 +61,4 @@ Run the F4 table before delivery. Any failed check stops delivery until fixed. A
 No internal tags, internal IDs, gate language, builder commentary, or working labels in reader output, except the record field names, the classification and outcome tokens, and the `HOLD: Research Required` verdict.
 
 ## F12 Custody
-Owner: the maintainer of the shared skill library that holds this file. Maintained at skills/objective-first-rule-refactoring/SKILL.md. Layer 0 universal meta-process. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic. New version beside old, never shorter.
+Owner: the maintainer of the shared skill library that holds this file. Maintained at skills/skill-rule-revision-by-objective/SKILL.md. Layer 0 universal meta-process. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic. New version beside old, never shorter.

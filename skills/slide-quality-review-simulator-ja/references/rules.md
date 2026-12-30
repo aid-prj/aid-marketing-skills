@@ -4,7 +4,7 @@
 For visuals, follow the [theme rules](../../../templates/theme.md). Show how colors, type and style fit the brand strategy, identity or user input. Use neutral grayscale only as fallback. Never copy slide colors into logos.
 
 ## F1 Header block
-Skill: Slide Quality Review Simulator (日本語プレゼン資料 厳格レビュー・シミュレーター) | Slug: slide-quality-review-simulator-ja | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.6 (2026-12-29; wired `visual-copy-conciseness` v1.0.0 as a mandatory pre-render copy step; 2026-12-29; removed internal boundary references) | Scope: Mandatory pre-delivery simulated Japanese executive presentation quality gate for any corporate slide deck, pitch deck, proposal deck, recruiting briefing deck, or structured slide outline before export or distribution.
+Skill: Slide Quality Review Simulator (日本語プレゼン資料 厳格レビュー・シミュレーター) | Slug: executive-slide-review-ja | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.6 (2026-12-29; wired `shorten-text-for-visuals` v1.0.0 as a mandatory pre-render copy step; 2026-12-29; removed internal boundary references) | Scope: Mandatory pre-delivery simulated Japanese executive presentation quality gate for any corporate slide deck, pitch deck, proposal deck, recruiting briefing deck, or structured slide outline before export or distribution.
 Scope statement: this skill simulates a strict Japanese executive presentation craft reviewer (日本企業の経営層・決裁者向け資料を添削する厳格なプレゼン資料レビューアー) who inspects a deck or slide outline from the perspective of a busy decision-maker and an absent-presenter ringi reader. It is strictly model-agnostic and tool-agnostic: it works inside any AI runtime and evaluates slides created in any presentation editor, PDF export, image set, or Markdown slide blueprint. It issues one deterministic verdict (`合格` / `要修正` / `差し戻し`), a 7-dimension 35-point scorecard, a deck-level narrative diagnosis, a slide-by-slide Before -> After tear-down with protected keep-items (`守る箇所`), and an 80/20 fix priority list sized to the actual findings. When reviewing a Markdown outline prior to visual rendering, it evaluates logic, wording, ordering, and planned layout and marks passing runs as `論理合格・描画後確認待ち`, requiring a post-render pass once slides are drawn. It does not impersonate any living individual or replace legal/compliance sign-off. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F3 MANDATORY OUTPUT RULES
@@ -70,7 +70,7 @@ If ANY **Fatal Red Flag** fires, the overall verdict is automatically `差し戻
 - **`合格`**: Total >= 32/35 (91%+) AND every scored dimension >= 4/5 AND at least 4 dimensions at 5/5 AND zero Fatal/Major Red Flags.
   - *Pre-render outline rule*: if evaluating a Markdown blueprint or text outline before visual rendering, issue `論理合格・描画後確認待ち` (D7 scored provisionally on planned layout/hierarchy specs against the same >= 32/35, floor >= 4/5, >= 4 dims at 5/5 bar) and require a post-render pass after slide export.
 - **`要修正`**: Total 22 to 31/35 OR any dimension = 2 or 3 OR fewer than 4 dimensions at 5/5 OR 1 to 2 Major Red Flags (zero Fatal Red Flags). Must fix all flagged items and re-run this simulator before delivery.
-- **`差し戻し`**: Total <= 21/35 OR any dimension <= 1 OR any Fatal Red Flag. Do NOT export or distribute; return to `corporate-slide-deck-architecture-and-design` (or the owning deck builder) to repair storyline/evidence first, then re-run until `合格`.
+- **`差し戻し`**: Total <= 21/35 OR any dimension <= 1 OR any Fatal Red Flag. Do NOT export or distribute; return to `corporate-slide-deck-design` (or the owning deck builder) to repair storyline/evidence first, then re-run until `合格`.
 
 ### 4. Surgical Rewrite-Loop Discipline (リテイク地獄を防ぐ5つの決め)
 Every single finding in the Slide-by-Slide Tear-Down MUST obey all 5 rules so revisions converge in 1 to 2 passes instead of breaking working parts:
@@ -135,30 +135,30 @@ Credit: Library maintainers
 ## 7. 再チェック・合格ゲート＆次工程ハンドオフ
 - **今回のアクション**: <`差し戻し` -> 構成再設計 / `要修正` -> 優先順位と赤入れ表に沿って修正し、再シミュレーション / `合格` -> 最終視覚確認へ>
 - **再実行条件**: <修正後にもう一度本スキルを実行し、全観点4点以上・5点満点4観点以上・合計32点以上（91%以上）・赤旗0件を確認>
-- **下流ゲート**: 描画済みスライドは `readable-slide-design-check`（およびテンプレート整備時は各ブランドのテンプレート視覚検収ゲート）で最終視覚検収を完了してから配布する。
+- **下流ゲート**: 描画済みスライドは `slide-logic-and-readability-review`（およびテンプレート整備時は各ブランドのテンプレート視覚検収ゲート）で最終視覚検収を完了してから配布する。
 ```
 
 ### 6. Inbound and Outbound Wiring Contract
-- **Mandatory Pre-Render Copy Step (`visual-copy-conciseness` v1.0.2)**: before any slide, diagram, chart, or slide outline copy is rendered, run `visual-copy-conciseness` v1.0.2, the Layer 0 visual copy conciseness skill, on the drafted copy of each slide. It applies the Load-Bearing Deletion Test, Zero Cross-Zone Repetition, Diagram Grammar Not Document Prose, Dual-Audience Split, 390px Phone Readability Proof, and Aspect Ratio Follows Objective, and returns its before/after copy table per zone. When this simulator reviews a Markdown blueprint or text outline before rendering, it checks that this pre-render copy step ran and that its record is attached; a missing record is flagged in the tear-down and the outline is not marked ready for rendering. The step sets no word or character quota, and legally required text stays exact. Under its Aspect Ratio Follows Objective principle, real finished presentation slide outputs stay 16:9 landscape, and explanatory diagrams and comparison charts use 4:5 portrait (1080x1350). This simulator still runs its own post-render review.
+- **Mandatory Pre-Render Copy Step (`shorten-text-for-visuals` v1.0.2)**: before any slide, diagram, chart, or slide outline copy is rendered, run `shorten-text-for-visuals` v1.0.2, the Layer 0 visual copy conciseness skill, on the drafted copy of each slide. It applies the Load-Bearing Deletion Test, Zero Cross-Zone Repetition, Diagram Grammar Not Document Prose, Dual-Audience Split, 390px Phone Readability Proof, and Aspect Ratio Follows Objective, and returns its before/after copy table per zone. When this simulator reviews a Markdown blueprint or text outline before rendering, it checks that this pre-render copy step ran and that its record is attached; a missing record is flagged in the tear-down and the outline is not marked ready for rendering. The step sets no word or character quota, and legally required text stays exact. Under its Aspect Ratio Follows Objective principle, real finished presentation slide outputs stay 16:9 landscape, and explanatory diagrams and comparison charts use 4:5 portrait (1080x1350). This simulator still runs its own post-render review.
 - **Mandatory Pre-Delivery Gate Role**: this skill MUST fire before finalizing, exporting, or distributing ANY slide deck, pitch deck, proposal deck, recruiting briefing deck, or presentation outline.
 - **Upstream Callers**:
-  - `corporate-slide-deck-architecture-and-design` (mandatory pre-delivery gate before final handoff/export)
-  - `one-page-memo` (mandatory gate whenever producing a provisional slide skeleton or handing off to a slide deck)
-  - `brief-response-proposal-practice` (mandatory gate for proposal decks)
+  - `corporate-slide-deck-design` (mandatory pre-delivery gate before final handoff/export)
+  - `ficc-one-page-memo` (mandatory gate whenever producing a provisional slide skeleton or handing off to a slide deck)
+  - `marketing-brief-and-proposal-review-practice` (mandatory gate for proposal decks)
   - `employer-brand-and-recruiting-story` (mandatory gate for recruiting/company-briefing slides)
   - `pyramid-principle` (mandatory gate whenever Step 9 produces presentation slides)
-  - `front-door-triage` and Chain Router v5 Section 4A.2 (Universal Executive Slide Deck Trio)
+  - `marketing-problem-triage` and Chain Router v5 Section 4A.2 (Universal Executive Slide Deck Trio)
 - **Downstream Handoff**:
-  - After achieving `合格` (or `論理合格・描画後確認待ち` -> post-render `合格`), hand off to `readable-slide-design-check` for final deterministic visual/layout acceptance and (when auditing reusable templates) the brand's template visual QA gate.
+  - After achieving `合格` (or `論理合格・描画後確認待ち` -> post-render `合格`), hand off to `slide-logic-and-readability-review` for final deterministic visual/layout acceptance and (when auditing reusable templates) the brand's template visual QA gate.
 
 ### Objective anchor, score ledger, and research refresh (v1.0.4)
 - **Objective:** a score is meaningful only against what the output is meant to do for its reader. Score every dimension by how well it moves this reader toward this output's perception change and Target CTA, not by generic craft.
 - **Before scoring, write the objective anchor:** (1) the output's objective in one sentence; (2) the Perception Flow Model stage it serves, named as the project's Perception Flow names it (the book's standard form (legacy): 1 現状, 2 認知, 3 興味, 4 購入, 5 試用, 6 満足, 7 再購入, 8 発信); (3) the target perception change, in words the reader would use; (4) the Target CTA. Take the anchor from the locked deliverable objective brief or the calling stage when it exists.
 - **Declared or inferred:** if the anchor was set upstream, mark it `declared`. If it was not declared but is obvious from common sense, given the output type, placement, and surrounding chain, infer it, apply it, and mark it `inferred` with a one-line reason. Only when the objective or Perception Flow Model stage is genuinely ambiguous and cannot be reasonably inferred, mark the score `invalid: objective anchor ambiguous`, name the ambiguity, and return the output to the stage that defines its objective.
 - **Judge against the anchor:** score D1 to D7 by how well each helps the decision-maker move through the intended perception change toward the decision or action the deck asks for. The release floor of this skill is unchanged and stays the minimum to ship. The target is every dimension at 5/5. Name every dimension below 5/5, with a few words on why, tied to the anchor.
-- **Ledger write:** after scoring, append one row for this output to the project's output score ledger (`output-score-ledger`), with the anchor, declared or inferred marking, dimension scores, total and scale, reader-test result, dimensions short of 5/5, release-floor result, and the producing skill versions. Record the native 35-point scale; do not convert it to 30.
+- **Ledger write:** after scoring, append one row for this output to the project's output score ledger (`deliverable-score-tracking`), with the anchor, declared or inferred marking, dimension scores, total and scale, reader-test result, dimensions short of 5/5, release-floor result, and the producing skill versions. Record the native 35-point scale; do not convert it to 30.
 - **Objective-derived scoring (v1.0.5):** Objective: the score is derived from the objective locked before drafting, so it cannot be argued after seeing the draft. Use the objective and pass criteria locked before drafting; do not rewrite them after seeing the draft. Read each dimension as observable reader evidence tied to that objective, meaning what the Target Reader would understand, believe, or do, not a vague adjective such as "clear" or "engaging", and use anchored levels, at least for 3, 4, and 5, written for this objective. Quote, for each dimension score, the evidence from the draft or from the reader-simulation responses that justifies it. A dimension score with no quoted evidence counts as 0 for that dimension.
-- **Research refresh:** then run the post-QA check of `research-skills-before-iterating-output`. A result below the release floor, two or more rework rounds on the same output, a repeated shortfall on the same dimension in the ledger, or new reader or user feedback triggers a craft research refresh of the skill behind the output before the output is regenerated from scratch.
+- **Research refresh:** then run the post-QA check of `creative-skill-research-update-check`. A result below the release floor, two or more rework rounds on the same output, a repeated shortfall on the same dimension in the ledger, or new reader or user feedback triggers a craft research refresh of the skill behind the output before the output is regenerated from scratch.
 - **Requires STAC objective (v1.0.6):** before scoring, this skill requires a STAC Objective Record from `stac-objective-setting` v1.0.0: the objective in STAC form (Specific, Testable, Achievable, Consistent) and the scoring rubric derived from it and locked before drafting. Score each dimension against that locked objective and rubric, using its anchored levels. Every score cites its reader evidence; a dimension with no cited evidence scores 0. If no STAC record exists, apply the declared-or-inferred anchor rule above, and recommend writing the STAC record before the next draft.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -170,7 +170,7 @@ Credit: Library maintainers
 6. Did the `合格` / `論理合格・描画後確認待ち` verdict strictly enforce `>= 32/35` (91%), floor `>= 4/5`, at least 4 dimensions at `5/5`, and zero Fatal/Major Red Flags?
 
 ## F5 Exclusions
-- Does not generate a slide deck from scratch (route deck creation or full structural rebuilds to `corporate-slide-deck-architecture-and-design`).
+- Does not generate a slide deck from scratch (route deck creation or full structural rebuilds to `corporate-slide-deck-design`).
 - Does not replace legal, financial, or regulatory compliance review.
 - Does not impersonate or claim personal endorsement from any living individual.
 - Does not recommend or lock into any specific AI model or slide vendor software.
@@ -194,7 +194,7 @@ Plain Japanese explanation layer (shown to users who ask what this skill does):
 ## F10 Test hooks
 - **T1 (AI-Generated Generic Proposal Deck)**: 10-slide B2B proposal with topic-only titles, repeated 3-card grids, benefit-only copy, and no switching-cost mitigation -> must flag D2/D4/D7 deficits, trigger Major/Fatal Red Flags, issue `要修正` or `差し戻し`, and output concrete Before -> After rewrites.
 - **T2 (Spoken-Dependent Sales Deck)**: crisp slides missing date/cost trigger that the presenter planned to say verbally -> must catch `【資料に無い】` gaps in D1 and prescribe exact copy to restore absent-presenter survivability.
-- **T3 (Pre-Render Markdown Blueprint)**: well-structured outline from `corporate-slide-deck-architecture-and-design` scoring 33/35 (floor >= 4/5, >= 4 dims at 5/5) with zero red flags -> must issue `論理合格・描画後確認待ち` (never final rendered `合格`) and route to rendering + post-render pass + `readable-slide-design-check`.
+- **T3 (Pre-Render Markdown Blueprint)**: well-structured outline from `corporate-slide-deck-design` scoring 33/35 (floor >= 4/5, >= 4 dims at 5/5) with zero red flags -> must issue `論理合格・描画後確認待ち` (never final rendered `合格`) and route to rendering + post-render pass + `slide-logic-and-readability-review`.
 - **T4 (Rewrite Loop Convergence)**: revised deck applying all identified fixes in order of impact without breaking `守る箇所` -> re-run verifies score lift to >= 32/35 (floor >= 4/5, >= 4 dims at 5/5, zero Fatal/Major Red Flags) and flips verdict to `合格`.
 
 ## F11 No leakage
@@ -203,7 +203,7 @@ Zero internal framework IDs, zero private file paths, zero client names, zero pe
 ## F12 Custody
 - **Maintainer**: the library Skills Architecture
 - **Target Repo**: `aid-prj/aid-marketing-skills`
-- **Path**: `skills/slide-quality-review-simulator-ja/SKILL.md`
+- **Path**: `skills/executive-slide-review-ja/SKILL.md`
 
 ## Dual-Mode Terminal Output (Markdown Default + Optional Visual Summary)
 - **Default (always delivered, works in every text-only runtime)**: deliver the complete 7-section Japanese Markdown review directly in the response. Never block or abort when image rendering is unavailable.

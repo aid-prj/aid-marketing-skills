@@ -1,7 +1,7 @@
 ---
 name: public-changelog
-version: "0.1.0"
 legacy_id: SK-W34
+version: "0.1.0"
 description: "Write public update notes that say what changed, for whom, and what does not work yet. Use when a product, page or tool gets a new version."
 ---
 

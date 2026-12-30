@@ -1,4 +1,4 @@
-# Sources for dispatch-quality-gate
+# Sources for delegation-and-release-quality-check
 
 - 『ブランディングの文法 意味と市場の創造』, 宣伝会議, 2026. Paraphrased, with page cites.
 

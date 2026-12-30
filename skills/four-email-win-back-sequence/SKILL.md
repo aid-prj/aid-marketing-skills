@@ -1,7 +1,7 @@
 ---
 name: four-email-win-back-sequence
+legacy_id: SK-EX-WINBACK
 version: "0.1.2"
-legacy_id: four-email-win-back-sequence
 description: "Design and govern a production corporate B2B, B2C, or SaaS 4-email win-back sequence (Day 0 / Day 3 / Day 8 / Day 13) wired after churn-cause-diagnosis, with statutory opt-out compliance, CRM suppression, and decision-journal kill metrics."
 ---
 
@@ -16,7 +16,7 @@ description: "Design and govern a production corporate B2B, B2C, or SaaS 4-email
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 Status: PRODUCTION v1.0.0 (2026-12-28; upgraded from v0.1 DRAFT built 2026-12-21 from execution discovery Row 11, queue entry Q11-07). Execution layer: weekly update applies (Section W). This skill sends no email itself; it produces the governed run record of F3 and the corporate production layer below for Owner approval.
 
@@ -29,7 +29,7 @@ Status: PRODUCTION v1.0.0 (2026-12-28; upgraded from v0.1 DRAFT built 2026-12-21
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every part below carries that pin.
 - Last checked against sources: 2026-12-21.
 - Job of this skill: given one list of silent subscribers who stopped opening emails, run the source's four-email win-back sequence on its stated days and produce the run record of F3: the segment addressed, the four emails as sent or not sent, the angles used from the source's held list, and the result and list record.
-- Scope statement: one win-back run against a lapsed segment, in email (the source's tools also name LINE Official Account). The source also serves Row 6 (writing that sells) per the discovery record; it is built once, here, under its Row 11 filing. Not the standing retention loop for current customers (that is three-part-retention-loop, built from Q11-02), not list hygiene beyond this sequence's own removal step, and not the writing of email copy beyond the source's stated content for each email.
+- Scope statement: one win-back run against a lapsed segment, in email (the source's tools also name LINE Official Account). The source also serves Row 6 (writing that sells) per the discovery record; it is built once, here, under its Row 11 filing. Not the standing retention loop for current customers (that is customer-retention-plan, built from Q11-02), not list hygiene beyond this sequence's own removal step, and not the writing of email copy beyond the source's stated content for each email.
 - Disposition of the other Row 11 entries: the build queue names no survivor or fold ruling for Row 11 (its sections 2C and 2D name no Row 11 pair); the seven entries are distinct sub-jobs and each converts separately. Q11-01 (newsletter growth), Q11-02 (retention loop), Q11-03 (referral ladder), Q11-04 (scroll-depth pop-up trigger), Q11-05 (pause option), and Q11-06 (LINE broadcast calendar) each build as their own line in this folder, and none is merged into this skill.
 
 ## F2 Source pin and evidence discipline
@@ -69,7 +69,7 @@ Before producing any final recommendation, diagnosis, or commitment with **4-Ema
 3. **Customer lifetime value and incentive economics**: Verified gross margin per retained or referred customer and allowable retention/referral reward budget (dated within 90 days).
 4. **Active lifecycle touchpoint and consent status**: Current email/messaging deliverability, opt-in consent records, and existing onboarding/renewal cadence (checked within 30 days).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (cohort retention/churn pull, churn-interview or support-ticket diagnosis, and reward/margin unit-economics check). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
@@ -156,13 +156,13 @@ This production upgrade elevates `four-email-win-back-sequence` from silent mail
 Every corporate run MUST verify and log:
 1. **Statutory Compliance:** Full compliance with Japan's Act on Regulation of Transmission of Specified Electronic Mail (特定電子メール法), Tokushoho where applicable, and GDPR/CAN-SPAM for international lists - verified opt-in or permitted business-relationship basis, clear sender identity and physical address/contact, and zero deceptive subject lines.
 2. **Clean Opt-Out & Automatic Suppression:** Prominent, single-action opt-out link in every email (Days 0, 3, 8, 13); immediate global CRM/MA suppression upon opt-out, bounce, or "do not contact" reply; Day 13 sunset automatically suppresses non-openers/non-responders to protect corporate domain deliverability and sender reputation.
-3. **B2B Account Coordination:** Before enrolling any B2B or distributor contact, check CRM for active sales opportunities, open renewal negotiations, or open `complaint-handling` tickets; exclude conflicted accounts.
+3. **B2B Account Coordination:** Before enrolling any B2B or distributor contact, check CRM for active sales opportunities, open renewal negotiations, or open `customer-complaint-response` tickets; exclude conflicted accounts.
 
 ### Decision-Journal Metrics & Kill Criteria (`decision-journal-and-kill-criteria`)
 Before launch (after Owner approval), log the following in `decision-journal-and-kill-criteria`:
 - Pre-committed reactivation target (raw `k / n` replies, re-orders, or booked meetings, not open rate alone).
-- Hard kill criteria: spam-complaint rate threshold (e.g. > 0.1%), hard-bounce spike, or unsubscribe rate ceiling that triggers immediate sequence pause (`rollback`).
-- Review date handoff to Chain 11 (`workflow-reporting` and `corporate-small-n-measurement` when cohort `n` is small).
+- Hard kill criteria: spam-complaint rate threshold (e.g. > 0.1%), hard-bounce spike, or unsubscribe rate ceiling that triggers immediate sequence pause (`rollback-plan`).
+- Review date handoff to Chain 11 (`report-campaign-results` and `corporate-small-sample-measurement` when cohort `n` is small).
 
 ## Changelog
 

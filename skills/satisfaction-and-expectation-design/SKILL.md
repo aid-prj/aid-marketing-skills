@@ -1,5 +1,7 @@
 ---
-name: satisfaction-and-expectation-design
+name: perception-flow-model-customer-satisfaction
+legacy_id: FW-CB-018
+aliases: ["satisfaction-and-expectation-design"]
 version: "1.0.1"
 description: "Design Perception Flow Model later states (First Impression, Usage Experience, Attachment) using the three mechanisms of emotional satisfaction, 7-to-8/10 slight-exceed expectation calibration across three levers, Elevator Model target exclusion, and Switching Costs. Use when post-purchase drop-off or ad overpromising hurts repeat. For pre-agreement service scope disclaimers, see expectation-setting."
 ---
@@ -15,7 +17,7 @@ description: "Design Perception Flow Model later states (First Impression, Usage
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 Layer: Layer 1 brand-agnostic domain capability. Product reality, target profiles, and communication promises enter through generic input slots.
 
@@ -69,7 +71,7 @@ If Product Reality or Current Acquisition Promises are missing, stop and output 
 3. **Design Usage Guidance & Multi-Sensory First-Use Cues (Lever 2):** map First Impression (State 5) and Usage Experience (State 6) touchpoints (packaging, cap/lid/insert cues, onboarding steps) to prevent misuse and reduce purchase-to-use lag.
 4. **Write Target Exclusion Spec (Lever 3 / Elevator Model):** name the exact buyer profiles NOT to acquire and how acquisition copy/targeting filters them out.
 5. **Apply Between-People, Input-Output Gap, and Switching Cost Checks:** specify how the brand sits between people, whether the category requires reliability or playful unpredictability, and how Transition 6 overcomes old switching costs and builds Attachment (State 7).
-6. **Hand off to `perception-flow`:** deliver the calibrated States 5-7 stimuli and exclusion rules cleanly into the Perception Flow Model sheet.
+6. **Hand off to `perception-flow-model`:** deliver the calibrated States 5-7 stimuli and exclusion rules cleanly into the Perception Flow Model sheet.
 
 ## Output Template
 
@@ -90,7 +92,7 @@ If Product Reality or Current Acquisition Promises are missing, stop and output 
   - Between-People framing: [...]
   - Input-Output Gap mode (Reliability vs Engagement): [...]
   - Switching Costs (to overcome old habit / to sustain Attachment): [...]
-- **Handoff:** Ready for `perception-flow` States 5-7 stimulus slots.
+- **Handoff:** Ready for `perception-flow-model` States 5-7 stimulus slots.
 ```
 
 ## Worked Example (Generic)
@@ -104,9 +106,9 @@ If Product Reality or Current Acquisition Promises are missing, stop and output 
 ## Cross-References
 
 - [Page-cite verification](references/sources.md): records the printed pages checked for this skill.
-- `perception-flow`: consumes this spec directly for States 5-7 and Transition 5-6 stimuli.
-- `expectation-setting`: pre-agreement B2B/service scope, timeline, and pricing honesty disclaimer (different job; do not confuse).
-- `perception-flow-three-stage-verification`: verifies States 5-7 stimulus quality pre-launch and checks early-buyer reactions in-flight.
+- `perception-flow-model`: consumes this spec directly for States 5-7 and Transition 5-6 stimuli.
+- `client-expectation-setting`: pre-agreement B2B/service scope, timeline, and pricing honesty disclaimer (different job; do not confuse).
+- `perception-flow-model-three-stage-verification`: verifies States 5-7 stimulus quality pre-launch and checks early-buyer reactions in-flight.
 
 ## Layer 2 Overlay Note
 

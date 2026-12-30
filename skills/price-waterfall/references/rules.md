@@ -32,4 +32,4 @@ Signed: Library maintainers.
 ---
 
 ## Skills Executed
-- Progressive-disclosure companion file for `price-waterfall` v0.2.0.
+- Progressive-disclosure companion file for `pocket-price-waterfall` v0.2.0.

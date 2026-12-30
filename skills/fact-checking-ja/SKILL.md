@@ -2,7 +2,7 @@
 name: fact-checking-ja
 legacy_id: SK-W14-JA
 version: "1.0.1"
-description: "Fact-check native Japanese articles, social posts, and marketing materials: primary-source verification, numeric denominators and time periods, verbatim Japanese quotes inside 「」 and 『』, Japan statutory/regulatory flags (景品表示法, ステマ規制), and VERIFIED / UNVERIFIED / REMOVED ledger. Distinct from fact-checking-je (English from Japanese) and fact-checking-en (native English). Use before publishing Japanese articles, posts or marketing materials."
+description: "Fact-check native Japanese articles, social posts, and marketing materials: primary-source verification, numeric denominators and time periods, verbatim Japanese quotes inside 「」 and 『』, Japan statutory/regulatory flags (景品表示法, ステマ規制), and VERIFIED / UNVERIFIED / REMOVED ledger. Distinct from fact-checking-ja-to-en (English from Japanese) and fact-checking-en (native English). Use before publishing Japanese articles, posts or marketing materials."
 ---
 
 # Fact-Checking and Citations (Native Japanese)
@@ -20,7 +20,7 @@ description: "Fact-check native Japanese articles, social posts, and marketing m
 
 ## F1 Header block
 Skill ID: SK-W14-JA | Skill: Fact-Checking and Citations for Native Japanese Content | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: claim-by-claim factual, numeric, quotation, and Japan regulatory awareness verification for Japanese articles, short-form social posts, and marketing materials.
-Scope statement: this skill produces only the six-field Japanese fact-checking output at F3. It verifies Japanese drafts for Japanese readers and is explicitly distinct from fact-checking-je (which checks English text written from Japanese for translation drift) and fact-checking-en (which checks native English drafts). This skill never invents a missing source, never guesses an unheld quotation, and never provides formal legal advice; regulatory flags route to legal or compliance review as explicit holds.
+Scope statement: this skill produces only the six-field Japanese fact-checking output at F3. It verifies Japanese drafts for Japanese readers and is explicitly distinct from fact-checking-ja-to-en (which checks English text written from Japanese for translation drift) and fact-checking-en (which checks native English drafts). This skill never invents a missing source, never guesses an unheld quotation, and never provides formal legal advice; regulatory flags route to legal or compliance review as explicit holds.
 
 ## F2 Source pin and evidence discipline
 - Basis: [Local] the library verification standard (2026-12-28), aligned with Japan Consumer Affairs Agency (消費者庁) public guidance categories on 景品表示法 (Act against Unjustifiable Premiums and Misleading Representations) including 優良誤認, 有利誤認, and ステマ規制 (effective October 2023), plus general Japanese quotation doctrine (著作権法第32条, 引用要件).
@@ -77,7 +77,7 @@ END OUTPUT SPEC
 - FC6. Does Field 6 report exact counts, exact removed/restored text, one clear release decision, and one sentence on what was not verified, with the credit line exact and last?
 
 ## F5 Exclusions
-Fact-checking English drafts written from Japanese (use fact-checking-je); fact-checking native English drafts (use fact-checking-en); treating a secondary blog or AI summary as a verified primary source; guessing or fabricating a URL, statistic, denominator, or quotation; leaving an unverified claim silently unmarked in a released draft; issuing formal legal advice or waiving legal review on 景品表示法 or 薬機法 holds; line-editing style or tone (use line-editing-ja); publishing, posting, or scheduling anything.
+Fact-checking English drafts written from Japanese (use fact-checking-ja-to-en); fact-checking native English drafts (use fact-checking-en); treating a secondary blog or AI summary as a verified primary source; guessing or fabricating a URL, statistic, denominator, or quotation; leaving an unverified claim silently unmarked in a released draft; issuing formal legal advice or waiving legal review on 景品表示法 or 薬機法 holds; line-editing style or tone (use line-editing-ja); publishing, posting, or scheduling anything.
 
 ## F6 No additions rule
 Only the F3 output in F8 layers. No extra marketing advice or unsolicited rewrites beyond required factual restorations and cuts.

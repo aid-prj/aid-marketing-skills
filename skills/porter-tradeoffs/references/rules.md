@@ -2,13 +2,13 @@
 > **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
 ## Header Block (F1)
-- **FW ID:** porter-tradeoffs
+- **FW ID:** strategic-positioning-trade-offs-and-fit
 - **Framework name:** Porter trade-offs / What Is Strategy?
 - **Author credit (exact):**
   Framework: Michael E. Porter, "What Is Strategy?", Harvard Business Review, November–December 1996. Applied by the library; not Porter's own tool.
   Japanese: フレームワーク：Michael E. Porter「What Is Strategy?」（Harvard Business Review, 1996年11–12月号）。ライブラリによる適用であり、Porter本人のツールではありません。
 - **Skill version:** 0.6.9 (base: v0.4 package; supersedes truncated v0.5 draft)
-- **Master Doc ID / Reference files:** No single Master Doc; pinned to `references/sources-and-credit.md` and `references/quote_check.md` (porter-tradeoffs v0.3) in folder an internal record.
+- **Master Doc ID / Reference files:** No single Master Doc; pinned to `references/sources-and-credit.md` and `references/quote_check.md` (strategic-positioning-trade-offs-and-fit v0.3) in folder an internal record.
 
 ## Job (read this first)
 **Diagnosis. "Given a company's stated strategy and its activities as of a date, say whether it is a real strategy or only operational effectiveness, and where it is weak."**
@@ -22,14 +22,14 @@ There is no fixed cap on answer length for the full diagnosis; length follows th
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **Porter trade-offs / What Is Strategy? (v0.6.5)** (`porter-tradeoffs`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Diagnose whether a company's stated strategy, given its activities as of a date, is a real strategy in Michael E. Porter's sense (\"What Is Strategy?\", HBR 1996), only...):
+Before producing any final recommendation, diagnosis, or commitment with **Porter trade-offs / What Is Strategy? (v0.6.5)** (`strategic-positioning-trade-offs-and-fit`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Diagnose whether a company's stated strategy, given its activities as of a date, is a real strategy in Michael E. Porter's sense (\"What Is Strategy?\", HBR 1996), only...):
 
 1. **Named competitor set and current market-move records**: Dated review of direct and indirect rivals' public offers, pricing, distribution, financial/filing disclosures, and recent launches (dated within 90 days).
 2. **Verified industry demand and structural trend data**: Primary trade statistics, government/association reports, or credible market-research series with source and publication date (dated within 12 months).
 3. **Internal company capability and performance baseline**: Verified revenue mix, win-loss rates against named rivals, cost structure, and resource constraints (last 4 quarters).
 4. **Channel, supplier, and regulatory context facts**: Documented distributor/platform terms, supplier dependencies, and active legal or regulatory changes affecting the category (dated within 6 months).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (dated competitor offer/pricing audit, primary industry-data verification, and internal win-loss/capability review). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
@@ -110,9 +110,9 @@ Read when needed:
 If a file cannot be loaded, say which one and continue only with what was read. Do not rebuild a missing file from memory.
 
 ## Where it sits in the chain (internal; never name these in an answer)
-- Upstream: Five Forces (porter-tradeoffs) and Five Forces as Strategy (porter-tradeoffs) describe the industry. This skill can use their output as context but does not need it.
+- Upstream: Five Forces (strategic-positioning-trade-offs-and-fit) and Five Forces as Strategy (strategic-positioning-trade-offs-and-fit) describe the industry. This skill can use their output as context but does not need it.
 - This skill: is the company's current strategy a real one, where is it weak, and what should be fixed first?
-- Downstream: the FICC Strategy Quadrant (porter-tradeoffs) builds or rebuilds strategy using this diagnosis. Brand Holotype Model (porter-tradeoffs) comes after strategy.
+- Downstream: the FICC Strategy Quadrant (strategic-positioning-trade-offs-and-fit) builds or rebuilds strategy using this diagnosis. Brand Holotype Model (strategic-positioning-trade-offs-and-fit) comes after strategy.
 
 ## Inputs
 **What the skill needs** (the library):
@@ -255,11 +255,11 @@ A reviewer who has not seen the framework output reads only the plain-explanatio
 - Version 0.3.0, built 2026-12-18 by the library team (the library project, build thread), from rebuild brief v1.0, the full 1996 article (licensed internal copy), secondary research answers S1–S5, and process audit fixes 1–11.
 - Quote gate G1: run by script against the extracted article text; v0.3.0 and v0.3.1 results in `references/quote_check.md`. Every quote in this package is FOUND, 15 words or fewer, on the printed page given.
 - Source gate G2 and build trace G3 (Fable): run on v0.3.0; fixes applied in v0.3.1; re-review of v0.3.1 not yet run. Diagnosis test: NOT RUN. Leak check G4: NOT RUN. Publishing stays held.
-Part 4 of 4 - porter-tradeoffs v0.6.5 (Reference Files Manifest & Custody Record)
+Part 4 of 4 - strategic-positioning-trade-offs-and-fit v0.6.5 (Reference Files Manifest & Custody Record)
 
-## Reference Files Attached / Carried in Full (porter-tradeoffs v0.6.0)
+## Reference Files Attached / Carried in Full (strategic-positioning-trade-offs-and-fit v0.6.0)
 
-Per the rebuild brief (`the library fidelity brief line2 porter-tradeoffs 2026-12-19`, F12 custody rule: never shorten, delete, or condense a replacement version), the following reference files from the v0.4 base package are carried unchanged alongside `SKILL.md` v0.6.0:
+Per the rebuild brief (`the library fidelity brief line2 strategic-positioning-trade-offs-and-fit 2026-12-19`, F12 custody rule: never shorten, delete, or condense a replacement version), the following reference files from the v0.4 base package are carried unchanged alongside `SKILL.md` v0.6.0:
 
 ### 1. `references/sources-and-credit.md` (pinned Master reference)
 - Exact credit line (English & Japanese) embedded verbatim in `SKILL.md` v0.6.0 F1/F3/Output Format item 13:
@@ -285,7 +285,7 @@ Per the rebuild brief (`the library fidelity brief line2 porter-tradeoffs 2026-1
 
 ### 5. `references/decision-stage-note.md`
 - Carried whole and unchanged from v0.4: v0.2's incremental economics and `keep / stage / switch / pause` gates (steps 4–7 and decision parts of step 8).
-- Tagged `[Local]`. Explicitly NOT loaded during the porter-tradeoffs diagnosis and never presented as Porter's method.
+- Tagged `[Local]`. Explicitly NOT loaded during the strategic-positioning-trade-offs-and-fit diagnosis and never presented as Porter's method.
 
 ### 6. `references/changelog.md` & `references/history/`
 - `changelog.md`: v0.1 → v0.2 → v0.3.0 → v0.3.1 → v0.4 → v0.6.0 full record, including the verbatim `v0.3 → v0.3.1` replaced-text diff and provenance table.
@@ -297,7 +297,7 @@ Per the rebuild brief (`the library fidelity brief line2 porter-tradeoffs 2026-1
 ---
 
 ## Gate 1 / F9 Custody Check Summary (v0.6.0)
-- **F1 (Header block):** Present with FW ID (`porter-tradeoffs`), framework name, exact author credit, version (`0.6.0`), and Master reference pin.
+- **F1 (Header block):** Present with FW ID (`strategic-positioning-trade-offs-and-fit`), framework name, exact author credit, version (`0.6.0`), and Master reference pin.
 - **F2 (Source pin & tags):** Master tag set (`[A]`, `[C]`, `[P]`, `[I]`, `[Local]`), printed HBR page mapping (`PDF + 58`), absent evidence marked `not supplied` / `資料にない` / `不明` / `要確認`.
 - **F3 (Mandatory output rules verbatim):** Exact English and Japanese credit lines and `FOUND`-quote rule copied verbatim from `references/sources-and-credit.md` and `references/quote_check.md`.
 - **F4 (Self-check list complete):** All 16 diagnosis/job/evidence checks + M1–M7 memo checks + plain-explanation check reproduced in full.
@@ -330,7 +330,7 @@ Bumped from 0.6.4 to 0.6.5. Aligned the title version and the four part banners 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `porter-tradeoffs` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `strategic-positioning-trade-offs-and-fit` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 - **Run-on:** Keep drafting. Retry rendering and show the filled picture inline. Text alone leaves image delivery open.
 
@@ -473,5 +473,5 @@ End the full diagnosis with what it means for the reader's next decision (the li
 - The open question the diagnosis raises (for example: whether to deepen the core position or accept the straddle's costs; whether the move can run without the shared activities; whether a new position exists with its own trade-offs).
 - What is not settled by the facts and must be checked first.
 No new strategy design, no option ranking on economics and no investment advice here. No internal codes or stage names: write 「次に決めること」 and state the question.
-Part 3 of 4 - porter-tradeoffs v0.6.5 (SKILL.md, Short forms through Package Record & Custody)
+Part 3 of 4 - strategic-positioning-trade-offs-and-fit v0.6.5 (SKILL.md, Short forms through Package Record & Custody)
 

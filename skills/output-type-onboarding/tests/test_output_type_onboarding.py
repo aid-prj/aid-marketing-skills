@@ -8,7 +8,7 @@ import unittest
 from pathlib import Path
 
 SKILL = Path(__file__).resolve().parent.parent
-FIXTURE = SKILL.parent / "dispatch-quality-gate" / "tests" / "fixtures" / "pass_show_article"
+FIXTURE = SKILL.parent / "delegation-and-release-quality-check" / "tests" / "fixtures" / "pass_show_article"
 SCRIPT = SKILL / "scripts" / "output_type_registry.py"
 sys.path.insert(0, str(SCRIPT.parent))
 import output_type_registry as reg

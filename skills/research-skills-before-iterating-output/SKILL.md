@@ -1,5 +1,6 @@
 ---
-name: research-skills-before-iterating-output
+name: creative-skill-research-update-check
+aliases: ["research-skills-before-iterating-output"]
 version: "1.2.3"
 description: "Checks whether the skills behind a creative output need a research refresh before drafting, and again after QA and reader tests. Use in creative chains for articles, slides, posts, copy, taglines, visuals, and offers. Triggers include a result below the release bar, repeated rework, repeated score shortfalls, or new reader feedback. A missing research record holds the output."
 ---
@@ -15,7 +16,7 @@ description: "Checks whether the skills behind a creative output need a research
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Inputs / Outputs / Failure behaviour
 
@@ -57,10 +58,10 @@ An inline refresh inside a live chain run is due for a producing skill only when
 | T2 | The same output has been reworked in two or more rounds and still falls short or still draws the same complaint | More rounds through the same skill produce polished versions of the same flaw. |
 | T3 | The output score ledger shows the same dimension below 5/5 on two or more scored outputs from the same skill since that skill's last receipt, or on two rounds of the same output | A repeated shortfall on one dimension, even above the release floor, means the skill is missing something that 30/30 needs. |
 | T4 | New feedback, from clients or from free readers and users, names a quality of this kind of output rather than a one-off fix | Readers are reporting a gap the skill does not yet handle. |
-| T5 | The skill has no research receipt, or its receipt is stale: older than the project's Freshness Window, older than new feedback on its outputs, older than a change to the upstream strategy, audience, or Perception Flow it serves, or marked Possibly Stale by `reuse-freshness-gate` | The craft behind the skill has not been checked recently against current knowledge. Queue only on repeat deliverable types that already have a prior receipt; for a first-of-type deliverable with no prior receipt, pre-design best-practice research is required before the first design iteration. |
+| T5 | The skill has no research receipt, or its receipt is stale: older than the project's Freshness Window, older than new feedback on its outputs, older than a change to the upstream strategy, audience, or Perception Flow it serves, or marked Possibly Stale by `reuse-suitability-check` | The craft behind the skill has not been checked recently against current knowledge. Queue only on repeat deliverable types that already have a prior receipt; for a first-of-type deliverable with no prior receipt, pre-design best-practice research is required before the first design iteration. |
 | T6 | A scheduled rotation set by the project reaches this skill, outside a live chain run | Periodic research keeps skills current even when no failure has been recorded yet. |
 
-**Queued refresh (T5).** Objective: a live chain run keeps moving, and research that no failure demands happens in the weekly rotation. Add the skill to the weekly rotation queue by writing `refresh queued: no/stale receipt` and the skill name in the `Refresh triggered` column of the output score ledger. If T5 was found before drafting, carry that note to the ledger row written after scoring. The ledger rows are the weekly rotation queue; the weekly rotation reads them and takes each skill once. The run then carries on with the current skill only if the deliverable cites an existing research receipt. If no research record exists, return `HOLD: Research Required` before showing or publishing it. If T1 to T4 also fire for the same skill, run the inline refresh; its new receipt also clears the queued item. A skill leaves the queue when a newer research receipt is written beside it. This queue does not change `reuse-freshness-gate`: a past item that no longer matches the upstream strategy is still checked there.
+**Queued refresh (T5).** Objective: a live chain run keeps moving, and research that no failure demands happens in the weekly rotation. Add the skill to the weekly rotation queue by writing `refresh queued: no/stale receipt` and the skill name in the `Refresh triggered` column of the output score ledger. If T5 was found before drafting, carry that note to the ledger row written after scoring. The ledger rows are the weekly rotation queue; the weekly rotation reads them and takes each skill once. The run then carries on with the current skill only if the deliverable cites an existing research receipt. If no research record exists, return `HOLD: Research Required` before showing or publishing it. If T1 to T4 also fire for the same skill, run the inline refresh; its new receipt also clears the queued item. A skill leaves the queue when a newer research receipt is written beside it. This queue does not change `reuse-suitability-check`: a past item that no longer matches the upstream strategy is still checked there.
 
 If no trigger holds, record `No refresh due`, name the receipt date checked, and return control to the chain. Do not research for its own sake.
 
@@ -68,7 +69,7 @@ If no trigger holds, record `No refresh due`, name the receipt date checked, and
 1. **Stop iterating the output.** Do not trim, patch, or reword the current draft.
 1a. **Read the real outputs before researching.** Only when this refresh is already due (weekly, or the same failure repeated). Read up to 10 recent real outputs from the skill that failed. Write what went wrong in plain words, then count how often each failure appears. Stop before 10 if the last few outputs show no new failure. Do not start from a category list written in advance. Use these counts to name the failure pattern, and label the main failure as comprehension, specification, or generalization before changing the skill.
 2. **Name the failure pattern** in one sentence, tied to the objective anchor: which perception change or Target CTA the output failed to cause, and on which dimension.
-3. **Inventory the skills** that touch this output (`pre-flight-skill-discovery`). For each, note what it does and does not do, and trace the failure pattern to the missing stage.
+3. **Inventory the skills** that touch this output (`skill-and-template-selection`). For each, note what it does and does not do, and trace the failure pattern to the missing stage.
 4. **Research the craft from three source families,** with real sources:
    - the best open-source AI skills and prompt libraries for this kind of output, and what makes them work;
    - classic primary craft texts for the domain;
@@ -76,7 +77,7 @@ If no trigger holds, record `No refresh due`, name the receipt date checked, and
 5. **Extract the lessons,** each stated as a reader objective, and map each lesson to the gap it fixes. Keep only what serves the output's objective anchor.
 6. **Rebuild the skill in layers.** Layer 1 is the brand-agnostic skill with generic input slots and Required Evidence Inputs that return `HOLD: Research Required`. Layer 2 is a thin project overlay, kept outside the shared library. Decide between a new skill and an upgrade, and say why. Change skills through the library's normal review path.
 7. **Wire the upgraded skill** into every place in the process that produces this kind of output, not only the one that fell short.
-8. **Proof run.** Discard the failed output and regenerate it from scratch with the upgraded skill (`delete-and-rebuild-rule`). Score it with the same reader tests and the same objective anchor as before.
+8. **Proof run.** Discard the failed output and regenerate it from scratch with the upgraded skill (`deliverable-rework-and-rebuild`). Score it with the same reader tests and the same objective anchor as before.
 9. **Write the Research Receipt** beside the skill and update the ledger row's refresh column.
 
 ### Step 4: Record the receipt
@@ -124,20 +125,20 @@ Receipt written: <path> | none
 
 ## Procedure
 1. At the pre-draft check, gather inputs 1, 2, 6, and 7 and run Step 2.
-2. Draft and score as the chain requires, and write the ledger row (`output-score-ledger`).
+2. Draft and score as the chain requires, and write the ledger row (`deliverable-score-tracking`).
 3. At the post-QA check, gather inputs 3, 4, and 5 and run Step 2 again.
 4. If T1 to T4 fired, run Step 3 and write the receipt. If only T5 fired, record the queued refresh in the ledger. Carry on only when the deliverable records completed research or cites an existing receipt; otherwise hold before showing.
 5. Write the Refresh Decision Record and return control to the chain stage.
 
 ## Handoff Contract
 ### Upstream Inputs
-- The creative chain stage, the QA and reader-test skills, and `output-score-ledger`.
+- The creative chain stage, the QA and reader-test skills, and `deliverable-score-tracking`.
 ### Downstream Handoffs
-- The upgraded skill, through the library's review path; then `delete-and-rebuild-rule` for the output; then the same QA and reader tests; then the ledger row.
+- The upgraded skill, through the library's review path; then `deliverable-rework-and-rebuild` for the output; then the same QA and reader tests; then the ledger row.
 
 ## Skills Executed
-- `objective-first-rule-refactoring`: PASS: each check point and trigger states the objective it serves.
-- `publishing-qa`: PASS: hygiene and release gate check of this file before the integration pull request.
+- `skill-rule-revision-by-objective`: PASS: each check point and trigger states the objective it serves.
+- `pre-publication-check`: PASS: hygiene and release gate check of this file before the integration pull request.
 
 ## Required reading (part of this skill)
 

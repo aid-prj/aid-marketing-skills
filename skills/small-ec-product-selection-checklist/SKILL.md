@@ -1,7 +1,8 @@
 ---
-name: small-ec-product-selection-checklist
-version: "0.1.1"
+name: ec-product-selection-checklist
 legacy_id: SK-EX-PRODUCT-SELECTION
+aliases: ["small-ec-product-selection-checklist"]
+version: "0.1.1"
 description: "Score a product on six points before you buy stock or list it online. Use when choosing what to sell. Draft."
 ---
 
@@ -16,7 +17,7 @@ description: "Score a product on six points before you buy stock or list it onli
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 14, selling online). Source: queue entry Q14-03. Fidelity self-check written beside this file (fidelity-self-check-this skillv0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill lists or sources nothing itself; it produces the scoring record of F3, and the decision stays the reader's.
 
@@ -63,14 +64,14 @@ Drops, with reasons: none. Nothing in the held technique is dropped or weakened.
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **6-Point Small-EC Product Selection Checklist** (`small-ec-product-selection-checklist`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Score a product on six points before you buy stock or list it online. Use when choosing what to sell. Draft):
+Before producing any final recommendation, diagnosis, or commitment with **6-Point Small-EC Product Selection Checklist** (`ec-product-selection-checklist`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Score a product on six points before you buy stock or list it online. Use when choosing what to sell. Draft):
 
 1. **Validated buyer demand and problem-solution fit evidence**: Dated discovery interviews, waitlist/pre-order signals, pilot results, or search/marketplace demand data (dated within 90 days).
 2. **Verified offer readiness and fulfillment capacity**: Confirmed product/service specs, pricing, delivery lead times, and support readiness for launch volume (dated within 30 days).
 3. **Competitive launch-window and channel benchmarks**: Dated scan of rival offers, seasonal timing, and expected acquisition costs in the chosen launch channels (dated within 60 days).
 4. **Explicit launch success metrics and kill/pivot criteria**: Pre-agreed 30/60/90-day adoption, revenue, or retention thresholds agreed with decision owners (current launch cycle).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (demand/pilot validation review, fulfillment-readiness check, channel-cost benchmark scan, and launch threshold sign-off). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 

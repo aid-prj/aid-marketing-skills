@@ -2,7 +2,7 @@
 
 Three skills contain text from other people's work. That work is shared under the MIT License, and this is its notice. The same notice lies as `NOTICE.md` in the folder of each skill. If you pass one of these skills on, pass its notice on too.
 
-## copywriting (legacy ID: FW-CN-009): marketingskills, the copywriting skill, by Corey Haines
+## marketing-copywriting (legacy ID: FW-CN-009): marketingskills, the copywriting skill, by Corey Haines
 
 Source: https://github.com/coreyhaines31/marketingskills
 

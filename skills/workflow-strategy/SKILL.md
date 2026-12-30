@@ -1,6 +1,7 @@
 ---
-name: workflow-strategy
+name: plan-campaign-strategy
 legacy_id: WF-02
+aliases: ["workflow-strategy"]
 version: "0.5.1"
 description: "Step 2 of the campaign workflow: decide the approach from an approved brief and hand it to planning. Use when a brief is approved and creative work has not begun."
 ---
@@ -16,7 +17,7 @@ description: "Step 2 of the campaign workflow: decide the approach from an appro
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 Apply S-E6 and every approval stop below to cleared creative work and formal handoff. Keep the HOLD, return record, named approver and all sign-off requirements. In parallel continue the internal draft from supported premises. Label it provisional. A draft, executive mandate or assumed input cannot grant approval, dispatch, publishing, sending, spending or consent.
 
@@ -44,14 +45,14 @@ Apply S-E6 and every approval stop below to cleared creative work and formal han
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **Workflow: Strategy** (`workflow-strategy`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Step 2 of the campaign workflow: decide the approach from an approved brief and hand it to planning. Use when a brief is approved and creative work has not begun):
+Before producing any final recommendation, diagnosis, or commitment with **Workflow: Strategy** (`plan-campaign-strategy`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Step 2 of the campaign workflow: decide the approach from an approved brief and hand it to planning. Use when a brief is approved and creative work has not begun):
 
 1. **Verified intake facts and current business bottleneck**: Documented team goal, current funnel or operational numbers, and confirmed constraints from intake records (dated within 30 days).
 2. **Evidence state of prerequisite upstream steps**: Explicit record of which upstream diagnosis, research, or strategy outputs already exist (with dates) versus which are missing (current cycle).
 3. **Available team capacity, timeline, and budget envelope**: Confirmed hours, skill availability, deadlines, and spend limits governing which workflow path is feasible (dated within 30 days).
 4. **Explicit success criterion for the routed engagement**: Agreed deliverable, decision owner, and definition of done before dispatching downstream skills (current cycle).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (intake fact-base verification, upstream-artifact inventory, and capacity/deadline constraint check). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
@@ -70,7 +71,7 @@ BEGIN OUTPUT SPEC
 [W] Table=Output specification | Field=Human approval point | Type=the owner approves the strategy before creative work starts; no approval means no creative work | Allowed unknowns=none allowed to pass silently: if no approver is named in the brief, the hand is marked HOLD and returned to 01 | Dependencies=whole hand | Next decision=creative work starts only after this approval
 [W] Table=Output specification | Field=Time and cost (agency vs own route) | Type=deadline, and the time and money for each route as stated in the brief; temporary input alias for this version only: accept the previous parenthetical label, namely the earlier Time and cost label that compared an agency with the originating organization, and read that field as Time and cost (agency vs own route); always write Time and cost (agency vs own route) in output, matching the strategy, creative, and production steps; this alias will be removed in the next minor version, v0.5.0 | Allowed unknowns=not supplied, route by route | Dependencies=the brief's stated limits | Next decision=a route is chosen on stated facts, never on an invented saving
 [W] Item=Decision trail | Value=Every fact in the hand traces to the approved brief or is marked not supplied or provisional. A change to the decision, the target perception, or the observable reopens this step; a change to wording alone does not.
-Credit: workflow-strategy.
+Credit: plan-campaign-strategy.
 END OUTPUT SPEC
 
 The eleven fields are produced in the block's order: Received brief check; Decision; Route taken; Current perception; Target perception; Gap; What to stop or refuse; Observable measurement will check; Plan-layer reference carried in the hand; Human approval point; Time and cost (agency vs own route). After the framework output, every output carries the plain explanation block, then the multiple-choice next steps tied to the chain, and the credit line as the output's last element, character exact.
@@ -104,5 +105,5 @@ The files below are part of this skill, not optional background. Read each one a
 
 ### v0.5.0 (2026-12-29)
 - Operationalized Rumelt Strategy Kernel (3 components), Lafley & Martin Where-to-Play/How-to-Win (>= 1 exclusion), and Binet & Field Brand-vs-Activation Balance gates with dedicated evals.
-- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Rumelt 2011; Lafley & Martin 2013; Binet & Field 2013), and `evals/workflow-strategy/cases.yaml` + `assertions.json`.
+- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Rumelt 2011; Lafley & Martin 2013; Binet & Field 2013), and `evals/plan-campaign-strategy/cases.yaml` + `assertions.json`.
 - Preserved all existing Required Evidence Inputs, F3 rules, Procedure steps, and `references/` files verbatim. Retired rules: none.

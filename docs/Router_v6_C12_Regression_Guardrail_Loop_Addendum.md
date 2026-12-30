@@ -10,26 +10,26 @@
 
 ## 0. What changed
 
-PR #43 merged two Layer 0 skills onto main: `skill-prose-ablation-and-determinism-audit` v1.0.0 and `regression-guardrail-mining` v1.0.0. Neither skill was wired into any chain in Router v6. This addendum wires both into Chain 12 (Marketing AI Adoption, Governance and Output Quality, routing Row 6A).
+PR #43 merged two Layer 0 skills onto main: `skill-instruction-audit` v1.0.0 and `quality-checks-from-past-failures` v1.0.0. Neither skill was wired into any chain in Router v6. This addendum wires both into Chain 12 (Marketing AI Adoption, Governance and Output Quality, routing Row 6A).
 
 | Change | v6 state | This addendum | Where |
 |---|---|---|---|
 | C12 trigger lines | Four English triggers for adoption start, missing rules, AI-sounding drafts, and stalled adoption | Two new Japanese trigger lines with English gloss, covering repeated review rejection of AI drafts and a long, unenforced AI rulebook | Section 1 |
-| Stage 4A | Stage 4 writes the AI Output Quality Standard, then Stage 5 checks samples | Conditional Stage 4A runs `skill-prose-ablation-and-determinism-audit` v1.0.0 after Stage 4 and before Stage 5 when an existing guideline, AI Output Quality Standard, prompt rulebook, or skill document is long, unenforced, or untested. Fail route returns to Stage 4. Missing Real Briefs or Scoring Rubric and Keep Threshold halt with `HOLD: Research Required` | Section 2 |
-| Stage 5A | Failed samples return to Stage 4; no past-defect coverage ledger | Stage 5A runs `regression-guardrail-mining` v1.0.0 after Stage 5, and again inside the weekly C12-R refresh. It mines failed samples, 差し戻し records, and reviewer findings, places verified red-green checks at the earliest stage, and writes a coverage ledger. Coverage below the Coverage Target Bar returns to Stage 4. Missing defect records halt with `HOLD: Research Required` | Section 2 |
+| Stage 4A | Stage 4 writes the AI Output Quality Standard, then Stage 5 checks samples | Conditional Stage 4A runs `skill-instruction-audit` v1.0.0 after Stage 4 and before Stage 5 when an existing guideline, AI Output Quality Standard, prompt rulebook, or skill document is long, unenforced, or untested. Fail route returns to Stage 4. Missing Real Briefs or Scoring Rubric and Keep Threshold halt with `HOLD: Research Required` | Section 2 |
+| Stage 5A | Failed samples return to Stage 4; no past-defect coverage ledger | Stage 5A runs `quality-checks-from-past-failures` v1.0.0 after Stage 5, and again inside the weekly C12-R refresh. It mines failed samples, 差し戻し records, and reviewer findings, places verified red-green checks at the earliest stage, and writes a coverage ledger. Coverage below the Coverage Target Bar returns to Stage 4. Missing defect records halt with `HOLD: Research Required` | Section 2 |
 | V2 contracts | C12-01 to C12-14 and C12-R | Adds C12-09A, C12-09B, C12-13A, C12-13B, and C12-R2. C12-09 still applies when Stage 4A is skipped. C12-13 still applies to the Stage 5 sample pass record; Stage 6 now waits for C12-13B | Section 3 |
 | C12 exit artifact | AIAdoptionGovernancePack fields listed in v6 Section 7.2 | When Stage 4A ran, the pack also carries the prose audit record. When Stage 5A ran, the pack also carries the guardrail coverage ledger | Section 4 |
 | Dry-run scenario | One C12 row in v6 Section 8 | One new C12 scenario that exercises Stage 4A and Stage 5A end to end on a fictional company | Section 5 |
-| Routing and other chains | Rows 1 to 14, 2A, 6A, 10A to 10I; C1 to C21; front-door-triage | Unchanged | Section 6 |
+| Routing and other chains | Rows 1 to 14, 2A, 6A, 10A to 10I; C1 to C21; marketing-problem-triage | Unchanged | Section 6 |
 
-Skill versions were read from main after PR #43 merged: `skill-prose-ablation-and-determinism-audit` v1.0.0 and `regression-guardrail-mining` v1.0.0. Existing C12 Stage 4 still uses `ai-output-quality-and-voice-control`. Stage 5 still uses `stop-ai-slop-jp`, `line-editing-ja`, `fact-checking-ja`, and `publishing-qa`. Voice inputs stay generic Brand Voice / House Style slots. This addendum names no AI product, model, or vendor.
+Skill versions were read from main after PR #43 merged: `skill-instruction-audit` v1.0.0 and `quality-checks-from-past-failures` v1.0.0. Existing C12 Stage 4 still uses `ai-writing-brand-voice-check`. Stage 5 still uses `stop-ai-slop-jp`, `line-editing-ja`, `fact-checking-ja`, and `pre-publication-check`. Voice inputs stay generic Brand Voice / House Style slots. This addendum names no AI product, model, or vendor.
 
 ## 1. New C12 trigger lines
 
 These lines sit beside the existing C12 triggers. They do not change Row 6A. A case that matches either line is still an internal AI output-quality system problem and still routes to C12.
 
-1. 「AI下書きに同じ差し戻し・同じ修正指示が毎回くり返される」 (the same review rejection keeps coming back on AI drafts). `regression-guardrail-mining` turns past rejected drafts and review findings into tested checks placed at the earliest stage, and tracks past-defect coverage against its Coverage Target Bar (default at least 90%).
-2. 「社内のAIルールやプロンプト集が長すぎて守られない・効いているか分からない」 (the team's AI guideline or prompt rulebook is too long, not followed, and nobody knows which rules work). `skill-prose-ablation-and-determinism-audit` tags each rule checkable / judgment / human-gate, moves checkable rules to checks, and keeps prose only where a blinded comparison shows it lifts quality.
+1. 「AI下書きに同じ差し戻し・同じ修正指示が毎回くり返される」 (the same review rejection keeps coming back on AI drafts). `quality-checks-from-past-failures` turns past rejected drafts and review findings into tested checks placed at the earliest stage, and tracks past-defect coverage against its Coverage Target Bar (default at least 90%).
+2. 「社内のAIルールやプロンプト集が長すぎて守られない・効いているか分からない」 (the team's AI guideline or prompt rulebook is too long, not followed, and nobody knows which rules work). `skill-instruction-audit` tags each rule checkable / judgment / human-gate, moves checkable rules to checks, and keeps prose only where a blinded comparison shows it lifts quality.
 
 **Not these triggers:** fixing one rejected article stays C6 at Row 11. Auditing an external AI-vendor contract stays C9 at Row 6. A live public incident caused by AI output still goes to C10 first.
 
@@ -40,10 +40,10 @@ v6 Chain 12 keeps Stages 0 to 6 and the weekly Living-Chain Refresh Protocol. Th
 ### 2.1 Current C12 path this addendum amends
 
 - Stage 0: entry and thin-facts intake.
-- Stage 1: `marketing-ai-adoption-readiness`. Output: AI Adoption Readiness Record.
+- Stage 1: `marketing-ai-readiness-assessment`. Output: AI Adoption Readiness Record.
 - Stage 2: `corporate-ai-marketing-guidelines` plus disclosure checks. Output: Draft AI Marketing Guideline.
 - Stage 3: governance mandate lock and owner approval.
-- Stage 4: `ai-output-quality-and-voice-control`. Output: AI Output Quality Standard (`voice_reference`, `banned_patterns`, `review_points`, `thresholds_by_content_type`, `sample_set`). Brand Voice / House Style enters only through the generic `voice_reference` slot.
+- Stage 4: `ai-writing-brand-voice-check`. Output: AI Output Quality Standard (`voice_reference`, `banned_patterns`, `review_points`, `thresholds_by_content_type`, `sample_set`). Brand Voice / House Style enters only through the generic `voice_reference` slot.
 - Stage 5: quality checks on the sample set. Failed samples return to Stage 4. Output: Checked Sample Set.
 - Stage 6: AIAdoptionGovernancePack exit.
 - C12-R: weekly refresh, Monday 9:00 AM JST.
@@ -52,7 +52,7 @@ v6 Chain 12 keeps Stages 0 to 6 and the weekly Living-Chain Refresh Protocol. Th
 
 **When it runs:** after Stage 4 and before Stage 5, when an existing guideline, AI Output Quality Standard, prompt rulebook, or skill document is long, unenforced, or untested. If none of those documents exists, or the document is short, followed, and already tested, skip Stage 4A and keep v6 contract C12-09 from Stage 4 to Stage 5.
 
-**Skill:** `skill-prose-ablation-and-determinism-audit` v1.0.0.
+**Skill:** `skill-instruction-audit` v1.0.0.
 
 **Required Evidence Inputs (from the skill, names unchanged):**
 1. Target Skill: the guideline, AI Output Quality Standard, prompt rulebook, or skill document under audit, with version and date.
@@ -76,7 +76,7 @@ v6 Chain 12 keeps Stages 0 to 6 and the weekly Living-Chain Refresh Protocol. Th
 
 **When it runs:** after Stage 5 on every C12 case that reaches sample checks, and again inside the weekly C12-R refresh.
 
-**Skill:** `regression-guardrail-mining` v1.0.0.
+**Skill:** `quality-checks-from-past-failures` v1.0.0.
 
 **Required Evidence Inputs (from the skill, names unchanged):**
 1. Defect Ledger / Review Archive: failed samples from Stage 5, 差し戻し records, reviewer findings, failed quality runs, or incident notes, each with source, date, and at least one concrete defect example.
@@ -104,9 +104,9 @@ v6 Chain 12 keeps Stages 0 to 6 and the weekly Living-Chain Refresh Protocol. Th
 2. Stage 2, governance and guidelines (unchanged).
 3. Stage 3, governance mandate lock (unchanged).
 4. Stage 4, output quality and voice control (unchanged). Output: AI Output Quality Standard.
-4A. Stage 4A, conditional: `skill-prose-ablation-and-determinism-audit` v1.0.1 when an existing guideline, AI Output Quality Standard, prompt rulebook, or skill document is long, unenforced, or untested.
+4A. Stage 4A, conditional: `skill-instruction-audit` v1.0.1 when an existing guideline, AI Output Quality Standard, prompt rulebook, or skill document is long, unenforced, or untested.
 5. Stage 5, quality checks on sample output (unchanged skills). Failed samples are recorded for Stage 5A.
-5A. Stage 5A: `regression-guardrail-mining` v1.0.1 over failed samples, 差し戻し records, and reviewer findings. Also runs inside the weekly C12-R refresh.
+5A. Stage 5A: `quality-checks-from-past-failures` v1.0.1 over failed samples, 差し戻し records, and reviewer findings. Also runs inside the weekly C12-R refresh.
 6. Stage 6, exit and handoff. AIAdoptionGovernancePack now includes the prose audit record when Stage 4A ran and the guardrail coverage ledger when Stage 5A ran.
 
 ## 3. New V2 handoff contracts
@@ -115,11 +115,11 @@ Table format matches v6 Section 7.4: From, To, Output artifact and fields, Accep
 
 | # | From | To | Output artifact and fields | Acceptance check | Reject route |
 |---|---|---|---|---|---|
-| C12-09A | Stage 4 `ai-output-quality-and-voice-control` | Stage 4A `skill-prose-ablation-and-determinism-audit` (conditional) | Target Skill (guideline, AI Output Quality Standard, prompt rulebook, or skill document, with version and date); Existing Check Inventory; Real Briefs; Scoring Rubric and Keep Threshold; optional Replicate Count; optional Project Overlay Rules; Brand Voice / House Style through `voice_reference` or Project Overlay Rules | Stage 4A condition is true: the named document is long, unenforced, or untested. All required inputs supplied, specific, and confirmed. Real Briefs are real, not synthetic. Scoring Rubric and Keep Threshold dated before any run | Condition false: skip Stage 4A and use C12-09. Missing Real Briefs or Scoring Rubric and Keep Threshold: `HOLD: Research Required` at Stage 4A. Incomplete Target Skill or Existing Check Inventory: `HOLD: Research Required`. Standard conflicts with the locked mandate: back to Stage 3 |
-| C12-09B | Stage 4A `skill-prose-ablation-and-determinism-audit` | Stage 5 `stop-ai-slop-jp` | Skill Prose Ablation and Determinism Audit Report (Rule Inventory and Determinism Tags; Check Candidates and Redundant Prose; Ablation Design and Pre-Registration; Blind Grading Results; Keep / Prune Decisions; Recurring Failures to Turn into Checks). Proposed checks that need red-green verification are listed for Stage 5A | Evidence gate GO. Every rule tagged `checkable`, `judgment`, or `human-gate`. Every `checkable` rule marked GUARDED, PARTIAL, or UNGUARDED. Ablation run on 1 to 2 Real Briefs with the Replicate Count. Each section decided KEEP, PRUNE, or MOVE TO CHECK by the pre-registered keep rule. Samples for Stage 5 named | Ablation fail, keep-rule miss, or untagged rules: back to Stage 4. HOLD: stay at Stage 4A. Do not start Stage 5 on a HOLD |
-| C12-13A | Stage 5 `publishing-qa` | Stage 5A `regression-guardrail-mining` | Checked Sample Set (pass record per sample); Defect Ledger / Review Archive (failed samples, 差し戻し records, reviewer findings, each with source, date, and a concrete defect example); Current Guardrail Inventory; Coverage Target Bar (default at least 90%); optional Workflow Stage Map; optional Project Overlay Rules | Stage 5 pass record present. Defect Ledger / Review Archive has concrete examples, or the case is held. Current Guardrail Inventory stated, including "none" when true. Coverage Target Bar written down | Missing archive or concrete examples: `HOLD: Research Required` at Stage 5A. Missing Current Guardrail Inventory: `HOLD: Research Required`. Failed samples with no archive row: back to Stage 5 to record the finding |
-| C12-13B | Stage 5A `regression-guardrail-mining` | Stage 6 exit | Regression Guardrail Mining Report and Defect-to-Guardrail Ledger (Root-Cause Clusters; Proposed Checks and Red-Green Verification with red observed, green observed, and earliest stage; Coverage with guarded repeat clusters, total repeat clusters, coverage percent, Coverage Target Bar, and `MEETS_TARGET` or `BELOW_TARGET`; Prioritized Unguarded Backlog; ledger columns `defect_id`, `source`, `defect`, `occurrences`, `root_cause_cluster`, `guardrail_check`, `failing_fixture`, `seen_failing`, `seen_passing_corrected`, `earliest_stage`, `guarded`) | Every ACCEPTED check observed red on the defect example and green on a corrected example, and placed at the earliest stage. Coverage verdict `MEETS_TARGET`. Ledger complete. Prose-only rules stay unguarded | `BELOW_TARGET`: back to Stage 4 to tighten the standard. HOLD: stay at Stage 5A. Unverified check: stays PROPOSED and the cluster stays UNGUARDED |
-| C12-R2 | Living-Chain Refresh Protocol C12-R (Monday 9:00 AM JST) | Stage 5A `regression-guardrail-mining` | Latest Defect Ledger / Review Archive for the week; Current Guardrail Inventory; Coverage Target Bar; C12 Refresh Log reference | Weekly Stage 5A run recorded. Coverage recomputed. `MEETS_TARGET` or `BELOW_TARGET` written to the Refresh Log | `BELOW_TARGET`: return to Stage 4. Missing weekly defect records: `HOLD: Research Required`, logged, no invented defects. Case held at Stage 5A until records arrive |
+| C12-09A | Stage 4 `ai-writing-brand-voice-check` | Stage 4A `skill-instruction-audit` (conditional) | Target Skill (guideline, AI Output Quality Standard, prompt rulebook, or skill document, with version and date); Existing Check Inventory; Real Briefs; Scoring Rubric and Keep Threshold; optional Replicate Count; optional Project Overlay Rules; Brand Voice / House Style through `voice_reference` or Project Overlay Rules | Stage 4A condition is true: the named document is long, unenforced, or untested. All required inputs supplied, specific, and confirmed. Real Briefs are real, not synthetic. Scoring Rubric and Keep Threshold dated before any run | Condition false: skip Stage 4A and use C12-09. Missing Real Briefs or Scoring Rubric and Keep Threshold: `HOLD: Research Required` at Stage 4A. Incomplete Target Skill or Existing Check Inventory: `HOLD: Research Required`. Standard conflicts with the locked mandate: back to Stage 3 |
+| C12-09B | Stage 4A `skill-instruction-audit` | Stage 5 `stop-ai-slop-jp` | Skill Prose Ablation and Determinism Audit Report (Rule Inventory and Determinism Tags; Check Candidates and Redundant Prose; Ablation Design and Pre-Registration; Blind Grading Results; Keep / Prune Decisions; Recurring Failures to Turn into Checks). Proposed checks that need red-green verification are listed for Stage 5A | Evidence gate GO. Every rule tagged `checkable`, `judgment`, or `human-gate`. Every `checkable` rule marked GUARDED, PARTIAL, or UNGUARDED. Ablation run on 1 to 2 Real Briefs with the Replicate Count. Each section decided KEEP, PRUNE, or MOVE TO CHECK by the pre-registered keep rule. Samples for Stage 5 named | Ablation fail, keep-rule miss, or untagged rules: back to Stage 4. HOLD: stay at Stage 4A. Do not start Stage 5 on a HOLD |
+| C12-13A | Stage 5 `pre-publication-check` | Stage 5A `quality-checks-from-past-failures` | Checked Sample Set (pass record per sample); Defect Ledger / Review Archive (failed samples, 差し戻し records, reviewer findings, each with source, date, and a concrete defect example); Current Guardrail Inventory; Coverage Target Bar (default at least 90%); optional Workflow Stage Map; optional Project Overlay Rules | Stage 5 pass record present. Defect Ledger / Review Archive has concrete examples, or the case is held. Current Guardrail Inventory stated, including "none" when true. Coverage Target Bar written down | Missing archive or concrete examples: `HOLD: Research Required` at Stage 5A. Missing Current Guardrail Inventory: `HOLD: Research Required`. Failed samples with no archive row: back to Stage 5 to record the finding |
+| C12-13B | Stage 5A `quality-checks-from-past-failures` | Stage 6 exit | Regression Guardrail Mining Report and Defect-to-Guardrail Ledger (Root-Cause Clusters; Proposed Checks and Red-Green Verification with red observed, green observed, and earliest stage; Coverage with guarded repeat clusters, total repeat clusters, coverage percent, Coverage Target Bar, and `MEETS_TARGET` or `BELOW_TARGET`; Prioritized Unguarded Backlog; ledger columns `defect_id`, `source`, `defect`, `occurrences`, `root_cause_cluster`, `guardrail_check`, `failing_fixture`, `seen_failing`, `seen_passing_corrected`, `earliest_stage`, `guarded`) | Every ACCEPTED check observed red on the defect example and green on a corrected example, and placed at the earliest stage. Coverage verdict `MEETS_TARGET`. Ledger complete. Prose-only rules stay unguarded | `BELOW_TARGET`: back to Stage 4 to tighten the standard. HOLD: stay at Stage 5A. Unverified check: stays PROPOSED and the cluster stays UNGUARDED |
+| C12-R2 | Living-Chain Refresh Protocol C12-R (Monday 9:00 AM JST) | Stage 5A `quality-checks-from-past-failures` | Latest Defect Ledger / Review Archive for the week; Current Guardrail Inventory; Coverage Target Bar; C12 Refresh Log reference | Weekly Stage 5A run recorded. Coverage recomputed. `MEETS_TARGET` or `BELOW_TARGET` written to the Refresh Log | `BELOW_TARGET`: return to Stage 4. Missing weekly defect records: `HOLD: Research Required`, logged, no invented defects. Case held at Stage 5A until records arrive |
 
 **Unchanged C12 contracts:** C12-01 to C12-08, C12-10 to C12-12, C12-14, and C12-R stay as written in v6 Section 7.4.
 
@@ -157,11 +157,11 @@ This scenario is written for a later independent dry-run. It has not been run. R
 
 1. Router matches Row 6A. Not C9, not C6, not C10.
 2. Stages 0 to 4 run as in v6. Stage 4 writes the AI Output Quality Standard. Brand Voice / House Style enters only through `voice_reference`.
-3. Stage 4A condition is true. C12-09A hands Target Skill, Existing Check Inventory, Real Briefs, and Scoring Rubric and Keep Threshold to `skill-prose-ablation-and-determinism-audit` v1.0.0.
+3. Stage 4A condition is true. C12-09A hands Target Skill, Existing Check Inventory, Real Briefs, and Scoring Rubric and Keep Threshold to `skill-instruction-audit` v1.0.0.
 4. If Real Briefs were withheld, Stage 4A would return `HOLD: Research Required` and Stage 5 would not start. In this scenario the briefs are supplied, so the audit runs.
 5. Stage 4A tags rules checkable / judgment / human-gate, proposes earliest checks, and keeps prose only where the blinded comparison lifts the rubric. C12-09B hands the report to Stage 5.
 6. Stage 5 checks the sample set. Failed samples, 差し戻し records, and reviewer findings are written into the Defect Ledger / Review Archive.
-7. C12-13A hands that archive and the Current Guardrail Inventory to `regression-guardrail-mining` v1.0.0. Coverage Target Bar is the default, at least 90%.
+7. C12-13A hands that archive and the Current Guardrail Inventory to `quality-checks-from-past-failures` v1.0.0. Coverage Target Bar is the default, at least 90%.
 8. If the archive were withheld, Stage 5A would return `HOLD: Research Required` and Stage 6 would not start. In this scenario the archive is supplied.
 9. Stage 5A accepts a check only after red and green are observed, places it at the earliest stage, and writes the Defect-to-Guardrail Ledger. If coverage is `BELOW_TARGET`, the case returns to Stage 4. If coverage is `MEETS_TARGET`, C12-13B hands the ledger to Stage 6.
 10. Stage 6 closes AIAdoptionGovernancePack with the v6 fields plus `prose_audit_record` and `guardrail_coverage_ledger`. Next chain named: C11 at the review date, or C6 for owned content under the approved rules.
@@ -173,7 +173,7 @@ This scenario is written for a later independent dry-run. It has not been run. R
 
 - Routing rows, including Row 6A and every other row in v6 Section 2.3.
 - Other chains C1 to C11 and C13 to C21.
-- `front-door-triage`.
+- `marketing-problem-triage`.
 - v6 Chain 12 Stages 0 to 6 skill names, C12-01 to C12-08, C12-10 to C12-12, C12-14, and C12-R, except for the Stage 5 to Stage 6 handoff now passing through Stage 5A as written in Section 3.
 - The weekly C12 refresh clock (Monday 9:00 AM JST). C12-R2 adds a Stage 5A run; it does not change the clock.
 - docs/Marketer_Problem_Spectrum_Chain_Router_v6.md itself.

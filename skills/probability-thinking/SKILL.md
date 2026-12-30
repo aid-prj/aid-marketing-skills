@@ -1,5 +1,7 @@
 ---
-name: probability-thinking
+name: superforecasting
+legacy_id: FW-SC-019
+aliases: ["probability-thinking"]
 version: "0.1.6"
 description: "Give one strategic question a probability with a range, starting from how often such things happen, after Philip E. Tetlock and Dan Gardner. Use when people say it will surely work."
 ---
@@ -15,10 +17,10 @@ description: "Give one strategic question a probability with a range, starting f
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Canonical slug: probability-thinking | Framework: Probability Thinking in Strategy, the superforecasting method of Tetlock and Gardner applied to one named strategic decision | Author credit: Philip E. Tetlock and Dan Gardner, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.6 | Master: probability-thinking Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: superforecasting | Framework: Probability Thinking in Strategy, the superforecasting method of Tetlock and Gardner applied to one named strategic decision | Author credit: Philip E. Tetlock and Dan Gardner, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.6 | Master: probability-thinking Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: PRIMARY APPENDIX HELD plus cross-checked SECONDARY. The spine is the authors' own appendix, the Ten Commandments for Aspiring Superforecasters, from Superforecasting: The Art and Science of Prediction (Crown, 2015), read first hand in full on the Good Judgment website on 2026-12-20. Book-body material (tournament facts, Brier score mechanics, the fox and hedgehog contrast, the dragonfly eye) rests on two independent secondary summaries that agree with each other and with the appendix, and is marked SECONDARY wherever the Master uses it; no element is presented as the authors' verbatim words beyond short quotes from the appendix actually read, and no page number is claimed. The strategy application is the library's: the authors wrote a forecasting method, and this skill applies it to a named strategic decision; that application is marked [Local] and is never presented as the authors' own strategy framework.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a probability estimate for one named strategic decision, specified at F3. It makes the question precise, sets the outside view base rate first, decomposes, weighs the case evidence with stated adjustments, states the rival explanation, gives one fine-grained probability with a range, sets update triggers, and records the estimate for scoring and postmortem. It does not choose the strategy itself, does not set targets or budgets, does not convert the probability into money terms, and never promises an outcome. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the question-sharpening, base-rate-finding, recording, sign-watching, and postmortem steps the framework itself calls for. There is no other addition layer in this skill.
 
@@ -27,14 +29,14 @@ Pin: Philip E. Tetlock and Dan Gardner, Superforecasting: The Art and Science of
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **Probability Thinking in Strategy** (`probability-thinking`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Give one strategic question a probability with a range, starting from how often such things happen, after Philip E. Tetlock and Dan Gardner. Use when people say it will surely work):
+Before producing any final recommendation, diagnosis, or commitment with **Probability Thinking in Strategy** (`superforecasting`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Give one strategic question a probability with a range, starting from how often such things happen, after Philip E. Tetlock and Dan Gardner. Use when people say it will surely work):
 
 1. **Verified raw metric definitions and data-source lineage**: Documented formulas, tracking systems, and attribution windows for every metric in the tree or funnel (checked within 30 days).
 2. **Dated historical time-series across funnel stages**: Consistent multi-period performance data (at least 3 to 12 months) segmented by channel or cohort, reconciled with finance/CRM.
 3. **Data-trust and measurement-gap audit**: Known tracking blind spots, missing offline conversions, bot/spam filtering status, and sample-size limits (checked within 30 days).
 4. **Business North Star and decision-owner linkage**: Confirmed commercial goal the KPI tree serves and who owns each controllable lever (current planning cycle).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (metric-definition and CRM/finance reconciliation, multi-period time-series export, and tracking-gap audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
@@ -108,7 +110,7 @@ Triage the question first: clocklike questions are answered by the rule and stop
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `probability-thinking` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `superforecasting` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 - **Run-on:** Keep drafting. Retry rendering and show the filled picture inline. Text alone leaves image delivery open.
 

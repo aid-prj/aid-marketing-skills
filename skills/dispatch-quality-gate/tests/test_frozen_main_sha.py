@@ -98,7 +98,7 @@ class FrozenMainTests(unittest.TestCase):
         self.assertEqual(code, 1)
         self.assertIn("does not match aid-marketing-skills at frozen commit", self.errors(result))
         # Matching live main must not excuse a mismatch at the frozen commit.
-        name = "foundation-order-gate"
+        name = "creative-brief-prerequisite-check"
         self.write_skill(name, self.versions[name], "Later text.")
         self.commit()
         code, result = self.check(self.freeze(), body=self.base.replace(old, self.digest(name)))
@@ -106,7 +106,7 @@ class FrozenMainTests(unittest.TestCase):
         self.assertIn("frozen commit", self.errors(result))
 
     def test_same_version_drift_warns_and_passes(self):
-        name = "foundation-order-gate"
+        name = "creative-brief-prerequisite-check"
         old = self.digest(name)
         self.write_skill(name, self.versions[name], "Small edit without a new version.")
         self.commit()
@@ -132,7 +132,7 @@ class FrozenMainTests(unittest.TestCase):
         self.assertNotIn("Small edit without a new version.", brief.read_text(encoding="utf-8"))
 
     def test_newer_live_version_fails(self):
-        name = "foundation-order-gate"
+        name = "creative-brief-prerequisite-check"
         self.write_skill(name, "1.10.0", "New version.")
         self.commit()
         code, result = self.check(self.freeze())
@@ -142,7 +142,7 @@ class FrozenMainTests(unittest.TestCase):
     def test_no_frozen_sha_keeps_live_behavior(self):
         code, result = self.check()
         self.assertEqual(code, 0, result)
-        name = "foundation-order-gate"
+        name = "creative-brief-prerequisite-check"
         self.write_skill(name, self.versions[name], "Changed on main.")
         self.commit()
         code, result = self.check()
@@ -198,7 +198,7 @@ class FrozenMainTests(unittest.TestCase):
         self.assertIn("frozen commit", self.errors(result))
 
     def test_live_downgrade_or_removal_still_fails(self):
-        name = "foundation-order-gate"
+        name = "creative-brief-prerequisite-check"
         self.write_skill(name, "0.1.0", "Older version.")
         code, result = self.check(self.freeze())
         self.assertEqual(code, 1)

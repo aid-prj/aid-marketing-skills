@@ -27,13 +27,13 @@ class BrandChainOrder(unittest.TestCase):
             "Strategy", "Market → target → benefit", "Brand Holotype Model", "Perception Flow Model"
         ])
         self.assertRegex(stages[0][1], r"purpose.*reinterpretation.*resources.*resource advantage.*one-sentence strategy.*deployment")
-        self.assertIn("brand-holotype-check", stages[2][1])
+        self.assertIn("brand-holotype-model-check", stages[2][1])
         self.assertIn("推定", RULE)
         self.assertIn("approved work", RULE)
         self.assertIn("音部大輔", RULE)
         links = re.findall(r"\]\((\.\./skills/[^)]+)\)", RULE)
         self.assertIn("../skills/strategic-syntax-model/SKILL.md", links)
-        self.assertIn("../skills/perception-flow/references/build.md", links)
+        self.assertIn("../skills/perception-flow-model/references/build.md", links)
         self.assertIn("../skills/marketing-brief/assets/creative-brief-template.md", links)
         for link in links:
             self.assertTrue((DOCS / link).is_file(), link)

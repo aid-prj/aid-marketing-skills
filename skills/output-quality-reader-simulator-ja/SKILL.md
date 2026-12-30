@@ -1,6 +1,7 @@
 ---
-name: output-quality-reader-simulator-ja
+name: content-reader-simulation-ja
 legacy_id: SK-RS-001
+aliases: ["output-quality-reader-simulator-ja"]
 version: "1.1.3"
 description: "Scores Note articles, explainers, X posts, and visual explainers with simulated members of the intended audience on mobile. Use before publishing Japanese content. Uses a 30-point reader rubric, with a passing bar of 27/30, and gives before-and-after fixes until the draft passes."
 ---
@@ -16,7 +17,7 @@ description: "Scores Note articles, explainers, X posts, and visual explainers w
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Objective and Test (STAC)
 
@@ -56,13 +57,13 @@ Objective: choose the fix from a clear yes-or-no on a named failure, without cha
 
 - Keep the 0 to 5 scores, the >= 27/30 floor, the >= 4/5 dimension floor, and the ledger scale unchanged.
 - For each dimension scored below 5, add one line: the named failure, present or absent, and the quoted line from the draft or the reader response.
-- Use that line, plus the Gulf label from delete-and-rebuild-rule Step 0b, to decide the fix.
+- Use that line, plus the Gulf label from deliverable-rework-and-rebuild Step 0b, to decide the fix.
 - Do not replace the 30-point score with this note, and do not use it to pass a draft that missed the floor.
 
 Put these diagnostic lines under section 5 of the existing output contract, beside the fixes they explain, so the 7-section output stays as defined.
 
 ## Skills Executed
-- `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.
+- `pre-publication-check` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.
 
 ## Required reading (part of this skill)
 
@@ -78,9 +79,9 @@ The files below are part of this skill, not optional background. Read each one a
 - Objective: the diagnostic-note eval passes only when the final score is unchanged. The binary-failure-note-keeps-scores eval now asks for a final score line and requires that whole line to equal Final score: 26/30. Fix record: the automatic answer check accepted any answer containing 26, so an answer that mentioned the old score and reported a different final score could pass.
 
 ### v1.1.1 (2026-12-29)
-- Objective: the fix is chosen from a clear yes-or-no on a named failure, without changing the release score. Added Binary failure note (diagnosis only), which records for each dimension below 5 the named failure, present or absent, and a quoted line, and uses it with the Gulf label from delete-and-rebuild-rule Step 0b only to choose the fix; the 0 to 5 scores, floors and ledger are unchanged. Added an eval case that checks the note leaves scores unchanged. Fix record: at the scoring output stage, a dimension below 5 carried only its score and a short reason, with no separate statement of whether a named failure was present.
+- Objective: the fix is chosen from a clear yes-or-no on a named failure, without changing the release score. Added Binary failure note (diagnosis only), which records for each dimension below 5 the named failure, present or absent, and a quoted line, and uses it with the Gulf label from deliverable-rework-and-rebuild Step 0b only to choose the fix; the 0 to 5 scores, floors and ledger are unchanged. Added an eval case that checks the note leaves scores unchanged. Fix record: at the scoring output stage, a dimension below 5 carried only its score and a short reason, with no separate statement of whether a named failure was present.
 
 ### v1.1.0 (2026-12-29)
 - Operationalized Petty & Cacioppo ELM Central-Value (>= 4/5), Kahneman & Nielsen Mobile First-Screen (<= 150 JA chars relevance), and Fogg B=MAP Trial-Intent (<= 10 min action) gates with dedicated evals.
-- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Petty & Cacioppo 1986; Kahneman 2011; Nielsen 1997; Fogg 2019), and extended `evals/output-quality-reader-simulator-ja/cases.yaml` with a known-bad refusal case.
+- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Petty & Cacioppo 1986; Kahneman 2011; Nielsen 1997; Fogg 2019), and extended `evals/content-reader-simulation-ja/cases.yaml` with a known-bad refusal case.
 - Preserved all existing contracts, `references/` files, and existing eval case verbatim. Retired rules: none.

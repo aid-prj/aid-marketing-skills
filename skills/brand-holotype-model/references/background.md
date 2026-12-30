@@ -1,0 +1,11 @@
+## F2. Source Pin & Evidence Labels
+- **Pinned Source**: 音部大輔『The Art of Marketing マーケティングの技法』2021年日本語電子版。Kindle ASIN `B09MVQ3B79`、2021-11-26発行、宣伝会議、ISBN `9784883355259`、© Daisuke Otobe 2021（S0, 奥付UI 322）。
+- **Schema**: Framework Study Master v1.2
+- **Evidence Labels**:
+  - `[A]`＝直接読了範囲に帰属する暫定言換え（逐語引用なし、全`[A]`のQuote gateはHOLD）
+  - `[C]`＝原著の説明例の範囲
+  - `[I]`＝適用上の推論・constructed
+  - `[P]`＝名前を付した実務資料
+  - `[Local]`＝本運用の設計判断
+- **Locators**: S0（奥付UI 322）、S1（Col 6／UI 298）、S2（Col 6／UI 302）、S3（Col 3／UI 286–288、Col 6／UI 302–304）、S4（Col 6／UI 302）、S5（Col 6／UI 303–304）、S6（Col 3／UI 288終盤）、S7（Col 6／UI 304終盤）、SF（Col 6／UI 300–301図表示・判読未了HOLD）。
+- **Absent Evidence Rule**: 証拠がない・未確認の項目は、作業記録（内部の注記・根拠台帳）に「未確認」または「not supplied」と明記し、決して推測や架空の事実で埋めない。届けるホロタイプ（PNG画像と、届けるホロタイプの写し）には「未確認」を書かない（Section T1）。

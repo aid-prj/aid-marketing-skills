@@ -1,6 +1,7 @@
 ---
-name: product-truth-big-idea
-legacy_id: product-truth-big-idea
+name: ad-ideas-from-product-facts
+legacy_id: FW-BI-012
+aliases: ["product-truth-big-idea"]
 version: "0.1.7"
 description: "Find a creative direction in something true about the product itself, after Luke Sullivan's teaching. Use at the big idea stage when a product has a plain fact, flaw or way it is made that could carry the ad. It writes no finished copy."
 ---
@@ -16,11 +17,11 @@ description: "Find a creative direction in something true about the product itse
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
 
-FW ID: product-truth-big-idea | Framework: Product Truth | Author credit: Luke Sullivan's teaching as reported in Scott Kirkwood, Start with the Truth (HOW Online) [P], with secondary notes by Shlomo Genchin / Unbore [secondary], in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.7 (first skill for this line) | Master: product-truth-big-idea Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template).
+FW ID: ad-ideas-from-product-facts | Framework: Product Truth | Author credit: Luke Sullivan's teaching as reported in Scott Kirkwood, Start with the Truth (HOW Online) [P], with secondary notes by Shlomo Genchin / Unbore [secondary], in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.7 (first skill for this line) | Master: product-truth-big-idea Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template).
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the Product Truth direction record specified at F3. The Master limits the framework to choosing a truthful, product linked creative direction at the Big Idea stage. It produces no finished copy, no campaign, and no effect claim. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it sits in a separate bounded container, it is not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as observations, checks, and evidence gathering steps. There is no other addition layer in this skill.
 
@@ -35,14 +36,14 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **Product Truth (Big Idea)** (`product-truth-big-idea`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Find a creative direction in something true about the product itself, after Luke Sullivan's teaching. Use at the big idea stage when a product has a plain fact, flaw or way it...):
+Before producing any final recommendation, diagnosis, or commitment with **Product Truth (Big Idea)** (`ad-ideas-from-product-facts`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Find a creative direction in something true about the product itself, after Luke Sullivan's teaching. Use at the big idea stage when a product has a plain fact, flaw or way it...):
 
 1. **Verified target-buyer insight and category-entry evidence**: Primary customer interviews, review mining, or behavioral research establishing the tension, trigger, and desired action (dated within 6 months).
 2. **Substantiated product truth and reason-to-believe proof**: Verified product/service features, demonstration proof, or third-party credentials supporting the core claim (dated within 6 months).
 3. **Competitive creative and messaging audit**: Dated scan of rival ads, claims, and visual/verbal tropes in the category so the brief avoids generic territory (dated within 60 days).
 4. **Confirmed business objective, channel specs, and mandatory constraints**: Approved campaign goal, target media formats, legal/disclosure requirements, and budget/timeline limits (current campaign).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer-insight/review-mining pull, product proof-point check, and dated competitor-creative audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
@@ -112,7 +113,7 @@ Every change is a new version saved as a new Doc beside the old. A new version i
 
 ## Changelog
 
-- v0.1.0, 2026-12-20: first skill for product-truth-big-idea, built from Master v1.0 under the prevention pack, including section F plain layer rules and section G shape gate S1 to S5.
+- v0.1.0, 2026-12-20: first skill for ad-ideas-from-product-facts, built from Master v1.0 under the prevention pack, including section F plain layer rules and section G shape gate S1 to S5.
 
 Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). No other content is changed.
 ---
@@ -123,7 +124,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Terminal output: Dual-Mode Output (Markdown default + optional PNG visual card) / 最終出力：デュアルモード出力（Markdown標準＋任意PNGカード）
 
 **DUAL-MODE OUTPUT RULE (完了条件・デュアルモード出力ルール / UX-LIB-01):**
-A run of `product-truth-big-idea` operates in **Dual-Mode Output**:
+A run of `ad-ideas-from-product-facts` operates in **Dual-Mode Output**:
 1. **Default Mode (Multi-Stage Chains & Text-Only Runtimes):** Deliver a clean, copy-pasteable Japanese Markdown executive memo and structured table ready for corporate ringi (稟議), chat/email alignment, or slide drafting. A text-only runtime completes cleanly in Default Mode and never aborts for lack of image rendering.
 2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the brand palette (else neutral greys) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
 

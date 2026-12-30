@@ -1,7 +1,8 @@
 ---
-name: final-checks
-version: "0.1.0"
+name: marketing-plan-final-review
 legacy_id: MT-026
+aliases: ["final-checks"]
+version: "0.1.0"
 description: "Check a finished detailed plan against twelve fixed questions before it is handed over. Use as the last step of planning. It makes no plan of its own."
 ---
 

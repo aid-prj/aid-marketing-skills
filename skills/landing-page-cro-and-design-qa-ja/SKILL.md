@@ -1,5 +1,6 @@
 ---
-name: landing-page-cro-and-design-qa-ja
+name: landing-page-conversion-and-design-review-ja
+aliases: ["landing-page-cro-and-design-qa-ja"]
 version: "1.0.3"
 description: "Conversion rate optimization (CRO) and design-taste QA for Japanese B2B owned hubs, Start Here pages, and landing pages. Combines 7-layer CRO conversion order, Persuade vs. Read mode critique/audit/polish separation, hero-first cold review, anti-generic-template checks, and a recorded Sweep verdict (SHIP/FIX/REBUILD/RECAPTURE) on a >= 27/30 bar. Strictly model-agnostic and tool-agnostic. Use before launching or revising a Japanese landing page or owned hub."
 ---
@@ -15,10 +16,10 @@ description: "Conversion rate optimization (CRO) and design-taste QA for Japanes
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Skill: Landing Page CRO and Design QA (Japanese B2B Owned Hubs) | Canonical slug: landing-page-cro-and-design-qa-ja | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-29) | Scope: pre-launch and post-launch conversion and design quality review of Japanese B2B landing pages, Start Here hub pages, service pages, and long-form owned-media pages.
+Skill: Landing Page CRO and Design QA (Japanese B2B Owned Hubs) | Canonical slug: landing-page-conversion-and-design-review-ja | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-29) | Scope: pre-launch and post-launch conversion and design quality review of Japanese B2B landing pages, Start Here hub pages, service pages, and long-form owned-media pages.
 Scope statement: this skill produces only the seven-field Landing Page CRO and Design QA Record specified at F3. It audits conversion clarity, Japanese B2B trust signals, UX/accessibility heuristics, and anti-slop visual craft, and issues a recorded Sweep verdict (`SHIP` / `FIX` / `REBUILD` / `RECAPTURE`). It is strictly model-agnostic and tool-agnostic: it never names, ranks, or recommends specific AI models, CMS platforms, or vendor CLI tools, and works inside whatever design, coding, or publishing workflow the marketer already uses. It never fabricates testimonials, customer logos, conversion benchmarks, or metrics, and never deploys live code or edits production pages directly.
 
 ## F2 Source pin and evidence discipline
@@ -29,7 +30,7 @@ Scope statement: this skill produces only the seven-field Landing Page CRO and D
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **Landing Page CRO and Design QA (Japanese B2B Owned Hubs)** (`landing-page-cro-and-design-qa-ja`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: the baseline diagnosis and redesign-priority decision for a Japanese B2B owned hub, Start Here page, or landing page, C17 Stage 0b baseline diagnosis):
+Before producing any final recommendation, diagnosis, or commitment with **Landing Page CRO and Design QA (Japanese B2B Owned Hubs)** (`landing-page-conversion-and-design-review-ja`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: the baseline diagnosis and redesign-priority decision for a Japanese B2B owned hub, Start Here page, or landing page, C17 Stage 0b baseline diagnosis):
 
 1. **Current page capture `[PAGE]`**: observed copy, layout, or screenshots of the target page in desktop and mobile widths, with the capture date (current page state, captured for this case).
 2. **Page goal, audience, and traffic source `[BRIEF]`**: the single conversion job, target persona, and where visitors arrive from (latest version for this case).
@@ -37,7 +38,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Landi
 4. **Buyer or visitor friction evidence**: inquiry transcripts, user-testing notes, or session observations showing where visitors hesitate (dated within 90 days).
 5. **Proof available for trust claims**: verified receipts, case records, or live output excerpts that the page may cite, each with its date (dated source; undated proof is treated as stale).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (desktop and mobile page capture, brief confirmation of page goal and traffic source, page analytics export, visitor-friction or inquiry-log review, and dated proof check). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
@@ -99,7 +100,7 @@ Field 7. Handoff and Scope Boundary:
 - Next skill handoff: route copy polish to `line-editing-ja`, factual proof checks to `fact-checking-ja`, or visual asset fixes to the design owner.
 - One sentence stating what this pass did not do (it did not deploy code, did not run live traffic A/B tests, and did not fabricate testimonials or analytics).
 
-Credit line, written exactly as the last line of the Field 1 to Field 7 output: 出典：ライブラリ管理者「landing-page-cro-and-design-qa-ja Landing Page CRO and Design QA (Japanese B2B Owned Hubs)」v1.0.2、2026-12-29。ライブラリ内製であり、外部の著者の理論ではない。
+Credit line, written exactly as the last line of the Field 1 to Field 7 output: 出典：ライブラリ管理者「landing-page-conversion-and-design-review-ja Landing Page CRO and Design QA (Japanese B2B Owned Hubs)」v1.0.2、2026-12-29。ライブラリ内製であり、外部の著者の理論ではない。
 END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -152,8 +153,8 @@ New version beside old, never shorter. Initial release v1.0.0 (2026-12-28).
 - `Nutlope/hallmark` (MIT): adapted job-first page anatomy, hero-first cold review, multi-width verification, and the fresh-context recorded Sweep verdict (`SHIP` / `FIX` / `REBUILD` / `RECAPTURE`).
 
 ## Skills Executed
-- `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.
+- `pre-publication-check` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.
 
 ## Changelog
 - v1.0.2 (2026-12-29): Added the site renewal link and QR check, recorded inside Field 7 only when the page is part of a site renewal: inventory of links and QR codes in already distributed materials, identical URLs grouped, unreadable links marked 要確認, comparison with the redirect list, and quote and application links tested first on a phone.
-- v1.0.1 (2026-12-29): Added `## Required Evidence Inputs` (current page capture, page goal and traffic source, page analytics baseline, visitor friction evidence, dated proof for trust claims) with the `decision-research-readiness-gate` pre-decision check and `HOLD: Research Required` hard stop, replacing provisional list X2 for the C17 Stage 0b baseline diagnosis.
+- v1.0.1 (2026-12-29): Added `## Required Evidence Inputs` (current page capture, page goal and traffic source, page analytics baseline, visitor friction evidence, dated proof for trust claims) with the `decision-evidence-check` pre-decision check and `HOLD: Research Required` hard stop, replacing provisional list X2 for the C17 Stage 0b baseline diagnosis.

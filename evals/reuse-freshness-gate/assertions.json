@@ -1,5 +1,5 @@
 {
-  "skill": "reuse-freshness-gate",
+  "skill": "reuse-suitability-check",
   "judged_by_model": false,
   "cases": {
     "locked-tagline-after-strategy-change": {

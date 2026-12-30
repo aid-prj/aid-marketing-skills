@@ -1,5 +1,5 @@
 ## F2 Source pin and evidence discipline
-- Basis: [Local] the library Japanese editorial craft standard (2026-12-28), paired with `stop-ai-slop-jp` (`skills/stop-ai-slop-jp/SKILL.md`) and `voice-system-builder` (`skills/voice-system-builder/SKILL.md`).
+- Basis: [Local] the library Japanese editorial craft standard (2026-12-28), paired with `stop-ai-slop-jp` (`skills/stop-ai-slop-jp/SKILL.md`) and `brand-voice-and-writing-guide` (`skills/brand-voice-and-writing-guide/SKILL.md`).
 - External craft principles adapted (strictly text-level rules; see References and Adaptation Notes below): paragraph-level argument progression and strictness (`japanese-tech-writing`), cognitive-mode rhythm design (`cognitive-rhythm-writing`), meaning-preserving Japanese line editing (`yomiyasu`, text rules only), and business Japanese naturalness diagnostics (`natural-japanese`).
 - Evidence labels: [Local] editorial craft rules; [CONTRACT] active brand voice contract rules supplied by the user; [DRAFT] verbatim lines from the supplied Japanese draft.
 - Absent evidence is written "not supplied" (材料なし). When a brand voice contract is not supplied, this skill edits against clear Japanese business/editorial prose standards and explicitly flags "no brand voice contract supplied" in Field 1 rather than guessing surface rules.

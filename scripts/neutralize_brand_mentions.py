@@ -110,13 +110,17 @@ def main():
     ap.add_argument("--apply", action="store_true")
     ap.add_argument("--max-diff-lines", type=int, default=20000)
     a = ap.parse_args()
-    only = set(a.skills.split(",")) if a.skills else None
-    excl = set(x for x in a.exclude_skills.split(",") if x)
+    from skill_catalog import compatibility_names
+    aliases = compatibility_names(a.root)
+    only = {aliases.get(x, x) for x in a.skills.split(",")} if a.skills else None
+    excl = {aliases.get(x, x) for x in a.exclude_skills.split(",") if x}
     changed, rule_tot, diff_lines = [], {}, []
     before_total = after_total = 0
     for p, rp in sorted(iter_files(a.root), key=lambda x: x[1]):
         parts = rp.split("/")
         in_skills = parts[0] == "skills" and len(parts) >= 2
+        if parts[0] in ("skills", "evals") and len(parts) >= 2 and parts[1] in aliases:
+            continue
         if a.non_skill_files:
             if in_skills:
                 continue

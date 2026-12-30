@@ -1,5 +1,6 @@
 ---
-name: marketplace-offer-portfolio-and-pricing-ja
+name: marketplace-service-selection-and-pricing-ja
+aliases: ["marketplace-offer-portfolio-and-pricing-ja"]
 version: "1.0.2"
 description: "Decides which verified chains become fixed service packages on Japanese skill marketplaces, scores each candidate into a safety tier, and sets low, AI-transparent prices that clear fee floors. Use when choosing marketplace offers and prices. Outputs a portfolio table and a Hold or Launch gate."
 ---
@@ -15,14 +16,14 @@ description: "Decides which verified chains become fixed service packages on Jap
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Skill: Marketplace Offer Portfolio and Pricing (JA) | Canonical slug: marketplace-offer-portfolio-and-pricing-ja | Author credit: Library maintainers | Skill version: v1.0.2 (2026-12-28) | Scope: selecting and pricing fixed service packages built from verified the library chains for Japanese skill marketplaces, before any listing copy is written.
+Skill: Marketplace Offer Portfolio and Pricing (JA) | Canonical slug: marketplace-service-selection-and-pricing-ja | Author credit: Library maintainers | Skill version: v1.0.2 (2026-12-28) | Scope: selecting and pricing fixed service packages built from verified the library chains for Japanese skill marketplaces, before any listing copy is written.
 Scope statement: this skill governs the portfolio decision (which verified chains become offers, on which marketplace, in which order) and the price decision (the price band and the exact listed price for each offer). It brings the service-pricing rules previously held only outside the repository (price tiers, growth points, floor computation, job-board budget rule) into repository custody, and adds the marketplace offer rules set on 2026-12-28: fixed packages only with no bidding when that policy is configured, safety-tier gating, explicitly low pricing with a transparent AI rationale, and coverage of the full verified chain catalog rather than a hand-picked few. It outputs one structured offer portfolio table. It writes no listing copy (that is `marketplace-listing-and-sample-case-study-ja`), publishes nothing, changes no live price, and sends nothing. Every price it outputs is a proposal for owner approval. It is strictly model-agnostic and tool-agnostic and never names or requires a specific AI model or vendor tool.
 
 ## Required Evidence Inputs
-Before any portfolio or price decision, run `decision-research-readiness-gate` with this list. If any item is MISSING or STALE, stop and output `HOLD: Research Required` with the gate's research list. Do not output a final portfolio or price.
+Before any portfolio or price decision, run `decision-evidence-check` with this list. If any item is MISSING or STALE, stop and output `HOLD: Research Required` with the gate's research list. Do not output a final portfolio or price.
 
 | # | Required evidence | Source | Recency rule |
 |---|---|---|---|
@@ -69,7 +70,7 @@ Score each candidate on six checks. Record PASS / FAIL / UNKNOWN per check.
 | S2 Chain verification | Chain status is Meta-Audited, Dry-Run Verified, or Production Ready in the router |
 | S3 Deliverable boundary | Deliverable is a written judgment or design document delivered asynchronously; no meetings, calls, implementation, ad operation, production, or ongoing operation |
 | S4 Out-of-scope clarity | Legal, tax, medical, trademark, and fieldwork judgments are excluded and can be stated as `今回含まないこと` |
-| S5 Confidential-material path | The intake rule can handle confidential-only material by stopping or escalating (handed to `marketplace-order-intake-and-scope-guard-ja`) |
+| S5 Confidential-material path | The intake rule can handle confidential-only material by stopping or escalating (handed to `marketplace-order-intake-and-scope-ja`) |
 | S6 Real sample case study | A verified chain output exists that can be turned into a real, anonymized or clearly fictionalized sample case study (E9) |
 
 Tier assignment:
@@ -119,7 +120,7 @@ Tier bands were read on Coconala for marketing and strategy services. On another
 ## 0. 前提と証拠ゲート
 - 販売方式: [fixed-package-only / other, with owner decision date]
 - 対象マーケットプレイス: [...]
-- decision-research-readiness-gate 判定: GO / HOLD: Research Required
+- decision-evidence-check 判定: GO / HOLD: Research Required
 - 証拠一覧 (E1 to E9): [source, date, PRESENT / STALE / MISSING]
 
 ## 1. ポートフォリオ表
@@ -182,11 +183,11 @@ Zero internal framework IDs, zero private file paths, zero real client names, ze
 ## F12 Custody
 - **Maintainer**: the library Skills Architecture
 - **Target Repo**: `aid-prj/aid-marketing-skills`
-- **Path**: `skills/marketplace-offer-portfolio-and-pricing-ja/SKILL.md`
+- **Path**: `skills/marketplace-service-selection-and-pricing-ja/SKILL.md`
 
 ## Changelog
 - v1.0.0 (2026-12-28): Initial release. Brings service pricing tiers, growth points, and floor computation into repository custody; adds fixed-package-only gate, full-catalog candidate generation, safety tiers A/B/C, explicitly low AI-transparent pricing, and Hold/Launch gate.
 
 ## Skills Executed
-- `decision-research-readiness-gate` v1.0.0, aid-marketing-skills: PASS: Required Evidence Inputs section declared and wired to the HOLD: Research Required stop.
-- `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene check of this file before the pull request.
+- `decision-evidence-check` v1.0.0, aid-marketing-skills: PASS: Required Evidence Inputs section declared and wired to the HOLD: Research Required stop.
+- `pre-publication-check` v0.1.5, aid-marketing-skills: PASS: hygiene check of this file before the pull request.

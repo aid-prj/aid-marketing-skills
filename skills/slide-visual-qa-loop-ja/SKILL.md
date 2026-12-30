@@ -1,7 +1,8 @@
 ---
-name: slide-visual-qa-loop-ja
+name: slide-display-and-readability-check-ja
+aliases: ["slide-visual-qa-loop-ja"]
 version: "1.1.2"
-description: "Mandatory three-layer visual QA loop and Japanese business slide rhythm gate (.pptx and HTML decks). Combines Content & Japanese Page-Strength Rhythm QA (one-sentence promise, core contrast, Strong/Medium/Quiet pacing, one hero element, anti-small-gray-text rules), File & Japanese Font-Substitution QA, and Rendered-Image Visual Defect Inspection until zero critical defects and >= 27/30. Complementary to readable-slide-design-check. Use before delivering Japanese business slides."
+description: "Mandatory three-layer visual QA loop and Japanese business slide rhythm gate (.pptx and HTML decks). Combines Content & Japanese Page-Strength Rhythm QA (one-sentence promise, core contrast, Strong/Medium/Quiet pacing, one hero element, anti-small-gray-text rules), File & Japanese Font-Substitution QA, and Rendered-Image Visual Defect Inspection until zero critical defects and >= 27/30. Complementary to slide-logic-and-readability-review. Use before delivering Japanese business slides."
 ---
 
 # Slide Visual QA Loop and Japanese Page Rhythm
@@ -15,14 +16,14 @@ description: "Mandatory three-layer visual QA loop and Japanese business slide r
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Objective and Test (STAC)
 
 - **Specific:** Execute the mandatory three-layer visual QA loop (Content & Japanese Page-Strength Rhythm QA, File/Typography/Japanese Font-Substitution QA, and Rendered-Image Visual Defect Loop) on Japanese business slide decks until zero critical visual defects remain and the deck clears >= 27/30.
 - **Testable:** Output passes when (1) all seven F3 Slide Visual QA Loop Record fields are populated, (2) every slide is inspected as a rendered image (labeled `[RENDER]`), never passed from source XML/HTML alone, (3) Strong/Medium/Quiet rhythm, one-hero-element, and anti-small-gray-text checks pass with zero critical defects and >= 27/30, and (4) unrendered decks or missing slide images trigger `[MISSING]` / `HOLD`.
 - **Achievable:** Model-agnostic, tool-agnostic pre-delivery visual QA loop for .pptx, PDF, and HTML decks.
-- **Consistent:** Preserves every existing F1-F12 rule, 30-point bar (>= 27/30), and handoff to `diagram-clarity-and-taste-gate-ja` verbatim.
+- **Consistent:** Preserves every existing F1-F12 rule, 30-point bar (>= 27/30), and handoff to `diagram-and-chart-review-ja` verbatim.
 
 ## Primary Frameworks
 
@@ -40,11 +41,11 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 4. **Gawande 14-Defect Verification Loop Gate**: Run all 14 user-visible defect checks on rendered PNGs. PASS: 0 critical defects remaining and score >= 27/30 on the re-rendered set; FAIL: >= 1 critical defect or score < 27/30 -> loop back and re-render. Library operating threshold (not from Gawande): the 14 defect checks come from this skill's own checklist and 27/30 is the library release floor, not figures stated by Gawande.
 
 ## F1 Header block
-Skill: Slide Visual QA Loop and Japanese Page Rhythm | Canonical slug: slide-visual-qa-loop-ja | Author credit: shared skill library, in the exact credit line at F3 | Skill version: v1.1.2 (2026-12-29) | Scope: mandatory pre-delivery quality assurance loop for Japanese business slide decks (.pptx, PDF-exported decks, and HTML slide decks).
-Scope statement: this skill produces only the seven-field Slide Visual QA Loop Record specified at F3. It enforces a three-layer inspection: (1) Content & Japanese Page-Strength Rhythm QA, (2) File, Typography & Japanese Font-Substitution QA, and (3) Rendered-Image Visual Defect Loop: and requires fixing and re-inspecting rendered slide images until zero critical visual defects remain and the deck clears this skill's 30-point bar (>= 27/30). It complements `readable-slide-design-check` and `corporate-slide-deck-architecture-and-design`. For any diagram, architecture map, or data chart placed on a slide, also run the clarity, honesty, and visual taste checks of `diagram-clarity-and-taste-gate-ja` on that graphic. It is strictly model-agnostic and tool-agnostic: it never names, ranks, or recommends specific AI models or vendor presentation tools, and works with any deck builder capable of exporting slide images for visual inspection.
+Skill: Slide Visual QA Loop and Japanese Page Rhythm | Canonical slug: slide-display-and-readability-check-ja | Author credit: shared skill library, in the exact credit line at F3 | Skill version: v1.1.2 (2026-12-29) | Scope: mandatory pre-delivery quality assurance loop for Japanese business slide decks (.pptx, PDF-exported decks, and HTML slide decks).
+Scope statement: this skill produces only the seven-field Slide Visual QA Loop Record specified at F3. It enforces a three-layer inspection: (1) Content & Japanese Page-Strength Rhythm QA, (2) File, Typography & Japanese Font-Substitution QA, and (3) Rendered-Image Visual Defect Loop: and requires fixing and re-inspecting rendered slide images until zero critical visual defects remain and the deck clears this skill's 30-point bar (>= 27/30). It complements `slide-logic-and-readability-review` and `corporate-slide-deck-design`. For any diagram, architecture map, or data chart placed on a slide, also run the clarity, honesty, and visual taste checks of `diagram-and-chart-review-ja` on that graphic. It is strictly model-agnostic and tool-agnostic: it never names, ranks, or recommends specific AI models or vendor presentation tools, and works with any deck builder capable of exporting slide images for visual inspection.
 
 ## F2 Source pin and evidence discipline
-- Basis: [ORIGINAL] Japanese executive slide craft standard of this skill library (2026-12-28), paired with `readable-slide-design-check` (`skills/readable-slide-design-check/SKILL.md`) and `one-page-memo` Text-First Slide Gate (`skills/one-page-memo/SKILL.md`).
+- Basis: [ORIGINAL] Japanese executive slide craft standard of this skill library (2026-12-28), paired with `slide-logic-and-readability-review` (`skills/slide-logic-and-readability-review/SKILL.md`) and `ficc-one-page-memo` Text-First Slide Gate (`skills/ficc-one-page-memo/SKILL.md`).
 - External craft principles adapted (strictly QA methodology and Japanese slide design rules, zero vendor coupling; see References and Adaptation Notes below): three-layer Content / File / Rendered-Image Visual QA loop and 14 user-visible defect checks including font-substitution warning (open-source Apache-2.0 `pptx` presentation QA reference), and Japanese business slide rhythm, typography, contrast, one-hero-element, and anti-small-gray-text rules (`yoshitakagiii/natural-slides`, MIT).
 - Evidence labels: [DECK] observed slide number (`S##`) from the deck text/file; [RENDER] observed defect on the rendered slide image (`S##.png`); [MISSING] unrendered slide or absent brand/source data.
 - Never declare visual QA passed from source code or XML/HTML inspection alone. Every slide must be rendered to an image and inspected with fresh eyes.
@@ -94,7 +95,7 @@ Inspect EVERY rendered slide image (`S01` through `S##`) and log every defect by
 
 Field 5. Fix -> Re-Render -> Re-Inspect Loop Log:
 Record each QA iteration (`Pass 1`, `Pass 2`, ...): defects found -> exact structural/layout/copy fix applied -> re-rendered slide images verified -> remaining critical defect count. A deck CANNOT advance while any Critical defect (Classes 1, 2, 3, 8, 12, 13) remains open.
-Hard rule: whenever this QA loop fails or a reviewer gives substantive feedback, apply the delete and rebuild rule (the delete-and-rebuild-rule skill) instead of patching the render, and log the regenerated slides and their provenance here.
+Hard rule: whenever this QA loop fails or a reviewer gives substantive feedback, apply the delete and rebuild rule (the deliverable-rework-and-rebuild skill) instead of patching the render, and log the regenerated slides and their provenance here.
 
 Field 6. 30-Point Slide Visual QA Rubric (6 dimensions x 5 points; passing bar >= 27/30, no dimension < 4/5, at least three at 5/5):
 1. Promise, Contrast & Page-Strength Rhythm (1-5)
@@ -106,9 +107,9 @@ Field 6. 30-Point Slide Visual QA Rubric (6 dimensions x 5 points; passing bar >
 
 Field 7. Release Verdict and Handoff:
 - Verdict: `PASS - READY TO PRESENT` (all slides rendered & visually inspected, 0 critical defects, >= 27/30), `REWORK - RE-RENDER REQUIRED` (defects logged in Field 4/5 must be fixed and re-inspected), or `BLOCKED - IMAGES NOT RENDERED` (cannot certify visual QA from code/text alone).
-- One sentence stating what this pass did not do (it did not verify external business data sources, did not rewrite the upstream persuasion strategy from `one-page-memo`, and did not distribute the deck).
+- One sentence stating what this pass did not do (it did not verify external business data sources, did not rewrite the upstream persuasion strategy from `ficc-one-page-memo`, and did not distribute the deck).
 
-Credit line, written exactly as the last line of the Field 1 to Field 7 output: 出典：「slide-visual-qa-loop-ja Slide Visual QA Loop and Japanese Page Rhythm」v1.0.0、2026-12-28。このスキルライブラリ独自の手法であり、外部の著者の理論ではない。
+Credit line, written exactly as the last line of the Field 1 to Field 7 output: 出典：「slide-display-and-readability-check-ja Slide Visual QA Loop and Japanese Page Rhythm」v1.0.0、2026-12-28。このスキルライブラリ独自の手法であり、外部の著者の理論ではない。
 END OUTPUT SPEC
 
 ## Required reading (part of this skill)
@@ -128,7 +129,7 @@ END OUTPUT SPEC
 
 ### v1.1.0 (2026-12-29)
 - Operationalized Tufte One-Hero, Vignelli Grid/Rhythm, W3C WCAG 2.1 AA Contrast (>= 4.5:1), and Gawande 14-Defect Loop (0 critical, >= 27/30) gates; moved F4-F12 verbatim to references/rules.md to stay under 20KB.
-- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Tufte 2001; Vignelli 2010; W3C WCAG 2.1 2018; Gawande 2009), and `evals/slide-visual-qa-loop-ja/cases.yaml` + `assertions.json`.
+- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Tufte 2001; Vignelli 2010; W3C WCAG 2.1 2018; Gawande 2009), and `evals/slide-display-and-readability-check-ja/cases.yaml` + `assertions.json`.
 - Preserved all existing F1-F12 rules, 3-layer QA loop, and >= 27/30 bar verbatim. Retired rules: none.
 
 - v1.0.6 (2026-12-29): Removed the hardcoded palette fallback. Objective: a palette that isn't the brand's own produces visuals the brand can't use. When the `Brand Voice & House Style` slot omits a palette, the skill returns `HOLD: Brand Palette Missing` and stops the palette check until the slot is filled.
@@ -140,4 +141,4 @@ END OUTPUT SPEC
 - `yoshitakagiii/natural-slides` (MIT): adapted the Japanese business slide craft rules (brand lock, one-sentence promise, single governing contrast, `強 / 中 / 静` page-strength rhythm, run-specific Japanese + Latin pairing, weight/size/contrast floors, one hero element, anti-small-gray-text rule, and rendered-image final checklist).
 
 ## Skills Executed
-- `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.
+- `pre-publication-check` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.

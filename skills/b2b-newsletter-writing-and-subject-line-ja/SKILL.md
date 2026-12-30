@@ -15,7 +15,7 @@ description: "Writes and pre-send tests concise Japanese B2B newsletter issues a
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
 Skill: B2B Newsletter Issue Writing and Subject-Line Gate (Japanese Corporate Inbox) | Canonical slug: b2b-newsletter-writing-and-subject-line-ja | Author credit: Library maintainers | Skill version: v1.0.1 (2026-12-28) | Scope: single-issue Japanese B2B newsletter writing, subject-line + preview-text craft, plain-text desk readability, and pre-send 4-persona open/click simulation.
@@ -84,7 +84,7 @@ Gate rule:
 
 ### Field 7. Handoff and Skills Executed
 - Author credit: Library maintainers
-- Handoff targets: `b2b-newsletter-deliverability-and-compliance-ja` (if new domain/template needs 3-inbox check), `owned-media-list-hygiene-and-kill-audit-ja` (post-send click-to-trial tracking).
+- Handoff targets: `b2b-newsletter-deliverability-and-compliance-ja` (if new domain/template needs 3-inbox check), `owned-media-and-subscriber-list-review-ja` (post-send click-to-trial tracking).
 - Exact skills executed in this run.
 END OUTPUT SPEC
 
@@ -134,5 +134,5 @@ Owned by the library in `aid-prj/aid-marketing-skills/skills/b2b-newsletter-writ
 6. Score Field 6 (>= 27/30 gate), output Field 7 handoff, and run F4 self-check.
 
 ## Skills Executed
-- `platform-disclosure-rules` v1.0.0: PASS
-- `publishing-qa` v1.0.0: PASS
+- `sponsored-post-disclosure-check` v1.0.0: PASS
+- `pre-publication-check` v1.0.0: PASS

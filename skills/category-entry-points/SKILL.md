@@ -1,6 +1,6 @@
 ---
 name: category-entry-points
-legacy_id: category-entry-points
+legacy_id: FW-TI-004
 version: "0.1.9"
 description: "List the moments that make people think of a category and choose which ones a brand should be linked with, after Jenni Romaniuk. Use when people know the brand but do not think of it at the right time."
 ---
@@ -16,7 +16,7 @@ description: "List the moments that make people think of a category and choose w
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
 FW ID: category-entry-points | Framework: Category Entry Points (CEPs), the cues category buyers use to access their memories when faced with a buying situation | Author credit: Jenni Romaniuk, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.9 | Master: category-entry-points Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
@@ -35,7 +35,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Categ
 3. **Category entry points and competitive mental-availability benchmarks**: Evidence of the buying situations in which the brand and top rivals are recalled or chosen (dated within 12 months).
 4. **Distinctive brand asset inventory and usage record**: Current audit of logos, colors, taglines, sonic/visual cues, and how consistently they appear across live touchpoints (dated within 6 months).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (brand-tracking or share-of-search pull, CRM/panel penetration analysis, and category entry point / distinctive-asset audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
@@ -136,7 +136,7 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 - **Exit save (`cep-map-lock.md`):** Save the locked Category Entry Points map to `cep-map-lock.md` in the user's persistent workspace, project knowledge, project files, shared drive, or agent memory.
 - **Load -> Detect Delta -> Versioned Update:** Before writing, load the existing `cep-map-lock.md` when present. When new relevant input arrives, detect the delta against the loaded `cep-map-lock.md`, write or propose a dated versioned update stating what changed, why, and the effective date, and preserve prior decision history rather than silently overwriting.
 
-Upstream-change cascade rule: when `cep-map-lock.md` changes, show the user the existing dependent canonical outputs (`content-type-optimizer`, `monthly-marketing-calendar`, and `social-execution-packet-spec`), ask which ones to cascade-update now, apply dated versioned updates to approved docs, and mark every deferred dependent doc `STALE (upstream cep-map-lock.md changed YYYY-MM-DD)`.
+Upstream-change cascade rule: when `cep-map-lock.md` changes, show the user the existing dependent canonical outputs (`content-type-optimizer`, `monthly-marketing-calendar`, and `social-content-production-brief`), ask which ones to cascade-update now, apply dated versioned updates to approved docs, and mark every deferred dependent doc `STALE (upstream cep-map-lock.md changed YYYY-MM-DD)`.
 
 ## Changelog
 

@@ -1,6 +1,7 @@
 ---
-name: marketing-organization-operating-model-design
-legacy_id: marketing-organization-operating-model-design
+name: marketing-team-operating-model
+legacy_id: SK-MO-002
+aliases: ["marketing-organization-operating-model-design"]
 version: "1.1.1"
 description: "Designs an in-house marketing operating model covering structure options, role boundaries, decision rights, cross-functional interfaces (sales, product, research, executives), and investment-based budget governance in copy-pasteable Japanese Markdown. Use when designing how a marketing organization is structured and decides."
 ---
@@ -16,11 +17,11 @@ description: "Designs an in-house marketing operating model covering structure o
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
 - **Skill**: Marketing Organization Operating Model Design (マーケティング組織・オペレーティングモデル設計)
-- **Canonical slug**: `marketing-organization-operating-model-design`
+- **Canonical slug**: `marketing-team-operating-model`
 - **Version**: `1.1.0`
 - **Chain home**: C14: Marketing Organization, Brand Management System and Leader Advisory (Stage 2)
 - **Target user**: Japanese in-house marketing heads, division directors, corporate planning teams, and executives launching or restructuring a marketing department.
@@ -34,14 +35,14 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 ## Required Evidence Inputs
 
-Before locking any final formal recommendation, executive approval, or policy commitment with **Marketing Organization Operating Model Design (マーケティング組織・オペレーティングモデル設計)** (`marketing-organization-operating-model-design`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date**:
+Before locking any final formal recommendation, executive approval, or policy commitment with **Marketing Organization Operating Model Design (マーケティング組織・オペレーティングモデル設計)** (`marketing-team-operating-model`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date**:
 
-1. **成熟度診断結果（Stage 1成果物）**: `marketing-capability-maturity-assessment` の現状レベルと90日優先領域（直近3か月以内）。
+1. **成熟度診断結果（Stage 1成果物）**: `marketing-team-maturity-assessment` の現状レベルと90日優先領域（直近3か月以内）。
 2. **現行の決裁権限・予算区分・人員枠**: 稟議基準、マーケティング予算の費目構造、採用・外注の制約（当期）。
 3. **営業・開発・経営企画との接点と重複業務**: 役割が曖昧な業務や対立が起きている意思決定ポイント（直近6か月以内）。
 4. **役員会での承認論点とスケジュール**: 組織モデル案を承認する会議体・決裁者・適用開始時期。
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any formal commitment to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any formal commitment to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Two-tier gate (Final Commitment vs. Working Draft):** If any required evidence input above is missing, unverified, or stale beyond its recency window, emit `HOLD: Research Required` as the formal decision disposition and list the exact missing inputs plus concrete 1-2 week verification checks (現行稟議規程の確認、営業部長・開発責任者との責任境界15分事前確認、前期予算の費目別実績棚卸し). Never fabricate facts or ship an unverified final approval. At the same time, when the user supplies partial context or chooses `「わからない・未調査（仮置きで進む）」`, immediately deliver a Turn-1 provisional working draft tagged `【仮値・本人感覚】` + `仮置き前提台帳` so the marketer has a usable discussion artifact while keeping formal sign-off explicitly `HOLD: Research Required` until verified.
 
 ## F3 MANDATORY OUTPUT RULES
@@ -75,21 +76,21 @@ Produce the following 6 copy-pasteable Japanese Markdown sections:
 4. **「コストから投資へ」予算ガバナンス設計**:
    - 経営層に対してマーケティング費を「維持コスト」ではなく「成長投資」として説明する配分枠（基盤維持／検証投資／拡大投資）と、四半期ごとの見直し基準。
 5. **段階的移行プラン（0〜90日／3〜6ヶ月／6〜12ヶ月）**: 既存業務を止めずに新体制へ移るための移行ステップと、経営・他部門への合意形成手順。
-6. **仮置き前提台帳（Assumption Ledger）＆次工程ハンドオフ**: `brand-management-role-and-process-design`・`rapid-daci-decision-roles`・`boss-agreement-kit`・`sales-marketing-handoff-alignment` への引き継ぎブロック。
+6. **仮置き前提台帳（Assumption Ledger）＆次工程ハンドオフ**: `brand-management-roles-and-annual-plan`・`rapid-and-daci-decision-roles`・`internal-approval-proposal`・`sales-and-marketing-handoff` への引き継ぎブロック。
 
 ### 3. Inbound and Outbound Handoff Contracts
-- **Inbound from**: `marketing-capability-maturity-assessment`, `corporate-marketing-intake`, `solo-marketer-capacity-triage`, `mckinsey-7s`
-- **Outbound to**: `brand-management-role-and-process-design`, `sales-marketing-handoff-alignment`, `rapid-daci-decision-roles`, `boss-agreement-kit`, `corporate-slide-deck-architecture-and-design`, `marketer-development-plan`, `marketing-leader-advisory-brief`
+- **Inbound from**: `marketing-team-maturity-assessment`, `corporate-marketing-intake`, `solo-marketer-workload-planning`, `mckinsey-7s`
+- **Outbound to**: `brand-management-roles-and-annual-plan`, `sales-and-marketing-handoff`, `rapid-and-daci-decision-roles`, `internal-approval-proposal`, `corporate-slide-deck-design`, `in-house-marketer-development-plan`, `marketing-leader-decision-brief`
 - Every outbound handoff block must specify: (1) carried-forward confirmed facts, (2) open provisional assumptions from the Assumption Ledger, and (3) the exact next decision or artifact requested from the downstream skill.
 
-- **標準ハンドオフ契約ブロック（必須5項目）**: 出力末尾の次工程ハンドオフには必ず (1) **判定トークン**（`合格` / `要修正` / `保留` / `HOLD: Research Required`）、(2) **確認済み事実（出典・時点付き）**、(3) **未確認の仮置き項目（確認担当・期限）**、(4) **次工程ルートと条件付きスキップ条件**（組織モデルの承認見通しが立ったら `brand-management-role-and-process-design`（Stage 3）へ渡す。決裁権の詳細化は `rapid-daci-decision-roles`、役員稟議化は `one-page-memo` へ接続する。）、(5) **差し戻しループ上限**（役割・権限境界の調整は最大2回まで。部門長間で未決着の権限は人間オーナー（役員）の裁定へエスカレーションする。）を明記する。
+- **標準ハンドオフ契約ブロック（必須5項目）**: 出力末尾の次工程ハンドオフには必ず (1) **判定トークン**（`合格` / `要修正` / `保留` / `HOLD: Research Required`）、(2) **確認済み事実（出典・時点付き）**、(3) **未確認の仮置き項目（確認担当・期限）**、(4) **次工程ルートと条件付きスキップ条件**（組織モデルの承認見通しが立ったら `brand-management-roles-and-annual-plan`（Stage 3）へ渡す。決裁権の詳細化は `rapid-and-daci-decision-roles`、役員稟議化は `ficc-one-page-memo` へ接続する。）、(5) **差し戻しループ上限**（役割・権限境界の調整は最大2回まで。部門長間で未決着の権限は人間オーナー（役員）の裁定へエスカレーションする。）を明記する。
 
 ### 4. Optional Collapsible Metadata Footer
 Place internal status tags only inside an optional collapsed block at the end of the deliverable:
 ```markdown
 <details>
 <summary>運用メタデータ（任意・社内管理用）</summary>
-- skill: marketing-organization-operating-model-design
+- skill: marketing-team-operating-model
 - version: 1.1.0
 - mode: markdown_default
 - human_gate_required: true
@@ -134,7 +135,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 - Never reference specific consulting agencies, personal names, AI model names, or SaaS vendors in templates or examples.
 
 ## F12 Custody
-- Owned within `aid-prj/aid-marketing-skills` under `skills/marketing-organization-operating-model-design/SKILL.md`.
+- Owned within `aid-prj/aid-marketing-skills` under `skills/marketing-team-operating-model/SKILL.md`.
 - All changes require passing `aid_doc_check.py` v2.0 (exit 0) and maintaining `LEGACY_ID_MAP.csv` sync with zero duplicates.
 
 ## Procedure

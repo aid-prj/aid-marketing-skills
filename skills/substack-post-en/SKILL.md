@@ -1,7 +1,7 @@
 ---
 name: substack-post-en
-version: "0.1.0"
 legacy_id: SK-W11-EN
+version: "0.1.0"
 description: "Prepare a Substack post for native English readers: title, section, body for email, Notes and close. Use for an English draft. For a Japanese writer, use SK-W11-JE."
 ---
 

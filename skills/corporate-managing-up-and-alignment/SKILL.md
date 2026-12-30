@@ -1,8 +1,9 @@
 ---
-name: corporate-managing-up-and-alignment
+name: manager-alignment-and-budget-discussion
 legacy_id: SK-MU-001
+aliases: ["corporate-managing-up-and-alignment"]
 version: "1.0.7"
-description: "Ongoing upward alignment, executive context mapping, mutual-expectations contracting, C11 measurement-to-budget-defense translation, and boundary/tradeoff playbooks for Japanese in-house corporate marketers. Wired into Chain C1 and Chain C11, with clean handoffs to one-page-memo, boss-agreement-kit, and rapid-daci-decision-roles. Strictly model-agnostic and tool-agnostic. Use when a marketer needs agreement from executives or a boss."
+description: "Ongoing upward alignment, executive context mapping, mutual-expectations contracting, C11 measurement-to-budget-defense translation, and boundary/tradeoff playbooks for Japanese in-house corporate marketers. Wired into Chain C1 and Chain C11, with clean handoffs to ficc-one-page-memo, internal-approval-proposal, and rapid-and-daci-decision-roles. Strictly model-agnostic and tool-agnostic. Use when a marketer needs agreement from executives or a boss."
 ---
 
 # Corporate Managing Up and Upward Alignment (Executive Context and Budget Defense)
@@ -16,32 +17,32 @@ description: "Ongoing upward alignment, executive context mapping, mutual-expect
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **Corporate Managing Up and Upward Alignment (Executive Context and Budget Defense)** (`corporate-managing-up-and-alignment`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Ongoing upward alignment, executive context mapping, mutual-expectations contracting, C11 measurement-to-budget-defense translation, and boundary/tradeoff playbooks for...):
+Before producing any final recommendation, diagnosis, or commitment with **Corporate Managing Up and Upward Alignment (Executive Context and Budget Defense)** (`manager-alignment-and-budget-discussion`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Ongoing upward alignment, executive context mapping, mutual-expectations contracting, C11 measurement-to-budget-defense translation, and boundary/tradeoff playbooks for...):
 
 1. **Verified fact base on the problem or proposal**: Primary financial, operational, or customer data establishing the current baseline and why a decision is needed now (dated within 60 days).
 2. **Named decision owners, stakeholders, and veto holders**: Confirmed list of who recommends, agrees, executes, and approves, plus their stated priorities and constraints (current cycle).
 3. **Explicit alternatives and downside/risk evidence**: At least two concrete options with dated cost, timeline, and failure-mode evidence rather than a single pre-baked choice (current cycle).
 4. **Pre-committed kill criteria and review milestones**: Measurable indicators and review dates that define success, course-correction, or stop conditions (current cycle).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (primary fact-base verification, stakeholder/decision-rights mapping, and multi-option risk/kill-criteria review). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
 ## Procedure
-1. Inspect the verified `corporate-marketing-intake` fact sheet (and any C1 strategy brief or C11 `corporate-small-n-measurement` record) to confirm chain context (`C1`, `C11`, or `C1+C11`) and concrete upward alignment friction. If no intake fact sheet exists, use the `corporate-small-n-measurement` / C11 record, executive brief, or review notes as the anchor and mark intake "not supplied".
+1. Inspect the verified `corporate-marketing-intake` fact sheet (and any C1 strategy brief or C11 `corporate-small-sample-measurement` record) to confirm chain context (`C1`, `C11`, or `C1+C11`) and concrete upward alignment friction. If no intake fact sheet exists, use the `corporate-small-sample-measurement` / C11 record, executive brief, or review notes as the anchor and mark intake "not supplied".
 2. Build the Executive / Boss Context Map in Field 1 from supplied facts only, including the four-profile workstyle, recipient logical criteria and emotional / sensory priorities, and the marketer-side check, marking every missing item "not supplied" / 材料なし.
-3. Draft the Mutual-Expectations and Early-Involvement Contract in Field 2, coordinating decision rights with `rapid-daci-decision-roles`, setting upstream involvement triggers, cadence with the upward visibility item, the pre-meeting nemawashi sequence, and the "no surprises" early-warning rule.
+3. Draft the Mutual-Expectations and Early-Involvement Contract in Field 2, coordinating decision rights with `rapid-and-daci-decision-roles`, setting upstream involvement triggers, cadence with the upward visibility item, the pre-meeting nemawashi sequence, and the "no surprises" early-warning rule.
 4. Populate the Upward Translation Table in Field 3, translating supplied C11 / marketing metrics into management's revenue, margin, retention, or risk-avoidance language (or building the Planned Executive KPI Bridge when running pre-execution in C1).
 5. Build the Boundary and Tradeoff Conversation Playbook in Field 4 with explicit capacity tradeoffs (naming what stops or slips) and workstyle-calibrated Japanese corporate scripts.
-6. Issue the exact Field 5 verdict (`ALIGNED FOR EXECUTION`, `PRE-ALIGNMENT REQUIRED`, or `ESCALATE / DECISION PAPER NEEDED`), applying the precedence rule when both `PRE-ALIGNMENT REQUIRED` and `ESCALATE / DECISION PAPER NEEDED` apply; confirm scope boundaries; and emit the complete Field 6 handoff contract (including the `one-page-memo` then `boss-agreement-kit` handoff whenever a specific decision is needed) plus Field 7 opening line and immediate next action.
+6. Issue the exact Field 5 verdict (`ALIGNED FOR EXECUTION`, `PRE-ALIGNMENT REQUIRED`, or `ESCALATE / DECISION PAPER NEEDED`), applying the precedence rule when both `PRE-ALIGNMENT REQUIRED` and `ESCALATE / DECISION PAPER NEEDED` apply; confirm scope boundaries; and emit the complete Field 6 handoff contract (including the `ficc-one-page-memo` then `internal-approval-proposal` handoff whenever a specific decision is needed) plus Field 7 opening line and immediate next action.
 7. Run F4 self-check (MU1 to MU7), verify zero AI model or vendor names, render and visually verify the terminal PNG summary card, and deliver in F8 layers.
 
 ## Skills Executed
-- `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.
+- `pre-publication-check` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.
 
 ## Required reading (part of this skill)
 

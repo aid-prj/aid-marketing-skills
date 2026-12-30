@@ -1,7 +1,9 @@
 ---
-name: perception-flow-three-stage-verification
+name: perception-flow-model-three-stage-verification
+legacy_id: FW-MEA-024
+aliases: ["perception-flow-three-stage-verification"]
 version: "1.0.1"
-description: "Run the three-stage verification loop for a Perception Flow Model: Pre-Launch (loyalist archetype and 4P stimulus quality tests), In-Flight ('1st Fish' early-signal reading and two-pillar Objective/Resource VUCA triage), and Post-Launch ('Mechanism vs Intervention' learning for the second repetition). Use across launch and post-launch review, or to choose between a customer journey map and a Perception Flow Model. For agency workflow step-8 post-report routing only, see workflow-iteration."
+description: "Run the three-stage verification loop for a Perception Flow Model: Pre-Launch (loyalist archetype and 4P stimulus quality tests), In-Flight ('1st Fish' early-signal reading and two-pillar Objective/Resource VUCA triage), and Post-Launch ('Mechanism vs Intervention' learning for the second repetition). Use across launch and post-launch review, or to choose between a customer journey map and a Perception Flow Model. For agency workflow step-8 post-report routing only, see plan-campaign-improvements."
 ---
 
 # Perception Flow Three-Stage Verification
@@ -15,7 +17,7 @@ description: "Run the three-stage verification loop for a Perception Flow Model:
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 Layer: Layer 1 brand-agnostic domain capability. Locked Perception Flow Model, KPIs, and campaign test/live data enter through generic input slots.
 
@@ -80,7 +82,7 @@ A campaign result, a reader simulation and an independent inspection of the arti
 2. **If Pre-Launch:** check loyalist archetype fit, score 4P stimulus quality per transition against Action Standards, and issue Go / Fix-Stimulus / No-Go report.
 3. **If In-Flight:** inspect "1st Fish" early-buyer evidence to pinpoint the first stalling transition; if an unexpected event occurred, run the Two-Pillar VUCA Triage (Objective changed? Resources changed?) and output an In-Flight Triage Card.
 4. **If Post-Launch:** trace actual results across all 7 transitions using the 3 KPI types (perception/behavior shift, stimulus quality, stimulus volume) to locate the exact causal break; separate every finding into **Mechanism** vs **Intervention** and write the Cycle 2 Playbook.
-5. **Hand off:** route upstream strategy changes to `strategic-syntax-model`, stimulus patches to `perception-flow`, and agency step-8 routing decisions to `workflow-iteration`.
+5. **Hand off:** route upstream strategy changes to `strategic-syntax-model`, stimulus patches to `perception-flow-model`, and agency step-8 routing decisions to `plan-campaign-improvements`.
 
 ## Output Template
 
@@ -104,7 +106,7 @@ A campaign result, a reader simulation and an independent inspection of the arti
 ## 3. Post-Launch Mechanism vs Intervention Playbook (if applicable)
 | Transition / Finding | Mechanism (Consumer Causality) | Intervention (Team 4P Lever) | Cycle 2 Reuse / Change |
 | --- | --- | --- | --- |
-- **Next-Cycle Handoff:** -> `perception-flow` / `workflow-iteration` / `strategic-syntax-model`
+- **Next-Cycle Handoff:** -> `perception-flow-model` / `plan-campaign-improvements` / `strategic-syntax-model`
 ```
 
 ## Worked Example (Generic)
@@ -126,15 +128,15 @@ Objective: choose the right mapping tool in under 30 seconds when stakeholders a
   1. **Behavior vs Perception:** Customer journey maps track observable behavior at brand touchpoints; Perception Flow Models center on the **perception shifts** that motivate and cause each behavior change.
   2. **Present Floorplan vs Future Blueprint:** Customer journey maps diagnose an existing building (current typical buying process); Perception Flow Models act as an architectural blueprint for a future perception flow to be built.
   3. **Existing-Market Efficiency vs Market Creation & Differentiation:** Customer journey maps optimize efficiency inside an existing category (so rivals' maps look nearly identical); Perception Flow Models design unique market creation and differentiation (every brand's flow is distinct).
-- **Routing Rule:** Stay in `consumer-decision-journey` to diagnose drop-offs and improve touchpoint efficiency in an existing category. Route to `perception-flow` when you need to engineer new perception shifts, differentiate, or create a market.
+- **Routing Rule:** Stay in `consumer-decision-journey` to diagnose drop-offs and improve touchpoint efficiency in an existing category. Route to `perception-flow-model` when you need to engineer new perception shifts, differentiate, or create a market.
 
 ## Cross-References
 
 - [Page-cite verification](references/sources.md): records the printed pages checked for this skill.
 - `consumer-decision-journey`: diagnoses drop-offs and improves touchpoint efficiency in an existing category.
-- `perception-flow`: holds the locked transitions, stimuli, KPIs, and Learning Objective verified here.
-- `workflow-iteration`: Step 8 agency workflow routing after campaign reporting (cross-linked to this skill's Mechanism vs Intervention rule).
-- `competitive-perception-flow-wargame`: supplies Early-Warning KPIs monitored during Stage 2 (In-Flight).
+- `perception-flow-model`: holds the locked transitions, stimuli, KPIs, and Learning Objective verified here.
+- `plan-campaign-improvements`: Step 8 agency workflow routing after campaign reporting (cross-linked to this skill's Mechanism vs Intervention rule).
+- `perception-flow-model-competitive-wargaming`: supplies Early-Warning KPIs monitored during Stage 2 (In-Flight).
 - `strategic-syntax-model`: escalation target when Stage 2 VUCA Triage shows Objective or total Resources changed.
 
 ## Layer 2 Overlay Note

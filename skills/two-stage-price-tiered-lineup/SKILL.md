@@ -1,7 +1,8 @@
 ---
-name: two-stage-price-tiered-lineup
+name: entry-and-premium-tier-pricing
+legacy_id: SK-EX-PRICE-LADDER
+aliases: ["two-stage-price-tiered-lineup"]
 version: "0.2.2"
-legacy_id: two-stage-price-tiered-lineup
 description: "Design a production corporate tiered pricing lineup (Entry/Core Offer + High-Ticket Flagship/Enterprise Anchor) for B2B, SaaS, distributor, or B2C lines, paired with good-better-best-tiering and wired into Owner approval, decision-journal-and-kill-criteria, and rollback. Use when designing an entry offer and a higher-priced flagship."
 ---
 
@@ -16,11 +17,11 @@ description: "Design a production corporate tiered pricing lineup (Entry/Core Of
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Objective and Test (STAC)
 
-- **Specific:** Design a governed corporate two-stage tiered pricing lineup (Entry/Core Offer + High-Ticket Flagship/Enterprise Anchor) paired with `good-better-best-tiering` and wired into Owner approval, `decision-journal-and-kill-criteria`, and rollback under the F3 contract.
+- **Specific:** Design a governed corporate two-stage tiered pricing lineup (Entry/Core Offer + High-Ticket Flagship/Enterprise Anchor) paired with `good-better-best-pricing` and wired into Owner approval, `decision-journal-and-kill-criteria`, and rollback under the F3 contract.
 - **Testable:** Output passes when (1) Required Evidence Inputs carry explicit source and date (or documented provisional status), (2) Entry and Flagship tiers have clear value fences, non-cannibalizing scope boundaries, and margin math, (3) Owner approval, kill criteria, and rollback plan are present, and (4) missing offer scope/cost inputs trigger `HOLD`.
 - **Achievable:** Decision-ready pricing architecture packet (sets no live price itself).
 - **Consistent:** Preserves every existing Required Evidence Input, F3 rule, Procedure, and `references/` file verbatim.
@@ -42,14 +43,14 @@ Status: PRODUCTION v1.0.0 (2026-12-28; upgraded from v0.1 DRAFT built 2026-12-21
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **Two-Stage Price-Tiered Product Lineup (Entry + High-Ticket Anchor)** (`two-stage-price-tiered-lineup`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Design a production corporate tiered pricing lineup (Entry/Core Offer + High-Ticket Flagship/Enterprise Anchor) for B2B, SaaS, distributor, or B2C lines, paired with...):
+Before producing any final recommendation, diagnosis, or commitment with **Two-Stage Price-Tiered Product Lineup (Entry + High-Ticket Anchor)** (`entry-and-premium-tier-pricing`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Design a production corporate tiered pricing lineup (Entry/Core Offer + High-Ticket Flagship/Enterprise Anchor) for B2B, SaaS, distributor, or B2C lines, paired with...):
 
 1. **Verified unit cost and margin floor**: Internal accounting, COGS/delivery-time ledger, or service cost sheet (dated within 90 days).
 2. **Willingness-to-pay and buyer budget signals**: Recent customer interviews, win-loss pricing feedback, quote acceptance logs, or structured price-sensitivity survey (dated within 6 months).
 3. **Dated competitor price and package benchmarks**: Direct audit of at least 3 named competitive alternatives' public price pages, quotes, or marketplace listings (dated within 60 days).
 4. **Current realized price and discount/leakage baseline**: Actual invoiced revenue, net realized price, and discount/rebate history from billing records (last 1 to 4 quarters).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (cost/margin floor audit, dated competitor price benchmark sweep, and buyer willingness-to-pay or win-loss price interviews). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
@@ -98,5 +99,5 @@ The files below are part of this skill, not optional background. Read each one a
 
 ### v0.2.0 (2026-12-29)
 - Operationalized Nagle & Müller Tier Fence (>= 2 fences + margin floor), Ramanujam & Tacke WTP Flagship, and Simon Price-Anchor Contrast (>= 3x ratio + kill criteria) gates with dedicated evals.
-- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Nagle & Müller 2017; Ramanujam & Tacke 2016; Simon 2015), and `evals/two-stage-price-tiered-lineup/cases.yaml` + `assertions.json`.
+- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Nagle & Müller 2017; Ramanujam & Tacke 2016; Simon 2015), and `evals/entry-and-premium-tier-pricing/cases.yaml` + `assertions.json`.
 - Preserved all existing Required Evidence Inputs, F3 rules, and `references/` files verbatim. Retired rules: none.

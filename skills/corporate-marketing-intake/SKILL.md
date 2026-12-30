@@ -16,7 +16,7 @@ description: "Build a verified minimum corporate fact sheet for Japanese in-hous
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 **In this skill:** fill the record yourself from what was given and what you find, instead of asking the intake questions. Mark each guess as assumed, hand the record to the next step, and continue.
 
@@ -29,7 +29,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Corpo
 3. **Available team capacity, timeline, and budget envelope**: Confirmed hours, skill availability, deadlines, and spend limits governing which workflow path is feasible (dated within 30 days).
 4. **Explicit success criterion for the routed engagement**: Agreed deliverable, decision owner, and definition of done before dispatching downstream skills (current cycle).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (intake fact-base verification, upstream-artifact inventory, and capacity/deadline constraint check). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
@@ -51,7 +51,7 @@ Field 2. Verified commercial baseline: internal commercial numbers supplied for 
 - Pricing structure, list vs. realized price, discount or rebate records, and gross margin or unit economics (CAC, LTV, payback) where relevant to the problem.
 - Customer base, cohort retention, renewal rate, churn rate, or expansion/upsell records where relevant.
 - Current marketing spend by major category and committed agency or media contracts.
-No figure may be invented or inferred. **Provisional Estimate Mode** (aligned with `boss-agreement-kit` and `ficc-strategy-quadrant`): when the requester has a same-day or imminent deadline and provides rough verbal operational figures (e.g., approximate monthly inquiries, rough spend, or field-sales reports) without Finance/CRM exports on hand, carry each figure explicitly tagged `【仮値・本人感覚】` alongside its retrieval task in Field 5 rather than discarding it as `not supplied`. Never upgrade a `【仮値・本人感覚】` figure to a verified `[SUPPLIED]` record.
+No figure may be invented or inferred. **Provisional Estimate Mode** (aligned with `internal-approval-proposal` and `ficc-strategy-quadrant`): when the requester has a same-day or imminent deadline and provides rough verbal operational figures (e.g., approximate monthly inquiries, rough spend, or field-sales reports) without Finance/CRM exports on hand, carry each figure explicitly tagged `【仮値・本人感覚】` alongside its retrieval task in Field 5 rather than discarding it as `not supplied`. Never upgrade a `【仮値・本人感覚】` figure to a verified `[SUPPLIED]` record.
 
 Field 3. Customer and channel evidence: verified behavioural and market records, each tagged with source, date, and status (`supplied` or `not supplied`):
 - Direct customer evidence: CRM win/loss logs, churn/cancellation reasons, sales call notes, customer interview records, support tickets, or NPS/CSAT verbatim logs.
@@ -62,36 +62,36 @@ Field 3. Customer and channel evidence: verified behavioural and market records,
 Field 4. Stakeholder, governance, and operational constraints:
 - Named decision owners and approvers (who signs off on strategy, budget, pricing, brand, legal, or publishing).
 - Non-negotiable guardrails: legal, regulatory, compliance, disclosure, brand-voice, or channel restrictions.
-- Active initiatives already running: any decided change, campaign, pricing test, or vendor engagement currently live whose results have not yet been read (needed for R6 measurement check in `front-door-triage`).
+- Active initiatives already running: any decided change, campaign, pricing test, or vendor engagement currently live whose results have not yet been read (needed for R6 measurement check in `marketing-problem-triage`).
 - Internal capacity and data-access limits (which teams or systems hold missing records).
 
 Field 5. Open unknowns and evidence-gap register: a numbered table listing every fact marked "not supplied" in Fields 2 to 4 that blocks honest diagnosis or chain entry. Each row states:
 1. Missing fact (concrete record name, e.g., "past 4 quarters renewal rate by customer tier").
 2. Why it matters (which downstream routing signal or chain entry gate depends on it).
 3. Internal owner or system most likely to hold it (e.g., CRM / RevOps, Finance, CS lead, Sales Ops).
-4. Minimum effort to retrieve (same-day pull / 1 to 3 days / requires new research via `research-protocol` or `the-mom-test`).
+4. Minimum effort to retrieve (same-day pull / 1 to 3 days / requires new research via `marketing-decision-research` or `the-mom-test`).
 5. Whether the gap is a hard blocker for routing or can be carried as a named provisional gap.
 
 Field 6. Intake readiness verdict and re-entry handoff:
 - Verdict: exactly one of:
-  - `READY FOR ROUTING`: all minimum facts needed for `front-door-triage` R4 diagnosis and target chain entry are supplied and verified; re-enters `front-door-triage` at R3 to advance directly into R4.
-  - `READY WITH PROVISIONAL GAPS`: core commercial and behavioural facts (including rough verbal figures tagged `【仮値・本人感覚】` under Provisional Estimate Mode when the requester faces a same-day or imminent meeting deadline) are sufficient to run R4 diagnosis provisionally; re-enters `front-door-triage` at R3 to advance into R4 provisionally with exact open gaps and post-meeting verification tasks carried forward in Field 5 and never upgraded to settled facts.
+  - `READY FOR ROUTING`: all minimum facts needed for `marketing-problem-triage` R4 diagnosis and target chain entry are supplied and verified; re-enters `marketing-problem-triage` at R3 to advance directly into R4.
+  - `READY WITH PROVISIONAL GAPS`: core commercial and behavioural facts (including rough verbal figures tagged `【仮値・本人感覚】` under Provisional Estimate Mode when the requester faces a same-day or imminent meeting deadline) are sufficient to run R4 diagnosis provisionally; re-enters `marketing-problem-triage` at R3 to advance into R4 provisionally with exact open gaps and post-meeting verification tasks carried forward in Field 5 and never upgraded to settled facts.
   - `TOO THIN TO ROUTE - RETURN LIST ISSUED`: even provisional core facts are absent so diagnosis would rest on pure invention; chain selection stays held at R3 until the named hard-blocker rows in Field 5 are returned.
-- Re-entry contract: names the exact facts (`intake_return_facts`) passed back to `front-door-triage` R3 (or required from the requester to unlock R3 re-entry), confirms whether the case is corporate (stays on `corporate-marketing-intake`) or local small business (redirect to `little-data-intake`), and states zero diagnostic conclusions or tactic choices.
+- Re-entry contract: names the exact facts (`intake_return_facts`) passed back to `marketing-problem-triage` R3 (or required from the requester to unlock R3 re-entry), confirms whether the case is corporate (stays on `corporate-marketing-intake`) or local small business (redirect to `small-business-market-research`), and states zero diagnostic conclusions or tactic choices.
 
 Credit line, written exactly as the last line of the framework output:
 出典：corporate-marketing-intake「コーポレート・マーケティング・インテーク（社内マーケター向け事実整理シート）」はライブラリの独自メソッドです。
 END OUTPUT SPEC
 
 ## Procedure
-1. Read the raw request and any attached internal documents or notes from `front-door-triage` R0.
-2. Confirm corporate scope (B2B, B2C, SaaS, brand, or multi-unit company). If local small business, redirect to `little-data-intake`.
+1. Read the raw request and any attached internal documents or notes from `marketing-problem-triage` R0.
+2. Confirm corporate scope (B2B, B2C, SaaS, brand, or multi-unit company). If local small business, redirect to `small-business-market-research`.
 3. On Turn 1, when the requester asks for a deliverable, return the short provisional draft with `[要確認: ...]` gaps first. Then apply the Interactive Pacing Rule: place at most 3 to 4 plain-Japanese questions per turn under the draft, starting with the 3-question Fast-Track Core (今回決めたいことと期限 / 決める人と気がかり / 今わかる範囲の数字・感覚). Allow skipping unavailable items directly to Field 5.
 4. Populate Field 1 verbatim/faithfully in the requester's words, separating executive wishes from facts, and record rough verbal figures tagged `【仮値・本人感覚】` under Provisional Estimate Mode when same-day deadlines apply.
 5. Extract every supplied commercial number into Field 2 and every customer/channel/competitor record into Field 3, tagging source and date; mark every missing relevant record "not supplied".
 6. Capture decision owners, guardrails, and any already-running decided changes in Field 4.
 7. Build the Field 5 evidence-gap register with internal holders and retrieval effort.
-8. Issue the Field 6 readiness verdict and `intake_return_facts` handoff back to `front-door-triage` R3.
+8. Issue the Field 6 readiness verdict and `intake_return_facts` handoff back to `marketing-problem-triage` R3.
 9. Run F4 self-check (CI1 to CI7), render and visually verify the terminal PNG summary card, and deliver in F8 layers.
 
 ## Required reading (part of this skill)

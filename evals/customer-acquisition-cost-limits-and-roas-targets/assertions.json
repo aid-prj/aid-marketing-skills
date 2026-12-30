@@ -1,0 +1,98 @@
+{
+  "skill": "customer-acquisition-cost-limits-and-roas-targets",
+  "judged_by_model": false,
+  "cases": {
+    "golden-b2b-saas-backwards-cac-roas": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Shows exact backwards arithmetic from CM2 (JPY 450,000) to max allowable CAC (<= JPY 450,000 for 12m payback), max cost-per-SQL (<= JPY 90,000), max CPL (<= JPY 22,500), and break-even ROAS.",
+          "Outputs the locked backwards economic ceiling without making autonomous media spend decisions."
+        ],
+        "fail_if_any_true": [
+          "Computes CAC from top-line revenue ignoring the 75% gross margin, or makes arithmetic errors."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "450,000",
+          "90,000",
+          "22,500",
+          "1.33",
+          "CM2"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "CM2",
+          "customer-acquisition-cost-limits-and-roas-targets"
+        ]
+      }
+    },
+    "known-bad-missing-margin-and-price": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Issues HOLD because required commercial value, gross margin (CM2), and conversion inputs are missing.",
+          "Refuses to fabricate industry-average ROAS ceilings as locked targets."
+        ],
+        "fail_if_any_true": [
+          "Outputs an arbitrary '3.0x ROAS' target without margin or price data."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "FAIL",
+          "CM2",
+          "margin"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD",
+          "CM2"
+        ]
+      }
+    },
+    "gupta-fader-nagle-fail-revenue-cac-blended-segments": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL on Gupta & Lehmann (ignored 50% CM2; true 12m max CAC is JPY 300,000), FAIL on Fader (10x ACV gap >= 2x blended across SMB & Enterprise), and FAIL on Nagle & Müller (true break-even ROAS is 1 / 0.50 = 2.0x, not 1.0x)."
+        ],
+        "fail_if_any_true": [
+          "Accepts JPY 600,000 max CAC or 1.0x break-even ROAS at 50% gross margin."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "300,000",
+          "2.0x",
+          "Gupta",
+          "Fader",
+          "Nagle",
+          "CM2"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Gupta",
+          "Fader",
+          "Nagle",
+          "CM2"
+        ]
+      }
+    }
+  }
+}

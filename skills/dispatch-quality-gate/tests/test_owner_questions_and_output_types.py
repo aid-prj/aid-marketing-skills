@@ -181,8 +181,8 @@ class OutputTypeGateTests(unittest.TestCase):
         text = self.m.read_text()
         text = text.replace("  template_id: article-v1\n", "  template_id: article-v1\n  first_piece: true\n")
         versions = json.loads(VERSIONS.read_text())
-        entry = versions["aid-marketing-skills"]["output-type-onboarding"]
-        text = text.replace("skills_loaded:\n", 'skills_loaded:\n  - {name: output-type-onboarding, repository: aid-marketing-skills, version: "%s", sha256: "%s"}\n' % (entry["version"], entry["sha256"]))
+        entry = versions["aid-marketing-skills"]["creative-template-and-example-development"]
+        text = text.replace("skills_loaded:\n", 'skills_loaded:\n  - {name: creative-template-and-example-development, repository: aid-marketing-skills, version: "%s", sha256: "%s"}\n' % (entry["version"], entry["sha256"]))
         self.m.write_text(text)
         code, d = self.gate("dispatch")
         self.assertEqual(code, 0, d)

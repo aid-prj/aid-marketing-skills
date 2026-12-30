@@ -1,7 +1,7 @@
 ---
 name: eighteen-beat-ad-script
-version: "0.1.1"
 legacy_id: SK-EX-AD-SCRIPT-18
+version: "0.1.1"
 description: "Write a video ad script or long sales post in eighteen ordered beats from problem to offer. Use when an offer needs a persuasive long script. Draft."
 ---
 
@@ -16,7 +16,7 @@ description: "Write a video ad script or long sales post in eighteen ordered bea
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 Status: DRAFT v0.1.1, built 2026-12-21 from the execution discovery (Batch B, Row 6, writing that sells). Source: queue entry Q06-01. Fidelity self-check written beside this file (fidelity-self-check-SK-EX-AD-SCRIPT-18-v0.1.md). Independent fidelity judging and the value read are still owed before this line is offered through the front door (F12). Execution layer: the weekly update applies (Section W). This skill publishes nothing, posts nothing, and films nothing; it produces one ad or sales-post script in the source's eighteen beats and its run record.
 
@@ -48,10 +48,10 @@ The queue's Caution, carried as a governing adaptation rule of this skill (label
 
 Evidence discipline: the symptoms, failed alternatives, mechanisms, timeline, and proof are the reader's real ones, in the customers' real situation. Social proof that does not exist is recorded as not supplied and beat (14) is recorded as unfilled, never written. A fact the reader does not supply is recorded as not supplied and never filled.
 
-- **Written brand sheet**: The brand's written Brand Holotype Model sheet, as defined by [brand-holotype](../brand-holotype/SKILL.md), or an equivalent written brand sheet supplied by the brand owner (current cycle).
+- **Written brand sheet**: The brand's written Brand Holotype Model sheet, as defined by [brand-holotype-model](../brand-holotype-model/SKILL.md), or an equivalent written brand sheet supplied by the brand owner (current cycle).
    - **Objective:** Every video ad script or long sales post a reader or viewer sees is recognizably on-brand from the first version.
    - **Why It Matters:** Drafts made without a written brand sheet come out generic and off-brand, and have to be redone.
-   - **Guiding Principle:** Before writing any beat, in either the full-length form or the compressed local-shop form, read the written brand sheet and confirm that it contains voice, visual identity, do's and don'ts, and target. A blank field, a placeholder, or an oral description counts as missing. If the sheet is absent or any field is missing, stop and return `HOLD: Research Required`, name every missing field, and point to `brand-holotype` to build or complete the sheet. Do not infer missing brand decisions. The offer's stated audience does not replace the target in the written brand sheet.
+   - **Guiding Principle:** Before writing any beat, in either the full-length form or the compressed local-shop form, read the written brand sheet and confirm that it contains voice, visual identity, do's and don'ts, and target. A blank field, a placeholder, or an oral description counts as missing. If the sheet is absent or any field is missing, stop and return `HOLD: Research Required`, name every missing field, and point to `brand-holotype-model` to build or complete the sheet. Do not infer missing brand decisions. The offer's stated audience does not replace the target in the written brand sheet.
 
 ## F3 MANDATORY OUTPUT RULES
 

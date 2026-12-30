@@ -1,5 +1,7 @@
 ---
-name: social-image-and-carousel-packet
+name: social-image-and-carousel-brief
+legacy_id: SK-SE-003
+aliases: ["social-image-and-carousel-packet"]
 version: "1.1.2"
 description: " Enforces Separate Picture from Text (never bake Japanese text into raster images; deterministic real-text layer + character-by-character proofing), phone-size readability checks, and Brand Visual Lock to prevent tone-and-manner collapse and uncanny food/product drift. Use when preparing social banners, images, carousels, covers or thumbnails."
 ---
@@ -15,7 +17,7 @@ description: " Enforces Separate Picture from Text (never bake Japanese text int
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Inputs / Outputs / Failure behaviour
 
@@ -31,7 +33,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 - Text that is not readable at phone size fails.
 
 ## F1 Header block
-Skill: Social Image and Carousel Packet (Banners, Single Images, Carousels, Covers & Thumbnails) | Slug: social-image-and-carousel-packet | Author credit: social-image-and-carousel-packet, in the exact credit line at F3 | Skill version: v1.1.2 (2026-12-29) | Scope: Track B visual execution for Chain C5 Stage 6 (Production, beside `headers-thumbnails-social-cards`) and Chain C6 Stage 9 (Organic social visuals), taking locked brand inputs from Chain C2 Stage 5 (`brand-holotype`, Brand Holotype Model) and adhering to `social-execution-packet-spec`.
+Skill: Social Image and Carousel Packet (Banners, Single Images, Carousels, Covers & Thumbnails) | Slug: social-image-and-carousel-brief | Author credit: social-image-and-carousel-brief, in the exact credit line at F3 | Skill version: v1.1.2 (2026-12-29) | Scope: Track B visual execution for Chain C5 Stage 6 (Production, beside `header-thumbnail-and-social-card-brief`) and Chain C6 Stage 9 (Organic social visuals), taking locked brand inputs from Chain C2 Stage 5 (`brand-holotype-model`, Brand Holotype Model) and adhering to `social-content-production-brief`.
 Scope statement: this skill produces a complete, vendor-neutral visual Execution Packet for social banners, single images, multi-slide carousels and swipe-picture sequences, vertical Story/Reel cover images, and short-video thumbnails. It is strictly model-agnostic and tool-agnostic: it outputs structured visual briefs, fixed template slots, and deterministic Japanese text layers that work with any image generator or layout tool the marketer already uses. It never renders pixels itself, never names AI models or design vendors, and never instructs an image generator to bake Japanese text into raster pixels. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -49,7 +51,7 @@ Field 1. Format, Placement, and Asset Inventory (`format_and_placement`):
 - Target platform(s), aspect ratio (`1:1`, `4:5`, `9:16`, `16:9`), pixel dimensions, slide count (size carousels to the message and platform limit), and editable-source requirement (keep text, logo, and colour layers editable so a one-word change never triggers image regeneration).
 
 Field 2. Brand Visual Lock ("Preventing トンマナ崩壊 & Product Drift") (`brand_visual_lock`):
-- Check every category below for locked invariants drawn from `brand-holotype` (Brand Holotype Model) and corporate guidelines:
+- Check every category below for locked invariants drawn from `brand-holotype-model` (Brand Holotype Model) and corporate guidelines:
   1. **Palette & Colour Role Lock:** exact ground, primary text, and single accent colour roles (zero drift toward generic saturated AI stock palettes).
   2. **Product, Packaging, & Logo Lock:** real product photo and vector logo MUST be composited deterministically; never let a generator redraw packaging, labels, food close-ups, or logos.
   3. **Human-Owned Template Lock:** fix margins, typography hierarchy, grid alignment, and recurring header/footer anchors across the series; name the exact variable slots (subject image, headline, body line) that swap per post.
@@ -85,9 +87,9 @@ Field 6. Phone-Size Readability and Safe-Zone Check (`phone_readability_and_safe
   3. Are numbers, prices, and dates visually unmistakable?
 
 Field 7. Retake Criteria and Chain Handoff (`retake_and_handoff`):
-- Concrete keep/remove single-weakest-point retake template (inherited from `social-execution-packet-spec`): name the exact slide/zone, Keep list, and single observable variable to change.
-- Downstream handoff: `generated-asset-acceptance-check` (character-by-character JA text proof, uncanny-valley check, brand visual lock check, AI disclosure) -> `platform-disclosure-rules` -> `honesty-and-ai-disclosure` -> `publishing-qa` -> Owner approval.
-- Companion copy handoff: link to `social-native-post-and-caption-writing` for matching caption copy.
+- Concrete keep/remove single-weakest-point retake template (inherited from `social-content-production-brief`): name the exact slide/zone, Keep list, and single observable variable to change.
+- Downstream handoff: `generated-image-and-video-review` (character-by-character JA text proof, uncanny-valley check, brand visual lock check, AI disclosure) -> `sponsored-post-disclosure-check` -> `claims-and-ai-disclosure-review` -> `pre-publication-check` -> Owner approval.
+- Companion copy handoff: link to `social-post-and-caption-writing-ja` for matching caption copy.
 
 Credit line (verbatim at bottom of working record):
 `Source: Social Image and Carousel Packet (v1.0.4) | Track B Execution Output`
@@ -105,9 +107,9 @@ END OUTPUT SPEC
 
 ## F5 Exclusions
 - Does not render images, write engine-specific prompt syntax, or recommend design software.
-- Does not write long-form captions or multi-platform copy sets (handled by `social-native-post-and-caption-writing`).
-- Does not build video shot sheets (handled by `short-form-vertical-video-packet`).
-- Does not execute post-generation asset QA (handled by `generated-asset-acceptance-check`).
+- Does not write long-form captions or multi-platform copy sets (handled by `social-post-and-caption-writing-ja`).
+- Does not build video shot sheets (handled by `vertical-video-production-brief`).
+- Does not execute post-generation asset QA (handled by `generated-image-and-video-review`).
 
 ## F6 No additions rule
 - Never add promotional claims, prices, dates, or customer quotes onto slides or banners that are absent from the approved source copy.
@@ -138,11 +140,11 @@ END OUTPUT SPEC
 - Owner: the skill library maintainers. Maintained in the public marketing skills repository.
 
 ## Procedure
-1. **Lock Format & Brand Invariants:** First run the written brand sheet check in Required Evidence Inputs and stop if it returns `HOLD: Research Required`. Confirm deliverable type, aspect ratio, dimensions, and all relevant Brand Visual Lock invariants from `brand-holotype` (Brand Holotype Model). Decide real-capture vs. generated elements.
+1. **Lock Format & Brand Invariants:** First run the written brand sheet check in Required Evidence Inputs and stop if it returns `HOLD: Research Required`. Confirm deliverable type, aspect ratio, dimensions, and all relevant Brand Visual Lock invariants from `brand-holotype-model` (Brand Holotype Model). Decide real-capture vs. generated elements.
 2. **Sequence Message First (for Carousels/Covers):** Fix the core promise, slide order, and one verified takeaway per slide before writing visual directions.
 3. **Split Picture from Text:** Write the observable-terms brief for the text-free visual layer with reserved negative space, then specify the deterministic real-text layer separately.
 4. **Build Proofing & Safe-Zone Checks:** Generate the character-by-character Japanese proofing table, safe-zone margins (including 1:1 crop check), and phone-width glance test.
-5. **Attach Retake & QA Handoff:** Include single-weakest-point retake rules and route returned assets to `generated-asset-acceptance-check`.
+5. **Attach Retake & QA Handoff:** Include single-weakest-point retake rules and route returned assets to `generated-image-and-video-review`.
 
 ## Elements
 - Format, Placement, and Asset Inventory (`format_and_placement`)
@@ -167,13 +169,13 @@ When presenting a campaign visual series or carousel plan for approval, accompan
 4. Apply the [theme rules](../../templates/theme.md) per run. Explain the design. Only grayscale by default. Keep logos independent.
 
 ## Required Evidence Inputs
-Before building a visual Execution Packet, verify the following inputs are supplied and dated (gated by `decision-research-readiness-gate`):
+Before building a visual Execution Packet, verify the following inputs are supplied and dated (gated by `decision-evidence-check`):
 1. **Approved source copy and verified claim sheet:** exact Japanese headlines, body points, numbers, and dates traceable to an approved source draft.
 2. **Locked Brand Holotype Model and palette specification:** run-specific ground (`bg`), foreground (`ink`), single accent (`accent`), typography hierarchy, and real product/logo asset references.
    - **Objective:** Every social image, carousel, cover, or thumbnail a reader sees is recognizably on-brand from the first version.
    - **Why It Matters:** Drafts made without a written brand sheet come out generic and off-brand, and have to be redone.
-   - **Guiding Principle:** Before choosing brand visual lock invariants or writing any visual direction or text layer, read the written Brand Holotype Model sheet, as defined by [brand-holotype](../brand-holotype/SKILL.md), or an equivalent written brand sheet supplied by the brand owner, and confirm that it contains voice, visual identity, do's and don'ts, and target. A blank field, a placeholder, or an oral description counts as missing. If the sheet is absent or any field is missing, stop and return `HOLD: Research Required`, name every missing field, and point to `brand-holotype` to build or complete the sheet. Do not infer missing brand decisions from the approved source copy or from product photos alone.
-3. **Live visible-area measurement and live-render verification:** before designing any platform visual, measure each platform's actual visible area on the live rendered page at desktop and mobile widths (visible width/height, safe zone vs. upload canvas, measured date, live source URL). Help-page upload sizes are inputs, never proof. Verify the final asset on the live page with desktop and mobile screenshots before the non-maker final check (`generated-asset-acceptance-check`).
+   - **Guiding Principle:** Before choosing brand visual lock invariants or writing any visual direction or text layer, read the written Brand Holotype Model sheet, as defined by [brand-holotype-model](../brand-holotype-model/SKILL.md), or an equivalent written brand sheet supplied by the brand owner, and confirm that it contains voice, visual identity, do's and don'ts, and target. A blank field, a placeholder, or an oral description counts as missing. If the sheet is absent or any field is missing, stop and return `HOLD: Research Required`, name every missing field, and point to `brand-holotype-model` to build or complete the sheet. Do not infer missing brand decisions from the approved source copy or from product photos alone.
+3. **Live visible-area measurement and live-render verification:** before designing any platform visual, measure each platform's actual visible area on the live rendered page at desktop and mobile widths (visible width/height, safe zone vs. upload canvas, measured date, live source URL). Help-page upload sizes are inputs, never proof. Verify the final asset on the live page with desktop and mobile screenshots before the non-maker final check (`generated-image-and-video-review`).
 
 If any required input is missing or stale, stop and return **`HOLD: Research Required`** naming the missing asset or spec before drafting the packet.
 

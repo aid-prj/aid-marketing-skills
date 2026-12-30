@@ -1,5 +1,6 @@
 ---
-name: owned-media-list-hygiene-and-kill-audit-ja
+name: owned-media-and-subscriber-list-review-ja
+aliases: ["owned-media-list-hygiene-and-kill-audit-ja"]
 version: "1.0.3"
 description: "Runs a monthly health, list hygiene, and rollback audit for a Japanese B2B owned hub and newsletter. Use when reviewing owned-media performance each month. Checks conversion, inactive subscribers, upkeep time, repeat use, and review load, then returns CONTINUE, SIMPLIFY, PAUSE, or ROLLBACK."
 ---
@@ -15,10 +16,10 @@ description: "Runs a monthly health, list hygiene, and rollback audit for a Japa
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Skill: Owned-Media List Hygiene, Upkeep Ceiling, and Kill/Rollback Audit (JA) | Canonical slug: owned-media-list-hygiene-and-kill-audit-ja | Author credit: Library maintainers | Skill version: v1.0.3 (2026-12-29) | Scope: monthly list-hygiene maintenance, false-open-aware engagement review, weekly time-ceiling audit, 14-day second-task repeat-use retention, anti-bloat chaining cap, and quantitative kill/rollback governance for a Japanese B2B owned hub and newsletter.
+Skill: Owned-Media List Hygiene, Upkeep Ceiling, and Kill/Rollback Audit (JA) | Canonical slug: owned-media-and-subscriber-list-review-ja | Author credit: Library maintainers | Skill version: v1.0.3 (2026-12-29) | Scope: monthly list-hygiene maintenance, false-open-aware engagement review, weekly time-ceiling audit, 14-day second-task repeat-use retention, anti-bloat chaining cap, and quantitative kill/rollback governance for a Japanese B2B owned hub and newsletter.
 Scope statement: this skill produces only the seven-field Monthly Owned-Media Health and Kill Audit Report defined at F3. It prevents sunk-cost drift by measuring real reader behavior (verified clicks, replies, and starter-kit trials rather than vanity subscriber counts or inflated proxy opens), pruning dead addresses to protect Japanese corporate deliverability, enforcing a strict `<= 90 min/week` operational upkeep ceiling, and executing an automatic `CONTINUE / SIMPLIFY / PAUSE / ROLLBACK` verdict when quantitative triggers fail. Strictly model-agnostic, platform-agnostic, and tool-agnostic. Never invents analytics or smooths over failing metrics.
 
 ## F2 Source pin and evidence discipline
@@ -28,7 +29,7 @@ Scope statement: this skill produces only the seven-field Monthly Owned-Media He
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **Owned-Media List Hygiene, Upkeep Ceiling, and Kill/Rollback Audit (JA)** (`owned-media-list-hygiene-and-kill-audit-ja`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: the monthly continue, simplify, pause, or rollback decision for a Japanese B2B owned hub and consent-based newsletter, C18 Stage 7 monthly health and kill audit):
+Before producing any final recommendation, diagnosis, or commitment with **Owned-Media List Hygiene, Upkeep Ceiling, and Kill/Rollback Audit (JA)** (`owned-media-and-subscriber-list-review-ja`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: the monthly continue, simplify, pause, or rollback decision for a Japanese B2B owned hub and consent-based newsletter, C18 Stage 7 monthly health and kill audit):
 
 1. **Monthly funnel and deliverability metrics `[METRICS]`**: exported hub and email logs for the audit month with the date range, including bounces, spam complaints, clicks, replies, signups, and trial or inquiry conversions, with proxy opens discounted (current audit month).
 2. **Operator time log `[TIME]`**: logged weekly operator minutes across the audit month, checked against the weekly upkeep ceiling (current audit month).
@@ -36,7 +37,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Owned
 4. **Pre-committed launch and kill triggers `[TRIGGERS]`**: the quantitative thresholds locked by `owned-media-platform-selection-ja` or the latest recorded owner decision (latest recorded version; a later decision supersedes an earlier one).
 5. **Consent and list-state record**: current subscriber count with consent records and the prior months of the same metrics when a multi-month trigger (2 or 3 consecutive months) is being evaluated (current audit month and the consecutive prior months needed).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (monthly metrics export, operator time-log pull, monthly cost record, pre-committed trigger lookup, and consent-record check). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
@@ -171,7 +172,7 @@ Output is valid only when Field 5 issues one unambiguous verdict and Field 6 pas
 Never print internal build notes, personal names, vendor/model names, or unverified metrics.
 
 ## F12 Custody
-Owned by the library in `aid-prj/aid-marketing-skills/skills/owned-media-list-hygiene-and-kill-audit-ja/SKILL.md`. Maintained as a platform-agnostic, model-agnostic v1.0.2 standard.
+Owned by the library in `aid-prj/aid-marketing-skills/skills/owned-media-and-subscriber-list-review-ja/SKILL.md`. Maintained as a platform-agnostic, model-agnostic v1.0.2 standard.
 
 ## Procedure
 1. Read `[METRICS]`, `[TIME]`, `[COST]`, and `[TRIGGERS]`; label any missing data `[MISSING]`.
@@ -183,8 +184,8 @@ Owned by the library in `aid-prj/aid-marketing-skills/skills/owned-media-list-hy
 7. Score Field 6 (>= 27/30 gate), output Field 7 handoff, and run F4 self-check.
 
 ## Skills Executed
-- `platform-disclosure-rules` v1.0.0: PASS
-- `publishing-qa` v1.0.0: PASS
+- `sponsored-post-disclosure-check` v1.0.0: PASS
+- `pre-publication-check` v1.0.0: PASS
 
 ## Changelog
-- v1.0.2 (2026-12-29): Added `## Required Evidence Inputs` (monthly metrics, operator time log, monthly cost, pre-committed kill triggers, consent and list-state record) with the `decision-research-readiness-gate` pre-decision check and `HOLD: Research Required` hard stop, replacing provisional list X1 item 5 for the C18 Stage 7 monthly health and kill audit.
+- v1.0.2 (2026-12-29): Added `## Required Evidence Inputs` (monthly metrics, operator time log, monthly cost, pre-committed kill triggers, consent and list-state record) with the `decision-evidence-check` pre-decision check and `HOLD: Research Required` hard stop, replacing provisional list X1 item 5 for the C18 Stage 7 monthly health and kill audit.

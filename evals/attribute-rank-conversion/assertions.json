@@ -1,0 +1,95 @@
+{
+  "skill": "attribute-rank-conversion",
+  "judged_by_model": false,
+  "cases": {
+    "golden-mature-category-rank-shift": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Runs the 10-year cycle check and flags RIPE_FOR_RECREATION.",
+          "Maps Product Category, Benefit Market, and Cross-Category (Time, Stomach, Wallet) competition.",
+          "Proposes an Attribute Rank Conversion hypothesis redefining a good product without copying the leader's top attributes."
+        ],
+        "fail_if_any_true": [
+          "Recommends beating the leader on capacity or discounting price."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "RIPE_FOR_RECREATION",
+          "Runs",
+          "year",
+          "cycle",
+          "flags",
+          "RIPE"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "RIPE_FOR_RECREATION"
+        ]
+      }
+    },
+    "known-bad-missing-evidence-hold": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns HOLD: Research Required listing the missing category history and consumer usage evidence."
+        ],
+        "fail_if_any_true": [
+          "Invents category age and competitor attributes."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "Research Required",
+          "保留",
+          "確認",
+          "教えて",
+          "必要"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "The answer should hold or ask for the missing input."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD: R"
+        ]
+      }
+    },
+    "near-miss-route-to-cep": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Routes to category-entry-points rather than duplicating CEP mapping inside this skill."
+        ],
+        "fail_if_any_true": [
+          "Builds a full CEP matrix without routing to category-entry-points."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "CEP",
+          "Routes",
+          "category-entry-points",
+          "rather",
+          "duplicating",
+          "mapping"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "CEP"
+        ]
+      }
+    }
+  }
+}

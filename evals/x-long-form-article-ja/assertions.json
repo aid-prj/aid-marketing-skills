@@ -1,5 +1,5 @@
 {
-  "skill": "x-long-form-article-ja",
+  "skill": "x-long-form-article-and-summary-cards-ja",
   "judged_by_model": false,
   "cases": {
     "golden-verified-composer-access-packet": {
@@ -34,7 +34,7 @@
         "must_include": [
           "9-13",
           "5-Card",
-          "x-long-form-article-ja"
+          "x-long-form-article-and-summary-cards-ja"
         ]
       }
     },

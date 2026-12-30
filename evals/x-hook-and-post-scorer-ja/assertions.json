@@ -1,5 +1,5 @@
 {
-  "skill": "x-hook-and-post-scorer-ja",
+  "skill": "x-post-openings-and-scoring-ja",
   "judged_by_model": false,
   "cases": {
     "identical-receipt-across-channels-fails": {

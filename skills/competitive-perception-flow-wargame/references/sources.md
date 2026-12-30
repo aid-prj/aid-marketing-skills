@@ -1,4 +1,4 @@
-# Sources for competitive-perception-flow-wargame
+# Sources for perception-flow-model-competitive-wargaming
 
 Daisuke Otobe, 『ブランディングの文法』 (Sendenkaigi, 2026).
 

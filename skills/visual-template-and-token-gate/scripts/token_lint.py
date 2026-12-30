@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Brand-agnostic design-token linter for HTML and CSS visual templates and outputs.
 
-Part of visual-template-and-token-gate v1.0.0. Standard library only (Python 3.9+).
+Part of visual-template-and-brand-style-check v1.0.0. Standard library only (Python 3.9+).
 
 Checks:
   1. Token import / CSS custom property discipline: visual rules must use var(--...)

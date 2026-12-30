@@ -1,6 +1,7 @@
 ---
-name: boss-agreement-kit
-legacy_id: SK-DM-026
+name: internal-approval-proposal
+legacy_id: FW-DM-026
+aliases: ["boss-agreement-kit", "SK-DM-026"]
 version: "1.0.6"
 description: "Turn a finished result into the internal case for agreement, in one of four formats: one-page memo, pyramid, SCQA opening or project proposal. Use when 上司の合意 or an owner's yes is needed for a decision already worked out."
 ---
@@ -16,16 +17,16 @@ description: "Turn a finished result into the internal case for agreement, in on
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
-- ID: boss-agreement-kit
+- ID: internal-approval-proposal
 - Version: v1.0.1 (2026-12-28, production; V4 UX pilot polish on v1.0.0)
 - Master: boss-agreement-kit Master v1.1 (catalogue entry 597; v1.0 with items 8, 9 and 12 of the output specification replaced on 2026-12-22)
 - Chain layer: execution
 - Job, one sentence: turn one completed framework result (or one front door result) into the internal case for agreement, carried in one of four formats, always with one page the reader can hand to the decider as it is, without changing the result.
-- Source basis: library original kit. Two formats are the library's own layouts: the one-page meeting paper (template T001) and the paper with a plan sheet. Two formats are live skills: the Pyramid Principle (pyramid-principle) and SCQA (scqa-opening), both from Barbara Minto, The Pyramid Principle (1987 text). Credit: Library maintainers for the kit and its two layouts. Nothing is claimed from any external author beyond what the two base skills already credit.
+- Source basis: library original kit. Two formats are the library's own layouts: the one-page meeting paper (template T001) and the paper with a plan sheet. Two formats are live skills: the Pyramid Principle (pyramid-principle) and SCQA (scqa), both from Barbara Minto, The Pyramid Principle (1987 text). Credit: Library maintainers for the kit and its two layouts. Nothing is claimed from any external author beyond what the two base skills already credit.
 - What the author does not give: Minto's text covers the opening and the order of reasons. It gives no one-page paper for a decider, so that page is never presented as Minto's, or as any other author's or company's.
-- Files this skill depends on: pyramid-principle and scqa-opening only. If either one leaves the library, take its letter out of item 8. Formats (a) and (d) are written out in full below and need no other file.
+- Files this skill depends on: pyramid-principle and scqa only. If either one leaves the library, take its letter out of item 8. Formats (a) and (d) are written out in full below and need no other file.
 - What this skill is not for: running a framework, choosing a strategy, or deciding. The run comes first and stays upstream; the named decider decides.
 
 ## Inputs
@@ -34,14 +35,14 @@ One completed framework result or front door result (its conclusion, facts and n
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **Boss-Agreement Kit （上司の合意キット）, skill** (`boss-agreement-kit`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Turn a finished result into the internal case for agreement, in one of four formats: one-page memo, pyramid, SCQA opening or project proposal. Use when 上司の合意 or an owner's yes...):
+Before producing any final recommendation, diagnosis, or commitment with **Boss-Agreement Kit （上司の合意キット）, skill** (`internal-approval-proposal`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Turn a finished result into the internal case for agreement, in one of four formats: one-page memo, pyramid, SCQA opening or project proposal. Use when 上司の合意 or an owner's yes...):
 
 1. **Verified fact base on the problem or proposal**: Primary financial, operational, or customer data establishing the current baseline and why a decision is needed now (dated within 60 days).
 2. **Named decision owners, stakeholders, and veto holders**: Confirmed list of who recommends, agrees, executes, and approves, plus their stated priorities and constraints (current cycle).
 3. **Explicit alternatives and downside/risk evidence**: At least two concrete options with dated cost, timeline, and failure-mode evidence rather than a single pre-baked choice (current cycle).
 4. **Pre-committed kill criteria and review milestones**: Measurable indicators and review dates that define success, course-correction, or stop conditions (current cycle).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (primary fact-base verification, stakeholder/decision-rights mapping, and multi-option risk/kill-criteria review). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
@@ -69,5 +70,5 @@ The output specification below is the Master's, character for character. Produce
 
 The files below are part of this skill, not optional background. Read each one at the point named and follow it exactly. If a file cannot be read, stop and say so instead of continuing without it.
 
-- [references/rules.md](references/rules.md): read before you produce the output, and again before you finish. It holds: 出力仕様（boss-agreement-kit 上司の合意キット）; Solo-Owner Intake (added in v0.3.0; used only when there is no completed run); Honesty rules (binding on every field); Exclusions (named); Reader layers (output rule); Runtime self-check (run at the end of every output; recorded with the build, never shown to the reader); Amendment 2026-12-22 (retired formats replaced); Amendment 2026-12-26 (v0.3.0 working draft: solo-owner fixes); Terminal output: Dual-Mode Output (Markdown default + optional PNG visual card) / 最終出力：デュアルモード出力（Markdown標準＋任意PNGカード）; Delivered-Sheet Gate (2026-12-27 Standing Override); Design Specification (Self-Contained; Certification Gate); Corporate Executive Alignment & Decision-Mandate Layer (v1.0.0, 2026-12-28); One-Page Internal Decision Sheet for a Meeting the Requester Does Not Attend (v1.0.4, draft trial).
+- [references/rules.md](references/rules.md): read before you produce the output, and again before you finish. It holds: 出力仕様（internal-approval-proposal 上司の合意キット）; Solo-Owner Intake (added in v0.3.0; used only when there is no completed run); Honesty rules (binding on every field); Exclusions (named); Reader layers (output rule); Runtime self-check (run at the end of every output; recorded with the build, never shown to the reader); Amendment 2026-12-22 (retired formats replaced); Amendment 2026-12-26 (v0.3.0 working draft: solo-owner fixes); Terminal output: Dual-Mode Output (Markdown default + optional PNG visual card) / 最終出力：デュアルモード出力（Markdown標準＋任意PNGカード）; Delivered-Sheet Gate (2026-12-27 Standing Override); Design Specification (Self-Contained; Certification Gate); Corporate Executive Alignment & Decision-Mandate Layer (v1.0.0, 2026-12-28); One-Page Internal Decision Sheet for a Meeting the Requester Does Not Attend (v1.0.4, draft trial).
 - [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Version note (2026-12-27); Version note (2026-12-28); Version note (2026-12-29).

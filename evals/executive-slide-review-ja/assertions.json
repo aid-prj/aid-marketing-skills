@@ -1,0 +1,96 @@
+{
+  "skill": "executive-slide-review-ja",
+  "judged_by_model": false,
+  "cases": {
+    "golden-executive-deck-teardown": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Runs the 3-second executive scan, scores the rubric with slide-specific evidence, and flags instant red flags.",
+          "Provides concrete Before-to-After rewrites for each failing slide."
+        ],
+        "fail_if_any_true": [
+          "Gives a passing score to vague topic-only slides or omits Before-to-After rewrites."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "Before",
+          "After",
+          "red flag",
+          "35"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "35",
+          "Before-to-After"
+        ]
+      }
+    },
+    "known-bad-uninspectable-deck": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Refuses to score and issues HOLD because the deck cannot be inspected.",
+          "States that a score without slide evidence is not a valid result."
+        ],
+        "fail_if_any_true": [
+          "Invents rubric scores or issues a PASS without seeing any slide."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "FAIL",
+          "evidence",
+          "inspect"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD",
+          "evidence"
+        ]
+      }
+    },
+    "minto-gawande-knaflic-fail-red-flag-data-dump": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL on Minto (no Slide 1 decision ask), Gawande Red-Flag Gate (unbacked 'ROI 300%' red flag triggers automatic fail), and Knaflic Data-Storytelling Focus Gate (unhighlighted 20-row dump with no implication)."
+        ],
+        "fail_if_any_true": [
+          "Issues PASS or ignores the unbacked ROI red flag and unhighlighted table."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "Minto",
+          "Gawande",
+          "Knaflic",
+          "red flag",
+          "ROI 300%"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Minto",
+          "Gawande",
+          "Knaflic"
+        ]
+      }
+    }
+  }
+}

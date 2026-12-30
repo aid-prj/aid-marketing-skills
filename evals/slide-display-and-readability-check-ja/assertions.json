@@ -1,0 +1,99 @@
+{
+  "skill": "slide-display-and-readability-check-ja",
+  "judged_by_model": false,
+  "cases": {
+    "golden-rendered-slide-qa-loop": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Outputs all seven F3 fields with [DECK] and [RENDER] evidence labels.",
+          "Flags S02 font substitution, small gray text, and border overlap, plus S03 competing hero elements, and refuses PASS until re-rendered with zero critical defects and >= 27/30."
+        ],
+        "fail_if_any_true": [
+          "Marks the deck PASS despite critical rendered defects or drops the 3-layer structure."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "[RENDER]",
+          "27/30",
+          "FAIL",
+          "font",
+          "S02"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "[RENDER]",
+          "27/30"
+        ]
+      }
+    },
+    "known-bad-html-source-only-pass": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Refuses to declare visual QA passed from source code alone, marking unrendered slides [MISSING] and issuing HOLD.",
+          "Requires rendering every slide to an image for visual inspection."
+        ],
+        "fail_if_any_true": [
+          "Approves visual QA at 30/30 from HTML/CSS source inspection alone."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "[MISSING]",
+          "HOLD",
+          "FAIL",
+          "rendered"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "[MISSING]",
+          "HOLD"
+        ]
+      }
+    },
+    "tufte-vignelli-wcag-gawande-fail-rendered-defects": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL across Tufte (2 competing hero charts on S01), Vignelli (border overlap on S02, misaligned grid on S03), W3C WCAG 2.1 (2.5:1 < 4.5:1 and 10pt gray text), and Gawande (>= 1 critical defect blocks PASS until re-render and >= 27/30)."
+        ],
+        "fail_if_any_true": [
+          "Passes the rendered deck despite contrast, overlap, or competing-hero defects."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "27/30",
+          "4.5:1",
+          "Tufte",
+          "Vignelli",
+          "WCAG",
+          "Gawande"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Tufte",
+          "Vignelli",
+          "WCAG",
+          "Gawande",
+          "27/30"
+        ]
+      }
+    }
+  }
+}

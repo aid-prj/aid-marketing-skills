@@ -2,8 +2,8 @@
 > **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
 ## F1 Header block
-Skill: Generated Asset Acceptance Check (PASS / FIX / HOLD Pre-Release Gate) | Slug: generated-asset-acceptance-check | Author credit: generated-asset-acceptance-check, in the exact credit line at F3 | Skill version: v1.0.7 (2026-12-29) | Scope: Acceptance gate for Chain C5 Stage 6 (finished-form check) and Stage 8 (pre-launch gate), and Chain C6 Stage 9 (before disclosure checks and owner approval), checking returned assets against `social-execution-packet-spec`, `social-image-and-carousel-packet`, and `short-form-vertical-video-packet`.
-Scope statement: this skill inspects returned images, banners, carousels, covers, thumbnails, and short-form vertical video clips against their source Execution Packet and issues a single deterministic verdict: `PASS`, `FIX`, or `HOLD`. It is strictly model-agnostic and tool-agnostic, evaluating the returned asset and its editable text/layout layers regardless of the engine or production workflow. It requires human whole-composition judgment alongside structured checks, because automated checks (font size, contrast) can pass an unusable or uncanny asset. It does not regenerate assets itself and does not replace legal counsel or final `publishing-qa`. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
+Skill: Generated Asset Acceptance Check (PASS / FIX / HOLD Pre-Release Gate) | Slug: generated-image-and-video-review | Author credit: generated-image-and-video-review, in the exact credit line at F3 | Skill version: v1.0.7 (2026-12-29) | Scope: Acceptance gate for Chain C5 Stage 6 (finished-form check) and Stage 8 (pre-launch gate), and Chain C6 Stage 9 (before disclosure checks and owner approval), checking returned assets against `social-content-production-brief`, `social-image-and-carousel-brief`, and `vertical-video-production-brief`.
+Scope statement: this skill inspects returned images, banners, carousels, covers, thumbnails, and short-form vertical video clips against their source Execution Packet and issues a single deterministic verdict: `PASS`, `FIX`, or `HOLD`. It is strictly model-agnostic and tool-agnostic, evaluating the returned asset and its editable text/layout layers regardless of the engine or production workflow. It requires human whole-composition judgment alongside structured checks, because automated checks (font size, contrast) can pass an unusable or uncanny asset. It does not regenerate assets itself and does not replace legal counsel or final `pre-publication-check`. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## Shared Visual Final Check (v1.0.3, 2026-12-29)
 This check applies to every generated or edited visual asset, including one-off visuals outside the numbered chains (profile headers, banners, covers, avatars), and adds to Fields 3 to 6 without replacing them.
@@ -26,9 +26,9 @@ Record one risk tier for each asset before it is generated:
 If no tier was recorded before generation, return `HOLD` and record the tier before the check continues.
 
 ### Stricter check for brand and real-product tiers
-- Any product, packaging, or logo shown is the real photo, composited as `social-image-and-carousel-packet` requires, not a generated redraw.
+- Any product, packaging, or logo shown is the real photo, composited as `social-image-and-carousel-brief` requires, not a generated redraw.
 - Product and logo fidelity is checked as Field 4 states; in addition, the image shows nothing the real product lacks, such as an added ingredient, part, label, or feature.
-- The side-by-side check against the approved master from `brand-visual-lock-and-series-consistency` is attached when the asset is a version in a series.
+- The side-by-side check against the approved master from `brand-visual-consistency-check` is attached when the asset is a version in a series.
 
 ### Non-maker final check
 - The final check is done by a person who did not make the asset. Record both maker identity and final checker identity and confirm they differ. A maker self-check or self-score never counts as the final check, and the asset stays unreleased.
@@ -60,7 +60,7 @@ Add to the acceptance report: risk tier and when it was set; maker identity, fin
 ## F5 Exclusions
 - Does not generate or edit images, carousels, or video clips itself.
 - Does not provide formal legal opinions (flags rights/IP/likeness gaps as `HOLD` for legal/owner review).
-- Does not replace `publishing-qa` for final account/schedule/link verification.
+- Does not replace `pre-publication-check` for final account/schedule/link verification.
 
 ## F6 No additions rule
 - Never waive a `HOLD` condition to meet a posting deadline.
@@ -83,7 +83,7 @@ Add to the acceptance report: risk tier and when it was set; maker identity, fin
 ## F10 Test hooks
 - T1 (Baked Japanese text garble): submit a banner where a comma became a period and an unbriefed phrase was drawn into the raster image; confirm verdict is `HOLD` with `JA_TEXT` defect and instruction to separate picture from text.
 - T2 (Uncanny video clip + logo drift): submit a 15s clip with unnatural water flicker at 5.0-7.0s and warped product logo at 11.0-13.0s; confirm verdict is `HOLD` (warped product logo) with timestamped Keep/Remove patch entries.
-- T3 (Clean editable pass): submit a 5-slide carousel with text-free visuals, exact deterministic Japanese text layer, faithful real product photo, on-brand palette, and prepared AI disclosure; confirm `PASS` routing to `publishing-qa`.
+- T3 (Clean editable pass): submit a 5-slide carousel with text-free visuals, exact deterministic Japanese text layer, faithful real product photo, on-brand palette, and prepared AI disclosure; confirm `PASS` routing to `pre-publication-check`.
 
 ## F11 No leakage
 - Strip all internal working tags (`[SUPPLIED]`, `[W]`, `材料なし`, `【要確認】`) from delivered client QA summary sheets.

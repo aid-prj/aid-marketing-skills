@@ -450,11 +450,13 @@ def load_dir_md(base_dir: str) -> Dict[str, str]:
 
 def detect_changed_skills(repo: str, base: str) -> List[str]:
     res = subprocess.run(["git", "-C", repo, "diff", "--name-only", base], capture_output=True, text=True, check=True)
+    from skill_catalog import compatibility_names
+    aliases = compatibility_names(repo)
     skills: Set[str] = set()
     for line in res.stdout.splitlines():
         m = re.match(r"^skills/([^/]+)/.*\.md$", line.strip())
         if m:
-            skills.add(m.group(1))
+            skills.add(aliases.get(m.group(1), m.group(1)))
     return sorted(skills)
 
 

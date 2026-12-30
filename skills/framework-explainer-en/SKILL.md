@@ -1,7 +1,7 @@
 ---
 name: framework-explainer-en
-version: "0.1.0"
 legacy_id: SK-W19-EN
+version: "0.1.0"
 description: "Write an article that teaches one checked marketing framework to native English readers without distorting it. Use for educational posts. For a Japanese writer, use SK-W19-JE."
 ---
 

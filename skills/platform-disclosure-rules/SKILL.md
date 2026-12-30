@@ -1,6 +1,7 @@
 ---
-name: platform-disclosure-rules
+name: sponsored-post-disclosure-check
 legacy_id: SK-S15
+aliases: ["platform-disclosure-rules"]
 version: "0.1.5"
 description: "Check a post for sponsorship, gifts or hidden advertising against platform and stealth-marketing rules, and give the disclosure wording. Use for PR posts, affiliate links and influencer work."
 ---

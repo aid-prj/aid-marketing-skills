@@ -1,6 +1,7 @@
 ---
-name: purpose-statement-validity-check
-legacy_id: purpose-statement-validity-check
+name: brand-purpose-statement-review
+legacy_id: SK-IB-003
+aliases: ["purpose-statement-validity-check"]
 version: "1.1.1"
 description: "6-criteria acceptance gate (合格 / 要修正 / 保留) that stress-tests draft brand purpose and vision statements for distinctiveness, credibility, decision utility, employee translatability, observable stakeholder value, and plain language. Outputs actionable rewrites in Japanese Markdown. Use when checking a draft purpose or vision statement."
 ---
@@ -16,11 +17,11 @@ description: "6-criteria acceptance gate (合格 / 要修正 / 保留) that stre
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
 - **Skill**: Purpose Statement Validity Check (パーパス・理念文の妥当性検証ゲート)
-- **Canonical slug**: `purpose-statement-validity-check`
+- **Canonical slug**: `brand-purpose-statement-review`
 - **Version**: `1.1.0`
 - **Chain home**: C13: Internal Brand, Purpose Alignment and Organizational Penetration (Stage 2b)
 - **Target user**: Japanese in-house corporate marketers, brand managers, corporate planning leads, and executives reviewing draft purpose statements.
@@ -34,14 +35,14 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 ## Required Evidence Inputs
 
-Before locking any final formal recommendation, executive approval, or policy commitment with **Purpose Statement Validity Check (パーパス・理念文の妥当性検証ゲート)** (`purpose-statement-validity-check`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date**:
+Before locking any final formal recommendation, executive approval, or policy commitment with **Purpose Statement Validity Check (パーパス・理念文の妥当性検証ゲート)** (`brand-purpose-statement-review`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date**:
 
 1. **審査対象のパーパス・ビジョン案（複数案または改訂案）**: `brand-purpose-and-vision-design` の出力または社内起案の原文（作成日・起案者明記）。
 2. **主要競合3社の公開パーパス・理念**: 競合入替テスト（Competitor Swap Test）に使用する同業他社の一次公開文言（取得日明記）。
 3. **自社の現実の制約・KPI構造**: 現場の主要KPIや投資制約など、理念と矛盾しうる実態記録（直近6か月以内）。
 4. **承認基準と差し戻し先**: 経営・ブランド責任者が求める合格水準と、修正担当の起案者。
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any formal commitment to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any formal commitment to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Two-tier gate (Final Commitment vs. Working Draft):** If any required evidence input above is missing, unverified, or stale beyond its recency window, emit `HOLD: Research Required` as the formal decision disposition and list the exact missing inputs plus concrete 1-2 week verification checks (競合3社の公式サイト理念の一次確認、現場管理職2名による「自分の言葉で説明できるか」3分テスト). Never fabricate facts or ship an unverified final approval. At the same time, when the user supplies partial context or chooses `「わからない・未調査（仮置きで進む）」`, immediately deliver a Turn-1 provisional working draft tagged `【仮値・本人感覚】` + `仮置き前提台帳` so the marketer has a usable discussion artifact while keeping formal sign-off explicitly `HOLD: Research Required` until verified.
 
 ## F3 MANDATORY OUTPUT RULES
@@ -79,22 +80,22 @@ Produce the following 5 copy-pasteable Japanese Markdown sections:
      6. **言葉の平易さ（美辞麗句排除）**: 抽象カタカナや空疎なスローガンに逃げていないか。
 3. **優先して直す弱点と具体リライト案**: 不合格・要改善となった軸ごとに「残すべき核」「削るべき表現」「改善リライト案（根拠のある別案も必要に応じて併記）」を提示。
 4. **経営合意・現場検証の次ステップ**: 役員レビューで確認すべき3問、または現場テストの方法。
-5. **仮置き前提台帳（Assumption Ledger）＆次工程ハンドオフ**: 合格時は `stakeholder-workshop-design-kit` または `employee-narrative-interview-and-credo` へ、要修正／保留時は `brand-purpose-and-vision-design` へ差し戻す契約を出力。
+5. **仮置き前提台帳（Assumption Ledger）＆次工程ハンドオフ**: 合格時は `internal-brand-workshop-planning` または `employee-interviews-and-credo` へ、要修正／保留時は `brand-purpose-and-vision-design` へ差し戻す契約を出力。
 
 ### 3. Inbound and Outbound Handoff Contracts
 - **Inbound from**: `brand-purpose-and-vision-design`, `brand-ideals`, `corporate-marketing-intake`
-- **Outbound to**: `stakeholder-workshop-design-kit`, `employee-narrative-interview-and-credo`, `brand-purpose-and-vision-design`, `boss-agreement-kit`, `corporate-slide-deck-architecture-and-design`
+- **Outbound to**: `internal-brand-workshop-planning`, `employee-interviews-and-credo`, `brand-purpose-and-vision-design`, `internal-approval-proposal`, `corporate-slide-deck-design`
 - **Revision loop stop rule**: Limit revision loops with `brand-purpose-and-vision-design` to at most 2 passes; if unresolved after 2 passes, escalate to the human decision-maker and lock the open points in the Assumption Ledger.
 - Every outbound handoff block must specify: (1) carried-forward confirmed facts, (2) open provisional assumptions from the Assumption Ledger, and (3) the exact next decision or artifact requested from the downstream skill.
 
-- **標準ハンドオフ契約ブロック（必須5項目）**: 出力末尾の次工程ハンドオフには必ず (1) **判定トークン**（`合格` / `要修正` / `保留` / `HOLD: Research Required`）、(2) **確認済み事実（出典・時点付き）**、(3) **未確認の仮置き項目（確認担当・期限）**、(4) **次工程ルートと条件付きスキップ条件**（`合格` の場合は `stakeholder-workshop-design-kit`（Stage 3）または `employee-narrative-interview-and-credo`（Stage 4）へ渡す。`要修正` の場合は `brand-purpose-and-vision-design` へ差し戻す。）、(5) **差し戻しループ上限**（`brand-purpose-and-vision-design` との差し戻しは最大2回まで。2回後も未達なら人間オーナーが採否または前提見直しを決定する。）を明記する。
+- **標準ハンドオフ契約ブロック（必須5項目）**: 出力末尾の次工程ハンドオフには必ず (1) **判定トークン**（`合格` / `要修正` / `保留` / `HOLD: Research Required`）、(2) **確認済み事実（出典・時点付き）**、(3) **未確認の仮置き項目（確認担当・期限）**、(4) **次工程ルートと条件付きスキップ条件**（`合格` の場合は `internal-brand-workshop-planning`（Stage 3）または `employee-interviews-and-credo`（Stage 4）へ渡す。`要修正` の場合は `brand-purpose-and-vision-design` へ差し戻す。）、(5) **差し戻しループ上限**（`brand-purpose-and-vision-design` との差し戻しは最大2回まで。2回後も未達なら人間オーナーが採否または前提見直しを決定する。）を明記する。
 
 ### 4. Optional Collapsible Metadata Footer
 Place internal status tags only inside an optional collapsed block at the end of the deliverable:
 ```markdown
 <details>
 <summary>運用メタデータ（任意・社内管理用）</summary>
-- skill: purpose-statement-validity-check
+- skill: brand-purpose-statement-review
 - version: 1.1.0
 - mode: markdown_default
 - human_gate_required: true
@@ -112,7 +113,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 ## F5 Exclusions
 - Does not perform trademark or legal clearance searches.
 - Does not approve final corporate philosophy on behalf of leadership.
-- Does not evaluate external advertising creative (route visual/social QA to generated-asset-acceptance-check).
+- Does not evaluate external advertising creative (route visual/social QA to generated-image-and-video-review).
 
 ## F6 No additions rule
 - Do not add unrequested external vendor recommendations, named software stacks, agency pitches, or decorative filler sections.
@@ -140,7 +141,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 - Never reference specific consulting agencies, personal names, AI model names, or SaaS vendors in templates or examples.
 
 ## F12 Custody
-- Owned within `aid-prj/aid-marketing-skills` under `skills/purpose-statement-validity-check/SKILL.md`.
+- Owned within `aid-prj/aid-marketing-skills` under `skills/brand-purpose-statement-review/SKILL.md`.
 - All changes require passing `aid_doc_check.py` v2.0 (exit 0) and maintaining `LEGACY_ID_MAP.csv` sync with zero duplicates.
 
 ## Procedure

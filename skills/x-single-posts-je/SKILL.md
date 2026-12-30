@@ -1,7 +1,8 @@
 ---
-name: x-single-posts-je
-version: "0.2.1"
+name: x-single-posts-ja-to-en
 legacy_id: SK-W08-JE
+aliases: ["x-single-posts-je"]
+version: "0.2.1"
 description: "Write single English X posts for a Japanese writer, with the intent noted in Japanese and checked afterwards. Use when the source or the thinking is Japanese. For an English source, use SK-W08-EN."
 ---
 
@@ -16,7 +17,7 @@ description: "Write single English X posts for a Japanese writer, with the inten
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Objective and Test (STAC)
 
@@ -29,7 +30,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 1. **Fact-Based, Specific Headlines and Copy**  -  David Ogilvy, *Ogilvy on Advertising*, Crown Publishers, 1983; John Caples, *Tested Advertising Methods* (5th ed.), Prentice Hall, 1997. *Governs:* keeping single-post openings concrete, specific, and claim-verified rather than vague slogans.
 2. **SUCCESs Memorability & Concrete Framing**  -  Chip Heath and Dan Heath, *Made to Stick: Why Some Ideas Survive and Others Die*, Random House, 2007. *Governs:* distilling a Japanese source idea into one simple, concrete, self-contained English single post without diluting the core insight.
-3. **When Not to Use:** Do not use for native English source pieces (route to `x-single-posts-en`) or multi-post threads / long-form X Articles (route to `x-long-form-article-ja`).
+3. **When Not to Use:** Do not use for native English source pieces (route to `x-single-posts-en`) or multi-post threads / long-form X Articles (route to `x-long-form-article-and-summary-cards-ja`).
 
 ## Framework Operational Gates (Mandatory Before Release)
 
@@ -93,5 +94,5 @@ Master section 7 order: build the intent sheet in Japanese, name the form and on
 
 ### v0.2.0 (2026-12-29)
 - Operationalized Ogilvy/Caples Fact-Specific Headline Gate and Heath & Heath SUCCESs Concreteness Gate with explicit PASS/FAIL criteria and dedicated evals.
-- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Ogilvy 1983; Caples 1997; Heath & Heath 2007), missing-source `HOLD` refusal, and `evals/x-single-posts-je/cases.yaml` + `assertions.json`.
+- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Ogilvy 1983; Caples 1997; Heath & Heath 2007), missing-source `HOLD` refusal, and `evals/x-single-posts-ja-to-en/cases.yaml` + `assertions.json`.
 - Preserved all existing F1-F12 rules verbatim. Retired rules: none.

@@ -1,4 +1,4 @@
-skill: two-stage-price-tiered-lineup
+skill: entry-and-premium-tier-pricing
 skill_version: "0.2.0"
 cases:
   golden-entry-plus-flagship-lineup:

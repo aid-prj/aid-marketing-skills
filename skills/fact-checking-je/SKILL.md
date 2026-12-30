@@ -1,7 +1,8 @@
 ---
-name: fact-checking-je
-version: "0.1.0"
+name: fact-checking-ja-to-en
 legacy_id: SK-W14-JE
+aliases: ["fact-checking-je"]
+version: "0.1.0"
 description: "Check facts, names, numbers and quotations in English text written from Japanese, including drift in translation. Use before publishing. For native English drafts, use SK-W14-EN."
 ---
 

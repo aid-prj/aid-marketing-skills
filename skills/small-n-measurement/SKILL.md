@@ -1,6 +1,7 @@
 ---
-name: small-n-measurement
-legacy_id: small-n-measurement
+name: small-sample-before-and-after-test
+legacy_id: FW-MEA-023
+aliases: ["small-n-measurement"]
 version: "0.1.7"
 description: "Read one before-and-after change in a small shop's own counts against a rule written down beforehand. Use when numbers are too small for statistics and the owner asks whether a change helped."
 ---
@@ -16,11 +17,11 @@ description: "Read one before-and-after change in a small shop's own counts agai
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-FW ID: small-n-measurement | Framework: Small-N Measurement (one before-and-after test) | Author credit: Library maintainers, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.7 | Master: small-n-measurement Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 | Catalogue entry: 606 (proposal P12 of the 2026-12-20 audit reconciliation)
-Basis, on the skill's face: LIBRARY ORIGINAL. This skill is the library's own procedure, settled as the project's own practice: pick one change, one number, one period, and a decision rule stated in advance, before the change is made. No external author stands behind it, no output attributes it to any external author or named external test framework, and it borrows no machinery from the enterprise experimentation family (small-n-measurement onward), which is resequenced behind the demand matched lines per reconciliation findings A2 and A8.
+FW ID: small-sample-before-and-after-test | Framework: Small-N Measurement (one before-and-after test) | Author credit: Library maintainers, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.7 | Master: small-n-measurement Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 | Catalogue entry: 606 (proposal P12 of the 2026-12-20 audit reconciliation)
+Basis, on the skill's face: LIBRARY ORIGINAL. This skill is the library's own procedure, settled as the project's own practice: pick one change, one number, one period, and a decision rule stated in advance, before the change is made. No external author stands behind it, no output attributes it to any external author or named external test framework, and it borrows no machinery from the enterprise experimentation family (small-sample-before-and-after-test onward), which is resequenced behind the demand matched lines per reconciliation findings A2 and A8.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a small-N measurement record specified at F3: a reading of one change against a decision rule recorded in advance, on the shop's own counts, with the confounder screen, the size floor, and the cause boundary the Master prescribes. It produces no significance statement, no comparison group claim, and no cause claim. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the counting, checking, and record steps the framework itself calls for, plus naming a decision that only the owner can make, as the owner's, where the framework output leaves it open. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
@@ -28,14 +29,14 @@ Pin: the Master itself is the source of record, a library-original Master settle
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **Small-N Measurement (one before-and-after test)** (`small-n-measurement`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Read one before-and-after change in a small shop's own counts against a rule written down beforehand. Use when numbers are too small for statistics and the owner asks whether a...):
+Before producing any final recommendation, diagnosis, or commitment with **Small-N Measurement (one before-and-after test)** (`small-sample-before-and-after-test`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Read one before-and-after change in a small shop's own counts against a rule written down beforehand. Use when numbers are too small for statistics and the owner asks whether a...):
 
 1. **Verified baseline metric distribution and variance**: Historical daily/weekly outcome series, mean, standard deviation, and seasonality for the target metric and unit of randomization (last 90+ days).
 2. **Minimum detectable effect (MDE) and business materiality threshold**: Confirmed smallest lift that would actually change the spend or product decision, tied to unit economics (current cycle).
 3. **Randomization unit, traffic volume, and contamination check**: Verified eligible sample size, cluster/geo structure, and interference or spillover risks (checked within 30 days).
 4. **Data-pipeline and instrumentation integrity**: Confirmed event logging, holdout/control isolation, and historical A/A or pre-period balance check (checked within 30 days).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (baseline variance and power/MDE calculation, randomization/spillover audit, and pre-period instrumentation verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
@@ -101,7 +102,7 @@ Before the change starts, write Field 1 (the one change and its start date, the 
 ## Terminal output: Dual-Mode Output (Markdown default + optional PNG visual card) / 最終出力：デュアルモード出力（Markdown標準＋任意PNGカード）
 
 **DUAL-MODE OUTPUT RULE (完了条件・デュアルモード出力ルール / UX-LIB-01):**
-A run of `small-n-measurement` operates in **Dual-Mode Output**:
+A run of `small-sample-before-and-after-test` operates in **Dual-Mode Output**:
 1. **Default Mode (Multi-Stage Chains & Text-Only Runtimes):** Deliver a clean, copy-pasteable Japanese Markdown executive memo and structured table ready for corporate ringi (稟議), chat/email alignment, or slide drafting. A text-only runtime completes cleanly in Default Mode and never aborts for lack of image rendering.
 2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the brand palette (else neutral greys) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
 

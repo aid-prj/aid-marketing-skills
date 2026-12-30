@@ -1,4 +1,4 @@
-"""Tests for the shared visual helper scripts of visual-template-and-token-gate.
+"""Tests for the shared visual helper scripts of visual-template-and-brand-style-check.
 
 Covers token_lint.py, visual_gate.py and template_render.py, including failure cases.
 The render tests need Pillow and Chrome; they are skipped, and say so, when either is missing.
@@ -13,7 +13,7 @@ import tempfile
 import unittest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SCRIPTS = os.path.join(ROOT, "skills", "visual-template-and-token-gate", "scripts")
+SCRIPTS = os.path.join(ROOT, "skills", "visual-template-and-brand-style-check", "scripts")
 HAVE_CHROME = any(os.path.exists(p) for p in ("/usr/bin/google-chrome", "/usr/bin/chromium", "/usr/bin/chromium-browser")) or bool(shutil.which("google-chrome") or shutil.which("chromium"))
 try:
     import PIL  # noqa: F401
@@ -88,7 +88,7 @@ class ExemplarComparison(Fixture):
 
 class SlideReviewContract(unittest.TestCase):
     def test_priority_list_follows_findings_and_preserves_scoring(self):
-        path = os.path.join(ROOT, "skills", "slide-quality-review-simulator-ja", "references", "rules.md")
+        path = os.path.join(ROOT, "skills", "executive-slide-review-ja", "references", "rules.md")
         with open(path, encoding="utf-8") as stream:
             rules = stream.read()
         self.assertNotRegex(rules, r"(?i)top[- ]3\b")

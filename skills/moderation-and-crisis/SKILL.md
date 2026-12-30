@@ -1,7 +1,8 @@
 ---
-name: moderation-and-crisis
-version: "0.1.0"
+name: social-media-comment-moderation
 legacy_id: SK-S17
+aliases: ["moderation-and-crisis"]
+version: "0.1.0"
 description: "Decide how to treat a hostile, false or viral comment: draft a reply, stay silent or pass it to the owner. Use when a comment section goes wrong. For a normal complaint, use this skill."
 ---
 
@@ -16,14 +17,14 @@ Pin: Skills Map v0.3, Part C entry S-17 and its framing lines, read first-hand. 
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **Moderation and Crisis Handling** (`moderation-and-crisis`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Decide how to treat a hostile, false or viral comment: draft a reply, stay silent or pass it to the owner. Use when a comment section goes wrong. For a normal complaint, use this skill):
+Before producing any final recommendation, diagnosis, or commitment with **Moderation and Crisis Handling** (`social-media-comment-moderation`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Decide how to treat a hostile, false or viral comment: draft a reply, stay silent or pass it to the owner. Use when a comment section goes wrong. For a normal complaint, use this skill):
 
 1. **Verified chronological incident fact base**: Timestamped primary logs, screenshots, customer reports, and internal operational records separating confirmed facts from rumor (live / updated within hours).
 2. **Legal, regulatory, and contractual obligation check**: Confirmed disclosure deadlines, liability boundaries, and compliance guidance from legal or leadership (current incident).
 3. **Stakeholder impact and channel-spread assessment**: Verified count and severity of affected customers, active public/media threads, and sentiment trajectory (live / dated today).
 4. **Approved escalation chain and spokesperson authority**: Named incident commander, legal/executive sign-off path, and official response channels (current policy).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (timestamped primary-fact verification, legal/compliance boundary check, and live stakeholder-impact assessment). Never fabricate assumptions or output a final recommendation on unverified premises.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)

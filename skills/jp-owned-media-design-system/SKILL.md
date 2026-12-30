@@ -1,5 +1,6 @@
 ---
-name: jp-owned-media-design-system
+name: owned-media-design-system-ja
+aliases: ["jp-owned-media-design-system"]
 version: "1.0.3"
 description: "Specifies Japanese web typography and design rules for owned-media publications and hubs: line length, line height, font stack, ink hierarchy, whitespace, mobile reading, semantic HTML and WCAG AA contrast. Use when setting typography and design rules for a Japanese owned-media site."
 ---
@@ -15,17 +16,17 @@ description: "Specifies Japanese web typography and design rules for owned-media
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Skill slug: jp-owned-media-design-system | Skill: Japanese Owned-Media Design System (Typography and Editorial Ergonomics) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28) | Scope: complete Japanese web typography, color/ink hierarchy, spacing rhythm, mobile-first corporate reading ergonomics, and semantic HTML structure specification for owned B2B marketing hubs, editorial sites, and resource libraries.
-Scope statement: this skill produces only the seven-field Japanese Owned-Media Design System Specification at F3 (publication intake and platform-agnostic token contract, Japanese web typography and measure rules, ink/color hierarchy and contrast lock, vertical rhythm and whitespace architecture, mobile-first corporate reading ergonomics, copy-paste starter and receipt-card component patterns, and semantic HTML plus WCAG AA verification checklist). It is strictly model-agnostic and tool-agnostic: every token and CSS rule works on any owned-media CMS, static site generator, or custom HTML/CSS stack without requiring any specific platform vendor, theme marketplace, or AI tool. It does not write site copy (handled by landing-page and editorial skills) and does not replace live user-trust simulation (handled by `web-page-ux-and-trust-simulator-ja`). The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
+Skill slug: owned-media-design-system-ja | Skill: Japanese Owned-Media Design System (Typography and Editorial Ergonomics) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28) | Scope: complete Japanese web typography, color/ink hierarchy, spacing rhythm, mobile-first corporate reading ergonomics, and semantic HTML structure specification for owned B2B marketing hubs, editorial sites, and resource libraries.
+Scope statement: this skill produces only the seven-field Japanese Owned-Media Design System Specification at F3 (publication intake and platform-agnostic token contract, Japanese web typography and measure rules, ink/color hierarchy and contrast lock, vertical rhythm and whitespace architecture, mobile-first corporate reading ergonomics, copy-paste starter and receipt-card component patterns, and semantic HTML plus WCAG AA verification checklist). It is strictly model-agnostic and tool-agnostic: every token and CSS rule works on any owned-media CMS, static site generator, or custom HTML/CSS stack without requiring any specific platform vendor, theme marketplace, or AI tool. It does not write site copy (handled by landing-page and editorial skills) and does not replace live user-trust simulation (handled by `web-page-usability-and-trust-test-ja`). The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
 - Upstream references and anchors:
   1. W3C Requirements for Japanese Text Layout (JLREQ): full-width Japanese line length (measure), generous inter-line leading for kanji/kana density, and Japanese punctuation/kinsoku line-break ergonomics.
   2. WCAG 2.2 Level AA contrast and touch-target ergonomics (`>= 4.5:1` body text contrast, `>= 3:1` large headings and UI borders, `>= 44x44px` tap targets).
-  3. `grid-systems`, `landing-page-section-blueprint`, `seo-writing-ja`, `geo-writing-for-ai-answers`, and `publishing-qa` (live the library skills): grid discipline, conversion-clear section structure, and dual-audience semantic clarity.
+  3. `grid-systems`, `landing-page-section-blueprint`, `seo-writing-ja`, `writing-for-ai-search-citations`, and `pre-publication-check` (live the library skills): grid discipline, conversion-clear section structure, and dual-audience semantic clarity.
 - Evidence labels: `[SUPPLIED]` the target site's brand tokens, existing theme constraints, and content types (articles, starter blocks, receipt cards, newsletter signup); `[Local]` Japanese B2B web typography and trust-first design tokens in this skill.
 - Explain each color, font and style beside the work using brand goals and strategy, client identity or user input. Neutral grayscale is the only fallback. Never take logo colors from slides. Mark unsupported roles `[Local: default]`. Use inherited type for missing font choices.
 
@@ -109,7 +110,7 @@ END OUTPUT SPEC
 ## F5 Exclusions
 - Does not lock the site into any single CMS, hosting provider, or JavaScript framework.
 - Does not write marketing copy or value propositions (handled by landing-page and copywriting skills).
-- Does not perform 4-persona trust simulation on a live page (handled by `web-page-ux-and-trust-simulator-ja`).
+- Does not perform 4-persona trust simulation on a live page (handled by `web-page-usability-and-trust-test-ja`).
 
 ## F6 No additions rule
 No vendor theme lock-in, no dark-mode neon gimmicks, no drop-shadow clutter, no wide 80-character Japanese prose columns, and no untranslated English UI boilerplate.
@@ -153,5 +154,5 @@ New version beside old, never shorter. Strictly model-agnostic and tool-agnostic
 - `grid-systems` v1.0.0: PASS
 - `landing-page-section-blueprint` v1.0.0: PASS
 - `seo-writing-ja` v1.0.0: PASS
-- `geo-writing-for-ai-answers` v1.0.0: PASS
-- `publishing-qa` v1.0.0: PASS
+- `writing-for-ai-search-citations` v1.0.0: PASS
+- `pre-publication-check` v1.0.0: PASS

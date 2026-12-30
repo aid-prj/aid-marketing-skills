@@ -1,6 +1,7 @@
 ---
-name: unit-economics-cac-roas-backwards
+name: customer-acquisition-cost-limits-and-roas-targets
 legacy_id: SK-EX-UNIT-ECONOMICS
+aliases: ["unit-economics-cac-roas-backwards"]
 description: "Work backwards from commercial value and gross margin to maximum allowable CAC, CPL/cost-per-SQL, payback period, and break-even/target ROAS across corporate B2B pipeline, SaaS/subscription, e-commerce, and brand campaigns. Pairs with unit-economics-and-ltv for full cohort LTV analysis. Use when setting the most a business can pay to win a customer."
 version: "1.1.1"
 ---
@@ -16,7 +17,7 @@ version: "1.1.1"
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Objective and Test (STAC)
 
@@ -42,14 +43,14 @@ Status: PRODUCTION v1.0.0 (2026-12-28). Originally drafted 2026-12-21 from execu
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **Working Backwards from Unit Economics (CM2 to Target CAC to Required ROAS)** (`unit-economics-cac-roas-backwards`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Work backwards from commercial value and gross margin to maximum allowable CAC, CPL/cost-per-SQL, payback period, and break-even/target ROAS across corporate B2B pipeline,...):
+Before producing any final recommendation, diagnosis, or commitment with **Working Backwards from Unit Economics (CM2 to Target CAC to Required ROAS)** (`customer-acquisition-cost-limits-and-roas-targets`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Work backwards from commercial value and gross margin to maximum allowable CAC, CPL/cost-per-SQL, payback period, and break-even/target ROAS across corporate B2B pipeline,...):
 
 1. **Verified historical acquisition cost and payback data**: Accounting, ad-platform, and CRM cohort records showing actual CAC, contribution margin, and LTV or payback period (last 2 to 4 quarters).
 2. **Confirmed budget ceiling and financial targets**: Approved financial plan, gross-margin floor, cash-flow limit, or ROI/payback hurdle rate from finance or leadership (current fiscal period).
 3. **Channel-level marginal response or baseline conversion rates**: Measured conversion rates, lead-to-close ratios, and spend-response history per channel (dated within 90 days).
 4. **Fixed versus variable capacity constraints**: Verified headcount, partner/vendor fees, and fulfillment limits that bound scalable spend (dated within 90 days).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (CRM/finance cohort reconciliation, verified margin and CAC/LTV calculation, and current budget/hurdle-rate confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
@@ -90,5 +91,5 @@ The files below are part of this skill, not optional background. Read each one a
 
 ### v1.1.0 (2026-12-29)
 - Operationalized Gupta & Lehmann Backwards CAC/CPL formula, Fader Customer-Heterogeneity (>= 2x ACV segment guardrail), and Nagle & Müller Break-Even ROAS (1 / CM2_pct) gates with dedicated evals.
-- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Gupta & Lehmann 2005; Fader 2012; Nagle & Müller 2017), and `evals/unit-economics-cac-roas-backwards/cases.yaml` + `assertions.json`.
+- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Gupta & Lehmann 2005; Fader 2012; Nagle & Müller 2017), and `evals/customer-acquisition-cost-limits-and-roas-targets/cases.yaml` + `assertions.json`.
 - Preserved all existing Required Evidence Inputs, F3 rules, and `references/` files verbatim. Retired rules: none.

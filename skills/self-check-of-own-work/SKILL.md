@@ -1,7 +1,8 @@
 ---
-name: self-check-of-own-work
-version: "0.2.0"
+name: deliverable-self-check
 legacy_id: SK-B35
+aliases: ["self-check-of-own-work"]
+version: "0.2.0"
 description: "Check a finished output before handing it over: numbers recalculated, claims traced, promises and form checked. Use as the maker's own last check."
 ---
 
@@ -9,7 +10,7 @@ description: "Check a finished output before handing it over: numbers recalculat
 
 ## F1 Header block
 FW ID: SK-B35 | Framework: Self-checking and verification of its own work | Author credit: the library only, in the exact credit line at F3 | Skill version: v0.2.0 (2026-12-29) | Master: SK-B35 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
-Scope statement: this skill produces only the Master's seven-field self-check record at F3. The plain block at F8 is a chartered explanatory layer: separate container, after the full framework output, not the Master's content, nothing presented as the Master's, no distortion, and its next steps stay inside the Master's scope as checking and evidence-gathering steps. Boundary: this skill is the producer-side self-check that runs before anything reaches a gate; a maker self-check or self-score is never the final gate for release. Publishing QA (`publishing-qa`, passed) and independent non-maker review (such as `generated-asset-acceptance-check` for visuals) remain the final gates before release, and Quality judging stays with the judges. This skill judges no other skill and hands nothing to publishing.
+Scope statement: this skill produces only the Master's seven-field self-check record at F3. The plain block at F8 is a chartered explanatory layer: separate container, after the full framework output, not the Master's content, nothing presented as the Master's, no distortion, and its next steps stay inside the Master's scope as checking and evidence-gathering steps. Boundary: this skill is the producer-side self-check that runs before anything reaches a gate; a maker self-check or self-score is never the final gate for release. Publishing QA (`pre-publication-check`, passed) and independent non-maker review (such as `generated-image-and-video-review` for visuals) remain the final gates before release, and Quality judging stays with the judges. This skill judges no other skill and hands nothing to publishing.
 
 ## F2 Source pin
 Pin: Skills Map v0.3, Part B entry B-35 (local file, Part B, Agent operations). Labels: [A] held source, [Local] local design and standing project rules from the build brief. Absent evidence: "not supplied". Not held, no rule rests on them: external checklist method, poka-yoke references, and "the method doc's self-check rules" as a separate text (no locator in the entry). Band B caveat: the Map is a planning draft flagging its entrants UNVERIFIED; this skill rests on the Map entry alone for subject matter, plus the brief's standing rules marked [Local] (method named with every check, discrepancy stops and is recorded, no silent fix, unrun checks recorded as not run, methodless stamp refused).

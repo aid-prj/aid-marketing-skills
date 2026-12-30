@@ -1,7 +1,8 @@
 ---
-name: data-figures-and-charts
+name: chart-design-specification
+legacy_id: SK-A08
+aliases: ["data-figures-and-charts"]
 version: "0.1.2"
-legacy_id: data-figures-and-charts
 description: "Specify one chart or data figure from supplied numbers: chart type, axes, scales, labels and honesty rules. Use before a figure is drawn. To audit an existing graph, use graphical-perception."
 ---
 
@@ -16,11 +17,11 @@ description: "Specify one chart or data figure from supplied numbers: chart type
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
 
-Skill slug: data-figures-and-charts | Framework: Data figures and charts (radar, leaderboards) | Author credit: Library maintainers only, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.2 | Master: Data figures and charts Master v1.1 (settled 2026-12-20), basis the Skills Map v0.3, Part A, skill 8 entry only (library original) | Master template of record: Framework Study Master v1.4.
+Skill slug: chart-design-specification | Framework: Data figures and charts (radar, leaderboards) | Author credit: Library maintainers only, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.2 | Master: Data figures and charts Master v1.1 (settled 2026-12-20), basis the Skills Map v0.3, Part A, skill 8 entry only (library original) | Master template of record: Framework Study Master v1.4.
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the one figure specification at F3. The Master limits this skill to specifying figures and charts: the data, the chart type, the axes, the scales, the labels, and the honesty rules. This skill does NOT render images; rendering belongs to the reader's own charting or layout route, which follows the specification exactly. The Master's own scope statement stands: a book's own figure may be used only under the R5 conditions (primary text held, one figure per article, cropped to the figure, credited with author, title and page, never as cover art), and this skill's own charts are built from the run's data, never copied from a book. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside this skill's scope. There is no other addition layer in this skill.
 

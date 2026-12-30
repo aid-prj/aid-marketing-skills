@@ -101,8 +101,8 @@ To serve Japanese in-house corporate marketing teams across Chains C4, C5, and C
    - `Max Allowable CPC / Click Cost = Max Allowable CPL * Verified LP-to-MQL Conversion Rate`
    Every funnel rate must be tagged `supplied` (from verified CRM/analytics) or `not supplied` (never guessed from generic benchmarks without flagging as an unverified planning assumption).
 3. **Mode 3 - SaaS / Subscription / Repeat B2C:** Work backwards from ARPA/ARPU, gross margin %, and verified cohort retention (or monthly churn rate) via `unit-economics-and-ltv` to derive contribution LTV, maximum allowable CAC at the company's target payback window (for example, 6, 12, or 18 months), and minimum required LTV:CAC guardrail.
-4. **Mode 4 - Upper-Funnel Brand / Awareness Campaign Guardrail:** When a Chain C5 campaign is an upper-funnel brand or reach investment (per `workflow-strategy` and `perception-flow`), DO NOT force short-term last-click ROAS as a kill metric. Instead, use this skill to calculate the incremental revenue/pipeline lift required over the planning horizon to pay back the total campaign budget set by `objective-and-task-budgeting`, and explicitly note the attribution horizon.
-5. **Chain C5 & C8 Handoff Contract:** Feed the locked economic ceilings (Max CAC, Max CPL/Cost-per-SQL, Target ROAS, and Payback Guardrail) directly into `objective-and-task-budgeting`, `reach-and-recency`, `workflow-media`, `pre-mortem`, and `strategic-decision-check` BEFORE Owner budget sign-off.
+4. **Mode 4 - Upper-Funnel Brand / Awareness Campaign Guardrail:** When a Chain C5 campaign is an upper-funnel brand or reach investment (per `plan-campaign-strategy` and `perception-flow-model`), DO NOT force short-term last-click ROAS as a kill metric. Instead, use this skill to calculate the incremental revenue/pipeline lift required over the planning horizon to pay back the total campaign budget set by `objective-and-task-budgeting`, and explicitly note the attribution horizon.
+5. **Chain C5 & C8 Handoff Contract:** Feed the locked economic ceilings (Max CAC, Max CPL/Cost-per-SQL, Target ROAS, and Payback Guardrail) directly into `objective-and-task-budgeting`, `recency-planning`, `plan-campaign-media-placements`, `project-premortem`, and `decision-quality-review` BEFORE Owner budget sign-off.
 
 ## Canonical Living-Doc Exit Save and Delta-Update Contract
 
@@ -114,7 +114,7 @@ To serve Japanese in-house corporate marketing teams across Chains C4, C5, and C
 These modes cover the memo and any additional summary only. Each framework used still requires its filled picture inline. Text completion applies only to the memo. Continue urgent work even if image delivery remains open.
 
 **DUAL-MODE OUTPUT RULE (完了条件・デュアルモード出力ルール / UX-LIB-01):**
-A run of `unit-economics-cac-roas-backwards` operates in **Dual-Mode Output**:
+A run of `customer-acquisition-cost-limits-and-roas-targets` operates in **Dual-Mode Output**:
 1. **Default Mode (Multi-Stage Chains & Text-Only Runtimes):** Deliver a clean, copy-pasteable Japanese Markdown executive memo and structured table ready for corporate ringi (稟議), chat/email alignment, or slide drafting. A text-only runtime completes cleanly in Default Mode and never aborts for lack of image rendering.
 2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the brand palette (else neutral greys) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
 

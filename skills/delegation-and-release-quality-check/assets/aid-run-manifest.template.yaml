@@ -1,0 +1,196 @@
+# aid-run-manifest.yaml (template, delegation-and-release-quality-check v2.5.9)
+# Paths are relative to this file, or absolute. Times use YYYY-MM-DD HH:MM and a time zone label.
+# A field may be N/A only as {na: true, na_reason: <allowed code>}; see references/manifest-format.md.
+
+manifest_version: "2.0"
+run_id: <output-id>
+
+deliverable:
+  id: <output-id>
+  type: <profile_visual | visual | carousel | profile_text | social_post | article | brief | internal_research | skill_change>
+  public_facing: <true | false>
+  shown_to_owner: <true | false>
+  maker: <role or seat that makes the output>
+  # Required for article, Note, slide, post and carousel content, and for briefs.
+  platform: <platform>
+  # Language code: ja, ja-JP, ja_JP, jpn, 日本語, or a non-Japanese code such as en, en-US, zh-Hans.
+  # Set platform: note and language: ja for a Japanese Note article.
+  # language: <language code>
+
+foundation:
+  result: <GO | GO_INFERRED | HOLD>
+  checked_at: <YYYY-MM-DD HH:MM TZ>
+  layers:
+    strategy: {path: <strategy lock file>, lock_status: <locked | partial | unlocked>}
+    canonical_quadrant: {path: <canonical quadrant lock file>, lock_status: <...>}
+    brand_holotype: {path: <brand holotype model lock file>, lock_status: <...>}
+    perception_flow: {path: <perception flow model lock file>, lock_status: <...>}
+
+stac_objective:
+  path: <STAC objective record>
+  locked_at: <YYYY-MM-DD HH:MM TZ>
+
+scoring_criteria:
+  path: <scoring criteria file, or the STAC record if it holds the criteria>
+  locked_at: <YYYY-MM-DD HH:MM TZ>
+
+# Required for every reader-facing deliverable and deliverable.type: brief.
+# Allowed as {na: true, na_reason: not_reader_facing} only for internal_research and skill_change.
+marketing_brief:
+  path: <path to accepted marketing brief checked by marketing-brief v1.2.0>
+  require_cascade: true
+  # Set require_cascade: false only with cascade_waiver: <overlay waiver file, dated, naming the overlay, citing its objective>
+
+# Required at dispatch and show for article, Note, slide, post and carousel content, and for briefs.
+# One entry for each skill that shaped the brief: the skill slug, its version, and the step where it was used.
+SKILLS_USED:
+  - {slug: <skill slug>, version: "<x.y.z>", step: <step where the skill shaped the brief>}
+
+# Required at dispatch and show for Japanese Note articles.
+# Instead of a lock, seo_lock may be the string "not supplied: <reason>" with a non-empty reason.
+# seo_lock: {slug: seo-writing-ja, version: "<x.y.z>", lock_id: <lock id>}
+#   or {slug: seo-writing-ja, version: "<x.y.z>", path: <path to seo lock>}
+# title_gate: {version: "<note-article-planning-and-preflight-ja x.y.z>", result: PASS}
+
+# Cite consulted sources in sources when done. Record time and zone if drafting the same day.
+# State which observation changed the decision in the research record.
+research:
+  status: <planned | done>
+  date: <YYYY-MM-DD HH:MM TZ>
+  sources:
+    - <source consulted, or planned at dispatch>
+
+skills_loaded:
+  - {name: creative-brief-prerequisite-check, repository: aid-marketing-skills, version: "<x.y.z>", sha256: "<64-hex-sha256>"}
+  - {name: stac-objective-setting, repository: aid-marketing-skills, version: "<x.y.z>", sha256: "<64-hex-sha256>"}
+  - {name: <other required skill>, repository: <aid-marketing-skills | project-overlay-skills>, version: "<x.y.z>", sha256: "<64-hex-sha256>"}
+
+# Use the exact decision labels in the fields below. Keep notes outside verdicts.
+reuse_freshness:
+  result: <Fresh | Stale | Possibly Stale | Hold>
+  checked_at: <YYYY-MM-DD HH:MM TZ>
+
+drafts:
+  - {path: <draft or output file>, created_at: <YYYY-MM-DD HH:MM TZ>}
+
+reviewer:
+  name: <reviewer, not the maker>
+  verdict: <PASS | FAIL>
+  review_file: <path to reviewer-written review file>
+  reviewed_at: <YYYY-MM-DD HH:MM TZ>
+
+live_surface:
+  items:
+    - platform: <platform>
+      evidence_source: live_platform_page
+      desktop_screenshot: <screenshot of the real page, desktop width>
+      mobile_screenshot: <screenshot of the real page, mobile width>
+      measured_visible_area: {desktop: "<width>x<height> px", mobile: "<width>x<height> px"}
+      content_inside_visible_area: <true | false>
+
+# Optional for non-visuals; required for brand visuals when visual design gate is active:
+# For visual outputs include both the design record and the separate visual check.
+# Use real image files and positive measured dimensions. Test evidence cannot approve a release.
+visual_design:
+  template_id: <approved template id>
+  template_path: <path to approved template>
+  tokens_path: <path to design tokens file>
+  token_lint_result: <PASS | FAIL>
+  exemplar_comparison_path: <path to exemplar comparison record>
+  exemplar_verdict: <PASS | FAIL>
+
+score_ledger:
+  path: <project score ledger>
+  row_ref: <text that identifies this output's row in the ledger>
+
+# Every planned question to the owner. Leave empty when there are none.
+# Creative questions fail: decide them with a reader test and a non-maker check.
+owner_questions: []
+# - {question: <question>, category: <strategy | money | legal | irreversible | creative>}
+
+# Optional approval packets to scan for owner questions (.yaml, .json, .md):
+# approval_packet: <path to approval packet>
+
+# Required for every creative output. See skills/creative-template-and-example-development.
+output_type:
+  name: <registered output type>
+  registry: <path to project output-type registry JSON>
+  template_id: <registered template id>
+  # first_piece: true  # only for the first piece of a new type, before any approved exemplar
+  # reader_test: {verdict: PASS, path: <reader-test record>, criteria_id: <locked template STAC criteria id>}  # required to show a first piece
+
+# Optional: record the main commit used for this work. Quote the commit ID.
+# frozen_main_sha:
+#   aid-marketing-skills: "<full public commit SHA>"
+#   aid-prj/aid-skills: "<full private commit SHA>"  # required when frozen work uses private skills
+
+# Optional on v2.0, required on manifest_version: "2.1" (schema: references/objective-cascade.md)
+# objective_cascade:
+#   chain:
+#     strategy:
+#       objective_id: OBJ-STRAT-001
+#       stage: strategy
+#       lock_status: locked
+#       version: "1.0.0"
+#       locked_at: "2026-12-29 09:00 JST"
+#       stac_objective: {specific: "...", testable: "...", achievable: "...", consistent: "..."}
+#       observable_test: "..."
+#     brief:
+#       objective_id: OBJ-BRIEF-001
+#       stage: brief
+#       lock_status: locked
+#       version: "1.0.0"
+#       locked_at: "2026-12-29 09:40 JST"
+#       parent_objective_ref: {objective_id: OBJ-PFM-001, version: "1.0.0"}
+#       serves_parent: "Translates the Perception Flow Model into a concrete work brief."
+#       stac_objective: {specific: "...", testable: "...", achievable: "...", consistent: "..."}
+#       observable_test: "..."
+#   backstop_rules:
+#     - {label: backstop, rule: "Hard platform or compliance constraint subordinate to the objective."}
+#
+# fix_record:
+#   serves_objective_ref: {objective_id: OBJ-PFM-001, version: "1.0.0"}
+#   observable_test: "Regression test fails on old code and passes on new code."
+#   missed_objective_id: OBJ-PFM-001
+#   missed_stage: perception_flow
+
+# Required at --stage show for deliverable.type: visual_identity (or when visual_identity is present)
+# visual_identity:
+#   research_record:
+#     path: records/vi_research_record.md
+#     run_by_generator: true
+#     sources_count: 5
+#   full_brief_record:
+#     path: records/vi_full_brief.md
+#     fragment_only: false
+#     includes_full_wordmark: true
+#     includes_logo_asset: true
+#     includes_tagline: true
+#   range_check:
+#     path: records/vi_range_check.md
+#     checked_before_scoring: true
+#     status: PASS
+#     distinct_directions_count: 4
+#     distinct_axes: [type_classification, construction, weight_contrast, composition]
+#     near_duplicates_rejected: true
+#   complete_lockup_evidence:
+#     path: records/vi_complete_lockups.md
+#     all_options_complete: true
+#     missing_assets: []
+#   mode: range  # optional; single_design needs a dated owner_record, exactly one design, and image_class exact_type by code rendering; waives range_check only
+#   owner_record:
+#     path: records/vi_owner_record.md  # single_design only; the record carries a date (YYYY-MM-DD)
+#   design_count: 1  # single_design only; exactly one design
+#   routing:
+#     routing_config_path: config/image-routing.json  # required; gate reads routes.<image_class>.tool
+#     image_class: non_photographic
+#     routed_tool: "<optional; must match the project routing config>"
+#     tool_used: "<tool actually used>"
+
+# Required at --stage show when the packet shows a Perception Flow Model lock, sheet, or stimulus record.
+# The gate also detects such a packet when drafts or approval_packet contain that lock, sheet, or record.
+# Citing foundation.layers.perception_flow as an upstream input alone does not require this block.
+# perception_flow_packet:
+#   record_path: records/read-aloud.json    # read-aloud record with blind_reaction_pretest and real_reader_reaction (real reader, non-maker, quotes)
+#   sheet_path: records/sheet-data.json     # sheet data for the same seven boxes
+#   panel_path: records/reader-panel.json   # locked schema v2 reader panel

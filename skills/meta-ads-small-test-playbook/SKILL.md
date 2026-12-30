@@ -1,7 +1,8 @@
 ---
-name: meta-ads-small-test-playbook
-version: "0.1.1"
+name: meta-ads-small-budget-test
 legacy_id: SK-EX-AD-META-TEST
+aliases: [meta-ads-small-test-playbook]
+version: "0.1.1"
 description: "Plan a small test of Facebook and Instagram ads by seven rules, scaled to the budget. Use for a first Meta campaign of a shop or service. Draft."
 ---
 
@@ -16,7 +17,7 @@ description: "Plan a small test of Facebook and Instagram ads by seven rules, sc
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 Status: DRAFT v0.2, built 2026-12-21 from the execution discovery (Batch 2, Row 8, ads on a small budget). Survivor source: queue entry Q08-01, with Q08-05 carried inside as the local variant note per the build queue's near-duplicate ruling. Fidelity self-check written beside this file (fidelity-self-check-this skillv0.1.md). v0.2 corrects the one failure found by independent fidelity judging of v0.1 (verdict: fidelity-verdict-independent-this skill.md): the F3 local variant note omitted three points of the variant source's outline that F2 carries (the budget math and junk leads, targeting against creative, and the one starter campaign); items (l), (m), and (n) are added to the note, and CL9 now checks for them. Nothing else changed. The value read is still owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill publishes nothing and changes no ad account by itself; it produces the test plan and the run record, and the reader (or the operating seat under the reader's approval) makes the account changes.
 
@@ -60,14 +61,14 @@ Evidence discipline: a fact the reader does not supply is recorded as not suppli
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **Meta Ads Small-Test Playbook** (`meta-ads-small-test-playbook`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Plan a small test of Facebook and Instagram ads by seven rules, scaled to the budget. Use for a first Meta campaign of a shop or service. Draft):
+Before producing any final recommendation, diagnosis, or commitment with **Meta Ads Small-Test Playbook** (`meta-ads-small-budget-test`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Plan a small test of Facebook and Instagram ads by seven rules, scaled to the budget. Use for a first Meta campaign of a shop or service. Draft):
 
 1. **Verified historical ad-account performance baseline**: Exported campaign, ad-group, keyword/audience, CPA, ROAS, and conversion-volume data from the ad platform and analytics (last 30 to 90 days).
 2. **Confirmed conversion-tracking and attribution integrity**: Verified pixel/tag firing, offline conversion import status, and CRM-to-platform match rate (checked within 30 days).
 3. **Unit-economics target CPA/ROAS and test budget ceiling**: Verified contribution margin, close rate, and maximum allowable CPA or minimum ROAS from finance/CRM (dated within 90 days).
 4. **Landing-page and creative asset baseline**: Current landing-page conversion rate, Quality Score or creative fatigue metrics, and competitor ad-library scan (dated within 30 days).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (ad-account performance export, conversion-tracking audit, target CPA/ROAS unit-economics check, and competitor ad-library scan). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 

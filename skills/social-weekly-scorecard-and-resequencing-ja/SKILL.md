@@ -1,5 +1,6 @@
 ---
-name: social-weekly-scorecard-and-resequencing-ja
+name: x-and-note-weekly-review-ja
+aliases: ["social-weekly-scorecard-and-resequencing-ja"]
 version: "1.0.4"
 description: "Runs the Saturday scorecard for Japanese X and note results and decides how to re-sequence next week's calendar: bookmark and like ratios, profile-to-follow conversion, note completion by traffic source, re-sequencing triggers, and monthly checks. Use on the weekly review of X and note results."
 ---
@@ -17,20 +18,20 @@ For visuals, follow the [theme rules](../../templates/theme.md). Show how colors
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Skill slug: social-weekly-scorecard-and-resequencing-ja | Skill: Social Weekly Scorecard and Re-Sequencing (Japanese X and Note) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.4 (2026-12-29) | Scope: deterministic Saturday X and Note weekly measurement, bottleneck diagnosis, 6-trigger next-week calendar re-sequencing, Live Outlier Swipe File curation, and Day 30+ governance gates for Japanese corporate marketing channels.
+Skill slug: x-and-note-weekly-review-ja | Skill: Social Weekly Scorecard and Re-Sequencing (Japanese X and Note) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.4 (2026-12-29) | Scope: deterministic Saturday X and Note weekly measurement, bottleneck diagnosis, 6-trigger next-week calendar re-sequencing, Live Outlier Swipe File curation, and Day 30+ governance gates for Japanese corporate marketing channels.
 Scope statement: this skill produces only the seven-field Saturday Scorecard and Re-Sequencing decision sheet at F3. It is strictly model-agnostic and tool-agnostic: it requires no analytics API or scraping tool, operates solely on dated metrics supplied by the marketer, never invents baselines, and never cites historical 2023 X Heavy Ranker numeric weights as guaranteed live multipliers. It hands next-week calendar re-sequencing directives to the brand's editorial calendar orchestration workflow under human approval. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
-- Basis: [Local] the library Must-Follow 100 Implementation Spec (2026-12-28), `decision-research-readiness-gate`, `japanese-x-channel`, and `japanese-note-channel`.
+- Basis: [Local] the library Must-Follow 100 Implementation Spec (2026-12-28), `decision-evidence-check`, `note-article-to-x-posts-ja`, and `note-article-planning-and-preflight-ja`.
 - Evidence labels (working record only): `[SUPPLIED]` dated 7-day X metrics, dated 7-day Note metrics, active week's published slate log, and prior 2 weeks' scorecard history; `[Local]` BM/L, conversion, completion proxy, 6 re-sequencing triggers, swipe-file discipline, and Day 30+ governance rules.
 - **Directional-Only X Ranking Guardrail:** Behavioral directions (author-engaged replies, profile conversion, native dwell, zero negative feedback) are directional craft principles only. Never hard-code historical 2023 X Heavy Ranker numeric weights as live guarantees.
 - **Epistemic Tagging:** Label all pre-baseline threshold expectations (`BM/L >= 1.0x`, expected lift) strictly as `仮説` until real account data confirms them; tag verified measured metrics `確認済み` and missing metrics `未確認`.
 
 ## Required Evidence Inputs
-Before running the Saturday scorecard or issuing any re-sequencing trigger, verify all four inputs are supplied and dated (gated by `decision-research-readiness-gate`):
+Before running the Saturday scorecard or issuing any re-sequencing trigger, verify all four inputs are supplied and dated (gated by `decision-evidence-check`):
 1. **Dated 7-day X post metrics record (dated within 7 days):** per-post impressions, likes, bookmarks, replies, profile clicks, and weekly net follows.
 2. **Dated 7-day Note metrics record (dated within 7 days):** per-article views, likes, comments, Magazine follows, and primary discovery surface split (`GOOGLE SEARCH` vs `NOTE SUGGESTIONS`).
 3. **Active week's published slate log:** exact post kind, `INTRO` / `RETURN` tag, series code, and format for every X and Note item published in the 7-day window.
@@ -65,7 +66,7 @@ Evaluate all 6 triggers explicitly (`FIRED` / `NOT FIRED` / `HOLD: Insufficient 
 3. **Trigger 3 (Reply-to-Note Demand Signal):** An X post for the target audience generates substantive practitioner replies asking the same operational question -> promote that question into a scheduled Note flagship brief.
 4. **Trigger 4 (Note Search vs. Suggestions Imbalance):** Either `GOOGLE SEARCH` or `NOTE SUGGESTIONS` accounts for more than 75% of weekly Note slots or shows sustained completion lag -> rebalance next week's slate within the team's verified capacity and check the active calendar for any `とは` frequency limit.
 5. **Trigger 5 (Magazine Follow Bottleneck):** Note article views grow while Magazine follows stay flat -> verify internal Note cross-links (match each ending to the relevant next read), top-pinned Magazine entry article fit, and Start-Here hub routing (zero off-platform funnel gates).
-6. **Trigger 6 (Hygiene or Link-Rule Drift):** Any published post leaked a link that lacks permission or breaches the active account or platform rules, a pipe table, an unverified metric, or an example outside the intended audience -> halt format expansion and enforce a pre-publish `publishing-qa` remediation pass.
+6. **Trigger 6 (Hygiene or Link-Rule Drift):** Any published post leaked a link that lacks permission or breaches the active account or platform rules, a pipe table, an unverified metric, or an example outside the intended audience -> halt format expansion and enforce a pre-publish `pre-publication-check` remediation pass.
 
 Field 5. Live Outlier Swipe File Update (Cognitive Mechanics Only):
 - Log relevant, observed Japanese or global marketing craft outliers from the week.
@@ -139,7 +140,7 @@ Owner: the library maintainers. Maintained in `aid-prj/aid-marketing-skills`. St
 - v1.0.2 (2026-12-29): Added the platform incident check before recommending a creative change after a drop, and separate Note rankings by impressions, page views, and likes, each article read against the metric chosen for its purpose.
 
 ## Skills Executed
-- `decision-research-readiness-gate` v1.0.0: PASS
-- `japanese-x-channel` v0.1.6: PASS
-- `japanese-note-channel` v0.2.1: PASS
-- `publishing-qa` v0.1.7: PASS
+- `decision-evidence-check` v1.0.0: PASS
+- `note-article-to-x-posts-ja` v0.1.6: PASS
+- `note-article-planning-and-preflight-ja` v0.2.1: PASS
+- `pre-publication-check` v0.1.7: PASS

@@ -1,5 +1,6 @@
 ---
-name: plain-language-as-intelligence-test
+name: plain-language-clarity-check
+aliases: ["plain-language-as-intelligence-test"]
 version: "1.0.1"
 description: "Tests whether a claim, strategy, plan, or explanation can be said in plain words to a smart outsider, and rewrites jargon without losing the insight. Use before QA on an article, slide, diagram, offer, or skill. If the author cannot say it plainly, the thinking goes back upstream. Holds if required inputs are missing."
 ---
@@ -15,7 +16,7 @@ description: "Tests whether a claim, strategy, plan, or explanation can be said 
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Inputs / Outputs / Failure behaviour
 
@@ -29,7 +30,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 - If required inputs are missing, hold. Do not simplify away the insight.
 
 ## Required Evidence Inputs
-Before any decision output, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-research-readiness-gate`):
+Before any decision output, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-evidence-check`):
 1. **Text Under Review (required):** the full text, with its source, version or date, and the deliverable it belongs to. If missing, stop.
 2. **Deliverable Objective / Target CTA (required):** the outcome the deliverable must produce for its reader or downstream system, and the action the reader should take next (Target CTA), with any upstream strategy or framework it serves. For a text with no reader action, state the intended system outcome and record Target CTA as not applicable.
 3. **Target Reader (required):** who reads the text, their role and situation, and what they already know. If missing, stop, because plainness is judged from the reader's side.
@@ -41,13 +42,13 @@ Before any decision output, verify that all required inputs are supplied, specif
 9. **Owner for confirmation (required):** the role authorized to confirm the Target Reader and vocabulary, accept an upstream return, and approve the rewritten text.
 10. **Project Overlay Rules (optional):** any project-specific configuration supplied by the requester, used only as input and never written into this skill.
 
-Run `decision-research-readiness-gate` on these inputs. If input 1, 2, 3, or 9 is missing or unconfirmed, stop immediately and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. If input 4, 5, 6, or 7 is not supplied and not explicitly marked as stated above, return `HOLD: Research Required` for that input. Never invent the reader's vocabulary, the upstream thinking, required wording, or owner decisions.
+Run `decision-evidence-check` on these inputs. If input 1, 2, 3, or 9 is missing or unconfirmed, stop immediately and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. If input 4, 5, 6, or 7 is not supplied and not explicitly marked as stated above, return `HOLD: Research Required` for that input. Never invent the reader's vocabulary, the upstream thinking, required wording, or owner decisions.
 
 ## F3 MANDATORY OUTPUT RULES
 BEGIN OUTPUT SPEC
 
 ### Stage 0: Evidence gate
-Run `decision-research-readiness-gate` on the Required Evidence Inputs. On a missing or unconfirmed required input, output `HOLD: Research Required` with each gap named, as specified in Required Evidence Inputs.
+Run `decision-evidence-check` on the Required Evidence Inputs. On a missing or unconfirmed required input, output `HOLD: Research Required` with each gap named, as specified in Required Evidence Inputs.
 
 ### Stage 1: Claim map
 1. Split the Text Under Review into passages that each carry one claim, step, or recommendation. Give each passage a local row number.
@@ -115,7 +116,7 @@ Deliverable Objective / Target CTA: <outcome and target action>
 Target Reader: <role, situation, prior knowledge>
 Reader Working Vocabulary: <terms, or none beyond everyday words>
 Language Pack: <language, register, pack source, confirmed yes/no>
-Evidence gate: decision-research-readiness-gate = GO | HOLD: Research Required
+Evidence gate: decision-evidence-check = GO | HOLD: Research Required
 
 ## 1. Before/After Rewrite Table
 | # | Before | Core claim (plain) | Principle applied (P1 to P5 / HI) | After | Insight preserved? (yes / no, what) | Thinking status (clear / unfinished, returned upstream) |
@@ -145,7 +146,7 @@ Reader test: <who, method, date, or not run> | Restated claim, reason, stakes: y
 END OUTPUT SPEC
 
 ## Procedure
-1. Collect the Required Evidence Inputs and run `decision-research-readiness-gate`. Stop on any missing input required to start.
+1. Collect the Required Evidence Inputs and run `decision-evidence-check`. Stop on any missing input required to start.
 2. Stage 1: map passages to core claims and mark Required Text.
 3. Stage 2: apply Principles 1 to 5 with the Language Pack, and check the hard invariants.
 4. Stage 3: run the reader check, or mark the result provisional.
@@ -154,19 +155,19 @@ END OUTPUT SPEC
 ## Handoff Contract
 ### Upstream Inputs
 - Requester or author: Text Under Review, Deliverable Objective / Target CTA, Target Reader, Reader Working Vocabulary, Language Pack, Upstream Thinking Record, Required Text, optional Brand Voice & House Style, Owner for confirmation, optional Project Overlay Rules.
-- `decision-research-readiness-gate`: GO or `HOLD: Research Required`.
+- `decision-evidence-check`: GO or `HOLD: Research Required`.
 - Trigger: before a claim, strategy, plan, or explanation is presented, approved, or handed downstream, or when a reviewer flags wording as hard to follow, empty, or dumbed down.
 
 ### Downstream Handoffs
 - Owner for confirmation: receives the rewritten text, upstream returns, and open questions.
 - Upstream owner of the thinking: receives passages whose thinking is unfinished, with the unclear part named.
-- Line editing skills such as `line-editing-ja`, `line-editing-je`, and `copy-editing`: receive the rewritten text for sentence-level polish.
+- Line editing skills such as `line-editing-ja`, `line-editing-ja-to-en`, and `copy-editing`: receive the rewritten text for sentence-level polish.
 - Visual copy conciseness skill: may use the plain wording from this record for labels inside visuals.
-- `publishing-qa`: may confirm that a released text carries its record.
+- `pre-publication-check`: may confirm that a released text carries its record.
 
 ## Skills Executed
-- `decision-research-readiness-gate` v1.0.0: PASS
-- `publishing-qa` v0.1.7: PASS
+- `decision-evidence-check` v1.0.0: PASS
+- `pre-publication-check` v0.1.7: PASS
 
 ## Required reading (part of this skill)
 

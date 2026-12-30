@@ -1,4 +1,4 @@
-# Sources for market-creation-attribute-rank-shift
+# Sources for attribute-rank-conversion
 
 Daisuke Otobe, 『ブランディングの文法』 (Sendenkaigi, 2026).
 

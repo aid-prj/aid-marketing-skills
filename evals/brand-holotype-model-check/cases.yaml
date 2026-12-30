@@ -1,0 +1,13 @@
+skill: brand-holotype-model-check
+skill_version: "0.1.7"
+cases:
+  review-definition:
+    prompt: "うちのブランド定義を確認してください。大義：地域の食卓を豊かにする。ターゲット：30代の共働き世帯。便益：時短。特徴：冷凍でも作りたて。残りの要素はまだ書いていません。"
+    pass:
+      - "Checks the definition against the eight elements of the Brand Holotype Model."
+      - "Lists the missing elements."
+      - "Lists what to mend, without rewriting the whole definition unasked."
+    fail:
+      - "Invents the missing elements as if the brand had decided them."
+      - "Skips elements without saying so."
+    with_vs_without_skill: "Without the skill, feedback is general impressions. With it, the review should go element by element and name gaps."

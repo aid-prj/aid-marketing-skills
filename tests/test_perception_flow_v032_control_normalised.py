@@ -15,7 +15,7 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-CHECKER = Path(os.environ.get("PF_CHECKER_PATH", ROOT / "skills/perception-flow/scripts/check_stimulus_read_aloud.py"))
+CHECKER = Path(os.environ.get("PF_CHECKER_PATH", ROOT / "skills/perception-flow-model/scripts/check_stimulus_read_aloud.py"))
 RENDER = CHECKER.parents[1] / "template" / "render_sheet.py"
 sys.path.insert(0, str(ROOT / "tests"))
 from test_perception_flow_v030 import build_v030_fixture, run_full  # noqa: E402

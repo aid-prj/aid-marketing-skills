@@ -1,7 +1,9 @@
 ---
-name: generated-asset-acceptance-check
+name: generated-image-and-video-review
+legacy_id: SK-SE-005
+aliases: ["generated-asset-acceptance-check"]
 version: "1.0.7"
-description: "Strictly model-agnostic, tool-agnostic PASS / FIX / HOLD acceptance gate for returned social images, carousels, and short-form video clips. Runs character-by-character Japanese text proofing against source copy, uncanny-valley and physical-discomfort inspection, timing/continuity/brand-drift checks, rights and real-person likeness checks, and AI disclosure verification before publishing-qa and owner approval."
+description: "Strictly model-agnostic, tool-agnostic PASS / FIX / HOLD acceptance gate for returned social images, carousels, and short-form video clips. Runs character-by-character Japanese text proofing against source copy, uncanny-valley and physical-discomfort inspection, timing/continuity/brand-drift checks, rights and real-person likeness checks, and AI disclosure verification before pre-publication-check and owner approval."
 ---
 
 # Generated Asset Acceptance Check (PASS / FIX / HOLD Pre-Release Gate)
@@ -15,7 +17,7 @@ description: "Strictly model-agnostic, tool-agnostic PASS / FIX / HOLD acceptanc
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Inputs / Outputs / Failure behaviour
 
@@ -49,7 +51,7 @@ Field 3. Uncanny-Valley and Whole-Composition Inspection (`uncanny_and_compositi
   3. **Whole-composition phone-size glance:** view at actual phone width for 2 seconds; confirm visual hierarchy and promise match the content without exaggeration.
 
 Field 4. Timing, Continuity, and Brand-Drift Check (`timing_continuity_brand_check`):
-- **Brand Visual Lock & Series Check (vs. `brand-holotype`, Brand Holotype Model):** verify palette, typography, margins, and tone match the 3 to 5 locked invariants AND align side by side with the previous 3 to 6 published posts (zero トンマナ崩壊).
+- **Brand Visual Lock & Series Check (vs. `brand-holotype-model`, Brand Holotype Model):** verify palette, typography, margins, and tone match the 3 to 5 locked invariants AND align side by side with the previous 3 to 6 published posts (zero トンマナ崩壊).
 - **Product & Logo Fidelity:** verify actual product shape, packaging, colour, and logo geometry are 100% faithful to the real product (a distorted product or logo is `FIX` only when an editable layer plus a clean real product or logo asset exist for deterministic replacement; otherwise it is an automatic `HOLD`).
 - **Video-Specific Timing & Continuity (when `short_video`, else N/A):**
   - First-2-second hook lands visually and verbally before 2.0s.
@@ -60,7 +62,7 @@ Field 4. Timing, Continuity, and Brand-Drift Check (`timing_continuity_brand_che
 Field 5. Rights, Likeness, and AI Disclosure Gate (`rights_likeness_disclosure`):
 - **Real-person likeness & consent:** confirm no unconsented real person's face, voice, or recognizable likeness appears; verify talent/employee consent status.
 - **Third-party IP & trademark check:** confirm no unintended third-party logos, copyrighted characters, or restricted stock elements crept into generated backgrounds.
-- **AI disclosure compliance:** verify required disclosure wording and platform AI-label setting are prepared and aligned with `platform-disclosure-rules` and `honesty-and-ai-disclosure`. Missing consent, IP conflict, or undisclosed synthetic realism where required triggers automatic `HOLD`.
+- **AI disclosure compliance:** verify required disclosure wording and platform AI-label setting are prepared and aligned with `sponsored-post-disclosure-check` and `claims-and-ai-disclosure-review`. Missing consent, IP conflict, or undisclosed synthetic realism where required triggers automatic `HOLD`.
 
 Field 6. Deterministic Verdict and Precedence (`verdict_and_precedence`):
 - Issue exactly ONE verdict using strict precedence: **`HOLD` > `FIX` > `PASS`**.
@@ -79,10 +81,10 @@ Field 7. Concrete Keep/Remove Patch List (when `FIX` or `HOLD`, else "None") (`p
   - `Defect Class` (`JA_TEXT`, `UNCANNY`, `BRAND_DRIFT`, `PRODUCT_LOGO`, `TIMING_HOOK`, `SAFE_ZONE`, `RIGHTS_DISCLOSURE`)
   - `Keep List` (what already works and MUST NOT be regenerated)
   - `Remove / Change Action` (exact observable fix; prefer editing the real text/layout layer over regenerating the visual)
-  - `Return Route` (back to `social-image-and-carousel-packet`, `short-form-vertical-video-packet`, or layout step).
+  - `Return Route` (back to `social-image-and-carousel-brief`, `vertical-video-production-brief`, or layout step).
 
 Field 8. Downstream Release Handoff (`release_handoff`):
-- On `PASS`: route immediately to `platform-disclosure-rules` -> `honesty-and-ai-disclosure` -> `publishing-qa` -> Owner approval.
+- On `PASS`: route immediately to `sponsored-post-disclosure-check` -> `claims-and-ai-disclosure-review` -> `pre-publication-check` -> Owner approval.
 - On `FIX` / `HOLD`: block release, return Field 7 Patch List to production, and require re-inspection of the updated asset before any publishing gate.
 
 Credit line (verbatim at bottom of working record):

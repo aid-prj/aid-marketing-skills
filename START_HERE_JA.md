@@ -76,8 +76,8 @@ Chain 1 で「施策の前に原因と未確認事実を整理する感覚」が
 - 課題別の全体マップ（Chain Router）： [docs/Marketer_Problem_Spectrum_Chain_Router_v5.md](docs/Marketer_Problem_Spectrum_Chain_Router_v5.md)
 - Chain 1 の基盤スキル（より深く使いたい方向け）：
   - [skills/corporate-marketing-intake/SKILL.md](skills/corporate-marketing-intake/SKILL.md)
-  - [skills/workflow-strategy/SKILL.md](skills/workflow-strategy/SKILL.md)
-  - [skills/one-page-memo/SKILL.md](skills/one-page-memo/SKILL.md)
+  - [skills/plan-campaign-strategy/SKILL.md](skills/plan-campaign-strategy/SKILL.md)
+  - [skills/ficc-one-page-memo/SKILL.md](skills/ficc-one-page-memo/SKILL.md)
 
 ---
 
@@ -88,7 +88,7 @@ Chain 1 で「施策の前に原因と未確認事実を整理する感覚」が
 ---
 
 ## Skills Executed
-- `voice-system-builder`（ブランドごとの文体・トーン設計と禁止表現ルール適用）
+- `brand-voice-and-writing-guide`（ブランドごとの文体・トーン設計と禁止表現ルール適用）
 - `stop-ai-slop-jp`（具体性・水増し排除・AI臭チェック）
-- `platform-disclosure-rules`（守秘義務・匿名化・モデル中立表記）
-- `publishing-qa`（公開前衛生チェック）
+- `sponsored-post-disclosure-check`（守秘義務・匿名化・モデル中立表記）
+- `pre-publication-check`（公開前衛生チェック）

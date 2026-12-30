@@ -7,13 +7,13 @@ import unittest
 
 
 SKILLS = Path(__file__).resolve().parents[1] / "skills"
-FLOW = SKILLS / "perception-flow"
+FLOW = SKILLS / "perception-flow-model"
 BRIEF = SKILLS / "marketing-brief"
 
 
 class BrandingWorkflow(unittest.TestCase):
     def test_market_and_target_rows(self):
-        directory = SKILLS / "brand-holotype/template"
+        directory = SKILLS / "brand-holotype-model/template"
         for name in ("brand-holotype-sheet.html", "chat-sheet.html"):
             html = (directory / name).read_text(encoding="utf-8")
             for field in ("category_market", "benefit_market", "brand_target", "promotion_target"):

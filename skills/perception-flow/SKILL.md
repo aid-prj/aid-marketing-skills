@@ -1,11 +1,12 @@
 ---
-name: perception-flow
-legacy_id: perception-flow
+name: perception-flow-model
+legacy_id: FW-JO-001
+aliases: ["perception-flow"]
 description: "Map and design customer perception shifts step by step using the Perception Flow Model (パーセプションフロー・モデル)."
 version: "0.3.7"
 ---
 
-# SKILL: perception-flow Perception Flow® Model （パーセプションフロー・モデル) v0.3.5
+# SKILL: perception-flow-model Perception Flow® Model （パーセプションフロー・モデル) v0.3.5
 
 ## Run from whatever you are given
 
@@ -16,7 +17,7 @@ version: "0.3.7"
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 **In this skill:** with no Brand Holotype Model, build it first. Fill every state and stimulus with your best design, and list what is assumed (budget and calendar too) in the working record instead of leaving `Not assessed` or stopping. The customer-voice file and reader panel are not entry conditions: use the real customer language you can find, however little, and carry on.
 
@@ -26,7 +27,7 @@ Fill `template/sheet-data.example.json` with finished values, preserve every fie
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **SKILL: perception-flow Perception Flow® Model （パーセプションフロー・モデル) v0.3.3** (`perception-flow`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Map and design customer perception shifts step by step using the Perception Flow Model (パーセプションフロー・モデル)):
+Before producing any final recommendation, diagnosis, or commitment with **SKILL: perception-flow-model Perception Flow® Model （パーセプションフロー・モデル) v0.3.3** (`perception-flow-model`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Map and design customer perception shifts step by step using the Perception Flow Model (パーセプションフロー・モデル)):
 
 0. **Upstream foundation: Brand Holotype Model (required, upstream layer):** the written Brand Holotype Model sheet (`brand-holotype-lock.md` or equivalent) that passed its check, with version or date, including the Target Reader and the current and target perception handed off by the Brand Holotype Model. If it is missing, stale, or provisional, stop and output `HOLD: Research Required`, naming the Brand Holotype Model, and route to the brand definition stage.
 1. **Target-buyer media-presence and reach data**: Verified audience reach, platform usage, and category-buyer media habits from credible industry or platform sources (dated within 6 months).
@@ -34,7 +35,7 @@ Before producing any final recommendation, diagnosis, or commitment with **SKILL
 3. **Confirmed total media budget and flighting calendar**: Approved spend envelope, seasonality peaks, and buying-cycle timing constraints (current planning cycle).
 4. **Creative and operational production capacity**: Verified ability to supply platform-native creative at the required cadence without quality collapse (dated within 90 days).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (target-buyer channel-presence audit, historical channel efficiency/effectiveness review, and budget/creative-capacity check). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
@@ -94,5 +95,5 @@ The files below are part of this skill, not optional background. Read each one a
 - **Canonical eight states:** `現状 -> 課題認知 -> 興味 -> 購入 -> 第一印象 -> 使用体験 -> 愛着 -> 発信` with terminal advocacy loop `h -> ①-⑦へ` (book pp. 166-167, 177-178; locked sheet template v1.5 in [template-spec.md](template-spec.md)).
 - **Elevator Model, Step 4 checklist, and Transition 7 advocacy criteria:** Define `target_exclusion` (book p. 174), pass the 5-item Step 4 stimulus checklist (book p. 280), and score Transition 7 against the 4 advocacy ("gossip") criteria (book p. 279; see [references/writing-stimuli.md](references/writing-stimuli.md)).
 - **Read-aloud order, 3 KPI types, plane check, and 50-touchpoint media grid:** Trace `a -> 1 -> ① -> b -> 2 -> ② ... -> h -> 8` aloud (book pp. 283-284), tag every KPI with one of the 3 canonical types plus objective roll-up and the "plane check" (book pp. 284-288), and choose media across `paid / owned / earned / その他` (including AI advice) under the "symphony, not unison" rule (book pp. 297-298; see [references/rules.md](references/rules.md)).
-- **Deterministic check:** Run `python3 skills/perception-flow/scripts/check_stimulus_read_aloud.py --v5-check RECORD.json` (or include `"pfm_version": "5.0"` in the record) to verify the v5.0 stage split, read-aloud order, 3 KPI types, plane check, Step 4 checklist, 4 advocacy criteria, and target exclusion mechanically. The default check and the show gate also reject the superseded 2021 labels with `LEGACY_LABELS_UNDECLARED`, unless the record or sheet sets `"legacy_variant": true`.
-- **Companion skills:** see `satisfaction-and-expectation-design`, `competitive-perception-flow-wargame`, and `perception-flow-three-stage-verification`.
+- **Deterministic check:** Run `python3 skills/perception-flow-model/scripts/check_stimulus_read_aloud.py --v5-check RECORD.json` (or include `"pfm_version": "5.0"` in the record) to verify the v5.0 stage split, read-aloud order, 3 KPI types, plane check, Step 4 checklist, 4 advocacy criteria, and target exclusion mechanically. The default check and the show gate also reject the superseded 2021 labels with `LEGACY_LABELS_UNDECLARED`, unless the record or sheet sets `"legacy_variant": true`.
+- **Companion skills:** see `perception-flow-model-customer-satisfaction`, `perception-flow-model-competitive-wargaming`, and `perception-flow-model-three-stage-verification`.

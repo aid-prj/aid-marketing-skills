@@ -1,5 +1,6 @@
 ---
-name: skill-prose-ablation-and-determinism-audit
+name: skill-instruction-audit
+aliases: ["skill-prose-ablation-and-determinism-audit"]
 version: "1.0.1"
 description: "Audits a skill document for prose bloat and rules that are not enforced. Use when a skill is long or its rules are only prose. Tags each rule as checkable, judgment, or human gate, proposes checks, and keeps a prose section only if a blinded comparison shows it improves the result. Holds if real briefs or a rubric are missing."
 ---
@@ -15,7 +16,7 @@ description: "Audits a skill document for prose bloat and rules that are not enf
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Inputs / Outputs / Failure behaviour
 
@@ -29,11 +30,11 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 - If real briefs or a rubric are missing, hold.
 
 ## F1 Header block
-Skill slug: skill-prose-ablation-and-determinism-audit | Skill: Skill Prose Ablation and Determinism Audit | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, tool/model-agnostic) | Scope: auditing the text of any skill, procedure, playbook, checklist, or instruction document, in any domain, to decide which rules belong in deterministic checks, which prose earns its place by measured lift, and which prose can be pruned.
-Scope statement: this skill produces only the Skill Prose Ablation and Determinism Audit Report at F3. It solves one problem: instruction text tends to grow with every fix, and rules that could be enforced mechanically stay written as requests. It inventories rules, tags them on the determinism ladder, moves checkable rules toward checks, and measures whether each prose section changes outcomes on real briefs. It does not publish a new skill version, does not approve changes, and does not mine past defects itself (that is `regression-guardrail-mining`). Every project, brand, or domain specific enters only through explicit generic input slots: Target Skill, Existing Check Inventory, Real Briefs, Scoring Rubric, Keep Threshold, Replicate Count, and Project Overlay Rules. The skill names no brand, tagline, vendor, model, tool, or internal script path. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
+Skill slug: skill-instruction-audit | Skill: Skill Prose Ablation and Determinism Audit | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, tool/model-agnostic) | Scope: auditing the text of any skill, procedure, playbook, checklist, or instruction document, in any domain, to decide which rules belong in deterministic checks, which prose earns its place by measured lift, and which prose can be pruned.
+Scope statement: this skill produces only the Skill Prose Ablation and Determinism Audit Report at F3. It solves one problem: instruction text tends to grow with every fix, and rules that could be enforced mechanically stay written as requests. It inventories rules, tags them on the determinism ladder, moves checkable rules toward checks, and measures whether each prose section changes outcomes on real briefs. It does not publish a new skill version, does not approve changes, and does not mine past defects itself (that is `quality-checks-from-past-failures`). Every project, brand, or domain specific enters only through explicit generic input slots: Target Skill, Existing Check Inventory, Real Briefs, Scoring Rubric, Keep Threshold, Replicate Count, and Project Overlay Rules. The skill names no brand, tagline, vendor, model, tool, or internal script path. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## Required Evidence Inputs
-Before any audit output, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-research-readiness-gate`):
+Before any audit output, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-evidence-check`):
 1. **Target Skill (required):** the skill document or documents to audit, with version and date. If missing, stop.
 2. **Existing Check Inventory (required):** the list of deterministic checks, linters, validators, schemas, or structural checklists that already run on the Target Skill's outputs, each with the rule it enforces and the stage where it runs. If none exist, the requester must state "none" explicitly; an unstated inventory is treated as missing.
 3. **Real Briefs (required):** 1 to 2 real, representative briefs that the Target Skill is actually used on, with their expected deliverable. Synthetic, invented, or idealized briefs do not satisfy this input.
@@ -59,7 +60,7 @@ If input 3 (Real Briefs) or input 4 (Scoring Rubric and Keep Threshold) is missi
 BEGIN OUTPUT SPEC
 
 ### Stage 0: Evidence gate
-Run `decision-research-readiness-gate` on the Required Evidence Inputs. On any missing required input, output `HOLD: Research Required` with each gap named, and stop.
+Run `decision-evidence-check` on the Required Evidence Inputs. On any missing required input, output `HOLD: Research Required` with each gap named, and stop.
 
 ### Stage 1: Rule Inventory and Determinism Tagging
 1. Split the Target Skill by section.
@@ -72,7 +73,7 @@ Run `decision-research-readiness-gate` on the Required Evidence Inputs. On any m
 1. For every `UNGUARDED` or `PARTIAL` `checkable` rule, propose the simplest deterministic check (a count, a pattern match, a schema field, a presence test, a structural validator) and name the earliest workflow stage that can catch the failure. Mark each proposal `[PROPOSED]` until it has been observed failing on a real defect example.
 2. Flag every prose passage that merely restates a rule already enforced by an existing check. Propose its removal, keeping at most a pointer to the check where a reader needs orientation.
 3. Do not convert `judgment` or `human-gate` rules into checks. Record them as candidates for the ablation in Stage 3.
-4. Hand each proposed check to `regression-guardrail-mining` when a past defect example exists, so the check is accepted only after it is seen failing (red) and passing (green).
+4. Hand each proposed check to `quality-checks-from-past-failures` when a past defect example exists, so the check is accepted only after it is seen failing (red) and passing (green).
 
 ### Stage 3: Blinded Ablation Protocol
 1. **Build three variants** of the Target Skill:
@@ -94,7 +95,7 @@ Existing Check Inventory: <count and list, or "none">
 Real Briefs: <1 to 2 briefs, source and date>
 Scoring Rubric and Keep Threshold: <rubric name, threshold, pre-registration date>
 Replicate Count: <n, default 3>
-Evidence gate: decision-research-readiness-gate = GO | HOLD: Research Required
+Evidence gate: decision-evidence-check = GO | HOLD: Research Required
 
 ## 1. Rule Inventory and Determinism Tags
 | # | Section | Rule (short) | Tag (checkable / judgment / human-gate) | Guard status (GUARDED / PARTIAL / UNGUARDED / n/a) | Reason |
@@ -125,7 +126,7 @@ Pre-registered keep rule: <text> | Pre-registered on: <date> | Runs per variant:
 
 ## Handoff
 - To skill maintainer for review: <proposed revised skill text, not published>
-- To regression-guardrail-mining: <proposed checks needing red-green verification>
+- To quality-checks-from-past-failures: <proposed checks needing red-green verification>
 - To owner approval: <human-gate decisions>
 ```
 
@@ -149,7 +150,7 @@ END OUTPUT SPEC
 
 ## F5 Exclusions
 - Does not publish, version, or approve a revised skill; it proposes changes for the maintainer and owner.
-- Does not mine past rejected drafts into guardrails (that is `regression-guardrail-mining`).
+- Does not mine past rejected drafts into guardrails (that is `quality-checks-from-past-failures`).
 - Does not rebuild a process design from first principles; when the audit shows the process itself is wrong, it hands off to a process-first workflow rebuild.
 - Does not prune `judgment` or `human-gate` prose without a measured ablation result.
 - Does not invent briefs, rubrics, or scores.
@@ -182,10 +183,10 @@ Run the F4 table before delivery. Any failed check stops delivery until fixed. A
 No internal tags, internal IDs, gate language, builder commentary, or working labels in reader output, except the report field names, the determinism tags, and the `HOLD: Research Required` verdict.
 
 ## F12 Custody
-Owner: the library maintainers. Maintained in `aid-prj/aid-marketing-skills` at `skills/skill-prose-ablation-and-determinism-audit/SKILL.md`. Layer 0 universal meta-process. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic. New version beside old, never shorter.
+Owner: the library maintainers. Maintained in `aid-prj/aid-marketing-skills` at `skills/skill-instruction-audit/SKILL.md`. Layer 0 universal meta-process. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic. New version beside old, never shorter.
 
 ## Procedure
-1. Collect the Required Evidence Inputs and run `decision-research-readiness-gate`. On any missing required input, especially Real Briefs or the Scoring Rubric and Keep Threshold, return `HOLD: Research Required` and stop.
+1. Collect the Required Evidence Inputs and run `decision-evidence-check`. On any missing required input, especially Real Briefs or the Scoring Rubric and Keep Threshold, return `HOLD: Research Required` and stop.
 2. Stage 1: inventory every rule by section and tag each `checkable`, `judgment`, or `human-gate`; record guard status for checkable rules.
 3. Stage 2: propose the earliest deterministic check for each unguarded checkable rule; flag prose that restates an existing check for removal.
 4. Stage 3: build Full, Domain-Only, and Minimal variants; pre-register the keep rule; run 3 isolated runs per variant on 1 to 2 real briefs; grade blind; decide KEEP, PRUNE, or MOVE TO CHECK per section.
@@ -195,16 +196,16 @@ Owner: the library maintainers. Maintained in `aid-prj/aid-marketing-skills` at 
 ## Handoff Contract
 ### Upstream Inputs
 - Skill maintainer or requester: Target Skill, Existing Check Inventory, Real Briefs, Scoring Rubric and Keep Threshold, optional Replicate Count, optional Project Overlay Rules.
-- `regression-guardrail-mining`: Defect-to-Guardrail Ledger and accepted checks, used as part of the Existing Check Inventory.
-- `decision-research-readiness-gate`: GO or `HOLD: Research Required`.
+- `quality-checks-from-past-failures`: Defect-to-Guardrail Ledger and accepted checks, used as part of the Existing Check Inventory.
+- `decision-evidence-check`: GO or `HOLD: Research Required`.
 - Trigger: before a skill version is reviewed for release, after a skill grows through repeated fixes, or when the same failure keeps returning despite added instructions.
 
 ### Downstream Handoffs
-- `regression-guardrail-mining`: receives proposed checks and recurring failures, and accepts a check only after red-green verification on a real defect example.
+- `quality-checks-from-past-failures`: receives proposed checks and recurring failures, and accepts a check only after red-green verification on a real defect example.
 - Skill maintainer: receives the proposed revised skill text (pruned prose, pointers to checks) for review; publication follows the project's own release process.
 - Process-first workflow rebuild: when the audit shows the underlying process design, not the prose, is the cause, hand off for a rebuild of the process itself.
 - Owner approval: human-gate decisions stay with the owner.
-- `publishing-qa`: may confirm that a revised skill carries its audit record before release.
+- `pre-publication-check`: may confirm that a revised skill carries its audit record before release.
 
 ## Worked Example (brand-agnostic)
 Input: Target Skill is a generic "support reply drafting" skill, v0.3.0, used by a customer support team. Existing Check Inventory: a length limit check and a required-fields check. Real Briefs: two real support tickets from last month with their expected replies. Scoring Rubric: accuracy, tone fit, and resolution clarity, each 0 to 5. Keep threshold: a mean lift of at least 0.5 points. Replicate Count: 3.
@@ -219,5 +220,5 @@ Illustrative result (abridged):
 - v1.0.0 (2026-12-29): Initial release of the Layer 0 rule inventory, determinism tagging, earliest-check proposal, redundant prose removal, and blinded ablation protocol with a pre-registered keep rule.
 
 ## Skills Executed
-- `decision-research-readiness-gate` v1.0.0: PASS
-- `publishing-qa` v0.1.7: PASS
+- `decision-evidence-check` v1.0.0: PASS
+- `pre-publication-check` v0.1.7: PASS

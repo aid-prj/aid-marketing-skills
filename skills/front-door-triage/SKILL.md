@@ -1,5 +1,7 @@
 ---
-name: front-door-triage
+name: marketing-problem-triage
+legacy_id: FW-JO-027
+aliases: ["front-door-triage"]
 version: "0.5.13"
 description: "Front-door router for marketing problems: screens live crises, classifies the problem type, checks evidence, finds the binding constraint, and routes to one of 21 pre-built chains (C1 to C21) with a complete route record. Use when a marketing problem arrives and the right chain is not yet known."
 ---
@@ -17,13 +19,13 @@ At entry recover the active decision, route and resume point. Count a new record
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 **In this skill:** For a new job ask “What problem do you want to solve?” (解決したい困りごとは何ですか) once, offering the stated goal if given. An answer from the front-door page counts. Skip on an existing answer, continuation or urgency. Start urgent work immediately. After confirmation, run the chosen chain through its exit. Show each filled sheet as a picture inline, with decisions, reasons and rejected options before handing off. This applies even if a route record or optional summary is also required (Router v6 Section 0S).
 
 A direct statement of the problem to solve, including in the opening request, counts as the answer. A product name or medium alone does not. Use the [brand sequence](../../docs/Marketer_Problem_Spectrum_Chain_Router_v6.md#0b-strategy-before-every-brand-sheet) on any route that builds a brand sheet. Start with existing approvals and fill the gaps in order.
 
-For a purchase problem, check for a positive reason to choose and a reason to act now. Route to barrier removal only when evidence supports both existing intent and a specific obstruction. Missing sales alone establish neither. Record uncertain causes as competing hypotheses and keep working. See [transition ③](../perception-flow/references/writing-stimuli.md) (音部大輔『ブランディングの文法』第6章).
+For a purchase problem, check for a positive reason to choose and a reason to act now. Route to barrier removal only when evidence supports both existing intent and a specific obstruction. Missing sales alone establish neither. Record uncertain causes as competing hypotheses and keep working. See [transition ③](../perception-flow-model/references/writing-stimuli.md) (音部大輔『ブランディングの文法』第6章).
 
 For one requested line, heading or other specific piece outside the specialist chains, test row 13A before defaulting to diagnosis. An unknown cause does not erase a known deliverable. Carry the provisional strategy through the actual Brand Holotype and Perception Flow fields before copy. If either is still missing, fill it in this response. Do not substitute a status list for the two working drafts.
 
@@ -37,7 +39,7 @@ For one requested line, heading or other specific piece outside the specialist c
 **Outputs**
 - A route record: crisis screen, problem type, evidence check, binding constraint, and one chain from C1 to C21.
 
-When the routed work will produce a reader-facing piece, name the per-piece brief requirement in Field 8 as part of the next action: `marketing-brief` v1.2.1 writes the brief after the foundation is locked, and `dispatch-quality-gate` v2.5.9 passes it before drafting (Router v6 Section 7.12). Triage itself does not write the brief. Live crisis handling still comes first.
+When the routed work will produce a reader-facing piece, name the per-piece brief requirement in Field 8 as part of the next action: `marketing-brief` v1.2.1 writes the brief after the foundation is locked, and `delegation-and-release-quality-check` v2.5.9 passes it before drafting (Router v6 Section 7.12). Triage itself does not write the brief. Live crisis handling still comes first.
 
 **Failure behaviour**
 - A live crisis is screened before routing.
@@ -45,14 +47,14 @@ When the routed work will produce a reader-facing piece, name the per-piece brie
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **Front Door (Triage and Problem-Spectrum Chain Router)** (`front-door-triage`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Front-Door Router for marketing problems: screen live crises first, classify Cynefin domain (including Confused), check evidence via corporate-marketing-intake or...):
+Before producing any final recommendation, diagnosis, or commitment with **Front Door (Triage and Problem-Spectrum Chain Router)** (`marketing-problem-triage`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Front-Door Router for marketing problems: screen live crises first, classify Cynefin domain (including Confused), check evidence via corporate-marketing-intake or...):
 
 1. **Verified intake facts and current business bottleneck**: Documented team goal, current funnel or operational numbers, and confirmed constraints from intake records (dated within 30 days).
 2. **Evidence state of prerequisite upstream steps**: Explicit record of which upstream diagnosis, research, or strategy outputs already exist (with dates) versus which are missing (current cycle).
 3. **Available team capacity, timeline, and budget envelope**: Confirmed hours, skill availability, deadlines, and spend limits governing which workflow path is feasible (dated within 30 days).
 4. **Explicit success criterion for the routed engagement**: Agreed deliverable, decision owner, and definition of done before dispatching downstream skills (current cycle).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (intake fact-base verification, upstream-artifact inventory, and capacity/deadline constraint check). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
@@ -60,16 +62,16 @@ Before producing any final recommendation, diagnosis, or commitment with **Front
 Execute strictly in v0.2.1 router order (R0 to R8):
 1. R0 Record: capture pain, org type (corporate vs. local small business), role, deadline, limits, and supplied/not-supplied facts (Field 1).
 2. R1 Crisis screen: if live incident/crisis with days-level deadline, route immediately to C10 (recording `paused_chain` and `paused_stage` if interrupting).
-3. R0/R2 Solo / 兼務 Overload Pre-Check and Domain lens: if a solo, 兼務, or 1 to 2 person marketer presents 3+ competing operational tasks under capacity/deadline overload, route directly via Row 2A to C1 Stage 0S (`solo-marketer-capacity-triage`). Otherwise run `cynefin-problem-routing`: Chaotic -> C10; Confused -> issue `DECOMPOSE` into `confused_components` and re-enter R0 per component; Complex -> set `probe_first_mode: true` and proceed through R3 to R6 (carrying `probe_first_mode: true` into R7 Rows 6 to 13 including Row 6A if matched, else Row 14 C1); Clear/Complicated -> set `probe_first_mode: false` and proceed to R3.
-4. R3 Thin-facts gate: if facts are too thin, route `INTAKE FIRST` to `corporate-marketing-intake` (corporate) or `little-data-intake` (local small business) with exact `intake_return_facts` and R3 re-entry.
-5. R4 Diagnostic lens: run `constraint-closest-to-sales` across all 7 levels in order and lock scope via `problem-framing`.
+3. R0/R2 Solo / 兼務 Overload Pre-Check and Domain lens: if a solo, 兼務, or 1 to 2 person marketer presents 3+ competing operational tasks under capacity/deadline overload, route directly via Row 2A to C1 Stage 0S (`solo-marketer-workload-planning`). Otherwise run `cynefin-framework`: Chaotic -> C10; Confused -> issue `DECOMPOSE` into `confused_components` and re-enter R0 per component; Complex -> set `probe_first_mode: true` and proceed through R3 to R6 (carrying `probe_first_mode: true` into R7 Rows 6 to 13 including Row 6A if matched, else Row 14 C1); Clear/Complicated -> set `probe_first_mode: false` and proceed to R3.
+4. R3 Thin-facts gate: if facts are too thin, route `INTAKE FIRST` to `corporate-marketing-intake` (corporate) or `small-business-market-research` (local small business) with exact `intake_return_facts` and R3 re-entry.
+5. R4 Diagnostic lens: run `sales-bottleneck-diagnosis` across all 7 levels in order and lock scope via `problem-framing`.
 6. R5 Harm check: if adding demand/spend harms the business, issue `STOP`.
 7. R6 Measurement check: if a decided change is already running and only unread, issue `MEASUREMENT ONLY` -> C11.
 8. R7 Deterministic chain selection: apply the first-matching-row table to select one pre-built chain (C1 to C21, including Rows 2A, 6A, and 10A to 10I).
 9. R8 RouteRecord & close: emit the complete RouteRecord, carried result, exclusions, boss-ready line, and first action; run F4 self-check; deliver dual-mode output (copy-pasteable Markdown default; optional verified PNG when requested) in F8 layers.
 
 ## Skills Executed
-- `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.
+- `pre-publication-check` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.
 
 ## Required reading (part of this skill)
 

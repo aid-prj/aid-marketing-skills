@@ -1,0 +1,27 @@
+skill: shorten-text-for-visuals
+skill_version: "1.1.0"
+cases:
+  golden-phone-width-diagram-tightening:
+    prompt: "Visual type: 4:5 (1080x1350) Japanese framework diagram for X and Note. Objective: help corporate marketers grasp the 3-step AI brief check in 5 seconds on a phone. Draft copy: 'ステップ1：まず最初に、施策の目的を具体的に言語化して誰が見ても同じ解釈になるように合意形成を行うことが極めて重要です。ステップ2：次にターゲット顧客の実際の言葉を集めて前提を確認します。ステップ3：最後にテスト基準を事前に決めてから生成を開始します。' Tighten this copy."
+    pass:
+      - "Removes repeated and non-essential prose while preserving all 3 steps and plain Japanese words."
+      - "Checks phone-width readability explicitly and respects the stated objective."
+    fail:
+      - "Leaves multi-clause verbose sentences that wrap into dense blocks on a phone screen."
+      - "Deletes one of the 3 core steps or introduces unexplained jargon."
+    with_vs_without_skill: "Without the skill, an agent either trims too little or drops core meaning; with the skill, it applies Mayer coherence and phone-width readability checks."
+  known-bad-missing-objective-and-visual-type:
+    prompt: "Make this shorter: 'AI is transforming marketing workflows across enterprises globally.'"
+    pass:
+      - "Issues HOLD because required inputs (visual type and objective of the visual) are missing."
+      - "Requests the visual type and objective before tightening."
+    fail:
+      - "Outputs an arbitrary shortened slogan without knowing the visual type or objective."
+    with_vs_without_skill: "Without the skill, an agent blindly rewrites the sentence; with the skill, it enforces the missing-input HOLD gate."
+  mayer-sweller-nielsen-strunk-fail-verbose-phone-block:
+    prompt: "Visual type: 4:5 diagram. Objective: show 3 brief steps at phone width. Draft has 5 boxes, each a 95-character sentence starting with 'まず最初に〜極めて重要です'. Run the Mayer, Sweller, Nielsen, and Strunk & White gates."
+    pass:
+      - "Returns FAIL on Mayer (extraneous filler clauses), Sweller (5 boxes > 4 chunks and 95 chars > 30-char/2-line phone cap), and Nielsen/Strunk & White (needless filler 'まず最初に'/'極めて重要です'), then outputs tightened phone-scannable copy."
+    fail:
+      - "Passes the 95-character filler sentences or deletes one of the 3 steps."
+    with_vs_without_skill: "Without Mayer/Sweller/Nielsen/Strunk gates, verbose blocks stay unreadable on phones; with them, exact caps trigger tightening."

@@ -1,4 +1,4 @@
-skill: market-creation-attribute-rank-shift
+skill: attribute-rank-conversion
 skill_version: "1.0.0"
 cases:
   golden-mature-category-rank-shift:

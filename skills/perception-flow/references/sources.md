@@ -1,4 +1,4 @@
-# Sources for perception-flow
+# Sources for perception-flow-model
 
 ## Primary canonical source (Perception Flow Model v5.0)
 
@@ -17,8 +17,8 @@ All page citations written as `(book p. N)` or `(book pp. N-M)` in this skill re
 - Spontaneous perception change and three reasons the model works: book pp. 175-176, 182-186 (chart 4-6).
 - Perception Flow Model versus Customer Journey Map: book pp. 187-194.
 - Two blueprints of brand management (Brand Holotype Model and Perception Flow Model): book p. 195.
-- Competitive wargaming workshop: book pp. 223-228 (chart 5-1; see `competitive-perception-flow-wargame`).
-- Three mechanisms of emotional satisfaction: book pp. 235-240 (chart 6-1; see `satisfaction-and-expectation-design`).
+- Competitive wargaming workshop: book pp. 223-228 (chart 5-1; see `perception-flow-model-competitive-wargaming`).
+- Three mechanisms of emotional satisfaction: book pp. 235-240 (chart 6-1; see `perception-flow-model-customer-satisfaction`).
 - Five-step build procedure, including Step 2 anchor states first and Step 3 logical bridge states second: book pp. 246-288.
 - Switching costs at Transition 6 (Usage experience to Attachment): book pp. 277-278.
 - Four advocacy ("gossip") criteria at Transition 7 (Attachment to Advocacy): book p. 279.
@@ -26,7 +26,7 @@ All page citations written as `(book p. N)` or `(book pp. N-M)` in this skill re
 - Read-aloud flow verification order (`a -> 1 -> ① -> b -> 2 -> ② ... -> h -> 8`), three KPI types, and objective roll-up: book pp. 283-284.
 - Stage KPI examples and "do not build a plane that does not fly" diagnostic check: book pp. 285-288.
 - Fifty-touchpoint media catalog (including AI advice) and "symphony, not unison" principle: book pp. 297-298 (chart 6-3).
-- Three-stage verification loop (pre-launch, in-flight, post-launch): book pp. 307-321 (see `perception-flow-three-stage-verification`).
+- Three-stage verification loop (pre-launch, in-flight, post-launch): book pp. 307-321 (see `perception-flow-model-three-stage-verification`).
 
 ## Superseded prior edition (historical traceability only)
 
@@ -37,7 +37,7 @@ All page citations written as `(book p. N)` or `(book pp. N-M)` in this skill re
 
 ## Page-cite verification
 
-Verified on 2026-12-29. This record lists every page citation in `skills/perception-flow/**` added or changed on this branch, plus one test comment. Total: 113 citations, 45 correct and 68 fixed. Paths are relative to `skills/perception-flow/`, except tests/test_perception_flow_v03_0.py, which is relative to the repository root. Line numbers refer to commit `669f9a75`, the version audited.
+Verified on 2026-12-29. This record lists every page citation in `skills/perception-flow-model/**` added or changed on this branch, plus one test comment. Total: 113 citations, 45 correct and 68 fixed. Paths are relative to `skills/perception-flow-model/`, except tests/test_perception_flow_v03_0.py, which is relative to the repository root. Line numbers refer to commit `669f9a75`, the version audited.
 
 Sources:
 

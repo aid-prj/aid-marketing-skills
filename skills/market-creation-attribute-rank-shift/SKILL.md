@@ -1,7 +1,9 @@
 ---
-name: market-creation-attribute-rank-shift
+name: attribute-rank-conversion
+legacy_id: FW-POS-018
+aliases: ["market-creation-attribute-rank-shift"]
 version: "1.0.1"
-description: "Diagnose whether a mature category's definition of a 'good product' has stagnated (10-year cycle check), map Product Category, Benefit, and Cross-Category (Time, Stomach, Wallet) competitors, and design an Attribute Rank Conversion hypothesis. Use when trapped in a price war or copying the category leader. For Category Entry Points, see category-entry-points; for positioning map execution, see ries-trout-positioning."
+description: "Diagnose whether a mature category's definition of a 'good product' has stagnated (10-year cycle check), map Product Category, Benefit, and Cross-Category (Time, Stomach, Wallet) competitors, and design an Attribute Rank Conversion hypothesis. Use when trapped in a price war or copying the category leader. For Category Entry Points, see category-entry-points; for positioning map execution, see positioning."
 ---
 
 # Market Creation via Attribute Rank Conversion
@@ -15,7 +17,7 @@ description: "Diagnose whether a mature category's definition of a 'good product
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 Layer: Layer 1 brand-agnostic domain capability. Category history, consumer evaluation data, and competitor lists enter through generic input slots.
 
@@ -67,7 +69,7 @@ If Category History or Consumer Usage Evidence is missing, stop and output `HOLD
 
 6. **Cross-reference rather than duplicate downstream positioning and CEP skills (pp. 157-162).**
    - Objective: keep each skill single-purpose and avoid conflicting rules.
-   - Hand off buying-situation cues to `category-entry-points` and dynamic axis-movement positioning maps to the positioning skills (`ries-trout-positioning`, `positioning-statement`).
+   - Hand off buying-situation cues to `category-entry-points` and dynamic axis-movement positioning maps to the positioning skills (`positioning`, `positioning-statement`).
 
 ## Procedure
 
@@ -109,8 +111,8 @@ If Category History or Consumer Usage Evidence is missing, stop and output `HOLD
 - [Page-cite verification](references/sources.md): records the printed pages checked for this skill.
 - `brand-syntax-model`: consumes the WHERE (Market Creation) output directly.
 - `category-entry-points`: maps specific buying and usage occasions without duplicating CEP methodology here.
-- `ries-trout-positioning` / `positioning-statement`: executes dynamic positioning maps (moving axes rather than fighting on the leader's axes, pp. 157-162).
-- `workflow-strategy`: calls this diagnosis when a mature category shows flat growth or price erosion.
+- `positioning` / `positioning-statement`: executes dynamic positioning maps (moving axes rather than fighting on the leader's axes, pp. 157-162).
+- `plan-campaign-strategy`: calls this diagnosis when a mature category shows flat growth or price erosion.
 
 ## Layer 2 Overlay Note
 

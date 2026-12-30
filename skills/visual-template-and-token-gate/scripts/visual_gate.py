@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Brand-agnostic mechanical visual quality gate.
 
-Part of visual-template-and-token-gate v1.0.0. Standard library only (Python 3.9+).
-Matches the CLI and JSON contract of dispatch-quality-gate (aid_dispatch_gate.py):
+Part of visual-template-and-brand-style-check v1.0.0. Standard library only (Python 3.9+).
+Matches the CLI and JSON contract of delegation-and-release-quality-check (aid_dispatch_gate.py):
   python3 visual_gate.py MANIFEST --stage dispatch|show --registry REG --tokens TOK [--json]
 
 Required visual manifest fields checked:

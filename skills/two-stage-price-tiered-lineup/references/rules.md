@@ -3,7 +3,7 @@
 
 ## F1 Header block
 
-- FW ID: two-stage-price-tiered-lineup
+- FW ID: entry-and-premium-tier-pricing
 - Framework name: Two-Stage Price-Tiered Product Lineup (Low-Price Entry Items + High-Ticket Anchor Items), a 6-Step Price Ladder. Japanese working name: 入口商品と高額アンカーの2段階価格帯ラインナップ.
 - Author credit: Library maintainers only, in the exact credit line at F3.
 - Skill version: v0.1.0 (2026-12-28; upgraded from v0.1 DRAFT 2026-12-21).
@@ -59,24 +59,24 @@ This skill sits on in-person selling practice at events and small retail. Its la
 
 ## Corporate In-House Marketer Production Layer (v1.0.0, 2026-12-28)
 
-This production upgrade expands `two-stage-price-tiered-lineup` from market stalls and small retail to full corporate B2B, SaaS, distributor, and B2C tiered pricing architecture inside Chain 8 (Pricing, Commercial Offer, and Revenue Economics), while keeping the original pinned retail two-stage anchor logic intact.
+This production upgrade expands `entry-and-premium-tier-pricing` from market stalls and small retail to full corporate B2B, SaaS, distributor, and B2C tiered pricing architecture inside Chain 8 (Pricing, Commercial Offer, and Revenue Economics), while keeping the original pinned retail two-stage anchor logic intact.
 
 ### Corporate B2B / SaaS / Distributor Tiering Architecture
 - **Entry / Core Commercial Tier:** Low-friction entry SKU, starter SaaS tier, or standard distributor assortment that proves value quickly without cannibalising flagship gross margin.
 - **High-Ticket Anchor / Flagship / Enterprise Tier:** High-margin enterprise suite, full-service retainer, or premium flagship line whose genuine delivered scope (SLA, integrations, dedicated support, exclusivity) legitimately anchors perceived value.
-- **Mandatory Companion Checks:** Pair with `good-better-best-tiering` (when a 3-tier corporate ladder is required), `decoy-effect` (strictly as an honesty and fairness check - never fabricate fake tiers), `bowmans-strategy-clock` (competitive position check), and `unit-economics-and-ltv` (gross margin and churn impact check).
+- **Mandatory Companion Checks:** Pair with `good-better-best-pricing` (when a 3-tier corporate ladder is required), `decoy-effect` (strictly as an honesty and fairness check - never fabricate fake tiers), `bowmans-strategy-clock` (competitive position check), and `unit-economics-and-ltv` (gross margin and churn impact check).
 
 ### Chain 8 Risk, Approval, Rollback, and Commitment Sequence (Exact Order, Router v2 C8 Steps 5 to 12)
 For corporate pricing tier changes, the Chain 8 handoff after this skill follows Router v2 Chain 8 Steps 5 to 12 in this exact order:
 1. **Step 5, Position check:** `bowmans-strategy-clock`.
 2. **Step 6, Economics check:** `unit-economics-and-ltv` (margin and churn effect).
-3. **Step 7, Decision build:** `proact-decision-making` -> `rapid-daci-decision-roles`.
-4. **Step 8, Risk gate:** `pre-mortem`, plus `scenario-planning` when rival response is uncertain (model customer pushback, distributor margin reaction, and competitor counter-moves).
-5. **Step 9, Decision quality:** `strategic-decision-check` (weakest-element verdict; hold if Information or Values & Trade-Offs are insufficient).
-6. **Step 10, Undo plan:** `rollback` (define exact reversion trigger, contract-grandfathering rule, and channel price-list rollback procedure BEFORE commitment).
-7. **Step 11, Owner approval, then commitment record:** **Owner Approval** (explicit named executive sign-off) -> `decision-journal-and-kill-criteria` (Commitment Record written immediately AFTER Owner approval, linking directly to the `rollback` plan and setting the Chain 11 review date).
-8. **Step 12, Customer communication:** `difficult-conversations` when a price or tier restructuring is announced.
-9. **Step 13, Handoff:** C5 or C6 to communicate, then Chain 11 (`corporate-small-n-measurement` or `workflow-reporting`) at the review date.
+3. **Step 7, Decision build:** `proact-decision-making` -> `rapid-and-daci-decision-roles`.
+4. **Step 8, Risk gate:** `project-premortem`, plus `scenario-planning` when rival response is uncertain (model customer pushback, distributor margin reaction, and competitor counter-moves).
+5. **Step 9, Decision quality:** `decision-quality-review` (weakest-element verdict; hold if Information or Values & Trade-Offs are insufficient).
+6. **Step 10, Undo plan:** `rollback-plan` (define exact reversion trigger, contract-grandfathering rule, and channel price-list rollback procedure BEFORE commitment).
+7. **Step 11, Owner approval, then commitment record:** **Owner Approval** (explicit named executive sign-off) -> `decision-journal-and-kill-criteria` (Commitment Record written immediately AFTER Owner approval, linking directly to the `rollback-plan` plan and setting the Chain 11 review date).
+8. **Step 12, Customer communication:** `client-bad-news-communication` when a price or tier restructuring is announced.
+9. **Step 13, Handoff:** C5 or C6 to communicate, then Chain 11 (`corporate-small-sample-measurement` or `report-campaign-results`) at the review date.
 
 ## Terminal output: Visual summary card (Dual-Mode: Markdown Default + Optional PNG) / 最終出力：ビジュアル要約カード（デュアルモード：Markdown標準＋任意PNG）
 

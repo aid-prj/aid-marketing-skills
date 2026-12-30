@@ -2,19 +2,19 @@
 > **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
 ## F1 Header block
-Skill slug: research-skills-before-iterating-output | Skill: Research Skills Before Iterating Output (Craft Research Refresh) | Skill version: v1.2.3 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, tool/model-agnostic) | Scope: every chain stage or one-off deliverable route that produces or scores a creative or visual output, in any domain.
+Skill slug: creative-skill-research-update-check | Skill: Research Skills Before Iterating Output (Craft Research Refresh) | Skill version: v1.2.3 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, tool/model-agnostic) | Scope: every chain stage or one-off deliverable route that produces or scores a creative or visual output, in any domain.
 Core objective: quality should compound from one chain run to the next. When an output falls short, the cause is usually the skill that produced it, not the wording of the latest draft. This step improves the skill, so every later output of that skill gets better, not only the one in front of us.
 Scope statement: this skill produces only the Refresh Decision Record and, when a refresh runs, the dated Research Receipt at F3. It decides whether the skills behind a creative output need new craft research, runs that research when they do, and records the result so the next run can see it. Every project or domain specific enters only through explicit generic input slots: Creative Output and its Objective Anchor, Producing Skills and their versions, QA and reader-test results, Output Score Ledger rows, Feedback Items, Research Receipts, Freshness Window, and Project Overlay Rules.
 
 ### Boundaries with neighboring skills
 | Skill | What it does | Boundary with this skill |
 |---|---|---|
-| `output-score-ledger` | Records every scored output with its objective anchor, dimension scores, and shortfalls | Supplies the evidence for repeated shortfalls. This skill reads the ledger and writes back which refresh, if any, was triggered. |
-| `root-cause-before-action` | Traces one flagged flaw to its cause | Runs first on a single failure. This skill takes over when the cause is a missing or weak stage in the skill, or when the same shortfall keeps coming back. |
-| `delete-and-rebuild-rule` | Discards a failed output and regenerates it from scratch after the upstream fix | This skill supplies the upstream skill fix. The failed output is then discarded and regenerated under that rule, never patched. |
-| `feedback-to-system-loop` | Turns feedback into a lasting process improvement | Feedback that names a quality of the output, such as "reads like a summary", is a refresh trigger here. |
-| `reuse-freshness-gate` | Checks a past item against current upstream inputs before reuse | A research receipt is itself a past item. Before a receipt is trusted as current, it passes that gate against the latest upstream strategy. |
-| `pre-flight-skill-discovery` | Inventories existing skills before building | Used inside the refresh to inventory the skills behind the output. |
+| `deliverable-score-tracking` | Records every scored output with its objective anchor, dimension scores, and shortfalls | Supplies the evidence for repeated shortfalls. This skill reads the ledger and writes back which refresh, if any, was triggered. |
+| `deliverable-root-cause-analysis` | Traces one flagged flaw to its cause | Runs first on a single failure. This skill takes over when the cause is a missing or weak stage in the skill, or when the same shortfall keeps coming back. |
+| `deliverable-rework-and-rebuild` | Discards a failed output and regenerates it from scratch after the upstream fix | This skill supplies the upstream skill fix. The failed output is then discarded and regenerated under that rule, never patched. |
+| `workflow-improvement-from-feedback` | Turns feedback into a lasting process improvement | Feedback that names a quality of the output, such as "reads like a summary", is a refresh trigger here. |
+| `reuse-suitability-check` | Checks a past item against current upstream inputs before reuse | A research receipt is itself a past item. Before a receipt is trusted as current, it passes that gate against the latest upstream strategy. |
+| `skill-and-template-selection` | Inventories existing skills before building | Used inside the refresh to inventory the skills behind the output. |
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - Both check points were run, or the record says why one did not apply.

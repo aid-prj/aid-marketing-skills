@@ -1,5 +1,6 @@
 ---
-name: receipt-library-curation-and-packaging-ja
+name: case-study-evidence-library-ja
+aliases: ["receipt-library-curation-and-packaging-ja"]
 version: "1.0.4"
 description: "Curates and packages a public Japanese B2B proof library. Use when preparing proof receipts or customer case studies. Covers side-by-side workflow receipts, verified before-and-after cases, NDA-safe templates, and tags so a marketer can find a usable receipt quickly. No fabricated differences or metrics."
 ---
@@ -15,10 +16,10 @@ description: "Curates and packages a public Japanese B2B proof library. Use when
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Skill: Public Proof and Receipt Library Curation and Packaging (JA) | Canonical slug: receipt-library-curation-and-packaging-ja | Author credit: Library maintainers | Skill version: v1.0.4 (2026-12-29) | Scope: structuring, verifying, tagging, and packaging dual-track before/after proof cards (Track A: workflow run receipts; Track B: Customer Case Study Proof Mode) and downloadable worksheets for a Japanese B2B owned hub.
+Skill: Public Proof and Receipt Library Curation and Packaging (JA) | Canonical slug: case-study-evidence-library-ja | Author credit: Library maintainers | Skill version: v1.0.4 (2026-12-29) | Scope: structuring, verifying, tagging, and packaging dual-track before/after proof cards (Track A: workflow run receipts; Track B: Customer Case Study Proof Mode) and downloadable worksheets for a Japanese B2B owned hub.
 Scope statement: this skill produces only the seven-field Receipt Library Card and Packaging Specification defined at F3. It operates in two explicit proof tracks: (Track A) Workflow Run Receipt Mode, turning raw verified runs into trustworthy side-by-side plain-baseline vs. structured-skill receipt cards with exact run conditions, verbatim excerpts, and observable diff markers; and (Track B) Customer Case Study Proof Mode, turning verified before/after customer case records (with explicit permission, anonymization clearance, and a reproducible method checklist) into non-boastful, try-worthy proof cards without requiring AI run logs, NDA-safe downloadable templates, a reusable blank next-time template beside the side-by-side proof, and problem-spectrum tags so a skeptical corporate marketer can judge real utility in under 30 seconds. Strictly model-agnostic, platform-agnostic, and tool-agnostic: it never names specific AI models or vendor tools in public receipt cards (referring only to "generic single-prompt baseline" vs. "structured skill workflow") and never fabricates, edits, or cherry-picks synthetic proof.
 
 ## F2 Source pin and evidence discipline
@@ -30,7 +31,7 @@ Scope statement: this skill produces only the seven-field Receipt Library Card a
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **Public Proof and Receipt Library Curation and Packaging (JA)** (`receipt-library-curation-and-packaging-ja`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: selecting the proof track and deciding whether a receipt card can be packaged as verified proof, C20 Stage 1 receipt curation and packaging):
+Before producing any final recommendation, diagnosis, or commitment with **Public Proof and Receipt Library Curation and Packaging (JA)** (`case-study-evidence-library-ja`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: selecting the proof track and deciding whether a receipt card can be packaged as verified proof, C20 Stage 1 receipt curation and packaging):
 
 1. **Track evidence for the selected proof track**: Track A, the verbatim unedited baseline log `[RUN-BASE]` and structured run log `[RUN-SKILL]`; or Track B, the verified customer baseline record `[CASE-BEFORE]` and post-change outcome record `[CASE-AFTER]`, from the C20 Stage 0 entry facts (dated run or case record).
 2. **Track B only: publication permission and anonymization clearance `[CASE-PERM]`**: the customer's explicit permission record and anonymization clearance (current for this case).
@@ -38,7 +39,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Publi
 4. **Proof metadata `[META]`**: the date, input scenario, and constraints of the run or case (dated record).
 5. **Reusable blank next-time template source `[TEMPLATE]`**: the NDA-safe sheet or starter text the blank template is built from (current version for this case).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (verbatim run-log retrieval for Track A, verified before and after record retrieval for Track B, customer permission and anonymization check, and dated metadata check). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 - **Track rule preserved:** the gate checks only the evidence of the track that applies. A verified Track B customer case study is never held for missing Track A `[RUN-BASE]` or `[RUN-SKILL]` logs, and a Track A receipt is never held for missing Track B case records. The existing track-specific `[MISSING]` HOLD rules stay unchanged.
@@ -50,7 +51,7 @@ Every execution of this skill MUST output exactly these seven fields in order, w
 ### Field 1. Receipt Identity and 30-Second Findability Metadata
 Define the exact index card header:
 - Receipt Title (plain Japanese problem + deliverable, <= 26 full-width chars, e.g., `1枚企画書: 決裁者レビュー通過の検証`).
-- Primary Problem-Spectrum Category (1 controlled category from `owned-hub-architecture-and-ja-localization`) + up to 2 secondary tags (e.g., role, deliverable type).
+- Primary Problem-Spectrum Category (1 controlled category from `owned-media-site-architecture-ja`) + up to 2 secondary tags (e.g., role, deliverable type).
 - Estimated Trial Time (e.g., `約5分`) and Difficulty Level (`初級 / 中級`).
 - Verification Date (`YYYY年M月D日`) and Run Condition Summary (same input scenario, anonymized corporate brief, cold-session discipline).
 
@@ -113,7 +114,7 @@ Gate rule:
 
 ### Field 7. Handoff and Skills Executed
 - Author credit: Library maintainers
-- Handoff targets: `owned-hub-architecture-and-ja-localization` (library index placement), `b2b-landing-page-wireframe-and-copy-ja` (featured proof card on Start Here), `note-to-owned-hub-repurposing-ja` (newsletter digest link).
+- Handoff targets: `owned-media-site-architecture-ja` (library index placement), `b2b-landing-page-wireframe-and-copy-ja` (featured proof card on Start Here), `note-article-repurposing-ja` (newsletter digest link).
 - Exact skills executed in this run.
 END OUTPUT SPEC
 
@@ -129,7 +130,7 @@ END OUTPUT SPEC
 
 ## F5 Exclusions
 - Does not execute the underlying marketing skill run itself (consumes verified run logs).
-- Does not design the CSS grid styling of the receipt library page (covered by `jp-owned-media-design-system` and `responsive-theme-customization-and-a11y-ja`).
+- Does not design the CSS grid styling of the receipt library page (covered by `owned-media-design-system-ja` and `responsive-web-theme-and-accessibility-ja`).
 
 ## F6 No additions rule
 Output only the 7 fields in F3.
@@ -156,10 +157,10 @@ Never issue PASS when required evidence for the active track is `[MISSING]` (Tra
 Never print internal build notes, personal names, AI vendor/model names, or unverified metrics.
 
 ## F12 Custody
-Owned by the library in `aid-prj/aid-marketing-skills/skills/receipt-library-curation-and-packaging-ja/SKILL.md`. Maintained as a platform-agnostic, model-agnostic v1.0.3 standard.
+Owned by the library in `aid-prj/aid-marketing-skills/skills/case-study-evidence-library-ja/SKILL.md`. Maintained as a platform-agnostic, model-agnostic v1.0.3 standard.
 
 ## Changelog
-- v1.0.3 (2026-12-29): Added `## Required Evidence Inputs` (track evidence for Track A or Track B, Track B permission and anonymization clearance, reproducible method, proof metadata, next-time template source) with the `decision-research-readiness-gate` pre-decision check and `HOLD: Research Required` hard stop, replacing provisional list X4 for the C20 Stage 1 proof track decision. Track B Customer Case Study Proof Mode is never held for missing Track A logs.
+- v1.0.3 (2026-12-29): Added `## Required Evidence Inputs` (track evidence for Track A or Track B, Track B permission and anonymization clearance, reproducible method, proof metadata, next-time template source) with the `decision-evidence-check` pre-decision check and `HOLD: Research Required` hard stop, replacing provisional list X4 for the C20 Stage 1 proof track decision. Track B Customer Case Study Proof Mode is never held for missing Track A logs.
 - v1.0.2 (2026-12-28): Added Track B Customer Case Study Proof Mode (`[CASE-BEFORE]`, `[CASE-AFTER]`, `[CASE-PERM]`, `[CASE-METHOD]`) alongside Track A Workflow Run Receipt Mode so verified customer case studies package cleanly without hard-HOLDing on missing AI run logs (`C20-V2-001`).
 - v1.0.1 (2026-12-28): Added mandatory reusable blank next-time template requirement.
 
@@ -173,5 +174,5 @@ Owned by the library in `aid-prj/aid-marketing-skills/skills/receipt-library-cur
 7. Score Field 6 (>= 27/30 gate), output Field 7 handoff, and run F4 self-check.
 
 ## Skills Executed
-- `geo-writing-for-ai-answers` v1.0.0: PASS
-- `publishing-qa` v1.0.0: PASS
+- `writing-for-ai-search-citations` v1.0.0: PASS
+- `pre-publication-check` v1.0.0: PASS

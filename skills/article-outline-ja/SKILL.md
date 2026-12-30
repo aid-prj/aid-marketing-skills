@@ -2,7 +2,7 @@
 name: article-outline-ja
 legacy_id: SK-W11-JA
 version: "1.0.5"
-description: "Build a native Japanese article outline with Japanese reader claim-order, H2/H3 structure, evidence slots, a locked running example, and a clean title-first handoff into japanese-note-channel before note-long-form-article-ja drafts the body."
+description: "Build a native Japanese article outline with Japanese reader claim-order, H2/H3 structure, evidence slots, a locked running example, and a clean title-first handoff into note-article-planning-and-preflight-ja before note-long-form-article-ja drafts the body."
 ---
 
 # Article Structure and Outlining (Native Japanese)
@@ -16,14 +16,14 @@ description: "Build a native Japanese article outline with Japanese reader claim
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F3 MANDATORY OUTPUT RULES
 BEGIN OUTPUT SPEC
 Field 1. Japanese Intake Lock (completed before any outlining):
 - **Target Japanese reader & situation:** who the reader is and their exact weekday work trouble in the reader's own Japanese words, plus the reader's common misconception if supplied (or "not supplied").
 - **One-sentence core takeaway (結論1文):** the single judgment or practical move the reader should remember, stated at the exact certainty level the supplied evidence supports.
-- **Upstream locks carried:** article form (`pain-door` or `framework hub` / `explainer`), target Japanese search query and search intent from `seo-writing-ja` (or "not supplied" if non-search piece), voice contract reference from `voice-system-builder`, and completed framework run (framework name, conclusion, certainty label, and open limits) if this is a framework-backed piece.
+- **Upstream locks carried:** article form (`pain-door` or `framework hub` / `explainer`), target Japanese search query and search intent from `seo-writing-ja` (or "not supplied" if non-search piece), voice contract reference from `brand-voice-and-writing-guide`, and completed framework run (framework name, conclusion, certainty label, and open limits) if this is a framework-backed piece.
 - **Verified fact ledger:** every fact the core takeaway depends on, listed one per line with its exact source and date.
 - **Stated unknowns (未確認・限界):** what the writer does not know or what the evidence does not establish, listed one per line.
 If the core takeaway or verified fact ledger is missing, write "not supplied", hold in Field 5, and do not build an outline.
@@ -50,15 +50,15 @@ Field 3. Native Japanese H2/H3 Section Outline:
   5. Specialist terms introduced in this section (each flagged for plain-Japanese explanation at first use).
 - **Plain close slot (まとめ・限界・次の一手):** ends with (a) conclusion restated in plain Japanese, (b) what remains unknown or outside scope, and (c) one concrete next action the reader can take this week.
 
-Field 4. Title-First Handoff Contract for `japanese-note-channel`:
-Because `note-long-form-article-ja` Field 1 holds unless a final title and article form are supplied by `japanese-note-channel`, this field explicitly packages the exact handoff to `japanese-note-channel` BEFORE body drafting:
+Field 4. Title-First Handoff Contract for `note-article-planning-and-preflight-ja`:
+Because `note-long-form-article-ja` Field 1 holds unless a final title and article form are supplied by `note-article-planning-and-preflight-ja`, this field explicitly packages the exact handoff to `note-article-planning-and-preflight-ja` BEFORE body drafting:
 - Article form (`pain-door` or `framework hub`) and target reader situation.
 - Connecting Japanese term / search query from `seo-writing-ja` with the two-tier Japanese title-length gate carried explicitly: SEO search title tier (primary query front-loaded inside 28 to 32 full-width characters for mobile SERP) and Note display headline tier (total title <=45 Japanese characters).
 - Hard claim ceiling (every qualifier, scope limit, or uncertainty that the title must NOT widen or overstate).
-- Explicit sequence lock: `article-outline-ja` -> `japanese-note-channel` Mode 1 (Pre-Draft Channel Spec: locks final title + opening 120 chars) -> `note-long-form-article-ja` (drafts full Japanese body using the locked final title unchanged) -> `japanese-note-channel` Mode 2 (Post-Draft Packaging & Publish Checklist).
+- Explicit sequence lock: `article-outline-ja` -> `note-article-planning-and-preflight-ja` Mode 1 (Pre-Draft Channel Spec: locks final title + opening 120 chars) -> `note-long-form-article-ja` (drafts full Japanese body using the locked final title unchanged) -> `note-article-planning-and-preflight-ja` Mode 2 (Post-Draft Packaging & Publish Checklist).
 
 Field 5. Outline Readiness Verdict:
-- Verdict: `READY FOR TITLE LOCK (japanese-note-channel)` or `HOLD (missing intake or ungrounded claims)`.
+- Verdict: `READY FOR TITLE LOCK (note-article-planning-and-preflight-ja)` or `HOLD (missing intake or ungrounded claims)`.
 - If `HOLD`, list the exact missing Field 1 inputs or unresolved claims blocking handoff.
 - Confirm zero body prose was prematurely drafted here and zero ungrounded claims remain in `keep`.
 
@@ -70,11 +70,11 @@ END OUTPUT SPEC
 1. Complete the Field 1 Japanese Intake Lock (reader, takeaway, upstream SEO/framework locks, fact ledger, unknowns). Hold if takeaway or facts are missing.
 2. Choose the native Japanese governing order and build the Field 2 Claim Inventory, assigning exact evidence slots and `keep` / `demote` / `cut` statuses.
 3. Build the Field 3 H2/H3 section outline with opening hook slot, single locked running example, character target, center-of-gravity section, evidence placed directly under each claim, and plain close slot.
-4. Assemble the Field 4 title-first handoff contract for `japanese-note-channel` so the final title is locked before `note-long-form-article-ja` runs.
+4. Assemble the Field 4 title-first handoff contract for `note-article-planning-and-preflight-ja` so the final title is locked before `note-long-form-article-ja` runs.
 5. Issue the Field 5 readiness verdict, run F4 self-check, render and visually verify the terminal PNG, and deliver in F8 layers, with the writer-facing title, opening, headings, and brief first and the working section below.
 
 ## Skills Executed
-- `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.
+- `pre-publication-check` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.
 
 ## Required reading (part of this skill)
 

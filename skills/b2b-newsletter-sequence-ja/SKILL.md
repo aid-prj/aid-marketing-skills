@@ -17,7 +17,7 @@ For visuals, follow the [theme rules](../../templates/theme.md). Show how colors
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
 Skill slug: b2b-newsletter-sequence-ja | Skill: B2B Newsletter and Email Sequence Design (Japanese Corporate Inbox) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28) | Scope: sequence architecture, individual email drafting, subject-line and preview-text discipline, Japanese corporate spam-filter safety, plain-text/HTML readability, and opt-out hygiene for B2B newsletters aimed at Japanese in-house corporate marketers.
@@ -27,7 +27,7 @@ Scope statement: this skill produces only the seven-field Japanese B2B Newslette
 - Upstream references and anchors:
   1. `coreyhaines31/marketingskills` (`emails`, MIT License): one email one job, value before ask, sequence timing and trigger discipline, clear-over-clever subject lines, preview-text pairing, and zero AI tells (no fake `Re:` prefixes, no formulaic "not X, it's Y" boilerplate).
   2. `charlie947/social-media-skills` (`newsletter-voice`, MIT License): consistent newsletter voice structure (audience, opening rhythm, section flow, evidence handling, signoff).
-  3. `four-email-win-back-sequence`, `line-editing-ja`, `fact-checking-ja`, and `publishing-qa` (live the library skills): sequence pacing, Japanese prose clarity, and pre-release QA.
+  3. `four-email-win-back-sequence`, `line-editing-ja`, `fact-checking-ja`, and `pre-publication-check` (live the library skills): sequence pacing, Japanese prose clarity, and pre-release QA.
   4. Japan's Act on Regulation of Transmission of Specified Electronic Mail (特定電子メール法): explicit opt-in consent record, sender identity, contact address, and working opt-out mechanism.
 - Evidence labels: `[SUPPLIED]` verified subscriber context, product/skill facts, links, and sender details; `[Local]` Japanese B2B corporate-inbox rules in this skill.
 - Missing sender details, consent basis, or verified URLs are recorded as "not supplied" (in Japanese reader text: 材料なし) and block a send-ready verdict.
@@ -144,4 +144,4 @@ New version beside old, never shorter. Strictly model-agnostic and tool-agnostic
 
 ## Skills Executed
 - `four-email-win-back-sequence` v1.0.0: PASS
-- `publishing-qa` v1.0.0: PASS
+- `pre-publication-check` v1.0.0: PASS

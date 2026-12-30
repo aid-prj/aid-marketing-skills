@@ -231,7 +231,7 @@ def check_registry(registry_path, dtype=None, name=None, template_id=None, allow
             matches = [e for e in entries if isinstance(e.get("gate_types"), list) and dtype in e["gate_types"]]
     target = template_id or name or dtype
     if not matches:
-        return ["No registered template for output type %r. Complete output-type-onboarding before shipping this type." % target], None
+        return ["No registered template for output type %r. Complete creative-template-and-example-development before shipping this type." % target], None
     if len(matches) > 1 and template_id:
         return ["Duplicate template_id %r in the output-type registry." % template_id], None
     if len(matches) > 1:
@@ -250,7 +250,7 @@ def check_registry(registry_path, dtype=None, name=None, template_id=None, allow
     if allow_first_piece and not current:
         return errs, entry
     if not current:
-        errs.append("No approved exemplar for output type %r. Complete output-type-onboarding: the first piece must pass a target-reader test and a non-maker review." % (name or entry.get("output_type") or dtype))
+        errs.append("No approved exemplar for output type %r. Complete creative-template-and-example-development: the first piece must pass a target-reader test and a non-maker review." % (name or entry.get("output_type") or dtype))
     elif len(current) > 1:
         errs.append("More than one current approved exemplar for %r." % (name or dtype))
     else:

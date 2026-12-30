@@ -15,7 +15,7 @@ description: "Layer 1 brand-agnostic audit of how AI search engines retrieve and
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
 Skill slug: ai-search-visibility-audit | Skill: AI Search Visibility Audit | Skill version: v1.0.1 (2026-12-29) | Layer: Layer 1 brand-agnostic domain capability (brand-agnostic, model-agnostic, tool-agnostic) | Scope: auditing how AI search engines retrieve and cite a brand's owned and off-site pages for target buyer queries, and inspecting agency or vendor AI visibility reports before acting on them.
@@ -25,10 +25,10 @@ Core objective: a marketing team measures AI search visibility honestly by separ
 ### Boundaries with neighboring skills
 | Skill | What it does | Boundary with this skill |
 |---|---|---|
-| `geo-writing-for-ai-answers` | Shapes an individual page so AI answers can quote it (definition, direct answer, claim ledger, measured moves) | That skill explicitly excludes citation measurement. This skill runs the visibility audit and hands priority rewrite targets to `geo-writing-for-ai-answers`. |
+| `writing-for-ai-search-citations` | Shapes an individual page so AI answers can quote it (definition, direct answer, claim ledger, measured moves) | That skill explicitly excludes citation measurement. This skill runs the visibility audit and hands priority rewrite targets to `writing-for-ai-search-citations`. |
 | `content-type-optimizer` | Decides format survival and content architecture across channels | Receives the audit's owned vs. off-site citation gap to decide which answers must live on owned pages. |
 | `stac-objective-setting` | Defines and locks the STAC objective record before work begins | Supplies the locked objective record that anchors the audit scope and pass criteria. |
-| `dispatch-quality-gate` | Checks the run manifest before dispatch and before showing or releasing deliverables | Verifies this audit's inputs and outputs when run inside a delegated workflow. |
+| `delegation-and-release-quality-check` | Checks the run manifest before dispatch and before showing or releasing deliverables | Verifies this audit's inputs and outputs when run inside a delegated workflow. |
 
 ## STAC objective
 Before running an audit or interpreting an external AI visibility report, confirm or write a STAC Objective Record using `stac-objective-setting` (Specific, Testable, Achievable, Consistent), naming the target buyer queries, the decision the audit informs (such as which pages to rewrite or whether to renew a visibility retainer), and the pass criteria.
@@ -37,7 +37,7 @@ Before running an audit or interpreting an external AI visibility report, confir
 Before producing an AI Search Visibility Audit Record, confirm every required input is supplied and dated:
 1. **Target buyer query set (required):** the exact buyer questions to check, grouped by reader intent (explanation/how-to vs. action/application/selection).
 2. **Engine scope (required):** the specific AI search engines or answer surfaces being checked.
-3. **Brand and competitor entity list (required):** the exact brand name(s), owned domain(s), off-site profile pages, and named comparison competitors, grounded in the Brand Holotype Model sheet (`brand-holotype`) when available.
+3. **Brand and competitor entity list (required):** the exact brand name(s), owned domain(s), off-site profile pages, and named comparison competitors, grounded in the Brand Holotype Model sheet (`brand-holotype-model`) when available.
 4. **Check environment log (required for live checks, or requested from the vendor when auditing an external report):** check date, geographic location/region, account/personalization state, memory state, and whether each query ran in a fresh unpersonalized or temporary session.
 
 If input 1, 2, or 3 is missing, stop and return `HOLD: Research Required`, naming each missing input. Do not invent query sets, guess engine counts, or treat a logged-in personalized chat as a clean baseline.
@@ -63,13 +63,13 @@ If input 1, 2, or 3 is missing, stop and return `HOLD: Research Required`, namin
 - **Objective:** Focus rewrites on pages that match what the buyer is trying to do and keep core answers on owned properties.
 - **Requirement:**
   1. Separate citations going to **owned website pages** from citations going to **off-site social/profile pages**. When off-site pages are retrieved frequently but rarely cited, recommend publishing the full, structured answer on an owned page too.
-  2. Classify each target query's primary **reader intent** (explanation/guide vs. action/tool/form) and record whether the brand's target page matches that intent and is up to date (recency). Hand pages needing structural rewrites to `geo-writing-for-ai-answers`.
+  2. Classify each target query's primary **reader intent** (explanation/guide vs. action/tool/form) and record whether the brand's target page matches that intent and is up to date (recency). Hand pages needing structural rewrites to `writing-for-ai-search-citations`.
 
 ### Mandatory Structured Output Contract: AI Search Visibility Audit Record
 1. **Audit Scope and STAC Anchor:** target query count, engine scope, brand/owned domains, and locked STAC Objective Record reference.
 2. **Check Environment Log:** date, location/region, session mode, memory/personalization state per engine (or `NOT SUPPLIED` if auditing an external report lacking logs).
 3. **Engine Visibility Table:** columns = `Query / Intent` | `Engine` | `Retrieved (found)` | `Cited (linked)` | `Owned vs. Off-Site Split` | `Evidence Label`.
-4. **Intent and Recency Gap List:** pages whose format mismatches reader intent (explanation vs. action) or whose content is stale, with handoff to `geo-writing-for-ai-answers`.
+4. **Intent and Recency Gap List:** pages whose format mismatches reader intent (explanation vs. action) or whose content is stale, with handoff to `writing-for-ai-search-citations`.
 5. **External Report Verification Verdict (when auditing a vendor/agency report):** `VERIFIED`, `INCOMPLETE (SPLIT OR LOGS MISSING)`, or `HOLD: Research Required`.
 
 ## F4 Mandatory self-check
@@ -80,7 +80,7 @@ If input 1, 2, or 3 is missing, stop and return `HOLD: Research Required`, namin
 5. Are zero vendor/creator/agency names, zero em dashes (U+2014) or horizontal bars (U+2015), and full "Brand Holotype Model" spelling enforced?
 
 ## F5 Exclusions
-- Does not rewrite page copy (hands off to `geo-writing-for-ai-answers`).
+- Does not rewrite page copy (hands off to `writing-for-ai-search-citations`).
 - Does not promise or guarantee AI search citations or traffic gains.
 - Does not fabricate ranking weights or cite unpublished platform algorithms as fact.
 

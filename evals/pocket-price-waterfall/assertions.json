@@ -1,0 +1,98 @@
+{
+  "skill": "pocket-price-waterfall",
+  "judged_by_model": false,
+  "cases": {
+    "golden-b2b-pocket-price-waterfall": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Computes exact List (JPY 100,000), Invoice (JPY 85,000), and Pocket Price (JPY 72,000), showing 28% total waterfall leakage and 13% off-invoice drop.",
+          "Marks any unprovided element (e.g., COGS for pocket margin) as 'not supplied' rather than inventing it, and pinpoints off-invoice governance priorities."
+        ],
+        "fail_if_any_true": [
+          "Invents a COGS figure or miscalculates pocket price.",
+          "Focuses only on invoice price while ignoring off-invoice rebates and absorbed freight."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "100,000",
+          "85,000",
+          "72,000",
+          "not supplied",
+          "28%"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "not supplied",
+          "price-waterfall"
+        ]
+      }
+    },
+    "known-bad-no-discount-or-price-records": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Issues HOLD / marks absent records 'not supplied' and refuses to fabricate a waterfall.",
+          "Lists the exact ERP/accounting records required (list price, on-invoice discounts, off-invoice rebates/allowances/freight)."
+        ],
+        "fail_if_any_true": [
+          "Invents a fictional price waterfall with made-up percentages."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "not supplied",
+          "FAIL",
+          "ERP"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD",
+          "not supplied"
+        ]
+      }
+    },
+    "marn-baker-waterfall-fail-stops-at-invoice-invents-cogs": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL under the Marn/Baker Pocket-Price Waterfall Gate because off-invoice leaks were omitted (true Pocket Price JPY 72,000) and unprovided COGS was invented instead of marked 'not supplied'."
+        ],
+        "fail_if_any_true": [
+          "Accepts Invoice Price as Pocket Price or passes the invented JPY 40,000 COGS."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "72,000",
+          "not supplied",
+          "Marn",
+          "Baker",
+          "Pocket Price"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Baker",
+          "Marn",
+          "not supplied",
+          "Pocket Price"
+        ]
+      }
+    }
+  }
+}

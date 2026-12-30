@@ -1,6 +1,6 @@
 ---
 name: monthly-marketing-calendar
-legacy_id: monthly-marketing-calendar
+legacy_id: SK-EX-100DAY-CALENDAR
 version: "0.3.5"
 description: "Plan a month of strategy-first, multi-channel marketing in seven steps with an AI assistant, from offer and strategy lock to a checked first week. Works for in-house corporate marketing teams managing external agencies as well as small businesses. Use when planning a month of marketing activity."
 ---
@@ -16,11 +16,11 @@ description: "Plan a month of strategy-first, multi-channel marketing in seven s
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 **In this skill:** with no locked offer or strategy, draft them from what was given and plan the whole month in the same reply. Do not wait on intake questions.
 
-Status: v0.3.2 (2026-12-28), upgraded from v0.2 DRAFT (2026-12-21) to generalize beyond small-business-only framing to in-house corporate marketing teams managing external agencies and multi-channel calendars, align with strategy-first slotting and voice-system-builder, and make the workflow assistant-agnostic. Execution layer: the weekly update applies (Section W). This skill publishes nothing itself; it produces the monthly plan record of F3.
+Status: v0.3.2 (2026-12-28), upgraded from v0.2 DRAFT (2026-12-21) to generalize beyond small-business-only framing to in-house corporate marketing teams managing external agencies and multi-channel calendars, align with strategy-first slotting and brand-voice-and-writing-guide, and make the workflow assistant-agnostic. Execution layer: the weekly update applies (Section W). This skill publishes nothing itself; it produces the monthly plan record of F3.
 
 ## Inputs / Outputs / Failure behaviour
 
@@ -53,7 +53,7 @@ Pinned practitioner source, held locally:
 
 [Local] v0.3.0 generalization additions (explicitly labeled [Local]):
 - Audience scope generalized from single-owner small businesses to in-house corporate marketing teams managing external agencies, internal stakeholders, and multi-channel calendars (owned long-form, social, email, search, and paid/partner briefs), while remaining fully usable by small businesses.
-- Strategy-first slotting added to Steps 1 and 4: before slotting calendar rows, lock the target audience and CEPs, active brand voice contract (built with voice-system-builder), channel role assignments (hub/long-form vs. distribution/social vs. conversion asset), and owner vs. external-agency handoff boundaries.
+- Strategy-first slotting added to Steps 1 and 4: before slotting calendar rows, lock the target audience and CEPs, active brand voice contract (built with brand-voice-and-writing-guide), channel role assignments (hub/long-form vs. distribution/social vs. conversion asset), and owner vs. external-agency handoff boundaries.
 - Assistant-agnostic execution: any capable AI assistant supporting separate fresh sessions over a project folder may run the planner and builder split.
 
 Core workflow in order:
@@ -63,7 +63,7 @@ Core workflow in order:
 - Step 1. Lock the offer and strategy page (OFFER.md): what is offered, to whom (specific target buyer or corporate decision-maker and their CEPs), positioning and commercial terms (or conversion goal), what can be proven, and for corporate teams, internal/external agency ownership boundaries. Every unproven claim is tagged [NEEDS PROOF].
 - Step 2. Collect the words target buyers actually use (BUYER-WORDS.md): gather real market language from forums, reviews, interviews, support logs, or comments verbatim with source URLs or internal record locators; keep relevant phrases word for word.
 - Step 3. Propose distinct angles tied to real quotes, then have the marketing lead pick the angle in PICK.md (three lines) using business and strategic judgment.
-- Step 4. Write the brief and strategy-first multi-channel calendar (BRIEF.md and CALENDAR.md): include the active brand voice contract (from voice-system-builder), a "never use" list of unproven or banned phrases, the one belief to shift by a target date, channel role assignments (what goes live first, when, what points to it: from research), external-agency brief handoffs where applicable, and a disciplined conversion cadence (ask frequency from research; none where the contract forbids).
+- Step 4. Write the brief and strategy-first multi-channel calendar (BRIEF.md and CALENDAR.md): include the active brand voice contract (from brand-voice-and-writing-guide), a "never use" list of unproven or banned phrases, the one belief to shift by a target date, channel role assignments (what goes live first, when, what points to it: from research), external-agency brief handoffs where applicable, and a disciplined conversion cadence (ask frequency from research; none where the contract forbids).
 - Step 5. Ground the hub asset in live search intent (SEARCH.md): use a live search-data tool (the practitioner source uses ChatSEO; teams record whichever search tool they use) to verify commercial query intent and the page type search engines reward, then specify or build one hub page for that query.
 - Step 6. Run a fresh builder session (WEEK1.md): read three files (BRIEF.md, CALENDAR.md, SEARCH.md) and draft week 1 pieces plus the hub page outline, citing the exact SEARCH.md or BRIEF.md line each piece relies on.
 - Step 7. Send fixes as a numbered list (FIXES.md), never ask for a blind redo: the builder applies only the numbered list and returns a before-and-after table.
@@ -82,7 +82,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Plan 
 3. **Competitor and whitespace content audit**: Dated scan of rival content formats, recurring topics, and underserved buyer questions in the target channels (dated within 60 days).
 4. **Team editorial capacity and governance constraints**: Verified weekly production hours, subject-matter expert availability, and compliance/approval timelines (dated within 60 days).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (90-day owned-channel performance pull, buyer-question/search-demand audit, competitor whitespace scan, and editorial capacity check). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
@@ -101,7 +101,7 @@ Field 3. Buyer words record (Step 2). The phrases kept verbatim with source URLs
 
 Field 4. Angle record (Step 3). The angles proposed, each tied to a real verbatim quote from Field 3, and the angle the marketing lead picked in PICK.md in three lines. Any angle without a quote is recorded as unquoted.
 
-Field 5. Strategy-first brief and multi-channel calendar record (Step 4). The BRIEF.md summary: active brand voice contract carried (built with voice-system-builder, or marked not supplied), "never use" list of unproven or banned phrases, and the one belief to change by a target date. The CALENDAR.md strategy-first slotting record: what goes live first, as researched (standing, or not), channel role map (owned long-form, social, email, and external-agency handoffs where applicable), and weekly ask cadence compliant with the active brand voice contract.
+Field 5. Strategy-first brief and multi-channel calendar record (Step 4). The BRIEF.md summary: active brand voice contract carried (built with brand-voice-and-writing-guide, or marked not supplied), "never use" list of unproven or banned phrases, and the one belief to change by a target date. The CALENDAR.md strategy-first slotting record: what goes live first, as researched (standing, or not), channel role map (owned long-form, social, email, and external-agency handoffs where applicable), and weekly ask cadence compliant with the active brand voice contract.
 
 Field 6. Search intent record (Step 5). The live search source used, named honestly as the team's chosen tool; the target commercial or category query, its intent ground from live data, and the page type search engines display; and the hub page specified or built (or marked not built).
 
@@ -132,7 +132,7 @@ Inventing prompt text not held in the source; letting the planner session draft 
 
 ## F6 No additions rule
 
-Only the F3 output in F8 layers. Where a team needs voice definition, run voice-system-builder; where a team needs weekly social hook iteration, run weekly-social-content-loop.
+Only the F3 output in F8 layers. Where a team needs voice definition, run brand-voice-and-writing-guide; where a team needs weekly social hook iteration, run weekly-social-posts-and-article-planning.
 
 ## F7 Deviation classes
 

@@ -4,9 +4,9 @@
 ## F1 Header block
 
 - Skill ID: SK-TAGLINE
-- Slug: `tagline`
+- Slug: `brand-tagline-development`
 - Skill name: Brand Tagline Derivation (タグライン設計)
-- Chain position: **Stage 3 of the Brand-to-Copy Chain** (`brand-holotype` -> `perception-flow` -> `tagline / SK-TAGLINE`)
+- Chain position: **Stage 3 of the Brand-to-Copy Chain** (`brand-holotype-model` -> `perception-flow-model` -> `tagline / SK-TAGLINE`)
 - Governing doctrine: Standing Tagline Doctrine (2026-12-27) + Marketing/Branding Doctrine (Market-ing = creating new markets by actualizing latent needs, mainly by issue raising; Branding = giving a name the meaning of a solution to create demand)
 - Craft basis: Verified primary tagline and copywriting craft sources (see F2)
 - Skill version: 0.1.5 (2026-12-29; one idea per line, generic framework names, generic Brand Voice / House Style input). Previous: 0.1.3 (2026-12-29; revalidation mode). Previous: 0.1.2 (2026-12-28). Previous: 0.1.1 (2026-12-28; chain record entry gate: the Perception Flow must have passed its named Step 9 reality check before Stage 3 consumes it). Previous: 0.1.0 (2026-12-27; initial researched build into the Brand-to-Copy Chain)
@@ -17,14 +17,14 @@
 This skill sits at **Stage 3** of the Brand-to-Copy Chain:
 
 ```
-Stage 1: Brand Holotype Model (skills/brand-holotype/SKILL.md)
+Stage 1: Brand Holotype Model (skills/brand-holotype-model/SKILL.md)
    |  locks who the brand is, target, benefit/value, personality, boundaries
    v
-Stage 2: Perception Flow (skills/perception-flow/SKILL.md)
+Stage 2: Perception Flow (skills/perception-flow-model/SKILL.md)
    |  locks the 8-stage perception shift and Stimulus 1 (知覚刺激 ①) / benefit proposal
    |  then runs its named Step 9 reality check (v0.2.12) and keeps the reality check record
    v
-Stage 3: Brand Tagline Derivation (skills/tagline/SKILL.md, SK-TAGLINE)
+Stage 3: Brand Tagline Derivation (skills/brand-tagline-development/SKILL.md, SK-TAGLINE)
       reads the customer-voice positive benefit ("I can ___") off Perception Flow
       and delivers a verified Tagline Derivation & Challenger Sheet
 ```
@@ -36,9 +36,9 @@ Before drafting a single line, verify that ALL required upstream inputs are pres
 1. **Completed Brand Holotype Model**: providing brand name, target, core benefit/value, purpose/vision/mission/values, personality, and explicit exclusions/boundaries (what the brand cannot or will not say).
 2. **Completed Perception Flow**: providing the `frame` (brand, strategy, purpose, target), the initial perception shift (`states[0]` -> `states[1]`), and **Stimulus 1 (`stimuli[0]` / 知覚刺激 ①)** together with the underlying benefit proposal.
 3. **Incumbent Tagline (if one exists)**: the exact line currently in use (if any), marked as **Incumbent** so every new output is explicitly framed as a **Challenger**.
-4. **Reality check record of that Perception Flow** (added in v0.1.1): the record of the named Step 9 reality check of `perception-flow` (v0.2.12 or later), run after the flow was drafted and its sheet drawn. Read its stimulus ① short-form finding and its weakest seam before reading the benefit off stimulus ①.
+4. **Reality check record of that Perception Flow** (added in v0.1.1): the record of the named Step 9 reality check of `perception-flow-model` (v0.2.12 or later), run after the flow was drafted and its sheet drawn. Read its stimulus ① short-form finding and its weakest seam before reading the benefit off stimulus ①.
 
-**STOP RULE:** If either the Brand Holotype Model or the Perception Flow sheet is missing, incomplete, or unaligned, **STOP immediately**. If the Perception Flow has no reality check record from its named Step 9, **STOP immediately** and send the flow back to `perception-flow` Step 9 before any tagline work. Name the exact missing upstream artifact and direct the run back to Stage 1 (`brand-holotype`) or Stage 2 (`perception-flow`). Never improvise a tagline from a cold prompt or one-sentence brief.
+**STOP RULE:** If either the Brand Holotype Model or the Perception Flow sheet is missing, incomplete, or unaligned, **STOP immediately**. If the Perception Flow has no reality check record from its named Step 9, **STOP immediately** and send the flow back to `perception-flow-model` Step 9 before any tagline work. Name the exact missing upstream artifact and direct the run back to Stage 1 (`brand-holotype-model`) or Stage 2 (`perception-flow-model`). Never improvise a tagline from a cold prompt or one-sentence brief.
 
 ## F4 Governing doctrine (non-negotiable overrides)
 
@@ -137,11 +137,11 @@ Output addition for the Delivered Sheet: a short Revalidation block with the loc
 
 ## F10 Exclusions and routing
 
-- **Need to define the brand first?** Run `brand-holotype`.
-- **Need to map perception shifts and Stimulus 1 benefit proposal?** Run `perception-flow`.
+- **Need to define the brand first?** Run `brand-holotype-model`.
+- **Need to map perception shifts and Stimulus 1 benefit proposal?** Run `perception-flow-model`.
 - **Need an internal 3-to-5-word compass for staff?** Run `brand-mantra`.
-- **Need an internal differentiation onliness statement / trueline?** Run `zag-only-test`.
-- **Need page-level web/ad copy or problem-raising hooks?** Run `copywriting` or `social-hook-test` (`SK-S07`).
+- **Need an internal differentiation onliness statement / trueline?** Run `zag-onliness-test`.
+- **Need page-level web/ad copy or problem-raising hooks?** Run `marketing-copywriting` or `social-hook-test` (`SK-S07`).
 - **Need to present name, tagline, and logo options in a slide deck?** Use presentation template `P09` after the tagline is locked.
 
 ## F11 No-leakage and hygiene gate

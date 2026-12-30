@@ -1,5 +1,5 @@
 {
-  "skill": "cta-achievement-reader-test",
+  "skill": "cta-reader-action-test",
   "judged_by_model": false,
   "cases": {
     "golden-ten-persona-cta-gate": {

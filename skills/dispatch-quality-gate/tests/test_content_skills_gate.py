@@ -58,7 +58,7 @@ class ContentSkillsGateTests(unittest.TestCase):
         return r.returncode, r.stdout + r.stderr
 
     def test_named_skills_exist(self):
-        for slug in ("seo-writing-ja", "japanese-note-channel"):
+        for slug in ("seo-writing-ja", "note-article-planning-and-preflight-ja"):
             self.assertTrue((SKILLS / slug / "SKILL.md").is_file(), slug)
 
     def test_fully_passing_brief(self):

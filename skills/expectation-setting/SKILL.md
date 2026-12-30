@@ -1,7 +1,8 @@
 ---
-name: expectation-setting
-version: "0.1.0"
+name: client-expectation-setting
 legacy_id: SK-B11
+aliases: ["expectation-setting"]
+version: "0.1.0"
 description: "Check what an offer promises about results, time and scope, and write what the client can expect. Use before a job starts."
 ---
 

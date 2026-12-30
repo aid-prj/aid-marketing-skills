@@ -1,6 +1,7 @@
 ---
-name: meadows-leverage-points
+name: leverage-points
 legacy_id: SK-RP-003
+aliases: ["meadows-leverage-points"]
 version: "1.0.2"
 description: "Chooses where to intervene in a system with Meadows' leverage points, from weak parameter tweaks to stronger changes in rules, goals, and paradigms. Use after a root cause is found, to check that the planned fix is not a weak tweak. Comes after current-reality-tree and double-loop-learning, and before ficc-strategy-quadrant."
 ---
@@ -16,11 +17,11 @@ description: "Chooses where to intervene in a system with Meadows' leverage poin
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
 Skill ID: this skill | Skill: Leverage Points, Places to Intervene in a System (Donella Meadows) | Author credit: Donella Meadows, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28) | Scope: reusable intervention-level check for any organization, brand, or in-house marketing team.
-Scope statement: this skill produces only the leverage-point assessment specified at F3. It is the third step of Stage 0 of the Root-Problem Strategy Skill Group (current-reality-tree, then double-loop-learning, then meadows-leverage-points), which runs strictly before ficc-strategy-quadrant. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
+Scope statement: this skill produces only the leverage-point assessment specified at F3. It is the third step of Stage 0 of the Root-Problem Strategy Skill Group (current-reality-tree, then double-loop-learning, then leverage-points), which runs strictly before ficc-strategy-quadrant. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
 - Basis: [A] Donella Meadows, "Leverage Points: Places to Intervene in a System" (The Sustainability Institute, 1999), and Donella Meadows, Thinking in Systems: A Primer (Chelsea Green, 2008), chapter on leverage points. [Local] the grouping into weakest, mid-level, and strongest bands and the Stage 0 routing are the library design choices for readability, labelled as such; the twelve points and their order are Meadows'.
@@ -29,14 +30,14 @@ Scope statement: this skill produces only the leverage-point assessment specifie
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **Meadows' Leverage Points (Places to Intervene in a System)** (`meadows-leverage-points`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Choose where to intervene in a system with Donella Meadows' Leverage Points, ranked from weakest (parameters, numbers, buffers) through mid-level (feedback loops, information...):
+Before producing any final recommendation, diagnosis, or commitment with **Meadows' Leverage Points (Places to Intervene in a System)** (`leverage-points`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Choose where to intervene in a system with Donella Meadows' Leverage Points, ranked from weakest (parameters, numbers, buffers) through mid-level (feedback loops, information...):
 
 1. **Verified core-business performance and constraint diagnosis**: Current revenue, margin, retention, and operational bottleneck data from internal financial and CRM systems (last 4 quarters).
 2. **Evidence-backed market and competitive landscape**: Dated customer demand signals, competitor positioning, and structural industry shifts (dated within 6 months).
 3. **Validated internal capabilities and resource inventory**: Honest audit of repeatable organizational strengths, cash/headcount limits, and execution capacity (dated within 90 days).
 4. **Explicit strategic objective, horizon, and trade-off constraints**: Confirmed leadership goals, risk tolerance, and non-negotiable boundaries for the planning horizon (current planning cycle).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (core-business financial and bottleneck audit, dated market/competitor evidence sweep, and internal capability/resource review). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 

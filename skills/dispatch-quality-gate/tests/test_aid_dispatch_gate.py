@@ -56,9 +56,9 @@ class GateTests(unittest.TestCase):
         for needle in (
             "Perception Flow Model is not locked",
             "No research step is recorded",
-            "foundation-order-gate",
-            "generated-asset-acceptance-check",
-            "brand-visual-lock-and-series-consistency",
+            "creative-brief-prerequisite-check",
+            "generated-image-and-video-review",
+            "brand-visual-consistency-check",
             "is the maker",
             "review_file",
             "mock_preview",
@@ -105,13 +105,13 @@ class GateTests(unittest.TestCase):
             self.assertEqual(rows[0]["field"], "research")
             s = subprocess.run([sys.executable, str(SCRIPT), "--summarize-failures", str(logp)], capture_output=True, text=True)
             self.assertEqual(s.returncode, 0)
-            self.assertIn("research-skills-before-iterating-output", s.stdout)
+            self.assertIn("creative-skill-research-update-check", s.stdout)
 
     def test_brief_builder_refuses_failing_and_builds_passing(self):
         # Create a small fake public clone so aid_brief_build works offline
         with tempfile.TemporaryDirectory() as td:
             clone = Path(td) / "pub"
-            for sk in ("foundation-order-gate", "stac-objective-setting", "pre-flight-skill-discovery", "delegation-contract-enforcer"):
+            for sk in ("creative-brief-prerequisite-check", "stac-objective-setting", "skill-and-template-selection", "delegation-brief-and-delivery-check"):
                 p = clone / "skills" / sk / "SKILL.md"
                 p.parent.mkdir(parents=True, exist_ok=True)
                 p.write_bytes(b"fixture-skill-content-v2\n")

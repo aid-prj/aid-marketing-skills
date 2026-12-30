@@ -1,5 +1,7 @@
 ---
-name: one-page-memo
+name: ficc-one-page-memo
+legacy_id: FW-DM-001
+aliases: ["one-page-memo"]
 version: "1.0.11"
 description: "Builds a one-page persuasion memo with the FICC eight-part structure before any slide work. Use when a proposal needs approval, including strategy approval, budget gates, and sales-marketing sign-off. Covers the recipient, the title, the purpose, the problem, the solution, concerns, and the agreement asked for."
 ---
@@ -15,18 +17,18 @@ description: "Builds a one-page persuasion memo with the FICC eight-part structu
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **One-Page Memo (FICC Persuasion Architecture)** (`one-page-memo`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: framing the recommendation a one-page memo argues for, including the decision asked and the figures behind the ask, C16 Stage 1 memo build or lock):
+Before producing any final recommendation, diagnosis, or commitment with **One-Page Memo (FICC Persuasion Architecture)** (`ficc-one-page-memo`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: framing the recommendation a one-page memo argues for, including the decision asked and the figures behind the ask, C16 Stage 1 memo build or lock):
 
 1. **The decision asked and the approver role**: what the recipient is asked to approve, and the approver's role and decision rights, from the C16 Stage 0 entry facts or the requester brief (latest version for this submission).
 2. **Figures behind the ask `[SUPPLIED]`**: every WOW Fact, cost-of-inaction figure, ROI figure, precedent, or prior recipient statement the memo relies on, each with its source and date (dated within 60 days).
 3. **Upstream decision record the memo argues for**: the locked StrategyDecisionRecord, approved strategy record, or owning-chain exit that the recommendation rests on (current cycle).
 4. **Recipient context**: the recipient's known concerns, constraints, or prior statements relevant to the ask, from `corporate-marketing-intake` or upstream chain outputs (latest version for this submission).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (decision and approver confirmation, dated source check for each figure behind the ask, upstream decision-record lookup, and recipient-context intake). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 - **Existing HOLD contract preserved:** this gate runs before the memo is locked. When it returns `HOLD: Research Required` because figures behind the ask are missing or stale, the existing Field 9 Provisional 1-Page Preview and Field 10 `HOLD - MISSING EVIDENCE OR UNVERIFIED STRATEGY` rules still apply unchanged for internal discussion; formal ringi sign-off and slide production stay held until the gate returns GO.
@@ -41,10 +43,10 @@ Before producing any final recommendation, diagnosis, or commitment with **One-P
 7. Build Field 7 (Making Refusal Irrational) from the recipient's own prior statements/briefs, comparable precedent, and supplied economic math.
 8. Select the concrete on-the-spot agreement mechanism in Field 8 (timed small task, all-yes option set, objective branching criteria, or conditional small-scale pilot).
 9. Assemble the standalone one-page text memo in Field 9 and enforce the Text-First Slide Gate before any slide work.
-10. Complete Field 10 (Chain C1 / Chain C9 / Chain C11 / Stage 0S / sales-marketing alignment handoff contract and readiness verdict, with `rapid-daci-decision-roles` as upstream input and any `boss-agreement-kit` paper attached alongside), run every F9 quality gate, and package the output per F7.
+10. Complete Field 10 (Chain C1 / Chain C9 / Chain C11 / Stage 0S / sales-marketing alignment handoff contract and readiness verdict, with `rapid-and-daci-decision-roles` as upstream input and any `internal-approval-proposal` paper attached alongside), run every F9 quality gate, and package the output per F7.
 
 ## Skills Executed
-- `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.
+- `pre-publication-check` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.
 
 ## Required reading (part of this skill)
 

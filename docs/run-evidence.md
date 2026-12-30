@@ -20,7 +20,7 @@ When moving copy into a layout, reuse only lines checked against the offer. Leav
 
 ## Keep the flow version through review
 
-Use the same stage names and transition as the actual sheet in every brief, objective, copy check, reader test and score ledger. For new work the [Perception Flow Model](../skills/perception-flow/references/build.md) by 音部大輔 uses 現状 → 課題認知 → 興味 → 購入 → 第一印象 → 使用体験 → 愛着 → 発信. Lists marked “legacy” belong only to an explicitly declared 2021 variant (`legacy_variant` set to true). Never silently apply those labels to a new sheet or change the meaning of an approved older one.
+Use the same stage names and transition as the actual sheet in every brief, objective, copy check, reader test and score ledger. For new work the [Perception Flow Model](../skills/perception-flow-model/references/build.md) by 音部大輔 uses 現状 → 課題認知 → 興味 → 購入 → 第一印象 → 使用体験 → 愛着 → 発信. Lists marked “legacy” belong only to an explicitly declared 2021 variant (`legacy_variant` set to true). Never silently apply those labels to a new sheet or change the meaning of an approved older one.
 
 ## Resume on the answer itself
 
@@ -83,7 +83,7 @@ Offer relevant next outputs with reasons and recommend the one resolving the mos
 
 ### Prepare the actual chat runtime
 
-Opening raw links in a browser leaves a separate code tool without local files. In a new working directory, use the selected revision of [the general renderer](../scripts/render_chat_sheet.py), [the response check](../scripts/chat_reply.py), [the optional Canvas backend](../scripts/render_sheet_canvas.cjs) and the required template folders ([Brand Holotype](../skills/brand-holotype/template/), [Perception Flow](../skills/perception-flow/template/)). Preserve relative paths, including each print HTML file alongside its Python entry point. Use sources available to this runtime and keep inputs private. Check the font against the actual text, render a real filled sheet first, reopen it, then repeat for the rest. Run in the repository root and direct PNGs to the actual attachment folder.
+Opening raw links in a browser leaves a separate code tool without local files. In a new working directory, use the selected revision of [the general renderer](../scripts/render_chat_sheet.py), [the response check](../scripts/chat_reply.py), [the optional Canvas backend](../scripts/render_sheet_canvas.cjs) and the required template folders ([Brand Holotype](../skills/brand-holotype-model/template/), [Perception Flow](../skills/perception-flow-model/template/)). Preserve relative paths, including each print HTML file alongside its Python entry point. Use sources available to this runtime and keep inputs private. Check the font against the actual text, render a real filled sheet first, reopen it, then repeat for the rest. Run in the repository root and direct PNGs to the actual attachment folder.
 
 If the code tool cannot fetch files, use its available local copies of the same revision or the source text already opened. Try the supported in-chat rendering path for each missing output. Keep the original templates, labels, attribution and checks. Record the attempted operation and concrete obstacle for each failure. Never infer that all rendering is unavailable from a missing dependency on one path.
 

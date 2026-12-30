@@ -1,7 +1,7 @@
 ---
 name: fact-checking-en
-version: "0.1.0"
 legacy_id: SK-W14-EN
+version: "0.1.0"
 description: "Trace every claim, number and quotation in an English draft to its source and mark what fails. Use before publishing. If the draft came from Japanese, use SK-W14-JE."
 ---
 

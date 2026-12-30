@@ -1,6 +1,7 @@
 ---
-name: system1-creative-pre-test
-legacy_id: system1-creative-pre-test
+name: system1-test-your-ad
+legacy_id: FW-CPT-001
+aliases: ["system1-creative-pre-test"]
 version: "0.1.9"
 description: "Record a pre-test and launch decision for one finished ad in one version, after System1 Group's emotion-based testing. Use when test results exist or are planned and you must decide to run, fix or stop."
 ---
@@ -16,11 +17,11 @@ description: "Record a pre-test and launch decision for one finished ad in one v
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
 
-FW ID: system1-creative-pre-test | Framework: System1 Creative Pre-Test (Test Your Ad method) | Author credit: System1 Group, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.9 (first compiled skill for this line; no prior skill exists) | Master: system1-creative-pre-test Master v1.0 (settled 2026-12-20), Drive Doc ID recorded with the build after upload | Master template of record: Framework Study Master v1.4.
+FW ID: system1-test-your-ad | Framework: System1 Creative Pre-Test (Test Your Ad method) | Author credit: System1 Group, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.9 (first compiled skill for this line; no prior skill exists) | Master: system1-creative-pre-test Master v1.0 (settled 2026-12-20), Drive Doc ID recorded with the build after upload | Master template of record: Framework Study Master v1.4.
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the pre-test record and launch decision for one creative piece in one version specified at F3. The Master limits the framework to that scope. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as observation, check, and evidence gathering steps. There is no other addition layer in this skill.
 
@@ -34,14 +35,14 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **System1 Creative Pre-Test** (`system1-creative-pre-test`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Record a pre-test and launch decision for one finished ad in one version, after System1 Group's emotion-based testing. Use when test results exist or are planned and you must...):
+Before producing any final recommendation, diagnosis, or commitment with **System1 Creative Pre-Test** (`system1-test-your-ad`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Record a pre-test and launch decision for one finished ad in one version, after System1 Group's emotion-based testing. Use when test results exist or are planned and you must...):
 
 1. **Verified creative brief, target audience, and single business objective**: Approved communication objective, target buyer definition, and planned media placement/format (current campaign).
 2. **Historical creative or brand-lift benchmark data**: Category or account norm scores, past test-to-market validity records, and baseline brand/conversion metrics (dated within 12 months).
 3. **Test stimuli and sample-size feasibility**: Finished or rough test assets, realistic respondent recruitment pool, and budget/timeline for fielding (current cycle).
 4. **Measurement validity and decision-threshold rules**: Pre-agreed pass/fail score cutoffs and documented evidence that the chosen test metric correlates with in-market sales or lift (current cycle).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (campaign-brief lock, category/account norm lookup, sample-size/budget feasibility check, and pass/fail cutoff agreement). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
@@ -74,7 +75,7 @@ Each item is answered yes or no against the finished output. Any "no" holds the 
 
 ## F5 Exclusions (named; from the Master, section 13.3)
 
-- system1-creative-pre-test Fluent Devices and the distinctive asset disciplines (Distinctive Asset Grid / Distinctive Brand Assets, separate disciplines not currently in the library Drive library / 未収録): separate lines; their questions are not answered here, and no device or asset result is imported as a pre-test state.
+- system1-test-your-ad Fluent Devices and the distinctive asset disciplines (Distinctive Asset Grid / Distinctive Brand Assets, separate disciplines not currently in the library Drive library / 未収録): separate lines; their questions are not answered here, and no device or asset result is imported as a pre-test state.
 - Test Your Brand and brand tracking: a different System1 platform and stage; its brand Star translation is not used for a creative piece.
 - Computing, estimating, or reconstructing a Star Rating, Spike Rating, or Fluency Rating, and converting an AI screening range into one.
 - Rational message testing and purchase intention questions as the basis of a state: the method measures feeling.
@@ -111,7 +112,7 @@ The skill produces only the output specified at F3, in the reader layers of F8. 
 - D20. Uneven craftsmanship across the 3 cases (one output weaker or hedged).
 - D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
 
-Line specific notes on the sweep for this framework: D9 binds hardest on system1-creative-pre-test device verdicts, Test Your Brand material, and any computed score (F5); D10 and D11 bind on the seven section 2S fields with their per-state evidence records; D17 binds on any launch declared without a showing; D19 binds on audience evidence: a state exists only where the case sheet supplies a showing of that version, otherwise Not measured.
+Line specific notes on the sweep for this framework: D9 binds hardest on system1-test-your-ad device verdicts, Test Your Brand material, and any computed score (F5); D10 and D11 bind on the seven section 2S fields with their per-state evidence records; D17 binds on any launch declared without a showing; D19 binds on audience evidence: a state exists only where the case sheet supplies a showing of that version, otherwise Not measured.
 
 ## F8 Reader layers (fixed shape; Master section 16)
 
@@ -162,7 +163,7 @@ V Creative version; A Audience showing; E Emotion state; J Emotional journey; B 
 
 ## Changelog
 
-- v0.1.0 (2026-12-20): first compiled skill for system1-creative-pre-test, built fresh against Master v1.0 (settled 2026-12-20). F3 spliced programmatically from the Master's section 2S block and re verified by extraction comparison; F4 is CPT-CK1 to CK6 verbatim from Master section 13.1.
+- v0.1.0 (2026-12-20): first compiled skill for system1-test-your-ad, built fresh against Master v1.0 (settled 2026-12-20). F3 spliced programmatically from the Master's section 2S block and re verified by extraction comparison; F4 is CPT-CK1 to CK6 verbatim from Master section 13.1.
 
 Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order. No other content is changed.
 
@@ -185,7 +186,7 @@ Aligned the title version (previously stale v0.1.0) to v0.1.4, removed broken cr
 ## Terminal output: Dual-Mode Output (Markdown default + optional PNG visual card) / 最終出力：デュアルモード出力（Markdown標準＋任意PNGカード）
 
 **DUAL-MODE OUTPUT RULE (完了条件・デュアルモード出力ルール / UX-LIB-01):**
-A run of `system1-creative-pre-test` operates in **Dual-Mode Output**:
+A run of `system1-test-your-ad` operates in **Dual-Mode Output**:
 1. **Default Mode (Multi-Stage Chains & Text-Only Runtimes):** Deliver a clean, copy-pasteable Japanese Markdown executive memo and structured table ready for corporate ringi (稟議), chat/email alignment, or slide drafting. A text-only runtime completes cleanly in Default Mode and never aborts for lack of image rendering.
 2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the brand palette (else neutral greys) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
 

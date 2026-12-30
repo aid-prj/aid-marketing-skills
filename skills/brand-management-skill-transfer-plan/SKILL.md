@@ -1,6 +1,7 @@
 ---
-name: brand-management-skill-transfer-plan
-legacy_id: brand-management-skill-transfer-plan
+name: brand-management-insourcing-plan
+legacy_id: SK-MO-006
+aliases: ["brand-management-skill-transfer-plan"]
 version: "1.1.1"
 description: "Structures a phased capability-transfer plan so an in-house corporate team transitions from external-partner dependence to owning and operating brand definition (Brand Holotype Model) and activity blueprints autonomously in Japanese Markdown. Use when an in-house team wants to take brand work back from outside partners."
 ---
@@ -16,11 +17,11 @@ description: "Structures a phased capability-transfer plan so an in-house corpor
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
 - **Skill**: Brand Management Skill Transfer Plan (ブランドマネジメント内製化・スキル移管計画)
-- **Canonical slug**: `brand-management-skill-transfer-plan`
+- **Canonical slug**: `brand-management-insourcing-plan`
 - **Version**: `1.1.0`
 - **Chain home**: C14: Marketing Organization, Brand Management System and Leader Advisory (Stage 5b)
 - **Target user**: Japanese in-house marketing heads, brand managers, and teams moving from external consulting/agency reliance to self-sufficient brand operation.
@@ -34,14 +35,14 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 ## Required Evidence Inputs
 
-Before locking any final formal recommendation, executive approval, or policy commitment with **Brand Management Skill Transfer Plan (ブランドマネジメント内製化・スキル移管計画)** (`brand-management-skill-transfer-plan`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date**:
+Before locking any final formal recommendation, executive approval, or policy commitment with **Brand Management Skill Transfer Plan (ブランドマネジメント内製化・スキル移管計画)** (`brand-management-insourcing-plan`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date**:
 
 1. **現行の外部委託・伴走範囲と契約期限**: 代理店・外部パートナーが担っている業務一覧、月額費用、契約更新・終了予定日（最新）。
-2. **内製化対象メンバーの育成計画（Stage 5成果物）**: `marketer-development-plan` の対象者・現状スキル・稼働余力（最新版）。
+2. **内製化対象メンバーの育成計画（Stage 5成果物）**: `in-house-marketer-development-plan` の対象者・現状スキル・稼働余力（最新版）。
 3. **過去に外部依存が固定化した要因**: 成果物だけ納品されて思考プロセスが残らなかった等の具体事象。
 4. **卒業判定の承認者と目標時期**: 外部支援を縮小・終了する判断権者と目標四半期。
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any formal commitment to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any formal commitment to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Two-tier gate (Final Commitment vs. Working Draft):** If any required evidence input above is missing, unverified, or stale beyond its recency window, emit `HOLD: Research Required` as the formal decision disposition and list the exact missing inputs plus concrete 1-2 week verification checks (現行外部委託の業務棚卸し・契約更新日確認、内製担当候補との引き継ぎ可能時間の合意). Never fabricate facts or ship an unverified final approval. At the same time, when the user supplies partial context or chooses `「わからない・未調査（仮置きで進む）」`, immediately deliver a Turn-1 provisional working draft tagged `【仮値・本人感覚】` + `仮置き前提台帳` so the marketer has a usable discussion artifact while keeping formal sign-off explicitly `HOLD: Research Required` until verified.
 
 ## F3 MANDATORY OUTPUT RULES
@@ -73,22 +74,22 @@ Produce the following 5 copy-pasteable Japanese Markdown sections:
    - Brand Holotype Model の更新、知覚変化フローの設計、ブリーフ作成、四半期レビューの4業務について「社内だけで回せる状態」の具体確認項目を明記。
 4. **移管失敗を防ぐリスク対策＆引き継ぎ資産リスト**:
    - よくある挫折パターン（日常業務に押されて逆戻り、ブラックボックス化した資料だけ残る、担当異動で消滅）への予防策と、外部から受け取るべき編集可能ファイル・判断根拠メモ一覧。
-5. **仮置き前提台帳（Assumption Ledger）＆次工程ハンドオフ**: `capability-curriculum-design`・`agency-upstream-capability-curriculum`・`boss-agreement-kit` への引き継ぎブロック。
+5. **仮置き前提台帳（Assumption Ledger）＆次工程ハンドオフ**: `marketing-training-curriculum-design`・`agency-briefing-and-proposal-review-training`・`internal-approval-proposal` への引き継ぎブロック。
 
 ### 3. Inbound and Outbound Handoff Contracts
-- **Inbound from**: `brand-management-role-and-process-design`, `marketer-development-plan`, `brand-holotype`, `agency-upstream-capability-curriculum`
-- **Outbound to**: `capability-curriculum-design`, `agency-upstream-capability-curriculum`, `brief-response-proposal-practice`, `boss-agreement-kit`
-- **Revision loop stop rule**: Limit revision loops with `agency-upstream-capability-curriculum` to at most 2 passes; if unresolved after 2 passes, escalate to the human decision-maker and lock the open points in the Assumption Ledger.
+- **Inbound from**: `brand-management-roles-and-annual-plan`, `in-house-marketer-development-plan`, `brand-holotype-model`, `agency-briefing-and-proposal-review-training`
+- **Outbound to**: `marketing-training-curriculum-design`, `agency-briefing-and-proposal-review-training`, `marketing-brief-and-proposal-review-practice`, `internal-approval-proposal`
+- **Revision loop stop rule**: Limit revision loops with `agency-briefing-and-proposal-review-training` to at most 2 passes; if unresolved after 2 passes, escalate to the human decision-maker and lock the open points in the Assumption Ledger.
 - Every outbound handoff block must specify: (1) carried-forward confirmed facts, (2) open provisional assumptions from the Assumption Ledger, and (3) the exact next decision or artifact requested from the downstream skill.
 
-- **標準ハンドオフ契約ブロック（必須5項目）**: 出力末尾の次工程ハンドオフには必ず (1) **判定トークン**（`合格` / `要修正` / `保留` / `HOLD: Research Required`）、(2) **確認済み事実（出典・時点付き）**、(3) **未確認の仮置き項目（確認担当・期限）**、(4) **次工程ルートと条件付きスキップ条件**（社内研修で補強する場合は C15 `capability-curriculum-design` / `agency-upstream-capability-curriculum` へ、最終合意とレビュー日登録は Stage 6 `boss-agreement-kit` -> `decision-journal-and-kill-criteria` へ渡す。）、(5) **差し戻しループ上限**（移管スケジュール調整は最大2回まで。卒業基準未達が続く場合は人間オーナーが契約延長かスコープ縮小かを判断する。）を明記する。
+- **標準ハンドオフ契約ブロック（必須5項目）**: 出力末尾の次工程ハンドオフには必ず (1) **判定トークン**（`合格` / `要修正` / `保留` / `HOLD: Research Required`）、(2) **確認済み事実（出典・時点付き）**、(3) **未確認の仮置き項目（確認担当・期限）**、(4) **次工程ルートと条件付きスキップ条件**（社内研修で補強する場合は C15 `marketing-training-curriculum-design` / `agency-briefing-and-proposal-review-training` へ、最終合意とレビュー日登録は Stage 6 `internal-approval-proposal` -> `decision-journal-and-kill-criteria` へ渡す。）、(5) **差し戻しループ上限**（移管スケジュール調整は最大2回まで。卒業基準未達が続く場合は人間オーナーが契約延長かスコープ縮小かを判断する。）を明記する。
 
 ### 4. Optional Collapsible Metadata Footer
 Place internal status tags only inside an optional collapsed block at the end of the deliverable:
 ```markdown
 <details>
 <summary>運用メタデータ（任意・社内管理用）</summary>
-- skill: brand-management-skill-transfer-plan
+- skill: brand-management-insourcing-plan
 - version: 1.1.0
 - mode: markdown_default
 - human_gate_required: true
@@ -133,7 +134,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 - Never reference specific consulting agencies, personal names, AI model names, or SaaS vendors in templates or examples.
 
 ## F12 Custody
-- Owned within `aid-prj/aid-marketing-skills` under `skills/brand-management-skill-transfer-plan/SKILL.md`.
+- Owned within `aid-prj/aid-marketing-skills` under `skills/brand-management-insourcing-plan/SKILL.md`.
 - All changes require passing `aid_doc_check.py` v2.0 (exit 0) and maintaining `LEGACY_ID_MAP.csv` sync with zero duplicates.
 
 ## Procedure

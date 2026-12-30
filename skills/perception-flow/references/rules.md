@@ -5,12 +5,12 @@
 
 ## F1 Header block
 
-- FW ID: perception-flow
+- FW ID: perception-flow-model
 - Framework name: Perception Flow® Model （パーセプションフロー・モデル)
 - Author credit: 音部大輔 (Daisuke Otobe), Coup Marketing Company
 - Skill version: 0.3.7 (2026-12-30, run-specific theme). Previous: 0.2.24 (2026-12-29; both sequence coverage alternatives require a designed-stage hit; template v1.4 unchanged). Previous: 0.2.23 (2026-12-29; 4-state rubric, calibrated per-box floors, sequence coverage, panel schema v2 with moves_when; template v1.4 unchanged). Previous: 0.2.22 (2026-12-29; do not use a fix count as the main proof; show the discovery the reader made because of the order of asking; pass bar stays at least 8 of 10; template v1.4 unchanged). Previous: 0.2.21 (2026-12-29; one box starts one transition and is not required to prove a result always happens; writing pattern for each skeptic type; shorten wording rather than drop a final 。; judging follows the locked next perception, including its hedges; pass bar stays at least 8 of 10; template v1.4 unchanged). Previous: 0.2.20 (2026-12-29; fixed reader panel and judging rubric for the read-aloud test, shared by the maker pretest and the non-maker review; template v1.4 unchanged). Previous: 0.2.19 (2026-12-29; stimulus anatomy: visible before state, in-box outcome signal, self-contained referents, cross-industry recognition, and the shareable thing itself at later stages; template v1.4 unchanged). Previous: 0.2.18 (2026-12-29; stimuli are the concrete thing the reader meets, gated by the ten-persona read-aloud test; template v1.4 unchanged). Previous: 0.2.17 (2026-12-28; carried the self-contained Design Specification block into SKILL.md with former palette and structural color roles (superseded), Sheet Legibility Gate Sheet Legibility Gate, aid_design_standards v1.2 reference, and terminal PNG image gate reference; template v1.4 unchanged). Previous: 0.2.12 (2026-12-28; named Step 9, Reality check, added after the flow is drafted and its sheet drawn and before any downstream step consumes the flow; template v1.4 unchanged). Previous: 0.2.11 (2026-12-28; heading correction in template-spec.md from v1.3 to v1.4, no other change; template v1.4 unchanged). Earlier: 0.2.10 (2026-12-27 20:23 JST; owner correction: reduced top-right 枠外 box font size to Sheet Legibility Gate A4 floor - field values 8.5 pt, sub-labels 7.0 pt - shrinking 枠外 box from 524 x 103 pt to 468 x 90.5 pt; template v1.4; all 8 枠外 fields and 59 sheet fields preserved)
 - Master: perception-flow Master v1.2 (reader-order patch, 2026-12-20; local file master-v120.md in this line's work folder; on Master v1.1, rebuilt 2026-12-20, local file master-v110.md). The v1.0 Master of record stands at Doc ID 1UxQMWkN2DM23UTaN74t9fXw34Ft_occtPyY2l9U0Lf8; v1.1 and v1.2 are local at the time of this build.
-- Job of this skill: take one brand, a defined target, and one marketing objective, and produce its perception-flow plan in the output specification of F3: the objective in marketing-role units, the eight state records 1 to 8, the seven stimulus records ① to ⑦, the terminal State 8 advocacy contract, and the claim trail, followed by the reader layers of F8.
+- Job of this skill: take one brand, a defined target, and one marketing objective, and produce its perception-flow-model plan in the output specification of F3: the objective in marketing-role units, the eight state records 1 to 8, the seven stimulus records ① to ⑦, the terminal State 8 advocacy contract, and the claim trail, followed by the reader layers of F8.
 - Locked sheet: `template/perception-flow-sheet.html`, template v1.5 (Perception Flow Model v5.0 verified, book pp. 166-167, 177-178), specified in `template-spec.md`. Its use is fixed in Section T.
 
 ## COMPLETION CONDITION (read this first)
@@ -301,7 +301,7 @@ EL1 objectives and scope （目的）; EL2 behavior/action （行動）; EL3 per
 
 ## Step 9. Reality check (named step, added in v0.2.12, 2026-12-28)
 
-**Where it sits.** After the flow is drafted and its locked sheet is drawn (Procedure steps 1 to 8), and before any downstream step consumes the flow. Downstream steps include Stage 3 of the Brand-to-Copy Chain (`tagline`, this skill), which reads stimulus ① and the benefit proposal, and any plan, content or copy step that takes the state or stimulus records. No downstream step consumes a Perception Flow whose reality check record is missing.
+**Where it sits.** After the flow is drafted and its locked sheet is drawn (Procedure steps 1 to 8), and before any downstream step consumes the flow. Downstream steps include Stage 3 of the Brand-to-Copy Chain (`brand-tagline-development`, this skill), which reads stimulus ① and the benefit proposal, and any plan, content or copy step that takes the state or stimulus records. No downstream step consumes a Perception Flow whose reality check record is missing.
 
 **Why it is here.** Owner's standing conditional, 2026-12-28: "if it works and we get a better result, put it into the skill and chain." The first run (the library Perception Flow reality check, 2026-12-28) worked: 17 claims were extracted verbatim from the library's own Perception Flow run, and the check independently reproduced the flow's own weakest seam. Observed behaviour covered the front end (State 1 friction, State 3 doubts) and stopped at the flow's middle (the three-way comparison, the dry run, judging output against the deliverable it replaces), which stayed assumption throughout. The non-maker check of that run counted 2 claims fully confirmed, 4 partly confirmed, 11 with no signal found and 0 contradicted, and recommended folding the check in with the six changes below. Changes 1 to 3 are conditions: without them the check does not enter the skill, because a gate whose counts flatter is worse than no gate.
 
@@ -373,7 +373,7 @@ The step is complete when the reality check record exists, every part has one ve
 - **Exit save (`pfm-lock.md`):** Save the locked Perception Flow Model sheet to `pfm-lock.md` in the user's persistent workspace, project knowledge, project files, shared drive, or agent memory.
 - **Load -> Detect Delta -> Versioned Update:** Before writing, load the existing `pfm-lock.md` when present. When new relevant input arrives, detect the delta against the loaded `pfm-lock.md`, write or propose a dated versioned update stating what changed, why, and the effective date, and preserve prior decision history rather than silently overwriting.
 
-Upstream-change cascade rule: when `pfm-lock.md` changes, show the user the existing dependent canonical outputs (`content-type-optimizer`, `monthly-marketing-calendar`, and `social-execution-packet-spec`), ask which ones to cascade-update now, apply dated versioned updates to approved docs, and mark every deferred dependent doc `STALE (upstream pfm-lock.md changed YYYY-MM-DD)`.
+Upstream-change cascade rule: when `pfm-lock.md` changes, show the user the existing dependent canonical outputs (`content-type-optimizer`, `monthly-marketing-calendar`, and `social-content-production-brief`), ask which ones to cascade-update now, apply dated versioned updates to approved docs, and mark every deferred dependent doc `STALE (upstream pfm-lock.md changed YYYY-MM-DD)`.
 
 ## Solo-Owner Minimum Intake（最小入力・個人事業主向け）
 [Local] 個人事業主や小規模店舗から「SNSや広告を出しても来店につながらない」といった口頭相談を受けた場合、8段階の設計に入る前に次の4点だけを短い1往復で集める。欠けている項目は「未確認（not supplied）」と明記して進める：
@@ -397,7 +397,7 @@ Bumped title and header to v0.2.4, removed dead cross-reference to a missing met
 These modes cover the memo and any additional summary only. Each framework used still requires its filled picture inline. Text completion applies only to the memo. Continue urgent work even if image delivery remains open.
 
 **DUAL-MODE OUTPUT RULE (完了条件・デュアルモード出力ルール / UX-LIB-01):**
-A run of `perception-flow` operates in **Dual-Mode Output**:
+A run of `perception-flow-model` operates in **Dual-Mode Output**:
 1. **Default Mode (Multi-Stage Chains & Text-Only Runtimes):** Deliver a clean, copy-pasteable Japanese Markdown executive memo and structured table ready for corporate ringi (稟議), chat/email alignment, or slide drafting. A text-only runtime completes cleanly in Default Mode and never aborts for lack of image rendering.
 2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the brand palette (else neutral greys) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
 
@@ -435,7 +435,7 @@ Full bibliographic entry and page map live in [sources.md](sources.md).
 ### 2. Elevator Model and target exclusion (book pp. 172-174)
 - **Objective:** Protect brand meaning and marketing return on investment by designing backward from Attachment (【愛着】) rather than maximizing raw upper-stage inflow.
 - Every v5.0 flow must record `target_exclusion`: an explicit statement of **who to avoid acquiring** at upper stages because they are likely to be dissatisfied after purchase and damage brand meaning through negative experience or word of mouth.
-- For detailed design of States 5 to 7 using the three mechanisms of emotional satisfaction (between-people framing, slight-exceed expectation calibration, and input-output gap), see `satisfaction-and-expectation-design` (book pp. 235-240).
+- For detailed design of States 5 to 7 using the three mechanisms of emotional satisfaction (between-people framing, slight-exceed expectation calibration, and input-output gap), see `perception-flow-model-customer-satisfaction` (book pp. 235-240).
 
 ### 3. Two-pass build order: Step 2 anchors then Step 3 bridges (book pp. 251-269)
 - **Objective:** Anchor the flow in real consumer research before bridging intermediate states logically, preventing marketer-convenient fiction.
@@ -462,7 +462,7 @@ Full bibliographic entry and page map live in [sources.md](sources.md).
   2. `stimulus_quality`: completion quality of the stimulus itself (creative or product performance);
   3. `stimulus_volume_reach`: delivery volume, frequency, or reach of the stimulus (media weight, distribution / 配荷率).
 - **Objective roll-up (book p. 284):** Confirm logically that meeting all seven stage KPIs implies meeting the top-right project objective.
-- **"Do not build a plane that does not fly" check (book pp. 287-288):** Review the completed sheet critically from the top of the frame assuming something is wrong. Confirm: (a) if the plan fails, the KPIs can diagnose *which* stage failed; (b) the KPIs can spot further upside opportunities; (c) the KPIs can detect competitor counter-moves early (see `competitive-perception-flow-wargame`, book pp. 223-228); and (d) third-party review and formal executive approval are recorded. For pre-launch, in-flight, and post-launch verification, see `perception-flow-three-stage-verification` (book pp. 307-321).
+- **"Do not build a plane that does not fly" check (book pp. 287-288):** Review the completed sheet critically from the top of the frame assuming something is wrong. Confirm: (a) if the plan fails, the KPIs can diagnose *which* stage failed; (b) the KPIs can spot further upside opportunities; (c) the KPIs can detect competitor counter-moves early (see `perception-flow-model-competitive-wargaming`, book pp. 223-228); and (d) third-party review and formal executive approval are recorded. For pre-launch, in-flight, and post-launch verification, see `perception-flow-model-three-stage-verification` (book pp. 307-321).
 
 ### 7. Media selection: 50-touchpoint catalog and "symphony, not unison" (book pp. 297-298)
 - **Objective:** Select the best touchpoint for each stage's specific perception shift across the full `paid` / `owned` / `earned` / `その他` grid rather than defaulting to ad channels or repeating one uniform message everywhere.

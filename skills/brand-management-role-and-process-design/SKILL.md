@@ -1,6 +1,7 @@
 ---
-name: brand-management-role-and-process-design
-legacy_id: brand-management-role-and-process-design
+name: brand-management-roles-and-annual-plan
+legacy_id: SK-MO-003
+aliases: ["brand-management-role-and-process-design"]
 version: "1.2.1"
 description: "Defines the in-house Brand Manager role charter, annual brand planning and review cycle, ownership of brand definition (Brand Holotype Model) and activity blueprint, and personnel handover continuity rules in copy-pasteable Japanese Markdown. Use when defining the brand manager role or its yearly planning cycle."
 ---
@@ -16,11 +17,11 @@ description: "Defines the in-house Brand Manager role charter, annual brand plan
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
 - **Skill**: Brand Management Role and Process Design (ブランドマネジメント役割・年間運用プロセス設計)
-- **Canonical slug**: `brand-management-role-and-process-design`
+- **Canonical slug**: `brand-management-roles-and-annual-plan`
 - **Version**: `1.1.0`
 - **Chain home**: C14: Marketing Organization, Brand Management System and Leader Advisory (Stage 3)
 - **Target user**: Japanese in-house marketing heads, brand managers, and companies introducing formal brand management for the first time.
@@ -34,14 +35,14 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 ## Required Evidence Inputs
 
-Before locking any final formal recommendation, executive approval, or policy commitment with **Brand Management Role and Process Design (ブランドマネジメント役割・年間運用プロセス設計)** (`brand-management-role-and-process-design`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date**:
+Before locking any final formal recommendation, executive approval, or policy commitment with **Brand Management Role and Process Design (ブランドマネジメント役割・年間運用プロセス設計)** (`brand-management-roles-and-annual-plan`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date**:
 
 1. **合意済み組織運営モデル（Stage 2成果物）**: マーケティング組織の役割・予算区分・他部門接点（最新版）。
 2. **現行のブランド関連業務と年次サイクル**: 事業計画・予算策定・新商品承認・広報発表の年間スケジュール（当期）。
 3. **過去の異動・引き継ぎによるブランド断絶事例**: 3年ローテーション等で方針がリセットされた具体事象（判明範囲で明記）。
 4. **ブランド責任者候補の稼働余力**: 専任か兼務か、月間でブランド管理に割ける現実時間。
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any formal commitment to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any formal commitment to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Two-tier gate (Final Commitment vs. Working Draft):** If any required evidence input above is missing, unverified, or stale beyond its recency window, emit `HOLD: Research Required` as the formal decision disposition and list the exact missing inputs plus concrete 1-2 week verification checks (年次事業計画・予算会議カレンダーの確認、過去のブランド方針変更履歴の棚卸し). Never fabricate facts or ship an unverified final approval. At the same time, when the user supplies partial context or chooses `「わからない・未調査（仮置きで進む）」`, immediately deliver a Turn-1 provisional working draft tagged `【仮値・本人感覚】` + `仮置き前提台帳` so the marketer has a usable discussion artifact while keeping formal sign-off explicitly `HOLD: Research Required` until verified.
 
 ## F3 MANDATORY OUTPUT RULES
@@ -74,21 +75,21 @@ Produce the following 5 copy-pasteable Japanese Markdown sections:
    - 表形式（時期／フェーズ：市場・顧客振り返り -> ブランド定義点検 -> 年間戦略・予算編成 -> 四半期実行レビュー -> 年度総括／必須アウトプット／決裁者）。
 4. **異動・引き継ぎ継続ルール（判断履歴の保全）**:
    - 人事異動でブランドが毎回リセットされる事態を防ぐ「ブランド意思決定履歴ログ（何を・なぜ採択／却下したか）」の記録フォーマットと、着任後30日のオンボーディング手順。
-5. **仮置き前提台帳（Assumption Ledger）＆次工程ハンドオフ**: `brand-holotype`・`perception-flow`・`marketer-development-plan`・`decision-journal-and-kill-criteria` への引き継ぎブロック。
+5. **仮置き前提台帳（Assumption Ledger）＆次工程ハンドオフ**: `brand-holotype-model`・`perception-flow-model`・`in-house-marketer-development-plan`・`decision-journal-and-kill-criteria` への引き継ぎブロック。
 
 ### 3. Inbound and Outbound Handoff Contracts
-- **Inbound from**: `marketing-organization-operating-model-design`, `marketing-capability-maturity-assessment`, `brand-holotype`
-- **Outbound to**: `brand-holotype`, `perception-flow`, `marketing-leader-advisory-brief`, `marketer-development-plan`, `decision-journal-and-kill-criteria`, `brand-management-skill-transfer-plan`
+- **Inbound from**: `marketing-team-operating-model`, `marketing-team-maturity-assessment`, `brand-holotype-model`
+- **Outbound to**: `brand-holotype-model`, `perception-flow-model`, `marketing-leader-decision-brief`, `in-house-marketer-development-plan`, `decision-journal-and-kill-criteria`, `brand-management-insourcing-plan`
 - Every outbound handoff block must specify: (1) carried-forward confirmed facts, (2) open provisional assumptions from the Assumption Ledger, and (3) the exact next decision or artifact requested from the downstream skill.
 
-- **標準ハンドオフ契約ブロック（必須5項目）**: 出力末尾の次工程ハンドオフには必ず (1) **判定トークン**（`合格` / `要修正` / `保留` / `HOLD: Research Required`）、(2) **確認済み事実（出典・時点付き）**、(3) **未確認の仮置き項目（確認担当・期限）**、(4) **次工程ルートと条件付きスキップ条件**（ブランド管理プロセス確定後、リーダー意思決定支援の `marketing-leader-advisory-brief`（Stage 4）または育成計画の `marketer-development-plan`（Stage 5）へ渡す。）、(5) **差し戻しループ上限**（年次サイクルと承認権限の調整は最大2回まで。全社規程変更を伴う項目は人間オーナー（経営企画・役員）へエスカレーションする。）を明記する。
+- **標準ハンドオフ契約ブロック（必須5項目）**: 出力末尾の次工程ハンドオフには必ず (1) **判定トークン**（`合格` / `要修正` / `保留` / `HOLD: Research Required`）、(2) **確認済み事実（出典・時点付き）**、(3) **未確認の仮置き項目（確認担当・期限）**、(4) **次工程ルートと条件付きスキップ条件**（ブランド管理プロセス確定後、リーダー意思決定支援の `marketing-leader-decision-brief`（Stage 4）または育成計画の `in-house-marketer-development-plan`（Stage 5）へ渡す。）、(5) **差し戻しループ上限**（年次サイクルと承認権限の調整は最大2回まで。全社規程変更を伴う項目は人間オーナー（経営企画・役員）へエスカレーションする。）を明記する。
 
 ### 4. Optional Collapsible Metadata Footer
 Place internal status tags only inside an optional collapsed block at the end of the deliverable:
 ```markdown
 <details>
 <summary>運用メタデータ（任意・社内管理用）</summary>
-- skill: brand-management-role-and-process-design
+- skill: brand-management-roles-and-annual-plan
 - version: 1.1.0
 - mode: markdown_default
 - human_gate_required: true
@@ -104,7 +105,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 6. Does the output work completely as copy-pasteable Japanese Markdown without requiring PNG or external rendering?
 
 ## F5 Exclusions
-- Does not draft external brand positioning itself (route to brand-holotype).
+- Does not draft external brand positioning itself (route to brand-holotype-model).
 - Does not replace statutory financial budgeting systems.
 
 ## F6 No additions rule
@@ -133,7 +134,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 - Never reference specific consulting agencies, personal names, AI model names, or SaaS vendors in templates or examples.
 
 ## F12 Custody
-- Owned within `aid-prj/aid-marketing-skills` under `skills/brand-management-role-and-process-design/SKILL.md`.
+- Owned within `aid-prj/aid-marketing-skills` under `skills/brand-management-roles-and-annual-plan/SKILL.md`.
 - All changes require passing `aid_doc_check.py` v2.0 (exit 0) and maintaining `LEGACY_ID_MAP.csv` sync with zero duplicates.
 
 ## Procedure
@@ -158,7 +159,7 @@ Before an extension decision, read [references/extension-memory-compounding.md](
 The annual review checklist is in [references/annual-dynamic-equilibrium-review.md](references/annual-dynamic-equilibrium-review.md). Read it before the annual brand review.
 
 ## Changelog
-- **1.2.0 (2026-12-29)**: Objective: keep target and benefit stable while 4P is renewed. Added the annual dynamic equilibrium review with the three causes of early decline and the name-only renewal screen. Source: 音部大輔『ブランディングの文法 意味と市場の創造』（宣伝会議, 2026）, pp. 118-124, 195, 230-234. Added the profit structure and memory compounding of brand extensions; continuity is checked through brand-holotype T5.4. Source: same book, pp. 80-85.
+- **1.2.0 (2026-12-29)**: Objective: keep target and benefit stable while 4P is renewed. Added the annual dynamic equilibrium review with the three causes of early decline and the name-only renewal screen. Source: 音部大輔『ブランディングの文法 意味と市場の創造』（宣伝会議, 2026）, pp. 118-124, 195, 230-234. Added the profit structure and memory compounding of brand extensions; continuity is checked through brand-holotype-model T5.4. Source: same book, pp. 80-85.
 - **1.1.0 (2026-12-29)**: v4 quality-bar upgrade (targeting >= 27/30, floor >= 4/5, primary `試す`): added Turn-1 Direct-Run / Provisional Draft intake bypass, 2-layer 1-screen plain-Japanese executive/ringi top view (600-750 chars with Yes/No ask, 2-line pre-alignment memo, anticipated objection + counter, and stop-doing trade-off) + on-demand working record (`詳細記録を表示`), domain-tailored two-tier `## Required Evidence Inputs` + `HOLD: Research Required` gate reconciled with Provisional Estimate Mode, deterministic 5-field handoff contract with max-2-pass loop cap, Japanese enterprise friction anchor, and full version header sync.
 - **1.0.1 (2026-12-28)**: synced intra-Wave-6 F3.3 Inbound/Outbound handoffs so each pair is recorded on both sides (W6-V2-002).
 - **1.0.0 (2026-12-28)**: Initial v1.0.0 release with full F1-F12 structure, Day-1 V4 UX guardrails (3-4 question pacing, Provisional Estimate Mode + Assumption Ledger, plain-Japanese corporate headings, Dual-Mode Markdown default + optional PNG), and strict model/tool/agency neutrality.

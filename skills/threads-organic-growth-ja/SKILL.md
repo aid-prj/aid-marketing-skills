@@ -1,5 +1,6 @@
 ---
-name: threads-organic-growth-ja
+name: threads-content-planning-ja
+aliases: ["threads-organic-growth-ja"]
 version: "1.1.1"
 description: "Plans and checks organic Japanese Threads posts and weekly slot plans. Use when planning Threads posts or a weekly Threads plan. Covers carousels, link-free multi-part threads, replies, one topic tag, and a format triage that rejects verbatim cross-posts and bare link drops. Holds if required inputs are missing. Drafts only."
 ---
@@ -15,7 +16,7 @@ description: "Plans and checks organic Japanese Threads posts and weekly slot pl
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Objective and Test (STAC)
 
@@ -38,7 +39,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 3. **Heath & Heath SUCCESs Receipt-Concreteness Gate**: Verify every multi-part thread or carousel carries 1 concrete receipt from the Evidence Store. PASS: >= 1 dated, specific receipt/number from the supplied Evidence Store per post and 0 verbatim cross-posts from X/Note; FAIL: abstract tips with 0 Evidence Store receipt or verbatim cross-post detected. Library operating threshold (not from Heath & Heath): the >= 1 receipt rule is a library evidence rule, not a count stated by Heath & Heath.
 
 ## Required Evidence Inputs
-Before any draft output, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-research-readiness-gate`):
+Before any draft output, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-evidence-check`):
 1. **Brand Voice & House Style (required):** the brand's `self_reference_policy` (gate 5), register, sentence endings, punctuation policy, emoji and symbol policy, hashtag policy, banned words, and any brand-level overrides (for example a ban on all emoji or exclamation marks), with the source document and date. A brand-level override is applied as written and is never relaxed by this skill. If missing or unconfirmed, stop.
 2. **Target Audience Cohort (required):** who reads the account on Threads, described by the traits that change format, tone, and emoji reading (for example role, age band, language, and session habits), with the source and date. If missing or unconfirmed, stop.
 3. **Cadence Slots (required):** the brand's own weekly slot plan inputs: posting days, posts per day, minimum spacing between posts from the same account, daily time for manual outbound replies, author reply window, humor slot share, and controlled-test frequency. This skill sets no fixed cadence; it only checks the supplied plan against platform spacing behavior and account hygiene. If missing or unconfirmed, stop.
@@ -57,7 +58,7 @@ Before any draft output, verify that all required inputs are supplied, specific,
 If input 1 (Brand Voice & House Style), input 2 (Target Audience Cohort), input 3 (Cadence Slots), input 4 (Conversion Destination), input 5 (Topic Tag List), input 6 (Evidence Store), or input 11 (Series Receipt Ledger) is missing or unconfirmed, stop immediately and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. Never invent brand voice rules, audience traits, cadence, receipts, numbers, or evidence.
 
 ## Procedure
-1. Collect the Required Evidence Inputs and run `decision-research-readiness-gate`. If any required input is missing or unconfirmed, return `HOLD: Research Required` and stop.
+1. Collect the Required Evidence Inputs and run `decision-evidence-check`. If any required input is missing or unconfirmed, return `HOLD: Research Required` and stop.
 2. Stage 1: lock slots and apply brand-level overrides.
 3. Stage 2: triage candidate formats with KEEP / RESHAPE / MERGE / CUT.
 4. Stage 3: build the slot plan inside the Cadence Slots, with spacing, Topic Tags, reply loops, humor share, and controlled tests.
@@ -71,23 +72,23 @@ If input 1 (Brand Voice & House Style), input 2 (Target Audience Cohort), input 
 ### Upstream Inputs
 - Requester or brand owner: Brand Voice & House Style, Target Audience Cohort, Cadence Slots, Conversion Destination, Topic Tag List, Evidence Store, and optional Candidate Formats, Source Posts From Other Feeds, Account Age, Platform Limits Record, and Brand Overlay Rules.
 - `content-type-optimizer`: may supply the format survival verdicts and conversion bridge for the brand's content program.
-- `voice-system-builder`: may supply the Brand Voice & House Style slot.
-- `decision-research-readiness-gate`: GO or `HOLD: Research Required`.
+- `brand-voice-and-writing-guide`: may supply the Brand Voice & House Style slot.
+- `decision-evidence-check`: GO or `HOLD: Research Required`.
 - Trigger: when a brand wants an organic Japanese Threads plan, a weekly Threads slot plan, or a Threads format decision.
 
 ### Downstream Handoffs
-- `social-native-post-and-caption-writing`: writes the native Japanese Threads copy for each planned slot.
-- `social-image-and-carousel-packet`: builds the visual packet for carousel cards.
-- `social-feed-skepticism-simulator-ja`: pre-publish skepticism review of Japanese Threads drafts.
-- `social-weekly-scorecard-and-resequencing-ja`: weekly review of results and slot resequencing.
-- `publishing-qa`: may confirm hygiene of the packet before any release step.
+- `social-post-and-caption-writing-ja`: writes the native Japanese Threads copy for each planned slot.
+- `social-image-and-carousel-brief`: builds the visual packet for carousel cards.
+- `social-post-skeptical-reader-test-ja`: pre-publish skepticism review of Japanese Threads drafts.
+- `x-and-note-weekly-review-ja`: weekly review of results and slot resequencing.
+- `pre-publication-check`: may confirm hygiene of the packet before any release step.
 - Brand voice review: confirms the drafts follow the Brand Voice & House Style slot and any brand overlay.
 - Owner approval: human-gate decisions stay with the owner.
 - Humor drafts: routed to the brand-safe humor and meme mechanics skill for craft and emoji gating.
 
 ## Skills Executed
-- `decision-research-readiness-gate` v1.0.0: PASS
-- `publishing-qa` v0.1.7: PASS
+- `decision-evidence-check` v1.0.0: PASS
+- `pre-publication-check` v0.1.7: PASS
 
 ## Required reading (part of this skill)
 
@@ -101,5 +102,5 @@ The files below are part of this skill, not optional background. Read each one a
 
 ### v1.1.0 (2026-12-29)
 - Operationalized Sharp/Romaniuk CEP Topic-Tag (1 specific tag, 0 hashtag spam), Cialdini Reciprocity (0 bare link drops, manual replies), and Heath SUCCESs Receipt-Concreteness (>= 1 Evidence Store receipt, 0 verbatim cross-post) gates with dedicated evals.
-- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Sharp 2010; Romaniuk 2023; Cialdini 2006; Heath & Heath 2007), and `evals/threads-organic-growth-ja/cases.yaml` + `assertions.json`.
+- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Sharp 2010; Romaniuk 2023; Cialdini 2006; Heath & Heath 2007), and `evals/threads-content-planning-ja/cases.yaml` + `assertions.json`.
 - Preserved all existing Required Evidence Inputs, Procedure, Handoff Contract, and `references/` files verbatim. Retired rules: none.

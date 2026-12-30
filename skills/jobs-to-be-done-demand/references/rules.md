@@ -2,13 +2,13 @@
 > **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
 ## Header Block (F1)
-- **FW ID**: jobs-to-be-done-demand
+- **FW ID**: jobs-to-be-done
 - **Framework Name**: Jobs to Be Done (JTBD) - demand diagnosis
 - **Author Credit (exact prescribed form)**: Christensen, Cook and Hall (2005) and Christensen, Hall, Dillon and Duncan (2016).
   - *Additional component credits*: a 2017 article on Jobs to Be Done is cited in Part A, R2. Brand Holotype Model and Perception Flow are credited to 音部大輔. The evidence rules added in v0.4.0 come from the library's v0.3.0 build and are credited to the library line by line. Master patch amendments (v1.3-patch.1, 16 December 2026) are credited to the library. FICC is not credited here (FICC is credited only for the strategy quadrant).
 - **Skill Version**: v0.9.9 (aligned with frontmatter on 2026-12-28; originally built 2026-12-20 as v0.9.4 by the library rebuild under the blind-test protocol; rebuild-once after the blind-test loss for v0.8.0; rendering changes only, items A to F in the changelog; supersedes v0.8.0; never shorter than v0.8.0; all prior content preserved; v0.9.0 Fidelity fix pass, same version, dated 2026-12-20, fixing only the Rule B verbatim-grid exception and the Rule F separately-fielded exception in the rendering rules and the F9 gate prose).
 - **Header note (2026-12-20)**: Rendering rule G (plan-ready hand-off shape) was added to this version under a decision of the library of 2026-12-20, recorded in the changelog below; no framework substance changed. Rule G was extended in this same version, on 2026-12-20, under a decision of the library of 2026-12-20, to add the intended progress signal to the hand-off; no framework substance changed, and no measurement work was added.
-- **Master Doc ID & Master Version**: `jobs-to-be-done-demand Rank 12 JTBD - additive v1.3 Working Master patch - PRIVATE - HOLD Core book` (`v1.3-patch.1`, 16 December 2026, the library).
+- **Master Doc ID & Master Version**: `jobs-to-be-done Rank 12 JTBD - additive v1.3 Working Master patch - PRIVATE - HOLD Core book` (`v1.3-patch.1`, 16 December 2026, the library).
 - **Status**: BUILT, UNTESTED. Source-backed additive Master patch (`v1.3-patch.1`) applied. Full Core three-source contract (B16, *Competing Against Luck*) remains **HOLD** (unread exact edition). Quote and source checks (G1, G2) queued. Test arms held: tester pending reliability result.
 - **Chain place**: 2 of 7 (FICC quadrant, JTBD, Levitt, Brand Holotype Model, PFM, one-page memo, then Marketer).
 - **Framework job (rule 27), one sentence**: Diagnose demand by finding the progress a customer seeks in a particular circumstance, its functional, social and emotional sides, the present hire or nonconsumption, and supported implications for switching, targeting and positioning.
@@ -60,8 +60,8 @@ Every reader-facing output produced by this skill follows the Master template se
 The following frameworks, taxonomies, terms, and moves are **explicitly excluded** by the Master and prohibited in any runtime output (including headings, tables, prose, and plain-explanation layers):
 1. **Push / Pull / Holding back** - excluded because they belong to the separate Switch/Four Forces protocol, not Christensen's checked M05/S16 passages. Replace strictly with **trigger**, **anxieties**, **inertia**, **tradeoffs**, and **actual choice sequence** (`S16 p.58, p.61`).
 2. **Source of business / Sources of business / ソースオブビジネス** - excluded from JTBD diagnosis because it imports Switch/Four Forces or category-blended framing. Replace strictly with **Present hire**, **Alternatives**, and **Non-consumption / no-hire** (`INV4`).
-3. **Switch / Four Forces protocol (Bob Moesta / Chris Spiek, jobs-to-be-done-demand)** - excluded (`Push + Pull > Habit + Anxiety` inequality, force weights/scores, `Big Hire / Little Hire`, four-forces diagrams). Master Part 1 explicitly states a separate Switch/Four Forces method stays outside this patch.
-4. **Outcome-Driven Innovation (ODI, Tony Ulwick, jobs-to-be-done-demand)** - excluded (desired-outcome statements, importance/satisfaction scores, opportunity algorithm, Ulwick job stages). Master Part 1 explicitly excludes Ulwick/ODI.
+3. **Switch / Four Forces protocol (Bob Moesta / Chris Spiek, jobs-to-be-done)** - excluded (`Push + Pull > Habit + Anxiety` inequality, force weights/scores, `Big Hire / Little Hire`, four-forces diagrams). Master Part 1 explicitly states a separate Switch/Four Forces method stays outside this patch.
+4. **Outcome-Driven Innovation (ODI, Tony Ulwick, jobs-to-be-done)** - excluded (desired-outcome statements, importance/satisfaction scores, opportunity algorithm, Ulwick job stages). Master Part 1 explicitly excludes Ulwick/ODI.
 5. **Intercom Job Story template** - excluded (`"When [situation], I want to [motivation], so I can [expected outcome]"` credited to Christensen or used as the primary formula).
 6. **Custom Direct/Related grid** - excluded (D10). Must use only the Master's **functional / social / emotional** dimensions with per-dimension evidence states (`evidenced`, `contradicted`, `unknown`).
 7. **Product features, benefits, category names, or vague filler inside job statements** - excluded (`使いやすい`, `便利`, `コスパ`, `"convenient"`, `"high quality"`, `"delicious"`, `"save time"`, `"be happy"`, or un-evidenced stock motives like `"wants to feel confident"`).
@@ -222,7 +222,7 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 The verification checklists and test definitions below are embedded directly inside this skill so a runner can execute and certify every named check from the pack alone. Per F9/F11/S5, working verification checks and results live in internal working records only and are never printed in reader-facing outputs.
 
 ### Master Section 14 Fidelity Test Pack
-NOT HELD: Master Section 14 fidelity test pack is not held in the accessible Drive/repo sources for `jobs-to-be-done-demand`. Settling source: jobs-to-be-done-demand Rank 12 JTBD  -  additive v1.3 Working Master patch  -  PRIVATE  -  HOLD Core book. Never reconstruct missing test items; hold Section 14 certification open until the settling source is supplied.
+NOT HELD: Master Section 14 fidelity test pack is not held in the accessible Drive/repo sources for `jobs-to-be-done`. Settling source: jobs-to-be-done Rank 12 JTBD  -  additive v1.3 Working Master patch  -  PRIVATE  -  HOLD Core book. Never reconstruct missing test items; hold Section 14 certification open until the settling source is supplied.
 
 ## Design Specification (Self-Contained; Certification Gate)
 

@@ -11,8 +11,8 @@ import zlib
 
 
 SKILLS = Path(__file__).resolve().parents[1] / "skills"
-VISUAL = SKILLS / "visual-template-and-token-gate" / "scripts"
-GATE = SKILLS / "dispatch-quality-gate"
+VISUAL = SKILLS / "visual-template-and-brand-style-check" / "scripts"
+GATE = SKILLS / "delegation-and-release-quality-check"
 FIXTURES = GATE / "tests" / "fixtures"
 
 

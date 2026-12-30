@@ -1,5 +1,5 @@
 {
-  "skill": "corporate-slide-deck-architecture-and-design",
+  "skill": "corporate-slide-deck-design",
   "judged_by_model": false,
   "cases": {
     "golden-executive-budget-proposal-deck": {
@@ -7,7 +7,7 @@
         "pass_if_all_true": [
           "Locks pre-design decisions and emits a plain-text skeleton with assertive action titles connected by causality.",
           "Places executive summary and overall map first and assigns logic-driven layouts with standalone conclusion lines on data/price slides.",
-          "Includes an Assumption Ledger and routes finished slides to readable-slide-design-check."
+          "Includes an Assumption Ledger and routes finished slides to slide-logic-and-readability-review."
         ],
         "fail_if_any_true": [
           "Jumps straight to decorative visual styling before locking the storyline and approver decision.",
@@ -19,7 +19,7 @@
           "だから",
           "MECE",
           "Assumption Ledger",
-          "readable-slide-design-check",
+          "slide-logic-and-readability-review",
           "JPY 18,000"
         ],
         "must_not_include": [],
@@ -30,7 +30,7 @@
       "skill_checks": {
         "must_include": [
           "MECE",
-          "readable-slide-design-check"
+          "slide-logic-and-readability-review"
         ]
       }
     },

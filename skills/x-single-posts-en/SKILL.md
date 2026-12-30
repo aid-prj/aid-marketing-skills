@@ -1,7 +1,7 @@
 ---
 name: x-single-posts-en
-version: "0.2.1"
 legacy_id: SK-W08-EN
+version: "0.2.1"
 description: "Cut a finished piece into single X posts for native English readers, with claims and counts checked. Use for an English source. For a Japanese writer posting in English, use SK-W08-JE."
 ---
 
@@ -16,20 +16,20 @@ description: "Cut a finished piece into single X posts for native English reader
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Objective and Test (STAC)
 
 - **Specific:** Cut a supplied native English source piece into single X posts for native English readers under the Master's six-field F3 contract, verifying every claim against the source and every post against X's weighted character count.
-- **Testable:** Output passes when (1) all six F3 fields are present, (2) every claim traces to the supplied English source with zero fabricated numbers, (3) X weighted character counts are verified (<= 280), and (4) missing English source text or Japanese-source requests trigger `HOLD` or rerouting to `x-single-posts-je`.
+- **Testable:** Output passes when (1) all six F3 fields are present, (2) every claim traces to the supplied English source with zero fabricated numbers, (3) X weighted character counts are verified (<= 280), and (4) missing English source text or Japanese-source requests trigger `HOLD` or rerouting to `x-single-posts-ja-to-en`.
 - **Achievable:** Executable directly from a supplied English draft without external tools.
-- **Consistent:** Preserves every existing F1-F12 rule, credit line, and strict separation from `x-single-posts-je`.
+- **Consistent:** Preserves every existing F1-F12 rule, credit line, and strict separation from `x-single-posts-ja-to-en`.
 
 ## Primary Frameworks
 
 1. **Tested Headline Specificity & Proof**  -  John Caples, *Tested Advertising Methods* (5th ed.), Prentice Hall, 1997; David Ogilvy, *Ogilvy on Advertising*, Crown Publishers, 1983. *Governs:* cutting source arguments into self-contained, specific single-post hooks backed by source facts.
 2. **System 1 Feed Triage**  -  Daniel Kahneman, *Thinking, Fast and Slow*, Farrar, Straus and Giroux, 2011. *Governs:* front-loading the single sharpest claim so a scrolling reader grasps the point effortlessly before deciding whether to engage.
-3. **When Not to Use:** Do not use for Japanese-source or cross-language posts (route to `x-single-posts-je`), or when no source piece is supplied (issue `HOLD`).
+3. **When Not to Use:** Do not use for Japanese-source or cross-language posts (route to `x-single-posts-ja-to-en`), or when no source piece is supplied (issue `HOLD`).
 
 ## Framework Operational Gates (Mandatory Before Release)
 

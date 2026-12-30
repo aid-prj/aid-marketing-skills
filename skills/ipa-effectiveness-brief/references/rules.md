@@ -3,14 +3,14 @@
 
 ## F1 Header block
 
-- Canonical slug: ipa-effectiveness-brief
+- Canonical slug: the-long-and-the-short-of-it
 - Framework name: IPA Effectiveness Brief. The line's queue label is "IPA Effectiveness Brief / Binet & Field Fame-Brand-Activation model"; that label is not a model the authors name. There is no author-named Fame→Brand→Activation sequence in the source, and this skill never presents one (see F5).
 - Author credit: Les Binet and Peter Field, The Long and the Short of It: Balancing Short and Long-Term Marketing Strategies (IPA, 2013)
 - Skill version: 0.1.10 (fault fix of 2026-12-28; 0.1.6 was the template-wide pass of 2026-12-27; F12 rebuild, 2026-12-20; v0.1 was the first compiled skill for this line)
 - Master: ipa-effectiveness-brief Master v1.1 (settled 2026-12-20), Doc ID 11rcCTAewM5E5Nu9Q7FuZK6c2cnUgG6eKsIeLRwfRBeU
 - Job of this skill: given one brand, company or campaign and its evidence, produce the effectiveness brief of F3: separate brand-building and activation hypotheses, a prospect scope, an evidence record, balance options without a fixed allocation, and a balanced scorecard, followed by the reader layers of F8.
 
-## 出力仕様（ipa-effectiveness-brief IPAエフェクティブネス・ブリーフ）
+## 出力仕様（the-long-and-the-short-of-it IPAエフェクティブネス・ブリーフ）
 
 出力は、1つのブランド・会社・案件についての「効き方の設計図」（エフェクティブネス・ブリーフ）であり、次の項目をこの順でそろえる。書かれていない事実は作らず、「未評価」と書く。割合や効果の数字は、出典の条件を外して使わない。
 
@@ -134,7 +134,7 @@ Aligned the title version (previously v0.1.2) and header version (0.1.3) to v0.1
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `ipa-effectiveness-brief` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `the-long-and-the-short-of-it` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 - **Run-on:** Keep drafting. Retry rendering and show the filled picture inline. Text alone leaves image delivery open.
 

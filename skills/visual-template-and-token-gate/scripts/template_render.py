@@ -2,7 +2,7 @@
 """Brand-agnostic template-only visual render pipeline with safe-zone overlays,
 exemplar comparison sheets, and automated checks.
 
-Part of visual-template-and-token-gate v1.0.0.
+Part of visual-template-and-brand-style-check v1.0.0.
 Requires: Python 3.9+, Pillow (PIL), and Google Chrome / Chromium for rendering.
 
 Usage:

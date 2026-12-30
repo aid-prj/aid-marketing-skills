@@ -1,0 +1,10 @@
+## F12 Changelog
+
+- v0.1.4 (2026-12-29): Added the objective-first one idea per line check to the doctrine, benefit locking, drafting, screening, and revalidation. Supporting ideas move to the bio or sub-line. Replaced internal framework codes with readable names and moved brand-specific visual and naming references to the generic Brand Voice / House Style input slot.
+
+- v0.1.3 (2026-12-29): Added F9b Revalidation Mode. A locked tagline is re-checked after an upstream change: compare dates, refuse stale upstream sheets, re-derive the reader benefit, score the incumbent on the same tests plus upstream fit, and give the owner a ranked shortlist without declaring a winner.
+
+
+- v0.1.2 (2026-12-28): Standardized framework name to Brand Holotype Model in full per owner naming rule.
+- **v0.1.1 (2026-12-28):** Chain record update for the named Step 9 reality check added to `perception-flow` (v0.2.12). The Stage 2 box of the chain diagram notes the reality check; the Hard Entry Gate adds the reality check record as a required upstream input and stops when it is missing, so every Perception Flow passes the reality check before Stage 3 consumes it. No doctrine, derivation step or output rule changed.
+- **v0.1.0 (2026-12-27):** Initial researched build of `tagline` (`SK-TAGLINE`) at Stage 3 of the Brand-to-Copy Chain (`brand-holotype` -> `perception-flow` -> `tagline`). Grounded in verified primary craft sources (Hopkins 1923 PDF, Swartz primary texts/PDF, Otobe, Keller, Reeves, Neumeier, Ogilvy) and governed by the owner's 2026-12-27 positive-benefit `"I can ___"` tagline doctrine and incumbent-protection challenger rule.

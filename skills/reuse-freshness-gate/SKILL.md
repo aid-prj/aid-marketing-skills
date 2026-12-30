@@ -1,5 +1,6 @@
 ---
-name: reuse-freshness-gate
+name: reuse-suitability-check
+aliases: ["reuse-freshness-gate"]
 version: "1.0.1"
 description: "Layer 0 universal meta-process that checks anything decided or made in the past against the current upstream strategy at the moment it is about to be applied, reused, copied, or acted on. Returns Fresh, Possibly Stale, or HOLD: Research Required for each item, including previously approved or locked items. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic. Use before reusing anything decided or made in the past."
 ---
@@ -17,7 +18,7 @@ Compare the item with the actual decisions it used. Reuse supported work as is. 
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Inputs / Outputs / Failure behaviour
 
@@ -33,7 +34,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 - If the upstream date cannot be checked, do not mark the item Fresh.
 
 ## F1 Header block
-Skill slug: reuse-freshness-gate | Skill: Reuse Freshness Gate | Skill version: v1.0.1 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, tool/model-agnostic) | Scope: any past decision, rule, template, approved packet, draft, note, output, or instruction in any domain, before it is applied again.
+Skill slug: reuse-suitability-check | Skill: Reuse Freshness Gate | Skill version: v1.0.1 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, tool/model-agnostic) | Scope: any past decision, rule, template, approved packet, draft, note, output, or instruction in any domain, before it is applied again.
 Core objective: nothing from the past enters current work unless it still agrees with the upstream decisions it depends on.
 Trigger: immediately before a past item is put on a live surface, included in an instruction, handed to another person or process, used as an input to a new deliverable, or acted on as a remembered rule or prior instruction.
 Scope statement: this skill produces only the Reuse Freshness Record at F3. Most quality checks run when something is created. This gate runs when something from the past is applied, because an item that was right when it was made can be wrong after the strategy above it changes. Every project or domain specific enters only through explicit generic input slots: Reuse Item, Intended Use, Current Upstream Inputs, Prior Revalidation Records, Originating Process, and Owner for confirmation.
@@ -41,10 +42,10 @@ Scope statement: this skill produces only the Reuse Freshness Record at F3. Most
 ### Boundaries with neighboring skills
 | Skill | Trigger | What it decides or does | Boundary with this skill |
 |---|---|---|---|
-| reuse-freshness-gate (this skill) | A past item is about to be applied or reused | Checks that one item against the current upstream inputs and returns Fresh, Possibly Stale, or HOLD | Checks at the point of reuse. Does not map every downstream dependency, rebuild deliverables, or change the production system. |
+| reuse-suitability-check (this skill) | A past item is about to be applied or reused | Checks that one item against the current upstream inputs and returns Fresh, Possibly Stale, or HOLD | Checks at the point of reuse. Does not map every downstream dependency, rebuild deliverables, or change the production system. |
 | Upstream change dependency cascade (upstream-change-dependency-cascade), maintained separately from this library | An upstream input changes | Maps all downstream dependencies and updates them from the top down | Works forward from a change across all affected work. This skill works backward from one item at the moment of reuse and catches items the cascade has not yet reached. If reuse reveals that several items depend on the same changed input, hand that change to the cascade. |
-| `delete-and-rebuild-rule` | A deliverable fails a quality gate or receives substantive feedback | Fixes the upstream process, archives the failed output, and regenerates the deliverable from scratch | This skill only decides whether a past item may still be used. If a Possibly Stale item cannot be revalidated and the deliverable containing it fails review, hand it to `delete-and-rebuild-rule`. |
-| `feedback-to-system-loop` | A person gives feedback or a check finds a flaw | Turns the feedback into a lasting improvement to the production system | This skill handles the immediate reuse decision. If stale items keep reaching reuse, send that pattern to `feedback-to-system-loop` to improve the system. |
+| `deliverable-rework-and-rebuild` | A deliverable fails a quality gate or receives substantive feedback | Fixes the upstream process, archives the failed output, and regenerates the deliverable from scratch | This skill only decides whether a past item may still be used. If a Possibly Stale item cannot be revalidated and the deliverable containing it fails review, hand it to `deliverable-rework-and-rebuild`. |
+| `workflow-improvement-from-feedback` | A person gives feedback or a check finds a flaw | Turns the feedback into a lasting improvement to the production system | This skill handles the immediate reuse decision. If stale items keep reaching reuse, send that pattern to `workflow-improvement-from-feedback` to improve the system. |
 
 ## Required Evidence Inputs
 1. **Reuse Item (required):** the past item, its type, its origin date, and the upstream inputs it was based on.
@@ -166,7 +167,7 @@ Run the F4 table before delivery. Any failed check stops delivery until fixed. A
 No internal tags, internal IDs, gate language, builder commentary, or working labels in reader output, except the record field names, the verdict tokens, and the `HOLD: Research Required` verdict.
 
 ## F12 Custody
-Owner: the maintainer of the shared skill library that holds this file. Maintained at skills/reuse-freshness-gate/SKILL.md. Layer 0 universal meta-process. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic. New version beside old, never shorter.
+Owner: the maintainer of the shared skill library that holds this file. Maintained at skills/reuse-suitability-check/SKILL.md. Layer 0 universal meta-process. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic. New version beside old, never shorter.
 
 ## Procedure
 1. Collect the Required Evidence Inputs. Stop with `HOLD: Research Required` if any required input is missing.
@@ -198,4 +199,4 @@ Illustrative example only. A community learning center wants to reuse last seaso
 - v1.0.0 (2026-12-29): Initial release of the Layer 0 gate that checks past items against current upstream inputs before reuse, with boundaries against the upstream change cascade, delete and rebuild, and feedback-to-system loop.
 
 ## Skills Executed
-- reuse-freshness-gate v1.0.0: PASS
+- reuse-suitability-check v1.0.0: PASS

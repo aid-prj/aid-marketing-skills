@@ -1,7 +1,8 @@
 ---
-name: complaint-handling
-version: "0.1.0"
+name: customer-complaint-response
 legacy_id: SK-B21
+aliases: ["complaint-handling"]
+version: "0.1.0"
 description: "Answer one complaint calmly: what was heard, what the record shows, what is still being checked and what can be offered. Use when an upset customer writes or calls."
 ---
 

@@ -1,4 +1,4 @@
-"""Regression tests for perception-flow v0.3.0 (Perception Flow Model v5.0 upgrade).
+"""Regression tests for perception-flow-model v0.3.0 (Perception Flow Model v5.0 upgrade).
 
 Generic invented fixtures only. Every test fails on v0.2.32 (9701cf74) and passes on v0.3.0.
 """
@@ -13,7 +13,7 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-CHECKER = Path(os.environ.get("PF_CHECKER_PATH", ROOT / "skills/perception-flow/scripts/check_stimulus_read_aloud.py"))
+CHECKER = Path(os.environ.get("PF_CHECKER_PATH", ROOT / "skills/perception-flow-model/scripts/check_stimulus_read_aloud.py"))
 
 
 def valid_v5_record():

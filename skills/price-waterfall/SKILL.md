@@ -1,6 +1,7 @@
 ---
-name: price-waterfall
-legacy_id: price-waterfall
+name: pocket-price-waterfall
+legacy_id: FW-OP-022
+aliases: ["price-waterfall"]
 version: "0.2.1"
 description: "Trace what is really left of the list price after discounts, rebates and extras, after Marn, Rosiello, Roegner and Zawada. Use when sales are fine but profit is thin."
 ---
@@ -16,7 +17,7 @@ description: "Trace what is really left of the list price after discounts, rebat
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Objective and Test (STAC)
 
@@ -28,7 +29,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 ## Primary Frameworks
 
 1. **The Pocket Price Waterfall & Pocket Margin** - Michael V. Marn and Robert L. Rosiello, "Managing Price, Gaining Profit", *Harvard Business Review*, Vol. 70, No. 5, pp. 84-94, Sep-Oct 1992; Michael V. Marn, Eric V. Roegner, and Craig C. Zawada, "The Power of Pricing", *The McKinsey Quarterly*, 2003, No. 1, pp. 28-36; and Walter L. Baker, Michael V. Marn, and Craig C. Zawada, *The Price Advantage* (2nd ed.), Wiley, 2010. *Governs:* the three price points (list, invoice, pocket), off-invoice leakage catalog, pocket-price band, and element-level governance.
-2. **When Not to Use:** Do not fabricate missing off-invoice rebates or freight costs (mark `not supplied` or `HOLD`), and do not use for new-product tier architecture (route to `two-stage-price-tiered-lineup`).
+2. **When Not to Use:** Do not fabricate missing off-invoice rebates or freight costs (mark `not supplied` or `HOLD`), and do not use for new-product tier architecture (route to `entry-and-premium-tier-pricing`).
 
 - Framework: Price Waterfall (the pocket price waterfall), price-waterfall
 - Authors: Michael V. Marn and Robert L. Rosiello (1992), and Michael V. Marn, Eric V. Roegner and Craig C. Zawada (2003), in the exact form the Master prescribes: Marn and Rosiello『Managing Price, Gaining Profit』(1992年) and Marn, Roegner and Zawada『The Power of Pricing』(2003年)
@@ -46,14 +47,14 @@ Given one product and a stated period of its transactions, it builds the price w
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **Price Waterfall** (`price-waterfall`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Trace what is really left of the list price after discounts, rebates and extras, after Marn, Rosiello, Roegner and Zawada. Use when sales are fine but profit is thin):
+Before producing any final recommendation, diagnosis, or commitment with **Price Waterfall** (`pocket-price-waterfall`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Trace what is really left of the list price after discounts, rebates and extras, after Marn, Rosiello, Roegner and Zawada. Use when sales are fine but profit is thin):
 
 1. **Verified unit cost and margin floor**: Internal accounting, COGS/delivery-time ledger, or service cost sheet (dated within 90 days).
 2. **Willingness-to-pay and buyer budget signals**: Recent customer interviews, win-loss pricing feedback, quote acceptance logs, or structured price-sensitivity survey (dated within 6 months).
 3. **Dated competitor price and package benchmarks**: Direct audit of at least 3 named competitive alternatives' public price pages, quotes, or marketplace listings (dated within 60 days).
 4. **Current realized price and discount/leakage baseline**: Actual invoiced revenue, net realized price, and discount/rebate history from billing records (last 1 to 4 quarters).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (cost/margin floor audit, dated competitor price benchmark sweep, and buyer willingness-to-pay or win-loss price interviews). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
@@ -63,7 +64,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Price
 
 会話ペースと暫定ポケット価格レンジモード（Intake research & Provisional Range Mode）：
 - **質問上限:** 入口での確認後は追加の質問を待たず、資料から不足分を補う。
-- **暫定レンジモード:** 協賛金・事後リベート・販売奨励金などの請求書外控除が営業管理部門から未着でも、手元で止まらずに「定価 -> 請求書価格 -> 暫定手元価格レンジ（未着項目は`要確認`）」を明示して `value-based-pricing-evc` へ引き継ぎ、不足している控除内訳だけを限定確認依頼（Bounded Evidence Request）として1枚にまとめる。
+- **暫定レンジモード:** 協賛金・事後リベート・販売奨励金などの請求書外控除が営業管理部門から未着でも、手元で止まらずに「定価 -> 請求書価格 -> 暫定手元価格レンジ（未着項目は`要確認`）」を明示して `economic-value-to-the-customer` へ引き継ぎ、不足している控除内訳だけを限定確認依頼（Bounded Evidence Request）として1枚にまとめる。
 
 1. 対象行：対象の商品名と、集計した期間と、取引の件数を一文で書く。決める人の名前。金額の単位（1個あたり、1取引あたりなど）を書く。
 2. 価格の3点：定価（基準価格）、請求書価格、手元価格を、金額と定価を100とした割合で書く。手元価格がまだ計算できない場合は、その旨と、計算できない理由を書く。
@@ -135,5 +136,5 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 
 ### v0.2.0 (2026-12-29)
 - Corrected The Price Advantage (2nd ed., 2010) citation to Baker, Marn & Zawada; operationalized Pocket-Price Waterfall 3-point reconciliation gate; removed decorative Nagle & Müller 2017 citation; added Skills Executed to references/rules.md (0 release-gate errors).
-- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Marn & Rosiello 1992; Marn, Roegner & Zawada 2003/2010; Nagle & Müller 2017), and `evals/price-waterfall/cases.yaml` + `assertions.json`.
+- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Marn & Rosiello 1992; Marn, Roegner & Zawada 2003/2010; Nagle & Müller 2017), and `evals/pocket-price-waterfall/cases.yaml` + `assertions.json`.
 - Moved Exclusions through Internal Self-Check Gate verbatim into `references/rules.md` to stay under the 20,000-byte `SKILL.md` budget while preserving 100% of every rule. Retired rules: none.

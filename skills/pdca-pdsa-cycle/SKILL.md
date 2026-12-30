@@ -1,5 +1,7 @@
 ---
-name: pdca-pdsa-cycle
+name: pdsa-cycle
+legacy_id: FW-OQA-016
+aliases: ["pdca-pdsa-cycle"]
 version: "0.1.6"
 description: "Run one plan, do, study, act cycle for one change, after W. Edwards Deming, with a prediction written first. Use to try an improvement small and decide to adopt, adapt or drop it."
 ---
@@ -15,10 +17,10 @@ description: "Run one plan, do, study, act cycle for one change, after W. Edward
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Canonical slug: pdca-pdsa-cycle | Framework: PDSA cycle (Plan, Do, Study, Act), Deming's Shewhart Cycle for Learning and Improvement | Author credit: W. Edwards Deming, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.6 | Master: pdca-pdsa-cycle Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: pdsa-cycle | Framework: PDSA cycle (Plan, Do, Study, Act), Deming's Shewhart Cycle for Learning and Improvement | Author credit: W. Edwards Deming, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.6 | Master: pdca-pdsa-cycle Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY, cross-checked. No primary text is held for this line. The basis is the W. Edwards Deming Institute's PDSA page, Moen and Norman 2010 (Quality Progress), Langley et al., The Improvement Guide, as reproduced in NHS and IHI teaching material, and the AHRQ PSNet glossary, all read first hand on 2026-12-20 and cross-checked. Nothing in this skill is presented as Deming's verbatim words, and no page number of any Deming book is claimed.
 Scope statement, on the skill's face: this skill produces only the Master's own output, one PDSA cycle record for one named change, specified at F3. It writes the aim and question, the prediction before the test, the small test plan, the record of what actually ran, the Study comparison against the prediction, the Act decision (adopt, adapt, or abandon), and the handoff to the next cycle. It does not choose the business aim, does not implement a change at full scale, does not run significance tests or other methods, and never renames the cycle PDCA or its third step Check. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the prediction writing, small testing, recording, studying, and deciding steps the framework itself calls for. There is no other addition layer in this skill.
 
@@ -27,14 +29,14 @@ Pin: SECONDARY basis as stated at F1 and in the Master source gate record (sourc
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **PDCA / PDSA cycle** (`pdca-pdsa-cycle`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Run one plan, do, study, act cycle for one change, after W. Edwards Deming, with a prediction written first. Use to try an improvement small and decide to adopt, adapt or drop it):
+Before producing any final recommendation, diagnosis, or commitment with **PDCA / PDSA cycle** (`pdsa-cycle`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Run one plan, do, study, act cycle for one change, after W. Edwards Deming, with a prediction written first. Use to try an improvement small and decide to adopt, adapt or drop it):
 
 1. **Current org structure, roles, and workload baseline**: Verified headcount, role charters, decision-rights map, and time-allocation audit across internal staff and external partners (dated within 90 days).
 2. **Skill-maturity and capability-gap diagnosis**: Dated team self-assessments, manager evaluations, or work-sample audits showing concrete skill gaps (dated within 6 months).
 3. **Business strategy and marketing-mandate alignment**: Confirmed 12-month commercial priorities, executive expectations, and budget/hiring constraints (current fiscal year).
 4. **Existing workflow, tooling, and governance inventory**: Current approval paths, external-partner contracts, and policy or compliance requirements (dated within 90 days).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (org/workload baseline audit, skill-gap work-sample assessment, and leadership mandate/budget confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
@@ -107,7 +109,7 @@ Write the aim and the one question; if the aim is not decided, write the aim dec
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `pdca-pdsa-cycle` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `pdsa-cycle` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 - **Run-on:** Keep drafting. Retry rendering and show the filled picture inline. Text alone leaves image delivery open.
 

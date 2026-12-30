@@ -1,5 +1,7 @@
 ---
-name: reach-and-recency
+name: recency-planning
+legacy_id: FW-MED-003
+aliases: ["reach-and-recency"]
 version: "0.1.7"
 description: "Decide how to spread a fixed advertising budget over weeks and places, after Erwin Ephron: reach more people once, close to when they buy. Use when choosing between short bursts and steady advertising."
 ---
@@ -15,10 +17,10 @@ description: "Decide how to spread a fixed advertising budget over weeks and pla
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Canonical slug: reach-and-recency | Framework: Reach and Recency (recency planning) | Author credit: Erwin Ephron, in the exact form of the credit line prescribed in the Master section 2S | Skill version: v0.1.7 | Master: reach-and-recency Master v1.0 (settled 2026-12-20); upload owed) | Master template of record: Framework Study Master v1.4.
+Canonical slug: recency-planning | Framework: Reach and Recency (recency planning) | Author credit: Erwin Ephron, in the exact form of the credit line prescribed in the Master section 2S | Skill version: v0.1.7 | Master: reach-and-recency Master v1.0 (settled 2026-12-20); upload owed) | Master template of record: Framework Study Master v1.4.
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the reach decision specified at F3. The Master limits the framework to deciding how a fixed advertising weight is spread: the weekly reach goal, the number of weeks on air, and the dispersion of the messages across outlets. The plain-explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain-layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as checks and evidence gathering. There is no other addition layer in this skill. Basis: HELD PRIMARY, The Ephron Letter, June 2005, read in full; one secondary cross-check (The Key Point summary of the 2006 book) supplies three named points only, each marked [P] and SECONDARY wherever used.
 
@@ -29,14 +31,14 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **Erwin Ephron, Reach and Recency** (`reach-and-recency`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Decide how to spread a fixed advertising budget over weeks and places, after Erwin Ephron: reach more people once, close to when they buy. Use when choosing between short...):
+Before producing any final recommendation, diagnosis, or commitment with **Erwin Ephron, Reach and Recency** (`recency-planning`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Decide how to spread a fixed advertising budget over weeks and places, after Erwin Ephron: reach more people once, close to when they buy. Use when choosing between short...):
 
 1. **Target-buyer media-presence and reach data**: Verified audience reach, platform usage, and category-buyer media habits from credible industry or platform sources (dated within 6 months).
 2. **Historical channel efficiency and effectiveness baselines**: Actual CPM, reach/frequency, incremental lift, or conversion performance across active channels (last 2 to 4 quarters).
 3. **Confirmed total media budget and flighting calendar**: Approved spend envelope, seasonality peaks, and buying-cycle timing constraints (current planning cycle).
 4. **Creative and operational production capacity**: Verified ability to supply platform-native creative at the required cadence without quality collapse (dated within 90 days).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (target-buyer channel-presence audit, historical channel efficiency/effectiveness review, and budget/creative-capacity check). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
@@ -53,7 +55,7 @@ BEGIN OUTPUT SPEC
 [Local] Example=Blank template | Reach=supply | Diagnosis=supply | Frequency=supply | Dispersion=supply | CostPerReach=supply | Exclusions=supply | Ledger=supply | ReviewTrigger=supply
 [Local] Item=Decision trail | Value=Keep the reach decision first. Every figure from the Letter carries its page locator in the framework layer. The TV reach goals of the Letter are never restated as goals for another medium. The Philadelphia examples are the author's documented examples, never predictions for a case. Every provisional point stays marked provisional in every layer.
 出典行：最後に次の1行をそのまま書く。
-出典：reach-and-recency Erwin Ephron『Reach Trumps Frequency』（The Ephron Letter、2005年6月）。本スキルは原典に基づく。
+出典：recency-planning Erwin Ephron『Reach Trumps Frequency』（The Ephron Letter、2005年6月）。本スキルは原典に基づく。
 END OUTPUT SPEC
 The eight fields are produced in the block's order: Reach decision; Recency diagnosis; Frequency check; Dispersion plan; Cost per reach check; Exclusions; Evidence ledger; Review trigger; and the credit line as the output's last element, character exact.
 
@@ -133,7 +135,7 @@ Every change is a new version saved as a new file beside the old; a new version 
 Recency: advertising works when it reminds a person who knows the brand at the moment they need the product (Letter, p.2). Reminding, not remembering: the stimulus can be controlled, the response cannot (p.3). Reach: the share of the target exposed at least once in the period; three consumers once beats one consumer three times, on the author's reason (p.3). Frequency: average exposures per person reached, a check and never the goal (pp.7 to 8). Weekly reach goal: moderate weekly reach and more weeks; the TV figures of 35% to 40% weekly and 65% to 70% over four weeks are TV figures only (p.4). Continuity over flighting: reduce weight and add weeks (p.4). Dispersion: spread across programs, channels and stations to build reach (p.4). Targeting box: the few best targeted outlets restrict reach; accept a higher cost per point for higher reach where necessary (pp.5 to 7). In-market receptivity: a person in the market needs fewer messages (p.3). Presence: the accumulated state continuity creates (book, [P], SECONDARY). Trade-off: too little frequency loses sales, silent weeks lose more (p.9).
 
 ## Changelog
-- v0.1.0 (2026-12-20): first compiled skill for reach-and-recency, against Master v1.0 settled 2026-12-20. F3 spliced programmatically from the Master section 2S block and re-verified by extraction comparison at Gate 1.
+- v0.1.0 (2026-12-20): first compiled skill for recency-planning, against Master v1.0 settled 2026-12-20. F3 spliced programmatically from the Master section 2S block and re-verified by extraction comparison at Gate 1.
 ---
 
 ## Version note (2026-12-27)
@@ -142,7 +144,7 @@ Recency: advertising works when it reminds a person who knows the brand at the m
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `reach-and-recency` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `recency-planning` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 - **Run-on:** Keep drafting. Retry rendering and show the filled picture inline. Text alone leaves image delivery open.
 

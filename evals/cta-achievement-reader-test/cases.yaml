@@ -1,4 +1,4 @@
-skill: cta-achievement-reader-test
+skill: cta-reader-action-test
 skill_version: "1.1.0"
 cases:
   golden-ten-persona-cta-gate:

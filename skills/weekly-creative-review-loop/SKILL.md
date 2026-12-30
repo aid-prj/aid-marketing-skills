@@ -1,6 +1,7 @@
 ---
-name: weekly-creative-review-loop
+name: weekly-ad-and-post-performance-review
 legacy_id: SK-EX-CREATIVE-REVIEW
+aliases: ["weekly-creative-review-loop"]
 description: "Run a weekly corporate creative review and kill/scale decision loop across paid and owned channels: rank winners and losers, score 8 dimensions, extract why, brief next iterations, and hand off to Owner approval. Use weekly to decide which creatives to stop, keep or scale."
 version: "1.0.3"
 ---
@@ -16,7 +17,7 @@ version: "1.0.3"
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 Status: PRODUCTION v1.0.0 (2026-12-28). Originally drafted 2026-12-21 from execution discovery (Row 12, queue entry Q12-01, 646 saves); upgraded 2026-12-28 to corporate production v1.0.0 per the Chain C2 to C6 meta-audit with multi-channel corporate scope, explicit kill/scale decision rules, Owner approval gate, and Decision Journal handoff. Execution layer: the weekly update applies (Section W). This skill pauses or launches no live ads on its own; it produces the weekly decision record and next-week creative brief.
 
@@ -56,14 +57,14 @@ Drops, with reasons: nothing in the held technique is dropped or weakened. The s
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **Weekly Creative Review and 8-Dimension Winner/Loser Teardown Loop** (`weekly-creative-review-loop`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Run a production weekly corporate creative review and kill/scale decision loop across paid and owned channels: rank winners and losers, score all 8 dimensions, extract...):
+Before producing any final recommendation, diagnosis, or commitment with **Weekly Creative Review and 8-Dimension Winner/Loser Teardown Loop** (`weekly-ad-and-post-performance-review`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Run a production weekly corporate creative review and kill/scale decision loop across paid and owned channels: rank winners and losers, score all 8 dimensions, extract...):
 
 1. **Verified audience content consumption and search/topic demand**: Dated analytics, search/social topic data, customer questions, or reader feedback showing what the target buyer actually seeks (dated within 90 days).
 2. **Baseline owned-channel performance and conversion bridge**: Actual reach, engagement, click-through, and inquiry/lead conversion rates by format over the last 90 days.
 3. **Competitor and whitespace content audit**: Dated scan of rival content formats, recurring topics, and underserved buyer questions in the target channels (dated within 60 days).
 4. **Team editorial capacity and governance constraints**: Verified weekly production hours, subject-matter expert availability, and compliance/approval timelines (dated within 60 days).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (90-day owned-channel performance pull, buyer-question/search-demand audit, competitor whitespace scan, and editorial capacity check). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
@@ -146,14 +147,14 @@ To operate as the production in-run optimization loop for Chain C5 (and feed Cha
 1. **Multi-Channel Corporate Scope:** Applies across all paid social and multi-channel ad platforms (video/VSL, UGC, static, display, search/social, and owned organic social/content tests). Record the exact platform, placement, and campaign objective for every piece in Field 1.
 2. **Evidence-Based Kill / Hold / Iterate / Scale Decision Rules (preventing noise kills and vanity-click winners):**
    - **Minimum Data Threshold Before Killing:** Never kill a creative piece on a handful of impressions or one noisy day. Require the pre-set minimum spend or impression floor (for example, >= 1.5x to 2.0x target CPA/CPL spend, or the campaign's pre-registered minimum sample from `decision-journal-and-kill-criteria`) unless a hard compliance, brand-safety, or broken-link defect occurs.
-   - **Downstream Commercial Quality Check (Critical for B2B & Brand):** A piece with high CTR or low CPL that produces zero qualified SQLs, high refund/churn, or off-target leads is classified as a **FALSE WINNER (KILL/FIX)**, never scaled. Anchor winner/loser status to the economic ceiling from `unit-economics-cac-roas-backwards` (Max CAC / Max Cost-per-SQL / Target ROAS) and brand guardrails.
+   - **Downstream Commercial Quality Check (Critical for B2B & Brand):** A piece with high CTR or low CPL that produces zero qualified SQLs, high refund/churn, or off-target leads is classified as a **FALSE WINNER (KILL/FIX)**, never scaled. Anchor winner/loser status to the economic ceiling from `customer-acquisition-cost-limits-and-roas-targets` (Max CAC / Max Cost-per-SQL / Target ROAS) and brand guardrails.
    - **Four Explicit Piece Dispositions:** Assign every reviewed piece exactly one action: `SCALE` (meets commercial ceiling + headroom on frequency/fatigue), `ITERATE` (strong hook or angle with one fixable weak dimension), `HOLD - MORE DATA` (below minimum spend/sample floor), or `KILL` (breached kill criterion or fatigued beyond recovery).
 3. **Mandatory Owner Approval & Production QA Gate:**
-   - Any budget reallocation above the pre-approved weekly variance band, any brand-claim change, or any new creative concept must receive explicit **Owner Approval** before entering `workflow-production` and live media.
-   - Every new iteration briefed in Field 4 must pass `publishing-qa` or `workflow-production` finished-form and disclosure checks (`platform-disclosure-rules`) before launch.
+   - Any budget reallocation above the pre-approved weekly variance band, any brand-claim change, or any new creative concept must receive explicit **Owner Approval** before entering `prepare-campaign-assets` and live media.
+   - Every new iteration briefed in Field 4 must pass `pre-publication-check` or `prepare-campaign-assets` finished-form and disclosure checks (`sponsored-post-disclosure-check`) before launch.
 4. **Decision Journal & Systemic Loop-Back Handoff:**
-   - Log every `SCALE`, `KILL`, and extracted "why" into `decision-journal-and-kill-criteria` and `workflow-iteration` so institutional creative knowledge compounds across weeks.
-   - **3-Week Systemic Escalation Rule:** If three consecutive weekly creative review loops fail to bring blended CAC/CPL/ROAS within the `unit-economics-cac-roas-backwards` ceiling, STOP blaming creative execution and escalate to Chain C1 (`workflow-strategy` / `double-loop-learning`) or Chain C3 (`landing-page-conversion-diagnosis`) to test whether the offer, audience, or landing page is the true binding constraint.
+   - Log every `SCALE`, `KILL`, and extracted "why" into `decision-journal-and-kill-criteria` and `plan-campaign-improvements` so institutional creative knowledge compounds across weeks.
+   - **3-Week Systemic Escalation Rule:** If three consecutive weekly creative review loops fail to bring blended CAC/CPL/ROAS within the `customer-acquisition-cost-limits-and-roas-targets` ceiling, STOP blaming creative execution and escalate to Chain C1 (`plan-campaign-strategy` / `double-loop-learning`) or Chain C3 (`landing-page-conversion-diagnosis`) to test whether the offer, audience, or landing page is the true binding constraint.
 
 ## Changelog
 - v1.0.0 (2026-12-28): Upgraded from DRAFT v0.1 to production v1.0.0; expanded beyond Meta-only shop ads to multi-channel corporate B2B/B2C campaigns; added minimum-data kill floor, downstream SQL/commercial quality check (catching false winners), 4-state Kill/Hold/Iterate/Scale rules, Owner approval gate, `decision-journal-and-kill-criteria` handoff, and 3-week systemic escalation rule back to Chain C1.
@@ -162,7 +163,7 @@ To operate as the production in-run optimization loop for Chain C5 (and feed Cha
 ## Terminal output: Dual-Mode Output (Markdown default + optional PNG visual card) / 最終出力：デュアルモード出力（Markdown標準＋任意PNGカード）
 
 **DUAL-MODE OUTPUT RULE (完了条件・デュアルモード出力ルール / UX-LIB-01):**
-A run of `weekly-creative-review-loop` operates in **Dual-Mode Output**:
+A run of `weekly-ad-and-post-performance-review` operates in **Dual-Mode Output**:
 1. **Default Mode (Multi-Stage Chains & Text-Only Runtimes):** Deliver a clean, copy-pasteable Japanese Markdown executive memo and structured table ready for corporate ringi (稟議), chat/email alignment, or slide drafting. A text-only runtime completes cleanly in Default Mode and never aborts for lack of image rendering.
 2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the brand palette (else neutral greys) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
 

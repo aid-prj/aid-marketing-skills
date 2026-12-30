@@ -1,7 +1,7 @@
 ---
 name: ja-to-en-localization
-version: "0.1.0"
 legacy_id: SK-W18
+version: "0.1.0"
 description: "Localise a Japanese text into English by term and tone instead of translating word for word, with a check back. Use for finished Japanese text. To draft new English from Japanese thinking, use SK-W36."
 ---
 

@@ -1,7 +1,9 @@
 ---
-name: japanese-x-channel
+name: note-article-to-x-posts-ja
+legacy_id: FW-MED-021
+aliases: ["japanese-x-channel"]
 version: "0.1.7"
-description: "Cut a finished Japanese note article into Japanese X posts, with a claim sheet and character count. Use after the article is finished. For English posts, use x-single-posts-en or x-single-posts-je."
+description: "Cut a finished Japanese note article into Japanese X posts, with a claim sheet and character count. Use after the article is finished. For English posts, use x-single-posts-en or x-single-posts-ja-to-en."
 ---
 
 # Japanese X channel skill
@@ -15,11 +17,11 @@ description: "Cut a finished Japanese note article into Japanese X posts, with a
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Skill slug: japanese-x-channel | Framework: Japanese X channel skill (catalogue entry 601, proposal P7) | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.7 (2026-12-28) | Master: Japanese X Channel Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
-Scope statement: this skill produces only the Master's six-field Japanese X cut at F3, from a finished Japanese note draft taken as given, in the voice established for this run. Where its rules restate the x-single-posts-je or x-threads-je discipline, the Master credits the channel plan basis on its face; this skill contains none of the siblings' English-publication or cross-language material. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as cutting and checking steps.
+Skill slug: note-article-to-x-posts-ja | Framework: Japanese X channel skill (catalogue entry 601, proposal P7) | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.7 (2026-12-28) | Master: Japanese X Channel Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+Scope statement: this skill produces only the Master's six-field Japanese X cut at F3, from a finished Japanese note draft taken as given, in the voice established for this run. Where its rules restate the x-single-posts-ja-to-en or x-threads-je discipline, the Master credits the channel plan basis on its face; this skill contains none of the siblings' English-publication or cross-language material. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as cutting and checking steps.
 
 ## F2 Source pin
 Pin: audit reconciliation 2026-12-20, section 3 proposal P7 and finding A3; channel drafting plan 2026-12-20, Section 3.1 (X counting rules: 280 weighted characters, link 23, emoji 2, threads open to every account, self-contained units), Section 8.4 (the Japanese cutting forms) and Section 7.1 (the cutting job). Labels: [A] reconciliation and plan basis, [Local] local design. Absent evidence: "not supplied".
@@ -45,7 +47,7 @@ END OUTPUT SPEC
 - SC7. Is the output free of English-channel material, article rewriting, and posting or scheduling, with exclusions surfaced, the handover note present, and the credit line exact and last?
 
 ## F5 Exclusions
-English posts and threads (x-single-posts-je, x-threads-je, and their EN variants); X Articles and Premium long posts; finishing, editing, or rewriting the note article; summarising the article instead of cutting it; growth, scheduling, posting, or publishing of any kind; any claim, number, cause, or example not in the article; splitting one idea across posts to escape the budget; padded posts for a case that fails the honesty tests.
+English posts and threads (x-single-posts-ja-to-en, x-threads-je, and their EN variants); X Articles and Premium long posts; finishing, editing, or rewriting the note article; summarising the article instead of cutting it; growth, scheduling, posting, or publishing of any kind; any claim, number, cause, or example not in the article; splitting one idea across posts to escape the budget; padded posts for a case that fails the honesty tests.
 
 ## F6 No additions rule
 Only the F3 output in F8 layers. No extra sections or tactic briefs. A no-cut return, with its reason, is a complete output for that article.
@@ -79,11 +81,11 @@ Master section 7 order: build the claim sheet from the article, run the honesty 
 ## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `japanese-x-channel` is **NOT complete** until a clean filled visual-summary card of the framework output has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the text output. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `note-article-to-x-posts-ja` is **NOT complete** until a clean filled visual-summary card of the framework output has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the text output. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 - **Run-on:** Keep drafting. Retry rendering and show the filled picture inline. Text alone leaves image delivery open.
 
-**Template status:** No pre-built slide template exists for `japanese-x-channel` in the 249-framework slide index (The result is the posts. The post templates belong to the social calendar). Render a readable visual summary (`PNG`) containing the headline decision/finding, the key framework output elements, and any open hypotheses or next checks.
+**Template status:** No pre-built slide template exists for `note-article-to-x-posts-ja` in the 249-framework slide index (The result is the posts. The post templates belong to the social calendar). Render a readable visual summary (`PNG`) containing the headline decision/finding, the key framework output elements, and any open hypotheses or next checks.
 
 **Visual rendering and verification rules:**
 1. Follow visual hierarchy: clear contrast and emphasis derived from the brand (greys if unknown), reserved strictly for the core answer or key finding.
@@ -100,7 +102,7 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 4. **Look from the brand (2026-12-30):** no fixed colour, font or style. Take them from the person's input, the client's identity or the strategy, say why, else neutral greys.
 
 ## Required Evidence Inputs
-Before cutting any Japanese X post or thread, verify the following inputs are supplied and dated (gated by `decision-research-readiness-gate`):
+Before cutting any Japanese X post or thread, verify the following inputs are supplied and dated (gated by `decision-evidence-check`):
 1. **Finished Japanese source article or verified claim sheet:** dated source draft containing every claim, figure, and stated scope limit (must be current to the release candidate; never cut from memory or an unverified summary).
 2. **Active brand voice and channel policy contract:** record the intended reader, situation and register from the accepted brief and dated reader language. Verify the account’s link rules and platform limits for the intended placement, and pass the source, date and decision into review. Test examples against this audience.
 3. **Verified figures and primary-source pointers:** every number or before/after measurement slated for a hook must carry a dated primary source or be omitted.

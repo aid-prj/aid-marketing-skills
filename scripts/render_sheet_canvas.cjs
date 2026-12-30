@@ -46,10 +46,11 @@ function prepareLocalType(createCanvas, data) {
 }
 
 async function render() {
-  const kind = process.argv[2];
+  // Both generations use the same HTML filenames.
+  const kind = process.argv[2].replace(/-model$/, "");
   if (!["brand-holotype", "perception-flow"].includes(kind)) throw Error("Unknown template");
   const { createCanvas } = require("@napi-rs/canvas");
-  const filename = path.join(__dirname, "..", "skills", kind, "template", kind + "-sheet.html");
+  const filename = path.join(__dirname, "..", "skills", kind + "-model", "template", kind + "-sheet.html");
   const html = fs.readFileSync(filename, "utf8");
   const scripts = Array.from(html.matchAll(/<script>([\s\S]*?)<\/script>/g));
   if (scripts.length !== 1) throw Error("Expected one drawing script");

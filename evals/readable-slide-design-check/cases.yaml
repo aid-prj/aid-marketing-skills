@@ -1,4 +1,4 @@
-skill: readable-slide-design-check
+skill: slide-logic-and-readability-review
 skill_version: "1.1.0"
 cases:
   golden-rendered-deck-audit:

@@ -1,0 +1,193 @@
+
+> **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
+
+## F1 Header block
+Skill ID: content-reader-simulation-ja | Skill: Output Quality Reader Simulator (日本語コンテンツ 読み手シミュレーション検証) | Slug: content-reader-simulation-ja | Author credit: shared skill library, in the exact credit line at F3 | Skill version: v1.0.9 (2026-12-29) | Scope: Mandatory pre-publish simulated target-reader gate for Japanese content for any Note long-form article, framework explainer, X post, X thread, owned-media piece, or rendered visual/business manga explainer (combined image + caption + text) before final packaging, approval, or publication.
+Scope statement: this skill simulates four readers from the target audience reading a draft on mobile, and tests the primary reader bar: whether the intended readers would actually try the framework or skill ("試す" / "Yes, I would try this"), not merely whether the prose reads cleanly. It is strictly model-agnostic and tool-agnostic: it works inside any AI runtime and evaluates Japanese drafts written in any editor or workflow. It issues one deterministic verdict (`合格` / `要修正` / `差し戻し`), a 6-dimension 30-point Reader Scorecard, an explicit 4-persona Trial-Intent Matrix (`試す (Yes)` / `保留 (Maybe)` / `試さない (No)` + 0 to 5 score + exact friction blocker + exact rewrite to flip `保留`/`試さない` to `試す`), a protected keep-list (`守る箇所`), and a prioritized Before -> After fix list. It does not replace human fact verification, legal/disclosure review, or owner sign-off. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
+
+## F3 MANDATORY OUTPUT RULES
+Credit line (required once in every delivery): `Credit: content-reader-simulation-ja`
+
+### 1. Intake Pacing, Provisional Simulation Mode, and Visual / Manga Explainer Intake Mode
+- **Standard Text Mode:** Accept any complete Japanese draft (Note article, framework explainer, X post, or X thread) plus optional target channel and CTA context.
+- **Visual / Manga Explainer Intake Mode (for C21 Stage 3 and combined visual+text pieces):** Accept rendered diagram image(s) and/or rendered business manga page(s) paired with the accompanying caption, headline, or article text, format in scope (`diagram`, `manga`, or `both`), and upstream visual gate records (`diagram-and-chart-review-ja` and/or `manga-page-review-ja`). Evaluate how each of the 4 personas reads the combined visual + text artifact on a 390px smartphone screen: verify (a) visual-to-text alignment (does the diagram/manga clarify the takeaway in 3 seconds or contradict the prose?), (b) mobile label and speech-bubble legibility without pinch-zooming, and (c) explicit defect ownership routing on `要修正` or `差し戻し` (tagging every finding as `text-source` rewrite, `diagram-track` return to `diagram-and-chart-review-ja`, or `manga-track` return to `manga-page-review-ja`). If rendered visuals are missing when Visual/Manga Explainer Mode is requested, issue `差し戻し` / hold until rendered images are supplied.
+- **Provisional Simulation Mode:** If channel context or intended reader action is omitted, proceed immediately in Provisional Simulation Mode, state the assumed channel and intended trial action in Section 6 (`仮置き前提台帳`), and flag unverified assumptions with `【要確認】`. Never stall on intake questions when a full draft (or complete rendered visual + text bundle) is supplied.
+
+### 2. Four independent reader simulations
+
+Take the reader, situation, knowledge, alternatives and intended change from the accepted brief and dated audience evidence. Record the source and any assumptions in Section 6. Under Provisional Simulation Mode use the closest documented context and name what needs checking. Do not invent demographics or treat simulated reactions as field results. Test each perspective independently at 390px, plus the destination viewport when different.
+
+1. **P1 根拠を疑う読者** asks what differs from the current approach. Challenge grand claims, vague benefits and missing comparisons. Quote the first point at which proof is inadequate.
+2. **P2 実行の負担を気にする読者** attempts the first step with the resources actually available. Identify missing inputs, unclear instructions, jargon and setup effort. Apply real time constraints from the brief.
+3. **P3 信頼性を確かめる読者** weighs whether it is safe to act on or share the result. Test framework fidelity, causal honesty, conditions and any reputational risk.
+4. **P4 実用性を確かめる読者** traces the proposed mechanism to the reader’s own problem. Check for a concrete result, example or decision the reader can use.
+
+### 3. 6-Dimension, 30-Point Reader Rubric (Each 0 to 5, Anchored)
+
+Score each dimension on a strict 0 to 5 scale using these anchors:
+- **5 (即試したくなる・共有レベル)**: zero friction on mobile; concrete, credible, peer-level Japanese; reader immediately bookmarks and plans to try it on their own work.
+- **4 (実務合格ライン)**: clear, trustworthy, and actionable with only minor polish opportunities; no trust or friction blocker.
+- **3 (読めるが動かない)**: readable and logical, but too abstract, too long-winded, or missing a concrete first step; reader nods and scrolls past without trying.
+- **2 (離脱・懐疑発生)**: noticeable AI-slop stiffness, vague claims, missing mechanism, or intimidating next step; multiple personas stall or disengage.
+- **1 (深刻な不適合)**: wrong audience framing, heavy jargon wall, hype/over-claim, or broken logic that actively erodes trust.
+- **0 (欠落・破綻)**: dimension absent or completely fails.
+
+| ID | Dimension (評価観点) | What 5 Looks Like | What 1 to 3 Looks Like |
+|---|---|---|---|
+| R1 | 3秒スクロール停止＆冒頭フック（スマホ1画面） | 最初の3行で現場のリアルな痛みと読む価値が刺さり、続きを開きたくなる | 一般論の前置き、説明口調、または最初の画面で何の得があるか見えない |
+| R2 | 読者の課題への当事者共感 | 今回の読者が直面する具体的な課題に直結する | 教科書的な抽象論、個人エッセイ止まり、または現場文脈が薄い |
+| R3 | 脱AIスロップ＆同業者としての信頼感 | 自然な日本語、誇張なし、根拠と限界が誠実で、同業者として信用できる | 均一なAI構文、抽象語の反復、根拠なき断定、または作り手目線の宣伝感 |
+| R4 | 仕組み・手順の解像度（非エンジニアでも掴める） | 専門用語や開発用語なしで「なぜ効くか・どう回るか」が一読で腑に落ちる | 抽象的な概念止まり、具体的な入力例や出力イメージが無くブラックボックス |
+| R5 | 最初の一歩の低摩擦性 | いま使える手段でどこからどう試すかが迷わず分かり、心理障壁がない | 「課題を書いてみよう」等の抽象的な結びで、実際のやり方や入手先が見えない |
+| R6 | **【最重要ハードゲート】「実際に試すか？」実行意図** | 4人中3〜4人が明確に「試す (Yes)」と判定し、自分の案件に当てはめる姿が浮かぶ | 「なるほど」で終わり「保留 (Maybe)」や「試さない (No)」が2人以上、または「試さない」が1人でも出る |
+
+#### Instant Red-Flag Triggers (即時不合格・差し戻しトリガー)
+If ANY **Fatal Red Flag** fires, the verdict is automatically `差し戻し` regardless of numeric score:
+1. **[FATAL] 読者「試さない (No)」が1名以上発生**: any of P1 to P4 explicitly verdicts `試さない (No)`.
+2. **[FATAL] 根拠不明の断定・誇張・単一事例の過剰一般化**: unverified claims presented as proven results or single anecdote stretched into universal law.
+3. **[FATAL] 対象読者逸脱・禁止表現の混入**: framing outside the documented audience, retired tagline, missing required closing line, AI vendor/model lock-in, or personal/internal names.
+4. **[FATAL] 最初の一歩が完全に欠落**: piece ends with philosophy only and gives zero concrete action the reader can run in their own workflow.
+5. **[MAJOR] AIスロップ構文・語尾反復**: uniform mechanical sentence skeletons, repeated `まず`/`まずは` or textbook filler that triggers P1/P3 skepticism.
+6. **[MAJOR] 出力イメージの不在**: explains a method or skill in words only, without showing a concrete input/output snippet so P2/P4 cannot picture what they get.
+
+#### Insight Depth Cap: Safe Truisms and Failed So What (v1.0.4)
+Objective: a polite platitude must not reach `合格`. A piece whose central claim is a safe truism (a claim whose opposite no smart senior practitioner would defend), or whose central claim fails the So What test (removing it does not change the reader's next concrete action), is capped at a total below the `>= 27/30` passing bar, at most `26/30`, and cannot receive `合格`. Record the truism or failed So What with the quoted claim, and route the piece back to the two-step Layer 0 content entry pair: the Layer 0 Friction Seed Stage Zero skill (content-ideas-from-customer-problems) v1.0.0, then the Layer 0 insight-first content gate (content-insight-check) v1.0.0, which consumes its Friction Seed Record. Both are maintained separately from this library's main branch and are named in prose here. Their rules are not restated here. When a PASS record from that gate is supplied, use it as evidence for this check; when the record is missing, judge the drafted piece directly and note the missing record.
+
+#### Hard Passing Bar & Deterministic Verdict Thresholds (合格基準)
+- **`合格` (PASS : Ready for Packaging / Owner Approval)**:
+  1. Overall score **`>= 27 / 30` (90%+)**, AND
+  2. **ZERO dimensions `< 4 / 5`** (every R1 to R6 is `4` or `5`), AND
+  3. **At least 3 of 4 personas verdict `試す (Yes)` with ZERO `試さない (No)`**, AND
+  4. **Zero Fatal Red Flags and zero Major Red Flags**, AND
+  5. **No Insight Depth Cap** (v1.0.4): the central claim is not a safe truism and does not fail the So What test.
+- **`要修正` (CONDITIONAL FIX : Do NOT Publish Yet)**:
+  - Overall score `21 to 26 / 30`, OR any dimension `= 3`, OR only `2/4` personas verdict `試す (Yes)` (with zero `試さない`), OR 1+ Major Red Flags (zero Fatal Red Flags). Must apply the prioritized Before -> After fixes and re-run this simulator until `合格`.
+- **`差し戻し` (FAIL / REBUILD : Return to Narrative/Draft Stage)**:
+  - Overall score `<= 20 / 30`, OR any dimension `<= 2`, OR **any persona verdicts `試さない (No)`**, OR any Fatal Red Flag. Return to `editorial-story-structure-ja` / `note-long-form-article-ja` (or the owning drafting skill) to fix the root process/structure defect, then re-run until `合格`.
+
+### 4. Surgical Rewrite-Loop Discipline (壊さずに通す5ルール)
+Every fix item MUST obey all 5 rules:
+1. **守る箇所を先に明記する**: lock what already earns trust or clarity so edits do not break working prose.
+2. **箇所と原文を引用する**: point to exact H2/H3, paragraph, or Post # with verbatim quote.
+3. **誰のどの障壁を外すか明記する**: name the exact persona(s) (P1 to P4) whose verdict flips from `保留`/`試さない` to `試す`.
+4. **そのまま貼れる Before -> After 修正案を出す**: write concrete Japanese copy, never abstract advice.
+5. **再チェックの合格条件を明記する**: define the exact observable signal that raises the score to `>= 27/30` and `>= 3/4 試す`.
+
+### 5. Mandatory Structured Output Contract (日本語Markdown既定)
+
+Deliver every simulation run in this exact 7-section format:
+
+```markdown
+# 読み手品質シミュレーション結果（Output Quality Reader Simulation）
+
+Credit: content-reader-simulation-ja
+
+## 1. 総合判定＆「試すか？」サマリー
+- **対象コンテンツ・媒体**: <タイトル / Note長文・フレームワーク解説・Xスレッド等>
+- **総合判定**: 合格 / 要修正 / 差し戻し
+- **合計スコア**: XX / 30点（合格基準：27点以上・全観点4点以上）
+- **「実際に試すか？」4名判定**: 試す X名 / 保留 Y名 / 試さない Z名（合格基準：試す3名以上・試さない0名）
+- **即時赤旗（Red Flags）**: なし / <該当トリガー一覧>
+- **編集総評（2〜3文）**: <なぜ合格／なぜあと一歩で「試す」に届かないかの核心>
+
+## 2. 6観点スコアカード（30点満点）
+| 観点 | スコア (0-5) | 状態 | 核心所見（1行） |
+|---|---:|---|---|
+| R1. 3秒スクロール停止＆冒頭フック | X | 合格/要修正/差し戻し | ... |
+| R2. 実務課題への当事者共感 | X | ... | ... |
+| R3. 脱AIスロップ＆同業者信頼感 | X | ... | ... |
+| R4. 仕組み・手順の解像度 | X | ... | ... |
+| R5. 最初の一歩の低摩擦性 | X | ... | ... |
+| R6. 【最重要】「実際に試すか？」実行意図 | X | ... | ... |
+
+## 3. 4ペルソナ別「実際に試すか？」詳細判定表
+| ペルソナ | 判定 | 実行意図 (0-5) | 最初に止まった箇所（原文引用） | 試さない／保留の具体理由（障壁） | 「試す」へ反転させる一手 |
+|---|---|---:|---|---|---|
+| P1 根拠を疑う読者 | 試す/保留/試さない | X | ... | ... | ... |
+| P2 実行の負担を気にする読者 | 試す/保留/試さない | X | ... | ... | ... |
+| P3 信頼性を確かめる読者 | 試す/保留/試さない | X | ... | ... | ... |
+| P4 実用性を確かめる読者 | 試す/保留/試さない | X | ... | ... | ... |
+
+## 4. 守る箇所（壊さない強み）
+- <既に機能している構成・証拠・文体の強みを必要に応じて列挙>
+
+## 5. 優先順に直す箇所（Before -> After 修正案）
+1. **[該当箇所 / 対象ペルソナ]**:
+   - **障壁**: ...
+   - **Before**: 「...」
+   - **After**: 「...」
+   - **合格条件**: ...
+必要な修正ごとに繰り返す。問題がなければその根拠を示す。
+
+## 6. 仮置き前提台帳
+| 項目 | 仮置き内容 | ステータス |
+|---|---|---|
+| 配信媒体・読了環境 | <今回の媒体・読者の閲覧状況・根拠> | 確定 / 【要確認】 |
+| 読者に取ってほしい最初の試行行動 | ... | 確定 / 【要確認】 |
+
+## 7. 再チェック・合格ゲート＆次工程ハンドオフ
+- **今回のアクション**: <`合格` -> `pre-publication-check` およびオーナー最終承認へ / `要修正` -> 必要な修正を反映して本スキルを再実行 / `差し戻し` -> 上流の構成・執筆スキルへ戻し再構築>
+- **再実行条件**: 修正後にもう一度本スキルを実行し、合計27点以上・全観点4点以上・試す3名以上・試さない0名・赤旗0件を確認すること。
+```
+
+### 6. Inbound and Outbound Wiring Contract
+- **Mandatory Pre-Publish Gate Role**: this skill MUST run after editorial copy QA (`stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja`) and BEFORE `pre-publication-check` and Owner publication approval on every Japanese Note article, framework explainer, X post, and X thread.
+- **Upstream Callers**:
+  - `note-long-form-article-ja` (mandatory handoff in Field 7 before `pre-publication-check`)
+  - `framework-explainer-ja` (mandatory handoff in Field 7 before `pre-publication-check`)
+  - Chain Router v5 Chain C6 Stage 8 (Note/owned media) and Stage 9 (X / Track A social copy)
+- **Downstream Handoff**:
+  - Only pieces that achieve `合格` (`>= 27/30`, floor `>= 4/5`, `>= 3/4 試す`, `0 試さない`) advance to `pre-publication-check` (which verifies the passed reader-simulation record before issuing `READY`) and Owner final approval.
+- **Dedicated CTA Conversion Gate (paired skills, v1.0.3):** this skill scores reader quality and trial intent on a 30-point rubric where `保留 (Maybe)` is a middle verdict. For conversion-oriented or action-oriented deliverables, the dedicated binary CTA conversion gate is `cta-reader-action-test` (v1.0.0): 10 distinct skeptical variations of the Brand Holotype Model Target Reader read the finished draft cold, each returns `ACHIEVED` or `NOT_ACHIEVED` against the single locked Target CTA ("maybe later" always counts as `NOT_ACHIEVED`), and PASS requires at least 9 of 10 `ACHIEVED` (90% or more). Its locked Target CTA, Deliverable Objective, Value Exchange, and success criterion come from the upstream pre-draft gate `content-objective-and-cta` (v1.0.0). A `合格` here does not replace a PASS there, and a PASS there does not replace a `合格` here. On FAIL, `cta-reader-action-test` returns a Root-Cause Friction Map traced to the upstream process or skill gap.
+
+### Objective anchor, score ledger, and research refresh (v1.0.7)
+- **Objective:** a score is meaningful only against what the output is meant to do for its reader. Score every dimension by how well it moves this reader toward this output's perception change and Target CTA, not by generic craft.
+- **Before scoring, write the objective anchor:** (1) the output's objective in one sentence; (2) the Perception Flow Model stage it serves, named as the project's Perception Flow names it (the book's standard form (legacy): 1 現状, 2 認知, 3 興味, 4 購入, 5 試用, 6 満足, 7 再購入, 8 発信); (3) the target perception change, in words the reader would use; (4) the Target CTA. Take the anchor from the locked deliverable objective brief or the calling stage when it exists.
+- **Declared or inferred:** if the anchor was set upstream, mark it `declared`. If it was not declared but is obvious from common sense, given the output type, placement, and surrounding chain, infer it, apply it, and mark it `inferred` with a one-line reason. Only when the objective or Perception Flow Model stage is genuinely ambiguous and cannot be reasonably inferred, mark the score `invalid: objective anchor ambiguous`, name the ambiguity, and return the output to the stage that defines its objective.
+- **Judge against the anchor:** score R1 to R6 by how well each moves the reader toward the intended perception change and the Target CTA. The release floor of this skill is unchanged and stays the minimum to ship. The target is every dimension at 5/5. Name every dimension below 5/5, with a few words on why, tied to the anchor.
+- **Ledger write:** after scoring, append one row for this output to the project's output score ledger (`deliverable-score-tracking`), with the anchor, declared or inferred marking, dimension scores, total and scale, reader-test result, dimensions short of 5/5, release-floor result, and the producing skill versions. Record R1 to R6 and the total out of 30.
+- **Objective-derived scoring (v1.0.8):** Objective: the score is derived from the objective locked before drafting, so it cannot be argued after seeing the draft. Use the objective and pass criteria locked before drafting; do not rewrite them after seeing the draft. Read each dimension as observable reader evidence tied to that objective, meaning what the Target Reader would understand, believe, or do, not a vague adjective such as "clear" or "engaging", and use anchored levels, at least for 3, 4, and 5, written for this objective. Quote, for each dimension score, the evidence from the draft or from the reader-simulation responses that justifies it. A dimension score with no quoted evidence counts as 0 for that dimension.
+- **Research refresh:** then run the post-QA check of `creative-skill-research-update-check`. A result below the release floor, two or more rework rounds on the same output, a repeated shortfall on the same dimension in the ledger, or new reader or user feedback triggers a craft research refresh of the skill behind the output before the output is regenerated from scratch.
+- **Requires STAC objective (v1.0.9):** before scoring, this skill requires a STAC Objective Record from `stac-objective-setting` v1.0.0: the objective in STAC form (Specific, Testable, Achievable, Consistent) and the scoring rubric derived from it and locked before drafting. Score each dimension against that locked objective and rubric, using its anchored levels. Every score cites its reader evidence; a dimension with no cited evidence scores 0. If no STAC record exists, apply the declared-or-inferred anchor rule above, and recommend writing the STAC record before the next draft.
+
+## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
+1. Did the output include `Credit: content-reader-simulation-ja` once?
+2. Did all 4 target-reader personas (P1 to P4) issue an explicit `試す` / `保留` / `試さない` verdict and 0 to 5 trial-intent score with verbatim quoted friction points?
+3. Do all 6 dimension scores (R1 to R6) sum accurately to `XX / 30点`, and does the verdict strictly obey the `>= 27/30`, floor `>= 4/5`, `>= 3/4 試す`, and `0 試さない` gates with zero inflation?
+4. Does every proposed fix include `守る箇所` protection and paste-ready `Before -> After` Japanese copy?
+5. Is the output strictly model-agnostic, tool-agnostic, free of em dashes (U+2014/U+2015), free of personal names, free of real client names, free of retired taglines, and free of AI vendor/seat names?
+
+## F5 Exclusions
+- Does not rewrite the entire article from scratch (route structural rebuilds back to `editorial-story-structure-ja`, `note-long-form-article-ja`, or `framework-explainer-ja`).
+- Does not perform primary factual verification (use `fact-checking-ja`), visual layout/design QA (use `slide-logic-and-readability-review` or the brand's visual template QA gate), or final link/SEO/scheduling checks (use `pre-publication-check`).
+- Does not publish, schedule, or post anything.
+- Does not recommend or couple to any specific AI model or vendor tool.
+
+## F6 No additions rule
+Deliver only the 7-section Output Contract at F3 in exact order. Do not add unsolicited meta-commentary or extra sections.
+
+## F7 Deviation classes
+- **Class A (Hard Fail)**: inflating scores to pass a weak draft; issuing `合格` when total `< 27/30`, any dimension `< 4/5`, `試す < 3/4`, or any persona verdicts `試さない (No)`; omitting `Before -> After` copy; using personas outside the intended audience; leaking AI vendor/model names or personal names.
+- **Class B (Recoverable)**: missing `仮置き前提台帳` in Provisional Mode or forgetting to list `守る箇所`. Patch immediately before handoff.
+
+## F8 Reader layers
+Plain Japanese explanation layer (shown when users ask what this skill does):
+「このスキルは、公開前のNote記事やX投稿を、今回の読者に合わせた4つの視点で厳格にシミュレーションし、『文章がきれいか』ではなく『自分の状況で実際に試したくなるか（試す／保留／試さない）』を30点満点（27点以上・4人中3人以上が『試す』・『試さない』0名で合格）で判定し、壊さない強みと具体的なBefore -> After修正案を返す公開前品質ゲートです。」
+
+## F9 Internal self-check gate
+- Verify `R1 + R2 + R3 + R4 + R5 + R6 = XX / 30`.
+- Verify `試す + 保留 + 試さない = 4`.
+- Verify deterministic verdict match against both numeric thresholds and Red-Flag overrides.
+
+## F10 Test hooks
+- **T1 (Polished-but-Abstract Essay)**: clean Japanese Note draft explaining AI strategy conceptually with zero concrete example or copy-pasteable first step -> must score `< 27/30`, trigger `保留`/`試さない` on P2 and P4, and output `要修正` or `差し戻し` with concrete Before -> After example insertion.
+- **T2 (Hype / Over-Claimed Thread)**: X thread boasting unverified ROI claims from a single run -> must fire Fatal Red Flag #2, trigger P1/P3 `試さない`, and issue `差し戻し`.
+- **T3 (High-Trust Actionable Piece)**: concrete Tuesday-afternoon corporate pain, verified proof with honest caveats, clear 3-step mechanism, and 15-minute Monday prompt/input example -> scores `>= 27/30`, all dimensions `>= 4/5`, `>= 3/4 試す`, `0 試さない` -> issues `合格` and hands off to `pre-publication-check`.
+
+## F11 No leakage
+Zero internal framework IDs, zero private file paths, zero real client names, zero personal names, zero retired taglines, zero AI vendor/seat names, and zero em dashes (U+2014/U+2015).
+
+## F12 Custody
+- **Maintainer**: the maintainer of the shared skill library
+- **Target Repo**: `aid-prj/aid-marketing-skills`
+- **Path**: `skills/content-reader-simulation-ja/SKILL.md`

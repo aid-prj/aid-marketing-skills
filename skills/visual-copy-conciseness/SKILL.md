@@ -1,5 +1,6 @@
 ---
-name: visual-copy-conciseness
+name: shorten-text-for-visuals
+aliases: ["visual-copy-conciseness"]
 version: "1.1.1"
 description: "Shortens visual copy so a slide, diagram, chart, carousel card, or framework sheet is easy to grasp on desktop and at phone width. Use before rendering a visual. Removes repeated and non-essential prose, keeps plain words, and checks phone readability. Holds if required inputs are missing."
 ---
@@ -15,7 +16,7 @@ description: "Shortens visual copy so a slide, diagram, chart, carousel card, or
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Objective and Test (STAC)
 
@@ -29,7 +30,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 1. **Coherence & Signaling Principles of Multimedia Learning** - Richard E. Mayer, *Multimedia Learning* (3rd ed.), Cambridge University Press, 2020. *Governs:* stripping extraneous words and redundant prose that compete with visual graphics for working memory.
 2. **Cognitive Load Theory** - John Sweller, "Cognitive Load During Problem Solving: Effects on Learning", *Cognitive Science*, Vol. 12, No. 2, pp. 257-285, 1988. *Governs:* keeping visual copy compact enough to parse at phone width without extraneous load.
 3. **Scannable Web & Micro-Copy Clarity** - Jakob Nielsen, "How Users Read on the Web", *Nielsen Norman Group*, 1997; William Strunk Jr. and E. B. White, *The Elements of Style* (4th ed.), Allyn & Bacon, 2000. *Governs:* omitting needless words and keeping plain, concrete phrasing.
-4. **When Not to Use:** Do not use to edit long-form narrative prose articles (route to `structural-editing` or `plain-language-translator`), and never shorten copy when the visual's objective is missing.
+4. **When Not to Use:** Do not use to edit long-form narrative prose articles (route to `structural-editing` or `plain-language-framework-summary`), and never shorten copy when the visual's objective is missing.
 
 ## Framework Operational Gates (Mandatory Before Release)
 
@@ -49,7 +50,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 - If required inputs are missing, hold. Do not render copy that repeats itself or cannot be read at phone width.
 
 ## Required Evidence Inputs
-Before any copy decision, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-research-readiness-gate`):
+Before any copy decision, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-evidence-check`):
 1. **Visual Under Review (required):** the drafted copy of the visual, split by zone (for example headline, subhead, body boxes, labels, axis text, footer, source line), with the visual type and its intended display surfaces. If missing, stop.
 2. **Deliverable Objective / Target CTA (required):** the outcome the parent deliverable must produce and the action the reader should take next, plus the point this visual is meant to prove. Without it, "decision-critical meaning" cannot be judged.
 3. **Target Reader (required):** who reads the visual, in what situation, and on which surfaces (desktop, projected, 390px phone, or other).
@@ -59,10 +60,10 @@ Before any copy decision, verify that all required inputs are supplied, specific
 7. **Brand Palette / Visual Style (optional):** the brand's own colors, type, and visual conventions, used only as input for the rendered proof and never written into this skill.
 8. **Markdown Twin Convention (optional):** where the paired Markdown twin is stored and how it is bound to the image. Default: the twin records the SHA-256 of the final image file.
 
-Run `decision-research-readiness-gate` on these inputs. If input 1, 2, 3, 4, or 6 is missing or unconfirmed, stop and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. Never invent the objective, the reader, required text, or proof results.
+Run `decision-evidence-check` on these inputs. If input 1, 2, 3, 4, or 6 is missing or unconfirmed, stop and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. Never invent the objective, the reader, required text, or proof results.
 
 ## Procedure
-1. Collect the Required Evidence Inputs and run `decision-research-readiness-gate`. Stop on any missing required input.
+1. Collect the Required Evidence Inputs and run `decision-evidence-check`. Stop on any missing required input.
 2. Stage 1: map zones, count characters, and mark Required Text.
 3. Stage 2: apply Principles 1 to 9 and protect the hard invariants; fill the before/after copy table.
 4. Stage 3: write the Markdown twin, render, bind by SHA-256, and record the 390px and desktop proof.
@@ -71,7 +72,7 @@ Run `decision-research-readiness-gate` on these inputs. If input 1, 2, 3, 4, or 
 ## Handoff Contract
 ### Upstream Inputs
 - Requester or authoring skill: Visual Under Review, Deliverable Objective / Target CTA, Target Reader, Language Pack, Required Text, optional Zone Character Targets, Brand Palette / Visual Style, and Markdown Twin Convention.
-- `decision-research-readiness-gate`: GO or `HOLD: Research Required`.
+- `decision-evidence-check`: GO or `HOLD: Research Required`.
 - Trigger: before rendering any visual with drafted copy, and whenever a rendered visual is cramped, needs zooming on a phone, or repeats itself across zones.
 
 ### Downstream Handoffs
@@ -81,7 +82,7 @@ Run `decision-research-readiness-gate` on these inputs. If input 1, 2, 3, 4, or 
 - Upstream change review: when the Deliverable Objective / Target CTA changes, rerun this skill on the affected visuals.
 
 ## Skills Executed
-- `decision-research-readiness-gate` v1.0.0: PASS
+- `decision-evidence-check` v1.0.0: PASS
 
 ## Required reading (part of this skill)
 
@@ -95,5 +96,5 @@ The files below are part of this skill, not optional background. Read each one a
 
 ### v1.1.0 (2026-12-29)
 - Operationalized Mayer Coherence/Signaling, Sweller Phone-Width Load (<= 2 lines, <= 30 JA chars, <= 4 chunks), and Nielsen/Strunk-White Omission (>= 25% trim, 0 filler) gates with dedicated evals.
-- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Mayer 2020; Sweller 1988; Nielsen 1997; Strunk & White 2000), and `evals/visual-copy-conciseness/cases.yaml` + `assertions.json`.
+- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Mayer 2020; Sweller 1988; Nielsen 1997; Strunk & White 2000), and `evals/shorten-text-for-visuals/cases.yaml` + `assertions.json`.
 - Preserved all existing rules, Handoff Contract, and `references/` files verbatim. Retired rules: none.

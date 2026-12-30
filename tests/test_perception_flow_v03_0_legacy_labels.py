@@ -14,7 +14,7 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-CHECKER = Path(os.environ.get("PF_CHECKER_PATH", ROOT / "skills/perception-flow/scripts/check_stimulus_read_aloud.py"))
+CHECKER = Path(os.environ.get("PF_CHECKER_PATH", ROOT / "skills/perception-flow-model/scripts/check_stimulus_read_aloud.py"))
 sys.path.insert(0, str(ROOT / "tests"))
 from test_perception_flow_v030 import build_v030_fixture  # noqa: E402
 from test_perception_flow_v03_0 import valid_v5_record  # noqa: E402
@@ -114,7 +114,7 @@ class TestLegacyLabels(unittest.TestCase):
 
 class TestLegacyLabelsShowGate(unittest.TestCase):
     def setUp(self):
-        gate_tests = ROOT / "skills/dispatch-quality-gate/tests"
+        gate_tests = ROOT / "skills/delegation-and-release-quality-check/tests"
         for p in (gate_tests, gate_tests.parent / "scripts"):
             if str(p) not in sys.path:
                 sys.path.insert(0, str(p))

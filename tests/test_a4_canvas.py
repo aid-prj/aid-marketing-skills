@@ -44,11 +44,11 @@ class A4Fallback(unittest.TestCase):
                               capture_output=True, text=True, timeout=65)
 
     def test_python_preflight_is_required(self):
-        for kind, code in [("brand-holotype", "purpose_shown_because"),
-                           ("perception-flow", "CONTROL_ITEM_SELECTED")]:
+        for kind, code in [("brand-holotype-model", "purpose_shown_because"),
+                           ("perception-flow-model", "CONTROL_ITEM_SELECTED")]:
             with self.subTest(kind=kind):
                 data = self.sheet(kind)
-                if kind == "brand-holotype":
+                if kind == "brand-holotype-model":
                     data["taigi"]["purpose"] = "Missing reason"
                 else:
                     data["stimuli"][0]["control"] = True
@@ -59,7 +59,7 @@ class A4Fallback(unittest.TestCase):
 
     @unittest.skipUnless(has_canvas(), "Optional Node Canvas dependency unavailable")
     def test_invalid_and_valid_sheets(self):
-        for kind in ("brand-holotype", "perception-flow"):
+        for kind in ("brand-holotype-model", "perception-flow-model"):
             with self.subTest(kind=kind):
                 data = self.sheet(kind)
                 result = self.run_record({**data, "decisions": []})
@@ -79,14 +79,14 @@ class A4Fallback(unittest.TestCase):
     @unittest.skipUnless(has_canvas(), "Optional Node Canvas dependency unavailable")
     def test_japanese_fields_change_the_actual_pixels(self):
         # A nonblank page of rules, headings and digits alone is a false positive.
-        for kind in ("brand-holotype", "perception-flow"):
+        for kind in ("brand-holotype-model", "perception-flow-model"):
             with self.subTest(kind=kind):
                 data = self.sheet(kind)
-                if kind == "perception-flow":
+                if kind == "perception-flow-model":
                     data["lang"] = "ja"
                 images = []
                 for value in ("図面", "修理"):
-                    if kind == "brand-holotype":
+                    if kind == "brand-holotype-model":
                         data["benefit"] = value
                     else:
                         data["states"][0]["behavior"] = value

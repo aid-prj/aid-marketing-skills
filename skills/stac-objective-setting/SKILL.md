@@ -15,7 +15,7 @@ description: "Writes and locks a creative output's objective in STAC form (Speci
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Inputs / Outputs / Failure behaviour
 
@@ -65,8 +65,8 @@ Routing: if the objective will be measured in the market after launch, write it 
 - Before outlining or drafting any creative output: article, social post or thread, carousel, slide deck, landing page, email, offer, tagline, headline, or bio.
 - When a scoring skill, reader simulation, or reader test needs the objective and rubric it must judge against.
 - When an existing output has no stated objective and must be scored: infer it if common sense makes it clear (see Step 2), otherwise hold.
-- Not for finding a business goal from a diagnosis (use `objective-discovery`), and not for choosing the Target CTA and value exchange of a conversion deliverable (use `deliverable-objective-and-cta-definition`, whose locked brief this skill turns into a STAC record).
-- Not for checking that the upstream foundation exists in order (use `foundation-order-gate`, which calls this skill for the objective format).
+- Not for finding a business goal from a diagnosis (use `smart-and-smac-objective-setting`), and not for choosing the Target CTA and value exchange of a conversion deliverable (use `content-objective-and-cta`, whose locked brief this skill turns into a STAC record).
+- Not for checking that the upstream foundation exists in order (use `creative-brief-prerequisite-check`, which calls this skill for the objective format).
 
 ## Inputs
 
@@ -75,7 +75,7 @@ Routing: if the objective will be measured in the market after launch, write it 
 | Output description | Yes | Output type, channel and placement, and working title or topic |
 | Target Reader | Yes | Role, situation, starting belief, pains, and objections, from the brand's Brand Holotype Model or equivalent reader definition, with source and date. A generic reader ("marketers", "everyone") counts as missing. |
 | Upstream foundation | Yes, for Consistent | Strategy, Canonical Quadrant, Brand Holotype Model, Perception Flow Model, and brief, each with source and date. A project that does not use one of these layers names its equivalent layer. |
-| Objective and Target CTA | Recommended | From the locked brief of `deliverable-objective-and-cta-definition`, or from the requester |
+| Objective and Target CTA | Recommended | From the locked brief of `content-objective-and-cta`, or from the requester |
 | Scoring skill | Recommended | The scoring or reader-test skill that will judge the draft, with its dimensions and scale |
 | Release floor and target | Optional | Defaults: release floor at least 27/30 with no dimension below 4/5 on 30-point rubrics; target 30/30. A scoring skill on another scale keeps its own floor. |
 | Project Overlay Rules | Optional | Project-specific settings supplied by a project overlay. Never assumed. |
@@ -94,7 +94,7 @@ One **STAC Objective Record** per output, in the template in [references/objecti
 - `HOLD: Research Required` or `HOLD: Objective Ambiguous`: nothing locked, with the gaps or readings named.
 - `FAIL`: the draft objective fails one or more letters, with each failed letter and the reason.
 
-The record is handed to the drafting skills, to the scoring and reader-test skills, and to `output-score-ledger`.
+The record is handed to the drafting skills, to the scoring and reader-test skills, and to `deliverable-score-tracking`.
 
 ## Procedure
 
@@ -115,7 +115,7 @@ Fill the four letters using the pass conditions in the table above.
   3. Brand Holotype Model: the target reader and brand definition it speaks to.
   4. Perception Flow Model: the stage it serves and the move to the next stage.
   5. Brief: the locked deliverable objective and Target CTA.
-  Run `foundation-order-gate` v1.0.1 here and record its result. That gate checks the foundation order and checks this record against the STAC format defined here; it does not define STAC. Any contradiction fails Consistent.
+  Run `creative-brief-prerequisite-check` v1.0.1 here and record its result. That gate checks the foundation order and checks this record against the STAC format defined here; it does not define STAC. Any contradiction fails Consistent.
 
 ### Step 4: Derive the scoring rubric from the objective
 - Objective: scoring criteria must come from the objective, so the measurement cannot be winged.
@@ -140,7 +140,7 @@ Fill the four letters using the pass conditions in the table above.
 - A draft that fails is not patched. The cause is traced upstream, and the draft is regenerated from scratch.
 
 ### Step 7: Record the result
-Append the score to the project's output score ledger (`output-score-ledger`), with the objective anchor, declared or inferred marking, the STAC record version, dimension scores, total, dimensions short of 5/5, and the release-floor result.
+Append the score to the project's output score ledger (`deliverable-score-tracking`), with the objective anchor, declared or inferred marking, the STAC record version, dimension scores, total, dimensions short of 5/5, and the release-floor result.
 
 ## Locked record rules (summary)
 1. One objective, one Target CTA.

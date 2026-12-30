@@ -1,7 +1,9 @@
 ---
-name: competitive-perception-flow-wargame
+name: perception-flow-model-competitive-wargaming
+legacy_id: FW-SC-035
+aliases: ["competitive-perception-flow-wargame"]
 version: "1.0.1"
-description: "Run the five-step Competitive Wargaming Exercise using the Perception Flow Model as shared operating system: present draft flows, rotate seats as named competitors, build counter Perception Flow Models, present counter-moves, and return to harden the own plan and early-warning KPIs. Use before launching a major campaign or brand plan. For internal purpose-alignment workshops, see stakeholder-workshop-design-kit."
+description: "Run the five-step Competitive Wargaming Exercise using the Perception Flow Model as shared operating system: present draft flows, rotate seats as named competitors, build counter Perception Flow Models, present counter-moves, and return to harden the own plan and early-warning KPIs. Use before launching a major campaign or brand plan. For internal purpose-alignment workshops, see internal-brand-workshop-planning."
 ---
 
 # Competitive Perception Flow Wargame
@@ -15,7 +17,7 @@ description: "Run the five-step Competitive Wargaming Exercise using the Percept
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 Layer: Layer 1 brand-agnostic domain capability. Draft Perception Flow Models and competitor intelligence enter through generic input slots.
 
@@ -83,7 +85,7 @@ If the Own Draft Perception Flow Model or at least two Named Competitor Profiles
 - **Hardened Perception Flow Model v+1 Patch List:**
   1. [Transition X patch]
   2. [Transition Y patch]
-  3. [Handoff -> `perception-flow` & `perception-flow-three-stage-verification`]
+  3. [Handoff -> `perception-flow-model` & `perception-flow-model-three-stage-verification`]
 ```
 
 ## Worked Example (Generic)
@@ -95,9 +97,9 @@ If the Own Draft Perception Flow Model or at least two Named Competitor Profiles
 ## Cross-References
 
 - [Page-cite verification](references/sources.md): records the printed pages checked for this skill.
-- `perception-flow`: source draft being stress-tested and target for v+1 patches.
-- `perception-flow-three-stage-verification`: monitors the Early-Warning KPIs during In-Flight verification.
-- `stakeholder-workshop-design-kit`: general internal brand/purpose alignment workshop kit (different job; do not confuse).
+- `perception-flow-model`: source draft being stress-tested and target for v+1 patches.
+- `perception-flow-model-three-stage-verification`: monitors the Early-Warning KPIs during In-Flight verification.
+- `internal-brand-workshop-planning`: general internal brand/purpose alignment workshop kit (different job; do not confuse).
 - `hypercompetition-new-7s`: macro competitive-escalation analysis outside the Perception Flow Model structure.
 
 ## Layer 2 Overlay Note

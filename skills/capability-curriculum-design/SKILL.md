@@ -1,6 +1,7 @@
 ---
-name: capability-curriculum-design
-legacy_id: capability-curriculum-design
+name: marketing-training-curriculum-design
+legacy_id: SK-MC-001
+aliases: ["capability-curriculum-design"]
 version: "1.1.1"
 description: "Architects a multi-phase corporate marketing and new-business capability training curriculum (learning outcomes, session syllabus, applied capstone on the company's own brand, and human-led delivery plan) in copy-pasteable Japanese Markdown. Use when designing a marketing training curriculum."
 ---
@@ -16,13 +17,13 @@ description: "Architects a multi-phase corporate marketing and new-business capa
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
 - **Skill**: Capability Curriculum Design (社内マーケティング・新規事業育成カリキュラム設計)
-- **Canonical slug**: `capability-curriculum-design`
+- **Canonical slug**: `marketing-training-curriculum-design`
 - **Version**: `1.1.0`
-- **Chain home**: C15: Marketing Capability Building and Training Program Design (Stage 2; shares Stage 1 entry marketing-capability-maturity-assessment with C14)
+- **Chain home**: C15: Marketing Capability Building and Training Program Design (Stage 2; shares Stage 1 entry marketing-team-maturity-assessment with C14)
 - **Target user**: Japanese in-house marketing leaders, HR/L&D program owners, and corporate transformation leads.
 - **Core deliverable**: Design practical, business-linked internal training programs where participants apply strategy frameworks directly to their own company's brand or new-business theme.
 - **Runtime posture**: Strictly model-agnostic and tool-agnostic. Copy-pasteable Japanese Markdown is the default output; optional visual/slide rendering is never a blocking gate.
@@ -34,15 +35,15 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 ## Required Evidence Inputs
 
-Before locking any final formal recommendation, executive approval, or policy commitment with **Capability Curriculum Design (社内マーケティング・新規事業育成カリキュラム設計)** (`capability-curriculum-design`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date**:
+Before locking any final formal recommendation, executive approval, or policy commitment with **Capability Curriculum Design (社内マーケティング・新規事業育成カリキュラム設計)** (`marketing-training-curriculum-design`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date**:
 
-1. **共有Stage 1成熟度診断または育成ニーズ記録**: `marketing-capability-maturity-assessment` の結果、または `marketer-development-plan` のスキルギャップ（直近6か月以内）。
+1. **共有Stage 1成熟度診断または育成ニーズ記録**: `marketing-team-maturity-assessment` の結果、または `in-house-marketer-development-plan` のスキルギャップ（直近6か月以内）。
 2. **受講者属性と現場の業務制約**: 対象人数、部門・経験差、確保できる研修回数・時間、事前課題の現実上限。
 3. **演習に使う自社ブランド／事業テーマ**: 架空ケースではなく実務直結で扱える自社の商品・課題テーマ（機密区分確認済み）。
 4. **研修オーナーと受講者上長の巻き込み方針**: 企画責任者（マーケ／人事L&D）と、受講者の直属上長の合意状況。
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any formal commitment to separate verified facts (with source and date) from critical unknowns that could flip the decision.
-- **Two-tier gate (Final Commitment vs. Working Draft):** If any required evidence input above is missing, unverified, or stale beyond its recency window, emit `HOLD: Research Required` as the formal decision disposition and list the exact missing inputs plus concrete 1-2 week verification checks (既存 `marketing-capability-maturity-assessment` 記録の再利用確認、受講者上長2名への業務負荷確認、社内実務テーマの利用許諾). Never fabricate facts or ship an unverified final approval. At the same time, when the user supplies partial context or chooses `「わからない・未調査（仮置きで進む）」`, immediately deliver a Turn-1 provisional working draft tagged `【仮値・本人感覚】` + `仮置き前提台帳` so the marketer has a usable discussion artifact while keeping formal sign-off explicitly `HOLD: Research Required` until verified.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any formal commitment to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Two-tier gate (Final Commitment vs. Working Draft):** If any required evidence input above is missing, unverified, or stale beyond its recency window, emit `HOLD: Research Required` as the formal decision disposition and list the exact missing inputs plus concrete 1-2 week verification checks (既存 `marketing-team-maturity-assessment` 記録の再利用確認、受講者上長2名への業務負荷確認、社内実務テーマの利用許諾). Never fabricate facts or ship an unverified final approval. At the same time, when the user supplies partial context or chooses `「わからない・未調査（仮置きで進む）」`, immediately deliver a Turn-1 provisional working draft tagged `【仮値・本人感覚】` + `仮置き前提台帳` so the marketer has a usable discussion artifact while keeping formal sign-off explicitly `HOLD: Research Required` until verified.
 
 ## F3 MANDATORY OUTPUT RULES
 
@@ -68,25 +69,25 @@ Produce the following 6 copy-pasteable Japanese Markdown sections:
 1. **プログラム全体設計サマリー**: 対象者、到達目標（観察できる成果物で定義）、3フェーズ構成（(1) 目的・資源の再発見 -> (2) 戦略・コンセプト・KPI設計 -> (3) 小規模検証・実践発表）、総学習時間、人間講師の役割境界。
 2. **回別シラバス＆セッション設計表**:
    - 表形式（回／テーマ／学習ゴール／講義・演習比率［推奨：講義3割・演習7割］／自社ブランド適用課題／事前・事後ワーク／使用フレームワーク）。
-3. **自社実務連動キャップストーン設計**: 研修を「聞きっぱなし」にしないため、最終回に実務の提案書またはPoC計画（`one-page-memo` / `corporate-slide-deck-architecture-and-design` 形式）を完成させる設計。
+3. **自社実務連動キャップストーン設計**: 研修を「聞きっぱなし」にしないため、最終回に実務の提案書またはPoC計画（`ficc-one-page-memo` / `corporate-slide-deck-design` 形式）を完成させる設計。
 4. **受講者定着・離脱防止ガード**: 業務繁忙による未提出を防ぐ時間上限（事前ワーク30分以内）、上長への事前巻き込み文面、ペア／小グループ相互レビュー設計。
 5. **研修効果の測定指標（4段階）**: 満足度だけでなく「理解・成果物品質・30日後の現場実践・事業指標への接続」の4層で評価する設計。
-6. **仮置き前提台帳（Assumption Ledger）＆次工程ハンドオフ**: `practice-exercise-and-feedback-kit`（演習・採点ルーブリック作成）および `training-subsidy-document-checklist`（助成金書類準備、必要時）への引き継ぎブロック。
+6. **仮置き前提台帳（Assumption Ledger）＆次工程ハンドオフ**: `marketing-training-exercises-and-feedback`（演習・採点ルーブリック作成）および `training-subsidy-document-checklist`（助成金書類準備、必要時）への引き継ぎブロック。
 
 ### 3. Inbound and Outbound Handoff Contracts
-- **Inbound from**: `marketing-capability-maturity-assessment`, `marketer-development-plan`, `corporate-marketing-intake`, `brand-management-skill-transfer-plan`, `practice-exercise-and-feedback-kit`, `training-subsidy-document-checklist`
-- **Outbound to**: `practice-exercise-and-feedback-kit`, `employer-brand-and-recruiting-story`, `sns-pr-program-design`, `agency-upstream-capability-curriculum`, `training-subsidy-document-checklist`, `brief-response-proposal-practice`
-- **Revision loop stop rule**: Limit revision loops with `practice-exercise-and-feedback-kit` and `training-subsidy-document-checklist` to at most 2 passes; if unresolved after 2 passes, escalate to the human decision-maker and lock the open points in the Assumption Ledger.
+- **Inbound from**: `marketing-team-maturity-assessment`, `in-house-marketer-development-plan`, `corporate-marketing-intake`, `brand-management-insourcing-plan`, `marketing-training-exercises-and-feedback`, `training-subsidy-document-checklist`
+- **Outbound to**: `marketing-training-exercises-and-feedback`, `employer-brand-and-recruiting-story`, `social-media-and-pr-planning`, `agency-briefing-and-proposal-review-training`, `training-subsidy-document-checklist`, `marketing-brief-and-proposal-review-practice`
+- **Revision loop stop rule**: Limit revision loops with `marketing-training-exercises-and-feedback` and `training-subsidy-document-checklist` to at most 2 passes; if unresolved after 2 passes, escalate to the human decision-maker and lock the open points in the Assumption Ledger.
 - Every outbound handoff block must specify: (1) carried-forward confirmed facts, (2) open provisional assumptions from the Assumption Ledger, and (3) the exact next decision or artifact requested from the downstream skill.
 
-- **標準ハンドオフ契約ブロック（必須5項目）**: 出力末尾の次工程ハンドオフには必ず (1) **判定トークン**（`合格` / `要修正` / `保留` / `HOLD: Research Required`）、(2) **確認済み事実（出典・時点付き）**、(3) **未確認の仮置き項目（確認担当・期限）**、(4) **次工程ルートと条件付きスキップ条件**（カリキュラム確定後、演習課題と採点ルーブリックを作成する `practice-exercise-and-feedback-kit`（Stage 3）へ渡す。助成金活用を予定する場合は並行して `training-subsidy-document-checklist`（Stage 5）へ要件確認を渡す。）、(5) **差し戻しループ上限**（`practice-exercise-and-feedback-kit` および `training-subsidy-document-checklist` との往復調整は最大2回まで。時間・予算超過が残る場合は人間オーナーが対象モジュールを削減決定する。）を明記する。
+- **標準ハンドオフ契約ブロック（必須5項目）**: 出力末尾の次工程ハンドオフには必ず (1) **判定トークン**（`合格` / `要修正` / `保留` / `HOLD: Research Required`）、(2) **確認済み事実（出典・時点付き）**、(3) **未確認の仮置き項目（確認担当・期限）**、(4) **次工程ルートと条件付きスキップ条件**（カリキュラム確定後、演習課題と採点ルーブリックを作成する `marketing-training-exercises-and-feedback`（Stage 3）へ渡す。助成金活用を予定する場合は並行して `training-subsidy-document-checklist`（Stage 5）へ要件確認を渡す。）、(5) **差し戻しループ上限**（`marketing-training-exercises-and-feedback` および `training-subsidy-document-checklist` との往復調整は最大2回まで。時間・予算超過が残る場合は人間オーナーが対象モジュールを削減決定する。）を明記する。
 
 ### 4. Optional Collapsible Metadata Footer
 Place internal status tags only inside an optional collapsed block at the end of the deliverable:
 ```markdown
 <details>
 <summary>運用メタデータ（任意・社内管理用）</summary>
-- skill: capability-curriculum-design
+- skill: marketing-training-curriculum-design
 - version: 1.1.0
 - mode: markdown_default
 - human_gate_required: true
@@ -131,7 +132,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 - Never reference specific consulting agencies, personal names, AI model names, or SaaS vendors in templates or examples.
 
 ## F12 Custody
-- Owned within `aid-prj/aid-marketing-skills` under `skills/capability-curriculum-design/SKILL.md`.
+- Owned within `aid-prj/aid-marketing-skills` under `skills/marketing-training-curriculum-design/SKILL.md`.
 - All changes require passing `aid_doc_check.py` v2.0 (exit 0) and maintaining `LEGACY_ID_MAP.csv` sync with zero duplicates.
 
 ## Procedure
@@ -139,7 +140,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 2. Structure the curriculum into 3 applied phases prioritizing 70% hands-on practice on the company's own brand.
 3. Detail each session's learning objective, exercise flow, and lightweight pre/post work.
 4. Embed manager sponsorship and capstone presentation milestones to ensure workplace transfer.
-5. Define 4-level evaluation criteria, Assumption Ledger, and handoff to practice-exercise-and-feedback-kit.
+5. Define 4-level evaluation criteria, Assumption Ledger, and handoff to marketing-training-exercises-and-feedback.
 
 ## Elements
 - プログラム全体設計サマリー（3フェーズ構成＋人間講師境界）
@@ -151,7 +152,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 
 ## Changelog
 - **1.1.0 (2026-12-29)**: v4 quality-bar upgrade (targeting >= 27/30, floor >= 4/5, primary `試す`): added Turn-1 Direct-Run / Provisional Draft intake bypass, 2-layer 1-screen plain-Japanese executive/ringi top view (600-750 chars with Yes/No ask, 2-line pre-alignment memo, anticipated objection + counter, and stop-doing trade-off) + on-demand working record (`詳細記録を表示`), domain-tailored two-tier `## Required Evidence Inputs` + `HOLD: Research Required` gate reconciled with Provisional Estimate Mode, deterministic 5-field handoff contract with max-2-pass loop cap, Japanese enterprise friction anchor, and full version header sync.
-- **1.0.1 (2026-12-28)**: noted that C15 shares Stage 1 entry `marketing-capability-maturity-assessment` with C14 (W6-V2-001); synced intra-Wave-6 F3.3 Inbound/Outbound handoffs so each pair is recorded on both sides (W6-V2-002); added the 2-pass revision loop stop rule on bidirectional F3.3 pairs (W6-V2-003).
+- **1.0.1 (2026-12-28)**: noted that C15 shares Stage 1 entry `marketing-team-maturity-assessment` with C14 (W6-V2-001); synced intra-Wave-6 F3.3 Inbound/Outbound handoffs so each pair is recorded on both sides (W6-V2-002); added the 2-pass revision loop stop rule on bidirectional F3.3 pairs (W6-V2-003).
 - **1.0.0 (2026-12-28)**: Initial v1.0.0 release with full F1-F12 structure, Day-1 V4 UX guardrails (3-4 question pacing, Provisional Estimate Mode + Assumption Ledger, plain-Japanese corporate headings, Dual-Mode Markdown default + optional PNG), and strict model/tool/agency neutrality.
 
 ## Terminal output: Dual-Mode Output (Copy-Pasteable Japanese Markdown Default + Optional PNG) / 最終出力：デュアルモード出力（そのまま貼れる日本語Markdown既定＋任意PNG）

@@ -1,4 +1,4 @@
-# brand-holotype: sources
+# brand-holotype-model: sources
 
 ## Page-cite verification
 

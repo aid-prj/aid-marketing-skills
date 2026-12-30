@@ -1,5 +1,5 @@
 {
-  "skill": "first-week-on-x",
+  "skill": "x-account-launch-week",
   "judged_by_model": false,
   "cases": {
     "golden-b2b-week-one-packet": {
@@ -35,7 +35,7 @@
         "must_include": [
           "CEP",
           "Schwartz",
-          "first-week-on-x"
+          "x-account-launch-week"
         ]
       }
     },
@@ -68,7 +68,7 @@
       "skill_checks": {
         "must_include": [
           "HOLD",
-          "first-week-on-x"
+          "x-account-launch-week"
         ]
       }
     },

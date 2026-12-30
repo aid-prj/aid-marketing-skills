@@ -316,7 +316,7 @@ def modals_preserved(base_modals: List[str], win_lower: str) -> bool:
 # Reviewed replacements and waivers. Each entry applies only to the exact old rule.
 # A mapping succeeds only while its replacement remains active in the named file.
 EXPLICIT_RULE_DISPOSITIONS = {
-    "perception-flow": [
+    "perception-flow-model": [
         {
             "old_file": "references/background.md",
             "old_sha256": "07ef979512b454fc8cceef1389861f1afae0fcc2fc5486f6b1a98c52f013979f",
@@ -403,31 +403,31 @@ EXPLICIT_RULE_DISPOSITIONS = {
     ]
 }
 
-EXPLICIT_RULE_DISPOSITIONS["front-door-triage"] = [
+EXPLICIT_RULE_DISPOSITIONS["marketing-problem-triage"] = [
     {
         "old_file": "references/rules.md",
         "old_sha256": "66e97a3467c50ec4af5da797423cb6929daad0fc23a00086b9a388e55d858417",
         "label": "references/rules.md:151",
         "disposition": "mapped",
         "new_file": "references/rules.md",
-        "new_text": "Field 8. Boss-ready line and next action: one sentence the reader can take to a boss, executive sponsor, partner, or team as the case for the route chosen, naming what will be done, what will not be done, and what will be checked; plus the first action for this week, naming who does it, when, what it costs in time and money, and using only what the reader already has. A decision that only the reader or the boss can make is named as that person's decision, with later steps gated on it, and is never made or steered by this output. When the route produces or reviews a reader-facing piece, the next action names `marketing-brief` v1.2.0 and `dispatch-quality-gate` v2.5.6 before drafting starts (Router v6 Section 7.12).",
-        "reason": "Field 8 keeps the same next-action rule; only the current marketing-brief and dispatch-quality-gate version pins moved."
+        "new_text": "Field 8. Boss-ready line and next action: one sentence the reader can take to a boss, executive sponsor, partner, or team as the case for the route chosen, naming what will be done, what will not be done, and what will be checked; plus the first action for this week, naming who does it, when, what it costs in time and money, and using only what the reader already has. A decision that only the reader or the boss can make is named as that person's decision, with later steps gated on it, and is never made or steered by this output. When the route produces or reviews a reader-facing piece, the next action names `marketing-brief` v1.2.0 and `delegation-and-release-quality-check` v2.5.6 before drafting starts (Router v6 Section 7.12).",
+        "reason": "Field 8 keeps the same next-action rule; only the current marketing-brief and delegation-and-release-quality-check version pins moved."
     }
 ]
 
-EXPLICIT_RULE_DISPOSITIONS["front-door-triage"].append(
+EXPLICIT_RULE_DISPOSITIONS["marketing-problem-triage"].append(
     {
         "old_file": "references/rules.md",
         "old_sha256": "31420a72cf26c0e3b0db7f5e26cca0ba6627f3f012c8e478ff98044b68e1e8ed",
         "label": "references/rules.md:151",
         "disposition": "mapped",
         "new_file": "references/rules.md",
-        "new_text": "Field 8. Boss-ready line and next action: one sentence the reader can take to a boss, executive sponsor, partner, or team as the case for the route chosen, naming what will be done, what will not be done, and what will be checked; plus the first action for this week, naming who does it, when, what it costs in time and money, and using only what the reader already has. A decision that only the reader or the boss can make is named as that person's decision, with later steps gated on it, and is never made or steered by this output. When the route produces or reviews a reader-facing piece, the next action names `marketing-brief` v1.2.0 and `dispatch-quality-gate` v2.5.7 before drafting starts (Router v6 Section 7.12).",
-        "reason": "Field 8 keeps the same next-action rule; only the current dispatch-quality-gate version pin moved from v2.5.6 to v2.5.7."
+        "new_text": "Field 8. Boss-ready line and next action: one sentence the reader can take to a boss, executive sponsor, partner, or team as the case for the route chosen, naming what will be done, what will not be done, and what will be checked; plus the first action for this week, naming who does it, when, what it costs in time and money, and using only what the reader already has. A decision that only the reader or the boss can make is named as that person's decision, with later steps gated on it, and is never made or steered by this output. When the route produces or reviews a reader-facing piece, the next action names `marketing-brief` v1.2.0 and `delegation-and-release-quality-check` v2.5.7 before drafting starts (Router v6 Section 7.12).",
+        "reason": "Field 8 keeps the same next-action rule; only the current delegation-and-release-quality-check version pin moved from v2.5.6 to v2.5.7."
     }
 )
 
-EXPLICIT_RULE_DISPOSITIONS["objective-discovery"] = [
+EXPLICIT_RULE_DISPOSITIONS["smart-and-smac-objective-setting"] = [
     {
         "old_file": "SKILL.md",
         "old_sha256": "d0cc10eee45814c79f8a45c41dc3a5bf457fb6c73cdf99dfb4eba3e03efc36d2",
@@ -682,11 +682,13 @@ def load_dir_skill_texts(base_dir: str, prefix: str = "") -> Dict[str, str]:
 def detect_changed_skills(repo: str, base: str, head: str | None) -> List[str]:
     diff_args = ["diff", "--name-only", base] if head is None else ["diff", "--name-only", f"{base}...{head}"]
     out = git_run(repo, diff_args)
+    from skill_catalog import compatibility_names
+    aliases = compatibility_names(repo)
     skills: Set[str] = set()
     for line in out.splitlines():
         m = re.match(r"^skills/([^/]+)/.*\.md$", line.strip())
         if m:
-            skills.add(m.group(1))
+            skills.add(aliases.get(m.group(1), m.group(1)))
     return sorted(skills)
 
 
@@ -710,8 +712,12 @@ def main() -> int:
         reports.append(check_skill_preservation(slug, base_texts, new_texts))
     else:
         skills = args.skills if args.skills else detect_changed_skills(args.repo, args.base, args.head)
+        from skill_catalog import compatibility_names
+        previous = {new: old for old, new in compatibility_names(args.repo).items()}
         for slug in skills:
             base_texts = load_git_skill_texts(args.repo, args.base, slug)
+            if not base_texts and slug in previous:
+                base_texts = load_git_skill_texts(args.repo, args.base, previous[slug])
             if not base_texts:
                 reports.append({
                     "skill": slug,

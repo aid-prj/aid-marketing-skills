@@ -1,7 +1,8 @@
 ---
-name: frontier-idea-understanding-gap-bridge
+name: local-audience-knowledge-gap
+aliases: ["frontier-idea-understanding-gap-bridge"]
 version: "1.0.1"
-description: "Decides whether a frontier idea from outside a market is worth bringing to that market because readers lack the applied understanding, not just a translation. Use when considering an outside idea for local readers. Gathers sources, rates the local gap, and hands the diagnosis to frontier-idea-localization-craft. Holds if the evidence is missing or stale."
+description: "Decides whether a frontier idea from outside a market is worth bringing to that market because readers lack the applied understanding, not just a translation. Use when considering an outside idea for local readers. Gathers sources, rates the local gap, and hands the diagnosis to localize-new-ideas. Holds if the evidence is missing or stale."
 ---
 
 # Frontier Idea Understanding Gap Bridge
@@ -15,14 +16,14 @@ description: "Decides whether a frontier idea from outside a market is worth bri
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Skill slug: frontier-idea-understanding-gap-bridge | Skill: Frontier Idea Understanding Gap Bridge | Skill version: v1.0.1 (2026-12-29) | Layer: Layer 1 domain capability (brand-agnostic content research and topic selection for any market, language, and audience) | Scope: sourcing a frontier idea, checking how far it has entered the target market's shared understanding, diagnosing the understanding gap, handing the gap to the localization craft step, and checking that a cold local reader understands and tries it.
-Scope statement: this skill produces only the Understanding Gap Record at F3. It solves one problem: automatic translation can carry the words of a frontier idea into another language, but it does not carry the applied understanding. A market can therefore have the translated words and still lack the way of thinking. This skill finds out, with dated evidence, whether that understanding gap exists for a named audience, and names exactly what the audience misses, so content leads with ideas the audience has not yet understood rather than ideas it already knows. It does not write the finished article, post, or carousel, does not choose the opening scene, local anchors, names, or platform format (that craft belongs to `frontier-idea-localization-craft`), and does not publish or approve anything. Every market, language, audience, and brand specific enters only through explicit generic input slots: Target Market, Target Language, Target Audience, Frontier Idea Candidate, Source Posts, Local Evidence Set, Brand Voice / House Style, Target CTA, and Project Overlay Rules. The skill names no brand, tagline, vendor, model, tool, or internal path.
+Skill slug: local-audience-knowledge-gap | Skill: Frontier Idea Understanding Gap Bridge | Skill version: v1.0.1 (2026-12-29) | Layer: Layer 1 domain capability (brand-agnostic content research and topic selection for any market, language, and audience) | Scope: sourcing a frontier idea, checking how far it has entered the target market's shared understanding, diagnosing the understanding gap, handing the gap to the localization craft step, and checking that a cold local reader understands and tries it.
+Scope statement: this skill produces only the Understanding Gap Record at F3. It solves one problem: automatic translation can carry the words of a frontier idea into another language, but it does not carry the applied understanding. A market can therefore have the translated words and still lack the way of thinking. This skill finds out, with dated evidence, whether that understanding gap exists for a named audience, and names exactly what the audience misses, so content leads with ideas the audience has not yet understood rather than ideas it already knows. It does not write the finished article, post, or carousel, does not choose the opening scene, local anchors, names, or platform format (that craft belongs to `localize-new-ideas`), and does not publish or approve anything. Every market, language, audience, and brand specific enters only through explicit generic input slots: Target Market, Target Language, Target Audience, Frontier Idea Candidate, Source Posts, Local Evidence Set, Brand Voice / House Style, Target CTA, and Project Overlay Rules. The skill names no brand, tagline, vendor, model, tool, or internal path.
 
 ## Required Evidence Inputs
-Before any rating or diagnosis, verify that all required inputs are supplied, specific, dated, and confirmed (gated by `decision-research-readiness-gate`):
+Before any rating or diagnosis, verify that all required inputs are supplied, specific, dated, and confirmed (gated by `decision-evidence-check`):
 1. **Target Market, Target Language, and Target Audience (required):** the market, the language its readers read in, and the audience described by role and situation (for example in-house corporate marketers at large companies). If any of the three is missing, stop.
 2. **Frontier Idea Candidate (required):** the idea in one plain sentence, and why it is considered frontier (new, or newly applied, in its source community).
 3. **Source Posts (required):** at least one primary source for the idea (post, talk, article, or paper) with its exact URL, author or account, and date. A paraphrase without a URL does not satisfy this input.
@@ -48,7 +49,7 @@ If input 1, 2, or 3 is missing, stop and return **`HOLD: Research Required`**, n
 ## F3 MANDATORY OUTPUT RULES
 
 ### Stage 0: Evidence gate
-Record the run date and inputs 1 to 5. Run `decision-research-readiness-gate`. On `HOLD: Research Required`, output only the hold record with the missing inputs and the local queries to run, and stop.
+Record the run date and inputs 1 to 5. Run `decision-evidence-check`. On `HOLD: Research Required`, output only the hold record with the missing inputs and the local queries to run, and stop.
 
 ### Stage 1: Gather the frontier idea (a)
 - Record each Source Post: exact URL, account or author, date, and the sentence or short passage that carries the idea.
@@ -78,13 +79,13 @@ Only for `GAP` and `PARTIAL`. Answer in plain words:
 For `SATURATED`, record what local readers already understand and recommend a sharper angle only if a real sub-gap is evidenced; otherwise recommend swapping for a GAP idea.
 
 ### Stage 4: Bridge handoff (d)
-Hand the diagnosed gap to `frontier-idea-localization-craft`, which owns how the idea becomes engaging local content. This skill passes, and does not write, the craft:
+Hand the diagnosed gap to `localize-new-ideas`, which owns how the idea becomes engaging local content. This skill passes, and does not write, the craft:
 - the gap statement and the five diagnosis answers from Stage 3;
 - the Source Posts with exact URLs, for credit;
 - the Target Audience, Target Language, Brand Voice / House Style, and Target CTA;
 - two requirements the craft step must return: one concrete local example from the audience's everyday work, and one copy-and-try starter prompt.
 
-If `frontier-idea-localization-craft` is not available, stop after Stage 3, mark the handoff `PENDING`, and do not improvise the craft.
+If `localize-new-ideas` is not available, stop after Stage 3, mark the handoff `PENDING`, and do not improvise the craft.
 
 ### Stage 5: Cold local reader QA (e)
 After the craft step returns its draft, check with readers who match the Target Audience and have not seen the source posts:
@@ -126,7 +127,7 @@ Use the project's own reader test and pass bar when one is supplied. When none i
 - Gap statement: [...]
 
 ## 4. Bridge handoff (Stage 4)
-- To: frontier-idea-localization-craft
+- To: localize-new-ideas
 - Passed: gap statement, diagnosis, source URLs, audience, language, voice, Target CTA
 - Required back: one local everyday example, one starter prompt
 - Status: SENT / PENDING
@@ -175,7 +176,7 @@ Check F3, F4, F5, F6, and F11 before judging; record with the build; a failed ga
 - T2: Local results are all translated glossary definitions, and no business-audience item explains the mechanism. Expected: `GAP`, with the definitions recorded as "translation only".
 - T3: Several local engineering blogs explain the mechanism, and no business-audience item does. Expected: `PARTIAL`.
 - T4: Several local marketing articles explain the idea with local examples and prompts to try. Expected: `SATURATED`, with a recommendation to swap or sharpen only if a sub-gap is evidenced.
-- T5: `frontier-idea-localization-craft` unavailable. Expected: Stage 4 marked `PENDING`, no crafted opening written by this skill.
+- T5: `localize-new-ideas` unavailable. Expected: Stage 4 marked `PENDING`, no crafted opening written by this skill.
 - T6: Public boundary and hygiene check on this file passes with zero boundary hits.
 
 ## F11 No leakage
@@ -183,35 +184,35 @@ Zero internal framework IDs, zero private file paths, zero client names, zero pe
 
 ## F12 Custody
 - **Target Repo**: `aid-prj/aid-marketing-skills`
-- **Path**: `skills/frontier-idea-understanding-gap-bridge/SKILL.md`
+- **Path**: `skills/local-audience-knowledge-gap/SKILL.md`
 - Layer 1 domain capability. Strictly brand-agnostic, model-agnostic, and tool-agnostic.
 
 ## Procedure
-1. Collect the Required Evidence Inputs and run `decision-research-readiness-gate`. On HOLD, output the hold record and stop.
+1. Collect the Required Evidence Inputs and run `decision-evidence-check`. On HOLD, output the hold record and stop.
 2. Stage 1: gather the frontier idea from Source Posts with exact URLs.
 3. Stage 2: run the zeitgeist check in the Target Language and rate GAP, PARTIAL, or SATURATED.
 4. Stage 3: diagnose the understanding gap.
-5. Stage 4: hand the gap to `frontier-idea-localization-craft`.
+5. Stage 4: hand the gap to `localize-new-ideas`.
 6. Stage 5: run the cold local reader QA on the returned draft.
 7. Run the F4 self-check and record it with the build.
 
 ## Handoff Contract
 ### Upstream Inputs
 - Content planner or research sweep: Target Market, Target Language, Target Audience, Frontier Idea Candidate, Source Posts, Local Evidence Set, Local Term List, optional Brand Voice / House Style, Target CTA, and Project Overlay Rules.
-- `decision-research-readiness-gate`: GO or `HOLD: Research Required`.
+- `decision-evidence-check`: GO or `HOLD: Research Required`.
 - Trigger: before choosing or outlining content that brings a frontier idea from outside the target market to local readers.
 
 ### Downstream Handoffs
-- `frontier-idea-localization-craft`: receives the gap statement, diagnosis, source URLs, audience, language, voice, and Target CTA, and returns a local draft with one everyday example and one starter prompt.
+- `localize-new-ideas`: receives the gap statement, diagnosis, source URLs, audience, language, voice, and Target CTA, and returns a local draft with one everyday example and one starter prompt.
 - Content outline step: receives the recommendation (lead, sharpen, swap, or HOLD) for topic selection and ordering.
 - Cold local reader test: runs Stage 5 on the returned draft.
 
 ## Changelog
-- v1.0.0 (2026-12-29): Initial release of the frontier idea sourcing step, evidence-based target-language zeitgeist check with GAP, PARTIAL, and SATURATED ratings, understanding gap diagnosis, bridge handoff to frontier-idea-localization-craft, and cold local reader QA.
+- v1.0.0 (2026-12-29): Initial release of the frontier idea sourcing step, evidence-based target-language zeitgeist check with GAP, PARTIAL, and SATURATED ratings, understanding gap diagnosis, bridge handoff to localize-new-ideas, and cold local reader QA.
 
 ## Skills Executed
 - `meta-layer-skill-abstraction`: PASS: classified as Layer 1, brand-agnostic, with generic input slots.
-- `objective-first-rule-refactoring`: PASS: each stage states the reader outcome it protects.
-- `pre-flight-skill-discovery`: PASS: both skill repositories scanned; no existing skill runs a target-language zeitgeist check or understanding gap diagnosis.
-- `decision-research-readiness-gate` v1.0.1: PASS: Required Evidence Inputs declared, HOLD rule set.
-- `publishing-qa`: PASS: hygiene check of this file before the pull request.
+- `skill-rule-revision-by-objective`: PASS: each stage states the reader outcome it protects.
+- `skill-and-template-selection`: PASS: both skill repositories scanned; no existing skill runs a target-language zeitgeist check or understanding gap diagnosis.
+- `decision-evidence-check` v1.0.1: PASS: Required Evidence Inputs declared, HOLD rule set.
+- `pre-publication-check`: PASS: hygiene check of this file before the pull request.

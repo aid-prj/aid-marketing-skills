@@ -29,11 +29,11 @@ research:
 SKILLS_USED:
   - {slug: marketing-brief, version: "1.2.0", step: brief}
 skills_loaded:
-  - {name: foundation-order-gate, repository: aid-marketing-skills, version: "1.1.0", sha256: "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"}
+  - {name: creative-brief-prerequisite-check, repository: aid-marketing-skills, version: "1.1.0", sha256: "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"}
   - {name: stac-objective-setting, repository: aid-marketing-skills, version: "1.0.0", sha256: "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"}
-  - {name: research-skills-before-iterating-output, repository: aid-marketing-skills, version: "1.2.0", sha256: "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"}
-  - {name: generated-asset-acceptance-check, repository: aid-marketing-skills, version: "1.0.3", sha256: "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"}
-  - {name: brand-visual-lock-and-series-consistency, repository: aid-marketing-skills, version: "1.0.0", sha256: "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"}
+  - {name: creative-skill-research-update-check, repository: aid-marketing-skills, version: "1.2.0", sha256: "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"}
+  - {name: generated-image-and-video-review, repository: aid-marketing-skills, version: "1.0.3", sha256: "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"}
+  - {name: brand-visual-consistency-check, repository: aid-marketing-skills, version: "1.0.0", sha256: "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"}
   - {name: carousel-and-diagram-sequence-brief, repository: aid-marketing-skills, version: "1.0.0", sha256: "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"}
 reuse_freshness:
   result: Fresh

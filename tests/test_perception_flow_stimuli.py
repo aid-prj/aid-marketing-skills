@@ -5,7 +5,7 @@ import importlib.util
 import unittest
 from pathlib import Path
 
-PATH = Path(__file__).resolve().parents[1] / "skills" / "perception-flow" / "scripts" / "check_stimulus_read_aloud.py"
+PATH = Path(__file__).resolve().parents[1] / "skills" / "perception-flow-model" / "scripts" / "check_stimulus_read_aloud.py"
 spec = importlib.util.spec_from_file_location("check_stimulus_read_aloud", PATH)
 mod = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(mod)

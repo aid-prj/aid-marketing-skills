@@ -2,7 +2,7 @@
 > **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
 ## F1 Header block
-Skill slug: delete-and-rebuild-rule | Skill: Delete and Rebuild Rule | Skill version: v1.0.2 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, tool/model-agnostic) | Scope: every deliverable in any domain, including articles, slides, visuals, posts, and carousels, from first generation through the release gate.
+Skill slug: deliverable-rework-and-rebuild | Skill: Delete and Rebuild Rule | Skill version: v1.0.2 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, tool/model-agnostic) | Scope: every deliverable in any domain, including articles, slides, visuals, posts, and carousels, from first generation through the release gate.
 Core objective: every failure improves the process that produced it, and every released deliverable comes from a sound process rather than from repairs to a flawed one.
 Trigger: whenever a deliverable fails a QA gate or receives feedback that asks for a change; whenever a pre-release copy-level correction is proposed; and at every release gate, to check provenance.
 Scope statement: this skill produces only the Delete and Rebuild Record at F3, including the provenance block and the release-gate check. It solves one problem: when an output fails, editing that output keeps its original structure and leaves the process that produced the flaw unchanged, so the next output fails the same way. In this skill, "delete" means remove the failed output from active use; the output itself is archived for traceability. Every project, brand, or domain specific enters only through explicit generic input slots: Failure Signal, Affected Output, Deliverable Objective / Target CTA, Target Reader, Verified Source Inputs, Producing Skill or Framework, Templates, Production Chain Map, Run Records, Archive Location, Owner for confirmation, Independent Verifier, and Project Overlay Rules.
@@ -14,14 +14,14 @@ Boundary with neighboring skills (point, do not restate):
 - The regression guardrail mining skill turns archives of past defects into checks; archives kept by this skill can feed it. The skill prose ablation and determinism audit tests whether a skill document's own text is needed.
 - `double-loop-learning` diagnoses recurring problems in governing assumptions. This skill handles the deliverable after a single failed gate or piece of substantive feedback.
 - `copy-editing` corrects grammar and consistency in a finished text. This skill decides whether a proposed correction is narrow enough to make before release without a rebuild.
-- `publishing-qa` and `scheduled-queue-qa` are final checks before publishing. They receive this skill's provenance record and apply its release-gate check alongside their own.
+- `pre-publication-check` and `scheduled-posts-check` are final checks before publishing. They receive this skill's provenance record and apply its release-gate check alongside their own.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 QC gate table:
 
 | # | Check | Type | Pass condition |
 |---|---|---|---|
-| 1 | Evidence gate | Deterministic | `decision-research-readiness-gate` run; required inputs for the stage supplied; otherwise `HOLD: Research Required` |
+| 1 | Evidence gate | Deterministic | `decision-evidence-check` run; required inputs for the stage supplied; otherwise `HOLD: Research Required` |
 | 2 | Classification | Judgment | Signal classified as failed output, copy-level correction, or no change needed, with the reason recorded |
 | 3 | Copy-level exception | Deterministic plus judgment | Every copy-level correction meets all five conditions and records before text, after text, verified source, reason, and archive location |
 | 4 | Upstream fix first | Deterministic | Diagnosis done with the root cause before action skill; upstream fix available before regeneration and recorded as `upstream_skill_fix_ref` |
@@ -72,7 +72,7 @@ Run the F4 table before delivery. Any failed check stops delivery until fixed. A
 No internal tags, internal IDs, gate language, builder commentary, or working labels in reader output, except the record field names and the `HOLD: Research Required` verdict. Keep the provenance block in the working record, not in the reader-facing deliverable.
 
 ## F12 Custody
-Owner: the maintainer of the shared skill library that holds this file. Maintained at skills/delete-and-rebuild-rule/SKILL.md. Layer 0 universal meta-process. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic. New version beside old, never shorter.
+Owner: the maintainer of the shared skill library that holds this file. Maintained at skills/deliverable-rework-and-rebuild/SKILL.md. Layer 0 universal meta-process. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic. New version beside old, never shorter.
 
 ## Anti-Patterns
 - **Cosmetic repair:** changing a few lines of a failed output so it passes the same check, while its structure and the process stay as they were.

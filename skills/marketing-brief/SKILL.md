@@ -17,7 +17,7 @@ Before writing, carry the current objective, audience, actual approval state, so
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 **In this skill:** Research the audience and give sources and dates. Preserve actual sign-offs. If pending, record the brief as a draft and the approval as deferred. Continue the working draft. Keep an unmet acceptance check open until real approval is recorded.
 
@@ -132,7 +132,7 @@ When the work comes back, judge it against section 3 (did it serve the objective
 - Structural check: \`scripts/check_marketing_brief.py\`. Exit 0 PASS, exit 1 FAIL with each problem named (including `UPSTREAM_LOCK_MISMATCH`, `UPSTREAM_LOCK_UNVERSIONED`, `CASCADE_MISSING` and `CASCADE_WAIVER_UNDOCUMENTED`), exit 2 unreadable file, exit 3 `HOLD: Research Required` (`HOLD_RESEARCH_REQUIRED`) when audience evidence with source and date is missing. It checks that each decision is recorded; judgement of content stays with the reviewer.
 - Tests: \`python3 -m unittest discover -s skills/marketing-brief/tests -v\`. Fixtures include a good brief that passes and a known-bad brief that must fail.
 - Behaviour evals: [evals/evals.md](evals/evals.md).
-- The dispatch gate (\`dispatch-quality-gate\`) runs this checker when a run manifest names \`marketing_brief.path\`.
+- The dispatch gate (\`delegation-and-release-quality-check\`) runs this checker when a run manifest names \`marketing_brief.path\`.
 
 ## Backstop rules
 

@@ -1,5 +1,6 @@
 ---
 name: strategic-narrative-and-pr-story
+legacy_id: SK-SN-001
 version: "1.0.4"
 description: "Builds one master strategic narrative and PR story above individual campaigns, decks, press releases, and posts. Use when a brand needs one coherent story across PR, executive communications, sales, and content. Covers the world shift, the structural enemy, the promised land, proof points, and how each channel tells the story."
 ---
@@ -15,7 +16,7 @@ description: "Builds one master strategic narrative and PR story above individua
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Required Evidence Inputs
 
@@ -26,14 +27,14 @@ Before producing any final recommendation, diagnosis, or commitment with **Strat
 3. **Category narrative and cultural context audit**: Dated scan of rival brand claims, industry clichés, and relevant market/cultural shifts (dated within 6 months).
 4. **Commercial and governance alignment constraints**: Confirmed business objectives, executive sponsors, and non-negotiable brand or regulatory boundaries (current planning cycle).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (internal proof-point and employee-narrative interviews, customer perception-gap review, and competitor claim audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
 ## F3 MANDATORY OUTPUT RULES
 BEGIN OUTPUT SPEC
 Field 1. Strategic anchor and narrative mandate (上位戦略との接続・ナラティブの射程):
-- Record the locked inbound anchors: Chain C1 strategy lock (strategic positioning and value quadrant from `ficc-strategy-quadrant`, and Stage 0 Root-Problem diagnosis), Chain C2 Stage 5 Brand Holotype Model core (`brand-holotype`, after `brand-holotype-check`), and verified organizational facts from `corporate-marketing-intake`.
+- Record the locked inbound anchors: Chain C1 strategy lock (strategic positioning and value quadrant from `ficc-strategy-quadrant`, and Stage 0 Root-Problem diagnosis), Chain C2 Stage 5 Brand Holotype Model core (`brand-holotype-model`, after `brand-holotype-model-check`), and verified organizational facts from `corporate-marketing-intake`.
 - Entry point: run this skill after Chain C2 Stage 5 Brand definition. For an executive or movement narrative only, it may run after the Chain C1 strategy lock; in that case record the Brand Holotype Model as "not supplied" until Chain C2 Stage 5 locks it, and do not invent brand definition content.
 - Optional upstream consistency anchor: where a `strategy-as-a-story` strategy story exists for the named business, record its concept and causal links here; the narrative must not contradict them.
 - Define the narrative scope (corporate brand, flagship product line, or category movement), primary audiences (trade/business media, internal executives and teams, buyers and customers), and planning horizon.
@@ -76,8 +77,8 @@ Field 6. Narrative-to-Channel Translation Matrix - Part A: PR and Media Angle (�
 Field 7. Narrative-to-Channel Translation Matrix - Part B: Executive and Internal Alignment Narrative (経営・社内整合ナラティブ):
 - Translate the master narrative into internal management language (strategic coherence, revenue/margin resilience, risk reduction, and cross-functional focus).
 - Define exact handoff triggers into:
-  - `one-page-memo`: whenever a narrative initiative, PR program, or brand investment needs a specific executive decision, budget approval, or internal ringi lock.
-  - `corporate-managing-up-and-alignment`: for ongoing upward alignment cadence, early-involvement rules, and defending brand/PR budgets in management reviews.
+  - `ficc-one-page-memo`: whenever a narrative initiative, PR program, or brand investment needs a specific executive decision, budget approval, or internal ringi lock.
+  - `manager-alignment-and-budget-discussion`: for ongoing upward alignment cadence, early-involvement rules, and defending brand/PR budgets in management reviews.
 - List the 3 internal alignment talking points every team (marketing, sales, product, PR) must repeat consistently so external PR never contradicts internal operations.
 
 Field 8. Narrative-to-Channel Translation Matrix - Part C: Customer and Brand Story Handoffs (顧客・ブランドストーリー展開):
@@ -88,24 +89,24 @@ Field 8. Narrative-to-Channel Translation Matrix - Part C: Customer and Brand St
 
 Field 9. Narrative-to-Channel Translation Matrix - Part D: Build-in-Public / Editorial Beat Map and Master Summary (検証済みマイルストーン編集ビートマップ):
 - Build a recurring **Editorial Beat Map** turning real, verified milestones (operational decisions, research findings, customer field lessons, governance updates, or lessons learned from resolved setbacks) into non-promotional narrative beats.
-- For each beat record: Narrative Pillar Connected (World Shift / Structural Enemy / Promised Land / Proof Point), Verified Milestone or Evidence Source, Non-Promotional Reader Takeaway, Trigger/Cadence, and Pre-Release QA Route (`stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`, applying the `ai-output-quality-and-voice-control` team standard where a C12 standard is approved).
+- For each beat record: Narrative Pillar Connected (World Shift / Structural Enemy / Promised Land / Proof Point), Verified Milestone or Evidence Source, Non-Promotional Reader Takeaway, Trigger/Cadence, and Pre-Release QA Route (`stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `pre-publication-check`, applying the `ai-writing-brand-voice-check` team standard where a C12 standard is approved).
 - **Standalone One-Page Master Narrative Summary (社内・広報共通1ページ基準文)**: provide a clean, copy-ready Japanese summary block (World Shift, Structural Enemy, Promised Land, Verified Proof Spine, and Channel Alignment Rules) with zero internal tags or builder notes, ready to circulate as the single source of truth for all downstream writers and spokespeople.
 
 Field 10. Chain wiring, handoff contracts, and readiness verdict (チェーン接続・引き継ぎ契約・判定):
 - **Inbound (Chain C1 strategy lock plus Chain C2 Stage 5 Brand Holotype Model)**:
-  - Placement: this skill runs after Chain C2 Stage 5 Brand definition (`brand-holotype` and `brand-holotype-check`). Optionally, for an executive or movement narrative, it may run after the Chain C1 strategy lock, before Chain C2 Stage 5.
-  - Receives the Chain C1 strategy lock (strategic positioning from `ficc-strategy-quadrant` and Stage 0 Root-Problem diagnosis), the Chain C2 Stage 5 Brand Holotype Model (`brand-holotype`), and verified organizational facts from `corporate-marketing-intake`.
+  - Placement: this skill runs after Chain C2 Stage 5 Brand definition (`brand-holotype-model` and `brand-holotype-model-check`). Optionally, for an executive or movement narrative, it may run after the Chain C1 strategy lock, before Chain C2 Stage 5.
+  - Receives the Chain C1 strategy lock (strategic positioning from `ficc-strategy-quadrant` and Stage 0 Root-Problem diagnosis), the Chain C2 Stage 5 Brand Holotype Model (`brand-holotype-model`), and verified organizational facts from `corporate-marketing-intake`.
   - Guard: if the Chain C1 strategy lock is unverified or contradictory, fire escalation **E5** to Chain C1 and issue `HOLD`. If a required Brand Holotype Model is not yet locked, hold until Chain C2 Stage 5 completes.
 - **Outbound (C5 and C6 content and PR execution, and downstream skills)**:
   - **Chain C2 (Brand Positioning, Architecture and Differentiation Rebuild)**: supplies the Stage 5 Brand Holotype Model inbound; it has no content or PR execution stage. Where leadership sign-off is pending, the narrative returns to Chain C2 Stage 8 (Decision and commitment) for that decision.
   - **C5 and C6 content and PR execution**: hands the locked Master Narrative Summary, PR Angle Cards, and Editorial Beat Map to the C5 brief stage and the C6 voice and calendar stages.
-  - **Executive Alignment & Approval**: hands specific budget/program asks to `one-page-memo` (and `boss-agreement-kit` / `rapid-daci-decision-roles` for formal approval) and ongoing upward reporting to `corporate-managing-up-and-alignment`.
+  - **Executive Alignment & Approval**: hands specific budget/program asks to `ficc-one-page-memo` (and `internal-approval-proposal` / `rapid-and-daci-decision-roles` for formal approval) and ongoing upward reporting to `manager-alignment-and-budget-discussion`.
   - **Customer & Brand Story Execution**: hands buyer story briefs to `storybrand-sb7` and verified facts for one named story to `story-spine`. `strategy-as-a-story` is an upstream consistency anchor recorded in Field 1, not a downstream receiver.
-  - **Japanese Writing, Fact-Checking & Voice QA**: routes every external draft through `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` (verifying every claim against Field 5 proof points) -> `publishing-qa`. `ai-output-quality-and-voice-control` is the team standard-setter whose approved standard this route applies; it is not a per-draft pass.
+  - **Japanese Writing, Fact-Checking & Voice QA**: routes every external draft through `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` (verifying every claim against Field 5 proof points) -> `pre-publication-check`. `ai-writing-brand-voice-check` is the team standard-setter whose approved standard this route applies; it is not a per-draft pass.
 - **Crisis Interruption Guard**: if an active incident or reputation crisis occurs while narrative or PR work is in flight, fire escalation **E2** to Chain C10, logging `paused_chain` and `paused_stage`.
 - **Readiness verdict** (select exactly one):
   - `READY FOR C5 AND C6 CHANNEL EXECUTION`: all narrative spine elements and all four channel translations are grounded in verified [SUPPLIED] facts with zero unverified hype claims, and leadership sign-off for external PR rollout is recorded.
-  - `READY FOR EXECUTIVE ALIGNMENT`: master narrative is locked and ready to pass to `one-page-memo` and `corporate-managing-up-and-alignment` for leadership sign-off prior to external PR rollout.
+  - `READY FOR EXECUTIVE ALIGNMENT`: master narrative is locked and ready to pass to `ficc-one-page-memo` and `manager-alignment-and-budget-discussion` for leadership sign-off prior to external PR rollout.
   - `HOLD - MISSING EVIDENCE OR UNVERIFIED STRATEGY`: list exact missing proof points or unverified strategy anchors to resolve before release.
   - **Precedence rule**: if leadership sign-off for external PR rollout is not recorded, issue `READY FOR EXECUTIVE ALIGNMENT` even when all pillars and channel translations are verified; issue `READY FOR C5 AND C6 CHANNEL EXECUTION` only after that sign-off is recorded. Any open `HOLD - UNVERIFIED CLAIM` or missing anchor takes precedence over both READY verdicts.
   - **HOLD return and resume**: `HOLD` returns the missing-anchor list to `corporate-marketing-intake`; the narrative resumes when intake Field 6 is `READY FOR ROUTING` or `READY WITH PROVISIONAL GAPS` and the Chain C1 strategy lock (and the Chain C2 Stage 5 Brand Holotype Model where required) is locked. If intake Field 6 is `TOO THIN TO ROUTE`, the narrative stays on `HOLD`.
@@ -114,7 +115,7 @@ Credit: Andy Raskin (2016-2018), Strategic Narrative architecture; Japanese Corp
 END OUTPUT SPEC
 
 ## Procedure
-1. Read verified inputs from `corporate-marketing-intake`, the Chain C1 strategy lock (`ficc-strategy-quadrant` and Stage 0 Root-Problem), and the Chain C2 Stage 5 Brand Holotype Model (`brand-holotype`); for an executive or movement narrative, entry after the Chain C1 strategy lock is allowed. If the strategy lock is unverified, fire **E5** to Chain C1 and hold.
+1. Read verified inputs from `corporate-marketing-intake`, the Chain C1 strategy lock (`ficc-strategy-quadrant` and Stage 0 Root-Problem), and the Chain C2 Stage 5 Brand Holotype Model (`brand-holotype-model`); for an executive or movement narrative, entry after the Chain C1 strategy lock is allowed. If the strategy lock is unverified, fire **E5** to Chain C1 and hold.
 2. Complete Field 1 (Strategic Anchor and Narrative Mandate) defining scope, audiences, and overarching question.
 3. Construct Field 2 (World Shift: Old Game vs. New Game) opening with the undeniable external shift and Japanese 社会課題・時流接続 strictly from [SUPPLIED] facts.
 4. Define Field 3 (Structural Enemy / Broken Status Quo), enforcing the Hard Dignity Guardrail (zero personal or competitor attacks).

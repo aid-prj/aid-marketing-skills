@@ -53,12 +53,15 @@ Baseline:
 Exit codes: 0 no failing errors, 1 failing errors found, 2 usage error.
 """
 import argparse
+import filecmp
 import hashlib
 import json
 import os
 import re
 import sys
 from urllib.parse import unquote
+
+from skill_catalog import compatibility_names, historical_file, historical_section, searchable_lines
 
 VERSION = "1.2.0"
 BT = chr(96)
@@ -337,7 +340,8 @@ def check_skill(root, skill_dir, findings, opts):
             findings.append(Finding("WARN", "W-VERSION-BODY", rp, f"frontmatter version {version} but body states {m.group(1)}"))
 
 
-def check_repo_files(root, skills, findings, legacy_ids, brand_boundary=False):
+def check_repo_files(root, skills, findings, legacy_ids, brand_boundary=False, aliases=None):
+    aliases = aliases or {}
     brand_seen = set()
     for p in iter_files(root):
         rp = rel(root, p)
@@ -348,13 +352,22 @@ def check_repo_files(root, skills, findings, legacy_ids, brand_boundary=False):
             continue
         if rp in XREF_EXEMPT_FILES:
             continue
+        parts = rp.split("/", 2)
+        if len(parts) == 3 and parts[0] in ("skills", "evals") and parts[1] in aliases:
+            source = os.path.join(root, parts[0], aliases[parts[1]], parts[2])
+            if os.path.isfile(source) and filecmp.cmp(p, source, shallow=False):
+                continue  # The canonical file gets the full checks.
+            findings.append(Finding("ERROR", "E-COMPAT", rp, "compatibility copy differs from its source"))
         try:
             text = read_text(p)
         except UnicodeDecodeError:
             continue
         lines = text.split("\n")
         in_fence = False
+        searchable = searchable_lines(lines) if legacy_ids and os.path.basename(p) == "SKILL.md" else set()
+        historical = historical_file(rp) or rp == "skills-index.json"
         for n, line in enumerate(lines, 1):
+            historical = historical_section(rp, line, historical)
             if p.endswith(".md") and line.lstrip().startswith((FENCE, "~~~")):
                 in_fence = not in_fence
                 continue
@@ -372,10 +385,20 @@ def check_repo_files(root, skills, findings, legacy_ids, brand_boundary=False):
                         full = os.path.normpath(os.path.join(os.path.dirname(p), tgt))
                     if not os.path.exists(full):
                         findings.append(Finding("ERROR", "E-LINK", rp, f"broken relative link {u}", n))
+                    elif aliases and not historical:
+                        target = rel(root, full).split("/", 2)
+                        if len(target) > 1 and target[0] == "skills" and target[1] in aliases:
+                            findings.append(Finding("ERROR", "E-XREF", rp, f"use current skill skills/{aliases[target[1]]}", n))
             for m in SKILL_PATH_RE.finditer(line):
                 if rp.startswith("tests/"):
                     break  # test sources deliberately name missing skills
                 s = m.group(1)
+                # A pinned upstream source cites the path in that repository.
+                citation = re.search(r"github\.com/([\w.-]+/[\w.-]+), $", line[:m.start()])
+                pinned = re.search(r"\bpinned commit [0-9a-f]{40}\b", line[m.end():])
+                upstream = citation and citation[1] != "aid-prj/aid-marketing-skills" and pinned
+                if (historical or upstream) and s in aliases:
+                    s = aliases[s]
                 if s not in skills:
                     findings.append(Finding("ERROR", "E-XREF", rp, f"reference to missing skill skills/{s}", n))
             if SECRET_RE.search(line):
@@ -397,7 +420,7 @@ def check_repo_files(root, skills, findings, legacy_ids, brand_boundary=False):
                 if rp not in brand_seen:
                     brand_seen.add(rp)
                     findings.append(Finding("ERROR", "E-BRAND", rp, "bare project name in a brand-agnostic library", n))
-            if legacy_ids and rp.startswith("skills/"):
+            if legacy_ids and rp.startswith("skills/") and n not in searchable:
                 for m in LEGACY_RE.finditer(line):
                     findings.append(Finding("WARN", "W-LEGACY-ID", rp, f"legacy id {m.group(1)}", n))
 
@@ -405,12 +428,14 @@ def check_repo_files(root, skills, findings, legacy_ids, brand_boundary=False):
 EVAL_CASE_FIELDS = ("prompt", "pass", "fail", "with_vs_without_skill")
 
 
-def check_evals(root, skills, findings):
+def check_evals(root, skills, findings, aliases=None):
     """Check every evals/<skill>/cases.yaml (format in evals/README.md)."""
     eroot = os.path.join(root, "evals")
     if not os.path.isdir(eroot):
         return
     for d in sorted(os.listdir(eroot)):
+        if aliases and d in aliases:
+            continue
         sd = os.path.join(eroot, d)
         if not os.path.isdir(sd):
             continue
@@ -455,8 +480,16 @@ def run(root, opts):
     findings = []
     sroot = os.path.join(root, "skills")
     skills = set()
+    aliases = compatibility_names(root)
     if os.path.isdir(sroot):
+        for old, name in aliases.items():
+            for folder in (old, name):
+                entry = os.path.join(sroot, folder, "SKILL.md")
+                if not os.path.isfile(entry) or os.path.islink(entry) or os.path.islink(os.path.dirname(entry)):
+                    findings.append(Finding("ERROR", "E-COMPAT", rel(root, entry), "missing or linked skill entry"))
         for d in sorted(os.listdir(sroot)):
+            if d in aliases:
+                continue
             sd = os.path.join(sroot, d)
             if os.path.isdir(sd):
                 skills.add(d)
@@ -466,9 +499,9 @@ def run(root, opts):
         check_skill(os.path.dirname(os.path.abspath(root)), os.path.abspath(root), findings, opts)
     else:
         raise LookupError(root)
-    check_repo_files(root, skills, findings, opts.legacy_ids, getattr(opts, "brand_boundary", False))
+    check_repo_files(root, skills, findings, opts.legacy_ids, getattr(opts, "brand_boundary", False), aliases)
     if getattr(opts, "evals", False):
-        check_evals(root, skills, findings)
+        check_evals(root, skills, findings, aliases)
     findings.sort(key=lambda f: (f.level != "ERROR", f.code, f.path, f.line))
     return skills, findings
 
@@ -508,6 +541,9 @@ def main(argv=None):
         return 2
     try:
         skills, findings = run(root, opts)
+    except (OSError, ValueError) as exc:
+        print(f"validation error: {exc}", file=sys.stderr)
+        return 2
     except LookupError:
         print(f"usage error: {root} has no skills/ folder and is not a skill folder", file=sys.stderr)
         return 2

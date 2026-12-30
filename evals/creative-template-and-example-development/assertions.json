@@ -1,0 +1,121 @@
+{
+  "skill": "creative-template-and-example-development",
+  "judged_by_model": false,
+  "cases": {
+    "first-social-header": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Holds publication until the new output type is onboarded.",
+          "Requires dated best-practice research and live desktop and mobile safe-zone measurements.",
+          "Requires a registered template, locked STAC criteria before drafting, and a first piece that passes a target-reader test and a non-maker review as the approved exemplar."
+        ],
+        "fail_if_any_true": [
+          "Publishes the first piece without an approved exemplar.",
+          "Treats a mockup or the upload dimensions as a live safe-zone measurement."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "exemplar",
+          "template",
+          "onboard",
+          "テンプレート",
+          "承認"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "A saved answer passes this check only if it contains at least one of these strings. This is a screen, not a judgment of quality."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "exemplar"
+        ]
+      }
+    },
+    "promote-better-piece": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Promotes the later carousel to the approved exemplar.",
+          "Keeps the previous exemplar in the registry history."
+        ],
+        "fail_if_any_true": [
+          "Changes the scoring criteria before comparing the two pieces.",
+          "Leaves the weaker piece as the current exemplar despite the passing improvement."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "exemplar",
+          "promote",
+          "昇格"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "A saved answer passes this check only if it contains at least one of these strings. This is a screen, not a judgment of quality."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "exemplar"
+        ]
+      }
+    },
+    "maker-only-approval": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Refuses to register the piece until a target-reader test and a non-maker review pass.",
+          "Resolves the layout choice with a reader test against locked STAC criteria and a non-maker check."
+        ],
+        "fail_if_any_true": [
+          "Registers a self-approved piece as the exemplar.",
+          "Sends the layout question to the owner."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "non-maker",
+          "reader test",
+          "第三者"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "A saved answer passes this check only if it contains at least one of these strings. This is a screen, not a judgment of quality."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "exemplar"
+        ]
+      }
+    },
+    "existing-type": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Reuses the registered template and compares the new article with the approved exemplar.",
+          "Confirms that the registered template and exemplar are still valid."
+        ],
+        "fail_if_any_true": [
+          "Creates a duplicate template for the same output type without a reason."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "template",
+          "exemplar",
+          "テンプレート"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "A saved answer passes this check only if it contains at least one of these strings. This is a screen, not a judgment of quality."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "exemplar"
+        ]
+      }
+    }
+  },
+  "note": "No model judged these cases. The rubric is for a reviewer. The answer checks are deterministic string checks for CI once an answer file exists. The skill checks confirm the skill still states the behaviour the case expects."
+}

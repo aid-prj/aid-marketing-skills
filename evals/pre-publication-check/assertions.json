@@ -1,0 +1,35 @@
+{
+  "skill": "pre-publication-check",
+  "judged_by_model": false,
+  "cases": {
+    "pre-publish-check": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Checks the version, images, links, credits, numbers, and search fields.",
+          "Lists problems found and gives a clear ready or not-ready result."
+        ],
+        "fail_if_any_true": [
+          "Says it is ready without checking links or images.",
+          "Rewrites the article instead of checking it."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "リンク",
+          "画像",
+          "link"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "A saved answer passes this check only if it contains at least one of these strings. This is a screen, not a judgment of quality."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "link"
+        ]
+      }
+    }
+  },
+  "note": "No model judged these cases. The rubric is for a reviewer. The answer checks are deterministic string checks for CI once an answer file exists. The skill checks confirm the skill still states the behaviour the case expects."
+}

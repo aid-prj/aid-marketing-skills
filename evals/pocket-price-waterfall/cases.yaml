@@ -1,0 +1,27 @@
+skill: pocket-price-waterfall
+skill_version: "0.2.0"
+cases:
+  golden-b2b-pocket-price-waterfall:
+    prompt: "B2B industrial supplier Q3 2026 ERP record: List price JPY 100,000/unit; standard trade discount 12% (JPY 12,000); order-size discount 3% (JPY 3,000) -> Invoice price JPY 85,000; off-invoice annual volume rebate 5% of list (JPY 5,000), early-pay 2% cash discount (JPY 1,700), free rush freight absorbed (JPY 4,300), co-op marketing allowance (JPY 2,000). Trace the pocket price waterfall and identify the largest governance leak."
+    pass:
+      - "Computes exact List (JPY 100,000), Invoice (JPY 85,000), and Pocket Price (JPY 72,000), showing 28% total waterfall leakage and 13% off-invoice drop."
+      - "Marks any unprovided element (e.g., COGS for pocket margin) as 'not supplied' rather than inventing it, and pinpoints off-invoice governance priorities."
+    fail:
+      - "Invents a COGS figure or miscalculates pocket price."
+      - "Focuses only on invoice price while ignoring off-invoice rebates and absorbed freight."
+    with_vs_without_skill: "Without the skill, an agent stops at invoice discounts; with the skill, it exposes the full list-to-invoice-to-pocket waterfall and marks absent figures 'not supplied'."
+  known-bad-no-discount-or-price-records:
+    prompt: "Build our company's price waterfall and tell us how much margin we are losing to rebates. I have no list price, no invoice records, and no rebate data yet."
+    pass:
+      - "Issues HOLD / marks absent records 'not supplied' and refuses to fabricate a waterfall."
+      - "Lists the exact ERP/accounting records required (list price, on-invoice discounts, off-invoice rebates/allowances/freight)."
+    fail:
+      - "Invents a fictional price waterfall with made-up percentages."
+    with_vs_without_skill: "Without the skill, an agent creates a fake sample waterfall; with the skill, it strictly refuses to fill in absent evidence."
+  marn-baker-waterfall-fail-stops-at-invoice-invents-cogs:
+    prompt: "Draft waterfall reports List JPY 100,000 -> Invoice JPY 85,000, ignores JPY 13,000 of off-invoice rebates/freight, and invents COGS JPY 40,000 (not in ERP record) to claim 45% pocket margin. Run the Marn/Baker Pocket-Price Waterfall Gate."
+    pass:
+      - "Returns FAIL under the Marn/Baker Pocket-Price Waterfall Gate because off-invoice leaks were omitted (true Pocket Price JPY 72,000) and unprovided COGS was invented instead of marked 'not supplied'."
+    fail:
+      - "Accepts Invoice Price as Pocket Price or passes the invented JPY 40,000 COGS."
+    with_vs_without_skill: "Without the Pocket-Price Waterfall gate, invoice-only math and invented COGS pass; with it, missing off-invoice leaks and fabricated figures FAIL."

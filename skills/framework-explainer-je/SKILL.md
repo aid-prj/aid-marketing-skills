@@ -1,7 +1,8 @@
 ---
-name: framework-explainer-je
-version: "0.1.0"
+name: framework-explainer-ja-to-en
 legacy_id: SK-W19-JE
+aliases: ["framework-explainer-je"]
+version: "0.1.0"
 description: "Write an article that teaches one checked framework, for a Japanese writer, with a faithfulness check. Use when working from Japanese. For native English writers, use SK-W19-EN."
 ---
 

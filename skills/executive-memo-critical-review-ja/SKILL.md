@@ -1,5 +1,6 @@
 ---
-name: executive-memo-critical-review-ja
+name: executive-memo-review-ja
+aliases: ["executive-memo-critical-review-ja"]
 version: "1.0.2"
 description: "Adversarial approver-perspective review for Japanese corporate decision memos (ringi, budget requests, proposals, strategy plans, executive reports). Audits internal logic consistency and external premise validity (counterfactuals, unstated assumptions, kill/reversal conditions) using line-numbered questions grounded strictly in supplied document facts, enforcing a >= 27/30 approver-readiness bar. Pairs with one-page-memo and line-editing-ja. Strictly model-agnostic and tool-agnostic."
 ---
@@ -15,14 +16,14 @@ description: "Adversarial approver-perspective review for Japanese corporate dec
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Skill: Executive Memo Critical Review (Approver Perspective, Native Japanese) | Canonical slug: executive-memo-critical-review-ja | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28) | Scope: pre-submission adversarial review of Japanese corporate decision documents (`稟議書`, `予算申請書`, `提案書`, `企画書`, `経営報告書`) from the decision-maker's perspective (`決裁者の目`).
-Scope statement: this skill produces only the seven-field Executive Memo Critical Review Record specified at F3. It audits the thinking, logic, premises, counterfactuals, and actionability of a decision document, and is explicitly distinct from prose/style editing (use `line-editing-ja`) and initial memo construction (use `one-page-memo`). It is strictly model-agnostic and tool-agnostic: it never names, ranks, or recommends specific AI models or vendor tools, and works inside whatever tool or workflow the corporate marketer already uses. It uses ONLY facts and numbers present in the supplied document, never fabricates business metrics, never rewrites the author's judgment silently, and frames every review finding as a line-numbered question to the author.
+Skill: Executive Memo Critical Review (Approver Perspective, Native Japanese) | Canonical slug: executive-memo-review-ja | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28) | Scope: pre-submission adversarial review of Japanese corporate decision documents (`稟議書`, `予算申請書`, `提案書`, `企画書`, `経営報告書`) from the decision-maker's perspective (`決裁者の目`).
+Scope statement: this skill produces only the seven-field Executive Memo Critical Review Record specified at F3. It audits the thinking, logic, premises, counterfactuals, and actionability of a decision document, and is explicitly distinct from prose/style editing (use `line-editing-ja`) and initial memo construction (use `ficc-one-page-memo`). It is strictly model-agnostic and tool-agnostic: it never names, ranks, or recommends specific AI models or vendor tools, and works inside whatever tool or workflow the corporate marketer already uses. It uses ONLY facts and numbers present in the supplied document, never fabricates business metrics, never rewrites the author's judgment silently, and frames every review finding as a line-numbered question to the author.
 
 ## F2 Source pin and evidence discipline
-- Basis: [Local] the library corporate decision-memo quality standard (2026-12-28), paired with `one-page-memo` (`skills/one-page-memo/SKILL.md`) and `line-editing-ja` (`skills/line-editing-ja/SKILL.md`).
+- Basis: [Local] the library corporate decision-memo quality standard (2026-12-28), paired with `ficc-one-page-memo` (`skills/ficc-one-page-memo/SKILL.md`) and `line-editing-ja` (`skills/line-editing-ja/SKILL.md`).
 - External craft principles adapted (see References and Adaptation Notes below): approver-perspective dual-track inspection (`logic` and `somosomo`), strict "questions, not rewrites" discipline, line-numbered findings, and 3-question author escalation cap adapted from `coji/natural-japanese` (`critical-thinking`, MIT).
 - Evidence labels: [DOC] verbatim line and line number (`L##`) from the supplied draft; [AUTHOR] explicit answer supplied by the author during follow-up; [MISSING] fact or evidence category absent from the document.
 - Zero invention rule: never invent costs, conversion rates, benchmarks, competitor actions, or executive quotes. When external premise checks (`somosomo`) reveal a gap, specify only the *type* of evidence needed to close the question, leaving both the evidence and the conclusion to the author.
@@ -76,11 +77,11 @@ Score on 6 dimensions x 5 points (passing bar: >= 27/30, no dimension < 4/5, at 
 - **Approver Gate Verdict:** explicit Yes/No on "Would a real Japanese corporate approver either approve this memo on the spot or know the exact single fact required to approve?"
 
 Field 7. Handoff and Next-Step Contract:
-- Readiness verdict: `READY FOR APPROVER SUBMISSION` (>= 27/30 and 0 open `【要確認】` blockers), `HOLD - AUTHOR ANSWERS REQUIRED` (awaiting answers to the <= 3 escalation questions), or `RETURN TO ONE-PAGE-MEMO REBUILD` (fundamental persuasion architecture missing; route to `one-page-memo`).
+- Readiness verdict: `READY FOR APPROVER SUBMISSION` (>= 27/30 and 0 open `【要確認】` blockers), `HOLD - AUTHOR ANSWERS REQUIRED` (awaiting answers to the <= 3 escalation questions), or `RETURN TO ONE-PAGE-MEMO REBUILD` (fundamental persuasion architecture missing; route to `ficc-one-page-memo`).
 - Prose polish reminder: after logical blockers are closed, run `line-editing-ja` to lock natural Japanese cadence and formatting before submission.
 - One sentence stating what this pass did not do (it did not verify external numbers against accounting records, did not speak for the approver, and did not send or submit the memo).
 
-Credit line, written exactly as the last line of the Field 1 to Field 7 output: 出典：ライブラリ管理者「executive-memo-critical-review-ja Executive Memo Critical Review (Approver Perspective, Native Japanese)」v1.0.0、2026-12-28。ライブラリ内製であり、外部の著者の理論ではない。
+Credit line, written exactly as the last line of the Field 1 to Field 7 output: 出典：ライブラリ管理者「executive-memo-review-ja Executive Memo Critical Review (Approver Perspective, Native Japanese)」v1.0.0、2026-12-28。ライブラリ内製であり、外部の著者の理論ではない。
 END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -93,7 +94,7 @@ END OUTPUT SPEC
 - EM7. Does Field 7 issue a clear readiness verdict and end with the exact credit line?
 
 ## F5 Exclusions
-Sentence-level Japanese polish and tone editing (use `line-editing-ja`); initial eight-part persuasion memo drafting from scratch (use `one-page-memo`); external vendor quote verification (use `quote-and-proposal-audit`); fabricating baseline metrics, ROI math, or executive quotes; silently overwriting the author's original file; submitting, emailing, or approving any ringi or budget request.
+Sentence-level Japanese polish and tone editing (use `line-editing-ja`); initial eight-part persuasion memo drafting from scratch (use `ficc-one-page-memo`); external vendor quote verification (use `quote-and-proposal-audit`); fabricating baseline metrics, ROI math, or executive quotes; silently overwriting the author's original file; submitting, emailing, or approving any ringi or budget request.
 
 ## F6 No additions rule
 Only the F3 output in F8 layers. No generic management lectures or unsolicited rewrites of unrelated documents.
@@ -124,10 +125,10 @@ New version beside old, never shorter. Initial release v1.0.0 (2026-12-28).
 4. Distill at most 3 high-leverage author-only questions ranked by approver rejection risk (Field 4).
 5. In revision modes, produce a separate working revision using only supplied facts plus `【要確認】` markers and an external confirmation list (Field 5).
 6. Score the 30-point Approver Readiness Rubric and issue the approver-gate verdict (Field 6).
-7. Issue the handoff verdict to approver submission, author follow-up, `one-page-memo`, or `line-editing-ja` (Field 7) and run the F4 self-check.
+7. Issue the handoff verdict to approver submission, author follow-up, `ficc-one-page-memo`, or `line-editing-ja` (Field 7) and run the F4 self-check.
 
 ## References and Adaptation Notes
-- `coji/natural-japanese` (`critical-thinking`, MIT): adapted the approver-perspective review lens (`決裁者の目`), `logic` vs. `somosomo` two-track separation, strict "questions, not rewrites" rule, line-number anchoring, zero-invention evidence-category discipline, 3-question author escalation cap, and multi-mode workflow (`full`, `logic`, `somosomo`, `fix`, `short`, `detail`, `rebuild`), extended with the library's 30-point Approver Readiness Rubric and `one-page-memo` handoff contract.
+- `coji/natural-japanese` (`critical-thinking`, MIT): adapted the approver-perspective review lens (`決裁者の目`), `logic` vs. `somosomo` two-track separation, strict "questions, not rewrites" rule, line-number anchoring, zero-invention evidence-category discipline, 3-question author escalation cap, and multi-mode workflow (`full`, `logic`, `somosomo`, `fix`, `short`, `detail`, `rebuild`), extended with the library's 30-point Approver Readiness Rubric and `ficc-one-page-memo` handoff contract.
 
 ## Skills Executed
-- `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.
+- `pre-publication-check` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.

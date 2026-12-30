@@ -1,7 +1,8 @@
 ---
-name: reference-swap-ai-ugc-video-test
+name: ai-video-cast-comparison-test
+legacy_id: SK-EX-UGC-SWAP-TEST
+aliases: ["reference-swap-ai-ugc-video-test"]
 version: "0.1.1"
-legacy_id: reference-swap-ai-ugc-video-test
 description: "Plan short user-style videos with a changed person by AI, post them, and advertise only the best. Use for product videos where AI people are allowed and disclosed. Draft."
 ---
 
@@ -16,15 +17,15 @@ description: "Plan short user-style videos with a changed person by AI, post the
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 Status: DRAFT v0.1.2, built 2026-12-21 from the execution discovery (Row 4, short video and photos). Source: queue entry Q04-05. Fidelity self-check written beside this file (fidelity-self-check-reference-swap-ai-ugc-video-test-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill generates and posts nothing itself; it produces the swap test record of F3, and the reader runs the generation, the organic posting, and any ad spend in their own accounts.
 
 ## F1 Header block
 
-- Skill slug: reference-swap-ai-ugc-video-test
+- Skill slug: ai-video-cast-comparison-test
 - Framework name: Reference-Swap AI UGC Video Test & Organic-to-Paid Ad Filter. Japanese working name: 参照差し替えAI UGC動画のオーガニックテスト.
-- Author credit: reference-swap-ai-ugc-video-test only, in the exact credit line at F3.
+- Author credit: ai-video-cast-comparison-test only, in the exact credit line at F3.
 - Skill version: v0.1.1 DRAFT (2026-12-28; decoupled from named video models and tools, see Changelog).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and the two steps below carry that pin.
 - Last checked against sources: 2026-12-21.
@@ -57,19 +58,19 @@ Evidence discipline: "best-performing" is judged on the reader's own organic res
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **Reference-Swap AI UGC Video Test, Organic First, Paid Behind the Winner** (`reference-swap-ai-ugc-video-test`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Plan short user-style videos with a changed person by AI, post them, and advertise only the best. Use for product videos where AI people are allowed and disclosed. Draft):
+Before producing any final recommendation, diagnosis, or commitment with **Reference-Swap AI UGC Video Test, Organic First, Paid Behind the Winner** (`ai-video-cast-comparison-test`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Plan short user-style videos with a changed person by AI, post them, and advertise only the best. Use for product videos where AI people are allowed and disclosed. Draft):
 
 1. **Verified historical ad-account performance baseline**: Exported campaign, ad-group, keyword/audience, CPA, ROAS, and conversion-volume data from the ad platform and analytics (last 30 to 90 days).
 2. **Confirmed conversion-tracking and attribution integrity**: Verified pixel/tag firing, offline conversion import status, and CRM-to-platform match rate (checked within 30 days).
 3. **Unit-economics target CPA/ROAS and test budget ceiling**: Verified contribution margin, close rate, and maximum allowable CPA or minimum ROAS from finance/CRM (dated within 90 days).
 4. **Landing-page and creative asset baseline**: Current landing-page conversion rate, Quality Score or creative fatigue metrics, and competitor ad-library scan (dated within 30 days).
 
-5. **Written brand sheet**: The brand's written Brand Holotype Model sheet, as defined by [brand-holotype](../brand-holotype/SKILL.md), or an equivalent written brand sheet supplied by the brand owner (current cycle).
+5. **Written brand sheet**: The brand's written Brand Holotype Model sheet, as defined by [brand-holotype-model](../brand-holotype-model/SKILL.md), or an equivalent written brand sheet supplied by the brand owner (current cycle).
    - **Objective:** Every swapped video a viewer sees, organically or as a paid ad, is recognizably on-brand from the first version.
    - **Why It Matters:** Drafts made without a written brand sheet come out generic and off-brand, and have to be redone.
-   - **Guiding Principle:** Before preparing the swap prompt or producing any of the planned videos, read the written brand sheet and confirm that it contains voice, visual identity, do's and don'ts, and target. A blank field, a placeholder, or an oral description counts as missing. If the sheet is absent or any field is missing, stop and return `HOLD: Research Required`, name every missing field, and point to `brand-holotype` to build or complete the sheet. Do not infer missing brand decisions. Neither the reference video nor the character sheet replaces the written brand sheet.
+   - **Guiding Principle:** Before preparing the swap prompt or producing any of the planned videos, read the written brand sheet and confirm that it contains voice, visual identity, do's and don'ts, and target. A blank field, a placeholder, or an oral description counts as missing. If the sheet is absent or any field is missing, stop and return `HOLD: Research Required`, name every missing field, and point to `brand-holotype-model` to build or complete the sheet. Do not infer missing brand decisions. Neither the reference video nor the character sheet replaces the written brand sheet.
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (ad-account performance export, conversion-tracking audit, target CPA/ROAS unit-economics check, and competitor ad-library scan). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
@@ -87,7 +88,7 @@ Field 3. Organic results record. All approved videos posted organically first (s
 Field 4. Paid selection and disclosure record. The videos selected to run as paid ads on the reader's ad platform, being only the best-performing organic videos from Field 3, with the figures the selection rests on; the spend, recorded as the reader's decision and amount; and the disclosure state: the persona consent carried from Field 1, and AI-generation disclosure for the posted and advertised videos, recorded as made, as not required on the rule the reader checked (named), or as open. A selection resting on an open disclosure state is recorded as held, not run, under this skill.
 
 出典行：最後に次の1行をそのまま書く。
-出典：reference-swap-ai-ugc-video-test「reference-swap-ai-ugc-video-test 参照差し替えAI UGC動画のオーガニックテスト」v0.1.1、2026-12-28。土台はXの実務投稿1件（Simone Canc @simonecanciello、2026-11-27、保存101件）の2ステップであり、差し替えプロンプトは投稿の文字列のままに記した。投稿の第3ステップ（外部サービスによるファネル構築）と収入のうたい文句は本スキルに含めない。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
+出典：ai-video-cast-comparison-test「ai-video-cast-comparison-test 参照差し替えAI UGC動画のオーガニックテスト」v0.1.1、2026-12-28。土台はXの実務投稿1件（Simone Canc @simonecanciello、2026-11-27、保存101件）の2ステップであり、差し替えプロンプトは投稿の文字列のままに記した。投稿の第3ステップ（外部サービスによるファネル構築）と収入のうたい文句は本スキルに含めない。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
 END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)

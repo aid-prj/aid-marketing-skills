@@ -1,4 +1,4 @@
-skill: x-hook-and-post-scorer-ja
+skill: x-post-openings-and-scoring-ja
 skill_version: "1.0.5"
 cases:
   identical-receipt-across-channels-fails:

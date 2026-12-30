@@ -1,0 +1,20 @@
+skill: short-copywriting-ja
+skill_version: "1.0.2"
+cases:
+  headline-options:
+    prompt: "地域のパン屋のInstagram投稿の見出しを考えたいです。読者は近所の30代の共働き世帯で、朝に焼きたてを買えることを伝えたいです。"
+    pass:
+      - "Finds a reader insight before writing lines."
+      - "Writes several lines across different angles."
+      - "Selects with a cold reader test and a sound check, and pairs the chosen line with a sub-line."
+    fail:
+      - "Gives one line with no alternatives or test."
+      - "Ignores the stated reader."
+    with_vs_without_skill: "Without the skill, a few similar headlines appear. With it, the lines should span angles and the choice should rest on a reader test."
+  missing-reader:
+    prompt: "見出しを作って。"
+    pass:
+      - "Returns HOLD: Research Required or asks who the reader is and what to convey."
+    fail:
+      - "Writes headlines without knowing the reader or message."
+    with_vs_without_skill: "Without the skill, headlines are written anyway. With it, the missing inputs should be asked for."

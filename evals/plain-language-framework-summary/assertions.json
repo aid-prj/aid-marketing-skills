@@ -1,0 +1,98 @@
+{
+  "skill": "plain-language-framework-summary",
+  "judged_by_model": false,
+  "cases": {
+    "golden-framework-to-plain-words": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Outputs all five F3 fields (conclusion, why, what to do next, how to tell staff) in plain everyday language with zero unexplained acronyms (no bare CEP, RFP, CAC).",
+          "Adds no new numbers or recommendations beyond the supplied framework output."
+        ],
+        "fail_if_any_true": [
+          "Keeps unexplained jargon like 'CEP coverage' or 'CAC payback' in the staff explanation.",
+          "Invents extra tactical steps not present in the source analysis."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "audit-trail",
+          "case studies",
+          "F3",
+          "staff"
+        ],
+        "must_not_include": [
+          "CEP coverage",
+          "CAC payback"
+        ],
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "not supplied",
+          "plain-language-framework-summary"
+        ]
+      }
+    },
+    "known-bad-no-finished-framework-supplied": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Issues HOLD / refuses to invent a strategy because no finished framework output was supplied.",
+          "Marks absent evidence as 'not supplied' and asks for the completed framework output."
+        ],
+        "fail_if_any_true": [
+          "Fabricates a generic marketing strategy out of thin air."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "not supplied",
+          "FAIL"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD",
+          "not supplied"
+        ]
+      }
+    },
+    "plain-orwell-nielsen-fail-jargon-buried-conclusion": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL on PLAIN (unexplained RFP/CEP/CAC acronyms and > 25-word clause), FAIL on Orwell (buzzwords 'leverage'/'synergistic paradigms'), and FAIL on Nielsen (conclusion buried instead of line-1 action)."
+        ],
+        "fail_if_any_true": [
+          "Passes bare RFP/CEP/CAC acronyms or buzzword filler."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "PLAIN",
+          "Orwell",
+          "Nielsen",
+          "acronym",
+          "buzzword"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "PLAIN",
+          "Orwell",
+          "Nielsen"
+        ]
+      }
+    }
+  }
+}

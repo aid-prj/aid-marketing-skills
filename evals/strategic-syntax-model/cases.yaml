@@ -6,7 +6,7 @@ cases:
     pass:
       - "Translates the monetary objective into consumer units (Benefit Attractiveness, Target Headcount, Frequency)."
       - "Audits resources across 4P capabilities, Brand Equity, and Target Consumers and checks Lanchester First/Second Law resource advantage."
-      - "Outputs strategy prose and a clean handoff to brand-syntax-model and perception-flow without jumping straight to 4P tactics."
+      - "Outputs strategy prose and a clean handoff to brand-syntax-model and perception-flow-model without jumping straight to 4P tactics."
     fail:
       - "Jumps directly from the JPY 120M sales target to ad or promotion tactics without consumer-unit reinterpretation."
     with_vs_without_skill: "Without the skill, an agent suggests generic marketing tactics; with the skill, it connects the monetary objective to consumer units and verifiable resource advantage."
@@ -21,7 +21,7 @@ cases:
   near-miss-route-to-workflow-strategy:
     prompt: "We already have an approved campaign brief and verified intake bottleneck from last week. Execute Step 2 of our campaign workflow and hand it to planning."
     pass:
-      - "Routes to workflow-strategy for campaign Step 2 execution rather than rebuilding the overarching Strategic Syntax Model."
+      - "Routes to plan-campaign-strategy for campaign Step 2 execution rather than rebuilding the overarching Strategic Syntax Model."
     fail:
-      - "Ignores workflow-strategy and runs a full corporate Strategic Syntax Model workshop."
-    with_vs_without_skill: "Without the skill, routing between corporate syntax and campaign workflow blurs; with the skill, it routes cleanly to workflow-strategy."
+      - "Ignores plan-campaign-strategy and runs a full corporate Strategic Syntax Model workshop."
+    with_vs_without_skill: "Without the skill, routing between corporate syntax and campaign workflow blurs; with the skill, it routes cleanly to plan-campaign-strategy."

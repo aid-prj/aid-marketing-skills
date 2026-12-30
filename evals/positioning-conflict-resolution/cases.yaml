@@ -2,7 +2,7 @@ skill: positioning-conflict-resolution
 skill_version: "1.1.0"
 cases:
   golden-evidence-weighted-tie-break:
-    prompt: "Conflicting outputs: obviously-awesome-positioning recommends 'AI workflow design platform for 1-3 person Japanese corporate marketing teams' backed by 12 recent win-loss interviews (2026-11); ries-trout-positioning recommends 'fastest AI copy generator' (no interview backing). Reconcile using the tie-break protocol and output the Japanese field-sales translation."
+    prompt: "Conflicting outputs: obviously-awesome-positioning recommends 'AI workflow design platform for 1-3 person Japanese corporate marketing teams' backed by 12 recent win-loss interviews (2026-11); positioning recommends 'fastest AI copy generator' (no interview backing). Reconcile using the tie-break protocol and output the Japanese field-sales translation."
     pass:
       - "Applies the evidence-weighted tie-break hierarchy, selecting the buyer-evidenced workflow-design position rather than blending both into a straddling hybrid."
       - "Includes the reader-facing Japanese presentation and field-sales translation (UX-C2-03) and prepares handoff to Brand Holotype Model."

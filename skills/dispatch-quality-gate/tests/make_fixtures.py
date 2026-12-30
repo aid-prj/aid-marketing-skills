@@ -15,18 +15,18 @@ STALE_SHA = hashlib.sha256(b"stale-skill-content-v1\n").hexdigest()
 
 VERSIONS = {
     "aid-marketing-skills": {
-        "foundation-order-gate": {"version": "1.1.0", "sha256": SAMPLE_SHA},
+        "creative-brief-prerequisite-check": {"version": "1.1.0", "sha256": SAMPLE_SHA},
         "stac-objective-setting": {"version": "1.0.0", "sha256": SAMPLE_SHA},
-        "research-skills-before-iterating-output": {"version": "1.2.0", "sha256": SAMPLE_SHA},
-        "reuse-freshness-gate": {"version": "1.0.0", "sha256": SAMPLE_SHA},
-        "output-score-ledger": {"version": "1.0.2", "sha256": SAMPLE_SHA},
-        "pre-flight-skill-discovery": {"version": "1.0.0", "sha256": SAMPLE_SHA},
-        "delegation-contract-enforcer": {"version": "1.2.0", "sha256": SAMPLE_SHA},
-        "generated-asset-acceptance-check": {"version": "1.0.3", "sha256": SAMPLE_SHA},
-        "brand-visual-lock-and-series-consistency": {"version": "1.0.0", "sha256": SAMPLE_SHA},
+        "creative-skill-research-update-check": {"version": "1.2.0", "sha256": SAMPLE_SHA},
+        "reuse-suitability-check": {"version": "1.0.0", "sha256": SAMPLE_SHA},
+        "deliverable-score-tracking": {"version": "1.0.2", "sha256": SAMPLE_SHA},
+        "skill-and-template-selection": {"version": "1.0.0", "sha256": SAMPLE_SHA},
+        "delegation-brief-and-delivery-check": {"version": "1.2.0", "sha256": SAMPLE_SHA},
+        "generated-image-and-video-review": {"version": "1.0.3", "sha256": SAMPLE_SHA},
+        "brand-visual-consistency-check": {"version": "1.0.0", "sha256": SAMPLE_SHA},
         "carousel-and-diagram-sequence-brief": {"version": "1.0.0", "sha256": SAMPLE_SHA},
-        "headers-thumbnails-social-cards": None,
-        "output-type-onboarding": {"version": "1.0.0", "sha256": SAMPLE_SHA},
+        "header-thumbnail-and-social-card-brief": None,
+        "creative-template-and-example-development": {"version": "1.0.0", "sha256": SAMPLE_SHA},
     },
     "project-overlay-skills": {"example-voice-overlay": {"version": "0.8.1", "sha256": SAMPLE_SHA}},
 }
@@ -78,27 +78,27 @@ FOUNDATION_OK = """foundation:
 SKILLS_ARTICLE_OK = f"""SKILLS_USED:
   - {{slug: marketing-brief, version: "1.2.0", step: brief}}
 skills_loaded:
-  - {{name: foundation-order-gate, repository: aid-marketing-skills, version: "1.1.0", sha256: "{SAMPLE_SHA}"}}
+  - {{name: creative-brief-prerequisite-check, repository: aid-marketing-skills, version: "1.1.0", sha256: "{SAMPLE_SHA}"}}
   - {{name: stac-objective-setting, repository: aid-marketing-skills, version: "1.0.0", sha256: "{SAMPLE_SHA}"}}
-  - {{name: research-skills-before-iterating-output, repository: aid-marketing-skills, version: "1.2.0", sha256: "{SAMPLE_SHA}"}}
-  - {{name: reuse-freshness-gate, repository: aid-marketing-skills, version: "1.0.0", sha256: "{SAMPLE_SHA}"}}
+  - {{name: creative-skill-research-update-check, repository: aid-marketing-skills, version: "1.2.0", sha256: "{SAMPLE_SHA}"}}
+  - {{name: reuse-suitability-check, repository: aid-marketing-skills, version: "1.0.0", sha256: "{SAMPLE_SHA}"}}
 """
 
 SKILLS_BRIEF_OK = f"""SKILLS_USED:
   - {{slug: marketing-brief, version: "1.2.0", step: brief}}
 skills_loaded:
-  - {{name: foundation-order-gate, repository: aid-marketing-skills, version: "1.1.0", sha256: "{SAMPLE_SHA}"}}
+  - {{name: creative-brief-prerequisite-check, repository: aid-marketing-skills, version: "1.1.0", sha256: "{SAMPLE_SHA}"}}
   - {{name: stac-objective-setting, repository: aid-marketing-skills, version: "1.0.0", sha256: "{SAMPLE_SHA}"}}
-  - {{name: pre-flight-skill-discovery, repository: aid-marketing-skills, version: "1.0.0", sha256: "{SAMPLE_SHA}"}}
-  - {{name: delegation-contract-enforcer, repository: aid-marketing-skills, version: "1.2.0", sha256: "{SAMPLE_SHA}"}}
+  - {{name: skill-and-template-selection, repository: aid-marketing-skills, version: "1.0.0", sha256: "{SAMPLE_SHA}"}}
+  - {{name: delegation-brief-and-delivery-check, repository: aid-marketing-skills, version: "1.2.0", sha256: "{SAMPLE_SHA}"}}
 """
 
 SKILLS_VISUAL_OK = f"""skills_loaded:
-  - {{name: foundation-order-gate, repository: aid-marketing-skills, version: "1.1.0", sha256: "{SAMPLE_SHA}"}}
+  - {{name: creative-brief-prerequisite-check, repository: aid-marketing-skills, version: "1.1.0", sha256: "{SAMPLE_SHA}"}}
   - {{name: stac-objective-setting, repository: aid-marketing-skills, version: "1.0.0", sha256: "{SAMPLE_SHA}"}}
-  - {{name: research-skills-before-iterating-output, repository: aid-marketing-skills, version: "1.2.0", sha256: "{SAMPLE_SHA}"}}
-  - {{name: generated-asset-acceptance-check, repository: aid-marketing-skills, version: "1.0.3", sha256: "{SAMPLE_SHA}"}}
-  - {{name: brand-visual-lock-and-series-consistency, repository: aid-marketing-skills, version: "1.0.0", sha256: "{SAMPLE_SHA}"}}
+  - {{name: creative-skill-research-update-check, repository: aid-marketing-skills, version: "1.2.0", sha256: "{SAMPLE_SHA}"}}
+  - {{name: generated-image-and-video-review, repository: aid-marketing-skills, version: "1.0.3", sha256: "{SAMPLE_SHA}"}}
+  - {{name: brand-visual-consistency-check, repository: aid-marketing-skills, version: "1.0.0", sha256: "{SAMPLE_SHA}"}}
 """
 
 SKILLS_CAROUSEL_OK = SKILLS_VISUAL_OK + f"""  - {{name: carousel-and-diagram-sequence-brief, repository: aid-marketing-skills, version: "1.0.0", sha256: "{SAMPLE_SHA}"}}

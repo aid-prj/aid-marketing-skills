@@ -146,7 +146,7 @@ def build_brief(manifest_path, opts):
         f"- {BT}checked_at: {ts}{BT}",
         f"- {BT}manifest_path: {os.path.abspath(manifest_path)}{BT}",
         f"- {BT}manifest_sha256: {manifest_sha}{BT}",
-        f"- Receiver rule ({BT}delegation-contract-enforcer{BT}): refuse any delegation brief that does not carry this PASS receipt.",
+        f"- Receiver rule ({BT}delegation-brief-and-delivery-check{BT}): refuse any delegation brief that does not carry this PASS receipt.",
         "",
         "## Deliverable",
         "",

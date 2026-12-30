@@ -1,5 +1,5 @@
 {
-  "skill": "x-single-posts-je",
+  "skill": "x-single-posts-ja-to-en",
   "judged_by_model": false,
   "cases": {
     "golden-japanese-source-to-english-x-post": {
@@ -29,7 +29,7 @@
       "skill_checks": {
         "must_include": [
           "F3",
-          "x-single-posts-je"
+          "x-single-posts-ja-to-en"
         ]
       }
     },
@@ -57,7 +57,7 @@
       "skill_checks": {
         "must_include": [
           "HOLD",
-          "x-single-posts-je"
+          "x-single-posts-ja-to-en"
         ]
       }
     },

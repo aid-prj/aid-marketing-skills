@@ -1,4 +1,4 @@
-skill: slide-visual-qa-loop-ja
+skill: slide-display-and-readability-check-ja
 skill_version: "1.1.0"
 cases:
   golden-rendered-slide-qa-loop:

@@ -17,22 +17,22 @@ For visuals, follow the [theme rules](../../templates/theme.md). Show how colors
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Skill slug: research-paper-to-note-brief-ja | Skill: Research Paper to Note Brief (Japanese Corporate Marketers) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28) | Scope: primary academic and industry research-paper verification, limitation extraction, claim-ceiling locking, and zero-pipe-table Japanese Note editorial brief construction for handoff to the Long-Form Writer Seat and `japanese-note-channel` Mode 1 / `note-long-form-article-ja`.
+Skill slug: research-paper-to-note-brief-ja | Skill: Research Paper to Note Brief (Japanese Corporate Marketers) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28) | Scope: primary academic and industry research-paper verification, limitation extraction, claim-ceiling locking, and zero-pipe-table Japanese Note editorial brief construction for handoff to the Long-Form Writer Seat and `note-article-planning-and-preflight-ja` Mode 1 / `note-long-form-article-ja`.
 Scope statement: this skill produces only the seven-field Research-to-Note Editorial Brief at F3. It is strictly model-agnostic and tool-agnostic: it verifies primary-source figures and methodological boundaries before any prose is drafted, refuses to brief from secondary blog summaries or unverified press-release snippets, and outputs zero Markdown pipe tables so every structured block transfers cleanly into Note. It does not write the final long-form Note prose (owned by `note-long-form-article-ja` / Long-Form Writer Seat). The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
-- Basis: [Local] the library Q1 2027 Thought-Leadership Editorial Calendar and Missing Skill Audit (M4, 2026-12-28), the library Must-Follow 100 Implementation Spec (2026-12-28), `decision-research-readiness-gate`, `research-protocol`, `recency-rules`, `fact-checking-ja`, `japanese-note-channel`, and `note-long-form-article-ja`.
+- Basis: [Local] the library Q1 2027 Thought-Leadership Editorial Calendar and Missing Skill Audit (M4, 2026-12-28), the library Must-Follow 100 Implementation Spec (2026-12-28), `decision-evidence-check`, `marketing-decision-research`, `evidence-age-and-sensitivity-check`, `fact-checking-ja`, `note-article-planning-and-preflight-ja`, and `note-long-form-article-ja`.
 - Evidence labels (working record only): `[PRIMARY-FULLTEXT]` verified directly in the opened full-text paper, official PDF, or primary data table; `[SECONDARY-UNVERIFIED]` seen only in a news article, blog summary, or overview page (NEVER admissible as settled fact); `[Local]` audience-specific interpretation and framework mapping.
 - **Hard Primary-Source Rule:** Secondary summaries, overview pages, and press-release excerpts CANNOT carry numbers into a Note brief. Any figure not verified in the primary full text or official primary data table triggers **`HOLD: Research Required`** or must be dropped entirely.
 
 ## Required Evidence Inputs
-Before producing a Note editorial brief from a research paper or industry study, verify all four inputs are supplied and dated (gated by `decision-research-readiness-gate`):
+Before producing a Note editorial brief from a research paper or industry study, verify all four inputs are supplied and dated (gated by `decision-evidence-check`):
 1. **Opened primary full-text source record:** exact bibliographic metadata (authors, title, institution/journal, publication date, primary URL/DOI) AND confirmation that the primary full text or official PDF/data table was actually opened and read for every cited figure. **If only a secondary summary, news recap, or overview landing page was read, STOP immediately and return `HOLD: Research Required`** with the exact primary-source fetch check needed.
 2. **Methodological boundary record:** exact sample size (`n`), participant profile, task type, geography, time period, control/comparison design, and any named technology generation tested (expressed generically when adapting to model-agnostic takeaways).
-3. **Target reader, editorial slot and discovery surface:** declared Note discovery surface (`GOOGLE SEARCH` or `NOTE SUGGESTIONS`), target reader’s task confirmed from the brief, and planned editorial arc (`editorial-narrative-arc-ja` Arc A, Arc B, or Non-narrative).
+3. **Target reader, editorial slot and discovery surface:** declared Note discovery surface (`GOOGLE SEARCH` or `NOTE SUGGESTIONS`), target reader’s task confirmed from the brief, and planned editorial arc (`editorial-story-structure-ja` Arc A, Arc B, or Non-narrative).
 4. **Active brand voice and hygiene constraints:** examples matched to the verified reader and task, zero Markdown pipe tables, zero unverified duration/percentage stats, and full `Brand Holotype Model` naming where applicable.
 
 ## F3 MANDATORY OUTPUT RULES
@@ -57,7 +57,7 @@ Field 3. Fact vs. Reconstruction Separation Sheet:
 
 Field 4. Note Brief Structure (Zero Pipe Tables, Writer-Seat Ready):
 - **Primary discovery surface:** `GOOGLE SEARCH` or `NOTE SUGGESTIONS` (with 1,800 to 3,200 JA char depth floor if `NOTE SUGGESTIONS`).
-- **Task-first title direction (for `japanese-note-channel` Mode 1):** distinct candidate angles supported by the paper, each pairing a reader task keyword with a concrete deliverable asset, respecting the two-tier title gate (28 to 32 full-width SERP front-load / `<= 45` Note display).
+- **Task-first title direction (for `note-article-planning-and-preflight-ja` Mode 1):** distinct candidate angles supported by the paper, each pairing a reader task keyword with a concrete deliverable asset, respecting the two-tier title gate (28 to 32 full-width SERP front-load / `<= 45` Note display).
 - **Opening conclusion above TOC:** exact core takeaway and reader fit in concise, plain Japanese.
 - **Headings-only outline (H2/H3 bullets, zero pipe tables):** conclusion-bearing Japanese headings shaped by the findings that tell the complete story from primary finding to bounded Monday application.
 
@@ -74,7 +74,7 @@ Field 6. Writer-Seat Guardrails and Forbidden Drift List:
   - Zero AI model/vendor/seat names, zero em dashes (U+2014) or horizontal bars (U+2015).
 
 Field 7. Downstream Sequence N Handoff:
-- Hand off the locked brief into Sequence N: `seo-writing-ja` -> `editorial-narrative-arc-ja` -> `article-outline-ja` -> `japanese-note-channel` Mode 1 -> `note-long-form-article-ja` (Long-Form Writer Seat) -> `geo-writing-for-ai-answers` -> `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `output-quality-reader-simulator-ja` (`>= 27/30`) -> `publishing-qa` -> Owner approval.
+- Hand off the locked brief into Sequence N: `seo-writing-ja` -> `editorial-story-structure-ja` -> `article-outline-ja` -> `note-article-planning-and-preflight-ja` Mode 1 -> `note-long-form-article-ja` (Long-Form Writer Seat) -> `writing-for-ai-search-citations` -> `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `content-reader-simulation-ja` (`>= 27/30`) -> `pre-publication-check` -> Owner approval.
 
 Credit: Library maintainers
 END OUTPUT SPEC
@@ -127,8 +127,8 @@ Owner: the library maintainers. Maintained in `aid-prj/aid-marketing-skills`. St
 6. Attach Writer-Seat guardrails in Field 6 and Sequence N handoff in Field 7; complete F4 self-check.
 
 ## Skills Executed
-- `decision-research-readiness-gate` v1.0.0: PASS
+- `decision-evidence-check` v1.0.0: PASS
 - `fact-checking-ja` v1.0.1: PASS
-- `japanese-note-channel` v0.2.1: PASS
+- `note-article-planning-and-preflight-ja` v0.2.1: PASS
 - `note-long-form-article-ja` v0.3.2: PASS
-- `publishing-qa` v0.1.7: PASS
+- `pre-publication-check` v0.1.7: PASS

@@ -1,7 +1,8 @@
 ---
 name: strategic-syntax-model
+legacy_id: FW-SC-034
 version: "1.0.1"
-description: "Connect a business objective to brand meaning and 4P using the Strategic Syntax Model: reinterpret monetary targets into consumer units, mine resources across 4P, brand equity, and target consumers, and select the highest resource-advantage path. Use before campaign or annual planning when translating revenue goals into brand strategy. For campaign step-2 execution from an approved brief, see workflow-strategy."
+description: "Connect a business objective to brand meaning and 4P using the Strategic Syntax Model: reinterpret monetary targets into consumer units, mine resources across 4P, brand equity, and target consumers, and select the highest resource-advantage path. Use before campaign or annual planning when translating revenue goals into brand strategy. For campaign step-2 execution from an approved brief, see plan-campaign-strategy."
 ---
 
 # Strategic Syntax Model
@@ -15,7 +16,7 @@ description: "Connect a business objective to brand meaning and 4P using the Str
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 Layer: Layer 1 brand-agnostic domain capability. All brand specifics enter through generic input slots (Business Objective, Brand Context Pack, Resource Inventory, Market Evidence).
 
@@ -84,7 +85,7 @@ Use the [brand sequence](../../docs/Marketer_Problem_Spectrum_Chain_Router_v6.md
    - If no candidate has a resource advantage, do not force one: go back to the reinterpretations, look for resources not yet seen, or build them (Chapter 3).
 6. **Step 5 - Draft Strategy Prose (pp. 133-134):** write a concise one-paragraph strategy statement connecting Objective, Consumer-Unit Reinterpretation, and Resource Advantage.
    - A drafting shape from the book: "By [when], to achieve [higher purpose], to make [reinterpreted purpose] happen, concentrate on [the resource that gives the advantage]." It is a tool for drafting, not a substitute for thinking: if the sentence reads wrong, go back to the reinterpretation or the resources.
-7. **Step 6 - Define Deployment and 4P Handoff (pp. 134, 149-150, 155):** state how the strategy hands off to `brand-syntax-model`, `brand-holotype` (Concept and Target), and `perception-flow` (4P Embodiment), and name the cross-functional alignment checks.
+7. **Step 6 - Define Deployment and 4P Handoff (pp. 134, 149-150, 155):** state how the strategy hands off to `brand-syntax-model`, `brand-holotype-model` (Concept and Target), and `perception-flow-model` (4P Embodiment), and name the cross-functional alignment checks.
    - Deployment means people make the strategy their own: give each a role, tie their measures to evaluation, and involve them in making it. Sending or announcing it is not deployment (Chapter 3).
 
 ## Output Template
@@ -103,8 +104,8 @@ Use the [brand sequence](../../docs/Marketer_Problem_Spectrum_Chain_Router_v6.md
 - **Resource Advantage & Scale Check:** [Chosen path, Lanchester 1st/2nd Law rationale, rejected paths]
 - **Strategy Prose (Step 5):** [One concise paragraph]
 - **Organizational Deployment & Downstream Handoff (Step 6):**
-  - Concept & Target handoff -> `brand-syntax-model` / `brand-holotype`
-  - 4P Embodiment handoff -> `perception-flow`
+  - Concept & Target handoff -> `brand-syntax-model` / `brand-holotype-model`
+  - 4P Embodiment handoff -> `perception-flow-model`
   - Objective-to-4P Jump Guard: PASS | FAIL
 ```
 
@@ -112,17 +113,17 @@ Use the [brand sequence](../../docs/Marketer_Problem_Spectrum_Chain_Router_v6.md
 
 - **Input:** Regional specialty coffee roaster ("Harbor Roast") aims to add JPY 120M in annual recurring revenue within 12 months (SMAC). Existing direct-to-consumer subscribers = 1,800; monthly spend = JPY 3,200. Assets: 24-hour roast-to-ship fulfillment, 42% repeat rate among remote workers, zero mass-TV budget.
 - **Reinterpretation:** Option A (broad mass awareness to add 4,000 casual buyers) fails the Lanchester Second Law check against national chains. Option B (increase monthly frequency from 1.0 to 1.4 packs via weekday morning ritual bundles + add 1,100 remote-worker subscribers via employer-perk referrals, keeping Benefit Attractiveness at JPY 3,400) wins on localized resource advantage (Lanchester First Law) using fresh-roast speed and loyal subscriber networks.
-- **Handoff:** Locks strategy prose and passes Concept/Target to `brand-syntax-model` and 4P orchestration to `perception-flow`.
+- **Handoff:** Locks strategy prose and passes Concept/Target to `brand-syntax-model` and 4P orchestration to `perception-flow-model`.
 
 ## Cross-References
 
 - [Page-cite verification](references/sources.md): records the printed pages checked for this skill.
 - `brand-syntax-model`: lower block of the unified model map (Concept, Embodiment, Target; p. 155).
-- `brand-holotype`: specifies the Concept and Target blocks.
-- `perception-flow`: orchestrates the 4P Embodiment block.
-- `workflow-strategy`: campaign-level Step 2 strategy execution from an approved brief.
+- `brand-holotype-model`: specifies the Concept and Target blocks.
+- `perception-flow-model`: orchestrates the 4P Embodiment block.
+- `plan-campaign-strategy`: campaign-level Step 2 strategy execution from an approved brief.
 - `coup-marketing-document-set`: one-page strategy memo format.
-- `foundation-order-gate`: enforces mode-appropriate sequencing across strategy and brand layers.
+- `creative-brief-prerequisite-check`: enforces mode-appropriate sequencing across strategy and brand layers.
 
 ## Layer 2 Overlay Note
 

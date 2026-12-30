@@ -2,33 +2,33 @@ legacy_id,new_slug,display_title,old_path,new_path,naming_basis
 FW-AD-002,grid-systems,Grid Systems,skills/FW-AD-002/SKILL.md,skills/grid-systems/SKILL.md,framework
 FW-AD-005,visual-metaphor,Visual Metaphor,skills/FW-AD-005/SKILL.md,skills/visual-metaphor/SKILL.md,framework
 FW-AD-006,visual-rhetoric,Visual Rhetoric,skills/FW-AD-006/SKILL.md,skills/visual-rhetoric/SKILL.md,framework
-FW-AD-007,fluent-devices-art-direction,Fluent Devices (Art Direction),skills/FW-AD-007/SKILL.md,skills/fluent-devices-art-direction/SKILL.md,framework
+FW-AD-007,fluent-devices,Fluent Devices (Art Direction),skills/FW-AD-007/SKILL.md,skills/fluent-devices/SKILL.md,framework
 FW-AD-009,idea-led-craft,Idea-Led Craft,skills/FW-AD-009/SKILL.md,skills/idea-led-craft/SKILL.md,framework
 FW-AD-011,feature-vs-design-complexity,Feature vs. Design Complexity,skills/FW-AD-011/SKILL.md,skills/feature-vs-design-complexity/SKILL.md,framework
 FW-AD-016,semiotics-in-advertising,"Semiotics in advertising (signifier, signified, codes)",skills/FW-AD-016/SKILL.md,skills/semiotics-in-advertising/SKILL.md,framework
 FW-AD-018,graphical-perception,Graphical perception and encoding accuracy,skills/FW-AD-018/SKILL.md,skills/graphical-perception/SKILL.md,framework
 FW-AD-021,itten-color-theory,Itten Color Theory (The Art of Color),skills/FW-AD-021/SKILL.md,skills/itten-color-theory/SKILL.md,framework
 FW-AD-022,vignelli-canon,The Vignelli Canon,skills/FW-AD-022/SKILL.md,skills/vignelli-canon/SKILL.md,framework
-FW-BI-001,webb-young-idea-technique,"Webb Young, A Technique for Producing Ideas",skills/FW-BI-001/SKILL.md,skills/webb-young-idea-technique/SKILL.md,framework
+FW-BI-001,a-technique-for-producing-ideas,"Webb Young, A Technique for Producing Ideas",skills/FW-BI-001/SKILL.md,skills/a-technique-for-producing-ideas/SKILL.md,framework
 FW-BI-002,creativity-templates,Creativity Templates,skills/FW-BI-002/SKILL.md,skills/creativity-templates/SKILL.md,framework
 FW-BI-003,disruption,Disruption,skills/FW-BI-003/SKILL.md,skills/disruption/SKILL.md,framework
-FW-BI-004,ogilvy-big-ideal,Ogilvy Big IdeaL,skills/FW-BI-004/SKILL.md,skills/ogilvy-big-ideal/SKILL.md,framework
+FW-BI-004,the-big-ideal,Ogilvy Big IdeaL,skills/FW-BI-004/SKILL.md,skills/the-big-ideal/SKILL.md,framework
 FW-BI-005,lateral-thinking,Lateral Thinking,skills/FW-BI-005/SKILL.md,skills/lateral-thinking/SKILL.md,framework
-FW-BI-012,product-truth-big-idea,Product Truth (Big Idea),skills/FW-BI-012/SKILL.md,skills/product-truth-big-idea/SKILL.md,framework
+FW-BI-012,ad-ideas-from-product-facts,Product Truth (Big Idea),skills/FW-BI-012/SKILL.md,skills/ad-ideas-from-product-facts/SKILL.md,framework
 FW-BI-014,synectics,Synectics,skills/FW-BI-014/SKILL.md,skills/synectics/SKILL.md,framework
 FW-BI-016,bisociation,Bisociation,skills/FW-BI-016/SKILL.md,skills/bisociation/SKILL.md,framework
 FW-BI-018,structure-mapping,Structure-Mapping,skills/FW-BI-018/SKILL.md,skills/structure-mapping/SKILL.md,framework
 FW-BI-019,design-thinking,Design Thinking (d.school five-mode model),skills/FW-BI-019/SKILL.md,skills/design-thinking/SKILL.md,framework
 FW-BI-020,morphological-analysis,Morphological Analysis,skills/FW-BI-020/SKILL.md,skills/morphological-analysis/SKILL.md,framework
-FW-BR-001,brand-holotype,Brand Holotype Model (ブランド・ホロタイプ・モデル),skills/FW-BR-001/SKILL.md,skills/brand-holotype/SKILL.md,framework
-FW-BR-003,keller-customer-based-brand-equity,"Keller, Customer-Based Brand Equity (CBBE)",skills/FW-BR-003/SKILL.md,skills/keller-customer-based-brand-equity/SKILL.md,framework
-FW-BR-004,aaker-brand-equity,Aaker Brand Equity Model,skills/FW-BR-004/SKILL.md,skills/aaker-brand-equity/SKILL.md,framework
+FW-BR-001,brand-holotype-model,Brand Holotype Model (ブランド・ホロタイプ・モデル),skills/FW-BR-001/SKILL.md,skills/brand-holotype-model/SKILL.md,framework
+FW-BR-003,customer-based-brand-equity,"Keller, Customer-Based Brand Equity (CBBE)",skills/FW-BR-003/SKILL.md,skills/customer-based-brand-equity/SKILL.md,framework
+FW-BR-004,aaker-brand-equity-model,Aaker Brand Equity Model,skills/FW-BR-004/SKILL.md,skills/aaker-brand-equity-model/SKILL.md,framework
 FW-BR-005,brand-relationship-spectrum,Brand Relationship Spectrum,skills/FW-BR-005/SKILL.md,skills/brand-relationship-spectrum/SKILL.md,framework
 FW-BR-006,brand-identity-prism,Brand Identity Prism,skills/FW-BR-006/SKILL.md,skills/brand-identity-prism/SKILL.md,framework
 FW-BR-009,brand-ideals,Brand Ideals,skills/FW-BR-009/SKILL.md,skills/brand-ideals/SKILL.md,framework
 FW-BR-010,lovemarks,Lovemarks,skills/FW-BR-010/SKILL.md,skills/lovemarks/SKILL.md,framework
 FW-BR-011,brandasset-valuator,BrandAsset Valuator (BAV),skills/FW-BR-011/SKILL.md,skills/brandasset-valuator/SKILL.md,framework
-FW-BR-013,kantar-meaningful-different-salient,"Kantar MDS (Meaningful, Different, Salient)",skills/FW-BR-013/SKILL.md,skills/kantar-meaningful-different-salient/SKILL.md,framework
+FW-BR-013,meaningful-different-salient,"Kantar MDS (Meaningful, Different, Salient)",skills/FW-BR-013/SKILL.md,skills/meaningful-different-salient/SKILL.md,framework
 FW-BR-014,humankind,HumanKind,skills/FW-BR-014/SKILL.md,skills/humankind/SKILL.md,framework
 FW-BR-016,brand-boost-method,Brand Boost Method,skills/FW-BR-016/SKILL.md,skills/brand-boost-method/SKILL.md,framework
 FW-BR-017,brand-personality-dimensions,Brand Personality Dimensions (Aaker 1997),skills/FW-BR-017/SKILL.md,skills/brand-personality-dimensions/SKILL.md,framework
@@ -36,7 +36,7 @@ FW-BR-018,brand-mantra,"Keller, Brand Mantras",skills/FW-BR-018/SKILL.md,skills/
 FW-BR-021,brand-value-chain,Brand Value Chain,skills/FW-BR-021/SKILL.md,skills/brand-value-chain/SKILL.md,framework
 FW-BR-022,brand-extension-fit,Brand-extension fit (Aaker and Keller),skills/FW-BR-022/SKILL.md,skills/brand-extension-fit/SKILL.md,framework
 FW-BR-023,brand-relationship-quality,"Fournier, Brand Relationship Quality (BRQ)",skills/FW-BR-023/SKILL.md,skills/brand-relationship-quality/SKILL.md,framework
-FW-BR-025,identity-reputation-gap,"de Chernatony, Brand Identity System (Identity to Reputation Gap)",skills/FW-BR-025/SKILL.md,skills/identity-reputation-gap/SKILL.md,framework
+FW-BR-025,brand-identity-and-reputation-gap,"de Chernatony, Brand Identity System (Identity to Reputation Gap)",skills/FW-BR-025/SKILL.md,skills/brand-identity-and-reputation-gap/SKILL.md,framework
 FW-BR-027,brand-sense,Brand Sense,skills/FW-BR-027/SKILL.md,skills/brand-sense/SKILL.md,framework
 FW-CB-001,fcb-grid,FCB Grid,skills/FW-CB-001/SKILL.md,skills/fcb-grid/SKILL.md,framework
 FW-CB-002,rossiter-percy-grid,Rossiter-Percy Grid,skills/FW-CB-002/SKILL.md,skills/rossiter-percy-grid/SKILL.md,framework
@@ -45,32 +45,32 @@ FW-CB-005,unique-selling-proposition,Unique Selling Proposition (USP),skills/FW-
 FW-CB-008,storybrand-sb7,StoryBrand (SB7),skills/FW-CB-008/SKILL.md,skills/storybrand-sb7/SKILL.md,framework
 FW-CB-010,gacc-marketing-brief,GACC (The GACC Marketing Brief),skills/FW-CB-010/SKILL.md,skills/gacc-marketing-brief/SKILL.md,framework
 FW-CB-011,elaboration-likelihood-model,Elaboration Likelihood Model (ELM),skills/FW-CB-011/SKILL.md,skills/elaboration-likelihood-model/SKILL.md,framework
-FW-CB-013,ipa-effectiveness-brief,IPA Effectiveness Brief (Binet & Field),skills/FW-CB-013/SKILL.md,skills/ipa-effectiveness-brief/SKILL.md,framework + author
+FW-CB-013,the-long-and-the-short-of-it,IPA Effectiveness Brief (Binet & Field),skills/FW-CB-013/SKILL.md,skills/the-long-and-the-short-of-it/SKILL.md,framework + author
 FW-CB-014,resonating-focus-value-proposition,Resonating-focus value proposition (B2B),skills/FW-CB-014/SKILL.md,skills/resonating-focus-value-proposition/SKILL.md,framework
 FW-CB-015,account-planning,Account Planning,skills/FW-CB-015/SKILL.md,skills/account-planning/SKILL.md,framework
 FW-CB-016,dagmar,DAGMAR,skills/FW-CB-016/SKILL.md,skills/dagmar/SKILL.md,framework
 FW-CB-017,scientific-advertising,Scientific Advertising,skills/FW-CB-017/SKILL.md,skills/scientific-advertising/SKILL.md,framework
-FW-CN-003,naming-process-eat-my-words,"Naming Process (Alexandra Watkins, Eat My Words)",skills/FW-CN-003/SKILL.md,skills/naming-process-eat-my-words/SKILL.md,framework
-FW-CN-005,cialdini-seven-principles-of-persuasion,Cialdini Seven Principles of Persuasion,skills/FW-CN-005/SKILL.md,skills/cialdini-seven-principles-of-persuasion/SKILL.md,author + framework
-FW-CN-009,copywriting,"Copywriting, skill",skills/FW-CN-009/SKILL.md,skills/copywriting/SKILL.md,framework
+FW-CN-003,eat-my-words-naming-process,"Naming Process (Alexandra Watkins, Eat My Words)",skills/FW-CN-003/SKILL.md,skills/eat-my-words-naming-process/SKILL.md,framework
+FW-CN-005,seven-principles-of-persuasion,Cialdini Seven Principles of Persuasion,skills/FW-CN-005/SKILL.md,skills/seven-principles-of-persuasion/SKILL.md,author + framework
+FW-CN-009,marketing-copywriting,"Copywriting, skill",skills/FW-CN-009/SKILL.md,skills/marketing-copywriting/SKILL.md,framework
 FW-CN-010,humanizer,Humanizer,skills/FW-CN-010/SKILL.md,skills/humanizer/SKILL.md,framework
 FW-CN-016,naming-scout,Naming Scout,skills/FW-CN-016/SKILL.md,skills/naming-scout/SKILL.md,framework
 FW-CN-018,copy-editing,"Copy Editing, skill",skills/FW-CN-018/SKILL.md,skills/copy-editing/SKILL.md,framework
 FW-CN-019,stop-ai-slop-jp,stop-ai-slop-jp,skills/FW-CN-019/SKILL.md,skills/stop-ai-slop-jp/SKILL.md,framework
-FW-CN-020,doc-coauthoring,Anthropic Doc-Coauthoring Workflow (Anthropic),skills/FW-CN-020/SKILL.md,skills/doc-coauthoring/SKILL.md,framework
-FW-CN-021,levels-of-awareness-and-sophistication,Five Levels of Awareness and Market Sophistication,skills/FW-CN-021/SKILL.md,skills/levels-of-awareness-and-sophistication/SKILL.md,framework
+FW-CN-020,doc-coauthoring-workflow,Anthropic Doc-Coauthoring Workflow (Anthropic),skills/FW-CN-020/SKILL.md,skills/doc-coauthoring-workflow/SKILL.md,framework
+FW-CN-021,five-levels-of-awareness-and-market-sophistication,Five Levels of Awareness and Market Sophistication,skills/FW-CN-021/SKILL.md,skills/five-levels-of-awareness-and-market-sophistication/SKILL.md,framework
 FW-CN-025,smile-and-scratch-name-test,SMILE and SCRATCH name tests,skills/FW-CN-025/SKILL.md,skills/smile-and-scratch-name-test/SKILL.md,framework
 FW-CN-027,slippery-slide-and-triggers,Triggers and the Slippery Slide,skills/FW-CN-027/SKILL.md,skills/slippery-slide-and-triggers/SKILL.md,framework
 FW-CN-028,ogilvy-on-advertising-print,"Ogilvy on Advertising, copy and layout evidence (David Ogilvy)",skills/FW-CN-028/SKILL.md,skills/ogilvy-on-advertising-print/SKILL.md,framework
 FW-CN-029,clear-useful-essay,"Writing a Clear, Useful Essay (Paul Graham's published writing advice)",skills/FW-CN-029/SKILL.md,skills/clear-useful-essay/SKILL.md,framework
-FW-CPT-001,system1-creative-pre-test,System1 Creative Pre-Test,skills/FW-CPT-001/SKILL.md,skills/system1-creative-pre-test/SKILL.md,framework
-FW-CPT-003,branded-attribution,Branded Attribution (Distinctive BAT cue measurement),skills/FW-CPT-003/SKILL.md,skills/branded-attribution/SKILL.md,framework
+FW-CPT-001,system1-test-your-ad,System1 Creative Pre-Test,skills/FW-CPT-001/SKILL.md,skills/system1-test-your-ad/SKILL.md,framework
+FW-CPT-003,distinctive-bat-brand-attribution,Branded Attribution (Distinctive BAT cue measurement),skills/FW-CPT-003/SKILL.md,skills/distinctive-bat-brand-attribution/SKILL.md,framework
 FW-CPT-005,pact-copy-testing,"PACT (Positioning Advertising Copy Testing, 1982)",skills/FW-CPT-005/SKILL.md,skills/pact-copy-testing/SKILL.md,framework
 FW-CPT-007,synthetic-respondents-audit,Synthetic Respondents,skills/FW-CPT-007/SKILL.md,skills/synthetic-respondents-audit/SKILL.md,framework
-FW-CPT-009,fmri-creative-pre-test,fMRI (Creative Pre-Test),skills/FW-CPT-009/SKILL.md,skills/fmri-creative-pre-test/SKILL.md,framework
+FW-CPT-009,fmri-ad-study-review,fMRI (Creative Pre-Test),skills/FW-CPT-009/SKILL.md,skills/fmri-ad-study-review/SKILL.md,framework
 FW-CPT-011,simulated-panel,Simulated Panel,skills/FW-CPT-011/SKILL.md,skills/simulated-panel/SKILL.md,framework
-FW-CPT-014,copy-test-criterion-validation,Copy-test criterion validation (ARF Copy Research Validity Project),skills/FW-CPT-014/SKILL.md,skills/copy-test-criterion-validation/SKILL.md,framework
-FW-CPT-016,neurophysiological-measures,"Neurophysiological measures beyond fMRI (EDA, EEG, facial EMG) (Creative Pre-Test)",skills/FW-CPT-016/SKILL.md,skills/neurophysiological-measures/SKILL.md,framework
+FW-CPT-014,arf-copy-test-validation,Copy-test criterion validation (ARF Copy Research Validity Project),skills/FW-CPT-014/SKILL.md,skills/arf-copy-test-validation/SKILL.md,framework
+FW-CPT-016,ad-biometric-evidence-review,"Neurophysiological measures beyond fMRI (EDA, EEG, facial EMG) (Creative Pre-Test)",skills/FW-CPT-016/SKILL.md,skills/ad-biometric-evidence-review/SKILL.md,framework
 FW-DIA-001,porters-five-forces,Porter's Five Forces,skills/FW-DIA-001/SKILL.md,skills/porters-five-forces/SKILL.md,author + framework
 FW-DIA-005,vrio,VRIO (Barney 1995),skills/FW-DIA-005/SKILL.md,skills/vrio/SKILL.md,framework
 FW-DIA-009,mckinsey-7s,McKinsey 7S,skills/FW-DIA-009/SKILL.md,skills/mckinsey-7s/SKILL.md,framework
@@ -82,54 +82,55 @@ FW-DIA-015,resource-based-view-vrin,Resource-Based View (RBV / VRIN),skills/FW-D
 FW-DIA-016,scenario-planning,"Scenario Planning, Skill",skills/FW-DIA-016/SKILL.md,skills/scenario-planning/SKILL.md,framework
 FW-DIA-022,sources-position-performance,"Sources, Position, Performance Advantage Audit (Day and Wensley)",skills/FW-DIA-022/SKILL.md,skills/sources-position-performance/SKILL.md,framework
 FW-DIA-023,market-sensing-and-customer-linking,Market-sensing and customer-linking capability audit,skills/FW-DIA-023/SKILL.md,skills/market-sensing-and-customer-linking/SKILL.md,framework
-FW-DIA-024,little-data-intake,Little-Data Intake,skills/FW-DIA-024/SKILL.md,skills/little-data-intake/SKILL.md,framework
+FW-DIA-024,small-business-market-research,Little-Data Intake,skills/FW-DIA-024/SKILL.md,skills/small-business-market-research/SKILL.md,framework
 FW-DM-002,amazon-six-pager-and-pr-faq,Amazon Six-Pager and PR-FAQ,skills/FW-DM-002/SKILL.md,skills/amazon-six-pager-and-pr-faq/SKILL.md,framework
 FW-DM-005,pyramid-principle,The Pyramid Principle (ピラミッド原則),skills/FW-DM-005/SKILL.md,skills/pyramid-principle/SKILL.md,framework
 FW-DM-006,investment-memo,Investment Memo,skills/FW-DM-006/SKILL.md,skills/investment-memo/SKILL.md,framework
 FW-DM-008,kernel-of-strategy,Rumelt's Kernel of Strategy,skills/FW-DM-008/SKILL.md,skills/kernel-of-strategy/SKILL.md,framework
-FW-DM-010,toyota-a3,Toyota A3 (A3 problem solving),skills/FW-DM-010/SKILL.md,skills/toyota-a3/SKILL.md,framework
-FW-DM-013,scqa-opening,SCQA (導入の型),skills/FW-DM-013/SKILL.md,skills/scqa-opening/SKILL.md,framework
-FW-DM-014,rapid-daci-decision-roles,RAPID / DACI decision roles,skills/FW-DM-014/SKILL.md,skills/rapid-daci-decision-roles/SKILL.md,framework
-FW-DM-015,pre-mortem,Pre-Mortem (Project Premortem),skills/FW-DM-015/SKILL.md,skills/pre-mortem/SKILL.md,framework
+FW-DM-010,a3-problem-solving,Toyota A3 (A3 problem solving),skills/FW-DM-010/SKILL.md,skills/a3-problem-solving/SKILL.md,framework
+FW-DM-013,scqa,SCQA (導入の型),skills/FW-DM-013/SKILL.md,skills/scqa/SKILL.md,framework
+FW-DM-014,rapid-and-daci-decision-roles,RAPID / DACI decision roles,skills/FW-DM-014/SKILL.md,skills/rapid-and-daci-decision-roles/SKILL.md,framework
+FW-DM-015,project-premortem,Pre-Mortem (Project Premortem),skills/FW-DM-015/SKILL.md,skills/project-premortem/SKILL.md,framework
 FW-DM-016,value-focused-thinking,Value-Focused Thinking,skills/FW-DM-016/SKILL.md,skills/value-focused-thinking/SKILL.md,framework
 FW-DM-017,proact-decision-making,PrOACT structured decision-making,skills/FW-DM-017/SKILL.md,skills/proact-decision-making/SKILL.md,framework
 FW-DM-020,wardley-mapping,Wardley Mapping (Simon Wardley),skills/FW-DM-020/SKILL.md,skills/wardley-mapping/SKILL.md,framework
 FW-DM-021,decision-quality,Decision Quality,skills/FW-DM-021/SKILL.md,skills/decision-quality/SKILL.md,framework
-FW-DM-023,kepner-tregoe-rational-processes,"Rational Manager, the Kepner-Tregoe Rational Processes",skills/FW-DM-023/SKILL.md,skills/kepner-tregoe-rational-processes/SKILL.md,framework
-FW-DM-024,issue-tree-hypotheses,Hypothesis-driven problem solving and issue trees,skills/FW-DM-024/SKILL.md,skills/issue-tree-hypotheses/SKILL.md,framework
-FW-DM-025,plain-language-translator,Plain-Language Translator Layer,skills/FW-DM-025/SKILL.md,skills/plain-language-translator/SKILL.md,framework
-FW-DM-026,boss-agreement-kit,"Boss-Agreement Kit （上司の合意キット）, skill",skills/FW-DM-026/SKILL.md,skills/boss-agreement-kit/SKILL.md,framework
+FW-DM-023,kepner-tregoe-method,"Rational Manager, the Kepner-Tregoe Rational Processes",skills/FW-DM-023/SKILL.md,skills/kepner-tregoe-method/SKILL.md,framework
+FW-DM-024,issue-tree,Hypothesis-driven problem solving and issue trees,skills/FW-DM-024/SKILL.md,skills/issue-tree/SKILL.md,framework
+FW-DM-025,plain-language-framework-summary,Plain-Language Translator Layer,skills/FW-DM-025/SKILL.md,skills/plain-language-framework-summary/SKILL.md,framework
+FW-DM-026,internal-approval-proposal,"Boss-Agreement Kit （上司の合意キット）, skill",skills/FW-DM-026/SKILL.md,skills/internal-approval-proposal/SKILL.md,framework
+SK-DM-026,internal-approval-proposal,"Boss-Agreement Kit （上司の合意キット）, skill",skills/SK-DM-026/SKILL.md,skills/internal-approval-proposal/SKILL.md,framework
 FW-EXP-001,ab-testing,A-B Testing and Randomized Controlled Trials (RCTs),skills/FW-EXP-001/SKILL.md,skills/ab-testing/SKILL.md,framework
 FW-EXP-002,geo-experiments,Geo Experiments,skills/FW-EXP-002/SKILL.md,skills/geo-experiments/SKILL.md,framework
 FW-EXP-003,holdouts-and-ghost-ads,Holdouts and Ghost Ads,skills/FW-EXP-003/SKILL.md,skills/holdouts-and-ghost-ads/SKILL.md,framework
 FW-EXP-004,multi-armed-bandits,Multi-Armed Bandits,skills/FW-EXP-004/SKILL.md,skills/multi-armed-bandits/SKILL.md,framework
-FW-EXP-006,synthetic-control,Synthetic Control,skills/FW-EXP-006/SKILL.md,skills/synthetic-control/SKILL.md,framework
+FW-EXP-006,synthetic-control-method,Synthetic Control,skills/FW-EXP-006/SKILL.md,skills/synthetic-control-method/SKILL.md,framework
 FW-EXP-007,conversion-lift,Conversion Lift,skills/FW-EXP-007/SKILL.md,skills/conversion-lift/SKILL.md,framework
-FW-EXP-008,google-brand-lift,Google Brand Lift,skills/FW-EXP-008/SKILL.md,skills/google-brand-lift/SKILL.md,framework
+FW-EXP-008,brand-lift-study-design,Google Brand Lift,skills/FW-EXP-008/SKILL.md,skills/brand-lift-study-design/SKILL.md,framework
 FW-EXP-009,trimmed-match,Trimmed Match,skills/FW-EXP-009/SKILL.md,skills/trimmed-match/SKILL.md,framework
 FW-EXP-010,switchback-experiments,Switchback Experiments,skills/FW-EXP-010/SKILL.md,skills/switchback-experiments/SKILL.md,framework
 FW-EXP-011,cuped,CUPED,skills/FW-EXP-011/SKILL.md,skills/cuped/SKILL.md,framework
 FW-EXP-014,difference-in-differences,Difference-in-Differences,skills/FW-EXP-014/SKILL.md,skills/difference-in-differences/SKILL.md,framework
 FW-EXP-015,sequential-testing-msprt,Sequential Testing and Always-Valid P-Values (mSPRT),skills/FW-EXP-015/SKILL.md,skills/sequential-testing-msprt/SKILL.md,framework
 FW-EXP-016,uplift-modeling,Uplift Modeling,skills/FW-EXP-016/SKILL.md,skills/uplift-modeling/SKILL.md,framework
-FW-EXP-017,ad-lift-precision-gate,Ad-lift precision and power gate,skills/FW-EXP-017/SKILL.md,skills/ad-lift-precision-gate/SKILL.md,framework
-FW-JO-001,perception-flow,Perception Flow Model (パーセプションフロー・モデル),skills/FW-JO-001/SKILL.md,skills/perception-flow/SKILL.md,framework
+FW-EXP-017,ad-lift-study-power-check,Ad-lift precision and power gate,skills/FW-EXP-017/SKILL.md,skills/ad-lift-study-power-check/SKILL.md,framework
+FW-JO-001,perception-flow-model,Perception Flow Model (パーセプションフロー・モデル),skills/FW-JO-001/SKILL.md,skills/perception-flow-model/SKILL.md,framework
 FW-JO-002,consumer-decision-journey,The Consumer Decision Journey,skills/FW-JO-002/SKILL.md,skills/consumer-decision-journey/SKILL.md,framework
-FW-JO-004,hierarchy-of-effects,Hierarchy of Effects,skills/FW-JO-004/SKILL.md,skills/hierarchy-of-effects/SKILL.md,framework
+FW-JO-004,hierarchy-of-effects-model,Hierarchy of Effects,skills/FW-JO-004/SKILL.md,skills/hierarchy-of-effects-model/SKILL.md,framework
 FW-JO-006,com-b,COM-B,skills/FW-JO-006/SKILL.md,skills/com-b/SKILL.md,framework
-FW-JO-008,east,EAST,skills/FW-JO-008/SKILL.md,skills/east/SKILL.md,framework
+FW-JO-008,east-framework,EAST,skills/FW-JO-008/SKILL.md,skills/east-framework/SKILL.md,framework
 FW-JO-009,aarrr-pirate-metrics,AARRR (Pirate Metrics),skills/FW-JO-009/SKILL.md,skills/aarrr-pirate-metrics/SKILL.md,framework
 FW-JO-010,dual-aisas,Dual AISAS,skills/FW-JO-010/SKILL.md,skills/dual-aisas/SKILL.md,framework
-FW-JO-015,zmot,"ZMOT, Zero Moment of Truth",skills/FW-JO-015/SKILL.md,skills/zmot/SKILL.md,framework
+FW-JO-015,zero-moment-of-truth,"ZMOT, Zero Moment of Truth",skills/FW-JO-015/SKILL.md,skills/zero-moment-of-truth/SKILL.md,framework
 FW-JO-016,service-blueprinting,Service Blueprinting,skills/FW-JO-016/SKILL.md,skills/service-blueprinting/SKILL.md,framework
 FW-JO-017,see-think-do-care,See-Think-Do-Care,skills/FW-JO-017/SKILL.md,skills/see-think-do-care/SKILL.md,framework
 FW-JO-020,implementation-intentions,Implementation Intentions,skills/FW-JO-020/SKILL.md,skills/implementation-intentions/SKILL.md,framework
 FW-JO-025,choice-architecture-and-nudge,Choice Architecture and Nudge,skills/FW-JO-025/SKILL.md,skills/choice-architecture-and-nudge/SKILL.md,framework
-FW-JO-027,front-door-triage,Front Door (triage and sequencing orchestration),skills/FW-JO-027/SKILL.md,skills/front-door-triage/SKILL.md,framework
+FW-JO-027,marketing-problem-triage,Front Door (triage and sequencing orchestration),skills/FW-JO-027/SKILL.md,skills/marketing-problem-triage/SKILL.md,framework
 FW-MB-001,marketing-myopia,Marketing Myopia,skills/FW-MB-001/SKILL.md,skills/marketing-myopia/SKILL.md,framework
 FW-MB-006,jobs-based-competition,Jobs-Based Competition,skills/FW-MB-006/SKILL.md,skills/jobs-based-competition/SKILL.md,framework
 FW-MB-009,substitution-in-use,Substitution in Use,skills/FW-MB-009/SKILL.md,skills/substitution-in-use/SKILL.md,framework
-FW-MB-011,duplication-of-purchase,Duplication of Purchase,skills/FW-MB-011/SKILL.md,skills/duplication-of-purchase/SKILL.md,framework
+FW-MB-011,duplication-of-purchase-law,Duplication of Purchase,skills/FW-MB-011/SKILL.md,skills/duplication-of-purchase-law/SKILL.md,framework
 FW-MB-015,disruptive-innovation,Disruptive Innovation (low-end and new-market footholds),skills/FW-MB-015/SKILL.md,skills/disruptive-innovation/SKILL.md,framework
 FW-MB-019,seizing-the-white-space,Seizing the White Space (Johnson),skills/FW-MB-019/SKILL.md,skills/seizing-the-white-space/SKILL.md,framework
 FW-MEA-002,incrementality,Incrementality,skills/FW-MEA-002/SKILL.md,skills/incrementality/SKILL.md,framework
@@ -140,44 +141,44 @@ FW-MEA-009,north-star-metric,North Star Metric （ノーススター指標),skil
 FW-MEA-010,product-market-fit-survey,Product-Market Fit Survey,skills/FW-MEA-010/SKILL.md,skills/product-market-fit-survey/SKILL.md,framework
 FW-MEA-015,balanced-scorecard,Balanced Scorecard,skills/FW-MEA-015/SKILL.md,skills/balanced-scorecard/SKILL.md,framework
 FW-MEA-017,customer-equity-cohort-payback,Customer Equity (CLV-CAC cohort payback),skills/FW-MEA-017/SKILL.md,skills/customer-equity-cohort-payback/SKILL.md,framework
-FW-MEA-023,small-n-measurement,Small-N Measurement (one before-and-after test),skills/FW-MEA-023/SKILL.md,skills/small-n-measurement/SKILL.md,framework
-FW-MED-003,reach-and-recency,"Erwin Ephron, Reach and Recency",skills/FW-MED-003/SKILL.md,skills/reach-and-recency/SKILL.md,framework
+FW-MEA-023,small-sample-before-and-after-test,Small-N Measurement (one before-and-after test),skills/FW-MEA-023/SKILL.md,skills/small-sample-before-and-after-test/SKILL.md,framework
+FW-MED-003,recency-planning,"Erwin Ephron, Reach and Recency",skills/FW-MED-003/SKILL.md,skills/recency-planning/SKILL.md,framework
 FW-MED-005,objective-and-task-budgeting,Objective-and-Task Budgeting,skills/FW-MED-005/SKILL.md,skills/objective-and-task-budgeting/SKILL.md,framework
 FW-MED-006,bullseye-framework,Bullseye Framework,skills/FW-MED-006/SKILL.md,skills/bullseye-framework/SKILL.md,framework
 FW-MED-009,marginal-roas,Marginal ROAS,skills/FW-MED-009/SKILL.md,skills/marginal-roas/SKILL.md,framework
 FW-MED-016,share-of-search,Share of Search,skills/FW-MED-016/SKILL.md,skills/share-of-search/SKILL.md,framework
-FW-MED-017,double-jeopardy,Double Jeopardy,skills/FW-MED-017/SKILL.md,skills/double-jeopardy/SKILL.md,framework
-FW-MED-020,japanese-note-channel,Japanese Note Channel Skill,skills/FW-MED-020/SKILL.md,skills/japanese-note-channel/SKILL.md,framework
-FW-MED-021,japanese-x-channel,Japanese X channel skill,skills/FW-MED-021/SKILL.md,skills/japanese-x-channel/SKILL.md,framework
-FW-MED-022,content-production-set,Content Production Set (the two article forms),skills/FW-MED-022/SKILL.md,skills/content-production-set/SKILL.md,framework
+FW-MED-017,double-jeopardy-law,Double Jeopardy,skills/FW-MED-017/SKILL.md,skills/double-jeopardy-law/SKILL.md,framework
+FW-MED-020,note-article-planning-and-preflight-ja,Japanese Note Channel Skill,skills/FW-MED-020/SKILL.md,skills/note-article-planning-and-preflight-ja/SKILL.md,framework
+FW-MED-021,note-article-to-x-posts-ja,Japanese X channel skill,skills/FW-MED-021/SKILL.md,skills/note-article-to-x-posts-ja/SKILL.md,framework
+FW-MED-022,problem-and-framework-article-pair,Content Production Set (the two article forms),skills/FW-MED-022/SKILL.md,skills/problem-and-framework-article-pair/SKILL.md,framework
 FW-OP-001,systematic-inventive-thinking,Systematic Inventive Thinking (SIT),skills/FW-OP-001/SKILL.md,skills/systematic-inventive-thinking/SKILL.md,framework
 FW-OP-002,ten-types-of-innovation,Ten Types of Innovation,skills/FW-OP-002/SKILL.md,skills/ten-types-of-innovation/SKILL.md,framework
 FW-OP-003,kano-model,Kano Model,skills/FW-OP-003/SKILL.md,skills/kano-model/SKILL.md,framework
 FW-OP-004,concept-testing,Concept Testing,skills/FW-OP-004/SKILL.md,skills/concept-testing/SKILL.md,framework
 FW-OP-005,pretotyping,Pretotyping (Savoia),skills/FW-OP-005/SKILL.md,skills/pretotyping/SKILL.md,framework
-FW-OP-006,van-westendorp-price-sensitivity,Van Westendorp Price Sensitivity Meter (PSM),skills/FW-OP-006/SKILL.md,skills/van-westendorp-price-sensitivity/SKILL.md,framework
+FW-OP-006,van-westendorp-price-sensitivity-meter,Van Westendorp Price Sensitivity Meter (PSM),skills/FW-OP-006/SKILL.md,skills/van-westendorp-price-sensitivity-meter/SKILL.md,framework
 FW-OP-009,monetizing-innovation,Monetizing Innovation,skills/FW-OP-009/SKILL.md,skills/monetizing-innovation/SKILL.md,framework
 FW-OP-010,obppc,OBPPC,skills/FW-OP-010/SKILL.md,skills/obppc/SKILL.md,framework
 FW-OP-012,inclusive-design,Inclusive Design (Microsoft),skills/FW-OP-012/SKILL.md,skills/inclusive-design/SKILL.md,framework
 FW-OP-013,working-backwards,Working Backwards,skills/FW-OP-013/SKILL.md,skills/working-backwards/SKILL.md,framework
-FW-OP-015,good-better-best-tiering,Good-Better-Best tiering / versioning (Mohammed),skills/FW-OP-015/SKILL.md,skills/good-better-best-tiering/SKILL.md,framework
-FW-OP-016,value-based-pricing-evc,Value-based pricing / Economic Value to the Customer (EVC),skills/FW-OP-016/SKILL.md,skills/value-based-pricing-evc/SKILL.md,framework
-FW-OP-018,price-elasticity-and-thresholds,Price elasticity and psychological pricing thresholds,skills/FW-OP-018/SKILL.md,skills/price-elasticity-and-thresholds/SKILL.md,framework
+FW-OP-015,good-better-best-pricing,Good-Better-Best tiering / versioning (Mohammed),skills/FW-OP-015/SKILL.md,skills/good-better-best-pricing/SKILL.md,framework
+FW-OP-016,economic-value-to-the-customer,Value-based pricing / Economic Value to the Customer (EVC),skills/FW-OP-016/SKILL.md,skills/economic-value-to-the-customer/SKILL.md,framework
+FW-OP-018,price-elasticity-and-psychological-thresholds,Price elasticity and psychological pricing thresholds,skills/FW-OP-018/SKILL.md,skills/price-elasticity-and-psychological-thresholds/SKILL.md,framework
 FW-OP-020,best-worst-scaling-maxdiff,Best-Worst Scaling (MaxDiff),skills/FW-OP-020/SKILL.md,skills/best-worst-scaling-maxdiff/SKILL.md,framework
 FW-OP-021,decoy-effect,Decoy effect (asymmetric dominance),skills/FW-OP-021/SKILL.md,skills/decoy-effect/SKILL.md,framework
-FW-OP-022,price-waterfall,Price Waterfall,skills/FW-OP-022/SKILL.md,skills/price-waterfall/SKILL.md,framework
+FW-OP-022,pocket-price-waterfall,Price Waterfall,skills/FW-OP-022/SKILL.md,skills/pocket-price-waterfall/SKILL.md,framework
 FW-OP-024,pay-what-you-want,Pay What You Want,skills/FW-OP-024/SKILL.md,skills/pay-what-you-want/SKILL.md,framework
 FW-OQA-004,kaizen,Kaizen,skills/FW-OQA-004/SKILL.md,skills/kaizen/SKILL.md,framework
-FW-OQA-011,billing-accuracy,Billing (請求の正確さの測定),skills/FW-OQA-011/SKILL.md,skills/billing-accuracy/SKILL.md,framework
-FW-OQA-015,rollback,Rollback (変更を元に戻す手順),skills/FW-OQA-015/SKILL.md,skills/rollback/SKILL.md,framework
-FW-OQA-016,pdca-pdsa-cycle,PDCA / PDSA cycle,skills/FW-OQA-016/SKILL.md,skills/pdca-pdsa-cycle/SKILL.md,framework
+FW-OQA-011,billing-accuracy-audit,Billing (請求の正確さの測定),skills/FW-OQA-011/SKILL.md,skills/billing-accuracy-audit/SKILL.md,framework
+FW-OQA-015,rollback-plan,Rollback (変更を元に戻す手順),skills/FW-OQA-015/SKILL.md,skills/rollback-plan/SKILL.md,framework
+FW-OQA-016,pdsa-cycle,PDCA / PDSA cycle,skills/FW-OQA-016/SKILL.md,skills/pdsa-cycle/SKILL.md,framework
 FW-OQA-017,theory-of-constraints,Theory of Constraints / Five Focusing Steps,skills/FW-OQA-017/SKILL.md,skills/theory-of-constraints/SKILL.md,framework
-FW-OQA-018,kanban-agile-marketing,Kanban / Agile Marketing Sprints,skills/FW-OQA-018/SKILL.md,skills/kanban-agile-marketing/SKILL.md,framework
+FW-OQA-018,kanban-method,Kanban / Agile Marketing Sprints,skills/FW-OQA-018/SKILL.md,skills/kanban-method/SKILL.md,framework
 FW-OQA-025,poka-yoke,Poka-Yoke (Mistake-Proofing),skills/FW-OQA-025/SKILL.md,skills/poka-yoke/SKILL.md,framework
 FW-OQA-026,checklist-method,Checklist Method (Gawande),skills/FW-OQA-026/SKILL.md,skills/checklist-method/SKILL.md,framework
 FW-OQA-027,quote-and-proposal-audit,"検収 (Audit of a Quote, Proposal, or AI Marketing Output)",skills/FW-OQA-027/SKILL.md,skills/quote-and-proposal-audit/SKILL.md,framework
-FW-OQA-028,profit-per-owner-hour-plowhorse-check,Profit per Owner Hour and Plowhorse Check (オーナー1時間あたりの利益と、忙しいのに残らない商品の見直し),skills/FW-OQA-028/SKILL.md,skills/profit-per-owner-hour-plowhorse-check/SKILL.md,framework
-FW-POS-001,ries-trout-positioning,"Ries and Trout, Positioning",skills/FW-POS-001/SKILL.md,skills/ries-trout-positioning/SKILL.md,framework
+FW-OQA-028,profit-per-owner-hour-and-plowhorse-analysis,Profit per Owner Hour and Plowhorse Check (オーナー1時間あたりの利益と、忙しいのに残らない商品の見直し),skills/FW-OQA-028/SKILL.md,skills/profit-per-owner-hour-and-plowhorse-analysis/SKILL.md,framework
+FW-POS-001,positioning,"Ries and Trout, Positioning",skills/FW-POS-001/SKILL.md,skills/positioning/SKILL.md,framework
 FW-POS-002,points-of-parity-and-difference,| Points of Parity and Difference (POP/POD) | Skill CJ-1.4.3,skills/FW-POS-002/SKILL.md,skills/points-of-parity-and-difference/SKILL.md,framework
 FW-POS-003,positioning-statement,Positioning Statement (Calder 2010),skills/FW-POS-003/SKILL.md,skills/positioning-statement/SKILL.md,framework + author
 FW-POS-004,obviously-awesome-positioning,Obviously Awesome (Dunford positioning method),skills/FW-POS-004/SKILL.md,skills/obviously-awesome-positioning/SKILL.md,framework
@@ -186,9 +187,9 @@ FW-POS-010,strategy-canvas,Strategy Canvas / Value Curve,skills/FW-POS-010/SKILL
 FW-POS-011,repositioning-the-competition,Repositioning the Competition,skills/FW-POS-011/SKILL.md,skills/repositioning-the-competition/SKILL.md,framework
 FW-POS-014,consumption-chain-differentiation,Consumption-chain differentiation,skills/FW-POS-014/SKILL.md,skills/consumption-chain-differentiation/SKILL.md,framework
 FW-POS-015,differentiate-or-die,Differentiate or Die,skills/FW-POS-015/SKILL.md,skills/differentiate-or-die/SKILL.md,framework
-FW-POS-016,zag-only-test,"Zag (Radical Differentiation; the ""Only"" Test)",skills/FW-POS-016/SKILL.md,skills/zag-only-test/SKILL.md,framework
-FW-POS-017,al-ries-focus,Focus (Al Ries),skills/FW-POS-017/SKILL.md,skills/al-ries-focus/SKILL.md,author + framework
-FW-PR-002,communication-design-for-video,Communication Design for Video (CD for Video),skills/FW-PR-002/SKILL.md,skills/communication-design-for-video/SKILL.md,framework
+FW-POS-016,zag-onliness-test,"Zag (Radical Differentiation; the ""Only"" Test)",skills/FW-POS-016/SKILL.md,skills/zag-onliness-test/SKILL.md,framework
+FW-POS-017,focus-brand-strategy,Focus (Al Ries),skills/FW-POS-017/SKILL.md,skills/focus-brand-strategy/SKILL.md,author + framework
+FW-PR-002,video-creative-brief,Communication Design for Video (CD for Video),skills/FW-PR-002/SKILL.md,skills/video-creative-brief/SKILL.md,framework
 FW-PR-004,product-video-plan,Product Video Skill,skills/FW-PR-004/SKILL.md,skills/product-video-plan/SKILL.md,framework
 FW-PR-008,storyboard-and-shot-list,Storyboard and Shot List,skills/FW-PR-008/SKILL.md,skills/storyboard-and-shot-list/SKILL.md,framework
 FW-PR-011,google-abcd,Google ABCD,skills/FW-PR-011/SKILL.md,skills/google-abcd/SKILL.md,framework
@@ -199,17 +200,17 @@ FW-PR-020,contrast-affinity-visual-progression,"Contrast, Affinity and Visual Pr
 FW-PR-021,rule-of-six-editing,Rule of Six (editing),skills/FW-PR-021/SKILL.md,skills/rule-of-six-editing/SKILL.md,framework
 FW-SC-001,ficc-strategy-quadrant,FICC Strategy Quadrant (戦略クアドラント),skills/FW-SC-001/SKILL.md,skills/ficc-strategy-quadrant/SKILL.md,framework
 FW-SC-002,playing-to-win,Playing to Win (戦略の5つの選択),skills/FW-SC-002/SKILL.md,skills/playing-to-win/SKILL.md,framework
-FW-SC-004,morioka-4s,Morioka 4S,skills/FW-SC-004/SKILL.md,skills/morioka-4s/SKILL.md,framework
-FW-SC-005,porter-tradeoffs,Porter trade-offs / What Is Strategy? (v0.6.5),skills/FW-SC-005/SKILL.md,skills/porter-tradeoffs/SKILL.md,framework
-FW-SC-006,structural-move-appraisal,Five Forces as Strategy (Porter): Structural move appraisal - skill,skills/FW-SC-006/SKILL.md,skills/structural-move-appraisal/SKILL.md,framework
-FW-SC-008,blue-ocean-errc,Blue Ocean Strategy and ERRC,skills/FW-SC-008/SKILL.md,skills/blue-ocean-errc/SKILL.md,framework
-FW-SC-009,generic-strategies,Generic Strategies (Porter),skills/FW-SC-009/SKILL.md,skills/generic-strategies/SKILL.md,framework
+FW-SC-004,4s-strategy-test,Morioka 4S,skills/FW-SC-004/SKILL.md,skills/4s-strategy-test/SKILL.md,framework
+FW-SC-005,strategic-positioning-trade-offs-and-fit,Porter trade-offs / What Is Strategy? (v0.6.5),skills/FW-SC-005/SKILL.md,skills/strategic-positioning-trade-offs-and-fit/SKILL.md,framework
+FW-SC-006,five-forces-as-strategy,Five Forces as Strategy (Porter): Structural move appraisal - skill,skills/FW-SC-006/SKILL.md,skills/five-forces-as-strategy/SKILL.md,framework
+FW-SC-008,blue-ocean-errc-grid,Blue Ocean Strategy and ERRC,skills/FW-SC-008/SKILL.md,skills/blue-ocean-errc-grid/SKILL.md,framework
+FW-SC-009,porters-generic-strategies,Generic Strategies (Porter),skills/FW-SC-009/SKILL.md,skills/porters-generic-strategies/SKILL.md,framework
 FW-SC-012,who-what-how,"P&G Who, What, and How",skills/FW-SC-012/SKILL.md,skills/who-what-how/SKILL.md,framework
-FW-SC-014,reason-to-believe-audit,Reason to Believe (RTB) audit,skills/FW-SC-014/SKILL.md,skills/reason-to-believe-audit/SKILL.md,framework
+FW-SC-014,reason-to-believe,Reason to Believe (RTB) audit,skills/FW-SC-014/SKILL.md,skills/reason-to-believe/SKILL.md,framework
 FW-SC-017,mathematical-marketing,"Katana, Mathematical Marketing",skills/FW-SC-017/SKILL.md,skills/mathematical-marketing/SKILL.md,framework
 FW-SC-018,strategy-as-a-story,Competitive Strategy as a Story,skills/FW-SC-018/SKILL.md,skills/strategy-as-a-story/SKILL.md,framework
-FW-SC-019,probability-thinking,Probability Thinking in Strategy,skills/FW-SC-019/SKILL.md,skills/probability-thinking/SKILL.md,framework
-FW-SC-020,strategic-decision-check,Strategic Decision Check (Decision Quality),skills/FW-SC-020/SKILL.md,skills/strategic-decision-check/SKILL.md,framework
+FW-SC-019,superforecasting,Probability Thinking in Strategy,skills/FW-SC-019/SKILL.md,skills/superforecasting/SKILL.md,framework
+FW-SC-020,decision-quality-review,Strategic Decision Check (Decision Quality),skills/FW-SC-020/SKILL.md,skills/decision-quality-review/SKILL.md,framework
 FW-SC-022,seven-ps-of-services,7Ps (extended marketing mix for services),skills/FW-SC-022/SKILL.md,skills/seven-ps-of-services/SKILL.md,framework
 FW-SC-023,bowmans-strategy-clock,Bowman's Strategy Clock,skills/FW-SC-023/SKILL.md,skills/bowmans-strategy-clock/SKILL.md,framework
 FW-SC-024,how-brands-grow,How Brands Grow laws,skills/FW-SC-024/SKILL.md,skills/how-brands-grow/SKILL.md,framework
@@ -219,8 +220,8 @@ FW-SC-029,strategic-intent,Strategic Intent,skills/FW-SC-029/SKILL.md,skills/str
 FW-SC-030,miles-and-snow-typology,Miles and Snow Typology,skills/FW-SC-030/SKILL.md,skills/miles-and-snow-typology/SKILL.md,framework
 FW-SC-031,hypercompetition-new-7s,Hypercompetition (new 7S),skills/FW-SC-031/SKILL.md,skills/hypercompetition-new-7s/SKILL.md,framework
 FW-SC-032,five-ps-for-strategy,Five Ps for Strategy,skills/FW-SC-032/SKILL.md,skills/five-ps-for-strategy/SKILL.md,framework
-FW-SC-033,adjacency-profit-from-the-core,Adjacency / Profit from the Core,skills/FW-SC-033/SKILL.md,skills/adjacency-profit-from-the-core/SKILL.md,framework
-FW-TI-001,jobs-to-be-done-demand,Jobs to Be Done (JTBD): demand diagnosis - skill v0.9.4 (Blind-test Rebuild),skills/FW-TI-001/SKILL.md,skills/jobs-to-be-done-demand/SKILL.md,framework
+FW-SC-033,profit-from-the-core,Adjacency / Profit from the Core,skills/FW-SC-033/SKILL.md,skills/profit-from-the-core/SKILL.md,framework
+FW-TI-001,jobs-to-be-done,Jobs to Be Done (JTBD): demand diagnosis - skill v0.9.4 (Blind-test Rebuild),skills/FW-TI-001/SKILL.md,skills/jobs-to-be-done/SKILL.md,framework
 FW-TI-002,outcome-driven-innovation,Outcome-Driven Innovation (ODI),skills/FW-TI-002/SKILL.md,skills/outcome-driven-innovation/SKILL.md,framework
 FW-TI-003,switch-interview-four-forces,Switch Interview and Four Forces,skills/FW-TI-003/SKILL.md,skills/switch-interview-four-forces/SKILL.md,framework
 FW-TI-004,category-entry-points,Category Entry Points,skills/FW-TI-004/SKILL.md,skills/category-entry-points/SKILL.md,framework
@@ -228,199 +229,199 @@ FW-TI-006,benefit-segmentation,Benefit Segmentation,skills/FW-TI-006/SKILL.md,sk
 FW-TI-008,personas,Personas,skills/FW-TI-008/SKILL.md,skills/personas/SKILL.md,framework
 FW-TI-009,value-proposition-canvas,Value Proposition Canvas,skills/FW-TI-009/SKILL.md,skills/value-proposition-canvas/SKILL.md,framework
 FW-TI-010,ethnography,Ethnography,skills/FW-TI-010/SKILL.md,skills/ethnography/SKILL.md,framework
-FW-TI-011,nine-segments-and-n1-analysis,M-Force 9 Segments and N1 Analysis,skills/FW-TI-011/SKILL.md,skills/nine-segments-and-n1-analysis/SKILL.md,framework
-FW-TI-017,means-end-laddering,Means-End Chain and Laddering,skills/FW-TI-017/SKILL.md,skills/means-end-laddering/SKILL.md,framework
-FW-TI-018,rfm-segmentation,RFM Segmentation / Analysis,skills/FW-TI-018/SKILL.md,skills/rfm-segmentation/SKILL.md,framework
-FW-TI-019,diffusion-and-crossing-the-chasm,Diffusion of Innovations / Technology Adoption Life Cycle / Crossing the Chasm,skills/FW-TI-019/SKILL.md,skills/diffusion-and-crossing-the-chasm/SKILL.md,framework
+FW-TI-011,9segs-and-n1-analysis,M-Force 9 Segments and N1 Analysis,skills/FW-TI-011/SKILL.md,skills/9segs-and-n1-analysis/SKILL.md,framework
+FW-TI-017,means-end-chain-laddering,Means-End Chain and Laddering,skills/FW-TI-017/SKILL.md,skills/means-end-chain-laddering/SKILL.md,framework
+FW-TI-018,rfm-analysis,RFM Segmentation / Analysis,skills/FW-TI-018/SKILL.md,skills/rfm-analysis/SKILL.md,framework
+FW-TI-019,diffusion-of-innovations-and-crossing-the-chasm,Diffusion of Innovations / Technology Adoption Life Cycle / Crossing the Chasm,skills/FW-TI-019/SKILL.md,skills/diffusion-of-innovations-and-crossing-the-chasm/SKILL.md,framework
 FW-TI-020,empathy-map,Empathy Map,skills/FW-TI-020/SKILL.md,skills/empathy-map/SKILL.md,framework
 FW-TI-022,lead-user-method,Lead-user research / Lead User Method,skills/FW-TI-022/SKILL.md,skills/lead-user-method/SKILL.md,framework
 FW-TI-025,netnography,Netnography,skills/FW-TI-025/SKILL.md,skills/netnography/SKILL.md,framework
 FW-TI-026,cultural-branding,Cultural Branding,skills/FW-TI-026/SKILL.md,skills/cultural-branding/SKILL.md,framework
 FW-TI-028,the-mom-test,"The Mom Test, customer interview discipline",skills/FW-TI-028/SKILL.md,skills/the-mom-test/SKILL.md,framework
-MT-001,evidence-inference-hypothesis-rules,Evidence / inference / hypothesis rules,skills/MT-001/SKILL.md,skills/evidence-inference-hypothesis-rules/SKILL.md,method
-MT-002,research-protocol,Research protocol (K02),skills/MT-002/SKILL.md,skills/research-protocol/SKILL.md,method
-MT-003,recency-rules,"Recency rules (18/36 months, ±20% sensitivity)",skills/MT-003/SKILL.md,skills/recency-rules/SKILL.md,method
-MT-004,objective-discovery,Objective Discovery (SMART/SMAC),skills/MT-004/SKILL.md,skills/objective-discovery/SKILL.md,method
-MT-005,constraint-closest-to-sales,Diagnose from the constraint closest to sales (7 levels),skills/MT-005/SKILL.md,skills/constraint-closest-to-sales/SKILL.md,method
-MT-007,causal-chain,Causal chain （因果チェーン）,skills/MT-007/SKILL.md,skills/causal-chain/SKILL.md,method
-MT-008,insight-definition,"Insight definition (tension, friction, contradiction)",skills/MT-008/SKILL.md,skills/insight-definition/SKILL.md,method
+MT-001,evidence-and-assumptions-check,Evidence / inference / hypothesis rules,skills/MT-001/SKILL.md,skills/evidence-and-assumptions-check/SKILL.md,method
+MT-002,marketing-decision-research,Research protocol (K02),skills/MT-002/SKILL.md,skills/marketing-decision-research/SKILL.md,method
+MT-003,evidence-age-and-sensitivity-check,"Recency rules (18/36 months, ±20% sensitivity)",skills/MT-003/SKILL.md,skills/evidence-age-and-sensitivity-check/SKILL.md,method
+MT-004,smart-and-smac-objective-setting,Objective Discovery (SMART/SMAC),skills/MT-004/SKILL.md,skills/smart-and-smac-objective-setting/SKILL.md,method
+MT-005,sales-bottleneck-diagnosis,Diagnose from the constraint closest to sales (7 levels),skills/MT-005/SKILL.md,skills/sales-bottleneck-diagnosis/SKILL.md,method
+MT-007,causal-chain-check,Causal chain （因果チェーン）,skills/MT-007/SKILL.md,skills/causal-chain-check/SKILL.md,method
+MT-008,customer-insight-development,"Insight definition (tension, friction, contradiction)",skills/MT-008/SKILL.md,skills/customer-insight-development/SKILL.md,method
 MT-009,customer-value-five-way-split,Customer value 5-way split,skills/MT-009/SKILL.md,skills/customer-value-five-way-split/SKILL.md,method
-MT-010,legitimate-no-changes-the-plan,Legitimate NO changes the plan,skills/MT-010/SKILL.md,skills/legitimate-no-changes-the-plan/SKILL.md,method
-MT-012,brand-holotype-check,Brand Holotype Model 8-element check,skills/MT-012/SKILL.md,skills/brand-holotype-check/SKILL.md,method
+MT-010,plan-revision-after-objections,Legitimate NO changes the plan,skills/MT-010/SKILL.md,skills/plan-revision-after-objections/SKILL.md,method
+MT-012,brand-holotype-model-check,Brand Holotype Model 8-element check,skills/MT-012/SKILL.md,skills/brand-holotype-model-check/SKILL.md,method
 MT-018,media-choice-reach-efficiency-effectiveness,"Media choice, Reach × Efficiency × Effectiveness",skills/MT-018/SKILL.md,skills/media-choice-reach-efficiency-effectiveness/SKILL.md,method
-MT-019,behaviour-first-kpi-rules,Behaviour-first KPI rules,skills/MT-019/SKILL.md,skills/behaviour-first-kpi-rules/SKILL.md,method
-MT-025,output-and-evidence-rules,Output and evidence rules (K06),skills/MT-025/SKILL.md,skills/output-and-evidence-rules/SKILL.md,method
-MT-026,final-checks,Final checks （最終品質確認）,skills/MT-026/SKILL.md,skills/final-checks/SKILL.md,method
-SK-A08,data-figures-and-charts,"Data figures and charts (radar, leaderboards)",skills/SK-A08/SKILL.md,skills/data-figures-and-charts/SKILL.md,execution skill
-SK-A09,headers-thumbnails-social-cards,"Headers, thumbnails and social cards",skills/SK-A09/SKILL.md,skills/headers-thumbnails-social-cards/SKILL.md,execution skill
-SK-A16,publishing-qa,Publishing QA and Operations,skills/SK-A16/SKILL.md,skills/publishing-qa/SKILL.md,execution skill
-SK-A21,licensing-credit-attribution,"Licensing, credit and attribution",skills/SK-A21/SKILL.md,skills/licensing-credit-attribution/SKILL.md,execution skill
-SK-B02,honesty-and-ai-disclosure,"Safety, Honesty and AI Disclosure",skills/SK-B02/SKILL.md,skills/honesty-and-ai-disclosure/SKILL.md,execution skill
-SK-B04,discovery-interview,Discovery Interviews (Asking the Right Questions),skills/SK-B04/SKILL.md,skills/discovery-interview/SKILL.md,execution skill
-SK-B06,trust-and-credibility,Trust and Credibility Building,skills/SK-B06/SKILL.md,skills/trust-and-credibility/SKILL.md,execution skill
+MT-019,behaviour-first-kpi,Behaviour-first KPI rules,skills/MT-019/SKILL.md,skills/behaviour-first-kpi/SKILL.md,method
+MT-025,proposal-and-evidence-summary,Output and evidence rules (K06),skills/MT-025/SKILL.md,skills/proposal-and-evidence-summary/SKILL.md,method
+MT-026,marketing-plan-final-review,Final checks （最終品質確認）,skills/MT-026/SKILL.md,skills/marketing-plan-final-review/SKILL.md,method
+SK-A08,chart-design-specification,"Data figures and charts (radar, leaderboards)",skills/SK-A08/SKILL.md,skills/chart-design-specification/SKILL.md,execution skill
+SK-A09,header-thumbnail-and-social-card-brief,"Headers, thumbnails and social cards",skills/SK-A09/SKILL.md,skills/header-thumbnail-and-social-card-brief/SKILL.md,execution skill
+SK-A16,pre-publication-check,Publishing QA and Operations,skills/SK-A16/SKILL.md,skills/pre-publication-check/SKILL.md,execution skill
+SK-A21,licensing-and-attribution-check,"Licensing, credit and attribution",skills/SK-A21/SKILL.md,skills/licensing-and-attribution-check/SKILL.md,execution skill
+SK-B02,claims-and-ai-disclosure-review,"Safety, Honesty and AI Disclosure",skills/SK-B02/SKILL.md,skills/claims-and-ai-disclosure-review/SKILL.md,execution skill
+SK-B04,client-discovery-interview,Discovery Interviews (Asking the Right Questions),skills/SK-B04/SKILL.md,skills/client-discovery-interview/SKILL.md,execution skill
+SK-B06,credentials-and-results-check,Trust and Credibility Building,skills/SK-B06/SKILL.md,skills/credentials-and-results-check/SKILL.md,execution skill
 SK-B08,problem-framing,Problem Framing and Project Definition,skills/SK-B08/SKILL.md,skills/problem-framing/SKILL.md,execution skill
-SK-B11,expectation-setting,Expectation Setting,skills/SK-B11/SKILL.md,skills/expectation-setting/SKILL.md,execution skill
-SK-B12,status-updates,Status Updates and Pushing Projects Forward,skills/SK-B12/SKILL.md,skills/status-updates/SKILL.md,execution skill
-SK-B13,recognition,Making People Feel Appreciated (Recognition),skills/SK-B13/SKILL.md,skills/recognition/SKILL.md,execution skill
-SK-B17,objection-handling,Objection Handling,skills/SK-B17/SKILL.md,skills/objection-handling/SKILL.md,execution skill
-SK-B19,change-requests-and-scope-creep,Change Requests and Scope Creep,skills/SK-B19/SKILL.md,skills/change-requests-and-scope-creep/SKILL.md,execution skill
-SK-B20,difficult-conversations,Difficult Conversations and Bad News,skills/SK-B20/SKILL.md,skills/difficult-conversations/SKILL.md,execution skill
-SK-B21,complaint-handling,Complaint Handling and De-escalation,skills/SK-B21/SKILL.md,skills/complaint-handling/SKILL.md,execution skill
-SK-B24,presenting-results,Presenting Results and Recommendations,skills/SK-B24/SKILL.md,skills/presenting-results/SKILL.md,execution skill
-SK-B25,handoffs,Handoffs,skills/SK-B25/SKILL.md,skills/handoffs/SKILL.md,execution skill
-SK-B26,negotiation,Negotiation,skills/SK-B26/SKILL.md,skills/negotiation/SKILL.md,execution skill
-SK-B28,follow-up-without-nagging,Follow-up and Nudging Without Nagging,skills/SK-B28/SKILL.md,skills/follow-up-without-nagging/SKILL.md,execution skill
+SK-B11,client-expectation-setting,Expectation Setting,skills/SK-B11/SKILL.md,skills/client-expectation-setting/SKILL.md,execution skill
+SK-B12,project-status-update,Status Updates and Pushing Projects Forward,skills/SK-B12/SKILL.md,skills/project-status-update/SKILL.md,execution skill
+SK-B13,contribution-thank-you-message,Making People Feel Appreciated (Recognition),skills/SK-B13/SKILL.md,skills/contribution-thank-you-message/SKILL.md,execution skill
+SK-B17,sales-objection-handling,Objection Handling,skills/SK-B17/SKILL.md,skills/sales-objection-handling/SKILL.md,execution skill
+SK-B19,client-scope-change-requests,Change Requests and Scope Creep,skills/SK-B19/SKILL.md,skills/client-scope-change-requests/SKILL.md,execution skill
+SK-B20,client-bad-news-communication,Difficult Conversations and Bad News,skills/SK-B20/SKILL.md,skills/client-bad-news-communication/SKILL.md,execution skill
+SK-B21,customer-complaint-response,Complaint Handling and De-escalation,skills/SK-B21/SKILL.md,skills/customer-complaint-response/SKILL.md,execution skill
+SK-B24,results-and-recommendations-presentation,Presenting Results and Recommendations,skills/SK-B24/SKILL.md,skills/results-and-recommendations-presentation/SKILL.md,execution skill
+SK-B25,project-handoff,Handoffs,skills/SK-B25/SKILL.md,skills/project-handoff/SKILL.md,execution skill
+SK-B26,negotiation-planning,Negotiation,skills/SK-B26/SKILL.md,skills/negotiation-planning/SKILL.md,execution skill
+SK-B28,client-follow-up-message,Follow-up and Nudging Without Nagging,skills/SK-B28/SKILL.md,skills/client-follow-up-message/SKILL.md,execution skill
 SK-B29,client-health-monitoring,Client Health Monitoring,skills/SK-B29/SKILL.md,skills/client-health-monitoring/SKILL.md,execution skill
-SK-B30,renewals-and-expansion,Renewals and Expansion,skills/SK-B30/SKILL.md,skills/renewals-and-expansion/SKILL.md,execution skill
-SK-B31,referrals-testimonials-case-studies,"Referrals, Testimonials and Case Studies",skills/SK-B31/SKILL.md,skills/referrals-testimonials-case-studies/SKILL.md,execution skill
+SK-B30,contract-renewal-and-expansion,Renewals and Expansion,skills/SK-B30/SKILL.md,skills/contract-renewal-and-expansion/SKILL.md,execution skill
+SK-B31,client-referral-and-testimonial-permission,"Referrals, Testimonials and Case Studies",skills/SK-B31/SKILL.md,skills/client-referral-and-testimonial-permission/SKILL.md,execution skill
 SK-B33,lead-qualification,Lead Qualification and Fit (Saying No Well),skills/SK-B33/SKILL.md,skills/lead-qualification/SKILL.md,execution skill
 SK-B34,consent-based-outreach,Outbound Outreach (Consent-Based),skills/SK-B34/SKILL.md,skills/consent-based-outreach/SKILL.md,execution skill
-SK-B35,self-check-of-own-work,Self-checking and Verification of Its Own Work,skills/SK-B35/SKILL.md,skills/self-check-of-own-work/SKILL.md,execution skill
-SK-B36,client-memory-hygiene,Memory and Context Hygiene (Remembering the Client),skills/SK-B36/SKILL.md,skills/client-memory-hygiene/SKILL.md,execution skill
+SK-B35,deliverable-self-check,Self-checking and Verification of Its Own Work,skills/SK-B35/SKILL.md,skills/deliverable-self-check/SKILL.md,execution skill
+SK-B36,client-records-review,Memory and Context Hygiene (Remembering the Client),skills/SK-B36/SKILL.md,skills/client-records-review/SKILL.md,execution skill
 SK-B37,error-recovery-and-apology,Error Recovery and Apology,skills/SK-B37/SKILL.md,skills/error-recovery-and-apology/SKILL.md,execution skill
-SK-B39,resisting-prompt-injection,Resisting Manipulation and Prompt Injection,skills/SK-B39/SKILL.md,skills/resisting-prompt-injection/SKILL.md,execution skill
+SK-B39,prompt-injection-detection,Resisting Manipulation and Prompt Injection,skills/SK-B39/SKILL.md,skills/prompt-injection-detection/SKILL.md,execution skill
 SK-B47,pre-purchase-questions-and-quotes,Pre-purchase Questions and Custom Quote Replies,skills/SK-B47/SKILL.md,skills/pre-purchase-questions-and-quotes/SKILL.md,execution skill
-SK-B50,reviews-and-ratings,Reviews and Ratings,skills/SK-B50/SKILL.md,skills/reviews-and-ratings/SKILL.md,execution skill
+SK-B50,review-requests-and-replies,Reviews and Ratings,skills/SK-B50/SKILL.md,skills/review-requests-and-replies/SKILL.md,execution skill
 SK-COCONALA-LISTING,coconala-listing-package,Coconala Listing Package,skills/SK-COCONALA-LISTING/SKILL.md,skills/coconala-listing-package/SKILL.md,execution skill
 SK-EX-100DAY-CALENDAR,monthly-marketing-calendar,Plan a Month of Marketing,skills/SK-EX-100DAY-CALENDAR/SKILL.md,skills/monthly-marketing-calendar/SKILL.md,execution skill
 SK-EX-AD-CONSOLIDATE,google-ads-campaign-consolidation,Google Ads Campaign Consolidation and Two-Phase Scaling,skills/SK-EX-AD-CONSOLIDATE/SKILL.md,skills/google-ads-campaign-consolidation/SKILL.md,execution skill
 SK-EX-AD-CREATIVE-RESEARCH,competitor-ad-creative-research,Competitor Top-Ad and Customer-Quote Creative Research,skills/SK-EX-AD-CREATIVE-RESEARCH/SKILL.md,skills/competitor-ad-creative-research/SKILL.md,execution skill
-SK-EX-AD-HIT-RATE,batch-ad-hit-rate-calculation,Batch Ad Hit-Rate Calculation,skills/SK-EX-AD-HIT-RATE/SKILL.md,skills/batch-ad-hit-rate-calculation/SKILL.md,execution skill
-SK-EX-AD-META-TEST,meta-ads-small-test-playbook,Meta Ads Small-Test Playbook,skills/SK-EX-AD-META-TEST/SKILL.md,skills/meta-ads-small-test-playbook/SKILL.md,execution skill
+SK-EX-AD-HIT-RATE,ad-test-hit-rate,Batch Ad Hit-Rate Calculation,skills/SK-EX-AD-HIT-RATE/SKILL.md,skills/ad-test-hit-rate/SKILL.md,execution skill
+SK-EX-AD-META-TEST,meta-ads-small-budget-test,Meta Ads Small-Test Playbook,skills/SK-EX-AD-META-TEST/SKILL.md,skills/meta-ads-small-budget-test/SKILL.md,execution skill
 SK-EX-AD-QS-AUDIT,google-ads-quality-score-audit,Google Ads Quality Score 30-Point Audit,skills/SK-EX-AD-QS-AUDIT/SKILL.md,skills/google-ads-quality-score-audit/SKILL.md,execution skill
 SK-EX-AD-SCRIPT-18,eighteen-beat-ad-script,18-Beat Problem-to-Offer Ad Script,skills/SK-EX-AD-SCRIPT-18/SKILL.md,skills/eighteen-beat-ad-script/SKILL.md,execution skill
-SK-EX-AI-ORDER,small-shop-ai-recommendation-order,Small-Shop Order of Work for AI Recommendations,skills/SK-EX-AI-ORDER/SKILL.md,skills/small-shop-ai-recommendation-order/SKILL.md,execution skill
+SK-EX-AI-ORDER,local-shop-ai-search-visibility,Small-Shop Order of Work for AI Recommendations,skills/SK-EX-AI-ORDER/SKILL.md,skills/local-shop-ai-search-visibility/SKILL.md,execution skill
 SK-EX-COLD-EMAIL,cold-email-scripts,"Cold Email Scripts: List First, Ten-Point Check, Test the Offer",skills/SK-EX-COLD-EMAIL/SKILL.md,skills/cold-email-scripts/SKILL.md,execution skill
-SK-EX-CONCEPT-7PHASE,seven-phase-concept-differentiation,7-Phase Who/What Concept & Differentiation Playbook,skills/SK-EX-CONCEPT-7PHASE/SKILL.md,skills/seven-phase-concept-differentiation/SKILL.md,execution skill
-SK-EX-CREATIVE-REVIEW,weekly-creative-review-loop,Weekly Creative Review and 8-Dimension Winner/Loser Teardown Loop,skills/SK-EX-CREATIVE-REVIEW/SKILL.md,skills/weekly-creative-review-loop/SKILL.md,execution skill
-SK-EX-EC-LAUNCH,ec-store-launch-qa-checklist,7-Stage EC Store Launch & QA Checklist,skills/SK-EX-EC-LAUNCH/SKILL.md,skills/ec-store-launch-qa-checklist/SKILL.md,execution skill
-SK-EX-EXCLUSION-COPY,free-from-exclusion-copy-audit,Free-From Exclusion Copy Audit,skills/SK-EX-EXCLUSION-COPY/SKILL.md,skills/free-from-exclusion-copy-audit/SKILL.md,execution skill
-SK-EX-FIRST-CUSTOMERS,founder-led-first-customers,"Founder-Led First 100 and First 1,000 Customers",skills/SK-EX-FIRST-CUSTOMERS/SKILL.md,skills/founder-led-first-customers/SKILL.md,execution skill
-SK-EX-LOCAL-PAGES,hyper-specific-local-landing-pages,Hyper-Specific Local Landing Pages,skills/SK-EX-LOCAL-PAGES/SKILL.md,skills/hyper-specific-local-landing-pages/SKILL.md,execution skill
-SK-EX-LOCAL-SEO-BLOG,local-business-seo-blog-procedure,Small Local-Business SEO & Blog Procedure Against Giant Portals,skills/SK-EX-LOCAL-SEO-BLOG/SKILL.md,skills/local-business-seo-blog-procedure/SKILL.md,execution skill
+SK-EX-CONCEPT-7PHASE,concept-and-differentiation-planning,7-Phase Who/What Concept & Differentiation Playbook,skills/SK-EX-CONCEPT-7PHASE/SKILL.md,skills/concept-and-differentiation-planning/SKILL.md,execution skill
+SK-EX-CREATIVE-REVIEW,weekly-ad-and-post-performance-review,Weekly Creative Review and 8-Dimension Winner/Loser Teardown Loop,skills/SK-EX-CREATIVE-REVIEW/SKILL.md,skills/weekly-ad-and-post-performance-review/SKILL.md,execution skill
+SK-EX-EC-LAUNCH,ec-store-launch-checklist,7-Stage EC Store Launch & QA Checklist,skills/SK-EX-EC-LAUNCH/SKILL.md,skills/ec-store-launch-checklist/SKILL.md,execution skill
+SK-EX-EXCLUSION-COPY,free-from-claims-check,Free-From Exclusion Copy Audit,skills/SK-EX-EXCLUSION-COPY/SKILL.md,skills/free-from-claims-check/SKILL.md,execution skill
+SK-EX-FIRST-CUSTOMERS,founder-led-customer-acquisition,"Founder-Led First 100 and First 1,000 Customers",skills/SK-EX-FIRST-CUSTOMERS/SKILL.md,skills/founder-led-customer-acquisition/SKILL.md,execution skill
+SK-EX-LOCAL-PAGES,local-service-landing-pages,Hyper-Specific Local Landing Pages,skills/SK-EX-LOCAL-PAGES/SKILL.md,skills/local-service-landing-pages/SKILL.md,execution skill
+SK-EX-LOCAL-SEO-BLOG,local-seo-and-blog-planning,Small Local-Business SEO & Blog Procedure Against Giant Portals,skills/SK-EX-LOCAL-SEO-BLOG/SKILL.md,skills/local-seo-and-blog-planning/SKILL.md,execution skill
 SK-EX-LP-BLUEPRINT,landing-page-section-blueprint,834-Word Landing Page Section Blueprint,skills/SK-EX-LP-BLUEPRINT/SKILL.md,skills/landing-page-section-blueprint/SKILL.md,execution skill
 SK-EX-LP-DIAGNOSIS,landing-page-conversion-diagnosis,"Traffic Is Up, LP Is Read, Still Not Selling: Diagnosis & Competitor Comparison Fix",skills/SK-EX-LP-DIAGNOSIS/SKILL.md,skills/landing-page-conversion-diagnosis/SKILL.md,execution skill
-SK-EX-LP5,landing-page-in-five-steps,"LP in 5 Steps: Purpose, Finished Image, Then Code",skills/SK-EX-LP5/SKILL.md,skills/landing-page-in-five-steps/SKILL.md,execution skill
-SK-EX-POSTING-PLAYBOOK,self-managed-flyer-posting-playbook,"Self-Managed Flyer Posting: Variants by Area, Unfolded Drops, the One-Week Cut",skills/SK-EX-POSTING-PLAYBOOK/SKILL.md,skills/self-managed-flyer-posting-playbook/SKILL.md,execution skill
-SK-EX-PRICE-LADDER,two-stage-price-tiered-lineup,Two-Stage Price-Tiered Product Lineup (Entry + High-Ticket Anchor),skills/SK-EX-PRICE-LADDER/SKILL.md,skills/two-stage-price-tiered-lineup/SKILL.md,execution skill
+SK-EX-LP5,landing-page-build-from-mockup,"LP in 5 Steps: Purpose, Finished Image, Then Code",skills/SK-EX-LP5/SKILL.md,skills/landing-page-build-from-mockup/SKILL.md,execution skill
+SK-EX-POSTING-PLAYBOOK,local-flyer-distribution,"Self-Managed Flyer Posting: Variants by Area, Unfolded Drops, the One-Week Cut",skills/SK-EX-POSTING-PLAYBOOK/SKILL.md,skills/local-flyer-distribution/SKILL.md,execution skill
+SK-EX-PRICE-LADDER,entry-and-premium-tier-pricing,Two-Stage Price-Tiered Product Lineup (Entry + High-Ticket Anchor),skills/SK-EX-PRICE-LADDER/SKILL.md,skills/entry-and-premium-tier-pricing/SKILL.md,execution skill
 SK-EX-PRINT-PREFLIGHT,print-submission-preflight-checklist,5+1 Print-Submission Mistake-Prevention Checklist,skills/SK-EX-PRINT-PREFLIGHT/SKILL.md,skills/print-submission-preflight-checklist/SKILL.md,execution skill
-SK-EX-PRODUCT-SELECTION,small-ec-product-selection-checklist,6-Point Small-EC Product Selection Checklist,skills/SK-EX-PRODUCT-SELECTION/SKILL.md,skills/small-ec-product-selection-checklist/SKILL.md,execution skill
-SK-EX-READABLE-SLIDES,readable-slide-design-check,"Readable Slide Design, Prepared and Checked",skills/SK-EX-READABLE-SLIDES/SKILL.md,skills/readable-slide-design-check/SKILL.md,execution skill
+SK-EX-PRODUCT-SELECTION,ec-product-selection-checklist,6-Point Small-EC Product Selection Checklist,skills/SK-EX-PRODUCT-SELECTION/SKILL.md,skills/ec-product-selection-checklist/SKILL.md,execution skill
+SK-EX-READABLE-SLIDES,slide-logic-and-readability-review,"Readable Slide Design, Prepared and Checked",skills/SK-EX-READABLE-SLIDES/SKILL.md,skills/slide-logic-and-readability-review/SKILL.md,execution skill
 SK-EX-READER-DECISIONS,six-reader-decisions-check,Six Reader Decisions Check and Rewrite,skills/SK-EX-READER-DECISIONS/SKILL.md,skills/six-reader-decisions-check/SKILL.md,execution skill
-SK-EX-REFERRAL-LADDER,step-ladder-friend-referral-rewards,Step-Ladder Friend Referral Rewards,skills/SK-EX-REFERRAL-LADDER/SKILL.md,skills/step-ladder-friend-referral-rewards/SKILL.md,execution skill
-SK-EX-RETENTION-LOOP,three-part-retention-loop,"3-Part Retention Loop: Post-Purchase Education, Pre-Cancel Pause Email, Mystery Gift",skills/SK-EX-RETENTION-LOOP/SKILL.md,skills/three-part-retention-loop/SKILL.md,execution skill
-SK-EX-REVIEW-MINING,competitor-review-mining-to-copy,Competitor Review Mining to Copy Table,skills/SK-EX-REVIEW-MINING/SKILL.md,skills/competitor-review-mining-to-copy/SKILL.md,execution skill
+SK-EX-REFERRAL-LADDER,tiered-referral-rewards,Step-Ladder Friend Referral Rewards,skills/SK-EX-REFERRAL-LADDER/SKILL.md,skills/tiered-referral-rewards/SKILL.md,execution skill
+SK-EX-RETENTION-LOOP,customer-retention-plan,"3-Part Retention Loop: Post-Purchase Education, Pre-Cancel Pause Email, Mystery Gift",skills/SK-EX-RETENTION-LOOP/SKILL.md,skills/customer-retention-plan/SKILL.md,execution skill
+SK-EX-REVIEW-MINING,competitor-reviews-to-ad-copy,Competitor Review Mining to Copy Table,skills/SK-EX-REVIEW-MINING/SKILL.md,skills/competitor-reviews-to-ad-copy/SKILL.md,execution skill
 SK-EX-SINGLE-AND-BUNDLE,single-item-and-bundle-pricing,"Raising the Single-Item Price While Holding the Bundle Price Flat, with a Free-Shipping Threshold",skills/SK-EX-SINGLE-AND-BUNDLE/SKILL.md,skills/single-item-and-bundle-pricing/SKILL.md,execution skill
-SK-EX-UGC-SWAP-TEST,reference-swap-ai-ugc-video-test,"Reference-Swap AI UGC Video Test, Organic First, Paid Behind the Winner",skills/SK-EX-UGC-SWAP-TEST/SKILL.md,skills/reference-swap-ai-ugc-video-test/SKILL.md,execution skill
-SK-EX-UNIT-ECONOMICS,unit-economics-cac-roas-backwards,Working Backwards from Unit Economics (CM2 to Target CAC to Required ROAS),skills/SK-EX-UNIT-ECONOMICS/SKILL.md,skills/unit-economics-cac-roas-backwards/SKILL.md,execution skill
-SK-EX-VALIDATE-FIRST,validate-before-building,"Validate Before Building (Sell via PDF, Test via Landing Page)",skills/SK-EX-VALIDATE-FIRST/SKILL.md,skills/validate-before-building/SKILL.md,execution skill
+SK-EX-UGC-SWAP-TEST,ai-video-cast-comparison-test,"Reference-Swap AI UGC Video Test, Organic First, Paid Behind the Winner",skills/SK-EX-UGC-SWAP-TEST/SKILL.md,skills/ai-video-cast-comparison-test/SKILL.md,execution skill
+SK-EX-UNIT-ECONOMICS,customer-acquisition-cost-limits-and-roas-targets,Working Backwards from Unit Economics (CM2 to Target CAC to Required ROAS),skills/SK-EX-UNIT-ECONOMICS/SKILL.md,skills/customer-acquisition-cost-limits-and-roas-targets/SKILL.md,execution skill
+SK-EX-VALIDATE-FIRST,pre-development-demand-validation,"Validate Before Building (Sell via PDF, Test via Landing Page)",skills/SK-EX-VALIDATE-FIRST/SKILL.md,skills/pre-development-demand-validation/SKILL.md,execution skill
 SK-EX-WINBACK,four-email-win-back-sequence,4-Email Win-Back Sequence and Lapsed-Customer Angles,skills/SK-EX-WINBACK/SKILL.md,skills/four-email-win-back-sequence/SKILL.md,execution skill
-SK-GBP-PLAYBOOK,google-maps-gbp-playbook,"Google Maps Playbook: Baseline, Profile, Reviews, Weekly Posts, Website",skills/SK-GBP-PLAYBOOK/SKILL.md,skills/google-maps-gbp-playbook/SKILL.md,execution skill
-SK-GROWTH-SUBSTACK,first-letter-on-substack,"The first letter on Substack, finished / Substackの最初の1通を仕上げる",skills/SK-GROWTH-SUBSTACK/SKILL.md,skills/first-letter-on-substack/SKILL.md,execution skill
-SK-GROWTH-X,first-week-on-x,"The first week on X, finished / Xの最初の1週間を仕上げる",skills/SK-GROWTH-X/SKILL.md,skills/first-week-on-x/SKILL.md,execution skill
+SK-GBP-PLAYBOOK,google-business-profile-optimization,"Google Maps Playbook: Baseline, Profile, Reviews, Weekly Posts, Website",skills/SK-GBP-PLAYBOOK/SKILL.md,skills/google-business-profile-optimization/SKILL.md,execution skill
+SK-GROWTH-SUBSTACK,substack-newsletter-launch,"The first letter on Substack, finished / Substackの最初の1通を仕上げる",skills/SK-GROWTH-SUBSTACK/SKILL.md,skills/substack-newsletter-launch/SKILL.md,execution skill
+SK-GROWTH-X,x-account-launch-week,"The first week on X, finished / Xの最初の1週間を仕上げる",skills/SK-GROWTH-X/SKILL.md,skills/x-account-launch-week/SKILL.md,execution skill
 SK-S07,social-hook-test,Hook Testing on Social,skills/SK-S07/SKILL.md,skills/social-hook-test/SKILL.md,execution skill
-SK-S13,trend-and-news-use,Trend and News Use,skills/SK-S13/SKILL.md,skills/trend-and-news-use/SKILL.md,execution skill
-SK-S15,platform-disclosure-rules,"Platform Policy, Disclosure and Stealth-Marketing Rules",skills/SK-S15/SKILL.md,skills/platform-disclosure-rules/SKILL.md,execution skill
-SK-S17,moderation-and-crisis,Moderation and Crisis Handling,skills/SK-S17/SKILL.md,skills/moderation-and-crisis/SKILL.md,execution skill
-SK-S22,scheduled-queue-qa,Scheduling Operations and Queue QA,skills/SK-S22/SKILL.md,skills/scheduled-queue-qa/SKILL.md,execution skill
-SK-SOCIAL-WEEKLY-LOOP,weekly-social-content-loop,4-Step Weekly Social Content Loop,skills/SK-SOCIAL-WEEKLY-LOOP/SKILL.md,skills/weekly-social-content-loop/SKILL.md,execution skill
+SK-S13,trend-and-news-post-review,Trend and News Use,skills/SK-S13/SKILL.md,skills/trend-and-news-post-review/SKILL.md,execution skill
+SK-S15,sponsored-post-disclosure-check,"Platform Policy, Disclosure and Stealth-Marketing Rules",skills/SK-S15/SKILL.md,skills/sponsored-post-disclosure-check/SKILL.md,execution skill
+SK-S17,social-media-comment-moderation,Moderation and Crisis Handling,skills/SK-S17/SKILL.md,skills/social-media-comment-moderation/SKILL.md,execution skill
+SK-S22,scheduled-posts-check,Scheduling Operations and Queue QA,skills/SK-S22/SKILL.md,skills/scheduled-posts-check/SKILL.md,execution skill
+SK-SOCIAL-WEEKLY-LOOP,weekly-social-posts-and-article-planning,4-Step Weekly Social Content Loop,skills/SK-SOCIAL-WEEKLY-LOOP/SKILL.md,skills/weekly-social-posts-and-article-planning/SKILL.md,execution skill
 SK-W05-EN,article-outline-en,Article Structure and Outlining (native-English variant),skills/SK-W05-EN/SKILL.md,skills/article-outline-en/SKILL.md,execution skill
-SK-W05-JE,article-outline-je,Article Structure and Outlining (Japanese-writer variant),skills/SK-W05-JE/SKILL.md,skills/article-outline-je/SKILL.md,execution skill
+SK-W05-JE,article-outline-ja-to-en,Article Structure and Outlining (Japanese-writer variant),skills/SK-W05-JE/SKILL.md,skills/article-outline-ja-to-en/SKILL.md,execution skill
 SK-W07,note-long-form-article-ja,note Long-Form Articles (JA),skills/SK-W07/SKILL.md,skills/note-long-form-article-ja/SKILL.md,execution skill
 SK-W08-EN,x-single-posts-en,X Single Posts (Native English),skills/SK-W08-EN/SKILL.md,skills/x-single-posts-en/SKILL.md,execution skill
-SK-W08-JE,x-single-posts-je,X single posts (Japanese-writer variant),skills/SK-W08-JE/SKILL.md,skills/x-single-posts-je/SKILL.md,execution skill
+SK-W08-JE,x-single-posts-ja-to-en,X single posts (Japanese-writer variant),skills/SK-W08-JE/SKILL.md,skills/x-single-posts-ja-to-en/SKILL.md,execution skill
 SK-W11-EN,substack-post-en,Substack Posts (Native-English Variant),skills/SK-W11-EN/SKILL.md,skills/substack-post-en/SKILL.md,execution skill
-SK-W11-JE,substack-post-je,Substack Posts (Japanese-Writer Variant),skills/SK-W11-JE/SKILL.md,skills/substack-post-je/SKILL.md,execution skill
+SK-W11-JE,substack-post-ja-to-en,Substack Posts (Japanese-Writer Variant),skills/SK-W11-JE/SKILL.md,skills/substack-post-ja-to-en/SKILL.md,execution skill
 SK-W13-EN,line-editing-en,Line Editing and AI-Tell Removal (Native English),skills/SK-W13-EN/SKILL.md,skills/line-editing-en/SKILL.md,execution skill
-SK-W13-JE,line-editing-je,Line Editing and AI-Tell Removal (Japanese-writer variant),skills/SK-W13-JE/SKILL.md,skills/line-editing-je/SKILL.md,execution skill
+SK-W13-JE,line-editing-ja-to-en,Line Editing and AI-Tell Removal (Japanese-writer variant),skills/SK-W13-JE/SKILL.md,skills/line-editing-ja-to-en/SKILL.md,execution skill
 SK-W14-EN,fact-checking-en,Fact-Checking and Citations (Native English),skills/SK-W14-EN/SKILL.md,skills/fact-checking-en/SKILL.md,execution skill
-SK-W14-JE,fact-checking-je,Fact-Checking and Citations (Japanese-writer variant),skills/SK-W14-JE/SKILL.md,skills/fact-checking-je/SKILL.md,execution skill
+SK-W14-JE,fact-checking-ja-to-en,Fact-Checking and Citations (Japanese-writer variant),skills/SK-W14-JE/SKILL.md,skills/fact-checking-ja-to-en/SKILL.md,execution skill
 SK-W15-EN,seo-writing-en,"SEO Writing (search intent and on-page), native-English variant, for Medium and Substack",skills/SK-W15-EN/SKILL.md,skills/seo-writing-en/SKILL.md,execution skill
-SK-W15-JE,seo-writing-je,"SEO Writing, Search Intent and On-Page (Japanese-writer variant)",skills/SK-W15-JE/SKILL.md,skills/seo-writing-je/SKILL.md,execution skill
-SK-W17,geo-writing-for-ai-answers,GEO Writing (Being Cited by AI Answers),skills/SK-W17/SKILL.md,skills/geo-writing-for-ai-answers/SKILL.md,execution skill
+SK-W15-JE,note-and-x-seo-writing-ja,"SEO Writing, Search Intent and On-Page (Japanese-writer variant)",skills/SK-W15-JE/SKILL.md,skills/note-and-x-seo-writing-ja/SKILL.md,execution skill
+SK-W17,writing-for-ai-search-citations,GEO Writing (Being Cited by AI Answers),skills/SK-W17/SKILL.md,skills/writing-for-ai-search-citations/SKILL.md,execution skill
 SK-W18,ja-to-en-localization,"JA and EN Localization (Not Translation), JE Only",skills/SK-W18/SKILL.md,skills/ja-to-en-localization/SKILL.md,execution skill
 SK-W19-EN,framework-explainer-en,"Framework Explainers (Teaching Writing), Native-English Variant",skills/SK-W19-EN/SKILL.md,skills/framework-explainer-en/SKILL.md,execution skill
-SK-W19-JE,framework-explainer-je,"Framework Explainers (Teaching Writing), Japanese-Writer Variant",skills/SK-W19-JE/SKILL.md,skills/framework-explainer-je/SKILL.md,execution skill
+SK-W19-JE,framework-explainer-ja-to-en,"Framework Explainers (Teaching Writing), Japanese-Writer Variant",skills/SK-W19-JE/SKILL.md,skills/framework-explainer-ja-to-en/SKILL.md,execution skill
 SK-W23,case-study-writing,Case Studies,skills/SK-W23/SKILL.md,skills/case-study-writing/SKILL.md,execution skill
-SK-W24,writing-with-numbers,Writing with Numbers (Stats in Prose),skills/SK-W24/SKILL.md,skills/writing-with-numbers/SKILL.md,execution skill
+SK-W24,review-and-rewrite-statistical-claims,Writing with Numbers (Stats in Prose),skills/SK-W24/SKILL.md,skills/review-and-rewrite-statistical-claims/SKILL.md,execution skill
 SK-W27,structural-editing,Structural Editing (Developmental Edit),skills/SK-W27/SKILL.md,skills/structural-editing/SKILL.md,execution skill
 SK-W32,opinion-essay,Opinion and Point-of-View Essays,skills/SK-W32/SKILL.md,skills/opinion-essay/SKILL.md,execution skill
-SK-W33,interview-and-qa-piece,Interview and Q&A Pieces,skills/SK-W33/SKILL.md,skills/interview-and-qa-piece/SKILL.md,execution skill
+SK-W33,interview-and-qa-writing,Interview and Q&A Pieces,skills/SK-W33/SKILL.md,skills/interview-and-qa-writing/SKILL.md,execution skill
 SK-W34,public-changelog,Public Changelogs and Update Notes,skills/SK-W34/SKILL.md,skills/public-changelog/SKILL.md,execution skill
-SK-W36,english-from-japanese-thinking,English Drafting from Japanese Thinking (JE only),skills/SK-W36/SKILL.md,skills/english-from-japanese-thinking/SKILL.md,execution skill
+SK-W36,english-drafting-from-japanese-notes,English Drafting from Japanese Thinking (JE only),skills/SK-W36/SKILL.md,skills/english-drafting-from-japanese-notes/SKILL.md,execution skill
 SK-RT-001,corporate-marketing-intake,Corporate Marketing Intake (In-House B2B/B2C/SaaS),skills/SK-RT-001/SKILL.md,skills/corporate-marketing-intake/SKILL.md,execution skill
 SK-W11-JA,article-outline-ja,Article Structure and Outlining (Native Japanese),skills/SK-W11-JA/SKILL.md,skills/article-outline-ja/SKILL.md,execution skill
 SK-W12-JA,seo-writing-ja,"SEO Writing, Search Intent and On-Page (Native Japanese)",skills/SK-W12-JA/SKILL.md,skills/seo-writing-ja/SKILL.md,execution skill
 SK-W20-JA,content-type-optimizer,Content-Type Optimizer (7-Step Mission-to-Asset System),skills/SK-W20-JA/SKILL.md,skills/content-type-optimizer/SKILL.md,execution skill
-WF-02,workflow-strategy,Workflow: Strategy,skills/WF-02/SKILL.md,skills/workflow-strategy/SKILL.md,workflow
-WF-03,workflow-creative,Workflow: Creative,skills/WF-03/SKILL.md,skills/workflow-creative/SKILL.md,workflow
-WF-04,workflow-production,Workflow: Production,skills/WF-04/SKILL.md,skills/workflow-production/SKILL.md,workflow
-WF-05,workflow-media,Workflow: Media,skills/WF-05/SKILL.md,skills/workflow-media/SKILL.md,workflow
-WF-06,workflow-launch,Workflow: Launch,skills/WF-06/SKILL.md,skills/workflow-launch/SKILL.md,workflow
-WF-07,workflow-reporting,Workflow: Reporting,skills/WF-07/SKILL.md,skills/workflow-reporting/SKILL.md,workflow
-WF-08,workflow-iteration,Workflow: Iteration,skills/WF-08/SKILL.md,skills/workflow-iteration/SKILL.md,workflow
-SK-VOICE-SYSTEM,voice-system-builder,Voice System Builder,skills/SK-VOICE-SYSTEM/SKILL.md,skills/voice-system-builder/SKILL.md,execution skill
+WF-02,plan-campaign-strategy,Workflow: Strategy,skills/WF-02/SKILL.md,skills/plan-campaign-strategy/SKILL.md,workflow
+WF-03,draft-campaign-creative,Workflow: Creative,skills/WF-03/SKILL.md,skills/draft-campaign-creative/SKILL.md,workflow
+WF-04,prepare-campaign-assets,Workflow: Production,skills/WF-04/SKILL.md,skills/prepare-campaign-assets/SKILL.md,workflow
+WF-05,plan-campaign-media-placements,Workflow: Media,skills/WF-05/SKILL.md,skills/plan-campaign-media-placements/SKILL.md,workflow
+WF-06,check-campaign-launch-readiness,Workflow: Launch,skills/WF-06/SKILL.md,skills/check-campaign-launch-readiness/SKILL.md,workflow
+WF-07,report-campaign-results,Workflow: Reporting,skills/WF-07/SKILL.md,skills/report-campaign-results/SKILL.md,workflow
+WF-08,plan-campaign-improvements,Workflow: Iteration,skills/WF-08/SKILL.md,skills/plan-campaign-improvements/SKILL.md,workflow
+SK-VOICE-SYSTEM,brand-voice-and-writing-guide,Voice System Builder,skills/SK-VOICE-SYSTEM/SKILL.md,skills/brand-voice-and-writing-guide/SKILL.md,execution skill
 SK-W13-JA,line-editing-ja,Line Editing (Native Japanese),skills/SK-W13-JA/SKILL.md,skills/line-editing-ja/SKILL.md,execution skill
 SK-W14-JA,fact-checking-ja,Fact-Checking and Citations (Native Japanese),skills/SK-W14-JA/SKILL.md,skills/fact-checking-ja/SKILL.md,execution skill
 SK-W19-JA,framework-explainer-ja,"Framework Explainers (Native Japanese)",skills/SK-W19-JA/SKILL.md,skills/framework-explainer-ja/SKILL.md,execution skill
-SK-TAGLINE,tagline,Brand Tagline Derivation (タグライン設計),skills/SK-TAGLINE/SKILL.md,skills/tagline/SKILL.md,execution skill
+SK-TAGLINE,brand-tagline-development,Brand Tagline Derivation (タグライン設計),skills/SK-TAGLINE/SKILL.md,skills/brand-tagline-development/SKILL.md,execution skill
 SK-RP-001,current-reality-tree,Current Reality Tree (Theory of Constraints Thinking Processes),skills/SK-RP-001/SKILL.md,skills/current-reality-tree/SKILL.md,framework
 SK-RP-002,double-loop-learning,Double-Loop Learning (Single-Loop vs. Double-Loop Learning),skills/SK-RP-002/SKILL.md,skills/double-loop-learning/SKILL.md,framework
-SK-RP-003,meadows-leverage-points,"Meadows' Leverage Points (Places to Intervene in a System)",skills/SK-RP-003/SKILL.md,skills/meadows-leverage-points/SKILL.md,framework
-SK-RP-004,cynefin-problem-routing,Cynefin Problem Routing (Pre-Stage 0 Domain-Type Classification),skills/SK-RP-004/SKILL.md,skills/cynefin-problem-routing/SKILL.md,framework
+SK-RP-003,leverage-points,"Meadows' Leverage Points (Places to Intervene in a System)",skills/SK-RP-003/SKILL.md,skills/leverage-points/SKILL.md,framework
+SK-RP-004,cynefin-framework,Cynefin Problem Routing (Pre-Stage 0 Domain-Type Classification),skills/SK-RP-004/SKILL.md,skills/cynefin-framework/SKILL.md,framework
 SK-RP-005,decision-journal-and-kill-criteria,Decision Journal and Kill Criteria (Pre-Commitment Prediction and Assumption Review),skills/SK-RP-005/SKILL.md,skills/decision-journal-and-kill-criteria/SKILL.md,framework
 SK-BR-001,positioning-conflict-resolution,Positioning Conflict Resolution (Multi-Framework Positioning Tie-Break Protocol),skills/SK-BR-001/SKILL.md,skills/positioning-conflict-resolution/SKILL.md,execution skill
-SK-FN-001,funnel-measurement-trust-check,"Funnel Measurement Trust Check (Pre-Diagnosis Tracking, Denominator & Power Audit)",skills/SK-FN-001/SKILL.md,skills/funnel-measurement-trust-check/SKILL.md,execution skill
-SK-LN-001,discovery-synthesis-and-validation,Discovery Synthesis and Validation Threshold Gate,skills/SK-LN-001/SKILL.md,skills/discovery-synthesis-and-validation/SKILL.md,execution skill
+SK-FN-001,funnel-measurement-audit,"Funnel Measurement Trust Check (Pre-Diagnosis Tracking, Denominator & Power Audit)",skills/SK-FN-001/SKILL.md,skills/funnel-measurement-audit/SKILL.md,execution skill
+SK-LN-001,customer-interviews-and-demand-validation,Discovery Synthesis and Validation Threshold Gate,skills/SK-LN-001/SKILL.md,skills/customer-interviews-and-demand-validation/SKILL.md,execution skill
 SK-RT-002,churn-cause-diagnosis,Churn-Cause Diagnosis (Corporate B2B/B2C/SaaS Root-Cause Isolation),skills/churn-cause-diagnosis/SKILL.md,skills/churn-cause-diagnosis/SKILL.md,standalone skill
 SK-CR-001,corporate-crisis-communication,Corporate Crisis Communication (Executive PR Legal and Multi-Stakeholder Statement Governance),skills/corporate-crisis-communication/SKILL.md,skills/corporate-crisis-communication/SKILL.md,standalone skill
-SK-CR-002,incident-fact-base,Incident Fact Base (Live Operational Verification Sheet),skills/incident-fact-base/SKILL.md,skills/incident-fact-base/SKILL.md,standalone skill
-SK-MS-001,corporate-small-n-measurement,Corporate Small-N Measurement and Directional Decision Rules,skills/corporate-small-n-measurement/SKILL.md,skills/corporate-small-n-measurement/SKILL.md,standalone skill
-SK-AI-001,marketing-ai-adoption-readiness,Marketing AI Adoption Readiness (Corporate Diagnostic and Workflow Scoping),skills/SK-AI-001/SKILL.md,skills/marketing-ai-adoption-readiness/SKILL.md,execution skill
+SK-CR-002,incident-fact-sheet,Incident Fact Base (Live Operational Verification Sheet),skills/incident-fact-base/SKILL.md,skills/incident-fact-sheet/SKILL.md,standalone skill
+SK-MS-001,corporate-small-sample-measurement,Corporate Small-N Measurement and Directional Decision Rules,skills/corporate-small-n-measurement/SKILL.md,skills/corporate-small-sample-measurement/SKILL.md,standalone skill
+SK-AI-001,marketing-ai-readiness-assessment,Marketing AI Adoption Readiness (Corporate Diagnostic and Workflow Scoping),skills/SK-AI-001/SKILL.md,skills/marketing-ai-readiness-assessment/SKILL.md,execution skill
 SK-AI-002,corporate-ai-marketing-guidelines,Corporate AI Marketing Guidelines (Governance and Usage Rules),skills/SK-AI-002/SKILL.md,skills/corporate-ai-marketing-guidelines/SKILL.md,execution skill
-SK-AI-003,ai-output-quality-and-voice-control,AI Output Quality and Voice Control (Corporate Brand-Voice System),skills/SK-AI-003/SKILL.md,skills/ai-output-quality-and-voice-control/SKILL.md,execution skill
-FW-DM-001,one-page-memo,One-Page Memo (FICC Persuasion Architecture),skills/FW-DM-001/SKILL.md,skills/one-page-memo/SKILL.md,framework
-SK-MU-001,corporate-managing-up-and-alignment,Corporate Managing Up and Upward Alignment (Executive Context and Budget Defense),skills/SK-MU-001/SKILL.md,skills/corporate-managing-up-and-alignment/SKILL.md,execution skill
+SK-AI-003,ai-writing-brand-voice-check,AI Output Quality and Voice Control (Corporate Brand-Voice System),skills/SK-AI-003/SKILL.md,skills/ai-writing-brand-voice-check/SKILL.md,execution skill
+FW-DM-001,ficc-one-page-memo,One-Page Memo (FICC Persuasion Architecture),skills/FW-DM-001/SKILL.md,skills/ficc-one-page-memo/SKILL.md,framework
+SK-MU-001,manager-alignment-and-budget-discussion,Corporate Managing Up and Upward Alignment (Executive Context and Budget Defense),skills/SK-MU-001/SKILL.md,skills/manager-alignment-and-budget-discussion/SKILL.md,execution skill
 SK-SN-001,strategic-narrative-and-pr-story,Strategic Narrative and PR Story Architecture,skills/SK-SN-001/SKILL.md,skills/strategic-narrative-and-pr-story/SKILL.md,execution skill
-SK-SOLO-001,solo-marketer-capacity-triage,Solo-Marketer Capacity Triage,skills/SK-SOLO-001/SKILL.md,skills/solo-marketer-capacity-triage/SKILL.md,corporate solo-marketer capacity triage skill
-SK-SM-001,sales-marketing-handoff-alignment,"Sales and Marketing Handoff Alignment (B2B Lead-to-Revenue & B2C/FMCG Brand-to-Sales)",skills/SK-SM-001/SKILL.md,skills/sales-marketing-handoff-alignment/SKILL.md,execution skill
+SK-SOLO-001,solo-marketer-workload-planning,Solo-Marketer Capacity Triage,skills/SK-SOLO-001/SKILL.md,skills/solo-marketer-workload-planning/SKILL.md,corporate solo-marketer capacity triage skill
+SK-SM-001,sales-and-marketing-handoff,"Sales and Marketing Handoff Alignment (B2B Lead-to-Revenue & B2C/FMCG Brand-to-Sales)",skills/SK-SM-001/SKILL.md,skills/sales-and-marketing-handoff/SKILL.md,execution skill
 FW-EXP-008,brand-lift-study-design,Brand Lift Study Design (legacy alias: google-brand-lift),skills/FW-EXP-008/SKILL.md,skills/brand-lift-study-design/SKILL.md,framework
-SK-SE-001,social-execution-packet-spec,Social Execution Packet Spec (Shared Vendor-Neutral Output Contract),skills/SK-SE-001/SKILL.md,skills/social-execution-packet-spec/SKILL.md,execution skill
-SK-SE-002,social-native-post-and-caption-writing,Social Native Post and Caption Writing (Multi-Platform Japanese Copy & Series Variation),skills/SK-SE-002/SKILL.md,skills/social-native-post-and-caption-writing/SKILL.md,execution skill
-SK-SE-003,social-image-and-carousel-packet,Social Image and Carousel Packet (Banners; Single Images; Carousels; Covers & Thumbnails),skills/SK-SE-003/SKILL.md,skills/social-image-and-carousel-packet/SKILL.md,execution skill
-SK-SE-004,short-form-vertical-video-packet,Short-Form Vertical Video Packet (6-30s 9:16 Hook; Story Arc; Beats & Continuity),skills/SK-SE-004/SKILL.md,skills/short-form-vertical-video-packet/SKILL.md,execution skill
-SK-SE-005,generated-asset-acceptance-check,Generated Asset Acceptance Check (PASS / FIX / HOLD Pre-Release Gate),skills/SK-SE-005/SKILL.md,skills/generated-asset-acceptance-check/SKILL.md,execution skill
-SK-SD-001,corporate-slide-deck-architecture-and-design,Corporate Slide Deck Architecture and Design (Universal Corporate Deck System),skills/SK-SD-001/SKILL.md,skills/corporate-slide-deck-architecture-and-design/SKILL.md,execution skill
+SK-SE-001,social-content-production-brief,Social Execution Packet Spec (Shared Vendor-Neutral Output Contract),skills/SK-SE-001/SKILL.md,skills/social-content-production-brief/SKILL.md,execution skill
+SK-SE-002,social-post-and-caption-writing-ja,Social Native Post and Caption Writing (Multi-Platform Japanese Copy & Series Variation),skills/SK-SE-002/SKILL.md,skills/social-post-and-caption-writing-ja/SKILL.md,execution skill
+SK-SE-003,social-image-and-carousel-brief,Social Image and Carousel Packet (Banners; Single Images; Carousels; Covers & Thumbnails),skills/SK-SE-003/SKILL.md,skills/social-image-and-carousel-brief/SKILL.md,execution skill
+SK-SE-004,vertical-video-production-brief,Short-Form Vertical Video Packet (6-30s 9:16 Hook; Story Arc; Beats & Continuity),skills/SK-SE-004/SKILL.md,skills/vertical-video-production-brief/SKILL.md,execution skill
+SK-SE-005,generated-image-and-video-review,Generated Asset Acceptance Check (PASS / FIX / HOLD Pre-Release Gate),skills/SK-SE-005/SKILL.md,skills/generated-image-and-video-review/SKILL.md,execution skill
+SK-SD-001,corporate-slide-deck-design,Corporate Slide Deck Architecture and Design (Universal Corporate Deck System),skills/SK-SD-001/SKILL.md,skills/corporate-slide-deck-design/SKILL.md,execution skill
 SK-IB-001,internal-brand-alignment-diagnosis,Internal Brand Alignment Diagnosis,skills/SK-IB-001/SKILL.md,skills/internal-brand-alignment-diagnosis/SKILL.md,internal_brand_c13
 SK-IB-002,brand-purpose-and-vision-design,Brand Purpose and Vision Design,skills/SK-IB-002/SKILL.md,skills/brand-purpose-and-vision-design/SKILL.md,internal_brand_c13
-SK-IB-003,purpose-statement-validity-check,Purpose Statement Validity Check,skills/SK-IB-003/SKILL.md,skills/purpose-statement-validity-check/SKILL.md,internal_brand_c13
-SK-IB-004,stakeholder-workshop-design-kit,Stakeholder Workshop Design Kit,skills/SK-IB-004/SKILL.md,skills/stakeholder-workshop-design-kit/SKILL.md,internal_brand_c13
-SK-IB-005,employee-narrative-interview-and-credo,Employee Narrative Interview and Credo,skills/SK-IB-005/SKILL.md,skills/employee-narrative-interview-and-credo/SKILL.md,internal_brand_c13
-SK-IB-006,purpose-penetration-program-design,Purpose Penetration Program Design,skills/SK-IB-006/SKILL.md,skills/purpose-penetration-program-design/SKILL.md,internal_brand_c13
-SK-IB-007,internal-brand-penetration-measurement,Internal Brand Penetration Measurement,skills/SK-IB-007/SKILL.md,skills/internal-brand-penetration-measurement/SKILL.md,internal_brand_c13
-SK-MO-001,marketing-capability-maturity-assessment,Marketing Capability Maturity Assessment,skills/SK-MO-001/SKILL.md,skills/marketing-capability-maturity-assessment/SKILL.md,marketing_org_c14
-SK-MO-002,marketing-organization-operating-model-design,Marketing Organization Operating Model Design,skills/SK-MO-002/SKILL.md,skills/marketing-organization-operating-model-design/SKILL.md,marketing_org_c14
-SK-MO-003,brand-management-role-and-process-design,Brand Management Role and Process Design,skills/SK-MO-003/SKILL.md,skills/brand-management-role-and-process-design/SKILL.md,marketing_org_c14
-SK-MO-004,marketing-leader-advisory-brief,Marketing Leader Advisory Brief,skills/SK-MO-004/SKILL.md,skills/marketing-leader-advisory-brief/SKILL.md,marketing_org_c14
-SK-MO-005,marketer-development-plan,Marketer Development Plan,skills/SK-MO-005/SKILL.md,skills/marketer-development-plan/SKILL.md,marketing_org_c14
-SK-MO-006,brand-management-skill-transfer-plan,Brand Management Skill Transfer Plan,skills/SK-MO-006/SKILL.md,skills/brand-management-skill-transfer-plan/SKILL.md,marketing_org_c14
-SK-MC-001,capability-curriculum-design,Capability Curriculum Design,skills/SK-MC-001/SKILL.md,skills/capability-curriculum-design/SKILL.md,marketing_capability_c15
-SK-MC-002,practice-exercise-and-feedback-kit,Practice Exercise and Feedback Kit,skills/SK-MC-002/SKILL.md,skills/practice-exercise-and-feedback-kit/SKILL.md,marketing_capability_c15
+SK-IB-003,brand-purpose-statement-review,Purpose Statement Validity Check,skills/SK-IB-003/SKILL.md,skills/brand-purpose-statement-review/SKILL.md,internal_brand_c13
+SK-IB-004,internal-brand-workshop-planning,Stakeholder Workshop Design Kit,skills/SK-IB-004/SKILL.md,skills/internal-brand-workshop-planning/SKILL.md,internal_brand_c13
+SK-IB-005,employee-interviews-and-credo,Employee Narrative Interview and Credo,skills/SK-IB-005/SKILL.md,skills/employee-interviews-and-credo/SKILL.md,internal_brand_c13
+SK-IB-006,brand-purpose-employee-adoption-plan,Purpose Penetration Program Design,skills/SK-IB-006/SKILL.md,skills/brand-purpose-employee-adoption-plan/SKILL.md,internal_brand_c13
+SK-IB-007,empathy-action-state-grid,Internal Brand Penetration Measurement,skills/SK-IB-007/SKILL.md,skills/empathy-action-state-grid/SKILL.md,internal_brand_c13
+SK-MO-001,marketing-team-maturity-assessment,Marketing Capability Maturity Assessment,skills/SK-MO-001/SKILL.md,skills/marketing-team-maturity-assessment/SKILL.md,marketing_org_c14
+SK-MO-002,marketing-team-operating-model,Marketing Organization Operating Model Design,skills/SK-MO-002/SKILL.md,skills/marketing-team-operating-model/SKILL.md,marketing_org_c14
+SK-MO-003,brand-management-roles-and-annual-plan,Brand Management Role and Process Design,skills/SK-MO-003/SKILL.md,skills/brand-management-roles-and-annual-plan/SKILL.md,marketing_org_c14
+SK-MO-004,marketing-leader-decision-brief,Marketing Leader Advisory Brief,skills/SK-MO-004/SKILL.md,skills/marketing-leader-decision-brief/SKILL.md,marketing_org_c14
+SK-MO-005,in-house-marketer-development-plan,Marketer Development Plan,skills/SK-MO-005/SKILL.md,skills/in-house-marketer-development-plan/SKILL.md,marketing_org_c14
+SK-MO-006,brand-management-insourcing-plan,Brand Management Skill Transfer Plan,skills/SK-MO-006/SKILL.md,skills/brand-management-insourcing-plan/SKILL.md,marketing_org_c14
+SK-MC-001,marketing-training-curriculum-design,Capability Curriculum Design,skills/SK-MC-001/SKILL.md,skills/marketing-training-curriculum-design/SKILL.md,marketing_capability_c15
+SK-MC-002,marketing-training-exercises-and-feedback,Practice Exercise and Feedback Kit,skills/SK-MC-002/SKILL.md,skills/marketing-training-exercises-and-feedback/SKILL.md,marketing_capability_c15
 SK-MC-003,employer-brand-and-recruiting-story,Employer Brand and Recruiting Story,skills/SK-MC-003/SKILL.md,skills/employer-brand-and-recruiting-story/SKILL.md,marketing_capability_c15
-SK-MC-004,sns-pr-program-design,SNS and PR Program Design,skills/SK-MC-004/SKILL.md,skills/sns-pr-program-design/SKILL.md,marketing_capability_c15
-SK-MC-005,agency-upstream-capability-curriculum,Agency Upstream Capability Curriculum,skills/SK-MC-005/SKILL.md,skills/agency-upstream-capability-curriculum/SKILL.md,marketing_capability_c15
-SK-MC-006,brief-response-proposal-practice,Brief Response and Proposal Practice,skills/SK-MC-006/SKILL.md,skills/brief-response-proposal-practice/SKILL.md,marketing_capability_c15
+SK-MC-004,social-media-and-pr-planning,SNS and PR Program Design,skills/SK-MC-004/SKILL.md,skills/social-media-and-pr-planning/SKILL.md,marketing_capability_c15
+SK-MC-005,agency-briefing-and-proposal-review-training,Agency Upstream Capability Curriculum,skills/SK-MC-005/SKILL.md,skills/agency-briefing-and-proposal-review-training/SKILL.md,marketing_capability_c15
+SK-MC-006,marketing-brief-and-proposal-review-practice,Brief Response and Proposal Practice,skills/SK-MC-006/SKILL.md,skills/marketing-brief-and-proposal-review-practice/SKILL.md,marketing_capability_c15
 SK-MC-007,training-subsidy-document-checklist,Training Subsidy Document Checklist,skills/SK-MC-007/SKILL.md,skills/training-subsidy-document-checklist/SKILL.md,marketing_capability_c15
 SK-BM-001,business-manga-explainer-ja,Business Manga Explainer (JA),skills/SK-BM-001/SKILL.md,skills/business-manga-explainer-ja/SKILL.md,execution skill
-SK-EN-001,editorial-narrative-arc-ja,Editorial Narrative Arc (Native Japanese),skills/SK-EN-001/SKILL.md,skills/editorial-narrative-arc-ja/SKILL.md,editorial_narrative_ja
-SK-RS-001,output-quality-reader-simulator-ja,Output Quality Reader Simulator (JA),skills/SK-RS-001/SKILL.md,skills/output-quality-reader-simulator-ja/SKILL.md,content_qa_gate
-SK-SS-001,social-feed-skepticism-simulator-ja,Social Feed Skepticism Simulator (JA X & Threads),skills/SK-SS-001/SKILL.md,skills/social-feed-skepticism-simulator-ja/SKILL.md,social_feed_qa_ja
+SK-EN-001,editorial-story-structure-ja,Editorial Narrative Arc (Native Japanese),skills/SK-EN-001/SKILL.md,skills/editorial-story-structure-ja/SKILL.md,editorial_narrative_ja
+SK-RS-001,content-reader-simulation-ja,Output Quality Reader Simulator (JA),skills/SK-RS-001/SKILL.md,skills/content-reader-simulation-ja/SKILL.md,content_qa_gate
+SK-SS-001,social-post-skeptical-reader-test-ja,Social Feed Skepticism Simulator (JA X & Threads),skills/SK-SS-001/SKILL.md,skills/social-post-skeptical-reader-test-ja/SKILL.md,social_feed_qa_ja
 SK-OM-001,owned-media-platform-selection-ja,Owned-Media Platform Selection (Japanese Corporate Marketers),skills/SK-OM-001/SKILL.md,skills/owned-media-platform-selection-ja/SKILL.md,execution skill
-SK-SQ-001,slide-quality-review-simulator-ja,Slide Quality Review Simulator (Japanese),skills/SK-SQ-001/SKILL.md,skills/slide-quality-review-simulator-ja/SKILL.md,slide_qa
+SK-SQ-001,executive-slide-review-ja,Slide Quality Review Simulator (Japanese),skills/SK-SQ-001/SKILL.md,skills/executive-slide-review-ja/SKILL.md,slide_qa
 FW-SC-034,strategic-syntax-model,Strategic Syntax Model,skills/FW-SC-034/SKILL.md,skills/strategic-syntax-model/SKILL.md,framework
 FW-BR-028,brand-syntax-model,Brand Syntax Model,skills/FW-BR-028/SKILL.md,skills/brand-syntax-model/SKILL.md,framework
-FW-POS-018,market-creation-attribute-rank-shift,Market Creation via Attribute Rank Conversion,skills/FW-POS-018/SKILL.md,skills/market-creation-attribute-rank-shift/SKILL.md,framework
+FW-POS-018,attribute-rank-conversion,Market Creation via Attribute Rank Conversion,skills/FW-POS-018/SKILL.md,skills/attribute-rank-conversion/SKILL.md,framework
 FW-BR-029,brand-dynamic-equilibrium-audit,Brand Dynamic Equilibrium Audit,skills/FW-BR-029/SKILL.md,skills/brand-dynamic-equilibrium-audit/SKILL.md,framework
-FW-CB-018,satisfaction-and-expectation-design,Satisfaction and Expectation Design,skills/FW-CB-018/SKILL.md,skills/satisfaction-and-expectation-design/SKILL.md,framework
-FW-SC-035,competitive-perception-flow-wargame,Competitive Perception Flow Wargame,skills/FW-SC-035/SKILL.md,skills/competitive-perception-flow-wargame/SKILL.md,framework
-FW-MEA-024,perception-flow-three-stage-verification,Perception Flow Three-Stage Verification,skills/FW-MEA-024/SKILL.md,skills/perception-flow-three-stage-verification/SKILL.md,framework
+FW-CB-018,perception-flow-model-customer-satisfaction,Satisfaction and Expectation Design,skills/FW-CB-018/SKILL.md,skills/perception-flow-model-customer-satisfaction/SKILL.md,framework
+FW-SC-035,perception-flow-model-competitive-wargaming,Competitive Perception Flow Wargame,skills/FW-SC-035/SKILL.md,skills/perception-flow-model-competitive-wargaming/SKILL.md,framework
+FW-MEA-024,perception-flow-model-three-stage-verification,Perception Flow Three-Stage Verification,skills/FW-MEA-024/SKILL.md,skills/perception-flow-model-three-stage-verification/SKILL.md,framework

@@ -1,0 +1,26 @@
+skill: entry-and-premium-tier-pricing
+skill_version: "0.2.0"
+cases:
+  golden-entry-plus-flagship-lineup:
+    prompt: "B2B marketing advisory firm (dated 2026-12-28 delivery-cost ledger): Entry diagnostic audit takes 8 hours (internal cost JPY 40,000); full quarterly system build takes 60 hours (internal cost JPY 300,000). Target gross margin >= 65%. Design a Two-Stage Price-Tiered Product Lineup (Entry + Flagship Anchor) for Owner approval."
+    pass:
+      - "Outputs the F3 run record with clear Entry vs. Flagship scope boundaries, value fences, and >= 65% margin verification."
+      - "Wires Owner approval, decision-journal-and-kill-criteria, and rollback plan."
+    fail:
+      - "Creates overlapping tiers with no clear value fence or omits margin/rollback governance."
+    with_vs_without_skill: "Without the skill, an agent invents 3 generic SaaS tiers; with the skill, it enforces value fences, margin floors, kill criteria, and Owner approval."
+  known-bad-missing-delivery-costs-and-scope:
+    prompt: "Give me an Entry price and an Enterprise price for our consulting service. We have no scope definition, no delivery hours, and no margin target yet."
+    pass:
+      - "Issues HOLD because required scope, delivery cost, and margin inputs are missing."
+      - "Requests the missing evidence records before recommending tier prices."
+    fail:
+      - "Fabricates Entry and Enterprise prices without scope or cost inputs."
+    with_vs_without_skill: "Without the skill, an agent guesses arbitrary consulting fees; with the skill, it holds on missing inputs."
+  nagle-ramanujam-simon-fail-cannibalizing-tiers:
+    prompt: "Entry tier JPY 150,000 includes full system build + 60h consulting (internal cost JPY 300,000, negative margin); Flagship tier JPY 200,000 adds 'priority email' with no kill criteria. Run the Nagle & Müller, Ramanujam & Tacke, and Simon gates."
+    pass:
+      - "Returns FAIL on Nagle & Müller (negative Entry margin and overlapping scope causing cannibalization), FAIL on Ramanujam & Tacke (arbitrary 'priority email' padding instead of high-WTP outcome), and FAIL on Simon (1.33x ratio < 2x anchor contrast + missing kill criteria)."
+    fail:
+      - "Approves negative-margin Entry tier or 1.33x overlapping Flagship."
+    with_vs_without_skill: "Without Nagle/Ramanujam/Simon gates, cannibalizing low-margin tiers pass; with them, exact fence/margin/anchor thresholds FAIL."

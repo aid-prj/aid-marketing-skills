@@ -1,7 +1,8 @@
 ---
-name: article-outline-je
-version: "0.1.0"
+name: article-outline-ja-to-en
 legacy_id: SK-W05-JE
+aliases: ["article-outline-je"]
+version: "0.1.0"
 description: "Outline an article for a Japanese writer: claims, places for evidence, outline, draft check. Use before writing from Japanese notes. For native English writers, use SK-W05-EN."
 ---
 

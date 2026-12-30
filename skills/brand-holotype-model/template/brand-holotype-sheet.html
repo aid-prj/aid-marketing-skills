@@ -1,0 +1,253 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Brand Holotype Model sheet</title>
+<style>/*__DESIGN_TOKENS_ROOT__*/
+@media print{.design-reason{display:none}}
+body{margin:0;background:var(--color-soft-fill);font-family:var(--font-primary);text-align:center;color:var(--color-ink)}#i{display:block;width:100%;max-width:1400px;margin:0 auto;background:var(--color-bg)}button{font-family:var(--font-primary);font-size:18px;margin:18px;padding:14px 28px;border:0;background:var(--color-ink);color:var(--color-bg)}#e{white-space:pre-line;text-align:left;max-width:900px;margin:24px auto;padding:0 16px;font-size:16px;line-height:1.7}</style>
+<img id="i" alt=""><button id="b">画像を保存 / Save picture</button><div id="e"></div><div class="design-reason" id="design-reason"></div>
+<!-- FILL HERE, AND ONLY HERE. null draws the empty sheet. Put the run's data (see sheet-data.example.json) in place of null. Optional top-level theme is separate from the sheet fields. -->
+<script id="data" type="application/json">null</script>
+<script>
+"use strict";
+// Template v1.7 (2026-12-30): per-run theme, unchanged sheet structure and validation.
+// LOCKED TEMPLATE v1.5 (skill v1.22.2, 2026-12-29, design only, design standards v1.2.2: thin rules replace boxes that only hold text; one heavy level (title), headings carried by size, labels by secondary ink; emphasis only on the 大義 rule and heading. Words, fields, rows, tiers and order are those of v1.4.) LOCKED TEMPLATE v1.4 (2026-12-29: optional Purpose row inside 大義, shown only when taigi.purpose is given together with taigi.purpose_shown_because, the working-record reason why Vision, Mission and Value do not make the reason for existing clear; Role stays always rendered; book 音部大輔『ブランディングの文法』 pp. 99-101. Otherwise as v1.3.) LOCKED TEMPLATE v1.3 (Naming rule 2026-12-28 10:04 JST: the framework name is written in full, Brand Holotype Model / ブランド・ホロタイプ・モデル, in the header, page title and credit line; header English label moved right to clear the longer Japanese title; otherwise as v1.2. Owner Role-row fix 2026-12-28 04:43 JST: Role is a permanent row inside 大義, always rendered and required on filled runs; design as v1.1. Owner correction 2026-12-27 20:22 JST: original figure brand-holotype-original-template.jpg, Drive ID 1jev64BPRx6egCLbgpOV7fmZIIzjYHZ_r, governs structure and content only; the sheet structure is fixed, visual choices come from the run; skill v1.21.0).
+// Per-run theme. Zero author per-box tints, zero underlines, Purpose row only when declared, no arrows, no added glosses, no disclaimers.
+// Supply a fresh theme per sheet. Explain each choice from this brand's objective
+// and strategy, existing identity or user input in reason. Never use slides as logo inputs.
+// Colors: bg, ink, accent, rule, soft_fill, secondary_label, accent_tint (six-digit hex).
+// font is a CSS family list. Only the surrounding page shows the rationale.
+function resolveTheme(theme, host, en=false) {
+  const css=getComputedStyle(document.documentElement);
+  const token=k=>css.getPropertyValue(k).trim();
+  let reason=theme?.reason;
+  if(theme==null){
+    const raw=token("--design-reason");
+    if(raw.startsWith('"')&&raw.endsWith('"'))
+      reason=raw.slice(1,-1).replace(/\\([0-9a-f]{1,6})\s?/gi,(_,code)=>String.fromCodePoint(parseInt(code,16)));
+  }
+  reason=typeof reason==="string"&&!reason.trim().startsWith("<")?reason.trim():"";
+  const source=(key,prop)=>reason?(theme==null?token(prop):theme[key]):null;
+  const set=(prop,value)=>{host.style.setProperty(prop,value);return value};
+  const color=(key,gray)=>{
+    const prop="--color-"+key.replaceAll("_","-"), value=source(key,prop);
+    if(typeof value==="string"&&/^#([\da-f]{3}|[\da-f]{6}|[\da-f]{8})$/i.test(value))
+      return set(prop,value.length===4?value.replace(/[\da-f]/gi,d=>d+d):value);
+    return set(prop,"#"+gray.toString(16).padStart(2,"0").repeat(3));
+  };
+  const bg=color("bg",255);
+  const dark=bg.slice(1,7).match(/../g).reduce((v,c,i)=>
+    v+[.2126,.7152,.0722][i]*Math.pow(parseInt(c,16)/255,2.2),0)<.18;
+  const font=source("font","--font-primary");
+  const valid=typeof font==="string"&&font.trim()&&CSS.supports("font-family",font)&&!/[();{}]/.test(font);
+  return {bg,ink:color("ink",dark?255:0),accent:color("accent",dark?240:34),
+    rule:color("rule",dark?148:128),soft_fill:color("soft_fill",dark?30:245),
+    secondary_label:color("secondary_label",dark?216:80),accent_tint:color("accent_tint",dark?46:230),
+    font:set("--font-primary",valid?font:"system-ui"),
+    reason:reason||(en?"No supported design choices supplied. Using grayscale and system type.":
+      "配色と書体の根拠がないため、グレースケールと端末の標準書体を使いました。")};
+}
+const W=842,H=595,S=3508/842;
+let INK,ACCENT,PAPER,LINE,SOFT,MUTE,FF;
+const MARK=/未確認|未判定|実際\s*[／/]\s*設計|[（(][^（）()]*(案|仮説)[^（）()]*[）)]|(^|[\s　:：、。，,.])(設計|実際|Actual|Design)\s*$|^\s*(設計|実際)\s*[:：]|\bNot assessed\b/i;
+const PLACE=/[〈〉]|\bTBD\b|\bTODO\b|^[\-–.…?？]+$/i;
+const CREDIT="Brand Holotype Model：音部大輔 (Daisuke Otobe), Coup Marketing Company　『The Art of Marketing マーケティングの技法』（宣伝会議、2021年）に基づく";
+const HINTS={
+  vision:"ブランドが実現したい世界の描写。",
+  mission:"そのVisionを達成する際に、ブランドが担うべき使命。",
+  value:"そのMissionを達成する際に、尊重すべき行動様式。",
+  role:"同一企業内に複数のブランドが存在する場合など、ポートフォリオ内で固有の役割があるのであれば、それを記述しておく。",
+  purpose:"Vision、Mission、Valueをまとめた一文で、ブランドの存在理由。",
+  category_market:"店頭の棚など社外的な一般認識にもとづいた市場定義。",
+  benefit_market:"ジョブやベネフィットに基づいたソース・オブ・ビジネスを競合とし、共有する競争の場を市場と理解する。",
+  brand_target:"ブランドが中・長期的にマーケティング活動を通して訴求する対象者。",
+  promotion_target:"特定の施策や新商品導入時に限定的に訴求する対象者。基本的には、ブランド・ターゲットの一部を想定。",
+  benefit:"主語はブランドではなく、消費者。ブランドが提供する機能や性能によって、消費者が得るべき便益。必要に応じて、そのベネフィットが満たすべきニーズやジョブを示す。",
+  equity:"長期的にブランドが意味として独占的に保有したい内容。多くの場合、ベネフィットと同義であるが、主語がブランドであることに注意。エクイティが強力であると、各マーケティング活動の効率が上がり、結果、利益が大きくなる。",
+  personality:"ブランドを擬人化したり、スポークスパーソンを設定した場合の人格。多様な消費者接点で、様々なブランド体験に人格を通して一貫性を確立する。ブランドに対する信頼や愛着の主要要素ともなる。価値観の体現でもある。",
+  icon:"ブランドが長期的に強い連想として有していて、失うべきではないと判断されている記号や色、デザインなど知覚できる特徴。",
+  function_performance:"エクイティを体現し、ベネフィットを提供するために必須と考えられる性能などの物理的要件。"
+};
+const errs=[],drawn={};
+const say=(p,m)=>errs.push(p+": "+m);
+const isObj=o=>o&&typeof o=="object"&&!Array.isArray(o);
+function chkStr(p,v,optional){
+  if(optional&&(v==null||v===""))return;
+  if(typeof v!="string"||!v.trim()){say(p,"empty. Write the finished value.");return}
+  if(PLACE.test(v.trim()))say(p,"placeholder left in");
+  else if(MARK.test(v))say(p,"disclaimer mark ("+v.match(MARK)[0].trim()+") not allowed on delivered sheet");
+}
+function check(d){
+  if(!isObj(d)){say("data","must be one object");return}
+  const topKeys=["theme","brand","date","taigi","market","target","benefit","equity","personality","icon","function_performance"];
+  for(const k of Object.keys(d))if(!topKeys.includes(k))say(k,"this field does not exist on the Brand Holotype Model sheet (Purpose is working-record only)");
+  chkStr("brand",d.brand,false);
+  if(!/^\d{4}-\d{2}-\d{2}$/.test(d.date||""))say("date","write YYYY-MM-DD");
+  if(!isObj(d.taigi))say("taigi","missing");
+  else{
+    for(const k of Object.keys(d.taigi))if(!["vision","mission","value","role","purpose","purpose_shown_because"].includes(k))say("taigi."+k,"not on delivered sheet (only vision, mission, value, role, and the optional purpose with purpose_shown_because)");
+    const blank=v=>v==null||(typeof v=="string"&&!v.trim());
+    const hasP="purpose" in d.taigi&&!blank(d.taigi.purpose);
+    const hasWhy="purpose_shown_because" in d.taigi&&!blank(d.taigi.purpose_shown_because);
+    if("purpose" in d.taigi&&blank(d.taigi.purpose))say("taigi.purpose","empty. Write the finished Purpose sentence, or leave the Purpose row out");
+    if(hasP){
+      chkStr("taigi.purpose",d.taigi.purpose,false);
+      if(!hasWhy)say("taigi.purpose_shown_because","missing. A Purpose row is shown only when Vision, Mission and Value do not make the reason for existing clear; record why they do not");
+      const pv=String(d.taigi.purpose).normalize("NFKC").trim();
+      for(const k of ["vision","mission","value"])if(typeof d.taigi[k]=="string"&&d.taigi[k].normalize("NFKC").trim()==pv)say("taigi.purpose","repeats taigi."+k+"; a Purpose row summarises Vision, Mission and Value and does not copy one of them");
+    }
+    if(hasWhy&&!hasP)say("taigi.purpose_shown_because","given without taigi.purpose");
+    if(hasWhy)chkStr("taigi.purpose_shown_because",d.taigi.purpose_shown_because,false);
+    chkStr("taigi.vision",d.taigi.vision,false);
+    chkStr("taigi.mission",d.taigi.mission,false);
+    chkStr("taigi.value",d.taigi.value,false);
+    chkStr("taigi.role",d.taigi.role,false);
+    if(typeof d.taigi.role=="string"&&/該当\s*(なし|無し|ない)|非該当|N\/?A/i.test(d.taigi.role))say("taigi.role","該当なし-style placeholder not allowed; write the finished Role value");
+  }
+  if(!isObj(d.market))say("market","missing");
+  else{
+    for(const k of Object.keys(d.market))if(!["category_market","benefit_market"].includes(k))say("market."+k,"unknown field");
+    chkStr("market.category_market",d.market.category_market,false);
+    chkStr("market.benefit_market",d.market.benefit_market,false);
+  }
+  if(!isObj(d.target))say("target","missing");
+  else{
+    for(const k of Object.keys(d.target))if(!["brand_target","promotion_target"].includes(k))say("target."+k,"unknown field");
+    chkStr("target.brand_target",d.target.brand_target,false);
+    chkStr("target.promotion_target",d.target.promotion_target,false);
+  }
+  for(const k of ["benefit","equity","personality","icon","function_performance"])chkStr(k,d[k],false);
+}
+let g,SG=null;
+const font=(z,b)=>{g.font=(b===true?"700 ":b?b+" ":"400 ")+z+"px "+FF};
+const wid=(t,z,b)=>{font(z,b);return g.measureText(t).width};
+function units(t){
+  const raw=SG?[...SG.segment(t)].map(x=>x.segment):t.match(/[0-9A-Za-z.,%]+|[\s\S]/g)||[],o=[];
+  for(const w of raw){const l=o[o.length-1];if(o.length&&(/^[、。，．！？!?」』）)\]〉・：:；;ー々〜%％\s.,]/.test(w)||/[「『（(\[〈]$/.test(l)||/^[ぁ-ん]{1,2}$/.test(w)&&!/[、。！？」]$/.test(l)))o[o.length-1]+=w;else o.push(w)}
+  return o;
+}
+function wrap(t,w,z,b){
+  const out=[];
+  for(const para of String(t).split("\n")){
+    let l=[];
+    for(let x of units(para)){
+      if(wid((l.join("")+x).trimEnd(),z,b)<=w){l.push(x);continue}
+      if(l.length){out.push(l.join("").trimEnd());l=[]}
+      x=x.trimStart();
+      while(wid(x.trimEnd(),z,b)>w){let n=x.length;while(n>1&&wid(x.slice(0,n),z,b)>w)n--;out.push(x.slice(0,n));x=x.slice(n)}
+      l=[x];
+    }
+    if(l.join("").trim()||!out.length)out.push(l.join("").trimEnd());
+  }
+  return out;
+}
+// One rule on the top edge of a tier or column; no box.
+function drawRule(x,y,w,color,weight){g.fillStyle=color;g.fillRect(x,y,w,weight)}
+function drawHeading(text,x,y,color){
+  font(13,500);g.fillStyle=color||INK;g.fillText(text,x,y);
+}
+function drawParas(path,blocks,x,y,w,maxY,z,ld,color){
+  let cy=y;const labelColor=color===MUTE?INK:MUTE;
+  for(const blk of blocks){
+    if(blk.label){
+      font(8.5,false);g.fillStyle=labelColor;g.fillText(blk.label,x,cy);cy+=12.5;
+    }
+    const lines=wrap(blk.text,w,z,false);
+    font(z,false);g.fillStyle=color;
+    for(const ln of lines){
+      if(cy>maxY){if(path)say(path,"overflows box height; shorten wording without shrinking type");return cy}
+      g.fillText(ln,x,cy);cy+=ld;
+    }
+    cy+=blk.gap||4;
+    if(path)drawn[path]=blk.text;
+  }
+  return cy;
+}
+function draw(d){
+  const E=!d;SG=typeof Intl!="undefined"&&Intl.Segmenter?new Intl.Segmenter("ja",{granularity:"word"}):null;
+  g.fillStyle=PAPER;g.fillRect(0,0,W,H);g.textBaseline="alphabetic";
+  const M=28,G=10,CG=18; // G: between tiers. CG: between columns (rules, not boxes)
+  // Top header
+  const TITLE="ブランド・ホロタイプ・モデル";
+  font(18,true);g.fillStyle=INK;g.fillText(TITLE,M,29);
+  const titleW=wid(TITLE,18,true);
+  font(9,false);g.fillStyle=MUTE;g.fillText("Brand Holotype Model",M+titleW+12,29);
+  const metaRight=E?"ブランド名：＿＿＿＿＿＿＿＿　作成日：　　年　月　日":d.brand+"　｜　"+d.date;
+  font(8.5,false);g.fillStyle=INK;g.fillText(metaRight,W-M-wid(metaRight,8.5,false),29);
+  const col=E?MUTE:INK;
+  // Tier 1: 大義 (full width, one emphasis rule on top: the only accent on the sheet, with the heading)
+  const y1=38,h1=126,w1=W-2*M;
+  drawRule(M,y1,w1,ACCENT,2.4);
+  drawHeading("大義",M,y1+24,ACCENT);
+  const showP=!E&&d.taigi.purpose!=null&&String(d.taigi.purpose).trim()!=="";
+  const tRows=[];
+  if(showP)tRows.push(["Purpose","taigi.purpose",d.taigi.purpose]);
+  tRows.push(
+    ["Vision","taigi.vision",E?HINTS.vision:d.taigi.vision],
+    ["Mission","taigi.mission",E?HINTS.mission:d.taigi.mission],
+    ["Value","taigi.value",E?HINTS.value:d.taigi.value],
+    ["Role","taigi.role",E?HINTS.role:d.taigi.role]
+  );
+  let ty=y1+(showP?40:44);
+  const rowStep=showP?14:17;
+  const labelW=56,textX=M+labelW+10,textW=w1-labelW-10;
+  for(const [lbl,pth,val] of tRows){
+    font(9.5,false);g.fillStyle=E?INK:MUTE;g.fillText(lbl,M,ty);
+    const lines=wrap(val,textW,9.5,false);
+    font(9.5,false);g.fillStyle=col;
+    for(let i=0;i<lines.length;i++){
+      if(ty>y1+h1-6){if(!E)say(pth,"overflows 大義 box; shorten wording");break}
+      g.fillText(lines[i],textX,ty);
+      if(i<lines.length-1)ty+=(showP?12.5:13);
+    }
+    if(!E)drawn[pth]=val;
+    ty+=rowStep;
+  }
+  // Tier 2: 3 equal columns, one thin ink rule on top of each
+  const y2=y1+h1+G,h2=188,w2=(w1-2*CG)/3;
+  // 市場・競合
+  drawRule(M,y2,w2,INK,.75);
+  drawHeading("市場・競合",M,y2+24);
+  const cyM=drawParas(E?null:"market.category_market",[{label:"製品カテゴリー市場",text:E?HINTS.category_market:d.market.category_market,gap:10}],M,y2+44,w2-2,y2+h2-10,9.5,13.5,col);
+  drawParas(E?null:"market.benefit_market",[{label:"ベネフィット市場",text:E?HINTS.benefit_market:d.market.benefit_market,gap:4}],M,cyM,w2-2,y2+h2-10,9.5,13.5,col);
+  // ターゲット消費者
+  const x2b=M+w2+CG;
+  drawRule(x2b,y2,w2,INK,.75);
+  drawHeading("ターゲット消費者",x2b,y2+24);
+  const cyT=drawParas(E?null:"target.brand_target",[{label:"ブランド・ターゲット",text:E?HINTS.brand_target:d.target.brand_target,gap:10}],x2b,y2+44,w2-2,y2+h2-10,9.5,13.5,col);
+  drawParas(E?null:"target.promotion_target",[{label:"プロモーション・ターゲット",text:E?HINTS.promotion_target:d.target.promotion_target,gap:4}],x2b,cyT,w2-2,y2+h2-10,9.5,13.5,col);
+  // ベネフィット
+  const x2c=M+2*(w2+CG);
+  drawRule(x2c,y2,w2,INK,.75);
+  drawHeading("ベネフィット",x2c,y2+24);
+  drawParas(E?null:"benefit",[{text:E?HINTS.benefit:d.benefit,gap:4}],x2c,y2+44,w2-2,y2+h2-10,9.5,14,col);
+  // Tier 3: 4 equal columns (エクイティ, パーソナリティ, アイコン, 機能・性能)
+  const y3=y2+h2+G,h3=188,w3=(w1-3*CG)/4;
+  const botSpec=[
+    ["エクイティ","equity",E?HINTS.equity:d.equity],
+    ["パーソナリティ","personality",E?HINTS.personality:d.personality],
+    ["アイコン","icon",E?HINTS.icon:d.icon],
+    ["機能・性能","function_performance",E?HINTS.function_performance:d.function_performance]
+  ];
+  botSpec.forEach(([hd,pth,txt],idx)=>{
+    const bx=M+idx*(w3+CG);
+    drawRule(bx,y3,w3,INK,.75);
+    drawHeading(hd,bx,y3+24);
+    drawParas(E?null:pth,[{text:txt,gap:4}],bx,y3+44,w3-2,y3+h3-10,9.2,13.4,col);
+  });
+  // Credit line
+  font(7,false);g.fillStyle=MUTE;g.fillText(CREDIT,M,580);
+}
+(async()=>{
+  let d=null,bad=0;
+  try{d=JSON.parse(document.getElementById("data").textContent)}catch(x){say("data","not valid JSON: "+x.message);bad=1}
+  const en=d?.lang==="en"||(!d&&new URLSearchParams(location.search).get("lang")==="en");
+  const theme=resolveTheme(d?.theme,document.body,en);
+  ({ink:INK,accent:ACCENT,bg:PAPER,rule:LINE,soft_fill:SOFT,secondary_label:MUTE,font:FF}=theme);
+  try{await document.fonts.ready}catch(x){}
+  const c=document.createElement("canvas");c.width=3508;c.height=2480;g=c.getContext("2d");g.scale(S,2480/H);
+  if(d!==null)check(d);if(!errs.length)draw(d);
+  const ok=!errs.length;window.RESULT={ok,errors:errs,blank:d===null&&!bad,fields:drawn,reason:theme.reason};
+  const i=document.getElementById("i"),b=document.getElementById("b"),e=document.getElementById("e");
+  if(!ok){i.style.display=b.style.display="none";e.textContent="NO SHEET. Mend these:\n"+errs.map(t=>"・"+t).join("\n");return}
+  document.getElementById("design-reason").textContent=theme.reason;
+  window.RESULT.png=i.src=c.toDataURL("image/png");b.onclick=()=>{const a=document.createElement("a");a.href=i.src;a.download=(d?"BrandHolotype_"+d.date:"BrandHolotype_blank")+".png";a.click()};
+})();
+</script></html>

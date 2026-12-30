@@ -1,5 +1,6 @@
 ---
-name: skill-to-chain-expansion-audit
+name: skill-workflow-integration-review
+aliases: ["skill-to-chain-expansion-audit"]
 version: "1.0.2"
 description: "Audits newly added or upgraded skills, daily, on merge, or weekly, to decide whether they unlock new chains or upgrade existing chains in the chain router, using strict inclusion criteria and stop gates. Use when new or upgraded skills may change the chain router."
 ---
@@ -15,14 +16,14 @@ description: "Audits newly added or upgraded skills, daily, on merge, or weekly,
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Skill: Skill-to-Chain Expansion Audit | Canonical slug: skill-to-chain-expansion-audit | Author credit: Library maintainers | Skill version: v1.0.2 (2026-12-28) | Scope: the recurring audit that turns newly added or upgraded the library skills into proposed new chains or upgrades to existing chains in the Marketer Problem-Spectrum Chain Router.
+Skill: Skill-to-Chain Expansion Audit | Canonical slug: skill-workflow-integration-review | Author credit: Library maintainers | Skill version: v1.0.2 (2026-12-28) | Scope: the recurring audit that turns newly added or upgraded the library skills into proposed new chains or upgrades to existing chains in the Marketer Problem-Spectrum Chain Router.
 Scope statement: this skill replaces judgment calls about chain expansion with a repeatable procedure. It inventories skill changes since the last audit, maps them to Japanese corporate marketer jobs-to-be-done, tests each candidate chain against strict inclusion criteria, assigns chain IDs without colliding with existing IDs, drafts router changes on a feature branch, and reports the result. It never merges to main and never edits the router on main directly. It is strictly model-agnostic and tool-agnostic and never names or requires a specific AI model or vendor tool.
 
 ## Required Evidence Inputs
-Before any expansion decision, run `decision-research-readiness-gate` with this list. If any item is MISSING or STALE, stop and output `HOLD: Research Required` with the gate's research list. Do not propose or wire chains.
+Before any expansion decision, run `decision-evidence-check` with this list. If any item is MISSING or STALE, stop and output `HOLD: Research Required` with the gate's research list. Do not propose or wire chains.
 
 | # | Required evidence | Source | Recency rule |
 |---|---|---|---|
@@ -103,7 +104,7 @@ A candidate failing I1, I2, I3, or I8 is rejected or held. A candidate failing I
 ## 0. 監査情報
 - 監査種別: daily / merge trigger / research trigger / weekly deep review
 - 対象期間: [last audit commit] -> [current commit]
-- decision-research-readiness-gate 判定: GO / HOLD: Research Required
+- decision-evidence-check 判定: GO / HOLD: Research Required
 
 ## 1. 変更スキル一覧
 | スキル | 版 | リポジトリ | 変更種別 | 想定される仕事（出典） |
@@ -175,11 +176,11 @@ Zero internal framework IDs, zero private file paths, zero real client names, ze
 ## F12 Custody
 - **Maintainer**: the library Skills Architecture
 - **Target Repo**: `aid-prj/aid-marketing-skills`
-- **Path**: `skills/skill-to-chain-expansion-audit/SKILL.md`
+- **Path**: `skills/skill-workflow-integration-review/SKILL.md`
 
 ## Changelog
 - v1.0.0 (2026-12-28): Initial release. Daily, merge-trigger, research-trigger, and weekly audit cadence; candidate and upgrade records; nine inclusion criteria; collision-safe ID assignment; feature-branch-only router changes.
 
 ## Skills Executed
-- `decision-research-readiness-gate` v1.0.0, aid-marketing-skills: PASS: Required Evidence Inputs section declared and wired to the HOLD: Research Required stop.
-- `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene check of this file before the pull request.
+- `decision-evidence-check` v1.0.0, aid-marketing-skills: PASS: Required Evidence Inputs section declared and wired to the HOLD: Research Required stop.
+- `pre-publication-check` v0.1.5, aid-marketing-skills: PASS: hygiene check of this file before the pull request.

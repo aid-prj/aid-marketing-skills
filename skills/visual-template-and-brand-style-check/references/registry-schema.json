@@ -1,0 +1,102 @@
+{
+  "$comment": "Brand-agnostic reference schema for design_tokens.json and template_registry.json",
+  "design_tokens_example": {
+    "version": "1.0.0",
+    "reason": "<explain each choice from strategy, existing identity or user input>",
+    "colors": {
+      "core": {
+        "bg": "<background hex>",
+        "ink": "<foreground hex>",
+        "accent": "<emphasis hex>"
+      },
+      "framework_sheet_structural": {
+        "rule": "<rule hex>",
+        "soft_fill": "<soft fill hex>",
+        "secondary_label": "<label hex>",
+        "accent_tint": "<emphasis fill hex>"
+      }
+    },
+    "typography": {
+      "primary_stack": "<approved font stack>",
+      "allowed_font_families": [
+        "<approved family>"
+      ]
+    },
+    "type_scale": {
+      "display": "<display size>",
+      "h1": "<heading size>",
+      "body": "<body size>"
+    },
+    "spacing": {
+      "sm": "<small spacing>",
+      "md": "<medium spacing>",
+      "lg": "<large spacing>"
+    },
+    "logo_design": {
+      "reason": "<independent reason for the logo design>",
+      "colors": {"core": {"ink": "<logo ink hex>", "bg": "<logo background hex>", "accent": "<logo emphasis hex>"}},
+      "typography": {"primary_stack": "<logo-specific type>"}
+    },
+    "logos": {
+      "primary_png": "/path/to/brand_logo.png"
+    }
+  },
+  "template_registry_example": {
+    "registry_version": "1.0.0",
+    "tokens_file": "design_tokens.json",
+    "templates": [
+      {
+        "template_id": "profile-header",
+        "deliverable_type": "Platform profile header banner",
+        "status": "active",
+        "surface_mode": "standard",
+        "template_path": "../templates/profile-header.html",
+        "canvas": {
+          "width": 1280,
+          "height": 670
+        },
+        "mobile_display_width_px": 390,
+        "mobile_min_text_px": 12,
+        "safe_zones": {
+          "desktop": {
+            "measurement_status": "measured",
+            "live_url": "https://example.com/profile",
+            "visible_area_px": "1425x240",
+            "safe_box_canvas_px": {
+              "x": 48,
+              "y": 235,
+              "w": 1184,
+              "h": 200
+            },
+            "exclusion_boxes_canvas_px": []
+          },
+          "mobile": {
+            "measurement_status": "measured",
+            "live_url": "https://example.com/profile",
+            "visible_area_px": "390x66",
+            "safe_box_canvas_px": {
+              "x": 48,
+              "y": 235,
+              "w": 1184,
+              "h": 200
+            },
+            "exclusion_boxes_canvas_px": []
+          }
+        },
+        "exemplars": [
+          {
+            "id": "ex-01",
+            "path": "/path/to/approved_exemplar_1.png",
+            "status": "approved_reference"
+          },
+          {
+            "id": "ex-02",
+            "path": "/path/to/approved_exemplar_2.png",
+            "status": "approved_reference"
+          }
+        ],
+        "open_conflicts": []
+      }
+    ]
+  }
+}

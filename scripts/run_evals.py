@@ -21,6 +21,7 @@ Usage:
 
 Exit codes: 0 finished, 2 usage or case-file error, 3 model call failed.
 """
+from skill_catalog import compatibility_names
 import datetime, json, os, subprocess, sys, urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -140,7 +141,11 @@ def main(argv):
     out = out or os.path.join(repo, "eval-runs", datetime.datetime.now().strftime("%Y%m%d-%H%M%S"))
     os.makedirs(out, exist_ok=True)
     records = []
+    mirrors = compatibility_names(repo)
+    skills = [mirrors.get(name, name) for name in skills]
     for d in sorted(os.listdir(eroot)):
+        if d in mirrors:
+            continue
         p = os.path.join(eroot, d, "cases.yaml")
         if not os.path.isfile(p) or (skills and d not in skills):
             continue

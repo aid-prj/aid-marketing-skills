@@ -1,4 +1,4 @@
-"""Regression tests for perception-flow v0.2.31, using generic invented data only.
+"""Regression tests for perception-flow-model v0.2.31, using generic invented data only.
 
 Objective: every box causes its intended perception shift in at least 6 of 10
 blind readers. Later boxes do that by showing an observable event or result,
@@ -15,7 +15,7 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-CHECKER = Path(os.environ.get("PF_CHECKER_PATH", ROOT / "skills/perception-flow/scripts/check_stimulus_read_aloud.py"))
+CHECKER = Path(os.environ.get("PF_CHECKER_PATH", ROOT / "skills/perception-flow-model/scripts/check_stimulus_read_aloud.py"))
 sys.path.insert(0, str(ROOT / "tests"))
 from test_perception_flow_v030 import build_v030_fixture, run_full  # noqa: E402
 

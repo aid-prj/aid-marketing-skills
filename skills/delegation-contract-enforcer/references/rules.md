@@ -2,17 +2,17 @@
 > **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
 ## F1 Header block
-Skill slug: delegation-contract-enforcer | Skill: Delegation Contract Enforcer | Skill version: v1.2.2 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, tool/model-agnostic) | Scope: every non-trivial handoff of work to any worker, subagent, teammate, contractor, or external agent, and the return of that work, in any domain.
+Skill slug: delegation-brief-and-delivery-check | Skill: Delegation Contract Enforcer | Skill version: v1.2.2 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, tool/model-agnostic) | Scope: every non-trivial handoff of work to any worker, subagent, teammate, contractor, or external agent, and the return of that work, in any domain.
 Trigger: before dispatching any non-trivial delegation brief, and again when the delegated work is returned. Apply this skill before the brief is sent and before the returned artifact is shown to its owner or reviewer.
 Scope statement: this skill produces only the Delegation Contract Record at F3, which includes the checked handoff contract and the checked return manifest. It solves one problem: delegated work drifts when the worker receives a paraphrase of the governing skills, a vague goal, or no named templates and gates, and then improvises. Requiring exact skill and template paths, named gates, and a provenance manifest on return keeps the worker on the same instructions the delegator intended and makes skipped steps visible. This skill does not perform the delegated work, judge the craft of the returned artifact beyond the contract, or approve delivery; craft judgment belongs to the named gates, and delivery decisions stay with the Owner for confirmation. Every project, brand, or domain specific enters only through explicit generic input slots: Delegation Request, Deliverable Objective / Target CTA, Execution Manifest, Skill Library Inventory, Template Library Inventory, Required Quality and Taste Gates, Worker Access Conditions, Owner for confirmation, and Project Overlay Rules.
-Companion processes: the pre-flight skill discovery process produces the locked execution manifest of skills, templates, and gates that this contract carries; the first-glance taste and craft critique process and the domain taste and design gates are typical gates named in part (d); `handoffs` covers the transfer of a work item and its state between people and asks the receiver to confirm; the root-cause-before-action triage process uses the returned manifest as evidence when a delegated output is later flagged. This skill records their inputs and outputs but does not restate their rules.
+Companion processes: the pre-flight skill discovery process produces the locked execution manifest of skills, templates, and gates that this contract carries; the first-glance taste and craft critique process and the domain taste and design gates are typical gates named in part (d); `project-handoff` covers the transfer of a work item and its state between people and asks the receiver to confirm; the deliverable-root-cause-analysis triage process uses the returned manifest as evidence when a delegated output is later flagged. This skill records their inputs and outputs but does not restate their rules.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 QC gate table:
 
 | # | Check | Pass condition |
 |---|---|---|
-| 1 | Evidence gate | `decision-research-readiness-gate` run; Delegation Request, Deliverable Objective / Target CTA, Execution Manifest, and Owner for confirmation supplied; otherwise `HOLD: Research Required` |
+| 1 | Evidence gate | `decision-evidence-check` run; Delegation Request, Deliverable Objective / Target CTA, Execution Manifest, and Owner for confirmation supplied; otherwise `HOLD: Research Required` |
 | 2 | Five parts present | Contract specifies (a) objective and Target CTA, (b) exact skill paths, (c) exact template paths, (d) mandatory gates, (e) required return manifest |
 | 3 | Verbatim skills | Part (b) gives exact `SKILL.md` paths, or full embedded text when paths cannot be opened; zero hand-written summaries or paraphrases |
 | 4 | Paths verified | Every skill, template, and gate path exists in the inventories and matches the locked Execution Manifest, or differences have recorded reasons |
@@ -23,7 +23,7 @@ QC gate table:
 ## F5 Exclusions
 - Does not perform the delegated work or judge craft beyond contract conformance; craft judgment belongs to the named gates.
 - Does not approve delivery; that stays with the Owner for confirmation.
-- Does not replace `handoffs`, which covers transferring a work item and its state and confirming receipt.
+- Does not replace `project-handoff`, which covers transferring a work item and its state and confirming receipt.
 - Does not choose domain-specific skills, templates, or gates beyond the mandatory reader-facing and visual gates required at Step 1; all other items come from the locked Execution Manifest.
 - Does not invent skill paths, template paths, gate results, worker actions, or owner decisions.
 - Does not choose or recommend AI models, vendors, or tools.
@@ -59,7 +59,7 @@ Run the F4 table before delivery. Any failed check stops delivery until fixed. A
 No internal tags, internal IDs, gate language, builder commentary, or working labels in reader output, except the record field names, the manifest list names, the dispatch and return decision tokens, and the `HOLD: Research Required` verdict.
 
 ## F12 Custody
-Owner: the maintainer of the shared skill library that holds this file. Maintained at skills/delegation-contract-enforcer/SKILL.md. Layer 0 universal meta-process. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic. New version beside old, never shorter.
+Owner: the maintainer of the shared skill library that holds this file. Maintained at skills/delegation-brief-and-delivery-check/SKILL.md. Layer 0 universal meta-process. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic. New version beside old, never shorter.
 
 ## Anti-Patterns
 - **Summarized skills.** Briefing the worker with a paraphrase of the governing skills. Conditions and reasons are lost, and the worker follows the paraphrase. Give exact paths or full text.
@@ -71,7 +71,7 @@ Owner: the maintainer of the shared skill library that holds this file. Maintain
 
 ## Dispatch Quality Gate and Receiver Refusal Rule (v1.2.0)
 
-Before a brief is sent, build it with `dispatch-quality-gate`'s `scripts/aid_brief_build.py` from an `aid-run-manifest.yaml` that passes `aid_dispatch_gate.py --stage dispatch`. The orchestrator sends only generated briefs. The generated brief embeds the full current `SKILL.md` text of every listed skill and attaches a `DISPATCH_GATE_RECEIPT: PASS` block.
+Before a brief is sent, build it with `delegation-and-release-quality-check`'s `scripts/aid_brief_build.py` from an `aid-run-manifest.yaml` that passes `aid_dispatch_gate.py --stage dispatch`. The orchestrator sends only generated briefs. The generated brief embeds the full current `SKILL.md` text of every listed skill and attaches a `DISPATCH_GATE_RECEIPT: PASS` block.
 
 **Receiver Refusal Rule (hard stop).** Any worker, subagent, or teammate receiving a delegation brief must check for the attached `DISPATCH_GATE_RECEIPT: PASS` block before starting work. If the receipt is missing, stale, or failed, the receiver refuses the brief with `REFUSED: MISSING_DISPATCH_GATE_PASS` and returns it to the orchestrator. Never start work from a hand-written brief.
 
@@ -81,7 +81,7 @@ When the work comes back, run `aid_dispatch_gate.py --stage show` before it is s
 
 | Excuse | Why it fails | Required action |
 |---|---|---|
-| "It is just a small one-off visual." | Profile headers, banners, and avatars are highly visible brand surfaces. | Route through Row 13A and pass `dispatch-quality-gate` in full. |
+| "It is just a small one-off visual." | Profile headers, banners, and avatars are highly visible brand surfaces. | Route through Row 13A and pass `delegation-and-release-quality-check` in full. |
 | "The mock or upload preview is close enough to the live page." | Platforms crop and scale uploads, which can hide text. | Measure and capture the real page at desktop and mobile widths. |
 | "I already know the skill rules from memory." | Older copies silently drop later fixes. | Generate the brief with the current full skill texts. |
 | "The Perception Flow Model stage is obvious, so we can infer it before the sheet is locked." | Guessing invents strategy on the spot. | Hold until the Perception Flow Model sheet is locked. |
@@ -91,4 +91,4 @@ When the work comes back, run `aid_dispatch_gate.py --stage show` before it is s
 
 ## Questions to the Owner
 
-Bring the owner only decisions about strategy, money, legal matters, or irreversible actions. Never ask the owner to choose a tagline, sub-line, banner content, layout, or any other creative option. List every planned question under `owner_questions` in the run manifest or packet; `dispatch-quality-gate` rejects creative questions.
+Bring the owner only decisions about strategy, money, legal matters, or irreversible actions. Never ask the owner to choose a tagline, sub-line, banner content, layout, or any other creative option. List every planned question under `owner_questions` in the run manifest or packet; `delegation-and-release-quality-check` rejects creative questions.

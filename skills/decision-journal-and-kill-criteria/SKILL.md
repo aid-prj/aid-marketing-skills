@@ -2,7 +2,7 @@
 name: decision-journal-and-kill-criteria
 legacy_id: SK-RP-005
 version: "1.0.3"
-description: "Record pre-commitment predictions, load-bearing governing assumptions, confidence levels, leading indicators, review dates, and pre-agreed kill/rollback criteria right after strategic-decision-check and Owner approval, then compare actual outcomes against predictions at review and route broken governing assumptions straight back into Stage 0 double-loop-learning."
+description: "Record pre-commitment predictions, load-bearing governing assumptions, confidence levels, leading indicators, review dates, and pre-agreed kill/rollback criteria right after decision-quality-review and Owner approval, then compare actual outcomes against predictions at review and route broken governing assumptions straight back into Stage 0 double-loop-learning."
 ---
 
 # Decision Journal and Kill Criteria (Pre-Commitment Prediction and Assumption Review)
@@ -16,14 +16,14 @@ description: "Record pre-commitment predictions, load-bearing governing assumpti
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
 Skill ID: this skill | Skill: Decision Journal and Kill Criteria (Annie Duke, Thinking in Bets and Quit; Farnam Street Decision Journal practice) | Author credit: Annie Duke and Farnam Street Decision Journal practice, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28) | Scope: reusable post-commitment decision logging and outcome-vs-prediction review for any organization, brand, or Japanese corporate in-house marketing team.
-Scope statement: this skill produces only the Decision Journal and Kill Criteria record specified at F3, in two timed parts: the Commitment Record (written immediately after strategic-decision-check and Owner approval, before launch) and the Review Record (written at the scheduled review date or when a kill criterion fires). It closes Chain 1 by preventing hindsight bias and sunk-cost drift, and by routing any invalidated governing assumption straight back into Stage 0 double-loop-learning. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
+Scope statement: this skill produces only the Decision Journal and Kill Criteria record specified at F3, in two timed parts: the Commitment Record (written immediately after decision-quality-review and Owner approval, before launch) and the Review Record (written at the scheduled review date or when a kill criterion fires). It closes Chain 1 by preventing hindsight bias and sunk-cost drift, and by routing any invalidated governing assumption straight back into Stage 0 double-loop-learning. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
-- Basis: [A] Annie Duke, Thinking in Bets (Portfolio, 2018) on separating decision quality from outcome quality ("resulting") and recording pre-decision beliefs, and Annie Duke, Quit (Portfolio, 2022) on pre-agreed kill criteria (state-plus-date exit triggers set before commitment); [P] Shane Parrish / Farnam Street Decision Journal practice on logging predictions, key assumptions, confidence, and scheduled review dates before outcomes are known. [Local] wiring the Commitment Record immediately after strategic-decision-check plus Owner approval and routing broken governing assumptions back into Stage 0 double-loop-learning via workflow-reporting and workflow-iteration are the library design choices, labelled as such and never presented as an external author's doctrine.
+- Basis: [A] Annie Duke, Thinking in Bets (Portfolio, 2018) on separating decision quality from outcome quality ("resulting") and recording pre-decision beliefs, and Annie Duke, Quit (Portfolio, 2022) on pre-agreed kill criteria (state-plus-date exit triggers set before commitment); [P] Shane Parrish / Farnam Street Decision Journal practice on logging predictions, key assumptions, confidence, and scheduled review dates before outcomes are known. [Local] wiring the Commitment Record immediately after decision-quality-review plus Owner approval and routing broken governing assumptions back into Stage 0 double-loop-learning via report-campaign-results and plan-campaign-improvements are the library design choices, labelled as such and never presented as an external author's doctrine.
 - Evidence labels: [A] the pinned sources; [C] a documented case; [I] interpretation; [P] named practitioner material; [SUPPLIED] case facts, records, approved strategy outputs, and observed results provided for the run; [Local] a local design choice.
 - Absent evidence is written "not supplied" (in Japanese reader text: 材料なし), never filled in, never inferred. A pre-commitment prediction is locked at commitment and never edited retroactively during review.
 
@@ -36,13 +36,13 @@ Before producing any final recommendation, diagnosis, or commitment with **Decis
 3. **Explicit alternatives and downside/risk evidence**: At least two concrete options with dated cost, timeline, and failure-mode evidence rather than a single pre-baked choice (current cycle).
 4. **Pre-committed kill criteria and review milestones**: Measurable indicators and review dates that define success, course-correction, or stop conditions (current cycle).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (primary fact-base verification, stakeholder/decision-rights mapping, and multi-option risk/kill-criteria review). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
 ## F3 MANDATORY OUTPUT RULES
 BEGIN OUTPUT SPEC
-Field 1. Decision identity and scope (Commitment Record): the approved strategy decision in one line, the decision owner, the date of strategic-decision-check clearance and Owner approval, the business scope, and the decision horizon. If approval or decision details are missing, write "not supplied" and hold.
+Field 1. Decision identity and scope (Commitment Record): the approved strategy decision in one line, the decision owner, the date of decision-quality-review clearance and Owner approval, the business scope, and the decision horizon. If approval or decision details are missing, write "not supplied" and hold.
 
 Field 2. Pre-commitment prediction and target observables (Commitment Record): what the team predicts will happen if this strategy executes as planned, stated with concrete observable metrics, units, baseline or comparator, and target measurement window. Predictions must be falsifiable and locked before launch.
 
@@ -57,8 +57,8 @@ Field 6. Pre-agreed kill and rollback criteria (Commitment Record): explicit sta
 Field 7. Actual outcome versus prediction (Review Record; marked "pending review until [scheduled date]" at commitment): at review, place observed results side by side against the locked Field 2 prediction in the same units and window, and separate decision quality from outcome quality (noting whether variance came from execution, external luck, or a flawed model). Never rewrite Field 2.
 
 Field 8. Assumption audit and Stage 0 return routing (Review Record; marked "pending review until [scheduled date]" at commitment): classify every Field 3 governing assumption as confirmed, weakened, or broken; state whether any Field 6 kill criterion fired; and issue the exact return route:
-- If all load-bearing assumptions hold and no kill criterion fired: continue or run single-loop adjustment via workflow-iteration and pdca-pdsa-cycle.
-- If any load-bearing governing assumption is broken or any kill criterion fired: route straight back to Stage 0 double-loop-learning (inside workflow-strategy) with the broken assumption and observed evidence attached, so the team rewrites the governing rule one layer up instead of patching symptoms.
+- If all load-bearing assumptions hold and no kill criterion fired: continue or run single-loop adjustment via plan-campaign-improvements and pdsa-cycle.
+- If any load-bearing governing assumption is broken or any kill criterion fired: route straight back to Stage 0 double-loop-learning (inside plan-campaign-strategy) with the broken assumption and observed evidence attached, so the team rewrites the governing rule one layer up instead of patching symptoms.
 
 Credit line, written exactly as the last line of the Field 1 to Field 8 output: Source: Annie Duke, Thinking in Bets (Portfolio, 2018) and Quit (Portfolio, 2022); Farnam Street Decision Journal practice; the library closed-loop routing design.
 END OUTPUT SPEC
@@ -78,7 +78,7 @@ END OUTPUT SPEC
 - Judging a decision purely by its outcome without checking whether the pre-decision reasoning and assumptions were sound (resulting).
 - Vague kill criteria without observable thresholds and dates ("if it feels like it is not working").
 - Recording only owner instructions without falsifiable predictions, assumptions, or kill criteria.
-- Approving new strategy or creative work inside the journal: strategy rework belongs to workflow-strategy Stage 0 and Stage 1.
+- Approving new strategy or creative work inside the journal: strategy rework belongs to plan-campaign-strategy Stage 0 and Stage 1.
 
 ## F6 No additions rule
 Only the F3 output in the F8 reader layers. No campaign plan, no creative copy, no ad-hoc strategy redesign inside the journal. A Commitment Record with Fields 7 and 8 marked pending review is a complete pre-launch output.
@@ -102,9 +102,9 @@ Internal tags, field IDs, self-check item numbers, rule numbers, gate language, 
 Every change is a new version saved as a new file beside the old; a new version is never shorter than the version it replaces.
 
 ## Procedure
-1. At commitment (immediately after strategic-decision-check and Owner approval): fill Fields 1 to 6 in full, locking predictions, governing assumptions, confidence, leading indicators, review date, and state-plus-date kill/rollback criteria; mark Fields 7 and 8 as pending review until the scheduled date.
+1. At commitment (immediately after decision-quality-review and Owner approval): fill Fields 1 to 6 in full, locking predictions, governing assumptions, confidence, leading indicators, review date, and state-plus-date kill/rollback criteria; mark Fields 7 and 8 as pending review until the scheduled date.
 2. At review (on the scheduled date, or earlier if a leading indicator or kill criterion fires): keep Fields 1 to 6 locked verbatim; fill Field 7 comparing actuals against Field 2; fill Field 8 auditing every Field 3 assumption and checking Field 6 triggers.
-3. Route any broken governing assumption or triggered kill criterion straight back to Stage 0 double-loop-learning (inside workflow-strategy), coordinated with workflow-reporting, after-action-review, pdca-pdsa-cycle, and workflow-iteration. Build the reader layers, run F4 and F9, and record them.
+3. Route any broken governing assumption or triggered kill criterion straight back to Stage 0 double-loop-learning (inside plan-campaign-strategy), coordinated with report-campaign-results, after-action-review, pdsa-cycle, and plan-campaign-improvements. Build the reader layers, run F4 and F9, and record them.
 
 ## Elements
 Commitment Record; falsifiable prediction; load-bearing governing assumption; calibrated confidence; leading indicator; state-plus-date kill criterion; rollback trigger; Review Record; resulting check; Stage 0 double-loop-learning return loop.

@@ -1,5 +1,6 @@
 ---
-name: x-long-form-article-ja
+name: x-long-form-article-and-summary-cards-ja
+aliases: ["x-long-form-article-ja"]
 version: "1.1.2"
 description: "Draft a native Japanese X Article with evidence-backed visual planning and distribution copy. Verify composer access and link policy, offer a fallback when access is uncertain, and keep publishing manual."
 ---
@@ -17,7 +18,7 @@ For visuals, follow the [theme rules](../../templates/theme.md). Show how colors
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Objective and Test (STAC)
 
@@ -31,7 +32,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 1. **Pyramid Principle & Top-Down Executive Structure**  -  Barbara Minto, *The Pyramid Principle: Logic in Writing and Thinking* (3rd ed.), Financial Times Prentice Hall, 2009. *Governs:* structuring the long-form X Article and optional visual summary so each card states one governing claim supported by evidence.
 2. **Market Awareness & Problem-First Framing**  -  Eugene M. Schwartz, *Breakthrough Advertising*, Prentice-Hall, 1966. *Governs:* opening the main X post and any first card with the target reader’s real operational friction rather than an abstract thesis.
 3. **Cognitive Load & Visual-Verbal Coherence**  -  Richard E. Mayer, *Multimedia Learning* (3rd ed.), Cambridge University Press, 2020. *Governs:* pairing concise visual summaries with the long-form article so each card carries one clear point without visual overload.
-4. **When Not to Use:** Do not use for short single posts or standard threads (route to `japanese-x-channel`), and never fabricate X Article composer access without dated verification.
+4. **When Not to Use:** Do not use for short single posts or standard threads (route to `note-article-to-x-posts-ja`), and never fabricate X Article composer access without dated verification.
 
 ## Framework Operational Gates (Mandatory Before Release)
 
@@ -40,16 +41,16 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 3. **Mayer Multimedia Coherence Gate**: Audit each planned visual card for extraneous prose and visual-verbal alignment. PASS: each card carries exactly 1 core claim and <= 45 Japanese characters of body copy (excluding title/label); FAIL: any card exceeds 1 core claim or packs dense multi-sentence paragraphs. Library operating threshold (not from Mayer): the 45-Japanese-character card cap is a library card-length limit, not a figure stated by Mayer.
 
 ## F1 Header block
-Skill slug: x-long-form-article-ja | Skill: Japanese X Long-Form Article and Companion Cards | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.1.2 (2026-12-28) | Scope: native Japanese X long-form Article drafting and companion visual planning for the audience in the brief. Short posts and threads remain with `japanese-x-channel`.
+Skill slug: x-long-form-article-and-summary-cards-ja | Skill: Japanese X Long-Form Article and Companion Cards | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.1.2 (2026-12-28) | Scope: native Japanese X long-form Article drafting and companion visual planning for the audience in the brief. Short posts and threads remain with `note-article-to-x-posts-ja`.
 Scope statement: this skill produces only the seven-field X Long-Form Article Execution Packet at F3. It is strictly model-agnostic and tool-agnostic: it does not auto-publish, does not schedule, and does not assume X Article composer access on any account without dated verification. When composer access is unverified, it issues `HOLD: Research Required` and supplies a clean fallback reshape recommendation (Note + X pair or carousel). The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
-- Basis: [Local] the library Q1 2027 Thought-Leadership Editorial Calendar and Missing Skill Audit (M1, 2026-12-28), the library Must-Follow 100 Implementation Spec (2026-12-28), `japanese-x-channel`, `social-image-and-carousel-packet`, `x-hook-and-post-scorer-ja`, and `publishing-qa`.
+- Basis: [Local] the library Q1 2027 Thought-Leadership Editorial Calendar and Missing Skill Audit (M1, 2026-12-28), the library Must-Follow 100 Implementation Spec (2026-12-28), `note-article-to-x-posts-ja`, `social-image-and-carousel-brief`, `x-post-openings-and-scoring-ja`, and `pre-publication-check`.
 - Evidence labels (working record only): `[SUPPLIED]` dated X Article composer access confirmation on the target account, verified source claim sheet and primary citations, locked Brand Holotype Model and visual tokens, and active voice contract; `[Local]` X Article structure, link placement checks, and directional-only X ranking guardrails.
 - **Directional-Only Ranking Guardrail:** Native dwell, bookmarks, substantive author-engaged replies, and profile conversion are directional heuristics only. Never hard-code historical 2023 X Heavy Ranker numeric weights as guaranteed live multipliers.
 
 ## Required Evidence Inputs
-Before drafting a native X long-form Article, verify all four inputs are supplied and dated (gated by `decision-research-readiness-gate`):
+Before drafting a native X long-form Article, verify all four inputs are supplied and dated (gated by `decision-evidence-check`):
 1. **Verified X Article composer access record for the target account (dated within 30 days):** explicit confirmation that the target X account has active native X Article composer access and knows current cover-image and formatting constraints. **If this input is missing, unverified, or stale, STOP immediately and return `HOLD: Research Required`** (and note the safe fallback: reshape into a Note + X pair or a standalone X carousel until composer access is verified).
 2. **Verified source claim sheet and primary citations:** every fact, figure, case detail, and scope limit dated and traceable to primary sources (zero unverified duration or lift claims; unverified figures labeled `未確認` and excluded from settled claims).
 3. **Locked Brand Holotype Model and visual evidence:** identify the audience and use context from the current brief and dated research. Source any visual tokens or account marks from approved material and the theme rules.
@@ -73,7 +74,7 @@ Field 2. Native X Article Structure and Full Japanese Body:
 
 Field 3. Visual Summary Decision and Packet:
 - From the brief, reader evidence and destination, identify what a visual would make easier to understand or do. Record the decision and evidence, including when the Article alone works. Respect a requested format. Otherwise keep only cards with distinct, supported claims. Never split a point or repeat it to fill space.
-- When included, use `social-image-and-carousel-packet` with measured placement limits, accessible labels and the agreed visual identity. Verify readability and consistent identifiers on the actual render. If numbering is useful, use the actual total.
+- When included, use `social-image-and-carousel-brief` with measured placement limits, accessible labels and the agreed visual identity. Verify readability and consistent identifiers on the actual render. If numbering is useful, use the actual total.
 - Test the opening headline for a concrete promise. Where relevant, diagram the problem or mechanism, demonstrate a verified contrast and give the reader a usable next step. Each card pairs a visual explanation with concise text and traceable attribution. No bare external URL in the image.
 
 Field 4. Distribution Wrapper Post and Link-Compliance Check:
@@ -88,9 +89,9 @@ Field 5. Claim Fidelity and Anti-Slop Audit:
 Field 6. Pre-Publish QA Chain Handoff:
 - Route the finished X Article + wrapper post + any planned cards through the locked C19/C21 verification chain:
   1. `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja`
-  2. `x-hook-and-post-scorer-ja` (`>= 27/30`) + `social-feed-skepticism-simulator-ja` (`>= 27/30`, `合格`)
-  3. For relevant visuals run `diagram-clarity-and-taste-gate-ja` and `generated-asset-acceptance-check`. Always run `output-quality-reader-simulator-ja` (`>= 27/30`, `合格`)
-  4. `publishing-qa` -> Owner manual approval (100% manual X publishing).
+  2. `x-post-openings-and-scoring-ja` (`>= 27/30`) + `social-post-skeptical-reader-test-ja` (`>= 27/30`, `合格`)
+  3. For relevant visuals run `diagram-and-chart-review-ja` and `generated-image-and-video-review`. Always run `content-reader-simulation-ja` (`>= 27/30`, `合格`)
+  4. `pre-publication-check` -> Owner manual approval (100% manual X publishing).
 
 Field 7. Disposition and Fallback Option:
 - Issue exact disposition: `READY FOR QA CHAIN` (only when composer access is verified and all fields pass) or `HOLD: Research Required` (when composer access or primary sources are unverified, explicitly naming the reshape path to a Note + X pair or carousel).
@@ -109,7 +110,7 @@ END OUTPUT SPEC
 ## F5 Exclusions
 - Does not auto-post or schedule on X.
 - Does not bypass composer-access verification.
-- Does not replace `japanese-x-channel` for standard single posts or short threads, or `note-long-form-article-ja` for Note articles.
+- Does not replace `note-article-to-x-posts-ja` for standard single posts or short threads, or `note-long-form-article-ja` for Note articles.
 - Does not invent figures, quotes, or engagement outcomes.
 
 ## F6 No additions rule
@@ -147,15 +148,15 @@ Owner: the library maintainers. Maintained in `aid-prj/aid-marketing-skills`. St
 7. Issue the Field 7 disposition and complete the F4 self-check.
 
 ## Skills Executed
-- `decision-research-readiness-gate` v1.0.0: PASS
-- `japanese-x-channel` v0.1.6: PASS
-- `social-image-and-carousel-packet` v1.0.2: PASS
-- `x-hook-and-post-scorer-ja` v1.0.1: PASS
-- `publishing-qa` v0.1.7: PASS
+- `decision-evidence-check` v1.0.0: PASS
+- `note-article-to-x-posts-ja` v0.1.6: PASS
+- `social-image-and-carousel-brief` v1.0.2: PASS
+- `x-post-openings-and-scoring-ja` v1.0.1: PASS
+- `pre-publication-check` v0.1.7: PASS
 
 ## Changelog
 
 ### v1.1.0 (2026-12-29)
 - Operationalized Minto Pyramid (3-5 MECE), Schwartz Problem-First Awareness, and Mayer Coherence (1 claim, <= 45 JA chars/card) gates with dedicated evals.
-- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Minto 2009; Schwartz 1966; Mayer 2020), and `evals/x-long-form-article-ja/cases.yaml` + `assertions.json`.
+- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Minto 2009; Schwartz 1966; Mayer 2020), and `evals/x-long-form-article-and-summary-cards-ja/cases.yaml` + `assertions.json`.
 - Preserved all existing F1-F12 rules, composer-access `HOLD` gate, 9-13 zero-bare-Note-link rule, and 5-Card hybrid contract verbatim. Retired rules: none.

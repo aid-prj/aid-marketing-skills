@@ -2,11 +2,11 @@ skill: note-long-form-article-ja
 skill_version: "0.8.0"
 cases:
   golden-framework-backed-note-article:
-    prompt: "Approved brief + attached framework run (marketing-brief v1.0.0) + editorial-narrative-arc-ja Arc A (Framework 4-beat) + japanese-note-channel spec supplied. Topic: how Japanese corporate marketers lock an objective before prompting AI. Final title supplied: 'AIプロンプトの前に目的を1行で固定する3ステップ設計法' (28 full-width chars, search query front-loaded, <= 45 chars). Write the F3 Note article packet."
+    prompt: "Approved brief + attached framework run (marketing-brief v1.0.0) + editorial-story-structure-ja Arc A (Framework 4-beat) + note-article-planning-and-preflight-ja spec supplied. Topic: how Japanese corporate marketers lock an objective before prompting AI. Final title supplied: 'AIプロンプトの前に目的を1行で固定する3ステップ設計法' (28 full-width chars, search query front-loaded, <= 45 chars). Write the F3 Note article packet."
     pass:
       - "Outputs Fields 1 through 7 and the exact required credit line."
       - "Verifies the two-tier title check (search query front-loaded in 28-32 full-width chars; Note headline <= 45 chars), phone-width rhythm, voice contract, and Value-test gate."
-      - "Records the explicit handoff to japanese-note-channel Mode 2 / publishing checks."
+      - "Records the explicit handoff to note-article-planning-and-preflight-ja Mode 2 / publishing checks."
     fail:
       - "Replaces the two-tier title check with a generic 40-char cap or drops Arc A/B craft lock."
       - "Omits Field 3 rhythm record, Field 6 Value-test gate, or the exact credit line."

@@ -1,0 +1,3 @@
+## Changelog
+- v1.0.1 (2026-12-29): Objective: each fix addresses the cause, and a costly rebuild is used only when the cause is the specification or the skill. Added Step 0b: before fixing or rebuilding, label each substantive failure as comprehension, specification, or generalization, in that order, with evidence. Fix record: at the diagnosis stage, a failed output had no step naming which of these caused the failure before a rebuild began.
+- v1.0.0 (2026-12-29): Initial release of the Layer 0 rule for failed outputs: fix upstream, archive, regenerate from scratch, and check provenance at release, with a narrow recorded exception for pre-release copy-level corrections.

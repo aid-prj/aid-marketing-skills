@@ -1,5 +1,5 @@
 {
-  "skill": "price-waterfall",
+  "skill": "pocket-price-waterfall",
   "judged_by_model": false,
   "cases": {
     "golden-b2b-pocket-price-waterfall": {

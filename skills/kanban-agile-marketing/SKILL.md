@@ -1,5 +1,7 @@
 ---
-name: kanban-agile-marketing
+name: kanban-method
+legacy_id: FW-OQA-018
+aliases: ["kanban-agile-marketing"]
 version: "0.1.7"
 description: "Design how marketing work flows: a board, limits on work in progress and regular reviews, after the Official Guide to the Kanban Method. Use when a team starts many things and finishes few."
 ---
@@ -15,11 +17,11 @@ description: "Design how marketing work flows: a board, limits on work in progre
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
 
-Canonical slug: kanban-agile-marketing | Framework: Kanban / Agile marketing sprints | Author credit: Kanban University, The Official Guide to the Kanban Method (2022), based on David J. Anderson's Kanban (2010); Agile Marketing Manifesto (2021), in the exact form of the credit line prescribed in the Master's §2S | Skill version: v0.1.7 (first compiled skill for this line; no prior skill exists) | Master: kanban-agile-marketing Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template) | Built under the prevention pack (F rules, section F plain layer cure rules, section G shape gate S1 to S5, F4 amendment).
+Canonical slug: kanban-method | Framework: Kanban / Agile marketing sprints | Author credit: Kanban University, The Official Guide to the Kanban Method (2022), based on David J. Anderson's Kanban (2010); Agile Marketing Manifesto (2021), in the exact form of the credit line prescribed in the Master's §2S | Skill version: v0.1.7 (first compiled skill for this line; no prior skill exists) | Master: kanban-agile-marketing Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template) | Built under the prevention pack (F rules, section F plain layer cure rules, section G shape gate S1 to S5, F4 amendment).
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the operating design of one marketing service's flow of work specified at F3. The Master limits the framework to how work flows; it decides no strategy, audience, offer, message, price or spending. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as counting, agreement and review steps. There is no other addition layer in this skill. The word sprint in this skill names only a fixed short review cycle a team may choose as policy; the framework itself is a continuous flow method and prescribes no sprint.
 
@@ -33,14 +35,14 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **Kanban / Agile Marketing Sprints** (`kanban-agile-marketing`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Design how marketing work flows: a board, limits on work in progress and regular reviews, after the Official Guide to the Kanban Method. Use when a team starts many things and...):
+Before producing any final recommendation, diagnosis, or commitment with **Kanban / Agile Marketing Sprints** (`kanban-method`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Design how marketing work flows: a board, limits on work in progress and regular reviews, after the Official Guide to the Kanban Method. Use when a team starts many things and...):
 
 1. **Current org structure, roles, and workload baseline**: Verified headcount, role charters, decision-rights map, and time-allocation audit across internal staff and external partners (dated within 90 days).
 2. **Skill-maturity and capability-gap diagnosis**: Dated team self-assessments, manager evaluations, or work-sample audits showing concrete skill gaps (dated within 6 months).
 3. **Business strategy and marketing-mandate alignment**: Confirmed 12-month commercial priorities, executive expectations, and budget/hiring constraints (current fiscal year).
 4. **Existing workflow, tooling, and governance inventory**: Current approval paths, external-partner contracts, and policy or compliance requirements (dated within 90 days).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (org/workload baseline audit, skill-gap work-sample assessment, and leadership mandate/budget confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
@@ -137,7 +139,7 @@ Internal tags ([A]/[C]/[I]/[P]/[Local]), element IDs, edge IDs, self check numbe
 
 ## F12 Custody
 
-Every change is a new version saved as a new Doc beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited. This is the first skill for kanban-agile-marketing; the candidate folder's empty research template is preserved in Drive untouched.
+Every change is a new version saved as a new Doc beside the old; a new version is never shorter than the version it replaces. The Master Index is not edited. This is the first skill for kanban-method; the candidate folder's empty research template is preserved in Drive untouched.
 
 ## Procedure (how the skill runs; Master §7 order, STATIK per Guide p11)
 
@@ -176,7 +178,7 @@ EL9 STATIK: the six step approach to designing the system, done with the people 
 
 ## Changelog
 
-- v0.1.0 (2026-12-20): first compiled skill for kanban-agile-marketing, built against Master v1.0 (settled 2026-12-20). F3 spliced programmatically from the Master's §2S block and verified by extraction comparison at Gate 1; F4 is SC1 to SC7 from Master §13.1, run and recorded with the build, never printed in outputs.
+- v0.1.0 (2026-12-20): first compiled skill for kanban-method, built against Master v1.0 (settled 2026-12-20). F3 spliced programmatically from the Master's §2S block and verified by extraction comparison at Gate 1; F4 is SC1 to SC7 from Master §13.1, run and recorded with the build, never printed in outputs.
 
 Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order. No other content is changed.
 ---
@@ -187,7 +189,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `kanban-agile-marketing` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `kanban-method` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 - **Run-on:** Keep drafting. Retry rendering and show the filled picture inline. Text alone leaves image delivery open.
 

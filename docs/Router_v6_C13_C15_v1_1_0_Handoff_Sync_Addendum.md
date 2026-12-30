@@ -58,7 +58,7 @@ These four changes come from the skills themselves (v1.1.0). They apply to every
 
 ## 3. Shared Stage 1 reuse (C14 and C15)
 
-Rows C14-02 and C15-01 already share `marketing-capability-maturity-assessment`. With v1.1.0, the handoff block's Next stage field states the reuse directly: if the main need is capability building or training, the maturity assessment reuses its maturity record as-is and hands it to C15 Stage 2 `capability-curriculum-design` (E13), which confirms reuse of the existing record. This closes the "shared Stage 1 note open in skills" item on the C15 row of Section 9.
+Rows C14-02 and C15-01 already share `marketing-team-maturity-assessment`. With v1.1.0, the handoff block's Next stage field states the reuse directly: if the main need is capability building or training, the maturity assessment reuses its maturity record as-is and hands it to C15 Stage 2 `marketing-training-curriculum-design` (E13), which confirms reuse of the existing record. This closes the "shared Stage 1 note open in skills" item on the C15 row of Section 9.
 
 ## 4. Status updates to Sections 9 and 10
 
@@ -66,7 +66,7 @@ Rows C14-02 and C15-01 already share `marketing-capability-maturity-assessment`.
 |---|---|---|---|
 | C13 | Polish items closed in skills v1.1.0 (PR #33) | Round 1 baseline (v1.0.0): 25.5 / 30. Round 2 prior result (v1.1.0 at `d44a41c9`): 28 / 30 | 7 skills at v1.1.0, on `main` |
 | C14 | Polish items closed in skills v1.1.0 (PR #33) | Round 1 baseline (v1.0.0): 26.0 / 30. Round 2 prior result (v1.1.0 at `d44a41c9`): 29 / 30 | 6 skills at v1.1.0, on `main` |
-| C15 | Shared Stage 1 note closed (Section 3 above); polish items closed in skills v1.1.0 (PR #33) | Round 1 baseline (v1.0.0): 24.5 / 30. Round 2 prior result (v1.1.0 at `d44a41c9`): 28 / 30 | 6 skills at v1.1.0 and `practice-exercise-and-feedback-kit` at v1.1.2, on `main` |
+| C15 | Shared Stage 1 note closed (Section 3 above); polish items closed in skills v1.1.0 (PR #33) | Round 1 baseline (v1.0.0): 24.5 / 30. Round 2 prior result (v1.1.0 at `d44a41c9`): 28 / 30 | 6 skills at v1.1.0 and `marketing-training-exercises-and-feedback` at v1.1.2, on `main` |
 
 The skill version references in Section 10 rows for C13, C14, and C15 ("all v1.0.0", "branch only") are superseded by this table. The table above records only the Round 1 and Round 2 scores; the Round 3b retest is recorded below: the v4 bar (at least 27 / 30, no dimension below 4 / 5, at least 3 dimensions at 5 / 5, primary action 試す) must be confirmed by a fresh V1 to V4 verification run on the v1.1.0 skills before these chains are marked PASS at that bar.
 
@@ -87,5 +87,5 @@ Run the chain verification protocol (Section 6) on C13, C14, and C15 against the
 
 | Skill | How it was applied | Result |
 |---|---|---|
-| `objective-first-rule-refactoring` | Each contract change in Section 2 states its objective before the rule, so a stage runner can judge edge cases from the outcome instead of the mechanic | PASS |
-| `plain-language-as-intelligence-test` | User needs in Section 1 are written in the marketer's own words; contract fields are explained in plain terms | PASS |
+| `skill-rule-revision-by-objective` | Each contract change in Section 2 states its objective before the rule, so a stage runner can judge edge cases from the outcome instead of the mechanic | PASS |
+| `plain-language-clarity-check` | User needs in Section 1 are written in the marketer's own words; contract fields are explained in plain terms | PASS |

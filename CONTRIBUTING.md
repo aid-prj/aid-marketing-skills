@@ -45,4 +45,12 @@ The same checks run automatically on every pull request.
 
 ## Quality bar
 
-`skills/skill-engineering-quality-bar/SKILL.md` explains the full bar and why each check matters.
+`skills/skill-release-checklist/SKILL.md` explains the full bar and why each check matters.
+
+## Keeping published URLs readable
+
+Use `skills-index.json` for discovery and check the current path with `python3 scripts/sync_skill_paths.py --lookup NAME_OR_CODE`. Work in the current folder under `skills/` or `evals/`. Keep prior names and identifiers searchable. Add each new canonical skill to the index with its own name in both name fields and a list of legacy IDs, empty when none exist.
+
+Stage new source files before running `python3 scripts/sync_skill_paths.py --write`. This updates the directory and the compatibility copies from the canonical sources, including relative assets and evaluation cases. Inspect and stage those changes too. Run `python3 scripts/sync_skill_paths.py` to check the copies. If a source has gone missing, the checker reports it and leaves the published copies in place.
+
+For a paired front-door update, merge the library first. For a rollback, restore the front door first and then the library. Keep both branches under review until separately approved.

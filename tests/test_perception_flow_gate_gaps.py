@@ -20,7 +20,7 @@ def load(name, path):
 
 
 pf = load("gate_gaps_perception_fixtures", ROOT / "tests" / "test_perception_flow_stimuli.py")
-gate = load("gate_gaps_dispatch", ROOT / "skills" / "dispatch-quality-gate" / "scripts" / "aid_dispatch_gate.py")
+gate = load("gate_gaps_dispatch", ROOT / "skills" / "delegation-and-release-quality-check" / "scripts" / "aid_dispatch_gate.py")
 
 
 class PerceptionFlowGateGapsTest(unittest.TestCase):
@@ -145,12 +145,12 @@ class PerceptionFlowGateGapsTest(unittest.TestCase):
             )
             return "\n".join(m for _, m in rep.missing)
 
-        for sheet in ("perception-flow", "brand-holotype"):
+        for sheet in ("perception-flow-model", "brand-holotype-model"):
             with self.subTest(sheet=sheet):
                 self.assertEqual(brief_errors({"type": "brief", "public_facing": False, "foundation_sheet": sheet}), "")
         for deliverable in (
             {"type": "article", "public_facing": True},
-            {"type": "article", "public_facing": False, "foundation_sheet": "perception-flow"},
+            {"type": "article", "public_facing": False, "foundation_sheet": "perception-flow-model"},
             {"type": "brief", "public_facing": False},
         ):
             with self.subTest(deliverable=deliverable):

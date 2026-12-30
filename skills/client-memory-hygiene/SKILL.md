@@ -1,7 +1,8 @@
 ---
-name: client-memory-hygiene
-version: "0.1.0"
+name: client-records-review
 legacy_id: SK-B36
+aliases: ["client-memory-hygiene"]
+version: "0.1.0"
 description: "Check what is remembered about a client for source, age, contradictions and sensitive details before using it again. Use when returning to a client after a while or passing notes on."
 ---
 

@@ -1,5 +1,5 @@
 {
-  "skill": "perception-flow-three-stage-verification",
+  "skill": "perception-flow-model-three-stage-verification",
   "judged_by_model": false,
   "cases": {
     "golden-post-launch-mechanism-vs-intervention": {

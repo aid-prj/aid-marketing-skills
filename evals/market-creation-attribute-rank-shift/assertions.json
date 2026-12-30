@@ -1,5 +1,5 @@
 {
-  "skill": "market-creation-attribute-rank-shift",
+  "skill": "attribute-rank-conversion",
   "judged_by_model": false,
   "cases": {
     "golden-mature-category-rank-shift": {

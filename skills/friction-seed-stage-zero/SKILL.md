@@ -1,7 +1,8 @@
 ---
-name: friction-seed-stage-zero
+name: content-ideas-from-customer-problems
+aliases: ["friction-seed-stage-zero"]
 version: "1.0.2"
-description: "Starts content from a real-world friction, not from a bare topic. Use before outlining an article, slide deck, social post, thread, or carousel. Records the source, bans the consensus take, and tests the thesis against a strong counter-argument. Passes the record to insight-first-content-gate. Holds if the friction source is missing or invented."
+description: "Starts content from a real-world friction, not from a bare topic. Use before outlining an article, slide deck, social post, thread, or carousel. Records the source, bans the consensus take, and tests the thesis against a strong counter-argument. Passes the record to content-insight-check. Holds if the friction source is missing or invented."
 ---
 
 # Friction Seed Stage Zero
@@ -15,12 +16,12 @@ description: "Starts content from a real-world friction, not from a bare topic. 
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 **In this skill:** look for a real, dated friction first. If you find none, take the most likely one, list it as assumed, and write the piece without claiming it happened.
 
 ## Required Evidence Inputs
-Before any record is produced, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-research-readiness-gate`):
+Before any record is produced, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-evidence-check`):
 1. **Content Request (required):** the request as received, with its source and date, including any topic or framework name it names. If missing, stop.
 2. **Format (required):** the intended format: long-form article, slide deck, short social post or thread, carousel, or another named format. If missing, stop.
 3. **Target Reader (required):** who the piece is for, their role and situation, and what they already believe about the subject. If missing, stop, because the Consensus Take is judged from the reader's side.
@@ -32,13 +33,13 @@ Before any record is produced, verify that all required inputs are supplied, spe
 9. **Owner for confirmation (required):** the role authorized to confirm the friction source, accept or reject the surviving thesis, and decide what happens on HOLD.
 10. **Project Overlay Rules (optional):** any project-specific configuration supplied by the requester, used only as input and never written into this skill.
 
-Run `decision-research-readiness-gate` on these inputs. If input 1, 2, 3, 4, 5, 7, or 9 is missing or unconfirmed, stop immediately and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. If the friction source cannot be tied to a dated item in Outside Reality Sources or the Evidence Store, return `HOLD: Research Required` for `friction_source`. Never invent a friction, a source, a test result, a counter-argument attributed to a real person, or an owner decision.
+Run `decision-evidence-check` on these inputs. If input 1, 2, 3, 4, 5, 7, or 9 is missing or unconfirmed, stop immediately and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. If the friction source cannot be tied to a dated item in Outside Reality Sources or the Evidence Store, return `HOLD: Research Required` for `friction_source`. Never invent a friction, a source, a test result, a counter-argument attributed to a real person, or an owner decision.
 
 ## F3 MANDATORY OUTPUT RULES
 BEGIN OUTPUT SPEC
 
 ### Stage 0a: Evidence gate
-Run `decision-research-readiness-gate` on the Required Evidence Inputs. On a missing or unconfirmed required input, output `HOLD: Research Required` with each gap named, as specified in Required Evidence Inputs.
+Run `decision-evidence-check` on the Required Evidence Inputs. On a missing or unconfirmed required input, output `HOLD: Research Required` with each gap named, as specified in Required Evidence Inputs.
 
 ### Stage 0b: Apply the four principles
 Each principle states Objective, Why It Matters, Guiding Principle, and Example Implementation.
@@ -81,7 +82,7 @@ Content Request: <request as received, source, date>
 Format: <long-form article / slide deck / short social post or thread / carousel / other>
 Target Reader: <role, situation, current belief>
 Deliverable Objective / Target CTA: <outcome and next concrete action>
-Evidence gate: decision-research-readiness-gate = GO | HOLD: Research Required
+Evidence gate: decision-evidence-check = GO | HOLD: Research Required
 
 ## 0. Topic Check
 Request is a bare topic or framework name? yes / no | Search area used: <topic>
@@ -104,7 +105,7 @@ Request is a bare topic or framework name? yes / no | Search area used: <topic>
 END OUTPUT SPEC
 
 ## Procedure
-1. Collect the Required Evidence Inputs and run `decision-research-readiness-gate`. Stop on any missing input required to start.
+1. Collect the Required Evidence Inputs and run `decision-evidence-check`. Stop on any missing input required to start.
 2. Principle 1: check whether the request is a bare topic or framework name, and treat it as a search area only.
 3. Principle 2: mine and record the Friction Seed with its dated outside source.
 4. Principle 3: write and ban the Consensus Take.
@@ -114,7 +115,7 @@ END OUTPUT SPEC
 ## Handoff Contract
 ### Upstream Inputs
 - Requester: Content Request, Format, Target Reader, Deliverable Objective / Target CTA, Outside Reality Sources, Evidence Store, Senior Practitioner Profile, optional Brand Voice & House Style, Owner for confirmation, optional Project Overlay Rules.
-- `decision-research-readiness-gate`: GO or `HOLD: Research Required`.
+- `decision-evidence-check`: GO or `HOLD: Research Required`.
 - Trigger: before any outline, structure, draft, or visual plan of a content piece.
 
 ### Downstream Handoffs
@@ -122,8 +123,8 @@ END OUTPUT SPEC
 - Owner for confirmation: receives open questions and any HOLD with its missing source.
 
 ## Skills Executed
-- `decision-research-readiness-gate` v1.0.0: PASS
-- `publishing-qa` v0.1.7: PASS
+- `decision-evidence-check` v1.0.0: PASS
+- `pre-publication-check` v0.1.7: PASS
 
 ## Required reading (part of this skill)
 

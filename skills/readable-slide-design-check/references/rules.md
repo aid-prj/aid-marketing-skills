@@ -2,8 +2,8 @@
 > **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
 ## F1 Header block
-Skill: Readable Slide Design Check (PASS / FIX / HOLD Slide Acceptance Gate) | Slug: readable-slide-design-check | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28) | Scope: Paired `PASS` / `FIX` / `HOLD` acceptance gate downstream of `corporate-slide-deck-architecture-and-design` and standalone pre-release audit for any finished corporate slide deck (executive/ringi approval, strategy readout, B2B/B2C sales briefing, monthly KPI review, campaign plan, external partner pitch).
-Scope statement: this skill inspects finished slides (rendered pages, exported images/PDFs, or structured slide copy/layout drafts) and issues one deterministic verdict: `PASS`, `FIX`, or `HOLD`, accompanied by a Slide-by-Slide Defect Log. It is strictly model-agnostic and tool-agnostic: it evaluates finished slide logic and visual craft regardless of which presentation editor or AI workflow produced them. It enforces Logical Structure First, Visuals Second as a hard gate: visual craft checks never rubber-stamp a deck whose storyline has logical leaps, topic-only titles, or misleading charts. It does not rebuild the entire deck from scratch (structural rebuilds route back to `corporate-slide-deck-architecture-and-design`) and does not replace legal/compliance review. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
+Skill: Readable Slide Design Check (PASS / FIX / HOLD Slide Acceptance Gate) | Slug: slide-logic-and-readability-review | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28) | Scope: Paired `PASS` / `FIX` / `HOLD` acceptance gate downstream of `corporate-slide-deck-design` and standalone pre-release audit for any finished corporate slide deck (executive/ringi approval, strategy readout, B2B/B2C sales briefing, monthly KPI review, campaign plan, external partner pitch).
+Scope statement: this skill inspects finished slides (rendered pages, exported images/PDFs, or structured slide copy/layout drafts) and issues one deterministic verdict: `PASS`, `FIX`, or `HOLD`, accompanied by a Slide-by-Slide Defect Log. It is strictly model-agnostic and tool-agnostic: it evaluates finished slide logic and visual craft regardless of which presentation editor or AI workflow produced them. It enforces Logical Structure First, Visuals Second as a hard gate: visual craft checks never rubber-stamp a deck whose storyline has logical leaps, topic-only titles, or misleading charts. It does not rebuild the entire deck from scratch (structural rebuilds route back to `corporate-slide-deck-design`) and does not replace legal/compliance review. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 1. Did Gate A (Horizontal Storyline, Vertical Proof, Standalone Page) run BEFORE Gate B (6 Visual Principles)?
@@ -16,7 +16,7 @@ Scope statement: this skill inspects finished slides (rendered pages, exported i
 ## F5 Exclusions
 - Does NOT silently rewrite or fabricate missing business data to force a `PASS`.
 - Does NOT recommend specific slide software, design vendors, or AI models.
-- Does NOT replace full structural deck architecture (when `HOLD` is triggered by `構成やり直し`, route back to `corporate-slide-deck-architecture-and-design`).
+- Does NOT replace full structural deck architecture (when `HOLD` is triggered by `構成やり直し`, route back to `corporate-slide-deck-design`).
 - Does NOT replace legal, privacy, or compliance sign-off.
 
 ## F6 No additions rule
@@ -29,7 +29,7 @@ Scope statement: this skill inspects finished slides (rendered pages, exported i
 
 ## F8 Reader layers
 - **Plain layer (default user view)**: clear Japanese Verdict Banner, Gate A/B summary table, and actionable Slide-by-Slide Defect Log with Keep and Remove/Change columns.
-- **Technical / Governance layer (optional footer)**: audit metadata and handoff status back to `corporate-slide-deck-architecture-and-design`, shown only when requested.
+- **Technical / Governance layer (optional footer)**: audit metadata and handoff status back to `corporate-slide-deck-design`, shown only when requested.
 
 ## F9 Internal self-check gate
 - Confirm F4 items 1-6 all pass before emitting the verdict. Never downgrade a Class A blocker from `HOLD` to `FIX` or `PASS`.
@@ -44,7 +44,7 @@ Scope statement: this skill inspects finished slides (rendered pages, exported i
 - Never expose internal self-check notes, raw framework IDs, or personal/client/vendor names in user-facing output.
 
 ## F12 Custody
-- Owned and maintained by the library under the corporate marketing execution skill suite. Serves as the mandatory deterministic visual/readability acceptance gate paired with `corporate-slide-deck-architecture-and-design` and `slide-quality-review-simulator-ja` (order: `corporate-slide-deck-architecture-and-design` -> `slide-quality-review-simulator-ja` -> `readable-slide-design-check`).
+- Owned and maintained by the library under the corporate marketing execution skill suite. Serves as the mandatory deterministic visual/readability acceptance gate paired with `corporate-slide-deck-design` and `executive-slide-review-ja` (order: `corporate-slide-deck-design` -> `executive-slide-review-ja` -> `slide-logic-and-readability-review`).
 
 ## Elements
 - Reading Mode Confirmation / Provisional Mode Tag

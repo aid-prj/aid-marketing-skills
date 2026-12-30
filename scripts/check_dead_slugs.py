@@ -14,9 +14,11 @@ import re
 import sys
 from pathlib import Path
 
+from skill_catalog import compatibility_names, historical_file, historical_section, searchable_lines
+
 VERSION = "1.0.0"
 
-SLUG_TOKEN = re.compile(r"(?<![A-Za-z0-9_./-])([a-z][a-z0-9]*(?:-[a-z0-9]+)+)(?![A-Za-z0-9_-])")
+SLUG_TOKEN = re.compile(r"(?<![A-Za-z0-9_./-])([a-z0-9]+(?:-[a-z0-9]+)+)(?![A-Za-z0-9_-])")
 BACKTICK = re.compile(r"`([^`\n]+)`")
 SKILL_PATH = re.compile(r"skills/([a-z0-9][a-z0-9-]*)")
 
@@ -33,11 +35,13 @@ NON_SKILL_TOKENS = {
     "cep-map-lock", "evidence-and-customer-bank", "pricing-and-economics-lock", "kpi-and-decision-journal",
 }
 
-def skill_dirs(root: Path) -> set[str]:
+def skill_dirs(root: Path, aliases=None) -> set[str]:
     d = root / "skills"
     if not d.is_dir():
         raise FileNotFoundError(f"skills directory not found: {d}")
-    return {p.name for p in d.iterdir() if (p / "SKILL.md").is_file()}
+    if aliases is None:
+        aliases = compatibility_names(root)
+    return {p.name for p in d.iterdir() if p.name not in aliases and (p / "SKILL.md").is_file()}
 
 
 KNOWN_DEAD_SLUG_REPLACEMENTS = {
@@ -45,9 +49,9 @@ KNOWN_DEAD_SLUG_REPLACEMENTS = {
     # live slugs used by router v6 Chains 13 to 15 (also the replacements in open PR #36).
     "vision-and-purpose-architecture": "brand-purpose-and-vision-design",
     "inner-outer-brand-alignment-check": "internal-brand-alignment-diagnosis",
-    "marketing-organization-blueprint": "marketing-organization-operating-model-design",
-    "brand-management-system-design": "brand-management-role-and-process-design",
-    "team-practice-and-coaching-plan": "practice-exercise-and-feedback-kit",
+    "marketing-organization-blueprint": "marketing-team-operating-model-design",
+    "brand-management-system-design": "brand-management-roles-and-annual-plan",
+    "team-practice-and-coaching-plan": "marketing-training-exercises-and-feedback",
 }
 
 
@@ -66,18 +70,25 @@ def closest(slug: str, pool: set[str]) -> str:
     return scored[0][1] if scored and scored[0][0] >= 0.3 else "none"
 
 
-def check_document(root, path, known):
+def check_document(root, path, known, aliases=None):
+    aliases = aliases or {}
+    relative = path.relative_to(root).as_posix() if path.is_relative_to(root) else str(path)
+    historical = historical_file(relative)
     lines = path.read_text(encoding="utf-8").splitlines()
+    searchable = searchable_lines(lines) if path.name == "SKILL.md" else set()
     findings = []
     refs = 0
     candidates_cache = {}
-    ordered = sorted(known)
+    ordered = sorted(known | aliases.keys())
     for n, line in enumerate(lines, 1):
+        if n in searchable:
+            continue
+        historical = historical_section(relative, line, historical)
         seen = set()
         candidates = []
         for m in BACKTICK.finditer(line):
             t = m.group(1).strip()
-            if re.fullmatch(r"[a-z][a-z0-9]*(?:-[a-z0-9]+)+", t) and t not in NON_SKILL_TOKENS:
+            if (t in aliases or t in known or re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)+", t)) and t not in NON_SKILL_TOKENS:
                 seen.add(t)
                 candidates.append((t, "backticked"))
         for m in SKILL_PATH.finditer(line):
@@ -89,7 +100,7 @@ def check_document(root, path, known):
             t = m.group(1)
             if t in seen or t in NON_SKILL_TOKENS:
                 continue
-            if t in known:
+            if t in known or t in aliases:
                 seen.add(t)
                 candidates.append((t, "bare-known"))
             elif len(t.split("-")) >= 3:
@@ -100,14 +111,14 @@ def check_document(root, path, known):
                     candidates.append((t, "bare-near-miss"))
         for slug, how in candidates:
             refs += 1
-            if slug not in known:
+            if slug not in known and not (historical and slug in aliases):
                 findings.append({
                     "code": "DEAD_SLUG",
                     "file": str(path.relative_to(root)) if path.is_relative_to(root) else str(path),
                     "line": n,
                     "slug": slug,
                     "kind": how,
-                    "closest": closest(slug, known),
+                    "closest": aliases.get(slug) or closest(slug, known),
                 })
     return refs, findings
 
@@ -137,11 +148,15 @@ def main(argv=None):
     a = ap.parse_args(argv)
     root = a.root.resolve()
     try:
-        known = skill_dirs(root)
+        aliases = compatibility_names(root)
+        known = skill_dirs(root, aliases)
         routers = sorted((root / "docs").glob("Marketer_Problem_Spectrum_Chain_Router_v*.md"))
         if not routers:
             raise FileNotFoundError("no router documents found in docs/")
-        triage = root / "skills" / "front-door-triage" / "SKILL.md"
+        triage_name = aliases.get("front-door-triage", "marketing-problem-triage")
+        if not aliases and triage_name not in known:
+            triage_name = "front-door-triage"  # Repositories predating the index.
+        triage = root / "skills" / triage_name / "SKILL.md"
         docs = routers + [triage]
         for p in a.doc or []:
             docs.append(p if p.is_absolute() else root / p)
@@ -150,7 +165,7 @@ def main(argv=None):
             chains.append(p if p.is_absolute() else root / p)
         refs, findings = 0, []
         for p in docs:
-            n, f = check_document(root, p, known)
+            n, f = check_document(root, p, known, aliases)
             refs += n
             findings.extend(f)
         for p in chains:

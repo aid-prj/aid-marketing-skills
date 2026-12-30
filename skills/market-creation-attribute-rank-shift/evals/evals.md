@@ -1,4 +1,4 @@
-# Evals: market-creation-attribute-rank-shift
+# Evals: attribute-rank-conversion
 
 | ID | Case | Prompt Summary | Pass Criteria |
 | --- | --- | --- | --- |

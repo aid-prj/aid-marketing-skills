@@ -2,7 +2,7 @@
 > **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
 ## F1 Header block
-Skill slug: root-cause-before-action | Skill: Root Cause Before Action | Skill version: v1.0.2 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, tool/model-agnostic) | Scope: the first response to any flagged flaw, rejected output, failed quality gate, or impulse to add a new rule or skill, in any domain.
+Skill slug: deliverable-root-cause-analysis | Skill: Root Cause Before Action | Skill version: v1.0.2 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, tool/model-agnostic) | Scope: the first response to any flagged flaw, rejected output, failed quality gate, or impulse to add a new rule or skill, in any domain.
 Trigger: whenever a person points out a quality flaw, design weakness, or unexpected choice in a deliverable; whenever a quality gate fails or an output feels generic, thin, or off its intended voice; and whenever an agent feels the impulse to write a new rule or new skill to prevent a repeat. Apply this skill before any patch, new rule, or new skill proposal is written.
 Scope statement: this skill produces only the Root Cause Triage Record at F3. It solves one problem: when a flaw is flagged, agents tend to patch the visible output or add a new rule immediately, without checking whether the system already had the right skill and whether it was used. The result is surface fixes that do not last, and duplicate rules that drift from the originals. A brief diagnostic pause that inspects the actual files and classifies the failure sends each flaw to the remedy that fixes its cause. This skill is the triage entry step. It does not itself rewrite skills, wire chains, correct upstream objectives, or verify rebuilt outputs; it names the bucket and routes to the remedy, and systemic upgrades continue in the feedback-to-system loop. Every project, brand, or domain specific enters only through explicit generic input slots: Flaw Signal, Affected Output, Deliverable Objective / Target CTA, Production Chain Map, Skill Library Inventory, Run Records, Owner for confirmation, and Project Overlay Rules.
 Companion processes: the pre-flight skill discovery process supplies the inventory and the execution manifest used as evidence; the delegation contract enforcement process supplies the handoff brief and returned provenance manifest when the work was delegated; the feedback-to-system loop receives the triage result and carries a systemic lesson through refactoring, layering, paving, cascade, and verification; the objective-first rule refactoring process shapes any new or revised skill the Missing Skill remedy calls for; the upstream-change dependency cascade process orders the downstream updates the Wrong Objective remedy calls for. This skill records their inputs and outputs but does not restate their rules.
@@ -12,7 +12,7 @@ QC gate table:
 
 | # | Check | Pass condition |
 |---|---|---|
-| 1 | Evidence gate | `decision-research-readiness-gate` run; Flaw Signal, Affected Output, Deliverable Objective / Target CTA, and Owner for confirmation supplied; otherwise `HOLD: Research Required` |
+| 1 | Evidence gate | `decision-evidence-check` run; Flaw Signal, Affected Output, Deliverable Objective / Target CTA, and Owner for confirmation supplied; otherwise `HOLD: Research Required` |
 | 2 | Pause before patching | Brief bounded diagnostic pause recorded; no edit, rule, or skill proposed before inspection |
 | 3 | File-level inspection | Output, brief or objective record, skill inventory, chain map, and run records inspected, with findings and evidence labels |
 | 4 | One primary bucket | Exactly one primary bucket chosen from Missing Skill, Unwired Skill, Skipped Skill, Wrong Objective, or marked `[UNKNOWN]` with an owner question |
@@ -61,7 +61,7 @@ Run the F4 table before delivery. Any failed check stops delivery until fixed. A
 No internal tags, internal IDs, gate language, builder commentary, or working labels in reader output, except the record field names, the four bucket names, and the `HOLD: Research Required` verdict.
 
 ## F12 Custody
-Owner: the maintainer of the shared skill library that holds this file. Maintained at skills/root-cause-before-action/SKILL.md. Layer 0 universal meta-process. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic. New version beside old, never shorter.
+Owner: the maintainer of the shared skill library that holds this file. Maintained at skills/deliverable-root-cause-analysis/SKILL.md. Layer 0 universal meta-process. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic. New version beside old, never shorter.
 
 ## Anti-Patterns
 - **Knee-jerk patching.** Editing the flagged output immediately. The output looks fixed once, and the cause produces the same flaw again. Pause and inspect first.

@@ -1,6 +1,7 @@
 ---
-name: corporate-slide-deck-architecture-and-design
+name: corporate-slide-deck-design
 legacy_id: SK-SD-001
+aliases: ["corporate-slide-deck-architecture-and-design"]
 version: "1.1.3"
 description: "Plans and designs corporate marketing slide decks with logic before visuals: storyline, action titles, conclusion lines on data pages, executive summary first, proof per slide, and layout chosen by logic. Outputs a slide-by-slide packet in Japanese Markdown. Use when planning or reviewing the structure of a corporate slide deck."
 ---
@@ -16,13 +17,13 @@ description: "Plans and designs corporate marketing slide decks with logic befor
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Objective and Test (STAC)
 
 - **Specific:** Architect a corporate marketing slide deck from decision logic before visuals (intake, 3 pre-design decisions, 5 premises, plain-text skeleton, horizontal storyline, vertical MECE proof, and logic-driven layouts) in a copy-pasteable Japanese Markdown Execution Packet.
 - **Testable:** Output passes when (1) Slide 1..Sn action titles chain causally with `だから` / `なぜなら`, (2) executive summary and overall map appear first, (3) every price/comparison/schedule page has a standalone conclusion line, (4) an Assumption Ledger records every provisional value, and (5) missing approver/decision/evidence context either enters explicit Provisional Estimate Mode or holds on ambiguous objectives.
-- **Achievable:** Complete single-pass structural packet ready for downstream `readable-slide-design-check`.
+- **Achievable:** Complete single-pass structural packet ready for downstream `slide-logic-and-readability-review`.
 - **Consistent:** Preserves every existing procedure step and all `references/` rules verbatim.
 
 ## Primary Frameworks
@@ -30,7 +31,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 1. **The Pyramid Principle & Action Titles** - Barbara Minto, *The Pyramid Principle: Logic in Writing and Thinking* (3rd ed.), Financial Times Prentice Hall, 2009. *Governs:* executive-summary-first ordering, horizontal storyline causality (`だから` / `なぜなら`), and MECE vertical proof per slide.
 2. **Data-Ink Ratio & Visual Integrity** - Edward R. Tufte, *The Visual Display of Quantitative Information* (2nd ed.), Graphics Press, 2001. *Governs:* eliminating decorative clutter and selecting layouts strictly from logical relationships.
 3. **Storytelling with Data** - Cole Nussbaumer Knaflic, *Storytelling with Data: A Data Visualization Guide for Business Professionals*, Wiley, 2015. *Governs:* standalone conclusion lines on data, pricing, comparison, and schedule slides.
-4. **When Not to Use:** Do not use to audit already-rendered visual defects (route to `readable-slide-design-check` and `slide-visual-qa-loop-ja`).
+4. **When Not to Use:** Do not use to audit already-rendered visual defects (route to `slide-logic-and-readability-review` and `slide-display-and-readability-check-ja`).
 
 ## Framework Operational Gates (Mandatory Before Release)
 
@@ -45,10 +46,10 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 4. **Run Horizontal Storyline Test**: verify Slide 1..Sn titles connect with `だから` / `なぜなら`, place executive summary + overall map first, and apply executive contrast/causality.
 5. **Run 10-Point Storyline-First Review**: classify every defect into `表現修正`, `論拠・要素不足`, or `構成やり直し` and resolve structural issues first.
 6. **Build Vertical Proof & Logic-Driven Layouts**: verify MECE proof per slide, assign Section 4 layouts, enforce standalone conclusion lines on price/comparison/schedule pages, and apply Section 3 mode-matched density + Section 5 visual guardrails.
-7. **Emit Execution Packet & Assumption Ledger**: output the copy-pasteable Japanese Markdown packet and route finished slides to `readable-slide-design-check`.
+7. **Emit Execution Packet & Assumption Ledger**: output the copy-pasteable Japanese Markdown packet and route finished slides to `slide-logic-and-readability-review`.
 
 ## Skills Executed
-- `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.
+- `pre-publication-check` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.
 
 ## Required reading (part of this skill)
 
@@ -61,9 +62,9 @@ The files below are part of this skill, not optional background. Read each one a
 ## Changelog
 
 ### v1.1.1 (2026-12-29)
-- Objective: a failed deck is handed to the current failure-handling rule. Updated the active failure handoff in references/rules.md to delete-and-rebuild-rule v1.0.1. Fix record: the handoff still named v1.0.0.
+- Objective: a failed deck is handed to the current failure-handling rule. Updated the active failure handoff in references/rules.md to deliverable-rework-and-rebuild v1.0.1. Fix record: the handoff still named v1.0.0.
 
 ### v1.1.0 (2026-12-29)
 - Operationalized Minto Pyramid (3-5 MECE + 100% action titles), Tufte Data-Ink (0 chartjunk, <= 1 visual/slide), and Knaflic Takeaway (100% standalone conclusion lines) gates with dedicated evals.
-- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Minto 2009; Tufte 2001; Knaflic 2015), and `evals/corporate-slide-deck-architecture-and-design/cases.yaml` + `assertions.json`.
+- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Minto 2009; Tufte 2001; Knaflic 2015), and `evals/corporate-slide-deck-design/cases.yaml` + `assertions.json`.
 - Preserved all existing Procedure steps and `references/` files verbatim. Retired rules: none.

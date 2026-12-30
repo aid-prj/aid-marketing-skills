@@ -1,6 +1,7 @@
 ---
-name: readable-slide-design-check
+name: slide-logic-and-readability-review
 legacy_id: SK-EX-READABLE-SLIDES
+aliases: ["readable-slide-design-check"]
 version: "1.1.2"
 description: "Checks finished corporate marketing slides and returns PASS, FIX, or HOLD. Use when reviewing a finished slide deck. Tests the storyline, the proof, and whether a page stands alone, then checks layout, charts, color, density, grouping, and Japanese text overflow."
 ---
@@ -16,7 +17,7 @@ description: "Checks finished corporate marketing slides and returns PASS, FIX, 
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Objective and Test (STAC)
 
@@ -30,7 +31,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 1. **Data-Ink Ratio & Chartjunk Elimination** - Edward R. Tufte, *The Visual Display of Quantitative Information* (2nd ed.), Graphics Press, 2001. *Governs:* Hard Gate B visual clarity, chart honesty, and removing non-data visual noise.
 2. **Cognitive Load Theory** - John Sweller, "Cognitive Load During Problem Solving: Effects on Learning", *Cognitive Science*, Vol. 12, No. 2, pp. 257-285, 1988. *Governs:* density caps, visual grouping, and preventing split-attention overload on corporate slides.
 3. **WCAG 2.1 Contrast & Legibility Standards** - W3C, *Web Content Accessibility Guidelines (WCAG) 2.1*, World Wide Web Consortium, 2018. *Governs:* readable text contrast and legibility checks across projected and read-ahead modes.
-4. **When Not to Use:** Do not use to author a deck from scratch (route to `corporate-slide-deck-architecture-and-design`).
+4. **When Not to Use:** Do not use to author a deck from scratch (route to `corporate-slide-deck-design`).
 
 ## Framework Operational Gates (Mandatory Before Release)
 
@@ -114,7 +115,7 @@ Issue exactly ONE top-level verdict:
 | **`PASS`** | Gate A (Horizontal + Vertical + Standalone) passes completely; all 6 Visual Principles pass with zero high-severity defects; zero chart dishonesty; all provisional figures tagged; Japanese wrapping and overflow clean. | Ready for executive/client delivery and final file export check (font embedding, link/pagination check). |
 | **`FIX`** | Core horizontal storyline and decision ask hold, but localized defects exist (1-2 weak headlines, missing "so what" column/callout, isolated bullet wall, >4 colors, minor density mismatch, Japanese wrap/overflow, or missing source note on non-critical slide). | Apply concrete Keep / Remove fixes from the Slide-by-Slide Defect Log and re-verify fixed pages. |
 | **`論理合格・描画後確認待ち`** (`LOGIC PASS - VISUAL CHECK PENDING`, English key in optional footer only) | Markdown-only packet audit: Gate A passes completely, every Gate B principle observable in Markdown passes, and no `FIX` or `HOLD` trigger is present, but one or more rendered-only checks cannot be observed. | Deliver the Markdown packet with the pending visual checks listed, then re-run this gate on the rendered slides before distribution. Never report `PASS` while any rendered-only check is still `描画後確認`. |
-| **`HOLD`** | Horizontal storyline fails (logical leaps, missing decision ask, widespread topic-only titles), severe vertical proof breakdown, misleading/truncated chart axes, callout contradicts data, or unverified/fabricated numbers presented as confirmed facts. | Stop visual polish immediately. Route structural defects back to `corporate-slide-deck-architecture-and-design` or verify data before re-submitting. |
+| **`HOLD`** | Horizontal storyline fails (logical leaps, missing decision ask, widespread topic-only titles), severe vertical proof breakdown, misleading/truncated chart axes, callout contradicts data, or unverified/fabricated numbers presented as confirmed facts. | Stop visual polish immediately. Route structural defects back to `corporate-slide-deck-design` or verify data before re-submitting. |
 
 **Markdown packet audit (`描画後確認` status)**: when the audited input is a Markdown Execution Packet or structured slide copy/layout draft rather than rendered slides, Gate B principles that need rendering (Principle 4 colors, Principle 5 density/font size, Principle 6 wrapping/overflow) are marked `描画後確認` wherever they cannot be observed. Checks that are observable in the Markdown specification (for example a stated color count above 4, or a stated font size below the Reading Mode floor) are still judged normally. If Gate A passes, every observable Gate B principle passes, and no `FIX` or `HOLD` trigger exists, the top-level verdict is `論理合格・描画後確認待ち` (`LOGIC PASS - VISUAL CHECK PENDING`) instead of `PASS`. If an observable defect triggers `FIX` or `HOLD`, that verdict takes precedence and the unobservable checks are still listed as `描画後確認`.
 
@@ -147,7 +148,7 @@ Every audit output MUST contain:
 5. **Emit Defect Log & Finishing Check**: output the ordered Japanese Markdown Verdict Banner, Gate summaries, Slide-by-Slide Defect Log (4-bucket classification with Keep and Remove/Change), and finishing export check.
 
 ## Skills Executed
-- `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.
+- `pre-publication-check` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.
 
 ## Required reading (part of this skill)
 
@@ -161,5 +162,5 @@ The files below are part of this skill, not optional background. Read each one a
 
 ### v1.1.0 (2026-12-29)
 - Operationalized Tufte Data-Ink, Sweller Cognitive Load (<= 4 groups, <= 5 bullets), and W3C WCAG 2.1 AA Contrast (>= 4.5:1 / >= 3.0:1) gates with dedicated evals.
-- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Tufte 2001; Sweller 1988; W3C WCAG 2.1 2018), and `evals/readable-slide-design-check/cases.yaml` + `assertions.json`.
+- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Tufte 2001; Sweller 1988; W3C WCAG 2.1 2018), and `evals/slide-logic-and-readability-review/cases.yaml` + `assertions.json`.
 - Preserved all existing F3 rules, Dual-Layer Display Rule, and `references/` files verbatim. Retired rules: none.

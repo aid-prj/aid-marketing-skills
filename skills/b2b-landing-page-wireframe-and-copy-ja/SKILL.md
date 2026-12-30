@@ -18,13 +18,13 @@ Check each implied claim in copy and buttons on every draft. Verify who can do o
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 Apply this scope throughout F1–F12, scoring, self-checks and handoff. Use the actual audience. Only a verified starter offer activates the starter, trial, AI comparison and blank template rules. Otherwise use Field 3 and dimension 3 for the real next step, usability and confidentiality. Require dated proof for both sides of the relevant comparison. Hold unsupported actions. Verify timing, signup, tool compatibility and materials separately before writing them. Keep every safety and proof check.
 
 ## F1 Header block
 Skill: B2B Landing Page Wireframe and Copy (Japanese Owned Hubs) | Canonical slug: b2b-landing-page-wireframe-and-copy-ja | Author credit: Library maintainers | Skill version: v1.0.3 (2026-12-29) | Scope: structural wireframe, section order, above-the-fold value proposition, single-CTA hierarchy, copy-paste starter block, side-by-side proof card copy, and reusable next-time template for Japanese B2B landing pages and Start Here hub pages.
-Scope statement: this skill produces only the seven-field Landing Page Wireframe and Copy Specification defined at F3. It builds the structural skeleton and Japanese copy BEFORE visual styling and CRO/design QA (`landing-page-cro-and-design-qa-ja`), ensuring a skeptical Japanese corporate marketer understands what the page offers within 5 seconds, faces zero choice paralysis, can copy-paste a safe starter workflow in under 30 seconds, sees verifiable side-by-side proof, and leaves with a blank reusable template for a different task next week. Strictly model-agnostic, platform-agnostic, and tool-agnostic. Never fabricates testimonials, client logos, or performance numbers.
+Scope statement: this skill produces only the seven-field Landing Page Wireframe and Copy Specification defined at F3. It builds the structural skeleton and Japanese copy BEFORE visual styling and CRO/design QA (`landing-page-conversion-and-design-review-ja`), ensuring a skeptical Japanese corporate marketer understands what the page offers within 5 seconds, faces zero choice paralysis, can copy-paste a safe starter workflow in under 30 seconds, sees verifiable side-by-side proof, and leaves with a blank reusable template for a different task next week. Strictly model-agnostic, platform-agnostic, and tool-agnostic. Never fabricates testimonials, client logos, or performance numbers.
 
 ## F2 Source pin and evidence discipline
 - Basis: [Local] the library Japanese B2B front-door wireframe and editorial copy standard (2026-12-28).
@@ -36,12 +36,12 @@ Scope statement: this skill produces only the seven-field Landing Page Wireframe
 Before producing any final recommendation, diagnosis, or commitment with **B2B Landing Page Wireframe and Copy (Japanese Owned Hubs)** (`b2b-landing-page-wireframe-and-copy-ja`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: the offer, message, and section-order decision for a B2B Start Here hub or landing page wireframe and Japanese copy pack, C17 Stage 1 wireframe and copy redesign):
 
 1. **Current page and conversion job `[BRIEF]`**: the current page in desktop and mobile views, the traffic source, the target persona, the offer, and the single conversion job, from the C17 Stage 0 entry facts (current page state, captured for this case).
-2. **Upstream diagnosis and page baseline**: the `landing-page-cro-and-design-qa-ja` diagnosis or baseline record for this page, plus page-level analytics and inquiry or signup numbers (last 30 to 90 days).
+2. **Upstream diagnosis and page baseline**: the `landing-page-conversion-and-design-review-ja` diagnosis or baseline record for this page, plus page-level analytics and inquiry or signup numbers (last 30 to 90 days).
 3. **Proof receipts for any claim on the page `[PROOF]`**: a verified side-by-side receipt or live output excerpt behind each proof claim, with its date (dated source; an undated receipt is treated as stale).
 4. **Buyer or visitor friction evidence**: inquiry transcripts, user-testing notes, or session observations showing where visitors hesitate or drop off (dated within 90 days).
 5. **Copy-paste starter workflow `[STARTER]`**: the verified starter workflow offered on the page, when the wireframe includes the starter block (current version for this case).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** clearance of the affected recommendation and output `HOLD: Research Required`. Continue supported draft sections in the same response. List the exact missing inputs and the concrete research checks to run first (current page capture in desktop and mobile views, upstream CRO diagnosis and analytics export, dated proof-receipt check, and visitor-friction or inquiry-log review). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
@@ -67,7 +67,7 @@ Required section sequence:
 3. **One-Click Copy-Paste Starter Block**: Immediately usable starter prompt/framework with a high-contrast copy box and explicit NDA anonymization callout (detailed in Field 3).
 4. **Side-by-Side Proof Receipt Card**: Plain input vs. structured workflow output comparison (detailed in Field 4), immediately followed by the reusable next-time template block (detailed in Field 3). The template block has no button of equal weight to the primary CTA.
 5. **Who Runs This & Editorial Trust Block**: Operator identity, evidence discipline, update cadence, and what this hub will NOT do (no hype, no vendor lock-in).
-6. **Closing Single-CTA & Consent-First Opt-In**: Restate the same primary action only. A consent-first opt-in, if present, stays a subordinate text link and hands off to `consent-first-lead-capture-and-onboarding-ja` without becoming a competing CTA.
+6. **Closing Single-CTA & Consent-First Opt-In**: Restate the same primary action only. A consent-first opt-in, if present, stays a subordinate text link and hands off to `lead-signup-and-welcome-emails-ja` without becoming a competing CTA.
 
 ### Field 3. High-Contrast Copy-Paste Starter Block (With NDA Note)
 Specify the exact wireframe and copy of the `< 30s` try-it-now block:
@@ -104,7 +104,7 @@ Define the exact two-column desktop / stacked-mobile comparison card:
 ### Field 5. Full Draft Japanese Copy Pack
 Provide clean, publication-ready Japanese draft copy for Hero H1, Subheadline, Primary CTA, Friction Reducer, evidence-based Problem bullets, Trust Block, and Closing CTA, obeying:
 - Natural Japanese corporate prose (zero translationese, zero hype exclamation chains, zero em dashes or horizontal bars).
-- Short scannable lines (`<= 42` full-width chars per visual line target when paired with `jp-owned-media-design-system`).
+- Short scannable lines (`<= 42` full-width chars per visual line target when paired with `owned-media-design-system-ja`).
 
 ### Field 6. Quality Rubric Score and Gate Verdict (>= 27/30 Bar)
 Score on 6 dimensions (1 to 5 each, total out of 30):
@@ -121,7 +121,7 @@ Gate rule:
 
 ### Field 7. Handoff and Skills Executed
 - Author credit: Library maintainers
-- Handoff targets: `jp-owned-media-design-system` (typography & color tokens), `responsive-theme-customization-and-a11y-ja` (CSS implementation & WCAG AA), `landing-page-cro-and-design-qa-ja` (7-layer CRO & design-taste QA), `web-page-ux-and-trust-simulator-ja` (4-persona trust simulation).
+- Handoff targets: `owned-media-design-system-ja` (typography & color tokens), `responsive-web-theme-and-accessibility-ja` (CSS implementation & WCAG AA), `landing-page-conversion-and-design-review-ja` (7-layer CRO & design-taste QA), `web-page-usability-and-trust-test-ja` (4-persona trust simulation).
 - Exact skills executed in this run.
 END OUTPUT SPEC
 
@@ -136,9 +136,9 @@ END OUTPUT SPEC
 - Verify zero personal names, zero vendor/model names, zero em dashes or horizontal bars.
 
 ## F5 Exclusions
-- Does not perform post-build visual CRO critique or screenshot sweep (covered by `landing-page-cro-and-design-qa-ja`).
-- Does not define CSS typography stacks or color hex systems (covered by `jp-owned-media-design-system`).
-- Does not run multi-persona pre-launch trust simulation (covered by `web-page-ux-and-trust-simulator-ja`).
+- Does not perform post-build visual CRO critique or screenshot sweep (covered by `landing-page-conversion-and-design-review-ja`).
+- Does not define CSS typography stacks or color hex systems (covered by `owned-media-design-system-ja`).
+- Does not run multi-persona pre-launch trust simulation (covered by `web-page-usability-and-trust-test-ja`).
 
 ## F6 No additions rule
 Output only the 7 fields in F3.
@@ -177,7 +177,7 @@ Owned by the library in `aid-prj/aid-marketing-skills/skills/b2b-landing-page-wi
 
 ## Skills Executed
 - `landing-page-section-blueprint` v1.0.0: PASS
-- `publishing-qa` v1.0.0: PASS
+- `pre-publication-check` v1.0.0: PASS
 
 ## Changelog
-- v1.0.2 (2026-12-29): Added `## Required Evidence Inputs` (current page and conversion job, upstream diagnosis and page baseline, dated proof receipts, visitor friction evidence, starter workflow) with the `decision-research-readiness-gate` pre-decision check and `HOLD: Research Required` hard stop, replacing provisional list X2 for the C17 Stage 1 wireframe and copy redesign.
+- v1.0.2 (2026-12-29): Added `## Required Evidence Inputs` (current page and conversion job, upstream diagnosis and page baseline, dated proof receipts, visitor friction evidence, starter workflow) with the `decision-evidence-check` pre-decision check and `HOLD: Research Required` hard stop, replacing provisional list X2 for the C17 Stage 1 wireframe and copy redesign.

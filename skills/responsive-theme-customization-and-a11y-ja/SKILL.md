@@ -1,7 +1,8 @@
 ---
-name: responsive-theme-customization-and-a11y-ja
+name: responsive-web-theme-and-accessibility-ja
+aliases: ["responsive-theme-customization-and-a11y-ja"]
 version: "1.0.2"
-description: "Customize any owned-media web theme with a minimal, upgrade-safe CSS override layer, mobile-first Japanese corporate reading layout for social referral traffic, WCAG 2.1 AA accessibility, and Core Web Vitals speed budgets. Avoids fragile theme forks and complements jp-owned-media-design-system. Includes a >= 27/30 theme and a11y QA gate. Strictly model-agnostic, platform-agnostic, and tool-agnostic. Use when adjusting an owned-media web theme for mobile, accessibility or speed."
+description: "Customize any owned-media web theme with a minimal, upgrade-safe CSS override layer, mobile-first Japanese corporate reading layout for social referral traffic, WCAG 2.1 AA accessibility, and Core Web Vitals speed budgets. Avoids fragile theme forks and complements owned-media-design-system-ja. Includes a >= 27/30 theme and a11y QA gate. Strictly model-agnostic, platform-agnostic, and tool-agnostic. Use when adjusting an owned-media web theme for mobile, accessibility or speed."
 ---
 
 # Responsive Theme Customization and Accessibility QA (Japanese Owned Media)
@@ -17,15 +18,15 @@ For visuals, follow the [theme rules](../../templates/theme.md). Show how colors
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Skill: Responsive Theme Customization and Accessibility QA (Japanese Owned Media) | Canonical slug: responsive-theme-customization-and-a11y-ja | Author credit: Library maintainers | Skill version: v1.0.2 (2026-12-28) | Scope: minimal maintainable CSS override architecture, mobile-first phone layout for social referral traffic, WCAG 2.1 AA accessibility verification, and Core Web Vitals performance budgets on any owned-media web theme.
-Scope statement: this skill produces only the seven-field Theme Customization and Accessibility Specification defined at F3. It translates design-system tokens (from `jp-owned-media-design-system`) into a small, upgrade-safe CSS override layer without fragile theme forks, verifies mobile ergonomics on `360px` to `430px` viewports, enforces WCAG 2.1 AA contrast and keyboard navigation, and locks Core Web Vitals budgets for Japanese web fonts and images. Strictly model-agnostic, platform-agnostic, and tool-agnostic. Never claims a Lighthouse or accessibility score passed without observed test output.
+Skill: Responsive Theme Customization and Accessibility QA (Japanese Owned Media) | Canonical slug: responsive-web-theme-and-accessibility-ja | Author credit: Library maintainers | Skill version: v1.0.2 (2026-12-28) | Scope: minimal maintainable CSS override architecture, mobile-first phone layout for social referral traffic, WCAG 2.1 AA accessibility verification, and Core Web Vitals performance budgets on any owned-media web theme.
+Scope statement: this skill produces only the seven-field Theme Customization and Accessibility Specification defined at F3. It translates design-system tokens (from `owned-media-design-system-ja`) into a small, upgrade-safe CSS override layer without fragile theme forks, verifies mobile ergonomics on `360px` to `430px` viewports, enforces WCAG 2.1 AA contrast and keyboard navigation, and locks Core Web Vitals budgets for Japanese web fonts and images. Strictly model-agnostic, platform-agnostic, and tool-agnostic. Never claims a Lighthouse or accessibility score passed without observed test output.
 
 ## F2 Source pin and evidence discipline
 - Basis: [Local] the library Japanese owned-media maintainability, accessibility, and performance standard (2026-12-28); WCAG 2.1 Level AA; Core Web Vitals thresholds (`LCP <= 2.5s`, `CLS <= 0.1`, `INP <= 200ms`).
-- Evidence labels: [THEME] inspected base theme CSS/HTML structure; [TOKENS] supplied typography/color tokens from `jp-owned-media-design-system`; [TEST] observed viewport, contrast, keyboard, or performance measurement; [MISSING] unverified measurement (triggers HOLD).
+- Evidence labels: [THEME] inspected base theme CSS/HTML structure; [TOKENS] supplied typography/color tokens from `owned-media-design-system-ja`; [TEST] observed viewport, contrast, keyboard, or performance measurement; [MISSING] unverified measurement (triggers HOLD).
 - Absent evidence is written "not supplied" (材料なし). Never fabricate Lighthouse scores or contrast ratios.
 
 ## F3 MANDATORY OUTPUT RULES
@@ -98,7 +99,7 @@ Gate rule:
 
 ### Field 7. Handoff and Skills Executed
 - Author credit: Library maintainers
-- Handoff targets: `landing-page-cro-and-design-qa-ja` (CRO and design-taste sweep), `web-page-ux-and-trust-simulator-ja` (desktop + mobile 4-persona trust simulation).
+- Handoff targets: `landing-page-conversion-and-design-review-ja` (CRO and design-taste sweep), `web-page-usability-and-trust-test-ja` (desktop + mobile 4-persona trust simulation).
 - Exact skills executed in this run.
 END OUTPUT SPEC
 
@@ -111,7 +112,7 @@ END OUTPUT SPEC
 - Verify zero personal names, zero AI model/vendor names, zero em dashes or horizontal bars.
 
 ## F5 Exclusions
-- Does not define the master typography scale or brand ink palette from scratch (consumes `jp-owned-media-design-system`).
+- Does not define the master typography scale or brand ink palette from scratch (consumes `owned-media-design-system-ja`).
 - Does not write landing-page persuasive copy (covered by `b2b-landing-page-wireframe-and-copy-ja`).
 
 ## F6 No additions rule
@@ -138,12 +139,12 @@ Never issue PASS when `[TEST]` evidence for contrast, mobile overflow, or `<html
 Never print internal build notes, personal names, vendor/model names, or unverified performance claims.
 
 ## F12 Custody
-Owned by the library in `aid-prj/aid-marketing-skills/skills/responsive-theme-customization-and-a11y-ja/SKILL.md`. Maintained as a platform-agnostic, model-agnostic v1.0.0 standard.
+Owned by the library in `aid-prj/aid-marketing-skills/skills/responsive-web-theme-and-accessibility-ja/SKILL.md`. Maintained as a platform-agnostic, model-agnostic v1.0.0 standard.
 
 ## Procedure
 1. Read `[THEME]`, `[TOKENS]`, and `[TEST]` inputs; mark unverified measurements `[MISSING]`.
 2. Lock Field 1 no-fork override boundary.
-3. Build Field 2 minimal CSS override inventory aligned with `jp-owned-media-design-system`.
+3. Build Field 2 minimal CSS override inventory aligned with `owned-media-design-system-ja`.
 4. Run Field 3 mobile-first checks (`360px`, `390px`, `430px`).
 5. Run Field 4 WCAG 2.1 AA 8-point audit.
 6. Lock Field 5 Core Web Vitals and CJK webfont performance budgets.
@@ -152,4 +153,4 @@ Owned by the library in `aid-prj/aid-marketing-skills/skills/responsive-theme-cu
 ## Skills Executed
 - `grid-systems` v1.0.0: PASS
 - `landing-page-section-blueprint` v1.0.0: PASS
-- `publishing-qa` v1.0.0: PASS
+- `pre-publication-check` v1.0.0: PASS

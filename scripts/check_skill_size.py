@@ -13,6 +13,8 @@ Usage:
 """
 import json, os, sys
 
+from skill_catalog import compatibility
+
 def main():
     args = sys.argv[1:]
     repo = "."
@@ -30,7 +32,14 @@ def main():
         baseline = os.path.join(repo, "scripts", "skill_size_baseline.json")
     sizes = {}
     sdir = os.path.join(repo, "skills")
+    try:
+        mirrors = compatibility(repo)
+    except (ValueError, OSError) as exc:
+        print(f"ERROR: {exc}", file=sys.stderr)
+        return 2
     for d in sorted(os.listdir(sdir)):
+        if d in mirrors:
+            continue
         p = os.path.join(sdir, d, "SKILL.md")
         if os.path.isfile(p):
             sizes[d] = os.path.getsize(p)

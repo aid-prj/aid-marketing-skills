@@ -1,4 +1,4 @@
-skill: x-single-posts-je
+skill: x-single-posts-ja-to-en
 skill_version: "0.2.0"
 cases:
   golden-japanese-source-to-english-x-post:

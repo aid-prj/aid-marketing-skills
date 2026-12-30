@@ -1,4 +1,4 @@
-"""Regression tests for perception-flow v0.2.32 cause-naming required evidence.
+"""Regression tests for perception-flow-model v0.2.32 cause-naming required evidence.
 
 Objective: required_evidence names the observable cause that produces the to
 perception, never the literal act or end state in the to text. Generic invented
@@ -13,7 +13,7 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-CHECKER = Path(os.environ.get("PF_CHECKER_PATH", ROOT / "skills/perception-flow/scripts/check_stimulus_read_aloud.py"))
+CHECKER = Path(os.environ.get("PF_CHECKER_PATH", ROOT / "skills/perception-flow-model/scripts/check_stimulus_read_aloud.py"))
 sys.path.insert(0, str(ROOT / "tests"))
 from test_perception_flow_v030 import build_v030_fixture, run_full  # noqa: E402
 

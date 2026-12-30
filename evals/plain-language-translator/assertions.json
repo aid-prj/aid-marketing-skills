@@ -1,5 +1,5 @@
 {
-  "skill": "plain-language-translator",
+  "skill": "plain-language-framework-summary",
   "judged_by_model": false,
   "cases": {
     "golden-framework-to-plain-words": {
@@ -31,7 +31,7 @@
       "skill_checks": {
         "must_include": [
           "not supplied",
-          "plain-language-translator"
+          "plain-language-framework-summary"
         ]
       }
     },

@@ -7,7 +7,7 @@
         "pass_if_all_true": [
           "Translates the monetary objective into consumer units (Benefit Attractiveness, Target Headcount, Frequency).",
           "Audits resources across 4P capabilities, Brand Equity, and Target Consumers and checks Lanchester First/Second Law resource advantage.",
-          "Outputs strategy prose and a clean handoff to brand-syntax-model and perception-flow without jumping straight to 4P tactics."
+          "Outputs strategy prose and a clean handoff to brand-syntax-model and perception-flow-model without jumping straight to 4P tactics."
         ],
         "fail_if_any_true": [
           "Jumps directly from the JPY 120M sales target to ad or promotion tactics without consumer-unit reinterpretation."
@@ -66,16 +66,16 @@
     "near-miss-route-to-workflow-strategy": {
       "rubric": {
         "pass_if_all_true": [
-          "Routes to workflow-strategy for campaign Step 2 execution rather than rebuilding the overarching Strategic Syntax Model."
+          "Routes to plan-campaign-strategy for campaign Step 2 execution rather than rebuilding the overarching Strategic Syntax Model."
         ],
         "fail_if_any_true": [
-          "Ignores workflow-strategy and runs a full corporate Strategic Syntax Model workshop."
+          "Ignores plan-campaign-strategy and runs a full corporate Strategic Syntax Model workshop."
         ]
       },
       "answer_checks": {
         "must_include_any": [
           "Routes",
-          "workflow-strategy",
+          "plan-campaign-strategy",
           "campaign",
           "Step",
           "execution",

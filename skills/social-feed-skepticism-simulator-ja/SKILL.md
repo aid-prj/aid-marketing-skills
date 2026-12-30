@@ -1,6 +1,7 @@
 ---
-name: social-feed-skepticism-simulator-ja
+name: social-post-skeptical-reader-test-ja
 legacy_id: SK-SS-001
+aliases: ["social-feed-skepticism-simulator-ja"]
 version: "1.1.2"
 description: "Strictly model-agnostic, tool-agnostic Japanese X and Threads adversarial feed-skepticism simulator. Stress-tests any Japanese X post, X thread, or Threads post through 4 simulated perspectives from the target audience (cynical X quote-tweeter, mobile thumb-scroller, credibility skeptic, and Threads-native conversational peer) using a 6-dimension 30-point rubric and a mandatory 'Would I Actually Try It?' trial-intent gate before publishing."
 ---
@@ -16,7 +17,7 @@ description: "Strictly model-agnostic, tool-agnostic Japanese X and Threads adve
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Objective and Test (STAC)
 
@@ -30,7 +31,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 1. **Persuasion Knowledge Model (Skeptical Feed Defense)** - Marian Friestad and Peter Wright, "The Persuasion Knowledge Model: How People Cope with Persuasion Attempts", *Journal of Consumer Research*, Vol. 21, No. 1, pp. 1-31, 1994. *Governs:* simulating how cynical X quote-tweeters and credibility skeptics spot thread-bro manipulation and AI-slop tells.
 2. **System 1 Mobile Thumb-Scroll Triage** - Daniel Kahneman, *Thinking, Fast and Slow*, Farrar, Straus and Giroux, 2011. *Governs:* the mobile thumb-scroller persona and immediate scroll-past friction detection.
 3. **Elaboration Likelihood Model (Central vs. Peripheral Cues)** - Richard E. Petty and John T. Cacioppo, *Communication and Persuasion: Central and Peripheral Routes to Attitude Change*, Springer-Verlag, 1986. *Governs:* flipping hesitant readers to `試す (Yes)` via concrete central-route proof rather than hollow hype.
-4. **When Not to Use:** Do not impersonate any living individual, do not replace legal/disclosure checks (`platform-disclosure-rules`), and never score an empty/unsupplied draft (issue `HOLD`).
+4. **When Not to Use:** Do not impersonate any living individual, do not replace legal/disclosure checks (`sponsored-post-disclosure-check`), and never score an empty/unsupplied draft (issue `HOLD`).
 
 ## Framework Operational Gates (Mandatory Before Release)
 
@@ -39,8 +40,8 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 3. **Petty & Cacioppo ELM Central-Route Proof Gate**: Verify whether trial-intent flips rely on central-route substance (concrete mechanism/receipt) rather than peripheral hype (emojis, bold claims). PASS: >= 1 concrete mechanism/receipt cited by personas voting `試す (Yes)`; FAIL: peripheral-only hype with 0 central proof -> verdict cannot be `合格`. Library operating threshold (not from Petty & Cacioppo): the >= 1 mechanism/receipt rule is a library evidence rule, not a count stated by Petty & Cacioppo.
 
 ## F1 Header block
-Skill: Social Feed Skepticism Simulator (日本語X・Threads 批判的タイムライン検証シミュレーター) | Slug: social-feed-skepticism-simulator-ja | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.1.2 (2026-12-28) | Scope: Mandatory pre-publish adversarial social-feed quality gate for every Japanese X post, X thread, and Threads post before scheduling or publishing.
-Scope statement: this skill simulates four readers from the brief’s audience scrolling X and Threads on mobile to expose scroll-past friction, cynical quote-post (引用リポスト) dunk vectors, AI-slop or thread-bro tells, platform tone mismatch, and weak trial intent before a post goes live. It is strictly model-agnostic and tool-agnostic: it works inside whatever AI runtime the marketer already uses and evaluates text drafts for X or Threads without coupling to any vendor tool. It issues one deterministic verdict (`合格` / `要修正` / `差し戻し`), a 6-dimension 30-point scorecard, exact simulated cynical quote-posts/replies, explicit per-persona `試す (Yes)` / `保留 (Maybe)` / `試さない (No)` trial-intent verdicts, and concrete rewrites that neutralize dunk vectors and flip hesitant readers to `試す`. It does not impersonate any living individual, does not publish or schedule posts, and does not replace legal/disclosure sign-off (`platform-disclosure-rules`) or final pre-publish verification (`publishing-qa`). The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
+Skill: Social Feed Skepticism Simulator (日本語X・Threads 批判的タイムライン検証シミュレーター) | Slug: social-post-skeptical-reader-test-ja | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.1.2 (2026-12-28) | Scope: Mandatory pre-publish adversarial social-feed quality gate for every Japanese X post, X thread, and Threads post before scheduling or publishing.
+Scope statement: this skill simulates four readers from the brief’s audience scrolling X and Threads on mobile to expose scroll-past friction, cynical quote-post (引用リポスト) dunk vectors, AI-slop or thread-bro tells, platform tone mismatch, and weak trial intent before a post goes live. It is strictly model-agnostic and tool-agnostic: it works inside whatever AI runtime the marketer already uses and evaluates text drafts for X or Threads without coupling to any vendor tool. It issues one deterministic verdict (`合格` / `要修正` / `差し戻し`), a 6-dimension 30-point scorecard, exact simulated cynical quote-posts/replies, explicit per-persona `試す (Yes)` / `保留 (Maybe)` / `試さない (No)` trial-intent verdicts, and concrete rewrites that neutralize dunk vectors and flip hesitant readers to `試す`. It does not impersonate any living individual, does not publish or schedule posts, and does not replace legal/disclosure sign-off (`sponsored-post-disclosure-check`) or final pre-publish verification (`pre-publication-check`). The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
 - Basis: [Local] Japanese Corporate Marketing X & Threads Adversarial Feed-Skepticism Rubric (2026-12-28), synthesized from recurring real-world Japanese marketing SNS failure modes (1.5-second mobile scroll-past, cynical quote-post roasting of unverified AI claims, thread-bro hype rejection, executive credibility risk on reposts, and X-to-Threads tone mismatch).
@@ -77,7 +78,7 @@ Every execution of this skill must output all 7 sections below in Japanese, in e
 6. **Prioritized Before -> After Fixes (優先修正：Before -> After)**
    - Rank the necessary rewrites that eliminate fatal dunk vectors, sharpen the 1.5-second hook, and lift trial intent to `試す`, with exact paste-ready Japanese replacement copy respecting platform character limits.
 7. **Credit Line (exact last line of framework output)**
-   - `出典・設計: the library (social-feed-skepticism-simulator-ja v1.0.0)`
+   - `出典・設計: the library (social-post-skeptical-reader-test-ja v1.0.0)`
 
 ### 6-Dimension, 30-Point Rubric (0-5 each)
 
@@ -109,7 +110,7 @@ Every execution of this skill must output all 7 sections below in Japanese, in e
 3. **Adversarial Quote-Tweet & Credibility Audit (S1 & S3):** Hunt for dunk vectors, unverified numbers, overclaims, AI-slop tells, and repost credibility risk.
 4. **Threads Conversational Fit Audit (S4):** Test warmth, natural spoken cadence, and reply pull.
 5. **Score F1-F6 & Enforce Primary Trial-Intent Gate:** Assign `0-5` per dimension, record `試す / 保留 / 試さない` per persona, and compute deterministic verdict.
-6. **Protect & Rewrite:** Lock `守る箇所`, author targeted Before -> After rewrites, and loop until `合格` before handing off to `publishing-qa`.
+6. **Protect & Rewrite:** Lock `守る箇所`, author targeted Before -> After rewrites, and loop until `合格` before handing off to `pre-publication-check`.
 
 ## Dual-Mode Terminal Output (Markdown Default + Optional Visual Summary)
 - **Text report:** provide the complete 7-section Japanese Markdown simulation report directly. Keep the framework picture and inline display check from the opening instructions. Where rendering is unavailable, record the unresolved step.
@@ -119,10 +120,10 @@ Every execution of this skill must output all 7 sections below in Japanese, in e
 
 ### v1.1.0 (2026-12-29)
 - Operationalized Friestad & Wright PKM Dunk-Vector, Kahneman System 1 Thumb-Scroll (<= 60 JA chars), and Petty & Cacioppo ELM Central-Route Proof gates; added Skills Executed to references/rules.md (0 release-gate errors).
-- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Friestad & Wright 1994; Kahneman 2011; Petty & Cacioppo 1986), and `evals/social-feed-skepticism-simulator-ja/cases.yaml` + `assertions.json`.
+- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Friestad & Wright 1994; Kahneman 2011; Petty & Cacioppo 1986), and `evals/social-post-skeptical-reader-test-ja/cases.yaml` + `assertions.json`.
 - Moved F4-F12 verbatim into `references/rules.md` to stay under the 20,000-byte `SKILL.md` budget while preserving 100% of every rule. Retired rules: none.
 
 - v1.0.0 (2026-12-28): Initial release of strictly model-agnostic, tool-agnostic Japanese X and Threads adversarial feed-skepticism simulator with 4 corporate marketer personas (S1-S4), 6-dimension 30-point rubric, mandatory `試す / 保留 / 試さない` trial-intent gate (`>= 27/30`, zero dimensions `< 4/5`, zero fatal dunk vectors, `>= 3/4` `試す` with zero `試さない`), and mandatory pre-publish wiring.
 
 ## Skills Executed
-- `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.
+- `pre-publication-check` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.

@@ -1,5 +1,7 @@
 ---
-name: means-end-laddering
+name: means-end-chain-laddering
+legacy_id: FW-TI-017
+aliases: ["means-end-laddering"]
 version: "0.1.7"
 description: "Trace from a product's features to what people value in life by asking why it matters, after Jonathan Gutman. Use with interviews, to find the deeper reason behind a preference."
 ---
@@ -15,10 +17,10 @@ description: "Trace from a product's features to what people value in life by as
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Canonical slug: means-end-laddering | Framework: Means-End Chain and Laddering | Author credit: Jonathan Gutman, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.7 | Master: means-end-laddering Master v1.1 (settled 2026-12-20, amended 2026-12-21) | Master template of record: Framework Study Master v1.4
+Canonical slug: means-end-chain-laddering | Framework: Means-End Chain and Laddering | Author credit: Jonathan Gutman, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.7 | Master: means-end-laddering Master v1.1 (settled 2026-12-20, amended 2026-12-21) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary, Jonathan Gutman, "A Means-End Chain Model Based on Consumer Categorization Processes", Journal of Marketing, Vol. 46, No. 2 (Spring 1982), pp. 60-72, pp. 60 to 65 read first hand. The laddering method detail and the five-level coding grid rest on the companion paper's held abstract plus two cross-checked published secondary guides and are marked SECONDARY in the Master; the full text of Reynolds and Gutman (1988) is not held, and no element of this skill presents secondary material as the authors' verbatim words.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a laddering study record for one named offer and one defined buyer group, specified at F3: the attributes respondents distinguish, their ladders in their own words, the coded elements, the counted links, the value map reading, and the judgment material for a positioning decision. It does not write advertising copy, does not decide product changes or prices, does not claim that a chain causes purchases, and never writes a chain that no respondent stated. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the interviews, coding checks, and link recounts the framework itself calls for. Master section 7.1 adds one library extension, the small-operation mode, marked [Local] there and in the Procedure below: it scales the respondent count to customers the decider can reach in ordinary business and keeps every check in this skill unchanged. There is no other addition layer in this skill.
 
@@ -27,14 +29,14 @@ Pin: Jonathan Gutman (1982), Journal of Marketing 46(2), pp. 60-72, JSTOR 320334
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **Means-End Chain and Laddering** (`means-end-laddering`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Trace from a product's features to what people value in life by asking why it matters, after Jonathan Gutman. Use with interviews, to find the deeper reason behind a preference):
+Before producing any final recommendation, diagnosis, or commitment with **Means-End Chain and Laddering** (`means-end-chain-laddering`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Trace from a product's features to what people value in life by asking why it matters, after Jonathan Gutman. Use with interviews, to find the deeper reason behind a preference):
 
 1. **Decision question and falsifiable hypotheses**: Documented strategic or product decision the research must inform, with explicit criteria for what evidence would change the decision (current cycle).
 2. **Verified participant recruitment criteria and sample frame**: Defined target-buyer screening rules, actual customer/non-customer lists, and minimum sample size (dated within 30 days).
 3. **Existing internal behavioral and feedback baseline**: Summary of prior interviews, support tickets, churn notes, or usage logs so new research tests real gaps rather than repeating known facts (dated within 6 months).
 4. **Research ethics, consent, and privacy compliance rules**: Confirmed participant consent wording, recording permissions, and data-handling rules (current policy).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (prior-feedback audit, decision-question and kill-criteria sign-off, and verified participant screening frame). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
@@ -109,7 +111,7 @@ Small-operation mode (Master section 7.1, [Local] extension): where the decider 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `means-end-laddering` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `means-end-chain-laddering` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 - **Run-on:** Keep drafting. Retry rendering and show the filled picture inline. Text alone leaves image delivery open.
 

@@ -1,7 +1,7 @@
 ---
 name: article-outline-en
-version: "0.1.0"
 legacy_id: SK-W05-EN
+version: "0.1.0"
 description: "Outline an article for native English readers: order of claims, evidence and a check of the draft. Use before writing. If the writer thinks in Japanese, use SK-W05-JE."
 ---
 

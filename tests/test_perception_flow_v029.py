@@ -1,4 +1,4 @@
-"""Fixture tests for perception-flow v0.2.29 (Rules 1-7), using generic invented data."""
+"""Fixture tests for perception-flow-model v0.2.29 (Rules 1-7), using generic invented data."""
 import copy
 import hashlib
 import json
@@ -11,7 +11,7 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-CHECKER = Path(os.environ.get("PF_CHECKER_PATH", ROOT / "skills/perception-flow/scripts/check_stimulus_read_aloud.py"))
+CHECKER = Path(os.environ.get("PF_CHECKER_PATH", ROOT / "skills/perception-flow-model/scripts/check_stimulus_read_aloud.py"))
 
 SKEPTICS = {
     2: "blames the AI tool",

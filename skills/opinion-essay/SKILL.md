@@ -1,7 +1,7 @@
 ---
 name: opinion-essay
-version: "0.1.0"
 legacy_id: SK-W32
+version: "0.1.0"
 description: "Write an opinion piece from a position the author really holds, with evidence and the best counter-view. Use for columns and point-of-view posts."
 ---
 

@@ -2,7 +2,7 @@
 > **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
 ## F1 Header block
-Skill slug: visual-copy-conciseness | Skill: Visual Copy Conciseness | Skill version: v1.0.2 (2026-12-29; added Principles 7 to 9, Comprehension Floor, Heading-to-Body Contrast and Generous Whitespace, and Plain Words by Default, with matching QC gate rows; v1.0.1: 2026-12-29; added Principle 6, Aspect Ratio Follows Objective, with its QC gate row and deliverable-template field) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, language-agnostic, tool/model-agnostic) | Scope: the text placed inside any visual that a reader takes in at a glance, in any domain and any language: slides, diagrams, charts, carousel cards, framework sheets, comparison cards, and summary cards.
+Skill slug: shorten-text-for-visuals | Skill: Visual Copy Conciseness | Skill version: v1.0.2 (2026-12-29; added Principles 7 to 9, Comprehension Floor, Heading-to-Body Contrast and Generous Whitespace, and Plain Words by Default, with matching QC gate rows; v1.0.1: 2026-12-29; added Principle 6, Aspect Ratio Follows Objective, with its QC gate row and deliverable-template field) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, language-agnostic, tool/model-agnostic) | Scope: the text placed inside any visual that a reader takes in at a glance, in any domain and any language: slides, diagrams, charts, carousel cards, framework sheets, comparison cards, and summary cards.
 Core objective: maximize comprehension-per-second inside any visual, on desktop and at 390px phone width. A cramped visual usually fails because of prose bloat, not because of layout. Shortening the copy first frees space, and that space is then used for larger type, clearer hierarchy, and breathing room.
 Trigger: before rendering any visual whose copy has been drafted, and whenever a rendered visual is cramped, needs zooming on a phone, or repeats itself across zones. Run this skill as a mandatory pre-render step for visuals produced by slide and long-form article skills that wire it in.
 Scope statement: this skill produces only the Visual Copy Conciseness Record at F3. It edits the copy that goes inside a visual and records why each change was made. It does not decide whether a visual should exist at all (that belongs to the upstream visual decision for the deliverable), does not choose colors, fonts, or layout systems, and does not render images. Every project, brand, domain, or language specific enters only through explicit generic input slots: Visual Under Review, Deliverable Objective / Target CTA, Target Reader, Language Pack, Zone Character Targets, Required Text, Brand Palette / Visual Style, and Markdown Twin Convention.
@@ -12,7 +12,7 @@ Authoring method: every principle below was written with the objective-first rul
 BEGIN OUTPUT SPEC
 
 ### Stage 0: Evidence gate
-Run `decision-research-readiness-gate` on the Required Evidence Inputs. On a missing or unconfirmed required input, output `HOLD: Research Required` with each gap named, as specified above.
+Run `decision-evidence-check` on the Required Evidence Inputs. On a missing or unconfirmed required input, output `HOLD: Research Required` with each gap named, as specified above.
 
 ### Stage 1: Zone map
 List every zone of the visual with its current copy and character count. Mark any zone or phrase that is Required Text.
@@ -60,7 +60,7 @@ Apply each principle to every zone. Record each change in the before/after copy 
   - **Explanatory diagrams and comparison charts** use **4:5 portrait (1080x1350)**. Objective: effortless 390px smartphone comprehension without pinch-zooming.
   - Other asset types record their native ratio and the reason it serves their objective. A platform constraint that fixes a ratio is recorded as a platform limit (HI4).
   - This principle sets a ratio per asset type. It is not a count quota and never decides whether a visual is included.
-  - Design taste is not defined here. For design taste, explanatory diagrams and comparison charts follow `diagram-clarity-and-taste-gate-ja`, and finished presentation slide outputs follow `corporate-slide-deck-architecture-and-design`.
+  - Design taste is not defined here. For design taste, explanatory diagrams and comparison charts follow `diagram-and-chart-review-ja`, and finished presentation slide outputs follow `corporate-slide-deck-design`.
 - **Example Implementation:** a finished strategy slide shown as proof stays 16:9, with its copy compressed so labels are as large as the canvas allows, and its Markdown twin carries the full wording for phone and agent readers. A before/after comparison chart is laid out at 4:5 portrait (1080x1350) so it fills a phone screen legibly.
 
 #### Principle 7. Comprehension Floor
@@ -72,13 +72,13 @@ Apply each principle to every zone. Record each change in the before/after copy 
 #### Principle 8. Heading-to-Body Contrast and Generous Whitespace
 - **Objective:** the reader sees the hierarchy at a glance, and the layout breathes on desktop and at 390px.
 - **Why It Matters:** when body text is inflated to fill the canvas, it competes with headlines and section headings, the hierarchy flattens, and the visual feels cramped even when the copy is short.
-- **Guiding Principle:** never inflate body font size to fill the canvas. Keep body text noticeably smaller and lighter than headlines and section headings. Space freed by compression goes to legible-but-subordinate body text, larger headlines, and whitespace, not to bloated body text. This reconciles Principle 5 and Principle 6: type is enlarged only until it is legible, and body text stays subordinate to headings. Design taste is not restated here; for taste, diagrams and charts follow `diagram-clarity-and-taste-gate-ja`, and slides follow `corporate-slide-deck-architecture-and-design`. This principle sets no numeric size or spacing quota.
+- **Guiding Principle:** never inflate body font size to fill the canvas. Keep body text noticeably smaller and lighter than headlines and section headings. Space freed by compression goes to legible-but-subordinate body text, larger headlines, and whitespace, not to bloated body text. This reconciles Principle 5 and Principle 6: type is enlarged only until it is legible, and body text stays subordinate to headings. Design taste is not restated here; for taste, diagrams and charts follow `diagram-and-chart-review-ja`, and slides follow `corporate-slide-deck-design`. This principle sets no numeric size or spacing quota.
 - **Example Implementation:** after compression, a diagram keeps its headline large, keeps box labels smaller and lighter than the headline, and leaves the remaining space as whitespace between groups, instead of enlarging the labels to fill the canvas.
 
 #### Principle 9. Plain Words by Default
 - **Objective:** the reader understands each label on first glance, without decoding jargon or shorthand.
 - **Why It Matters:** stiff telegraphic shorthand and dense compound nouns save characters but cost comprehension, because the reader must unpack them. Short copy that cannot be read at a glance fails the core objective.
-- **Guiding Principle:** prefer natural, plain, everyday language over stiff telegraphic shorthand or dense compound nouns. This reconciles with Principle 3: noun-ending fragments and diagram grammar stay plain, not cryptic. The plain language as intelligence test skill (plain-language-as-intelligence-test) covers plain-language judgment in more depth.
+- **Guiding Principle:** prefer natural, plain, everyday language over stiff telegraphic shorthand or dense compound nouns. This reconciles with Principle 3: noun-ending fragments and diagram grammar stay plain, not cryptic. The plain language as intelligence test skill (plain-language-clarity-check) covers plain-language judgment in more depth.
 - **Example Implementation (language-agnostic):** "Pre-launch cross-functional alignment session" becomes "Team check before launch".
 - **Example Implementation (Japanese, an example of this language-agnostic principle):** avoid dense kanji compounds and cryptic shorthand. 「事前承認取得要否判定」 becomes 「先に承認がいるか確認」 or, as a plain fragment, 「事前の承認は必要か」.
 
@@ -99,7 +99,7 @@ Asset type and aspect ratio (Principle 6): <asset type: real finished presentati
 Deliverable Objective / Target CTA: <outcome and target action>
 Target Reader and surfaces: <reader, situation, desktop / projected / 390px phone>
 Language Pack: <language, pack source, confirmed yes/no>
-Evidence gate: decision-research-readiness-gate = GO | HOLD: Research Required
+Evidence gate: decision-evidence-check = GO | HOLD: Research Required
 
 ## 1. Before/After Copy Table (per zone)
 | Zone | Before | After | Principle applied (P1 to P9 / HI) | Reason (meaning kept or lost) | Required Text? (yes/no) | Chars before | Chars after | Zone Character Target (if supplied) |
@@ -132,7 +132,7 @@ QC gate table:
 
 | # | Check | Type | Pass condition |
 |---|---|---|---|
-| 1 | Evidence gate | Deterministic | `decision-research-readiness-gate` run; Visual Under Review, Deliverable Objective / Target CTA, Target Reader, Language Pack, and Required Text supplied; otherwise `HOLD: Research Required` |
+| 1 | Evidence gate | Deterministic | `decision-evidence-check` run; Visual Under Review, Deliverable Objective / Target CTA, Target Reader, Language Pack, and Required Text supplied; otherwise `HOLD: Research Required` |
 | 2 | Duplicate string across zones | Deterministic | Normalize whitespace and compare zone texts; FAIL if the normalized headline text (or any other zone text) appears again in another zone, unless that repeat is recorded as Required Text |
 | 3 | Character count per zone vs. target slot | Deterministic comparison, judgment decision | Count characters per zone after editing and compare with the supplied Zone Character Target; a zone over its target is flagged for review, and passes only if the remaining copy is recorded as decision-critical. No target supplied means record counts only |
 | 4 | Banned-hedge and padding list | Deterministic | Search every zone for each pattern in the supplied Language Pack; FAIL on any hit unless the phrase is recorded as decision-critical or Required Text |
@@ -189,4 +189,4 @@ Run the F4 table before delivery. Any failed check stops delivery until fixed. A
 No internal tags, internal IDs, gate language, builder commentary, or working labels in reader output, except the record field names and the `HOLD: Research Required` verdict.
 
 ## F12 Custody
-Owner: the maintainer of the shared skill library that holds this file. Maintained at skills/visual-copy-conciseness/SKILL.md. Layer 0 universal meta-process. Strictly project-agnostic, domain-agnostic, brand-agnostic, language-agnostic, and tool/model-agnostic. New version beside old, never shorter.
+Owner: the maintainer of the shared skill library that holds this file. Maintained at skills/shorten-text-for-visuals/SKILL.md. Layer 0 universal meta-process. Strictly project-agnostic, domain-agnostic, brand-agnostic, language-agnostic, and tool/model-agnostic. New version beside old, never shorter.
