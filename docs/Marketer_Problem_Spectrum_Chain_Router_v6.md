@@ -60,6 +60,8 @@ Applies to every chain whose result is content or a campaign that a reader choos
 
 Every chain or stage that makes or judges a brand, product or service name, or the look of one, also runs the Brand Naming Quadrant in `docs/naming_fit_loop.md`, a library addition beside each naming author's method: a brand core tension; category code, sound, visual form and meaning joined by four gate arrows; language and culture terrains from research, never from the chat language; a first gate on every candidate: its roots' and sound's language is declared (another script does not change it) and chat-language words are dropped unless research shows the product belongs to that culture or the person asks; a broken arrow is mended and all four are judged again; no preset number of names: generate widely, show every name with all four holding, ranked with the pick marked, with why and how many were tried. Right after naming, every passing name goes on to `brand-identity-director` for full brand boards shown as images in the chat, one per name, no preset number.
 
+When names are to be made: show a board of real names grouped by how they were built before generating (the person picks; do not stall), do not default to joining two words, cut only for a real blocker, and after the names that pass show the near misses by what broke (`docs/naming_fit_loop.md`).
+
 ## 0V6. What changed from v5
 
 ### 0V6.1 Changes in v6
