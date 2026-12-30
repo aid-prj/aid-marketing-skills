@@ -4,6 +4,7 @@ This list covers the library as a whole. The newest version is at the top.
 
 ## Unreleased - 2026-12-29
 
+- Naming loop: names are shown as logos together on one landscape picture (4 by 4 by default), each lettered for its name; ones that did not pass are marked.
 - Naming loop: the one-step gate is replaced by a one-jump gate: restating the benefit fails, the name must show something else that clicks with the line under it, readers are asked for an "ah", and craft is judged against real names the person finds elegant.
 - Naming loop: checks used only when the buyers are Japanese (docs/naming_japan_checks.md): kana reading, beats, sounds that merge, unintended words, spoken sentences and nicknames, J-PlatPat search lines.
 - Naming loop: a shown naming brief with required and forbidden meanings; experiential and descriptive lanes; search and mishearing tests; grouped longlist, side-by-side comparison and a list of checks still open.

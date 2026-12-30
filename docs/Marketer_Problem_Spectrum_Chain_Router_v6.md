@@ -66,6 +66,8 @@ Before names are made, also find what else in the world does the thing's job and
 
 When the buyers are Japanese, the naming checks in `docs/naming_japan_checks.md` run as well; otherwise do not load it.
 
+Names are shown together as logos on one landscape picture, 4 by 4 by default, each lettered for its own name, with names that did not pass marked as such (`docs/naming_fit_loop.md`, The logo sheet).
+
 ## 0V6. What changed from v5
 
 ### 0V6.1 Changes in v6

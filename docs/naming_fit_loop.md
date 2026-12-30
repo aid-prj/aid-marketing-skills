@@ -154,6 +154,16 @@ Show the naming brief first and the longlist grouped by the way each name was ma
 
 For each name shown, also give: the gate results; which way it leans between easy to take in and distinctive, and what that costs; and a verdict. **Clicks:** four arrows and all gates hold. **Clicks with conditions:** four arrows hold, and a check still needs a person or a professional; name it. **Hold:** name the broken arrow or failed gate. Never fold ease and distinctiveness into one total score. Ease of saying helped judgement in a study of newly listed company shares (Alter and Oppenheimer), and in another, made-up names were recognised more often the longer they were while attitudes were best for short ones; count length in sounds, not syllables (Zee and others).
 
+### The logo sheet
+
+Every naming answer shows its names together as logos, in **one landscape picture**, a 4 by 4 grid: sixteen different names unless the person asks for another number, never sixteen treatments of one name. Sixteen is how many to look at, not a cap: if more pass, add a sheet.
+
+- Names that passed every gate come first, marked as passed. If they do not fill the sheet, fill it with the closest and mark each as not passed, with what it broke in the list under the picture. Never present one as passed.
+- Each logo is made for its own name. Choose face, weight, case, width and spacing, and a drawn detail where it helps, from what the name shows and what that turns into. Do not repeat one face and layout across the grid. Use open-licensed type or drawn letterforms, legible when small, with room around each.
+- Draw it the first way the environment allows: a drawing or HTML and SVG tool in the reply, an artifact or canvas, code that saves a PNG, an image tool. No drive or file service is needed: the picture goes in the chat.
+- Look at the result before showing it. Check that the fonts loaded (a missing font falls back, and every logo looks alike), nothing is cut off and every name is spelt right. If fonts cannot load, draw the letterforms as shapes, or use an image tool and check the spelling.
+- Under the picture give each name's line, in the order of the grid. A sheet of logos is a first look, not a finished identity; full brand boards follow for the names that passed.
+
 ## Sources
 
 - FICC Strategy Quadrant® (戦略クアドラント®): [ficc-strategy-quadrant](../skills/ficc-strategy-quadrant/SKILL.md).
