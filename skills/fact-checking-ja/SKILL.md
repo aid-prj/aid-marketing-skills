@@ -7,6 +7,10 @@ description: "Fact-check native Japanese articles, social posts, and marketing m
 
 # Fact-Checking and Citations (Native Japanese)
 
+For a [preflight rebuild](../../docs/preflight-rebuild.md), keep evidence about comparable work separate from evidence for the offer. Before judgment, check each comparison against the actual piece and its observable response, source, date, intended audience and placement. Record what the signal measures. Do not transfer wording, claims or a presumed cause of success.
+
+Trace each unsupported claim to its intended reader benefit and a specific supported replacement. If none is available, give the drafting assistant the exact gap and another verified angle where possible. Recheck the full text of each alternative, including implications, visuals and any action. Verify current availability and the actual destination separately before including a prompt. Keep citations and audit fields in the working record.
+
 ## Inputs / Outputs / Failure behaviour
 
 **Inputs**

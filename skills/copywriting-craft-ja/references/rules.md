@@ -1,6 +1,8 @@
 
 > **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
+During preflight, read the evidence from comparable successful work before crafting. Choose one discovery that connects this reader's situation to a verified fact. Use only the mechanism of attention, leaving the observed wording, offer and results behind. Build distinct ways into that discovery. Test each for both immediate meaning and what the reader newly notices. Return the strongest distinct approaches and their proof to the drafting assistant for full alternatives and fresh scoring. Keep the craft record internal.
+
 ## F1 Header block
 Skill slug: copywriting-craft-ja | Skill: Copywriting Craft (Japanese-first short lines) | Skill version: v1.0.3 (2026-12-29) | Layer: Layer 1 domain capability (brand-agnostic copy craft for any brand, audience, language, and platform) | Scope: writing and choosing short reader-facing lines that must be understood, felt, and remembered in a glance.
 

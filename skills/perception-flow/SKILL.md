@@ -22,6 +22,8 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 ## Show the filled sheet in the conversation
 
+For chat, append `--chat` to the render command. Keep 推定 or 未確認 in cells. Only final print forbids these marks. See [rules](references/rules.md).
+
 Fill `template/sheet-data.example.json` with finished values, preserve every field and credit, and use the run's [theme](../../templates/theme.md). Render the A4 PNG with `template/render_sheet.py`. For a browser copy, replace only `null` in [the chat template](template/chat-sheet.html) with the sheet data plus decision notes. Capture the filled result as an image. Check the actual picture and attach it inline with decisions, reasons, sources and rejected options beside it. An HTML page or text fallback alone leaves the picture outstanding. Keep the original A4 data free of chat-only fields.
 
 ## Required Evidence Inputs

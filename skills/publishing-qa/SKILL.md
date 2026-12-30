@@ -7,6 +7,10 @@ description: "Check one piece just before publishing: right version, images, lin
 
 # Publishing QA and Operations
 
+For a [preflight rebuild](../../docs/preflight-rebuild.md), match every applicable check to the exact text and assets under review. Verify that the original and each alternative used the same applicable rubrics. Reopen affected checks on any edit. Recommend one passing draft with its decisive reason. When none qualifies, identify the specific unresolved fact or failed condition and mark the strongest supported direction provisional. A copy score cannot clear a release hold.
+
+Keep the full fields, credits, source addresses, identifiers and run records internal. The owner sees only the verdict and reasons, the scored alternatives, filled inline sheet images and the next step. Write every judgment in words or omit the table. Show estimates with reasons and unknowns explicitly on the sheets even during a hold. Offer to make the next useful artifact and request only indispensable owner-held input. For this review, Field 7 stops at an internal readiness decision. Silence grants no permission. Do not schedule, publish, send or spend.
+
 For visuals, follow the [theme rules](../../templates/theme.md). Show how colors, type and style fit the brand strategy, identity or user input. Use neutral grayscale only as fallback. Never copy slide colors into logos.
 
 ## Inputs / Outputs / Failure behaviour

@@ -6,6 +6,8 @@ description: "Repurpose each flagship Japanese discovery article (such as a Note
 
 # Flagship Discovery Article to Owned-Hub Repurposing (JA)
 
+In a [preflight rebuild](../../docs/preflight-rebuild.md), run this step only for a planned package. Check comparable work in each destination before judging. The package's different formats do not count as alternatives for one placement. Rebuild failed copy from approved source facts and the reader discovery, preserving attribution and canonical boundaries. Keep unsupported actions out. Rerun Field 6 and dependent checks for each revised package. A missing required source or destination holds the package, while work on supported copy continues.
+
 ## Run from whatever you are given
 
 1. Start with available material. On new work the front door confirms the problem once. Skip if answered, continuing or urgent. Then keep drafting without waiting for more answers or sign-off. Treat later intake prompts as research tasks. Derive output counts from the request and findings, overriding preset quotas for options, summaries and plans. Keep method structure, safety and evidence checks.

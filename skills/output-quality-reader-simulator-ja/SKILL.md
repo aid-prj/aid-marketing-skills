@@ -7,6 +7,10 @@ description: "Scores Note articles, explainers, X posts, and visual explainers w
 
 # Output Quality Reader Simulator (日本語コンテンツ 読み手シミュレーション検証)
 
+For a [preflight rebuild](../../docs/preflight-rebuild.md), read the comparison evidence before scoring. Freeze the original, objective, channel, target reader and rubric. Use four independent simulations drawn from this audience for each full text. Keep them blind to the preferred choice, prior scores and other readings. Test what they understand and what they discover separately. Mark simulations as such.
+
+Score the original and each of about three distinct rebuilt drafts from scratch. Ground all six scores in that exact text, sum them and apply every floor, cap, reader verdict and blocking condition. Retest any changed text. If none passes, return the weakest supported finding to the drafting assistant for another round under the shared retry rules. Keep full records internally. Show each total and plain verdict with a concrete reason, including the exact unresolved fact or obstacle on hold.
+
 ## Run from whatever you are given
 
 1. Start with available material. On new work the front door confirms the problem once. Skip if answered, continuing or urgent. Then keep drafting without waiting for more answers or sign-off. Treat later intake prompts as research tasks. Derive output counts from the request and findings, overriding preset quotas for options, summaries and plans. Keep method structure, safety and evidence checks.

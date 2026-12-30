@@ -46,6 +46,9 @@ function resolveTheme(theme, host, en=false) {
 }
 const W=842,H=595,S=3508/842;
 let INK,ACCENT,PAPER,LINE,SOFT,MUTE,FF;
+// Working copies label uncertainty in place. Final print still requires evidence.
+const draft=window.chatDraft===true || new URLSearchParams(location.search).get("chat")==="1";
+const provisional=/未確認|未判定|推定|仮説|^不明$|^未定$|^(?:not assessed|unknown|estimated?|unconfirmed)(?:$|[ :：（(])/i;
 const MARK=/未確認|未判定|実際\s*[／/]\s*設計|[（(][^（）()]*(案|仮説)[^（）()]*[）)]|(^|[\s　:：、。，,.])(設計|実際|Actual|Design)\s*$|^\s*(設計|実際)\s*[:：]|\bNot assessed\b/i;
 const PLACE=/[〈〉]|\bTBD\b|\bTODO\b|^[\-–.…?？]+$/i;
 const CREDIT="Brand Holotype Model：音部大輔 (Daisuke Otobe), Coup Marketing Company　『The Art of Marketing マーケティングの技法』（宣伝会議、2021年）に基づく";
@@ -71,6 +74,10 @@ const isObj=o=>o&&typeof o=="object"&&!Array.isArray(o);
 function chkStr(p,v,optional){
   if(optional&&(v==null||v===""))return;
   if(typeof v!="string"||!v.trim()){say(p,"empty. Write the finished value.");return}
+  if(provisional.test(v.trim()) && !PLACE.test(v.trim())){
+    if(!draft) say(p,"uncertain value requires a working picture");
+    return;
+  }
   if(PLACE.test(v.trim()))say(p,"placeholder left in");
   else if(MARK.test(v))say(p,"disclaimer mark ("+v.match(MARK)[0].trim()+") not allowed on delivered sheet");
 }
@@ -171,6 +178,11 @@ function draw(d){
   font(9,false);g.fillStyle=MUTE;g.fillText("Brand Holotype Model",M+titleW+12,29);
   const metaRight=E?"ブランド名：＿＿＿＿＿＿＿＿　作成日：　　年　月　日":d.brand+"　｜　"+d.date;
   font(8.5,false);g.fillStyle=INK;g.fillText(metaRight,W-M-wid(metaRight,8.5,false),29);
+  if(draft && !E){
+    const left=M+titleW+24+wid("Brand Holotype Model",9,false);
+    if(left+wid("下書き",10,true)+12>W-M-wid(metaRight,8.5,false))say("brand","header overflows");
+    font(10,true);g.fillStyle=INK;g.fillText("下書き",left,29);
+  }
   const col=E?MUTE:INK;
   // Tier 1: 大義 (full width, one emphasis rule on top: the only accent on the sheet, with the heading)
   const y1=38,h1=126,w1=W-2*M;

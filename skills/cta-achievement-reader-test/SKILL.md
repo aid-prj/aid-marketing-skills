@@ -6,6 +6,8 @@ description: "Checks a finished deliverable with 10 skeptical target readers and
 
 # CTA Achievement Reader Test (10-Persona Binary Conversion Gate)
 
+For a [preflight rebuild](../../docs/preflight-rebuild.md), read references/rules.md first. Keep the target fixed and retest every action-bearing alternative independently. Keep the detailed scorecards internal.
+
 ## Run from whatever you are given
 
 1. Start with available material. On new work the front door confirms the problem once. Skip if answered, continuing or urgent. Then keep drafting without waiting for more answers or sign-off. Treat later intake prompts as research tasks. Derive output counts from the request and findings, overriding preset quotas for options, summaries and plans. Keep method structure, safety and evidence checks.

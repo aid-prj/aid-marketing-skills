@@ -10,6 +10,8 @@
 
 ## Shared entry and exit for this revision
 
+For review of supplied copy before publication, distribution or sending, apply [the rebuild procedure](preflight-rebuild.md) first. Review intent selects 10G across channels before generic creation, one-off or catch-all routes. Preserve incident, team-system and specialist safety boundaries.
+
 Read [run evidence](run-evidence.md) before routing, on resumption and at each handoff. It applies to numbered, standalone and delegated work. Use the same library revision for the router and its dependencies. Keep the stage's original method and credit. Resolve shorthand through the detailed stage and this record.
 
 After the problem is answered, show the filled pictures in this chat alongside the requested draft without waiting for another request. Before composing the reply, fill the fields at each stage, invoke the code tool to render the actual PNG and open it. Start with the first real sheet. Try Python and a suitable local font even without an image generator. Embed every successful picture immediately, even if another sheet fails.
@@ -425,6 +427,8 @@ All verified C1 to C11 chain definitions, defect closures (Section 0.1 and Secti
 The v1 signal names (problem clarity, business stage, funnel layer) are retired in v2 because they were scored from requester wording. Problem clarity is now carried by S4 (domain and certainty) and by the R4 binding level.
 
 ### 2.3 Deterministic routing table (first matching row wins; Rows 1 to 14 identical to front-door-triage, Row 6A added in v4, Row 2A matching front-door-triage v0.3.2, Rows 10A to 10C added in v5, Rows 10D to 10I added in v6)
+
+For review of supplied copy before publication, distribution or sending, apply [the rebuild procedure](preflight-rebuild.md) before matching rows. Review intent selects 10G across channels before generic creation, one-off or catch-all routes. Preserve incident, team-system and specialist safety boundaries.
 
 | Row | Condition | Route |
 |---|---|---|
@@ -968,6 +972,10 @@ Apply [Section 0B](#0b-strategy-before-every-brand-sheet) on every entry, includ
 
 ### Chain 19: Anti-Slop Pre-Flight Publishing (発信前「炎上・スルー回避」検証チェーン) (v6, new; proposed as C16)
 
+**Required across placements.** [Rebuild and compare](preflight-rebuild.md) governs the entire route, including non-feed, private and direct-entry work. At entry, research comparable pieces with observable results before judging the untouched original. Resolve missing foundations for working copy under run evidence and return here in this turn. Keep release on hold. A failed draft anywhere goes back to the drafting assistant for about three complete, materially different alternatives around one verified discovery. Replace each lost reader benefit with a concrete supported detail. Score the original and every candidate on the same reader scale, then repeat all applicable gates on changed copy. Retry within the stage limits until one clears or name the decisive gap. Never confuse a recommendation with approval.
+
+**Response boundary.** Project only verdict, reasons, scored copy with one recommendation, actual filled pictures and a next artifact the assistant offers to make. Keep formal outputs, versions, routing, private records and release diagnostics internal. The preceding projection controls any conflicting output format below.
+
 - **Trigger user need (JP):** 「AIっぽい発信やXでの冷笑・スルーを事前に防ぎたい」
 - **Trigger (EN):** "I want to catch AI-sounding posts and cold or cynical reactions before we publish."
 - **Not C19:** team-wide AI adoption, guidelines, or a repeatable quality system (C12, Row 6A); a live backlash already spreading (C10, Row 1).
@@ -1372,6 +1380,8 @@ Post-decision loop (after launch, outside the commitment path): C11 journal revi
 | C15-06 | Stage 5 training-subsidy-document-checklist | Owner approval, journal, exit | CapabilityProgramPack | Statutory items marked for official confirmation; filing stays human | Back to Stage 5 |
 
 ### 7.6 Stage-level contracts for Chains 16 to 21 (v6)
+
+For C19-01 through C19-09 apply [the comparison contract](preflight-rebuild.md#private-execution-contract) at every handoff. A return to the writer re-enters drafting in this run. Preserve failed attempts privately. Only a checked exact text can advance. Keep the reader gate on every channel even when social gates do not apply.
 
 Same columns as Sections 7.4 and 7.5. Every adjacent stage pair has one row. Conditional stages name the skip route in the reject column. Owner gates are named in the acceptance check or reject route. Each row is a V2 handoff contract: the output artifact and fields are what the upstream stage must produce (Output), the acceptance check decides whether the downstream stage (Input) may start, and the reject route is the Stop or Hold path.
 

@@ -6,6 +6,8 @@ description: "Front-door router for marketing problems: screens live crises, cla
 
 # Front Door (Triage and Problem-Spectrum Chain Router)
 
+For review of supplied copy before publication, distribution or sending, apply [the rebuild procedure](../../docs/preflight-rebuild.md) first. Review intent selects 10G across channels before generic creation, one-off or catch-all routes. Preserve incident, team-system and specialist safety boundaries.
+
 At entry recover the active decision, route and resume point. Count a new record as stable for draft work only. Carry S6 and the exact row, including 9A or 13A. Preserve existing consent, crisis and release checks. See [run evidence](../../docs/run-evidence.md).
 
 ## Run from whatever you are given

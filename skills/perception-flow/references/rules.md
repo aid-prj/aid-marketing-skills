@@ -1,3 +1,9 @@
+## Working pictures in chat
+
+For any draft, this takes precedence over every no-mark, no-sheet and completed-output rule below. Preserve each field. Mark supported estimates 推定 or Estimate with grounds in the decision notes. Mark missing evidence 未確認 or Unknown, including unknown scope and measurements. Never estimate a capability, result, permission or measurement. An unknown cell holds the affected conclusion, never the picture. Keep final print, reader tests, approval and release separate.
+
+Run `python3 template/render_sheet.py run.json out.png --chat` in the skill directory with the original schema and current creation date. Use a fresh output path. Keep the template folder, the model's preflight scripts and the repository's `scripts/render_model_chat.py`, `scripts/render_chat_sheet.py` and optional Canvas backend together. The working layout preserves the visible labels and the original checks on structure and controls. Overflow or backend failure selects a full reading view. For a narrow screen use `--mobile` instead of `--chat`. Reopen the saved PNG, check every field and credit, display the bytes, then embed the actual image in a separate paragraph. Keep the print check pending until the strict command with no chat flags passes on verified values. An image never grants approval.
+
 
 > **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 

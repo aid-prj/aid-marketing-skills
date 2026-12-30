@@ -174,6 +174,8 @@ def main():
                         help="Check evidence before rendering, without checking any pictures")
     parser.add_argument("--available", action="store_true",
                         help="Emit available pictures and fail if the set is incomplete")
+    parser.add_argument("--preflight", action="store_true",
+                        help="Require the private pre-release comparison and assemble its public reply")
     args = parser.parse_args()
     if args.draft and not args.images:
         parser.error("--draft requires --images")
@@ -193,6 +195,19 @@ def main():
                 print("\n\n".join(lines + ([draft] if draft else [])), flush=True)
             if errors:
                 parser.error("Incomplete picture set\n" + "\n".join(errors))
+            return
+        if args.preflight or "preflight" in data:
+            if not args.images:
+                raise ValueError("Supply --images for preflight delivery")
+            if __package__:
+                from .preflight_reply import assemble
+            else:
+                from preflight_reply import assemble
+            lines = picture_lines(data["frameworks"], data["pictures"], args.images)
+            reply = args.reply.read_text(encoding="utf-8") if args.reply else None
+            output = assemble(data, lines, draft, reply)
+            check_reply(lines, output)
+            print(output)
             return
         if args.images:
             lines = picture_lines(data["frameworks"], data["pictures"], args.images)

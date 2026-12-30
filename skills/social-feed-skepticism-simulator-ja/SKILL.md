@@ -7,6 +7,8 @@ description: "Strictly model-agnostic, tool-agnostic Japanese X and Threads adve
 
 # Social Feed Skepticism Simulator (日本語X・Threads 批判的タイムライン検証シミュレーター)
 
+For a [preflight rebuild](../../docs/preflight-rebuild.md), check comparable feed evidence first. Run four independent skeptics from this audience on the original and each complete alternative. Recheck the reason to stop and the strongest objection after every edit. Apply all six scores and trial and fatal gates afresh. Never average away a failed gate. Keep full fields and credits internal. Give the drafting assistant the objection and a verified basis to rebuild.
+
 ## Run from whatever you are given
 
 1. Start with available material. On new work the front door confirms the problem once. Skip if answered, continuing or urgent. Then keep drafting without waiting for more answers or sign-off. Treat later intake prompts as research tasks. Derive output counts from the request and findings, overriding preset quotas for options, summaries and plans. Keep method structure, safety and evidence checks.

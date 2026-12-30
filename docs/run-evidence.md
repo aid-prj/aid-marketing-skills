@@ -1,5 +1,9 @@
 # Carry a decision from one stage to the next
 
+**Before-release review, any channel.** Open [rebuild and comparison](preflight-rebuild.md) first at this revision. Research real successful work for that reader before scoring. Score the untouched original and about three distinct full rewrites on the same 30-point reader scale. Rebuild and retest failures within the stage limits. Recommend one or state the precise gap. Keep the record private. Show only judgment, reasons, scored copy, filled pictures and the next artifact the assistant can make. This projection takes precedence over generic handoff formats.
+
+**Start rendering in the current chat now.** Use the first actual filled sheet to test Python, a local font and inline attachment. If files cannot be fetched by the code tool, execute the source under Offline PNG renderer below in that tool. Do not stop at reading or listing the files. For chat drafts mark unverified cells explicitly, render every field and attach each inspected PNG. Strict print eligibility never gates the working view.
+
 Use this with Router v6, direct skills and delegated work. Reuse the route, brief, evidence and review records by reference. The person needs no form. Keep private records with the project and show only shareable reasons.
 
 An explicit answer in the opening request counts immediately. A medium or a business name alone leaves the problem open. Never reconfirm a stated problem.
@@ -82,6 +86,15 @@ Offer relevant next outputs with reasons and recommend the one resolving the mos
 ## Make the work inspectable
 
 ### Prepare the actual chat runtime
+
+For working model sheets also stage [the chat helper](../scripts/render_model_chat.py), [the general renderer](../scripts/render_chat_sheet.py), the selected model's entire template directory and the [stimulus check](../skills/perception-flow/scripts/check_stimulus_read_aloud.py) in the original structure. Use the model schema, date, theme and required control records. Replace all sample values. Mark supported estimates with basis, unknown fields explicitly unknown. Preserve original row counts. Run the respective command, keeping all applicable control flags.
+
+```sh
+python3 skills/brand-holotype/template/render_sheet.py brand.json brand.png --chat
+python3 skills/perception-flow/template/render_sheet.py flow.json flow.png --chat
+```
+
+Use --mobile for a narrow reading view. If the layout engine fails, keep the complete working PNG, leave print checks open and continue. For strict print omit the chat switches. Inspect, display and embed each file separately. For a review, include [the checker](../scripts/check_preflight.py) and [reply assembly](../scripts/preflight_reply.py) beside chat_reply.py. Follow the [private contract](preflight-rebuild.md#private-execution-contract) for final checks. Incomplete image recovery with --available never certifies a full reply.
 
 Opening raw links in a browser leaves a separate code tool without local files. In a new working directory, use the selected revision of [the general renderer](../scripts/render_chat_sheet.py), [the response check](../scripts/chat_reply.py), [the optional Canvas backend](../scripts/render_sheet_canvas.cjs) and the required template folders ([Brand Holotype](../skills/brand-holotype/template/), [Perception Flow](../skills/perception-flow/template/)). Preserve relative paths, including each print HTML file alongside its Python entry point. Use sources available to this runtime and keep inputs private. Check the font against the actual text, render a real filled sheet first, reopen it, then repeat for the rest. Run in the repository root and direct PNGs to the actual attachment folder.
 

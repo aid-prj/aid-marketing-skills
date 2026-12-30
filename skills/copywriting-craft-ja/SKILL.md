@@ -6,6 +6,8 @@ description: "Writes short Japanese lines a reader meets at a glance: taglines, 
 
 # Copywriting Craft (Japanese-first short lines)
 
+For [preflight rebuilds](../../docs/preflight-rebuild.md), read references/rules.md before Stage 0.
+
 Check each implied claim in copy and buttons on every draft. Verify who can do or receive what, including ease and availability, for this offer. Omit unsupported promises. Use [run evidence](../../docs/run-evidence.md).
 
 
