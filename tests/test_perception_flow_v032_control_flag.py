@@ -39,6 +39,17 @@ class ControlFlagTests(unittest.TestCase):
         c = run_full(fx)
         sheet = d / "sheet.json"
         sheet.write_text(json.dumps(fx["sheet"], ensure_ascii=False), encoding="utf-8")
+        # The read-aloud record holds evidence keys the drawing schema does
+        # not take. Only project the complete, valid-flag case for drawing.
+        # Invalid flag tests still pass the original input through unchanged.
+        if getattr(self, "draw_full_sheet", False):
+            rendered = json.loads((RENDER.parent / "sheet-data.example.json").read_text(encoding="utf-8"))
+            rendered.update(lang="ja", date=fx["rpanel"]["locked_at"].split()[0])
+            for row in [rendered["frame"], *rendered["states"], *rendered["stimuli"]]:
+                row.update({k: k for k in row})
+            for row, original in zip(rendered["stimuli"], fx["sheet"]["stimuli"], strict=True):
+                row["stimulus"] = original["stimulus"]
+            sheet.write_text(json.dumps(rendered, ensure_ascii=False), encoding="utf-8")
         render = subprocess.run(
             [sys.executable, str(RENDER), str(sheet), str(d / "never.png"),
              "--candidates", str(fx["cand_path"]), "--record", str(fx["rec_path"]),
@@ -119,6 +130,7 @@ class ControlFlagTests(unittest.TestCase):
         self.assertIn("CONTROL_FLAG_INVALID", r.stdout + r.stderr)
 
     def test_true_and_false_boolean_flags_still_work(self):
+        self.draw_full_sheet = True
         fx, d = self.fixture()
         ctl = copy.deepcopy(fx["candidates_pool"][2]["candidates"][1])
         ctl.update({"id": "ctl_3", "control": True, "text": "別の校正用の文。"})
@@ -133,12 +145,16 @@ class ControlFlagTests(unittest.TestCase):
         self.assertNotIn("CONTROL_ITEM_SELECTED", out + rout)
         self.assertEqual(rcode, 2 if "No module named 'playwright'" in rout else 0, rout)
 
+        if rcode == 0:
+            self.assertTrue((d / "never.png").read_bytes().startswith(b"\x89PNG\r\n\x1a\n"))
+            (d / "never.png").rename(d / "accepted.png")
         fx["lock"]["locked_stimuli"] = [{"id": 3, "candidate_id": "ctl_3"}]
         code, out, rcode, rout = self.run_both(fx, d)
         self.assertEqual(code, 1, out)
         self.assertIn("CONTROL_ITEM_SELECTED", out)
         self.assertEqual(rcode, 1, rout)
         self.assertIn("CONTROL_ITEM_SELECTED", rout)
+        self.assertFalse((d / "never.png").exists())
 
 
 if __name__ == "__main__":
