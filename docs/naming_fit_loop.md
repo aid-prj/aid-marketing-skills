@@ -79,6 +79,18 @@ Every candidate takes this gate, and fails the loop without it.
 
 Before any candidate, research real brand names and show them grouped by how each was built, reaching beyond the tools of the product's own category into things the buyers choose and enjoy. Take the groups from what is found. For each: what it names, how it was built, why it works, the source. Enough in a group to compare; no preset number. The person picks what they like and dislike; the picks set which ways of building, sounds, length and feel the new names lean to. Never reuse a picked name or its distinctive part, and the board does not change the first gate. Do not stall for picks: unless the person asked to pick first, carry on with a stated best guess and offer to remake from their picks.
 
+### Find the picture first
+
+Before any name, write the thing's job in one plain sentence: what it does, for whom. Then ask what else in the world does that job: an object, a tool or machine, something in nature, a role or a craft, the loud version of the act and the quiet one. Group what comes into a few territories, take the richest ones from what the research says the buyers already know, and make names inside them. A thesaurus is not a territory.
+
+### The brands it stands beside
+
+List, from research, the names this one will be read and said next to, and what rank of thing they make it sound like: a small handy tool, or a leader in its field. Name it for that rank. Where two requirements pull against each other (for example, easy to turn into a verb against weighty enough to stand beside its neighbours), choose which wins before generating, and say why.
+
+### When one word cannot carry two ideas
+
+The meaning may hold two ideas that no single word reaches in one step. Then the name carries one and the line under it carries the other. Choose which from the strategy, say why, and show name and line together. The one-step gate then asks whether the name reaches its own idea.
+
 ## 4. Four guardrails
 
 1. **Ban the chat-language default at Node 1.** Before a single candidate, write down (a) a cliché blacklist: the roots, suffixes and metaphors already overused in this category, as the research found them; and (b) the language and culture terrains to draw from, chosen from the research and independent of the language of the chat. Terrains can include borrowed roots, everyday concrete nouns from outside the category, pure sound coinage, old or dialect words and play across scripts. A word from any language, local or foreign, needs a find that it suits what the product is and who buys it.
@@ -142,3 +154,4 @@ For each name shown, also give: the gate results; which way it leans between eas
 - 飯田朝子, 「ネーミングの極意」, 調査月報, September 2019, https://www.chuo-u.ac.jp/uploads/2019/09/6312_調査月報(2019年9月号)36-41頁%20「ネーミングの極意－記憶に残り商標登録に成功する商品名とは－」飯田朝子.pdf
 - Adam L. Alter and Daniel M. Oppenheimer, "Predicting short-term stock fluctuations by using processing fluency", Proceedings of the National Academy of Sciences 103(24), 2006.
 - Jesse Zee, Kim Willems, Malaika Brengman and Timothy Desmet, "Rightsizing brand names", 2026, https://smit.research.vub.be/en/policy-brief-94-rightsizing-brand-names-the-effects-of-brand-name-length-on-brand-name-attitude-and
+- The metaphor step and the question of which brands a name must stand beside follow GlacierPhonk, naming (MIT), https://github.com/glacierphonk/naming , and Cofoundy SAC, brand-skills, skills/naming (MIT), https://github.com/cofoundy/brand-skills , put in this library's own words.
