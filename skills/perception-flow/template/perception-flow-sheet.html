@@ -66,7 +66,7 @@ const errs=[];
 // v1.1: the delivered sheet carries finished values only. These marks never stand on it, in any cell, header or footnote.
 // Working copies label uncertainty in place. Final print still requires evidence.
 const draft=(typeof window!=="undefined" && window.chatDraft===true) || (typeof location!=="undefined" && new URLSearchParams(location.search).get("chat")==="1");
-const provisional=/未確認|未判定|推定|仮説|^不明$|^未定$|^(?:not assessed|unknown|estimated?|unconfirmed)(?:$|[ :：（(])/i;
+const provisional=/未確認|未判定|推定|仮説|仮案|暫定|^不明$|^未定$|\b(?:not assessed|unknown|estimated?|unconfirmed|provisional)\b/i;
 const MARK=/未確認|未判定|実際\s*[／/]\s*設計|[（(][^（）()]*(案|仮説)[^（）()]*[）)]|(^|[\s　:：、。，,.])(設計|実際|Actual|Design)\s*$|^\s*(設計|実際)\s*[:：]|\bNot assessed\b/i;
 const UNK=/未確認|未判定|\bNot assessed\b/i;const say=(p,m)=>errs.push(p+": "+m);
 const isObj=o=>o&&typeof o=="object"&&!Array.isArray(o);

@@ -90,6 +90,10 @@ class WorkingPictures(unittest.TestCase):
     def test_uncertainty_visible_in_working_layout_only(self):
         for model in (BRAND, FLOW):
             data = values(model)
+            if model == BRAND:
+                data["personality"] = "項目（仮案）"
+            else:
+                data["frame"]["campaign"] = "項目（仮案）"
             strict = self.draw(model, data, canvas_only=True)
             self.assertEqual(strict.returncode, 1, strict.stdout + strict.stderr)
             self.assertIn("uncertain value", strict.stdout)
