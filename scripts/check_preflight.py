@@ -106,6 +106,26 @@ def quantitative_scope(text):
     return set(re.findall(r"[¥$€£]?[-+]?\d+(?:[,.]\d+)*(?:[%‰]|[一-鿿]|[ \t]*[a-z]+)?", text))
 
 
+def check_reviewed_spans(record, evidence):
+    """A rewritten claim cannot vouch for itself merely by repeating its feature id."""
+    observations, reviewed = {}, {}
+    for event in record["events"]:
+        feature = event["feature"]
+        if event["kind"] == "withdraw":
+            observations.pop(feature, None)
+            reviewed.pop(feature, None)
+        elif event["kind"] in ("supplied", "opened"):
+            if event["offer"] == record["offer"] and event.get("verified") is True:
+                observations.setdefault(feature, []).append(filled(event["observation"], "observation"))
+        elif event["kind"] == "use" and event.get("text"):
+            reviewed.setdefault(feature, set()).add((event["surface"], event["text"].strip()))
+    for item in evidence:
+        quote, feature = item["text"], item["feature"]
+        require(any(quote in source for source in observations.get(feature, ())) or
+                (item["surface"], quote) in reviewed.get(feature, ()),
+                "Check each paraphrase against its observation before scoring the exact span")
+
+
 def check_quantities(record, row, evidence):
     numbers = quantitative_scope(row["text"])
     if not numbers:
@@ -218,6 +238,7 @@ def _check(record, draft, reply):
                 angles.add(angle)
                 evidence = proof_uses(row, set(cuts))
                 check_quantities(record, row, evidence)
+                check_reviewed_spans(record, evidence)
                 uses.extend(evidence)
             else:
                 evidence = record["events"]

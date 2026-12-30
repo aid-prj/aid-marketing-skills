@@ -169,6 +169,17 @@ class Preflight(unittest.TestCase):
         p["quote"] = "not in the draft"
         self.invalid()
 
+    def test_changed_scope_cannot_validate_itself(self):
+        r = self.rows[2]
+        r["text"] += " x"
+        r["proof"][0]["quote"] += " x"
+        self.invalid()
+        self.data["events"].append(dict(kind="use", surface="copy", feature="F", text="detail x"))
+        check_preflight(self.data)
+        r["text"] += " y"
+        r["proof"][0]["quote"] += " y"
+        self.invalid()
+
     def test_cut_only_and_unsupported_copy_are_rejected(self):
         self.p["original"]["text"] = "B claim detail"
         self.invalid()

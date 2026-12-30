@@ -70,3 +70,5 @@ Record discovery as false whenever the discovery check fails. Apply its ceiling 
 
 
 Before any score, read the subject, title and every line without adjacent explanations. Remove unsupported quantities, units, format, ease and implied results from all options, even rejected ones shown to the owner. Replace with a supported detail and rescore. Include each digit and its unit in a proof quote tied to the exact observation, using its original units and form. The numeric guard screens explicit digits conservatively. Review words, ranges, units and context independently.
+
+For every paraphrase, compare its implications with the actual observation before scoring. Only after this separate check append a use event with the exact text, feature and surface for the reviewed span. Only a verbatim excerpt can rely directly on its observation. A changed quote requires another check, even in a losing option. Never auto-create evidence from the draft. A matching record can prevent later drift but cannot establish that an earlier semantic review was sound.
