@@ -12,6 +12,12 @@
 
 Read [run evidence](run-evidence.md) before routing, on resumption and at each handoff. It applies to numbered, standalone and delegated work. Use the same library revision for the router and its dependencies. Keep the stage's original method and credit. Resolve shorthand through the detailed stage and this record.
 
+After the problem is answered, show the filled pictures in this chat alongside the requested draft without waiting for another request. Before composing the reply, fill the fields at each stage, invoke the code tool to render the actual PNG and open it. Start with the first real sheet. Try Python and a suitable local font even without an image generator. Embed every successful picture immediately, even if another sheet fails.
+
+If the code tool cannot fetch the public files, use the Offline PNG renderer included at the end of run evidence. Run that source with the actual fields and embed each filled chat PNG. Label chat views separately when the dedicated A4 is unavailable. Leave its validation open.
+
+Apply the evidence check to each variant. Knowing the object of an action does not establish its precise location, method or reach. Keep every qualifier within the observation. Put open research tasks in the record without turning them into more questions.
+
 When moving copy into a layout, reuse only lines checked against the offer. Leave spare space empty. Never widen a single verified service to a whole category. Read each line with all caveats hidden. Exclude anything that then promises more than the evidence supports.
 
 Independently verify that the business accepts an action and that the reader has a real destination for it before writing an invitation. A goal or prepublication caveat cannot qualify a button. Leave an unsupported action out even in a mockup.

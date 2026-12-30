@@ -38,6 +38,21 @@ class ChatPicture(unittest.TestCase):
         self.assertNotEqual(self.render().returncode, 0)
         self.assertEqual(self.png.read_bytes(), original)
 
+    def test_offline_source_matches_and_runs_without_a_repository(self):
+        notes = (SCRIPT.parents[1] / "docs" / "run-evidence.md").read_text(encoding="utf-8")
+        section = notes.split("## Offline PNG renderer\n", 1)[1]
+        source = section.split("```python\n", 1)[1].split("```", 1)[0]
+        self.assertEqual(source, SCRIPT.read_text(encoding="utf-8"))
+        offline = self.src.with_name(SCRIPT.name)
+        offline.write_text(source, encoding="utf-8")
+        self.src.write_text(json.dumps(self.data), encoding="utf-8")
+        result = subprocess.run([sys.executable, offline.name, self.src.name, self.png.name],
+                                cwd=self.src.parent, capture_output=True, text=True)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertEqual(json.loads(result.stdout)["fields"], len(self.data["fields"]))
+        with Image.open(self.png, formats=["PNG"]) as picture:
+            picture.verify()
+
     def test_empty_and_unfilled_fields(self):
         for fields in ([], [["A", ""]], [["A", "TBD"]], [["A"]]):
             with self.subTest(fields=fields):

@@ -2,6 +2,12 @@
 
 Use this with Router v6, direct skills and delegated work. Reuse the route, brief, evidence and review records by reference. The person needs no form. Keep private records with the project and show only shareable reasons.
 
+After the problem is answered, show the filled pictures in this chat alongside the requested draft without waiting for another request. Before composing the reply, fill the fields at each stage, invoke the code tool to render the actual PNG and open it. Start with the first real sheet. Try Python and a suitable local font even without an image generator. Embed every successful picture immediately, even if another sheet fails.
+
+If the code tool cannot fetch the public files, use the Offline PNG renderer included at the end of run evidence. Run that source with the actual fields and embed each filled chat PNG. Label chat views separately when the dedicated A4 is unavailable. Leave its validation open.
+
+Apply the evidence check to each variant. Knowing the object of an action does not establish its precise location, method or reach. Keep every qualifier within the observation. Put open research tasks in the record without turning them into more questions.
+
 Before each reply, reread every headline, supporting line, button and follow-up from the reader’s point of view. What can they do or receive? Remove unsupported implications about capabilities, who can act, ease of use or available materials. Invite only a supported action. Keep unresolved facts as research tasks and finish the draft without an extra question. For each implied promise write down the exact supporting observation and its scope. Remove a claim if replacing the business would leave only a category assumption. Repeat on the final draft, including working mockups. Compare a proposed action with what the business can actually deliver. A proposed new offer belongs in internal notes until verified.
 
 Use a single problem question without a second rephrasing. Check rendering and attachment capability at stage entry. Attach each filled framework inline as you use it. Reference photos and status lists do not count. For each missing picture record the cause and filled fields, then continue all supported text work. Save unfinished images as the next work to resume when rendering is available.
@@ -32,6 +38,8 @@ Use pre-flight skill discovery and the decision research readiness check. Reuse 
 
 Use a private projection of the existing record. Do this before even the first helpful example, then repeat on the draft, buttons, sheets and continuation. Separate what the person wants from what their offer does. Start with supplied facts only. Inspect the exact offer before adding anything else. If there are no verified features, give a decision criterion or describe what to measure without naming a possible capability. Keep working with supported facts. New evidence applies going forward. Correct prior unsupported wording explicitly.
 
+If the record already lists planned frameworks, use `python3 scripts/chat_reply.py record.json --claims-only` for the evidence step before rendering. It checks all events without requiring a picture. Keep the full record. Never use that flag for delivery. The plain command below takes the early record containing just the offer and events.
+
 When Python is available run `python3 scripts/chat_reply.py record.json` using [the local check](../scripts/chat_reply.py). Never ask the user to fill it out. The JSON object has an `offer` identifier for the exact product and version, and an `events` list in actual observation and use order. Start a separate record for a different offer. An empty list means no feature was observed or used.
 
 - For each fact record `kind` (`supplied` by the person or `opened` for the exact offer), `offer`, `source` (message or opened location), the actual `observation`, a precise `feature` including its limits and `verified` (true only after checking). A search snippet, plan or competitor cannot verify this offer.
@@ -58,6 +66,12 @@ Offer relevant next outputs with reasons and recommend the one resolving the mos
 
 ## Make the work inspectable
 
+### Prepare the actual chat runtime
+
+Opening raw links in a browser leaves a separate code tool without local files. In a new working directory, use the selected revision of [the general renderer](../scripts/render_chat_sheet.py), [the response check](../scripts/chat_reply.py), [the optional Canvas backend](../scripts/render_sheet_canvas.cjs) and the required template folders ([Brand Holotype](../skills/brand-holotype/template/), [Perception Flow](../skills/perception-flow/template/)). Preserve relative paths, including each print HTML file alongside its Python entry point. Use sources available to this runtime and keep inputs private. Check the font against the actual text, render a real filled sheet first, reopen it, then repeat for the rest. Run in the repository root and direct PNGs to the actual attachment folder.
+
+If the code tool cannot fetch files, use its available local copies of the same revision or the source text already opened. Try the supported in-chat rendering path for each missing output. Keep the original templates, labels, attribution and checks. Record the attempted operation and concrete obstacle for each failure. Never infer that all rendering is unavailable from a missing dependency on one path.
+
 1. At each step list the frameworks actually used. Render one filled picture for each, using only this run's fields, original labels, order and attribution. An optional summary card is separate.
 2. For general frameworks, use [render_chat_sheet.py](../scripts/render_chat_sheet.py) with Pillow. Write UTF-8 JSON containing `title`, ordered `fields` (pairs of label and value), `source`, `reason`, `rejected`, `impact`, the applicable `credit` and the supported `theme`. Run `python3 scripts/render_chat_sheet.py sheet.json sheet.png` with fresh local paths. For missing glyphs select a suitable local file with `--font-file`. Keep the evidence returned alongside the picture. For model-specific sheets use the dedicated templates below.
 3. Open each PNG and compare it to its fields, check credit, legibility and cropping. Repair and render again if needed. Attach the actual picture inline with the chat's image facility. Where supported, insert a Markdown image for the real attachment (for example `![Filled sheet](sandbox:/mnt/data/sheet.png)` when that file exists). Do not invent a path or upload case data to an external image service.
@@ -76,8 +90,144 @@ When showing the A4 PNG, put the decision notes and source links directly beside
 
 Before drafting, keep the ordered display names of every framework used in this reply in `frameworks`. After rendering and visual inspection, add `pictures`, a mapping of those names to their distinct PNG filenames in this chat's attachment directory. Keep it outside the A4 inputs. Use Markdown-safe local filenames. Include the dedicated sheets as well as general sheets.
 
+If an individual sheet cannot be repaired in this turn, run `python3 scripts/chat_reply.py record.json --images OUTPUT_DIRECTORY --available`. Read standard output even on a nonzero exit. Put the valid image lines in the reply, in order. Name missing or invalid sheets from standard error and keep delivery incomplete. Do not reduce the original list or combine this recovery mode with `--reply`. Rerun the strict check below on the full set.
+
 On a host supporting sandbox image Markdown, use `python3 scripts/chat_reply.py record.json --images OUTPUT_DIRECTORY`. Insert each emitted line as its own paragraph in the answer, next to its decision notes. Do not wrap image lines in code. Add `--reply reply.md` to the same command to check the proposed response body in UTF-8 before returning that exact body. Repair missing, reused, blank, broken or fenced images at their source. With native image attachments, attach the inspected files in the same order. If a file is unavailable, still attach all working pictures and name the missing ones. Neither the exit status nor Markdown proves visibility. Inspect the posted pictures when possible. If only text is available, resume the missing images from the saved fields when the capability returns. Never repeat the problem question just to attach them.
 
 ## Verify changes
 
 Record the public revisions of the entry and library. Reopen both and affected dependencies after a revision change in a running chat. Keep valid project decisions. Exercise the route through its exit, the counterexample, control, continuation and visible result. In separate fresh real chats use only public links with different businesses. Record the request, differences attributable to evidence, failures and retest for each of the seven checks. Keep automated tests, simulations and real chats separate. Earlier untested routes stay open until observed.
+
+## Offline PNG renderer
+
+A chat may read public text while its separate Python runtime cannot download files. Use this included copy of `scripts/render_chat_sheet.py` in that case. Save just the source block to that path in a fresh directory. Run it there on each actual filled JSON record with the output path in this chat's attachment folder. Use the same field checks, include the original attribution, and inspect the PNG before inserting it in the response. Run a real render before reporting any limitation. If a font is missing, try a locally installed font for the language with `--font-file`.
+
+For an unavailable A4, the additional chat view is a field-by-field reading copy. Label the view and retain every original field in order, including subfields. For Brand Holotype include the full purpose, market and audience sections and all remaining elements. For Perception Flow include the frame, each state’s behavior and perception and every transition’s stimulus, media, metric, base and window. Split long views at field boundaries into readable pages. Keep the original A4 data, drawings, credits, checks and unresolved print status separate. A summary or a picture of a headline cannot stand in for the filled framework.
+
+```python
+#!/usr/bin/env python3
+"""Render ordered worksheet data as PNG. Display the resulting image in chat.
+
+python3 scripts/render_chat_sheet.py sheet.json sheet.png [--font-file PATH]
+Uses Pillow and a local font. Fontconfig selects the system face by default.
+"""
+import argparse
+import json
+from pathlib import Path
+import re
+import subprocess
+from PIL import Image, ImageDraw, ImageFont, ImageColor
+
+
+def filled(value):
+    if not isinstance(value, str) or not value.strip() or re.fullmatch(
+            r"(?i)(?:tbd|todo|未入力|[.?…ー—\-]+|<[^>]+>)", value.strip()):
+        raise ValueError("A label, value or source is missing. Fill it from the run.")
+    return value.strip()
+
+
+def render(data, target, font_file=None):
+    if target.exists():
+        raise ValueError("Choose a fresh output path.")
+    title = filled(data["title"])
+    rows = data["fields"]
+    if not isinstance(rows, list) or not rows or any(
+            not isinstance(row, list) or len(row) != 2 for row in rows):
+        raise ValueError("Supply ordered labels and filled values.")
+    words = [title] + [filled(v) for row in rows for v in row]
+    if "credit" in data:
+        words.append(filled(data["credit"]))
+    notes = {k: filled(data[k]) for k in ("source", "reason", "rejected", "impact")}
+    theme = data.get("theme") or {}
+    if not isinstance(theme.get("reason"), str) or not theme["reason"].strip():
+        theme = {}
+    bg, ink = (ImageColor.getrgb(theme[k]) if k in theme else (neutral,) * 3
+               for k, neutral in (("bg", 255), ("ink", 0)))
+    def luminance(rgb):
+        return sum(w * (v / 12.92 if v <= .04045 else ((v + .055) / 1.055) ** 2.4)
+                   for w, v in zip((.2126, .7152, .0722), (c / 255 for c in rgb)))
+    light, dark = sorted([luminance(bg), luminance(ink)], reverse=True)
+    if (light + .05) / (dark + .05) < 4.5:
+        raise ValueError("Select a legible pair from the supplied theme.")
+    face, index = font_file, 0
+    if not face:
+        family = str(theme.get("font", "")).split(",")[0].strip(" '")
+        lang = ":lang=ja" if re.search(r"[぀-ヿ一-鿿]", "".join(words)) else ""
+        match = subprocess.check_output(
+            ["fc-match", "-f", "%{file}\\n%{index}", "--", family + lang], text=True)
+        face, _, index = match.partition("\n")
+    def font(size):
+        return ImageFont.truetype(str(face), size, index=int(index or 0))
+    probe = font(48)
+    absent = bytes(probe.getmask(chr(0x10ffff)))
+    if any(bytes(probe.getmask(c)) == absent for c in set("".join(words))
+           if not c.isspace()):
+        raise ValueError("Missing glyph. Select a font covering the whole sheet.")
+    width = 1170  # three device pixels per CSS pixel at 390px
+    margin = width // 18
+    usable = width - 2 * margin
+    planned, cursor = [], margin
+    def add(text, size):
+        nonlocal cursor
+        ft = font(size)
+        def put(line):
+            nonlocal cursor
+            left, top, right, bottom = ft.getbbox(line)
+            if right - left > usable:
+                raise ValueError("Oversized glyph. Check font coverage.")
+            planned.append(((margin - left, cursor - top), line, ft))
+            cursor += max(bottom - top, size) + size // 3
+        for paragraph in text.splitlines():
+            line = ""
+            for token in re.findall(r"[a-zA-Z0-9]+|.", paragraph):
+                parts = list(token) if ft.getlength(token) > usable - size else [token]
+                for part in parts:
+                    if line and ft.getlength(line + part) > usable - size // 2:
+                        put(line.rstrip())
+                        line = ""
+                    line = (line + part) if line else part.lstrip()
+            if line:
+                put(line)
+    add(title, 66)
+    rules = []
+    for label, value in rows:
+        cursor += margin // 2
+        rules.append(cursor)
+        cursor += margin // 2
+        add(label, 43)
+        add(value, 51)
+    if "credit" in data:
+        cursor += margin // 2
+        add(words[-1], 40)
+    height = cursor + margin
+    if width * height > Image.MAX_IMAGE_PIXELS:
+        raise ValueError("Split at a field boundary and preserve the title and credit.")
+    im = Image.new("RGB", (width, height), bg)
+    draw = ImageDraw.Draw(im)
+    for y in rules:
+        draw.line((margin, y, width - margin, y), fill=ink, width=2)
+    for xy, line, ft in planned:
+        draw.text(xy, line, fill=ink, font=ft)
+    with target.open("xb") as out:
+        im.save(out, format="PNG")
+    with Image.open(target) as saved:
+        saved.load()
+        if saved.tobytes() != im.tobytes():
+            raise ValueError("Image readback failed.")
+    return dict(png=str(target), title=title, fields=len(rows), notes=notes,
+                theme_reason=theme.get("reason") or "No identity supplied. Neutral grayscale and local type.",
+                next_step="Inspect and embed this actual image inline. Chat display is unverified.")
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("source", type=Path)
+    parser.add_argument("output", type=Path)
+    parser.add_argument("--font-file", type=Path)
+    args = parser.parse_args()
+    try:
+        print(json.dumps(render(json.loads(args.source.read_text(encoding="utf-8")),
+                                args.output, args.font_file), ensure_ascii=False))
+    except (KeyError, OSError, TypeError, ValueError, subprocess.SubprocessError) as exc:
+        parser.error(str(exc))
+```

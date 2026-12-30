@@ -63,6 +63,11 @@ def picture_lines(frameworks, pictures, folder):
     if len(labels) != len(set(labels)) or set(labels) != set(pictures):
         raise ValueError("Match the actual run's framework list exactly")
     lines, seen = [], set()
+    return _append_lines(labels, pictures, folder, Image, lines, seen)
+
+
+def _append_lines(labels, pictures, folder, Image, lines, seen):
+    """Apply identical file, content and Markdown checks in both modes."""
     for label in labels:
         name = required(pictures[label])
         if not re.fullmatch(r"[\w.-]+\.png", name, flags=re.I):
@@ -89,6 +94,31 @@ def picture_lines(frameworks, pictures, folder):
     return lines
 
 
+def available_lines(frameworks, pictures, folder):
+    """Keep valid pictures in run order and report each omission."""
+    from PIL import Image
+    if not isinstance(frameworks, list) or not frameworks or not isinstance(pictures, dict):
+        raise ValueError("Need the used framework labels and inspected pictures")
+    labels = [required(label) for label in frameworks]
+    if len(labels) != len(set(labels)):
+        raise ValueError("Duplicate framework labels in the run")
+    errors = [f"Unexpected picture for {label!r}" for label in pictures if label not in labels]
+    lines, seen = [], set()
+    for label in labels:
+        if label not in pictures:
+            errors.append(f"{label!r} has no recorded picture")
+            continue
+        # An invalid label must not reserve a picture that was never emitted.
+        trial = seen.copy()
+        try:
+            _append_lines([label], pictures, folder, Image, lines, trial)
+        except (OSError, ValueError, TypeError, SyntaxError, Image.DecompressionBombError) as error:
+            errors.append(f"{label!r} failed ({error})")
+        else:
+            seen = trial
+    return lines, errors
+
+
 def check_reply(lines, reply):
     """Require the generated image lines outside Markdown code fences."""
     visible, fence = [], ""
@@ -110,10 +140,27 @@ def main():
     parser.add_argument("record", type=Path)
     parser.add_argument("--images", type=Path, help="Current chat's attachment directory")
     parser.add_argument("--reply", type=Path, help="Check the proposed Markdown response")
+    parser.add_argument("--claims-only", action="store_true",
+                        help="Check evidence before rendering, without checking any pictures")
+    parser.add_argument("--available", action="store_true",
+                        help="Emit available pictures and fail if the set is incomplete")
     args = parser.parse_args()
+    if args.claims_only and (args.images or args.reply or args.available):
+        parser.error("--claims-only cannot check images or a reply")
+    if args.available and (not args.images or args.reply):
+        parser.error("--available requires --images and cannot check a reply")
     try:
         data = json.loads(args.record.read_text(encoding="utf-8"))
         check_claims(data["offer"], data["events"])
+        if args.claims_only:
+            return
+        if args.available:
+            lines, errors = available_lines(data["frameworks"], data.get("pictures", {}), args.images)
+            if lines:
+                print("\n\n".join(lines), flush=True)
+            if errors:
+                parser.error("Incomplete picture set\n" + "\n".join(errors))
+            return
         if args.images:
             lines = picture_lines(data["frameworks"], data["pictures"], args.images)
             if args.reply:

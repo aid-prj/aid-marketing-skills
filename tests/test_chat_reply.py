@@ -39,6 +39,66 @@ class ChatReply(unittest.TestCase):
             result = self.run_check(events)
             self.assertEqual(result.returncode, 0, result.stderr)
 
+    def run_mode(self, data, *args):
+        self.record.write_text(json.dumps(data), encoding="utf-8")
+        return subprocess.run([sys.executable, str(SCRIPT), str(self.record), *args],
+                              text=True, capture_output=True, timeout=30)
+
+    def test_claims_preflight_keeps_planned_sheets_and_validates_facts(self):
+        data = dict(offer="A", events=[self.fact, self.use], frameworks=["戦略", "定義"])
+        self.assertNotEqual(self.run_mode(data).returncode, 0)
+        result = self.run_mode(data, "--claims-only")
+        self.assertEqual((result.returncode, result.stdout), (0, ""), result.stderr)
+        self.assertEqual(json.loads(self.record.read_text(encoding="utf-8")), data)
+        data["events"].reverse()
+        self.assertNotEqual(self.run_mode(data, "--claims-only").returncode, 0)
+
+    def test_modes_cannot_bypass_the_reply_or_claims_check(self):
+        data = dict(offer="A", events=[], frameworks=["戦略", "定義"], pictures=self.pictures())
+        images = ("--images", str(self.root))
+        result = self.run_mode(data, *images, "--available")
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertEqual(result.stdout, self.run_mode(data, *images).stdout)
+        path = self.root / "reply.md"
+        path.write_text(result.stdout, encoding="utf-8")
+        reply = ("--reply", str(path))
+        for args in (("--claims-only", *images), ("--claims-only", *reply),
+                     ("--claims-only", "--available"), ("--available",),
+                     ("--available", *images, *reply)):
+            with self.subTest(args=args):
+                invalid = self.run_mode(data, *args)
+                self.assertNotEqual(invalid.returncode, 0)
+                self.assertEqual(invalid.stdout, "")
+        data["events"] = [self.use]
+        invalid = self.run_mode(data, "--available", *images)
+        self.assertNotEqual(invalid.returncode, 0)
+        self.assertEqual(invalid.stdout, "")
+
+    def test_available_preserves_order_skips_unsafe_and_fails_incomplete(self):
+        pictures = self.pictures()
+        (self.root / "copy.png").write_bytes((self.root / "a.png").read_bytes())
+        (self.root / "link.png").symlink_to(self.root / "b.png")
+        (self.root / "broken.png").write_bytes(b"PNG")
+        Image.new("RGB", (25, 25), "white").save(self.root / "blank.png")
+        bad = dict(duplicate="copy.png", traversal="../b.png", symlink="link.png",
+                   blank="blank.png", damaged="broken.png", gone="missing.png")
+        data = dict(offer="A", events=[], frameworks=["戦略", *bad, "absent", "定義"],
+                    pictures={"定義": "b.png", **bad, "戦略": "a.png", "extra": "e.png"})
+        result = self.run_mode(data, "--images", str(self.root), "--available")
+        self.assertNotEqual(result.returncode, 0)
+        self.assertEqual(result.stdout, self.run_check([], pictures).stdout)
+        for name in (*bad, "absent", "extra"):
+            self.assertIn(name, result.stderr)
+        strict = self.run_mode(data, "--images", str(self.root))
+        self.assertNotEqual(strict.returncode, 0)
+        self.assertEqual(strict.stdout, "")
+        del data["pictures"]
+        empty = self.run_mode(data, "--images", str(self.root), "--available")
+        self.assertNotEqual(empty.returncode, 0)
+        self.assertEqual(empty.stdout, "")
+        for label in data["frameworks"]:
+            self.assertIn(label, empty.stderr)
+
     def test_rejects_late_unverified_or_other_offer_support(self):
         for events in ([self.use, self.fact], [self.fact, dict(self.use, feature="sharing")],
                        [self.fact, dict(kind="withdraw", feature="annotation"), self.use],
