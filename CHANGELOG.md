@@ -4,6 +4,7 @@ This list covers the library as a whole. The newest version is at the top.
 
 ## Unreleased - 2026-12-29
 
+- Naming loop: checks used only when the buyers are Japanese (docs/naming_japan_checks.md): kana reading, beats, sounds that merge, unintended words, spoken sentences and nicknames, J-PlatPat search lines.
 - Naming loop: a shown naming brief with required and forbidden meanings; experiential and descriptive lanes; search and mishearing tests; grouped longlist, side-by-side comparison and a list of checks still open.
 - Naming loop: find what else does the job before any name; name the brands it must stand beside; when two ideas do not fit one word, the name carries one and the line under it the other. After GlacierPhonk/naming and Cofoundy brand-skills (both MIT).
 - Naming loop: meaning is now the hub, not the fourth node; a one-step gate with fresh readers; sound, shape and culture must add to the meaning.

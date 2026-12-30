@@ -67,6 +67,8 @@ When names are to be made: show a board of real names grouped by how they were b
 
 Before names are made, also find what else in the world does the thing's job and which brands the name must stand beside; where two ideas do not fit one word, the name carries one and the line under it the other (`docs/naming_fit_loop.md`).
 
+When the buyers are Japanese, the naming checks in `docs/naming_japan_checks.md` run as well; otherwise do not load it.
+
 ## 0V6. What changed from v5
 
 ### 0V6.1 Changes in v6
