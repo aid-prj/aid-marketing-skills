@@ -5,6 +5,8 @@ version: "0.1.6"
 description: "Measure how often and by how much invoices are wrong in one period, rank the causes and check for unbilled work. Use when customers complain about bills or money is missing."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Billing (請求の正確さの測定)
 
 ## Run from whatever you are given

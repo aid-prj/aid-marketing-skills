@@ -5,6 +5,8 @@ version: "0.1.8"
 description: "Prepare questions for a customer talk that bring facts instead of compliments, after Rob Fitzpatrick. Use before showing an idea to friends or customers."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # The Mom Test, customer interview discipline
 
 ## Run from whatever you are given

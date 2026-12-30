@@ -5,6 +5,8 @@ legacy_id: SK-W14-EN
 description: "Trace every claim, number and quotation in an English draft to its source and mark what fails. Use before publishing. If the draft came from Japanese, use SK-W14-JE."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Fact-Checking and Citations (Native English)
 
 ## F1 Header block

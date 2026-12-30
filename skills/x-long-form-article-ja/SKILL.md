@@ -4,6 +4,8 @@ version: "1.1.2"
 description: "Draft a native Japanese X Article with evidence-backed visual planning and distribution copy. Verify composer access and link policy, offer a fallback when access is uncertain, and keep publishing manual."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Japanese X Long-Form Article and Companion Cards
 
 For visuals, follow the [theme rules](../../templates/theme.md). Show how colors, type and style fit the brand strategy, identity or user input. Use neutral grayscale only as fallback. Never copy slide colors into logos.

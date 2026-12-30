@@ -104,6 +104,12 @@ def build_brief(manifest_path, opts):
         embedded.append((name, repo, ver, sha, text))
 
     show_cmd = f"python3 {SCRIPT_DIR / 'aid_dispatch_gate.py'} {os.path.abspath(manifest_path)} --stage show"
+    if getattr(rep, "choice", None) == "CHECKED":
+        import shlex
+        show_cmd = shlex.join(["python3", str(SCRIPT_DIR / "aid_dispatch_gate.py"),
+                               os.path.abspath(manifest_path), "--stage", "show",
+                               "--creative-record", os.path.abspath(opts.creative_record),
+                               "--creative-images", os.path.abspath(opts.creative_images)])
     if getattr(opts, "output_registry", None):
         show_cmd += f" --output-registry {os.path.abspath(opts.output_registry)}"
     if getattr(opts, "frozen_versions_file", None):
@@ -189,6 +195,20 @@ def build_brief(manifest_path, opts):
         "",
     ]
 
+    if getattr(rep, "choice", None) == "HOLD":
+        # A historical manifest check is useful for inspection and pin recovery,
+        # but must never issue a production brief or a valid handoff receipt.
+        lines = [
+            "# HOLD: manifest diagnostics only",
+            "Do not delegate or start work. No creative choice was verified.",
+            "MANIFEST_DISPATCH_GATE_RECEIPT: PASS (manifest inspection only). Creative handoff is blocked.",
+            "Rebuild with --creative-record and --creative-images, then recheck at --stage show.",
+            "## Pinned instructions for inspection only",
+        ]
+    elif getattr(rep, "choice", None) == "CHECKED":
+        lines[2:2] = ["CREATIVE_CHOICE: CHECKED", "Board receipt: " + rep.choice_receipt,
+                      "Use only the selected sources in the record. Trace each option before show.", ""]
+
     for name, repo, ver, sha, text in embedded:
         lines.extend([
             f"### SKILL: {name} ({repo} v{ver}, sha256: {sha[:12]})",
@@ -204,6 +224,7 @@ def build_brief(manifest_path, opts):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description="Build a delegation brief from a passing dispatch-stage run manifest.")
+    gate_mod.creative_arguments(ap)
     ap.add_argument("manifest", help="Path to aid-run-manifest.yaml")
     ap.add_argument("-o", "--out", help="Write the generated brief to this path (default: stdout)")
     ap.add_argument("--root")

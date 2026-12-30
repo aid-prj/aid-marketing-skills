@@ -4,6 +4,8 @@ version: "1.0.1"
 description: "Rewrites rules and checklist items that say what to do without saying why. Use when a rule, quota, or constraint has no stated objective. Traces each rule to a user or system outcome, keeps true hard limits with their reasons, and retires obsolete rules only with owner confirmation. Holds if required inputs are missing."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Objective-First Rule Refactoring
 
 ## Run from whatever you are given

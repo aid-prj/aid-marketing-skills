@@ -5,6 +5,8 @@ version: "0.1.10"
 description: "Check whether adding a third option makes one of two others look better, and whether it is honest. Use when designing a price list or plan table."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Decoy effect (asymmetric dominance)
 
 ## Run from whatever you are given

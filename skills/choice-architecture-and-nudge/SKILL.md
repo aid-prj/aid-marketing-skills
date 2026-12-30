@@ -4,6 +4,8 @@ version: "0.1.10"
 description: "Audit how choices are laid out and design a fair nudge, after Thaler and Sunstein, with a check on people's welfare and freedom. Use for menus, forms, defaults and price lists."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Choice Architecture and Nudge
 
 ## Run from whatever you are given

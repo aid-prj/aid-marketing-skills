@@ -4,6 +4,8 @@ version: "1.0.1"
 description: "Pre-output clarity, honesty, and visual taste gate for Japanese marketing framework diagrams, architecture maps, and data charts. Adapts editorial diagram-design taste rules for dual-audience delivery (human readers and vision-based AI readers): enforces style-token lock, semantic pattern selection, complexity budgets, connector and label legibility, chart honesty checks, and mandatory paired Markdown twins. Use before delivering a Japanese framework diagram, map or chart."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Diagram Clarity and Taste Gate (Japanese Dual-Audience QA)
 
 ## F1 Header block

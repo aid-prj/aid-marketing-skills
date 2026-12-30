@@ -5,6 +5,8 @@ legacy_id: SK-B17
 description: "Answer one objection from a possible customer with facts on record and without pressure. Use when someone says it is too expensive, not now or not sure. For objections to a plan, use MT-010."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Objection Handling
 
 ## Run from whatever you are given

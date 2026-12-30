@@ -5,6 +5,8 @@ version: "0.2.1"
 description: "Check and prepare a presentation of results and a recommendation so that each statement matches the evidence. Use before reporting to a client or boss."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Presenting Results and Recommendations
 
 After the requested output, show the related next outputs and recommend the one that addresses the remaining decision. Continue from the accepted work on a plain reply. For each framework show its actual filled picture, the reasons, rejected alternatives and the consequence of changing a field. Keep the credited sheet separate from the decision notes. See [run evidence](../../docs/run-evidence.md).

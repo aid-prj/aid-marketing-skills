@@ -4,6 +4,8 @@ version: "0.2.4"
 description: "Find the one bottleneck that limits a system and make everything serve it, after Eliyahu M. Goldratt's five focusing steps. Use when everyone is busy and output does not grow."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Theory of Constraints / Five Focusing Steps
 
 ## Run from whatever you are given

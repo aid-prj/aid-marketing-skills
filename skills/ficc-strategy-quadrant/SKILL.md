@@ -7,6 +7,8 @@ metadata:
   version: "1.3.13"
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # FICC Strategy Quadrant (戦略クアドラント)
 
 ## Run from whatever you are given

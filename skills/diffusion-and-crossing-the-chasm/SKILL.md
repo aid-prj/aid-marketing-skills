@@ -4,6 +4,8 @@ version: "0.1.7"
 description: "Judge which adopter group a new offer has reached and what stops the next one, after Everett M. Rogers and Geoffrey A. Moore. Use when early customers came and growth then stopped."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Diffusion of Innovations / Technology Adoption Life Cycle / Crossing the Chasm
 
 ## Run from whatever you are given

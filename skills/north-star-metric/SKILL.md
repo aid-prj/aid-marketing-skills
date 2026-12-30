@@ -4,6 +4,8 @@ version: "0.1.10"
 description: "Choose one measure that shows the value customers get and the inputs that move it, after Amplitude's North Star Playbook. Use when a team follows many numbers and none of them guides daily work."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # North Star Metric （ノーススター指標)
 
 ## Run from whatever you are given

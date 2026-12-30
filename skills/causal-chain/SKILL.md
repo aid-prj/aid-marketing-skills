@@ -5,6 +5,8 @@ version: "0.1.6"
 description: "Check one plan's ten links from business result back to action and measurement and name every break. Use when it is unclear how an activity would lead to sales. It does not rewrite the plan."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Causal chain （因果チェーン）
 
 ## Run from whatever you are given

@@ -4,6 +4,8 @@ version: "1.0.2"
 description: "Chooses where a Japanese corporate brand publishes long-form owned media, hosts its front door and proof library, and keeps direct contact with readers. Compares discovery, owned hub and newsletter roles, scores options on six axes, and sets rollout and stop criteria in a one-page decision sheet. Use when choosing where to publish long-form owned media."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Owned-Media Platform Selection (Japanese Corporate Marketers)
 
 ## Run from whatever you are given

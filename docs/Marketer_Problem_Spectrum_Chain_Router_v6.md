@@ -10,6 +10,10 @@
 
 ## Shared entry and exit for this revision
 
+**Before a creative decision, including any rewrite, run the [creative decision procedure](creative-decisions.md) at this revision.** Section 0C controls the timing of every creative step, including in a check, a shortcut or a return. It takes precedence over generic directions to finish immediately, choose for the owner or avoid questions.
+
+For review of supplied copy before publication, distribution or sending, apply [the rebuild procedure](preflight-rebuild.md) first. Review intent selects 10G across channels before generic creation, one-off or catch-all routes. Preserve incident, team-system and specialist safety boundaries.
+
 Read [run evidence](run-evidence.md) before routing, on resumption and at each handoff. It applies to numbered, standalone and delegated work. Use the same library revision for the router and its dependencies. Keep the stage's original method and credit. Resolve shorthand through the detailed stage and this record.
 
 After the problem is answered, show the filled pictures in this chat alongside the requested draft without waiting for another request. Before composing the reply, fill the fields at each stage, invoke the code tool to render the actual PNG and open it. Start with the first real sheet. Try Python and a suitable local font even without an image generator. Embed every successful picture immediately, even if another sheet fails.
@@ -32,7 +36,19 @@ Before any stage, take stock of what this chat and the files already hold: resea
 
 For reuse, separate a stable working input from verified approval. Inventory approved, draft, rejected and superseded work by project and revision. Carry the active decision and actual evidence of authority. A draft remains a draft through every branch. Preserve any protected hold and continue only independent draft work.
 
+## 0C. Creative decisions
+
+Apply the [creative decision procedure](creative-decisions.md) across all 21 chains, their addenda, suites, one-off requests, direct skills, delegation, continuation, QA and repairs. Trigger it on what the stage actually decides, even when the route normally ends in analysis. Cover topic, angle, hook, copy, tagline, name, visual, layout, type, color, format and video. Pure fact retrieval, calculations and faithful rendering of an already specified record can proceed independently. Never delay urgent stabilization.
+
+1. Reuse or draft the strategy and brand sheets in Section 0B order before selecting references. Record what fits this brand, reader, objective and placement, and what would rule an approach out. Early diagnosis or a bank of findings may supply evidence for those sheets. Neither chooses a creative direction. Display working sheets as pictures with grounded estimates and unknowns marked. A print check cannot prevent a chat draft.
+2. Open actual work that fits those criteria and look for evidence of success. Identify the result, its source and limits, or say it is unknown. Show the examples with pictures and named links on one board covering all choices for this stage. Explain what could transfer from each, why it fits and which direction you recommend. Separate examples from this offer's evidence, and board pictures from completed framework sheets.
+3. Ask once which references to use, then wait before making creative options. This single board selection is the exception to no-wait and owner-question rules, including Sections 0K, 0R, 0S and 4D. Keep it separate from routine owner questions and release approval. Only explicit delegated choice or a genuinely unattended run uses the recommendation automatically. State that choice and continue. Silence, a deadline or delegation to a helper does not grant that authority.
+4. Use the chosen structure, mechanism and balance to create about three distinct options. Show which opened examples informed each option and what changed. Never copy words, images or brand assets. A result without traceable examples is unfinished. Preserve original facts, scoring, rights, consent and release rules. No choice authorizes a public or external action.
+5. Carry the decision, sources and selected scope through every handoff and rebuild. Reuse a current decision within scope without asking again. A changed direction, reader, medium or unsupported new choice needs a fresh comparison for the affected stage. Validate the record with [the creative check](../scripts/check_creative.py) before advancing, or check each condition manually where code cannot run. An approved template, a fresh research receipt or a high score alone cannot stand in for this check.
+
 ## 0D. Samples stay inside the decided direction (owner ruling 2026-12-30; applies to every chain, stage and skill that shows samples or options)
+
+Read [the stage board rule](#0c-creative-decisions) before sample selection. Choosing what to borrow is a separate decision from accepting the finished work.
 
 Before collecting any sample, take the brand direction already decided upstream: strategy, brand definition and personality, voice, tone and manner, look, or whatever came before this step. A board carries only real examples that stay inside it, and the options made from them stay inside it too, so every choice the person can make is safe. Variety comes from different ways of building inside the direction. The board says in one line which direction filtered it. When nothing defines a voice yet, that is settled first, without stopping to ask.
 
@@ -43,6 +59,8 @@ After a finished output, name the distinct useful outputs that could follow, cho
 Use accessible records, public pages and available rendering tools before requesting material. Where an original is indispensable for a review, identify the missing original and provide the analysis possible without it. A newly drafted substitute remains a draft. State which missing fact would change the decision and draft the supported parts without waiting. A choice to delegate selection continues with the recommendation.
 
 ## 0R. Continue the draft while preserving actual approval and evidence
+
+When this work involves creative choices, apply the [creative decision procedure](creative-decisions.md) before following the continuation defaults below. Finish independent work while the stage selection is pending.
 
 In this router, its wiring notes, addenda and skills, resolve missing inputs and intermediate waits as draft work. Keep failed or pending checks attached to the decision. Drafting does not confer permission to act. The protections below remain in force.
 
@@ -81,6 +99,8 @@ At each step reuse current approved work within its scope. Check the actual deci
 | Sections 4A, 4B and 4D | Apply to a missing sheet in a social packet, deck, creative return or standalone Row 13A. Resume the requested output with the current flow. |
 
 ## 0S. Method only: each framework asks, the run researches, the sheet shows why (v6.0.48; applies to every chain run)
+
+Keep working sheets visible throughout. A stage board still requires the choice in [Section 0C](#0c-creative-decisions) before creative production, even when sample research or output planning has already begun.
 
 This section wins over every line in this router, its wiring notes and addenda, and the skills it calls that keeps framework work out of sight: plain conclusions only, show the sheet on request, one combined answer, reply length caps, hidden framework or field names, or one visual card per run. Section 0R (no stopping) stays in force: sheets are shown as the chain runs and wait for no approval. Internal codes, check records and skill IDs stay hidden as before.
 
@@ -426,6 +446,8 @@ The v1 signal names (problem clarity, business stage, funnel layer) are retired 
 
 ### 2.3 Deterministic routing table (first matching row wins; Rows 1 to 14 identical to front-door-triage, Row 6A added in v4, Row 2A matching front-door-triage v0.3.2, Rows 10A to 10C added in v5, Rows 10D to 10I added in v6)
 
+For review of supplied copy before publication, distribution or sending, apply [the rebuild procedure](preflight-rebuild.md) before matching rows. Review intent selects 10G across channels before generic creation, one-off or catch-all routes. Preserve incident, team-system and specialist safety boundaries.
+
 | Row | Condition | Route |
 |---|---|---|
 | 1 | Live reputational or safety incident, public backlash, or Chaotic threat with a days-level deadline | **C10** Incident, Crisis and Competitive Threat Response |
@@ -543,6 +565,8 @@ RouteRecord
 
 ### 2.7 Cross-chain Layer 0 skills (v6.0.3)
 
+Apply the [creative decision procedure](creative-decisions.md) before the first creative choice and on returns, even when a general research gate has cleared.
+
 These Layer 0 skills apply across C1 to C21. The selected chain calls the skill when its trigger occurs, and the skill returns control to the same chain stage unless that skill requires a hold or a rebuild. They do not change the first-matching routing rows or select a different chain. Crisis handling at R1 still comes first. Existing chain-specific uses, such as `native-language-skill-authoring` in C12 Stage 4L and C15 Stage 3L, remain in place. Stage-to-stage handoff contracts for the objective and CTA pair are in docs/Chain_Router_v6_0_3_CTA_Objective_Pair_Wiring.md.
 
 **Start and prepare**
@@ -633,6 +657,8 @@ Use the current skill in the same checkout for a live step. Keep older version r
 
 ### Chain 1 (Default): Root-Problem to Strategy and Decision, closed loop per workflow-strategy v0.4.0
 
+Apply the [creative decision procedure](creative-decisions.md) before framing a recommendation, a decision narrative or an accompanying deck.
+
 - **Trigger:** "Sales are down and we do not know why." "We tried three fixes and it came back." "The boss wants a strategy by next quarter."
 - **Ordered stages:**
   0S. **Stage 0S, solo and dual-role capacity triage (conditional):** solo-marketer-capacity-triage. **Row 2A entry:** when the router matched Row 2A, Stage 0S runs first, before Confused decomposition and before full intake, and sets the stop-doing list and capacity cap; if facts are still thin, corporate-marketing-intake follows. **Conditional placement inside C1:** when the case entered C1 by another row, Stage 0S runs after Stage 0 root-problem diagnosis and before the Market Reality Bridge, only when the requester is a solo, 兼務, or 1 to 2 person marketer and Stage 0 finds the binding constraint is operating capacity, request intake, internal reporting load, or the absence of a reviewer. Output: SoloMarketerCapacityRecord with one verdict. Informal consultation with a boss routes to boss-agreement-kit; formal executive sign-off routes to corporate-managing-up-and-alignment.
@@ -651,6 +677,8 @@ Use the current skill in the same checkout for a live step. Keep older version r
    - **Visual template and token handoff (v6.0.19):** Objective: executives can read each slide on the real meeting screen and see the same brand tokens as the rest of the series. Before any slide is rendered or shown, run `visual-template-and-token-gate` v1.0.0. Input: locked STAC objective, one design-token file, a registered slide template ID, slot payload, and live safe-zone evidence when the deck is shown on a cropped surface. Output: template-only render, token-lint report, safe-zone overlays when needed, side-by-side exemplar sheet, and the 5-field visual manifest. Pass: registered template, token lint pass, and exemplar comparison before the non-maker check, then the 5-field manifest before showing. Missing tokens or an unregistered template returns HOLD: Research Required. Layout and wording options are chosen by the slide review skills against the locked objective, not by asking the owner to pick among creative options.
 
 ### Chain 2: Brand Positioning, Architecture and Differentiation Rebuild (v3 sequence: v2 sequence with positioning-conflict-resolution v1.0.0 named)
+
+Apply the [creative decision procedure](creative-decisions.md) before choosing positioning language, names, voice, taglines, visual identity or perception stimuli, including Row 9A.
 
 Apply [Section 0B](#0b-strategy-before-every-brand-sheet) on every entry, including returns directly to Stages 5 and 9. Verify or complete `strategic-syntax-model` first. Use C1 for the missing strategy work and return here with its evidence and status.
 
@@ -673,6 +701,8 @@ Apply [Section 0B](#0b-strategy-before-every-brand-sheet) on every entry, includ
 
 ### Chain 3: Funnel, Growth and Conversion Bottleneck Fix (v3 sequence: v2 sequence with built skills named and the C1-to-C3 return rule)
 
+Apply the [creative decision procedure](creative-decisions.md) before designing a corrective message, page, interaction or experiment variant.
+
 0. **Stage 0, brand context load:** load saved `strategy-and-target-lock.md`, `brand-holotype-lock.md`, and `brand-voice-lock.md` (approved strategy locked; conditional locked Brand Holotype Model required before rewriting buyer-facing page or message copy); if a required doc does not exist, halt and escalate to C1 (E1) or C2 (E18). **Foundation order (v6.0.15):** also load the locked Perception Flow Model (`pfm-lock.md`) and confirm that the Canonical Quadrant saved with `strategy-and-target-lock.md` is complete, before any stage that briefs, drafts, or judges reader-facing output serving a Perception Flow Model stage. If either is missing, stale, or provisional, run `foundation-order-gate` v1.2.1; on HOLD: Foundation Missing, stop that stage and route to the stage that produces the missing layer (C1 Stage 1 for the Canonical Quadrant, C2 Stage 9 for the Perception Flow Model), then resume.
 1. **Entry and repeat check:** RouteRecord with step numbers. **Repeat-fix escalation guard:** if the problem returned after two or more fixes and the case carries no logged C1 clearance, escalate to C1 (E1). **C1-to-C3 return rule (E10):** when C1 confirms the root problem is strictly conversion execution (page, form, or inquiry step) rather than positioning or offer fit, C1 logs a C1 clearance and returns the case directly to C3 Stage 1; a returned case with a logged C1 clearance passes this check and does not re-loop to C1. If C1 finds a positioning or offer-fit root problem, the case goes to C2 or C8, not C3.
 2. **Measurement-trust gate:** funnel-measurement-trust-check v1.0.1 (TRUSTED, PROVISIONAL with a named filtered slice, or UNTRUSTED which stops diagnosis), with evidence-inference-hypothesis-rules for claim labels; its Field 5 power status decides A/B test versus guarded release at stage 9.
@@ -688,6 +718,8 @@ Apply [Section 0B](#0b-strategy-before-every-brand-sheet) on every entry, includ
 
 ### Chain 4: New Product, Category and Market Entry Launch (v3 sequence: willingness-to-pay talks moved before discovery synthesis)
 
+Apply the [creative decision procedure](creative-decisions.md) before framing an offer, composing a validation asset or writing launch materials.
+
 0. **Stage 0, brand context load:** load saved `strategy-and-target-lock.md`, `brand-holotype-lock.md`, and `brand-voice-lock.md` (conditional locked Brand Holotype Model required before drafting launch offer, value proposition, or PR FAQ copy); if a required doc does not exist, halt and escalate to C1 or C2 (E18). **Foundation order (v6.0.15):** also load the locked Perception Flow Model (`pfm-lock.md`) and confirm that the Canonical Quadrant saved with `strategy-and-target-lock.md` is complete, before any stage that briefs, drafts, or judges reader-facing output serving a Perception Flow Model stage. If either is missing, stale, or provisional, run `foundation-order-gate` v1.2.1; on HOLD: Foundation Missing, stop that stage and route to the stage that produces the missing layer (C1 Stage 1 for the Canonical Quadrant, C2 Stage 9 for the Perception Flow Model), then resume.
 1. **Entry and framing:** RouteRecord with new offer; working-backwards (moved to the start), research-protocol.
 2. **Adjacency and demand:** adjacency-profit-from-the-core -> jobs-to-be-done-demand -> jobs-based-competition -> outcome-driven-innovation (conditional).
@@ -701,6 +733,8 @@ Apply [Section 0B](#0b-strategy-before-every-brand-sheet) on every entry, includ
 9. **Exit:** LaunchDecisionMemo to C5 and C6 for launch execution. After launch, C11 reads results; product-market-fit-survey and diffusion-and-crossing-the-chasm run once users and buyers exist. workflow-launch is removed from C4 because launch execution belongs to C5 and C6.
 
 ### Chain 5: Campaign, Creative and Media Execution (v3 sequence: Brief Reconciliation Rule written, economics skill wired)
+
+Apply the [creative decision procedure](creative-decisions.md) before choosing stimuli, creative strategy, campaign concepts, execution or media formats, including C5-Lite and the Lightweight bridge.
 
 0. **Stage 0, brand context load:** load saved `strategy-and-target-lock.md`, `brand-holotype-lock.md`, and `brand-voice-lock.md` (approved strategy locked AND locked Brand Holotype Model required before creative or copy); if any required doc is missing, halt and escalate to C1 (E1) or C2 (E18). **Foundation order (v6.0.15):** also load the locked Perception Flow Model (`pfm-lock.md`) and confirm that the Canonical Quadrant saved with `strategy-and-target-lock.md` is complete, before any stage that briefs, drafts, or judges reader-facing output serving a Perception Flow Model stage. If either is missing, stale, or provisional, run `foundation-order-gate` v1.2.1; on HOLD: Foundation Missing, stop that stage and route to the stage that produces the missing layer (C1 Stage 1 for the Canonical Quadrant, C2 Stage 9 for the Perception Flow Model), then resume.
 1. **Entry check:** approved workflow-strategy hand with recorded owner approval; return if missing. **Brand sheet entry (Section 4B):** a written brand sheet from C2 Stage 5 (brand-holotype) that has passed brand-holotype-check. Drafts made without a defined brand drift off-brand and get thrown away, so Stage 4 and Stage 6 do not start without that sheet. If the sheet is missing or the check does not pass, return HOLD, route to C2 Stage 5 brand definition, then resume this chain at Stage 1.
@@ -719,6 +753,8 @@ Apply [Section 0B](#0b-strategy-before-every-brand-sheet) on every entry, includ
 9. **Launch and commitment:** workflow-launch -> decision-journal-and-kill-criteria -> CampaignPack to C11. weekly-creative-review-loop v1.0.0 for the in-run weekly loop, anchored to the stage 7 economic ceiling.
 
 ### Chain 6: Owned Content, SEO/GEO and Organic Distribution Engine (v2 sequence, with the router and C6 skill build now in the repository branch; v6.0.6 growth-loop upgrade: Note hub topology, research briefs, X Article track, reader simulation, weekly scorecard)
+
+Apply the [creative decision procedure](creative-decisions.md) before selecting topics, formats, calendar entries, angles, voice, article copy, visuals or distribution adaptations.
 
 0. **Stage 0, entry and brand context load:** load saved `strategy-and-target-lock.md`, `brand-holotype-lock.md`, and `brand-voice-lock.md` (approved strategy and audience, locked Brand Holotype Model, and locked Voice Card); if any required doc is missing, halt and escalate to C1 (E1) or C2 (E18). **Foundation order (v6.0.15):** also load the locked Perception Flow Model (`pfm-lock.md`) and confirm that the Canonical Quadrant saved with `strategy-and-target-lock.md` is complete, before any stage that briefs, drafts, or judges reader-facing output serving a Perception Flow Model stage. If either is missing, stale, or provisional, run `foundation-order-gate` v1.2.1; on HOLD: Foundation Missing, stop that stage and route to the stage that produces the missing layer (C1 Stage 1 for the Canonical Quadrant, C2 Stage 9 for the Perception Flow Model), then resume.
 1. **Baseline demand:** category-entry-points (load `cep-map-lock.md` when saved), share-of-search, search demand records, current AI-answer presence.
@@ -745,6 +781,8 @@ Apply [Section 0B](#0b-strategy-before-every-brand-sheet) on every entry, includ
 
 ### Chain 7: Retention, Churn and Customer Expansion (v2 sequence from the C7 to C11 audit)
 
+Apply the [creative decision procedure](creative-decisions.md) before designing retention messages, interventions or expansion communications.
+
 0. **Stage 0, brand context load:** load saved `strategy-and-target-lock.md`, `brand-holotype-lock.md`, and `brand-voice-lock.md` (conditional locked Brand Holotype Model required before drafting win-back or renewal messages); if a required doc is missing, halt and escalate to C1 or C2 (E18). **Foundation order (v6.0.15):** also load the locked Perception Flow Model (`pfm-lock.md`) and confirm that the Canonical Quadrant saved with `strategy-and-target-lock.md` is complete, before any stage that briefs, drafts, or judges reader-facing output serving a Perception Flow Model stage. If either is missing, stale, or provisional, run `foundation-order-gate` v1.2.1; on HOLD: Foundation Missing, stop that stage and route to the stage that produces the missing layer (C1 Stage 1 for the Canonical Quadrant, C2 Stage 9 for the Perception Flow Model), then resume.
 1. **Entry check:** constraint-closest-to-sales confirms L5 is binding; otherwise E1 to C1.
 2. **Who is leaving:** renewal and cohort records by segment; rfm-segmentation only where purchase recency fits; client-health-monitoring v0.2.1 per at-risk account (Mode 1, single account) and, for two or more accounts, client-health-monitoring v0.2.1 Mode 2 (Corporate Account Health Portfolio View across the Owner's own corporate account portfolio records), which hands the portfolio grid to churn-cause-diagnosis (C7-V3-002 closed at 3cf20b6).
@@ -759,6 +797,8 @@ Apply [Section 0B](#0b-strategy-before-every-brand-sheet) on every entry, includ
 10. **Handoff:** C11 at the review date.
 
 ### Chain 8: Pricing, Commercial Offer and Revenue Economics (v3 sequence: Thin-Data Pricing Fallback Protocol placed at stage 3)
+
+Apply the [creative decision procedure](creative-decisions.md) before choosing tier names, offer presentation or customer-facing price communications.
 
 0. **Stage 0, brand context load:** load saved `strategy-and-target-lock.md`, `brand-holotype-lock.md`, and `brand-voice-lock.md` (conditional locked Brand Holotype Model required before price-change announcement copy); if a required doc is missing, halt and escalate to C1 or C2 (E18). **Foundation order (v6.0.15):** also load the locked Perception Flow Model (`pfm-lock.md`) and confirm that the Canonical Quadrant saved with `strategy-and-target-lock.md` is complete, before any stage that briefs, drafts, or judges reader-facing output serving a Perception Flow Model stage. If either is missing, stale, or provisional, run `foundation-order-gate` v1.2.1; on HOLD: Foundation Missing, stop that stage and route to the stage that produces the missing layer (C1 Stage 1 for the Canonical Quadrant, C2 Stage 9 for the Perception Flow Model), then resume.
 1. **Entry check:** constraint-closest-to-sales confirms L2; otherwise E1 to C1.
@@ -778,6 +818,8 @@ Apply [Section 0B](#0b-strategy-before-every-brand-sheet) on every entry, includ
 
 ### Chain 9: Agency, Vendor, Budget and Proposal Audit (v3 sequence: mandate lock before negotiation)
 
+Apply the [creative decision procedure](creative-decisions.md) before framing a proposal, negotiation message or approval deck.
+
 0. **Stage 0, foundation load (v6.0.15):** load saved `strategy-and-target-lock.md`, `brand-holotype-lock.md`, and `pfm-lock.md`, and confirm the Canonical Quadrant saved with the strategy record, so the proposal is audited against the owner's locked strategy, brand, and intended perception change rather than a restated strategy alone. If a layer is missing, stale, or provisional, run `foundation-order-gate` v1.2.1; on HOLD: Foundation Missing, record the gap in the audit verdict and route to C1 Stage 1 or C2 before any acceptance recommendation. The audit's reading of the proposal may continue while the gap is open.
 
 1. **Proposal check:** quote-and-proposal-audit against the owner's own strategy statement (corporate strategy source, not little-data-intake); change-requests-and-scope-creep only when an agreed scope exists.
@@ -795,6 +837,8 @@ Apply [Section 0B](#0b-strategy-before-every-brand-sheet) on every entry, includ
 
 ### Chain 10: Incident, Crisis and Competitive Threat Response (v3 sequence: fact base and roles before crisis communication)
 
+Apply the [creative decision procedure](creative-decisions.md) before choosing statement framing, response wording or a revised market message after immediate stabilization.
+
 0. **Stage 0, brand context load:** load saved `strategy-and-target-lock.md`, `brand-holotype-lock.md`, and `brand-voice-lock.md` (conditional locked Brand Holotype Model check for public crisis statements); if any doc is missing, record the gap and escalate to C2 (E18) after stabilization without delaying a live crisis response. **Foundation order (v6.0.15):** also load the locked Perception Flow Model (`pfm-lock.md`) and confirm the Canonical Quadrant saved with `strategy-and-target-lock.md`. A live crisis is never delayed: record any missing layer and check it after stabilization. A competitive threat response that is not a live crisis holds on a missing layer and routes to the stage that produces it.
 1. **Classify the event:** cynefin-problem-routing. A Chaotic public incident continues in C10. A sudden rival move that is not Chaotic goes to the competitive threat branch (step 6), or to C1 if the response needs strategy.
 2. **Fact base:** incident-fact-base v1.0.0 from operational records, with evidence-inference-hypothesis-rules separating confirmed and unconfirmed claims.
@@ -809,6 +853,8 @@ Apply [Section 0B](#0b-strategy-before-every-brand-sheet) on every entry, includ
 
 ### Chain 11: Measurement, Reporting and Iteration (v2 sequence from the C7 to C11 audit)
 
+Apply the [creative decision procedure](creative-decisions.md) before selecting a results narrative, chart, visual hierarchy, deck or creative iteration.
+
 1. **Entry check:** confirm pre-launch observables, whether a causal design was set before launch, and whether a Commitment Record exists.
 2. **Read against expectations:** workflow-reporting v0.1.3 (closed-loop layer).
 3. **Causal reading (conditional):** only designs set up before launch: incrementality with holdouts-and-ghost-ads, conversion-lift, or geo-experiments; difference-in-differences when a comparison group exists; corporate-small-n-measurement v1.0.0 when counts are small. Otherwise state the causal limit. Design choice follows the causal design selection rule [PLANNED].
@@ -822,6 +868,8 @@ Apply [Section 0B](#0b-strategy-before-every-brand-sheet) on every entry, includ
    - **Per-piece brief (v6.0.35):** Carry forward the accepted Stage 7 `marketing-brief` v1.2.1 brief after checking that it is current. If the deck has a different audience, message, or target action, run `marketing-brief` v1.2.1 before building it (Sections 4A.2 and 7.12).
 
 ### Chain 12: Marketing AI Adoption, Governance and Output Quality (v4, new; grounded in cluster P17)
+
+Apply the [creative decision procedure](creative-decisions.md) before choosing voice, sample outputs, creative standards or replacement directions during regression review.
 
 - **Demand basis:** Keyword research cluster P17, Generative AI adoption, AI rules and AI-written text quality, 9 terms, 12,240 monthly searches: AI 文章作成 (5,400), AI 文章 (2,900), 生成AI ガイドライン (1,600), AI 導入 (1,000), AIっぽい文章 (1,000), 生成AI 導入 (170), 生成AI ルール (70), AI 文章 人間らしく (50), AI導入 課題 (50). Volume source credit: keyword research service. Volumes count searches, not buyers.
 - **Trigger:** "We want to introduce generative AI to the marketing team but do not know where to start." "We have no company rules for generative AI." "Our AI drafts sound AI-written and nobody trusts them." "AI adoption stalled because of internal resistance." 「AIへの指示書（プロンプト・スキル）は日本語で書くべきか、英語で書くべきか」 「英語のプロンプトテンプレートをそのまま翻訳して使ってよいか」
@@ -849,6 +897,8 @@ Apply [Section 0B](#0b-strategy-before-every-brand-sheet) on every entry, includ
 
 ### Chain 13: Internal Brand, Purpose Alignment and Organizational Penetration (v5, new)
 
+Apply the [creative decision procedure](creative-decisions.md) before developing purpose language, a narrative, credo or program communications.
+
 - **Trigger:** "Our philosophy is not reaching employees." "Departments describe the brand differently." "We need people to tell the brand story in their own words." "Inner and outer branding are inconsistent."
 - **Not C13:** external market positioning, buyer-facing brand definition, or brand architecture (C2, Row 10); a recruiting story for marketing talent inside a training program (C15 Stage 4a).
 - **Ordered stages:**
@@ -865,6 +915,8 @@ Apply [Section 0B](#0b-strategy-before-every-brand-sheet) on every entry, includ
 
 ### Chain 14: Marketing Organization, Brand Management System and Leader Advisory (v5, new)
 
+Apply the [creative decision procedure](creative-decisions.md) before framing leadership advice, an internal message or a governance presentation.
+
 - **Trigger:** "We just set up a marketing organization and do not know where to start." "We want to introduce brand management but nobody has done it." "I was just appointed marketing head and want a sounding board." "We need a second opinion on our marketing organization."
 - **Not C14:** a training program or curriculum for the team (C15, Row 10C); solo capacity overload (Row 2A, C1 Stage 0S first).
 - **Ordered stages:**
@@ -880,6 +932,8 @@ Apply [Section 0B](#0b-strategy-before-every-brand-sheet) on every entry, includ
 - **Next-chain handoff:** C15 for curriculum delivery; C11 at the review date (E15); C1 Stage 0S when solo capacity is the binding limit (E12). Executive decks follow Section 4A.2. When an executive deck is rendered, `visual-template-and-token-gate` v1.0.1 runs before render or show (v6.0.19) with the same input, output, and pass condition as C13.
 
 ### Chain 15: Marketing Capability Building and Training Program Design (v5, new)
+
+Apply the [creative decision procedure](creative-decisions.md) before selecting training topics, learning formats, practice materials or localized expression.
 
 - **Trigger:** "We need to train our marketing team." "We want our people to learn new business development." "Our team should be able to run brand strategy itself."
 - **Not C15:** organization or operating model design (C14, Row 10B); producing owned content itself (C6, Row 11).
@@ -899,6 +953,8 @@ Apply [Section 0B](#0b-strategy-before-every-brand-sheet) on every entry, includ
 - **Next-chain handoff:** C11 for evaluation at the review date (E15); C14 when organization design is the binding need; C6 or C5 through the social execution output suite for SNS PR execution.
 
 ### Chain 16: Executive Memo and Deck Bulletproofing (稟議・提案資料の事前検証チェーン) (v6, new; proposed as C13)
+
+Apply the [creative decision procedure](creative-decisions.md) before choosing memo framing, deck architecture, slide wording, layout or diagram revisions.
 
 - **Trigger user need (JP):** 「明日の稟議・提案資料を役員目線で潰し込みたい」
 - **Trigger (EN):** "I want to stress-test tomorrow's ringi or proposal deck from the executive's point of view." "My approval memo keeps coming back with questions."
@@ -924,6 +980,8 @@ Apply [Section 0B](#0b-strategy-before-every-brand-sheet) on every entry, includ
 
 ### Chain 17: B2B Landing Page Diagnosis and Trust Redesign (LP改善・信頼性検証チェーン) (v6, new; proposed as C14)
 
+Apply the [creative decision procedure](creative-decisions.md) before choosing page hierarchy, copy, layout, type, color or responsive design, including trust-test repairs.
+
 - **Trigger user need (JP):** 「流入はあるのに問い合わせが増えないLPを直したい」
 - **Trigger (EN):** "The landing page gets traffic, but inquiries do not grow." "Visitors read the page and leave without trying anything."
 - **Not C17:** a drop across several funnel steps, lead handling, or pipeline (C3, Row 12); too little traffic (C6 or C5).
@@ -945,6 +1003,8 @@ Apply [Section 0B](#0b-strategy-before-every-brand-sheet) on every entry, includ
 - **Next-chain handoff:** C11 once the redesigned page is live and its inquiry result must be read (E6); C3 when the diagnosis shows the binding drop is outside the page.
 
 ### Chain 18: Owned Media and B2B Newsletter Launch (オウンドメディア＆メルマガ立ち上げチェーン) (v6, new; proposed as C15)
+
+Apply the [creative decision procedure](creative-decisions.md) before selecting editorial focus, format, hub design, capture copy or sequence content.
 
 - **Trigger user need (JP):** 「SNS依存から脱して自社ハブとメルマガを立ち上げたい」
 - **Trigger (EN):** "We want to stop depending on social platforms and launch our own hub and newsletter."
@@ -968,6 +1028,12 @@ Apply [Section 0B](#0b-strategy-before-every-brand-sheet) on every entry, includ
 
 ### Chain 19: Anti-Slop Pre-Flight Publishing (発信前「炎上・スルー回避」検証チェーン) (v6, new; proposed as C16)
 
+Apply the [creative decision procedure](creative-decisions.md) before judging the original or making any creative change, including line edits, hooks, humor, feed repairs and adaptations. Research before scoring. Show the original verdict and the linked, illustrated board together. In an interactive run, pause for the single stage selection before rewriting. With a valid choice or an allowed automatic selection, resume the comparison below. Keep provenance beside each scored alternative in the reasons. A retry within the same choice does not need another vote.
+
+**Required across placements.** [Rebuild and compare](preflight-rebuild.md) governs the entire route, including non-feed, private and direct-entry work. At entry, research comparable pieces with observable results before judging the untouched original. Resolve missing foundations for working copy under run evidence and return here in this turn. Keep release on hold. A failed draft anywhere goes back to the drafting assistant for about three complete, materially different alternatives around one verified discovery. Replace each lost reader benefit with a concrete supported detail. Score the original and every candidate on the same reader scale, then repeat all applicable gates on changed copy. Retry within the stage limits until one clears or name the decisive gap. Never confuse a recommendation with approval.
+
+**Response boundary.** Project only verdict, reasons, scored copy with one recommendation, actual filled pictures and a next artifact the assistant offers to make. Keep formal outputs, versions, routing, private records and release diagnostics internal. The preceding projection controls any conflicting output format below.
+
 - **Trigger user need (JP):** 「AIっぽい発信やXでの冷笑・スルーを事前に防ぎたい」
 - **Trigger (EN):** "I want to catch AI-sounding posts and cold or cynical reactions before we publish."
 - **Not C19:** team-wide AI adoption, guidelines, or a repeatable quality system (C12, Row 6A); a live backlash already spreading (C10, Row 1).
@@ -990,6 +1056,8 @@ Apply [Section 0B](#0b-strategy-before-every-brand-sheet) on every entry, includ
 
 ### Chain 20: Proof and Case-Study Packaging (実績・導入事例の再現性パッケージ化チェーン) (v6, new; proposed as C17)
 
+Apply the [creative decision procedure](creative-decisions.md) before choosing a proof narrative, package, diagram or newsletter treatment.
+
 - **Trigger user need (JP):** 「自慢に見える導入事例を、読み手が試したくなる証拠に変えたい」
 - **Trigger (EN):** "Our case studies read like boasting. I want them to become proof that readers want to try."
 - **Not C20:** a proof gap caused by unclear positioning or offer (C2 or C1); inventing results that were not recorded.
@@ -1010,6 +1078,8 @@ Apply [Section 0B](#0b-strategy-before-every-brand-sheet) on every entry, includ
 - **Next-chain handoff:** C18 or C6 for placement in the hub proof library; C11 for click-to-trial results after sending.
 
 ### Chain 21: Visual Explainer and Business Manga QA (図解・マンガ解説の品質保証チェーン) (v6, new; proposed as C18)
+
+Apply the [creative decision procedure](creative-decisions.md) before choosing the format, story, visual metaphor, composition or a revision from reader testing.
 
 - **Trigger user need (JP):** 「作成したB2B図解やビジネスマンガを公開前に品質検証したい」
 - **Trigger (EN):** "I have rendered B2B diagrams or business manga pages and want pre-release visual and combined-reader QA."
@@ -1036,6 +1106,8 @@ These suites are not chains. The router never routes a case to a suite. A chain 
 
 ### 4A.1 Social execution output suite (8 skills)
 
+Apply the [creative decision procedure](creative-decisions.md) before choosing post subjects, openings, series, adaptation, media or video treatment.
+
 Use the applicable rows below to determine coverage. The heading count is historical. Use the actual destination's measured limits for duration, size and aspect. Choose channels and timing from the current evidence and requested scope.
 
 | Skill | Role | Where called |
@@ -1060,6 +1132,8 @@ Use the applicable rows below to determine coverage. The heading count is histor
 - **Language rule:** native Japanese copy QA uses line-editing-ja and fact-checking-ja (Japanese writing branch, merge before or with the suite). The English-scoped pair is reserved for English written by Japanese writers.
 
 ### 4A.2 Universal executive slide deck pair (2 skills)
+
+Apply the [creative decision procedure](creative-decisions.md) before deciding deck narrative, slide order, typography, palette, layout or charts.
 
 | Skill | Role |
 |---|---|
@@ -1119,6 +1193,8 @@ Trace changes through actual consumers, including tone, price, visuals, live var
 
 ## 4B. Written brand sheet entry for creative drafts (v6.0.2)
 
+Apply the [creative decision procedure](creative-decisions.md) before expressing the brand in new work. A brand record sets the filter for research.
+
 **Objective:** Every reader-facing creative draft starts from a defined brand, so the first version is usable and is not thrown away as off-brand.
 
 **Why this gate exists:** Drafts made without a defined brand drift off-brand and get thrown away. After the creative skills on main added a written brand sheet entry check, a chain that still sends work into those skills without the sheet will stop at HOLD and produce no draft.
@@ -1149,6 +1225,8 @@ Every referral to C2 Stage 5 runs [Section 0B](#0b-strategy-before-every-brand-s
 **Chains checked and not gated here:** C1, C2, C4, C7, C8, C9, C10, C11, C12, C13, C14, C16, C17, C18, C19, C20, and C21 do not list the gated creative skills in their stage text. C17 writes page copy with b2b-landing-page-wireframe-and-copy-ja, which is outside this gate. eighteen-beat-ad-script, reference-swap-ai-ugc-video-test, and creativity-templates are not named in any current chain stage; if a later run calls one of them, this section still applies.
 
 ## 4D. One-off and visual deliverables outside the numbered chains (v6.0.18; visual template gate v6.0.19; output-type onboarding v6.0.22)
+
+Apply the [creative decision procedure](creative-decisions.md) for Row 13A before creating or revising any option. The stage board and its single reference choice precede the owner-question filter for delegation and approval packets. Keep independent testing and the final quality checks below.
 
 **Objective:** Every standalone or visual deliverable requested directly outside C1 to C21 (such as a profile header, banner, cover, avatar, carousel card, slide, framework sheet, diagram, OGP card, or standalone image) rests on a locked foundation, begins from current best-practice research, is rendered only from a registered template and one design-token file, is checked by someone other than its maker, and is verified on the real platform page before release.
 
@@ -1373,6 +1451,10 @@ Post-decision loop (after launch, outside the commitment path): C11 journal revi
 
 ### 7.6 Stage-level contracts for Chains 16 to 21 (v6)
 
+Apply the [creative decision procedure](creative-decisions.md) on every creative return, including a reviewer proposing a replacement.
+
+For C19-01 through C19-09 apply [the comparison contract](preflight-rebuild.md#private-execution-contract) at every handoff. A return to the writer re-enters drafting in this run. Preserve failed attempts privately. Only a checked exact text can advance. Keep the reader gate on every channel even when social gates do not apply.
+
 Same columns as Sections 7.4 and 7.5. Every adjacent stage pair has one row. Conditional stages name the skip route in the reject column. Owner gates are named in the acceptance check or reject route. Each row is a V2 handoff contract: the output artifact and fields are what the upstream stage must produce (Output), the acceptance check decides whether the downstream stage (Input) may start, and the reject route is the Stop or Hold path.
 
 | # | From | To | Output artifact and fields | Acceptance check | Reject route |
@@ -1510,6 +1592,8 @@ python3 skills/perception-flow/scripts/check_stimulus_read_aloud.py read-aloud.j
 If the existing revision limit of the chain is reached, the work stays on hold under that chain's existing hold rule. Other owner gates for publication or approval are unchanged.
 
 ### 7.12 Stage-level contracts for the per-piece marketing brief (v6.0.48)
+
+Apply the [creative decision procedure](creative-decisions.md) before fixing creative choices in the brief. Carry the chosen evidence into dispatch and compare the returned work to it.
 
 **Objective:** Every reader-facing piece starts from one agreed, objective-linked brief, so its maker aims at the intended change in the reader and its reviewer judges the work against that agreement rather than personal taste.
 **Test:** Before the first outline or draft, `python3 skills/marketing-brief/scripts/check_marketing_brief.py <brief.md>` exits 0 on the accepted brief, the dispatch gate passes, and the brief's parent objective traces back to Strategy.

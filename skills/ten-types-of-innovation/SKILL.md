@@ -4,6 +4,8 @@ version: "0.1.6"
 description: "Check a business against ten types of innovation, from profit model to customer engagement, and find where it could be new besides the product. Use when innovation means only new products."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Ten Types of Innovation
 
 ## Run from whatever you are given

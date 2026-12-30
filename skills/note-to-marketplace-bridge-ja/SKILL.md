@@ -4,6 +4,8 @@ version: "1.0.1"
 description: "Design a natural, non-pushy conversion bridge from a free educational Japanese Note article (or owned-hub mirror) to a verified, AI-disclosed fixed-scope marketplace offer (such as a Coconala Tier-A chain offer) without violating the active brand's voice, standalone completion rule, agreed closing policy, X link restrictions, or upfront AI-disclosure rules. Strictly model-agnostic and tool-agnostic. Use when a free note article should lead readers to a paid marketplace offer."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Note to Marketplace Bridge (Japanese Corporate Marketers)
 
 ## Run from whatever you are given

@@ -4,6 +4,8 @@ version: "0.1.6"
 description: "Sort features into must-have, more-is-better and delightful with Kano's paired questions. Use when deciding which parts of a product or service to keep, improve or add."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Kano Model
 
 ## Run from whatever you are given

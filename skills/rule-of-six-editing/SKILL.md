@@ -5,6 +5,8 @@ version: "0.1.5"
 description: "Judge one cut in a video by Walter Murch's six criteria in order, emotion first. Use when choosing where to cut or between two edits."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Rule of Six (editing)
 
 ## Run from whatever you are given

@@ -4,6 +4,8 @@ version: "1.0.2"
 description: "Layer 1 brand-agnostic mechanical pipeline and quality gate that prevents off-standard visuals structurally. Use before rendering, reviewing, or showing any HTML/CSS visual, profile header, carousel card, slide, framework sheet, diagram, or OGP card. Enforces a single design-token file, template-only rendering from a registry, measured live safe-zone crop overlays, side-by-side exemplar comparison, automated checks, and a 5-field visual manifest gate."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Visual Template and Token Gate
 
 ## Run from whatever you are given

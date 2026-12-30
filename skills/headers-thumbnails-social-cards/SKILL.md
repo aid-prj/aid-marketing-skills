@@ -5,6 +5,8 @@ legacy_id: headers-thumbnails-social-cards
 description: "Specify one header image, thumbnail or social card: what it shows, its words, order of importance and credit. Use before the image is made. It does not make the image."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Headers, thumbnails and social cards
 
 ## Run from whatever you are given

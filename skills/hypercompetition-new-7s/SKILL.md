@@ -4,6 +4,8 @@ version: "0.1.7"
 description: "Plan a series of short-lived advantages in a fast-moving market, after Richard A. D'Aveni's new 7S. Use when rivals copy everything within months."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Hypercompetition (new 7S)
 
 ## Run from whatever you are given

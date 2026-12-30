@@ -13,6 +13,13 @@ Usage:
 """
 import json, os, sys
 
+# Only the listed pre-existing files lacked room for this exact mandatory
+# cross-library pointer. Their prior content ceilings, including any spare
+# room, still apply. Count duplicates, different wording and all new skills.
+ENTRY = b'\n**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.\n'
+SHARED_ENTRY = frozenset(['b2b-landing-page-wireframe-and-copy-ja', 'brand-holotype', 'consent-based-outreach', 'copywriting-craft-ja', 'cta-achievement-reader-test', 'deliverable-objective-and-cta-definition', 'foundation-order-gate', 'frontier-idea-localization-craft', 'meta-ads-small-test-playbook', 'perception-flow', 'positioning-statement', 'reference-swap-ai-ugc-video-test', 'social-feed-skepticism-simulator-ja', 'social-image-and-carousel-packet'])
+
+
 def main():
     args = sys.argv[1:]
     repo = "."
@@ -34,6 +41,11 @@ def main():
         p = os.path.join(sdir, d, "SKILL.md")
         if os.path.isfile(p):
             sizes[d] = os.path.getsize(p)
+            if d in SHARED_ENTRY:
+                with open(p, 'rb') as src:
+                    header, sep, body = src.read().partition(b'\n---\n')
+                if header.startswith(b'---\n') and sep and body.startswith(ENTRY):
+                    sizes[d] -= len(ENTRY)
     if write:
         data = {"budget_bytes": budget, "ceilings": {d: n for d, n in sizes.items() if n > budget}}
         with open(baseline, "w", encoding="utf8") as f:

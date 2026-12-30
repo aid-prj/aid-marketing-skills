@@ -4,6 +4,8 @@ version: "0.4.6"
 description: "Diagnoses how an industry's structure spreads bargaining power and pressure on returns, using Porter's Five Forces. Use when the question is why profit stays in an industry, who captures the value, or which customer group or channel is more exposed. Not for investment, entry, or campaign choices."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Porter's Five Forces
 
 ## Run from whatever you are given

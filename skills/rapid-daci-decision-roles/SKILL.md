@@ -5,6 +5,8 @@ version: "0.1.8"
 description: "Assign who recommends, agrees, gives input, decides and carries out one decision, with RAPID (Rogers and Blenko) or DACI. Use when a decision is stuck or nobody knows who decides."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # RAPID / DACI decision roles
 
 ## Run from whatever you are given

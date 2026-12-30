@@ -5,6 +5,8 @@ legacy_id: SK-B31
 description: "Ask one client for a referral, testimonial or case study and record exactly what they allow. Use after a finished job. To write the case study, use this skill."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Referrals, Testimonials and Case Studies
 
 ## Run from whatever you are given

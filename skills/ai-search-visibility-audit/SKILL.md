@@ -4,6 +4,8 @@ version: "1.0.1"
 description: "Layer 1 brand-agnostic audit of how AI search engines retrieve and cite a brand's owned and off-site pages. Separates retrieved (found) pages from cited (linked) pages per engine, logs unpersonalized fresh-chat check conditions (date, location, personalization/memory state), and matches audited pages to reader intent (explanation vs. action). Returns HOLD: Research Required when target queries or engine scope are missing."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # AI Search Visibility Audit (Retrieved vs. Cited and Unpersonalized Check)
 
 ## Run from whatever you are given

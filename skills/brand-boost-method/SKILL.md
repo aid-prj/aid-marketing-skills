@@ -4,6 +4,8 @@ version: "0.1.7"
 description: "Choose from evidence which growth route a brand should try first (Communication, Fan or Future Boost), with a fact sheet and a check of what may be claimed, after ADK Marketing Solutions. Use when a brand has customer, fan or society evidence and must pick one route for a small trial."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Brand Boost Method
 
 ## Run from whatever you are given

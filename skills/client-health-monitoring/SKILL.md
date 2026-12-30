@@ -5,6 +5,8 @@ version: "0.2.4"
 description: "Watch one existing client's records on delivery, replies, payment and agreed measures for signs of trouble (Mode 1), or build a corporate account health portfolio view across the Owner's own account portfolio records (Mode 2). Use for a regular look at current clients or accounts."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Client Health Monitoring
 
 ## Run from whatever you are given

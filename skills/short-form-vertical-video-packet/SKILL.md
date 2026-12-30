@@ -4,6 +4,8 @@ version: "1.0.3"
 description: " Locks the first-2-second hook, builds a real story arc so clips are not pretty footage with no narrative, times every beat with start/end states, enforces on-screen Japanese text safe zones and sound-off subtitle pacing, locks voice/sound and product/logo continuity across cuts, and outputs concrete keep/remove retake criteria. Use when planning a short vertical video for Reels, TikTok or Shorts."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Short-Form Vertical Video Packet (6-30s 9:16 Hook, Story Arc, Beats & Continuity)
 
 ## Run from whatever you are given

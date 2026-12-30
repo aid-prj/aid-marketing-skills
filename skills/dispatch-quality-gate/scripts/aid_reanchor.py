@@ -23,7 +23,9 @@ VERSION = "1.0.0"
 JST = dt.timezone(dt.timedelta(hours=9))
 BT = chr(96)
 
+# Plain gate results below are diagnostics. They cannot authorize a creative handoff.
 STANDING_RULES = [
+    "For creative choices this rule precedes the numbered rules. Follow docs/creative-decisions.md. Ask once for the illustrated board choice and wait unless delegated or unattended. Require a checked choice on the brief. A manifest-only PASS is insufficient.",
     "Resume the saved business, route, output and stage. Reopen the active entry, router and docs/run-evidence.md on revision change. Retain valid approvals and distinguish drafts, rejected work and missing observations.",
     "1. Foundation order first: Strategy -> Canonical Quadrant -> Brand Holotype Model -> Perception Flow Model -> Brief. Never infer a Perception Flow Model stage when the sheet itself is not LOCKED.",
     "2. Lock STAC objective and scoring criteria BEFORE any draft. A lock time later than a draft is a hard FAIL.",
@@ -89,6 +91,7 @@ def build_reanchor(manifests, opts):
         "",
         "## Gate Commands",
         "",
+        "- For creative work add --creative-record and --creative-images with the matching paths to both commands. Without them the following checks are diagnostic only.",
         f"- Build brief (runs dispatch gate first): {BT}python3 scripts/aid_brief_build.py <manifest> -o <brief.md>{BT}",
         f"- Check before showing: {BT}python3 scripts/aid_dispatch_gate.py <manifest> --stage show{BT}",
         f"- Review repeated misses: {BT}python3 scripts/aid_dispatch_gate.py --summarize-failures <failure_log.jsonl>{BT}",

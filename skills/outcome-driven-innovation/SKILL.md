@@ -4,6 +4,8 @@ version: "0.1.7"
 description: "Rate the outcomes customers want from a job by importance and satisfaction, after Anthony W. Ulwick, and find the unmet ones. Use when choosing what to improve from survey ratings."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Outcome-Driven Innovation (ODI)
 
 ## Run from whatever you are given

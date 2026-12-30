@@ -4,6 +4,8 @@ version: "1.0.2"
 description: "Design and maintain a Japanese Note creator's multi-article library topology: 1 pinned Start-Here orientation article (1,200 to 1,800 chars, #はじめてのnote eligible), free Theme Magazines organized by reader need and supported inventory, top-pinned entry articles and reading order inside every Magazine, Keyword Page 1-per-creator tag spread, and cross-surface series code parity with X. Use when organizing a note creator's articles into magazines and a start-here page."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Note Magazine and Hub Architecture (Japanese Corporate Marketers)
 
 For visuals, follow the [theme rules](../../templates/theme.md). Show how colors, type and style fit the brand strategy, identity or user input. Use neutral grayscale only as fallback. Never copy slide colors into logos.

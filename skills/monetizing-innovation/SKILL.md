@@ -5,6 +5,8 @@ version: "0.1.7"
 description: "Design a new product around what customers will pay, with the price talk before development. Use when a product is being planned and price is left to the end."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Monetizing Innovation
 
 ## Run from whatever you are given

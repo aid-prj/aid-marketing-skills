@@ -5,6 +5,8 @@ version: "0.1.9"
 description: "Copy-edit a finished text at a chosen level (light, medium, heavy) with a change log and questions to the author. Use for grammar, consistency and clarity before publishing. It does not rewrite the message."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Copy Editing, skill
 
 ## Run from whatever you are given

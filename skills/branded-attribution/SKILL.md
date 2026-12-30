@@ -4,6 +4,8 @@ version: "0.1.7"
 description: "Measure whether people link a logo, colour, character or sound to the right brand, by fame and uniqueness, after the Distinctive BAT guide. Use when deciding which brand assets are strong enough to use without the name."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Branded Attribution (Distinctive BAT cue measurement)
 
 ## Run from whatever you are given

@@ -5,6 +5,8 @@ legacy_id: SK-W13-EN
 description: "Edit an English draft line by line and remove signs of AI writing without changing claims, with a log. Use for native English drafts. For English written from Japanese, use line-editing-je."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Line Editing and AI-Tell Removal (Native English)
 
 ## F1 Header block

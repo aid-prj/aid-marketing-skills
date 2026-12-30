@@ -5,6 +5,8 @@ legacy_id: MT-001
 description: "Sort every claim in a plan into observed, inference, hypothesis or unknown, and test the chain from action to result. Use when a plan sounds sure and it is unclear what is really known."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Evidence / inference / hypothesis rules
 
 Header block: FW ID MT-001. Framework name: Evidence / inference / hypothesis rules. Author credit, exact form: Method: Evidence, inference and hypothesis rules, from the Research Protocol in the installed Marketer (references/originals/kikaku/02_Research_Protocol.md), Methods Index TT-01. Skill version v1.3.1. Master: MT-001 Master v1.1, settled 2026-12-20 (Master Doc ID recorded in the lane record after upload.

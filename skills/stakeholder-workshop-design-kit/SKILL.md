@@ -5,6 +5,8 @@ version: "1.1.1"
 description: "Builds a complete human-facilitated internal brand/purpose workshop preparation kit (objectives, minute-by-minute agenda, pre-reads, psychological-safety discussion prompts, and post-session synthesis templates) in copy-pasteable Japanese Markdown. Use when preparing an internal brand or purpose workshop."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Stakeholder Workshop Design Kit (社内ステークホルダー・ワークショップ設計キット)
 
 ## Run from whatever you are given

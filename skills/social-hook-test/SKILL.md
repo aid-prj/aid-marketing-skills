@@ -5,6 +5,8 @@ legacy_id: SK-S07
 description: "Test two openings of the same post on one platform, with the measure written down first and counts reported at their real size. Use when asking which first line works better."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Hook Testing on Social
 
 Before generating, compare successful examples and locate the connection each reader makes. Using the approved promise as a control, test the line and its support without the rationale. Have an independent reader state what it means and what is new. Retain the near misses and explain the lost meaning or discovery. Use the evidence to determine the number and range of viable options. See [run evidence](../../docs/run-evidence.md).

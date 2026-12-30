@@ -4,7 +4,13 @@ version: "1.3.1"
 description: "Line-edit native Japanese drafts for Japanese corporate readers with a modular prose quality pack: paragraph-level argument progression, cognitive rhythm waves, strict meaning-preserving clarity, naturalness scoring, register consistency, banned jargon removal, and anti-slop verification. Pairs with stop-ai-slop-jp. Strictly model-agnostic and tool-agnostic. Use when editing a Japanese draft line by line."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Line Editing (Native Japanese Prose Quality Pack)
+
+For a [preflight rebuild](../../docs/preflight-rebuild.md), preserve the exact original. Before judging or editing, open successful work for comparable readers and placements. Record the observed response, basis for comparison and one reason a reader might pause. Treat that reason as a hypothesis. If evidence is unavailable, disclose the gap and keep the review provisional.
+
+For every cut, record what the line was meant to do for the reader. Give the drafting assistant the lost job and a verified detail that can do it, or the precise missing fact. A bare inventory of facts still needs rebuilding. RETURN TO WRITER goes back to that assistant in the same turn. Recheck the complete alternatives against the same prose bar and retain the seven fields internally.
 
 ## Run from whatever you are given
 

@@ -4,6 +4,8 @@ version: "0.1.5"
 description: "Find a usable name after the Naming Scout workflow: short interview, metaphor territories, rounds of names, a brand filter, then domain and other checks. Use when a name must also be available as a domain or account."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Naming Scout
 
 ## Run from whatever you are given

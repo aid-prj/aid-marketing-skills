@@ -5,6 +5,8 @@ version: "0.1.6"
 description: "Audit sales copy after Joseph Sugarman's Adweek Copywriting Handbook: does each line make the reader read the next, and which of the 31 triggers are used honestly. Use for long sales pages, mail and product stories that people stop reading."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Triggers and the Slippery Slide
 
 ## Run from whatever you are given

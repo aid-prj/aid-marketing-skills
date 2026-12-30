@@ -5,6 +5,8 @@ version: "0.1.6"
 description: "Rewrite an objective, put a decision on a one-page memo, check it against the overall blueprint and brief a partner, after Coup Marketing Company's documents. Use when a strategy must be carried through a team or agency."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Coup Marketing Items (the Coup document set)
 
 ## Run from whatever you are given

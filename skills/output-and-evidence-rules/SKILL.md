@@ -5,6 +5,8 @@ legacy_id: MT-025
 description: "Deliver a proposal with a one-page memo in the same answer, with evidence and unknowns marked. Use when presenting a plan for a decision."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Output and evidence rules (K06)
 
 ## Run from whatever you are given

@@ -4,6 +4,8 @@ version: "0.1.9"
 description: "Test one advertising proposition with Rosser Reeves's USP: a clear benefit, not claimed by rivals, strong enough to move people. Use when asking whether a claim really is a unique selling point."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Unique Selling Proposition (USP)
 
 ## Run from whatever you are given

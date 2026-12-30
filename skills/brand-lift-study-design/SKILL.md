@@ -5,6 +5,8 @@ description: "Plan and interpret a vendor-neutral Brand Lift survey/experiment s
 version: "0.1.11"
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Brand Lift Study Design (Vendor-Neutral Multi-Channel Methodology)
 
 ## Run from whatever you are given

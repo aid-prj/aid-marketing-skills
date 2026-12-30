@@ -5,6 +5,8 @@ legacy_id: MT-003
 description: "Check whether the material behind a decision is too old (18 and 36 months) and whether the recommendation holds when estimates move by 20 percent. Use when a plan rests on old or rough numbers."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Recency rules (18/36 months, ±20% sensitivity)
 
 ## Run from whatever you are given

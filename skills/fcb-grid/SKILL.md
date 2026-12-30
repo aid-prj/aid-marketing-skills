@@ -4,6 +4,8 @@ version: "0.1.6"
 description: "Decide the advertising approach for one purchase with Richard Vaughn's FCB grid: high or low involvement, thinking or feeling. Use when unsure whether to inform, build feeling, prompt habit or offer small pleasure."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # FCB Grid
 
 ## Run from whatever you are given

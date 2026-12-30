@@ -5,6 +5,8 @@ version: "0.1.7"
 description: "Structure a message as a story where the customer is the hero, with Donald Miller's StoryBrand: character, problem, guide, plan, call to action, failure, success. Use for a website, talk or leaflet whose message is muddled."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # StoryBrand (SB7)
 
 ## Run from whatever you are given

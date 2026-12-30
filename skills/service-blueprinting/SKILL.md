@@ -4,6 +4,8 @@ version: "0.1.7"
 description: "Draw a service step by step, with what the customer does, what staff do in view and behind the scenes, and where it can fail, after Bitner, Ostrom and Morgan. Use to improve a visit, booking or delivery."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Service Blueprinting
 
 ## Run from whatever you are given

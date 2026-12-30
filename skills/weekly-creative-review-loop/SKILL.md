@@ -5,6 +5,8 @@ description: "Run a weekly corporate creative review and kill/scale decision loo
 version: "1.0.3"
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Weekly Creative Review and 8-Dimension Winner/Loser Teardown Loop
 
 ## Run from whatever you are given

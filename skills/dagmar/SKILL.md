@@ -4,6 +4,8 @@ version: "0.1.7"
 description: "Set a measurable communication objective with Russell H. Colley's DAGMAR: audience, starting point, one communication task, amount of change and period. Use when an ad goal is only to sell more or be known."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # DAGMAR
 
 ## Run from whatever you are given

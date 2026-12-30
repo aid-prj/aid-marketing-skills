@@ -5,6 +5,8 @@ legacy_id: SK-EX-FIRST-CUSTOMERS
 description: "Win the first 100 customers through the founder's own messages, then up to 1,000 through communities, while watching first use. Use for a business that has just opened. Draft."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Founder-Led First 100 and First 1,000 Customers
 
 ## Run from whatever you are given

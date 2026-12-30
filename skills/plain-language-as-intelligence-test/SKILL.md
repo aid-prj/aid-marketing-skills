@@ -4,6 +4,8 @@ version: "1.0.1"
 description: "Tests whether a claim, strategy, plan, or explanation can be said in plain words to a smart outsider, and rewrites jargon without losing the insight. Use before QA on an article, slide, diagram, offer, or skill. If the author cannot say it plainly, the thinking goes back upstream. Holds if required inputs are missing."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Plain Language as Intelligence Test
 
 ## Run from whatever you are given

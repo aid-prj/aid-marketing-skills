@@ -4,6 +4,8 @@ version: "0.1.6"
 description: "Give one strategic question a probability with a range, starting from how often such things happen, after Philip E. Tetlock and Dan Gardner. Use when people say it will surely work."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Probability Thinking in Strategy
 
 ## Run from whatever you are given

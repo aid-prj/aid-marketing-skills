@@ -4,6 +4,8 @@ version: "0.1.10"
 description: "Estimate an effect by comparing before and after in a changed group with an unchanged one, after Card and Krueger and later authors. Use when a change was not randomised but a fair comparison group exists."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Difference-in-Differences
 
 ## Run from whatever you are given

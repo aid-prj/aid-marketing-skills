@@ -5,6 +5,8 @@ version: "0.1.5"
 description: "Audit the colours of one piece or one shared palette with Johannes Itten's colour theory: palette list, circle relations, the seven contrasts, balance of areas and how colours change each other. Use when choosing or checking brand, flyer or web colours."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Itten Color Theory (The Art of Color)
 
 ## Run from whatever you are given

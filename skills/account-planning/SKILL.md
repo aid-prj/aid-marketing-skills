@@ -5,6 +5,8 @@ version: "0.1.7"
 description: "Turn customer understanding into a one-page communication brief with account planning, after Stephen King and Stanley Pollitt: task, insight, current and desired response, brief core. Use when an ad needs a real insight before creative work."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Account Planning
 
 ## Run from whatever you are given

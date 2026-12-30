@@ -5,6 +5,8 @@ version: "0.1.5"
 description: "Design simple devices that prevent or catch a mistake at the step where it happens, after Shigeo Shingo. Use for wrong orders, missed bookings or packing errors that keep coming back."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Poka-Yoke (Mistake-Proofing)
 
 ## Run from whatever you are given

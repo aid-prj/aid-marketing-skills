@@ -4,6 +4,8 @@ version: "0.1.6"
 description: "Place one offer on Bowman's strategy clock from the value buyers see and its relative price, and choose where to move. Use when price and quality feel out of step with rivals."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Bowman's Strategy Clock
 
 ## Run from whatever you are given

@@ -5,6 +5,8 @@ version: "0.1.3"
 description: "Specify one visual metaphor for one picture, after Charles Forceville: target, source, the single attribute carried over, what is not carried over, and how viewers will notice it. Use when an ad or image should say one benefit through a picture of something else. Not for checking an analogy in words (FW-BI-018)."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Visual Metaphor
 
 ## Run from whatever you are given

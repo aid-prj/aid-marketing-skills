@@ -5,6 +5,8 @@ description: "Turn a brand strategy and its names into rendered brand identity b
 version: "0.2.1"
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Brand Identity Director
 
 For each selectable reference and finished application, check the approved wording, audience, voice and exclusions against the actual lettering and context. Keep a rejected comparison apart from the directions offered. See [run evidence](../../docs/run-evidence.md).

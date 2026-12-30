@@ -64,6 +64,9 @@ en:{title:"Perception Flow® Model",sub:"パーセプションフロー・モデ
 const KEYS={frame:["brand","campaign","strategy","area","purpose","objective","target","learning"],state:["behavior","perception"],stim:["stimulus","kpi","base","window","media"]};
 const errs=[];
 // v1.1: the delivered sheet carries finished values only. These marks never stand on it, in any cell, header or footnote.
+// Working copies label uncertainty in place. Final print still requires evidence.
+const draft=(typeof window!=="undefined" && window.chatDraft===true) || (typeof location!=="undefined" && new URLSearchParams(location.search).get("chat")==="1");
+const provisional=/未確認|未判定|推定|仮説|仮案|暫定|^不明$|^未定$|\b(?:not assessed|unknown|estimated?|unconfirmed|provisional)\b/i;
 const MARK=/未確認|未判定|実際\s*[／/]\s*設計|[（(][^（）()]*(案|仮説)[^（）()]*[）)]|(^|[\s　:：、。，,.])(設計|実際|Actual|Design)\s*$|^\s*(設計|実際)\s*[:：]|\bNot assessed\b/i;
 const UNK=/未確認|未判定|\bNot assessed\b/i;const say=(p,m)=>errs.push(p+": "+m);
 const isObj=o=>o&&typeof o=="object"&&!Array.isArray(o);
@@ -71,12 +74,27 @@ function check(d){
  if(!isObj(d)){say("data","must be one object");return}
  const T=L[d.lang];if(!T){say("lang",'must be "ja" or "en"');return}
  const only=(o,ks,p)=>{if(!isObj(o)){say(p,"missing");return false}for(const k of Object.keys(o))if(!ks.includes(k))say(p+"."+k,"this field does not exist on the sheet");
+  ks=ks.filter(k=>{
+   const v=o[k];
+   if(typeof v!=="string" || !provisional.test(v.trim()))return true;
+   if(/[〈〉]|\bTBD\b|\bTODO\b|^[\-–.…?？]+$/i.test(v.trim()))return true;
+   if(!draft)say(p+"."+k,"uncertain value requires a working picture");
+   if(/\n/.test(v))say(p+"."+k,"line break");
+   return false;
+  });
   for(const k of ks){const v=o[k];if(typeof v!="string"||!v.trim())say(p+"."+k,'empty. Write the finished value. The sheet is not drawn with a gap or a mark in its place');else if(/[〈〉]|\bTBD\b|\bTODO\b|^[\-–.…?？]+$/i.test(v.trim()))say(p+"."+k,"placeholder left in");else if(MARK.test(v))say(p+"."+k,"a disclaimer mark ("+v.match(MARK)[0].trim()+"). The delivered sheet states finished values only: establish the value, or write the plan's working value with no mark; if it cannot be set, no sheet is made and the gap goes in the working record");else if(/\n/.test(v))say(p+"."+k,"line break. The sheet breaks lines itself")}return true};
  for(const k of Object.keys(d))if(!["theme","lang","date","frame","states","stimuli"].includes(k))say(k,"this part does not exist on the sheet");
  if(!/^\d{4}-\d{2}-\d{2}$/.test(d.date||""))say("date","write YYYY-MM-DD");
+ if(draft)only(d.frame,KEYS.frame,"frame");
+ else
  if(only(d.frame,KEYS.frame,"frame"))for(const k of ["brand","purpose","objective","target"])if((d.frame[k]||"").trim().match(UNK))say("frame."+k,"this one decides the plan. Without it the plan is held, no sheet is made");
  if(!Array.isArray(d.states)||d.states.length!=8)say("states","exactly 8 states");else d.states.forEach((s,i)=>{only(s,KEYS.state,"states["+(i+1)+"]")});
+ // Distinguish repeated unknowns from a medium presented as the stimulus.
+ const printUnknown=UNK;
+ {
+ const UNK=draft ? /^(?:未確認|未判定|不明|未定|unknown|not assessed|unconfirmed)$/i : printUnknown;
  if(!Array.isArray(d.stimuli)||d.stimuli.length!=7)say("stimuli","exactly 7 stimuli. Nothing stands after the last state");else d.stimuli.forEach((s,i)=>{if(only(s,KEYS.stim,"stimuli["+(i+1)+"]")&&s.stimulus&&s.stimulus.trim()==(s.media||"").trim()&&!UNK.test(s.stimulus.trim()))say("stimuli["+(i+1)+"].stimulus","only the name of a channel. Write what the person sees or experiences")});
+ }
 }
 let g;const font=(z,b)=>{g.font=(b?"700 ":"400 ")+z+"px "+FF},wid=(t,z,b)=>{font(z,b);return g.measureText(t).width};
 const seg=lg=>typeof Intl!="undefined"&&Intl.Segmenter?new Intl.Segmenter(lg,{granularity:"word"}):null;
@@ -101,6 +119,7 @@ function draw(d){const E=!d,lg=E?(new URLSearchParams(location.search).get("lang
  g.fillStyle=PAPER;g.fillRect(0,0,W,H);g.textBaseline="alphabetic";
  // left of the head: name, date, key
  plain(T.title,28,36,18,1);plain(T.sub,28,50,9,0,MUTE);plain(T.date+"  "+(E?(lg=="ja"?"　　　　年　　月　　日":"__________"):d.date),28,63,8.5);
+ if(draft && !E)plain(lg==="en"?"Draft":"下書き",28,83,11,1,INK);
  // outside the frame: top right, eight fields
  const fx=346,fy=18,fw=468,fh=92.5,lw=54,cw=186,frh=20.0;box(fx,fy,fw,1.5,INK);box(fx,fy+fh-.75,fw,.75,INK);plain(T.frame,fx+5,fy+9.0,7.0,1);
  KEYS.frame.forEach((k,i)=>{const rt=i>3,x=rt?fx+cw:fx,w=rt?fw-cw:cw,l=rt?62:lw,y=fy+12.5+(i%4)*frh;if(i%4){g.strokeStyle=LINE;g.lineWidth=.75;g.beginPath();g.moveTo(x+5,y);g.lineTo(x+w-5,y);g.stroke()}

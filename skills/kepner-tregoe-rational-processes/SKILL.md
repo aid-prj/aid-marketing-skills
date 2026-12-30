@@ -4,6 +4,8 @@ version: "0.1.6"
 description: "Sort several worries and handle each with the Kepner-Tregoe processes: find the cause, choose, or protect a plan. Use when a manager faces many problems at once and does not know which kind each one is."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Rational Manager, the Kepner-Tregoe Rational Processes
 
 ## Run from whatever you are given

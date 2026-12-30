@@ -5,6 +5,8 @@ description: "Produce either a surgical single-constraint landing-page fix speci
 version: "1.0.4"
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # 834-Word Landing Page Section Blueprint
 
 Check each implied claim in copy and buttons on every draft. Verify who can do or receive what, including ease and availability, for this offer. Omit unsupported promises. Use [run evidence](../../docs/run-evidence.md).

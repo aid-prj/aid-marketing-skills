@@ -5,6 +5,8 @@ version: "0.8.5"
 description: "Writes the full text of a long Japanese article for note, using the editorial story arc and the note channel specification, checking the title length, and handing off to the note editing and publishing checks. Use when writing a long Japanese article for note."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # note Long-Form Articles (JA)
 
 ## Run from whatever you are given

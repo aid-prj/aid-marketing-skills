@@ -4,6 +4,8 @@ version: "0.1.8"
 description: "Evaluate one proposed brand extension with Aaker and Keller's fit questions: quality of the original, transfer of skill, complement, substitute and difficulty. Use when a known name is about to be put on a new product category."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Brand-extension fit (Aaker and Keller)
 
 ## Run from whatever you are given

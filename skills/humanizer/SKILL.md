@@ -5,6 +5,8 @@ version: "0.1.8"
 description: "Edit an English draft so it stops sounding machine-written, after blader's Humanizer, without changing what it says. Use when text reads like AI. For Japanese text, use FW-CN-019."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Humanizer
 
 ## Run from whatever you are given

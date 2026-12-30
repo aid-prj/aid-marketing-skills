@@ -5,6 +5,8 @@ legacy_id: SK-S22
 description: "Check a batch of approved posts before they go out: images, links, language, credits and times. Use for a posting queue. For a single article, use SK-A16."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Scheduling Operations and Queue QA
 
 ## Run from whatever you are given

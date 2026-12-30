@@ -4,6 +4,10 @@ version: "1.2.2"
 description: "Checks every handoff to a worker, subagent, teammate, or external agent. Use before dispatch and when delegated work comes back. The brief must name the objective and target action, the exact skill and template paths, the quality gates, and the proof-of-execution record required on return. Rejects a return that lacks that record or skipped a required step."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
+On a creative handoff require both an actual dispatch receipt and CREATIVE_CHOICE: CHECKED from the same record. Refuse a diagnostic or HOLD, even if a manifest check passed. Confirm the matching board selection and recheck the transformed work at show.
+
 # Delegation Contract Enforcer
 
 ## Run from whatever you are given

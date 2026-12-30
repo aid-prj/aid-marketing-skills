@@ -5,6 +5,8 @@ description: "Work backwards from commercial value and gross margin to maximum a
 version: "1.1.1"
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Working Backwards from Unit Economics (CM2 to Target CAC to Required ROAS)
 
 ## Run from whatever you are given

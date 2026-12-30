@@ -4,6 +4,8 @@ version: "1.2.3"
 description: "Checks whether the skills behind a creative output need a research refresh before drafting, and again after QA and reader tests. Use in creative chains for articles, slides, posts, copy, taglines, visuals, and offers. Triggers include a result below the release bar, repeated rework, repeated score shortfalls, or new reader feedback. A missing research record holds the output."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Research Skills Before Iterating Output (Craft Research Refresh)
 
 ## Run from whatever you are given

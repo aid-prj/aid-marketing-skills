@@ -1,5 +1,7 @@
 # Chain Router v6.1 Brand Sheet Entry Gate Wiring (Additive Addendum to Router v6)
 
+> **Creative decisions take precedence over automatic continuation.** Apply the [creative decision procedure](creative-decisions.md) to every creative choice and rewrite in this path. Set the brand direction first, open real examples and show one linked, illustrated board. Ask once and wait, or state and use the recommendation when choice is explicitly delegated or the run is unattended. Trace the new options to the selected examples. Keep all safety and release checks.
+
 > **Run-on rule (2026-12-29):** continue the working draft. Preserve the status of every hold, authorization and consent check. See Section 0R of [the chain router](./Marketer_Problem_Spectrum_Chain_Router_v6.md).
 
 **Update for Router v6.0.48 (2026-12-29):** Objective: current wiring points to the current router. Router v6.0.48 rewrites Section 0S as method only: each framework sets its research questions and the reasons come from the run's finds. The per-piece brief contracts are unchanged.

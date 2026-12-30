@@ -5,6 +5,8 @@ version: "1.1.3"
 description: "Explains one checked marketing framework in plain native Japanese: problem, structure, concrete business example, common misuses and a takeaway, with a paired visual sheet and Markdown twin. For English, use framework-explainer-en or framework-explainer-je. Use when explaining one marketing framework in plain Japanese."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Framework Explainers (Native Japanese)
 
 ## Run from whatever you are given

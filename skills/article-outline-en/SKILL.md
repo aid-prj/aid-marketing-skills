@@ -5,6 +5,8 @@ legacy_id: SK-W05-EN
 description: "Outline an article for native English readers: order of claims, evidence and a check of the draft. Use before writing. If the writer thinks in Japanese, use SK-W05-JE."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Article Structure and Outlining (native-English variant)
 
 ## F1 Header block

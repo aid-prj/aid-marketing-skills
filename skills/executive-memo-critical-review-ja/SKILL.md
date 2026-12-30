@@ -4,6 +4,8 @@ version: "1.0.2"
 description: "Adversarial approver-perspective review for Japanese corporate decision memos (ringi, budget requests, proposals, strategy plans, executive reports). Audits internal logic consistency and external premise validity (counterfactuals, unstated assumptions, kill/reversal conditions) using line-numbered questions grounded strictly in supplied document facts, enforcing a >= 27/30 approver-readiness bar. Pairs with one-page-memo and line-editing-ja. Strictly model-agnostic and tool-agnostic."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Executive Memo Critical Review (Approver Perspective, Native Japanese)
 
 ## Run from whatever you are given

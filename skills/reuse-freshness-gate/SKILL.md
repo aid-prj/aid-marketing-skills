@@ -4,6 +4,8 @@ version: "1.0.1"
 description: "Layer 0 universal meta-process that checks anything decided or made in the past against the current upstream strategy at the moment it is about to be applied, reused, copied, or acted on. Returns Fresh, Possibly Stale, or HOLD: Research Required for each item, including previously approved or locked items. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic. Use before reusing anything decided or made in the past."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Reuse Freshness Gate
 
 Compare the item with the actual decisions it used. Reuse supported work as is. A newly reconstructed record can support a draft without conferring approval. Keep a hold for live use until the relevant evidence is verified. See [run evidence](../../docs/run-evidence.md).

@@ -5,6 +5,8 @@ version: "1.0.8"
 description: "Run a top-down Mission -> Platform -> Audience/CEP/Whitespace -> Asset Inventory -> Content-Type Optimization -> Conversion Bridge -> Topic Prioritization -> Closed-Loop Feedback architecture for any brand or owned content program. Separates format survival (KEEP/RESHAPE/MERGE/CUT) from 100-point topic scoring. Use when deciding which content formats and topics a brand should keep, change or drop."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Content-Type Optimizer (7-Step Mission-to-Asset System)
 
 Start with evidence across the reader’s needs and available sources. Investigate which combinations have worked and why before choosing a content type. Keep alternatives visible until the findings separate them. The topic of one piece does not narrow the rest of the plan. See [run evidence](../../docs/run-evidence.md).

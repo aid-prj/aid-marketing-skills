@@ -5,6 +5,8 @@ version: "0.4.6"
 description: "Decide from a campaign report what to keep, adjust, or reopen for the next cycle, with clear ownership and boundaries. Use after reporting."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Workflow: Iteration
 
 ## Run from whatever you are given

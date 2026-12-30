@@ -5,6 +5,8 @@ legacy_id: SK-W32
 description: "Write an opinion piece from a position the author really holds, with evidence and the best counter-view. Use for columns and point-of-view posts."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Opinion and Point-of-View Essays
 
 ## F1 Header block

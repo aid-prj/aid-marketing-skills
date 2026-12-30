@@ -4,6 +4,8 @@ version: "0.1.8"
 description: "Write a Disruption statement after Jean-Marie Dru (TBWA): list the category's conventions, pick one to break, state the vision and the disruptive idea. Use when every competitor looks and talks the same and a brand wants to break one rule on purpose."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Disruption
 
 ## Run from whatever you are given

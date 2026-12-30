@@ -4,6 +4,8 @@ version: "0.1.6"
 description: "Work out how long one group of new customers takes to pay back its cost and what it is worth over time, after Blattberg and Deighton. Use when deciding how much to spend on winning customers or on keeping them."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Customer Equity (CLV-CAC cohort payback)
 
 ## Run from whatever you are given

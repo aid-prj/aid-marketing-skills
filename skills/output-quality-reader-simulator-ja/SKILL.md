@@ -5,7 +5,13 @@ version: "1.1.3"
 description: "Scores Note articles, explainers, X posts, and visual explainers with simulated members of the intended audience on mobile. Use before publishing Japanese content. Uses a 30-point reader rubric, with a passing bar of 27/30, and gives before-and-after fixes until the draft passes."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Output Quality Reader Simulator (日本語コンテンツ 読み手シミュレーション検証)
+
+For a [preflight rebuild](../../docs/preflight-rebuild.md), read the comparison evidence before scoring. Freeze the original, objective, channel, target reader and rubric. Use four independent simulations drawn from this audience for each full text. Keep them blind to the preferred choice, prior scores and other readings. Test what they understand and what they discover separately. Mark simulations as such.
+
+Score the original and each of about three distinct rebuilt drafts from scratch. Ground all six scores in that exact text, sum them and apply every floor, cap, reader verdict and blocking condition. Retest any changed text. If none passes, return the weakest supported finding to the drafting assistant for another round under the shared retry rules. Keep full records internally. Show each total and plain verdict with a concrete reason, including the exact unresolved fact or obstacle on hold.
 
 ## Run from whatever you are given
 

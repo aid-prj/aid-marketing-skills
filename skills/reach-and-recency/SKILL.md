@@ -4,6 +4,8 @@ version: "0.1.7"
 description: "Decide how to spread a fixed advertising budget over weeks and places, after Erwin Ephron: reach more people once, close to when they buy. Use when choosing between short bursts and steady advertising."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Erwin Ephron, Reach and Recency
 
 ## Run from whatever you are given

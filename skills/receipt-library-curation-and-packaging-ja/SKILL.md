@@ -4,6 +4,8 @@ version: "1.0.4"
 description: "Curates and packages a public Japanese B2B proof library. Use when preparing proof receipts or customer case studies. Covers side-by-side workflow receipts, verified before-and-after cases, NDA-safe templates, and tags so a marketer can find a usable receipt quickly. No fabricated differences or metrics."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Public Proof and Receipt Library Curation and Packaging (JA)
 
 ## Run from whatever you are given

@@ -4,6 +4,8 @@ version: "1.0.2"
 description: "Locks one objective, exactly one target action, the value exchange, the success criterion, and the anti-goals before outlining or drafting. Use before drafting an article, post, landing page, carousel, offer page, slide deck, or email. Holds if the target reader or business context is missing or unconfirmed."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Deliverable Objective and CTA Definition (Pre-Draft Gate)
 
 Check each implied claim in copy and buttons on every draft. Verify who can do or receive what, including ease and availability, for this offer. Omit unsupported promises. Use [run evidence](../../docs/run-evidence.md).

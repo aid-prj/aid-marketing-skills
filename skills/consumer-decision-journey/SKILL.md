@@ -4,6 +4,8 @@ version: "0.1.12"
 description: "Map how customers choose, buy and come back with the consumer decision journey: trigger, first candidates, active comparison, purchase, after purchase and loyalty loop. Use to see where a business drops out of consideration."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # The Consumer Decision Journey
 
 ## Run from whatever you are given

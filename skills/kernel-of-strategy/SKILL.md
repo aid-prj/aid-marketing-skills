@@ -4,6 +4,8 @@ version: "0.1.10"
 description: "Write a strategy as Richard Rumelt's kernel: diagnosis, guiding policy and coherent actions. Use when a plan is a list of goals or wishes and not yet a strategy."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Rumelt's Kernel of Strategy
 
 ## Run from whatever you are given

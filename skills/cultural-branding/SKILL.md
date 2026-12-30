@@ -4,6 +4,8 @@ version: "0.1.6"
 description: "Write a cultural brief for a brand from a tension in society, after Douglas B. Holt. Use when a brand wants to stand for something in its culture rather than for a benefit."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Cultural Branding
 
 ## Run from whatever you are given

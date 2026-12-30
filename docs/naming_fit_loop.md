@@ -1,3 +1,5 @@
+Before naming or revising, use the [creative decision procedure](creative-decisions.md). Offer to prepare and run any permitted reading test yourself. Ask only for indispensable evidence or permission. Do not contact anyone.
+
 # Brand Naming Quadrant (the naming fit loop)
 
 A library addition that every naming skill and chain runs. It decides which names pass, as a closed loop in place of a flat checklist. The naming methods in this library stay whole and unchanged: their audits run as their authors wrote them and feed the loop as inputs and checks.

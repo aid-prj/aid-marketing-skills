@@ -5,6 +5,8 @@ description: "Legacy alias pointer. This former vendor-named slug now resolves t
 version: "0.1.10"
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Legacy Alias Pointer: google-brand-lift -> brand-lift-study-design
 
 ## Run from whatever you are given

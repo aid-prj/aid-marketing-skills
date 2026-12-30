@@ -5,6 +5,8 @@ version: "1.1.1"
 description: "Structures a phased capability-transfer plan so an in-house corporate team transitions from external-partner dependence to owning and operating brand definition (Brand Holotype Model) and activity blueprints autonomously in Japanese Markdown. Use when an in-house team wants to take brand work back from outside partners."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Brand Management Skill Transfer Plan (ブランドマネジメント内製化・スキル移管計画)
 
 ## Run from whatever you are given

@@ -5,6 +5,8 @@ description: "Define a brand's Brand Holotype Model (ブランド・ホロタイ
 version: "1.22.4"
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Brand Holotype Model (ブランド・ホロタイプ・モデル)
 
 ## Run from whatever you are given
@@ -23,6 +25,8 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 Apply the [brand sequence](../../docs/Marketer_Problem_Spectrum_Chain_Router_v6.md#0b-strategy-before-every-brand-sheet) even on direct entry. Reuse approved work in scope. Complete [strategy](../strategic-syntax-model/SKILL.md) first, including deployment. Then establish market → target → benefit, fill this sheet and pass it to [Perception Flow](../perception-flow/references/build.md). Label estimates 推定 with grounds beside the image. Never infer a feature.
 
 ## Show the filled sheet in the conversation
+
+For chat, append `--chat` to the render command. Keep 推定 or 未確認 in cells. Only final print forbids these marks. See [rules](references/rules.md).
 
 Fill `template/sheet-data.example.json` with finished values, preserve every field and credit, and use the run's [theme](../../templates/theme.md). Render the A4 PNG with `template/render_sheet.py`. For a browser copy, replace only `null` in [the chat template](template/chat-sheet.html) with the sheet data plus decision notes. Capture the filled result as an image. Check the actual picture and attach it inline with decisions, reasons, sources and rejected options beside it. An HTML page or text fallback alone leaves the picture outstanding. Keep the original A4 data free of chat-only fields.
 

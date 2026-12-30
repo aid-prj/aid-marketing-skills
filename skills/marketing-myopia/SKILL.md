@@ -4,6 +4,8 @@ version: "0.6.6"
 description: "Redefine a business by the customer need it serves rather than the product it makes, after Theodore Levitt. Use when a business describes itself only by its product and may miss what will replace it."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Marketing Myopia
 
 ## Run from whatever you are given

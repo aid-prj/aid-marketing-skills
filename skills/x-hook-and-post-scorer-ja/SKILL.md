@@ -4,7 +4,13 @@ version: "1.0.6"
 description: "Generate evidence-backed Japanese hooks and score X posts or threads before publishing. Check audience fit, link placement, factual support, voice and mobile readability against a 30-point rubric (>= 27/30 passing bar)."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # X Hook Generator and Post Scorer (Japanese)
+
+For a [preflight rebuild](../../docs/preflight-rebuild.md), inspect comparable successful posts on the actual platform before judging. Isolate one supported discovery worth stopping for. Test whether a reader can identify it in the opening and find its proof in the body. Reject an opening whose promise outstrips that proof.
+
+Keep Field 6 in the working record. Its polished candidate is only one route. On failure, have the drafting assistant build about three complete alternatives with materially different approaches to that discovery. Apply the same six dimensions, Trial Intent and all hard blocks to the original and every complete candidate, including any later edit. A winning opening cannot clear the full piece. Return failed sets to the shared rebuild loop.
 
 ## Run from whatever you are given
 

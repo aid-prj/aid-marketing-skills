@@ -5,6 +5,8 @@ legacy_id: SK-A21
 description: "Decide for each borrowed image, quote, font or data item whether it may be used and how to credit it. Use before publishing anything that contains other people's material."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Licensing, credit and attribution
 
 ## Run from whatever you are given

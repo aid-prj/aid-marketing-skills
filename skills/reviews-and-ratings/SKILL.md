@@ -5,6 +5,8 @@ legacy_id: SK-B50
 description: "Handle one review: reply, ask for one fairly, or hold or refuse. Use for good and bad reviews on maps, shops and skill sites."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Reviews and Ratings
 
 ## Run from whatever you are given

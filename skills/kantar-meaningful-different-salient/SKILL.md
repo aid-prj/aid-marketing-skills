@@ -4,6 +4,8 @@ version: "0.1.6"
 description: "Read a brand's strength in Kantar's three terms: meaningful, different and salient, against a named comparison set. Use to find whether the weak link is meeting needs, standing apart or coming to mind, and what to work on first."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Kantar MDS (Meaningful, Different, Salient)
 
 ## Run from whatever you are given

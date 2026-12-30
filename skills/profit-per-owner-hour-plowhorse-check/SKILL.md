@@ -4,6 +4,8 @@ description: "Audit profit per owner hour and run a plowhorse check to identify 
 version: "0.1.4"
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Profit per Owner Hour and Plowhorse Check (オーナー1時間あたりの利益と、忙しいのに残らない商品の見直し)
 
 ## Run from whatever you are given

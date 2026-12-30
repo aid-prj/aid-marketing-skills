@@ -5,6 +5,8 @@ version: "0.1.10"
 description: "Group existing customers by how recently, how often and how much they buy, and decide whom to contact. Use when a shop has a customer or sales list."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # RFM Segmentation / Analysis
 
 ## Run from whatever you are given

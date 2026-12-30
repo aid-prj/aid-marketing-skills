@@ -5,7 +5,15 @@ version: "1.0.1"
 description: "Fact-check native Japanese articles, social posts, and marketing materials: primary-source verification, numeric denominators and time periods, verbatim Japanese quotes inside 「」 and 『』, Japan statutory/regulatory flags (景品表示法, ステマ規制), and VERIFIED / UNVERIFIED / REMOVED ledger. Distinct from fact-checking-je (English from Japanese) and fact-checking-en (native English). Use before publishing Japanese articles, posts or marketing materials."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Fact-Checking and Citations (Native Japanese)
+
+For a [preflight rebuild](../../docs/preflight-rebuild.md), keep evidence about comparable work separate from evidence for the offer. Before judgment, check each comparison against the actual piece and its observable response, source, date, intended audience and placement. Record what the signal measures. Do not transfer wording, claims or a presumed cause of success.
+
+Trace each unsupported claim to its intended reader benefit and a specific supported replacement. If none is available, give the drafting assistant the exact gap and another verified angle where possible. Recheck the full text of each alternative, including implications, visuals and any action. Verify current availability and the actual destination separately before including a prompt. Keep citations and audit fields in the working record.
+
+Before returning any option, isolate each title and line. Bind every quantity, unit, scope, format and implied outcome to an earlier observation. Replace any unsupported detail in the text itself, then rescore. A nearby caveat cannot repair a false claim.
 
 ## Inputs / Outputs / Failure behaviour
 

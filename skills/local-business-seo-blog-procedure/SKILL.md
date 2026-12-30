@@ -5,6 +5,8 @@ legacy_id: SK-EX-LOCAL-SEO-BLOG
 description: "Plan search terms, page roles and blog articles for a small local business that competes with big portals. Use when portals fill the first page. Draft."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Small Local-Business SEO & Blog Procedure Against Giant Portals
 
 ## Run from whatever you are given

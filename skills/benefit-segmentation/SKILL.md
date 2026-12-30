@@ -4,6 +4,8 @@ version: "0.1.8"
 description: "Group buyers by the benefits they seek, after Russell I. Haley, and describe the groups afterwards. Use when age and income do not explain what people choose."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Benefit Segmentation
 
 ## Run from whatever you are given

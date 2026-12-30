@@ -4,6 +4,8 @@ version: "0.1.6"
 description: "Ask users how they would feel if they could no longer use the product, after Sean Ellis, and read the share who would be very disappointed. Use to judge whether a product is ready for more marketing."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Product-Market Fit Survey
 
 ## Run from whatever you are given

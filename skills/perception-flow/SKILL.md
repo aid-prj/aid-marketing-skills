@@ -5,6 +5,8 @@ description: "Map and design customer perception shifts step by step using the P
 version: "0.3.7"
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # SKILL: perception-flow Perception Flow® Model （パーセプションフロー・モデル) v0.3.5
 
 ## Run from whatever you are given
@@ -21,6 +23,8 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 **In this skill:** with no Brand Holotype Model, build it first. Fill every state and stimulus with your best design, and list what is assumed (budget and calendar too) in the working record instead of leaving `Not assessed` or stopping. The customer-voice file and reader panel are not entry conditions: use the real customer language you can find, however little, and carry on.
 
 ## Show the filled sheet in the conversation
+
+For chat, append `--chat` to the render command. Keep 推定 or 未確認 in cells. Only final print forbids these marks. See [rules](references/rules.md).
 
 Fill `template/sheet-data.example.json` with finished values, preserve every field and credit, and use the run's [theme](../../templates/theme.md). Render the A4 PNG with `template/render_sheet.py`. For a browser copy, replace only `null` in [the chat template](template/chat-sheet.html) with the sheet data plus decision notes. Capture the filled result as an image. Check the actual picture and attach it inline with decisions, reasons, sources and rejected options beside it. An HTML page or text fallback alone leaves the picture outstanding. Keep the original A4 data free of chat-only fields.
 

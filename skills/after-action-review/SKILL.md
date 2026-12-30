@@ -4,6 +4,8 @@ version: "0.1.6"
 description: "Review one finished event with the US Army's after-action review: what was meant to happen, what happened, why, what to keep and what to change. Use right after a launch, fair, sale or campaign."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # After-Action Review (AAR)
 
 ## Run from whatever you are given

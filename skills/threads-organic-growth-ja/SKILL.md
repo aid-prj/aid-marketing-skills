@@ -4,6 +4,8 @@ version: "1.1.1"
 description: "Plans and checks organic Japanese Threads posts and weekly slot plans. Use when planning Threads posts or a weekly Threads plan. Covers carousels, link-free multi-part threads, replies, one topic tag, and a format triage that rejects verbatim cross-posts and bare link drops. Holds if required inputs are missing. Drafts only."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Threads Organic Growth (Japanese) / Threadsオーガニック成長設計（日本語）
 
 ## Run from whatever you are given

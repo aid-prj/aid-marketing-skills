@@ -1,5 +1,56 @@
 # Carry a decision from one stage to the next
 
+Fix and rerun recoverable failures now. Try the same original, another authorized publication and other relevant works in turn. Disclose unknown effects, then develop provisional options after selection. Redraw broken images from their fields. Keep the selected sources fixed. Omit unverified invitations and finish the alternatives and rescoring. Rebuild from the decision while writing remains fixable. Do not return a process report. Follow [the recovery procedure](creative-record.md#recover-and-continue) before treating a missing input as a blocker.
+
+Before searching for examples, run Python to render and show each filled foundation sheet separately. Save the exact reply paragraphs now with present_foundations, or draw the same fields and use IPython.display locally. Never wait for reference images to attach these sheets. When previews cannot enter Python, group actual, attributable, source-matched previews on one native chat board with named links. Inspect each image against the opened piece. Never substitute unrelated pictures or drop the worksheets on a failed board.
+
+When evaluating words alone, the opened original text is the work. If capture fails, compare a short permitted exact excerpt against it, label author and source and clearly mark it as a re-typeset excerpt. Draw all such excerpts on the single comparison PNG in Python even offline. Seek the actual work. Never substitute a summary, unrelated visual or results without the piece. Visual, type, layout and video choices still require original visuals. Measure text, wrap, grow the canvas and re-render any clipped sheet before attaching. Keep excerpts out of the new work.
+
+**Use the visible code tool before answering the board turn.** Run present_board from [the decision check](../scripts/check_creative.py) in that notebook with the real sheets and [board](../scripts/render_reference_board.py). Print only its message field to obtain the exact image paragraphs. Never substitute a list of directions. If files cannot be fetched into Python, render sheets from the offline source in this revision and place authorized reference previews in a single comparison using the chat's actual image facility. Lead with one factual verdict on a review. If no real pictures are displayable, do not present a text-only selection as complete or start writing from it. Keep internal progress and test reports private.
+
+**All creative work starts with [the stage board](creative-decisions.md).** It supersedes immediate drafting and no-wait language here, in the front door and in individual skills, including rewrites inside checks. Use this revision through all links. Prepare the governing sheets, open relevant successful work and show one illustrated comparison with named links. Ask one grouped choice question with a recommendation and wait before writing options unless the user delegated that choice or the job is explicitly unattended. Carry the selected sources into every option and retry. Keep all execution notes private.
+
+**Pre-release work begins with an actual tool call.** Open the supplied piece and evidence, then use the current chat's Python notebook before composing the response. Prepare the first real sheet and call the following function immediately. Repeat as each framework is used. If imports are missing, load render and display_sheet from the Offline PNG renderer at the end of this page into the same notebook first. Use the complete model renderer for the dedicated layouts, passing its saved path with no second rendering. No image-generation tool or external write is needed.
+
+```python
+from pathlib import Path
+
+def render_and_display(path, sheet=None, font_file=None):
+    from PIL import Image as PillowImage
+    target = Path(path)
+    if sheet is not None:
+        if "render" in globals():
+            draw = globals()["render"]
+        else:
+            from scripts.render_chat_sheet import render as draw
+        draw(sheet, target, font_file)
+    with PillowImage.open(target, formats=["PNG"]) as saved:
+        saved.load()
+    if "display_sheet" in globals():
+        show = globals()["display_sheet"]
+    else:
+        from scripts.render_chat_sheet import display_sheet as show
+    show(target)
+    return target
+```
+
+Pass a fresh attachment path and a filled general sheet containing title, ordered fields as label/value pairs, source, reason, rejected, impact and credit. Inspect the emitted PNG itself and embed it again as a separate image paragraph. Repair a failed page independently. When Python is genuinely unavailable try a native inline picture with the full original fields, split over legible pages if necessary. Identify the working format. Never treat a summary chart as a sheet, or another format as a PNG.
+
+For a review in a notebook, call [show_review](../scripts/preflight_reply.py) with the complete record, attachment directory and exact draft and reply strings before handing off. It sends each validated image to the notebook display and returns the checked response. Inspect the actual final conversation separately. One failing image cannot suppress other working pictures or the safe draft. If direct file access is unavailable run the offline path below for each page.
+
+**Final handoff for a scored review.** The worksheet-only preview above does not cover the comparison picture. After the choice and scoring, use this complete call instead of a second worksheet preview. Use the record, directory and exact strings checked by the command line. Keep the return value in a variable. Do not print a filename, a Python representation or an internal report to the reader.
+
+```python
+from scripts.preflight_reply import show_first_reply
+checked = show_first_reply(record, folder, draft, reply)
+```
+
+The function checks the single comparison paragraph and every sheet, verifies the notebook image payload against the PNG and retries a text-only or failed preview from the verified bytes before emitting the picture. Use the returned Markdown unchanged in the first answer, including all independent image paragraphs. A successful notebook result does not establish that the chat viewer has loaded the pictures. Inspect the delivered reply when possible. Follow the recovery steps below only for missing pages. With no module access, reopen every saved PNG, call the offline display function for each and use the same image paragraphs. Separate any internal print or renderer checks from the reader's verdict, source notes and next step. Preserve the factual reason for an unresolved decision.
+
+**Before-release review, any channel.** Open [rebuild and comparison](preflight-rebuild.md) first at this revision. Research real successful work for that reader before scoring. Score the untouched original and about three distinct full rewrites on the same 30-point reader scale. Rebuild and retest failures within the stage limits. Recommend one or state the precise gap. Keep the record private. Show only judgment, reasons, scored copy, filled pictures and the next artifact the assistant can make. This projection takes precedence over generic handoff formats.
+
+**Start rendering in the current chat now.** Use the first actual filled sheet to test Python, a local font and inline attachment. If files cannot be fetched by the code tool, execute the source under Offline PNG renderer below in that tool. Do not stop at reading or listing the files. For chat drafts mark unverified cells explicitly, render every field and attach each inspected PNG. Strict print eligibility never gates the working view.
+
 Use this with Router v6, direct skills and delegated work. Reuse the route, brief, evidence and review records by reference. The person needs no form. Keep private records with the project and show only shareable reasons.
 
 An explicit answer in the opening request counts immediately. A medium or a business name alone leaves the problem open. Never reconfirm a stated problem.
@@ -82,6 +133,15 @@ Offer relevant next outputs with reasons and recommend the one resolving the mos
 ## Make the work inspectable
 
 ### Prepare the actual chat runtime
+
+For working model sheets also stage [the chat helper](../scripts/render_model_chat.py), [the general renderer](../scripts/render_chat_sheet.py), the selected model's entire template directory and the [stimulus check](../skills/perception-flow/scripts/check_stimulus_read_aloud.py) in the original structure. Use the model schema, date, theme and required control records. Replace all sample values. Mark supported estimates with basis, unknown fields explicitly unknown. Preserve original row counts. Run the respective command, keeping all applicable control flags.
+
+```sh
+python3 skills/brand-holotype/template/render_sheet.py brand.json brand.png --chat
+python3 skills/perception-flow/template/render_sheet.py flow.json flow.png --chat
+```
+
+Use --mobile for a narrow reading view. If the layout engine fails, keep the complete working PNG, leave print checks open and continue. For strict print omit the chat switches. Inspect, display and embed each file separately. For a review, include [the checker](../scripts/check_preflight.py) and [reply assembly](../scripts/preflight_reply.py) beside chat_reply.py. Follow the [private contract](preflight-rebuild.md#private-execution-contract) for final checks. Incomplete image recovery with --available never certifies a full reply.
 
 Opening raw links in a browser leaves a separate code tool without local files. In a new working directory, use the selected revision of [the general renderer](../scripts/render_chat_sheet.py), [the response check](../scripts/chat_reply.py), [the optional Canvas backend](../scripts/render_sheet_canvas.cjs) and the required template folders ([Brand Holotype](../skills/brand-holotype/template/), [Perception Flow](../skills/perception-flow/template/)). Preserve relative paths, including each print HTML file alongside its Python entry point. Use sources available to this runtime and keep inputs private. Check the font against the actual text, render a real filled sheet first, reopen it, then repeat for the rest. Run in the repository root and direct PNGs to the actual attachment folder.
 

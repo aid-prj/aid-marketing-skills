@@ -4,6 +4,8 @@ version: "0.1.6"
 description: "Test a product idea with possible buyers before making it, after Ulrich and Eppinger: who to ask, how to show it, how to measure and forecast. Use when there is a concept but no product yet."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Concept Testing
 
 ## Run from whatever you are given

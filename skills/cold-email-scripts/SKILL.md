@@ -5,6 +5,8 @@ legacy_id: SK-EX-COLD-EMAIL
 description: "Write one short cold email from a clear list and one real offer, with a ten-point check. Use for business-to-business outreach. Check consent rules first with SK-B34. Draft."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Cold Email Scripts: List First, Ten-Point Check, Test the Offer
 
 ## Run from whatever you are given

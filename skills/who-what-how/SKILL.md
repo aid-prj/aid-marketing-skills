@@ -4,6 +4,8 @@ version: "0.1.6"
 description: "Settle who the brand is for, what it promises and how it delivers, in P&G's order, and name every item that does not follow the promise. Use for a one-page brand plan or before a product or package change."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # P&G Who, What, and How
 
 ## Run from whatever you are given

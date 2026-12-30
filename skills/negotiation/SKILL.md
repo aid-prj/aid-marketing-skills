@@ -5,6 +5,8 @@ legacy_id: SK-B26
 description: "Prepare and record a negotiation: mandate, facts, limits, walk-away point and trades. Use for price, terms or scope talks with a client or supplier."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Negotiation
 
 ## Run from whatever you are given

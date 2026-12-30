@@ -4,6 +4,8 @@ version: "0.1.7"
 description: "Turn a good intention into an if-then plan, after Gollwitzer and Sheeran: when this situation comes, I will do this. Use to help customers or staff follow through on something they already want to do."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Implementation Intentions
 
 ## Run from whatever you are given

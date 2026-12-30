@@ -4,6 +4,8 @@ version: "0.13.5"
 description: Diagnose the credibility of a proposed marketing decision from observed behavior, real available choices, necessary roles, access and economics. Produce a bounded decision before tactics.
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Marketing Reality Check - skill
 
 ## Run from whatever you are given

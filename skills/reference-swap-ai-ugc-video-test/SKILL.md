@@ -5,6 +5,8 @@ legacy_id: reference-swap-ai-ugc-video-test
 description: "Plan short user-style videos with a changed person by AI, post them, and advertise only the best. Use for product videos where AI people are allowed and disclosed. Draft."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Reference-Swap AI UGC Video Test, Organic First, Paid Behind the Winner
 
 ## Run from whatever you are given

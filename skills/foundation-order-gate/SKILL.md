@@ -4,6 +4,8 @@ version: "1.2.1"
 description: "Checks, before any brief, outline, or draft, that the foundation exists in order: Strategy, Canonical Quadrant, Brand Holotype Model, Perception Flow Model, then the brief. Use before starting a brief or draft. Also checks that the brief has one STAC objective tied to a Perception Flow stage and one target action. Returns GO, GO with an inferred objective, or HOLD."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Foundation Order Gate
 
 When a layer is missing, save the paused step and produce that layer in this reply, using current evidence and preserving accepted fields. Show the filled working sheet, what supports it and what remains open. Recheck and resume the requested work where permitted. A list of missing documents alone leaves this step unfinished. Distinguish approval of a direction from approval of related details, wording or release. See [run evidence](../../docs/run-evidence.md).

@@ -4,6 +4,8 @@ version: "0.1.6"
 description: "Describe the situation of one business and one offer on the 5Cs: customer, company, competitor, channel and context, each with evidence. Use as a first overview before a strategy."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # 5C Analysis
 
 ## Run from whatever you are given

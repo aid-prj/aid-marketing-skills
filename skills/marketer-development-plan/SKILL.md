@@ -5,6 +5,8 @@ version: "1.1.1"
 description: "Builds a practical role-based competency matrix, 90-day and 6-month OJT development milestones, and manager coaching cadence for Japanese corporate marketing teams, linking cleanly into C15 training curricula. Use when planning how marketers on a team will develop their skills."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Marketer Development Plan (社内マーケター育成計画・コンピテンシー設計)
 
 ## Run from whatever you are given

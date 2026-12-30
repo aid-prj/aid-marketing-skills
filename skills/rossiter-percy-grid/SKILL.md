@@ -4,6 +4,8 @@ version: "0.1.7"
 description: "Place one purchase on the Rossiter-Percy grid (awareness objective, involvement, positive or negative motive) and get the tactics that fit that quadrant. Use when choosing ad tactics by why people buy. It is the grid only, not the authors' full planning model."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Rossiter-Percy Grid
 
 ## Run from whatever you are given

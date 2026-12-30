@@ -4,6 +4,8 @@ description: "Design and interpret a Conversion Lift experiment to measure true 
 version: "0.1.8"
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Conversion Lift
 
 ## Run from whatever you are given

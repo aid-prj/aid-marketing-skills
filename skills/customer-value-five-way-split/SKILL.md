@@ -5,6 +5,8 @@ version: "0.1.6"
 description: "Separate what customers want, what the business can do, the support for it, the barriers and the company's own conditions. Use when a value statement mixes benefits with features and wishes."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Customer value 5-way split
 
 ## Run from whatever you are given

@@ -174,6 +174,8 @@ def main():
                         help="Check evidence before rendering, without checking any pictures")
     parser.add_argument("--available", action="store_true",
                         help="Emit available pictures and fail if the set is incomplete")
+    parser.add_argument("--preflight", action="store_true",
+                        help="Require the private pre-release comparison and assemble its public reply")
     args = parser.parse_args()
     if args.draft and not args.images:
         parser.error("--draft requires --images")
@@ -187,12 +189,45 @@ def main():
         if args.claims_only:
             return
         draft = required(args.draft.read_text(encoding="utf-8")) if args.draft else None
+        if "creative" in data and "preflight" not in data and not draft:
+            raise ValueError("Use the board check before choice. Finished text requires --draft")
+        if draft and not (args.preflight or "preflight" in data):
+            if "creative" in data:
+                if __package__:
+                    from .check_creative import check_draft
+                else:
+                    from check_creative import check_draft
+                print(check_draft(data, args.images, draft,
+                                  args.reply.read_text(encoding="utf-8") if args.reply else None))
+                return
+            if not (data.get("verbatim") == draft and any(
+                    e.get("kind") == "supplied" and e.get("verified") is True
+                    and e.get("observation") == draft for e in data["events"])):
+                raise ValueError("Require a stage board for newly authored drafts")
+        if args.available and (args.preflight or "preflight" in data):
+            # Recovery may show valid pictures but cannot deliver an unchecked rewrite.
+            good, bad = available_lines(data["frameworks"], data.get("pictures", {}), args.images)
+            print("\n\n".join(good), flush=True)
+            parser.error("Partial preview only. Complete the checked review. " + " ".join(bad))
         if args.available:
             lines, errors = available_lines(data["frameworks"], data.get("pictures", {}), args.images)
             if lines or draft:
                 print("\n\n".join(lines + ([draft] if draft else [])), flush=True)
             if errors:
                 parser.error("Incomplete picture set\n" + "\n".join(errors))
+            return
+        if args.preflight or "preflight" in data:
+            if not args.images:
+                raise ValueError("Supply --images for preflight delivery")
+            if __package__:
+                from .preflight_reply import assemble
+            else:
+                from preflight_reply import assemble
+            lines = picture_lines(data["frameworks"], data["pictures"], args.images)
+            reply = args.reply.read_text(encoding="utf-8") if args.reply else None
+            output = assemble(data, lines, draft, reply)
+            check_reply(lines, output)
+            print(output)
             return
         if args.images:
             lines = picture_lines(data["frameworks"], data["pictures"], args.images)

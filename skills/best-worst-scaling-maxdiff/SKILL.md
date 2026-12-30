@@ -4,6 +4,8 @@ version: "0.1.6"
 description: "Rank a list by asking people for the best and worst of small sets, after Louviere, Flynn and Marley. Use when everything gets high scores in a survey and you need real priorities."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Best-Worst Scaling (MaxDiff)
 
 ## Run from whatever you are given

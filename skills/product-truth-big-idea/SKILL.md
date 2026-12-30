@@ -5,6 +5,8 @@ version: "0.1.7"
 description: "Find a creative direction in something true about the product itself, after Luke Sullivan's teaching. Use at the big idea stage when a product has a plain fact, flaw or way it is made that could carry the ad. It writes no finished copy."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Product Truth (Big Idea)
 
 ## Run from whatever you are given

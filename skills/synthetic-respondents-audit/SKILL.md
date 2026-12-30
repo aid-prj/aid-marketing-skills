@@ -4,6 +4,8 @@ version: "0.1.6"
 description: "Audit a result or plan that uses AI-generated respondents in place of people, after Brand, Israeli and Ngwe. Use when someone shows survey answers made by AI and asks if they can be trusted. It does not create respondents."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Synthetic Respondents
 
 ## Run from whatever you are given

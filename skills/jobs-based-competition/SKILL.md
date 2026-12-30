@@ -4,6 +4,8 @@ version: "0.1.6"
 description: "List everything a customer could use for the same job, after Clayton M. Christensen: rivals in and outside the category, workarounds and doing nothing. Use when asking who the real competitors are."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Jobs-Based Competition
 
 ## Run from whatever you are given

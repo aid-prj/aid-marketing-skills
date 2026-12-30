@@ -5,6 +5,8 @@ version: "0.2.3"
 description: "Run a 4-step weekly social + long-form conversion loop: locked brand voice, outlier analysis, distinct hooks mapped to a long-form destination, and baseline + conversion review. Works for in-house corporate marketing teams and small businesses across X, LinkedIn, TikTok, Instagram, and long-form hubs. Use when running a weekly social and long-form content cycle."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # 4-Step Weekly Social Content Loop
 
 ## Run from whatever you are given

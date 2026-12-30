@@ -5,6 +5,8 @@ version: "0.1.7"
 description: "Set a promotion budget from a measurable goal, the tasks it needs and their cost, and name the gap if it is not affordable. Use when asking how much to spend on marketing."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Objective-and-Task Budgeting
 
 ## Run from whatever you are given

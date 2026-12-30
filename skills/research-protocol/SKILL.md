@@ -5,6 +5,8 @@ legacy_id: MT-002
 description: "Decide what to research for one marketing decision, find the evidence and say what it changes. Use before a strategy or plan. To test how old the evidence may be, use MT-003."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Research protocol (K02)
 
 Before selecting, open successful work and contrary evidence. Separate visible traits from observed performance. Record the dated observation that changes a choice, the alternative it displaces and what would change without it. Where nothing changes, find the actual support before presenting a decision. See [run evidence](../../docs/run-evidence.md).

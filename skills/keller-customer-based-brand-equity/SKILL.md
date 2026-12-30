@@ -4,6 +4,8 @@ version: "0.1.7"
 description: "Diagnose a brand block by block with Kevin Lane Keller's customer-based brand equity pyramid (salience, performance, imagery, judgments, feelings, resonance) and name the lowest block not yet built. Use when asking how strong a brand is in customers' minds and what to build next."
 ---
 
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+
 # Keller, Customer-Based Brand Equity (CBBE)
 
 ## Run from whatever you are given
