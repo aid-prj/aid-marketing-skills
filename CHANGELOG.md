@@ -4,6 +4,7 @@ This list covers the library as a whole. The newest version is at the top.
 
 ## Unreleased - 2026-12-29
 
+- Added [Brand Identity Director](./skills/brand-identity-director/SKILL.md): full brand boards as images, run right after naming, one board per passing name with no preset number.
 - Naming: where a name's words come from is the first gate on every candidate (the chat language is not a source unless the product belongs to that culture or the person asks), and there is no preset number of names.
 - Titles come from a bank of finds (router Section 0T): the bank is collected before any sheet, titles are written from it and ranked, sheets judge but never filter, and no post count or calendar is set unless the person gives one. Replaced text is kept word for word in docs/not_read_by_runs/removed-2026-12-30.md.
 - Method only. Objective: a chain run derives its plan from its own research, not from answers written in the skills. [Router](./docs/Marketer_Problem_Spectrum_Chain_Router_v6.md) v6.0.48 Section 0S, content-type-optimizer v1.0.8, monthly-marketing-calendar v0.3.5. Preset text moved word for word to docs/not_read_by_runs/removed-2026-12-29.md.
