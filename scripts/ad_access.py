@@ -43,7 +43,19 @@ def plan(spec):
             missing[0] = "Midjourney V9 for photos plus Midjourney video or Meta Muse Video for motion"
         else:
             missing.append("current Midjourney video or Meta Muse Video")
+    # A working account can still expose a job or its inputs. Do not
+    # misdiagnose that as missing authentication or ask for a second login.
+    blocked = []
+    for role, choices in list(eligible.items()):
+        private = {key: model for key, model in choices.items()
+                   if con[key].get("private_output") is True}
+        if private:
+            eligible[role] = private
+        else:
+            blocked.append(role)
+            del eligible[role]
     return dict(eligible=eligible, connect=missing, ask_to_connect=bool(missing),
+                privacy_blocked=blocked,
                 spend=False, publish=False, authorized=False)
 
 

@@ -67,7 +67,8 @@ def produce(record, folder, spec_path, output):
     require(access["video"] is True, "Check motion generation access")
     status = plan(access)
     result.update(ad_file_created=False, ask_to_connect=status["ask_to_connect"],
-                  connect=status["connect"], provider_generation_required=True)
+                  connect=status["connect"], privacy_blocked=status["privacy_blocked"],
+                  provider_generation_required=True)
     if output is None or spec.get("private_preview") is not True:
         prompts = [spec[k] for k in ("storyboard", "cast", "voice", "locations")]
         prompts += [s["prompt"] for s in spec["scenes"]] + [spec["edit"]]
