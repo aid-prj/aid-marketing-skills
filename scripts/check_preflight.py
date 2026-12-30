@@ -100,6 +100,30 @@ def score(row, social, hub, action, action_proven):
     return dict(totals, passed=passed)
 
 
+def quantitative_scope(text):
+    """Conservative digit and unit check. Semantic scope still needs a cold read."""
+    text = unicodedata.normalize("NFKC", text).casefold()
+    return set(re.findall(r"[¥$€£]?[-+]?\d+(?:[,.]\d+)*(?:[%‰]|[一-鿿]|[ \t]*[a-z]+)?", text))
+
+
+def check_quantities(record, row, evidence):
+    numbers = quantitative_scope(row["text"])
+    if not numbers:
+        return
+    observed = {}
+    for event in record["events"]:
+        feature = event["feature"]
+        if event["kind"] == "withdraw":
+            observed.pop(feature, None)
+        elif (event["kind"] in ("opened", "supplied") and event["offer"] == record["offer"]
+              and event.get("verified") is True):
+            observed.setdefault(feature, set()).update(quantitative_scope(event["observation"]))
+    supported = set()
+    for use in evidence:
+        supported.update(quantitative_scope(use["text"]) & observed.get(use["feature"], set()))
+    require(numbers <= supported, "Verify every number and unit in the full candidate against its own source")
+
+
 def proof_uses(row, cuts):
     require(isinstance(row["proof"], list) and row["proof"], "Missing supported payoff")
     replaced = set()
@@ -193,6 +217,7 @@ def _check(record, draft, reply):
                 require(angle and angle not in angles, "Repeated angle")
                 angles.add(angle)
                 evidence = proof_uses(row, set(cuts))
+                check_quantities(record, row, evidence)
                 uses.extend(evidence)
             else:
                 evidence = record["events"]

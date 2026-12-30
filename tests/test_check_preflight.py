@@ -203,6 +203,18 @@ class Preflight(unittest.TestCase):
         self.p["fixable"] = False
         check_preflight(self.data)
 
+    def test_unverified_number_in_any_subject_or_body_is_withdrawn(self):
+        self.data["events"][0]["observation"] += " 7名"
+        r = self.rows[-1]
+        r["text"] = "7名\n" + r["text"]
+        self.invalid()
+        r["proof"].append(dict(quote="7名", feature="F"))
+        check_preflight(self.data)
+        for other in ("7件", "8名", "７％"):
+            r["text"] = other + " " + r["text"]
+            r["proof"].append(dict(quote=other, feature="F"))
+            self.invalid()
+
     def test_hold_is_explicit_and_cannot_select_a_stale_text(self):
         self.p.update(samples=[], selected=None, fixable=False)
         self.invalid()

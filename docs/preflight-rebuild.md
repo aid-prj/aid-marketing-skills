@@ -58,3 +58,6 @@ python3 scripts/chat_reply.py record.json --preflight --images OUTPUT_DIRECTORY 
 Checks verify declared data, sums, references and assembly. They cannot establish the credibility of evidence, meaningful differentiation or display in a particular client. Inspect these independently.
 
 Record discovery as false whenever the discovery check fails. Apply its ceiling before entering the reader scores. For an intended action, record the exact invitation as a proof quote with surface cta, or an earlier matching use for a passing original. Both require prior acceptance and destination evidence. When there is no scored replacement omit --draft. Record the hold instead of manufacturing a score for missing copy.
+
+
+Before any score, read the subject, title and every line without adjacent explanations. Remove unsupported quantities, units, format, ease and implied results from all options, even rejected ones shown to the owner. Replace with a supported detail and rescore. Include each digit and its unit in a proof quote tied to the exact observation, using its original units and form. The numeric guard screens explicit digits conservatively. Review words, ranges, units and context independently.
