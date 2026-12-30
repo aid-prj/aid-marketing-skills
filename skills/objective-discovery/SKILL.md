@@ -99,11 +99,11 @@ Follow Master section 7 steps 1 to 7, then run F4, then F9, then the shape gate 
 Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order. No other content is changed.
 
 ## Solo-Owner Minimum Intake（最小入力・個人事業主向け）
-[Local] 小規模事業者が「今年の目標を決めたい」と相談した場合、本体の手順に入る前に次の4点だけを短い1往復で確認する（入力の確認）。欠けている項目は「未確認（not supplied）」として進め、推測で埋めない：
+[Local] 小規模事業者が「今年の目標を決めたい」と相談した場合、本体の手順に入る前に、依頼文、手元の資料、調査結果から次の4点を確認する。入口での困りごとの確認以外に質問は足さない。欠けている項目は「未確認（not supplied）」として進め、推測で埋めない：
 1. お店の名前と、目標を決めたい期間（例：これから3か月）。
 2. 今の数字（例：1か月の来店数、注文数）と、その数え方。分からなければ「未確認」。
 3. これまでに分かっていること（診断や聞き取りの結果）。なければ「未確認」。
-4. 店主が望んでいること（例：「もっと知られたい」）。これは目標の候補ではなく、出発点として聞く。
+4. 店主が望んでいること（例：「もっと知られたい」）。これは目標の候補ではなく、出発点として記録する。
 
 ## Unverified & Honesty Gate（未確認データの扱い）
 [Local] 基準となる今の数字がない場合、目標の幅（どれだけ増やすか）を推測で置いてはならない。その場合は基準を「未確認」とし、先に数える方法を示す。 手元にない数字・回答・記録は「未確認」または「not supplied」と書き、推測値を実測のように見せない。未確認の項目がある場合は、それを確かめる今週の小さな確認手順（誰に・何を・いつまで）を1つ添える。

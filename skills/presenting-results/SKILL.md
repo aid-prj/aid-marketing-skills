@@ -9,6 +9,8 @@ description: "Check and prepare a presentation of results and a recommendation s
 
 After the requested output, show the related next outputs and recommend the one that addresses the remaining decision. Continue from the accepted work on a plain reply. For each framework show its actual filled picture, the reasons, rejected alternatives and the consequence of changing a field. Keep the credited sheet separate from the decision notes. See [run evidence](../../docs/run-evidence.md).
 
+Match the ordered framework list to the proposed reply itself using [the image handoff](../../docs/run-evidence.md#put-the-images-into-the-outgoing-reply). Insert actual image paragraphs outside code. Keep render success, attachment, visibility and legibility separate.
+
 ## Run from whatever you are given
 
 1. Start with available material. On new work the front door confirms the problem once. Skip if answered, continuing or urgent. Then keep drafting without waiting for more answers or sign-off. Treat later intake prompts as research tasks. Derive output counts from the request and findings, overriding preset quotas for options, summaries and plans. Keep method structure, safety and evidence checks.

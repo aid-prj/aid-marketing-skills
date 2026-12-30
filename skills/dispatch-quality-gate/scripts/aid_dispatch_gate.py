@@ -1280,8 +1280,11 @@ def check_visual_identity(rep, m, dtype, root, stage, resolve_fn):
         elif dcount < min_dirs:
             rep.fail("visual_identity", "[VI_MISSING_RANGE_CHECK] Brief requests at least %d genuinely distinct directions (got %d)." % (min_dirs, dcount))
         axes = rc.get("distinct_axes")
-        if not isinstance(axes, list) or len({a.strip().casefold() for a in axes if isinstance(a, str) and a.strip()}) < 2:
-            rep.fail("visual_identity", "[VI_MISSING_RANGE_CHECK] Range check must declare at least 2 visual differentiation axes (distinct_axes).")
+        # The brief and research determine which differences matter. Reject padding.
+        if (not isinstance(axes, list) or not axes
+                or any(not isinstance(a, str) or not a.strip() for a in axes)
+                or len({a.strip().casefold() for a in axes}) != len(axes)):
+            rep.fail("visual_identity", "[VI_MISSING_RANGE_CHECK] distinct_axes must be a nonempty list of unique, nonblank visual differentiation axes.")
         if rc.get("near_duplicate_detected") is True or rc.get("near_duplicates_rejected") is False:
             rep.fail("visual_identity", "[VI_MISSING_RANGE_CHECK] Option pool contains unrejected near-duplicates (e.g. one typeface hand at different weights).")
 

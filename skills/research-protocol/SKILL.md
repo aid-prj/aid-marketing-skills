@@ -9,6 +9,8 @@ description: "Decide what to research for one marketing decision, find the evide
 
 Before selecting, open successful work and contrary evidence. Separate visible traits from observed performance. Record the dated observation that changes a choice, the alternative it displaces and what would change without it. Where nothing changes, find the actual support before presenting a decision. See [run evidence](../../docs/run-evidence.md).
 
+Before any reply including the initial problem question, start with the supplied product facts. Keep a goal separate. Only add findings from this exact offer after opening the source. Before using a feature, follow [the first-use check](../../docs/run-evidence.md#check-the-first-use-of-a-feature). If no features are verified, give a decision criterion and continue supported work.
+
 ## Run from whatever you are given
 
 1. Start with available material. On new work the front door confirms the problem once. Skip if answered, continuing or urgent. Then keep drafting without waiting for more answers or sign-off. Treat later intake prompts as research tasks. Derive output counts from the request and findings, overriding preset quotas for options, summaries and plans. Keep method structure, safety and evidence checks.

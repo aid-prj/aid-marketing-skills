@@ -83,7 +83,7 @@ Routing: if the objective will be measured in the market after launch, write it 
 **Failure behaviour.**
 - Target Reader missing or generic: return `HOLD: Research Required`, name the missing input and its source. Never invent a reader.
 - Objective or Perception Flow Model stage not stated, but obvious from common sense given the output type, placement, and surrounding chain: infer it, mark it `inferred` with a one-line reason, and continue.
-- Objective or stage genuinely ambiguous, meaning two or more plausible readings would lead to different perception changes or different Target CTAs, and nothing upstream settles it: return `HOLD: Objective Ambiguous`, name the readings, and ask the requester to choose. Lock nothing.
+- Objective or stage genuinely ambiguous, meaning two or more plausible readings would lead to different perception changes or different Target CTAs, and nothing upstream settles it: return `HOLD: Objective Ambiguous`, name the readings, and present the choice with the draft. Continue supported branches provisionally without waiting for another answer. Lock nothing.
 - An upstream layer missing: write `not supplied` in the consistency trace and return `HOLD: Research Required` for Consistent. Never fill an upstream layer from memory.
 - An upstream layer changed after the objective was locked: the locked record is stale. Re-run this skill and issue a new version before drafting or scoring.
 

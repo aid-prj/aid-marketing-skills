@@ -33,7 +33,7 @@ Scope statement: this skill produces finished, native Japanese social copy for t
 ## F3 MANDATORY OUTPUT RULES
 BEGIN OUTPUT SPEC
 Field 1. First-Hand Fact Sheet (Facts-First Gate) (`primary_fact_sheet`):
-- MUST be completed before drafting a single line of copy. Ask the marketer at most 3 to 4 plain-Japanese questions at a time (never a wall of questions) to capture:
+- MUST be completed before drafting a single line of copy. Use the supplied material and research without another intake round. Record missing evidence in plain Japanese and continue with supported facts. Capture:
   1. **What actually happened / was done** (concrete action, date, number, or verified source fact).
   2. **What they hesitated over or failed at** (real friction, trade-off, or surprise).
   3. **What they confirmed and want the reader to take away** (one concrete stance or takeaway).
@@ -42,8 +42,8 @@ Field 1. First-Hand Fact Sheet (Facts-First Gate) (`primary_fact_sheet`):
 
 Field 2. Platform and Angle Allocation (`platform_angle_plan`):
 - For each target platform, assign ONE independent angle (never copy-paste the exact same post across platforms):
-  - **Threads app:** conversational first-person observation, 1 to 3 short paragraphs or a tight 2 to 4 reply thread, plain spoken Japanese, no stiff corporate greeting, low-pressure conversation prompt.
-  - **Instagram caption:** visual-companion hook in the first 1 to 2 lines (before the fold), structured scannable body aligned to the image/carousel promise, clear save/comment prompt, restrained hashtag block (3 to 8 specific tags).
+  - **Threads app:** conversational first-person observation, short paragraphs or a tight thread sized to the idea and verified channel behavior, plain spoken Japanese, no stiff corporate greeting, low-pressure conversation prompt.
+  - **Instagram caption:** visual-companion hook in the first 1 to 2 lines (before the fold), structured scannable body aligned to the image/carousel promise, clear save/comment prompt, restrained hashtag block (only useful specific tags supported by channel research).
   - **LinkedIn post:** B2B professional takeaway, concrete business context or lesson in lines 1 to 2 (before "see more"), scannable short paragraphs with real numbers or process evidence, zero hype/clickbait, link handling that respects platform reach (main point readable in-feed).
   - **TikTok / Reels caption:** ultra-short complement to the first-2-second video hook (1 to 2 punchy lines + keywords/hashtags), never repeating the spoken script word for word; clear save/watch-again or profile CTA.
   - **Designed X thread:** Post 1 = standalone hook + promise (readable alone); Posts 2 to N-1 = one concrete fact, step, or contrast per post (uneven rhythm, zero filler transitions); Final post = concise takeaway + verified link or low-friction next action.
@@ -104,7 +104,7 @@ END OUTPUT SPEC
 
 ## F6 No additions rule
 - Never add opinions, feelings, customer quotes, or numbers not present in Field 1 or the approved source document.
-- If the marketer lacks primary facts, stop and collect 2 to 3 concrete facts or mark the draft as working-record provisional rather than inventing filler.
+- If the marketer lacks primary facts, collect relevant concrete facts from available sources and mark unsupported parts as pending in the provisional working record. Continue the supported draft without inventing filler.
 
 ## F7 Deviation classes
 - D1 (Added opinion / hallucinated impression): inserting any feeling, impression, or example not in the Fact Sheet. Hard fail; delete immediately.

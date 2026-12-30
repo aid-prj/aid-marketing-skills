@@ -1,0 +1,114 @@
+#!/usr/bin/env python3
+"""Prepare inline PNGs and check the order of product evidence. No sends or uploads."""
+import argparse
+from hashlib import sha256
+import json
+from pathlib import Path
+import re
+
+
+def required(value):
+    if not isinstance(value, str) or value.strip().casefold() in {
+        "", "unknown", "tbd", "todo", "unverified", "not supplied", "未確認", "未入力", "不明", "?"
+    }:
+        raise ValueError("Missing observation, source, offer, use or label")
+    return value.strip()
+
+
+def check_claims(offer, events):
+    """Only earlier observations of this exact offer support a use."""
+    offer = required(offer)
+    if not isinstance(events, list):
+        raise ValueError("Supply ordered observations and uses, even if empty")
+    supported = set()
+    for i, event in enumerate(events, 1):
+        feature = required(event["feature"])
+        kind = event["kind"]
+        if kind == "use":
+            required(event["surface"])
+            if feature not in supported:
+                raise ValueError(f"Event {i} has no earlier evidence for this offer")
+        elif kind == "withdraw":
+            supported.discard(feature)
+        elif kind in ("supplied", "opened"):
+            required(event["source"])
+            required(event["observation"])
+            if required(event["offer"]) == offer and event.get("verified") is True:
+                supported.add(feature)
+        else:
+            raise ValueError(f"Event {i} is not a product observation or use")
+
+
+def picture_lines(frameworks, pictures, folder):
+    """Use inspected files from the current chat's output directory."""
+    from PIL import Image
+    if not isinstance(frameworks, list) or not frameworks or not isinstance(pictures, dict):
+        raise ValueError("Need the used framework labels and inspected pictures")
+    labels = [required(label) for label in frameworks]
+    if len(labels) != len(set(labels)) or set(labels) != set(pictures):
+        raise ValueError("Match the actual run's framework list exactly")
+    lines, seen = [], set()
+    for label in labels:
+        name = required(pictures[label])
+        if not re.fullmatch(r"[\w.-]+\.png", name, flags=re.I):
+            raise ValueError("Use a local PNG filename without spaces or markup")
+        path = folder.resolve() / name
+        if path.is_symlink() or not path.is_file() or re.search(r"[\s()<>\\?#]", str(path)):
+            raise ValueError("Expected an existing local PNG at a Markdown-safe path")
+        with Image.open(path, formats=["PNG"]) as im:
+            im.verify()
+        with Image.open(path, formats=["PNG"]) as im:
+            im.load()
+            white = Image.new("RGBA", im.size, "white")
+            rgb = Image.alpha_composite(white, im.convert("RGBA")).convert("RGB")
+            if rgb.getcolors(1) is not None:
+                raise ValueError("Blank picture")
+            digest = (rgb.size, sha256(rgb.tobytes()).digest())
+        if digest in seen:
+            raise ValueError("Repeated picture for different frameworks")
+        seen.add(digest)
+        alt = re.sub(r"[\[\]\\`<>\r\n]", " ", label).strip()
+        if not alt:
+            raise ValueError("Missing display name")
+        lines.append(f"![{alt}](sandbox:{path.as_posix()})")
+    return lines
+
+
+def check_reply(lines, reply):
+    """Require the generated image lines outside Markdown code fences."""
+    visible, fence = [], ""
+    for line in reply.splitlines():
+        marker = re.match(r"^ {0,3}(`{3,}|~{3,})", line)
+        if fence:
+            if line.strip().startswith(fence) and set(line.strip()) == {fence[0]}:
+                fence = ""
+        elif marker:
+            fence = marker.group(1)
+        elif line in lines:
+            visible.append(line)
+    if visible != lines:
+        raise ValueError("Insert each image line once in framework order outside code")
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("record", type=Path)
+    parser.add_argument("--images", type=Path, help="Current chat's attachment directory")
+    parser.add_argument("--reply", type=Path, help="Check the proposed Markdown response")
+    args = parser.parse_args()
+    try:
+        data = json.loads(args.record.read_text(encoding="utf-8"))
+        check_claims(data["offer"], data["events"])
+        if args.images:
+            lines = picture_lines(data["frameworks"], data["pictures"], args.images)
+            if args.reply:
+                check_reply(lines, args.reply.read_text(encoding="utf-8"))
+            print("\n\n".join(lines))
+        elif args.reply or data.get("frameworks") or data.get("pictures"):
+            raise ValueError("Supply --images for the worksheet handoff")
+    except (OSError, KeyError, ValueError, TypeError, SyntaxError) as error:
+        parser.error(str(error))
+
+
+if __name__ == "__main__":
+    main()

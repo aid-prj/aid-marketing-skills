@@ -23,7 +23,7 @@ Chain 2 Stage 9 now runs perception-flow, then `tagline` v0.1.5, before saving t
 | Handoff part | What is passed or decided |
 |---|---|
 | Inputs | The completed Brand Holotype Model sheet that passed brand-holotype-check; the completed Perception Flow with its Stimulus 1 and underlying benefit proposal; the Perception Flow's Step 9 reality check record; the exact current tagline, if one exists |
-| Output | A **Tagline Derivation & Challenger Sheet** with a shortlist: the Lead Challenger (or Recommended Tagline) and up to 2 Alternative Readings. The owner approves one line, which is saved in `brand-voice-lock.md` for later campaign and content work |
+| Output | A **Tagline Derivation & Challenger Sheet** with a shortlist: the Lead Challenger (or Recommended Tagline) and distinct passing Alternative Readings. Aim for about three lines in total unless the brief asks otherwise. Never add lines to fill a quota. The owner approves one line, which is saved in `brand-voice-lock.md` for later campaign and content work |
 | One idea per line | Each tagline carries one positive promise in the customer's voice, because readers glance at it and need to remember it. Supporting ideas move to the bio or sub-line |
 | Missing or outdated brand sheet | Stop with `HOLD: Research Required`, name the problem, and return to Chain 2 Stage 5 to write or refresh the brand sheet. If the brand sheet is current but the Perception Flow needs work, return to perception-flow |
 

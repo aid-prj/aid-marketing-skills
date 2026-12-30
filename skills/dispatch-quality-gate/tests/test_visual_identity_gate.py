@@ -154,12 +154,26 @@ class VisualIdentityGateTests(unittest.TestCase):
                     f"All {count} surviving options include the real logo, wordmark and tagline.")
                 self.assertEqual(self._run_show(run_dir, mpath).missing, [])
 
+    def test_range_can_use_a_single_relevant_axis(self):
+        run_dir, mpath = self._make_run(
+            _valid_vi_block(distinct_directions_count=2, distinct_axes="[construction]"))
+        (run_dir / "records/vi_range_check.md").write_text(
+            "Construction changes how the mark relates to the name at the required size. "
+            "Integrated and separate marks survived. Weight-only repeats removed before scoring.")
+        (run_dir / "records/vi_complete_lockups.md").write_text(
+            "Both options include the real logo, wordmark and tagline.")
+        self.assertEqual(self._run_show(run_dir, mpath).missing, [])
+
     def test_range_still_requires_evidence_and_respects_explicit_brief(self):
         for block in (
             _valid_vi_block(distinct_directions_count=0),
             _valid_vi_block(distinct_directions_count="true"),
             _valid_vi_block(distinct_directions_count=1.5),
             _valid_vi_block(distinct_directions_count=1, distinct_axes="[type, Type]"),
+            _valid_vi_block(distinct_axes="[]"),
+            _valid_vi_block(distinct_axes="construction"),
+            _valid_vi_block(distinct_axes='[type, " ", construction]'),
+            _valid_vi_block(distinct_axes="[type, construction, Type]"),
             _valid_vi_block(distinct_directions_count=2, near_duplicate_detected=True),
             _valid_vi_block(distinct_directions_count=2).replace("  range_check:", "  range_check:\n    min_directions: 4"),
         ):

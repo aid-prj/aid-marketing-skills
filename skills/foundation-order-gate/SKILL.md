@@ -19,7 +19,7 @@ When a layer is missing, save the paused step and produce that layer in this rep
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
-**In this skill:** Build each missing, stale or provisional layer with its own skill in order (Strategy, Canonical Quadrant, Brand Holotype Model, Perception Flow Model, brief). Write the objective and scoring anchors before drafting. Report what was built and assumed. Assess GO on the actual evidence. Continue drafting separately from clearance.
+**In this skill:** Save the calling stage. Build missing or stale layers and check provisional layers with their own skills in order (Strategy, Canonical Quadrant, Brand Holotype Model, Perception Flow Model, brief). Write the objective and scoring anchors before drafting. Report what was built and assumed. Assess GO on the actual evidence. Continue drafting separately from clearance.
 
 ## Inputs / Outputs / Failure behaviour
 
@@ -73,7 +73,7 @@ BEGIN OUTPUT SPEC
 
 ### Step 1: Check the foundation in order
 - Walk the layers in order 1 to 5. For each layer, record present, missing, stale, or provisional, with the record name and date.
-- Stop at the first layer that is missing, stale, or provisional. Later layers cannot repair an earlier gap, and a later layer built on a gap is itself provisional.
+- Stop clearance at the first missing, stale or provisional layer. Keep its HOLD. For the draft, use a current provisional layer once, build the remaining layers in order and resume the calling stage without waiting. A pending approval by itself never triggers another rebuild. Later layers cannot repair an earlier gap, and a later layer built on a gap is itself provisional.
 
 **Minimum valid artifact per layer**
 

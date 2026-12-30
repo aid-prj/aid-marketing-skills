@@ -26,6 +26,16 @@ Before proposing even a first example, tie every product or service feature to t
 
 Use pre-flight skill discovery and the decision research readiness check. Reuse existing methods. For a gap, identify the nearest method, what it cannot answer and the basis for extending it. Open successful work and counterexamples before committing to a topic, style, plan or wording. Distinguish observed success from a visible example of unknown performance. Record source, date, observation, limit and affected decision. If dropping the support changes nothing, find the actual basis or reopen that decision. Keep the wider field open while selecting a topic for an individual piece.
 
+### Check the first use of a feature
+
+Use a private projection of the existing record. Do this before even the first helpful example, then repeat on the draft, buttons, sheets and continuation. Separate what the person wants from what their offer does. Start with supplied facts only. Inspect the exact offer before adding anything else. If there are no verified features, give a decision criterion or describe what to measure without naming a possible capability. Keep working with supported facts. New evidence applies going forward. Correct prior unsupported wording explicitly.
+
+When Python is available run `python3 scripts/chat_reply.py record.json` using [the local check](../scripts/chat_reply.py). Never ask the user to fill it out. The JSON object has an `offer` identifier for the exact product and version, and an `events` list in actual observation and use order. Start a separate record for a different offer. An empty list means no feature was observed or used.
+
+- For each fact record `kind` (`supplied` by the person or `opened` for the exact offer), `offer`, `source` (message or opened location), the actual `observation`, a precise `feature` including its limits and `verified` (true only after checking). A search snippet, plan or competitor cannot verify this offer.
+- Before using a feature, append `kind` = `use`, that exact `feature` and the `surface` where it will appear. A stronger promise needs its own evidence. On contradiction record `kind` = `withdraw` with the affected `feature`. Hold the claim, trace dependent work and continue the supported draft. Keep a failed attempt separate from corrected uses. Never reorder the history to make a check pass.
+- This checks declared order and scope only. Read the actual text, verify the observation against the source and catch omitted or implied claims separately. Apply the same checks manually when the tool is unavailable.
+
 ## Choose values for this run
 
 Use the requested scope. The comparison targets are about 16 names shown as individually lettered logos together on one image, about three taglines and about three visual directions when requested. Show fewer when evidence or distinctness runs out. Keep rejected work separate. These are flexible targets, not minimum gates. Preserve the defining components of the named method and evidence requirements.
@@ -57,6 +67,12 @@ Show real examples before a choice. Put each filled framework picture in the con
 Keep the filled model and its decision notes separate. For Brand Holotype and Perception Flow, prepare the A4 data from the skill's `template/sheet-data.example.json` and include the run's `theme`. Perception Flow also takes `lang`. Give the print template this data for the saved PNG. Add `decisions` to a copy for `chat-sheet.html` only. Both print templates reject that extra key.
 
 When showing the A4 PNG, put the decision notes and source links directly beside it in the conversation. For a slide link or file, identify the sheet and include the same notes in the message so the reader can see why the choice was made even if the export omits it. Check that each note still names the matching field and choice.
+
+### Put the images into the outgoing reply
+
+Before drafting, keep the ordered display names of every framework used in this reply in `frameworks`. After rendering and visual inspection, add `pictures`, a mapping of those names to their distinct PNG filenames in this chat's attachment directory. Keep it outside the A4 inputs. Use Markdown-safe local filenames. Include the dedicated sheets as well as general sheets.
+
+On a host supporting sandbox image Markdown, use `python3 scripts/chat_reply.py record.json --images OUTPUT_DIRECTORY`. Insert each emitted line as its own paragraph in the answer, next to its decision notes. Do not wrap image lines in code. Add `--reply reply.md` to the same command to check the proposed response body in UTF-8 before returning that exact body. Repair missing, reused, blank, broken or fenced images at their source. With native image attachments, attach the inspected files in the same order. If a file is unavailable, still attach all working pictures and name the missing ones. Neither the exit status nor Markdown proves visibility. Inspect the posted pictures when possible. If only text is available, resume the missing images from the saved fields when the capability returns. Never repeat the problem question just to attach them.
 
 ## Verify changes
 

@@ -99,7 +99,7 @@ Every change is a new version saved as a new Doc beside the old. A new version i
 ## Procedure (Master section 7, in brief)
 
 1. Pin the source scope and the product evidence supplied. Book coverage stays HOLD.
-2. Classify observations: the truth candidate as fact, subjective judgment, or hypothesis, with sources. Ask for a decisive missing observation, or branch with the assumption stated.
+2. Classify observations: the truth candidate as fact, subjective judgment, or hypothesis, with sources. Research a decisive missing observation. Branch on a stated creative hypothesis only. Never assume an existing feature, offer or result, even as a premise for a draft. Use only a supplied fact or evidence opened for this product before choosing the idea.
 3. Explore relevance: the tension and its rival explanations. No fabricated insight; a proposed tension is labelled proposed.
 4. Compare directions: each direction tied to the truth and the tension; creative possibilities stay hypotheses. Preserve multiple coherent options where they exist.
 5. Check and hand off: invariants V1 to V7 (Master section 6.3), the F3 output, and the next observation. Stop with a coherent bounded candidate or an explicit hold.

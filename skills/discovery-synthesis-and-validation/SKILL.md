@@ -87,7 +87,7 @@ Credit line (fixed, verbatim, at the close of every output):
 `Author credit: Library maintainers - Discovery Synthesis and Validation Threshold Gate` (for Japanese delivered sheets: `提供：ライブラリ管理者`).
 
 ### Plain-Japanese Executive Lead, Turn Pacing & Collapsible Audit Footer (UX-C4-03)
-- **Intake research:** Gather interview records and WTP evidence in at most 3 to 4 plain-Japanese questions per turn, with an explicit `未収集（仮置きで進む）` skip cue.
+- **Intake research:** Gather interview records and WTP evidence from available material and research without another round of intake. Report gaps in plain Japanese with an explicit `未収集（仮置きで進む）` skip cue.
 - **Japanese Executive Lead First:** Open every Japanese output with a plain-Japanese summary (`顧客検証の現在地・仮PASS/KILL基準・次の2週間アクション`) translating commitment levels into everyday business Japanese (例: 口頭の好意＝レベル0、行動・時間・予算コミット＝レベル2〜3).
 - **Collapsible English Audit Footer:** Move English audit metrics (`k_active / k`, `Level 0-3 commitment`, `DISCONFIRMED`, `CI1-CI7`) to an optional collapsible footer (`<details><summary>検証メモ（任意）</summary>...</details>`).
 END OUTPUT SPEC

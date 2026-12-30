@@ -1,0 +1,80 @@
+"""Check evidence order and the outgoing message separately from live visibility."""
+import json
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
+import unittest
+
+from PIL import Image
+
+SCRIPT = Path(__file__).resolve().parents[1] / "scripts" / "chat_reply.py"
+
+
+class ChatReply(unittest.TestCase):
+    def setUp(self):
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        self.root = Path(temp.name)
+        self.record = self.root / "record.json"
+        self.fact = dict(kind="supplied", offer="A", feature="annotation",
+                         observation="Can leave comments", source="brief", verified=True)
+        self.use = dict(kind="use", feature="annotation", surface="button")
+
+    def run_check(self, events, pictures=None, reply=None):
+        data = dict(offer="A", events=events)
+        cmd = [sys.executable, str(SCRIPT), str(self.record)]
+        if pictures is not None:
+            data.update(frameworks=["戦略", "定義"], pictures=pictures)
+            cmd += ["--images", str(self.root)]
+        if reply is not None:
+            dest = self.root / "reply.md"
+            dest.write_text(reply, encoding="utf-8")
+            cmd += ["--reply", str(dest)]
+        self.record.write_text(json.dumps(data), encoding="utf-8")
+        return subprocess.run(cmd, text=True, capture_output=True, timeout=30)
+
+    def test_no_features_and_then_only_the_scoped_observation(self):
+        for events in ([], [self.fact, self.use], [dict(self.fact, kind="opened"), self.use]):
+            result = self.run_check(events)
+            self.assertEqual(result.returncode, 0, result.stderr)
+
+    def test_rejects_late_unverified_or_other_offer_support(self):
+        for events in ([self.use, self.fact], [self.fact, dict(self.use, feature="sharing")],
+                       [self.fact, dict(kind="withdraw", feature="annotation"), self.use],
+                       *([dict(self.fact, **change), self.use] for change in (
+                           dict(offer="B"), dict(kind="assumed"), dict(verified=False),
+                           dict(source=""), dict(observation="未確認"), dict(verified="true")))):
+            with self.subTest(events=events):
+                self.assertNotEqual(self.run_check(events).returncode, 0)
+
+    def pictures(self):
+        for i, name in enumerate(("a.png", "b.png")):
+            im = Image.new("RGB", (80, 80), "white")
+            im.putpixel((i, 10), (0, 0, 0))
+            im.save(self.root / name)
+        return {"戦略": "a.png", "定義": "b.png"}
+
+    def test_inline_lines_in_actual_proposed_response(self):
+        pictures = self.pictures()
+        result = self.run_check([], pictures)
+        expected = "\n\n".join(f"![{k}](sandbox:{self.root.resolve() / v})" for k, v in pictures.items())
+        self.assertEqual(result.stdout.strip(), expected, result.stderr)
+        self.assertEqual(self.run_check([], pictures, "案\n\n" + expected).returncode, 0)
+        for wrong in (expected.replace("!", ""), "```md\n" + expected + "\n```",
+                      expected.splitlines()[0], expected.replace("a.png", "b.png"),
+                      expected + "\n" + expected, "\n".join(expected.splitlines()[::-1])):
+            self.assertNotEqual(self.run_check([], pictures, wrong).returncode, 0)
+
+    def test_incomplete_blank_broken_or_reused_file(self):
+        pictures = self.pictures()
+        self.assertNotEqual(self.run_check([], {"戦略": "a.png"}).returncode, 0)
+        self.assertNotEqual(self.run_check([], {**pictures, "戦略": "../a.png"}).returncode, 0)
+        dest = self.root / "b.png"
+        Image.new("RGB", (80, 80), "white").save(dest)
+        self.assertNotEqual(self.run_check([], pictures).returncode, 0)
+        for data in (b"PNG", (self.root / "a.png").read_bytes()):
+            dest.write_bytes(data)
+            self.assertNotEqual(self.run_check([], pictures).returncode, 0)
+        dest.unlink()
+        self.assertNotEqual(self.run_check([], pictures).returncode, 0)

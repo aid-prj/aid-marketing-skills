@@ -49,12 +49,12 @@ Before locking any final formal recommendation, executive approval, or policy co
 ### 1. Intake Pacing and Provisional Estimate Mode (UX Guardrails)
 - **初回の下書き**　入口で困りごとを確認したら、短い回答でも資料を調べ、その場で下書きを進めます。確認済みの相談、続き、緊急時は聞き直しません。
 - **Intake research**: use available evidence without further intake questions. Never dump a 10+ field intake form at once.
-- **Skip cue on every turn**: Always offer `「わからない・未調査（仮置きで進む）」` so a busy corporate marketer can keep moving without stalling.
-- **Intake research**:
-  1. 検証したいパーパス・ビジョン案（1〜3案）の原文をそのまま貼ってください。
-  2. 主な競合企業（2〜3社、業種名のみでも可）と、自社の譲れない強みは何ですか？（わからない・未調査（仮置きで進む）でも可）
-  3. このパーパスを使って現場にどんな判断をしてほしいですか？（例：安売りより品質優先、顧客の長期成果優先）
-  4. 現在の検討フェーズ（たたき台／役員会前／全社発表直前）を教えてください。
+- **Missing evidence**: For a gap, use the existing skip cue `「わからない・未調査（仮置きで進む）」` so a busy corporate marketer can keep moving without stalling.
+- **Intake research**: Resolve the following from the records without another interview.
+  1. 検証対象のパーパス・ビジョン案を、案数を絞らず原文のまま確認する。
+  2. 主な競合企業（業種名のみでも可）と、自社の譲れない強みを確認する。（わからない・未調査（仮置きで進む）でも可）
+  3. このパーパスを現場でどんな判断に使うかを確認する。（例：安売りより品質優先、顧客の長期成果優先）
+  4. 現在の検討フェーズ（たたき台／役員会前／全社発表直前）を確認する。
 - **Provisional Estimate Mode (`【仮値・本人感覚】`) + Assumption Ledger**: If the user lacks survey data, executive transcripts, or formal org charts, produce a complete working draft immediately using `【仮値・本人感覚】` tags and attach a **仮置き前提台帳** listing every provisional assumption, how to verify it in 1-2 weeks, and whether it changes the recommended action. Never issue a hard data-wall refusal.
 - **Plain-Japanese corporate-marketer headings**: Use clear, natural Japanese headings and plain-Japanese verdict labels (`合格` / `要修正` / `保留`, `優先度：高／中／低`). Move any English audit tokens or machine metadata into an optional collapsible metadata footer at the very end.
 
@@ -77,7 +77,7 @@ Produce the following 5 copy-pasteable Japanese Markdown sections:
      4. **現場接続性（自分事化）**: 営業・開発・バックオフィスが自分の日次業務に紐づけて語れるか。
      5. **顧客・社会価値の明示**: 自社都合の美辞麗句ではなく、相手にもたらす変化が見えるか。
      6. **言葉の平易さ（美辞麗句排除）**: 抽象カタカナや空疎なスローガンに逃げていないか。
-3. **弱点トップ3と具体リライト案**: 不合格・要改善となった軸ごとに「残すべき核」「削るべき表現」「改善リライト案（2パターン）」を提示。
+3. **優先して直す弱点と具体リライト案**: 不合格・要改善となった軸ごとに「残すべき核」「削るべき表現」「改善リライト案（根拠のある別案も必要に応じて併記）」を提示。
 4. **経営合意・現場検証の次ステップ**: 役員レビューで確認すべき3問、または現場テストの方法。
 5. **仮置き前提台帳（Assumption Ledger）＆次工程ハンドオフ**: 合格時は `stakeholder-workshop-design-kit` または `employee-narrative-interview-and-credo` へ、要修正／保留時は `brand-purpose-and-vision-design` へ差し戻す契約を出力。
 
@@ -144,7 +144,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 - All changes require passing `aid_doc_check.py` v2.0 (exit 0) and maintaining `LEGACY_ID_MAP.csv` sync with zero duplicates.
 
 ## Procedure
-1. Receive 1-3 draft purpose/vision statements and minimal competitive/decision context (max 4 questions with skip cue).
+1. Receive the draft purpose/vision statements in scope and minimal competitive/decision context from the records (retain the skip cue for gaps, without extra questions).
 2. Run the Competitor Swap Test and the other 5 validity axes systematically.
 3. Assign plain-Japanese verdict (合格 / 要修正 / 保留) using explicit thresholds: any '不合格' on Distinctiveness or Credibility blocks 合格.
 4. Draft concrete keep/remove rewrite options tied directly to the weakest criteria.
@@ -153,7 +153,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 ## Elements
 - 総合判定サマリー（合格／要修正／保留）
 - 6軸妥当性スコアカード（競合入替テスト含む）
-- 弱点トップ3と具体リライト案
+- 優先して直す弱点と具体リライト案
 - 経営合意・現場検証チェック項目
 - 仮置き前提台帳＆次工程ハンドオフ
 

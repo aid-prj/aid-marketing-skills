@@ -66,7 +66,7 @@ The fields follow Master §2S. This library adapts the quantities to the viable 
 
 1. Are the top names genuinely different from each other, or three shades of one idea?
 2. Did any territory get explored only because it was easy?
-3. Would I stake my judgment on the top 3 in front of a founder?
+3. Would I stake my judgment on each shortlisted name in front of a founder?
 4. Is every domain state I printed one the tools actually returned, or marked unchecked?
 5. Did I run checks the user does not need?
 6. Does each why say something that could not be said about a different name?

@@ -75,3 +75,24 @@ class A4Fallback(unittest.TestCase):
                 original = self.out.read_bytes()
                 self.assertNotEqual(self.run_record(data).returncode, 0)
                 self.assertEqual(self.out.read_bytes(), original)
+
+    @unittest.skipUnless(has_canvas(), "Optional Node Canvas dependency unavailable")
+    def test_japanese_fields_change_the_actual_pixels(self):
+        # A nonblank page of rules, headings and digits alone is a false positive.
+        for kind in ("brand-holotype", "perception-flow"):
+            with self.subTest(kind=kind):
+                data = self.sheet(kind)
+                if kind == "perception-flow":
+                    data["lang"] = "ja"
+                images = []
+                for value in ("図面", "修理"):
+                    if kind == "brand-holotype":
+                        data["benefit"] = value
+                    else:
+                        data["states"][0]["behavior"] = value
+                    result = self.run_record(data)
+                    self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+                    with Image.open(self.out) as im:
+                        images.append(im.convert("L").tobytes())
+                    self.out.unlink()
+                self.assertTrue(images[0] != images[1], "Changing a field had no visible effect")

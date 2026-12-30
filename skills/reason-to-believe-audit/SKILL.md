@@ -43,7 +43,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Reaso
 7. If fortifying, apply E6 without changing the benefit silently; retain alternatives.
 8. Run the F4 self-check list; surface the persuasion/technical-proof tension; stop at the bounded output or hold, naming the next observation and the observation that would reverse the decision.
 
-Missing input: ask for the exact claim, provenance, and the smallest discriminating observation; estimates explicit and nondecisive only; otherwise branch or hold. Conflict: preserve contradictory records and scope; never average incompatible support. Reversal: name the observation and the affected edge before rewriting.
+Missing input: recover the exact claim, provenance, and the smallest discriminating observation from the records and research, without another intake question; estimates explicit and nondecisive only; otherwise branch or hold. Conflict: preserve contradictory records and scope; never average incompatible support. Reversal: name the observation and the affected edge before rewriting.
 
 ## Required reading (part of this skill)
 

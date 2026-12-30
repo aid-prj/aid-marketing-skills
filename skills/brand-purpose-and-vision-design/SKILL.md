@@ -2,7 +2,7 @@
 name: brand-purpose-and-vision-design
 legacy_id: brand-purpose-and-vision-design
 version: "1.1.1"
-description: "Reinterprets an organization's past heritage, present buried strengths, future societal/customer aspiration, and stakeholder recognition to draft 3 differentiated Brand Purpose and Vision options in plain Japanese Markdown with Provisional Estimate Mode fallback. Use when drafting brand purpose or vision options."
+description: "Reinterprets an organization's past heritage, present buried strengths, future societal/customer aspiration, and stakeholder recognition to draft differentiated Brand Purpose and Vision options supported by the evidence and brief in plain Japanese Markdown with Provisional Estimate Mode fallback. Use when drafting brand purpose or vision options."
 ---
 
 # Brand Purpose and Vision Design (ブランドパーパス・ビジョン設計)
@@ -49,12 +49,12 @@ Before locking any final formal recommendation, executive approval, or policy co
 ### 1. Intake Pacing and Provisional Estimate Mode (UX Guardrails)
 - **初回の下書き**　入口で困りごとを確認したら、短い回答でも資料を調べ、その場で下書きを進めます。確認済みの相談、続き、緊急時は聞き直しません。
 - **Intake research**: use available evidence without further intake questions. Never dump a 10+ field intake form at once.
-- **Skip cue on every turn**: Always offer `「わからない・未調査（仮置きで進む）」` so a busy corporate marketer can keep moving without stalling.
-- **Intake research**:
-  1. 自社（または対象ブランド）の創業の原点・これまで顧客から感謝されてきた強み（過去・現在）を、思いつく範囲で教えてください。
-  2. 3〜5年後に「社会や顧客にとってこういう存在でありたい」という未来像や、経営陣が気にかけている変化はありますか？（わからない・未調査（仮置きで進む）でも可）
-  3. このパーパス・ビジョンで最も心を動かしたい相手は誰ですか？（例：全社員、主要顧客、採用候補者、取引先）
-  4. 既存の理念・社是・ブランド定義（Brand Holotype Model 等）で残すべき要素や、変えたい違和感はありますか？
+- **Missing evidence**: For a gap, use the existing skip cue `「わからない・未調査（仮置きで進む）」` so a busy corporate marketer can keep moving without stalling.
+- **Intake research**: Resolve the following from the records without another interview.
+  1. 自社（または対象ブランド）の創業の原点・これまで顧客から感謝されてきた強み（過去・現在）を、確認できる範囲で整理する。
+  2. 3〜5年後に「社会や顧客にとってこういう存在でありたい」という未来像や、経営陣が気にかけている変化を確認する。（わからない・未調査（仮置きで進む）でも可）
+  3. このパーパス・ビジョンで最も心を動かしたい相手を確認する。（例：全社員、主要顧客、採用候補者、取引先）
+  4. 既存の理念・社是・ブランド定義（Brand Holotype Model 等）で残すべき要素や、変えたい違和感を整理する。
 - **Provisional Estimate Mode (`【仮値・本人感覚】`) + Assumption Ledger**: If the user lacks survey data, executive transcripts, or formal org charts, produce a complete working draft immediately using `【仮値・本人感覚】` tags and attach a **仮置き前提台帳** listing every provisional assumption, how to verify it in 1-2 weeks, and whether it changes the recommended action. Never issue a hard data-wall refusal.
 - **Plain-Japanese corporate-marketer headings**: Use clear, natural Japanese headings and plain-Japanese verdict labels (`合格` / `要修正` / `保留`, `優先度：高／中／低`). Move any English audit tokens or machine metadata into an optional collapsible metadata footer at the very end.
 

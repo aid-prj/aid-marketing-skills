@@ -18,6 +18,8 @@ description: "Step 2 of the campaign workflow: decide the approach from an appro
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+Apply S-E6 and every approval stop below to cleared creative work and formal handoff. Keep the HOLD, return record, named approver and all sign-off requirements. In parallel continue the internal draft from supported premises. Label it provisional. A draft, executive mandate or assumed input cannot grant approval, dispatch, publishing, sending, spending or consent.
+
 **In this skill:** write the approval point into the output and go on. A missing brief or approval does not stop the step: build the brief from what was given, and ask for approval on the finished result.
 
 ## Objective and Test (STAC)
