@@ -162,10 +162,10 @@ END OUTPUT SPEC
 - v1.0.0 (2026-12-28): Initial release of vendor-neutral 6-30s 9:16 short-form vertical video Execution Packet skill.
 
 ## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
-When presenting a short-form video plan for executive sign-off, accompany the Markdown packet with a 1-page visual summary card (PNG) in the locked palette (`#111111`, `#C62128` accent strictly for the 2-second hook/key turn, `#FFFFFF` ground) displaying the 4-part story timeline, hybrid real-vs-generated map, and 9:16 safe-zone box.
+When presenting a short-form video plan for executive sign-off, accompany the Markdown packet with a 1-page visual summary card (PNG) in the brand's chosen palette (one accent strictly for the 2-second hook/key turn) displaying the 4-part story timeline, hybrid real-vs-generated map, and 9:16 safe-zone box.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 1. **Condition 1 (No Internal Jargon / F11 No-Leakage):** Never leak internal project terms, skill IDs, or working tags onto a delivered production sheet.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks):** Never place `（案）`, `（仮説）`, `未確認`, `材料なし`, or `【要確認】` on a delivered sheet.
 3. **Condition 5 (No Clutter):** Keep delivered sheets clean and directly shootable/executable.
-4. **Palette Lock:** `#111111` (foreground), `#C62128` (accent), `#FFFFFF` (ground).
+4. **Look from the brand:** colours and type from what the person gives, the client's identity or the brand's strategy, with the reason; neutral greyscale if none.

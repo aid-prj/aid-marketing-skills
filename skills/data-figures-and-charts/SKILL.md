@@ -138,7 +138,7 @@ The output in this mode keeps the fixed reader order: the 3-line box first, then
 ## The library Graphic Standards Alignment (Design standards v1.2 / Graphic quality standard v1.1)
 
 When specifying any library data figure or chart, apply the locked library graphic standards:
-- Palette lock (no split by surface): ground #FFFFFF, foreground #111111, accent #C62128 (at most 1 semantic accent region per figure, naming the thing that changes; no other colours in design elements).
+- Palette from the brand, with the reason, else neutral greys (at most 1 semantic accent region per figure, naming the thing that changes; no other colours in design elements).
 - Deterministic numbers and typography: approved Japanese gothic only; numbers, labels, and logos are never drawn by an image model. Every number is typeset deterministically with its denominator, source, and date placed next to the number inside the image.
 - Canvas and legibility: body figures width 1080 unless the brief states otherwise; values and differences sit on the same axis so gaps are visible even if text is hidden. Overflow, overlap, and silent shrinking are forbidden.
 - Production route and gates: non-framework article figures are produced by the reader's own charting or layout route that typesets every number, label, and logo deterministically as real text, with any engine-specific adapter note kept outside this skill, and pass G0 to G5, including the 390px 5-second independent reader test (G4: self-relevance, one-sentence conclusion, and next action where applicable).
@@ -148,6 +148,6 @@ When specifying any library data figure or chart, apply the locked library graph
 
 v0.2.0 (2026-12-21): reissued against Master v1.1 under the value fix (governed partly read: the settled apparatus was sized for the library's programme figures, not for one figure for a reader's own business). One addition: the small-operation mode section, the runtime form of the Master v1.1 amendment of 2026-12-21, marked as the library's extension on its face. F3 is the Master's section 2S unchanged, F4 and F5 unchanged; no check, decision word, or exclusion was added, dropped, or weakened.
 
-v0.2.3 (2026-12-28): Graphics standards enforcement (graphics standards update). Added the library Graphic Standards Alignment section locking Design standards v1.2 and Graphic quality standard v1.1 (#111111 foreground, #C62128 accent, #FFFFFF ground, deterministic number typesetting with denominator/source/date, 1080 body width, 390px G4 reader test). F3, F4, and F5 unchanged.
+v0.2.3 (2026-12-28): Graphics standards enforcement (graphics standards update). Added the library Graphic Standards Alignment section locking Design standards v1.2 and Graphic quality standard v1.1 (deterministic number typesetting with denominator/source/date, 1080 body width, 390px G4 reader test). F3, F4, and F5 unchanged.
 
 v0.2.4 (2026-12-28): Vendor decoupling. Removed the named image model and host from the production route and replaced them with a capability requirement: the reader's own charting or layout route that typesets every number, label, and logo deterministically as real text. Engine-specific adapter notes stay outside this skill. Replaced internal framework and skill IDs with canonical slugs. F3, F4, and F5 unchanged.

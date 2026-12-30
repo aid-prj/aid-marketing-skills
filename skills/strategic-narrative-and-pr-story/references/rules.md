@@ -53,7 +53,7 @@ Before releasing any output, verify every gate:
 - Field 10 states exact inbound (Chain C1 strategy lock plus Chain C2 Stage 5 Brand Holotype Model), outbound (C5 and C6 content and PR execution, and downstream skills) handoffs, E2 crisis guard, one readiness verdict, the precedence rule, and the HOLD return and resume rule.
 - **Delivered-Sheet Gate** (whenever a visual summary card or delivered sheet is produced alongside the record):
   1. Visual hierarchy fits one clean sheet with readable Japanese text and zero clipping or overlap.
-  2. Exact locked palette: `#FFFFFF` ground, `#111111` text, and single `#C62128` accent.
+  2. Palette from the brand (the person's input, existing identity or strategy, with the reason); neutral greyscale if none.
   3. Zero internal skill IDs, evidence labels, or builder commentary on the delivered sheet.
   4. **Resolved facts only / zero open unknowns on delivered sheet**: every figure, milestone, and claim shown on a delivered sheet is resolved and verified; unresolved items stay in the working `HOLD` list until verified.
 - Terminal PNG image gate (when a visual summary card is requested): the PNG exists on disk and passes visual inspection; if rendering fails, stop and report `BLOCKED/INCOMPLETE`.

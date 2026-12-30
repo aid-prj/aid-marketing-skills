@@ -123,7 +123,7 @@ Order: ① まず3行 (at most 2 numbers from supplied facts, plain Japanese), �
 
 ## F9 Internal self-check gate
 Before delivery, verify against F3, F4 (MU1 to MU7), F5, F6, F8, D-sweep, and Delivered-Sheet Gate. Record the check in the working record (never in reader output).
-- Terminal PNG image gate: the filled visual summary card has been rendered as a PNG file, exists on disk, and passed visual inspection (readable Japanese text, zero clipping/overlap, `#FFFFFF` ground, `#111111` text, single `#C62128` accent, open unknowns are listed in ② as 材料なし, but the delivered PNG shows only resolved facts, the verdict, and the named next action to close each gap). If PNG rendering fails, stop and report `BLOCKED/INCOMPLETE`.
+- Terminal PNG image gate: the filled visual summary card has been rendered as a PNG file, exists on disk, and passed visual inspection (readable Japanese text, zero clipping/overlap,clear contrast, brand colours or neutral greys, open unknowns are listed in ② as 材料なし, but the delivered PNG shows only resolved facts, the verdict, and the named next action to close each gap). If PNG rendering fails, stop and report `BLOCKED/INCOMPLETE`.
 
 ## F10 Test hooks
 - T1 (Chain C1 late involvement and authority gap): Marketing lead is brought into a product launch two weeks before release with unclear approval authority -> Field 1 maps the executive sponsor's KPIs and workstyle, Field 2 sets upstream early-involvement triggers and coordinates `rapid-daci-decision-roles`, Field 5 issues `PRE-ALIGNMENT REQUIRED`.

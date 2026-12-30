@@ -2,10 +2,12 @@
 
 Template v1.6 (skill v0.3.5, 2026-12-29, design only): see Section 8. Current template file: `template/perception-flow-sheet.html`, SHA-256 `62dd6d74e0b8c82933f1097dc3fe367a01c9abdf0dd80a888922d2b300eec32c`. The v1.5 lines below are kept as history.
 
+**Current template v1.7 (2026-12-30, colours from the brand; supersedes the earlier files named here):** SHA-256 `9a846c7f6c96aaed44c05643fc1b15dd0c610cc54d450ed47616a2d29bfb06cd`. Same boxes, words and layout; the accent and text colour come from `colors` {ink, accent} in the data, chosen from what the person gives, the brand's identity or its objective and strategy, with the reason stated beside the sheet, and are neutral grey without them.
+
 For Perception Flow® Model （パーセプションフロー・モデル), skill v0.3.0. Date: 2026-12-29.
 Template v1.5 (skill v0.3.0, 2026-12-29): **verified against the official Perception Flow Model v5.0 template** in 『The Art of Branding : beyond Marketing ブランディングの文法』 (chart 4-1, book pp. 166-167, 177-178; see [references/sources.md](references/sources.md)). Closed the pending verification note. Confirmed: 8 states (`現状 -> 課題認知 -> 興味 -> 購入 -> 第一印象 -> 使用体験 -> 愛着 -> 発信`), 7 stimuli (`①` to `⑦`) plus the terminal advocacy feedback loop (`h -> ①-⑦へ`), the `paid` / `owned` / `earned` / `その他` media grid, and the frame fields (`ブランド名 (ID/ver.)`, `キャンペーン名 (期間)`, `戦略`, plus the top-right box `目的`, `エリア`, `ターゲット人口`, `ラーニング目的`). Updated the locked sheet's 8 state labels from the superseded 2021 names (`認知/試用/満足/再購入`) to v5.0 (`課題認知/第一印象/使用体験/愛着`) and updated the footer source credit while preserving the 59-field schema and A4 landscape layout.
 Template v1.4 (skill v0.2.9, 2026-12-27, AQ2): removed the 発信の中身 band (dropping its 8 fields: 67 -> 59 fields), the band footnote, and the top-left colour key from the delivered sheet; freed vertical space given to the 8 state rows (height 50.0 pt, gap 4 pt), 7 stimulus rows, and type (body 9.0 pt, KPI 8.5 pt, sub-labels 7.4 pt, credit 6.8 pt). The eight State 8 advocacy items stay in the F3 working record. Template v1.2 (skill v0.2.8, SHA-256 `0d02b251d5f4d062a785b025bc469c54042fdc5f3d6bad9798bf60c394e122e3`) is kept unchanged beside it.
-Template v1.2 (skill v0.2.8, 2026-12-27): foreground near-black updated to #111111 per the 2026-12-27 palette ruling (#111111 / #C62128 / #FFFFFF across all framework sheets). Template v1.1 (skill v0.2.7, SHA-256 `d8dbb84752c4e7e3b2cecb08eadf2b8de6c7fd22fe064d7f939942dd4c53da79`) is kept unchanged beside it.
+Template v1.2 (skill v0.2.8, 2026-12-27): foreground colour updated under the 2026-12-27 palette ruling (replaced on 2026-12-30: no fixed colours). Template v1.1 (skill v0.2.7, SHA-256 `d8dbb84752c4e7e3b2cecb08eadf2b8de6c7fd22fe064d7f939942dd4c53da79`) is kept unchanged beside it.
 Template v1.1 (skill v0.2.7, 2026-12-27): the 実際／設計／未確認 mark system and its top-left legend are removed from the sheet. The delivered sheet carries finished values only. Template v1.0 (skill v0.2.6, SHA-256 `0c32a261b5cdd149b32b53bd90dfe5dbefe18aa3f8c74ae3b3c3387c4e7b715f`) is kept unchanged beside it.
 Author of the framework: 音部大輔 (Daisuke Otobe), Coup Marketing Company.
 Template file: `template/perception-flow-sheet.html`, SHA-256 `5e0d34da37ea621f76c341ceb71f103cafa90a6b42c1f261a138f46b6f5f97a2` (template v1.5, skill v0.3.0).
@@ -42,8 +44,8 @@ The 発信の中身 band was removed from the delivered sheet in template v1.3 (
 
 | Use | Value |
 | --- | --- |
-| Text, state boxes, perception frames, 枠外 frame | #111111 |
-| The stimuli, and nothing else | #C62128 |
+| Text, state boxes, perception frames, 枠外 frame | the brand's text colour (near-black if none) |
+| The stimuli, and nothing else | the brand's accent (dark grey if none) |
 | Ground | #FFFFFF |
 | Thin frames and rules / soft ground / small printed names | #BDBDBD / #F2F2F2 / #666666 |
 

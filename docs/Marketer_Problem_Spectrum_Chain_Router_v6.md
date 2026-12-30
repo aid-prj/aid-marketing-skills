@@ -68,6 +68,10 @@ When the buyers are Japanese, the naming checks in `docs/naming_japan_checks.md`
 
 Names are shown together as logos on one landscape picture, 4 by 4 by default, each lettered for its own name, with names that did not pass marked as such (`docs/naming_fit_loop.md`, The logo sheet).
 
+## 0L. Looks are never fixed (owner ruling 2026-12-30, replaces the 12/27 palette lock)
+
+No colour, typeface or style is fixed by this library. Every visual choice comes from what the person gives, the client's existing identity, or the brand's objective and strategy, and the reason is shown beside the result. With none of these, draw in neutral greys. Templates take `colors` {ink, accent} and `font` in their data; a slide link takes `?accent=RRGGBB&ink=RRGGBB` before the `#`. A logo or identity never takes its colours from a framework sheet, a template or an earlier run: it is chosen for that brand.
+
 ## 0V6. What changed from v5
 
 ### 0V6.1 Changes in v6

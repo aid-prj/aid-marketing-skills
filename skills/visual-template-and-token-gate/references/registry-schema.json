@@ -5,14 +5,14 @@
     "colors": {
       "core": {
         "bg": "#FFFFFF",
-        "ink": "#111111",
-        "accent": "#C62128"
+        "ink": "#222222",
+        "accent": "#555555"
       },
       "framework_sheet_structural": {
         "rule": "#BDBDBD",
         "soft_fill": "#F2F2F2",
         "secondary_label": "#666666",
-        "accent_tint": "#FBE7E8"
+        "accent_tint": "#EEEEEE"
       }
     },
     "typography": {
