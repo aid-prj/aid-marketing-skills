@@ -4,6 +4,7 @@ This list covers the library as a whole. The newest version is at the top.
 
 ## Unreleased - 2026-12-29
 
+- Naming loop: a board of real names to pick from before any candidate; joined words no longer the default; only real blockers cut; near misses shown by what broke.
 - From 音部大輔『ブランディングの文法』: the strategy sheet (Strategic Syntax Model) comes before Brand Holotype when a goal is given; the strategy skill adds the success-already-happened question, a wider view of resources, a one-sentence drafting shape and what deployment means; Perception Flow adds reasons to buy before barriers.
 - Naming loop: seed from any element; all four arrows in one pass; hear-and-write and unprompted-association tests; how each buyer language handles names; gates outside the loop (trademark, language disaster check, internal acceptance); ease and distinctiveness shown openly with a verdict per name.
 - Added [Brand Identity Director](./skills/brand-identity-director/SKILL.md): full brand boards as images, run right after naming, one board per passing name with no preset number.

@@ -63,6 +63,10 @@ Find, for this product: what it is and what kind of choice buying it is; who buy
 
 Any element can be the seed: a sound aim, a written shape (a letter, a character, a short core), a find from the category's culture, or a meaning. Use several kinds of seed in each run. Whatever the seed, the name goes round the whole loop. Never list words from the meaning and then filter the list.
 
+### A board of real names first
+
+Before any candidate, research real brand names and show them grouped by how each was built, reaching beyond the tools of the product's own category into things the buyers choose and enjoy. Take the groups from what is found. For each: what it names, how it was built, why it works, the source. Enough in a group to compare; no preset number. The person picks what they like and dislike; the picks set which ways of building, sounds, length and feel the new names lean to. Never reuse a picked name or its distinctive part, and the board does not change the first gate. Do not stall for picks: unless the person asked to pick first, carry on with a stated best guess and offer to remake from their picks.
+
 ## 4. Four guardrails
 
 1. **Ban the chat-language default at Node 1.** Before a single candidate, write down (a) a cliché blacklist: the roots, suffixes and metaphors already overused in this category, as the research found them; and (b) the language and culture terrains to draw from, chosen from the research and independent of the language of the chat. Terrains can include borrowed roots, everyday concrete nouns from outside the category, pure sound coinage, old or dialect words and play across scripts. A word from any language, local or foreign, needs a find that it suits what the product is and who buys it.
@@ -73,6 +77,8 @@ Any element can be the seed: a sound aim, a written shape (a letter, a character
 4. **Loop on broken arrows; never just "generate more".** Judge the four arrows, not the four nodes. If a name holds three arrows and breaks one, change only what breaks it (for example, only the cadence or cultural register when it feels stiff said aloud), keep the imagery and tension steady, then judge all four again. Go on until all four lock or the name is dropped. If nothing locks, go back to the research. This is how to mend a name; the first generation is wide.
 
 **All four in the same pass.** A pass counts only when all four arrows hold for the same version of the name. After any change, earlier passes no longer count. Read the centre again at every arrow: a sound that suits one benefit can be wrong for another.
+
+**Joined words are not the default.** Joining two words into one counts against a candidate. Keep one only when a stranger hears a single word, not two stuck together, and it beats the other ways of building on the same tension. Spread generation across the ways the board shows working.
 
 ## 5. Checks used at the gates
 
@@ -88,6 +94,8 @@ Any element can be the seed: a sound aim, a written shape (a letter, a character
 
 **Judge as a sceptic.** For each arrow, write the strongest reason it fails before saying it holds; it holds only if that reason is answered. Search each surviving name for clashes: a name already used nearby breaks Arrow 1 → 2.
 
+**Cut only for a real blocker:** buyers would be misled or put off, cannot say it, or a use in the same kind of goods and market would be mixed up with it (that is what "used nearby" means here). A use in another field, a similar spelling on a register, or a reading some people might get wrong is a listed weakness or check, not a cut.
+
 ## Gates outside the loop
 
 Each is passed or failed on its own. A good score elsewhere never outweighs one.
@@ -99,7 +107,7 @@ Each is passed or failed on its own. A good score elsewhere never outweighs one.
 
 ## 6. Show
 
-No preset number of names. Generate widely, in every terrain and lane, and run every candidate through the loop. Show every name where all four arrows hold, ranked, with the pick marked, and say how many were tried and how many passed. A number of names stated in a called skill does not cap this. For each: the language of its roots and sound, the name in its lettering as a picture (a rough lettering study, not a finished logo), one line per arrow saying why it holds, and the finds behind it. Then a short list of dropped names with the arrow that broke. Show the core tension, the cliché blacklist and the terrains above them.
+No preset number of names. Generate widely, in every terrain and lane, and run every candidate through the loop. Show first every name where all four arrows hold, ranked, with the pick marked, and say how many were tried and how many passed. A number of names stated in a called skill does not cap this. For each: the language of its roots and sound, the name in its lettering as a picture (a rough lettering study, not a finished logo), one line per arrow saying why it holds, and the finds behind it. Then the near misses, grouped by the arrow or gate that broke, each with what broke and how it might be mended, so the person can pick one to mend. Before showing, reread the names alone as someone who has not seen the brief: one that needs explaining to be liked, or sounds like two words stuck together, moves to the near misses. Show the core tension, the cliché blacklist and the terrains above them.
 
 For each name shown, also give: the gate results; which way it leans between easy to take in and distinctive, and what that costs; and a verdict. **Clicks:** four arrows and all gates hold. **Clicks with conditions:** four arrows hold, and a check still needs a person or a professional; name it. **Hold:** name the broken arrow or failed gate. Never fold ease and distinctiveness into one total score. Ease of saying helped judgement in a study of newly listed company shares (Alter and Oppenheimer), and in another, made-up names were recognised more often the longer they were while attitudes were best for short ones; count length in sounds, not syllables (Zee and others).
 
