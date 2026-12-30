@@ -24,6 +24,7 @@ JST = dt.timezone(dt.timedelta(hours=9))
 BT = chr(96)
 
 STANDING_RULES = [
+    "Resume the saved business, route, output and stage. Reopen the active entry, router and docs/run-evidence.md on revision change. Retain valid approvals and distinguish drafts, rejected work and missing observations.",
     "1. Foundation order first: Strategy -> Canonical Quadrant -> Brand Holotype Model -> Perception Flow Model -> Brief. Never infer a Perception Flow Model stage when the sheet itself is not LOCKED.",
     "2. Lock STAC objective and scoring criteria BEFORE any draft. A lock time later than a draft is a hard FAIL.",
     "3. Run pre-design research before the first draft. A missing research record holds the output.",

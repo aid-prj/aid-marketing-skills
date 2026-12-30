@@ -7,6 +7,8 @@ description: "Run a top-down Mission -> Platform -> Audience/CEP/Whitespace -> A
 
 # Content-Type Optimizer (7-Step Mission-to-Asset System)
 
+Start with evidence across the reader’s needs and available sources. Investigate which combinations have worked and why before choosing a content type. Keep alternatives visible until the findings separate them. The topic of one piece does not narrow the rest of the plan. See [run evidence](../../docs/run-evidence.md).
+
 ## Run from whatever you are given (overrides every stop below)
 
 This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.

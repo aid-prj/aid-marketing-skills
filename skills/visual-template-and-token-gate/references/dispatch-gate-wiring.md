@@ -27,6 +27,12 @@ visual_gate:
     verdict: "PASS"
 ```
 
+## Verify the evidence before showing the output
+
+Use the manifest's maker identity and a separate reviewer. Record the final verdict in its own field. Use the approved references registered for this template, with a different file for each ID. Keep registry paths relative to the registry and report source paths relative to the run root or absolute. Run token lint on the final rendered source with the selected surface's tokens. Keep the resulting report including the input digest. The visual gate checks the files again, so regenerate the report after changes.
+
+Compare the displayed output with the source named in the report. Independently inspect the actual page captures, reference sheet and device crops. A matching file header or unchanged source alone cannot prove they show the correct work. Run the visual gate with its positional manifest and registry and token arguments, then the dispatch gate with its design record. The optional generic plug-in interface has a different argument contract.
+
 ## CLI Parity
 `scripts/visual_gate.py` uses the same arguments and exit codes as the dispatch quality gate:
 - `--stage dispatch|show`

@@ -137,6 +137,42 @@ def resolve_path(p, root):
     return os.path.normpath(os.path.join(root, p))
 
 
+def _image_record(path):
+    """Check the format of the evidence, not merely its filename."""
+    if not path or not os.path.isfile(path):
+        return False
+    with open(path, "rb") as stream:
+        head = stream.read(32)
+    return len(head) >= 24 and (
+        head[:8] == b"\x89PNG\r\n\x1a\n" and head[12:16] == b"IHDR"
+        and all(int.from_bytes(head[i:i+4], "big") > 0 for i in (16, 20))
+        or head.startswith((b"\xff\xd8\xff", b"GIF87a", b"GIF89a"))
+        or head[:4] == b"RIFF" and head[8:12] == b"WEBP"
+    )
+
+
+def _recheck_lint(report, tokens, root, entry):
+    """Replay the saved checks against the current source and current token set."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("token_lint", os.path.join(os.path.dirname(__file__), "token_lint.py"))
+    lint = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(lint)
+    results = report.get("results")
+    if not isinstance(results, list) or not results:
+        raise ValueError("No checked file in the token report.")
+    for row in results:
+        mode = row.get("surface_mode")
+        if mode not in ("standard", "framework_sheet", "logo") or (
+                entry.get("surface_mode") and entry["surface_mode"] != mode):
+            raise ValueError("The report does not match the registered surface mode.")
+        source = resolve_path(row.get("file"), root)
+        if not source or not os.path.isfile(source) or row.get("pass") is not True:
+            raise ValueError("No passing record for this source.")
+        live = lint.lint_file(source, tokens, mode=mode)
+        if not live["pass"] or live["input_digest"] != row.get("input_digest"):
+            raise ValueError("Recheck the current output and its design tokens.")
+
+
 def check_visual_manifest(manifest, stage, registry, tokens, root):
     failures = []
     warnings = []
@@ -160,6 +196,8 @@ def check_visual_manifest(manifest, stage, registry, tokens, root):
         fail("template_id", f"template_id '{tid}' is not registered in template_registry.json.")
     else:
         t_entry = templates[tid]
+        if t_entry.get("status") not in ("active", "registered", "deprecated", "blocked"):
+            fail("template_id", "The template is not confirmed as active or registered.")
         if t_entry.get("status") in ("deprecated", "blocked"):
             fail("template_id", f"template_id '{tid}' has status '{t_entry.get('status')}' and cannot be used.")
         if t_entry.get("open_conflicts"):
@@ -179,6 +217,18 @@ def check_visual_manifest(manifest, stage, registry, tokens, root):
         sheet = resolve_path(ex.get("comparison_sheet_path"), root)
         if not isinstance(ids, list) or len(ids) < 2:
             fail("exemplars_compared", f"Need at least 2 approved exemplars compared (found {len(ids) if isinstance(ids, list) else 0}).")
+        approved = {e.get("id"): e for e in (t_entry or {}).get("exemplars", [])
+                    if isinstance(e, dict) and e.get("status") in ("approved_reference", "approved_exemplar")}
+        selected = set()
+        for key in ids if isinstance(ids, list) else []:
+            record = approved.get(key) if isinstance(key, str) and key.strip() else None
+            asset = resolve_path((record or {}).get("path"), registry.get("_base", root))
+            if not _image_record(asset) or os.path.realpath(asset) in selected:
+                fail("exemplars_compared", "Each comparison must refer to a different approved reference image in this template.")
+            else:
+                selected.add(os.path.realpath(asset))
+        if sheet and os.path.isfile(sheet) and not _image_record(sheet):
+            fail("exemplars_compared", "The comparison record is not an image.")
         if not sheet or not os.path.isfile(sheet):
             fail("exemplars_compared", f"Side-by-side exemplar comparison sheet does not exist: {ex.get('comparison_sheet_path')}")
 
@@ -197,6 +247,8 @@ def check_visual_manifest(manifest, stage, registry, tokens, root):
             try:
                 with open(rp, "r", encoding="utf-8") as f:
                     rep = json.load(f)
+                if rep.get("pass") is True:
+                    _recheck_lint(rep, tokens, root, t_entry or {})
                 if rep.get("pass") is not True:
                     fail("token_lint_pass", f"Token lint report {tl_report} records pass=false.")
             except Exception as e:
@@ -218,7 +270,12 @@ def check_visual_manifest(manifest, stage, registry, tokens, root):
             vis = str(sdata.get("visible_area_px") or "")
             if not re.search(r"\d+\s*x\s*\d+", vis, re.IGNORECASE):
                 fail("safe_zone_evidence", f"{surface} visible_area_px '{vis}' lacks width x height in pixels.")
+            dims = re.fullmatch(r"\s*(\d+)\s*x\s*(\d+)\s*(?:px)?\s*", vis, re.I)
+            if not dims or not all(n.strip("0") for n in dims.groups()):
+                fail("safe_zone_evidence", f"{surface} needs positive measured screen dimensions.")
             ov = resolve_path(sdata.get("crop_preview_path"), root)
+            if ov and os.path.isfile(ov) and not _image_record(ov):
+                fail("safe_zone_evidence", f"{surface} preview is not an image.")
             if not ov or not os.path.isfile(ov):
                 fail("safe_zone_evidence", f"{surface} safe-zone crop preview image is missing: {sdata.get('crop_preview_path')}")
         if sz.get("all_important_content_inside_safe_zone") is not True:
@@ -234,6 +291,10 @@ def check_visual_manifest(manifest, stage, registry, tokens, root):
     else:
         reviewer = str(nm.get("reviewer") or "").strip()
         verdict = str(nm.get("verdict") or "").strip()
+        if not maker:
+            fail("non_maker_review", "Identify the maker so review independence can be checked.")
+        if verdict.upper().startswith("PASS") and verdict.upper() != "PASS":
+            fail("non_maker_review", "Record a final verdict separately from review notes.")
         if not reviewer:
             fail("non_maker_review", "non_maker_review.reviewer is missing.")
         if nm.get("is_maker") is True or (maker and reviewer and maker.lower() == reviewer.lower()):
@@ -266,6 +327,7 @@ def main(argv=None):
         tokens = json.load(f)
 
     root = args.root or os.path.dirname(os.path.abspath(args.manifest))
+    registry["_base"] = os.path.dirname(os.path.abspath(args.registry))
     res = check_visual_manifest(manifest, args.stage, registry, tokens, root)
     if args.json:
         print(json.dumps(res, indent=2, ensure_ascii=False))

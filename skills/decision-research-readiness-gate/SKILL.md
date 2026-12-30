@@ -6,6 +6,8 @@ description: "Pre-decision evidence gate that runs before any strategy, pricing,
 
 # Decision Research Readiness Gate (意思決定前リサーチ準備ゲート)
 
+Distinguish material consulted before a choice from support found later. If the latter changes a premise, return to that decision and record the revision. Keep estimates separate from observed results and permission. See [run evidence](../../docs/run-evidence.md).
+
 ## Run from whatever you are given (overrides every stop below)
 
 This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.

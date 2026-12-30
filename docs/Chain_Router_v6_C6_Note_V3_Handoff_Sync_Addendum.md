@@ -139,6 +139,8 @@ These insertions sit on the existing Router v6 C6 stage numbers. They do not ren
 
 **Stage 5b, Starter Cold-Run Record (new sub-step, only when the article teaches a prompt, starter, or workflow):** after Mode 1 and before Stage 6, lock the article's own starter text, run that starter cold, and keep the exact starter text plus its verbatim output. An article that does not teach a prompt, starter, or workflow records this sub-step as not applicable, with the reason. Stage 5b does not draft the article body.
 
+Record the two C6 5b tasks under distinct keys. Use `frontier_gap` before outline and `starter_cold_run` after planning for the taught workflow. Keep both when both apply. Check input, output and actual execution separately. Apply [the handoff procedure](run-evidence.md) to either path.
+
 **Stage 6, Writing (updated pin and inputs):** `note-long-form-article-ja` v0.7.0. Required inputs now include the completed Mode 1 specification, the Brand Voice & House Style specification, and, for a prompt-teaching article, the Stage 5b cold-run record. Missing Brand Voice returns `HOLD: Research Required`. Missing cold-run record returns `HOLD: Cold Run Required`. After drafting, `japanese-note-channel` v0.3.3 Mode 2 packages the body against the same Brand Voice & House Style specification.
 
 **Stage 8, Editing and checks (updated order):**

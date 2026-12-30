@@ -11,6 +11,8 @@ Judged before every other check, on every candidate, and again just before anyth
 - The language of the chat or request is never a source for the name's words. It is allowed only when research shows the product itself belongs to that language's culture (where the thing comes from and the field it is part of), or the person asks. Buyers speaking it, successful names in it, or standing out in the category are not reasons.
 - Every candidate declares the language its roots and sound come from. Writing it in another script does not change the language. A part of a word, half of a blend, a pun or a sound borrowing that only works in that language all count. A candidate whose meaning needs a chat-language word to explain it is a chat-language word.
 - The word territories are set from research on the category and buyers, with reasons, before any word is generated.
+
+Before accepting the origin, trace the meaning and pronunciation of every component to evidence in the researched territory. Try the same sounds in a different script. A change of spelling leaves their origin unchanged. Compare an independent listener’s interpretation with the claimed derivation, including hidden blends. An unsupported exception stays unresolved. See [run evidence](run-evidence.md).
 - A candidate from outside them breaks Arrow 4 → 1 and is dropped before showing.
 
 ## What it guards against
@@ -160,6 +162,8 @@ Show the naming brief first and the longlist grouped by the way each name was ma
 For each name shown, also give: the gate results; which way it leans between easy to take in and distinctive, and what that costs; and a verdict. **Clicks:** four arrows and all gates hold. **Clicks with conditions:** four arrows hold, and a check still needs a person or a professional; name it. **Hold:** name the broken arrow or failed gate. Never fold ease and distinctiveness into one total score. Ease of saying helped judgement in a study of newly listed company shares (Alter and Oppenheimer), and in another, made-up names were recognised more often the longer they were while attitudes were best for short ones; count length in sounds, not syllables (Zee and others).
 
 ### The logo sheet
+
+Determine how many viable names there are before laying out the image. Use the grid below as a requested comparison format under Router 0S. Derive the actual layout from viable work, the user's request and readability. Separate near misses from selectable names and explain their failed arrows. No need to make names to fill a grid.
 
 Every naming answer shows its names together as logos, in **one landscape picture**, a 4 by 4 grid: sixteen different names unless the person asks for another number, never sixteen treatments of one name. Sixteen is how many to look at, not a cap: if more pass, add a sheet.
 

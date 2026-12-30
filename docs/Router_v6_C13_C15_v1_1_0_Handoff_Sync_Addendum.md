@@ -30,6 +30,7 @@ These four changes come from the skills themselves (v1.1.0). They apply to every
 
 - **Objective:** the decision maker reads one screen; the practitioner keeps the working detail.
 - **Contract:** each stage output has (a) a one-screen plain-Japanese summary with two options and the trade-off, a yes or no decision ask, a short pre-alignment note for stakeholders, one expected objection with a counter, and a named owner for next week; and (b) the working worksheet. The full record is produced on request.
+- Apply the [run evidence procedure](run-evidence.md) to the summary. Compare the supported alternatives and real responsibilities. Use the example period and number only when the current decision warrants them. Keep an unknown assignment or deadline open.
 - **Effect on exit rows C13-08, C14-07, C15-06:** the exit pack includes the one-screen summary of the final stage, so the owner approval step reads the summary first.
 
 ### 2.3 Two-tier evidence gate

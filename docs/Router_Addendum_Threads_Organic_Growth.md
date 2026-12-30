@@ -89,11 +89,14 @@ C19 Stage 3 keeps x-hook-and-post-scorer-ja for X and Threads. For Japanese Thre
 
 If the same unchanged packet already passed C6 Stage 9a or C5 Stage 6a under v1.0.2 and its inputs are still current, with the Series Receipt Ledger matching the version that packet returned, C19 Stage 3a reuses that record after a passing reuse freshness check. If any text, visual, or input changed, or the earlier PASS came from an older version of the skill, it runs again.
 
+Where Section 0S excludes a preset scorer, preserve the opening, reaction and format checks using current platform evidence. Compare before and after the format change with the same target and outcome. Record what a reader saw and would do. Mark unavailable required scoring as unresolved. See [run evidence](run-evidence.md).
+
 The C19 exit artifact AntiSlopPreflightPack carries the Threads Organic Growth Packet and its attached Threads Gate Record when Stage 3a ran, and returns both to the owning chain.
 
 ### 3.4 Shared stops and boundaries
 
 - **Missing evidence:** If any of Brand Voice & House Style (including its `self_reference_policy`), Target Audience Cohort, Cadence Slots, Conversion Destination, Topic Tag List, Evidence Store, or Series Receipt Ledger is missing or unconfirmed, return `HOLD: Research Required`, naming each gap and the record that must supply it. The requester or brand owner supplies it. Resume at the held stage.
+- Recover evidence from approved files and current public sources before requesting it. Continue independent drafting with labelled estimates. Keep missing permission, assets, actual measurements and release evidence open.
 - **Changed upstream inputs:** Before reusing any past hook, receipt, template, post, or packet, including an approved or locked one, the Threads stage runs [reuse-freshness-gate](../skills/reuse-freshness-gate/SKILL.md) v1.0.1 (Layer 0). This applies when strategy, audience, brand voice, cadence, destination, or evidence changed after a packet was made, and whenever a packet from an earlier run is picked up again. A Possibly Stale item is held and returned to the process that created it for revalidation, or replaced with new material. If several items depend on the same change, tell the requester or brand owner so the change can be traced through the dependent work.
 - **Missing visual:** If a visual slot reaches final review without both its rendered PNG and matching text twin, the Threads stage sends it back to Track B to produce both, or to the drafting stage to convert it to a standalone text-only slot. The converted slot returns to the Threads gate for a new check of the final copy. The original slot does not advance.
 - **Held packet and the ledger:** When a packet is held after the Threads stage received a ledger, the Threads stage returns its current Series Receipt Ledger to the maintaining stage, marked as held, so recorded uses are not lost. Returning a held ledger does not clear the packet to advance.

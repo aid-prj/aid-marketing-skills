@@ -4,6 +4,9 @@ This is a library of marketing skills for people who ended up in charge of marke
 
 ## How to use a skill
 
+For a direct run, include [the shared handoff procedure](docs/run-evidence.md) at this revision. Give the task in ordinary words. The skill looks up recoverable facts, keeps drafts separate from approvals, shows each used framework with its reasons, and offers next outputs. If this is a continuation, start from the accepted work. Reopen the instructions after an update.
+
+
 1. Open the skill you need.
 2. Paste the contents of its `SKILL.md` into the AI chat you already use.
 3. Describe your product, service, app, shop, company, organization, or work situation.

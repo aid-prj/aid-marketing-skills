@@ -7,6 +7,8 @@ version: "0.2.1"
 
 # Brand Identity Director
 
+For each selectable reference and finished application, check the approved wording, audience, voice and exclusions against the actual lettering and context. Keep a rejected comparison apart from the directions offered. See [run evidence](../../docs/run-evidence.md).
+
 This library's own method for full brand boards. It runs right after naming: the names that pass the [Brand Naming Quadrant](../../docs/naming_fit_loop.md) go straight into boards. It is separate from [visual-identity-option-generation](../visual-identity-option-generation/SKILL.md), which only makes logo and lockup options.
 
 ## Read the whole method before working

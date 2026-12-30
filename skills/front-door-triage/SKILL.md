@@ -6,6 +6,8 @@ description: "Front-door router for marketing problems: screens live crises, cla
 
 # Front Door (Triage and Problem-Spectrum Chain Router)
 
+At entry recover the active decision, route and resume point. Count a new record as stable for draft work only. Carry S6 and the exact row, including 9A or 13A. Preserve existing consent, crisis and release checks. See [run evidence](../../docs/run-evidence.md).
+
 ## Run from whatever you are given (overrides every stop below)
 
 This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.

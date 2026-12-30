@@ -7,6 +7,8 @@ description: "Decide what to research for one marketing decision, find the evide
 
 # Research protocol (K02)
 
+Before selecting, open successful work and contrary evidence. Separate visible traits from observed performance. Record the dated observation that changes a choice, the alternative it displaces and what would change without it. Where nothing changes, find the actual support before presenting a decision. See [run evidence](../../docs/run-evidence.md).
+
 ## Run from whatever you are given (overrides every stop below)
 
 This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.

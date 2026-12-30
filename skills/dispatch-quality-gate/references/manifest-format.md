@@ -21,6 +21,9 @@ The parser reads a subset of YAML: mappings, lists, lists of mappings, inline li
 | `stac_objective.locked_at` | Lock time, earlier than every draft | required | required |
 | `scoring_criteria.path` | Criteria file (may be the STAC record) | required | required |
 | `scoring_criteria.locked_at` | Lock time; defaults to the STAC lock time | optional | optional |
+| Evidence order | A completed record cites consulted sources. A plan alone cannot establish that a finding informed the draft. Record timestamps with time zones when dates coincide. | Check completed research | Check before earliest draft |
+| Release review | Match final status labels to the recorded decision, with notes stored separately. Check the attached review for contrary verdicts and reviewer identity. | Check applicable status fields | Recheck the actual deliverable |
+| Visual evidence | Include the visual design record for visual work and run the separate visual manifest check. Measured dimensions are positive. The screenshot header check cannot verify page origin, clipping or readability. Inspect the actual captures. Archived test images and their fixture versions inventory exercise wiring only. | Prepare evidence | Confirm on the intended surface |
 | `research.status` | `planned` or `done` | planned or done | done |
 | `research.date` | Date of the research | when done | required |
 | `research.sources` | Sources consulted (or `planned_sources` at dispatch) | required | required |

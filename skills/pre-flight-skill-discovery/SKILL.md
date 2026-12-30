@@ -6,6 +6,8 @@ description: "Scans existing skills and templates before building, revising, or 
 
 # Pre-Flight Skill Discovery
 
+Before proposing a new method compare the nearest existing procedure, its verified scope and the specific uncovered need. Carry the applicable method and the evidence for any extension into the brief before choosing a direction. See [run evidence](../../docs/run-evidence.md).
+
 ## Run from whatever you are given (overrides every stop below)
 
 This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input, required-evidence, missing-foundation, sign-off-before-next-step and ask-first line in this skill and its `references/` files, and in any router, skill or script it calls, including lines that say there is no other verdict.

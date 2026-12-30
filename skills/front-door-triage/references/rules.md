@@ -137,6 +137,7 @@ Field 5. Pre-built chain selection (R7) and RouteRecord (R8):
   - `route_decision`: `STOP` | `MEASUREMENT ONLY` | `INTAKE FIRST` | `DECOMPOSE` | `CHAIN`
   - `chain_id`: `C1` to `C21` | `DECOMPOSE` | `NONE`
   - `matched_row`: `1` to `14` | `2A` | `6A` | `10A` to `10I` | `none`
+  - Extend `matched_row` to include `9A` and `13A`. Carry `signals` S1 through S6, including the real brand lock status, and the selected output and resume stage. Record 13A as `chain_id: NONE` with `route_kind: standalone`. A same-cause E10 clearance remains valid until its premises change.
   - `cynefin_domain`: `Clear` | `Complicated` | `Complex` | `Chaotic` | `Confused`
   - `probe_first_mode`: `true` | `false`
   - `confused_components`: list of decomposed sub-problems (or `none`)
@@ -165,6 +166,7 @@ Credit line, written exactly as the last line of the framework output:
 - FD5. Is the route decision exactly one of `STOP`, `MEASUREMENT ONLY`, `INTAKE FIRST`, `DECOMPOSE`, or `CHAIN`, with R6 answered as a direct yes/no measurement check rather than by misusing `workflow-reporting`?
 - FD6. On `CHAIN`, did R7 deterministically select one pre-built chain (C1 to C21, including Rows 2A, 6A, and 10A to 10I) by first-matching row without imposing the retired 2 to 4 skill cap, and does R8 emit every required RouteRecord field (including `confused_components`, `paused_chain`, `paused_stage`, `intake_return_facts`, `binding_level`)?
 - FD7. Does each later step keep earlier conclusions at their own strength, with zero invented facts, applicable exclusions named, boss-ready line present, first action inside stated limits, and dual-mode terminal output (copy-pasteable Japanese Markdown default, plus optional PNG when requested in a rendering-capable runtime) verified?
+- Reconstruct the next step from the record alone, including 9A, 13A and crisis returns. Compare it with the original need and approved scope. Check the in-chat picture for each framework used independently of the optional route card.
 
 ## F5 Exclusions
 Running the thin-facts gate before the R1 crisis screen; ignoring Cynefin's `Confused` domain or forcing a single chain on a Confused bundle; routing a corporate in-house marketer to small-business `little-data-intake`; enforcing the retired 2 to 4 skill chain cap against pre-built C1 to C12 chains; misusing `workflow-reporting` as an intake classifier; choosing a channel, tactic, campaign, or budget inside the diagnosis field; defaulting to awareness; softening a `STOP` decision into a compromise activity; adding new execution work inside a `MEASUREMENT ONLY` route; inventing facts, numbers, customer behaviour, or downstream chain outputs; assuming an undecided run surface; publishing, posting, or scheduling anything; importing another skill's credit line as this skill's.

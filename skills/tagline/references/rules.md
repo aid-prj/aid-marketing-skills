@@ -61,6 +61,9 @@ These five rules override any generic copywriting or tagline method:
 
 ## F6 Craft criteria and verification tests (JP and EN)
 
+Test the promise and the creative connection separately. Compare the independent reading with the plain benefit only after the reader responds. A comparison that repeats the benefit with different wording needs another idea. Choose the supported set before arranging it. Use the numeric formats where requested and show the reasons for close misses beside the credited sheet.
+
+
 Every candidate must pass all seven tests to reach the Delivered Sheet:
 
 | # | Test | Hard Gate? | Pass Standard | Fail Example / Disqualifier |
