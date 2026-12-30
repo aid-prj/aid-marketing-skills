@@ -17,7 +17,8 @@ Judged before every other check, on every candidate, and again just before anyth
 
 - **Semantic-first gravity:** literal synonyms get blended before sound or visual form is considered.
 - **Meaning lost:** a name that sounds and looks good but says nothing about the thing until someone tells its story.
-- **Meaning restated:** a name that only says the benefit back, with no picture and no turn.- **Chat-language lock-in:** the name copies the word-building habits of whichever language the request was written in.
+- **Meaning restated:** a name that only says the benefit back, with no picture and no turn.
+- **Chat-language lock-in:** the name copies the word-building habits of whichever language the request was written in.
 - **Checklist averaging:** a linear scorecard rewards an inoffensive average across criteria, which gives safe, forgettable compounds.
 
 ## 1. Frameworks it draws on
@@ -74,6 +75,8 @@ Every candidate takes this gate, and fails the loop without it.
 
 **Then require one jump.** The name shows something else: an image, a second meaning, a turn of the words. The line under the name makes that turn click in one step. The line completes the name; it neither explains the turn nor repeats what the name already says. For each candidate write what the name shows, what that turns into, and the line. No jump fails. Two jumps, or a story needed, fails.
 
+**Make the turn hold.** Write the line in the world of what the name shows. What the reader must already know to get it has to be common among the buyers. Check that the fact the turn rests on is true, because a buyer who knows the thing notices. A line that states outright what the picture stands for spoils the turn.
+
 **Test with the line shown.**
 
 - Give a reader who has seen neither the brief nor your reasons the name alone, and ask what it makes them picture. Then show the line under it, and one plain line saying what it is sold as.
@@ -92,7 +95,7 @@ Before any candidate, research real brand names and show them grouped by how eac
 
 ### Find the picture first
 
-Before any name, write the thing's job in one plain sentence: what it does, for whom. Then ask what else in the world does that job: an object, a tool or machine, something in nature, a role or a craft, the loud version of the act and the quiet one. Group what comes into a few territories, take the richest ones from what the research says the buyers already know, and make names inside them. A thesaurus is not a territory.
+Before any name, write the thing's job in one plain sentence: what it does, for whom. Then ask what else in the world does that job: an object, a tool or machine, something in nature, a role or a craft, the loud version of the act and the quiet one. Look as well for moments in ordinary life where someone usually depends on the rival, or on whatever this replaces, and now does not. Group what comes into a few territories, take the richest ones from what the research says the buyers already know, and make names inside them. A thesaurus is not a territory.
 
 ### The brands it stands beside
 
