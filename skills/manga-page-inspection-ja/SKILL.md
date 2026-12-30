@@ -47,7 +47,7 @@ Check consistency across all panels and pages:
 1. **Character model lock:** hair style, facial proportions, glasses/accessories, and age impression stay consistent from Panel 1 to the final panel.
 2. **Wardrobe and season consistency:** business attire, collar/jacket details, and office season cues do not randomly morph between panels (unless an explicit time skip is captioned).
 3. **Background density rhythm:** verify each page mixes background detail levels (full scene establishment, light contextual props such as window frame or whiteboard, and clean emotional/focus panels). Flag pages where every single panel is overloaded with dense background clutter OR where every panel is a blank flat gradient lacking any workplace anchor.
-4. **Style lock across pages:** line weight, tone/shading method, and ink discipline (clean neutral ink `#111111` on light paper, restrained accent if used) stay uniform across all pages.
+4. **Style lock across pages:** line weight, tone/shading method, and ink discipline (clean ink on light paper, restrained accent if used) stay uniform across all pages.
 
 Field 5. Educational payoff and marketing accuracy audit:
 Business manga exists to help a corporate marketer understand and apply a real concept, not merely decorate an article:

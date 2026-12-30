@@ -157,7 +157,7 @@ Canonical the library standalone skill `SK-CR-002` (`incident-fact-base`), creat
 
 - **Text-First Crisis Mode (Default Completion Gate):** A run of this skill is **complete** once the verified 7-field Incident Fact Base and binding handoff gate are delivered in copy-pasteable Japanese Markdown (ready for immediate Legal, Executive, and PR paste). Cap interactive intake at 3-4 plain-Japanese questions per turn.
 - **Optional PNG Visual Summary Card:** Render a visual summary card (PNG) only when explicitly requested for post-approval briefing or slides and image rendering is available in the runtime. Never block urgent crisis delivery on PNG generation.
-- Palette (locked standing ruling): background `#FFFFFF`, primary text and rules `#111111`, accent `#C62128` (at most one semantic region per figure for the single core verdict or bottleneck), structural greys `#BDBDBD` (frames/rules, never text), `#F2F2F2` (soft fill), `#666666` (secondary labels), `#FBE7E8` (accent tint fill, never text).
+- Palette (brand, else greys): background, text and rules, accent (at most one semantic region per figure for the single core verdict or bottleneck), structural greys `#BDBDBD` (frames/rules, never text), `#F2F2F2` (soft fill), `#666666` (secondary labels), an accent tint (accent tint fill, never text).
 - Legibility check: inspect the rendered PNG at 100% A4 print scale or full-width desktop (never a 390px phone viewport); minimum type sizes A4 `8.5pt` body fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer (16:9 `13pt` body, `11pt` labels, `10pt` credit); zero clipping, zero overlap, Japanese-capable sans-serif font for Japanese runs.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)

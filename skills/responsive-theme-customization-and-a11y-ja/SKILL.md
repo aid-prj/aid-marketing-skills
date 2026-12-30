@@ -45,7 +45,7 @@ Provide a clean, structured override table mapping design tokens to CSS rules:
 Must cover:
 1. Japanese font stack (`Noto Sans JP`, `Hiragino Sans`, `Hiragino Kaku Gothic ProN`, `Yu Gothic`, sans-serif) and heading `font-feature-settings: "palt"`.
 2. Measure and rhythm (`max-width` tuned for `36` to `42` full-width chars on desktop, `line-height: 1.8`, paragraph bottom spacing).
-3. High-contrast ink & surface tokens (`#111111` primary ink, muted secondary ink passing `>= 4.5:1` on surface, zero retired legacy hex tokens).
+3. High-contrast ink & surface tokens (a dark primary ink, muted secondary ink passing `>= 4.5:1` on surface, zero retired legacy hex tokens).
 4. Copy-paste starter block & receipt card responsive grid (2-column on `>= 768px`, single-column stack on `< 768px`).
 5. Japanese table & code-block overflow handling (`overflow-x: auto` inside container so the page never scrolls horizontally).
 

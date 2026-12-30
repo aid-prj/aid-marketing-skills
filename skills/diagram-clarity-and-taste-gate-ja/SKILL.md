@@ -25,7 +25,7 @@ Deliver the seven fields in exact order. Every check must end with an explicit s
 
 Field 1. Asset intake and style-token lock:
 - Record diagram title, target channel (Note article, owned hub, executive deck, or X visual card), canvas aspect ratio, and primary takeaway (one sentence in plain Japanese stating what the reader must understand in 5 seconds).
-- **Style-guide lock:** confirm the diagram uses the active brand palette (for the library deliverables: `#111111` primary ink on clean light paper, at most 1 restrained editorial accent used on no more than 2 elements) rather than unbranded defaults or dark-mode neon glow.
+- **Style-guide lock:** confirm the diagram uses the active brand palette (if none is known, neutral greyscale: at most 1 restrained editorial accent used on no more than 2 elements) rather than unbranded defaults or dark-mode neon glow.
 - **No-hidden-disclosure rule:** confirm the default static frame carries every essential fact without requiring hover tooltips, accordions, or click-to-reveal panels (static PNG, PDF, print, and vision AI readers capture only the default frame).
 
 Field 2. Semantic pattern and complexity-budget audit:

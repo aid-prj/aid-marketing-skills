@@ -29,7 +29,7 @@ Scope statement: this skill produces only the seven-field Japanese Owned-Media D
   2. WCAG 2.2 Level AA contrast and touch-target ergonomics (`>= 4.5:1` body text contrast, `>= 3:1` large headings and UI borders, `>= 44x44px` tap targets).
   3. `grid-systems`, `landing-page-section-blueprint`, `seo-writing-ja`, `geo-writing-for-ai-answers`, and `publishing-qa` (live the library skills): grid discipline, conversion-clear section structure, and dual-audience semantic clarity.
 - Evidence labels: `[SUPPLIED]` the target site's brand tokens, existing theme constraints, and content types (articles, starter blocks, receipt cards, newsletter signup); `[Local]` Japanese B2B web typography and trust-first design tokens in this skill.
-- Missing brand tokens default to the locked library editorial baseline (`#111111` primary ink, `#FFFFFF` / `#FAFAFA` paper, restrained single editorial accent) and are labeled `[Local: default]`.
+- Missing brand tokens default to a neutral greyscale baseline (near-black ink, white paper, no accent colour until the brand gives one) and are labeled `[Local: default]`.
 
 ## F3 MANDATORY OUTPUT RULES
 BEGIN OUTPUT SPEC
@@ -59,7 +59,7 @@ Lock every value below to eliminate "unlocalized foreign template" friction:
   - Apply `line-break: strict;` and `overflow-wrap: anywhere;` (plus `word-break: normal;`) so Japanese kinsoku rules prevent orphaned punctuation at line starts while long URLs never break mobile layout.
 
 Field 3. Ink discipline, color hierarchy, and contrast lock:
-- **Primary ink:** `#111111` (crisp editorial black; never muddy gray body text, never retired legacy palette hexes or harsh neon red).
+- **Primary ink:** from the brand's identity, else near-black (never muddy gray body text, never retired legacy palette hexes or harsh neon red).
 - **Secondary ink (metadata, dates, captions):** `#4A4A4A` to `#555555` (verified `>= 7:1` on white).
 - **Paper surface:** `#FFFFFF` primary canvas, `#F7F7F5` subtle warm-neutral surface for callouts, receipt cards, and copy-paste starter blocks.
 - **Hairline rules and borders:** `#E2E2DF` (1px solid; borders over drop shadows).
@@ -84,15 +84,15 @@ Design for two real Japanese corporate marketer environments: (a) 375px smartpho
 
 Field 6. Core owned-hub component patterns (Starter Block and Receipt Card):
 Specify clean, reusable CSS/HTML patterns for the two highest-trust B2B marketing hub blocks:
-1. **One-Click Copy-Paste Starter Block:** subtle `#F7F7F5` surface, `1px solid #E2E2DF` border, `#111111` monospace or clean sans prompt text, visible top-right "コピーする" button (`>= 44px` tap height, clear "コピーしました" feedback), and an integrated plain-Japanese NDA reminder directly beneath ("社外秘の数字・顧客名は伏せてお試しください").
+1. **One-Click Copy-Paste Starter Block:** subtle `#F7F7F5` surface, `1px solid #E2E2DF` border, dark monospace or clean sans prompt text, visible top-right "コピーする" button (`>= 44px` tap height, clear "コピーしました" feedback), and an integrated plain-Japanese NDA reminder directly beneath ("社外秘の数字・顧客名は伏せてお試しください").
 2. **Side-by-Side Receipt Card (Plain Output vs. Structured Skill Output):** 2-column comparison on desktop (`>= 768px`) stacking cleanly to vertical Before -> After on mobile, clear column headers, identical font size for honest comparison, and a source/date stamp at the bottom.
 
 Field 7. Semantic HTML, dual-audience readability, and release checklist:
 - **Semantic HTML5 structure:** single `<h1>` per page, strict heading order (`h1 -> h2 -> h3`, never skipping levels for styling), `<main>`, `<article>`, `<nav aria-label="...">`, `<time datetime="...">`, and clean `<table>` markup for structured comparisons so both human assistive tech and AI answer engines parse every fact accurately.
 - **Print and reader-mode resilience:** core content remains 100% intact with CSS animations disabled (`prefers-reduced-motion: reduce`) and in browser Reader View.
 - **Final 10-point design-system gate and 30-point rubric (`C17-05` contract):**
-  - Pass/fail 10-point checklist covering measure (36 to 42 chars), line-height (1.75 to 1.9), font stack, `#111111` ink, WCAG AA contrast, zero leftover English UI chrome, mobile 375px zero-overflow, copy-paste block ergonomics, semantic HTML, and Core Web Vitals readiness.
-  - Score 6 dimensions (`1 to 5` each, total out of `30`): (1) Japanese Typography & Measure Discipline, (2) `#111111` Ink & WCAG AA Contrast Lock, (3) Editorial Spacing & Rhythm Restraint, (4) Mobile 375px & Desktop 1366px Ergonomics, (5) 100% Japanese UI Chrome & Core Component Usability, (6) Semantic HTML5 & Platform-Agnostic Cleanliness.
+  - Pass/fail 10-point checklist covering measure (36 to 42 chars), line-height (1.75 to 1.9), font stack, text ink, WCAG AA contrast, zero leftover English UI chrome, mobile 375px zero-overflow, copy-paste block ergonomics, semantic HTML, and Core Web Vitals readiness.
+  - Score 6 dimensions (`1 to 5` each, total out of `30`): (1) Japanese Typography & Measure Discipline, (2) Ink & WCAG AA Contrast Lock, (3) Editorial Spacing & Rhythm Restraint, (4) Mobile 375px & Desktop 1366px Ergonomics, (5) 100% Japanese UI Chrome & Core Component Usability, (6) Semantic HTML5 & Platform-Agnostic Cleanliness.
   - **Passing bar & exact disposition token:** emit **`PASS`** only when total `>= 27/30`, zero dimension `< 4/5`, at least three dimensions at `5/5`, and all 10 checklist items pass; otherwise emit **`HOLD`** with ordered fixes before handing off to downstream CRO/design QA.
 
 Credit: Library maintainers
@@ -102,7 +102,7 @@ END OUTPUT SPEC
 - Desktop Japanese measure locked strictly at `36 to 42` full-width characters per line.
 - Body line-height locked strictly at `1.75 to 1.9` with `16px+` mobile body size.
 - Font stack explicitly includes Noto Sans JP / Hiragino / Yu Gothic and applies `palt` only to headings/short UI labels.
-- Primary ink locked to `#111111` with WCAG AA contrast ratios verified.
+- Primary ink set from the brand, with WCAG AA contrast ratios verified.
 - 100% Japanese UI chrome localization rule included (zero untranslated foreign template strings).
 - Strictly platform-agnostic and tool-agnostic (works on any CMS, static site, or HTML stack; zero AI model/vendor/seat names, zero personal names, zero em dashes U+2014 or horizontal bars U+2015, zero internal IDs).
 - Field 7 includes the 6-dimension 30-point rubric (`>= 27/30`, floor `>= 4/5`, `>= 3` dims at `5/5`) and emits an explicit `PASS` or `HOLD` disposition token.
@@ -145,7 +145,7 @@ New version beside old, never shorter. Strictly model-agnostic and tool-agnostic
 ## Procedure
 1. Lock Field 1 publication role, referral paths, page templates, and CSS custom-property token contract.
 2. Specify Field 2 Japanese typography (Noto Sans JP / Hiragino / Yu Gothic stack, `36 to 42` chars/line desktop, `1.75 to 1.9` line-height, heading-only `palt`, `line-break: strict`).
-3. Lock Field 3 `#111111` ink hierarchy, neutral paper surfaces, single restrained accent, and WCAG AA contrast ratios.
+3. Lock Field 3 ink hierarchy, neutral paper surfaces, single restrained accent, and WCAG AA contrast ratios.
 4. Define Field 4 8px spacing scale, paragraph/heading rhythm, and editorial restraint rules.
 5. Verify Field 5 mobile 375px + corporate 1366x768 ergonomics, 100% Japanese UI chrome, and tap-target/speed floors.
 6. Specify Field 6 Copy-Paste Starter Block (with NDA note) and Side-by-Side Receipt Card components.
