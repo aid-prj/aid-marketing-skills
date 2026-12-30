@@ -6,7 +6,7 @@ Moved verbatim from `SKILL.md` under progressive disclosure (zero rules removed)
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - SV1. Does Field 1 lock deck format, brand/palette, one-sentence promise, governing contrast, and full-deck image render status?
-- SV1b. Palette QC: is the palette taken only from the `Brand Voice & House Style` slot, with `HOLD: Brand Palette Missing` returned and the palette check stopped whenever that slot omits a palette, and with no substitute palette used?
+- SV1b. Do the colors, font and style match their stated basis in brand goals and strategy, existing identity or user input? Verify that unsupported roles use only neutral grayscale and logos are independent of slide themes.
 - SV2. Does Field 2 map `強 / 中 / 静` page rhythm across every slide, check the never-two-consecutive-`強` rule, and audit the one-hero and anti-small-gray-text rules?
 - SV3. Does Field 3 explicitly verify Japanese font stack, font-substitution slack (~10%), minimum sizes, weights, and contrast?
 - SV4. Does Field 4 inspect rendered images against all 14 defect classes, checking overflow/clipping first and number-unit splits explicitly?
@@ -37,7 +37,7 @@ Check F3, F4, F5, F6, F8, and the D sweep before handoff; record with build; a f
 No internal queue IDs, gate chatter, or builder commentary in reader output.
 
 ## F12 Custody
-New version beside old, never shorter. Current version v1.0.6 (2026-12-29; removed the hardcoded palette fallback and returns `HOLD: Brand Palette Missing` when the `Brand Voice & House Style` slot omits a palette). Previous version v1.0.5 (2026-12-29; replaced brand-specific names with generic wording). Previous version v1.0.4 (2026-12-29; routed QA failures to the delete and rebuild rule). Previous version v1.0.3 (2026-12-29; added cross-reference to `diagram-clarity-and-taste-gate-ja` for diagrams and charts on slides, and removed an internal skill reference from Skills Executed for the public repo boundary). Previous version v1.0.1 (2026-12-28; removed external AI vendor repository name from Apache-2.0 `pptx` QA attribution for strict model/vendor agnosticism, `C16-V1-001`). Initial release v1.0.0 (2026-12-28).
+New version beside old, never shorter. Current version v1.1.2 (2026-12-30, verifies the run theme). Previous version v1.0.6 (2026-12-29; removed the hardcoded palette fallback and returns `HOLD: Brand Palette Missing` when the `Brand Voice & House Style` slot omits a palette). Previous version v1.0.5 (2026-12-29; replaced brand-specific names with generic wording). Previous version v1.0.4 (2026-12-29; routed QA failures to the delete and rebuild rule). Previous version v1.0.3 (2026-12-29; added cross-reference to `diagram-clarity-and-taste-gate-ja` for diagrams and charts on slides, and removed an internal skill reference from Skills Executed for the public repo boundary). Previous version v1.0.1 (2026-12-28; removed external AI vendor repository name from Apache-2.0 `pptx` QA attribution for strict model/vendor agnosticism, `C16-V1-001`). Initial release v1.0.0 (2026-12-28).
 
 ## Skills Executed
 - Progressive-disclosure companion file for `slide-visual-qa-loop-ja` v1.1.0.

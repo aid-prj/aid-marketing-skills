@@ -1,7 +1,7 @@
 ---
 name: van-westendorp-price-sensitivity
 legacy_id: van-westendorp-price-sensitivity
-version: "0.1.9"
+version: "0.1.10"
 description: "Find an acceptable price range by asking four questions about too cheap, cheap, expensive and too expensive (Van Westendorp). Use for a new product whose price nobody knows yet."
 ---
 
@@ -22,7 +22,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 - Framework: Van Westendorp Price Sensitivity Meter (PSM), van-westendorp-price-sensitivity
 - Author: Peter H. van Westendorp, in the exact form the Master prescribes: Peter H. van Westendorp『NSS-Price Sensitivity Meter (PSM)』(1976年)
-- Skill version: v0.1.9
+- Skill version: v0.1.10
 - Master: van-westendorp-price-sensitivity Master v1.0 (settled 2026-12-20), local text at a working file. Master Doc ID: not held in the local record.
 - Source pin: held primary, the complete paper "NSS-Price Sensitivity Meter (PSM) – A new approach to study consumer perception of price" (Proceedings of the 29th ESOMAR Congress, 1976), as republished in full by ESOMAR's Research World, read end to end and verified by its citation line, section order, author byline, and reference list [A]; secondary only for the proceedings page range [S1], and for naming the Newton, Miller and Smith extension [S2] and the practitioner variant of the marginal definitions [S3] as exclusions. Evidence labels used in this skill: [A] held primary, [C] author's documented case, [I] interpretation, [P] named practitioner material, [Local] local design choice. Absent evidence is written "not supplied", never filled in.
 
@@ -186,16 +186,16 @@ Source: van-westendorp-price-sensitivity Master v1.0 (Drive ID `1zkNpYtt2x1ulmBQ
 This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
 
 - **Palette (from the brand, 2026-12-30):**
-  - Ground / background: the brand's, else white
-  - Foreground / primary text, borders, and data marks: the brand's ink
+  - Ground / background: `bg`
+  - Foreground / primary text, borders, and data marks: `ink`
   - Accent: the brand's (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
-  - Structural greys (framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), an accent tint (the one accent tint, as a fill carrying the accent's meaning, never text)
+  - Structural roles (framework sheets only): `rule` (rules and frames, never text), `soft_fill`, `secondary_label` (small labels), `accent_tint` (fill with the accent’s meaning, never text)
 - **Sheet Legibility Gate ( replaces the 390px mobile viewport test for framework sheets):**
   - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
 - **Typography and Design Standards:**
-  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable `font` rendering.
 
 ## Version note (2026-12-28)
 - v0.1.5 (2026-12-28): the library class self-containment and design-token specification aligned with aid_design_standards v1.2.

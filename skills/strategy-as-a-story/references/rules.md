@@ -2,7 +2,7 @@
 > **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
 
 ## F1 Header block
-Canonical slug: strategy-as-a-story | Framework: Competitive Strategy as a Story (strategy as a story of connected differences), Ken Kusunoki, 『ストーリーとしての競争戦略：優れた戦略の条件』 (Toyo Keizai Shinposha, 2010) | Author credit: Ken Kusunoki, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.8 | Master: strategy-as-a-story Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: strategy-as-a-story | Framework: Competitive Strategy as a Story (strategy as a story of connected differences), Ken Kusunoki, 『ストーリーとしての競争戦略：優れた戦略の条件』 (Toyo Keizai Shinposha, 2010) | Author credit: Ken Kusunoki, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.9 | Master: strategy-as-a-story Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY, cross-checked. The book itself is not held and was not read. The framework reaches this skill through the pinned secondary sources at F2, and no element is presented as the author's verbatim words. The book's closing ten articles (骨法10ヶ条) are not held and are never listed, quoted, or paraphrased as the author's in any output.
 Scope statement, on the skill's face: this skill produces only the Master's own output, an audited strategy story for one named business, specified at F3. It states the concept, inventories and classifies the differences, lists the components in order, draws the causal connections toward long-term profit, names the critical core or records it as not yet found, runs the 5C audit, and names the refusals and the confirming observations. It does not write execution plans, budgets, roadmaps, or channel tactics; it does not do corporate-level portfolio strategy; it does not import any other framework's tools. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the observations, checks, concept work, and finding steps the framework itself calls for. There is no other addition layer in this skill.
 
@@ -143,13 +143,13 @@ P5. The output promises the story will raise profit by a stated percentage withi
 This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
 
 - **Palette (from the brand, 2026-12-30):**
-  - Ground / background: the brand's, else white
-  - Foreground / primary text, borders, and data marks: the brand's ink
+  - Ground / background: `bg`
+  - Foreground / primary text, borders, and data marks: `ink`
   - Accent: the brand's (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
-  - Structural greys (`release-gate check`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), an accent tint (the one accent tint, as a fill carrying the accent's meaning, never text)
+  - Structural roles (`release-gate check`, framework sheets only): `rule` (rules and frames, never text), `soft_fill`, `secondary_label` (small labels), `accent_tint` (fill with the accent’s meaning, never text)
 - **Sheet Legibility Gate (`release-gate check`; replaces the 390px mobile viewport test for framework sheets):**
   - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
 - **Typography and Design Standards:**
-  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable `font` rendering.

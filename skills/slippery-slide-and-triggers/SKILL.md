@@ -1,7 +1,7 @@
 ---
 name: slippery-slide-and-triggers
 legacy_id: FW-CN-027
-version: "0.1.5"
+version: "0.1.6"
 description: "Audit sales copy after Joseph Sugarman's Adweek Copywriting Handbook: does each line make the reader read the next, and which of the 31 triggers are used honestly. Use for long sales pages, mail and product stories that people stop reading."
 ---
 
@@ -22,7 +22,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 ## F1 Header block
 
-FW ID: FW-CN-027 | Framework: Triggers and the Slippery Slide | Author credit: Joseph Sugarman, The Adweek Copywriting Handbook, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.5 (first compiled skill for this line; no prior skill exists) | Master: FW-CN-027 Master v1.0 (settled 2026-12-20), Doc ID recorded in the lane build record after upload | Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
+FW ID: FW-CN-027 | Framework: Triggers and the Slippery Slide | Author credit: Joseph Sugarman, The Adweek Copywriting Handbook, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.6 (first compiled skill for this line; no prior skill exists) | Master: FW-CN-027 Master v1.0 (settled 2026-12-20), Doc ID recorded in the lane build record after upload | Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the slide-and-trigger audit of one piece of sales copy specified at F3. The Master limits the framework to the Adweek Handbook pair: Chapter 8's slide and Chapter 19's 31 triggers. The 30-trigger list of the separate book Triggers (1999) is not this framework and is never used. The plain-explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain-layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as checks and preparations the framework itself calls for. There is no other addition layer in this skill.
 
@@ -176,7 +176,7 @@ A run of `FW-CN-027` is **NOT complete** until the filled framework template bel
 - **Subject:** What to say
 - **Core question:** Where do people stop reading?
 - **Template slide count:** 5
-- **Visual layout and drawing structure:** a slide from the headline down to the order with holes where a reader gets off (a red ball falls through the worst one) and an arrow to each repair; then the repaired text on an unbroken slide with short lines that pull the reader on
+- **Visual layout and drawing structure:** a slide from the headline down to the order with holes where a reader gets off (a highlighted ball falls through the worst one) and an arrow to each repair; then the repaired text on an unbroken slide with short lines that pull the reader on
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).

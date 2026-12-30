@@ -2,7 +2,7 @@
 > **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
 
 ## F1 Header block
-Skill ID: SK-AI-003 | Skill: AI Output Quality and Voice Control (Corporate Brand-Voice System) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.4 (2026-12-28) | Scope: Stage 4 of Chain C12 (Marketing AI Adoption, Governance and Output Quality) for Japanese corporate in-house marketing teams.
+Skill ID: SK-AI-003 | Skill: AI Output Quality and Voice Control (Corporate Brand-Voice System) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.5 (2026-12-28) | Scope: Stage 4 of Chain C12 (Marketing AI Adoption, Governance and Output Quality) for Japanese corporate in-house marketing teams.
 Scope statement: this skill produces only the eight-field AI Output Quality Standard and Review Protocol specified at F3 (Voice Reference Pack, Pre-Draft Brief Template, paste-ready Drafting Instruction Block, Negative-Constraint List, Structural Skeleton and Surface Format Contract, separated Downstream Review Points and Pass Order, Acceptance Thresholds by Content Type, and Sample Set with Drift Logging and Boss-Ready Line). It is strictly model-agnostic and tool-agnostic: every upstream brief, voice anchor, and downstream check works by what the writer supplies, asks, and verifies inside whatever AI chat or editor the marketer already uses. It never names, ranks, compares, or recommends specific AI models or vendors, and never uses AI-detector tools as a quality gate. It keeps `stop-ai-slop-jp` (v0.1.8) fixed output contracts untouched, placing upstream prevention, fabricated-experience inventory, translationese checks, and measurable rhythm checks inside this skill while wiring canonical native Japanese downstream checks (`fact-checking-ja`, `stop-ai-slop-jp`, `line-editing-ja`, `publishing-qa`). The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -34,7 +34,7 @@ Order: ① まず3行 (at most 2 numbers from supplied facts, plain Japanese), �
 
 ## F9 Internal self-check gate
 Before delivery, verify against F3, F4 (AQ1 to AQ7), F5, F6, F8, D-sweep, and Delivered-Sheet Gate. Record the check in the working record (never in reader output).
-- Terminal output check (Dual-Mode): the verified 8-field AI Output Quality Standard and Review Protocol is delivered in copy-pasteable Japanese Markdown (default completion gate). When an optional PNG visual summary card is requested and rendering is available, verify readability, zero clipping/overlap,clear contrast, brand colours or neutral greys.
+- Terminal output check (Dual-Mode): the verified 8-field AI Output Quality Standard and Review Protocol is delivered in copy-pasteable Japanese Markdown (default completion gate). When an optional PNG visual summary card is requested and rendering is available, verify readability, zero clipping/overlap, this run’s `bg`, `ink` and `accent`.
 
 ## F10 Test hooks
 - T1 (Mood-word prompt failure): Team prompts "人間らしく書いて" with no company examples or primary facts -> Field 1 requires 1 to 3 real company texts (marking missing slots `[GAP: NEEDS CLEAN GOLDEN EXAMPLE]`) and Field 2 requires stance + primary facts before drafting.

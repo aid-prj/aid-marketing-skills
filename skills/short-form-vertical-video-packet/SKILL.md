@@ -1,6 +1,6 @@
 ---
 name: short-form-vertical-video-packet
-version: "1.0.2"
+version: "1.0.3"
 description: " Locks the first-2-second hook, builds a real story arc so clips are not pretty footage with no narrative, times every beat with start/end states, enforces on-screen Japanese text safe zones and sound-off subtitle pacing, locks voice/sound and product/logo continuity across cuts, and outputs concrete keep/remove retake criteria. Use when planning a short vertical video for Reels, TikTok or Shorts."
 ---
 
@@ -20,7 +20,7 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Skill: Short-Form Vertical Video Packet (6-30s 9:16 Hook, Story Arc, Beats & Continuity) | Slug: short-form-vertical-video-packet | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28) | Scope: Track C short-form vertical video execution for Chain C5 Stages 4 to 6 (after `communication-design-for-video`, `product-video-plan`, and `storyboard-and-shot-list`, which are existing upstream input skills; listing them in the chain router is maintained separately and does not change this input contract) and Chain C6 Stage 9 (organic short vertical video), adhering to `social-execution-packet-spec`.
+Skill: Short-Form Vertical Video Packet (6-30s 9:16 Hook, Story Arc, Beats & Continuity) | Slug: short-form-vertical-video-packet | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28) | Scope: Track C short-form vertical video execution for Chain C5 Stages 4 to 6 (after `communication-design-for-video`, `product-video-plan`, and `storyboard-and-shot-list`, which are existing upstream input skills; listing them in the chain router is maintained separately and does not change this input contract) and Chain C6 Stage 9 (organic short vertical video), adhering to `social-execution-packet-spec`.
 Scope statement: this skill produces a generation-ready, vendor-neutral Execution Packet for 6 to 30 second `9:16` vertical videos (Reels, TikTok, YouTube Shorts, and short corporate/PR clips). It is strictly model-agnostic and tool-agnostic: it writes the script, first-2-second hook, narrative arc, timed beat sheet, continuity lock list, Japanese text safe zones, sound-off subtitle pacing, voice/sound direction, and concrete retake criteria in plain structured fields that any video engine or shooting/editing team can execute via an optional external adapter note. It never names AI video models, voice vendors, or editing apps, and never outputs engine-specific reference-tag syntax. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -162,10 +162,10 @@ END OUTPUT SPEC
 - v1.0.0 (2026-12-28): Initial release of vendor-neutral 6-30s 9:16 short-form vertical video Execution Packet skill.
 
 ## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
-When presenting a short-form video plan for executive sign-off, accompany the Markdown packet with a 1-page visual summary card (PNG) in the brand's chosen palette (one accent strictly for the 2-second hook/key turn) displaying the 4-part story timeline, hybrid real-vs-generated map, and 9:16 safe-zone box.
+When presenting a short-form video plan for executive sign-off, accompany the Markdown packet with a 1-page visual summary card (PNG) in this run’s theme (`ink`, `accent` strictly for the 2-second hook/key turn, `bg`) displaying the 4-part story timeline, hybrid real-vs-generated map, and 9:16 safe-zone box.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 1. **Condition 1 (No Internal Jargon / F11 No-Leakage):** Never leak internal project terms, skill IDs, or working tags onto a delivered production sheet.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks):** Never place `（案）`, `（仮説）`, `未確認`, `材料なし`, or `【要確認】` on a delivered sheet.
 3. **Condition 5 (No Clutter):** Keep delivered sheets clean and directly shootable/executable.
-4. **Look from the brand:** colours and type from what the person gives, the client's identity or the brand's strategy, with the reason; neutral greyscale if none.
+4. **Design:** Explain each color, font and style beside the work using brand goals and strategy, client identity or user input. Neutral grayscale is the only fallback. Never take logo colors from slides.

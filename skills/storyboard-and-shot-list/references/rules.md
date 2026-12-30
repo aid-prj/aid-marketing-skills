@@ -2,7 +2,7 @@
 > **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
 
 ## F1 Header block
-FW ID: FW-PR-008 | Framework: Storyboard and Shot List (visualization, shot plan, storyboard panels, and the written shot list) | Author credit: Steven D. Katz, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.7 | Master: FW-PR-008 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: FW-PR-008 | Framework: Storyboard and Shot List (visualization, shot plan, storyboard panels, and the written shot list) | Author credit: Steven D. Katz, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.8 | Master: FW-PR-008 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary, Steven D. Katz, Film Directing: Shot by Shot: Visualizing from Concept to Screen (Michael Wiese Productions, first printing June 1991), chapters 1, 2, 3, and 5 read first hand in the parts listed in the lane's source gate record. The shot list's working columns beyond what Katz's text names (audio and dialogue, location, equipment and props, estimated seconds, shooting order and status) are SECONDARY practitioner convention, cross-checked against StudioBinder's and EnsembleWriter's published shot list guides, and are marked as such wherever they appear. No element of this skill rests on an unread chapter, and no column is presented as Katz's prescription.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a visual plan for one named scene, specified at F3. It analyses the scene, decides its shots, draws or describes one panel per shot, records the same shots in a shot list, checks how the shots connect, and lists what is missing or undecided. It does not write or repair the script; it does not decide the shooting schedule, the budget, or the final edit; it does not promise that shooting will follow the board exactly or that time will be saved. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the analysis, boarding, listing, checking, and handoff steps the framework itself calls for. There is no other addition layer in this skill.
 
@@ -143,13 +143,13 @@ P5. The output promises the board will save a day of shooting. (Breaks the secti
 This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
 
 - **Palette (from the brand, 2026-12-30):**
-  - Ground / background: the brand's, else white
-  - Foreground / primary text, borders, and data marks: the brand's ink
+  - Ground / background: `bg`
+  - Foreground / primary text, borders, and data marks: `ink`
   - Accent: the brand's (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
-  - Structural greys (`AQ8c`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), an accent tint (the one accent tint, as a fill carrying the accent's meaning, never text)
+  - Structural roles (`AQ8c`, framework sheets only): `rule` (rules and frames, never text), `soft_fill`, `secondary_label` (small labels), `accent_tint` (fill with the accent’s meaning, never text)
 - **Sheet Legibility Gate (`AQ8d`; replaces the 390px mobile viewport test for framework sheets):**
   - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
 - **Typography and Design Standards:**
-  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable `font` rendering.

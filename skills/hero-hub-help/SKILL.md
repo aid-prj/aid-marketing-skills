@@ -1,6 +1,6 @@
 ---
 name: hero-hub-help
-version: "0.3.7"
+version: "0.3.8"
 description: "Sort a video or content plan into hero, hub and help pieces after YouTube's Creator Playbook for Brands. Use when a channel posts at random. It makes no posting schedule."
 ---
 

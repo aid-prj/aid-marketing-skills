@@ -1,7 +1,7 @@
 ---
 name: storyboard-and-shot-list
 legacy_id: FW-PR-008
-version: "0.1.7"
+version: "0.1.8"
 description: "Turn one scene into panels and a shot list and check that the shots connect, after Steven D. Katz. Use when a script is ready and filming comes next."
 ---
 

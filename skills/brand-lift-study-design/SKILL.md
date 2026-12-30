@@ -2,7 +2,7 @@
 name: brand-lift-study-design
 legacy_id: brand-lift-study-design
 description: "Plan and interpret a vendor-neutral Brand Lift survey/experiment study across any media mix (TV, retail, digital video, display, search) to measure incremental awareness, consideration, and brand preference. Use when planning or reading a brand lift study."
-version: "0.1.10"
+version: "0.1.11"
 ---
 
 # Brand Lift Study Design (Vendor-Neutral Multi-Channel Methodology)
@@ -21,7 +21,7 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Skill slug: brand-lift-study-design | Framework: Brand Lift Study Design (Vendor-Neutral Multi-Channel Perception Lift) | Author credit: Standard exposed-vs-baseline brand-lift survey methodology (multi-channel, vendor-neutral), in the exact credit line at F3 | Skill version: v0.1.10 | Master: brand-lift-study-design Master v1.0 (2026-12-20, generalized 2026-12-28) | Template: Framework Study Master v1.4.
+Skill slug: brand-lift-study-design | Framework: Brand Lift Study Design (Vendor-Neutral Multi-Channel Perception Lift) | Author credit: Standard exposed-vs-baseline brand-lift survey methodology (multi-channel, vendor-neutral), in the exact credit line at F3 | Skill version: v0.1.11 | Master: brand-lift-study-design Master v1.0 (2026-12-20, generalized 2026-12-28) | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the six-field vendor-neutral Brand Lift study design (applicable to TV, retail, digital video, display, or multi-channel campaigns), validity check, and decision at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as design and checking steps.
 
 ## F2 Source pin
@@ -74,7 +74,7 @@ Order ①, ②, ③. ① three lines, at most 2 numbers. ③ plain block: 結論
 
 ## F9 Internal self-check gate
 Check F3, F4, F5, F6, F8, D sweep, and S1 to S5 before judging; record with build; a failed gate never reaches a judge.
-- Terminal output check (Dual-Mode): the filled 6-field Brand Lift design/readout is delivered in copy-pasteable Japanese Markdown (default completion gate). When an optional PNG visual is also requested and rendering is available, verify readability, zero clipping/overlap,clear contrast, brand colours or neutral greys.
+- Terminal output check (Dual-Mode): the filled 6-field Brand Lift design/readout is delivered in copy-pasteable Japanese Markdown (default completion gate). When an optional PNG visual is also requested and rendering is available, verify readability, zero clipping/overlap, this run’s `bg`, `ink` and `accent`.
 
 ## F10 Test hooks
 Master section 14 pack runs unchanged; never copied into outputs.
@@ -120,7 +120,7 @@ Aligned stale title version (v0.1.0) and header version (v0.1.3) to v0.1.4, adde
 - **Subject:** Testing by comparing
 - **Core question:** Did our video ad change what people say?
 - **Template slide count:** 5
-- **Visual layout and drawing structure:** two groups get the same question on a phone, with the answer that counts marked before the start; then one bar of 100 people for each question: said so anyway, added by the video, room left
+- **Visual layout and drawing structure:** two groups get the same question on a phone, with the answer that counts marked before the start; then one bar of respondents for each question: said so anyway, added by the video, room left
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).

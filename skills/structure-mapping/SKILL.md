@@ -1,6 +1,6 @@
 ---
 name: structure-mapping
-version: "0.1.5"
+version: "0.1.6"
 description: "Check one proposed analogy or comparison with Gentner's structure-mapping: which relations really carry over, which are only surface likeness, and what it wrongly implies. Use before explaining a product by saying it is like something else."
 ---
 
@@ -20,7 +20,7 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Canonical slug: structure-mapping | Framework: Structure-Mapping for analogy | Author credit: Gentner, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.5 | Master: structure-mapping Master v1.0 (settled 2026-12-20), template of record Framework Study Master v1.4 (the Framework Study Master template)
+Canonical slug: structure-mapping | Framework: Structure-Mapping for analogy | Author credit: Gentner, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.6 | Master: structure-mapping Master v1.0 (settled 2026-12-20), template of record Framework Study Master v1.4 (the Framework Study Master template)
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the structure-mapping check of one proposed analogy for one case, specified at F3. The Master limits the framework to that scope. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as checks and observations. There is no other addition layer in this skill.
 
@@ -110,7 +110,7 @@ A run of `structure-mapping` is **NOT complete** until the filled framework temp
 - **Subject:** Ideas
 - **Core question:** "It's like a..." How far does the comparison really go?
 - **Template slide count:** 5
-- **Visual layout and drawing structure:** two chains of three things, one over the other, matched by dotted lines, with one link carried down as a guess in red; second drawing: a map of how alike they look and how alike they work
+- **Visual layout and drawing structure:** two chains of three things, one over the other, matched by dotted lines, with one link carried down as a guess with emphasis; second drawing: a map of how alike they look and how alike they work
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).

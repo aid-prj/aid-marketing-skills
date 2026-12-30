@@ -1,6 +1,6 @@
 ---
 name: substitution-in-use
-version: "1.0.5"
+version: "1.0.6"
 description: "Define a market by which products customers would swap in a given situation, after Day, Shocker and Srivastava. Use to draw the boundary of a market from use situations and customer judgment."
 ---
 
@@ -18,7 +18,7 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 6. Ask for the owner's approval once, on the finished result, not between steps. With it, say which assumption would change the result most.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
-Header: FW ID substitution-in-use. Framework name: Substitution in Use. Author credit: Day, Shocker and Srivastava (1979); Srivastava, Leone and Shocker (1981); Srivastava, Alpert and Shocker (1984), Journal of Marketing. Skill version: v1.0.5. Master: Master v1.0; no Drive ID, local lane). Master version: v1.0.
+Header: FW ID substitution-in-use. Framework name: Substitution in Use. Author credit: Day, Shocker and Srivastava (1979); Srivastava, Leone and Shocker (1981); Srivastava, Alpert and Shocker (1984), Journal of Marketing. Skill version: v1.0.6. Master: Master v1.0; no Drive ID, local lane). Master version: v1.0.
 Source pin: held primary basis. Srivastava, Leone and Shocker (1981), Journal of Marketing 45 (Summer), 38-48, and Srivastava, Alpert and Shocker (1984), Journal of Marketing 48 (Spring), 32-45, read in full on 2026-12-20 (verification method and routes in source-gate-record.md). Day, Shocker and Srivastava (1979), Journal of Marketing 43 (Fall), 8-19, is not held in full and enters only as quoted inside the two held papers, marked "cited in P2" or "cited in P3" wherever used. Evidence labels: [A] the held papers; [I] inference; [Local] local design choice. Absent evidence is written "not supplied", never filled in. No wording is ever presented as the 1979 paper's own beyond what the held papers quote from it, and no number from the authors' financial services application is presented as a general constant.
 
 ## Required Evidence Inputs
@@ -83,7 +83,7 @@ A run of `substitution-in-use` is **NOT complete** until the filled framework te
 - **Subject:** Market and rivals
 - **Core question:** What would customers use instead of ours, and when?
 - **Template slide count:** 5
-- **Visual layout and drawing structure:** products by situations with bubbles for how many of 10 customers would use each; then two overlapping circles with what stays outside
+- **Visual layout and drawing structure:** products by situations with bubbles for how many surveyed customers would use each; then two overlapping circles with what stays outside
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).

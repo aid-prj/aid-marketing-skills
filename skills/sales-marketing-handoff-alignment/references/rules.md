@@ -1,8 +1,10 @@
 
 > **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
 
+For visuals, follow the [theme rules](../../../templates/theme.md). Show how colors, type and style fit the brand strategy, identity or user input. Use neutral grayscale only as fallback. Never copy slide colors into logos.
+
 ## F1 Header block
-Skill: Sales and Marketing Handoff Alignment | Canonical slug: sales-marketing-handoff-alignment | Author credit: Kotler, Rackham and Krishnaswamy (2006), Forrester Revenue Waterfall principles (2021), and Japanese revenue-process handoff practice (2019), in the exact credit line at F3 | Skill version: v1.0.4 (2026-12-29) | Scope: Two-mode corporate sales and marketing alignment for Japanese in-house teams, selected at Step 1 Intake: Mode A (B2B Lead-to-Revenue Handoff, Conditional Stage 5H inside Chain C3) and Mode B (B2C / FMCG Brand-to-Sales and Trade Alignment, Chain C2 / Chain C1 launch and campaign execution bridge).
+Skill: Sales and Marketing Handoff Alignment | Canonical slug: sales-marketing-handoff-alignment | Author credit: Kotler, Rackham and Krishnaswamy (2006), Forrester Revenue Waterfall principles (2021), and Japanese revenue-process handoff practice (2019), in the exact credit line at F3 | Skill version: v1.0.5 (2026-12-29) | Scope: Two-mode corporate sales and marketing alignment for Japanese in-house teams, selected at Step 1 Intake: Mode A (B2B Lead-to-Revenue Handoff, Conditional Stage 5H inside Chain C3) and Mode B (B2C / FMCG Brand-to-Sales and Trade Alignment, Chain C2 / Chain C1 launch and campaign execution bridge).
 Scope statement: this skill produces only the Handoff Alignment Pack specified at F3 for the selected mode (shared Step 1 AlignmentStageRecord, mode-specific operational agreements in Steps 2 to 4, shared Step 5 ExecutiveSignOffRecord when leadership sign-off is required, and Field 7 chain handoff contract with readiness verdict). It is strictly model-agnostic and tool-agnostic: it names no AI model, recommends no AI model or vendor, and depends on no CRM, SFA, marketing automation, retail-audit, spreadsheet, or messaging product. Every record can be maintained in whatever system the company already uses, including a shared sheet or existing lead and trade records. It does not re-audit funnel tracking (`funnel-measurement-trust-check`), re-diagnose landing page or response-time mechanics (`landing-page-conversion-diagnosis` Branch C), judge one individual inquiry (`lead-qualification`), relocate the funnel constraint (`constraint-closest-to-sales`), or replace the named executive decider. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F3 MANDATORY OUTPUT RULES
@@ -169,7 +171,7 @@ Before releasing any output, verify every gate:
 - Zero AI model names, zero CRM/SFA/MA/retail-tool vendor names, and zero fabricated counts, deadlines, or lift figures.
 - **Delivered-Sheet Gate** (whenever a 1-page visual summary or Trade Pitch Sheet PNG is produced):
   1. Visual hierarchy fits one clean sheet with readable Japanese text and zero clipping or overlap.
-  2. Palette from the brand (the person's input, existing identity or strategy, with the reason); neutral greyscale if none.
+  2. Exact match to this run’s ground, text and accent.
   3. Zero internal skill IDs, evidence labels, or builder commentary on the delivered sheet.
   4. **Resolved facts only / zero open unknowns on delivered sheet**: every figure, owner, deadline, and guardrail shown on a delivered sheet is resolved and verified; unresolved items stay in the working `HOLD` list until verified.
 - Terminal PNG image gate (when a visual sheet is requested): the PNG exists on disk and passes visual inspection; if rendering fails, stop and report `BLOCKED/INCOMPLETE`.

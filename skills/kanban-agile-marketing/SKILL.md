@@ -1,6 +1,6 @@
 ---
 name: kanban-agile-marketing
-version: "0.1.6"
+version: "0.1.7"
 description: "Design how marketing work flows: a board, limits on work in progress and regular reviews, after the Official Guide to the Kanban Method. Use when a team starts many things and finishes few."
 ---
 
@@ -21,7 +21,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 ## F1 Header block
 
-Canonical slug: kanban-agile-marketing | Framework: Kanban / Agile marketing sprints | Author credit: Kanban University, The Official Guide to the Kanban Method (2022), based on David J. Anderson's Kanban (2010); Agile Marketing Manifesto (2021), in the exact form of the credit line prescribed in the Master's §2S | Skill version: v0.1.6 (first compiled skill for this line; no prior skill exists) | Master: kanban-agile-marketing Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template) | Built under the prevention pack (F rules, section F plain layer cure rules, section G shape gate S1 to S5, F4 amendment).
+Canonical slug: kanban-agile-marketing | Framework: Kanban / Agile marketing sprints | Author credit: Kanban University, The Official Guide to the Kanban Method (2022), based on David J. Anderson's Kanban (2010); Agile Marketing Manifesto (2021), in the exact form of the credit line prescribed in the Master's §2S | Skill version: v0.1.7 (first compiled skill for this line; no prior skill exists) | Master: kanban-agile-marketing Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template) | Built under the prevention pack (F rules, section F plain layer cure rules, section G shape gate S1 to S5, F4 amendment).
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the operating design of one marketing service's flow of work specified at F3. The Master limits the framework to how work flows; it decides no strategy, audience, offer, message, price or spending. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as counting, agreement and review steps. There is no other addition layer in this skill. The word sprint in this skill names only a fixed short review cycle a team may choose as policy; the framework itself is a continuous flow method and prescribes no sprint.
 
@@ -198,7 +198,7 @@ A run of `kanban-agile-marketing` is **NOT complete** until the filled framework
 - **Subject:** Running and improving
 - **Core question:** Why don't we finish what we start?
 - **Template slide count:** 5
-- **Visual layout and drawing structure:** A real board: columns with limits, cards that go over the limit in red, the lines where work is promised and handed over. Then finished jobs as dots on a line of days, with the days we meet on a calendar.
+- **Visual layout and drawing structure:** A real board: columns with limits, highlighted cards where work exceeds the limit, the lines where work is promised and handed over. Then finished jobs as dots on a line of days, with the days we meet on a calendar.
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).

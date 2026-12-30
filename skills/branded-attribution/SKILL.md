@@ -1,6 +1,6 @@
 ---
 name: branded-attribution
-version: "0.1.6"
+version: "0.1.7"
 description: "Measure whether people link a logo, colour, character or sound to the right brand, by fame and uniqueness, after the Distinctive BAT guide. Use when deciding which brand assets are strong enough to use without the name."
 ---
 
@@ -116,7 +116,7 @@ A run of `branded-attribution` is **NOT complete** until the filled framework te
 - **Subject:** Measuring
 - **Core question:** Do people know it's ours without the name?
 - **Template slide count:** 3
-- **Visual layout and drawing structure:** one bar for everyone who was asked, its dark part opened out into a second bar by the name they gave, and a dot on a map of four fields
+- **Visual layout and drawing structure:** one bar for everyone who was asked, the selected part opened out into a second bar by the name they gave, and a dot on a map of four fields
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).

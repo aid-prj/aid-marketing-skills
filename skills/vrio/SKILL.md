@@ -1,6 +1,6 @@
 ---
 name: vrio
-version: "0.1.8"
+version: "0.1.9"
 description: "Test whether a strength gives a lasting advantage with Barney's VRIO: valuable, rare, hard to imitate, and organised to use it. Use when asking which strengths really matter. For the test without the organisation question, use resource-based-view-vrin."
 ---
 
@@ -20,7 +20,7 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Canonical slug: vrio. Framework: VRIO. Author credit: Jay B. Barney, "Looking Inside for Competitive Advantage", Academy of Management Executive 9(4), 1995, pp. 49-61. Skill version: v0.1.8. Master: vrio Master v1.0 (settled 2026-12-20).
+Canonical slug: vrio. Framework: VRIO. Author credit: Jay B. Barney, "Looking Inside for Competitive Advantage", Academy of Management Executive 9(4), 1995, pp. 49-61. Skill version: v0.1.9. Master: vrio Master v1.0 (settled 2026-12-20).
 
 ## F2 Source pin and evidence discipline
 Pinned source: Barney 1995 as above, held through the prior the library source record for this entry (read in full, 14 PDF pages, article page locators in the Master). Evidence labels: [A] author statements in the pinned article, [C] author cases, [I] interpretation, [P] practitioner or secondary material, [Local] local design choices. Absent evidence is written "not supplied", never filled in. Barney 1991 wording and textbook tables are HOLD and never used. The mandated plain-explanation layer is a chartered addition: it sits in its own bounded container, it is explanatory and is not the Master's framework content, nothing in it is presented as the Master's content, it never distorts the framework output, and its next steps stay inside the framework scope.
@@ -233,16 +233,16 @@ Grok API leg plus an internal leg recorded independently; research AI assistant 
 This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
 
 - **Palette (from the brand, 2026-12-30):**
-  - Ground / background: the brand's, else white
-  - Foreground / primary text, borders, and data marks: the brand's ink
+  - Ground / background: `bg`
+  - Foreground / primary text, borders, and data marks: `ink`
   - Accent: the brand's (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
-  - Structural greys (`release-gate check`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), an accent tint (the one accent tint, as a fill carrying the accent's meaning, never text)
+  - Structural roles (`release-gate check`, framework sheets only): `rule` (rules and frames, never text), `soft_fill`, `secondary_label` (small labels), `accent_tint` (fill with the accent’s meaning, never text)
 - **Sheet Legibility Gate (`release-gate check`; replaces the 390px mobile viewport test for framework sheets):**
   - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
 - **Typography and Design Standards:**
-  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable `font` rendering.
 
 ## Version note (2026-12-28)
 - v0.1.5 (2026-12-28): specialist reviewer batch 1 class fix applied: Item 3 (verbatim D1-D21); Item 3 (verbatim Sec 14); Item 4 (design tokens + release-gate check + aid_design_standards v1.2).

@@ -1,13 +1,15 @@
 ---
 name: manga-page-inspection-ja
-version: "1.0.0"
+version: "1.0.1"
 description: "Mandatory page-by-page visual inspection and QA gate for Japanese business and marketing explainer manga. Adapts manga-production inspection discipline into a model-agnostic, tool-agnostic checklist covering right-to-left panel reading flow, speech-bubble readability and tail accuracy, character/clothing/background consistency, page-layout variety, and educational marketing payoff per page. Strictly model-agnostic and tool-agnostic. Use before delivering a Japanese explainer manga."
 ---
 
 # Business Manga Page Inspection (Japanese QA Gate)
 
+For visuals, follow the [theme rules](../../templates/theme.md). Show how colors, type and style fit the brand strategy, identity or user input. Use neutral grayscale only as fallback. Never copy slide colors into logos.
+
 ## F1 Header block
-Skill slug: manga-page-inspection-ja | Skill: Business Manga Page Inspection (Japanese QA Gate) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: mandatory visual inspection of rendered Japanese business and marketing manga pages (every single page opened and visually verified) before publishing on Note, an owned hub, X, or PDF handouts.
+Skill slug: manga-page-inspection-ja | Skill: Business Manga Page Inspection (Japanese QA Gate) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: mandatory visual inspection of rendered Japanese business and marketing manga pages (every single page opened and visually verified) before publishing on Note, an owned hub, X, or PDF handouts.
 Scope statement: this skill produces only the seven-field Japanese Business Manga Page Inspection Report at F3 (manuscript intake and page-count parity, right-to-left panel flow and layout variety audit, speech-bubble readability and lettering audit, character/wardrobe/background continuity audit, educational payoff and marketing accuracy audit, page-by-page defect ledger with retake instructions, and 30-point gate score and publish disposition). It is strictly model-agnostic and tool-agnostic: it applies equally to hand-drawn, vector-assembled, or AI-assisted manga pages produced in any illustration workflow without naming or requiring any specific rendering engine or AI model. It does not write the original manga script or storyboard (handled by `business-manga-explainer-ja` and `storyboard-and-shot-list`). The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -47,7 +49,7 @@ Check consistency across all panels and pages:
 1. **Character model lock:** hair style, facial proportions, glasses/accessories, and age impression stay consistent from Panel 1 to the final panel.
 2. **Wardrobe and season consistency:** business attire, collar/jacket details, and office season cues do not randomly morph between panels (unless an explicit time skip is captioned).
 3. **Background density rhythm:** verify each page mixes background detail levels (full scene establishment, light contextual props such as window frame or whiteboard, and clean emotional/focus panels). Flag pages where every single panel is overloaded with dense background clutter OR where every panel is a blank flat gradient lacking any workplace anchor.
-4. **Style lock across pages:** line weight, tone/shading method, and ink discipline (clean ink on light paper, restrained accent if used) stay uniform across all pages.
+4. **Style lock across pages:** line weight, tone/shading method, and ink discipline (justified `ink` on `bg`, `accent` if used) stay uniform across all pages.
 
 Field 5. Educational payoff and marketing accuracy audit:
 Business manga exists to help a corporate marketer understand and apply a real concept, not merely decorate an article:

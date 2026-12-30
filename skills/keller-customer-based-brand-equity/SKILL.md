@@ -1,6 +1,6 @@
 ---
 name: keller-customer-based-brand-equity
-version: "0.1.6"
+version: "0.1.7"
 description: "Diagnose a brand block by block with Kevin Lane Keller's customer-based brand equity pyramid (salience, performance, imagery, judgments, feelings, resonance) and name the lowest block not yet built. Use when asking how strong a brand is in customers' minds and what to build next."
 ---
 
@@ -21,7 +21,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 ## F1 Header block
 
-Canonical slug: keller-customer-based-brand-equity | Framework: Customer-Based Brand Equity (CBBE) | Author credit: Kevin Lane Keller, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.6 (first compiled skill for this line; no prior skill exists) | Master: keller-customer-based-brand-equity Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
+Canonical slug: keller-customer-based-brand-equity | Framework: Customer-Based Brand Equity (CBBE) | Author credit: Kevin Lane Keller, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.7 (first compiled skill for this line; no prior skill exists) | Master: keller-customer-based-brand-equity Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the CBBE diagnosis specified at F3. The Master limits the framework to diagnosing what customers know, think, feel and do about one brand, block by block, and naming the lowest unbuilt block. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it sits in its own container, the Master states it is explanatory and not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as evidence gathering for the named block. There is no other addition layer in this skill.
 
@@ -168,7 +168,7 @@ A run of `keller-customer-based-brand-equity` is **NOT complete** until the fill
 - **Subject:** Brand
 - **Core question:** How far has our brand grown in customers' minds?
 - **Template slide count:** 5
-- **Visual layout and drawing structure:** a pyramid of four levels and six blocks, the bottom one framed, with a box for the lowest weak level
+- **Visual layout and drawing structure:** a pyramid of four levels and six blocks, the relevant one framed, with a box for the lowest weak level
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).

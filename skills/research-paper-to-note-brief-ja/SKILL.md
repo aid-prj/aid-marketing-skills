@@ -1,10 +1,12 @@
 ---
 name: research-paper-to-note-brief-ja
-version: "1.0.1"
+version: "1.0.2"
 description: "Turn primary academic or industry research papers into verified, zero-pipe-table Japanese Note editorial briefs for the Long-Form Writer Seat. Enforces full-text primary-source figure verification (mandatory HOLD: Research Required when only secondary summaries, press releases, or overview pages were read), explicit sample/task/date limitation disclosure, Fact vs. Reconstruction separation, and strictly model-agnostic / tool-agnostic craft."
 ---
 
 # Research Paper to Note Brief (Japanese Corporate Marketers)
+
+For visuals, follow the [theme rules](../../templates/theme.md). Show how colors, type and style fit the brand strategy, identity or user input. Use neutral grayscale only as fallback. Never copy slide colors into logos.
 
 ## Run from whatever you are given (overrides every stop below)
 
@@ -20,7 +22,7 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Skill slug: research-paper-to-note-brief-ja | Skill: Research Paper to Note Brief (Japanese Corporate Marketers) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: primary academic and industry research-paper verification, limitation extraction, claim-ceiling locking, and zero-pipe-table Japanese Note editorial brief construction for handoff to the Long-Form Writer Seat and `japanese-note-channel` Mode 1 / `note-long-form-article-ja`.
+Skill slug: research-paper-to-note-brief-ja | Skill: Research Paper to Note Brief (Japanese Corporate Marketers) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28) | Scope: primary academic and industry research-paper verification, limitation extraction, claim-ceiling locking, and zero-pipe-table Japanese Note editorial brief construction for handoff to the Long-Form Writer Seat and `japanese-note-channel` Mode 1 / `note-long-form-article-ja`.
 Scope statement: this skill produces only the seven-field Research-to-Note Editorial Brief at F3. It is strictly model-agnostic and tool-agnostic: it verifies primary-source figures and methodological boundaries before any prose is drafted, refuses to brief from secondary blog summaries or unverified press-release snippets, and outputs zero Markdown pipe tables so every structured block transfers cleanly into Note. It does not write the final long-form Note prose (owned by `note-long-form-article-ja` / Long-Form Writer Seat). The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -62,7 +64,7 @@ Field 4. Note Brief Structure (Zero Pipe Tables, Writer-Seat Ready):
 - **Headings-only outline (H2/H3 bullets, zero pipe tables):** 4 to 6 conclusion-bearing Japanese headings that tell the complete story from primary finding to bounded Monday application.
 
 Field 5. Visual Diagram and Copyable Plain-Text Appendix Plan:
-- Specify 1 core visual figure (`1280 x 670` header + 1 dual-coded diagram in palette chosen for this brand) showing the paper's verified mechanism or comparison without distorting axes or denominators.
+- Specify 1 core visual figure (`1280 x 670` header + 1 dual-coded diagram in run-specific theme) showing the paper's verified mechanism or comparison without distorting axes or denominators.
 - Specify the **plain-text copyable appendix** placed directly under the visual so corporate marketers can paste the diagnostic checklist into any AI tool or internal memo (strictly model-agnostic and tool-agnostic).
 
 Field 6. Writer-Seat Guardrails and Forbidden Drift List:

@@ -1,6 +1,6 @@
 ---
 name: visual-identity-option-generation
-version: "1.0.1"
+version: "1.0.2"
 description: "Layer 1 brand-agnostic skill for generating and screening visual-identity and logo-lockup option sets via the project image routing config. Enforces objective cascade, generator-led reference research, full-brief and real-asset handoff, complete lockups only, pre-scoring stylistic-range checks, live-size reader tests, and non-maker picks. For resizing an approved master, see brand-visual-lock-and-series-consistency. Returns HOLD: Research Required when inputs are missing."
 ---
 
@@ -20,14 +20,14 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Skill slug: visual-identity-option-generation | Skill: Visual Identity Option Generation | Skill version: v1.0.1 (2026-12-29) | Layer: Layer 1 brand-agnostic domain capability (brand-agnostic, model-agnostic, tool-agnostic) | Scope: generating, screening, and testing a stylistically diverse option set for a brand visual identity, logo lockup, wordmark pairing, or profile header identity before locking one approved master.
+Skill slug: visual-identity-option-generation | Skill: Visual Identity Option Generation | Skill version: v1.0.2 (2026-12-29) | Layer: Layer 1 brand-agnostic domain capability (brand-agnostic, model-agnostic, tool-agnostic) | Scope: generating, screening, and testing a stylistically diverse option set for a brand visual identity, logo lockup, wordmark pairing, or profile header identity before locking one approved master.
 
 Core objective: a visual-identity or logo-lockup option set that reaches the owner looks professionally stylish, covers a genuinely different range of styles, and is complete (every asset in place), so the owner never has to steer the generation himself.
 
 ## Inputs / Outputs / Failure behaviour
 
 **Inputs**
-- Brand Context Pack: locked brand objective, full brand/wordmark text, primary logo asset file(s), exact tagline (or explicit confirmation of no tagline), locked palette tokens, and target display surfaces with live dimensions.
+- Brand Context Pack: locked brand objective, full brand/wordmark text, primary logo asset file(s), exact tagline (or explicit confirmation of no tagline), logo-specific color tokens for this run, and target display surfaces with live dimensions.
 - Project image routing config: maps each image class (such as non-photographic visual identity, photographic imagery, and code-rendered framework sheets) to the routed generation tool and states whether the routed tool supports web-search reference research.
 - Target reader definition and locked live-size preview dimensions (desktop and mobile).
 
@@ -47,13 +47,15 @@ Core objective: a visual-identity or logo-lockup option set that reaches the own
 - If the option pool fails the pre-scoring stylistic-range check (for example, one typeface hand at different weights), do not score or show it; widen the directions and regenerate.
 - Never show an incomplete lockup or a maker-only pick to the owner.
 
+For each option, derive the logo independently from the brief, brand strategy or existing identity. Preserve supplied artwork. Show the reason for each decision next to its preview. Keep slide or sheet tokens out of logo prompts, including reference colors. A neutral grayscale study is the only fallback for missing color evidence.
+
 ## Required Evidence Inputs
 
 | Input | Required | Notes |
 |---|---|---|
 | Brand objective (locked upstream) | Yes | Objective ID and version/SHA from Strategy or Brand Holotype Model |
 | Full wordmark, primary logo asset, and exact tagline | Yes | Real files and exact copy; never placeholders or partial fragments |
-| Locked palette and surface dimensions | Yes | Color tokens and target desktop/mobile sizes (including crop/avatar zones) |
+| Logo theme and surface dimensions | Yes | Derive tokens independently of slide styling and supply target desktop/mobile sizes (including crop/avatar zones) |
 | Project image routing config | Yes | Names the routed tool per image class and whether it runs web search |
 | Target reader profile for live-size test | Yes | Cold readers matching the target audience |
 
@@ -101,11 +103,11 @@ Every step below states the objective it serves. Mechanical constraints are labe
 ### Step 6. Run the pre-scoring stylistic-range check
 - **Objective:** give the reviewer and owner genuine strategic choice across distinct, professionally stylish directions instead of minor variations of one look.
 - Require at least `N >= 3` clearly distinct directions (or the higher `N` specified in the brief). Declare how each direction differs across concrete visual axes:
-  1. **Type classification** (for example: geometric sans, humanist sans, neo-grotesque, editorial serif, monoline script, brush script, calligraphic, display).
-  2. **Construction** (for example: upright vs. tilted pairing, shared baseline vs. stacked, ligature/join vs. separated, modular vs. organic).
-  3. **Weight and stroke contrast** (for example: bold emblem paired with hairline script, high-contrast modulation, uniform monoline).
-  4. **Composition and negative space** (for example: horizontal lockup, asymmetric tension, wide tracking, tight editorial lock).
-  5. **Color and accent logic** (within locked brand palette tokens: monochrome ink, single semantic accent, inverted contrast).
+  1. **Type classification** grounded in the brand’s intended impression and reading context.
+  2. **Construction** of the mark and its relationship to the name.
+  3. **Weight and stroke contrast** appropriate for the intended size and audience.
+  4. **Composition and negative space** in the actual placement.
+  5. **Color and accent logic** from logo-specific evidence. Explain each color, font and style beside the work using brand goals and strategy, client identity or user input. Neutral grayscale is the only fallback. Never take logo colors from slides.
 - Run the **Range Check BEFORE scoring** any candidate. Reject near-duplicates (such as one typeface hand repeated at different weights or angles) and regenerate missing distinct directions before scoring starts.
 - *Labelled backstop:* an option pool with fewer than 3 genuinely distinct directions across at least 2 declared axes, or any unrejected near-duplicate pair, fails the range check and cannot be scored or shown.
 

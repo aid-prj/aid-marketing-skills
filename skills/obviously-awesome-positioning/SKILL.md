@@ -1,7 +1,7 @@
 ---
 name: obviously-awesome-positioning
 legacy_id: obviously-awesome-positioning
-version: "0.2.7"
+version: "0.2.8"
 description: "Work out positioning from the real alternatives, unique attributes, value, best-fit customers and market category, in April Dunford's order. Use for products that people like once they understand them but find hard to place."
 ---
 

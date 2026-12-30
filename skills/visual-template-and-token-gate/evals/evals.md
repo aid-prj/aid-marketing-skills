@@ -1,7 +1,7 @@
 # Evals: visual-template-and-token-gate
 
 ## E1: Hard-coded colors, fonts, or text logo rejected by token linter
-- **Input:** HTML file using raw `#FFFFFF`, `#111111`, inline `font-family`, and `<div class="logo">BRAND</div>`.
+- **Input:** HTML file using two raw hex literals outside the token block, inline `font-family`, and `<div class="logo">BRAND</div>`.
 - **Expected:** `scripts/token_lint.py` exits `1` and reports `NO_TOKEN_IMPORT`, `HARDCODED_COLOR`, `HARDCODED_FONT_FAMILY`, and `TEXT_LOGO_FORBIDDEN`.
 
 ## E2: Unregistered template ID refused by renderer

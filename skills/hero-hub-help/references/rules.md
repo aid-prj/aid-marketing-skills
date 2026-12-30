@@ -5,7 +5,7 @@
 - Canonical slug: hero-hub-help
 - Framework: Hero-Hub-Help (Production)
 - Author credit (exact form the Master prescribes): Google/YouTube「YouTube Creator Playbook for Brands」（Think with Google）のコンテンツ計画モデル Hero-Hub-Help。発行年と Help／Hygiene の呼称の変遷は未確定のため、ここでは断定しない。
-- Skill version: v0.3.7 (2026-12-28 specialist reviewer batch 1 fix: palette lock, plan.html no-marks override, self-contained verification & design spec)
+- Skill version: v0.3.8 (2026-12-28 specialist reviewer batch 1 fix: palette check, plan.html no-marks override, self-contained verification & design spec)
 - Master: hero-hub-help Master v1.1 (settled 2026-12-20)
 
 ## 出力仕様（hero-hub-help Hero-Hub-Help コンテンツ計画の型）
@@ -140,7 +140,7 @@ Per the standing Condition 4 no-marks rule (2026-12-27) and the specialist revie
    `出典：Google/YouTube「YouTube Creator Playbook for Brands」（Think with Google）のコンテンツ計画モデル Hero-Hub-Help`
    Do not print the unsettled-provenance disclaimer (`発行年と Help／Hygiene の呼称の変遷は未確定のため、ここでは断定しない。`) inside delivered `plan.html` or PNG sheets.
 3. **Working record separation (confirmation text only):** Every `Not assessed（未評価）` state, `担当未定` assignment gap, blank next-run template (`10. 空欄の型`), HOLD code (`HOLD-NAME`, `HOLD-COVER`, `HOLD-CAUSE`, `HOLD-RATIO`, `HOLD-CURRENT`, `HOLD-EVIDENCE`), and the unsettled publication-year and Help/Hygiene chronology note lives exclusively in the run's **working record (confirmation text)**, never in delivered `plan.html` or PNG sheets.
-4. **Palette from the brand (Run 3 point 5, owner ruling 2026-12-30):** Delivered `plan.html` and PNG sheets use the brand's text colour for all foreground text and timeline dots, its accent for the single semantic accent, and its ground (neutral greyscale if none is known) (plus `release-gate check` structural greys where needed). Older working near-black and bright-red tokens are superseded and forbidden.
+4. **Run theme (Run 3 point 5):** Delivered `plan.html` and PNG sheets use `ink` for foreground text and timeline dots, `accent` for the single semantic accent, `bg` for ground and `release-gate check` structural roles where needed. Verify the run’s justified tokens.
 
 ## Working Verification Material (Self-Contained; Never Printed in Reader Output)
 
@@ -156,13 +156,13 @@ Author's intended job (F0): a planner classifies a described content need under 
 This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
 
 - **Palette (from the brand, 2026-12-30):**
-  - Ground / background: the brand's, else white
-  - Foreground / primary text, borders, and data marks: the brand's ink
+  - Ground / background: `bg`
+  - Foreground / primary text, borders, and data marks: `ink`
   - Accent: the brand's (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
-  - Structural greys (`release-gate check`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), an accent tint (the one accent tint, as a fill carrying the accent's meaning, never text)
+  - Structural roles (`release-gate check`, framework sheets only): `rule` (rules and frames, never text), `soft_fill`, `secondary_label` (small labels), `accent_tint` (fill with the accent’s meaning, never text)
 - **Sheet Legibility Gate (`release-gate check`; replaces the 390px mobile viewport test for framework sheets):**
   - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
 - **Typography and Design Standards:**
-  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable `font` rendering.

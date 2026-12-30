@@ -1,6 +1,6 @@
 ---
 name: morphological-analysis
-version: "0.1.5"
+version: "0.1.6"
 description: "Lay out every combination of a problem's parts with Zwicky and Ritchey's morphological analysis, remove the ones that contradict each other, and show what is left. Use for product, package or offer options with several dimensions."
 ---
 
@@ -20,7 +20,7 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Canonical slug: morphological-analysis | Framework: Morphological Analysis | Author credit: Zwicky and Ritchey, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.5 | Master: morphological-analysis Master v1.0 (settled 2026-12-20), template of record Framework Study Master v1.4 (the Framework Study Master template)
+Canonical slug: morphological-analysis | Framework: Morphological Analysis | Author credit: Zwicky and Ritchey, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.6 | Master: morphological-analysis Master v1.0 (settled 2026-12-20), template of record Framework Study Master v1.4 (the Framework Study Master template)
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the morphological field, cross-consistency pruning and unranked surviving types specified at F3. The Master limits the framework to that scope. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as checks and observations. There is no other addition layer in this skill.
 
@@ -110,7 +110,7 @@ A run of `morphological-analysis` is **NOT complete** until the filled framework
 - **Subject:** Ideas
 - **Core question:** What shapes could it take, if we mix every option?
 - **Template slide count:** 5
-- **Visual layout and drawing structure:** the box of all combinations, one column for each question, with three combinations as lines that stop at one answer in each column; second drawing: every answer against every other as a stair of squares, a dot where the two can go together, a red number where they can't
+- **Visual layout and drawing structure:** the box of all combinations, one column for each question, with three combinations as lines that stop at one answer in each column; second drawing: every answer against every other as a stair of squares, a dot where the two can go together, a highlighted number where they can't
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).

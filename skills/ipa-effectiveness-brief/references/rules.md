@@ -6,7 +6,7 @@
 - Canonical slug: ipa-effectiveness-brief
 - Framework name: IPA Effectiveness Brief. The line's queue label is "IPA Effectiveness Brief / Binet & Field Fame-Brand-Activation model"; that label is not a model the authors name. There is no author-named Fame→Brand→Activation sequence in the source, and this skill never presents one (see F5).
 - Author credit: Les Binet and Peter Field, The Long and the Short of It: Balancing Short and Long-Term Marketing Strategies (IPA, 2013)
-- Skill version: 0.1.9 (fault fix of 2026-12-28; 0.1.6 was the template-wide pass of 2026-12-27; F12 rebuild, 2026-12-20; v0.1 was the first compiled skill for this line)
+- Skill version: 0.1.10 (fault fix of 2026-12-28; 0.1.6 was the template-wide pass of 2026-12-27; F12 rebuild, 2026-12-20; v0.1 was the first compiled skill for this line)
 - Master: ipa-effectiveness-brief Master v1.1 (settled 2026-12-20), Doc ID 11rcCTAewM5E5Nu9Q7FuZK6c2cnUgG6eKsIeLRwfRBeU
 - Job of this skill: given one brand, company or campaign and its evidence, produce the effectiveness brief of F3: separate brand-building and activation hypotheses, a prospect scope, an evidence record, balance options without a fixed allocation, and a balanced scorecard, followed by the reader layers of F8.
 
@@ -143,7 +143,7 @@ A run of `ipa-effectiveness-brief` is **NOT complete** until the filled framewor
 - **Subject:** What to say
 - **Core question:** How do we get sales this month and next year too?
 - **Template slide count:** 3
-- **Visual layout and drawing structure:** Sales over time: short grey peaks that fall back at once stand on a line that rises slowly. Two rows below say who each job is for and how it is measured. Goal, link, split and decision at the right.
+- **Visual layout and drawing structure:** Sales over time: short secondary peaks that fall back at once stand on the actual baseline trend. Two rows below say who each job is for and how it is measured. Goal, link, split and decision at the right.
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).

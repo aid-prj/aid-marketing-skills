@@ -1,7 +1,7 @@
 ---
 name: rapid-daci-decision-roles
 legacy_id: rapid-daci-decision-roles
-version: "0.1.7"
+version: "0.1.8"
 description: "Assign who recommends, agrees, gives input, decides and carries out one decision, with RAPID (Rogers and Blenko) or DACI. Use when a decision is stuck or nobody knows who decides."
 ---
 
@@ -21,7 +21,7 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Skill slug: rapid-daci-decision-roles | Framework: RAPID / DACI decision roles | Author credit: RAPID by Paul Rogers and Marcia Blenko (Bain & Company); DACI as published in the Atlassian Team Playbook, inventor not named, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.7 | Master: rapid-daci-decision-roles Master v1.0 (settled 2026-12-20, local lane file master.md) | Master template of record: Framework Study Master v1.4.
+Skill slug: rapid-daci-decision-roles | Framework: RAPID / DACI decision roles | Author credit: RAPID by Paul Rogers and Marcia Blenko (Bain & Company); DACI as published in the Atlassian Team Playbook, inventor not named, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.8 | Master: rapid-daci-decision-roles Master v1.0 (settled 2026-12-20, local lane file master.md) | Master template of record: Framework Study Master v1.4.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a role assignment for one decision under one of the two frameworks, specified at F3. The Master limits the frameworks to that scope. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the role checks and role filling steps the frameworks themselves call for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
@@ -84,7 +84,7 @@ Exclusions are surfaced early: what the framework says not to do for this case a
 
 ## F9 Internal self check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
-- Terminal output check (Dual-Mode): the filled RAPID/DACI role assignment is delivered as copy-pasteable Japanese Markdown (default completion gate). When a PNG framework image is also requested and rendering is available, verify readability, zero clipping/overlap, clear contrast, brand colours or neutral greys.
+- Terminal output check (Dual-Mode): the filled RAPID/DACI role assignment is delivered as copy-pasteable Japanese Markdown (default completion gate). When a PNG framework image is also requested and rendering is available, verify readability, zero clipping/overlap, this run’s `bg`, `ink` and `accent`.
 
 ## F10 Test hooks
 The Master section 14 fidelity test pack runs against this skill unchanged. The pack itself is never copied into this skill.

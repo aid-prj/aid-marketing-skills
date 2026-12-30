@@ -1,13 +1,51 @@
 <!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Perception Flow Model</title>
-<style>:root{--ink:#222;--accent:#555}body{margin:0;background:#fff}main{max-width:1100px;margin:0 auto;padding:16px;background:#fff;color:var(--ink);font:12px/1.55 "Noto Sans JP","Hiragino Sans",sans-serif}h1{font-size:19px;margin:0}small,.n{color:#666;font-size:10.5px}.f{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:4px 16px;border-top:2px solid var(--ink);border-bottom:1px solid var(--ink);padding:8px 0;margin:10px 0}.w{overflow-x:auto}table{border-collapse:separate;border-spacing:4px;width:100%;min-width:760px}th{text-align:left;font-weight:500;border-bottom:1px solid var(--ink)}th.r{color:var(--accent);border-bottom:2px solid var(--accent)}td{vertical-align:top;padding:4px 6px}.s{background:#f2f2f2;font-size:13px;white-space:nowrap}.b{border:1px solid #bdbdbd}.p{border:1px solid var(--ink)}.x{border:1.5px solid var(--accent)}.k{border-top:1px solid #bdbdbd}.a{text-align:right;color:#666}</style>
-<main id="m"></main>
-<!-- Chat copy of perception-flow-sheet.html: same columns, 8 states, 7 stimuli standing between them, credit. Replace null below with the sheet data and change nothing else.
-Keys: date, frame{brand,campaign,strategy,area,purpose,objective,target,learning}, states[8 x {behavior,perception}] (現状, 課題認知, 興味, 購入, 第一印象, 使用体験, 愛着, 発信), stimuli[7 x {stimulus,kpi,base,window,media}]. Optional: colors{ink,accent} as #RRGGBB and font, chosen from what the person gives, the brand's identity or its strategy; without them the sheet is neutral grey. Finished values only, no placeholder or disclaimer marks. -->
+<style>/*__DESIGN_TOKENS_ROOT__*/
+@media print{.design-reason{display:none}}
+body{margin:0;background:var(--color-bg)}main{max-width:1100px;margin:0 auto;padding:16px;background:var(--color-bg);color:var(--color-ink);font:12px/1.55 var(--font-primary)}h1{font-size:19px;margin:0}small,.n{color:var(--color-secondary-label);font-size:10.5px}.f{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:4px 16px;border-top:2px solid var(--color-ink);border-bottom:1px solid var(--color-ink);padding:8px 0;margin:10px 0}.w{overflow-x:auto}table{border-collapse:separate;border-spacing:4px;width:100%;min-width:760px}th{text-align:left;font-weight:500;border-bottom:1px solid var(--color-ink)}th.r{color:var(--color-accent);border-bottom:2px solid var(--color-accent)}td{vertical-align:top;padding:4px 6px}.s{background:var(--color-soft-fill);font-size:13px;white-space:nowrap}.b{border:1px solid var(--color-rule)}.p{border:1px solid var(--color-ink)}.x{border:1.5px solid var(--color-accent)}.k{border-top:1px solid var(--color-rule)}.a{text-align:right;color:var(--color-secondary-label)}</style>
+<main id="m"></main><div class="design-reason" id="design-reason"></div>
+<!-- Chat copy of perception-flow-sheet.html: same columns, 8 states, 7 stimuli standing between them, per-run theme, credit. Replace null below with the sheet data and change nothing else.
+Keys: optional theme (see resolveTheme), date, frame{brand,campaign,strategy,area,purpose,objective,target,learning}, states[8 x {behavior,perception}] (現状, 課題認知, 興味, 購入, 第一印象, 使用体験, 愛着, 発信), stimuli[7 x {stimulus,kpi,base,window,media}]. Finished values only, no placeholder or disclaimer marks. -->
 <script id="data" type="application/json">null</script>
 <script>
+// Supply a fresh theme per sheet. Explain each choice from this brand's objective
+// and strategy, existing identity or user input in reason. Never use slides as logo inputs.
+// Colors: bg, ink, accent, rule, soft_fill, secondary_label, accent_tint (six-digit hex).
+// font is a CSS family list. Only the surrounding page shows the rationale.
+function resolveTheme(theme, host, en=false) {
+  const css=getComputedStyle(document.documentElement);
+  const token=k=>css.getPropertyValue(k).trim();
+  let reason=theme?.reason;
+  if(theme==null){
+    const raw=token("--design-reason");
+    if(raw.startsWith('"')&&raw.endsWith('"'))
+      reason=raw.slice(1,-1).replace(/\\([0-9a-f]{1,6})\s?/gi,(_,code)=>String.fromCodePoint(parseInt(code,16)));
+  }
+  reason=typeof reason==="string"&&!reason.trim().startsWith("<")?reason.trim():"";
+  const source=(key,prop)=>reason?(theme==null?token(prop):theme[key]):null;
+  const set=(prop,value)=>{host.style.setProperty(prop,value);return value};
+  const color=(key,gray)=>{
+    const prop="--color-"+key.replaceAll("_","-"), value=source(key,prop);
+    if(typeof value==="string"&&/^#([\da-f]{3}|[\da-f]{6}|[\da-f]{8})$/i.test(value))
+      return set(prop,value.length===4?value.replace(/[\da-f]/gi,d=>d+d):value);
+    return set(prop,"#"+gray.toString(16).padStart(2,"0").repeat(3));
+  };
+  const bg=color("bg",255);
+  const dark=bg.slice(1,7).match(/../g).reduce((v,c,i)=>
+    v+[.2126,.7152,.0722][i]*Math.pow(parseInt(c,16)/255,2.2),0)<.18;
+  const font=source("font","--font-primary");
+  const valid=typeof font==="string"&&font.trim()&&CSS.supports("font-family",font)&&!/[();{}]/.test(font);
+  return {bg,ink:color("ink",dark?255:0),accent:color("accent",dark?240:34),
+    rule:color("rule",dark?148:128),soft_fill:color("soft_fill",dark?30:245),
+    secondary_label:color("secondary_label",dark?216:80),accent_tint:color("accent_tint",dark?46:230),
+    font:set("--font-primary",valid?font:"system-ui"),
+    reason:reason||(en?"No supported design choices supplied. Using grayscale and system type.":
+      "配色と書体の根拠がないため、グレースケールと端末の標準書体を使いました。")};
+}
 const d=JSON.parse(document.getElementById("data").textContent)||{},m=document.getElementById("m");
-for(const[k,v]of Object.entries(d.colors||{}))if((k=="ink"||k=="accent")&&v)document.documentElement.style.setProperty("--"+k,v);
-if(d.font)document.querySelector("main").style.fontFamily='"'+String(d.font).replace(/"/g,"")+'",sans-serif';
+const theme=resolveTheme(d.theme,document.body,d.lang==="en");
+const reason=document.getElementById("design-reason");
+reason.textContent=theme.reason;
+reason.style.cssText="font-family:var(--font-primary);color:var(--color-ink);padding:0 16px";
 const el=(p,t,x,c)=>{const e=p.appendChild(document.createElement(t));if(x!=null)e.textContent=x;if(c)e.className=c;return e};
 el(m,"h1","パーセプションフロー・モデル");el(m,"small","Perception Flow® Model　"+(d.date||""));
 const f=el(m,"div",null,"f"),r=d.frame||{};

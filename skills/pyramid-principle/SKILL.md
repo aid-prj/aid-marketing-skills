@@ -1,7 +1,7 @@
 ---
 name: pyramid-principle
 legacy_id: FW-DM-005
-version: "0.1.6"
+version: "0.1.7"
 description: "Restructure a document so the answer comes first and grouped reasons follow, with Barbara Minto's pyramid principle. Use for plans, reports and proposals that are hard to follow. For the opening only, use FW-DM-013."
 ---
 

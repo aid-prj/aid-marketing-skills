@@ -1,6 +1,6 @@
 ---
 name: systematic-inventive-thinking
-version: "0.1.6"
+version: "0.1.7"
 description: "Create new versions of an existing product or service with Boyd and Goldenberg's five techniques: subtraction, division, multiplication, task unification and attribute dependency. Use when you want new ideas from what you already have."
 ---
 
@@ -21,7 +21,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 - Framework: Systematic Inventive Thinking (SIT), systematic-inventive-thinking
 - Authors: Drew Boyd and Jacob Goldenberg, in the exact form the Master prescribes: Drew Boyd and Jacob Goldenberg『Inside the Box』(2013年)
-- Skill version: v0.1.6
+- Skill version: v0.1.7
 - Master: systematic-inventive-thinking Master v1.0 (settled 2026-12-20), local text at a working file. Master Doc ID: not held in the local record.
 - Source pin: held primary, the Introduction of Inside the Box (Profile Books, 2013, ISBN 978 1 84668 624 5), printed pages 1 to 7 as retrieved from the publisher preview PDF, for the five technique definitions, the lineage, and the documented cases [A]; cross-checked secondary for the working sequence, the filter order, and per technique handling, from the authors' HBR 2003 abstract (PubMed PMID 12632810) [SECONDARY], Drew Boyd's own step articles on drewboyd.com [P], and page referenced reading notes on the book [SECONDARY]. Evidence labels used in this skill: [A] held primary, [C] author's documented case, [I] interpretation, [P] named practitioner material, [Local] local design choice. Absent evidence is written "not supplied", never filled in.
 
@@ -112,7 +112,7 @@ A run of `systematic-inventive-thinking` is **NOT complete** until the filled fr
 - **Subject:** Ideas
 - **Core question:** Can we make something new from what we already have?
 - **Template slide count:** 5
-- **Visual layout and drawing structure:** the product and what is around it inside one fence, one part picked out in red, a line to the one tool of five that is used, and what comes out; second drawing: two gates in a fixed order, first is it good for anyone, then can we make it
+- **Visual layout and drawing structure:** the product and what is around it inside one fence, one part picked out with emphasis, a line to the one tool of five that is used, and what comes out; second drawing: two gates in a fixed order, first is it good for anyone, then can we make it
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).

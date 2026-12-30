@@ -2,7 +2,7 @@
 > **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
 
 ## F1 Header block
-Canonical slug: nine-segments-and-n1-analysis | Framework: 9segs (9 segment map) and N1 analysis, the customer-origin methods of M-Force株式会社, devised by 西口一希 | Author credit: 西口一希, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.8 | Master: nine-segments-and-n1-analysis Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: nine-segments-and-n1-analysis | Framework: 9segs (9 segment map) and N1 analysis, the customer-origin methods of M-Force株式会社, devised by 西口一希 | Author credit: 西口一希, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.9 | Master: nine-segments-and-n1-analysis Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY, cross-checked. No primary text of the author's books is held. The framework owner M-Force's own published 9segs page and the publisher's published descriptions of the N1 book were read first hand, cross-checked against Nikkei XTrend reporting and two published summaries of the 2019 book (full record in source-gate-v2.md). Every rule in this skill is a cross-checked secondary summary; nothing is presented as the author's verbatim words, and no quotation from either book is used. Printed page numbers are a HOLD and none is claimed.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a customer strategy for one brand: an honestly built 9 segment distribution, a focus segment and movement goal read from it, a segment level WHO, N1 records of real named individuals, a WHAT stated as benefit and uniqueness with product and communication idea hypotheses traced to those records, a quantitative check, and a movement measure. It does not design media, copy, price, or product specifications; it never concludes anything about a whole market from one person; it never fills a segment or a person in by imagination. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the measurements, interviews, and checks the framework itself calls for. There is no other addition layer in this skill.
 
@@ -143,13 +143,13 @@ P5. The second measurement uses a different intention question, and the differen
 This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
 
 - **Palette (from the brand, 2026-12-30):**
-  - Ground / background: the brand's, else white
-  - Foreground / primary text, borders, and data marks: the brand's ink
+  - Ground / background: `bg`
+  - Foreground / primary text, borders, and data marks: `ink`
   - Accent: the brand's (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
-  - Structural greys (`release-gate check`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), an accent tint (the one accent tint, as a fill carrying the accent's meaning, never text)
+  - Structural roles (`release-gate check`, framework sheets only): `rule` (rules and frames, never text), `soft_fill`, `secondary_label` (small labels), `accent_tint` (fill with the accent’s meaning, never text)
 - **Sheet Legibility Gate (`release-gate check`; replaces the 390px mobile viewport test for framework sheets):**
   - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
 - **Typography and Design Standards:**
-  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable `font` rendering.

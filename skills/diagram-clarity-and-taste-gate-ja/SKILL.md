@@ -1,13 +1,13 @@
 ---
 name: diagram-clarity-and-taste-gate-ja
-version: "1.0.0"
+version: "1.0.1"
 description: "Pre-output clarity, honesty, and visual taste gate for Japanese marketing framework diagrams, architecture maps, and data charts. Adapts editorial diagram-design taste rules for dual-audience delivery (human readers and vision-based AI readers): enforces style-token lock, semantic pattern selection, complexity budgets, connector and label legibility, chart honesty checks, and mandatory paired Markdown twins. Use before delivering a Japanese framework diagram, map or chart."
 ---
 
 # Diagram Clarity and Taste Gate (Japanese Dual-Audience QA)
 
 ## F1 Header block
-Skill slug: diagram-clarity-and-taste-gate-ja | Skill: Diagram Clarity and Taste Gate (Japanese Dual-Audience QA) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.0 (2026-12-28) | Scope: pre-publish visual hierarchy, Japanese label legibility, connector hygiene, chart honesty, and paired Markdown twin verification for marketing framework sheets, process diagrams, and data visualizations.
+Skill slug: diagram-clarity-and-taste-gate-ja | Skill: Diagram Clarity and Taste Gate (Japanese Dual-Audience QA) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: pre-publish visual hierarchy, Japanese label legibility, connector hygiene, chart honesty, and paired Markdown twin verification for marketing framework sheets, process diagrams, and data visualizations.
 Scope statement: this skill produces only the seven-field Diagram Clarity and Taste Gate report at F3 (asset intake and style-token lock, semantic pattern and complexity-budget audit, connector and Japanese label-legibility audit, anti-slop visual taste gate, chart honesty and encoding audit, dual-audience paired Markdown twin check, and pass/fix disposition). It is strictly model-agnostic and tool-agnostic: every rule applies to static SVG, PNG, PDF, slide graphics, or HTML diagrams authored in any drawing, charting, or publishing environment without naming or requiring any vendor tool. It does not invent data, does not replace upstream framework analysis, and does not perform statutory legal clearance. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -25,7 +25,7 @@ Deliver the seven fields in exact order. Every check must end with an explicit s
 
 Field 1. Asset intake and style-token lock:
 - Record diagram title, target channel (Note article, owned hub, executive deck, or X visual card), canvas aspect ratio, and primary takeaway (one sentence in plain Japanese stating what the reader must understand in 5 seconds).
-- **Style-guide lock:** confirm the diagram uses the active brand palette (if none is known, neutral greyscale: at most 1 restrained editorial accent used on no more than 2 elements) rather than unbranded defaults or dark-mode neon glow.
+- **Style-guide check:** Explain each color, font and style beside the work using brand goals and strategy, client identity or user input. Neutral grayscale is the only fallback. Never take logo colors from slides. Check the diagram against this theme, with at most one accent on no more than two elements.
 - **No-hidden-disclosure rule:** confirm the default static frame carries every essential fact without requiring hover tooltips, accordions, or click-to-reveal panels (static PNG, PDF, print, and vision AI readers capture only the default frame).
 
 Field 2. Semantic pattern and complexity-budget audit:
@@ -35,7 +35,7 @@ Field 2. Semantic pattern and complexity-budget audit:
   - Arrows / transitions: `<= 12`.
   - Accent-colored emphasis elements: `<= 2` (accent is editorial focus, not a rainbow signaling system).
   - Annotation callouts: `<= 2`.
-  - Font families: `<= 2` (one Japanese sans-serif such as Noto Sans JP / Hiragino Sans / Yu Gothic for prose labels; one monospace only for literal code, URLs, or numeric IDs).
+  - Font families: `<= 2` (one justified Japanese-capable font for prose labels and a second only for literal code, URLs or numeric IDs).
 
 Field 3. Connector geometry and Japanese label-legibility audit:
 - **Connector hygiene (adapted from MIT `diagram-design`):**
@@ -52,10 +52,10 @@ Field 3. Connector geometry and Japanese label-legibility audit:
 
 Field 4. Anti-slop visual taste gate:
 Inspect the rendered image (never only source code) against all 8 automatic-fail anti-patterns:
-1. Dark background with cyan/purple glow or decorative gradients used to look "technical".
+1. Decorative effects used to look "technical" without support from the objective, identity or brief.
 2. Identical box size and weight for every node (erases primary vs. secondary hierarchy).
 3. Floating legend colliding with diagram nodes or arrows.
-4. Drop shadows or pill-heavy `rounded-2xl` corners on technical/editorial boxes (use crisp 1px borders and `0` to `8px` radius).
+4. Box shadows, border weights or corner treatments unsupported by the brief, identity or objective, or obscuring the hierarchy.
 5. Accent color applied to every "important" box instead of 1 to 2 focal points.
 6. Raw default auto-layout spacing imported from a text-to-diagram renderer without editorial alignment.
 7. Text clipping, box overflow, or uneven outer margins (`< 24px` breathing room).

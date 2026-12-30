@@ -1,6 +1,6 @@
 ---
 name: nine-segments-and-n1-analysis
-version: "0.1.8"
+version: "0.1.9"
 description: "Split the market into nine groups by awareness, use and preference, then study single real customers, after 西口一希. Use to find which group to move and an idea that could move it."
 ---
 

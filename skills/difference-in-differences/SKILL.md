@@ -1,6 +1,6 @@
 ---
 name: difference-in-differences
-version: "0.1.9"
+version: "0.1.10"
 description: "Estimate an effect by comparing before and after in a changed group with an unchanged one, after Card and Krueger and later authors. Use when a change was not randomised but a fair comparison group exists."
 ---
 
@@ -20,7 +20,7 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Canonical slug: difference-in-differences | Framework: Difference-in-Differences, including staggered DiD | Author credit: Card and Krueger; Goodman-Bacon; Callaway and Sant'Anna; Sun and Abraham, in the exact credit line at F3 | Skill version: v0.1.9 | Master: difference-in-differences Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+Canonical slug: difference-in-differences | Framework: Difference-in-Differences, including staggered DiD | Author credit: Card and Krueger; Goodman-Bacon; Callaway and Sant'Anna; Sun and Abraham, in the exact credit line at F3 | Skill version: v0.1.10 | Master: difference-in-differences Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field DiD design, estimator selection, and claim, hold, or reject decision at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as checking and evidence steps.
 
 ## F2 Source pin
@@ -105,7 +105,7 @@ A run of `difference-in-differences` is **NOT complete** until the filled framew
 - **Subject:** Testing by comparing
 - **Core question:** Did our change do it, or would it have grown anyway?
 - **Template slide count:** 5
-- **Visual layout and drawing structure:** two lines before and after, a dashed line where the changed shop would have been, the space between shaded; then both rises as bars on one scale and what is left after taking one from the other
+- **Visual layout and drawing structure:** two lines before and after, a dashed line where the treated unit would have been, the space between shaded; then both changes as bars on one scale and what is left after taking one from the other
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
@@ -164,16 +164,16 @@ NOT HELD: Master Section 14 fidelity test pack is not held in the accessible Dri
 This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
 
 - **Palette (from the brand, 2026-12-30):**
-  - Ground / background: the brand's, else white
-  - Foreground / primary text, borders, and data marks: the brand's ink
+  - Ground / background: `bg`
+  - Foreground / primary text, borders, and data marks: `ink`
   - Accent: the brand's (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
-  - Structural greys (`release-gate check`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), an accent tint (the one accent tint, as a fill carrying the accent's meaning, never text)
+  - Structural roles (`release-gate check`, framework sheets only): `rule` (rules and frames, never text), `soft_fill`, `secondary_label` (small labels), `accent_tint` (fill with the accent’s meaning, never text)
 - **Sheet Legibility Gate (`release-gate check`; replaces the 390px mobile viewport test for framework sheets):**
   - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
 - **Typography and Design Standards:**
-  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable `font` rendering.
 
 ## Version note (2026-12-28)
 - v0.1.6 (2026-12-28): specialist reviewer batch 1 class fix applied: Item 3 (verbatim S1-S5); Item 3 (verbatim D1-D21); Item 3 (Sec 14 NOT HELD note); Item 4 (design tokens + release-gate check + aid_design_standards v1.2).

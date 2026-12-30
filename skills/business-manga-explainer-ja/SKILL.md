@@ -1,7 +1,7 @@
 ---
 name: business-manga-explainer-ja
 legacy_id: SK-BM-001
-version: "1.0.2"
+version: "1.0.3"
 description: "Strictly model-agnostic and tool-agnostic Japanese business manga explainer skill for library Note framework articles and case studies. Selects the locked story arc (Framework 4-beat or Case Study 5-beat), locks the 社内マーケター character sheet and visual-consistency contract, writes a Markdown name (ネーム) that doubles as the dual-audience Markdown twin, builds a tool-neutral panel prompt packet, and runs a vision and Japanese text-garble acceptance gate before any page is used."
 ---
 
@@ -21,7 +21,7 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Skill ID: SK-BM-001 | Skill: Business Manga Explainer (JA) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28) | Scope: Japanese business and explainer manga pages that carry a library Note framework article or case study as a short story, for in-house corporate marketers and general readers.
+Skill ID: SK-BM-001 | Skill: Business Manga Explainer (JA) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28) | Scope: Japanese business and explainer manga pages that carry a library Note framework article or case study as a short story, for in-house corporate marketers and general readers.
 Scope statement: this skill turns one library Note topic into a short Japanese manga story told by the recurring persona 社内マーケター. It is strictly model-agnostic and tool-agnostic: every rule is written as craft (story beats, character lock, panel order, bubble text budget, acceptance checks) and works in whatever writing tool, image tool, or layout tool the marketer already uses. It never recommends, requires, or names a specific AI model, image engine, or vendor tool. Manga rendering is optional: the Markdown name (ネーム) is always delivered and is readable on its own as the story version of the article, so a text-only runtime still gets a complete deliverable. The skill does not publish, does not invent case facts or results, and does not replace line-editing-ja, fact-checking-ja, or publishing-qa. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -88,11 +88,11 @@ Sheet specification (one sheet per character):
 - No text labels on the sheet image, because labels bleed into generated pages. Keep the written contract in the Markdown twin instead.
 - The sheet must be attached or otherwise visible to the image step for every page. A file name written in a prompt is not a reference.
 
-社内マーケター default (used only when no approved sheet exists): an adult Japanese corporate marketer, neat short dark hair, simple collared shirt or plain jacket, one notebook as signature prop, clean line art. Mark this default [要確認: キャラクター設定は仮] until the owner approves a sheet. Never model the persona on a real person.
+Without an approved sheet, derive the 社内マーケター’s appearance, clothing and props from the audience, objective and brief. Mark the draft [要確認: キャラクター設定は仮] until the owner approves a sheet. Never model the persona on a real person.
 
 Two characters in one panel:
-- Bind screen position and appearance in the same phrase, for example 「画面右：社内マーケター（短い黒髪、眼鏡なし、白いシャツ）」 and 「画面左：同僚（肩までの黒髪、細い眼鏡、濃いカーディガン）」.
-- State an absent trait when the other character has it (「眼鏡なし」), to stop props moving between characters.
+- Bind screen position and appearance in the same phrase for each character using the position, role and distinguishing traits in this run’s character contract.
+- State an absent trait when the other character has it to stop props moving between characters.
 - Give the two characters clearly different silhouettes or props.
 - If traits keep mixing, generate the characters separately and combine them in layout, keeping camera height and light direction matched.
 - Do not mirror a panel left to right to fix positions; mirroring flips hair parts, clothing overlap, and handedness.
@@ -130,9 +130,9 @@ Speech-bubble text budget:
 - Monologue uses one consistent form (thought bubble or caption) across the whole story.
 
 Visual system:
-- Line art in brand ink on white. Screentone or light grey shading is allowed for depth.
-- At most one accent color, used only for the opener band, the key realization, or the deliverable. Default accent is a single yellow; use the brand accent if a brand guide is supplied.
-- No grey text. Captions and dialogue use that ink.
+- Explain each color, font and style beside the work using brand goals and strategy, client identity or user input. Neutral grayscale is the only fallback. Never take logo colors from slides. Explain shading choices for depth.
+- At most one accent color, used only for the opener band, the key realization, or the deliverable.
+- Use high-contrast `ink` for captions and dialogue.
 - Phone check: at a 390px-wide view, every bubble must be readable without zooming.
 
 ### 5. Stage 1: Markdown name (ネーム), also the dual-audience Markdown twin
@@ -164,7 +164,7 @@ One prompt block per page, written so it can be pasted into any image tool that 
 
 Each page prompt block contains, in this order:
 1. 参照画像: which character sheets to attach, and the role of each attached image (character reference, layout reference).
-2. ページ仕様: portrait page, number of panels, stacked full-width layout, reading order top to bottom, brand ink, accent rule.
+2. ページ仕様: portrait page, number of panels, stacked full-width layout, reading order top to bottom, run-specific ink, accent rule.
 3. 共通固定文: the verbatim 固定文 of each character and the shared style phrase.
 4. コマごとの指示: for each panel in reading order: scene and action, characters with position-bound appearance phrases, shot and angle, expression, empty bubble positions and sizes (or exact dialogue only when the in-image lettering route was chosen), reserved space.
 5. 禁止事項: no extra panels, no panel numbers, no unrelated text, no watermark, no logos, no real-person likeness, no imitation of a named artist's or work's style.

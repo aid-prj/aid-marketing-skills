@@ -1,6 +1,6 @@
 ---
 name: reach-and-recency
-version: "0.1.6"
+version: "0.1.7"
 description: "Decide how to spread a fixed advertising budget over weeks and places, after Erwin Ephron: reach more people once, close to when they buy. Use when choosing between short bursts and steady advertising."
 ---
 
@@ -20,7 +20,7 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Canonical slug: reach-and-recency | Framework: Reach and Recency (recency planning) | Author credit: Erwin Ephron, in the exact form of the credit line prescribed in the Master section 2S | Skill version: v0.1.6 | Master: reach-and-recency Master v1.0 (settled 2026-12-20); upload owed) | Master template of record: Framework Study Master v1.4.
+Canonical slug: reach-and-recency | Framework: Reach and Recency (recency planning) | Author credit: Erwin Ephron, in the exact form of the credit line prescribed in the Master section 2S | Skill version: v0.1.7 | Master: reach-and-recency Master v1.0 (settled 2026-12-20); upload owed) | Master template of record: Framework Study Master v1.4.
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the reach decision specified at F3. The Master limits the framework to deciding how a fixed advertising weight is spread: the weekly reach goal, the number of weeks on air, and the dispersion of the messages across outlets. The plain-explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain-layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as checks and evidence gathering. There is no other addition layer in this skill. Basis: HELD PRIMARY, The Ephron Letter, June 2005, read in full; one secondary cross-check (The Key Point summary of the 2006 book) supplies three named points only, each marked [P] and SECONDARY wherever used.
 
@@ -153,7 +153,7 @@ A run of `reach-and-recency` is **NOT complete** until the filled framework temp
 - **Subject:** Media and budget
 - **Core question:** Run our ads in bursts, or a little every week?
 - **Template slide count:** 5
-- **Visual layout and drawing structure:** twelve weeks as bars, today in two bursts and from now on every week, the same money; then 100 dots for the people reached before and after
+- **Visual layout and drawing structure:** periods as bars, actual and proposed schedules at equal spend; then dots for the people reached before and after
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).

@@ -1,7 +1,7 @@
 ---
 name: kpi-tree
 legacy_id: kpi-tree
-version: "0.1.15"
+version: "0.1.16"
 description: "Break one main number into the parts and actions that move it, after Natalie Fitch's KPI trees, marking which links are arithmetic and which are only hypotheses. Use when a goal is too broad for a team to act on."
 ---
 

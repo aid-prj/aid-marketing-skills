@@ -1,7 +1,7 @@
 ---
 name: ab-testing
 legacy_id: ab-testing
-version: "0.1.9"
+version: "0.1.10"
 description: "Design and read an A/B test (randomised controlled trial): one change, one main measure, sample size fixed beforehand, validity checks. Use when two versions of a page, ad or email can be shown to random visitors."
 ---
 
@@ -22,7 +22,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 ## F1 Header block
 
-FW ID: ab-testing | Framework: A-B Testing and Randomized Controlled Trials (RCTs) | Author credit: no single author; this is a standard method held on a secondary basis, credited in the exact form of the credit line prescribed in the Master's §2S | Skill version: v0.1.9 (first skill for this line) | Master: ab-testing Master v1.0 (settled 2026-12-20), local record a working file, Drive Doc ID recorded with the build after upload | Master template of record: Framework Study Master v1.4 (the Framework Study Master template).
+FW ID: ab-testing | Framework: A-B Testing and Randomized Controlled Trials (RCTs) | Author credit: no single author; this is a standard method held on a secondary basis, credited in the exact form of the credit line prescribed in the Master's §2S | Skill version: v0.1.10 (first skill for this line) | Master: ab-testing Master v1.0 (settled 2026-12-20), local record a working file, Drive Doc ID recorded with the build after upload | Master template of record: Framework Study Master v1.4 (the Framework Study Master template).
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the six field experiment design, validity check, and decision specified at F3. The Master limits the framework to that scope. The plain-explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain-layer ruling: it sits in its own bounded container, it is not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as design, checking, and evidence gathering steps. There is no other addition layer in this skill.
 
@@ -245,16 +245,16 @@ Gate 3 judging for this line: independent multi-reviewer evaluation pass, record
 This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
 
 - **Palette (from the brand, 2026-12-30):**
-  - Ground / background: the brand's, else white
-  - Foreground / primary text, borders, and data marks: the brand's ink
+  - Ground / background: `bg`
+  - Foreground / primary text, borders, and data marks: `ink`
   - Accent: the brand's (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
-  - Structural greys (framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), an accent tint (the one accent tint, as a fill carrying the accent's meaning, never text)
+  - Structural roles (framework sheets only): `rule` (rules and frames, never text), `soft_fill`, `secondary_label` (small labels), `accent_tint` (fill with the accent’s meaning, never text)
 - **Sheet Legibility Gate (replaces the 390px mobile viewport test for framework sheets):**
   - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
 - **Typography and Design Standards:**
-  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable `font` rendering.
 
 ## Version note (2026-12-28)
 - v0.1.5 (2026-12-28): Batch 1 class fix applied: Item 3 (verbatim S1-S5); Item 3 (verbatim Sec 14); Item 4 (design tokens + Sheet Legibility Gate + aid_design_standards v1.2).

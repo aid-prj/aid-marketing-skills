@@ -1,10 +1,12 @@
 ---
 name: social-weekly-scorecard-and-resequencing-ja
-version: "1.0.3"
+version: "1.0.4"
 description: "Runs the Saturday scorecard for Japanese X and note results and decides how to re-sequence next week's calendar: bookmark and like ratios, profile-to-follow conversion, note completion by traffic source, re-sequencing triggers, and monthly checks. Use on the weekly review of X and note results."
 ---
 
 # Social Weekly Scorecard and Re-Sequencing (Japanese X and Note)
+
+For visuals, follow the [theme rules](../../templates/theme.md). Show how colors, type and style fit the brand strategy, identity or user input. Use neutral grayscale only as fallback. Never copy slide colors into logos.
 
 ## Run from whatever you are given (overrides every stop below)
 
@@ -20,7 +22,7 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Skill slug: social-weekly-scorecard-and-resequencing-ja | Skill: Social Weekly Scorecard and Re-Sequencing (Japanese X and Note) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-29) | Scope: deterministic Saturday X and Note weekly measurement, bottleneck diagnosis, 6-trigger next-week calendar re-sequencing, Live Outlier Swipe File curation, and Day 30+ governance gates for Japanese corporate marketing channels.
+Skill slug: social-weekly-scorecard-and-resequencing-ja | Skill: Social Weekly Scorecard and Re-Sequencing (Japanese X and Note) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.4 (2026-12-29) | Scope: deterministic Saturday X and Note weekly measurement, bottleneck diagnosis, 6-trigger next-week calendar re-sequencing, Live Outlier Swipe File curation, and Day 30+ governance gates for Japanese corporate marketing channels.
 Scope statement: this skill produces only the seven-field Saturday Scorecard and Re-Sequencing decision sheet at F3. It is strictly model-agnostic and tool-agnostic: it requires no analytics API or scraping tool, operates solely on dated metrics supplied by the marketer, never invents baselines, and never cites historical 2023 X Heavy Ranker numeric weights as guaranteed live multipliers. It hands next-week calendar re-sequencing directives to the brand's editorial calendar orchestration workflow under human approval. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -70,7 +72,7 @@ Evaluate all 6 triggers explicitly (`FIRED` / `NOT FIRED` / `HOLD: Insufficient 
 Field 5. Live Outlier Swipe File Update (Cognitive Mechanics Only):
 - Log 1 to 3 observed Japanese or global corporate-marketing craft outliers from the week.
 - Record **underlying cognitive mechanics only** (hook tension, dual-coded visual layout, trade-off structure, proof specificity, or save trigger).
-- **Zero Surface Copying Rule:** never copy headlines, templates, color schemes, or phrasing; specify how the mechanic adapts cleanly to palette chosen for this brand, corporate-marketer audience, and full `Brand Holotype Model` craft.
+- **Zero Surface Copying Rule:** never copy headlines, templates, color schemes, or phrasing; specify how the mechanic adapts cleanly to the client's run-specific theme, corporate-marketer audience, and full `Brand Holotype Model` craft.
 
 Field 6. Day 30+ Governance Gates (Gated Until Baseline Volume Exists):
 Evaluate each gate; return `HOLD: Pre-Day-30` or `HOLD: Insufficient Runs` whenever gating criteria are not yet met:

@@ -1,6 +1,6 @@
 ---
 name: sources-position-performance
-version: "0.1.6"
+version: "0.1.7"
 description: "Audit whether a business's skills and resources lead to an advantage customers see, and then to results, after Day and Wensley. Use when sales fall and you want to see at which link the advantage is lost."
 ---
 
@@ -23,7 +23,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 - Canonical slug: sources-position-performance
 - Framework: Sources, Position, Performance Advantage Audit, from George S. Day and Robin Wensley, "Assessing Advantage: A Framework for Diagnosing Competitive Superiority", Journal of Marketing, Vol. 52, No. 2 (April 1988), pp. 1 to 20.
-- Skill version: v0.1.6 (2026-12-20)
+- Skill version: v0.1.7 (2026-12-20)
 - Master: sources-position-performance Master v1.0 (settled 2026-12-20); Master Doc ID recorded at upload by the coordinator.
 
 ## F2. Source pin
@@ -125,7 +125,7 @@ A run of `sources-position-performance` is **NOT complete** until the filled fra
 - **Subject:** Know where you stand
 - **Core question:** Where does our strength get lost?
 - **Template slide count:** 3
-- **Visual layout and drawing structure:** three columns from what we have to what customers get to results, a big arrow between them that breaks in red, and a way back from the results
+- **Visual layout and drawing structure:** three columns from what we have to what customers get to results, a big arrow between them that breaks with emphasis, and a way back from the results
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).

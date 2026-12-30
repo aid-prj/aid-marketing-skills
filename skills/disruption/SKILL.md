@@ -1,6 +1,6 @@
 ---
 name: disruption
-version: "0.1.7"
+version: "0.1.8"
 description: "Write a Disruption statement after Jean-Marie Dru (TBWA): list the category's conventions, pick one to break, state the vision and the disruptive idea. Use when every competitor looks and talks the same and a brand wants to break one rule on purpose."
 ---
 
@@ -20,7 +20,7 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Canonical slug: disruption | Framework: Disruption | Author credit: Jean-Marie Dru (TBWA), in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.7 | Master: disruption Master v1.1 (settled 2026-12-20 as v1.0; amended 2026-12-21), template of record Framework Study Master v1.4 (the Framework Study Master template)
+Canonical slug: disruption | Framework: Disruption | Author credit: Jean-Marie Dru (TBWA), in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.8 | Master: disruption Master v1.1 (settled 2026-12-20 as v1.0; amended 2026-12-21), template of record Framework Study Master v1.4 (the Framework Study Master template)
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the Disruption statement for one brand, shop, product, or service specified at F3. The Master limits the framework to that scope. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as checks and observations. There is no other addition layer in this skill.
 
@@ -112,7 +112,7 @@ A run of `disruption` is **NOT complete** until the filled framework template be
 - **Subject:** Ideas
 - **Core question:** Which rule that everyone follows should we break?
 - **Template slide count:** 5
-- **Visual layout and drawing structure:** four rules of the trade as straight lines; the top one is cut in red and climbs over the idea to how things would be; the other three run straight on, each with the reason to keep it; second drawing: the idea on a card with three questions
+- **Visual layout and drawing structure:** four rules of the trade as straight lines; the top one is visibly interrupted and climbs over the idea to how things would be; the other three run straight on, each with the reason to keep it; second drawing: the idea on a card with three questions
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).

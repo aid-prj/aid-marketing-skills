@@ -49,7 +49,7 @@ New version beside old, never shorter. Master Index not edited.
    - **Explicit Fact vs. Reconstruction disclosure:** Clearly separate public primary facts from reconstruction based on the brand's framework in every case study or teardown; never blur reconstructed analysis into reported company fact.
    - **Primary-source citation box:** Attach a dated primary-source citation block on every case or research piece; tag any unverified figure `未確認` in the working record and never print unverified durations or percentages as fact.
    - **Plain-text copyable appendix under every visual:** Directly beneath every visual diagram or sheet callout, include a clean plain-text copyable appendix block so readers can paste the structure directly into any AI tool or internal memo (strictly model-agnostic and tool-agnostic).
-   - **Zero Markdown pipe tables (Hard Ban):** Render all 3-to-4 option decision matrices and all filled framework reconstructions (including full `Brand Holotype Model` sheets) strictly as code-rendered PNG visual cards (palette chosen for this brand) or structured H3 + bullet-list blocks. NEVER output Markdown pipe tables anywhere in a Note article.
+   - **Zero Markdown pipe tables (Hard Ban):** Render all 3-to-4 option decision matrices and all filled framework reconstructions (including full `Brand Holotype Model` sheets) strictly as code-rendered PNG visual cards (run-specific theme) or structured H3 + bullet-list blocks. NEVER output Markdown pipe tables anywhere in a Note article.
    - **Cross-surface companion worksheet handoff:** When paired with an X 1-screen diagram, Note carries the full copy-paste worksheet and primary bibliography (discovered via bio/hub/searchable title, honoring the 9-13 zero-bare-link rule on X).
 3. **Book Commentary Standard (Kind 8):**
    - Plain chapter summaries are strictly banned.
@@ -199,7 +199,7 @@ The standard for a long-form Note article is organized as Objective-Based Princi
 
 #### Generic input slot: Brand Palette / Visual Style
 - **Brand Palette / Visual Style** is a generic, brand-supplied input: the brand's own colors, type, layout conventions, and illustration or diagram style for in-body media. This skill hard-codes no color, palette, brand, or rendering tool, and stays model-agnostic and tool-agnostic.
-- If the plan includes any brand-styled visual (a custom diagram, chart, or slide output) and the Brand Palette / Visual Style input is missing, undated, or stale, stop and return **`HOLD: Research Required`** naming it. A plan that decides zero media does not need this input.
+- For brand-styled visuals, validate and date the source. Replace missing, undated or stale styling with choices justified by this run’s strategy, objective or user input, using only neutral grayscale where unsupported. Keep the research hold for unverified claims about existing identity. A plan that decides zero media does not need this input.
 
 #### Objective-Driven Visual Decision Plan (mandatory, recorded with the build, never shown in the reader-facing body)
 Before drafting Field 2, build an **Objective-Driven Visual Decision Plan** derived top-down:

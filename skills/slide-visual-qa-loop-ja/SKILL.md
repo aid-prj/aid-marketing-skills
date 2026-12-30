@@ -1,6 +1,6 @@
 ---
 name: slide-visual-qa-loop-ja
-version: "1.1.1"
+version: "1.1.2"
 description: "Mandatory three-layer visual QA loop and Japanese business slide rhythm gate (.pptx and HTML decks). Combines Content & Japanese Page-Strength Rhythm QA (one-sentence promise, core contrast, Strong/Medium/Quiet pacing, one hero element, anti-small-gray-text rules), File & Japanese Font-Substitution QA, and Rendered-Image Visual Defect Inspection until zero critical defects and >= 27/30. Complementary to readable-slide-design-check. Use before delivering Japanese business slides."
 ---
 
@@ -42,7 +42,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 4. **Gawande 14-Defect Verification Loop Gate**: Run all 14 user-visible defect checks on rendered PNGs. PASS: 0 critical defects remaining and score >= 27/30 on the re-rendered set; FAIL: >= 1 critical defect or score < 27/30 -> loop back and re-render. Library operating threshold (not from Gawande): the 14 defect checks come from this skill's own checklist and 27/30 is the library release floor, not figures stated by Gawande.
 
 ## F1 Header block
-Skill: Slide Visual QA Loop and Japanese Page Rhythm | Canonical slug: slide-visual-qa-loop-ja | Author credit: shared skill library, in the exact credit line at F3 | Skill version: v1.1.1 (2026-12-29) | Scope: mandatory pre-delivery quality assurance loop for Japanese business slide decks (.pptx, PDF-exported decks, and HTML slide decks).
+Skill: Slide Visual QA Loop and Japanese Page Rhythm | Canonical slug: slide-visual-qa-loop-ja | Author credit: shared skill library, in the exact credit line at F3 | Skill version: v1.1.2 (2026-12-29) | Scope: mandatory pre-delivery quality assurance loop for Japanese business slide decks (.pptx, PDF-exported decks, and HTML slide decks).
 Scope statement: this skill produces only the seven-field Slide Visual QA Loop Record specified at F3. It enforces a three-layer inspection: (1) Content & Japanese Page-Strength Rhythm QA, (2) File, Typography & Japanese Font-Substitution QA, and (3) Rendered-Image Visual Defect Loop: and requires fixing and re-inspecting rendered slide images until zero critical visual defects remain and the deck clears this skill's 30-point bar (>= 27/30). It complements `readable-slide-design-check` and `corporate-slide-deck-architecture-and-design`. For any diagram, architecture map, or data chart placed on a slide, also run the clarity, honesty, and visual taste checks of `diagram-clarity-and-taste-gate-ja` on that graphic. It is strictly model-agnostic and tool-agnostic: it never names, ranks, or recommends specific AI models or vendor presentation tools, and works with any deck builder capable of exporting slide images for visual inspection.
 
 ## F2 Source pin and evidence discipline
@@ -55,7 +55,7 @@ Scope statement: this skill produces only the seven-field Slide Visual QA Loop R
 BEGIN OUTPUT SPEC
 Field 1. Deck Scope, Brand Lock, and One-Sentence Promise (adapted from `natural-slides`):
 - Deck format (.pptx / HTML / PDF), total slide count, and target audience.
-- Brand & palette lock confirmed. Objective: a palette that isn't the brand's own produces visuals the brand can't use. Read the brand palette only from the `Brand Voice & House Style` slot. If that slot omits a palette, return `HOLD: Brand Palette Missing`, stop the palette check, and do not substitute any other palette until the slot is filled.
+- Confirm the run’s theme, including any `Brand Voice & House Style` requirements. Explain each color, font and style beside the work using brand goals and strategy, client identity or user input. Neutral grayscale is the only fallback. Never take logo colors from slides.
 - One-sentence deck promise (`誰に、何を約束する資料か`) and single governing contrast (`資料全体を貫く対比`, for example: 現状 vs. 導入後, 施策先行 vs. 顧客起点).
 - Render status confirmation: confirm whether every slide (`S01` to `S##`) has been exported to a full-resolution image for Layer 3 visual inspection. If images are not yet rendered, mark `RENDER_PENDING` and block `SHIP`.
 
@@ -70,12 +70,12 @@ Field 2. Layer 1: Content & Japanese Page-Strength Rhythm Audit (adapted from `n
 
 Field 3. Layer 2: File, Typography, and Japanese Font-Substitution Audit (adapted from `pptx` and `natural-slides`):
 1. **File/Schema Integrity:** confirm clean open/export without repair warnings, orphaned media, or broken layouts.
-2. **Japanese Font Stack & Substitution Risk:** verify explicit Japanese font pairing (e.g., clean Latin/digit sans + `Noto Sans JP` or approved corporate Japanese sans) and check for silent font substitution during preview rendering. Because substituted Japanese fonts often render wider, require ~10% horizontal slack inside text boxes rather than tight-fitting to an approximate preview.
+2. **Japanese Font Stack & Substitution Risk:** verify explicit Japanese font pairing (justified run-specific Japanese and Latin/digit faces) and check for silent font substitution during preview rendering. Because substituted Japanese fonts often render wider, require ~10% horizontal slack inside text boxes rather than tight-fitting to an approximate preview.
 3. **Size, Weight & Contrast Discipline:**
    - Readable sizing on a 16:9 canvas (titles prominent, lead lines 1 to 2 lines carrying the slide's takeaway, body text >= 28px-equivalent, sources/captions >= 24px-equivalent, zero sub-24px text).
-   - Weight hierarchy: bold (700) for headings/emphasis, medium (500) for body; zero thin (<= 400) weights that wash out on projectors or screens.
+   - Weight hierarchy: run-specific weights distinguishing headings/emphasis from body; zero thin (<= 400) weights that wash out on projectors or screens.
    - Contrast >= 4.5:1 for body text and >= 3:1 for large headings/metrics; avoid white text on bright accents unless contrast passes.
-   - Visual restraint: zero gradient backgrounds, drop shadows, outer glows, or decorative emoji.
+   - Visual restraint: reject gradient backgrounds, drop shadows, outer glows or decorative emoji without a stated brand purpose or where they impair legibility.
 
 Field 4. Layer 3: Rendered-Image Visual Defect Scan (Mandatory Fresh-Eyes Loop, adapted from `pptx`):
 Inspect EVERY rendered slide image (`S01` through `S##`) and log every defect by slide number (`S##`) across all 14 user-visible defect classes:
@@ -139,7 +139,7 @@ END OUTPUT SPEC
 
 ## References and Adaptation Notes
 - Open-source `pptx` presentation QA reference (Apache-2.0): adapted the mandatory three-layer QA structure (Content QA, File/Schema QA, Rendered-Image Visual QA), the 14 user-visible defect checks (overflow first, margins/gaps, cross-slide consistency, number-unit splits), and the preview font-substitution warning into a tool-agnostic Japanese QA loop.
-- `yoshitakagiii/natural-slides` (MIT): adapted the Japanese business slide craft rules (brand lock, one-sentence promise, single governing contrast, `強 / 中 / 静` page-strength rhythm, Noto Sans JP + Latin pairing, weight/size/contrast floors, one hero element, anti-small-gray-text rule, and rendered-image final checklist).
+- `yoshitakagiii/natural-slides` (MIT): adapted the Japanese business slide craft rules (brand lock, one-sentence promise, single governing contrast, `強 / 中 / 静` page-strength rhythm, run-specific Japanese + Latin pairing, weight/size/contrast floors, one hero element, anti-small-gray-text rule, and rendered-image final checklist).
 
 ## Skills Executed
 - `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.

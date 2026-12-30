@@ -1,6 +1,6 @@
 ---
 name: value-net-co-opetition
-version: "0.1.7"
+version: "0.1.8"
 description: "Map customers, suppliers, competitors and complementors and look for ways to change the game (PARTS), after Brandenburger and Nalebuff. Use when others could make your offer worth more. It proposes no agreement with rivals on price or markets."
 ---
 
@@ -20,7 +20,7 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Canonical slug: value-net-co-opetition | Framework: Value Net / Co-opetition (PARTS) | Author credit: Adam M. Brandenburger and Barry J. Nalebuff, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.7 | Master: value-net-co-opetition Master v1.1 (settled 2026-12-20, amended 2026-12-21) | Master template of record: Framework Study Master v1.4
+Canonical slug: value-net-co-opetition | Framework: Value Net / Co-opetition (PARTS) | Author credit: Adam M. Brandenburger and Barry J. Nalebuff, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.8 | Master: value-net-co-opetition Master v1.1 (settled 2026-12-20, amended 2026-12-21) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY, cross-checked. No primary text is held. The framework elements in this skill are paraphrased from two secondary sources read first hand on 2026-12-20: the eCampusOntario Pressbooks Strategic Management chapter 6.8 on cooperation and co-opetition, and Ram Shivakumar, How Management and Game Theory Understand Strategy, California Management Review, 31 July 2020. Nothing in this skill is presented as the authors' verbatim words, and no page number of the primary book is claimed.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a value net map, added value readings, a create-versus-capture split, and a PARTS change shortlist for one named business and offer, specified at F3. It does not propose any agreement with a competitor on price, customers, markets, or output; it does not import any other framework as its output form; it does not draft contracts or run partnerships. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the mapping, evidence checks, and candidate tests the framework itself calls for. There is no other addition layer in this skill.
 
@@ -120,7 +120,7 @@ A run of `value-net-co-opetition` is **NOT complete** until the filled framework
 - **Subject:** Market and rivals
 - **Core question:** Who makes our product worth more?
 - **Template slide count:** 5
-- **Visual layout and drawing structure:** the value net: us in a white oval in the middle, customers above, suppliers below, rivals left, helpers right, each with what is lost without them; then the five PARTS letters as rows beside a pie that grows and a pie that is shared
+- **Visual layout and drawing structure:** the value net: us in an oval in the middle, customers above, suppliers below, rivals left, helpers right, each with what is lost without them; then the five PARTS letters as rows beside a pie that grows and a pie that is shared
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).

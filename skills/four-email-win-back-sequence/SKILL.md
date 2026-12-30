@@ -1,6 +1,6 @@
 ---
 name: four-email-win-back-sequence
-version: "0.1.1"
+version: "0.1.2"
 legacy_id: four-email-win-back-sequence
 description: "Design and govern a production corporate B2B, B2C, or SaaS 4-email win-back sequence (Day 0 / Day 3 / Day 8 / Day 13) wired after churn-cause-diagnosis, with statutory opt-out compliance, CRM suppression, and decision-journal kill metrics."
 ---
@@ -27,7 +27,7 @@ Status: PRODUCTION v1.0.0 (2026-12-28; upgraded from v0.1 DRAFT built 2026-12-21
 - FW ID: four-email-win-back-sequence
 - Framework name: 4-Email Win-Back Re-Engagement Sequence and Lapsed-Customer Angles (Day 0 / Day 3 / Day 8 / Day 13). Japanese working name: 眠ったお客様を戻す4通のメール.
 - Author credit: Library maintainers only, in the exact credit line at F3.
-- Skill version: v0.1.1 (2026-12-28; upgraded from v0.1 DRAFT 2026-12-21).
+- Skill version: v0.1.2 (2026-12-28; upgraded from v0.1 DRAFT 2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every part below carries that pin.
 - Last checked against sources: 2026-12-21.
 - Job of this skill: given one list of silent subscribers who stopped opening emails, run the source's four-email win-back sequence on its stated days and produce the run record of F3: the segment addressed, the four emails as sent or not sent, the angles used from the source's held list, and the result and list record.
@@ -175,8 +175,8 @@ Before launch (after Owner approval), log the following in `decision-journal-and
 ## Terminal output: Visual summary card (Dual-Mode: Markdown Default + Optional PNG) / 最終出力：ビジュアル要約カード（デュアルモード：Markdown標準＋任意PNG）
 
 **Dual-mode delivery rule (デュアルモード出力ルール):** Deliver the complete, copy-pasteable structured Japanese Markdown summary card generated from the completed F3 fields as the primary deliverable (always complete and valid in text-only runtimes; never mark a run `BLOCKED` or `INCOMPLETE` solely because image rendering is unavailable). When image rendering is available and requested, optionally also render a clean 1-page visual summary card (PNG) matching the Markdown output.
-- Palette (brand, else greys): background, text and rules, accent (at most one semantic region per figure for the single core verdict or bottleneck), structural greys `#BDBDBD` (frames/rules, never text), `#F2F2F2` (soft fill), `#666666` (secondary labels), an accent tint (accent tint fill, never text).
-- Legibility check (applies only when an optional PNG is rendered): inspect the rendered PNG at 100% A4 print scale or full-width desktop (never a 390px phone viewport); minimum type sizes A4 `8.5pt` body fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer (16:9 `13pt` body, `11pt` labels, `10pt` credit); zero clipping, zero overlap, Japanese-capable sans-serif font for Japanese runs.
+- Apply [theme rules](../../templates/theme.md). Show why. Roles: `bg`, `ink` (text and rules), `accent` (at most one region for the core verdict or bottleneck), `rule` (frames/rules, never text), `soft_fill`, `secondary_label`, `accent_tint` (fill only, never text).
+- Legibility check (applies only when an optional PNG is rendered): inspect the rendered PNG at 100% A4 print scale or full-width desktop (never a 390px phone viewport); minimum type sizes A4 `8.5pt` body fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer (16:9 `13pt` body, `11pt` labels, `10pt` credit); zero clipping, zero overlap, Japanese-capable `font` for Japanese runs.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 

@@ -1,6 +1,6 @@
 ---
 name: good-better-best-tiering
-version: "0.3.5"
+version: "0.3.6"
 description: "Design two or three versions of one offer at different prices, after Rafi Mohammed, with clear reasons to choose each. Use for service plans, menus and packages."
 ---
 

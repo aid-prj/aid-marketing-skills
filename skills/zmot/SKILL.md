@@ -1,6 +1,6 @@
 ---
 name: zmot
-version: "0.1.7"
+version: "0.1.8"
 description: "Check what a buyer finds when looking something up before buying, after Jim Lecinski's Zero Moment of Truth. Use when customers research online first and you want to be present with the right answer."
 ---
 
@@ -20,7 +20,7 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Canonical slug: zmot | Framework: ZMOT, Zero Moment of Truth | Author credit: Jim Lecinski, in the exact credit line at F3 | Skill version: v0.1.7 | Master: zmot Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+Canonical slug: zmot | Framework: ZMOT, Zero Moment of Truth | Author credit: Jim Lecinski, in the exact credit line at F3 | Skill version: v0.1.8 | Master: zmot Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field ZMOT planning diagnosis at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as evidence and checking steps.
 
 ## F2 Source pin
@@ -105,7 +105,7 @@ A run of `zmot` is **NOT complete** until the filled framework template below ha
 - **Subject:** How people come to buy
 - **Core question:** When people look us up before buying, do they get an answer?
 - **Template slide count:** 5
-- **Visual layout and drawing structure:** four moments in a row, the second one large, with a way back from the last
+- **Visual layout and drawing structure:** four moments in a row, the relevant one emphasized, with a way back from the last
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).

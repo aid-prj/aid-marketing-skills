@@ -1,7 +1,7 @@
 ---
 name: incrementality
 legacy_id: incrementality
-version: "0.1.9"
+version: "0.1.10"
 description: "Measure what an activity really added compared with doing nothing, with its cost per extra result. Use when reports show many sales from ads but some would have come anyway."
 ---
 
@@ -21,7 +21,7 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-FW ID: incrementality | Framework: Incrementality | Author credit: Gordon, Zettelmeyer, Bhargava and Chapsky (primary) and Johnson, Lewis and Nubbemeyer plus cross-checked practitioner guides (marked secondary), in the exact credit line at F3 | Skill version: v0.1.9 | Master: incrementality Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: incrementality | Framework: Incrementality | Author credit: Gordon, Zettelmeyer, Bhargava and Chapsky (primary) and Johnson, Lewis and Nubbemeyer plus cross-checked practitioner guides (marked secondary), in the exact credit line at F3 | Skill version: v0.1.10 | Master: incrementality Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field Incrementality measurement at F3. The plain block at F8 is a chartered explanatory layer: separate container, stated on its face as explanatory and not the Master's content, nothing in it presented as the Master's content, no distortion of the framework output, and its next steps are the measurement and checking steps the framework itself calls for.
 
 ## F2 Source pin
@@ -178,16 +178,16 @@ Source: incrementality Master v1.0 (Drive ID `1r4Od2VbsTBgXJhmiI9RKO9Gt4h1-e2b6q
 This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
 
 - **Palette (from the brand, 2026-12-30):**
-  - Ground / background: the brand's, else white
-  - Foreground / primary text, borders, and data marks: the brand's ink
+  - Ground / background: `bg`
+  - Foreground / primary text, borders, and data marks: `ink`
   - Accent: the brand's (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
-  - Structural greys (framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), an accent tint (the one accent tint, as a fill carrying the accent's meaning, never text)
+  - Structural roles (framework sheets only): `rule` (rules and frames, never text), `soft_fill`, `secondary_label` (small labels), `accent_tint` (fill with the accent’s meaning, never text)
 - **Sheet Legibility Gate ( replaces the 390px mobile viewport test for framework sheets):**
   - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
 - **Typography and Design Standards:**
-  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable `font` rendering.
 
 ## Version note (2026-12-28)
 - v0.1.5 (2026-12-28): the library class self-containment and design-token specification aligned with aid_design_standards v1.2.

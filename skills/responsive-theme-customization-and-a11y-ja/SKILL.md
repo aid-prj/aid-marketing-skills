@@ -1,10 +1,12 @@
 ---
 name: responsive-theme-customization-and-a11y-ja
-version: "1.0.1"
+version: "1.0.2"
 description: "Customize any owned-media web theme with a minimal, upgrade-safe CSS override layer, mobile-first Japanese corporate reading layout for social referral traffic, WCAG 2.1 AA accessibility, and Core Web Vitals speed budgets. Avoids fragile theme forks and complements jp-owned-media-design-system. Includes a >= 27/30 theme and a11y QA gate. Strictly model-agnostic, platform-agnostic, and tool-agnostic. Use when adjusting an owned-media web theme for mobile, accessibility or speed."
 ---
 
 # Responsive Theme Customization and Accessibility QA (Japanese Owned Media)
+
+For visuals, follow the [theme rules](../../templates/theme.md). Show how colors, type and style fit the brand strategy, identity or user input. Use neutral grayscale only as fallback. Never copy slide colors into logos.
 
 ## Run from whatever you are given (overrides every stop below)
 
@@ -20,7 +22,7 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Skill: Responsive Theme Customization and Accessibility QA (Japanese Owned Media) | Canonical slug: responsive-theme-customization-and-a11y-ja | Author credit: Library maintainers | Skill version: v1.0.1 (2026-12-28) | Scope: minimal maintainable CSS override architecture, mobile-first phone layout for social referral traffic, WCAG 2.1 AA accessibility verification, and Core Web Vitals performance budgets on any owned-media web theme.
+Skill: Responsive Theme Customization and Accessibility QA (Japanese Owned Media) | Canonical slug: responsive-theme-customization-and-a11y-ja | Author credit: Library maintainers | Skill version: v1.0.2 (2026-12-28) | Scope: minimal maintainable CSS override architecture, mobile-first phone layout for social referral traffic, WCAG 2.1 AA accessibility verification, and Core Web Vitals performance budgets on any owned-media web theme.
 Scope statement: this skill produces only the seven-field Theme Customization and Accessibility Specification defined at F3. It translates design-system tokens (from `jp-owned-media-design-system`) into a small, upgrade-safe CSS override layer without fragile theme forks, verifies mobile ergonomics on `360px` to `430px` viewports, enforces WCAG 2.1 AA contrast and keyboard navigation, and locks Core Web Vitals budgets for Japanese web fonts and images. Strictly model-agnostic, platform-agnostic, and tool-agnostic. Never claims a Lighthouse or accessibility score passed without observed test output.
 
 ## F2 Source pin and evidence discipline
@@ -43,9 +45,9 @@ Provide a clean, structured override table mapping design tokens to CSS rules:
 | Layer | Target Element / Token | Concrete CSS Rule / Pattern | Reason | Upgrade Risk (Low / Med) |
 |---|---|---|---|---|
 Must cover:
-1. Japanese font stack (`Noto Sans JP`, `Hiragino Sans`, `Hiragino Kaku Gothic ProN`, `Yu Gothic`, sans-serif) and heading `font-feature-settings: "palt"`.
+1. Japanese font stack (runtime font variables with Japanese coverage) and heading `font-feature-settings: "palt"`.
 2. Measure and rhythm (`max-width` tuned for `36` to `42` full-width chars on desktop, `line-height: 1.8`, paragraph bottom spacing).
-3. High-contrast ink & surface tokens (a dark primary ink, muted secondary ink passing `>= 4.5:1` on surface, zero retired legacy hex tokens).
+3. High-contrast ink & surface tokens (run-specific primary and secondary ink, secondary ink passing `>= 4.5:1` on surface, zero off-theme colors).
 4. Copy-paste starter block & receipt card responsive grid (2-column on `>= 768px`, single-column stack on `< 768px`).
 5. Japanese table & code-block overflow handling (`overflow-x: auto` inside container so the page never scrolls horizontally).
 

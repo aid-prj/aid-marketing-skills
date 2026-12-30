@@ -2,7 +2,7 @@
 name: perception-flow
 legacy_id: perception-flow
 description: "Map and design customer perception shifts step by step using the Perception Flow Model (パーセプションフロー・モデル)."
-version: "0.3.6"
+version: "0.3.7"
 ---
 
 # SKILL: perception-flow Perception Flow® Model （パーセプションフロー・モデル) v0.3.5
@@ -24,7 +24,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 ## Chat sheet (where code cannot run)
 
-This section wins over lines that say to deliver text and report the picture missing, or that block a run without an image file, when the chat can show HTML. Open [template/chat-sheet.html](template/chat-sheet.html) (https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow/template/chat-sheet.html), replace only `null` with the sheet data (the same keys as `template/sheet-data.example.json`), change no other line, and show it as one HTML page. It counts as the drawn sheet for this run. It holds the same boxes, order, colours and credit as the locked print template, which stays the one for a saved A4 image. The rules on finished values (no placeholders, no disclaimer marks) apply to its data. When the result is shown inside a chain, add under it what was decided, why, and what was not chosen.
+This section wins over lines that say to deliver text and report the picture missing, or that block a run without an image file, when the chat can show HTML. Open [template/chat-sheet.html](template/chat-sheet.html) (https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow/template/chat-sheet.html), replace only `null` with the sheet data (`template/sheet-data.example.json` plus `theme` per [theme rules](../../templates/theme.md)), change no other line, and show it as one HTML page. It counts as the drawn sheet for this run. It holds the same boxes, order, run theme and credit as the locked print template, which stays the one for a saved A4 image. The rules on finished values (no placeholders, no disclaimer marks) apply to its data. When the result is shown inside a chain, add under it what was decided, why, and what was not chosen.
 
 ## Required Evidence Inputs
 

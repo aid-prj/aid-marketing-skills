@@ -43,7 +43,16 @@ dp = load("dp", DP)
 
 def example():
     with open(os.path.join(BH, "sheet-data.example.json"), encoding="utf-8") as f:
-        return json.load(f)
+        data = json.load(f)
+    # The public template has empty slots. Supply distinct test values here.
+    for key, value in data.items():
+        if key == "theme":
+            continue
+        if isinstance(value, dict):
+            data[key] = {field: field for field in value}
+        else:
+            data[key] = "2026-12-27" if key == "date" else key
+    return data
 
 
 PURPOSE = "毎日の台所仕事を、ボトルを捨てない気持ちのいい習慣に変える。"

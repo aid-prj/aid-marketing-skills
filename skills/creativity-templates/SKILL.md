@@ -1,6 +1,6 @@
 ---
 name: creativity-templates
-version: "0.1.7"
+version: "0.1.8"
 description: "Choose a big idea by trying the creativity templates of Goldenberg, Mazursky and Solomon (such as pictorial analogy, extreme situation or consequence) on one product and one message. Use when an ad needs an idea and the message is already fixed."
 ---
 
@@ -20,7 +20,7 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Canonical slug: creativity-templates | Framework: Creativity Templates | Author credit: Goldenberg, Mazursky and Solomon, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.7 | Master: creativity-templates Master v1.1 (settled 2026-12-20), template of record Framework Study Master v1.4 (the Framework Study Master template)
+Canonical slug: creativity-templates | Framework: Creativity Templates | Author credit: Goldenberg, Mazursky and Solomon, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.8 | Master: creativity-templates Master v1.1 (settled 2026-12-20), template of record Framework Study Master v1.4 (the Framework Study Master template)
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the template based big idea selection for one product and one message specified at F3. The Master limits the framework to that scope. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as checks and observations. There is no other addition layer in this skill.
 
@@ -120,7 +120,7 @@ A run of `creativity-templates` is **NOT complete** until the filled framework t
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
-2. Follow standard summary-card visual hierarchy: clear contrast and one accent from the brand (greys if unknown), reserved strictly for the core answer or key finding.
+2. Follow standard summary-card visual hierarchy: fill font and color variables per case. Never copy example answers or styles. Reserve any accent for the core answer or key finding.
 3. Ensure Japanese-capable font rendering when outputting in Japanese, with zero clipped text, zero overlapping boxes, and full fidelity to the filled framework content (mark unconfirmed points clearly rather than inventing facts).
 4. Visually inspect the generated `PNG` before finalizing. Do not report the run complete until the `PNG` file exists and passes inspection.
 

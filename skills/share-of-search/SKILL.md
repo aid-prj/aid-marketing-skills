@@ -1,7 +1,7 @@
 ---
 name: share-of-search
 legacy_id: share-of-search
-version: "0.1.7"
+version: "0.1.8"
 description: "Compare how often people search for a brand and its rivals as a sign of demand, after Les Binet and James Hankins. Use when market share figures are missing or come too late."
 ---
 
@@ -21,7 +21,7 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Skill slug: share-of-search | Framework: Share of Search | Author credit: Les Binet, and James Hankins with the IPA Share of Search Thinktank, in the exact credit line at F3 | Skill version: v0.1.7 | Master: share-of-search Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4 | Catalogue candidate: 276.
+Skill slug: share-of-search | Framework: Share of Search | Author credit: Les Binet, and James Hankins with the IPA Share of Search Thinktank, in the exact credit line at F3 | Skill version: v0.1.8 | Master: share-of-search Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4 | Catalogue candidate: 276.
 Scope statement: this skill produces only the Master's six-field Share of Search output at F3. The plain block at F8 is a chartered explanatory layer: it sits in a separate bounded container after the full Field output, this skill states here that it is explanatory and not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the Field output, and its next steps stay inside the Master's scope as the recounts, validity checks, and next measurements the framework itself calls for, never as budget, channel, or campaign decisions. Where a plain block names a decision only the owner can make (for example whether to commission the market share figure the reading needs), it names it as the owner's own open decision, with later steps gated on it.
 
 ## F2 Source pin
@@ -77,7 +77,7 @@ Order: ① まず3行 box first; ② Fields 1 to 6 in order, credit line exact a
 
 ## F9 Internal self-check gate
 Check F3, F4, F5, F6, F8, the D sweep, and S1 to S5 before judging; record with the build; a failed gate never reaches a judge.
-- Terminal output check (Dual-Mode): the filled 6-field Share of Search calculation and reading are delivered in copy-pasteable Japanese Markdown (default completion gate). When an optional PNG visual is requested and rendering is available, verify readability, zero clipping/overlap,clear contrast, brand colours or neutral greys.
+- Terminal output check (Dual-Mode): the filled 6-field Share of Search calculation and reading are delivered in copy-pasteable Japanese Markdown (default completion gate). When an optional PNG visual is requested and rendering is available, verify readability, zero clipping/overlap, this run’s `bg`, `ink` and `accent`.
 
 ## F10 Test hooks
 Master section 14 pack runs unchanged; never copied into outputs.
@@ -107,7 +107,7 @@ Master section 7 order: fix the setup or hold, pull every brand in the set on th
 - **Subject:** Measuring
 - **Core question:** Do people search for our name, or for our rivals?
 - **Template slide count:** 5
-- **Visual layout and drawing structure:** the share of name searches of four brands as lines over a year; then our share of searches beside our share of sales with the gap marked, and six checks
+- **Visual layout and drawing structure:** the share of name searches of the compared brands over the study period; then our share of searches beside our share of sales with the gap marked, and six checks
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).

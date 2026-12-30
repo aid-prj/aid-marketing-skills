@@ -225,13 +225,13 @@ e. Common misunderstandings, corrected
 - "If no new shop has opened recently, entry is impossible." No. No recent entry is not evidence of a barrier; what matters is whether a newcomer could reach customers and at what cost.
 
 
-f. Worked mini-example: a small coffee roastery with one café
-Framework output (real form): Scope: specialty coffee cafés and beans, one city district, observed over the last three years. Leading account: the pressure that controls returns is buyer-side. Customers can switch cafés with almost no burden, and substitutes (home brewing with good home machines, convenience-store coffee) cap the price the café can charge; together these transfer most of the value to customers. Suppliers: green-bean importers are few, but the roastery can change bean origins, so supplier leverage is real but limited. Entry: opening a small café needs modest capital, so new cafés keep appearing; this disciplines prices before they even open. Rivalry: many overlapping cafés compete on price and coupons, which costs money without expanding demand much. Decisive unknown: how many regulars would actually stay if prices rose 10 percent; that observation would change the diagnosis. Return check: no multi-year return figures were supplied, so the consistency check against actual industry profitability cannot be completed. Conditional positioning handoff: office delivery contracts, where reliability and timing matter more than the cup price, could be less exposed to the controlling pressure, if the roastery can actually deliver on schedule; this is a statement of fit, not a recommendation to enter that business.
-Plain explanation of the same output: 「この店で利益が残りにくい一番の理由は、お客さん側の力が強いことです。お客さんは気軽に隣の店に移れるし、家で淹れる・コンビニで買うという逃げ道もあるので、値段を上げにくい。豆の仕入れ先は少ないけれど、産地を変えられるので、仕入れ先に全部持っていかれているわけではありません。新しく店を出す人も多いので、値下げ競争も起きやすい。だから、値上げできるかどうかは『常連さんが1割の値上げでも残ってくれるか』を見ないと分かりません。今週やることは、その確認です。それが分かるまで、値段も次の計画も決めません。会社の届け出とかの数字がないので、実際の利益率との照合はできていません。会社向けの定期配達は、味の値段より『決まった時間に確実に届くか』で選ばれるので、今の圧力が弱い可能性があります。ただし、それは『やるべき』という意味ではなく、『そこなら圧力が弱い』という見立てです。」
+f. Build a mini-example from the current market
+Framework output (real form): Define the actual scope, geography and observation period. Identify which pressure controls returns and why. Evaluate buyer switching, substitutes, supplier leverage, barriers to entry and rivalry against the evidence. Name the observation that could change the diagnosis. Check against multi-year profitability when supplied, otherwise identify the gap. For a conditional positioning handoff, state the fit and what would have to hold. Do not turn the handoff into an entry recommendation.
+Plain explanation of the same output: 今回の市場で利益を左右する要因を、調べた事実に沿って説明する。何が分かれば判断が変わるか、今週どう確かめるか、確認するまで何を保留するかを示す。実際の利益率と照合できたかも書く。条件付きの見立てと提案を分ける。
 
 
 g. How to explain the result to staff or a boss (sayable as is)
-「うちの利益が残らない一番の原因は、お客さんが簡単に他へ移れることです。家で淹れる、コンビニで買うという選択肢もあるので、値段を上げると離れやすいんです。だから値引きで戦うより先に、常連さんが値上げしても残ってくれるかを確かめます。」
+今回の事実から、利益を左右する一番の要因、そう判断した理由、先に確かめることを順に、相手がそのまま伝えられる言葉で書く。
 ---
 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
@@ -246,7 +246,7 @@ A run of `porters-five-forces` is **NOT complete** until the filled framework te
 - **Subject:** Market and rivals
 - **Core question:** Who ends up with the profit in our business?
 - **Template slide count:** 3
-- **Visual layout and drawing structure:** a cross: our own trade in the middle, newcomers, suppliers, buyers and other ways to do it on the four sides, an arrow from each; the arrow that cuts most into the profit is broad and red
+- **Visual layout and drawing structure:** a cross: our own trade in the middle, newcomers, suppliers, buyers and other ways to do it on the four sides, an arrow from each; the arrow that cuts most into the profit is broad and highlighted
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).

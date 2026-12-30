@@ -1,6 +1,6 @@
 ---
 name: wardley-mapping
-version: "0.1.7"
+version: "0.1.8"
 description: "Draw a map of the parts a service depends on, how visible each is to the user and how mature it is, after Simon Wardley. Use when deciding what to build, buy or outsource. It produces only the map."
 ---
 
@@ -23,7 +23,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 - Canonical slug: wardley-mapping
 - Framework: Wardley Mapping, Simon Wardley, "Wardley Maps: Topographical Intelligence in Business" (author published, CC BY-SA 4.0).
-- Skill version: v0.1.7 (2026-12-20)
+- Skill version: v0.1.8 (2026-12-20)
 - Master: wardley-mapping Master v1.1 (settled 2026-12-20); Master Doc ID recorded at upload in the build record.
 
 ## F2. Source pin
@@ -123,7 +123,7 @@ A run of `wardley-mapping` is **NOT complete** until the filled framework templa
 - **Subject:** Deciding
 - **Core question:** What do we make ourselves, and what do we buy?
 - **Template slide count:** 3
-- **Visual layout and drawing structure:** the author's map: the customer's need on top, parts under it by how visible they are, left to right from brand new to everyday, lines for what rests on what, a red arrow for movement
+- **Visual layout and drawing structure:** the author's map: the customer's need on top, parts under it by how visible they are, left to right from brand new to everyday, lines for what rests on what, a highlighted arrow for movement
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).

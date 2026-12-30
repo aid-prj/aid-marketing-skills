@@ -1,6 +1,6 @@
 ---
 name: social-execution-packet-spec
-version: "1.0.3"
+version: "1.0.4"
 description: "Strictly model-agnostic, tool-agnostic shared Execution Packet specification for social copy, social images and carousels, and short-form vertical video. Plugs into Chain C5 Stage 6 and Chain C6 Stage 9 with an explicit external-adapter boundary rule, observable-terms visual briefing, brand-lock invariants, deterministic Japanese text placement, and concrete keep/remove single-weakest-point retake criteria. Use when preparing a social copy, image or video brief for production."
 ---
 
@@ -32,7 +32,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 - A packet that leaves text placement or retake criteria unspecified is not complete.
 
 ## F1 Header block
-Skill: Social Execution Packet Spec (Shared Vendor-Neutral Output Contract) | Slug: social-execution-packet-spec | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28) | Scope: Shared output contract for Chain C5 Stage 6 (Production) and Chain C6 Stage 9 (Distribution), carrying locked brand guardrails from Chain C2 Stage 5 (Brand Holotype Model).
+Skill: Social Execution Packet Spec (Shared Vendor-Neutral Output Contract) | Slug: social-execution-packet-spec | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.4 (2026-12-28) | Scope: Shared output contract for Chain C5 Stage 6 (Production) and Chain C6 Stage 9 (Distribution), carrying locked brand guardrails from Chain C2 Stage 5 (Brand Holotype Model).
 Scope statement: this skill defines and assembles the vendor-neutral Execution Packet that connects strategy, voice, and brand standards to finished social copy, social images and carousels, and short-form vertical video. It is strictly model-agnostic and tool-agnostic: the deliverable is a plain-text structured Execution Packet with zero engine syntax, zero reference-tag dialect, and zero vendor parameters. Engine-specific adapter notes live strictly outside core skills as optional runtime translation sheets. This skill does not write platform-specific copy (see `social-native-post-and-caption-writing`), build image/carousel slide specs (see `social-image-and-carousel-packet`), build short-video shot sheets (see `short-form-vertical-video-packet`), or run post-generation asset QA (see `generated-asset-acceptance-check`). The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -179,11 +179,11 @@ END OUTPUT SPEC
 - v1.0.0 (2026-12-28): Initial release of vendor-neutral Social Execution Packet Spec for C5 Stage 6 and C6 Stage 9.
 
 ## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
-When delivering a client-ready or executive summary sheet for an Execution Packet, accompany the Markdown packet with a clean 1-page visual summary card (PNG) adhering to the brand's chosen palette (one accent strictly for the core lock/verdict), showing Packet Envelope, 3 to 5 Brand-Lock Invariants, Text-Separation Rule, and Acceptance Gate with zero internal tags.
+When delivering a client-ready or executive summary sheet for an Execution Packet, accompany the Markdown packet with a clean 1-page visual summary card (PNG) using this run’s theme (`ink`, `accent` strictly for the core lock/verdict, `bg`), showing Packet Envelope, 3 to 5 Brand-Lock Invariants, Text-Separation Rule, and Acceptance Gate with zero internal tags.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record rules intact.
 1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, evidence tags (`[SUPPLIED]`, `[Local]`, `HOLD`), or prompt mechanics onto a delivered sheet.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `材料なし`, `【要確認】`, confidence badges, or caveat footnotes on a delivered sheet. Keep all knowledge-state marks strictly in the internal working record.
 3. **Condition 5 (No Clutter) and Bare-Label Gate:** Keep the delivered sheet strictly to the Execution Packet's own clean fields and credit line.
-4. **Look from the brand:** colours and type from what the person gives, the client's identity or the brand's strategy, with the reason; neutral greyscale if none.
+4. Use the [theme rules](../../templates/theme.md). Show why. Only grayscale by default. Keep logos independent. Reserve the accent for the core answer or key lock.

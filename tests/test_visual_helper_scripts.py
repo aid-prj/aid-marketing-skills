@@ -22,20 +22,22 @@ except ImportError:
     HAVE_PIL = False
 
 TOKENS = {
-    "colors": {"core": {"ink": "#111111", "paper": "#ffffff", "accent": "#1f4e79"}},
-    "typography": {"allowed_font_families": ["sans-serif"]},
+    "reason": "Test grayscale contrast with device type and keep the headline readable inside the mobile crop.",
+    "colors": {"core": {"ink": "#000", "bg": "#fff"}},
+    "type_scale": {"h1": "64px"},
+    "spacing": {"inset": "80px"},
     "logos": {},
 }
 
 GOOD_HTML = """<!doctype html><html><head><style>
-:root { --ink: #111111; --paper: #ffffff; }
-body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--font); }
-h1 { font-size: 64px; margin: 80px; }
+/*__DESIGN_TOKENS_ROOT__*/
+body { margin: 0; background: var(--color-bg); color: var(--color-ink); font-family: var(--font-primary); }
+h1 { font-size: var(--text-h1); margin: var(--space-inset); }
 </style></head><body data-design-tokens="yes"><h1 class="headline">{{headline}}</h1></body></html>
 """
 
 BAD_HTML = """<!doctype html><html><head><style>
-body { color: #ff00ff; font-family: "Comic Sans MS"; }
+body { color: #888; font-family: "UnapprovedTestFamily"; }
 </style></head><body><h1>Bad</h1></body></html>
 """
 

@@ -1,6 +1,6 @@
 ---
 name: single-item-and-bundle-pricing
-version: "0.2.1"
+version: "0.2.2"
 legacy_id: single-item-and-bundle-pricing
 description: "Design production corporate single-offer vs. bundle pricing and order/volume-threshold economics for B2B, SaaS, distributor, or B2C lines, including a thin-data pricing fallback when survey and price-history records are absent."
 ---

@@ -1,6 +1,6 @@
 ---
 name: brand-visual-lock-and-series-consistency
-version: "1.0.2"
+version: "1.0.3"
 description: "Layer 1 brand-agnostic skill that keeps every size, scene, or wording version of a brand visual consistent with one approved master. Every version is derived from the approved master, never from another version, and checked side by side against it. The brief has three parts: invariants, scene, and lighting that keeps the product's true colour. The fixed description stays identical, and only one named slot changes per version. Returns HOLD: Research Required when a required input is missing."
 ---
 
@@ -20,7 +20,9 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Skill slug: brand-visual-lock-and-series-consistency | Skill: Brand Visual Lock and Series Consistency | Skill version: v1.0.2 (2026-12-29) | Layer: Layer 1 brand-agnostic domain capability (brand-agnostic, model-agnostic, tool-agnostic) | Scope: planning and checking the size, scene, and wording versions of one approved brand visual, such as a key visual, banner, social image, cover, or product scene.
+Skill slug: brand-visual-lock-and-series-consistency | Skill: Brand Visual Lock and Series Consistency | Skill version: v1.0.3 (2026-12-29) | Layer: Layer 1 brand-agnostic domain capability (brand-agnostic, model-agnostic, tool-agnostic) | Scope: planning and checking the size, scene, and wording versions of one approved brand visual, such as a key visual, banner, social image, cover, or product scene.
+
+**Visual source:** Explain each color, font and style beside the work using brand goals and strategy, client identity or user input. Neutral grayscale is the only fallback. Never take logo colors from slides. Keep the approved master intact.
 
 Core objective: every version of a brand visual looks like the same brand and the same product as the one approved master, so a series does not drift a little more with each edit.
 
@@ -74,7 +76,7 @@ If a required input is missing, unapproved, or stale, stop and return **`HOLD: R
   1. **Invariants:** what must not change, such as proportions, print, material, the exact logo string, palette roles, and the product's true colour, taken from the Brand Sheet and the Real Product Reference.
   2. **Scene:** the setting, scale, placement, and any wording slot for this version.
   3. **Lighting:** the light of the scene, stated so that it keeps the product's true colour.
-- **Example Implementation:** the invariants name the bottle shape, label print, and logo string; the scene places the bottle on a cafe table; the lighting is warm window light that does not shift the label colour.
+- **Example Implementation:** name the actual product shape, label print and logo string from the source. Choose the setting and lighting from the brief and show why they fit. Verify that the light preserves the product color.
 
 ### Rule 3: Fixed description, one named slot
 - **Objective:** versions differ only where they are meant to differ.
@@ -92,7 +94,7 @@ If a required input is missing, unapproved, or stale, stop and return **`HOLD: R
 - **Objective:** show how much manual rework AI-generated assets still need, so a decision to widen AI use rests on recorded rework, not on confidence alone.
 - **Why It Matters:** an asset can end approved after someone fixed its logo, colours, or fonts by hand, and the approval alone hides that work.
 - **Guiding Principle:** for each AI-generated asset or version in the series, record whether it needed a manual fix, and count the manual corrections to logos, colours, and fonts separately. Record the count of AI assets that needed at least one manual fix beside the number of AI assets reviewed, as raw counts. An asset whose fix history is not supplied is recorded as not supplied, never as zero.
-- **Example Implementation:** of 6 AI assets reviewed, 4 needed manual fixes: 3 logo corrections, 2 colour corrections, and 1 font correction.
+- **Example Implementation:** count the assets actually reviewed and those requiring manual fixes, then break down the corrections by logo, colour and font.
 
 ### Mandatory Structured Output Contract
 ```markdown

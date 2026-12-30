@@ -1,6 +1,6 @@
 ---
 name: resonating-focus-value-proposition
-version: "0.3.6"
+version: "0.3.7"
 description: "Build a business-to-business value proposition after Anderson, Narus and van Rossum: the customer's next best alternative, points of parity and difference, and the one or two that matter most. Use when selling to another company and listing every benefit does not work."
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: points-of-parity-and-difference
-version: "1.5.1"
+version: "1.5.2"
 description: "Set what a brand must match and where it must differ from its rivals, after Keller, Sternthal and Tybout. Use when choosing what to stress and what is only the price of entry."
 ---
 

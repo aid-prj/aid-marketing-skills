@@ -1,7 +1,7 @@
 ---
 name: incident-fact-base
 legacy_id: SK-CR-002
-version: "1.0.3"
+version: "1.0.4"
 description: "Build a live corporate incident fact sheet separating confirmed operational facts, unconfirmed claims, chronological timeline, impact scope, and legal/PR holds BEFORE any public crisis statement or apology is drafted."
 ---
 
@@ -25,7 +25,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 - Skill ID: SK-CR-002
 - Skill name: Incident Fact Base (Live Operational Verification Sheet). Japanese working name: インシデント事実基盤シート（確認済事実・未確認情報・時系列の分離）.
 - Author credit: Library maintainers only, in the exact credit line at F3.
-- Skill version: v1.0.3 (2026-12-28).
+- Skill version: v1.0.4 (2026-12-28).
 - Master equivalent: library original corporate incident-verification discipline grounded in `evidence-inference-hypothesis-rules`, high-reliability incident command fact-logging, and Japanese corporate crisis governance (explicitly distinct from `fact-checking-je`, which verifies marketing articles rather than live operational records).
 - Last checked against sources: 2026-12-28.
 - Job of this skill: given a live corporate incident (product defect, recall trigger, data/security breach, service outage, executive/employee misconduct, regulatory inquiry, or viral reputational allegation), produce a timestamped, auditable fact sheet separating what is operationally confirmed from what is unconfirmed, disputed, or legally held, strictly BEFORE `corporate-crisis-communication` drafts any statement or `error-recovery-and-apology` drafts any apology.
@@ -157,8 +157,8 @@ Canonical the library standalone skill `SK-CR-002` (`incident-fact-base`), creat
 
 - **Text-First Crisis Mode (Default Completion Gate):** A run of this skill is **complete** once the verified 7-field Incident Fact Base and binding handoff gate are delivered in copy-pasteable Japanese Markdown (ready for immediate Legal, Executive, and PR paste). Cap interactive intake at 3-4 plain-Japanese questions per turn.
 - **Optional PNG Visual Summary Card:** Render a visual summary card (PNG) only when explicitly requested for post-approval briefing or slides and image rendering is available in the runtime. Never block urgent crisis delivery on PNG generation.
-- Palette (brand, else greys): background, text and rules, accent (at most one semantic region per figure for the single core verdict or bottleneck), structural greys `#BDBDBD` (frames/rules, never text), `#F2F2F2` (soft fill), `#666666` (secondary labels), an accent tint (accent tint fill, never text).
-- Legibility check: inspect the rendered PNG at 100% A4 print scale or full-width desktop (never a 390px phone viewport); minimum type sizes A4 `8.5pt` body fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer (16:9 `13pt` body, `11pt` labels, `10pt` credit); zero clipping, zero overlap, Japanese-capable sans-serif font for Japanese runs.
+- Apply [theme rules](../../templates/theme.md). Show why. Roles: `bg`, `ink` (text and rules), `accent` (at most one region for the core verdict or bottleneck), `rule` (frames/rules, never text), `soft_fill`, `secondary_label`, `accent_tint` (fill only, never text).
+- Legibility check: inspect the rendered PNG at 100% A4 print scale or full-width desktop (never a 390px phone viewport); minimum type sizes A4 `8.5pt` body fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer (16:9 `13pt` body, `11pt` labels, `10pt` credit); zero clipping, zero overlap, Japanese-capable `font` for Japanese runs.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 

@@ -2,7 +2,7 @@
 > **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
 
 ## F1 Header block
-Canonical slug: product-video-plan | Framework: Product Video Skill (one product, one placement, one viewer; brief, script, demo, proof, one next step) | Author credit: no single author; the credit is the library only, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.8 | Master: product-video-plan Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: product-video-plan | Framework: Product Video Skill (one product, one placement, one viewer; brief, script, demo, proof, one next step) | Author credit: no single author; the credit is the library only, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.9 | Master: product-video-plan Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY, cross-checked. No single-author primary is held and none is claimed. The convergent secondary record is: What a Story, "How to Write a Product Demo Video Script (+ Template)", and UGCMade, "The Product Videos Playbook: Strategy, Story, and Conversion" (2025-11-08), both read first hand 2026-12-20, cross-checked against the Poindeo demo script template, with Wistia length data used only as reported inside those guides. Nothing in this skill is an author's verbatim words.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a shootable plan for one product video, specified at F3. It decides the one viewer, the one problem, the one workflow to show, the one proof or its honest absence, the placement fit, and the one next step, and it writes the brief, the timed script, and the shot list. It does not buy advertising, schedule posts, promise views or sales, show features the product does not have, or present a feature tour as a product video. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the brief confirmations, claim checks, and measurement reads the framework itself calls for. There is no other addition layer in this skill.
 
@@ -59,7 +59,7 @@ A run of `product-video-plan` is **NOT complete** until the filled framework tem
 - **Subject:** Making it
 - **Core question:** Which moment makes people get it?
 - **Template slide count:** 5
-- **Visual layout and drawing structure:** a phone that shows a left hand with a knife over standing slices, beside a five-line plan; then 30 seconds cut into six parts at their real length, a picture under each
+- **Visual layout and drawing structure:** a phone showing the actual product demonstration, beside a five-line plan; then the running time cut into its parts at their real length, a picture under each
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
@@ -143,13 +143,13 @@ P5. Captions are dropped and the key point is carried only by the voice-over. (B
 This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
 
 - **Palette (from the brand, 2026-12-30):**
-  - Ground / background: the brand's, else white
-  - Foreground / primary text, borders, and data marks: the brand's ink
+  - Ground / background: `bg`
+  - Foreground / primary text, borders, and data marks: `ink`
   - Accent: the brand's (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
-  - Structural greys (`release-gate check`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), an accent tint (the one accent tint, as a fill carrying the accent's meaning, never text)
+  - Structural roles (`release-gate check`, framework sheets only): `rule` (rules and frames, never text), `soft_fill`, `secondary_label` (small labels), `accent_tint` (fill with the accent’s meaning, never text)
 - **Sheet Legibility Gate (`release-gate check`; replaces the 390px mobile viewport test for framework sheets):**
   - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
 - **Typography and Design Standards:**
-  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable `font` rendering.

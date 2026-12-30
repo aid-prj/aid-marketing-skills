@@ -89,6 +89,7 @@ def main():
     if not r["ok"]:
         print("NO SHEET SAVED. Mend these:"); print("\n".join(" - " + x for x in r["errors"])); sys.exit(1)
     pathlib.Path(out).write_bytes(base64.b64decode(r["png"].split(",")[1]))
+    print(r["reason"])
     print(f"saved {out} ({os.path.getsize(out)} bytes, 3508 x 2480)")
     if data: print(f"{len(r['fields'])} fields drawn. Open the picture and compare it with the records before the run is called complete.")
 main()

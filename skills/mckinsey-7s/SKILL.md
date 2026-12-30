@@ -1,6 +1,6 @@
 ---
 name: mckinsey-7s
-version: "0.1.7"
+version: "0.1.8"
 description: "Diagnose whether an organisation's strategy, structure, systems, style, staff, skills and shared values fit together, after Waterman, Peters and Phillips. Use when a plan is right on paper but the team cannot carry it out."
 ---
 
@@ -20,7 +20,7 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Canonical slug: mckinsey-7s | Framework: McKinsey 7S | Author credit: Robert H. Waterman Jr., Thomas J. Peters and Julien R. Phillips, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.7 | Master: mckinsey-7s Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: mckinsey-7s | Framework: McKinsey 7S | Author credit: Robert H. Waterman Jr., Thomas J. Peters and Julien R. Phillips, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.8 | Master: mckinsey-7s Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Scope statement, on the skill's face: this skill produces only the Master's own output, a 7S fit diagnosis of one bounded organisation or unit, specified at F3. The Master limits the framework to that scope. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the observations, checks, and evidence gathering the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
@@ -114,7 +114,7 @@ A run of `mckinsey-7s` is **NOT complete** until the filled framework template b
 - **Subject:** Know where you stand
 - **Core question:** The plan is right. So why can't we carry it out?
 - **Template slide count:** 5
-- **Visual layout and drawing structure:** seven boxes, each joined to all the others, one in the middle; pairs that don't fit get a thick red numbered line. Then the clashing pairs side by side, with what changes on both sides
+- **Visual layout and drawing structure:** seven boxes, each joined to all the others, one in the middle; pairs that don't fit get a thick highlighted numbered line. Then the clashing pairs side by side, with what changes on both sides
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).

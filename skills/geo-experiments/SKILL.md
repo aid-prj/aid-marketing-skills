@@ -1,6 +1,6 @@
 ---
 name: geo-experiments
-version: "0.1.6"
+version: "0.1.7"
 description: "Design a test that runs ads in some areas and not in others, after Vaver, Koehler and Au, with a check of precision before it starts. Use when people cannot be split one by one but regions can."
 ---
 
@@ -21,7 +21,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 ## F1 Header block
 
-Canonical slug: geo-experiments | Framework: Geo Experiments | Author credit: Vaver and Koehler (2011), Kerman, Wang and Vaver (2017), and Au (2018), credited in the exact form of the credit line prescribed in the Master's §2S | Skill version: v0.1.6 (first skill for this line) | Master: geo-experiments Master v1.0 (settled 2026-12-20), local record a working file, Drive Doc ID not recorded in this local lane | Master template of record: Framework Study Master v1.4.
+Canonical slug: geo-experiments | Framework: Geo Experiments | Author credit: Vaver and Koehler (2011), Kerman, Wang and Vaver (2017), and Au (2018), credited in the exact form of the credit line prescribed in the Master's §2S | Skill version: v0.1.7 (first skill for this line) | Master: geo-experiments Master v1.0 (settled 2026-12-20), local record a working file, Drive Doc ID not recorded in this local lane | Master template of record: Framework Study Master v1.4.
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the six field geo experiment design, precision gate, validity check, and decision specified at F3. The Master limits the framework to that scope. The plain-explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain-layer ruling: it sits in its own bounded container, it is not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as design, checking, and evidence gathering steps. There is no other addition layer in this skill.
 
@@ -173,7 +173,7 @@ A run of `geo-experiments` is **NOT complete** until the filled framework templa
 - **Subject:** Testing by comparing
 - **Core question:** Does the ad work? Test it town by town
 - **Template slide count:** 5
-- **Visual layout and drawing structure:** a map of 20 towns, half of them picked at random for the ad, with the weeks before, during and after to scale, and luck against the gap needed; then one dot for each town and the gap between the two averages measured from zero
+- **Visual layout and drawing structure:** a map of sampled areas, marking the randomized ad group, with the weeks before, during and after to scale, and luck against the gap needed; then one dot for each area and the gap between the two averages measured from zero
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
