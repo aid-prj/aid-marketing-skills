@@ -60,6 +60,8 @@ Name, meaning, sound, lettering and culture move each other, so they are made an
 
 Find, for this product: what it is and what kind of choice buying it is; who buys and who uses it, and the languages and cultures they read it in; where the name is seen and said; the strategy already decided (who, against what, why they choose); the names and lettering already in the category and in neighbouring ones, which of them work and why; the markets it may enter later. The core tension comes from these finds.
 
+**Write the naming brief before generating, and show it.** Besides the above, it states what is being named and its category; values and personality; the meanings the name must carry and the associations it must not; languages and markets; competitors' names; and how much it should sound like its category.
+
 ### Where a candidate can start
 
 Any element can be the seed: a sound aim, a written shape (a letter, a character, a short core), a find from the category's culture, or the meaning itself (images, acts and things a stranger already links to it). Use several kinds of seed in each run. Whatever the seed, the name goes round the whole loop. Do not stop at synonyms of the meaning or blends of them.
@@ -78,6 +80,22 @@ Every candidate takes this gate, and fails the loop without it.
 ### A board of real names first
 
 Before any candidate, research real brand names and show them grouped by how each was built, reaching beyond the tools of the product's own category into things the buyers choose and enjoy. Take the groups from what is found. For each: what it names, how it was built, why it works, the source. Enough in a group to compare; no preset number. The person picks what they like and dislike; the picks set which ways of building, sounds, length and feel the new names lean to. Never reuse a picked name or its distinctive part, and the board does not change the first gate. Do not stall for picks: unless the person asked to pick first, carry on with a stated best guess and offer to remake from their picks.
+
+### Find the picture first
+
+Before any name, write the thing's job in one plain sentence: what it does, for whom. Then ask what else in the world does that job: an object, a tool or machine, something in nature, a role or a craft, the loud version of the act and the quiet one. Group what comes into a few territories, take the richest ones from what the research says the buyers already know, and make names inside them. A thesaurus is not a territory.
+
+### The brands it stands beside
+
+List, from research, the names this one will be read and said next to, and what rank of thing they make it sound like: a small handy tool, or a leader in its field. Name it for that rank. Where two requirements pull against each other (for example, easy to turn into a verb against weighty enough to stand beside its neighbours), choose which wins before generating, and say why.
+
+### When one word cannot carry two ideas
+
+The meaning may hold two ideas that no single word reaches in one step. Then the name carries one and the line under it carries the other. Choose which from the strategy, say why, and show name and line together. The one-step gate then asks whether the name reaches its own idea.
+
+### More ways in, and two more tests
+
+Besides the lanes below, try names drawn from what using the thing is like (experiential) and from what it does (descriptive; a plain description still fails, but it shows what the others must beat). Two more tests for finalists: **search it**, and see what already comes up under that name, since a name buried under other things is a weakness; and **mishear it**, listing what a hearer might take it for.
 
 ## 4. Four guardrails
 
@@ -121,6 +139,8 @@ Each is passed or failed on its own. A good score elsewhere never outweighs one.
 
 No preset number of names. Generate widely, in every terrain and lane, and run every candidate through the loop. Show first every name where all four arrows hold, ranked, with the pick marked, and say how many were tried and how many passed. Beside each name shown, give what the fresh readers guessed, in their words, or say that it has not been tried on a stranger. If none passes the one-step gate, say so plainly and show the closest. A number of names stated in a called skill does not cap this. For each: the language of its roots and sound, the name in its lettering as a picture (a rough lettering study, not a finished logo), one line per arrow saying why it holds, and the finds behind it. Then the near misses, grouped by the arrow or gate that broke, each with what broke and how it might be mended, so the person can pick one to mend. Before showing, reread the names alone as someone who has not seen the brief: one that fails the one-step gate, or sounds like two words stuck together, moves to the near misses. Show the core tension, the cliché blacklist and the terrains above them.
 
+Show the naming brief first and the longlist grouped by the way each name was made. To compare names that passed, set fit, distinctiveness, saying, spelling, memory, room to stretch and risk side by side; a score never passes a name. End with what is still to verify (domain, company-name register, trademark, language, the people who must say it) and the open risks.
+
 For each name shown, also give: the gate results; which way it leans between easy to take in and distinctive, and what that costs; and a verdict. **Clicks:** four arrows and all gates hold. **Clicks with conditions:** four arrows hold, and a check still needs a person or a professional; name it. **Hold:** name the broken arrow or failed gate. Never fold ease and distinctiveness into one total score. Ease of saying helped judgement in a study of newly listed company shares (Alter and Oppenheimer), and in another, made-up names were recognised more often the longer they were while attitudes were best for short ones; count length in sounds, not syllables (Zee and others).
 
 ## Sources
@@ -142,3 +162,4 @@ For each name shown, also give: the gate results; which way it leans between eas
 - 飯田朝子, 「ネーミングの極意」, 調査月報, September 2019, https://www.chuo-u.ac.jp/uploads/2019/09/6312_調査月報(2019年9月号)36-41頁%20「ネーミングの極意－記憶に残り商標登録に成功する商品名とは－」飯田朝子.pdf
 - Adam L. Alter and Daniel M. Oppenheimer, "Predicting short-term stock fluctuations by using processing fluency", Proceedings of the National Academy of Sciences 103(24), 2006.
 - Jesse Zee, Kim Willems, Malaika Brengman and Timothy Desmet, "Rightsizing brand names", 2026, https://smit.research.vub.be/en/policy-brief-94-rightsizing-brand-names-the-effects-of-brand-name-length-on-brand-name-attitude-and
+- The metaphor step and the question of which brands a name must stand beside follow GlacierPhonk, naming (MIT), https://github.com/glacierphonk/naming , and Cofoundy SAC, brand-skills, skills/naming (MIT), https://github.com/cofoundy/brand-skills , put in this library's own words.
