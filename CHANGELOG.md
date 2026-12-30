@@ -4,6 +4,7 @@ This list covers the library as a whole. The newest version is at the top.
 
 ## Unreleased - 2026-12-30
 
+- Every chain: a finished output ends with suggested next outputs, and a pick or any other request continues from the approved work.
 - Sample boards: every step that shows samples keeps them inside the brand direction decided before it and says which direction filtered them.
 - Every chain: finished work in the chat or files is reused; a request to move on builds only what is missing, and a stage is redone only on a contradicting fact or on request.
 - Naming and identity: checks on each logo and board before it is shown (lettering as the logo with a clear order, one wordmark on every real item, shown in its real moment of use, no disclaimer lines).

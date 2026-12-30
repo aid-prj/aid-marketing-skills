@@ -16,6 +16,10 @@ Before any stage, take stock of what this chat and the files already hold: resea
 
 Before collecting any sample, take the brand direction already decided upstream: strategy, brand definition and personality, voice, tone and manner, look, or whatever came before this step. A board carries only real examples that stay inside it, and the options made from them stay inside it too, so every choice the person can make is safe. Variety comes from different ways of building inside the direction. The board says in one line which direction filtered it. When nothing defines a voice yet, that is settled first, without stopping to ask.
 
+## 0E. Every finished output ends with where to go next (owner ruling 2026-12-30; applies to every chain and stage below)
+
+After a finished output, name a few different outputs that could follow, chosen at that moment for this person's goal from the approved work (a chain's named next chain is one input, not a fixed list), each with a short reason, one marked as recommended. When the person picks one, or asks for any other output in their own words, go straight into it from the approved work: no asking again, no redoing, no return to the front door question or a first stage. Start from the beginning only for a different business; a new goal for the same business keeps all work that still holds.
+
 ## 0R. Run from whatever you are given (v6.0.46; overrides every stop below)
 
 This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, halt, return-if-missing, entry condition, owner approval between stages and ask-first line in this router, its wiring notes and addenda, and the skills it calls.
