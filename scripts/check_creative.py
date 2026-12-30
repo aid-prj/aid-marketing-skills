@@ -67,6 +67,12 @@ def prepare(record, folder):
     parts = [*lines[:-1], *notes]
     scope = {k: c[k] for k in ("stage", "reader", "placement", "exclude", "strategy",
                                "brand", "mode", "board", "image")}
+    if "manifest" in c or "manifest_scope" in c:
+        plain(c.get("manifest"))
+        identity = c.get("manifest_scope")
+        require(isinstance(identity, dict) and set(identity) == {"run_id", "id", "type", "platform"},
+                "Bind the board to one manifest run and deliverable")
+        scope["manifest_scope"] = {k: plain(v) for k, v in identity.items()}
     data = [record["offer"], c.get("manifest"), scope, parts, c.get("delegation"),
             [sha256((folder / name).read_bytes()).hexdigest()
              for name in [*(files[k] for k in sheets), c["image"]]]]
@@ -120,6 +126,7 @@ def trace_options(record, prepared, picks, folder):
             require(p["selected"] is None and c["provisional"] in p["hold"],
                     "Unknown effectiveness must remain on hold")
     links = dict(zip(refs, prepared["info"]["links"]))
+    winner = (p["selected"] or p.get("preferred")) if p else c["preferred"]
     public, seen = {}, set()
     for batch in batches:
         if len(batch) != 3:
@@ -141,6 +148,9 @@ def trace_options(record, prepared, picks, folder):
                     for v in refs.values()), "Changed option or copied asset")
             else:
                 sig = key(filled(row["text"], "exact option text"))
+                for ref in prepared["info"].get("excerpts", []):
+                    excerpt = key(refs[ref]["excerpt"])
+                    require(excerpt and excerpt not in sig, "Do not copy a reference passage into the work")
             require(sig and sig not in seen, "Duplicate or superficial variant")
             seen.add(sig)
             trace = row["trace"]
@@ -150,6 +160,13 @@ def trace_options(record, prepared, picks, folder):
                 ref = source["ref"]
                 require(ref in picks and decision in refs[ref]["decisions"],
                         "Unchosen source or wrong decision")
+                # A different source on the same board cannot lend its outcome
+                # to the one actually used for this decision in the chosen work.
+                if ident == winner and refs[ref]["result"] != "observed":
+                    reason = plain(c.get("provisional"))
+                    if p:
+                        require(p["selected"] is None and reason in p["hold"],
+                                "The preferred option relies on an unverified result")
                 require(source.get("original") is True, "Check independence from the original")
                 parts.append(links[ref] + "  " + plain(source["change"]))
             public[ident] = "\n".join(parts)

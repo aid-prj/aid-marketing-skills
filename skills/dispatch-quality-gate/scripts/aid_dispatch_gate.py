@@ -792,6 +792,49 @@ def summarize_failure_log(log_path):
 
 # ---------------------------------------------------------------- gate
 
+def creative_arguments(parser):
+    parser.add_argument("--creative-record", help="Checked stage decision JSON")
+    parser.add_argument("--creative-images", help="Inspected images for that decision")
+
+
+def check_board_scope(rep, opts, manifest, stage, dtype):
+    """Keep historical manifest diagnostics separate from a creative handoff."""
+    record = getattr(opts, "creative_record", None)
+    images = getattr(opts, "creative_images", None)
+    if not (record or images or dtype == "brief" or TYPES.get(dtype, {}).get("creative")):
+        return
+    rep.choice = "HOLD"
+    if not record and not images:
+        return
+    if not record or not images:
+        rep.fail("research", "Supply both the creative record and its image directory.")
+        return
+    # Use this checkout. A standalone copy without the verifier cannot clear work.
+    scripts = Path(__file__).resolve().parents[3] / "scripts"
+    sys.path.insert(0, str(scripts))
+    try:
+        if not (scripts / "check_creative.py").is_file():
+            raise ValueError("Use the complete creative decision verifier")
+        from check_creative import check
+        from check_preflight import check_preflight
+        obj = json.loads(Path(record).read_text(encoding="utf-8"))
+        creative = obj["creative"]
+        d = manifest["deliverable"]
+        scope = dict(run_id=manifest["run_id"], id=d["id"], type=d["type"], platform=d["platform"])
+        if (creative["manifest"] != Path(rep.manifest).name or creative["manifest_scope"] != scope):
+            raise ValueError("The choice must match this run and deliverable")
+        checked = check(obj, Path(images), "choose" if stage == "dispatch" else "finish")
+        if stage == "show" and (creative.get("provisional") or
+                ("preflight" in obj and check_preflight(obj)["selected"] is None)):
+            raise ValueError("Return the provisional comparison only")
+        rep.choice = "CHECKED"
+        rep.choice_receipt = checked["receipt"]
+    except (OSError, ImportError, ValueError, KeyError, TypeError, AttributeError) as error:
+        rep.fail("research", f"Creative evidence incomplete: {error}")
+    finally:
+        sys.path.pop(0)
+
+
 class Report:
     def __init__(self, manifest):
         self.manifest = manifest
@@ -2034,6 +2077,7 @@ class Gate:
         if dtype not in TYPES:
             rep.fail("deliverable", "Deliverable type is missing or unknown (%r). Use one of: %s." % (dtype, ", ".join(TYPES)))
             dtype = None
+        check_board_scope(rep, self.o, m, stage, dtype)
         if not isinstance(d.get("public_facing"), bool):
             rep.fail("deliverable", "The public_facing flag (true or false) is missing.")
         maker = d.get("maker")
@@ -2880,6 +2924,10 @@ def check_perception_flow_show(rep, m, root, stage, resolve_fn):
 def format_text(path, stage, rep):
     ok = not rep.missing
     out = ["%s: %s (stage: %s)" % ("PASS" if ok else "FAIL", path, stage)]
+    if getattr(rep, "choice", None) == "HOLD":
+        out.append("  Manifest diagnostics only. CREATIVE HOLD. No dispatch or showing without a checked choice.")
+    elif getattr(rep, "choice", None) == "CHECKED":
+        out.append("  Creative choice checked against this manifest. Release requires separate authority.")
     if not ok:
         out.append("Missing or wrong (%d):" % len(rep.missing))
         for i, (field, msg) in enumerate(rep.missing, 1):
@@ -2891,6 +2939,7 @@ def format_text(path, stage, rep):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description="Check a run manifest before dispatch or before showing.")
+    creative_arguments(ap)
     ap.add_argument("manifests", nargs="*")
     ap.add_argument("--stage", choices=["dispatch", "show"])
     ap.add_argument("--receipt", help="Check a standalone ONEOFF_VISUAL_RECEIPT.md file directly")
@@ -2983,6 +3032,7 @@ def main(argv=None):
         code = 1 if rep.missing else 0
         worst = max(worst, code)
         results.append({
+            "creative_choice": getattr(rep, "choice", "not_applicable"),
             "manifest": mp,
             "stage": a.stage,
             "result": "FAIL" if code else "PASS",

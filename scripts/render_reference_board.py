@@ -72,6 +72,29 @@ def _image(folder, name):
     return im
 
 
+class _Excerpt(str):
+    """A verified text source has no image pixels. Typeset it at board size."""
+    width = height = 0
+
+
+def _excerpt(row, folder, covers):
+    words = {"topic", "angle", "hook", "copy", "tagline", "name", "wording", "headline", "subject",
+             "テーマ", "話題", "切り口", "フック", "冒頭", "コピー", "文案", "本文", "タグライン",
+             "名前", "名称", "表現", "見出し", "件名"}
+    _need(row["kind"] == "original" and all(row.get(flag) is True for flag in
+          ("verbatim", "quote_permitted", "text_only")) and covers <= words,
+          "Require permission and an inspected text original for verbal decisions only")
+    name = row.get("picture")
+    _need(isinstance(name, str) and re.fullmatch(r"[\w.-]+\.txt", name), "Supply local UTF-8 text")
+    path = Path(folder) / name
+    quote = _field(row, "excerpt")
+    _need(quote == row["excerpt"] and len(quote) <= 100 and len(quote.split()) <= 20
+          and len(quote.splitlines()) == 1, "Quote one short, exact passage")
+    _need(path.is_file() and not path.is_symlink() and path.stat().st_size <= 4_000_000
+          and quote in path.read_text(encoding="utf-8"), "Excerpt must occur verbatim in the opened work")
+    return _Excerpt(quote)
+
+
 def _read(board, folder):
     _need(isinstance(board, dict) and board.get("language", "ja") in ("ja", "en"),
           "Supply a board in ja or en")
@@ -104,6 +127,13 @@ def _read(board, folder):
         _need(covers.issubset(board["decisions"]), "Unlisted creative decision")
         if ident in picks:
             pending -= covers
+        if "excerpt" in row:
+            quote = _excerpt(row, folder, covers)
+            _need(quote not in pictures.values(), "Repeated excerpt")
+            info["originals"].remove(ident)
+            info.setdefault("excerpts", []).append(ident)
+            pictures[ident] = quote
+            continue
         try:
             picture = _image(folder, row.get("picture"))
         except (OSError, SyntaxError, Image.DecompressionBombError) as exc:
@@ -164,8 +194,14 @@ def _draw(board, folder, font_file):
         y += 35
         add(row["id"] + "   " + row["label"], 55)
         original = row["kind"] == "original"
+        quote = isinstance(pictures[row["id"]], _Excerpt)
+        (add("原文抜粋・再組版（画面の撮影ではありません）" if ja else
+             "Verbatim excerpt (retypeset, not a screenshot)") if quote else
         add(("実例の画像" if ja else "Original image") if original else
             ("構成を示す図（原物の掲載に制限あり）" if ja else "Structure diagram (original restricted)"))
+        )
+        if quote:
+            add(row["excerpt"], 55)
         pic = pictures[row["id"]]
         tiles.append((pic, y))
         y += pic.height + 26
@@ -190,6 +226,8 @@ def _draw(board, folder, font_file):
         _need(x1 - x0 <= available and y1 - y0 < font.size + 18, "Check font size and spacing")
         draw.text((left - x0, top - y0), text, font=font, fill="black")
     for pic, top in tiles:
+        if isinstance(pic, _Excerpt):
+            continue
         im.paste(pic, ((1170 - pic.width) // 2, top))
     return info, im
 

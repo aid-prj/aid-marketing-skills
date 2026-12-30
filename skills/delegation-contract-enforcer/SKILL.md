@@ -6,6 +6,8 @@ description: "Checks every handoff to a worker, subagent, teammate, or external 
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
 
+On a creative handoff require both an actual dispatch receipt and CREATIVE_CHOICE: CHECKED from the same record. Refuse a diagnostic or HOLD, even if a manifest check passed. Confirm the matching board selection and recheck the transformed work at show.
+
 # Delegation Contract Enforcer
 
 ## Run from whatever you are given

@@ -97,3 +97,28 @@ class Board(unittest.TestCase):
         with Image.open(self.out) as out:
             self.assertEqual(out.width, 1170)
             self.assertEqual(out.format, "PNG")
+
+    @unittest.skipUnless(shutil.which("fc-match"), "No system font lookup")
+    def test_short_verbatim_text_has_its_own_label_and_cannot_supply_visual_choices(self):
+        row = dict(card(1), decisions=["copy"], picture="p.txt", excerpt="A B",
+                   quote_permitted=True, text_only=True, verbatim=True)
+        b = dict(self.board, decisions=["copy"], recommended=["1"], examples=[row])
+        src = self.folder / "p.txt"
+        src.write_text("Z A B Q", encoding="utf-8")
+        report = render(b, self.out)
+        self.assertEqual(report["excerpts"], ["1"])
+        self.assertFalse(report["originals"])
+        verify(b, self.folder, self.out)
+        for patch in [dict(excerpt="A C"), dict(text_only=False), dict(quote_permitted=False),
+                      dict(verbatim=False), dict(kind="diagram"), dict(picture="../p.txt")]:
+            with self.subTest(patch=patch), self.assertRaises(ValueError):
+                validate(dict(b, examples=[dict(row, **patch)]), self.folder)
+        row["decisions"].append("layout")
+        b["decisions"].append("layout")
+        with self.assertRaises(ValueError):
+            validate(b, self.folder)
+        for value in ["A" * 101, "A " * 20 + "A"]:
+            src.write_text(value, encoding="utf-8")
+            with self.assertRaises(ValueError):
+                validate(dict(b, decisions=["copy"], examples=[dict(row, decisions=["copy"],
+                                                                    excerpt=value)]), self.folder)
