@@ -43,7 +43,7 @@ Before designing or updating a Note Magazine and hub architecture, verify all fo
 1. **Official Note Help Center documentation record (dated within 90 days):** confirmed rules for creator-page pinning (max 1 pinned article), free Theme Magazines, Magazine top-pinning and custom ordering, and Keyword Page 1-per-creator cap.
 2. **Current published and staged Note article inventory:** exact titles, status (locked vs. draft), primary discovery surface (`GOOGLE SEARCH` or `NOTE SUGGESTIONS`), and current or planned tags.
 3. **Target corporate-marketer job-to-be-done taxonomy:** verified corporate B2B/B2C marketer jobs served by the library (zero bakery, local-shop, or SMB drift).
-4. **Locked visual and series naming tokens:** brand palette (`#FFFFFF` ground, `#111111` foreground, `#C62128` single accent), `1280 x 670` header lock, and X series codes for cross-surface parity.
+4. **Locked visual and series naming tokens:** brand palette (ground, foreground and single accent chosen for the brand), `1280 x 670` header lock, and X series codes for cross-surface parity.
 
 If any required input is missing or older than its recency window, stop immediately and return **`HOLD: Research Required`** naming each missing/stale input and the exact verification check needed before issuing an architecture blueprint.
 

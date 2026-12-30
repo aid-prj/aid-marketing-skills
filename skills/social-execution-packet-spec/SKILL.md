@@ -190,11 +190,11 @@ In Field 8, judge a retake against this brand's written visual standard and the 
 - v1.0.0 (2026-12-28): Initial release of vendor-neutral Social Execution Packet Spec for C5 Stage 6 and C6 Stage 9.
 
 ## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
-When delivering a client-ready or executive summary sheet for an Execution Packet, accompany the Markdown packet with a clean 1-page visual summary card (PNG) adhering to the Palette Lock (`#111111` foreground, `#C62128` accent strictly for the core lock/verdict, `#FFFFFF` ground), showing Packet Envelope, 3 to 5 Brand-Lock Invariants, Text-Separation Rule, and Acceptance Gate with zero internal tags.
+When delivering a client-ready or executive summary sheet for an Execution Packet, accompany the Markdown packet with a clean 1-page visual summary card (PNG) adhering to the brand's chosen palette (one accent strictly for the core lock/verdict), showing Packet Envelope, 3 to 5 Brand-Lock Invariants, Text-Separation Rule, and Acceptance Gate with zero internal tags.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 This dated gate overrides any conflicting legacy lines above for delivered framework sheets while leaving internal working-record rules intact.
 1. **Condition 1 (No Internal Jargon / F11 No-Leakage / Outsider Cold-Read):** Never leak internal project terms, skill IDs, evidence tags (`[SUPPLIED]`, `[Local]`, `HOLD`), or prompt mechanics onto a delivered sheet.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks on Delivered Sheets):** Never place `（案）`, `（仮説）`, `未確認`, `未判定`, `材料なし`, `【要確認】`, confidence badges, or caveat footnotes on a delivered sheet. Keep all knowledge-state marks strictly in the internal working record.
 3. **Condition 5 (No Clutter) and Bare-Label Gate:** Keep the delivered sheet strictly to the Execution Packet's own clean fields and credit line.
-4. **Palette Lock:** `#111111` (foreground), `#C62128` (accent, reserved strictly for the core answer or key lock), and `#FFFFFF` (ground).
+4. **Look from the brand:** colours and type from what the person gives, the client's identity or the brand's strategy, with the reason; neutral greyscale if none.

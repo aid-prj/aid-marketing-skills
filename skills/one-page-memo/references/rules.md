@@ -163,7 +163,7 @@ Before releasing any output, verify every gate:
 - Field 9 enforces the Text-First Slide Gate and contains a clean, standalone one-page text memo. Before sending the locked memo to a Japanese corporate approver, run `executive-memo-critical-review-ja` (`skills/executive-memo-critical-review-ja/SKILL.md`) for an adversarial approver-perspective check (`logic` + `somosomo` counterfactual/premise audit, >= 27/30 bar).
 - **Delivered-Sheet Gate** (whenever a visual summary card or delivered sheet is produced alongside the memo):
   1. Visual hierarchy fits one clean sheet with readable Japanese text and zero clipping or overlap.
-  2. Exact locked palette: `#FFFFFF` ground, `#111111` text, and single `#C62128` accent.
+  2. Palette from the brand (the person's input, existing identity or strategy, with the reason); neutral greyscale if none.
   3. Zero internal skill IDs, evidence labels, or builder commentary on the delivered sheet.
   4. **Resolved facts only / zero open unknowns on delivered sheet**: every figure, owner, and decision item shown on a delivered sheet is resolved and verified; unresolved items stay in the working `HOLD` list until verified.
 - Terminal PNG image gate (when a visual summary card is requested): the PNG exists on disk and passes visual inspection; if rendering fails, stop and report `BLOCKED/INCOMPLETE`.

@@ -140,9 +140,9 @@ Speech-bubble text budget:
 - Monologue uses one consistent form (thought bubble or caption) across the whole story.
 
 Visual system:
-- Line art in ink #111111 on white. Screentone or light grey shading is allowed for depth.
+- Line art in brand ink on white. Screentone or light grey shading is allowed for depth.
 - At most one accent color, used only for the opener band, the key realization, or the deliverable. Default accent is a single yellow; use the brand accent if a brand guide is supplied.
-- No grey text. Captions and dialogue are #111111.
+- No grey text. Captions and dialogue use that ink.
 - Phone check: at a 390px-wide view, every bubble must be readable without zooming.
 
 ### 5. Stage 1: Markdown name (ネーム), also the dual-audience Markdown twin
@@ -174,7 +174,7 @@ One prompt block per page, written so it can be pasted into any image tool that 
 
 Each page prompt block contains, in this order:
 1. 参照画像: which character sheets to attach, and the role of each attached image (character reference, layout reference).
-2. ページ仕様: portrait page, number of panels, stacked full-width layout, reading order top to bottom, ink #111111, accent rule.
+2. ページ仕様: portrait page, number of panels, stacked full-width layout, reading order top to bottom, brand ink, accent rule.
 3. 共通固定文: the verbatim 固定文 of each character and the shared style phrase.
 4. コマごとの指示: for each panel in reading order: scene and action, characters with position-bound appearance phrases, shot and angle, expression, empty bubble positions and sizes (or exact dialogue only when the in-image lettering route was chosen), reserved space.
 5. 禁止事項: no extra panels, no panel numbers, no unrelated text, no watermark, no logos, no real-person likeness, no imitation of a named artist's or work's style.

@@ -28,10 +28,10 @@ Adopt the cognitive lens of **日本企業の経営層・決裁者向け資料�
      - Check whether hidden ringi stakeholders (情シス・法務・経理・現場運用) have their key concerns answered where relevant.
      - Run the **出どころ4分類** provenance check ("これはどこから来た？") on claims and numbers: (1) 今年の一次情報（打ち合わせ由来）, (2) 規定・方針（ガイドライン由来）, (3) 先方・担当者提供文（提供文章由来）, (4) 前年・過去流用（要全件再確認）. Flag unsourced or unverified carry-over figures.
   5. **Information Density, Subtraction & Whitespace Audit (引き算・余白設計)**: catch the "全部書いて、全部読む" redundancy trap. Cut prose that merely repeats the top message, remove floating elements ("浮いている") with no role in the slide's single claim, and verify intentional whitespace separating logical groups rather than awkward dead gaps.
-  6. **Visual Hierarchy, Anti-Uniformity & `#111111` Ink/Typography Hygiene (視線誘導・均一AI感排除・書体衛生)**:
+  6. **Visual Hierarchy, Anti-Uniformity & Ink/Typography Hygiene (視線誘導・均一AI感排除・書体衛生)**:
      - Catch flat AI uniformity ("すべてが均一") where key conclusions and minor footnotes carry identical visual weight.
      - Reject monotonous repeated 3-card grids across consecutive slides; match diagram/chart/table form to the underlying logical relationship (comparison, process, hierarchy, cause-effect, trade-off).
-     - Verify restrained color hierarchy (`#111111` primary ink, `#FFFFFF` clean canvas, muted neutral support, max 1 semantic/brand accent), readable font sizes for the Reading Mode, strict grid alignment, clean Japanese line wraps, and tone-appropriate styling.
+     - Verify restrained color hierarchy (a dark primary ink on a clean canvas in the brand's colours, muted neutral support, max 1 semantic/brand accent), readable font sizes for the Reading Mode, strict grid alignment, clean Japanese line wraps, and tone-appropriate styling.
 
 ### 3. 7-Dimension Scored Diagnostic Rubric (0 to 5 Scale, 35 Points Total)
 
@@ -51,7 +51,7 @@ Score every dimension strictly on a 0 to 5 scale using these anchors:
 | D4 | 懸念・デメリット先出し＆稟議関係者防衛 | 切替コスト・リスク（失うもの）と対策、情シス・法務等の懸念先回りが揃っている | メリット一辺倒で不信感を招く、稟議で止まる論点が抜け落ちている |
 | D5 | 事実・根拠の正確性＆出どころ4分類 | 主要な数値・主張の根拠が明示され、前年流用や仮値に`【要確認】`が明記されている | 出典不明の数値、前年数値の無検証流用、根拠なき形容詞の羅列 |
 | D6 | 情報密度の引き算＆余白設計 | 1頁1メッセージに絞られ、メッセージと本文の重複や浮いた要素がなく余白が機能する | 全部書いて全部読む文字の壁、タイトルと同内容の本文反復、無意味な空きや詰め込み |
-| D7 | 視線誘導・図解適合・タイポグラフィ＆`#111111`インク衛生 | 主従のメリハリが明確、論理に合う図解、`#111111`基準の節度ある配色・整列・可読文字 | すべてが均一なAI感、3枚カード連発、装飾アイコン乱用、多色・極小文字・整列崩れ |
+| D7 | 視線誘導・図解適合・タイポグラフィ＆インク衛生 | 主従のメリハリが明確、論理に合う図解、ブランドの色に基づく節度ある配色・整列・可読文字 | すべてが均一なAI感、3枚カード連発、装飾アイコン乱用、多色・極小文字・整列崩れ |
 
 #### Instant Red-Flag Triggers (即時減点・差し戻しトリガー)
 If ANY **Fatal Red Flag** fires, the overall verdict is automatically `差し戻し` regardless of total score:
@@ -114,7 +114,7 @@ Credit: Library maintainers
 | D4. 懸念・デメリット先出し＆稟議防衛 | X | ... | ... |
 | D5. 事実・根拠の正確性＆出どころ4分類 | X | ... | ... |
 | D6. 情報密度の引き算＆余白設計 | X | ... | ... |
-| D7. 視線誘導・図解適合・タイポ＆#111111衛生 | X | ... | ... |
+| D7. 視線誘導・図解適合・タイポ＆インク衛生 | X | ... | ... |
 
 ## 4. スライド別 赤入れ分解表（守る箇所＋Before -> After）
 | Slide # | 問題カテゴリ | 具体的な症状（事実） | 読み手が止まる理由 | 守る箇所（壊さない要素） | 具体的な Before -> After 修正案 |
@@ -189,7 +189,7 @@ Plain Japanese explanation layer (shown to users who ask what this skill does):
 ## F9 Internal self-check gate
 - Verify all 7 rubric scores sum accurately to the reported `XX / 35点`.
 - Verify the verdict matches the threshold table and Red-Flag override rules deterministically.
-- Verify zero legacy off-black or legacy red palette tokens (enforce `#111111` primary ink, `#FFFFFF` canvas, and optional `#C62128` accent).
+- Verify zero legacy off-black or legacy red palette tokens (enforce the brand's chosen ink, canvas and optional accent, neutral greyscale if none).
 
 ## F10 Test hooks
 - **T1 (AI-Generated Generic Proposal Deck)**: 10-slide B2B proposal with topic-only titles, repeated 3-card grids, benefit-only copy, and no switching-cost mitigation -> must flag D2/D4/D7 deficits, trigger Major/Fatal Red Flags, issue `要修正` or `差し戻し`, and output concrete Before -> After rewrites.
@@ -207,4 +207,4 @@ Zero internal framework IDs, zero private file paths, zero client names, zero pe
 
 ## Dual-Mode Terminal Output (Markdown Default + Optional Visual Summary)
 - **Default (always delivered, works in every text-only runtime)**: deliver the complete 7-section Japanese Markdown review directly in the response. Never block or abort when image rendering is unavailable.
-- **Optional visual summary**: only when explicitly requested in a rendering-capable runtime, optionally export a compact 1-page scorecard card using `#FFFFFF` canvas, `#111111` primary ink, and a single `#C62128` accent.
+- **Optional visual summary**: only when explicitly requested in a rendering-capable runtime, optionally export a compact 1-page scorecard card using the brand's chosen palette, or neutral greyscale,.

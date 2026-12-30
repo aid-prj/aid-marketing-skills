@@ -6,8 +6,9 @@
 <script>
 "use strict";
 // LOCKED TEMPLATE v1.6 (skill v0.3.5, 2026-12-29, design only, design standards v1.2.2: the solid black blocks (state names, 枠外 bar) give way to soft grey and rules; KPI and media stand on thin rules instead of boxes; lighter frames and arrows. Words, fields, rows, columns, arrows and order are those of v1.5.) LOCKED TEMPLATE v1.5 (skill v0.3.0, 2026-12-29: verified against Perception Flow Model v5.0, 『ブランディングの文法』 chart 4-1, pp. 166-167, 177-178; updated eight canonical state labels to 現状/課題認知/興味/購入/第一印象/使用体験/愛着/発信 and updated source credit; layout and 59-field schema preserved). A run fills the data block above. It never changes anything below this line.
-const W=842,H=595,S=3508/842,INK="#111111",RED="#C62128",PAPER="#FFFFFF",LINE="#BDBDBD",SOFT="#F2F2F2",MUTE="#666666";
-const ROLE={state:SOFT,behavior:LINE,perception:INK,stimulus:RED,rule:LINE};
+const W=842,H=595,S=3508/842,PAPER="#FFFFFF",LINE="#BDBDBD",SOFT="#F2F2F2",MUTE="#666666";
+let INK="#222222",RED="#555555";
+const ROLE={state:SOFT,behavior:LINE,perception:INK,stimulus:RED,rule:LINE};// perception and stimulus are reset from data.colors in draw
 const FF='"Noto Sans JP","Noto Sans CJK JP","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif';
 const BODY=9.0,LEAD=11.4,SMALL=7.4,SLEAD=9.2;
 const NUM="①②③④⑤⑥⑦",ABC="abcdefgh",ROM=["i","ii","iii","iv","v","vi","vii"];
@@ -36,7 +37,7 @@ function check(d){
  const T=L[d.lang];if(!T){say("lang",'must be "ja" or "en"');return}
  const only=(o,ks,p)=>{if(!isObj(o)){say(p,"missing");return false}for(const k of Object.keys(o))if(!ks.includes(k))say(p+"."+k,"this field does not exist on the sheet");
   for(const k of ks){const v=o[k];if(typeof v!="string"||!v.trim())say(p+"."+k,'empty. Write the finished value. The sheet is not drawn with a gap or a mark in its place');else if(/[〈〉]|\bTBD\b|\bTODO\b|^[\-–.…?？]+$/i.test(v.trim()))say(p+"."+k,"placeholder left in");else if(MARK.test(v))say(p+"."+k,"a disclaimer mark ("+v.match(MARK)[0].trim()+"). The delivered sheet states finished values only: establish the value, or write the plan's working value with no mark; if it cannot be set, no sheet is made and the gap goes in the working record");else if(/\n/.test(v))say(p+"."+k,"line break. The sheet breaks lines itself")}return true};
- for(const k of Object.keys(d))if(!["lang","date","frame","states","stimuli"].includes(k))say(k,"this part does not exist on the sheet");
+ for(const k of Object.keys(d))if(!["lang","date","frame","states","stimuli","colors"].includes(k))say(k,"this part does not exist on the sheet");
  if(!/^\d{4}-\d{2}-\d{2}$/.test(d.date||""))say("date","write YYYY-MM-DD");
  if(only(d.frame,KEYS.frame,"frame"))for(const k of ["brand","purpose","objective","target"])if((d.frame[k]||"").trim().match(UNK))say("frame."+k,"this one decides the plan. Without it the plan is held, no sheet is made");
  if(!Array.isArray(d.states)||d.states.length!=8)say("states","exactly 8 states");else d.states.forEach((s,i)=>{only(s,KEYS.state,"states["+(i+1)+"]")});
@@ -61,7 +62,7 @@ const box=(x,y,w,h,f,s,lw)=>{if(f){g.fillStyle=f;g.fillRect(x,y,w,h)}if(s){g.str
 const arrow=(x,y,X,Y,c)=>{const a=Math.atan2(Y-y,X-x),k=5;g.strokeStyle=g.fillStyle=c;g.lineWidth=1;g.beginPath();g.moveTo(x,y);g.lineTo(X-k*Math.cos(a),Y-k*Math.sin(a));g.stroke();g.beginPath();g.moveTo(X,Y);for(const q of[-1,1])g.lineTo(X-k*Math.cos(a)+q*2.6*Math.sin(a),Y-k*Math.sin(a)-q*2.6*Math.cos(a));g.closePath();g.fill()};
 const plain=(t,x,y,z,b,c)=>{font(z,b);g.fillStyle=c||INK;g.fillText(t,x,y)};
 const C=[[28,74],[106,108],[218,168],[390,44],[438,158],[600,132],[736,78]],R0=128,RH=51.25,RG=4,yr=i=>R0+i*(RH+RG);
-function draw(d){const E=!d,lg=E?(new URLSearchParams(location.search).get("lang")=="en"?"en":"ja"):d.lang,T=L[lg],N=T.hint,hc=E?{c:MUTE}:{};SG=seg(lg);
+function draw(d){const PC=(d&&d.colors)||{};INK=PC.ink||"#222222";RED=PC.accent||"#555555";ROLE.perception=INK;ROLE.stimulus=RED;const E=!d,lg=E?(new URLSearchParams(location.search).get("lang")=="en"?"en":"ja"):d.lang,T=L[lg],N=T.hint,hc=E?{c:MUTE}:{};SG=seg(lg);
  g.fillStyle=PAPER;g.fillRect(0,0,W,H);g.textBaseline="alphabetic";
  // left of the head: name, date, key
  plain(T.title,28,36,18,1);plain(T.sub,28,50,9,0,MUTE);plain(T.date+"  "+(E?(lg=="ja"?"　　　　年　　月　　日":"__________"):d.date),28,63,8.5);

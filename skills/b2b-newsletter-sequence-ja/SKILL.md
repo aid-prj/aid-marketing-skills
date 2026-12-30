@@ -70,7 +70,7 @@ Draft or audit each email to fit a **3-minute desk read** (`400 to 900` full-wid
 2. **Core value block:** one structured takeaway, checklist, or copy-paste starter step with a clear NDA/confidentiality reminder ("社外秘データは伏せて試してください") whenever asking the reader to test a prompt or template.
 3. **Single clear CTA:** one plain-Japanese action link explaining exactly what opens when clicked (no competing 5-button grids).
 4. **Plain-text / HTML parity:**
-   - Single-column layout, `<= 600px` max width, dark neutral ink (`#111111`) on white background, body `>= 15px` (16px preferred), line-height `1.75 to 1.85`.
+   - Single-column layout, `<= 600px` max width, dark neutral ink on a white background, or the brand's own pair with clear contrast, body `>= 15px` (16px preferred), line-height `1.75 to 1.85`.
    - Zero image-only emails (many Japanese corporate mail clients block remote images by default; the email must remain 100% readable with images turned off).
    - Clean plain-text alternative with explicit line wrapping and readable links (no raw 200-character tracking URLs pasted in visible prose).
 

@@ -80,7 +80,7 @@ Evaluate all 6 triggers explicitly (`FIRED` / `NOT FIRED` / `HOLD: Insufficient 
 Field 5. Live Outlier Swipe File Update (Cognitive Mechanics Only):
 - Log 1 to 3 observed Japanese or global corporate-marketing craft outliers from the week.
 - Record **underlying cognitive mechanics only** (hook tension, dual-coded visual layout, trade-off structure, proof specificity, or save trigger).
-- **Zero Surface Copying Rule:** never copy headlines, templates, color schemes, or phrasing; specify how the mechanic adapts cleanly to the library's locked `#FFFFFF` / `#111111` / `#C62128` palette, corporate-marketer audience, and full `Brand Holotype Model` craft.
+- **Zero Surface Copying Rule:** never copy headlines, templates, color schemes, or phrasing; specify how the mechanic adapts cleanly to palette chosen for this brand, corporate-marketer audience, and full `Brand Holotype Model` craft.
 
 Field 6. Day 30+ Governance Gates (Gated Until Baseline Volume Exists):
 Evaluate each gate; return `HOLD: Pre-Day-30` or `HOLD: Insufficient Runs` whenever gating criteria are not yet met:

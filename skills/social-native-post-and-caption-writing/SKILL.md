@@ -167,10 +167,10 @@ Field 1 does not need a writer with a personal story. Where there is none, or th
 - v1.0.0 (2026-12-28): Initial release of multi-platform Japanese social copy and full-week series variation skill.
 
 ## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
-When presenting a weekly social copy plan or audit to leadership, accompany the Markdown copy sheet with a 1-page visual summary card (PNG) in the locked palette (`#111111`, `#C62128` accent strictly for the audit verdict/key angle, `#FFFFFF` ground) displaying platform angle map, opening-pattern distribution bar, and QA gate status.
+When presenting a weekly social copy plan or audit to leadership, accompany the Markdown copy sheet with a 1-page visual summary card (PNG) in the brand's chosen palette (one accent strictly for the audit verdict/key angle) displaying platform angle map, opening-pattern distribution bar, and QA gate status.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 1. **Condition 1 (No Internal Jargon / F11 No-Leakage):** Never leak internal project terms, skill IDs, or working tags onto a delivered copy sheet.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks):** Never place `（案）`, `（仮説）`, `未確認`, `材料なし`, or `【要確認】` on a delivered sheet.
 3. **Condition 5 (No Clutter):** Keep delivered copy sheets cleanly formatted for direct review and QA handoff.
-4. **Palette Lock:** `#111111` (foreground), `#C62128` (accent), `#FFFFFF` (ground).
+4. **Look from the brand:** colour, type from person, identity or strategy, with why; else grey.

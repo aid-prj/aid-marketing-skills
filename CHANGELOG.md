@@ -4,6 +4,7 @@ This list covers the library as a whole. The newest version is at the top.
 
 ## Unreleased - 2026-12-29
 
+- No fixed colours or looks: the 12/27 palette lock is replaced in every skill; colours and type come from the person, the client's identity or the strategy, with the reason; templates take them as data and fall back to neutral greys. Removed lines are in docs/not_read_by_runs/removed-2026-12-30-looks.md.
 - Naming loop: checks used only when the buyers are Japanese (docs/naming_japan_checks.md): kana reading, beats, sounds that merge, unintended words, spoken sentences and nicknames, J-PlatPat search lines.
 - Naming loop: a shown naming brief with required and forbidden meanings; experiential and descriptive lanes; search and mishearing tests; grouped longlist, side-by-side comparison and a list of checks still open.
 - Naming loop: find what else does the job before any name; name the brands it must stand beside; when two ideas do not fit one word, the name carries one and the line under it the other. After GlacierPhonk/naming and Cofoundy brand-skills (both MIT).

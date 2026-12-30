@@ -6,8 +6,9 @@
 <script>
 "use strict";
 // LOCKED TEMPLATE v1.5 (skill v1.22.2, 2026-12-29, design only, design standards v1.2.2: thin rules replace boxes that only hold text; one heavy level (title), headings carried by size, labels by grey; red only on the 大義 rule and heading. Words, fields, rows, tiers and order are those of v1.4.) LOCKED TEMPLATE v1.4 (2026-12-29: optional Purpose row inside 大義, shown only when taigi.purpose is given together with taigi.purpose_shown_because, the working-record reason why Vision, Mission and Value do not make the reason for existing clear; Role stays always rendered; book 音部大輔『ブランディングの文法』 pp. 99-101. Otherwise as v1.3.) LOCKED TEMPLATE v1.3 (Naming rule 2026-12-28 10:04 JST: the framework name is written in full, Brand Holotype Model / ブランド・ホロタイプ・モデル, in the header, page title and credit line; header English label moved right to clear the longer Japanese title; otherwise as v1.2. Owner Role-row fix 2026-12-28 04:43 JST: Role is a permanent row inside 大義, always rendered and required on filled runs; design as v1.1. Owner correction 2026-12-27 20:22 JST: original figure brand-holotype-original-template.jpg, Drive ID 1jev64BPRx6egCLbgpOV7fmZIIzjYHZ_r, governs structure and content only; library template design governs visual design; skill v1.21.0).
-// Palette: #111111, #C62128, #FFFFFF + structural greys (#BDBDBD, #F2F2F2, #666666). Zero author per-box tints, zero underlines, Purpose row only when declared, no arrows, no added glosses, no disclaimers.
-const W=842,H=595,S=3508/842,INK="#111111",RED="#C62128",PAPER="#FFFFFF",LINE="#BDBDBD",SOFT="#F2F2F2",MUTE="#666666";
+// Palette: ink and accent from data.colors (the brand's), neutral greys without them, + structural greys (#BDBDBD, #F2F2F2, #666666). Zero author per-box tints, zero underlines, Purpose row only when declared, no arrows, no added glosses, no disclaimers.
+const W=842,H=595,S=3508/842,PAPER="#FFFFFF",LINE="#BDBDBD",SOFT="#F2F2F2",MUTE="#666666";
+let INK="#222222",RED="#555555";
 const FF='"Noto Sans JP","Noto Sans CJK JP","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif';
 const MARK=/未確認|未判定|実際\s*[／/]\s*設計|[（(][^（）()]*(案|仮説)[^（）()]*[）)]|(^|[\s　:：、。，,.])(設計|実際|Actual|Design)\s*$|^\s*(設計|実際)\s*[:：]|\bNot assessed\b/i;
 const PLACE=/[〈〉]|\bTBD\b|\bTODO\b|^[\-–.…?？]+$/i;
@@ -39,7 +40,7 @@ function chkStr(p,v,optional){
 }
 function check(d){
   if(!isObj(d)){say("data","must be one object");return}
-  const topKeys=["brand","date","taigi","market","target","benefit","equity","personality","icon","function_performance"];
+  const topKeys=["brand","date","taigi","market","target","benefit","equity","personality","icon","function_performance","colors"];
   for(const k of Object.keys(d))if(!topKeys.includes(k))say(k,"this field does not exist on the Brand Holotype Model sheet (Purpose is working-record only)");
   chkStr("brand",d.brand,false);
   if(!/^\d{4}-\d{2}-\d{2}$/.test(d.date||""))say("date","write YYYY-MM-DD");
@@ -123,7 +124,7 @@ function drawParas(path,blocks,x,y,w,maxY,z,ld,color){
   }
   return cy;
 }
-function draw(d){
+function draw(d){const PC=(d&&d.colors)||{};INK=PC.ink||"#222222";RED=PC.accent||"#555555";
   const E=!d;SG=typeof Intl!="undefined"&&Intl.Segmenter?new Intl.Segmenter("ja",{granularity:"word"}):null;
   g.fillStyle=PAPER;g.fillRect(0,0,W,H);g.textBaseline="alphabetic";
   const M=28,G=10,CG=18; // G: between tiers. CG: between columns (rules, not boxes)
@@ -135,7 +136,7 @@ function draw(d){
   const metaRight=E?"ブランド名：＿＿＿＿＿＿＿＿　作成日：　　年　月　日":d.brand+"　｜　"+d.date;
   font(8.5,false);g.fillStyle=INK;g.fillText(metaRight,W-M-wid(metaRight,8.5,false),29);
   const col=E?MUTE:INK;
-  // Tier 1: 大義 (full width, one #C62128 rule on top: the only red on the sheet, with the heading)
+  // Tier 1: 大義 (full width, one accent rule on top: the only accent on the sheet, with the heading)
   const y1=38,h1=126,w1=W-2*M;
   drawRule(M,y1,w1,RED,2.4);
   drawHeading("大義",M,y1+24,RED);

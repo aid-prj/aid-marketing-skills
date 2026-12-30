@@ -100,10 +100,10 @@ Fields 1 to 8 in F3: `asset_and_packet_id`, `ja_text_proof`, `uncanny_and_compos
 See [evals/evals.md](../evals/evals.md).
 
 ## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
-When presenting a campaign asset QA batch result for approval, accompany the Markdown report with a 1-page visual summary card (PNG) in the locked palette (`#111111`, `#C62128` accent strictly for the `PASS`/`FIX`/`HOLD` verdict badge, `#FFFFFF` ground) displaying the 6-check scorecard and top patch items.
+When presenting a campaign asset QA batch result for approval, accompany the Markdown report with a 1-page visual summary card (PNG) in the brand's chosen palette (one accent strictly for the `PASS`/`FIX`/`HOLD` verdict badge) displaying the 6-check scorecard and top patch items.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 1. **Condition 1 (No Internal Jargon / F11 No-Leakage):** Never leak internal project terms, skill IDs, or internal working tags onto a delivered client sheet.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks):** Never place `（案）`, `（仮説）`, `未確認`, `材料なし`, or `【要確認】` on a delivered sheet.
 3. **Condition 5 (No Clutter):** Keep delivered acceptance reports concise and directly actionable.
-4. **Palette Lock:** `#111111` (foreground), `#C62128` (accent), `#FFFFFF` (ground).
+4. **Look from the brand:** colours and type from what the person gives, the client's identity or the brand's strategy, with the reason; neutral greyscale if none.

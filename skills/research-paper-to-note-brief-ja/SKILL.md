@@ -72,7 +72,7 @@ Field 4. Note Brief Structure (Zero Pipe Tables, Writer-Seat Ready):
 - **Headings-only outline (H2/H3 bullets, zero pipe tables):** 4 to 6 conclusion-bearing Japanese headings that tell the complete story from primary finding to bounded Monday application.
 
 Field 5. Visual Diagram and Copyable Plain-Text Appendix Plan:
-- Specify 1 core visual figure (`1280 x 670` header + 1 dual-coded diagram in locked `#FFFFFF` / `#111111` / `#C62128` palette) showing the paper's verified mechanism or comparison without distorting axes or denominators.
+- Specify 1 core visual figure (`1280 x 670` header + 1 dual-coded diagram in palette chosen for this brand) showing the paper's verified mechanism or comparison without distorting axes or denominators.
 - Specify the **plain-text copyable appendix** placed directly under the visual so corporate marketers can paste the diagnostic checklist into any AI tool or internal memo (strictly model-agnostic and tool-agnostic).
 
 Field 6. Writer-Seat Guardrails and Forbidden Drift List:
