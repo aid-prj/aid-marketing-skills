@@ -7,6 +7,7 @@ import sys
 import tempfile
 import unittest
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from scripts.check_preflight import check_preflight
 
 SCRIPT = Path(__file__).resolve().parents[1] / "scripts" / "check_preflight.py"

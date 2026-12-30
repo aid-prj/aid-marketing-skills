@@ -55,6 +55,15 @@ python3 scripts/chat_reply.py record.json --preflight --images OUTPUT_DIRECTORY 
 python3 scripts/chat_reply.py record.json --preflight --images OUTPUT_DIRECTORY --draft draft.md --reply reply.md
 ```
 
+In a visible Python notebook, finish the checked handoff with one call. Use the current record object, attachment directory and exact draft and reply contents. Assign the result privately. Each validated PNG is passed to display_sheet individually even when a different file is unavailable. If the call reports an error, keep the working pages, repair the failing check and use the partial delivery procedure where necessary.
+
+```python
+from scripts.preflight_reply import show_review
+checked_reply = show_review(record, folder, draft, reply)
+```
+
+Paste only checked_reply as the final response. Inspect each picture inside the actual response as well. A preview is independent of final delivery.
+
 Checks verify declared data, sums, references and assembly. They cannot establish the credibility of evidence, meaningful differentiation or display in a particular client. Inspect these independently.
 
 Record discovery as false whenever the discovery check fails. Apply its ceiling before entering the reader scores. For an intended action, record the exact invitation as a proof quote with surface cta, or an earlier matching use for a passing original. Both require prior acceptance and destination evidence. When there is no scored replacement omit --draft. Record the hold instead of manufacturing a score for missing copy.

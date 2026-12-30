@@ -85,5 +85,36 @@ class PublicReply(unittest.TestCase):
         self.assertIn("\n\nG\n\nP  A  27/30", self.check())
 
 
+class NotebookDelivery(unittest.TestCase):
+    def test_all_png_bytes_scheduled_and_no_partial_success(self):
+        from unittest.mock import patch
+        from scripts.preflight_reply import show_review
+        data = record()
+        data.update(frameworks=["X", "Y"], pictures={"X": "x.png", "Y": "y.png"},
+                    delivery=dict(verdict="V", original_label="O", why="W",
+                                  labels={i: i for i in "ABC"}, pick_label="P",
+                                  notes={"X": "M", "Y": "N"}, next="D"))
+        draft = "\n\n".join(r["text"] for r in data["preflight"]["rounds"][-1])
+        with TemporaryDirectory() as tmp, patch("scripts.render_chat_sheet.display_sheet") as show:
+            paths = [Path(tmp) / file for file in data["pictures"].values()]
+            for n, path in enumerate(paths):
+                im = Image.new("RGB", (32, 32), "white")
+                im.putpixel((n, 0), (0, 0, 0))
+                im.save(path)
+            reply = show_review(data, tmp, draft)
+            self.assertEqual([call.args[0] for call in show.call_args_list], paths)
+            self.assertIn("P  B  27/30", reply)
+            show.reset_mock()
+            show.side_effect = [OSError("preview"), None]
+            with self.assertRaisesRegex(ValueError, "preview"):
+                show_review(data, tmp, draft, reply)
+            self.assertEqual([call.args[0] for call in show.call_args_list], paths)
+            show.reset_mock(side_effect=True)
+            paths[0].unlink()
+            with self.assertRaises(ValueError):
+                show_review(data, tmp, draft, reply)
+            show.assert_called_once_with(paths[1])
+
+
 if __name__ == "__main__":
     unittest.main()

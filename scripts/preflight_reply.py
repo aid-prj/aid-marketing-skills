@@ -59,3 +59,35 @@ def assemble(record, lines, draft=None, reply=None):
     if reply is not None:
         require(output == reply.strip(), "Reply changed after assembly. Recheck copy, scores and pictures")
     return output
+
+
+def show_review(record, folder, draft=None, reply=None):
+    """Emit inspected images in order and return the exact checked Markdown.
+
+    Use in a visible notebook. Keep the return value private until the person
+    can see the attached files. No publication, uploads or external requests.
+    """
+    from pathlib import Path
+    if __package__:
+        from .chat_reply import available_lines, check_claims, check_reply
+        from .render_chat_sheet import display_sheet
+    else:
+        from chat_reply import available_lines, check_claims, check_reply
+        from render_chat_sheet import display_sheet
+
+    check_claims(record["offer"], record["events"])
+    folder = Path(folder)
+    lines, errors = available_lines(record["frameworks"], record.get("pictures", {}), folder)
+    # Work only with paths validated by available_lines. A broken preview
+    # must not suppress a later page. Never mark a partial output complete.
+    for line in lines:
+        path = Path(line.rsplit("](sandbox:", 1)[1][:-1])
+        try:
+            display_sheet(path)
+        except Exception as exc:
+            errors.append(f"{path.name}: {exc}")
+    if errors:
+        raise ValueError("\n".join(errors))
+    output = assemble(record, lines, draft, reply)
+    check_reply(lines, output)
+    return output
