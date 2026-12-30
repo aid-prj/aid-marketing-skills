@@ -38,6 +38,10 @@ jobs:
       - name: Run validator tests
         run: python3 -m unittest discover -s tests -v
 
+      - name: Run brief acceptance checks
+        working-directory: skills/marketing-brief
+        run: python3 -m unittest discover -s tests -v
+
       - name: Run Japanese Note hedge disclaimer tests
         working-directory: skills/note-long-form-article-ja
         run: python3 -m unittest discover -s tests -v

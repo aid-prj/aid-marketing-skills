@@ -17,6 +17,7 @@ Required visual manifest fields checked:
 Exit codes: 0 PASS, 1 FAIL, 2 usage/unreadable input.
 """
 import argparse
+import hashlib
 import json
 import os
 import re
@@ -138,20 +139,38 @@ def resolve_path(p, root):
 
 
 def _image_record(path):
-    """Check the format of the evidence, not merely its filename."""
+    """Fingerprint the file after basic container and truncation checks."""
     if not path or not os.path.isfile(path):
-        return False
-    with open(path, "rb") as stream:
-        head = stream.read(32)
-    return len(head) >= 24 and (
+        return None
+    try:
+        with open(path, "rb") as stream:
+            size = os.fstat(stream.fileno()).st_size
+            head = stream.read(32)
+            stream.seek(max(0, size - 12))
+            tail = stream.read()
+            if not _image_container(head, tail, size):
+                return None
+            stream.seek(0)
+            digest = hashlib.sha256()
+            for chunk in iter(lambda: stream.read(65536), b""):
+                digest.update(chunk)
+            return digest.digest()
+    except OSError:
+        return None
+
+
+def _image_container(head, tail, size):
+    return size > 32 and (
         head[:8] == b"\x89PNG\r\n\x1a\n" and head[12:16] == b"IHDR"
+        and size > 57 and tail == b"\0\0\0\0IEND\xaeB\x60\x82"
         and all(int.from_bytes(head[i:i+4], "big") > 0 for i in (16, 20))
-        or head.startswith((b"\xff\xd8\xff", b"GIF87a", b"GIF89a"))
-        or head[:4] == b"RIFF" and head[8:12] == b"WEBP"
+        or head.startswith(b"\xff\xd8\xff") and tail.endswith(b"\xff\xd9")
+        or head.startswith((b"GIF87a", b"GIF89a")) and tail.endswith(b"\x00;")
+        or head[:4] == b"RIFF" and head[8:12] == b"WEBP" and int.from_bytes(head[4:8], "little") + 8 == size
     )
 
 
-def _recheck_lint(report, tokens, root, entry):
+def _recheck_lint(report, tokens, root, entry, registry_root, report_path, vg):
     """Replay the saved checks against the current source and current token set."""
     import importlib.util
     spec = importlib.util.spec_from_file_location("token_lint", os.path.join(os.path.dirname(__file__), "token_lint.py"))
@@ -160,17 +179,55 @@ def _recheck_lint(report, tokens, root, entry):
     results = report.get("results")
     if not isinstance(results, list) or not results:
         raise ValueError("No checked file in the token report.")
+    template = resolve_path(entry.get("template_path"), registry_root)
+    if not template or not os.path.isfile(template):
+        raise ValueError("No source file for this registered template.")
+    expected = template
+    # template_render.py emits a sibling report for the populated HTML.
+    suffix = "_token_lint.json"
+    if report_path.endswith(suffix):
+        stem = report_path[:-len(suffix)]
+        render_report = stem + "_render_report.json"
+        if os.path.isfile(render_report):
+            with open(render_report, encoding="utf-8") as stream:
+                rendered = json.load(stream)
+            expected = stem + ".rendered.html"
+            if (rendered.get("pass") is not True or rendered.get("template_id") != entry.get("template_id")
+                    or not os.path.samefile(resolve_path(rendered["token_lint_report"], root), report_path)
+                    or not os.path.samefile(resolve_path(rendered["rendered_html"], root), expected)
+                    or not os.path.samefile(resolve_path(rendered["exemplar_comparison_sheet"], root),
+                                            resolve_path(vg["exemplars_compared"]["comparison_sheet_path"], root))):
+                raise ValueError("The rendering record does not match the selected template and comparison.")
+            if "exemplars_used" in rendered:
+                ids = vg["exemplars_compared"]["exemplar_ids"]
+                claimed = {os.path.realpath(resolve_path(ex["path"], registry_root))
+                           for ex in entry.get("exemplars", []) if ex.get("id") in ids}
+                used = {os.path.realpath(resolve_path(p, root)) for p in rendered["exemplars_used"]}
+                if claimed != used:
+                    raise ValueError("The compared images differ from the render report.")
+            for surface, path in rendered.get("safe_zone_crop_previews", {}).items():
+                preview = vg["safe_zone_evidence"][surface]["crop_preview_path"]
+                if not os.path.samefile(resolve_path(path, root), resolve_path(preview, root)):
+                    raise ValueError("The preview differs from the render report.")
+    expected_mode = entry.get("surface_mode", "standard")
+    # Match template_render.py's automatic selection of independent logo tokens.
+    if any(re.search(r"(?:^|[^a-z])(?:logo(?:type|mark)?|wordmark)(?:$|[^a-z])|ロゴ", str(value), re.I)
+           for value in (entry.get("template_id"), entry.get("deliverable_type"), expected_mode)):
+        expected_mode = "logo"
+    matched = False
     for row in results:
         mode = row.get("surface_mode")
-        if mode not in ("standard", "framework_sheet", "logo") or (
-                entry.get("surface_mode") and entry["surface_mode"] != mode):
+        if mode not in ("standard", "framework_sheet", "logo") or mode != expected_mode:
             raise ValueError("The report does not match the registered surface mode.")
         source = resolve_path(row.get("file"), root)
         if not source or not os.path.isfile(source) or row.get("pass") is not True:
             raise ValueError("No passing record for this source.")
+        matched = matched or os.path.samefile(source, expected)
         live = lint.lint_file(source, tokens, mode=mode)
         if not live["pass"] or live["input_digest"] != row.get("input_digest"):
             raise ValueError("Recheck the current output and its design tokens.")
+    if not matched:
+        raise ValueError("The checked source does not match the registered template or its rendered output.")
 
 
 def check_visual_manifest(manifest, stage, registry, tokens, root):
@@ -210,6 +267,7 @@ def check_visual_manifest(manifest, stage, registry, tokens, root):
 
     # 2. exemplars_compared
     ex = vg.get("exemplars_compared")
+    selected = set()
     if not isinstance(ex, dict):
         fail("exemplars_compared", "Missing exemplars_compared block. Every visual must be compared side-by-side against approved exemplars.")
     else:
@@ -219,16 +277,19 @@ def check_visual_manifest(manifest, stage, registry, tokens, root):
             fail("exemplars_compared", f"Need at least 2 approved exemplars compared (found {len(ids) if isinstance(ids, list) else 0}).")
         approved = {e.get("id"): e for e in (t_entry or {}).get("exemplars", [])
                     if isinstance(e, dict) and e.get("status") in ("approved_reference", "approved_exemplar")}
-        selected = set()
         for key in ids if isinstance(ids, list) else []:
             record = approved.get(key) if isinstance(key, str) and key.strip() else None
             asset = resolve_path((record or {}).get("path"), registry.get("_base", root))
-            if not _image_record(asset) or os.path.realpath(asset) in selected:
+            fingerprint = _image_record(asset)
+            if not fingerprint or fingerprint in selected:
                 fail("exemplars_compared", "Each comparison must refer to a different approved reference image in this template.")
             else:
-                selected.add(os.path.realpath(asset))
-        if sheet and os.path.isfile(sheet) and not _image_record(sheet):
-            fail("exemplars_compared", "The comparison record is not an image.")
+                selected.add(fingerprint)
+        if sheet and os.path.isfile(sheet):
+            comparison = _image_record(sheet)
+            if not comparison or comparison in selected:
+                fail("exemplars_compared", "Provide a comparison image distinct from the reference images.")
+            selected.add(comparison)
         if not sheet or not os.path.isfile(sheet):
             fail("exemplars_compared", f"Side-by-side exemplar comparison sheet does not exist: {ex.get('comparison_sheet_path')}")
 
@@ -248,7 +309,7 @@ def check_visual_manifest(manifest, stage, registry, tokens, root):
                 with open(rp, "r", encoding="utf-8") as f:
                     rep = json.load(f)
                 if rep.get("pass") is True:
-                    _recheck_lint(rep, tokens, root, t_entry or {})
+                    _recheck_lint(rep, tokens, root, t_entry or {}, registry.get("_base", root), rp, vg)
                 if rep.get("pass") is not True:
                     fail("token_lint_pass", f"Token lint report {tl_report} records pass=false.")
             except Exception as e:
@@ -274,8 +335,10 @@ def check_visual_manifest(manifest, stage, registry, tokens, root):
             if not dims or not all(n.strip("0") for n in dims.groups()):
                 fail("safe_zone_evidence", f"{surface} needs positive measured screen dimensions.")
             ov = resolve_path(sdata.get("crop_preview_path"), root)
-            if ov and os.path.isfile(ov) and not _image_record(ov):
-                fail("safe_zone_evidence", f"{surface} preview is not an image.")
+            if ov and os.path.isfile(ov):
+                preview = _image_record(ov)
+                if not preview or preview in selected:
+                    fail("safe_zone_evidence", f"Provide a {surface} preview distinct from the comparison and references.")
             if not ov or not os.path.isfile(ov):
                 fail("safe_zone_evidence", f"{surface} safe-zone crop preview image is missing: {sdata.get('crop_preview_path')}")
         if sz.get("all_important_content_inside_safe_zone") is not True:

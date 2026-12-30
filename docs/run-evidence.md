@@ -38,6 +38,10 @@ Offer relevant next outputs with reasons and recommend the one resolving the mos
 
 Show real examples before a choice. Put each filled framework picture in the conversation. In the chat template supply decisions as a list of records with field, choice, source, reason, rejected and impact strings in the reader's language. Cite the observation and show how changing the field affects a later decision. Include links beside the picture. Inspect the actual posted view on a narrow screen, including evidence, rejected options and credit. When a picture is unavailable, give readable text and record which image is missing. A local file or link alone does not prove display.
 
+Keep the filled model and its decision notes separate. For Brand Holotype and Perception Flow, prepare the A4 data from the skill's `template/sheet-data.example.json` and include the run's `theme`. Perception Flow also takes `lang`. Give the print template this data for the saved PNG. Add `decisions` to a copy for `chat-sheet.html` only. Both print templates reject that extra key.
+
+When showing the A4 PNG, put the decision notes and source links directly beside it in the conversation. For a slide link or file, identify the sheet and include the same notes in the message so the reader can see why the choice was made even if the export omits it. Check that each note still names the matching field and choice.
+
 ## Verify changes
 
 Record the public revisions of the entry and library. Reopen both and affected dependencies after a revision change in a running chat. Keep valid project decisions. Exercise the route through its exit, the counterexample, control, continuation and visible result. In separate fresh real chats use only public links with different businesses. Record the request, differences attributable to evidence, failures and retest for each of the seven checks. Keep automated tests, simulations and real chats separate. Earlier untested routes stay open until observed.

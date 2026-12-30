@@ -9,7 +9,44 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 
 
+def filled_a4(directory):
+    """Use the model's example structure with short, synthetic field values."""
+    example = (directory / "sheet-data.example.json").read_text(encoding="utf8")
+    sheet = json.loads(example.replace('""', '"sample"'))
+    sheet.update(date="2026-12-30", theme={"reason": "Test layout"})
+    if "stimuli" in sheet:
+        sheet["lang"] = "en"
+        for row in sheet["stimuli"]:
+            row["stimulus"] = "demonstration"
+    return sheet
+
+
 class Handoffs(unittest.TestCase):
+    @unittest.skipUnless(shutil.which("node"), "Node needed for the template scripts")
+    def test_a4_accepts_model_data_and_rejects_chat_notes(self):
+        for name in ("brand-holotype", "perception-flow"):
+            directory = ROOT / "skills" / name / "template"
+            with self.subTest(model=name):
+                raw = (directory / (name + "-sheet.html")).read_text(encoding="utf8")
+                script, = re.findall(r"<script>(.*?)</script>", raw, re.S)
+                # Exercise each template's own validator before its browser entry point.
+                validator, entry, _ = script.partition("(async")
+                self.assertTrue(entry)
+                checks = r"""
+const assert = require("node:assert/strict");
+const model = JSON.parse(process.argv[2]);
+const chat = {...model, decisions: [{field: "brand", choice: "sample", source: "observed",
+                                    reason: "basis", rejected: "discarded", impact: "consequence"}]};
+check(model);
+assert.deepEqual(errs, []);
+check(chat);
+assert.equal(errs.length, 1);
+assert.match(errs[0], /^decisions:/);
+"""
+                result = subprocess.run(["node", "-", json.dumps(filled_a4(directory))],
+                                        input=validator + checks, capture_output=True, text=True)
+                self.assertEqual(result.returncode, 0, result.stderr)
+
     def test_route_record_can_retain_each_special_route(self):
         docs = ROOT / "docs"
         router = (docs / "Marketer_Problem_Spectrum_Chain_Router_v6.md").read_text(encoding="utf8")
@@ -46,6 +83,9 @@ const getComputedStyle=()=>({getPropertyValue:()=>""});
                      for name in ("perception-flow", "brand-holotype"))
         for path in files:
             with self.subTest(path=path):
+                help_text = path.read_text(encoding="utf8").split('<script id=', 1)[0]
+                for key in ("decisions", "field", "choice", "source", "reason", "rejected", "impact"):
+                    self.assertIn(key, help_text)
                 js, = re.findall(r"<script>(.*?)</script>", path.read_text(encoding="utf8"), re.S)
                 result = subprocess.run(["node"], input=setup + "\n" + js +
                     "\nfor(const v of Object.values(input))assert(seen.includes(v),v);",
@@ -68,6 +108,33 @@ class BrowserHandoffs(unittest.TestCase):
         with sync_playwright() as pw:
             browser = pw.chromium.launch(executable_path=exe)
             try:
+                page = browser.new_page(viewport={"width": 390, "height": 900})
+                page.set_content((ROOT / "slide.html").read_text(encoding="utf8"))
+                results = page.evaluate("""async () => {
+                    const labels = ["selection","reason","subject"];
+                    const calls = [];
+                    const original = CanvasRenderingContext2D.prototype.fillText;
+                    CanvasRenderingContext2D.prototype.fillText = function(t,...args) {
+                        calls.push(t);
+                        return original.call(this,t,...args);
+                    };
+                    const errors = [];
+                    for(const code of Object.keys(LAY)){
+                        calls.length = 0;
+                        const fields = [...labels,...Array(need(code)-labels.length).fill("field")];
+                        location.hash = [code,...fields].join("/");
+                        await go();
+                        for(const label of labels) if(!calls.includes(label)) errors.push([code, label]);
+                        const notes=document.getElementById("slide-context").innerText;
+                        if(!labels.slice(1).every(x=>notes.includes(x))) errors.push([code,"caption"]);
+                    }
+                    location.hash = "invalid";
+                    await go();
+                    if(document.getElementById("slide-context").textContent) errors.push(["stale"]);
+                    return errors;
+                }""")
+                self.assertEqual(results, [])
+                page.close()
                 for path in pages:
                     with self.subTest(path=path):
                         page = browser.new_page()
@@ -75,6 +142,8 @@ class BrowserHandoffs(unittest.TestCase):
                         page.on("pageerror", lambda error: errors.append(str(error)))
                         data = {"kind": "method", "title": "choice", "credit": "source",
                                 "fields": [["field", "value"]], "decisions": [decision]}
+                        if path.name == "chat-sheet.html":
+                            data = {**filled_a4(path.parent), "decisions": [decision]}
                         raw = path.read_text(encoding="utf8")
                         self.assertEqual(raw.count(">null</script>"), 1)
                         page.set_content(raw.replace(">null</script>", ">" + json.dumps(data) + "</script>"))

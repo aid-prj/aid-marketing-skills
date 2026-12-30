@@ -1426,15 +1426,20 @@ def check_screen_record(rep, path, versions_file, label):
     try:
         with open(path, "rb") as stream:
             data = stream.read(64)
+            size = os.fstat(stream.fileno()).st_size
+            stream.seek(max(0, size - 12))
+            tail = stream.read()
     except OSError:
         rep.fail("live_surface", f"Unreadable {label} screenshot.")
         return
-    if len(data) >= 24 and (
+    if size > 32 and (
         data.startswith(b"\x89PNG\r\n\x1a\n") and data[12:16] == b"IHDR"
+        and size > 57 and tail == b"\0\0\0\0IEND\xaeB\x60\x82"
         and all(int.from_bytes(data[i:i+4], "big") > 0 for i in (16, 20))
-        or data.startswith((b"\xff\xd8\xff", b"GIF87a", b"GIF89a"))
-        or data[:4] == b"RIFF" and data[8:12] == b"WEBP"
-        or data[4:12] in (b"ftypavif", b"ftypheic")
+        or data.startswith(b"\xff\xd8\xff") and tail.endswith(b"\xff\xd9")
+        or data.startswith((b"GIF87a", b"GIF89a")) and tail.endswith(b"\x00;")
+        or data[:4] == b"RIFF" and data[8:12] == b"WEBP" and int.from_bytes(data[4:8], "little") + 8 == size
+        or data[4:12] in (b"ftypavif", b"ftypheic") and 16 <= int.from_bytes(data[:4], "big") < size
     ):
         return
     fixtures = Path(__file__).resolve().parents[1] / "tests" / "fixtures"
@@ -2311,11 +2316,17 @@ class Gate:
                         rep.fail("reviewer", "The reviewer-written review file does not exist: %s" % rfile)
                     else:
                         rtext = Path(rp).read_text(encoding="utf-8", errors="replace").strip()
-                        for key, recorded in re.findall(r"(?im)^\s*(reviewer|verdict)\s*:\s*([^\r\n]+)", rtext):
-                            if (key.lower() == "reviewer" and recorded.strip().casefold() != name.casefold()
+                        # Accept plain text, Markdown labels and Japanese equivalents.
+                        labels = re.findall(
+                            r"(?im)^[ \t>*#|+-]*(reviewer|確認者|審査者|verdict|decision|判定|最終判定)[* \t]*[:：|]([^\r\n]*)",
+                            rtext.replace("**", "").replace("__", "").replace("`", ""))
+                        for key, recorded in labels:
+                            recorded = recorded.strip(" \t*|")
+                            if key.lower() in ("reviewer", "確認者", "審査者"):
+                                if (recorded.casefold() != name.casefold()
                                     and not any(k == "reviewer" for k, _ in rep.missing)):
-                                rep.fail("reviewer", "The review file identifies a different reviewer than the manifest.")
-                            if key.lower() == "verdict" and not re.fullmatch(r"PASS(?:\s*\([\d.]+\s*/\s*[\d.]+\))?", recorded.strip(), re.I):
+                                    rep.fail("reviewer", "The review file identifies a different reviewer than the manifest.")
+                            elif not re.fullmatch(r"(?:PASS|合格|承認)(?:\s*[(（]\d+(?:\.\d+)?\s*/\s*\d+(?:\.\d+)?[)）])?", recorded, re.I):
                                 rep.fail("reviewer", "The attached review does not confirm the declared pass.")
                         if len(rtext) < 20 or PLACEHOLDER_RE.match(rtext):
                             rep.fail("reviewer", "The reviewer-written review file is empty or a placeholder: %s" % rfile)
