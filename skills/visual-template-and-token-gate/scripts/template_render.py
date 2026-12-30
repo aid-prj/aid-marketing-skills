@@ -15,6 +15,7 @@ Exit codes: 0 PASS (all automated checks passed), 1 FAIL (gate failed), 2 usage/
 import argparse
 import base64
 import html as html_mod
+from itertools import combinations
 import json
 import os
 import re
@@ -43,13 +44,13 @@ def find_chrome():
 
 
 def build_root_css(tokens, surface_mode="standard"):
-    lines = [":root {"]
-    colors = tokens.get("colors", {})
-    groups = ("core", "standard", "framework_sheet_structural") if surface_mode == "framework_sheet" else ("core", "standard")
-    for group in groups:
-        for k, v in colors.get(group, {}).items():
-            if isinstance(v, str):
-                lines.append(f"  --color-{k.replace('_', '-')}: {v};")
+    tokens, colors, reason = token_lint.resolve_design(tokens, surface_mode)
+    # Make rationale safe as a CSS string even if it contains markup, quotes or hex codes.
+    escaped = re.sub(r'[\x00-\x1f"\\<{}#]', lambda m: f"\\{ord(m[0]):x} ", reason)
+    lines = [":root {", f'  --design-reason: "{escaped}";']
+    for k, v in colors.items():
+        if isinstance(v, str):
+            lines.append(f"  --color-{k.replace('_', '-')}: {v};")
     typo = tokens.get("typography", {})
     if typo.get("primary_stack"):
         val = typo["primary_stack"]
@@ -238,8 +239,8 @@ def draw_safe_zone_overlay(png_path, safe_box, exclusions, label, out_path):
     overlay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     draw = ImageDraw.Draw(overlay)
     x0, y0, x1, y1 = safe_box["x"], safe_box["y"], safe_box["x"] + safe_box["w"], safe_box["y"] + safe_box["h"]
-    # Shade outside safe zone translucent red
-    shade = (198, 33, 40, 90)
+    # Neutral QA marks keep crop guides distinct from brand colors.
+    shade = (0, 0, 0, 90)
     if y0 > 0:
         draw.rectangle([0, 0, W, y0], fill=shade)
     if y1 < H:
@@ -249,10 +250,11 @@ def draw_safe_zone_overlay(png_path, safe_box, exclusions, label, out_path):
     if x1 < W:
         draw.rectangle([x1, y0, W, y1], fill=shade)
     # Draw safe zone border
-    draw.rectangle([x0, y0, x1 - 1, y1 - 1], outline=(0, 160, 80, 255), width=4)
+    draw.rectangle([x0, y0, x1 - 1, y1 - 1], outline=(255, 255, 255, 255), width=4)
+    draw.rectangle([x0, y0, x1 - 1, y1 - 1], outline=(0, 0, 0, 255), width=2)
     for ex in exclusions or []:
-        draw.rectangle([ex["x"], ex["y"], ex["x"] + ex["w"], ex["y"] + ex["h"]], fill=(200, 120, 0, 110), outline=(200, 120, 0, 255), width=3)
-    draw.rectangle([8, 8, min(W - 8, 520), 42], fill=(17, 17, 17, 210))
+        draw.rectangle([ex["x"], ex["y"], ex["x"] + ex["w"], ex["y"] + ex["h"]], fill=(128, 128, 128, 110), outline=(0, 0, 0, 255), width=3)
+    draw.rectangle([8, 8, min(W - 8, 520), 42], fill=(0, 0, 0, 210))
     draw.text((16, 16), f"{label} | safe: ({x0},{y0})-({x1},{y1})", fill=(255, 255, 255, 255))
     out = Image.alpha_composite(im, overlay).convert("RGB")
     out.save(out_path)
@@ -276,7 +278,7 @@ def build_exemplar_comparison(render_png, exemplar_paths, out_path):
     draw = ImageDraw.Draw(canvas)
     x = pad
     for label, im in scaled:
-        draw.rectangle([x, pad, x + im.size[0], pad + hdr_h], fill=(17, 17, 17))
+        draw.rectangle([x, pad, x + im.size[0], pad + hdr_h], fill=(0, 0, 0))
         draw.text((x + 10, pad + 10), label[:48], fill=(255, 255, 255))
         canvas.paste(im, (x, pad + hdr_h))
         draw.rectangle([x, pad + hdr_h, x + im.size[0] - 1, pad + hdr_h + im.size[1] - 1], outline=(189, 189, 189), width=2)
@@ -292,38 +294,22 @@ def check_png_palette(png_path, allowed_hexes):
         h = h.lstrip("#")
         allowed.append((int(h[0:2], 16), int(h[2:4], 16), int(h[4:6], 16)))
     im = Image.open(png_path).convert("RGB").resize((320, 180), Image.Resampling.NEAREST)
-    pixels = list(im.getdata())
-    # Allow anti-aliasing intermediates: pixel is compliant if near an allowed color OR on a line segment between two allowed colors
+    # Antialiasing may blend any pair of this run's colors. No other palette
+    # (including arbitrary grays) earns a free pass. Check each distinct RGB once.
     bad = 0
-    for r, g, b in pixels:
-        # Check distance to any allowed color or grayscale (if #111 and #FFF are allowed)
-        if abs(r - g) <= 14 and abs(g - b) <= 14:
-            continue  # neutral gray/black/white anti-aliasing
-        # Check if near red-white/red-black blend when accent is present
-        ok = False
-        for ar, ag, ab in allowed:
-            if abs(r - ar) + abs(g - ag) + abs(b - ab) <= 45:
-                ok = True
+    for count, (r, g, b) in im.getcolors(maxcolors=im.width * im.height):
+        if any(abs(r - ar) + abs(g - ag) + abs(b - ab) <= 45 for ar, ag, ab in allowed):
+            continue
+        for (ar, ag, ab), (br, bg, bb) in combinations(allowed, 2):
+            dx, dy, dz = br - ar, bg - ag, bb - ab
+            denom = dx * dx + dy * dy + dz * dz or 1
+            t = max(0.0, min(1.0, ((r - ar) * dx + (g - ag) * dy + (b - ab) * dz) / denom))
+            px, py, pz = ar + t * dx, ag + t * dy, ab + t * dz
+            if abs(r - px) + abs(g - py) + abs(b - pz) <= 38:
                 break
-        if not ok:
-            # Check linear blend with white (255,255,255) or ink (17,17,17)
-            for ar, ag, ab in allowed:
-                if ar == ag == ab:
-                    continue
-                for br, bg, bb in ((255, 255, 255), (17, 17, 17)):
-                    # project onto segment a->b
-                    dx, dy, dz = br - ar, bg - ag, bb - ab
-                    denom = dx * dx + dy * dy + dz * dz or 1
-                    t = max(0.0, min(1.0, ((r - ar) * dx + (g - ag) * dy + (b - ab) * dz) / denom))
-                    px, py, pz = ar + t * dx, ag + t * dy, ab + t * dz
-                    if abs(r - px) + abs(g - py) + abs(b - pz) <= 38:
-                        ok = True
-                        break
-                if ok:
-                    break
-        if not ok:
-            bad += 1
-    bad_ratio = bad / float(len(pixels) or 1)
+        else:
+            bad += count
+    bad_ratio = bad / float(im.width * im.height)
     return {"pass": bad_ratio <= 0.01, "non_conforming_pixel_ratio": round(bad_ratio, 4)}
 
 
@@ -367,6 +353,9 @@ def main(argv=None):
 
     # Inject :root tokens and data slots
     surface_mode = t_entry.get("surface_mode", "standard")
+    if any(re.search(r"(?:^|[^a-z])(?:logo(?:type|mark)?|wordmark)(?:$|[^a-z])|ロゴ", str(value), re.I)
+           for value in (args.template_id, t_entry.get("deliverable_type"), surface_mode)):
+        surface_mode = "logo"
     root_css = build_root_css(tokens, surface_mode=surface_mode)
     rendered_html = tpl_html.replace("/*__DESIGN_TOKENS_ROOT__*/", root_css)
     logo_path = tokens.get("logos", {}).get("primary_png", "")
@@ -384,7 +373,6 @@ def main(argv=None):
         f.write(rendered_html)
 
     # Step 1: Token lint (must pass before showing)
-    surface_mode = t_entry.get("surface_mode", "standard")
     lint_res = token_lint.lint_file(out_html, tokens, mode=surface_mode)
     lint_report_path = stem + "_token_lint.json"
     with open(lint_report_path, "w", encoding="utf-8") as f:
@@ -461,6 +449,7 @@ def main(argv=None):
     report = {
         "pass": all_pass,
         "template_id": args.template_id,
+        "reason": lint_res["reason"],
         "output_png": out_abs,
         "rendered_html": out_html,
         "token_lint_report": lint_report_path,
@@ -482,6 +471,7 @@ def main(argv=None):
         print(json.dumps(report, indent=2, ensure_ascii=False))
     else:
         print(f"[{'PASS' if all_pass else 'FAIL'}] {args.template_id} -> {out_abs}")
+        print("  Design:", report["reason"])
         for msg in geom_failures + mobile_text_failures:
             print("  FAIL:", msg)
         if not pal_check["pass"]:

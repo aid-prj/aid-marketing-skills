@@ -1,6 +1,6 @@
 ---
 name: synthetic-control
-version: "0.1.6"
+version: "0.1.7"
 description: "Estimate the effect on one treated area or shop by weighting untreated ones into a comparison, after Abadie and co-authors. Use when only one place changed and long data from others exist."
 ---
 
@@ -21,7 +21,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 ## F1 Header block
 
-Canonical slug: synthetic-control | Framework: Synthetic Control | Author credit: Abadie and Gardeazabal (2003); Abadie, Diamond and Hainmueller (2010); Abadie (2021), credited in the exact form of the credit line prescribed in the Master's §2S | Skill version: v0.1.6 (first skill for this line) | Master: synthetic-control Master v1.0 (settled 2026-12-20), local record a working file, Drive Doc ID not applicable (local only lane) | Master template of record: Framework Study Master v1.4.
+Canonical slug: synthetic-control | Framework: Synthetic Control | Author credit: Abadie and Gardeazabal (2003); Abadie, Diamond and Hainmueller (2010); Abadie (2021), credited in the exact form of the credit line prescribed in the Master's §2S | Skill version: v0.1.7 (first skill for this line) | Master: synthetic-control Master v1.0 (settled 2026-12-20), local record a working file, Drive Doc ID not applicable (local only lane) | Master template of record: Framework Study Master v1.4.
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the seven field synthetic control design, fit verdict, diagnostics, and decision specified at F3. The Master limits the framework to that scope. The plain-explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain-layer ruling: it sits in its own bounded container, it is not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as design, checking, and evidence gathering steps. There is no other addition layer in this skill.
 
@@ -177,7 +177,7 @@ A run of `synthetic-control` is **NOT complete** until the filled framework temp
 - **Subject:** Testing by comparing
 - **Core question:** What if this store hadn't changed anything?
 - **Template slide count:** 5
-- **Visual layout and drawing structure:** two lines, our store and a mix of four others, on top of each other for 24 months and apart after the change; then our gap as a thick line among the thin ones of stores that changed nothing, and all 16 stores in order
+- **Visual layout and drawing structure:** two lines, the treated unit and its weighted controls, showing actual fit before and divergence, if any, after the change; then our gap as a thick line among the thin ones of unchanged units, and all units in order
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).

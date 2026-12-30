@@ -1,6 +1,6 @@
 ---
 name: switch-interview-four-forces
-version: "0.1.9"
+version: "0.1.10"
 description: "Reconstruct one real purchase or near-purchase step by step, with push, pull, anxiety and habit, after Bob Moesta and Chris Spiek. Use with an interview of someone who recently bought, switched or almost did."
 ---
 

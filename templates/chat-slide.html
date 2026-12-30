@@ -1,34 +1,78 @@
 <meta charset="utf-8">
-<div id="aid-slides" style="max-width:960px;margin:0 auto;background:#fff"></div>
-<!-- Slide for a framework sheet that has no template of its own. Same layout as the library's slides. Colours and type are not fixed: they come from the brand. Replace null below with one sheet, or a list of sheets, and change nothing else. Each sheet becomes one picture that can be saved.
-Keys: kind (framework name), title (what was decided, one sentence), why (one or two sentences), brand, date, fields [[box name, text], ...] or table {head:[...], rows:[[...]]}, cols (optional), answer_label, answer (the sheet's key answer), credit (who made the framework, and where), colors {ink, accent} as #RRGGBB and font (a family name), chosen from what the person gives, the brand's identity or its strategy; leave them out when nothing is known and the sheet is drawn in neutral greys. Use the framework's own box names. Finished values only, no placeholder or disclaimer marks. -->
+<style>/*__DESIGN_TOKENS_ROOT__*/
+@media print{.design-reason{display:none}}
+</style>
+<div id="aid-slides" style="max-width:960px;margin:0 auto;"></div>
+<!-- Slide for a framework sheet that has no template of its own. Each sheet supplies its own theme. Replace null below with one sheet, or a list of sheets, and change nothing else. Each sheet becomes one picture that can be saved.
+Keys: optional theme (see resolveTheme), kind (framework name), title (what was decided, one sentence), why (one or two sentences), brand, date, fields [[box name, text], ...] or table {head:[...], rows:[[...]]}, cols (optional), answer_label, answer (the sheet's key answer), credit (who made the framework, and where). Use the framework's own box names. Finished values only, no placeholder or disclaimer marks. -->
 <script id="aid-data" type="application/json">null</script>
 <script>
-(()=>{const BASE='"Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif';let F=BASE;const W=960,M=44,IW=872,out=document.getElementById("aid-slides");
-const font=(g,z,b)=>g.font=(b?"700 ":"400 ")+z+"px "+F;
+(()=>{
+// Supply a fresh theme per sheet. Explain each choice from this brand's objective
+// and strategy, existing identity or user input in reason. Never use slides as logo inputs.
+// Colors: bg, ink, accent, rule, soft_fill, secondary_label, accent_tint (six-digit hex).
+// font is a CSS family list. Only the surrounding page shows the rationale.
+function resolveTheme(theme, host, en=false) {
+  const css=getComputedStyle(document.documentElement);
+  const token=k=>css.getPropertyValue(k).trim();
+  let reason=theme?.reason;
+  if(theme==null){
+    const raw=token("--design-reason");
+    if(raw.startsWith('"')&&raw.endsWith('"'))
+      reason=raw.slice(1,-1).replace(/\\([0-9a-f]{1,6})\s?/gi,(_,code)=>String.fromCodePoint(parseInt(code,16)));
+  }
+  reason=typeof reason==="string"&&!reason.trim().startsWith("<")?reason.trim():"";
+  const source=(key,prop)=>reason?(theme==null?token(prop):theme[key]):null;
+  const set=(prop,value)=>{host.style.setProperty(prop,value);return value};
+  const color=(key,gray)=>{
+    const prop="--color-"+key.replaceAll("_","-"), value=source(key,prop);
+    if(typeof value==="string"&&/^#([\da-f]{3}|[\da-f]{6}|[\da-f]{8})$/i.test(value))
+      return set(prop,value.length===4?value.replace(/[\da-f]/gi,d=>d+d):value);
+    return set(prop,"#"+gray.toString(16).padStart(2,"0").repeat(3));
+  };
+  const bg=color("bg",255);
+  const dark=bg.slice(1,7).match(/../g).reduce((v,c,i)=>
+    v+[.2126,.7152,.0722][i]*Math.pow(parseInt(c,16)/255,2.2),0)<.18;
+  const font=source("font","--font-primary");
+  const valid=typeof font==="string"&&font.trim()&&CSS.supports("font-family",font)&&!/[();{}]/.test(font);
+  return {bg,ink:color("ink",dark?255:0),accent:color("accent",dark?240:34),
+    rule:color("rule",dark?148:128),soft_fill:color("soft_fill",dark?30:245),
+    secondary_label:color("secondary_label",dark?216:80),accent_tint:color("accent_tint",dark?46:230),
+    font:set("--font-primary",valid?font:"system-ui"),
+    reason:reason||(en?"No supported design choices supplied. Using grayscale and system type.":
+      "配色と書体の根拠がないため、グレースケールと端末の標準書体を使いました。")};
+}
+let T;
+const W=960,M=44,IW=872,out=document.getElementById("aid-slides");
+const font=(g,z,b)=>g.font=(b?"700 ":"400 ")+z+"px "+T.font;
 const wrap=(g,t,w)=>{const o=[];for(const p of String(t??"").split("\n")){let l="";for(let u of p.match(/[「『（(【]*(?:[A-Za-z0-9¥$%.,'’+\-]+ ?|[\s\S])[、。，．！？」』）)】ー]*/g)||[""]){if(l&&g.measureText(l+u.trimEnd()).width>w){o.push(l);l=""}while(u.length>1&&g.measureText(u).width>w){let n=u.length;while(n>1&&g.measureText(u.slice(0,n)).width>w)n--;o.push(u.slice(0,n));u=u.slice(n)}l+=u}o.push(l)}return o};
 const text=(g,t,x,y,w,z,c,b)=>{font(g,z,b);g.fillStyle=c;const L=wrap(g,t,w);L.forEach((l,i)=>g.fillText(l,x,y+i*z*1.45+z));return L.length*z*1.45};
 const line=(g,x,y,w,c)=>{g.fillStyle=c;g.fillRect(x,y,w,1)};
-const tint=a=>{const h=a.replace("#","");return /^[0-9a-f]{6}$/i.test(h)?"#"+[0,2,4].map(i=>Math.round(+("0x"+h.slice(i,i+2))*.1+229.5).toString(16).padStart(2,"0")).join(""):"#EEEEEE"};
-const draw=(g,d,z)=>{const C=d.colors||{},INK=C.ink||"#222222",ACC=C.accent||"#555555",TINT=C.accent?tint(C.accent):"#EEEEEE";F=(d.font?'"'+String(d.font).replace(/"/g,"")+'",':"")+BASE;g.textBaseline="alphabetic";g.textAlign="left";
- text(g,d.kind,M,22,560,12,INK);g.textAlign="right";text(g,[d.brand,d.date].filter(Boolean).join("　"),W-M,22,300,12,"#666666");g.textAlign="left";line(g,M,48,IW,INK);
+const draw=(g,d,z)=>{g.textBaseline="alphabetic";g.textAlign="left";
+ text(g,d.kind,M,22,560,12,T.ink);g.textAlign="right";text(g,[d.brand,d.date].filter(Boolean).join("　"),W-M,22,300,12,T.secondary_label);g.textAlign="left";line(g,M,48,IW,T.ink);
  let t=32;font(g,t,1);while(t>24&&wrap(g,d.title,IW).length>1)font(g,--t,1);
- let y=60+text(g,d.title,M,60,IW,t,INK,1);
- if(d.why)y+=4+text(g,d.why,M,y+4,IW,z,INK);
+ let y=60+text(g,d.title,M,60,IW,t,T.ink,1);
+ if(d.why)y+=4+text(g,d.why,M,y+4,IW,z,T.ink);
  y+=18;
  if(d.table){const H=d.table.head||[],R=d.table.rows||[],n=Math.max(H.length,...R.map(r=>r.length),1);font(g,z);
   const need=[...Array(n)].map((_,i)=>Math.max(3*z,...[H,...R].map(r=>Math.min(22*z,g.measureText(String(r[i]??"")).width))));
   const room=IW-12*(n-1),sum=need.reduce((a,b)=>a+b),cw=need.map(v=>v*room/sum);
   const row=(r,s,c)=>{let x=M,h=0;cw.forEach((w,i)=>{h=Math.max(h,text(g,r[i]??"",x,y+4,w,s,c));x+=w+12});y+=h+10};
-  line(g,M,y,IW,INK);row(H,12,"#666666");line(g,M,y,IW,INK);for(const r of R){row(r,z,INK);line(g,M,y,IW,"#BDBDBD")}}
+  line(g,M,y,IW,T.ink);row(H,12,T.secondary_label);line(g,M,y,IW,T.ink);for(const r of R){row(r,z,T.ink);line(g,M,y,IW,T.rule)}}
  else{const B=d.fields||[],n=B.length,c=d.cols||(n<=4?n||1:n<=6?3:4),w=(IW-16*(c-1))/c;
-  for(let i=0;i<n;i+=c){let h=0;B.slice(i,i+c).forEach((b,j)=>{const x=M+j*(w+16);line(g,x,y,w,INK);let a=6+text(g,b[0],x,y+6,w,12,"#666666");a+=2+text(g,b[1]||"—",x,y+a+2,w,z,INK);h=Math.max(h,a)});y+=h+14}}
- if(d.answer){y+=10;const s=z+3;font(g,s);const h=wrap(g,d.answer,IW-32).length*s*1.45+38;g.fillStyle=TINT;g.fillRect(M,y,IW,h);text(g,d.answer_label||"決めたこと",M+16,y+8,IW-32,12,INK);text(g,d.answer,M+16,y+28,IW-32,s,ACC);y+=h}
- const foot=Math.max(y+14,502);return foot+text(g,d.credit,M,foot,IW,12,"#666666")+14};
+  for(let i=0;i<n;i+=c){let h=0;B.slice(i,i+c).forEach((b,j)=>{const x=M+j*(w+16);line(g,x,y,w,T.ink);let a=6+text(g,b[0],x,y+6,w,12,T.secondary_label);a+=2+text(g,b[1]||"—",x,y+a+2,w,z,T.ink);h=Math.max(h,a)});y+=h+14}}
+ if(d.answer){y+=10;const s=z+3;font(g,s);const h=wrap(g,d.answer,IW-32).length*s*1.45+38;g.fillStyle=T.accent_tint;g.fillRect(M,y,IW,h);text(g,d.answer_label||"決めたこと",M+16,y+8,IW-32,12,T.ink);text(g,d.answer,M+16,y+28,IW-32,s,T.accent);y+=h}
+ const foot=Math.max(y+14,502);return foot+text(g,d.credit,M,foot,IW,12,T.secondary_label)+14};
 for(const d of [].concat(JSON.parse(document.getElementById("aid-data").textContent)||[])){
+ const figure=out.appendChild(document.createElement("figure"));
+ figure.style.cssText="margin:0 0 16px;background:var(--color-bg);color:var(--color-ink);font-family:var(--font-primary)";
+ T=resolveTheme(d.theme,figure,d.lang==="en");
  const c=document.createElement("canvas"),g=c.getContext("2d");c.width=W;c.height=2000;
  let z=16,h=draw(g,d,z);while(z>11&&h>540)h=draw(g,d,--z);const H=Math.max(540,Math.ceil(h));
- c.width=2*W;c.height=2*H;g.setTransform(2,0,0,2,0,0);g.fillStyle="#fff";g.fillRect(0,0,W,H);draw(g,d,z);
- const i=out.appendChild(document.createElement("img"));i.src=c.toDataURL("image/png");i.alt=d.title||d.kind||"";i.style.cssText="display:block;width:100%;margin:0 0 16px;border:1px solid #ddd"}
+ c.width=2*W;c.height=2*H;g.setTransform(2,0,0,2,0,0);g.fillStyle=T.bg;g.fillRect(0,0,W,H);draw(g,d,z);
+ const i=figure.appendChild(document.createElement("img"));i.src=c.toDataURL("image/png");i.alt=d.title||d.kind||"";i.style.cssText="display:block;width:100%;border:1px solid var(--color-rule);box-sizing:border-box";
+ const note=figure.appendChild(document.createElement("figcaption"));
+ note.className="design-reason";note.textContent=T.reason;
+}
 })();
 </script>

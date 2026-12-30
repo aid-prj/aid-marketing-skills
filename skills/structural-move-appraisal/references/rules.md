@@ -142,7 +142,7 @@ A run of `structural-move-appraisal` is **NOT complete** until the filled framew
 - **Subject:** Strategy
 - **Core question:** Would this move leave us with more money?
 - **Template slide count:** 3
-- **Visual layout and drawing structure:** before and after: a line for each of the five forces from today to after one planned move; the line that falls is red
+- **Visual layout and drawing structure:** before and after: a line for each of the five forces from today to after one planned move; highlight any decline
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).

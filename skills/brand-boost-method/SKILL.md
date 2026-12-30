@@ -1,6 +1,6 @@
 ---
 name: brand-boost-method
-version: "0.1.6"
+version: "0.1.7"
 description: "Choose from evidence which growth route a brand should try first (Communication, Fan or Future Boost), with a fact sheet and a check of what may be claimed, after ADK Marketing Solutions. Use when a brand has customer, fan or society evidence and must pick one route for a small trial."
 ---
 
@@ -21,7 +21,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 ## F1 Header block
 
-Canonical slug: brand-boost-method | Framework: Brand Boost Method (BRAND BOOST METHOD) | Author credit: ADK Marketing Solutions, 2024, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.6 (first compiled skill for this line; the prior Working v0.1 and v0.2 Docs were studies, not compiled skills) | Master: brand-boost-method Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
+Canonical slug: brand-boost-method | Framework: Brand Boost Method (BRAND BOOST METHOD) | Author credit: ADK Marketing Solutions, 2024, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.7 (first compiled skill for this line; the prior Working v0.1 and v0.2 Docs were studies, not compiled skills) | Master: brand-boost-method Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, a branch decision with its evidence ledger, the worked branch blocks, the claim gate, and the holds, specified at F3. The Master limits the framework to choosing a growth route from evidence and stating a design hypothesis for a scoped trial; it estimates no effect, sets no budget, and writes no launch plan. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it sits in its own container after the full framework output in the reader order the Master prescribes, the Master states it is explanatory and not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as evidence gathering, participant asking, and the small trial the run hands over. There is no other addition layer in this skill.
 
@@ -146,7 +146,7 @@ A run of `brand-boost-method` is **NOT complete** until the filled framework tem
 - **Subject:** Brand
 - **Core question:** Three ways to grow our brand. Which do we try first?
 - **Template slide count:** 5
-- **Visual layout and drawing structure:** one question, three roads, only the road with proof is red-framed and leads to a red-framed mark; second drawing: one row for each road, only the chosen row opens
+- **Visual layout and drawing structure:** one question, three roads, only the road with proof is accent-framed and leads to an accent-framed mark; second drawing: one row for each road, only the chosen row opens
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).

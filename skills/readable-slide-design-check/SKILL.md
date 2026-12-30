@@ -1,7 +1,7 @@
 ---
 name: readable-slide-design-check
 legacy_id: SK-EX-READABLE-SLIDES
-version: "1.1.1"
+version: "1.1.2"
 description: "Checks finished corporate marketing slides and returns PASS, FIX, or HOLD. Use when reviewing a finished slide deck. Tests the storyline, the proof, and whether a page stands alone, then checks layout, charts, color, density, grouping, and Japanese text overflow."
 ---
 
@@ -84,8 +84,8 @@ Audit every slide against all six visual principles:
 
 #### Visual Principle 4: Max 4 Colors + Single-Hue Hierarchy (`最大4色＋単一色相の階層`)
 - Enforce a strict **maximum 4-color system**: (1) light neutral background base, (2) dark high-contrast text, (3) 1 main structural/brand hue, (4) 1 emphasis accent color.
-- Verify visual hierarchy uses lightness/saturation steps of a single hue rather than rainbow palettes.
-- Emphasize key phrases with color + bold (avoid low-contrast pastel text, red-green clashes, or gratuitous gradients/shadows).
+- Check hierarchy against the [theme rules](../../templates/theme.md).
+- Emphasize key phrases beyond color alone (avoid low-contrast pastel text, red-green clashes, or gratuitous gradients/shadows).
 - Check cover-to-close motif consistency and sufficient text-background contrast.
 
 #### Visual Principle 5: Mode-Matched Density (`閲覧モード別の密度適合`)
@@ -139,7 +139,7 @@ Every audit output MUST contain:
    - `Observable Defect` (exact element, text, or chart issue)
    - `Keep` (what works on this slide and should stay)
    - `Remove / Change` (single concrete, verifiable action)
-5. **Finishing Check** (for `PASS` or post-fix export): pagination/slide numbers consistent, fonts embedded or standard system sans-serif, file size clean for distribution, zero leftover draft comments or hidden scratch slides.
+5. **Finishing Check** (for `PASS` or post-fix export): pagination/slide numbers consistent, fonts embedded or available in the target environment, file size clean for distribution, zero leftover draft comments or hidden scratch slides.
 
 ## Procedure
 1. **Confirm Reading Mode (or set Provisional Mode)**: identify Projected/Live, Read-Ahead/Approval, or Executive mode (max 3 to 4 plain-Japanese questions if unclear, otherwise state Provisional Mode).

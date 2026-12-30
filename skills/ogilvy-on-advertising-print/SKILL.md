@@ -1,7 +1,7 @@
 ---
 name: ogilvy-on-advertising-print
 legacy_id: FW-CN-028
-version: "0.1.5"
+version: "0.1.6"
 description: "Specify or audit one print ad by David Ogilvy's reported evidence on headline, picture, body copy, layout and type, after the homework, positioning and promise are settled. Use for newspaper, magazine, poster or flyer ads."
 ---
 

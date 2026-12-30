@@ -1,0 +1,566 @@
+[
+  {
+    "file": "references/rules.md",
+    "old_sha256": "75438036c20e4a935c4f14b7d9da35f4d66fd164edbc0bea6607a6f8c861b07c",
+    "new_sha256": "05754e4059df04fde9069e50941ad0ac249655211485cf9bb9532e568361ba02",
+    "skills": ["good-better-best-tiering", "hero-hub-help", "jobs-to-be-done-demand", "nine-segments-and-n1-analysis", "personas", "points-of-parity-and-difference", "product-video-plan", "resonating-focus-value-proposition", "ries-trout-positioning", "strategy-as-a-story", "strategy-canvas", "switch-interview-four-forces", "unique-selling-proposition", "value-proposition-canvas"]
+  },
+  {
+    "file": "references/rules.md",
+    "old_sha256": "920e49f82461f24b2aed556c5b02de4f51fcc75396b1facd9e56b561b78e2662",
+    "new_sha256": "4d732eafb9efa73e6ecfd260694ad251fd1497183e7bf5b3b641989ce36c9215",
+    "skills": ["boss-agreement-kit", "holdouts-and-ghost-ads", "kpi-tree", "obviously-awesome-positioning", "perception-flow", "positioning-statement", "rfm-segmentation", "stop-ai-slop-jp", "unit-economics-and-ltv"]
+  },
+  {
+    "file": "SKILL.md",
+    "old_sha256": "75438036c20e4a935c4f14b7d9da35f4d66fd164edbc0bea6607a6f8c861b07c",
+    "new_sha256": "05754e4059df04fde9069e50941ad0ac249655211485cf9bb9532e568361ba02",
+    "skills": ["choice-architecture-and-nudge", "consumer-decision-journey", "difference-in-differences", "issue-tree-hypotheses", "kernel-of-strategy", "tows-matrix", "vrio"]
+  },
+  {
+    "file": "SKILL.md",
+    "old_sha256": "4e57c976b7909ad2f4c1096faf2859a200adf544882804f6847fa73835d56aaa",
+    "new_sha256": "97fa7389540556672576bcf482514fec5e6a06f1af41473a219e7cedd7548429",
+    "skills": ["churn-cause-diagnosis", "corporate-crisis-communication", "corporate-small-n-measurement", "four-email-win-back-sequence", "incident-fact-base", "three-part-retention-loop"]
+  },
+  {
+    "file": "SKILL.md",
+    "old_sha256": "920e49f82461f24b2aed556c5b02de4f51fcc75396b1facd9e56b561b78e2662",
+    "new_sha256": "4d732eafb9efa73e6ecfd260694ad251fd1497183e7bf5b3b641989ce36c9215",
+    "skills": ["ab-testing", "decoy-effect", "incrementality", "price-elasticity-and-thresholds", "van-westendorp-price-sensitivity"]
+  },
+  {
+    "file": "SKILL.md",
+    "old_sha256": "c71d25ab8f7209a4a1885a35a0bfaede293e8819d8c9271c201ad12fe3dede73",
+    "new_sha256": "3773cab2a491f69bd8fa413e2e7da069116493cb9398ce7c1f2fee6232912829",
+    "skills": ["copy-editing", "humanizer", "scqa-opening"]
+  },
+  {
+    "file": "references/rules.md",
+    "old_sha256": "c71d25ab8f7209a4a1885a35a0bfaede293e8819d8c9271c201ad12fe3dede73",
+    "new_sha256": "3773cab2a491f69bd8fa413e2e7da069116493cb9398ce7c1f2fee6232912829",
+    "skills": ["copywriting", "pyramid-principle", "storyboard-and-shot-list"]
+  },
+  {
+    "file": "references/rules.md",
+    "old_sha256": "4e57c976b7909ad2f4c1096faf2859a200adf544882804f6847fa73835d56aaa",
+    "new_sha256": "3d3dd6f0954d244e0ebd73769fe98d838ec5058b5de3ea3b595bb1f0cfa2705f",
+    "skills": ["single-item-and-bundle-pricing", "two-stage-price-tiered-lineup"]
+  },
+  {
+    "file": "references/rules.md",
+    "old_sha256": "14265f4fcbf6e9991ab930e3161181eea810ca9ba40aa06ca382dcee156cb243",
+    "new_sha256": "3a26478355fe12014d46b80cff04e096956895880256f84d89940c43056bc3fe",
+    "skills": ["ai-output-quality-and-voice-control"]
+  },
+  {
+    "file": "SKILL.md",
+    "old_sha256": "2dc5a3a8850d6485da476d78e3a0c0b7ee5de66946748298a4e99f0db20130d3",
+    "new_sha256": "3e1cb2afdba9d3d97bdcdfaba63b23af17bc36d5fac8c4af2607fc737f0d75aa",
+    "skills": ["b2b-newsletter-sequence-ja"]
+  },
+  {
+    "file": "references/rules.md",
+    "old_sha256": "1211823145ff894c978a5fe33b265bef921d2310f43712c78ac259137abc0057",
+    "new_sha256": "0b81ec6aaa11fcb668553da4152e48cbffa085187508cee145317c2b9a61bcd7",
+    "skills": ["brand-holotype"]
+  },
+  {
+    "file": "references/rules.md",
+    "old_sha256": "0945a281e62305cce4cc420b1cd29333fae118d8797a53c614041b052850917b",
+    "new_sha256": "a279e4e11ef8501bbee685a251372ca52e5b8a0cb20c0619f769301a45af377c",
+    "skills": ["brand-holotype"]
+  },
+  {
+    "file": "references/rules.md",
+    "old_sha256": "0ef7664945e503fc7bdfc3c46adbb987ac63cb936631027f13fbe12f4bd0f9b4",
+    "new_sha256": "7f51a6406ec4f342c84bb126e713123930c155a7fbf8bd09bdbba8565e3998b2",
+    "skills": ["brand-holotype"]
+  },
+  {
+    "file": "references/rules.md",
+    "old_sha256": "d6e01fbeac5118d72b2f8ae9e6e06c22d01fffe28005b4bdf16f71f457720e8a",
+    "new_sha256": "6a4fc9b70c087bacc04681048523b3a657e4a9d2b837a6437ed0403d1dee81b2",
+    "skills": ["brand-holotype"]
+  },
+  {
+    "file": "references/rules.md",
+    "old_sha256": "db432c0f7283fb0cc9894e4edcab7256e65c90903a5ad71f0ddd35e563c47b61",
+    "new_sha256": "a63a4793569bdaa5a524b1cf2186e5dacecbe793a703f40f9434e2545389d061",
+    "skills": ["brand-holotype"]
+  },
+  {
+    "file": "references/rules.md",
+    "old_sha256": "0ca35c1035e260f479e8079914e5f77d6880b875cf5c4cd295c5105afaaa32fc",
+    "new_sha256": "a63a4793569bdaa5a524b1cf2186e5dacecbe793a703f40f9434e2545389d061",
+    "skills": ["brand-holotype"]
+  },
+  {
+    "file": "references/rules.md",
+    "old_sha256": "ba286a27978f15781794cb81e8ca473640e823825357ca89d25d6bbd64b902dc",
+    "new_sha256": "657e0dd479f02989cc30aec5ef5416d9d4eed64cc2259992d3e35d9e60dbcd21",
+    "skills": ["brand-holotype"]
+  },
+  {
+    "file": "references/rules.md",
+    "old_sha256": "3f74aee424836364288d31e17a6072ac1073087751d7ca0e01fc48183a2eb581",
+    "new_sha256": "6f712b843cb28d2ecfe3cc759cdcbd679c2a7231a1db6ecb3cc8aa33382e9ab6",
+    "skills": ["brand-holotype"]
+  },
+  {
+    "file": "references/rules.md",
+    "old_sha256": "b10d5bc4aad7d639b8dc6250ca7d0e217eea8859770079380b9daaa04a0cc43b",
+    "new_sha256": "92bb28ae1adf66424764159cac72ee275c7c1252179c4f5da264ed332f4e5f21",
+    "skills": ["brand-holotype"]
+  },
+  {
+    "file": "references/rules.md",
+    "old_sha256": "a3b72183214884bec537cb347ea9ccaa43c5176bd3795f66debedb6bcb64df10",
+    "new_sha256": "46a1c5cfa352c7eb8cf081438e555e1c5dc6694bc959586016b747944caee2d4",
+    "skills": ["brand-holotype"]
+  },
+  {
+    "file": "references/rules.md",
+    "old_sha256": "ad50d50b81d8a84f9545cddb4e38ddb77dfbbb408193c9e70c5814191e0beb11",
+    "new_sha256": "2fa42d0e41ba02be2bbd4f03275d15202fd0f62a8bef96956a77283f3f0796ac",
+    "skills": ["brand-holotype"]
+  },
+  {
+    "file": "references/rules.md",
+    "old_sha256": "12d32ebcb35dc944a8b2365ecbdc8a5f61723fcff266cc52daf5fc1ea2c2cf68",
+    "new_sha256": "67f5fe7ff5cf84a73679ed5bd8137fff69307fb52ed22b6141d297752b68a3d8",
+    "skills": ["brand-holotype"]
+  },
+  {
+    "file": "template-spec.md",
+    "old_sha256": "6658ce9b483cd792af82c79745f46fb72aa2c455b6296748a57867f46a66293d",
+    "new_sha256": "57aacd1543578a9c8fd5b2bb7172d575590858f49f77a9117eada5a3501dccc3",
+    "skills": ["brand-holotype"]
+  },
+  {
+    "file": "template-spec.md",
+    "old_sha256": "8746975973ae6240901e9627313eafc1f8c4e5314c565f3ab84283b1f459a769",
+    "new_sha256": "33820b9fa5ffb88f3df9a75ef85da1305e229898e2ac1697af06e8dd272b11a3",
+    "skills": ["brand-holotype"]
+  },
+  {
+    "file": "template-spec.md",
+    "old_sha256": "a7c21fd7391b7be65199e96811d4b066b4cc38d79cd60c3bf59bcc72445b3f9d",
+    "new_sha256": "79626123dfa52696cbbe93c893aa8c69199d604527fa4fac6518d6f5cbcb2bc6",
+    "skills": ["brand-holotype"]
+  },
+  {
+    "file": "template-spec.md",
+    "old_sha256": "a5fe5093196448a45970315719e7acb95208102051dbef8103e172c9690b6eb3",
+    "new_sha256": "405b25c19d7064ec541abe7eebd9288200ea73b4fccd1e480bdabf7ca5fb103c",
+    "skills": ["brand-holotype"]
+  },
+  {
+    "file": "template-spec.md",
+    "old_sha256": "ebae72a61891e6a4a00eace16a180cc24a8b5579ec5c26abee963b62f2bdb8af",
+    "new_sha256": "3e1694dcede4237b3ebf8aa106df517aaf2e9b2537ace1b1107695561c2d34d4",
+    "skills": ["brand-holotype"]
+  },
+  {
+    "file": "SKILL.md",
+    "old_sha256": "01bfeed8b98742591a9ca6a90b7c8de775b32eaa8a7c59cc5ca6e73332cc980c",
+    "new_sha256": "dbb870b2d81c76535cbc317d31b49a275acf87a777c7a5644d62634d642078f3",
+    "skills": ["brand-lift-study-design"]
+  },
+  {
+    "file": "SKILL.md",
+    "old_sha256": "7d0f5d4c12f810f43e644029fc6a91cb56e38a3cc1db217c4841899be97d0ded",
+    "new_sha256": "9a66c9d357e1b46e87cba63f1335c8de4004235bacac8024256b389c45c05256",
+    "skills": ["business-manga-explainer-ja"]
+  },
+  {
+    "file": "SKILL.md",
+    "old_sha256": "02987c51faf132ac6d2f81df7c377f998a882cfbb345bacee444127cbd122349",
+    "new_sha256": "e7c7bb33dbe571746f9eb286bd555369d73f84e0fda04affd8854779432f4903",
+    "skills": ["business-manga-explainer-ja"]
+  },
+  {
+    "file": "SKILL.md",
+    "old_sha256": "42d2f824aa9f94c5c19ed53367879eb19fea72739e1f7f28942a4461c6ff0b10",
+    "new_sha256": "1bb21ca0f930e34bb75f1fd3e771c2854fac4875f1243486ba7c62458fae74cd",
+    "skills": ["business-manga-explainer-ja"]
+  },
+  {
+    "file": "references/rules.md",
+    "old_sha256": "43c2a6a0b4f6fc90417c81ac3f4a8946960bfc192cddaf23b67c8edbc264fc90",
+    "new_sha256": "58be92588bb6eaa042052cc572f46c7c37a7e9111b45f048a971e8bd7adaf6d3",
+    "skills": ["corporate-ai-marketing-guidelines"]
+  },
+  {
+    "file": "SKILL.md",
+    "old_sha256": "306913bdc5d4fcf3724e8430ce5ef7217494e7434ca9d1b1dc0f86b08b69064f",
+    "new_sha256": "066b8d86be16e18fbc218bb3ef5ac74325d30d33cfad853a9ce177e8655302c9",
+    "skills": ["data-figures-and-charts"]
+  },
+  {
+    "file": "SKILL.md",
+    "old_sha256": "e797d7b38d37ad33a7a975e2df60d21650afa3f3efd5bafe84b597536668babd",
+    "new_sha256": "f1d1e6eb05007064c9862799326be27ed43144a1d1367b13b901865f583c9750",
+    "skills": ["diagram-clarity-and-taste-gate-ja"]
+  },
+  {
+    "file": "SKILL.md",
+    "old_sha256": "be322443647d399599057b2444a8be7e5bac695726ddca73341d4ea2774d16ca",
+    "new_sha256": "cccc4e13bd83fc38c88356465354257562b9d85106520695ef1a147b72513dee",
+    "skills": ["diagram-clarity-and-taste-gate-ja"]
+  },
+  {
+    "file": "SKILL.md",
+    "old_sha256": "5282a1f63e5df97aa8292fca2885babbe211ae153c8e53c17dcea286a775244f",
+    "new_sha256": "9409724624695221406a710af430b0f513097a8309a41dea077eff497dafe636",
+    "skills": ["diagram-clarity-and-taste-gate-ja"]
+  },
+  {
+    "file": "SKILL.md",
+    "old_sha256": "6c6fbd74a1c7b4a1248d91664b2438c3d331e37ee044f7cae47c7a883f374bd8",
+    "new_sha256": "6e1fb287d573ad6e87d3eca64ec7c8e4b5b95fd4591107bf1a5b1ac003ec2b8e",
+    "skills": ["geo-experiments"]
+  },
+  {
+    "file": "references/rules.md",
+    "old_sha256": "306913bdc5d4fcf3724e8430ce5ef7217494e7434ca9d1b1dc0f86b08b69064f",
+    "new_sha256": "a0c009e12f1ac508c709d848a7462b3f61760fc756e141441d504d08ce13a1a6",
+    "skills": ["headers-thumbnails-social-cards"]
+  },
+  {
+    "file": "references/rules.md",
+    "old_sha256": "183104ae1b70df48534b004607d3b47fba2503afbeadeecfdef2b56fdc0cd24e",
+    "new_sha256": "3f80262d6169d742a427503843b314591ebc6f753043187b5dce5cb9beffb7e2",
+    "skills": ["holdouts-and-ghost-ads"]
+  },
+  {
+    "file": "SKILL.md",
+    "old_sha256": "cde80b517865a712ed6d57e315aca0bc377ef4c2cb165223c1c5e97f06de5287",
+    "new_sha256": "f51c3b16bc80729bd75b81622a9a55ea0fe78d6e66b72122d42f5ec67cfc7b2b",
+    "skills": ["jp-owned-media-design-system"]
+  },
+  {
+    "file": "SKILL.md",
+    "old_sha256": "452ae8527d60be16e087a2a0face171e2201a4f5d291d25d9bd0b9b8cfe21c20",
+    "new_sha256": "5386bc5b1fa0baf1b14974871de37ecbead0d7cf2936c030c98baded8871053d",
+    "skills": ["jp-owned-media-design-system"]
+  },
+  {
+    "file": "SKILL.md",
+    "old_sha256": "703e45aaa8b15327c6966b8a94e0aede62de91a75e9c8931eccd6749b4ca04cd",
+    "new_sha256": "9e8683eb0aff912dbe01f3f0bdbad4f59d538535ca3bf0a0ed0630bcd4ceaeb0",
+    "skills": ["jp-owned-media-design-system"]
+  },
+  {
+    "file": "SKILL.md",
+    "old_sha256": "98bdee4767f339fb65c7c9ec87ac09d6ec55be2cb8e3e990eabed527047b50ac",
+    "new_sha256": "e29ffc716d8d2819b5534fb97647b041a485f39a93ab0e7283a44c8678e34c7b",
+    "skills": ["jp-owned-media-design-system"]
+  },
+  {
+    "file": "SKILL.md",
+    "old_sha256": "6d8e48ddb9152fdb2aa2a8e1513ac0dc50be273720f0a121ad75fbb3adc929fc",
+    "new_sha256": "63c7f35bcd20d4ec0939b02fb2e561b50e04c7ffab01c19182ec230a682822bc",
+    "skills": ["jp-owned-media-design-system"]
+  },
+  {
+    "file": "SKILL.md",
+    "old_sha256": "739e60b7e7d6638aa3f8242773ef95bb898ec88c2b544e7642a1c23e3ac72c53",
+    "new_sha256": "6a9187c2e642398a1b14938faac44c8d0ac5be3f6ec50ddfdd206c2264ef99d0",
+    "skills": ["jp-owned-media-design-system"]
+  },
+  {
+    "file": "SKILL.md",
+    "old_sha256": "0109a3e172f8b2e759d147698e004d824f4a78455e250b582c3f210f108772ac",
+    "new_sha256": "cd2235fbcf209c0a221773fe2a3c7ec3f28f4b18d9e15cb32791a024f7391712",
+    "skills": ["jp-owned-media-design-system"]
+  },
+  {
+    "file": "SKILL.md",
+    "old_sha256": "020fabcf7944849e563ea1120b0c8cb4cbdd9117f9dd02cd124c5df74f3e9752",
+    "new_sha256": "25817852d4128727c2892a8237bb710a6b0e2525314ebbd2da1d402ee4fc748d",
+    "skills": ["jp-owned-media-design-system"]
+  },
+  {
+    "file": "SKILL.md",
+    "old_sha256": "a645c0983a404b5ab0efe87e994f7f8784b684327342d0531ab8afa846030b43",
+    "new_sha256": "10995af190722319bbdf19a3cc18e0718119d35eee775e9de89506686d37f9bd",
+    "skills": ["jp-owned-media-design-system"]
+  },
+  {
+    "file": "SKILL.md",
+    "old_sha256": "3a1bdc0023822f2d17e56eaeccb3d75e5e5a66a15677b6b0efe2370dba3a9977",
+    "new_sha256": "81f98ba36a8255281707700085d948308955934adce41951a6bf6842b5e01f4d",
+    "skills": ["jp-owned-media-design-system"]
+  },
+  {
+    "file": "SKILL.md",
+    "old_sha256": "2236c5d1be22df6e3f6dd3a54d8da576e7ffdf6ec38b0d102709a97f9e3ddc60",
+    "new_sha256": "341a54c6c4ea1afa86bf4e24e30a6818ea54b4773f2825264fb9f0324c83e8e2",
+    "skills": ["jp-owned-media-design-system"]
+  },
+  {
+    "file": "SKILL.md",
+    "old_sha256": "61d5caf8bc70a662c38c8a96ae0191d0d64d951004950dd7cc05bc10ddedad01",
+    "new_sha256": "bcba96993092c54d435243392e4975b497e57eeebd0baad5625bd77a77813724",
+    "skills": ["jp-owned-media-design-system"]
+  },
+  {
+    "file": "SKILL.md",
+    "old_sha256": "0f19d0e28fe44d926a2cbc83fc9eb8411135063917c4aab1d2919ae45fb37d8d",
+    "new_sha256": "a24b7ba32a513cde580e142e2b3e55e285c5c70a3767468e4d0c6def11ec99ee",
+    "skills": ["jp-owned-media-design-system"]
+  },
+  {
+    "file": "references/rules.md",
+    "old_sha256": "edc9150739211e63de1d0d0b406a1b0677088e763e90f3d0b3e9c15382883e36",
+    "new_sha256": "ae2652bee38d91cac4daa310080f316d02c38b495e81570537f5f325013fb93b",
+    "skills": ["marketing-ai-adoption-readiness"]
+  },
+  {
+    "file": "SKILL.md",
+    "old_sha256": "0b968ab194c534b19385e1a9fff6f2f02ceed7c12922a73553054b0e4b9ddd8d",
+    "new_sha256": "b49b947edd505db4ed6ccdb4d5f65434352ae866261cea167864e9526c5d204e",
+    "skills": ["multi-armed-bandits"]
+  },
+  {
+    "file": "references/rules.md",
+    "old_sha256": "cc512e98f29344a194cc6dc734af5fd218f3bbc22c3210f1a29970dd940e3b19",
+    "new_sha256": "1b9204a964ac4034295b50d95a4d9ec61ab10761e9128af2c297d9a3267ff352",
+    "skills": ["note-long-form-article-ja"]
+  },
+  {
+    "file": "SKILL.md",
+    "old_sha256": "7447359ca45c71d3182c5588143a444f7da7727521daaa97106b8e30d77a0c61",
+    "new_sha256": "0067ee591685a1f79484594f0ffe0f64f3046ef7e61be0c99c136663e750d0f5",
+    "skills": ["pay-what-you-want"]
+  },
+  {
+    "file": "references/rules.md",
+    "old_sha256": "abf40a66f9d6cdd7970f4305c27df955aa4d58f63a5fd0b5d63c6098e253fd4f",
+    "new_sha256": "5683ba0c720bae925a1c03d35a05f92d9f38e24b0abd715cce067afa01143153",
+    "skills": ["perception-flow"]
+  },
+  {
+    "file": "references/rules.md",
+    "old_sha256": "db70526fa58407cb5218f7ff3a0571e92c4f00358899db88f229879c730a043d",
+    "new_sha256": "fd54a48a73441867bb06d49f004b1ed5a48ae6cc1bf12c4b11ec68540fe239a5",
+    "skills": ["perception-flow"]
+  },
+  {
+    "file": "references/rules.md",
+    "old_sha256": "ef388f58a0f41b0347bdcc7b9543e77e1d386b32db7bb1a90f5b340f32ebb50c",
+    "new_sha256": "209f68fb1046f1f7d6a12b36d081dad557d38f2b9bd319edbceba15e5af0eab4",
+    "skills": ["perception-flow"]
+  },
+  {
+    "file": "references/rules.md",
+    "old_sha256": "024400d3499fad3b19d346c8f27ec288c465d2ca32da4254398ba12c4f07433c",
+    "new_sha256": "01c64843bc13076ebe2bd035094d325ed7cad201c939d7cd8bbbba82f86034a1",
+    "skills": ["perception-flow"]
+  },
+  {
+    "file": "references/rules.md",
+    "old_sha256": "6335cd9e387fe5da90cd1c81202662ff3337df4d564cf0c4cd9d7c61abae0d8a",
+    "new_sha256": "01c64843bc13076ebe2bd035094d325ed7cad201c939d7cd8bbbba82f86034a1",
+    "skills": ["perception-flow"]
+  },
+  {
+    "file": "references/rules.md",
+    "old_sha256": "c367e745766bebc1d0d39e2d3889a92ef0f0472b9e23f0e5ef5434c6c4d937b8",
+    "new_sha256": "62f5c416819cd0b8a2b25e30ec03abd928a175bc5c78b6c4608928671748e1a1",
+    "skills": ["perception-flow"]
+  },
+  {
+    "file": "template-spec.md",
+    "old_sha256": "d27226250b38b3c94bd47177036ab3cd30f8add1a997bf9b722432b751f7d5f0",
+    "new_sha256": "ef8a0d9fdc4dd906cbfc02ab3a37ca3185da0a4a9cb3b62d3f54669e4e3df18f",
+    "skills": ["perception-flow"]
+  },
+  {
+    "file": "template-spec.md",
+    "old_sha256": "9e35ad5ee1f6145ad8bf24c0052ddafecaa6bf7c4f5da41844c50056bb550cca",
+    "new_sha256": "6092a229187edbb9a0a462c7560b64e0b48f6b2b234e35d76ac5e5b864b9ffb5",
+    "skills": ["perception-flow"]
+  },
+  {
+    "file": "template-spec.md",
+    "old_sha256": "59df0a0fbb7e0f0f78bf104d146226b4b09f5aa81abcd90b9601eec265ce3a3c",
+    "new_sha256": "b61ebe5bae222d439f18df905eb6c39304c3e3c2bd161821ba55df444cca5687",
+    "skills": ["perception-flow"]
+  },
+  {
+    "file": "template-spec.md",
+    "old_sha256": "37a4e243f9ae3f5f72e77e3573f3564b46ba4ce4fcb117540b7ecadc672a02a1",
+    "new_sha256": "e6f51f48cf2b5f05b29a3562c609fab8ca5b6b000623ed8a81863122599db20f",
+    "skills": ["perception-flow"]
+  },
+  {
+    "file": "references/rules.md",
+    "old_sha256": "92bd818c2bf7f422a63c95d438716165bc9b97a0d557aef048c7d61d28f7eedc",
+    "new_sha256": "40ea13d567740efb5a951d4c5df5a60793f4298fea8249a6a1c852b9fe2d687b",
+    "skills": ["porters-five-forces"]
+  },
+  {
+    "file": "references/rules.md",
+    "old_sha256": "40b6c69327a9f6a880fabe13fd2ed67f875178459b7e137a6cf0c6468c652846",
+    "new_sha256": "13403849c1a02fdce43f47f43a0ae9e81e19cbced85fa29639fbcb4531473842",
+    "skills": ["porters-five-forces"]
+  },
+  {
+    "file": "references/rules.md",
+    "old_sha256": "57280d346f4b063f7e65c74c8e8849d77b997070f6045c1b4faaca312254cc19",
+    "new_sha256": "040340b10cba53a765dad670b1416503c72863a77091798e72d374c94d9f7661",
+    "skills": ["product-video-plan"]
+  },
+  {
+    "file": "SKILL.md",
+    "old_sha256": "ba9666d1eef3cbbe99f98ca2d951916653140a67aac3806f59e16f72ffe336cf",
+    "new_sha256": "144a680893e0ce8e0c6fb122fb9219da8914c0c4b0a4ac87331530e2b19e7f7b",
+    "skills": ["publishing-qa"]
+  },
+  {
+    "file": "SKILL.md",
+    "old_sha256": "638c2aaf1afb671007f3e92e890cd43e3d156c22327dd2ec6d522ec2da625b1f",
+    "new_sha256": "a14f446e0e3f82c8088ead00efa480eccaf98938762bd137f18941c26916a110",
+    "skills": ["rapid-daci-decision-roles"]
+  },
+  {
+    "file": "SKILL.md",
+    "old_sha256": "a50fac0ef18673e5577d7eb5ce6378f383eb662f2394d5e1d4074572c643f0e7",
+    "new_sha256": "edf2133b3b8509b510f65da5df960bd984e21ca5afc3e8cdc54f30780e0a35a9",
+    "skills": ["reach-and-recency"]
+  },
+  {
+    "file": "SKILL.md",
+    "old_sha256": "5aacea6a2591e3964afb63283f0cc1910dc9769c3d94c9aaee9c0254e9a558b2",
+    "new_sha256": "73361a4d6bf21eb9b63b9111bdbb46367ec7efed657b1e5f60f171e1f23c6e02",
+    "skills": ["readable-slide-design-check"]
+  },
+  {
+    "file": "SKILL.md",
+    "old_sha256": "4603c2e54c7d596f7b6e2eb5219d37213c0345cf213b946467b821bd55ea8e81",
+    "new_sha256": "e53273a3d74dbe8918ff036167e5bf6988218a8a753d5cab37c71cd863d9b8dd",
+    "skills": ["responsive-theme-customization-and-a11y-ja"]
+  },
+  {
+    "file": "SKILL.md",
+    "old_sha256": "78445d7c71f2673d66d12991bf3c74c8e657c5cf29cf01dce2b6f9af04032d39",
+    "new_sha256": "077c8204055a3167b9a2654c1af4fcf70f1b7b4557aee03482c7c32231f0f229",
+    "skills": ["responsive-theme-customization-and-a11y-ja"]
+  },
+  {
+    "file": "SKILL.md",
+    "old_sha256": "5b635c0b737a180baef11ebbd6aa8f1c5e0c7fd785e4bc08911265871297ba89",
+    "new_sha256": "11e238a387acfe216981ebeec7016009901de0f6ed2fcda118c83dfa4c02858e",
+    "skills": ["sequential-testing-msprt"]
+  },
+  {
+    "file": "SKILL.md",
+    "old_sha256": "cae568b5c3c5ea016e121e945a391096b7ecd930d2337a3d1c1c4146815a4535",
+    "new_sha256": "f7862ee0eefd7b7c1f0cf7e087444f14872012eeb1bb7dc62f1c4d409cbcf212",
+    "skills": ["share-of-search"]
+  },
+  {
+    "file": "references/rules.md",
+    "old_sha256": "27474d6bff92f56d5af41e8533707fbeb317083d8652312b17c5464be52d07f1",
+    "new_sha256": "8b19d27c07a5b82034b7a5f7c4446c23d6b04e97204e93e154a691140a16f82c",
+    "skills": ["slide-quality-review-simulator-ja"]
+  },
+  {
+    "file": "references/rules.md",
+    "old_sha256": "4424cc4cf18de03deeeca94e8a36541623544cd15c0c6919ac4d2dcd8e133dc6",
+    "new_sha256": "19b87e9db8a74f7e2924ac1cb0badba66fc711bdf72f39f322cae8368855af0b",
+    "skills": ["slide-quality-review-simulator-ja"]
+  },
+  {
+    "file": "references/rules.md",
+    "old_sha256": "24367be2eddc8934d49846735d143a7155ba9ca9814d42550690026af7a09541",
+    "new_sha256": "c59ad7ecb83ba2dcff5ab262fcf9dd2555b53cd2f22a80bc9bcaf58e9041df4c",
+    "skills": ["slide-quality-review-simulator-ja"]
+  },
+  {
+    "file": "references/rules.md",
+    "old_sha256": "f3d4412216e7168477132d47531dae75020b9cb9c6ea4f4dbb0b175b38706454",
+    "new_sha256": "1f91afaf197a116a6e3cdc8f2ad86bb46a6ea776f86959346c40190046c96840",
+    "skills": ["slide-quality-review-simulator-ja"]
+  },
+  {
+    "file": "SKILL.md",
+    "old_sha256": "d43cfb3f46effaabebce2da549bd73c4f04f65a2e0b395a03e086ff5fe3e75e2",
+    "new_sha256": "ddfdcb4a0436b22a85922d151cc41fee1a45896a7917a892b48f0b76ca12e646",
+    "skills": ["slide-visual-qa-loop-ja"]
+  },
+  {
+    "file": "SKILL.md",
+    "old_sha256": "bf1b6a6752e2bc422791c9dde937e6b1ea1a3430b91a2b5a946a73a8f0dc62d5",
+    "new_sha256": "9834a25554f70f55529201455072965c5fe651897d0dfe4bad48259ee71ad2d1",
+    "skills": ["slide-visual-qa-loop-ja"]
+  },
+  {
+    "file": "SKILL.md",
+    "old_sha256": "dd6fe08b3d763a7342a9c6feda9ca3586c6e5364e2f2e810f016eaf670f24d90",
+    "new_sha256": "913df094d50f9c63ed7dee1dfafee579b1373e460bdae83784b6d4a5aa0b8d34",
+    "skills": ["slide-visual-qa-loop-ja"]
+  },
+  {
+    "file": "references/rules.md",
+    "old_sha256": "e2727d3e5f5fa9bdfaff4742f678f39a02e527bd7f0a62e55f96e1e97c16f395",
+    "new_sha256": "7453bf49c0d0948428e271e352ec937aefdaad1009b78dd4519c8d3efbd3dfe9",
+    "skills": ["slide-visual-qa-loop-ja"]
+  },
+  {
+    "file": "SKILL.md",
+    "old_sha256": "095be738326a90458d753412796fd83f31c4524f2e6e810a0faecce9448491df",
+    "new_sha256": "360892652ebb57d66f39599b113bb94c72e8b0524926244a57274ad987dd7e8b",
+    "skills": ["social-feed-skepticism-simulator-ja"]
+  },
+  {
+    "file": "references/rules.md",
+    "old_sha256": "abe48fc6c06f4327e39fdf023d418816b1d47688d545891e41e5d1255fa5f79c",
+    "new_sha256": "a1043f62c4725d18fe947b9c0d26a78d54f4506b70da34be5a5691543d85a785",
+    "skills": ["stop-ai-slop-jp"]
+  },
+  {
+    "file": "references/rules.md",
+    "old_sha256": "e7531ebfcd632f42909ac7562554bcc7be6e09854412d0b0240b9274c4820981",
+    "new_sha256": "429a3e95f076fa5e57c0bf8bd7252bd33ce740d555b11e771ecc3684dc83f273",
+    "skills": ["structural-move-appraisal"]
+  },
+  {
+    "file": "SKILL.md",
+    "old_sha256": "9d8050c35e0992f822db7cc7c1d4b5b1e94c3684cda505e78b9f322ca6ed82d8",
+    "new_sha256": "449c380609d86320c2c8ef63a07d50fea89415d70775eb11eaf14882241d861b",
+    "skills": ["substitution-in-use"]
+  },
+  {
+    "file": "SKILL.md",
+    "old_sha256": "6bf82aa468bb876d4a9f2579d044857adf4d688726135d6f8c517b24cc50ef86",
+    "new_sha256": "7eb4a4624e3180ca2d590bad6cb7ed2bed9e2af6c2db2353218b62ee6ca18b74",
+    "skills": ["switchback-experiments"]
+  },
+  {
+    "file": "SKILL.md",
+    "old_sha256": "5c06d13048edd26bed2e6fa251e7ab51aae85ae8b5a9ec663b8841bede3a3a08",
+    "new_sha256": "1942e99c41db2f8a38dc9abf8a29080972eccd3095b8024ce3ce39d07d314b9f",
+    "skills": ["synthetic-control"]
+  },
+  {
+    "file": "SKILL.md",
+    "old_sha256": "4e6b26a9366b653965427aa0ddfe5af5de2a8e8a8d5b2f06697109ca37437867",
+    "new_sha256": "7bfd5bae59df3be5b305770952c17efdafe92c3314f93982ecbb94c67b97a018",
+    "skills": ["vignelli-canon"]
+  },
+  {
+    "file": "SKILL.md",
+    "old_sha256": "a240115c4f8b218f20f3174c6e4beeb50505343e6df0ed70930c27248b623f7e",
+    "new_sha256": "56154e079782f26b936bf4a7c97fca924f4eb4ecacf4567ea296d80098895fe0",
+    "skills": ["vignelli-canon"]
+  },
+  {
+    "file": "evals/evals.md",
+    "old_sha256": "0385796138689cdbf0382654290a4f324246b5226f9f49c6c591d9c9eb5644e0",
+    "new_sha256": "ece7a009345fb8ba0a9b802d432aa5698533edbba6658fbf27ae9703081d3209",
+    "skills": ["visual-identity-option-generation"]
+  }
+]

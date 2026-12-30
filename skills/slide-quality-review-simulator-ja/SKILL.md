@@ -1,6 +1,6 @@
 ---
 name: slide-quality-review-simulator-ja
-version: "1.1.1"
+version: "1.1.2"
 description: "Strictly model-agnostic, tool-agnostic Japanese executive presentation craft reviewer simulator. Audits any slide deck or slide outline (PowerPoint, Google Slides, Keynote, PDF, rendered images, or Markdown blueprint) through a rigorous 3-second executive scan, 7-dimension 35-point rubric, instant red-flag triggers, slide-by-slide Before-to-After tear-down, and surgical rewrite loop until PASS before delivery."
 ---
 

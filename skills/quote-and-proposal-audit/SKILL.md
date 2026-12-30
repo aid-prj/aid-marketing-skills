@@ -1,7 +1,7 @@
 ---
 name: quote-and-proposal-audit
 legacy_id: quote-and-proposal-audit
-version: "0.1.11"
+version: "0.1.12"
 description: "Check one quote, proposal or AI-made marketing plan before signing (検収): fit with the owner's strategy, price, missing items and numbers that cannot be verified, with questions to ask. Use when an agency, vendor or AI has handed something over."
 ---
 

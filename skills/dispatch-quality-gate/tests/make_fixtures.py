@@ -56,7 +56,7 @@ def common_files(base):
     w(base, "records/research_receipt.md", "# Research receipt\n\nDate: 2026-12-29\n")
     w(base, "records/review_independent.md", "# Independent Non-Maker Review\n\nReviewer: independent-reviewer\nVerdict: PASS (29/30)\nEvidence checked against locked STAC criteria.\n")
     w(base, "records/template_header.html", "<div>approved template</div>\n")
-    w(base, "records/design_tokens.json", '{"primary": "#0F172A"}\n')
+    w(base, "records/design_tokens.json", '{"reason": "No identity supplied for this fixture. Use neutral grayscale."}\n')
     w(base, "records/exemplar_comparison.md", "# Exemplar Comparison\n\nCompared side by side against approved exemplars: PASS.\n")
     w(base, "drafts/draft_v1.md", "draft text\n")
     w(base, "ledgers/score_ledger.md", "| Date | Output |\n|---|---|\n| 2026-12-29 | example-article-01 |\n")

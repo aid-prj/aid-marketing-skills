@@ -2,7 +2,7 @@
 > **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
 
 ## F1 Header block
-Skill: Generated Asset Acceptance Check (PASS / FIX / HOLD Pre-Release Gate) | Slug: generated-asset-acceptance-check | Author credit: generated-asset-acceptance-check, in the exact credit line at F3 | Skill version: v1.0.6 (2026-12-29) | Scope: Acceptance gate for Chain C5 Stage 6 (finished-form check) and Stage 8 (pre-launch gate), and Chain C6 Stage 9 (before disclosure checks and owner approval), checking returned assets against `social-execution-packet-spec`, `social-image-and-carousel-packet`, and `short-form-vertical-video-packet`.
+Skill: Generated Asset Acceptance Check (PASS / FIX / HOLD Pre-Release Gate) | Slug: generated-asset-acceptance-check | Author credit: generated-asset-acceptance-check, in the exact credit line at F3 | Skill version: v1.0.7 (2026-12-29) | Scope: Acceptance gate for Chain C5 Stage 6 (finished-form check) and Stage 8 (pre-launch gate), and Chain C6 Stage 9 (before disclosure checks and owner approval), checking returned assets against `social-execution-packet-spec`, `social-image-and-carousel-packet`, and `short-form-vertical-video-packet`.
 Scope statement: this skill inspects returned images, banners, carousels, covers, thumbnails, and short-form vertical video clips against their source Execution Packet and issues a single deterministic verdict: `PASS`, `FIX`, or `HOLD`. It is strictly model-agnostic and tool-agnostic, evaluating the returned asset and its editable text/layout layers regardless of the engine or production workflow. It requires human whole-composition judgment alongside structured checks, because automated checks (font size, contrast) can pass an unusable or uncanny asset. It does not regenerate assets itself and does not replace legal counsel or final `publishing-qa`. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## Shared Visual Final Check (v1.0.3, 2026-12-29)
@@ -98,10 +98,10 @@ Fields 1 to 8 in F3: `asset_and_packet_id`, `ja_text_proof`, `uncanny_and_compos
 See [evals/evals.md](../evals/evals.md).
 
 ## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
-When presenting a campaign asset QA batch result for approval, accompany the Markdown report with a 1-page visual summary card (PNG) in the brand's chosen palette (one accent strictly for the `PASS`/`FIX`/`HOLD` verdict badge) displaying the 6-check scorecard and top patch items.
+When presenting a campaign asset QA batch result for approval, accompany the Markdown report with a 1-page visual summary card (PNG) in this run’s theme (`ink`, `accent` strictly for the `PASS`/`FIX`/`HOLD` verdict badge, `bg`) displaying the 6-check scorecard and top patch items.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 1. **Condition 1 (No Internal Jargon / F11 No-Leakage):** Never leak internal project terms, skill IDs, or internal working tags onto a delivered client sheet.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks):** Never place `（案）`, `（仮説）`, `未確認`, `材料なし`, or `【要確認】` on a delivered sheet.
 3. **Condition 5 (No Clutter):** Keep delivered acceptance reports concise and directly actionable.
-4. **Look from the brand:** colours and type from what the person gives, the client's identity or the brand's strategy, with the reason; neutral greyscale if none.
+4. **Design:** Explain each color, font and style beside the work using brand goals and strategy, client identity or user input. Neutral grayscale is the only fallback. Never take logo colors from slides.

@@ -2,7 +2,7 @@
 > **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
 
 ## F1 Header block
-FW ID: obviously-awesome-positioning | Framework: Obviously Awesome, April Dunford's positioning method | Author credit: April Dunford, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.2.7 (2026-12-26, working draft) | Master: obviously-awesome-positioning Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: obviously-awesome-positioning | Framework: Obviously Awesome, April Dunford's positioning method | Author credit: April Dunford, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.2.8 (2026-12-26, working draft) | Master: obviously-awesome-positioning Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY. No primary text of Obviously Awesome (Ambient Press, 2019) is held. This skill rests on three cross-checked secondary sources read first hand on 2026-12-20 (PSI Selling book digest; Category Record explained guide; Lenny's Podcast playbook), recorded in source-gate-v2.md. No wording in this skill is presented as Dunford's verbatim words, and no page number is claimed.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a captured positioning for one named product, specified at F3. It works, in order, the true competitive alternatives, the unique attributes against them, the value themes, the best-fit customers, and the market category and style, then the trend line and the capture form. It does not write messaging or copy, does not set prices, does not decide product features or the roadmap, and never starts from the category. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the evidence and checking steps the framework itself calls for. There is no other addition layer in this skill. v0.2.0 adds two checks inside the existing items (additions P and S below): the partner or venue economics check, and the split between a prestige showpiece product and the workhorse product. Neither sets a price or writes copy.
 
@@ -143,13 +143,13 @@ P5. The output closes with a tagline and a promise that sales will grow. (Breaks
 This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
 
 - **Palette (from the brand, 2026-12-30):**
-  - Ground / background: the brand's, else white
-  - Foreground / primary text, borders, and data marks: the brand's ink
+  - Ground / background: `bg`
+  - Foreground / primary text, borders, and data marks: `ink`
   - Accent: the brand's (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
-  - Structural greys (framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), an accent tint (the one accent tint, as a fill carrying the accent's meaning, never text)
+  - Structural roles (framework sheets only): `rule` (rules and frames, never text), `soft_fill`, `secondary_label` (small labels), `accent_tint` (fill with the accent’s meaning, never text)
 - **Sheet Legibility Gate (replaces the 390px mobile viewport test for framework sheets):**
   - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
 - **Typography and Design Standards:**
-  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable `font` rendering.

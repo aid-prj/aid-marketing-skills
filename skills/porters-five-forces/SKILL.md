@@ -1,6 +1,6 @@
 ---
 name: porters-five-forces
-version: "0.4.5"
+version: "0.4.6"
 description: "Diagnoses how an industry's structure spreads bargaining power and pressure on returns, using Porter's Five Forces. Use when the question is why profit stays in an industry, who captures the value, or which customer group or channel is more exposed. Not for investment, entry, or campaign choices."
 ---
 

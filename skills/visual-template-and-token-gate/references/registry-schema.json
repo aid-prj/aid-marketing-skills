@@ -2,35 +2,40 @@
   "$comment": "Brand-agnostic reference schema for design_tokens.json and template_registry.json",
   "design_tokens_example": {
     "version": "1.0.0",
+    "reason": "<explain each choice from strategy, existing identity or user input>",
     "colors": {
       "core": {
-        "bg": "#FFFFFF",
-        "ink": "#222222",
-        "accent": "#555555"
+        "bg": "<background hex>",
+        "ink": "<foreground hex>",
+        "accent": "<emphasis hex>"
       },
       "framework_sheet_structural": {
-        "rule": "#BDBDBD",
-        "soft_fill": "#F2F2F2",
-        "secondary_label": "#666666",
-        "accent_tint": "#EEEEEE"
+        "rule": "<rule hex>",
+        "soft_fill": "<soft fill hex>",
+        "secondary_label": "<label hex>",
+        "accent_tint": "<emphasis fill hex>"
       }
     },
     "typography": {
-      "primary_stack": "\"Noto Sans JP\", sans-serif",
+      "primary_stack": "<approved font stack>",
       "allowed_font_families": [
-        "Noto Sans JP",
-        "sans-serif"
+        "<approved family>"
       ]
     },
     "type_scale": {
-      "display": "72px",
-      "h1": "54px",
-      "body": "24px"
+      "display": "<display size>",
+      "h1": "<heading size>",
+      "body": "<body size>"
     },
     "spacing": {
-      "sm": "16px",
-      "md": "32px",
-      "lg": "64px"
+      "sm": "<small spacing>",
+      "md": "<medium spacing>",
+      "lg": "<large spacing>"
+    },
+    "logo_design": {
+      "reason": "<independent reason for the logo design>",
+      "colors": {"core": {"ink": "<logo ink hex>", "bg": "<logo background hex>", "accent": "<logo emphasis hex>"}},
+      "typography": {"primary_stack": "<logo-specific type>"}
     },
     "logos": {
       "primary_png": "/path/to/brand_logo.png"

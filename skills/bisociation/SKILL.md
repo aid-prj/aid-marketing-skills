@@ -1,6 +1,6 @@
 ---
 name: bisociation
-version: "0.1.6"
+version: "0.1.7"
 description: "Find a big idea by joining the product's own world with a distant one, after Arthur Koestler's bisociation: candidate worlds, trials, the chosen link and fit checks. Use when an ad for one product and one message needs a surprising but fitting combination."
 ---
 
@@ -20,7 +20,7 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Canonical slug: bisociation | Framework: Bisociation | Author credit: Arthur Koestler, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.6 | Master: bisociation Master v1.0 (settled 2026-12-20), template of record Framework Study Master v1.4 (the Framework Study Master template)
+Canonical slug: bisociation | Framework: Bisociation | Author credit: Arthur Koestler, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.7 | Master: bisociation Master v1.0 (settled 2026-12-20), template of record Framework Study Master v1.4 (the Framework Study Master template)
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the bisociation based big idea selection for one product or service and one message specified at F3. The Master limits the framework to that scope, and the Master itself is built on a marked secondary basis with no held primary. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as checks and observations. There is no other addition layer in this skill.
 
@@ -108,7 +108,7 @@ A run of `bisociation` is **NOT complete** until the filled framework template b
 - **Subject:** Ideas
 - **Core question:** Where does our work meet a completely different world?
 - **Template slide count:** 5
-- **Visual layout and drawing structure:** our world and three far worlds joined only where one thing belongs to both, the line is cut where nothing does; second drawing: two planes that cut through each other, the shared line in red
+- **Visual layout and drawing structure:** our world and three far worlds joined only where one thing belongs to both, the line is cut where nothing does; second drawing: two planes that cut through each other, the shared line with emphasis
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).

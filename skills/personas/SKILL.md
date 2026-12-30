@@ -1,6 +1,6 @@
 ---
 name: personas
-version: "0.1.9"
+version: "0.1.10"
 description: "Build personas from observed behaviour and choose one primary persona, after Alan Cooper and Robert Reimann. Use when designing a website, app or service. For a single person in one situation, use empathy-map."
 ---
 

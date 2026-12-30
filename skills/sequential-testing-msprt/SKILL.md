@@ -1,7 +1,7 @@
 ---
 name: sequential-testing-msprt
 description: "Apply Sequential Testing with Always-Valid P-Values (mSPRT) to monitor experiments continuously without inflating false positives. Use when an experiment must be checked continuously while it runs."
-version: "0.1.8"
+version: "0.1.9"
 ---
 
 # Sequential Testing and Always-Valid P-Values (mSPRT)
@@ -20,7 +20,7 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Canonical slug: sequential-testing-msprt | Framework: Sequential Testing and Always-Valid P-Values (mSPRT) | Author credit: Johari, Koomen, Pekelis and Walsh, in the exact credit line at F3 | Skill version: v0.1.8 | Master: sequential-testing-msprt Master v1.0 (2026-12-20), local ~internal Master record | Template: Framework Study Master v1.4.
+Canonical slug: sequential-testing-msprt | Framework: Sequential Testing and Always-Valid P-Values (mSPRT) | Author credit: Johari, Koomen, Pekelis and Walsh, in the exact credit line at F3 | Skill version: v0.1.9 | Master: sequential-testing-msprt Master v1.0 (2026-12-20), local ~internal Master record | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field sequential testing design, look-by-look computation, and decision at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as design and checking steps.
 
 ## F2 Source pin
@@ -118,7 +118,7 @@ A run of `sequential-testing-msprt` is **NOT complete** until the filled framewo
 - **Subject:** Testing by comparing
 - **Core question:** Can we check a test every day and not get fooled?
 - **Template slide count:** 5
-- **Visual layout and drawing structure:** days across, strength of evidence up, a line at 20 to 1 set before the start and a last day; a sample line shows an early high that is not enough and the day the test ends; then the real 25 days in the same frame
+- **Visual layout and drawing structure:** days across, strength of evidence up, the pre-set evidence threshold and a last day; mark any subthreshold high and the stopping day; then the observed days in the same frame
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).

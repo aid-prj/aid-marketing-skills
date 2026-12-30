@@ -1,6 +1,6 @@
 ---
 name: jp-owned-media-design-system
-version: "1.0.2"
+version: "1.0.3"
 description: "Specifies Japanese web typography and design rules for owned-media publications and hubs: line length, line height, font stack, ink hierarchy, whitespace, mobile reading, semantic HTML and WCAG AA contrast. Use when setting typography and design rules for a Japanese owned-media site."
 ---
 
@@ -20,7 +20,7 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Skill slug: jp-owned-media-design-system | Skill: Japanese Owned-Media Design System (Typography and Editorial Ergonomics) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28) | Scope: complete Japanese web typography, color/ink hierarchy, spacing rhythm, mobile-first corporate reading ergonomics, and semantic HTML structure specification for owned B2B marketing hubs, editorial sites, and resource libraries.
+Skill slug: jp-owned-media-design-system | Skill: Japanese Owned-Media Design System (Typography and Editorial Ergonomics) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28) | Scope: complete Japanese web typography, color/ink hierarchy, spacing rhythm, mobile-first corporate reading ergonomics, and semantic HTML structure specification for owned B2B marketing hubs, editorial sites, and resource libraries.
 Scope statement: this skill produces only the seven-field Japanese Owned-Media Design System Specification at F3 (publication intake and platform-agnostic token contract, Japanese web typography and measure rules, ink/color hierarchy and contrast lock, vertical rhythm and whitespace architecture, mobile-first corporate reading ergonomics, copy-paste starter and receipt-card component patterns, and semantic HTML plus WCAG AA verification checklist). It is strictly model-agnostic and tool-agnostic: every token and CSS rule works on any owned-media CMS, static site generator, or custom HTML/CSS stack without requiring any specific platform vendor, theme marketplace, or AI tool. It does not write site copy (handled by landing-page and editorial skills) and does not replace live user-trust simulation (handled by `web-page-ux-and-trust-simulator-ja`). The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -29,7 +29,7 @@ Scope statement: this skill produces only the seven-field Japanese Owned-Media D
   2. WCAG 2.2 Level AA contrast and touch-target ergonomics (`>= 4.5:1` body text contrast, `>= 3:1` large headings and UI borders, `>= 44x44px` tap targets).
   3. `grid-systems`, `landing-page-section-blueprint`, `seo-writing-ja`, `geo-writing-for-ai-answers`, and `publishing-qa` (live the library skills): grid discipline, conversion-clear section structure, and dual-audience semantic clarity.
 - Evidence labels: `[SUPPLIED]` the target site's brand tokens, existing theme constraints, and content types (articles, starter blocks, receipt cards, newsletter signup); `[Local]` Japanese B2B web typography and trust-first design tokens in this skill.
-- Missing brand tokens default to a neutral greyscale baseline (near-black ink, white paper, no accent colour until the brand gives one) and are labeled `[Local: default]`.
+- Explain each color, font and style beside the work using brand goals and strategy, client identity or user input. Neutral grayscale is the only fallback. Never take logo colors from slides. Mark unsupported roles `[Local: default]`. Use inherited type for missing font choices.
 
 ## F3 MANDATORY OUTPUT RULES
 BEGIN OUTPUT SPEC
@@ -41,29 +41,29 @@ Field 1. Publication intake and platform-agnostic token contract:
 
 Field 2. Japanese web typography and measure specification:
 Lock every value below to eliminate "unlocalized foreign template" friction:
-- **Font stack (system-fast, Japanese-native):**
-  - Body & Headings: `"Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif`.
-  - Monospace (code, copy-paste prompt blocks, URLs only): `ui-monospace, "SFMono-Regular", Menlo, Consolas, "Noto Sans Mono", monospace`.
-  - Latin / digits: inherit clean proportional Latin numerals or pair with a restrained neo-grotesque Latin face (`Inter` / `system-ui`) loaded before `Noto Sans JP` via `unicode-range` if desired; never mix decorative serif headlines with unrelated monospace body text.
+- **Font stack (run-specific, fast, Japanese-capable):**
+  - Body & Headings: `--font-body` and `--font-heading`, verified for Japanese coverage.
+  - Code, prompt blocks and URLs: `--font-prompt`, verified with actual characters.
+  - Latin / digits: inherit the chosen face or pair it with a justified `--font-latin` via `unicode-range`. Verify mixed-script alignment and compatibility.
 - **Line length (measure) lock:**
   - Desktop reading column: **36 to 42 full-width Japanese characters per line** (`max-width: 38em` to `42em`, typically `640px` to `720px` at `16px` to `17px` body size). Never let Japanese prose stretch across `900px+` wide desktop screens.
   - Mobile reading column (375px to 430px viewport): **20 to 24 full-width Japanese characters per line** with `16px` to `20px` horizontal side padding.
 - **Line-height and font-size ramp:**
   - Body text: `16px` to `17px` (`1rem` to `1.0625rem`), `line-height: 1.8` (strictly inside **`1.75 to 1.9`** range to accommodate dense kanji/kana strokes).
-  - H1 (Page title): `28px` to `34px` desktop / `22px` to `26px` mobile, `line-height: 1.35 to 1.45`, `font-weight: 700`.
-  - H2 (Major section): `22px` to `25px` desktop / `19px` to `21px` mobile, `line-height: 1.4 to 1.5`, `font-weight: 700`.
-  - H3 (Sub-section): `18px` to `19px` desktop / `17px` mobile, `line-height: 1.5`, `font-weight: 700`.
+  - H1 (Page title): `28px` to `34px` desktop / `22px` to `26px` mobile, `line-height: 1.35 to 1.45`, `font-weight: var(--heading-weight)`.
+  - H2 (Major section): `22px` to `25px` desktop / `19px` to `21px` mobile, `line-height: 1.4 to 1.5`, `font-weight: var(--heading-weight)`.
+  - H3 (Sub-section): `18px` to `19px` desktop / `17px` mobile, `line-height: 1.5`, `font-weight: var(--heading-weight)`.
   - Captions / metadata / timestamps: `13px` to `14px` (`>= 12px` hard floor), `line-height: 1.6`.
 - **Japanese kerning and line-break craft:**
   - Apply `font-feature-settings: "palt" 1` **only** to headings (H1 to H3) and short UI labels for tight editorial balance; keep body prose at standard full-width spacing (or subtle `letter-spacing: 0.02em to 0.04em`) so long paragraphs remain effortless to scan.
   - Apply `line-break: strict;` and `overflow-wrap: anywhere;` (plus `word-break: normal;`) so Japanese kinsoku rules prevent orphaned punctuation at line starts while long URLs never break mobile layout.
 
 Field 3. Ink discipline, color hierarchy, and contrast lock:
-- **Primary ink:** from the brand's identity, else near-black (never muddy gray body text, never retired legacy palette hexes or harsh neon red).
-- **Secondary ink (metadata, dates, captions):** `#4A4A4A` to `#555555` (verified `>= 7:1` on white).
-- **Paper surface:** `#FFFFFF` primary canvas, `#F7F7F5` subtle warm-neutral surface for callouts, receipt cards, and copy-paste starter blocks.
-- **Hairline rules and borders:** `#E2E2DF` (1px solid; borders over drop shadows).
-- **Editorial accent (strictly restrained):** at most 1 muted accent token reserved exclusively for primary CTA buttons, active focus rings, and text links (never used as a rainbow highlight across cards or headings).
+- **Primary ink:** `--ink-primary` for this run, with tested contrast.
+- **Secondary ink (metadata, dates, captions):** `--ink-secondary` (verified `>= 7:1` on the actual surface).
+- **Paper surface:** `--paper-bg` for the primary canvas, `--paper-alt` for callouts, receipt cards and copy-paste starter blocks.
+- **Hairline rules and borders:** `--rule` (1px, ensure visible separation).
+- **Editorial accent (strictly restrained):** at most 1 justified accent token reserved exclusively for primary CTA buttons, active focus rings, and text links (never used as a rainbow highlight across cards or headings).
 - **WCAG AA contrast lock:** every text/surface pair documented with explicit contrast ratio (`>= 4.5:1` normal text, `>= 3:1` large text and interactive boundaries).
 
 Field 4. Whitespace rhythm and editorial section architecture:
@@ -73,7 +73,7 @@ Field 4. Whitespace rhythm and editorial section architecture:
   - Above H2: `48px` to `64px` (clear visual chapter break); below H2: `16px` to `20px` (tightly bound to its opening paragraph).
   - Above H3: `32px` to `40px`; below H3: `12px` to `16px`.
   - Between major landing-page sections: `64px` to `96px` desktop / `48px` to `64px` mobile.
-- **Editorial restraint rules:** zero floating decorative blobs, zero heavy drop shadows, zero auto-playing carousels, zero sticky multi-bar header clutter covering reading area on small corporate laptops (1366x768).
+- **Editorial restraint rules:** no unsupported decoration or shadows that compete with reading, zero auto-playing carousels, zero sticky multi-bar header clutter covering reading area on small corporate laptops (1366x768).
 
 Field 5. Mobile-first corporate reading ergonomics:
 Design for two real Japanese corporate marketer environments: (a) 375px smartphone opened from an X referral during a commute, and (b) 1366x768 or 1440x900 work laptop at a desk:
@@ -84,15 +84,15 @@ Design for two real Japanese corporate marketer environments: (a) 375px smartpho
 
 Field 6. Core owned-hub component patterns (Starter Block and Receipt Card):
 Specify clean, reusable CSS/HTML patterns for the two highest-trust B2B marketing hub blocks:
-1. **One-Click Copy-Paste Starter Block:** subtle `#F7F7F5` surface, `1px solid #E2E2DF` border, dark monospace or clean sans prompt text, visible top-right "コピーする" button (`>= 44px` tap height, clear "コピーしました" feedback), and an integrated plain-Japanese NDA reminder directly beneath ("社外秘の数字・顧客名は伏せてお試しください").
+1. **One-Click Copy-Paste Starter Block:** `--paper-alt` surface, `var(--border)` using the run’s rule token, `--ink-primary` and `--font-prompt` for prompt text, visible top-right "コピーする" button (`>= 44px` tap height, clear "コピーしました" feedback), and an integrated plain-Japanese NDA reminder directly beneath ("社外秘の数字・顧客名は伏せてお試しください").
 2. **Side-by-Side Receipt Card (Plain Output vs. Structured Skill Output):** 2-column comparison on desktop (`>= 768px`) stacking cleanly to vertical Before -> After on mobile, clear column headers, identical font size for honest comparison, and a source/date stamp at the bottom.
 
 Field 7. Semantic HTML, dual-audience readability, and release checklist:
 - **Semantic HTML5 structure:** single `<h1>` per page, strict heading order (`h1 -> h2 -> h3`, never skipping levels for styling), `<main>`, `<article>`, `<nav aria-label="...">`, `<time datetime="...">`, and clean `<table>` markup for structured comparisons so both human assistive tech and AI answer engines parse every fact accurately.
 - **Print and reader-mode resilience:** core content remains 100% intact with CSS animations disabled (`prefers-reduced-motion: reduce`) and in browser Reader View.
 - **Final 10-point design-system gate and 30-point rubric (`C17-05` contract):**
-  - Pass/fail 10-point checklist covering measure (36 to 42 chars), line-height (1.75 to 1.9), font stack, text ink, WCAG AA contrast, zero leftover English UI chrome, mobile 375px zero-overflow, copy-paste block ergonomics, semantic HTML, and Core Web Vitals readiness.
-  - Score 6 dimensions (`1 to 5` each, total out of `30`): (1) Japanese Typography & Measure Discipline, (2) Ink & WCAG AA Contrast Lock, (3) Editorial Spacing & Rhythm Restraint, (4) Mobile 375px & Desktop 1366px Ergonomics, (5) 100% Japanese UI Chrome & Core Component Usability, (6) Semantic HTML5 & Platform-Agnostic Cleanliness.
+  - Pass/fail 10-point checklist covering measure (36 to 42 chars), line-height (1.75 to 1.9), font stack, `--ink-primary` ink, WCAG AA contrast, zero leftover English UI chrome, mobile 375px zero-overflow, copy-paste block ergonomics, semantic HTML, and Core Web Vitals readiness.
+  - Score 6 dimensions (`1 to 5` each, total out of `30`): (1) Japanese Typography & Measure Discipline, (2) `--ink-primary` Ink & WCAG AA Contrast Lock, (3) Editorial Spacing & Rhythm Restraint, (4) Mobile 375px & Desktop 1366px Ergonomics, (5) 100% Japanese UI Chrome & Core Component Usability, (6) Semantic HTML5 & Platform-Agnostic Cleanliness.
   - **Passing bar & exact disposition token:** emit **`PASS`** only when total `>= 27/30`, zero dimension `< 4/5`, at least three dimensions at `5/5`, and all 10 checklist items pass; otherwise emit **`HOLD`** with ordered fixes before handing off to downstream CRO/design QA.
 
 Credit: Library maintainers
@@ -101,8 +101,8 @@ END OUTPUT SPEC
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - Desktop Japanese measure locked strictly at `36 to 42` full-width characters per line.
 - Body line-height locked strictly at `1.75 to 1.9` with `16px+` mobile body size.
-- Font stack explicitly includes Noto Sans JP / Hiragino / Yu Gothic and applies `palt` only to headings/short UI labels.
-- Primary ink set from the brand, with WCAG AA contrast ratios verified.
+- Font stack explicitly supports Japanese for this run and applies `palt` only to headings/short UI labels.
+- Primary ink locked to `--ink-primary` with WCAG AA contrast ratios verified.
 - 100% Japanese UI chrome localization rule included (zero untranslated foreign template strings).
 - Strictly platform-agnostic and tool-agnostic (works on any CMS, static site, or HTML stack; zero AI model/vendor/seat names, zero personal names, zero em dashes U+2014 or horizontal bars U+2015, zero internal IDs).
 - Field 7 includes the 6-dimension 30-point rubric (`>= 27/30`, floor `>= 4/5`, `>= 3` dims at `5/5`) and emits an explicit `PASS` or `HOLD` disposition token.
@@ -120,7 +120,7 @@ No vendor theme lock-in, no dark-mode neon gimmicks, no drop-shadow clutter, no 
 - D1: Allowing desktop Japanese body text wider than 45 full-width characters per line or tighter than `1.7` line-height.
 - D2: Applying `font-feature-settings: "palt"` across long body paragraphs (causes uneven Japanese body rhythm).
 - D3: Leaving untranslated English theme strings ("Subscribe", "Read more", "Sign in") on a Japanese B2B hub.
-- D4: Using outdated palette tokens or failing WCAG AA `4.5:1` text contrast.
+- D4: Using colors outside the run’s theme or failing WCAG AA `4.5:1` text contrast.
 - D5: Coupling CSS or layout rules to one proprietary CMS vendor.
 
 ## F8 Reader layers
@@ -144,8 +144,8 @@ New version beside old, never shorter. Strictly model-agnostic and tool-agnostic
 
 ## Procedure
 1. Lock Field 1 publication role, referral paths, page templates, and CSS custom-property token contract.
-2. Specify Field 2 Japanese typography (Noto Sans JP / Hiragino / Yu Gothic stack, `36 to 42` chars/line desktop, `1.75 to 1.9` line-height, heading-only `palt`, `line-break: strict`).
-3. Lock Field 3 ink hierarchy, neutral paper surfaces, single restrained accent, and WCAG AA contrast ratios.
+2. Specify Field 2 Japanese typography (run-specific Japanese stack, `36 to 42` chars/line desktop, `1.75 to 1.9` line-height, heading-only `palt`, `line-break: strict`).
+3. Lock Field 3 `--ink-primary` ink hierarchy, run-specific surfaces, single restrained accent, and WCAG AA contrast ratios.
 4. Define Field 4 8px spacing scale, paragraph/heading rhythm, and editorial restraint rules.
 5. Verify Field 5 mobile 375px + corporate 1366x768 ergonomics, 100% Japanese UI chrome, and tap-target/speed floors.
 6. Specify Field 6 Copy-Paste Starter Block (with NDA note) and Side-by-Side Receipt Card components.

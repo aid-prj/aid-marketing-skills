@@ -1,7 +1,7 @@
 ---
 name: ipa-effectiveness-brief
 description: "IPA Effectiveness Brief after Binet & Field. Use when balancing long-term brand building and short-term sales activation."
-version: "0.1.9"
+version: "0.1.10"
 ---
 
 # IPA Effectiveness Brief (Binet & Field)

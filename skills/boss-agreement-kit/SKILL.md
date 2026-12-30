@@ -1,7 +1,7 @@
 ---
 name: boss-agreement-kit
 legacy_id: SK-DM-026
-version: "1.0.5"
+version: "1.0.6"
 description: "Turn a finished result into the internal case for agreement, in one of four formats: one-page memo, pyramid, SCQA opening or project proposal. Use when 上司の合意 or an owner's yes is needed for a decision already worked out."
 ---
 

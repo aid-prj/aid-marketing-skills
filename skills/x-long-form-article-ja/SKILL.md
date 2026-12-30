@@ -1,10 +1,12 @@
 ---
 name: x-long-form-article-ja
-version: "1.1.1"
+version: "1.1.2"
 description: "Draft and package a native Japanese X long-form Article paired with a 5-Card visual summary hybrid for Japanese corporate marketers. Enforces composer-access verification (HOLD: Research Required if X Article composer access on the target account is unverified, with fallback to Note + X pair or 5-card carousel), strict 9-13 zero-bare-Note-link compliance in main X post and first self-reply, 100% manual X publishing, and model-agnostic / tool-agnostic craft."
 ---
 
 # X Long-Form Article and 5-Card Hybrid (Japanese Corporate Marketers)
+
+For visuals, follow the [theme rules](../../templates/theme.md). Show how colors, type and style fit the brand strategy, identity or user input. Use neutral grayscale only as fallback. Never copy slide colors into logos.
 
 ## Run from whatever you are given (overrides every stop below)
 
@@ -40,7 +42,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 3. **Mayer Multimedia Coherence Gate**: Audit each of the 5 visual cards for extraneous prose and visual-verbal alignment. PASS: each card carries exactly 1 core claim and <= 45 Japanese characters of body copy (excluding title/label); FAIL: any card exceeds 1 core claim or packs dense multi-sentence paragraphs. Library operating threshold (not from Mayer): the 45-Japanese-character card cap is a library card-length limit, not a figure stated by Mayer.
 
 ## F1 Header block
-Skill slug: x-long-form-article-ja | Skill: X Long-Form Article and 5-Card Hybrid (Japanese Corporate Marketers) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.1.1 (2026-12-28) | Scope: native Japanese X long-form Article drafting and 5-Card visual summary hybrid packaging for Japanese corporate B2B/B2C marketers (covering the X Article + 5-Card format not covered by single-post/thread `japanese-x-channel`).
+Skill slug: x-long-form-article-ja | Skill: X Long-Form Article and 5-Card Hybrid (Japanese Corporate Marketers) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.1.2 (2026-12-28) | Scope: native Japanese X long-form Article drafting and 5-Card visual summary hybrid packaging for Japanese corporate B2B/B2C marketers (covering the X Article + 5-Card format not covered by single-post/thread `japanese-x-channel`).
 Scope statement: this skill produces only the seven-field X Long-Form Article + 5-Card Hybrid Execution Packet at F3. It is strictly model-agnostic and tool-agnostic: it does not auto-publish, does not schedule, and does not assume X Article composer access on any account without dated verification. When composer access is unverified, it issues `HOLD: Research Required` and supplies a clean fallback reshape recommendation (Note + X pair or 5-card carousel). The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -52,7 +54,7 @@ Scope statement: this skill produces only the seven-field X Long-Form Article + 
 Before drafting a native X long-form Article + 5-Card hybrid, verify all four inputs are supplied and dated (gated by `decision-research-readiness-gate`):
 1. **Verified X Article composer access record for the target account (dated within 30 days):** explicit confirmation that the target X account has active native X Article composer access and knows current cover-image and formatting constraints. **If this input is missing, unverified, or stale, STOP immediately and return `HOLD: Research Required`** (and note the safe fallback: reshape into a Note + X pair or a standalone 5-card X carousel until composer access is verified).
 2. **Verified source claim sheet and primary citations:** every fact, figure, case detail, and scope limit dated and traceable to primary sources (zero unverified duration or lift claims; unverified figures labeled `未確認` and excluded from settled claims).
-3. **Locked Brand Holotype Model and palette specification:** ground, foreground and one accent chosen for the brand, handle/series stamps, and corporate-marketer audience lock (zero bakery, local-shop, or SMB examples).
+3. **Locked Brand Holotype Model and palette specification:** run-specific `bg`, `ink`, `accent`, handle/series stamps, and corporate-marketer audience lock (zero bakery, local-shop, or SMB examples).
 4. **Active brand voice contract and 9-13 channel policy:** plain peer Japanese register, zero clickbait, 100% manual X publishing, and zero bare Note links in the main X post or first self-reply.
 
 ## F3 MANDATORY OUTPUT RULES
@@ -65,7 +67,7 @@ Field 1. Composer-Access Gate and Topic Lock:
 
 Field 2. Native X Article Structure and Full Japanese Body:
 - **Title:** concise, non-clickbait Japanese title pairing the corporate-marketer task tension with the concrete deliverable (zero throat-clearing, zero hype).
-- **Cover Visual Spec:** `16:9` brand-palette clean header brief adhering to Separate Picture from Text (real editable Japanese text layer, zero baked raster text).
+- **Cover Visual Spec:** `16:9` run-themed clean header brief adhering to Separate Picture from Text (real editable Japanese text layer, zero baked raster text).
 - **Opening (First 3 Lines):** concrete weekday corporate marketing tension, core judgment, and explicit reader fit; zero greetings or preambles.
 - **Structured Sections (3 to 5 H2/H3 blocks):** short phone-readable paragraphs (3 to 5 mobile lines max), explicit Fact vs. Reconstruction separation, trade-off framing over binary dogma, and full `Brand Holotype Model` naming where applicable.
 - **Plain-Text Copyable Takeaway Box:** one directly usable checklist or diagnostic structure at the end of the X Article (strictly model-agnostic and tool-agnostic).

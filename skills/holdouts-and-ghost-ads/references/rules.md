@@ -3,7 +3,7 @@
 
 ## F1 Header block
 
-Skill slug: holdouts-and-ghost-ads | Framework: Holdouts and Ghost Ads | Author credit: Johnson, Lewis and Nubbemeyer (2017), credited in the exact form of the credit line prescribed in the Master's §2S; holdout design elements are secondary, as the credit line itself states | Skill version: v0.1.10 | Master: holdouts-and-ghost-ads Master v1.0 (settled 2026-12-20), local record a working file | Master template of record: Framework Study Master v1.4.
+Skill slug: holdouts-and-ghost-ads | Framework: Holdouts and Ghost Ads | Author credit: Johnson, Lewis and Nubbemeyer (2017), credited in the exact form of the credit line prescribed in the Master's §2S; holdout design elements are secondary, as the credit line itself states | Skill version: v0.1.11 | Master: holdouts-and-ghost-ads Master v1.0 (settled 2026-12-20), local record a working file | Master template of record: Framework Study Master v1.4.
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the six field design, validity check, and decision specified at F3. The Master limits the framework to that scope. The plain-explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain-layer ruling: it sits in its own bounded container, it is not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as design, checking, and evidence gathering steps. There is no other addition layer in this skill.
 
@@ -71,7 +71,7 @@ Order: ① まず3行 first; ② the full framework output, unchanged in substan
 ## F9 Internal self-check gate
 
 Before any output from this skill goes to judging, it is checked against F3 (field order and completeness, credit line character exact), F4 (all seven items answered), F5 (no excluded material), F6 (nothing beyond the specified output), and F8 (layer order, number caps, no leakage), plus the deviation sweep F7 and the shape gate S1 to S5. The result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
-- Terminal output check (Dual-Mode): the filled 6-field holdout/ghost-ad design is delivered in copy-pasteable Japanese Markdown (default completion gate). When an optional PNG visual is requested and rendering is available, verify readability, zero clipping/overlap,clear contrast, brand colours or neutral greys.
+- Terminal output check (Dual-Mode): the filled 6-field holdout/ghost-ad design is delivered in copy-pasteable Japanese Markdown (default completion gate). When an optional PNG visual is requested and rendering is available, verify readability, zero clipping/overlap, this run’s `bg`, `ink` and `accent`.
 
 ## F10 Test hooks
 
@@ -100,7 +100,7 @@ Random assignment; holdout (withheld group); exposed treatment subset; ghost ads
 - **Subject:** Testing by comparing
 - **Core question:** People saw our ad. Who do we compare them with?
 - **Template slide count:** 5
-- **Visual layout and drawing structure:** two groups of people as dots, each with a frame round those who count (saw the ad; would have seen it), a red two-way arrow 'compare' between the frames; then three bars, and the piece that sticks out is what the ad added
+- **Visual layout and drawing structure:** two groups of people as dots, each with a frame round those who count (saw the ad; would have seen it), a highlighted two-way arrow 'compare' between the frames; then three bars, and the piece that sticks out is what the ad added
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
@@ -198,13 +198,13 @@ Gate 3 verification for this line: independent verification review completed and
 This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
 
 - **Palette (from the brand, 2026-12-30):**
-  - Ground / background: the brand's, else white
-  - Foreground / primary text, borders, and data marks: the brand's ink
+  - Ground / background: `bg`
+  - Foreground / primary text, borders, and data marks: `ink`
   - Accent: the brand's (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
-  - Structural greys (framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), an accent tint (the one accent tint, as a fill carrying the accent's meaning, never text)
+  - Structural roles (framework sheets only): `rule` (rules and frames, never text), `soft_fill`, `secondary_label` (small labels), `accent_tint` (fill with the accent’s meaning, never text)
 - **Sheet Legibility Gate (replaces the 390px mobile viewport test for framework sheets):**
   - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
 - **Typography and Design Standards:**
-  - Governed by `aid_design_standards` (`v1.2`, source-file ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
+  - Governed by `aid_design_standards` (`v1.2`, source-file ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable `font` rendering.

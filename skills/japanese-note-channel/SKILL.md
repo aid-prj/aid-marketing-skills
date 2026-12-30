@@ -1,6 +1,6 @@
 ---
 name: japanese-note-channel
-version: "0.3.3"
+version: "0.3.4"
 description: "Specify and package a Japanese article for note in two non-circular modes: Mode 1 (Pre-Draft Channel Spec: form/reader, two-tier title lock, counted 120-char opening, headings outline before note-long-form-article-ja drafts the body) and Mode 2 (Post-Draft Packaging & Publish Checklist: eyecatch/figures, magazine/hashtag plan, verification record after drafting). For writing the full text, use note-long-form-article-ja."
 ---
 

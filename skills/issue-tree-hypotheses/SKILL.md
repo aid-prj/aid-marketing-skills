@@ -1,6 +1,6 @@
 ---
 name: issue-tree-hypotheses
-version: "0.1.9"
+version: "0.1.10"
 description: "Break one problem into an issue tree with a hypothesis for each branch, set priorities and a work plan. Use when a question is too big to answer directly, such as why sales fell."
 ---
 
@@ -23,7 +23,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 - Canonical slug: issue-tree-hypotheses
 - Framework: Hypothesis-driven problem solving and issue trees, a consulting practice form with no single inventor, as recorded in the Master source pin: Ethan M. Rasiel, The McKinsey Way (McGraw-Hill, 1999), Chapter 1 excerpt, and McKinsey and Company, McKinsey Podcast transcript with Charles Conn and Hugo Sarrazin (2019). Elements marked [SECONDARY] in the Master rest on secondary accounts cross-checked against those two descriptions.
-- Skill version: v0.1.9 (2026-12-20)
+- Skill version: v0.1.10 (2026-12-20)
 - Master: issue-tree-hypotheses Master v1.1 (settled 2026-12-20); Master Doc ID recorded at upload in the build record.
 
 ## F2. Source pin
@@ -202,16 +202,16 @@ Source: issue-tree-hypotheses Master v1.0 (Drive ID `10irYLmcXGvaicTOzKxNqk3aWJr
 This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
 
 - **Palette (from the brand, 2026-12-30):**
-  - Ground / background: the brand's, else white
-  - Foreground / primary text, borders, and data marks: the brand's ink
+  - Ground / background: `bg`
+  - Foreground / primary text, borders, and data marks: `ink`
   - Accent: the brand's (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
-  - Structural greys (`release-gate check`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), an accent tint (the one accent tint, as a fill carrying the accent's meaning, never text)
+  - Structural roles (`release-gate check`, framework sheets only): `rule` (rules and frames, never text), `soft_fill`, `secondary_label` (small labels), `accent_tint` (fill with the accent’s meaning, never text)
 - **Sheet Legibility Gate (`release-gate check`; replaces the 390px mobile viewport test for framework sheets):**
   - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
 - **Typography and Design Standards:**
-  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable `font` rendering.
 
 ## Version note (2026-12-28)
 - v0.1.6 (2026-12-28): specialist reviewer batch 1 class fix applied: Item 3 (verbatim 13.1); Item 3 (verbatim S1-S5); Item 3 (verbatim D1-D21); Item 4 (design tokens + release-gate check + aid_design_standards v1.2).

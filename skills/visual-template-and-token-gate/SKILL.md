@@ -1,6 +1,6 @@
 ---
 name: visual-template-and-token-gate
-version: "1.0.1"
+version: "1.0.2"
 description: "Layer 1 brand-agnostic mechanical pipeline and quality gate that prevents off-standard visuals structurally. Use before rendering, reviewing, or showing any HTML/CSS visual, profile header, carousel card, slide, framework sheet, diagram, or OGP card. Enforces a single design-token file, template-only rendering from a registry, measured live safe-zone crop overlays, side-by-side exemplar comparison, automated checks, and a 5-field visual manifest gate."
 ---
 
@@ -34,7 +34,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 - A failed token lint, safe-zone check, or missing show-stage evidence fails the gate. The visual is not shown as ready.
 
 ## F1 Header block
-Skill slug: visual-template-and-token-gate | Skill: Visual Template and Token Gate | Skill version: v1.0.1 (2026-12-29) | Layer: Layer 1 brand-agnostic domain capability (brand-agnostic, model-agnostic, tool-agnostic) | Scope: structural enforcement of design tokens, registered templates, measured platform safe zones, side-by-side exemplar comparison, and non-maker visual review across all programmatic visual deliverables.
+Skill slug: visual-template-and-token-gate | Skill: Visual Template and Token Gate | Skill version: v1.0.2 (2026-12-29) | Layer: Layer 1 brand-agnostic domain capability (brand-agnostic, model-agnostic, tool-agnostic) | Scope: structural enforcement of design tokens, registered templates, measured platform safe zones, side-by-side exemplar comparison, and non-maker visual review across all programmatic visual deliverables.
 
 Core objective: make it structurally impossible to produce or show an off-standard visual, so brand consistency and real-page legibility are guaranteed by code rather than by memory or prose reminders.
 
@@ -52,7 +52,7 @@ Companion skills (referenced, not duplicated):
 
 ## Required Evidence Inputs
 Before running this skill, the caller must supply:
-1. `design_tokens.json` (single source of truth for colors, fonts, type scale, spacing, and approved logo asset paths).
+1. `design_tokens.json` (single source of truth for colors, fonts, type scale, spacing, and approved logo asset paths). Fill it at run time. In `reason`, explain how each choice follows from this brand's objective and strategy, existing identity or user input. Show that explanation with the result. With no basis for a choice, use neutral grayscale and the device's default type, and explain why. Preserve supplied logo assets. For logo work use `surface_mode: logo` and a separate `logo_design` object with its own tokens and reason. Never inherit slide colors, type or styling.
 2. `template_registry.json` (registered deliverable template IDs, canvas dimensions, exemplar image paths, and live-measured desktop/mobile safe-zone rectangles).
 3. Structured slot payload JSON for the chosen registered `template_id`.
 4. Live-page safe-zone measurement evidence (URL, viewport, rendered bounding box, and `object-fit` / crop behavior) for any platform surface that crops uploaded images.
@@ -64,14 +64,15 @@ If any required input is missing, or if a platform safe zone is marked `unmeasur
 ### Stage 1: Token Discipline (`scripts/token_lint.py`)
 All visual HTML/CSS must import the brand's single `design_tokens.json` via CSS custom properties (`var(--...)`). The linter fails any file that:
 - omits token imports / `var(--...)` usage,
+- supplies visual tokens without a `reason`, or leaves color placeholders unfilled,
 - hard-codes raw hex, `rgb()`, `rgba()`, or `hsl()` colors outside the generated `:root` token block,
-- uses any color outside the approved palette for the surface mode (`standard` vs `framework_sheet`),
+- uses any color outside the approved palette for the surface mode (`standard`, `framework_sheet`, or `logo`),
 - hard-codes raw `font-family` stacks or uses unapproved fonts, or
 - fakes a brand logo using typed text instead of an `<img>` or `<svg>` asset from `design_tokens.json`.
 
 ### Stage 2: Template-Only Render Pipeline (`scripts/template_render.py`)
 Freehand HTML/CSS authoring is blocked. `template_render.py` refuses to run unless `--template-id` exists in `template_registry.json` and is active. It:
-1. Injects the `:root` token block and logo `file://` URI from `design_tokens.json`.
+1. Replaces `/*__DESIGN_TOKENS_ROOT__*/` in the template stylesheet with the `:root` token block and injects the design reason (`--design-reason`) and logo `file://` URI from `design_tokens.json`.
 2. Runs `token_lint.py` and aborts on any violation.
 3. Renders the PNG at exact canvas dimensions in headless Chromium and measures every visible text and logo DOM bounding box.
 4. Auto-generates desktop and mobile crop previews with the measured safe zone and any avatar/UI exclusion zones overlaid.

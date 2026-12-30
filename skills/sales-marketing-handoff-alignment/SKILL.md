@@ -1,6 +1,6 @@
 ---
 name: sales-marketing-handoff-alignment
-version: "1.0.4"
+version: "1.0.5"
 description: "Aligns sales and marketing in two modes: B2B lead handoff (lead criteria, two-way service levels, rejection reasons, shared outcome measures) and B2C or consumer-goods brand-to-sales alignment (one-page pitch sheet, brand versus price-promotion tension, sales briefings, field feedback). Ends with executive sign-off. Use when sales and marketing disagree about leads, handoffs or promotions."
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: brand-sense
-version: "0.1.7"
+version: "0.1.8"
 description: "Check a brand's touchpoints on all five senses after Martin Lindstrom's Brand Sense, including the smash test: is it recognisable without the logo? Use for shops, packages and services where sound, smell, touch or taste could be used."
 ---
 
@@ -23,7 +23,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 - Framework ID: brand-sense
 - Framework name: Brand Sense (sensory branding)
 - Author credit: Brand Sense（マーティン・リンドストロム、2005年）の方法に基づく。原著の抜粋と出版社公認の要約による。
-- Skill version: v0.1.7
+- Skill version: v0.1.8
 - Master: brand-sense Master v1.0, settled 2026-12-20; Drive Doc ID recorded in the build record after upload)
 
 ## F2 Source pin and evidence discipline
@@ -158,7 +158,7 @@ A run of `brand-sense` is **NOT complete** until the filled framework template b
 - **Subject:** Brand
 - **Core question:** Which of the five senses do people remember us by?
 - **Template slide count:** 5
-- **Visual layout and drawing structure:** a star with five arms in two rings (common, only us) and a red zigzag between the two senses that clash; then a covered sign, twelve parts and three steps
+- **Visual layout and drawing structure:** a star with five arms in two rings (common, only us) and a highlighted zigzag between the two senses that clash; then a covered sign, twelve parts and three steps
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).

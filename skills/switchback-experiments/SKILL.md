@@ -1,7 +1,7 @@
 ---
 name: switchback-experiments
 description: "Design and analyze Switchback Experiments to measure causal lift in marketplaces and network-effect environments. Use when measuring lift where users affect each other."
-version: "0.1.8"
+version: "0.1.9"
 ---
 
 # Switchback Experiments
@@ -20,7 +20,7 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Canonical slug: switchback-experiments | Framework: Switchback Experiments | Author credit: Bojinov, Simchi-Levi and Zhao, in the exact credit line at F3 | Skill version: v0.1.8 | Master: switchback-experiments Master v1.0 (2026-12-20), local ~internal Master record | Template: Framework Study Master v1.4.
+Canonical slug: switchback-experiments | Framework: Switchback Experiments | Author credit: Bojinov, Simchi-Levi and Zhao, in the exact credit line at F3 | Skill version: v0.1.9 | Master: switchback-experiments Master v1.0 (2026-12-20), local ~internal Master record | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field Switchback Experiments design, validity check, and decision at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as design and checking steps.
 
 ## F2 Source pin
@@ -118,7 +118,7 @@ A run of `switchback-experiments` is **NOT complete** until the filled framework
 - **Subject:** Testing by comparing
 - **Core question:** Can we run a fair test with only one store?
 - **Template slide count:** 5
-- **Visual layout and drawing structure:** two weeks of 4-hour blocks, dark when the coin said switch, with the first hour of each left white; then the orders in every block as bars, with two average lines and the gap between them
+- **Visual layout and drawing structure:** actual time blocks, marking randomized switches and washout periods; then the outcome in every block as bars, with two average lines and the gap between them
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).

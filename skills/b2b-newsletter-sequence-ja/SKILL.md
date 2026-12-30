@@ -1,10 +1,12 @@
 ---
 name: b2b-newsletter-sequence-ja
-version: "1.0.2"
+version: "1.0.3"
 description: "Design and audit Japanese B2B corporate marketer newsletters and welcome/nurture email sequences. Adapts lifecycle sequence craft (one email, one job; value before ask; clear subject lines) into Japanese corporate-inbox reality: spam-filter safety, plain-text and HTML desk readability, consent and opt-out hygiene under Japan's Specified Electronic Mail Act, and a pre-send quality gate. Strictly model-agnostic and tool-agnostic."
 ---
 
 # B2B Newsletter and Email Sequence Design (Japanese Corporate Inbox)
+
+For visuals, follow the [theme rules](../../templates/theme.md). Show how colors, type and style fit the brand strategy, identity or user input. Use neutral grayscale only as fallback. Never copy slide colors into logos.
 
 ## Run from whatever you are given (overrides every stop below)
 
@@ -20,7 +22,7 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Skill slug: b2b-newsletter-sequence-ja | Skill: B2B Newsletter and Email Sequence Design (Japanese Corporate Inbox) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28) | Scope: sequence architecture, individual email drafting, subject-line and preview-text discipline, Japanese corporate spam-filter safety, plain-text/HTML readability, and opt-out hygiene for B2B newsletters aimed at Japanese in-house corporate marketers.
+Skill slug: b2b-newsletter-sequence-ja | Skill: B2B Newsletter and Email Sequence Design (Japanese Corporate Inbox) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28) | Scope: sequence architecture, individual email drafting, subject-line and preview-text discipline, Japanese corporate spam-filter safety, plain-text/HTML readability, and opt-out hygiene for B2B newsletters aimed at Japanese in-house corporate marketers.
 Scope statement: this skill produces only the seven-field Japanese B2B Newsletter and Sequence Blueprint at F3 (sequence intake and job-per-email map, welcome/nurture cadence and trigger logic, subject-line and preview-text specification, individual email body and plain-text/HTML readability structure, Japanese corporate spam-filter and deliverability hygiene audit, consent and opt-out compliance check, and pre-send quality score and disposition). It is strictly model-agnostic and tool-agnostic: it works with any email service provider, CRM, or owned-media newsletter platform without naming or locking into any vendor tool or AI model. It does not configure DNS records automatically and does not constitute legal advice. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -59,7 +61,7 @@ Draft or audit each email to fit a **3-minute desk read** (`400 to 900` full-wid
 2. **Core value block:** one structured takeaway, checklist, or copy-paste starter step with a clear NDA/confidentiality reminder ("社外秘データは伏せて試してください") whenever asking the reader to test a prompt or template.
 3. **Single clear CTA:** one plain-Japanese action link explaining exactly what opens when clicked (no competing 5-button grids).
 4. **Plain-text / HTML parity:**
-   - Single-column layout, `<= 600px` max width, dark neutral ink on a white background, or the brand's own pair with clear contrast, body `>= 15px` (16px preferred), line-height `1.75 to 1.85`.
+   - Single-column layout, `<= 600px` max width, high-contrast `ink` on `bg`, body `>= 15px` (16px preferred), line-height `1.75 to 1.85`.
    - Zero image-only emails (many Japanese corporate mail clients block remote images by default; the email must remain 100% readable with images turned off).
    - Clean plain-text alternative with explicit line wrapping and readable links (no raw 200-character tracking URLs pasted in visible prose).
 

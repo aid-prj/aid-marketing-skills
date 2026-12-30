@@ -1,7 +1,7 @@
 ---
 name: contrast-affinity-visual-progression
 legacy_id: FW-PR-020
-version: "0.1.5"
+version: "0.1.6"
 description: "Plan how the pictures of a scene or series build and release intensity through contrast and affinity, after Bruce Block. Use for videos, slide shows or image series that feel flat."
 ---
 
@@ -21,7 +21,7 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-FW ID: FW-PR-020 | Framework: Contrast, Affinity and Visual Progression (the Principle of Contrast and Affinity, visual progressions, and the three choices per visual component) | Author credit: Bruce Block, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.5 | Master: FW-PR-020 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: FW-PR-020 | Framework: Contrast, Affinity and Visual Progression (the Principle of Contrast and Affinity, visual progressions, and the three choices per visual component) | Author credit: Bruce Block, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.6 | Master: FW-PR-020 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary, Bruce Block, The Visual Story: Creating the Visual Structure of Film, TV, and Digital Media (Routledge, third edition, 2021), Chapters 1, 2, and 9 read first hand. Chapters 3 to 8 and Chapter 10 are not held and no element of this skill rests on them. No page claim is made beyond the printed pagination of the chapters actually read.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a visual structure plan for one named picture or sequence of pictures, specified at F3. It decides the story's intensity shape, the treatment of each of the seven visual components (constant, progression, or contrast and affinity), the contrast and affinity placements, the visual exposition, the visual climax, and the resolution. It does not write the story or the offer, does not prescribe a palette, a type scale, or a layout grid, does not teach shooting or editing technique, and never promises an audience reaction or a business result. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the story deciding, state listing, and graph drawing steps the framework itself calls for. There is no other addition layer in this skill.
 
@@ -106,7 +106,7 @@ A run of `FW-PR-020` is **NOT complete** until the filled framework template bel
 - **Subject:** Making it
 - **Core question:** What should change on screen at the big moment?
 - **Template slide count:** 5
-- **Visual layout and drawing structure:** the story as a thin curve, seven lines under it on the same time line, the light row as four screens that go black at the big moment; then four pictures, one with strong contrast
+- **Visual layout and drawing structure:** the story as a thin curve, seven lines under it on the same time line, the light row as four screens that change contrast at the big moment; then four pictures, one with strong contrast
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).

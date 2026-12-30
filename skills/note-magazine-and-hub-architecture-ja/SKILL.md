@@ -1,10 +1,12 @@
 ---
 name: note-magazine-and-hub-architecture-ja
-version: "1.0.1"
+version: "1.0.2"
 description: "Design and maintain a Japanese Note creator's multi-article library topology: 1 pinned Start-Here orientation article (1,200 to 1,800 chars, #はじめてのnote eligible), 4 curated free Theme Magazines organized by corporate marketer job, top-pinned entry articles and reading order inside every Magazine, Keyword Page 1-per-creator tag spread, and cross-surface series code parity with X. Use when organizing a note creator's articles into magazines and a start-here page."
 ---
 
 # Note Magazine and Hub Architecture (Japanese Corporate Marketers)
+
+For visuals, follow the [theme rules](../../templates/theme.md). Show how colors, type and style fit the brand strategy, identity or user input. Use neutral grayscale only as fallback. Never copy slide colors into logos.
 
 ## Run from whatever you are given (overrides every stop below)
 
@@ -20,7 +22,7 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Skill slug: note-magazine-and-hub-architecture-ja | Skill: Note Magazine and Hub Architecture (Japanese Corporate Marketers) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: multi-article Note creator-page hub design, Start-Here orientation specification, free Theme Magazine taxonomy, top-pinned entry ordering, Keyword Page tag spread, and cross-surface series parity with X for Japanese corporate B2B/B2C marketers.
+Skill slug: note-magazine-and-hub-architecture-ja | Skill: Note Magazine and Hub Architecture (Japanese Corporate Marketers) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28) | Scope: multi-article Note creator-page hub design, Start-Here orientation specification, free Theme Magazine taxonomy, top-pinned entry ordering, Keyword Page tag spread, and cross-surface series parity with X for Japanese corporate B2B/B2C marketers.
 Scope statement: this skill produces only the seven-field Note Magazine and Hub Architecture blueprint at F3. It is strictly model-agnostic and tool-agnostic: it does not edit live Note accounts, does not publish articles, and does not alter locked body text of already-approved launch articles. It operates additively on creator-page topology, Magazine grouping, pin order, and tag spread. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -33,7 +35,7 @@ Before designing or updating a Note Magazine and hub architecture, verify all fo
 1. **Official Note Help Center documentation record (dated within 90 days):** confirmed rules for creator-page pinning (max 1 pinned article), free Theme Magazines, Magazine top-pinning and custom ordering, and Keyword Page 1-per-creator cap.
 2. **Current published and staged Note article inventory:** exact titles, status (locked vs. draft), primary discovery surface (`GOOGLE SEARCH` or `NOTE SUGGESTIONS`), and current or planned tags.
 3. **Target corporate-marketer job-to-be-done taxonomy:** verified corporate B2B/B2C marketer jobs served by the library (zero bakery, local-shop, or SMB drift).
-4. **Locked visual and series naming tokens:** brand palette (ground, foreground and single accent chosen for the brand), `1280 x 670` header lock, and X series codes for cross-surface parity.
+4. **Locked visual and series naming tokens:** brand palette (`bg`, `ink`, `accent`), `1280 x 670` header lock, and X series codes for cross-surface parity.
 
 If any required input is missing or older than its recency window, stop immediately and return **`HOLD: Research Required`** naming each missing/stale input and the exact verification check needed before issuing an architecture blueprint.
 

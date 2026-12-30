@@ -1,7 +1,7 @@
 ---
 name: copy-editing
 legacy_id: FW-CN-018
-version: "0.1.8"
+version: "0.1.9"
 description: "Copy-edit a finished text at a chosen level (light, medium, heavy) with a change log and questions to the author. Use for grammar, consistency and clarity before publishing. It does not rewrite the message."
 ---
 
@@ -20,7 +20,7 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
-Header: FW ID FW-CN-018. Framework name: Copy Editing. Author credit: The Chicago Manual of Style on manuscript editing and Amy Einsohn, The Copyeditor's Handbook (levels of edit), as prescribed by Master FW-CN-018 v1.1. Skill version: v0.1.8. Master: local settled Master v1.1, 2026-12-21 (Drive Doc ID recorded with the upload record).
+Header: FW ID FW-CN-018. Framework name: Copy Editing. Author credit: The Chicago Manual of Style on manuscript editing and Amy Einsohn, The Copyeditor's Handbook (levels of edit), as prescribed by Master FW-CN-018 v1.1. Skill version: v0.1.9. Master: local settled Master v1.1, 2026-12-21 (Drive Doc ID recorded with the upload record).
 
 ## Source pin
 The held basis is the secondary and practitioner basis pinned in Master section 0: the Chicago Manual range of manuscript editing and Einsohn's mechanical list, levels (Handbook page 12 as cited), and four basic procedures, all held through the Copy editing article on Wikipedia retrieved 2026-12-20. Evidence labels follow the Master: [A] author source, [C] author case, [I] interpretation, [P] practitioner or secondary, [Local] local design. Absent evidence is written not supplied, never filled in.
@@ -134,16 +134,16 @@ The verification checklists and test definitions below are embedded directly ins
 This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
 
 - **Palette (from the brand, 2026-12-30):**
-  - Ground / background: the brand's, else white
-  - Foreground / primary text, borders, and data marks: the brand's ink
+  - Ground / background: `bg`
+  - Foreground / primary text, borders, and data marks: `ink`
   - Accent: the brand's (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
-  - Structural greys (`AQ8c`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), an accent tint (the one accent tint, as a fill carrying the accent's meaning, never text)
+  - Structural roles (`AQ8c`, framework sheets only): `rule` (rules and frames, never text), `soft_fill`, `secondary_label` (small labels), `accent_tint` (fill with the accent’s meaning, never text)
 - **Sheet Legibility Gate (`AQ8d`; replaces the 390px mobile viewport test for framework sheets):**
   - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
 - **Typography and Design Standards:**
-  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable `font` rendering.
 
 ## Version note (2026-12-28)
 - v0.1.6 (2026-12-28): Astra batch 1 class fix applied: Item 3 (verbatim D1-D21); Item 4 (design tokens + AQ8d + aid_design_standards v1.2).

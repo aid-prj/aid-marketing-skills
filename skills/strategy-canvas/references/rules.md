@@ -2,7 +2,7 @@
 > **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
 
 ## F1 Header block
-Canonical slug: strategy-canvas | Framework: Strategy Canvas / Value Curve, a central analytical tool of Blue Ocean Strategy | Author credit: W. Chan Kim and Renée Mauborgne, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.8 | Master: strategy-canvas Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: strategy-canvas | Framework: Strategy Canvas / Value Curve, a central analytical tool of Blue Ocean Strategy | Author credit: W. Chan Kim and Renée Mauborgne, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.9 | Master: strategy-canvas Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary, the authors' own published material read first hand on 2026-12-20: Blue Ocean Toolkit 2025 (Strategy Canvas pages 8 to 9, Four Actions Framework page 10) and the authors' official site excerpts from Blue Ocean Strategy (2015) and Blue Ocean Shift (2017), including the [yellow tail] ERRC grid and canvas reading. The full book text is not held, and no book page number is claimed. SECONDARY cross-checks (Umbrex, CaseAtlas) agree with the held primary and are never a locator in a run.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a strategy canvas for one named market: the competing factors with their evidence states, the as-is value curves on a stated relative scale, the convergence reading, the four actions dispositions in an ERRC grid, the to-be value curve judged on focus, divergence, and a compelling tagline, and the cost and value check. It does not run the Six Paths Framework, the Buyer Utility Map, or the strategic sequence; it sets no price, budget, product specification, or launch plan; it never promises demand, growth, or profit. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as evidence checks and the owner's own choice between judged curves. There is no other addition layer in this skill.
 
@@ -143,13 +143,13 @@ P5. A created factor is a factor two rivals already offer, renamed. (Breaks F-d.
 This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
 
 - **Palette (from the brand, 2026-12-30):**
-  - Ground / background: the brand's, else white
-  - Foreground / primary text, borders, and data marks: the brand's ink
+  - Ground / background: `bg`
+  - Foreground / primary text, borders, and data marks: `ink`
   - Accent: the brand's (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
-  - Structural greys (`release-gate check`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), an accent tint (the one accent tint, as a fill carrying the accent's meaning, never text)
+  - Structural roles (`release-gate check`, framework sheets only): `rule` (rules and frames, never text), `soft_fill`, `secondary_label` (small labels), `accent_tint` (fill with the accent’s meaning, never text)
 - **Sheet Legibility Gate (`release-gate check`; replaces the 390px mobile viewport test for framework sheets):**
   - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
 - **Typography and Design Standards:**
-  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable `font` rendering.

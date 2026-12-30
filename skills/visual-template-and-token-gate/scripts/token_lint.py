@@ -9,7 +9,7 @@ Checks:
      or raw font-family stacks outside the generated :root token block.
   2. Palette conformity: every color value (even inside :root or inline styles) must
      belong to the approved token palette for the chosen surface mode
-     ("standard" or "framework_sheet").
+     ("standard", "framework_sheet" or "logo").
   3. Font conformity: every font-family declaration must only reference approved
      font families from design_tokens.json.
   4. Logo asset discipline: elements with class/id containing "logo" must render an
@@ -24,8 +24,12 @@ import re
 import sys
 
 HEX_RE = re.compile(r"#(?:[0-9a-fA-F]{8}|[0-9a-fA-F]{6}|[0-9a-fA-F]{3})\b")
-RGB_RE = re.compile(r"\b(?:rgba?|hsla?)\s*\([^)]*\)", re.IGNORECASE)
-FONT_FAM_RE = re.compile(r"font-family\s*:\s*([^;}{]+)", re.IGNORECASE)
+FUNC_COLOR_RE = re.compile(r"\b(?:rgba?|hsla?|hwb|(?:ok)?l(?:ab|ch)|color)\s*\((?!\s*['\"])[^)]*\)", re.I)
+COLOR_DECL_RE = re.compile(
+    r"(?:^|[;{\s])(?:color|background|[\w-]+-color|fill|stroke)\s*:\s*([^;}{]+)", re.I
+)
+FONT_FAM_RE = re.compile(r"(?:^|[;{\s])(font-family|font)\s*:\s*([^;}{]+)", re.I)
+CSS_VAR_RE = re.compile(r"var\(\s*--[\w-]+\s*\)", re.I)
 TOKEN_MARKER_RE = re.compile(r"data-design-tokens\s*=|var\(--[a-z0-9-]+\)", re.IGNORECASE)
 ROOT_BLOCK_RE = re.compile(r":root\s*\{[^}]*\}", re.DOTALL | re.IGNORECASE)
 LOGO_EL_RE = re.compile(
@@ -46,18 +50,38 @@ def load_tokens(path):
         return json.load(f)
 
 
-def allowed_colors_for_mode(tokens, mode):
-    cols = set()
-    pal = tokens.get("colors", {})
-    for group in ("core", "standard"):
-        for v in pal.get(group, {}).values():
-            if isinstance(v, str) and v.startswith("#"):
-                cols.add(norm_hex(v))
+def neutral_roles(background, mode):
+    """Match the sheet templates' grayscale fallback on both light and dark surfaces."""
+    dark = False
+    if isinstance(background, str) and HEX_RE.fullmatch(background):
+        rgb = bytes.fromhex(norm_hex(background)[1:7])
+        dark = sum(w * (v / 255) ** 2.2 for w, v in zip((.2126, .7152, .0722), rgb)) < .18
+    levels = dict(bg=255, ink=255 if dark else 0, accent=240 if dark else 34)
     if mode == "framework_sheet":
-        for v in pal.get("framework_sheet_structural", {}).values():
-            if isinstance(v, str) and v.startswith("#"):
-                cols.add(norm_hex(v))
-    return cols
+        levels.update(rule=148 if dark else 128, soft_fill=30 if dark else 245,
+                      secondary_label=216 if dark else 80, accent_tint=46 if dark else 230)
+    return {role: "#" + f"{v:02X}" * 3 for role, v in levels.items()}
+
+
+def resolve_design(tokens, mode):
+    """Resolve only this surface's inputs. Logo design never reads slide tokens."""
+    design = (tokens.get("logo_design") or {}) if mode == "logo" else tokens
+    pal = design.get("colors", {})
+    colors = {**pal.get("core", {}), **pal.get("standard", {})}
+    if mode == "framework_sheet":
+        colors.update(pal.get("framework_sheet_structural", {}))
+    reason = design.get("reason")
+    if not isinstance(reason, str) or not reason.strip() or reason.lstrip().startswith("<"):
+        reason = ""
+    if not colors and not any(design.get(k) for k in ("typography", "type_scale", "spacing")):
+        reason = reason or "No visual direction supplied. Use neutral grayscale and device defaults."
+    colors = {**neutral_roles(colors.get("bg"), mode), **colors}
+    return design, colors, reason.strip()
+
+
+def allowed_colors_for_mode(tokens, mode):
+    _, colors, _ = resolve_design(tokens, mode)
+    return {norm_hex(v) for v in colors.values() if isinstance(v, str) and HEX_RE.fullmatch(v)}
 
 
 def allowed_fonts(tokens):
@@ -82,8 +106,28 @@ def lint_file(path, tokens, mode="standard"):
         text = f.read()
 
     violations = []
+    design, colors, reason = resolve_design(tokens, mode)
     allowed_cols = allowed_colors_for_mode(tokens, mode)
-    allowed_fams = allowed_fonts(tokens)
+    allowed_fams = allowed_fonts(design)
+    if not reason:
+        violations.append({
+            "code": "MISSING_DESIGN_REASON",
+            "message": "Explain each visual choice using the brand strategy, existing identity or user input.",
+        })
+    if any(not isinstance(v, str) or not HEX_RE.fullmatch(v) for v in colors.values()):
+        violations.append({
+            "code": "INVALID_COLOR_TOKEN",
+            "message": "Fill each color role with an approved hex value for this run.",
+        })
+    for stack in re.findall(r"--font-primary\s*:\s*([^;}{]+)", text):
+        for family in stack.split(","):
+            name = family.strip().strip('"').strip("'").lower()
+            if name not in allowed_fams or name.startswith("<"):
+                violations.append({
+                    "code": "UNAPPROVED_FONT_FAMILY",
+                    "value": name,
+                    "message": f"Primary font family not in approved {mode} tokens: {name}",
+                })
 
     has_token_usage = bool(TOKEN_MARKER_RE.search(text))
     if not has_token_usage:
@@ -104,14 +148,25 @@ def lint_file(path, tokens, mode="standard"):
             "message": "Hard-coded hex color(s) found outside :root token block: " + ", ".join(hardcoded_hex),
         })
 
-    # Check rgb/rgba/hsl outside :root
-    hardcoded_rgb = sorted(set(m.group(0) for m in RGB_RE.finditer(rules_only)))
+    # Check CSS color functions and direct named colors, including inline styles.
+    hardcoded_rgb = sorted(set(m.group(0) for m in FUNC_COLOR_RE.finditer(rules_only)))
     if hardcoded_rgb:
         violations.append({
             "code": "HARDCODED_FUNC_COLOR",
             "values": hardcoded_rgb,
-            "message": "Hard-coded rgb/rgba/hsl color(s) found outside :root: " + ", ".join(hardcoded_rgb),
+            "message": "Hard-coded color function(s) outside :root: " + ", ".join(hardcoded_rgb),
         })
+    css = re.sub(r"<script\b.*?</script>", "", rules_only, flags=re.S | re.I)
+    css = re.sub(r"""style\s*=\s*(["'])(.*?)\1""", r"{\2}", css, flags=re.S | re.I)
+    for match in COLOR_DECL_RE.finditer(css):
+        value = re.sub(r"\s*!important\s*$", "", match[1].strip(), flags=re.I)
+        if value.lower() in {"none", "inherit", "transparent", "currentcolor", "unset", "initial"}:
+            continue
+        if re.fullmatch(r"(?:var\(\s*--[\w-]+\s*,\s*)?[a-z]+\)?", value, re.I):
+            violations.append({
+                "code": "HARDCODED_COLOR", "values": [value],
+                "message": f"Use a color token instead of {value}.",
+            })
 
     # Check ALL hex colors anywhere in file against approved palette
     all_hex = sorted(set(norm_hex(m.group(0)) for m in HEX_RE.finditer(text)))
@@ -123,10 +178,14 @@ def lint_file(path, tokens, mode="standard"):
             "message": f"Color(s) outside approved {mode} token palette: " + ", ".join(off_palette),
         })
 
-    # Check font-family declarations outside :root
-    for m in FONT_FAM_RE.finditer(rules_only):
-        raw = m.group(1).strip()
-        if raw.startswith("var(--"):
+    # Include font shorthand and ensure a literal family cannot hide in a fallback.
+    for m in FONT_FAM_RE.finditer(css):
+        raw = re.sub(r"\s*!important\s*$", "", m[2].strip(), flags=re.I)
+        if raw.lower() in {"inherit", "unset", "initial"}:
+            continue
+        if m[1].lower() == "font":
+            raw = re.sub(r"^.*?\b\d+(?:\.\d+)?(?:px|pt|em|rem|%)(?:/[^\s]+)?\s+", "", raw)
+        if all(CSS_VAR_RE.fullmatch(part.strip()) for part in raw.split(",")):
             continue
         violations.append({
             "code": "HARDCODED_FONT_FAMILY",
@@ -154,6 +213,7 @@ def lint_file(path, tokens, mode="standard"):
     return {
         "file": path,
         "surface_mode": mode,
+        "reason": reason,
         "tokens_version": tokens.get("version", "unknown"),
         "pass": len(violations) == 0,
         "violation_count": len(violations),
@@ -165,7 +225,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description="Lint HTML/CSS visuals against design_tokens.json.")
     ap.add_argument("files", nargs="+", help="HTML or CSS files to lint")
     ap.add_argument("--tokens", required=True, help="Path to design_tokens.json")
-    ap.add_argument("--mode", choices=["standard", "framework_sheet"], default="standard")
+    ap.add_argument("--mode", choices=["standard", "framework_sheet", "logo"], default="standard")
     ap.add_argument("--json", action="store_true", help="Print JSON output")
     ap.add_argument("--report", help="Write JSON report to this path")
     args = ap.parse_args(argv)

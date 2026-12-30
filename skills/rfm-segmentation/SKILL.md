@@ -1,7 +1,7 @@
 ---
 name: rfm-segmentation
 legacy_id: rfm-segmentation
-version: "0.1.9"
+version: "0.1.10"
 description: "Group existing customers by how recently, how often and how much they buy, and decide whom to contact. Use when a shop has a customer or sales list."
 ---
 

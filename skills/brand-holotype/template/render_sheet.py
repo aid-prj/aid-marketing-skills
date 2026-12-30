@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fill the locked Brand Holotype Model sheet (template v1.4) and save it as a PNG (3508 x 2480).
+"""Fill the locked Brand Holotype Model sheet (template v1.7) and save it as a PNG (3508 x 2480).
 
   python3 render_sheet.py run.json out.png
   python3 render_sheet.py --blank out.png
@@ -86,6 +86,7 @@ def main():
         print("\n".join(" - " + x for x in r["errors"]))
         sys.exit(1)
     pathlib.Path(out).write_bytes(base64.b64decode(r["png"].split(",")[1]))
+    print(r["reason"])
     print(f"saved {out} ({os.path.getsize(out)} bytes, 3508 x 2480)")
 
 if __name__ == "__main__":

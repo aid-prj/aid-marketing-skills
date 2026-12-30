@@ -1,6 +1,6 @@
 ---
 name: value-proposition-canvas
-version: "0.1.9"
+version: "0.1.10"
 description: "Match one customer group's jobs, pains and gains with what an offer does for them, after Osterwalder, Pigneur, Bernarda and Smith. Use to check whether an offer fits before writing about it."
 ---
 

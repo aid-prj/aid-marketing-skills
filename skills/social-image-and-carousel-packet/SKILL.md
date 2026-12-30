@@ -1,6 +1,6 @@
 ---
 name: social-image-and-carousel-packet
-version: "1.1.1"
+version: "1.1.2"
 description: " Enforces Separate Picture from Text (never bake Japanese text into raster images; deterministic real-text layer + character-by-character proofing), phone-size readability checks, and Brand Visual Lock to prevent tone-and-manner collapse and uncanny food/product drift. Use when preparing social banners, images, carousels, covers or thumbnails."
 ---
 
@@ -33,7 +33,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 - Text that is not readable at phone size fails.
 
 ## F1 Header block
-Skill: Social Image and Carousel Packet (Banners, Single Images, Carousels, Covers & Thumbnails) | Slug: social-image-and-carousel-packet | Author credit: social-image-and-carousel-packet, in the exact credit line at F3 | Skill version: v1.1.1 (2026-12-29) | Scope: Track B visual execution for Chain C5 Stage 6 (Production, beside `headers-thumbnails-social-cards`) and Chain C6 Stage 9 (Organic social visuals), taking locked brand inputs from Chain C2 Stage 5 (`brand-holotype`, Brand Holotype Model) and adhering to `social-execution-packet-spec`.
+Skill: Social Image and Carousel Packet (Banners, Single Images, Carousels, Covers & Thumbnails) | Slug: social-image-and-carousel-packet | Author credit: social-image-and-carousel-packet, in the exact credit line at F3 | Skill version: v1.1.2 (2026-12-29) | Scope: Track B visual execution for Chain C5 Stage 6 (Production, beside `headers-thumbnails-social-cards`) and Chain C6 Stage 9 (Organic social visuals), taking locked brand inputs from Chain C2 Stage 5 (`brand-holotype`, Brand Holotype Model) and adhering to `social-execution-packet-spec`.
 Scope statement: this skill produces a complete, vendor-neutral visual Execution Packet for social banners, single images, multi-slide carousels and swipe-picture sequences, vertical Story/Reel cover images, and short-video thumbnails. It is strictly model-agnostic and tool-agnostic: it outputs structured visual briefs, fixed template slots, and deterministic Japanese text layers that work with any image generator or layout tool the marketer already uses. It never renders pixels itself, never names AI models or design vendors, and never instructs an image generator to bake Japanese text into raster pixels. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -160,18 +160,18 @@ END OUTPUT SPEC
 - v1.0.0 (2026-12-28): Initial release of vendor-neutral social image, banner, carousel, cover, and thumbnail Execution Packet skill.
 
 ## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
-When presenting a campaign visual series or carousel plan for approval, accompany the Markdown packet with a 1-page visual summary card (PNG) in the brand's chosen palette showing the Brand Visual Lock (3 to 5 items), slide/asset map, and safe-zone/proofing gate.
+When presenting a campaign visual series or carousel plan for approval, accompany the Markdown packet with a 1-page visual summary card (PNG) in this run’s theme (`ink`, `accent`, `bg`) showing the Brand Visual Lock (3 to 5 items), slide/asset map, and safe-zone/proofing gate.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 1. **Condition 1 (No Internal Jargon / F11 No-Leakage):** Never leak internal project terms, skill IDs, or working tags onto a delivered sheet.
 2. **Condition 4 (No Disclaimers or Knowledge-State Marks):** Never place `（案）`, `（仮説）`, `未確認`, `材料なし`, or `【要確認】` on a delivered sheet.
 3. **Condition 5 (No Clutter):** Keep delivered sheets strictly to the visual brief, text layer, and proofing table.
-4. **Look from the brand:** colours and type from what the person gives, the client's identity or the brand's strategy, with the reason; neutral greyscale if none.
+4. Apply the [theme rules](../../templates/theme.md) per run. Explain the design. Only grayscale by default. Keep logos independent.
 
 ## Required Evidence Inputs
 Before building a visual Execution Packet, verify the following inputs are supplied and dated (gated by `decision-research-readiness-gate`):
 1. **Approved source copy and verified claim sheet:** exact Japanese headlines, body points, numbers, and dates traceable to an approved source draft.
-2. **Locked Brand Holotype Model and palette specification:** the brand's exact ground, foreground and accent, typography hierarchy, and real product/logo asset references.
+2. **Locked Brand Holotype Model and palette specification:** run-specific ground (`bg`), foreground (`ink`), single accent (`accent`), typography hierarchy, and real product/logo asset references.
    - **Objective:** Every social image, carousel, cover, or thumbnail a reader sees is recognizably on-brand from the first version.
    - **Why It Matters:** Drafts made without a written brand sheet come out generic and off-brand, and have to be redone.
    - **Guiding Principle:** Before choosing brand visual lock invariants or writing any visual direction or text layer, read the written Brand Holotype Model sheet, as defined by [brand-holotype](../brand-holotype/SKILL.md), or an equivalent written brand sheet supplied by the brand owner, and confirm that it contains voice, visual identity, do's and don'ts, and target. A blank field, a placeholder, or an oral description counts as missing. If the sheet is absent or any field is missing, stop and return `HOLD: Research Required`, name every missing field, and point to `brand-holotype` to build or complete the sheet. Do not infer missing brand decisions from the approved source copy or from product photos alone.
@@ -183,7 +183,7 @@ If any required input is missing or stale, stop and return **`HOLD: Research Req
 1. **Card 1 Deliverable-Promise Title:**
    - Card 1 MUST carry a **6-to-12 full-width character bold Japanese headline** paired with a **1-line concrete asset subtitle** naming the exact deliverable (checklist, teardown, matrix, or worksheet) rather than an abstract essay title.
 2. **Uniform Card Anatomy and Dual-Coded Spatial Layout:**
-   - **Zero text walls:** pair every diagram or spatial structure with concise plain-Japanese labels (dual coding) inside the palette chosen for this brand.
+   - **Zero text walls:** pair every diagram or spatial structure with concise plain-Japanese labels (dual coding) inside the run-specific theme.
    - **Recurring series stamps (from Card 2 onward):** stamp account handle (locked brand handle from the Brand Voice & House Style slot) top-left, series code top-right, and page number (`1 / N`, `2 / N`, ...) bottom-right inside consistent template margins.
    - **Corporate-marketer audience lock:** restrict all specimen examples and visual comparisons strictly to corporate B2B/B2C marketing craft (headlines, LP hero blocks, Brand Holotype Model sheets); zero bakery, local-shop, or SMB examples.
 3. **4-Card `1536 x 2048` Teardown Specimen Blueprint:**

@@ -1,6 +1,6 @@
 ---
 name: strategic-narrative-and-pr-story
-version: "1.0.3"
+version: "1.0.4"
 description: "Builds one master strategic narrative and PR story above individual campaigns, decks, press releases, and posts. Use when a brand needs one coherent story across PR, executive communications, sales, and content. Covers the world shift, the structural enemy, the promised land, proof points, and how each channel tells the story."
 ---
 

@@ -1,7 +1,7 @@
 ---
 name: holdouts-and-ghost-ads
 legacy_id: holdouts-and-ghost-ads
-version: "0.1.10"
+version: "0.1.11"
 description: "Measure what ads add by keeping a random group from seeing them and logging who would have seen them, after Johnson, Lewis and Nubbemeyer. Use for retargeting or display ads on a platform that can record ghost ads."
 ---
 

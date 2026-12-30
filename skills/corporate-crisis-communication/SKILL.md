@@ -1,7 +1,7 @@
 ---
 name: corporate-crisis-communication
 legacy_id: SK-CR-001
-version: "1.0.2"
+version: "1.0.3"
 description: "Draft and govern company-wide corporate crisis communications: holding statements, full stakeholder statements, channel sequencing, spokesperson lock, and Legal/PR/Executive approval workflow, strictly grounded in incident-fact-base. Use when a company must respond publicly to an incident."
 ---
 
@@ -12,7 +12,7 @@ description: "Draft and govern company-wide corporate crisis communications: hol
 - Skill ID: this skill
 - Skill name: Corporate Crisis Communication (Executive, PR, Legal & Multi-Stakeholder Statement Governance). Japanese working name: 企業クライシス・コミュニケーション設計（声明・チャネル順序・承認統制）.
 - Author credit: Library maintainers only, in the exact credit line at F3.
-- Skill version: v1.0.2 (2026-12-28).
+- Skill version: v1.0.3 (2026-12-28).
 - Master equivalent: library original corporate crisis-communication operating standard synthesising Situational Crisis Communication Theory (W. Timothy Coombs), Japanese corporate crisis PR sequencing (holding statement -> verified update -> closure), `rapid-daci-decision-roles`, and `difficult-conversations`.
 - Last checked against sources: 2026-12-28.
 - Job of this skill: given a completed `incident-fact-base` (`this skill`), produce a governed company-wide crisis communication pack: the permitted statement tier (Holding Statement vs. Full Statement), stakeholder-ordered channel sequence, single-spokesperson lock, FAQ / red-line Q&A guardrails, and Legal/PR/Executive sign-off checklist.
@@ -162,8 +162,8 @@ Canonical the library standalone skill `this skill` (`corporate-crisis-communica
 
 - **Text-First Crisis Mode (Default Completion Gate):** A run of this skill is **complete** once the copy-pasteable Japanese holding/verified statement, stakeholder release table, and red-line Q&A are delivered in structured Markdown. Cap interactive intake at 3-4 plain-Japanese questions per turn.
 - **Optional Post-Approval PNG Summary Card:** Render a PNG visual summary card only when requested after executive/Legal review and image rendering is available in the runtime. Never block urgent crisis statements on PNG generation.
-- Palette (brand, else greys): background, text and rules, accent (at most one semantic region per figure for the single core verdict or bottleneck), structural greys `#BDBDBD` (frames/rules, never text), `#F2F2F2` (soft fill), `#666666` (secondary labels), an accent tint (accent tint fill, never text).
-- Legibility check: inspect the rendered PNG at 100% A4 print scale or full-width desktop (never a 390px phone viewport); minimum type sizes A4 `8.5pt` body fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer (16:9 `13pt` body, `11pt` labels, `10pt` credit); zero clipping, zero overlap, Japanese-capable sans-serif font for Japanese runs.
+- Apply [theme rules](../../templates/theme.md). Show why. Roles: `bg`, `ink` (text and rules), `accent` (at most one region for the core verdict or bottleneck), `rule` (frames/rules, never text), `soft_fill`, `secondary_label`, `accent_tint` (fill only, never text).
+- Legibility check: inspect the rendered PNG at 100% A4 print scale or full-width desktop (never a 390px phone viewport); minimum type sizes A4 `8.5pt` body fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer (16:9 `13pt` body, `11pt` labels, `10pt` credit); zero clipping, zero overlap, Japanese-capable `font` for Japanese runs.
 
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 

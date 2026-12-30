@@ -1,6 +1,6 @@
 ---
 name: brand-relationship-quality
-version: "0.1.6"
+version: "0.1.7"
 description: "Diagnose how strong one customer group's bond with a brand is on Susan Fournier's six facets, from love and commitment to partner quality, and name the weakest. Use when regulars exist and the question is what holds them or lets them drift."
 ---
 
@@ -21,7 +21,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 ## F1 Header block
 
-Canonical slug: brand-relationship-quality | Framework: Brand Relationship Quality (BRQ) | Author credit: Susan Fournier, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.6 (first compiled skill for this line; no prior skill exists) | Master: brand-relationship-quality Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
+Canonical slug: brand-relationship-quality | Framework: Brand Relationship Quality (BRQ) | Author credit: Susan Fournier, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.7 (first compiled skill for this line; no prior skill exists) | Master: brand-relationship-quality Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the BRQ facet diagnosis specified at F3. The Master limits the framework to evaluating the strength of one customer group's existing relationship with one brand, facet by facet, and naming the weakest facet. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it sits in its own container, the Master states it is explanatory and not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as evidence gathering for the named facet. There is no other addition layer in this skill.
 
@@ -170,7 +170,7 @@ A run of `brand-relationship-quality` is **NOT complete** until the filled frame
 - **Subject:** Brand
 - **Core question:** What ties our regulars to us?
 - **Template slide count:** 5
-- **Visual layout and drawing structure:** a rope of six strands between regulars and the inn: thick, thin, or dashed where nobody knows; then five points of partner quality
+- **Visual layout and drawing structure:** a rope of six strands between customers and the brand: thick, thin, or dashed where nobody knows; then five points of partner quality
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).

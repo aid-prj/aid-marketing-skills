@@ -1,7 +1,7 @@
 ---
 name: billing-accuracy
 legacy_id: FW-OQA-011
-version: "0.1.5"
+version: "0.1.6"
 description: "Measure how often and by how much invoices are wrong in one period, rank the causes and check for unbilled work. Use when customers complain about bills or money is missing."
 ---
 
@@ -21,7 +21,7 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-FW ID: FW-OQA-011 | Framework: Billing, the measurement of billing accuracy (whether issued invoices match what was agreed and delivered, measured by count and by money, classified by cause, over a fixed window) | Author credit: no single author; the credit is the secondary basis line prescribed in the Master section 2 | Skill version: v0.1.5 | Master: FW-OQA-011 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+FW ID: FW-OQA-011 | Framework: Billing, the measurement of billing accuracy (whether issued invoices match what was agreed and delivered, measured by count and by money, classified by cause, over a fixed window) | Author credit: no single author; the credit is the secondary basis line prescribed in the Master section 2 | Skill version: v0.1.6 | Master: FW-OQA-011 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY basis throughout. Measure, "Measure billing: the B2B SaaS finance leader's guide to KPIs, accuracy, and revenue health" (2026), and Revenue Best Practices, "Invoice Accuracy: Measure Billing Error Rate by Cause" (2026), read first hand and cross-checked, with the accuracy formula confirmed against the Hyperbots glossary, "Billing Accuracy Rate". No primary or authored text exists for this practice and none is claimed; no direct quotes are used; no page numbers are claimed. Where the two lead sources disagree (a vendor target of above 99 percent against no standard rate), the Master follows the no-standard-rate source, and no benchmark appears in this skill as a standard.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a billing measurement for one period, specified at F3. It defines what counts as a billing error, computes the count accuracy rate and the dollar error rate with their numbers shown, builds the cause table ranked by money, reports the leakage check on its own line, and names the fix order or the record-keeping step. It does not set prices, write contracts, chase payment, state tax or legal requirements, choose billing software, or promise any accuracy level. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the recording, tagging, reconciling, and re-measuring steps the framework itself calls for. There is no other addition layer in this skill.
 
@@ -106,7 +106,7 @@ A run of `FW-OQA-011` is **NOT complete** until the filled framework template be
 - **Subject:** Running and improving
 - **Core question:** Which billing mistake should we fix first?
 - **Template slide count:** 3
-- **Visual layout and drawing structure:** 120 small sheets, six of them dark, and the causes ranked by money with a bar for how many and a bar for how much
+- **Visual layout and drawing structure:** one mark per sheet, highlighting errors, and the causes ranked by money with a bar for how many and a bar for how much
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).

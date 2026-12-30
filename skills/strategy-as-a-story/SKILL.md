@@ -1,6 +1,6 @@
 ---
 name: strategy-as-a-story
-version: "0.1.8"
+version: "0.1.9"
 description: "Check whether the parts of a strategy cause one another and lead to lasting profit, after Ken Kusunoki, including the critical core that rivals find foolish. Use when a plan is a list of separate good ideas."
 ---
 

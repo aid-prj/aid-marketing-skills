@@ -1,6 +1,6 @@
 ---
 name: data-figures-and-charts
-version: "0.1.1"
+version: "0.1.2"
 legacy_id: data-figures-and-charts
 description: "Specify one chart or data figure from supplied numbers: chart type, axes, scales, labels and honesty rules. Use before a figure is drawn. To audit an existing graph, use graphical-perception."
 ---
@@ -22,7 +22,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 ## F1 Header block
 
-Skill slug: data-figures-and-charts | Framework: Data figures and charts (radar, leaderboards) | Author credit: Library maintainers only, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.1 | Master: Data figures and charts Master v1.1 (settled 2026-12-20), basis the Skills Map v0.3, Part A, skill 8 entry only (library original) | Master template of record: Framework Study Master v1.4.
+Skill slug: data-figures-and-charts | Framework: Data figures and charts (radar, leaderboards) | Author credit: Library maintainers only, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.2 | Master: Data figures and charts Master v1.1 (settled 2026-12-20), basis the Skills Map v0.3, Part A, skill 8 entry only (library original) | Master template of record: Framework Study Master v1.4.
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the one figure specification at F3. The Master limits this skill to specifying figures and charts: the data, the chart type, the axes, the scales, the labels, and the honesty rules. This skill does NOT render images; rendering belongs to the reader's own charting or layout route, which follows the specification exactly. The Master's own scope statement stands: a book's own figure may be used only under the R5 conditions (primary text held, one figure per article, cropped to the figure, credited with author, title and page, never as cover art), and this skill's own charts are built from the run's data, never copied from a book. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside this skill's scope. There is no other addition layer in this skill.
 
@@ -138,8 +138,8 @@ The output in this mode keeps the fixed reader order: the 3-line box first, then
 ## The library Graphic Standards Alignment (Design standards v1.2 / Graphic quality standard v1.1)
 
 When specifying any library data figure or chart, apply the locked library graphic standards:
-- Palette from the brand, with the reason, else neutral greys (at most 1 semantic accent region per figure, naming the thing that changes; no other colours in design elements).
-- Deterministic numbers and typography: approved Japanese gothic only; numbers, labels, and logos are never drawn by an image model. Every number is typeset deterministically with its denominator, source, and date placed next to the number inside the image.
+- Apply [theme rules](../../templates/theme.md) for ink, ground and accent (at most 1 semantic accent region per figure, naming the thing that changes, with no other colours in design elements).
+- Deterministic numbers and typography: approved Japanese-capable font for this run only; numbers, labels, and logos are never drawn by an image model. Every number is typeset deterministically with its denominator, source, and date placed next to the number inside the image.
 - Canvas and legibility: body figures width 1080 unless the brief states otherwise; values and differences sit on the same axis so gaps are visible even if text is hidden. Overflow, overlap, and silent shrinking are forbidden.
 - Production route and gates: non-framework article figures are produced by the reader's own charting or layout route that typesets every number, label, and logo deterministically as real text, with any engine-specific adapter note kept outside this skill, and pass G0 to G5, including the 390px 5-second independent reader test (G4: self-relevance, one-sentence conclusion, and next action where applicable).
 - Surface cleanliness: no internal jargon, no disclaimers or knowledge-state marks, no added glosses, and no clutter outside figure elements and credits.
@@ -148,6 +148,6 @@ When specifying any library data figure or chart, apply the locked library graph
 
 v0.2.0 (2026-12-21): reissued against Master v1.1 under the value fix (governed partly read: the settled apparatus was sized for the library's programme figures, not for one figure for a reader's own business). One addition: the small-operation mode section, the runtime form of the Master v1.1 amendment of 2026-12-21, marked as the library's extension on its face. F3 is the Master's section 2S unchanged, F4 and F5 unchanged; no check, decision word, or exclusion was added, dropped, or weakened.
 
-v0.2.3 (2026-12-28): Graphics standards enforcement (graphics standards update). Added the library Graphic Standards Alignment section locking Design standards v1.2 and Graphic quality standard v1.1 (deterministic number typesetting with denominator/source/date, 1080 body width, 390px G4 reader test). F3, F4, and F5 unchanged.
+v0.2.3 (2026-12-28): Graphics standards enforcement (graphics standards update). Added the library Graphic Standards Alignment section locking Design standards v1.2 and Graphic quality standard v1.1 (foreground, accent and ground roles, deterministic number typesetting with denominator/source/date, 1080 body width, 390px G4 reader test). F3, F4, and F5 unchanged.
 
 v0.2.4 (2026-12-28): Vendor decoupling. Removed the named image model and host from the production route and replaced them with a capability requirement: the reader's own charting or layout route that typesets every number, label, and logo deterministically as real text. Engine-specific adapter notes stay outside this skill. Replaced internal framework and skill IDs with canonical slugs. F3, F4, and F5 unchanged.

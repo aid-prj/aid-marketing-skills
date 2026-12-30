@@ -1,7 +1,7 @@
 ---
 name: copywriting
 legacy_id: FW-CN-009
-version: "0.2.1"
+version: "0.2.2"
 description: "Write or improve marketing copy for a page, unit by unit, after Corey Haines's copywriting skill: diagnosis, claims that can be supported, headline and button options. Use for web pages, ads and product text. To correct a finished text, use copy-editing."
 ---
 
@@ -40,7 +40,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 2. **Ogilvy Fact-Based Proof Gate**: Audit every headline and benefit claim in the Claim and Gap Ledger. PASS: 100% of published claims cite a verifiable brief fact/number, and 0 unbacked superlatives ('No. 1', 'best', 'triples revenue') remain outside Declined rows; FAIL: >= 1 unbacked superlative enters the Copy by Unit. Library operating threshold (not from Ogilvy): the 100% claim-citation rule is a library completeness check, not a figure stated by Ogilvy.
 3. **Caples Tested Headline & CTA Variant Gate**: Generate 2-3 distinct headline and primary CTA variants in Field 4 (Situations A & B) testing different proof/benefit angles. PASS: >= 2 structurally distinct headline variants + >= 2 CTA variants, each with a 1-line claim-verified rationale; FAIL: < 2 variants or variants differing only by synonyms. Library operating threshold (not from Caples): the 2-3 variant range is a library drafting rule, not a count stated by Caples.
 
-Header: FW ID FW-CN-009. Framework name: Copywriting. Author credit: Corey Haines, marketingskills collection, copywriting skill version 2.4.1, as prescribed by Master FW-CN-009 v1.0. Skill version: v0.2.1. Master: local settled Master v1.0, 2026-12-20 (no Drive Doc; local only lane).
+Header: FW ID FW-CN-009. Framework name: Copywriting. Author credit: Corey Haines, marketingskills collection, copywriting skill version 2.4.1, as prescribed by Master FW-CN-009 v1.0. Skill version: v0.2.2. Master: local settled Master v1.0, 2026-12-20 (no Drive Doc; local only lane).
 
 ## Mandatory output rules
 BEGIN OUTPUT SPEC (Master section 2S, verbatim in the skill)

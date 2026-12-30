@@ -1,6 +1,6 @@
 ---
 name: unique-selling-proposition
-version: "0.1.8"
+version: "0.1.9"
 description: "Test one advertising proposition with Rosser Reeves's USP: a clear benefit, not claimed by rivals, strong enough to move people. Use when asking whether a claim really is a unique selling point."
 ---
 

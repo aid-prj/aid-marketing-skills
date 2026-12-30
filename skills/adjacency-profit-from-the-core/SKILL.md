@@ -1,6 +1,6 @@
 ---
 name: adjacency-profit-from-the-core
-version: "0.1.6"
+version: "0.1.7"
 description: "Decide whether to grow in the core business or into a neighbouring one, and in what order, after Chris Zook with James Allen. Use when thinking of a new product line, area or customer group."
 ---
 
@@ -20,7 +20,7 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Canonical slug: adjacency-profit-from-the-core | Framework: Adjacency / Profit from the Core (growth from a strong core into adjacent businesses) | Author credit: Chris Zook with James Allen, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.6 | Master: adjacency-profit-from-the-core Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: adjacency-profit-from-the-core | Framework: Adjacency / Profit from the Core (growth from a strong core into adjacent businesses) | Author credit: Chris Zook with James Allen, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.7 | Master: adjacency-profit-from-the-core Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY. No primary is held in this line. The framework is carried by cross-checked secondary sources read first hand on 2026-12-20 (Bain & Company official insight page; Economist Intelligence Unit white paper written in co-operation with Bain; Strategist.ie library record; Management Magazine NZ interview with Chris Zook; Umbrex summary; published summaries of the authors' 2003 Harvard Business Review article). No element of this skill is presented as the author's verbatim words, and no run uses a direct quote from the book.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a growth-from-the-core decision for one named business, specified at F3. It defines the core, judges its full potential, lists adjacency candidates, judges each candidate's distance from the core on five shared dimensions, sequences the few chosen moves under the core protection rules, and checks the three redefinition triggers. It does not design a chosen move, set prices, plan marketing, value a candidate financially, or justify an unrelated diversification. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the definition checks, evidence gathering, and trigger checks the framework itself calls for. There is no other addition layer in this skill.
 
@@ -118,7 +118,7 @@ A run of `adjacency-profit-from-the-core` is **NOT complete** until the filled f
 - **Subject:** Strategy
 - **Core question:** If we branch out, which next step is closest to what we do best?
 - **Template slide count:** 5
-- **Visual layout and drawing structure:** a core with six ways out; then each way as a row of circles, dark means close
+- **Visual layout and drawing structure:** a core with six ways out; then each way as a row of circles, emphasis means close
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).

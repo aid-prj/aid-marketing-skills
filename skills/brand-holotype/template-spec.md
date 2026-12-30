@@ -1,10 +1,8 @@
-# Brand Holotype Model Locked Sheet Specification (Template v1.5, Skill v1.22.2)
+# Brand Holotype Model Locked Sheet Specification (Template v1.7, Skill v1.22.4)
 
-**Status:** LOCKED (Owner Role-row fix 2026-12-28 04:43 JST: the Role row inside `大義` is a permanent field, always rendered. Owner correction 2026-12-27 20:22 JST: original figure `brand-holotype-original-template.jpg`, Drive ID `1jev64BPRx6egCLbgpOV7fmZIIzjYHZ_r`, governs structure and content only; library template design governs visual design).
+**Status:** LOCKED (Owner Role-row fix 2026-12-28 04:43 JST: the Role row inside `大義` is a permanent field, always rendered. Owner correction 2026-12-27 20:22 JST: original figure `brand-holotype-original-template.jpg`, Drive ID `1jev64BPRx6egCLbgpOV7fmZIIzjYHZ_r`, governs structure and content only; the run’s theme governs visual design).
 **Template file:** `template/brand-holotype-sheet.html`
-**Current template (v1.5, 2026-12-29, design only):** SHA-256 `52f32038e60dacbc428d43488ad44ca8e72911da92c5dd48a09e5b01cc7501f7`. Section 5 governs the look; the v1.4 line below is kept as history.
-
-**Current template v1.6 (2026-12-30, colours from the brand; supersedes the v1.5 file named here):** SHA-256 `9836cc0c256e2338edaf5fe0b208a9dc26693aff7995ea5c89208262a9d396b1`. Same boxes, words and layout; the accent and text colour come from `colors` {ink, accent} in the data, chosen from what the person gives, the brand's identity or its objective and strategy, with the reason stated beside the sheet, and are neutral grey without them.
+**Current template (v1.7, 2026-12-30, runtime theme):** SHA-256 `ed657b40ea11ea7238c141701b3a4434ea4379764898bf6313dc143bbfb2ea71`. Section 6 governs the look; the v1.4 line below is kept as history.
 **Template SHA-256:** `50ea21b3b0ecae4d27543cef9b8576e3ccbc2d71f1915afdcb86c666a2df962a`
 **Canvas:** A4 landscape `3508 x 2480` px (`842 x 595` pt @ 300 DPI), deterministic HTML-to-PNG via `template/render_sheet.py` (framework sheets are rendered from code, not generated as images).
 
@@ -23,9 +21,9 @@
 
 ## 2. Visual Design (library Template Design, Owner Ruling 2026-12-27 20:22 JST)
 
-- **Palette (fixed base colours and structural greys only):** the brand's text colour (foreground), its accent (2.8 pt top rule and `大義` heading on Tier 1), white or the brand's ground (ground and Tier 2/3 cards), `#F2F2F2` (Tier 1 `大義` soft structural fill), `#BDBDBD` (Tier 2/3 1.0 pt card frames, never text), `#666666` (sub-labels, subtitle, credit line, blank prompts).
-- **Zero author per-box colour tints:** Author green, yellow, pink, orange, and blue box fills/borders are NOT copied into the library's template.
-- **Zero underlined headings:** Headings use clean library typographic hierarchy (`Noto Sans JP`, 11.5 pt bold) with generous spacing and no decorative underlines.
+- **Runtime palette:** `ink` (foreground), `accent` (2.8 pt top rule and `大義` heading on Tier 1), `bg` (ground and Tier 2/3 cards), `soft_fill` (Tier 1), `rule` (Tier 2/3 1.0 pt card frames, never text), `secondary_label` (sub-labels, subtitle, credit and blank prompts).
+- **Zero author per-box colour tints:** Source figure box fills/borders are NOT copied into the library's template.
+- **Zero underlined headings:** Headings use the run’s typographic hierarchy (the run’s Japanese-capable `font`, 11.5 pt bold) with generous spacing and no decorative underlines.
 
 ## 3. Prohibitions & Legibility Gate (Conditions 1 to 5, framework-sheet legibility)
 
@@ -48,8 +46,14 @@
 
 Design only. Words, fields, the 1-3-4 structure, row heights, order, the refusal rules and the credit line are those of v1.4. Where this section and Section 2 differ on the look, this section applies.
 
-- **Rules instead of boxes:** the 大義 tier stands under one 2.4 pt accent rule across the full width (no frame, no fill). Each of the seven columns stands under one 0.75 pt text-colour rule (no frame).
+- **Rules instead of boxes:** the 大義 tier stands under one 2.4 pt `accent` rule across the full width (no frame, no fill). Each of the seven columns stands under one 0.75 pt `ink` rule (no frame).
 - **Columns:** 18 pt between columns (10 pt between tiers). Text starts on the column edge and shares it with the title and the credit line. Every field holds at least as many characters as in v1.4.
-- **Type:** one heavy level, the title (18 pt bold). The 大義 heading and box headings are 13 pt, medium (Regular where no medium weight is installed). Row names and sub-labels are regular `#666666` (ink on the blank sheet, where the prompts are grey). Field text stays 9.5 and 9.2 pt.
-- **Colour:** the brand's text colour, its accent (the 大義 rule and heading only), a neutral grey and the ground; neutral greyscale if the brand gives none.
+- **Type:** one heavy level, the title (18 pt bold). The 大義 heading and box headings are 13 pt, medium (Regular where no medium weight is installed). Row names and sub-labels are regular `secondary_label` (ink on the blank sheet, where prompts use the secondary label color). Field text stays 9.5 and 9.2 pt.
+- **Colour:** `ink`, `accent` (the 大義 rule and heading only), `secondary_label`, `bg`.
 - **Template SHA-256 (v1.5):** `52f32038e60dacbc428d43488ad44ca8e72911da92c5dd48a09e5b01cc7501f7`.
+
+## 6. Template v1.7 (2026-12-30)
+
+Set the optional `theme` metadata following the [theme rules](../../templates/theme.md). Explain each color, font and style using the brand objective and strategy, client identity or user input. Show the reason outside the sheet. Use neutral grayscale and device type where unsupported. Never inherit slide colors in logos. Shape, content fields, order, checks and credit are unchanged. This supersedes all earlier appearance defaults.
+
+Previous template v1.6 (2026-12-30), SHA-256 `9836cc0c256e2338edaf5fe0b208a9dc26693aff7995ea5c89208262a9d396b1`, accepted brand ink and accent. The current version also takes the ground, structural colors, type and visible reason per run.

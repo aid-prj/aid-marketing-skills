@@ -1,7 +1,7 @@
 ---
 name: unit-economics-and-ltv
 legacy_id: unit-economics-and-ltv
-version: "0.2.1"
+version: "0.2.2"
 description: "Work out cost per new customer, churn and lifetime value and read them against David Skok's guidelines. Use for subscriptions and repeat businesses asking whether growth pays. For payback by customer group, use customer-equity-cohort-payback."
 ---
 

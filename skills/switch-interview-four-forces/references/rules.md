@@ -3,7 +3,7 @@
 
 ## F1 Header block
 
-Canonical slug: switch-interview-four-forces | Framework: Switch Interview and Four Forces | Author credit: Bob Moesta and Chris Spiek, Jobs to be Done official site (jobstobedone.org), in the exact form of the credit line prescribed in the Master's §2S | Skill version: v0.1.9 (first compiled skill for this line; no prior skill exists) | Master: switch-interview-four-forces Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template) | Built.
+Canonical slug: switch-interview-four-forces | Framework: Switch Interview and Four Forces | Author credit: Bob Moesta and Chris Spiek, Jobs to be Done official site (jobstobedone.org), in the exact form of the credit line prescribed in the Master's §2S | Skill version: v0.1.10 (first compiled skill for this line; no prior skill exists) | Master: switch-interview-four-forces Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template) | Built.
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the bounded reconstruction of one actual switch or near-switch episode specified at F3. The Master limits the framework to that scope. The plain-explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain-layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as evidence-gathering steps. There is no other addition layer in this skill.
 
@@ -155,13 +155,13 @@ NOT HELD: Master Section 14 fidelity test pack is not held in the accessible Dri
 This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
 
 - **Palette (from the brand, 2026-12-30):**
-  - Ground / background: the brand's, else white
-  - Foreground / primary text, borders, and data marks: the brand's ink
+  - Ground / background: `bg`
+  - Foreground / primary text, borders, and data marks: `ink`
   - Accent: the brand's (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
-  - Structural greys (`release-gate check`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), an accent tint (the one accent tint, as a fill carrying the accent's meaning, never text)
+  - Structural roles (`release-gate check`, framework sheets only): `rule` (rules and frames, never text), `soft_fill`, `secondary_label` (small labels), `accent_tint` (fill with the accent’s meaning, never text)
 - **Sheet Legibility Gate (`release-gate check`; replaces the 390px mobile viewport test for framework sheets):**
   - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
 - **Typography and Design Standards:**
-  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable `font` rendering.

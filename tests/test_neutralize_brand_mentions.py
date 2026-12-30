@@ -21,7 +21,7 @@ class Neutralize(unittest.TestCase):
         self.check(f"[{B}] local design choice", "[Local] local design choice")
 
     def test_design_phrases(self):
-        self.check(f"Follow {B} visual hierarchy and the {B} 249-framework slide", "Follow visual hierarchy and the 249-framework slide")
+        self.check(f"Follow {B} visual hierarchy and the {B} 249-framework slide", "Follow the current brand’s visual hierarchy and the 249-framework slide")
 
     def test_credit_lines(self):
         self.check(f"Credit: {B}.", "Credit: Library maintainers.")

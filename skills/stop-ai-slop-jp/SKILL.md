@@ -1,7 +1,7 @@
 ---
 name: stop-ai-slop-jp
 legacy_id: stop-ai-slop-jp
-version: "0.1.11"
+version: "0.1.12"
 description: "Review a Japanese draft and remove the marks of AI writing, after Daichi Nagashima's stop-ai-slop-jp. Use when 日本語の文章 sounds stiff, uniform or AIっぽい. For English, use the English AI-slop review skill."
 ---
 

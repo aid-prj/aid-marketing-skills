@@ -1,6 +1,6 @@
 ---
 name: market-sensing-and-customer-linking
-version: "0.1.6"
+version: "0.1.7"
 description: "Audit how well an organisation notices changes in its market and keeps close ties with customers, after George S. Day. Use when a business is often surprised by customers or rivals."
 ---
 
@@ -20,7 +20,7 @@ This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, missing-input
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Canonical slug: market-sensing-and-customer-linking | Framework: Market-sensing and customer-linking capability audit | Author credit: George S. Day, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.6 | Master: market-sensing-and-customer-linking Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: market-sensing-and-customer-linking | Framework: Market-sensing and customer-linking capability audit | Author credit: George S. Day, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.7 | Master: market-sensing-and-customer-linking Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Scope statement, on the skill's face: this skill produces only the Master's own output, a per element audit of one organization's market sensing and customer linking capabilities on the processes named in the scope, specified at F3. The Master limits the framework to that scope. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the evidence checks the framework itself calls for. There is no other addition layer in this skill. The audit procedure (fields, evidence states, the four state words) is the library procedure built on Day's diagnosis stage; it is not a questionnaire Day published, and nothing in this skill presents it as one.
 
 ## F2 Source pin and evidence discipline
@@ -115,7 +115,7 @@ A run of `market-sensing-and-customer-linking` is **NOT complete** until the fil
 - **Subject:** Know where you stand
 - **Core question:** Where does news from our customers get stuck?
 - **Template slide count:** 3
-- **Visual layout and drawing structure:** two lanes of four, noticing change and staying close, with a verdict at the end of each and arrows between the lanes that break in red
+- **Visual layout and drawing structure:** two lanes of four, noticing change and staying close, with a verdict at the end of each and arrows between the lanes that break with emphasis
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).

@@ -16,9 +16,9 @@ gets neutral wording that keeps the sentence's meaning:
   B Project                -> the library maintainers
   B's                      -> the library's
   B Design Specification   -> Design Specification
-  B visual hierarchy       -> visual hierarchy
+  B visual hierarchy       -> the current brand’s visual hierarchy
   B design tokens          -> design tokens
-  B palette                -> fixed palette
+  B palette                -> palette derived for this brand
   B N-framework            -> N-framework
   B template               -> slide template
   B Skills Map             -> Skills Map
@@ -47,11 +47,12 @@ RULES = [
     (r"\[" + B + r"\]", "[Local]"),
     (r"\b" + B + r"-Marketer\b", "the front door skill"),
     (r"\b" + B + r" Project\b", "the library maintainers"),
+    (r"\b" + B + r"'s palette\b", "palette derived for this brand"),
     (r"\b" + B + r"'s\b", "the library's"),
     (r"\b" + B + r" Design Specification\b", "Design Specification"),
-    (r"\b" + B + r" visual hierarchy\b", "visual hierarchy"),
+    (r"\b" + B + r" visual hierarchy\b", "the current brand’s visual hierarchy"),
     (r"\b" + B + r" design tokens\b", "design tokens"),
-    (r"\b" + B + r" palette\b", "fixed palette"),
+    (r"\b" + B + r" palette\b", "palette derived for this brand"),
     (r"\b" + B + r" (\d+)-framework\b", r"\1-framework"),
     (r"\b" + B + r" template\b", "slide template"),
     (r"\b" + B + r" Skills Map\b", "Skills Map"),

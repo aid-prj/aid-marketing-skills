@@ -440,6 +440,16 @@ EXPLICIT_RULE_DISPOSITIONS["objective-discovery"] = [
 ]
 
 
+# Each former visual rule maps to one exact active replacement in the
+# same skill and file. Store both digests to avoid embedding old palettes.
+with open(os.path.join(os.path.dirname(__file__), "visual_rule_replacements.json"),
+          encoding="utf-8") as source:
+    VISUAL_RULE_REPLACEMENTS = {
+        (slug, entry["file"], entry["old_sha256"]): entry["new_sha256"]
+        for entry in json.load(source) for slug in entry["skills"]
+    }
+
+
 def active_file_lines(text: str) -> Set[str]:
     lines: Set[str] = set()
     excluded = False
@@ -562,6 +572,18 @@ def check_skill_preservation(
             continue
 
         # 3b. Reviewed mapping or waiver for this exact rule
+        path = str(item["file"])
+        relative = path.removeprefix(f"skills/{skill}/")
+        expected = VISUAL_RULE_REPLACEMENTS.get(
+            (skill, relative, hashlib.sha256(norm.encode("utf-8")).hexdigest())
+        )
+        if expected and any(
+            hashlib.sha256(line.encode("utf-8")).hexdigest() == expected
+            for line in active_file_lines(new_texts.get(path, ""))
+        ):
+            mapped += 1
+            continue
+
         handled = False
         for entry in EXPLICIT_RULE_DISPOSITIONS.get(skill, []):
             old_file = str(item["file"])

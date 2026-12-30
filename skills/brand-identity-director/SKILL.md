@@ -2,7 +2,7 @@
 name: brand-identity-director
 legacy_id: brand-identity-director
 description: "Turn a brand strategy and its names into rendered brand identity boards (Brand Identity Director): visual direction drawn from the strategy, researched references shown first, a board for every name that passed the naming loop, shown as images, with a recommendation. Use after naming, or when a brand needs a logo, visual identity or full brand board."
-version: "0.2.0"
+version: "0.2.1"
 ---
 
 # Brand Identity Director
@@ -29,6 +29,8 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 **In this skill:** with no Brand Holotype or equivalent eight-element strategy, run [brand-holotype](../brand-holotype/SKILL.md) first, researching what is missing, then carry on.
 
 ## Library run rules (these win over the method's own lines)
+
+**Start each logo from the brand.** Explain each color, font and style beside the work using brand goals and strategy, client identity or user input. Neutral grayscale is the only fallback. Never take logo colors from slides. Use independent logo inputs even when the mark appears on a slide. Preserve supplied artwork. Research and examples inform the method only. Keep inherited slide colors, type, styling and sample answers out of the logo brief. Explain each choice beside the board.
 
 1. **From naming to boards.** Every name that passed the naming loop gets its own board. With no names yet, run the loop first. When the person brings a name, board that name.
 2. **No preset number.** Where the method says three drafts or directions, that is not a cap or a target. Explore as many distinct territories as the research supports, show every one that holds, at least one board per passing name, and mark the recommended one.

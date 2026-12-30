@@ -1,7 +1,7 @@
 ---
 name: corporate-marketing-intake
 legacy_id: SK-RT-001
-version: "1.0.7"
+version: "1.0.8"
 description: "Build a verified minimum corporate fact sheet for Japanese in-house marketing teams (B2B, B2C, SaaS, or brand teams) before chain routing or diagnosis. Captures commercial baseline, customer and channel evidence, stakeholder constraints, and open unknowns without diagnosing or choosing tactics."
 ---
 

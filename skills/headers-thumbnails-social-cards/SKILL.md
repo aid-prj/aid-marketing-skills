@@ -1,6 +1,6 @@
 ---
 name: headers-thumbnails-social-cards
-version: "0.3.1"
+version: "0.3.2"
 legacy_id: headers-thumbnails-social-cards
 description: "Specify one header image, thumbnail or social card: what it shows, its words, order of importance and credit. Use before the image is made. It does not make the image."
 ---

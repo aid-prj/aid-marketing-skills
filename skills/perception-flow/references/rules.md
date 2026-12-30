@@ -1,12 +1,14 @@
 
 > **Run-on rule:** the stops, holds and approval waits in this file do not stop a run. See "Run from whatever you are given" in [SKILL.md](../SKILL.md).
 
+**Sheet theme.** Follow the [theme rules](../../../templates/theme.md) for colors, fonts and style. Show the reason beside the sheet. Only neutral grayscale and system type may fill gaps. Do not transfer slide styling to logos. The optional top-level `theme` is rendering metadata, never an additional content field. Worked examples demonstrate the method only and supply no answers.
+
 ## F1 Header block
 
 - FW ID: perception-flow
 - Framework name: Perception Flow® Model （パーセプションフロー・モデル)
 - Author credit: 音部大輔 (Daisuke Otobe), Coup Marketing Company
-- Skill version: 0.2.24 (2026-12-29; both sequence coverage alternatives require a designed-stage hit; template v1.4 unchanged). Previous: 0.2.23 (2026-12-29; 4-state rubric, calibrated per-box floors, sequence coverage, panel schema v2 with moves_when; template v1.4 unchanged). Previous: 0.2.22 (2026-12-29; do not use a fix count as the main proof; show the discovery the reader made because of the order of asking; pass bar stays at least 8 of 10; template v1.4 unchanged). Previous: 0.2.21 (2026-12-29; one box starts one transition and is not required to prove a result always happens; writing pattern for each skeptic type; shorten wording rather than drop a final 。; judging follows the locked next perception, including its hedges; pass bar stays at least 8 of 10; template v1.4 unchanged). Previous: 0.2.20 (2026-12-29; fixed reader panel and judging rubric for the read-aloud test, shared by the maker pretest and the non-maker review; template v1.4 unchanged). Previous: 0.2.19 (2026-12-29; stimulus anatomy: visible before state, in-box outcome signal, self-contained referents, cross-industry recognition, and the shareable thing itself at later stages; template v1.4 unchanged). Previous: 0.2.18 (2026-12-29; stimuli are the concrete thing the reader meets, gated by the ten-persona read-aloud test; template v1.4 unchanged). Previous: 0.2.17 (2026-12-28; carried the self-contained Design Specification block into SKILL.md with locked palette #111111 / #C62128 / #FFFFFF, structural-grey structural greys #BDBDBD / #F2F2F2 / #666666 / #FBE7E8, Sheet Legibility Gate Sheet Legibility Gate, aid_design_standards v1.2 reference, and terminal PNG image gate reference; template v1.4 unchanged). Previous: 0.2.12 (2026-12-28; named Step 9, Reality check, added after the flow is drafted and its sheet drawn and before any downstream step consumes the flow; template v1.4 unchanged). Previous: 0.2.11 (2026-12-28; heading correction in template-spec.md from v1.3 to v1.4, no other change; template v1.4 unchanged). Earlier: 0.2.10 (2026-12-27 20:23 JST; owner correction: reduced top-right 枠外 box font size to Sheet Legibility Gate A4 floor - field values 8.5 pt, sub-labels 7.0 pt - shrinking 枠外 box from 524 x 103 pt to 468 x 90.5 pt; template v1.4; all 8 枠外 fields and 59 sheet fields preserved)
+- Skill version: 0.3.7 (2026-12-30, run-specific theme). Previous: 0.2.24 (2026-12-29; both sequence coverage alternatives require a designed-stage hit; template v1.4 unchanged). Previous: 0.2.23 (2026-12-29; 4-state rubric, calibrated per-box floors, sequence coverage, panel schema v2 with moves_when; template v1.4 unchanged). Previous: 0.2.22 (2026-12-29; do not use a fix count as the main proof; show the discovery the reader made because of the order of asking; pass bar stays at least 8 of 10; template v1.4 unchanged). Previous: 0.2.21 (2026-12-29; one box starts one transition and is not required to prove a result always happens; writing pattern for each skeptic type; shorten wording rather than drop a final 。; judging follows the locked next perception, including its hedges; pass bar stays at least 8 of 10; template v1.4 unchanged). Previous: 0.2.20 (2026-12-29; fixed reader panel and judging rubric for the read-aloud test, shared by the maker pretest and the non-maker review; template v1.4 unchanged). Previous: 0.2.19 (2026-12-29; stimulus anatomy: visible before state, in-box outcome signal, self-contained referents, cross-industry recognition, and the shareable thing itself at later stages; template v1.4 unchanged). Previous: 0.2.18 (2026-12-29; stimuli are the concrete thing the reader meets, gated by the ten-persona read-aloud test; template v1.4 unchanged). Previous: 0.2.17 (2026-12-28; carried the self-contained Design Specification block into SKILL.md with former palette and structural color roles (superseded), Sheet Legibility Gate Sheet Legibility Gate, aid_design_standards v1.2 reference, and terminal PNG image gate reference; template v1.4 unchanged). Previous: 0.2.12 (2026-12-28; named Step 9, Reality check, added after the flow is drafted and its sheet drawn and before any downstream step consumes the flow; template v1.4 unchanged). Previous: 0.2.11 (2026-12-28; heading correction in template-spec.md from v1.3 to v1.4, no other change; template v1.4 unchanged). Earlier: 0.2.10 (2026-12-27 20:23 JST; owner correction: reduced top-right 枠外 box font size to Sheet Legibility Gate A4 floor - field values 8.5 pt, sub-labels 7.0 pt - shrinking 枠外 box from 524 x 103 pt to 468 x 90.5 pt; template v1.4; all 8 枠外 fields and 59 sheet fields preserved)
 - Master: perception-flow Master v1.2 (reader-order patch, 2026-12-20; local file master-v120.md in this line's work folder; on Master v1.1, rebuilt 2026-12-20, local file master-v110.md). The v1.0 Master of record stands at Doc ID 1UxQMWkN2DM23UTaN74t9fXw34Ft_occtPyY2l9U0Lf8; v1.1 and v1.2 are local at the time of this build.
 - Job of this skill: take one brand, a defined target, and one marketing objective, and produce its perception-flow plan in the output specification of F3: the objective in marketing-role units, the eight state records 1 to 8, the seven stimulus records ① to ⑦, the terminal State 8 advocacy contract, and the claim trail, followed by the reader layers of F8.
 - Locked sheet: `template/perception-flow-sheet.html`, template v1.5 (Perception Flow Model v5.0 verified, book pp. 166-167, 177-178), specified in `template-spec.md`. Its use is fixed in Section T.
@@ -187,7 +189,7 @@ The book's standard form （標準型， 図表2-6) as one landscape page: the �
 | --- | --- |
 | `template/perception-flow-sheet.html` | the locked template. It draws the sheet itself and needs nothing from the internet |
 | `template/render_sheet.py` | puts the run's data in, draws the sheet, saves the PNG |
-| `template/sheet-data.example.json` | a filled example (a made-up brand). Copy its shape, never its words |
+| `template/sheet-data.example.json` | a blank data shape. Fill it from this run and add the optional top-level `theme` |
 | `template/blank_ja.png`, `template/blank_en.png` | the empty sheet, for someone who wants to fill it by hand |
 | `template/example_ja.png` | the example, drawn |
 | `template-spec.md` | every measure, field and rule of the page |
@@ -247,7 +249,7 @@ Rules for the words:
 3. Eight states and seven stimuli are there, each stimulus between its two states, and none after 発信.
 4. Updated in v0.2.9 (AQ2): no 発信の中身 band, no band footnote, and no top-left colour key stand on the delivered sheet; all 59 remaining places are filled (the eight State 8 advocacy items stay in the F3 working record).
 5. Every field says what its record says. Read them one by one against the records.
-6. Nothing is cut, laid over something else or unreadable, and the only colour is the red of the stimuli.
+6. Nothing is cut, laid over something else or unreadable, and the colors and font match this run’s theme, with emphasis reserved for stimuli.
 7. The credit line at the foot is whole.
 8. Added in v0.2.7: no 実際／設計／未確認 label, no legend of those marks, and no 未確認, （案）, （仮説） or 未判定 anywhere on the sheet (Section T9).
 
@@ -265,9 +267,7 @@ The eight states, the seven stimuli between them, the frame-outside fields and t
 
 A run never changes it. A change is a new template version with a new skill version. Template v1.5 (skill v0.3.0, verified against Perception Flow Model v5.0, book pp. 166-167, 177-178) has the SHA-256 `5e0d34da37ea621f76c341ceb71f103cafa90a6b42c1f261a138f46b6f5f97a2`. Template v1.4 (skill v0.2.10) had the SHA-256 `0d02b251d5f4d062a785b025bc469c54042fdc5f3d6bad9798bf60c394e122e3`. Template v1.2 (skill v0.2.8) had the SHA-256 `af914b4d922a3136222598614ae41341ab04fa84e24ebde2d17ff7d915ef8a9e` and is kept unchanged in its own archive. Template v1.1 (skill v0.2.7) had the SHA-256 `d8dbb84752c4e7e3b2cecb08eadf2b8de6c7fd22fe064d7f939942dd4c53da79` and is kept unchanged in its own archive. Template v1.0 (skill v0.2.6) had the SHA-256 `0c32a261b5cdd149b32b53bd90dfe5dbefe18aa3f8c74ae3b3c3387c4e7b715f` and is kept unchanged in its own archive. If the file does not match, use the right file before drawing anything.
 
-**Current template v1.7 (2026-12-30, colours from the brand; supersedes the earlier files named here):** SHA-256 `9a846c7f6c96aaed44c05643fc1b15dd0c610cc54d450ed47616a2d29bfb06cd`. Same boxes, words and layout; the accent and text colour come from `colors` {ink, accent} in the data, chosen from what the person gives, the brand's identity or its objective and strategy, with the reason stated beside the sheet, and are neutral grey without them.
-
-Current template (design only, 2026-12-29): v1.6 (skill v0.3.5), SHA-256 `62dd6d74e0b8c82933f1097dc3fe367a01c9abdf0dd80a888922d2b300eec32c`. It supersedes the v1.5 file as the locked sheet; words, fields and layout order are unchanged (`template-spec.md` Section 8).
+Current template (runtime theme, 2026-12-30): v1.8 (skill v0.3.7), SHA-256 `5251b79190f26549223be2bc1ef9e5a69cdae787c3bf5f0ff25f11e6301f062f`. It supersedes the v1.5 file as the locked sheet; words, fields and layout order are unchanged (`template-spec.md` Section 8).
 
 ### T9. The delivered sheet carries finished values only (added in v0.2.7, 27 December 2026)
 
@@ -404,20 +404,19 @@ A run of `perception-flow` operates in **Dual-Mode Output**:
 This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
 
 - **Palette (from the brand, 2026-12-30):**
-  - Ground / background: the brand's, else white
-  - Foreground / primary text, borders, and data marks: the brand's ink
+  - Ground / background: `bg`
+  - Foreground / primary text, borders, and data marks: `ink`
   - Accent: the brand's (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
-  - Structural greys (framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), an accent tint (the one accent tint, as a fill carrying the accent's meaning, never text)
+  - Structural roles (framework sheets only): `rule` (rules and frames, never text), `soft_fill`, `secondary_label` (small labels), `accent_tint` (fill with the accent’s meaning, never text)
 - **Sheet Legibility Gate (replaces the 390px mobile viewport test for framework sheets):**
   - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
 - **Typography and Design Standards:**
-  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable `font` rendering.
 - **Terminal Image Gate:**
   - Governed by the Completion Condition and Dual-Mode Terminal Output rule above, using the locked sheet `template/perception-flow-sheet.html` (template v1.5, SHA-256 `5e0d34da37ea621f76c341ceb71f103cafa90a6b42c1f261a138f46b6f5f97a2`).
-  - **Current template v1.7 (2026-12-30, colours from the brand; supersedes the earlier files named here):** SHA-256 `9a846c7f6c96aaed44c05643fc1b15dd0c610cc54d450ed47616a2d29bfb06cd`. Same boxes, words and layout; the accent and text colour come from `colors` {ink, accent} in the data, chosen from what the person gives, the brand's identity or its objective and strategy, with the reason stated beside the sheet, and are neutral grey without them.
-  - Current locked sheet: template v1.6, SHA-256 `62dd6d74e0b8c82933f1097dc3fe367a01c9abdf0dd80a888922d2b300eec32c` (design only; supersedes the v1.5 file named above).
+  - Current locked sheet: template v1.8, SHA-256 `5251b79190f26549223be2bc1ef9e5a69cdae787c3bf5f0ff25f11e6301f062f` (design only; supersedes the v1.5 file named above).
 
 
 ## Perception Flow Model v5.0 Rules (v0.3.0; book pp. 166-298)

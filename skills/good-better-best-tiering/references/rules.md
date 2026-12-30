@@ -6,7 +6,7 @@
 - Canonical slug: good-better-best-tiering
 - Framework name: Good-Better-Best tiering / versioning (Offer and Pricing). Japanese working name: 価格の段階づけ（グッド・ベター・ベスト）.
 - Author credit: Rafi Mohammed. Canonical pin: "The Good-Better-Best Approach to Pricing", Harvard Business Review, September–October 2018, product R1805H-PDF-ENG. Canonical 2018 authority is HOLD SOURCE (full text not held); the HOLD SOURCE status is stated beside the pin here and in every output's credit line, in the exact form the Master prescribes (F3, item 13).
-- Skill version: 0.3.5 (first compiled skill for this line, 2026-12-20)
+- Skill version: 0.3.6 (first compiled skill for this line, 2026-12-20)
 - Master: good-better-best-tiering Master v1.1 (settled 2026-12-20)
 - Job of this skill: given one product or service, its customers and its evidence, produce the tiering examination record of F3: scoped customer differences, meaningful version candidates (two versions are a legitimate result), premium and entry roles kept separate, fences under their named provenance, economics that never call revenue profit, and a conditional recommendation, a simpler structure, or an evidence hold, followed by the reader layers of F8. The skill never sets or publishes an actual price.
 
@@ -153,13 +153,13 @@ Source: good-better-best-tiering Master v1.0 (settled) Good-Better-Best 2026-12-
 This self-contained design specification governs every visual deliverable (framework sheet, HTML plan, visual-summary card, or slide PNG) produced by this skill so that the run's design confirmation point can be certified from the pack alone without external lookup.
 
 - **Palette (from the brand, 2026-12-30):**
-  - Ground / background: the brand's, else white
-  - Foreground / primary text, borders, and data marks: the brand's ink
+  - Ground / background: `bg`
+  - Foreground / primary text, borders, and data marks: `ink`
   - Accent: the brand's (reserved strictly for the core answer or key finding; at most 1 semantic region per figure)
-  - Structural greys (`release-gate check`, framework sheets only): `#BDBDBD` (rules and frames, never text), `#F2F2F2` (soft fill), `#666666` (small secondary labels), an accent tint (the one accent tint, as a fill carrying the accent's meaning, never text)
+  - Structural roles (`release-gate check`, framework sheets only): `rule` (rules and frames, never text), `soft_fill`, `secondary_label` (small labels), `accent_tint` (fill with the accent’s meaning, never text)
 - **Sheet Legibility Gate (`release-gate check`; replaces the 390px mobile viewport test for framework sheets):**
   - Inspect rendered framework sheets at 100% A4 print scale or full-width desktop (never under a 390px phone test).
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
 - **Typography and Design Standards:**
-  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable sans-serif font rendering.
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable `font` rendering.

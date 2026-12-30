@@ -1,6 +1,6 @@
 ---
 name: jobs-to-be-done-demand
-version: "0.9.11"
+version: "0.9.12"
 description: "Diagnose why people would take on a product, as the progress they want in a situation, after Christensen and colleagues. Use when asking what customers are really buying. To reconstruct one real switch from an interview, use switch-interview-four-forces."
 ---
 

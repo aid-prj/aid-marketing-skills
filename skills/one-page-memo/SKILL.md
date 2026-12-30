@@ -1,6 +1,6 @@
 ---
 name: one-page-memo
-version: "1.0.10"
+version: "1.0.11"
 description: "Builds a one-page persuasion memo with the FICC eight-part structure before any slide work. Use when a proposal needs approval, including strategy approval, budget gates, and sales-marketing sign-off. Covers the recipient, the title, the purpose, the problem, the solution, concerns, and the agreement asked for."
 ---
 

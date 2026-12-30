@@ -2,6 +2,10 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## Unreleased - 2026-12-30
+
+- Extended [per-run design choices](templates/theme.md) to the remaining templates, slide decks, style checks and examples. Derive visuals from the brand’s objectives and strategy, existing identity or user input and show the reason. Use neutral grayscale if unsupported. Keep logos independent of slide styling. Sheet and slide templates now take theme variables and case-specific answers. The visual checks use those same roles.
+
 ## Unreleased - 2026-12-29
 
 - Naming loop: names are shown as logos together on one landscape picture (4 by 4 by default), each lettered for its name; ones that did not pass are marked.

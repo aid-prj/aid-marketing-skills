@@ -1,6 +1,6 @@
 ---
 name: product-video-plan
-version: "0.1.8"
+version: "0.1.9"
 description: "Plan one product video that can be shot: viewer, problem, what to show, support for claims, timed script and shot list. Use to show how a product or service works."
 ---
 
