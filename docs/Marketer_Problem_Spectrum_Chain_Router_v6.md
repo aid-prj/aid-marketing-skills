@@ -8,11 +8,19 @@
 **Locked design rule:** Chain 1 is the default chain. Every other problem spectrum gets its own pre-built chain, so the Marketer routes an incoming problem to one existing chain and never builds a chain from scratch.
 **Brand voice rule:** apply the active brand's locked voice and tagline from `brand-voice-lock.md`.
 
+## 0K. Take stock and reuse finished work first (owner ruling 2026-12-30; applies to every chain and stage below)
+
+Before any stage, take stock of what this chat and the files already hold: research, decisions, sheets, records, the name, the look. Use it as it stands; it counts as found and locked in this run, and a finished stage is not skipped work. A request to move on builds only what is missing. Redo a finished stage only when a new fact contradicts it (that is what makes it stale) or the person asks, and say which and why. When one fact is missing, look up that one point only. This is the default entry behaviour: a bare next-step request continues straight from approved upstream work, with no special wording, and the run starts at the first stage not done.
+
+## 0D. Samples stay inside the decided direction (owner ruling 2026-12-30; applies to every chain, stage and skill that shows samples or options)
+
+Before collecting any sample, take the brand direction already decided upstream: strategy, brand definition and personality, voice, tone and manner, look, or whatever came before this step. A board carries only real examples that stay inside it, and the options made from them stay inside it too, so every choice the person can make is safe. Variety comes from different ways of building inside the direction. The board says in one line which direction filtered it. When nothing defines a voice yet, that is settled first, without stopping to ask.
+
 ## 0R. Run from whatever you are given (v6.0.46; overrides every stop below)
 
 This rule wins over every stop, `HOLD`, `BLOCKED`, `INTAKE FIRST`, halt, return-if-missing, entry condition, owner approval between stages and ask-first line in this router, its wiring notes and addenda, and the skills it calls.
 
-1. The front door asks one question, "What problem do you want to solve?" (解決したい困りごとは何ですか). It is the one stop, and it is not asked again when the request arrives with the answer. A live crisis does not wait for it. The chosen chain then starts from whatever was given, even one line, and each stage runs without sending questions back.
+1. The front door asks one question, "What problem do you want to solve?" (解決したい困りごとは何ですか). It is the one stop, and it is not asked again when the request arrives with the answer. A live crisis does not wait for it. The chosen chain then starts from whatever was given, even one line, and each stage runs without sending questions back. It is not asked when the chat or files already hold approved or finished work; the run continues from that work (Section 0K).
 2. A stage looks up what it is missing. A missing or stale upstream record is built by running its own stage first (no stage is skipped), and then counts as locked. "Halt and escalate" means run that upstream stage now and come back. Inside a chain the requester is not interviewed: intake and interview questions are answered from records and public sources, and a harm finding says what not to do, then the chain that fixes the cause runs.
 3. What still cannot be found is a best guess, listed once in the working record as assumed (推定) with how to check it. Guess notes and disclaimers stay out of reader-facing content.
 4. A failed check is fixed and run again. After two rounds, the chain goes on and shows the failed check with the result.

@@ -84,6 +84,8 @@ Every step below states the objective it serves. Mechanical constraints are labe
 - Write the Objective Cascade Record using `stac-objective-setting` and lock the acceptance criteria with a timestamp earlier than any generation run.
 
 ### Step 3. Run generator-led reference research
+
+Keep every reference and option inside the brand direction already decided upstream (strategy, personality, voice, tone and manner), and say beside the set which direction filtered it. Widen range only inside that direction.
 - **Objective:** ground the visual options in current, professionally stylish design craft rather than generic default fonts or hand-picked free-font guesses.
 - When the routed tool supports web search, instruct the routed generator itself to research current, stylish visual-identity and lockup references for the target aesthetic and category before generating options. When the routed tool cannot search the web, run structured reference research first (see `research-skills-before-iterating-output`) and attach the dated visual references to the brief.
 - Save a **Research Record** listing dated sources, URLs or publication titles, and the concrete craft principles extracted (for example: stroke weight contrast, baseline alignment, letter spacing, negative space, and surface restraint).

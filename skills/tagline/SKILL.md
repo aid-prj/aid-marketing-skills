@@ -62,6 +62,8 @@ Explicitly separate any upstream Stimulus 1 phrasing that is **problem-raising**
 - Log any problem-raising phrases in the Working Record as *"Marketing copy (not tagline)"* so they are preserved for campaign use without contaminating the tagline candidates.
 
 ### Step 4: Derive 5 to 8 Focused Tagline Readings
+Before writing or collecting lines, take the brand personality, voice, tone and manner already decided. Every candidate and every example line shown beside them stays inside it; say which direction filtered them. When none is decided yet, settle it first.
+
 Read 5 to 8 distinct tagline candidates directly off the locked `"I can ___"` benefit statement. Vary the **rhetorical compression** (not the underlying benefit):
 - **Direct Capability:** States plainly what the customer can now do.
 - **Concrete Outcome:** Names the specific positive state the customer reaches.

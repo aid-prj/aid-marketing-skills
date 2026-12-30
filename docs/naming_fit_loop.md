@@ -91,6 +91,8 @@ Every candidate takes this gate, and fails the loop without it.
 
 ### A board of real names first
 
+Every name on this board, and every name made from the picks, stays inside the brand direction already decided upstream (strategy, personality, voice, tone and manner). Leave out a name that departs from it, however good, and say on the board which direction filtered it. When nothing defines a voice yet, settle that first.
+
 Before any candidate, research real brand names and show them grouped by how each was built, reaching beyond the tools of the product's own category into things the buyers choose and enjoy. Take the groups from what is found. For each: what it names, how it was built, why it works, the source. Enough in a group to compare; no preset number. The person picks what they like and dislike; the picks set which ways of building, sounds, length and feel the new names lean to. Never reuse a picked name or its distinctive part, and the board does not change the first gate. Do not stall for picks: unless the person asked to pick first, carry on with a stated best guess and offer to remake from their picks.
 
 ### Find the picture first
