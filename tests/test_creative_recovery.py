@@ -42,6 +42,15 @@ class Recovery(unittest.TestCase):
                    reason="R", rejected="X", impact="I",
                    theme=dict(bg="#ffffff", ink="#ffffff", reason="R"))
         emitted = []
+        import subprocess
+        if not subprocess.check_output(["fc-list", ":lang=ja"]).strip():
+            # A machine without Japanese fonts must fail visibly rather than
+            # emit unreadable glyphs. Exercise the same reflow in its own script.
+            bad, errors = redraw_sheets(self.data, self.folder, {"F":src}, emitted.append)
+            self.assertNotIn("F", bad["pictures"])
+            self.assertIn("Missing glyph", " ".join(errors["F"]))
+            self.assertEqual(emitted, [])
+            src = dict(src, fields=[["1", "unconfirmed"], ["2", "AB" * 135]])
         new, issues = redraw_sheets(self.data, self.folder, {"F":src}, emitted.append)
         self.assertFalse(issues)
         self.assertEqual(len(emitted), 1)
