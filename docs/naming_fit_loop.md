@@ -59,6 +59,10 @@ Name, meaning, sound, lettering and culture move each other, so they are made an
 
 Find, for this product: what it is and what kind of choice buying it is; who buys and who uses it, and the languages and cultures they read it in; where the name is seen and said; the strategy already decided (who, against what, why they choose); the names and lettering already in the category and in neighbouring ones, which of them work and why; the markets it may enter later. The core tension comes from these finds.
 
+### Where a candidate can start
+
+Any element can be the seed: a sound aim, a written shape (a letter, a character, a short core), a find from the category's culture, or a meaning. Use several kinds of seed in each run. Whatever the seed, the name goes round the whole loop. Never list words from the meaning and then filter the list.
+
 ## 4. Four guardrails
 
 1. **Ban the chat-language default at Node 1.** Before a single candidate, write down (a) a cliché blacklist: the roots, suffixes and metaphors already overused in this category, as the research found them; and (b) the language and culture terrains to draw from, chosen from the research and independent of the language of the chat. Terrains can include borrowed roots, everyday concrete nouns from outside the category, pure sound coinage, old or dialect words and play across scripts. A word from any language, local or foreign, needs a find that it suits what the product is and who buys it.
@@ -68,6 +72,8 @@ Find, for this product: what it is and what kind of choice buying it is; who buy
 3. **Generate in separate lanes by distinctiveness.** Never all from one bucket: evocative or metaphorical (a concrete image with indirect meaning); arbitrary or repurposed (a familiar word placed in an unexpected category); sound coinage or new root (invented or altered forms, sound first).
 4. **Loop on broken arrows; never just "generate more".** Judge the four arrows, not the four nodes. If a name holds three arrows and breaks one, change only what breaks it (for example, only the cadence or cultural register when it feels stiff said aloud), keep the imagery and tension steady, then judge all four again. Go on until all four lock or the name is dropped. If nothing locks, go back to the research. This is how to mend a name; the first generation is wide.
 
+**All four in the same pass.** A pass counts only when all four arrows hold for the same version of the name. After any change, earlier passes no longer count. Read the centre again at every arrow: a sound that suits one benefit can be wrong for another.
+
 ## 5. Checks used at the gates
 
 - **Sound and fit (Arrows 1 → 2, 2 → 3):** buyers read product qualities from sounds, and prefer a name whose sounds suit the product. Say every name aloud and check what its sounds suggest for this product.
@@ -76,12 +82,26 @@ Find, for this product: what it is and what kind of choice buying it is; who buy
 - **Across markets (Arrow 4 → 1):** keep the spelling and pronunciation the same across places as far as possible, and do not use a name that means something else in the local language (音部大輔『ブランディングの文法』, chapter 2).
 - **Keller's six tests (Node 4):** memorable, meaningful, likable, transferable, adaptable, protectable.
 - **Protection (Node 4):** the Abercrombie scale is a United States measure of how protectable a kind of mark is. It and a clash search are not legal clearance; other countries have their own rules.
+- **Hear it and write it (Arrow 2 → 3):** have someone who has not seen the name hear it once and write it, and someone who has not heard it read it aloud. With no person to ask, list every spelling a hearer and every reading a reader in each buyer language would be likely to give. More than one likely answer means the arrow is broken until the name is respelled or the reading is fixed.
+- **Unprompted association (Arrows 3 → 4, 4 → 1):** give the name alone, without the brief, and ask what comes to mind, then compare that with the core tension. Ask people where possible; otherwise a fresh session that has seen nothing, and say which it was. A model's answer is not a buyer's.
+- **How each buyer language handles names (Arrows 2 → 3, 4 → 1):** find how names are shortened, sounded and written there, from that language's own naming practitioners. For Japanese buyers, check the shortened form people will actually say, whether the characters have one reading, the register each script carries, and whether a sound with no meaning will be remembered without one to hang on (飯田朝子). These checks are about how a name is read. They never make that language a source of words (first gate).
 
 **Judge as a sceptic.** For each arrow, write the strongest reason it fails before saying it holds; it holds only if that reason is answered. Search each surviving name for clashes: a name already used nearby breaks Arrow 1 → 2.
+
+## Gates outside the loop
+
+Each is passed or failed on its own. A good score elsewhere never outweighs one.
+
+- **Trademark:** place the name on the Abercrombie scale, search the name and near spellings and sounds in the trademark register of each launch market and in use, and have finalists cleared by a professional before use. The loop cannot clear a name.
+- **Language disaster check:** in every launch market and buyer language, search the name and its sound for slang, insults, body or illness meanings and unlucky readings. Check any well-known naming-disaster story at its source before repeating it.
+- **Internal acceptance (社内受容性):** the people who will say the name every day can say it and stand behind it. Only they can answer; mark it as still to ask.
+- **Domains and handles** are checks, not gates. Do not drop a strong name for a missing domain.
 
 ## 6. Show
 
 No preset number of names. Generate widely, in every terrain and lane, and run every candidate through the loop. Show every name where all four arrows hold, ranked, with the pick marked, and say how many were tried and how many passed. A number of names stated in a called skill does not cap this. For each: the language of its roots and sound, the name in its lettering as a picture (a rough lettering study, not a finished logo), one line per arrow saying why it holds, and the finds behind it. Then a short list of dropped names with the arrow that broke. Show the core tension, the cliché blacklist and the terrains above them.
+
+For each name shown, also give: the gate results; which way it leans between easy to take in and distinctive, and what that costs; and a verdict. **Clicks:** four arrows and all gates hold. **Clicks with conditions:** four arrows hold, and a check still needs a person or a professional; name it. **Hold:** name the broken arrow or failed gate. Never fold ease and distinctiveness into one total score. Ease of saying helped judgement in a study of newly listed company shares (Alter and Oppenheimer), and in another, made-up names were recognised more often the longer they were while attitudes were best for short ones; count length in sounds, not syllables (Zee and others).
 
 ## Sources
 
@@ -99,3 +119,6 @@ No preset number of names. Generate widely, in every terrain and lane, and run e
 - Aleksandra Ćwiek and others, "The bouba/kiki effect is robust across cultures and writing systems", Philosophical Transactions of the Royal Society B 377, 2022.
 - John R. Doyle and Paul A. Bottomley, "Mixed Messages in Brand Names: Separating the Impacts of Letter Shape from Sound Symbolism", Psychology and Marketing 28(7), 2011.
 - France Leclerc, Bernd H. Schmitt and Laurette Dubé, "Foreign Branding and Its Effects on Product Perceptions and Attitudes", Journal of Marketing Research 31(2), 1994 (read through later work that reports it).
+- 飯田朝子, 「ネーミングの極意」, 調査月報, September 2019, https://www.chuo-u.ac.jp/uploads/2019/09/6312_調査月報(2019年9月号)36-41頁%20「ネーミングの極意－記憶に残り商標登録に成功する商品名とは－」飯田朝子.pdf
+- Adam L. Alter and Daniel M. Oppenheimer, "Predicting short-term stock fluctuations by using processing fluency", Proceedings of the National Academy of Sciences 103(24), 2006.
+- Jesse Zee, Kim Willems, Malaika Brengman and Timothy Desmet, "Rightsizing brand names", 2026, https://smit.research.vub.be/en/policy-brief-94-rightsizing-brand-names-the-effects-of-brand-name-length-on-brand-name-attitude-and
