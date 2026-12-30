@@ -15,18 +15,18 @@ description: "Writes Japanese fixed-package service listings for Coconala and Cr
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Skill: Marketplace Listing and Sample Case Study (JA) | Canonical slug: marketplace-listing-and-sample-case-study-ja | Author credit: Library maintainers | Skill version: v1.1.1 (2026-12-29) | Scope: turning one approved offer row from `marketplace-offer-portfolio-and-pricing-ja` into a complete Japanese fixed-package listing pack for Coconala and/or CrowdWorks, paired with a real sample case study card.
+Skill: Marketplace Listing and Sample Case Study (JA) | Canonical slug: marketplace-listing-and-sample-case-study-ja | Author credit: Library maintainers | Skill version: v1.1.1 (2026-12-29) | Scope: turning one approved offer row from `marketplace-service-selection-and-pricing-ja` into a complete Japanese fixed-package listing pack for Coconala and/or CrowdWorks, paired with a real sample case study card.
 Scope statement: the existing Coconala listing package skill covers Coconala only and excludes CrowdWorks. This skill closes that gap by defining a shared listing core plus platform adapters for Coconala and for CrowdWorks fixed packages. It mandates upfront AI-involvement disclosure in the settled neutral sense: a structured AI marketing process enables low pricing, fast turnaround, and transparent review before delivery. It mandates a real sample case study built from a verified chain output, showing the actual problem-to-framework or before-and-after transformation. A blank template alone never satisfies the sample requirement. It produces drafts for owner review. It publishes, posts, edits, and messages nothing. It is strictly model-agnostic and tool-agnostic: disclosure refers to "a structured AI marketing process" and never names an AI model, vendor, or tool.
 
 ## Required Evidence Inputs
-Before writing any listing, run `decision-research-readiness-gate` with this list. If any item is MISSING or STALE, stop and output `HOLD: Research Required` with the gate's research list. Do not output a final listing pack.
+Before writing any listing, run `decision-evidence-check` with this list. If any item is MISSING or STALE, stop and output `HOLD: Research Required` with the gate's research list. Do not output a final listing pack.
 
 | # | Required evidence | Source | Recency rule |
 |---|---|---|---|
-| E1 | Approved offer row: offer name, deliverable, turnaround, proposed price, safety tier, gate verdict, backing skill chain | Output of `marketplace-offer-portfolio-and-pricing-ja` | Latest approved row |
+| E1 | Approved offer row: offer name, deliverable, turnaround, proposed price, safety tier, gate verdict, backing skill chain | Output of `marketplace-service-selection-and-pricing-ja` | Latest approved row |
 | E2 | Scope row: who it is for, what the buyer sends, what the buyer gets, what they can decide, `今回含まないこと`, free corrections, questions after delivery | Offer scope sheet row approved by the owner | Latest approved version; a blank cell means the service cannot be listed yet |
 | E3 | Platform listing rules and field limits for each target platform (title, catch copy, body, category, image rules, AI-image stance, external-contact rule) | Official platform pages or dated records of them | Read or re-confirmed within 30 days |
 | E4 | CrowdWorks fixed-package listing format and rules (whether and how fixed-price service packages are listed, field limits, fees) | Official CrowdWorks pages or dated records | Read or re-confirmed within 30 days; if not held, the CrowdWorks pack is `HOLD: Research Required` |
@@ -54,7 +54,7 @@ Write these blocks once, in the buyer's words:
 4. **納品物**: name, format, and length of each file.
 5. **今回含まないこと**: exclusions copied from the scope row (E2), word for word where it matters.
 6. **ご購入の流れ**: numbered steps from purchase to delivery, all inside the platform.
-7. **購入にあたってのお願い**: intake items, pointing to `marketplace-order-intake-and-scope-guard-ja`.
+7. **購入にあたってのお願い**: intake items, pointing to `marketplace-order-intake-and-scope-ja`.
 8. **AI利用と価格についてのご説明** (mandatory, upfront, placed in the first screen of the service body and repeated in the FAQ): see Section 2.
 9. **制作事例**: pointer to the paired sample case study card; see Section 3.
 10. **修正について**: free correction scope and cap from the scope row.
@@ -160,7 +160,7 @@ Rules:
 # マーケットプレイス出品パック（固定パッケージ）
 
 ## 0. 証拠ゲート
-- decision-research-readiness-gate 判定: GO / HOLD: Research Required
+- decision-evidence-check 判定: GO / HOLD: Research Required
 - 証拠一覧 (E1 to E8): [source, date, state]
 
 ## 1. 共通出品コア
@@ -189,7 +189,7 @@ Rules:
 ドラフト。独立QAとオーナー承認待ち。公開・投稿・送信はしない。
 
 ## 7. 次工程
-- marketplace-order-intake-and-scope-guard-ja（購入前後のヒアリング設計）
+- marketplace-order-intake-and-scope-ja（購入前後のヒアリング設計）
 ```
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -241,5 +241,5 @@ Zero internal framework IDs, zero private file paths, zero real client names, ze
 - v1.0.0 (2026-12-28): Initial release. Shared listing core with Coconala and CrowdWorks fixed-package adapters, mandatory upfront AI disclosure with low-price rationale, mandatory real sample case study card, statutory and trust checklist.
 
 ## Skills Executed
-- `decision-research-readiness-gate` v1.0.0, aid-marketing-skills: PASS: Required Evidence Inputs section declared and wired to the HOLD: Research Required stop.
-- `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene check of this file before the pull request.
+- `decision-evidence-check` v1.0.0, aid-marketing-skills: PASS: Required Evidence Inputs section declared and wired to the HOLD: Research Required stop.
+- `pre-publication-check` v0.1.5, aid-marketing-skills: PASS: hygiene check of this file before the pull request.

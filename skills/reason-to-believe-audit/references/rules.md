@@ -3,14 +3,14 @@
 
 ## F1 Header block
 
-- Canonical slug: reason-to-believe-audit
+- Canonical slug: reason-to-believe
 - Framework name: Reason to Believe (RTB)
 - Author credit, in the exact form the Master prescribes: Alice M. Tybout and Brian Sternthal, "Brand Positioning", Chapter 1 in Kellogg on Branding (Wiley, 2005)
 - Skill version: v0.1.7 (first compiled skill for this line; no prior skill exists)
 - Master: reason-to-believe-audit Master v1.1, settled 2026-12-20
 - What this skill is: an audit of the support (reason to believe) behind one defined brand claim. RTB is element 4 of the four positioning components in the pinned chapter (1 target, 2 frame of reference, 3 point of difference, 4 supporting evidence, "referred to as reasons to believe", printed pp. 12-13). It is not a standalone theory, and this skill never presents it as one.
 
-## 出力仕様（reason-to-believe-audit Reason to Believe 監査の型）
+## 出力仕様（reason-to-believe Reason to Believe 監査の型）
 
 出力は、1つのブランド主張（対象・枠組み・差異が決まっているもの）について、その主張を支える根拠（Reason to Believe）を監査した記録だけを作る。ポジショニング全体の開発、広告表現の制作、売上や効果の予測は扱わない。書かれていない事実は作らず、分からないことは「要確認」と書く。出典の印 [A]（2005年章テキスト）・[A-2019]（2019年章テキスト、比較専用）・[Local]（このスキルの運用規則）を混ぜない。
 
@@ -46,7 +46,7 @@ The checks operationalise invariants I1-I6 (Master section 6): I1 shared scope; 
 - Varsity Tutors' identity/image causal chain and constructed footwear example [P]: named secondary only; not imported.
 - Positioning development (defining target/frame/claim from scratch): a rival route (Master section 1); this skill audits support for a claim already defined.
 - Objective efficacy, safety, or causal/financial estimation (sales lift, ROI): no effect model in the source; routed to evidence assessment.
-- Other frameworks' machinery: no positioning-statement builder (reason-to-believe-audit's lane), no Five Forces or other Strategy Core apparatus, no scoring or ranking of unassessed elements (the source supplies no score).
+- Other frameworks' machinery: no positioning-statement builder (reason-to-believe's lane), no Five Forces or other Strategy Core apparatus, no scoring or ranking of unassessed elements (the source supplies no score).
 - The Master's test content (Master section 14 stems, fixtures, worked pair): test material, never runtime content (F10).
 
 ## F6 No additions rule
@@ -145,7 +145,7 @@ Bumped from v0.1.2 to v0.1.3. Aligned the title version (it read v0.1.1) with th
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `reason-to-believe-audit` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `reason-to-believe` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 - **Run-on:** Keep drafting. Retry rendering and show the filled picture inline. Text alone leaves image delivery open.
 

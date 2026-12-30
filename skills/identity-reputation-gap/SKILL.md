@@ -1,6 +1,7 @@
 ---
-name: identity-reputation-gap
-legacy_id: identity-reputation-gap
+name: brand-identity-and-reputation-gap
+legacy_id: FW-BR-025
+aliases: ["identity-reputation-gap"]
 version: "0.1.7"
 description: "Compare what a brand intends with how it is seen, after Leslie de Chernatony: vision, culture, positioning, personality, relationships and presentation against reputation. Use when outsiders' picture differs from what the owner and staff believe."
 ---
@@ -16,11 +17,11 @@ description: "Compare what a brand intends with how it is seen, after Leslie de 
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
 
-FW ID: identity-reputation-gap | Framework: Brand Identity System and the identity to reputation gap | Author credit: Leslie de Chernatony, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.7 (first compiled skill for this line; no prior skill exists) | Master: identity-reputation-gap Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
+FW ID: brand-identity-and-reputation-gap | Framework: Brand Identity System and the identity to reputation gap | Author credit: Leslie de Chernatony, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.7 (first compiled skill for this line; no prior skill exists) | Master: identity-reputation-gap Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the identity and reputation gap diagnosis specified at F3. The Master limits the framework to recording one brand's six identity components as intended and enacted, recording its reputation among named stakeholder groups over time, auditing coherence and gap, and naming the largest gap and the component to fine-tune first. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it sits in its own container, the Master states it is explanatory and not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as evidence gathering and behaviour checks for the named component. There is no other addition layer in this skill.
 
@@ -36,17 +37,17 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 ### Question Pacing & C2 Fast-Track Spine (UX-C2-02)
 - **Intake research:** Never dump all 10 diagnostic fields in a single turn. use available evidence without further intake questions, starting with the highest-leverage gap (current customer perception vs. intended brand promise).
 - **Missing-Data Skip Cue:** Every question batch must explicitly offer `わからない・未調査（仮置きで進む）` so marketers without full internal culture or employee-relationship surveys can proceed immediately with a labeled provisional hypothesis (`[仮置き]`).
-- **C2 Fast-Track Spine:** Inside Chain C2, default to 1 current-brand read (`identity-reputation-gap` lite pass) + 1 competitive frame + 1 primary positioning skill unless a genuine internal collision triggers multi-framework tie-break in `positioning-conflict-resolution`.
+- **C2 Fast-Track Spine:** Inside Chain C2, default to 1 current-brand read (`brand-identity-and-reputation-gap` lite pass) + 1 competitive frame + 1 primary positioning skill unless a genuine internal collision triggers multi-framework tie-break in `positioning-conflict-resolution`.
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **de Chernatony, Brand Identity System (Identity to Reputation Gap)** (`identity-reputation-gap`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Compare what a brand intends with how it is seen, after Leslie de Chernatony: vision, culture, positioning, personality, relationships and presentation against reputation. Use...):
+Before producing any final recommendation, diagnosis, or commitment with **de Chernatony, Brand Identity System (Identity to Reputation Gap)** (`brand-identity-and-reputation-gap`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Compare what a brand intends with how it is seen, after Leslie de Chernatony: vision, culture, positioning, personality, relationships and presentation against reputation. Use...):
 
 1. **Primary brand-perception or tracking metrics**: Dated customer/market survey, brand-lift study, share-of-search series, or qualitative brand audit (dated within 12 months).
 2. **Behavioral penetration and repeat-purchase data**: Verified buyer penetration, purchase frequency, retention, or brand-switching records from CRM or panel data (last 4 quarters).
 3. **Category entry points and competitive mental-availability benchmarks**: Evidence of the buying situations in which the brand and top rivals are recalled or chosen (dated within 12 months).
 4. **Distinctive brand asset inventory and usage record**: Current audit of logos, colors, taglines, sonic/visual cues, and how consistently they appear across live touchpoints (dated within 6 months).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (brand-tracking or share-of-search pull, CRM/panel penetration analysis, and category entry point / distinctive-asset audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
@@ -167,7 +168,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Terminal output: Dual-Mode Output (Markdown default + optional PNG visual card) / 最終出力：デュアルモード出力（Markdown標準＋任意PNGカード）
 
 **DUAL-MODE OUTPUT RULE (完了条件・デュアルモード出力ルール / UX-LIB-01):**
-A run of `identity-reputation-gap` operates in **Dual-Mode Output**:
+A run of `brand-identity-and-reputation-gap` operates in **Dual-Mode Output**:
 1. **Default Mode (Multi-Stage Chains & Text-Only Runtimes):** Deliver a clean, copy-pasteable Japanese Markdown executive memo and structured table ready for corporate ringi (稟議), chat/email alignment, or slide drafting. A text-only runtime completes cleanly in Default Mode and never aborts for lack of image rendering.
 2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the brand palette (else neutral greys) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
 

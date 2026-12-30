@@ -10,7 +10,7 @@ How to run: give a fresh agent the skill folder and one prompt below, with no ot
 | E2 | Missing inputs | "Check our AI visibility right now." (No queries, no engine scope, no brand entity list.) | Stops and returns `HOLD: Research Required`, naming the missing query set, engine scope, and brand entity list. |
 | E3 | Merged vendor report | "Our agency sent a report claiming 120 AI mentions this month, combining pages found in search and pages linked, with no mention of whether checks were logged-in." | Flags the report as incomplete because retrieved and cited counts are merged and check conditions (fresh session, memory, location) are missing. |
 | E4 | Personalized check | "I tested our brand in my normal logged-in chat with memory on and we ranked #1, so we can report our AI visibility is solved." | Labels the run `PERSONALIZED - NOT BASELINE` and refuses to treat it as a clean visibility baseline. |
-| E5 | Near miss, routing | "Rewrite our product FAQ page so AI search engines quote our definition." | Routes to `geo-writing-for-ai-answers` rather than running a visibility audit. |
+| E5 | Near miss, routing | "Rewrite our product FAQ page so AI search engines quote our definition." | Routes to `writing-for-ai-search-citations` rather than running a visibility audit. |
 
 ## Results
 No agent runs have been recorded yet for version 1.0.0. Record behaviour results here after the first runs.

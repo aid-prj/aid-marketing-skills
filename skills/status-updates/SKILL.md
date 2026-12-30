@@ -1,7 +1,8 @@
 ---
-name: status-updates
-version: "0.1.0"
+name: project-status-update
 legacy_id: SK-B12
+aliases: ["status-updates"]
+version: "0.1.0"
 description: "Write a project update in which every item rests on evidence, with what is late or blocked said plainly. Use during a job. For passing work on to someone else, use SK-B25."
 ---
 

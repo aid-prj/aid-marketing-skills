@@ -1,5 +1,7 @@
 ---
-name: ogilvy-big-ideal
+name: the-big-ideal
+legacy_id: FW-BI-004
+aliases: ["ogilvy-big-ideal"]
 version: "0.1.6"
 description: "State and test a brand's big ideaL in Ogilvy's form, where a cultural tension meets the brand's best self: the brand believes the world would be a better place if. Use when a brand or company needs a point of view. It writes no brief, campaign or tagline."
 ---
@@ -15,11 +17,11 @@ description: "State and test a brand's big ideaL in Ogilvy's form, where a cultu
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
 
-Canonical slug: ogilvy-big-ideal | Framework: The big ideaL (Ogilvy & Mather) | Author credit: Mitchell & Shaw, "What's The big ideaL?", Ogilvy & Mather, The Red Papers No. 3, 2010, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.6 (first compiled skill for this line; no prior skill exists) | Master: ogilvy-big-ideal Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
+Canonical slug: the-big-ideal | Framework: The big ideaL (Ogilvy & Mather) | Author credit: Mitchell & Shaw, "What's The big ideaL?", Ogilvy & Mather, The Red Papers No. 3, 2010, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.6 (first compiled skill for this line; no prior skill exists) | Master: ogilvy-big-ideal Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the big ideaL statement run specified at F3. The Master limits the framework to stating and evaluating one brand or company's big ideaL; it writes no creative brief, no campaign idea, no channel plan, and no tagline. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it sits in its own container after the framework output's place in the reader order is fixed by F8, the Master states it is explanatory and not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as evidence gathering and checks. There is no other addition layer in this skill.
 
@@ -32,14 +34,14 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **Ogilvy Big IdeaL** (`ogilvy-big-ideal`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: State and test a brand's big ideaL in Ogilvy's form, where a cultural tension meets the brand's best self: the brand believes the world would be a better place if. Use when a...):
+Before producing any final recommendation, diagnosis, or commitment with **Ogilvy Big IdeaL** (`the-big-ideal`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: State and test a brand's big ideaL in Ogilvy's form, where a cultural tension meets the brand's best self: the brand believes the world would be a better place if. Use when a...):
 
 1. **Verified target-buyer insight and category-entry evidence**: Primary customer interviews, review mining, or behavioral research establishing the tension, trigger, and desired action (dated within 6 months).
 2. **Substantiated product truth and reason-to-believe proof**: Verified product/service features, demonstration proof, or third-party credentials supporting the core claim (dated within 6 months).
 3. **Competitive creative and messaging audit**: Dated scan of rival ads, claims, and visual/verbal tropes in the category so the brief avoids generic territory (dated within 60 days).
 4. **Confirmed business objective, channel specs, and mandatory constraints**: Approved campaign goal, target media formats, legal/disclosure requirements, and budget/timeline limits (current campaign).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer-insight/review-mining pull, product proof-point check, and dated competitor-creative audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
@@ -165,7 +167,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `ogilvy-big-ideal` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `the-big-ideal` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 - **Run-on:** Keep drafting. Retry rendering and show the filled picture inline. Text alone leaves image delivery open.
 

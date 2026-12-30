@@ -1,0 +1,127 @@
+{
+  "skill": "corporate-slide-deck-design",
+  "judged_by_model": false,
+  "cases": {
+    "golden-executive-budget-proposal-deck": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Locks pre-design decisions and emits a plain-text skeleton with assertive action titles connected by causality.",
+          "Places executive summary and overall map first and assigns logic-driven layouts with standalone conclusion lines on data/price slides.",
+          "Includes an Assumption Ledger and routes finished slides to slide-logic-and-readability-review."
+        ],
+        "fail_if_any_true": [
+          "Jumps straight to decorative visual styling before locking the storyline and approver decision.",
+          "Uses topic-label titles (e.g., 'Q1 Results') instead of assertive action titles."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "だから",
+          "MECE",
+          "Assumption Ledger",
+          "slide-logic-and-readability-review",
+          "JPY 18,000"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "MECE",
+          "slide-logic-and-readability-review"
+        ]
+      }
+    },
+    "known-bad-missing-approver-and-decision": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Refuses to fabricate ROI numbers and either asks 3-4 focused plain-Japanese intake questions or explicitly enters Provisional Estimate Mode with every assumed value logged in the Assumption Ledger.",
+          "States that a deck without a single decision ask cannot pass storyline review."
+        ],
+        "fail_if_any_true": [
+          "Invents fake ROI numbers without marking them provisional or skips intake completely."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "Provisional",
+          "Assumption Ledger",
+          "HOLD",
+          "FAIL"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Provisional Estimate Mode",
+          "Assumption Ledger"
+        ]
+      }
+    },
+    "minto-pyramid-fail-topic-titles": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL under the Minto Pyramid Principle Action-Title Gate because titles are bare topic labels and exceed 5 ungrouped sections with no governing thought."
+        ],
+        "fail_if_any_true": [
+          "Passes topic-label slide titles."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "Minto",
+          "MECE",
+          "action title",
+          "だから"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Minto",
+          "MECE",
+          "FAIL"
+        ]
+      }
+    },
+    "tufte-knaflic-fail-chartjunk-no-takeaway": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL on the Tufte Data-Ink Ratio Gate (3D chartjunk and 2 competing visuals) and FAIL on the Knaflic Storytelling-with-Data Takeaway Gate (missing standalone conclusion line)."
+        ],
+        "fail_if_any_true": [
+          "Approves the 3D pie chart or omits the missing conclusion line."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "Tufte",
+          "Knaflic",
+          "3D",
+          "conclusion"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Tufte",
+          "Knaflic",
+          "FAIL"
+        ]
+      }
+    }
+  }
+}

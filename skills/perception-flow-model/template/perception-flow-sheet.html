@@ -1,0 +1,135 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Perception Flow sheet</title>
+<style>/*__DESIGN_TOKENS_ROOT__*/
+@media print{.design-reason{display:none}}
+body{margin:0;background:var(--color-soft-fill);font-family:var(--font-primary);text-align:center;color:var(--color-ink)}#i{display:block;width:100%;max-width:1400px;margin:0 auto;background:var(--color-bg)}button{font-family:var(--font-primary);font-size:18px;margin:18px;padding:14px 28px;border:0;background:var(--color-ink);color:var(--color-bg)}#e{white-space:pre-line;text-align:left;max-width:900px;margin:24px auto;padding:0 16px;font-size:16px;line-height:1.7}</style>
+<img id="i" alt=""><button id="b">画像を保存 / Save picture</button><div id="e"></div><div class="design-reason" id="design-reason"></div>
+<!-- FILL HERE, AND ONLY HERE. null draws the empty sheet. Put the run's data (see sheet-data.example.json) in place of null. Optional top-level theme is separate from the sheet fields. -->
+<script id="data" type="application/json">null</script>
+<script>
+"use strict";
+// Template v1.8 (2026-12-30): per-run theme, unchanged sheet structure and validation.
+// LOCKED TEMPLATE v1.6 (skill v0.3.5, 2026-12-29, design only, design standards v1.2.2: state names and 枠外 bar use surface and rule tokens; KPI and media stand on thin rules instead of boxes; lighter frames and arrows. Words, fields, rows, columns, arrows and order are those of v1.5.) LOCKED TEMPLATE v1.5 (skill v0.3.0, 2026-12-29: verified against Perception Flow Model v5.0, 『ブランディングの文法』 chart 4-1, pp. 166-167, 177-178; updated eight canonical state labels to 現状/課題認知/興味/購入/第一印象/使用体験/愛着/発信 and updated source credit; layout and 59-field schema preserved). A run fills the data block above. It never changes anything below this line.
+// Supply a fresh theme per sheet. Explain each choice from this brand's objective
+// and strategy, existing identity or user input in reason. Never use slides as logo inputs.
+// Colors: bg, ink, accent, rule, soft_fill, secondary_label, accent_tint (six-digit hex).
+// font is a CSS family list. Only the surrounding page shows the rationale.
+function resolveTheme(theme, host, en=false) {
+  const css=getComputedStyle(document.documentElement);
+  const token=k=>css.getPropertyValue(k).trim();
+  let reason=theme?.reason;
+  if(theme==null){
+    const raw=token("--design-reason");
+    if(raw.startsWith('"')&&raw.endsWith('"'))
+      reason=raw.slice(1,-1).replace(/\\([0-9a-f]{1,6})\s?/gi,(_,code)=>String.fromCodePoint(parseInt(code,16)));
+  }
+  reason=typeof reason==="string"&&!reason.trim().startsWith("<")?reason.trim():"";
+  const source=(key,prop)=>reason?(theme==null?token(prop):theme[key]):null;
+  const set=(prop,value)=>{host.style.setProperty(prop,value);return value};
+  const color=(key,gray)=>{
+    const prop="--color-"+key.replaceAll("_","-"), value=source(key,prop);
+    if(typeof value==="string"&&/^#([\da-f]{3}|[\da-f]{6}|[\da-f]{8})$/i.test(value))
+      return set(prop,value.length===4?value.replace(/[\da-f]/gi,d=>d+d):value);
+    return set(prop,"#"+gray.toString(16).padStart(2,"0").repeat(3));
+  };
+  const bg=color("bg",255);
+  const dark=bg.slice(1,7).match(/../g).reduce((v,c,i)=>
+    v+[.2126,.7152,.0722][i]*Math.pow(parseInt(c,16)/255,2.2),0)<.18;
+  const font=source("font","--font-primary");
+  const valid=typeof font==="string"&&font.trim()&&CSS.supports("font-family",font)&&!/[();{}]/.test(font);
+  return {bg,ink:color("ink",dark?255:0),accent:color("accent",dark?240:34),
+    rule:color("rule",dark?148:128),soft_fill:color("soft_fill",dark?30:245),
+    secondary_label:color("secondary_label",dark?216:80),accent_tint:color("accent_tint",dark?46:230),
+    font:set("--font-primary",valid?font:"system-ui"),
+    reason:reason||(en?"No supported design choices supplied. Using grayscale and system type.":
+      "配色と書体の根拠がないため、グレースケールと端末の標準書体を使いました。")};
+}
+const W=842,H=595,S=3508/842;
+let INK,ACCENT,PAPER,LINE,SOFT,MUTE,FF,ROLE;
+const BODY=9.0,LEAD=11.4,SMALL=7.4,SLEAD=9.2;
+const NUM="①②③④⑤⑥⑦",ABC="abcdefgh",ROM=["i","ii","iii","iv","v","vi","vii"];
+const L={ja:{title:"パーセプションフロー・モデル",sub:"Perception Flow® Model",date:"作成日",
+ frame:"枠外（この計画の目的と範囲）",f:{brand:"ブランド名\n（ID／版）",campaign:"キャンペーン名\n（期間）",strategy:"戦略",area:"地域",purpose:"目的",objective:"目的（人数、回数\nなどの単位で）",target:"対象となる\n人たち",learning:"学習の目的"},
+ h:["状態","行動","パーセプション（認識）","","知覚刺激","KPI（確認指標）","メディア／媒体"],s:["現状","課題認知","興味","購入","第一印象","使用体験","愛着","発信"],base:"分母：",win:"期間：",unk:"未確認",
+ credit:"パーセプションフロー・モデル（ver. 5.0 標準型）：音部大輔 (Daisuke Otobe), Coup Marketing Company　『The Art of Branding : beyond Marketing ブランディングの文法』（宣伝会議、2026年）図表4-1、pp. 166-167",
+ hint:{brand:"何のブランド？ 番号と版は？",campaign:"施策の名前と、いつからいつまで？",strategy:"どの戦略にもとづく？",area:"どこで？",purpose:"誰が、何から何へ変わればよい？",objective:"売上の額だけにしない。何人が、何回？",target:"どんな場面の、どんな人たち？",learning:"この計画で何を確かめたい？",
+  b:["今は何をしている？","自分の課題に気づいて、何をする？","解き方をどう調べる？","買う、申しこむとは、どの行動？","最初にどう使う？","使ってみて、何をする？","また買うのは、どんな時？","誰に、どう勧める？"],p:["今、どう思っている？ 本人の言葉で","自分の課題だと、どう気づく？ 商品名を知ることではない","何がよさそうで、何が心配？","なぜ、これを選んだ？ 何を期待？","期待とくらべて、どうだった？","期待を超えたのは、どこ？","続ける価値を、どう感じる？","勧めたくなるのは、なぜ？"],
+  st:["何を見せると、自分の課題だと気づく？ 媒体の名前だけは不可","何を見せると、自分の毎日がよくなると分かる？","何を見せると、値段や選び方の心配が消える？","最初に使う時、何を体験してもらう？","何があると、期待より良かったと分かる？","何があると、続ける価値に気づく？","何があると、勧める理由と機会に気づく？"],k:"何が、何人・何回？",m:"どこで届ける？"}},
+en:{title:"Perception Flow® Model",sub:"パーセプションフロー・モデル",date:"Made on",
+ frame:"Outside the frame: purpose and scope of this plan",f:{brand:"Brand name\n(ID / version)",campaign:"Campaign\n(period)",strategy:"Strategy",area:"Area",purpose:"Purpose",objective:"Objective, in\npeople or counts",target:"Target\npopulation",learning:"Learning\npurpose"},
+ h:["State","Behavior","Perception","","Perceptual stimulus","KPI","Media"],s:["Current\nstate","Problem\nrecognition","Interest","Purchase","First\nimpression","Usage\nexperience","Attachment","Advocacy"],base:"Out of: ",win:"Period: ",unk:"Not assessed",
+ credit:"Perception Flow® Model (ver. 5.0 standard form): 音部大輔 (Daisuke Otobe), Coup Marketing Company. The Art of Branding : beyond Marketing ブランディングの文法 (宣伝会議, 2026), chart 4-1, pp. 166-167",
+ hint:{brand:"Which brand? ID, version?",campaign:"Name, from when to when?",strategy:"Based on which strategy?",area:"Where?",purpose:"Who should change, from what to what?",objective:"Not sales alone. How many people, how often?",target:"Which people, in which situation?",learning:"What do we want to find out?",
+  b:["What do they do today?","What do they do on noticing it?","How do they look for a way?","Which act counts as buying?","How do they first use it?","What do they do after trying?","When do they buy again?","Whom do they tell, and how?"],p:["What do they think now, in their words?","How do they see it as their own problem?","What looks good? What worries them?","Why this one? What do they expect?","How was it against that?","Where did it beat it?","Why keep going?","What makes them want to tell?"],
+  st:["What shows them the problem is theirs? A channel name alone is no answer","What shows them their own day could be better?","What settles the doubt about price, choice or risk?","What do they go through on first use?","What shows them it beat what they expected?","What shows them it is worth going on?","What gives them a true reason and a moment to tell?"],k:"What, how many?",m:"Where?"}}};
+const KEYS={frame:["brand","campaign","strategy","area","purpose","objective","target","learning"],state:["behavior","perception"],stim:["stimulus","kpi","base","window","media"]};
+const errs=[];
+// v1.1: the delivered sheet carries finished values only. These marks never stand on it, in any cell, header or footnote.
+const MARK=/未確認|未判定|実際\s*[／/]\s*設計|[（(][^（）()]*(案|仮説)[^（）()]*[）)]|(^|[\s　:：、。，,.])(設計|実際|Actual|Design)\s*$|^\s*(設計|実際)\s*[:：]|\bNot assessed\b/i;
+const UNK=/未確認|未判定|\bNot assessed\b/i;const say=(p,m)=>errs.push(p+": "+m);
+const isObj=o=>o&&typeof o=="object"&&!Array.isArray(o);
+function check(d){
+ if(!isObj(d)){say("data","must be one object");return}
+ const T=L[d.lang];if(!T){say("lang",'must be "ja" or "en"');return}
+ const only=(o,ks,p)=>{if(!isObj(o)){say(p,"missing");return false}for(const k of Object.keys(o))if(!ks.includes(k))say(p+"."+k,"this field does not exist on the sheet");
+  for(const k of ks){const v=o[k];if(typeof v!="string"||!v.trim())say(p+"."+k,'empty. Write the finished value. The sheet is not drawn with a gap or a mark in its place');else if(/[〈〉]|\bTBD\b|\bTODO\b|^[\-–.…?？]+$/i.test(v.trim()))say(p+"."+k,"placeholder left in");else if(MARK.test(v))say(p+"."+k,"a disclaimer mark ("+v.match(MARK)[0].trim()+"). The delivered sheet states finished values only: establish the value, or write the plan's working value with no mark; if it cannot be set, no sheet is made and the gap goes in the working record");else if(/\n/.test(v))say(p+"."+k,"line break. The sheet breaks lines itself")}return true};
+ for(const k of Object.keys(d))if(!["theme","lang","date","frame","states","stimuli"].includes(k))say(k,"this part does not exist on the sheet");
+ if(!/^\d{4}-\d{2}-\d{2}$/.test(d.date||""))say("date","write YYYY-MM-DD");
+ if(only(d.frame,KEYS.frame,"frame"))for(const k of ["brand","purpose","objective","target"])if((d.frame[k]||"").trim().match(UNK))say("frame."+k,"this one decides the plan. Without it the plan is held, no sheet is made");
+ if(!Array.isArray(d.states)||d.states.length!=8)say("states","exactly 8 states");else d.states.forEach((s,i)=>{only(s,KEYS.state,"states["+(i+1)+"]")});
+ if(!Array.isArray(d.stimuli)||d.stimuli.length!=7)say("stimuli","exactly 7 stimuli. Nothing stands after the last state");else d.stimuli.forEach((s,i)=>{if(only(s,KEYS.stim,"stimuli["+(i+1)+"]")&&s.stimulus&&s.stimulus.trim()==(s.media||"").trim()&&!UNK.test(s.stimulus.trim()))say("stimuli["+(i+1)+"].stimulus","only the name of a channel. Write what the person sees or experiences")});
+}
+let g;const font=(z,b)=>{g.font=(b?"700 ":"400 ")+z+"px "+FF},wid=(t,z,b)=>{font(z,b);return g.measureText(t).width};
+const seg=lg=>typeof Intl!="undefined"&&Intl.Segmenter?new Intl.Segmenter(lg,{granularity:"word"}):null;
+let SG=null;
+function units(t){const raw=SG?[...SG.segment(t)].map(x=>x.segment):t.match(/[0-9A-Za-z.,%]+|[\s\S]/g)||[],o=[];
+ for(const w of raw){const l=o[o.length-1];if(o.length&&(/^[、。，．！？!?」』）)\]〉・：:；;ー々〜%％\s.,]/.test(w)||/[「『（(\[〈]$/.test(l)||/^[ぁ-ん]{1,2}$/.test(w)&&!/[、。！？」]$/.test(l)||/[0-9０-９]$/.test(l)&&/^[^\s]/.test(w)||/^[一-龠]$/.test(w)&&/[一-龠]$/.test(l)))o[o.length-1]+=w;else o.push(w)}return o}
+function wrap(t,w,z,first){const out=[];let l=[];const room=()=>w-(out.length?0:first||0),str=a=>a.join("");
+ for(let x of units(t)){if(wid((str(l)+x).trimEnd(),z)<=room()){l.push(x);continue}if(l.length){out.push(l);l=[]}x=x.trimStart();while(wid(x.trimEnd(),z)>room()){let n=x.length;while(n>1&&wid(x.slice(0,n),z)>room())n--;out.push([x.slice(0,n)]);x=x.slice(n)}l=[x]}
+ if(str(l).trim()||!out.length)out.push(l);const e=out[out.length-1],b=out[out.length-2];if(b&&b.length>2&&str(e).trim().length<2)e.unshift(b.pop());return out.map(a=>str(a).trimEnd())}
+const drawn={};
+// text in a cell. pre: bold lead-in, tail: small lines under the text. Never shrinks: what does not fit is reported and no picture is made
+function cell(path,t,x,y,w,h,o={}){const px=o.px==null?6:o.px,z=o.z||BODY,ld=o.ld||LEAD,iw=w-2*px;const pw=o.pre?wid(o.pre+" ",z,!o.soft):0;
+ const lay=s=>{const a=wrap(s,iw,z,pw),b=!o.tail?[]:wid(o.tail.join(o.gap||"　"),SMALL)<=iw?[o.tail.join(o.gap||"　")]:o.tail.flatMap(q=>wrap(q,iw,SMALL));return[a,b,a.length*ld+b.length*SLEAD]};
+ let [A,B,th]=lay(t);if(th>h-1.5){if(path){let n=t.length;while(n>0&&lay(t.slice(0,n))[2]>h-1.5)n--;say(path,"too long for its place by about "+(t.length-n)+" characters. Say it shorter, do not cut a condition"+(o.tail?" (the place also holds: "+o.tail.join(", ")+")":""))}}
+ let Y=o.top?y:y+(h-th)/2;A.forEach((l,i)=>{let X=x+px;if(!i&&o.pre){font(z,!o.soft);g.fillStyle=o.pc||(o.soft?MUTE:INK);g.fillText(o.pre,X,Y+ld*.79);X+=pw}if(o.al=="c")X=x+(w-wid(l,z,o.b))/2;font(z,o.b);g.fillStyle=o.c||INK;g.fillText(l,X,Y+ld*.79);Y+=ld});
+ B.forEach(l=>{font(SMALL);g.fillStyle=MUTE;g.fillText(l,x+px,Y+SLEAD*.79);Y+=SLEAD});if(path)drawn[path]=A.join("")}
+const box=(x,y,w,h,f,s,lw)=>{if(f){g.fillStyle=f;g.fillRect(x,y,w,h)}if(s){g.strokeStyle=s;g.lineWidth=lw;g.strokeRect(x+lw/2,y+lw/2,w-lw,h-lw)}};
+const arrow=(x,y,X,Y,c)=>{const a=Math.atan2(Y-y,X-x),k=5;g.strokeStyle=g.fillStyle=c;g.lineWidth=1;g.beginPath();g.moveTo(x,y);g.lineTo(X-k*Math.cos(a),Y-k*Math.sin(a));g.stroke();g.beginPath();g.moveTo(X,Y);for(const q of[-1,1])g.lineTo(X-k*Math.cos(a)+q*2.6*Math.sin(a),Y-k*Math.sin(a)-q*2.6*Math.cos(a));g.closePath();g.fill()};
+const plain=(t,x,y,z,b,c)=>{font(z,b);g.fillStyle=c||INK;g.fillText(t,x,y)};
+const C=[[28,74],[106,108],[218,168],[390,44],[438,158],[600,132],[736,78]],R0=128,RH=51.25,RG=4,yr=i=>R0+i*(RH+RG);
+function draw(d){const E=!d,lg=E?(new URLSearchParams(location.search).get("lang")=="en"?"en":"ja"):d.lang,T=L[lg],N=T.hint,hc=E?{c:MUTE}:{};SG=seg(lg);
+ g.fillStyle=PAPER;g.fillRect(0,0,W,H);g.textBaseline="alphabetic";
+ // left of the head: name, date, key
+ plain(T.title,28,36,18,1);plain(T.sub,28,50,9,0,MUTE);plain(T.date+"  "+(E?(lg=="ja"?"　　　　年　　月　　日":"__________"):d.date),28,63,8.5);
+ // outside the frame: top right, eight fields
+ const fx=346,fy=18,fw=468,fh=92.5,lw=54,cw=186,frh=20.0;box(fx,fy,fw,1.5,INK);box(fx,fy+fh-.75,fw,.75,INK);plain(T.frame,fx+5,fy+9.0,7.0,1);
+ KEYS.frame.forEach((k,i)=>{const rt=i>3,x=rt?fx+cw:fx,w=rt?fw-cw:cw,l=rt?62:lw,y=fy+12.5+(i%4)*frh;if(i%4){g.strokeStyle=LINE;g.lineWidth=.75;g.beginPath();g.moveTo(x+5,y);g.lineTo(x+w-5,y);g.stroke()}
+  const ls=T.f[k].split("\n");ls.forEach((t,j)=>plain(t,x+5,y+frh/2+2.4+(j-(ls.length-1)/2)*8.0,7.0,0,MUTE));cell(E?null:"frame."+k,E?N[k]:d.frame[k],x+l+3,y,w-l-6,frh,{px:2,z:8.5,ld:9.2,...hc})});
+ // column heads
+ T.h.forEach((t,i)=>{if(!t)return;const[x,w]=C[i],c=i==4?ACCENT:INK;plain(t,x,R0-6,8.5,0,c);box(x,R0-3.2,w,i==4?1.2:.75,c)});
+ for(let i=0;i<8;i++){const y=yr(i),s=E?{}:d.states[i];
+  box(C[0][0],y,C[0][1],RH,ROLE.state);T.s[i].split("\n").forEach((t,j,a)=>plain(t,C[0][0]+8,y+RH/2+3.5+(j-(a.length-1)/2)*12,10.5,0,INK));
+  box(C[1][0],y,C[1][1],RH,PAPER,ROLE.behavior,1);cell(E?null:"states["+(i+1)+"].behavior",E?N.b[i]:s.behavior,C[1][0],y,C[1][1],RH,{pre:(i+1)+".",soft:1,...hc});
+  box(C[2][0],y,C[2][1],RH,PAPER,ROLE.perception,1);cell(E?null:"states["+(i+1)+"].perception",E?N.p[i]:s.perception,C[2][0],y,C[2][1],RH,{pre:"("+ABC[i]+").",soft:1,...hc})}
+ for(let i=0;i<7;i++){const y=yr(i)+(RH+RG)/2,m=y+RH/2,s=E?{}:d.stimuli[i];
+  arrow(C[3][0]+9,m-16,C[3][0]+9,m+16,INK);plain("("+ABC[i]+")→("+ABC[i+1]+")",C[3][0]+13.5,m-6,7);arrow(C[4][0]-2,m+3,C[3][0]+13,m+3,ACCENT);
+  box(C[4][0],y,C[4][1],RH,PAPER,ROLE.stimulus,1.25);cell(E?null:"stimuli["+(i+1)+"].stimulus",E?N.st[i]:s.stimulus,C[4][0],y,C[4][1],RH,{pre:NUM[i],pc:ACCENT,...hc});
+  box(C[5][0],y,C[5][1],.75,ROLE.rule);if(i==6)box(C[5][0],y+RH-.75,C[5][1],.75,ROLE.rule);cell(E?null:"stimuli["+(i+1)+"].kpi",E?N.k:s.kpi,C[5][0],y,C[5][1]-4,RH,{px:0,soft:1,pre:"("+ROM[i]+").",z:8.5,ld:10.4,gap:lg=="ja"?"　":"   ",tail:E?[T.base+"　　",T.win]:[T.base+s.base,T.win+s.window],...hc});if(!E){drawn["stimuli["+(i+1)+"].base"]=s.base;drawn["stimuli["+(i+1)+"].window"]=s.window}
+  box(C[6][0],y,C[6][1],.75,ROLE.rule);if(i==6)box(C[6][0],y+RH-.75,C[6][1],.75,ROLE.rule);cell(E?null:"stimuli["+(i+1)+"].media",E?N.m:s.media,C[6][0],y,C[6][1],RH,{px:0,...hc})}
+ plain(T.credit,28,581,6.8,0,MUTE);
+ if(E)return;if(wid(T.credit,6.8)>786)say("credit","font problem: the credit does not fit");
+}
+(async()=>{let d=null,bad=0;try{d=JSON.parse(document.getElementById("data").textContent)}catch(x){say("data","not valid JSON: "+x.message);bad=1}
+ const en=d?.lang==="en"||(!d&&new URLSearchParams(location.search).get("lang")==="en");
+  const theme=resolveTheme(d?.theme,document.body,en);
+  ({ink:INK,accent:ACCENT,bg:PAPER,rule:LINE,soft_fill:SOFT,secondary_label:MUTE,font:FF}=theme);
+  ROLE={state:SOFT,behavior:LINE,perception:INK,stimulus:ACCENT,rule:LINE};
+  try{await document.fonts.ready}catch(x){}
+ const c=document.createElement("canvas");c.width=3508;c.height=2480;g=c.getContext("2d");g.scale(S,2480/H);
+ if(d!==null)check(d);if(!errs.length)draw(d);
+ const ok=!errs.length;window.RESULT={ok,errors:errs,blank:d===null&&!bad,fields:drawn,reason:theme.reason};
+ const i=document.getElementById("i"),b=document.getElementById("b"),e=document.getElementById("e");
+ if(!ok){i.style.display=b.style.display="none";e.textContent="NO SHEET. Mend these, then open the file again:\n"+errs.map(t=>"・"+t).join("\n");return}
+ document.getElementById("design-reason").textContent=theme.reason;
+  window.RESULT.png=i.src=c.toDataURL("image/png");b.onclick=()=>{const a=document.createElement("a");a.href=i.src;a.download=(d?"PerceptionFlow_"+d.date:"PerceptionFlow_blank")+".png";a.click()}})();
+</script></html>

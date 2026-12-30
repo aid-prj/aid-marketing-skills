@@ -1,6 +1,6 @@
 
 ---
-name: brand-identity-director
+name: brand-identity-design-process
 description: Translate a completed Brand Holotype or equivalent eight-element brand strategy into rendered identity drafts and a recommendation for user feedback and selection; develop the chosen identity and guide, or revise an existing identity within its established strategy.
 ---
 
@@ -26,7 +26,7 @@ Inherit the calling vocabulary profile; otherwise use the PFM profile unless the
 
 This is a branch after Brand Holotype, parallel to Perception Flow. Identity requires the established strategy, not a Perception Flow. Perception Flow requires the strategy, not an identity board. An existing Flow may inform expression priorities and touchpoint requirements without becoming a prerequisite or silently redefining the brand. Portfolio role is optional contextual information, not a ninth Holotype element.
 
-If the strategy is absent or materially incomplete, use [Brand Holotype](../../brand-holotype/SKILL.md), which obtains needed Marketing Research (not part of this library), and recursively resolve only the inputs needed for this task. A complete supplied strategy can satisfy the input after validation without duplicating an existing report. If the user references prior strategy that is unavailable, obtain its actual body rather than reconstructing its decisions. Complete independent research and asset checks while a material input remains unresolved.
+If the strategy is absent or materially incomplete, use [Brand Holotype](../../brand-holotype-model/SKILL.md), which obtains needed Marketing Research (not part of this library), and recursively resolve only the inputs needed for this task. A complete supplied strategy can satisfy the input after validation without duplicating an existing report. If the user references prior strategy that is unavailable, obtain its actual body rather than reconstructing its decisions. Complete independent research and asset checks while a material input remains unresolved.
 
 Interpret the strategy visually; do not invent a new audience, purpose, benefit, positioning or brand meaning to justify an aesthetic preference. Where evidence reveals a strategic conflict, state the proposed upstream revision separately, explain the dependency and repair it through the appropriate capability when within the request. Do not present an unsupported visual solution as faithful to an unchanged strategy.
 

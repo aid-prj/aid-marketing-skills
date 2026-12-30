@@ -71,5 +71,5 @@ Lock date and time: <YYYY-MM-DD HH:MM, time zone>
 ## Handoff
 - To drafting: <skills>
 - To scoring and reader tests: <skills>
-- To ledger: output-score-ledger
+- To ledger: deliverable-score-tracking
 ```

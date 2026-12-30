@@ -1,7 +1,9 @@
 ---
-name: social-native-post-and-caption-writing
+name: social-post-and-caption-writing-ja
+legacy_id: SK-SE-002
+aliases: ["social-native-post-and-caption-writing"]
 version: "1.0.4"
-description: " Enforces Facts-First / Zero-Added-Opinions drafting, a structured human voice pass wired to stop-ai-slop-jp -> line-editing-ja -> fact-checking-ja -> publishing-qa, and a Full-Week Series Variation Audit that counts repeated openings and closings across a week. Use when writing Japanese social posts or captions."
+description: " Enforces Facts-First / Zero-Added-Opinions drafting, a structured human voice pass wired to stop-ai-slop-jp -> line-editing-ja -> fact-checking-ja -> pre-publication-check, and a Full-Week Series Variation Audit that counts repeated openings and closings across a week. Use when writing Japanese social posts or captions."
 ---
 
 # Social Native Post and Caption Writing (Multi-Platform Japanese Copy & Series Variation)
@@ -15,11 +17,11 @@ description: " Enforces Facts-First / Zero-Added-Opinions drafting, a structured
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Skill: Social Native Post and Caption Writing (Multi-Platform Japanese Copy & Series Variation) | Slug: social-native-post-and-caption-writing | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.4 (2026-12-28) | Scope: Track A social copy execution for Chain C6 Stage 9 (Distribution, beside `japanese-x-channel`) and Chain C5 Stage 4/6 (Social creative copy), using `social-execution-packet-spec`.
-Scope statement: this skill produces finished, native Japanese social copy for the Threads app, Instagram captions, LinkedIn posts, TikTok and Reels captions, designed multi-post X threads, and cross-platform social promo sets for a finished Note article. It is strictly model-agnostic and tool-agnostic: it enforces process discipline (Facts-First primary fact sheet, Zero-Added-Opinions rule, human voice pass, and Full-Week Series Variation Audit) regardless of what editor or AI chat the marketer uses. It does not replace `japanese-x-channel` (single X cut-downs from a Note article), `ai-output-quality-and-voice-control` (company-wide voice standard), or visual/video packet skills. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
+Skill: Social Native Post and Caption Writing (Multi-Platform Japanese Copy & Series Variation) | Slug: social-post-and-caption-writing-ja | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.4 (2026-12-28) | Scope: Track A social copy execution for Chain C6 Stage 9 (Distribution, beside `note-article-to-x-posts-ja`) and Chain C5 Stage 4/6 (Social creative copy), using `social-content-production-brief`.
+Scope statement: this skill produces finished, native Japanese social copy for the Threads app, Instagram captions, LinkedIn posts, TikTok and Reels captions, designed multi-post X threads, and cross-platform social promo sets for a finished Note article. It is strictly model-agnostic and tool-agnostic: it enforces process discipline (Facts-First primary fact sheet, Zero-Added-Opinions rule, human voice pass, and Full-Week Series Variation Audit) regardless of what editor or AI chat the marketer uses. It does not replace `note-article-to-x-posts-ja` (single X cut-downs from a Note article), `ai-writing-brand-voice-check` (company-wide voice standard), or visual/video packet skills. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
 - Basis: [Local] the library Social Execution Output Skills Audit (2026-12-28) and Japanese Practitioner AI Social Output Quality Gaps Research (2026-12-28).
@@ -27,7 +29,7 @@ Scope statement: this skill produces finished, native Japanese social copy for t
   1. Single posts can read smoothly while a full week of posts repeats the same opening pattern (such as consecutive `〜していますか？` hooks), creating unmistakable "AIっぽさ" across the feed.
   2. AI drafts frequently preserve numbers accurately while inventing impressions, feelings, or examples the writer never stated ("数字は全部合っていたのに、言っていない感想が足されていた").
   3. Skipping first-hand facts and a human voice pass produces "誰の投稿でもない文章" that readers scroll past.
-- Canonical downstream QA chain (fixed order): `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`. Company-level voice standards come upstream from `ai-output-quality-and-voice-control`. If that upstream skill is not present in the working tree, use the voice reference samples supplied in Field 1 and mark the upstream standard as not supplied; do not invent a substitute. Land the change that adds `ai-output-quality-and-voice-control` before or together with this skill so the slug resolves.
+- Canonical downstream QA chain (fixed order): `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `pre-publication-check`. Company-level voice standards come upstream from `ai-writing-brand-voice-check`. If that upstream skill is not present in the working tree, use the voice reference samples supplied in Field 1 and mark the upstream standard as not supplied; do not invent a substitute. Land the change that adds `ai-writing-brand-voice-check` before or together with this skill so the slug resolves.
 - Evidence labels (working record only): [SUPPLIED] writer's first-hand facts, approved source article, voice reference samples, Brand Holotype Model positioning; [Local] platform constraints, series variation caps, and audit rubric.
 
 ## F3 MANDATORY OUTPUT RULES
@@ -37,7 +39,7 @@ Field 1. First-Hand Fact Sheet (Facts-First Gate) (`primary_fact_sheet`):
   1. **What actually happened / was done** (concrete action, date, number, or verified source fact).
   2. **What they hesitated over or failed at** (real friction, trade-off, or surprise).
   3. **What they confirmed and want the reader to take away** (one concrete stance or takeaway).
-  4. **Voice reference anchor** (1 to 2 real past posts or company voice lines from `ai-output-quality-and-voice-control`, or marked `材料なし` in the working record).
+  4. **Voice reference anchor** (1 to 2 real past posts or company voice lines from `ai-writing-brand-voice-check`, or marked `材料なし` in the working record).
 - **Zero-Added-Opinions Rule (Hard Gate):** Every factual claim, number, feeling, impression, and example in the drafted post MUST trace back to this Fact Sheet or the approved source asset. Never add unstated impressions ("想像以上によかった", "感動した"), invented customer reactions, or generic filler advice.
 
 Field 2. Platform and Angle Allocation (`platform_angle_plan`):
@@ -77,10 +79,10 @@ Field 7. Canonical QA Handoff and Disclosure Wiring (`qa_handoff`):
   1. `stop-ai-slop-jp` (remove AI-writing tells without altering facts)
   2. `line-editing-ja` (natural Japanese rhythm and concision)
   3. `fact-checking-ja` (verify every number, date, quote, and source)
-  4. `publishing-qa` (final release, rights, and `platform-disclosure-rules` / `honesty-and-ai-disclosure` check)
-- Note: `ai-output-quality-and-voice-control` supplies upstream team voice standards; it is not re-run as a per-draft pass.
-- Visual/video companion pointers: hand caption and hook promise to `social-image-and-carousel-packet` or `short-form-vertical-video-packet` when paired with media.
-- Chain C6 Stage 9 queue handoff: take the weekly slot plan from `weekly-social-content-loop`, and after Owner approval route the cleared copy to `scheduled-queue-qa` (post-owner-approval scheduling gate).
+  4. `pre-publication-check` (final release, rights, and `sponsored-post-disclosure-check` / `claims-and-ai-disclosure-review` check)
+- Note: `ai-writing-brand-voice-check` supplies upstream team voice standards; it is not re-run as a per-draft pass.
+- Visual/video companion pointers: hand caption and hook promise to `social-image-and-carousel-brief` or `vertical-video-production-brief` when paired with media.
+- Chain C6 Stage 9 queue handoff: take the weekly slot plan from `weekly-social-posts-and-article-planning`, and after Owner approval route the cleared copy to `scheduled-posts-check` (post-owner-approval scheduling gate).
 
 Credit line (verbatim at bottom of working record):
 `Source: Library maintainers Social Native Post and Caption Writing (v1.0.2) | Track A Execution Output`
@@ -92,14 +94,14 @@ END OUTPUT SPEC
 3. Opening and closing pattern tags assigned to every post?
 4. Full-Week Series Variation Audit table run with question-form openings capped at `max(1, floor(0.40 * N))` and at most 2 per week (max 1 for 3-4 posts; max 2 for 5-7 posts), and no opening type over 40%?
 5. Human Voice Pass includes the 3-point check (number sources, zero exaggeration, own words)?
-6. Downstream QA sequence written in exact canonical order (`stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`)?
+6. Downstream QA sequence written in exact canonical order (`stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `pre-publication-check`)?
 7. Strictly model-agnostic and tool-agnostic (zero AI model, vendor, or seat names)?
 8. Zero em dashes (U+2014) or horizontal bars (U+2015), and Brand Holotype Model written in full?
 
 ## F5 Exclusions
-- Does not generate images, carousels, or video packets (handled by `social-image-and-carousel-packet` and `short-form-vertical-video-packet`).
-- Does not write long-form Note articles (handled by `note-long-form-article-ja` and `japanese-note-channel`).
-- Does not replace `japanese-x-channel` for single-post X cut-downs from a Note article.
+- Does not generate images, carousels, or video packets (handled by `social-image-and-carousel-brief` and `vertical-video-production-brief`).
+- Does not write long-form Note articles (handled by `note-long-form-article-ja` and `note-article-planning-and-preflight-ja`).
+- Does not replace `note-article-to-x-posts-ja` for single-post X cut-downs from a Note article.
 - Does not post or schedule directly to social networks.
 
 ## F6 No additions rule
@@ -110,7 +112,7 @@ END OUTPUT SPEC
 - D1 (Added opinion / hallucinated impression): inserting any feeling, impression, or example not in the Fact Sheet. Hard fail; delete immediately.
 - D2 (Series sameness): shipping a week of posts where question-form openings exceed `max(1, floor(0.40 * N))` (also capped at 2 per week) or one opening pattern dominates (>40%). Hard fail; rewrite flagged openings.
 - D3 (Platform cloning): copying identical text across X, Threads, Instagram, and LinkedIn without native adaptation.
-- D4 (QA sequence drift): skipping or reordering `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`.
+- D4 (QA sequence drift): skipping or reordering `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `pre-publication-check`.
 - D5 (Engine coupling): naming any AI model, vendor, or seat.
 
 ## F8 Reader layers
@@ -137,7 +139,7 @@ END OUTPUT SPEC
 3. **Draft with Varied Openings:** Write native Japanese drafts using varied opening types (A to F) and exact character/fold discipline; supply distinct opening options when useful for lead posts.
 4. **Run Source Traceability & Human Voice Pass:** Verify every fact/number traces to Field 1, delete any added impression, and mark 1 to 2 spots for the marketer's own spoken phrasing.
 5. **Run Full-Week Series Variation Audit:** Lay out the week side by side, count opening/closing patterns, enforce caps, and rewrite any cluster of repeated patterns.
-6. **Hand Off to Canonical QA:** Route approved drafts through `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`.
+6. **Hand Off to Canonical QA:** Route approved drafts through `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `pre-publication-check`.
 
 ## Elements
 - First-Hand Fact Sheet (`primary_fact_sheet`)
@@ -149,8 +151,8 @@ END OUTPUT SPEC
 - Canonical QA Handoff and Disclosure Wiring (`qa_handoff`)
 
 ## Changelog
-- v1.0.2 (2026-12-28): Canonical QA slugs restored to `line-editing-ja` and `fact-checking-ja` for native Japanese Track A copy QA. `line-editing-je` and `fact-checking-je` stay reserved for English written by Japanese writers. `line-editing-ja` and `fact-checking-ja` must land before or together with this skill so both slugs resolve.
-- v1.0.1 (2026-12-28): Canonical QA slugs corrected to `line-editing-je` and `fact-checking-je`. Question-form opening cap made deterministic: `max(1, floor(0.40 * N))`, capped at 2 per week. Added Chain C6 Stage 9 handoffs to `weekly-social-content-loop` and `scheduled-queue-qa`. Added fallback when upstream `ai-output-quality-and-voice-control` is absent.
+- v1.0.2 (2026-12-28): Canonical QA slugs restored to `line-editing-ja` and `fact-checking-ja` for native Japanese Track A copy QA. `line-editing-ja-to-en` and `fact-checking-ja-to-en` stay reserved for English written by Japanese writers. `line-editing-ja` and `fact-checking-ja` must land before or together with this skill so both slugs resolve.
+- v1.0.1 (2026-12-28): Canonical QA slugs corrected to `line-editing-ja-to-en` and `fact-checking-ja-to-en`. Question-form opening cap made deterministic: `max(1, floor(0.40 * N))`, capped at 2 per week. Added Chain C6 Stage 9 handoffs to `weekly-social-posts-and-article-planning` and `scheduled-posts-check`. Added fallback when upstream `ai-writing-brand-voice-check` is absent.
 - v1.0.0 (2026-12-28): Initial release of multi-platform Japanese social copy and full-week series variation skill.
 
 ## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）

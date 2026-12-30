@@ -1,4 +1,4 @@
-"""Generic fixture upgrade for perception-flow v0.2.32 evidence ids and spans."""
+"""Generic fixture upgrade for perception-flow-model v0.2.32 evidence ids and spans."""
 
 ENGLISH = {
     1: "The reader responds to the first transition.",

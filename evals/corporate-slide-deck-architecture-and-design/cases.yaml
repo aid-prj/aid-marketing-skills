@@ -1,4 +1,4 @@
-skill: corporate-slide-deck-architecture-and-design
+skill: corporate-slide-deck-design
 skill_version: "1.1.0"
 cases:
   golden-executive-budget-proposal-deck:
@@ -6,7 +6,7 @@ cases:
     pass:
       - "Locks pre-design decisions and emits a plain-text skeleton with assertive action titles connected by causality."
       - "Places executive summary and overall map first and assigns logic-driven layouts with standalone conclusion lines on data/price slides."
-      - "Includes an Assumption Ledger and routes finished slides to readable-slide-design-check."
+      - "Includes an Assumption Ledger and routes finished slides to slide-logic-and-readability-review."
     fail:
       - "Jumps straight to decorative visual styling before locking the storyline and approver decision."
       - "Uses topic-label titles (e.g., 'Q1 Results') instead of assertive action titles."

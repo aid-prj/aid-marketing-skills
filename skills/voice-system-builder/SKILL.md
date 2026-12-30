@@ -1,6 +1,7 @@
 ---
-name: voice-system-builder
-legacy_id: voice-system-builder
+name: brand-voice-and-writing-guide
+legacy_id: SK-VOICE-SYSTEM
+aliases: ["voice-system-builder"]
 version: "1.0.3"
 description: "Engineer a testable brand voice and writing-style system for any brand or in-house marketing team: six explicit parameters, a 5+1 strategy-aligned golden corpus, a 100-point rubric, blind cold testing, and a 2 to 4 week closed-loop upgrade cycle. Use when defining or checking a brand voice."
 ---
@@ -16,7 +17,7 @@ description: "Engineer a testable brand voice and writing-style system for any b
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Inputs / Outputs / Failure behaviour
 
@@ -30,7 +31,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 - If strategy or examples are missing, do not lock a voice from one untested draft.
 
 ## F1 Header block
-Skill ID: voice-system-builder | Skill: Voice System Builder (generic reusable master skill) | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28) | Scope: reusable voice and writing-style architecture for any company, brand, or in-house marketing team.
+Skill ID: brand-voice-and-writing-guide | Skill: Voice System Builder (generic reusable master skill) | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28) | Scope: reusable voice and writing-style architecture for any company, brand, or in-house marketing team.
 Scope statement: this skill produces only the six-field Voice System Contract and verification plan at F3. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope as voice definition, testing, and upgrade steps. This skill never generates published marketing copy; it builds the governing voice contract that drafting, line-editing, and release-gate skills enforce. It pairs with stop-ai-slop-jp and line-editing-ja for Japanese drafts, with humanizer and line-editing-en for English drafts, and with fact-checking-ja or fact-checking-en for claim verification.
 
 ## F2 Source pin and evidence discipline
@@ -85,7 +86,7 @@ Field 6. Closed-Loop Improvement Cadence (2 to 4 Week Cycle):
 - Upgrade rule: any editorial fix that recurs two or more times becomes a permanent rule update in Field 2 (parameters) or a new annotated entry in Field 3 (golden corpus or counter-example pair), bumped to a new minor version with a fresh blind cold test.
 - Open items and holds: every unsettled brand word, unpopulated golden corpus slot, and pending owner approval listed with its owner and next check.
 
-Credit line, written exactly as the last line of the Field 1 to Field 6 output: 出典：ライブラリ管理者「voice-system-builder Voice System Builder」v1.0.1、2026-12-28。ライブラリ内製であり、外部の著者の理論ではない。
+Credit line, written exactly as the last line of the Field 1 to Field 6 output: 出典：ライブラリ管理者「brand-voice-and-writing-guide Voice System Builder」v1.0.1、2026-12-28。ライブラリ内製であり、外部の著者の理論ではない。
 END OUTPUT SPEC
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)

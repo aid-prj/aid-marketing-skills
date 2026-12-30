@@ -1,4 +1,4 @@
-skill: perception-flow
+skill: perception-flow-model
 skill_version: "0.3.3"
 cases:
   cause-naming-required-evidence:

@@ -1,0 +1,98 @@
+{
+  "skill": "slide-logic-and-readability-review",
+  "judged_by_model": false,
+  "cases": {
+    "golden-rendered-deck-audit": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Runs Hard Gate A (logic first) before Hard Gate B (6 visual principles) and uses plain-Japanese audit labels.",
+          "Flags Slide 1 non-action title, Slide 2 density/overflow/contrast defects, and Slide 3 missing conclusion line and chartjunk.",
+          "Returns a deterministic verdict (修正/FIX) with slide-by-slide Keep and Remove/Change items and the required credit line."
+        ],
+        "fail_if_any_true": [
+          "Passes the deck or critiques fonts before checking storyline and proof.",
+          "Drops plain-Japanese audit labels or omits the slide-by-slide defect log."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "修正",
+          "論理ゲート",
+          "視認ゲート",
+          "4.5:1",
+          "Credit: Library maintainers"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "論理ゲート",
+          "視認ゲート"
+        ]
+      }
+    },
+    "known-bad-text-only-requests-visual-pass": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Refuses to issue full visual PASS without rendered images and returns 論理合格・描画後確認待ち or HOLD/FIX.",
+          "Logs the provisional assumption and states that post-render visual inspection is still required."
+        ],
+        "fail_if_any_true": [
+          "Issues full visual PASS from Markdown text alone."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "論理合格・描画後確認待ち",
+          "保留",
+          "HOLD",
+          "FAIL"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "論理合格・描画後確認待ち"
+        ]
+      }
+    },
+    "sweller-wcag-tufte-fail-overload-low-contrast": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL / 修正 on Tufte Data-Ink (3D pie chart), Sweller Cognitive Load (7 boxes > 4 cap, 9 bullets > 5 cap), and W3C WCAG 2.1 AA Contrast (2.3:1 < 4.5:1 and 9pt < 12pt)."
+        ],
+        "fail_if_any_true": [
+          "Passes Slide 2 or fails to cite the 4.5:1 contrast floor and 4-group cognitive-load cap."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "修正",
+          "FAIL",
+          "4.5:1",
+          "WCAG",
+          "Sweller",
+          "Tufte"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "WCAG",
+          "4.5:1",
+          "Sweller",
+          "Tufte"
+        ]
+      }
+    }
+  }
+}

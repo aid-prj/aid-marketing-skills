@@ -1,5 +1,6 @@
 ---
-name: marketplace-delivery-and-revision-qc-gate-ja
+name: marketplace-delivery-and-revision-check-ja
+aliases: ["marketplace-delivery-and-revision-qc-gate-ja"]
 version: "1.0.2"
 description: "Checks a fixed-package marketplace deliverable before owner sign-off. Use before delivery or when a revision arrives. Confirms the backing skills ran, the 27/30 bar, no fabricated claims, and fit to the buyer brief, and separates in-scope from out-of-scope revisions. Returns Ship, Revise, or Hold. Nothing is delivered without owner sign-off."
 ---
@@ -15,19 +16,19 @@ description: "Checks a fixed-package marketplace deliverable before owner sign-o
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Skill: Marketplace Delivery and Revision QC Gate (JA) | Canonical slug: marketplace-delivery-and-revision-qc-gate-ja | Author credit: Library maintainers | Skill version: v1.0.2 (2026-12-28) | Scope: the last internal gate before a marketplace deliverable, or a revised deliverable, is presented to the owner for sign-off.
+Skill: Marketplace Delivery and Revision QC Gate (JA) | Canonical slug: marketplace-delivery-and-revision-check-ja | Author credit: Library maintainers | Skill version: v1.0.2 (2026-12-28) | Scope: the last internal gate before a marketplace deliverable, or a revised deliverable, is presented to the owner for sign-off.
 Scope statement: this skill checks a finished marketplace deliverable against five gates: skills actually executed, the >= 27/30 quality and actionability bar, zero fabricated claims or statistics, exact compliance with the buyer brief and scope boundaries, and hygiene and disclosure. It also classifies revision requests as in-scope or out-of-scope and drafts the matching response. It outputs a `Ship` / `Revise` / `Hold` QC scorecard and an owner approval packet. `Ship` means ready for owner review, never delivered. Nothing is delivered, sent, or accepted on the platform without owner sign-off. It is strictly model-agnostic and tool-agnostic and never names or requires a specific AI model or vendor tool.
 
 ## Required Evidence Inputs
-Before any QC verdict, run `decision-research-readiness-gate` with this list. If any item is MISSING or STALE, stop and output `HOLD: Research Required` with the gate's research list. Do not issue `Ship`.
+Before any QC verdict, run `decision-evidence-check` with this list. If any item is MISSING or STALE, stop and output `HOLD: Research Required` with the gate's research list. Do not issue `Ship`.
 
 | # | Required evidence | Source | Recency rule |
 |---|---|---|---|
 | E1 | The deliverable files, final version | Production output for this order | Latest version; version recorded |
-| E2 | Scope record and triage verdict for this order | Output of `marketplace-order-intake-and-scope-guard-ja` | Latest record for this order |
+| E2 | Scope record and triage verdict for this order | Output of `marketplace-order-intake-and-scope-ja` | Latest record for this order |
 | E3 | Buyer brief and intake answers | Platform talk room | Latest answers for this order |
 | E4 | Approved scope row and live listing text (deliverables, exclusions, revision terms) | Offer scope sheet and platform listing | Latest approved versions |
 | E5 | Backing skill chain with versions, and the execution record for this order | Portfolio row and production log | Current record |
@@ -51,7 +52,7 @@ Before any QC verdict, run `decision-research-readiness-gate` with this list. If
 - The deliverable's internal record carries a `Skills Executed` section; buyer-facing files do not.
 
 ### 2. Gate G2: Quality and actionability bar (>= 27/30)
-- Run `output-quality-reader-simulator-ja` on the deliverable. Where the deliverable is a judgment document rather than an article, read it as the buyer who must make the decision, and keep the same six dimensions and thresholds.
+- Run `content-reader-simulation-ja` on the deliverable. Where the deliverable is a judgment document rather than an article, read it as the buyer who must make the decision, and keep the same six dimensions and thresholds.
 - Pass: total `>= 27/30`, no dimension below `4/5`, at least three dimensions at `5/5`, and no fatal red flag.
 - Below the bar: `Revise`, with the simulator's Before -> After fixes. After two revision loops still below the bar: `Hold` for owner decision.
 
@@ -100,7 +101,7 @@ Every revised deliverable re-runs Gates G1 to G5 before owner sign-off.
 # 納品前QCスコアカード
 
 ## 0. 証拠ゲート
-- decision-research-readiness-gate 判定: GO / HOLD: Research Required
+- decision-evidence-check 判定: GO / HOLD: Research Required
 - 証拠一覧 (E1 to E8): [source, date, state]
 - 対象: [order, deliverable version, new delivery / revision]
 
@@ -172,11 +173,11 @@ Zero internal framework IDs, zero private file paths, zero real client names, ze
 ## F12 Custody
 - **Maintainer**: the library Skills Architecture
 - **Target Repo**: `aid-prj/aid-marketing-skills`
-- **Path**: `skills/marketplace-delivery-and-revision-qc-gate-ja/SKILL.md`
+- **Path**: `skills/marketplace-delivery-and-revision-check-ja/SKILL.md`
 
 ## Changelog
 - v1.0.0 (2026-12-28): Initial release. Five-gate pre-delivery QC (Skills Executed, >= 27/30 bar, zero fabrication, brief and scope compliance, hygiene), revision classification, Ship / Revise / Hold scorecard, owner approval packet.
 
 ## Skills Executed
-- `decision-research-readiness-gate` v1.0.0, aid-marketing-skills: PASS: Required Evidence Inputs section declared and wired to the HOLD: Research Required stop.
-- `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene check of this file before the pull request.
+- `decision-evidence-check` v1.0.0, aid-marketing-skills: PASS: Required Evidence Inputs section declared and wired to the HOLD: Research Required stop.
+- `pre-publication-check` v0.1.5, aid-marketing-skills: PASS: hygiene check of this file before the pull request.

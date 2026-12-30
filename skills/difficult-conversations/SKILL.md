@@ -1,7 +1,8 @@
 ---
-name: difficult-conversations
-version: "0.1.0"
+name: client-bad-news-communication
 legacy_id: SK-B20
+aliases: ["difficult-conversations"]
+version: "0.1.0"
 description: "Give bad news early and plainly, with facts, effect and options. Use for delays, price rises, refusals or endings. If you made the mistake, use SK-B37; if the customer complains, use SK-B21."
 ---
 

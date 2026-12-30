@@ -1,4 +1,4 @@
-skill: plain-language-translator
+skill: plain-language-framework-summary
 skill_version: "0.2.0"
 cases:
   golden-framework-to-plain-words:

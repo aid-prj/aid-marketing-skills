@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Unified dispatch quality gate (dispatch-quality-gate v2.0.3).
+"""Unified dispatch quality gate (delegation-and-release-quality-check v2.0.3).
 
 Checks one run manifest (aid-run-manifest.yaml) at two points:
   --stage dispatch   before a delegation brief is sent to a worker
@@ -291,7 +291,7 @@ NA_ALLOWED = {
 
 FIELD_LABEL = {
     "deliverable": "deliverable type and public-facing flag",
-    "foundation": "foundation-order-gate result",
+    "foundation": "creative-brief-prerequisite-check result",
     "stac_objective": "locked STAC objective",
     "scoring_criteria": "scoring criteria",
     "research": "research step",
@@ -316,25 +316,25 @@ FIELD_LABEL = {
 }
 
 FIELD_TO_SKILL = {
-    "foundation": "foundation-order-gate",
+    "foundation": "creative-brief-prerequisite-check",
     "stac_objective": "stac-objective-setting",
     "scoring_criteria": "stac-objective-setting",
-    "research": "research-skills-before-iterating-output",
-    "skills_loaded": "pre-flight-skill-discovery / delegation-contract-enforcer",
-    "reuse_freshness": "reuse-freshness-gate",
-    "reviewer": "generated-asset-acceptance-check / publishing-qa",
-    "live_surface": "generated-asset-acceptance-check / visual-copy-conciseness",
-    "visual_design": "brand-visual-lock-and-series-consistency",
-    "one_off_visual_receipt": "dispatch-quality-gate",
-    "score_ledger": "output-score-ledger",
-    "drafts": "dispatch-quality-gate",
-    "objective_cascade": "dispatch-quality-gate / stac-objective-setting",
-    "fix_record": "root-cause-before-action / feedback-to-system-loop",
-    "visual_identity": "visual-identity-option-generation",
-    "perception_flow_packet": "perception-flow",
-    "owner_questions": "delegation-contract-enforcer",
-    "output_type": "output-type-onboarding",
-    "deliverable": "front-door-triage",
+    "research": "creative-skill-research-update-check",
+    "skills_loaded": "skill-and-template-selection / delegation-brief-and-delivery-check",
+    "reuse_freshness": "reuse-suitability-check",
+    "reviewer": "generated-image-and-video-review / pre-publication-check",
+    "live_surface": "generated-image-and-video-review / shorten-text-for-visuals",
+    "visual_design": "brand-visual-consistency-check",
+    "one_off_visual_receipt": "delegation-and-release-quality-check",
+    "score_ledger": "deliverable-score-tracking",
+    "drafts": "delegation-and-release-quality-check",
+    "objective_cascade": "delegation-and-release-quality-check / stac-objective-setting",
+    "fix_record": "deliverable-root-cause-analysis / workflow-improvement-from-feedback",
+    "visual_identity": "logo-and-visual-identity-options",
+    "perception_flow_packet": "perception-flow-model",
+    "owner_questions": "delegation-brief-and-delivery-check",
+    "output_type": "creative-template-and-example-development",
+    "deliverable": "marketing-problem-triage",
 }
 
 LAYERS = [
@@ -407,23 +407,23 @@ def required_skills_for(dtype, manifest):
     """Return the required skill slugs for a deliverable type."""
     reqs = []
     if not is_na(manifest.get("foundation")):
-        reqs.append("foundation-order-gate")
+        reqs.append("creative-brief-prerequisite-check")
     if not is_na(manifest.get("stac_objective")):
         reqs.append("stac-objective-setting")
     if dtype == "brief":
-        reqs.extend(["pre-flight-skill-discovery", "delegation-contract-enforcer"])
+        reqs.extend(["skill-and-template-selection", "delegation-brief-and-delivery-check"])
     info = TYPES.get(dtype) or {}
     if info.get("creative") and not is_na(manifest.get("research")):
-        reqs.append("research-skills-before-iterating-output")
+        reqs.append("creative-skill-research-update-check")
     if info.get("visual"):
         reqs.extend([
-            "generated-asset-acceptance-check",
-            "brand-visual-lock-and-series-consistency",
+            "generated-image-and-video-review",
+            "brand-visual-consistency-check",
         ])
     if dtype == "carousel":
         reqs.append("carousel-and-diagram-sequence-brief")
     if dtype == "visual_identity":
-        reqs.append("visual-identity-option-generation")
+        reqs.append("logo-and-visual-identity-options")
     seen, out = set(), []
     for r in reqs:
         if r not in seen:
@@ -436,9 +436,9 @@ def required_skills_for(dtype, manifest):
 
 RECEIPT_NAME = "ONEOFF_VISUAL_RECEIPT.md"
 RECEIPT_SECTION_ALIASES = {
-    "foundation": ("foundation order record", "foundation-order-gate", "foundation gate"),
-    "research": ("research record", "research-skills-before-iterating-output", "pre-design research"),
-    "final": ("non-maker final check", "non-maker visual check", "generated-asset-acceptance-check", "final check"),
+    "foundation": ("foundation order record", "creative-brief-prerequisite-check", "foundation gate"),
+    "research": ("research record", "creative-skill-research-update-check", "pre-design research"),
+    "final": ("non-maker final check", "non-maker visual check", "generated-image-and-video-review", "final check"),
     "visible": ("live visible-area measurement", "live visible area measurement", "visible-area measurement", "visible area measurement"),
     "render": ("live-render verification", "live render verification", "live page verification"),
 }
@@ -576,11 +576,11 @@ def evaluate_oneoff_receipt(deliverable_dir, receipt_path, bc_dir=None, cascade_
     # 1. Foundation
     sec = sections.get("foundation")
     if sec is None or not sec.strip():
-        errors.append("FOUNDATION_RECORD_MISSING: receipt has no Foundation Order Record (foundation-order-gate) section")
+        errors.append("FOUNDATION_RECORD_MISSING: receipt has no Foundation Order Record (creative-brief-prerequisite-check) section")
     else:
         verdict = _r_field(sec, "verdict", "foundation verdict", "gate verdict", "status")
         if _r_is_blank(verdict) or not re.match(r"^GO\b", verdict, re.IGNORECASE):
-            errors.append(f"FOUNDATION_NOT_PASS: foundation-order-gate verdict must start with GO, got {verdict!r}")
+            errors.append(f"FOUNDATION_NOT_PASS: creative-brief-prerequisite-check verdict must start with GO, got {verdict!r}")
         if re.search(r"\binferred\b", verdict or "", re.IGNORECASE):
             errors.append("FOUNDATION_PFM_INFERRED: inferred Perception Flow Model stage does not pass one-off visual gate; every foundation layer must be LOCKED")
         rows = _r_table_rows(sec)
@@ -637,10 +637,10 @@ def evaluate_oneoff_receipt(deliverable_dir, receipt_path, bc_dir=None, cascade_
     # 2. Research
     rsec = sections.get("research")
     if rsec is None:
-        errors.append("RESEARCH_RECORD_MISSING: receipt has no Research Record (research-skills-before-iterating-output) from before the first design iteration")
+        errors.append("RESEARCH_RECORD_MISSING: receipt has no Research Record (creative-skill-research-update-check) from before the first design iteration")
     else:
-        if "research-skills-before-iterating-output" not in rsec.lower():
-            errors.append("RESEARCH_RECORD_MISSING: Research Record does not name research-skills-before-iterating-output")
+        if "creative-skill-research-update-check" not in rsec.lower():
+            errors.append("RESEARCH_RECORD_MISSING: Research Record does not name creative-skill-research-update-check")
         first = _r_parse_dt(_r_field(head + "\n" + rsec, "first_design_iteration_at", "first design iteration", "first_design_iteration"))
         if first is None:
             errors.append("RESEARCH_ORDER_UNPROVEN: first design iteration timestamp is missing, so research cannot be shown to precede design")
@@ -762,7 +762,7 @@ def append_failure_log(log_path, run_id, manifest_path, dtype, stage, rep):
                 "deliverable_type": dtype or "",
                 "stage": stage,
                 "field": field,
-                "skill_to_fix": FIELD_TO_SKILL.get(field, "dispatch-quality-gate"),
+                "skill_to_fix": FIELD_TO_SKILL.get(field, "delegation-and-release-quality-check"),
                 "message": msg,
             }
             fh.write(json.dumps(entry, ensure_ascii=False) + "\n")
@@ -786,7 +786,7 @@ def summarize_failure_log(log_path):
         total += 1
     out = [f"Gate failure summary ({total} recorded misses in {log_path}):"]
     for field, cnt in sorted(counts.items(), key=lambda kv: (-kv[1], kv[0])):
-        out.append(f"  - {field} ({FIELD_LABEL.get(field, field)}): {cnt} -> inspect {FIELD_TO_SKILL.get(field, 'dispatch-quality-gate')}")
+        out.append(f"  - {field} ({FIELD_LABEL.get(field, field)}): {cnt} -> inspect {FIELD_TO_SKILL.get(field, 'delegation-and-release-quality-check')}")
     return "\n".join(out)
 
 
@@ -829,7 +829,7 @@ def load_helper(name):
     candidates = [here / (name + ".py")]
     if name == "output_type_registry":
         candidates += [
-            here.parent.parent / "output-type-onboarding" / "scripts" / (name + ".py"),
+            here.parent.parent / "creative-template-and-example-development" / "scripts" / (name + ".py"),
         ]
     for c in candidates:
         if c.is_file():
@@ -1076,14 +1076,14 @@ def check_objective_cascade(rep, m, dtype, root, stage, resolve_fn):
             if norm_version(pref["version"]) != norm_version(parent_meta["version"]):
                 rep.fail(
                     "objective_cascade",
-                    "[OBJ_CASCADE_STALE_PARENT] Stage '%s' references '%s' version %s, but current locked parent is version %s. Run reuse-freshness-gate and cascade updates top-down."
+                    "[OBJ_CASCADE_STALE_PARENT] Stage '%s' references '%s' version %s, but current locked parent is version %s. Run reuse-suitability-check and cascade updates top-down."
                     % (st_name, expected_parent_stage, pref["version"], parent_meta["version"]),
                 )
         if _has_text(pref.get("sha256")) and parent_meta["sha256"]:
             if pref["sha256"].strip().lower() != parent_meta["sha256"].lower():
                 rep.fail(
                     "objective_cascade",
-                    "[OBJ_CASCADE_STALE_PARENT] Stage '%s' references '%s' sha256 %s, but current locked parent sha256 is %s. Run reuse-freshness-gate and cascade updates top-down."
+                    "[OBJ_CASCADE_STALE_PARENT] Stage '%s' references '%s' sha256 %s, but current locked parent sha256 is %s. Run reuse-suitability-check and cascade updates top-down."
                     % (st_name, expected_parent_stage, pref["sha256"][:12], parent_meta["sha256"][:12]),
                 )
         child_meta = stage_meta.get(st_name) or {}
@@ -1865,7 +1865,7 @@ class Gate:
         block = m.get("output_type")
         if not creative and block is None:
             return
-        suffix = " Run output-type-onboarding before the first piece of a new output type ships."
+        suffix = " Run creative-template-and-example-development before the first piece of a new output type ships."
         if block is None:
             block = {}
         if not isinstance(block, dict) or is_na(block):
@@ -1905,8 +1905,8 @@ class Gate:
             if isinstance(loaded, dict):
                 loaded = [loaded]
             names = {x.get("name") if isinstance(x, dict) else x for x in loaded} if isinstance(loaded, list) else set()
-            if "output-type-onboarding" not in names:
-                rep.fail("skills_loaded", "Dispatching the first piece of a new output type requires the skill 'output-type-onboarding'.")
+            if "creative-template-and-example-development" not in names:
+                rep.fail("skills_loaded", "Dispatching the first piece of a new output type requires the skill 'creative-template-and-example-development'.")
         selected_type = dtype if creative else block.get("deliverable_type")
         selected_template = template_id or visual_id
         errs, entry = helper.check_registry(
@@ -2043,16 +2043,16 @@ class Gate:
         # foundation
         fnd = m.get("foundation")
         if fnd is None:
-            rep.fail("foundation", "No foundation-order-gate result is recorded.")
+            rep.fail("foundation", "No creative-brief-prerequisite-check result is recorded.")
         elif not self.check_na(rep, "foundation", fnd, m, dtype):
             if not isinstance(fnd, dict):
                 rep.fail("foundation", "The foundation block is not a mapping.")
             else:
                 res = str(fnd.get("result", "")).strip().upper().replace(" ", "_")
                 if not res:
-                    rep.fail("foundation", "The foundation-order-gate result is missing.")
+                    rep.fail("foundation", "The creative-brief-prerequisite-check result is missing.")
                 elif res.startswith("HOLD") or not res.startswith("GO"):
-                    rep.fail("foundation", "The foundation-order-gate result is '%s', not GO. Work cannot start or be shown on a held foundation." % fnd.get("result"))
+                    rep.fail("foundation", "The creative-brief-prerequisite-check result is '%s', not GO. Work cannot start or be shown on a held foundation." % fnd.get("result"))
                 if res.startswith("GO") and res not in {"GO", "GO_INFERRED"}:
                     rep.fail("foundation", "Unrecognized foundation result. Confirm the decision before use.")
                 layers = fnd.get("layers") if isinstance(fnd.get("layers"), dict) else fnd
@@ -2150,7 +2150,7 @@ class Gate:
         # research
         rs = m.get("research")
         if rs is None:
-            rep.fail("research", "No research step is recorded (research-skills-before-iterating-output: sources consulted, date).")
+            rep.fail("research", "No research step is recorded (creative-skill-research-update-check: sources consulted, date).")
         elif not self.check_na(rep, "research", rs, m, dtype):
             if not isinstance(rs, dict):
                 rep.fail("research", "The research block is not a mapping.")
@@ -2501,7 +2501,7 @@ def check_content_skills(rep, m, dtype, stage):
     if stage not in ("dispatch", "show"):
         return
     d = m.get("deliverable") if isinstance(m.get("deliverable"), dict) else {}
-    if d.get("foundation_sheet") in ("perception-flow", "brand-holotype") and d.get("public_facing") is False \
+    if d.get("foundation_sheet") in ("perception-flow-model", "brand-holotype-model", "perception-flow", "brand-holotype") and d.get("public_facing") is False \
             and not (dtype in TYPES and TYPES[dtype]["creative"]):
         return
     out = m.get("output_type") if isinstance(m.get("output_type"), dict) else {}
@@ -2538,7 +2538,7 @@ def check_content_skills(rep, m, dtype, stage):
         title = m.get("title_gate")
         if not (isinstance(title, dict) and _recorded(title.get("version"))
                 and str(title.get("result") or "").strip().lower() == "pass"):
-            rep.fail("title_gate", "[TITLE_GATE_MISSING] A Japanese Note article needs title_gate with the japanese-note-channel version and result PASS, showing the title was checked against its Field 2 gate (title length and front-loading).")
+            rep.fail("title_gate", "[TITLE_GATE_MISSING] A Japanese Note article needs title_gate with the note-article-planning-and-preflight-ja version and result PASS, showing the title was checked against its Field 2 gate (title length and front-loading).")
 
 
 # ---------------------------------------------------------------- marketing brief (v2.2.0)
@@ -2569,7 +2569,7 @@ def _mb_version_at_least(mver, major, minor):
 
 
 def check_marketing_brief(rep, m, dtype, root, stage, resolve_fn, required_flag=False, checker_path=None):
-    """Check the marketing brief's required sections (dispatch-quality-gate v2.2.0).
+    """Check the marketing brief's required sections (delegation-and-release-quality-check v2.2.0).
 
     Objective: the maker starts from a brief that states the audience change the work
     must cause and how it will be judged, so the work aims at the right outcome and is
@@ -2581,7 +2581,7 @@ def check_marketing_brief(rep, m, dtype, root, stage, resolve_fn, required_flag=
     mb = m.get("marketing_brief")
     d = m.get("deliverable")
     # Objective: foundation sheets are completed before the marketing brief is written.
-    if isinstance(d, dict) and d.get("foundation_sheet") in ("perception-flow", "brand-holotype") \
+    if isinstance(d, dict) and d.get("foundation_sheet") in ("perception-flow-model", "brand-holotype-model", "perception-flow", "brand-holotype") \
             and d.get("public_facing") is False and not (dtype in TYPES and TYPES[dtype]["creative"]):
         return
     mver = str(m.get("manifest_version") or "1.0").strip()
@@ -2678,11 +2678,11 @@ def check_marketing_brief(rep, m, dtype, root, stage, resolve_fn, required_flag=
         rep.fail("marketing_brief", "[MARKETING_BRIEF_HOLD_RESEARCH_REQUIRED] HOLD: Research Required (audience evidence with source and date is missing).")
 
 
-# ---------------------------------------------------------------- perception-flow show (v2.4.0)
+# ---------------------------------------------------------------- perception-flow-model show (v2.4.0)
 
 PERCEPTION_FLOW_CHECKER_CANDIDATES = [
     # In the repository layout, next to this skill.
-    Path(__file__).resolve().parent.parent.parent / "perception-flow" / "scripts" / "check_stimulus_read_aloud.py",
+    Path(__file__).resolve().parent.parent.parent / "perception-flow-model" / "scripts" / "check_stimulus_read_aloud.py",
     # Beside this script, for installed copies of the gate.
     Path(__file__).resolve().parent / "check_stimulus_read_aloud.py",
 ]
@@ -2715,10 +2715,10 @@ def _perception_flow_output(path, lock_path):
 
 
 def check_perception_flow_show(rep, m, root, stage, resolve_fn):
-    """Enforce the perception-flow checker before a lock or stimulus record reaches the owner.
+    """Enforce the perception-flow-model checker before a lock or stimulus record reaches the owner.
 
     Objective: no Perception Flow Model lock reaches the owner without a recorded
-    real-reader reaction read by a non-maker. Reuses the perception-flow checker so
+    real-reader reaction read by a non-maker. Reuses the perception-flow-model checker so
     the gate cannot pass a record that the checker refuses.
     """
     if stage != "show":
@@ -2782,7 +2782,7 @@ def check_perception_flow_show(rep, m, root, stage, resolve_fn):
 
     checker = next((c for c in PERCEPTION_FLOW_CHECKER_CANDIDATES if c.is_file()), None)
     if checker is None:
-        refuse("PF_CHECKER_UNAVAILABLE", "The perception-flow checker check_stimulus_read_aloud.py is not installed.")
+        refuse("PF_CHECKER_UNAVAILABLE", "The perception-flow-model checker check_stimulus_read_aloud.py is not installed.")
         return
     try:
         import importlib.util
@@ -2797,7 +2797,7 @@ def check_perception_flow_show(rep, m, root, stage, resolve_fn):
         if not all(hasattr(mod, n) for n in ("check", "check_show", "check_blind_reaction")):
             raise AttributeError("the installed checker predates the blind reaction pretest and show check")
     except Exception as exc:
-        refuse("PF_CHECKER_UNAVAILABLE", "The perception-flow checker could not be loaded: %s" % exc)
+        refuse("PF_CHECKER_UNAVAILABLE", "The perception-flow-model checker could not be loaded: %s" % exc)
         return
 
     def load(key):
@@ -2831,7 +2831,7 @@ def check_perception_flow_show(rep, m, root, stage, resolve_fn):
     def note_overrides(lines):
         for line in lines:
             if ": OVERRIDDEN panel score " in line:
-                rep.warn("perception-flow: " + line)
+                rep.warn("perception-flow-model: " + line)
 
     try:
         for e in in_context(record_path, mod.check_show, record):
@@ -2874,7 +2874,7 @@ def check_perception_flow_show(rep, m, root, stage, resolve_fn):
                 continue
             refuse("PF_CHECK_FAILED", e)
     except Exception as exc:
-        refuse("PF_CHECK_FAILED", "The perception-flow check could not complete: %s: %s" % (exc.__class__.__name__, exc))
+        refuse("PF_CHECK_FAILED", "The perception-flow-model check could not complete: %s: %s" % (exc.__class__.__name__, exc))
 
 
 def format_text(path, stage, rep):

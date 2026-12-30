@@ -1,5 +1,6 @@
 ---
-name: copywriting-craft-ja
+name: short-copywriting-ja
+aliases: ["copywriting-craft-ja"]
 version: "1.0.3"
 description: "Writes short Japanese lines a reader meets at a glance: taglines, slogans, headlines, profile bios, post hooks, and section headings. Use when choosing one short line. Finds the reader insight first, writes several angles, then selects with a cold reader test and a sound check, and pairs the line with a sub-line. Holds if required inputs are missing."
 ---
@@ -18,7 +19,7 @@ Check each implied claim in copy and buttons on every draft. Verify who can do o
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Inputs / Outputs / Failure behaviour
 
@@ -35,7 +36,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 - If the upstream benefit is not locked, hold.
 
 ## Required Evidence Inputs
-Before any writing, verify that all required inputs are supplied, specific, and current (gated by `decision-research-readiness-gate`):
+Before any writing, verify that all required inputs are supplied, specific, and current (gated by `decision-evidence-check`):
 
 1. **Line Job (required):** what kind of line is needed (tagline, slogan, headline, profile bio, post hook, section heading), where it appears, and whether it usually stands alone or sits beside a sub-line.
 2. **Brand Context (required):** the written brand sheet or equivalent: brand name, what the brand offers, who it is for, what makes it different, and what it must never say. A blank field or an oral description counts as missing.
@@ -55,7 +56,7 @@ If input 1, 2, 3, 4, 5, or 6 is missing, stale, or too vague to use, stop and re
 BEGIN OUTPUT SPEC
 
 ### Stage 0: Evidence gate
-Record the run date and inputs 1 to 6 with their sources and dates. Run `decision-research-readiness-gate`. On `HOLD: Research Required`, output only the hold, the missing inputs, and where they come from, and stop. Confirm the upstream inputs are current; if an upstream strategy or brand input changed after an input was made, treat that input as stale.
+Record the run date and inputs 1 to 6 with their sources and dates. Run `decision-evidence-check`. On `HOLD: Research Required`, output only the hold, the missing inputs, and where they come from, and stop. Confirm the upstream inputs are current; if an upstream strategy or brand input changed after an input was made, treat that input as stale.
 
 ### Stage 1: Fix the one promise and the line's job
 - Reader objective: comprehension. A reader who glances at the line should take away one promise.
@@ -175,8 +176,8 @@ END OUTPUT SPEC
 - **Before scoring, write the objective anchor:** (1) the output's objective in one sentence; (2) the Perception Flow Model stage it serves, named as the project's Perception Flow names it (the book's standard form (legacy): 1 現状, 2 認知, 3 興味, 4 購入, 5 試用, 6 満足, 7 再購入, 8 発信); (3) the target perception change, in words the reader would use; (4) the Target CTA. Take the anchor from the locked deliverable objective brief or the calling stage when it exists.
 - **Declared or inferred:** if the anchor was set upstream, mark it `declared`. If it was not declared but is obvious from common sense, given the output type, placement, and surrounding chain, infer it, apply it, and mark it `inferred` with a one-line reason. Only when the objective or Perception Flow Model stage is genuinely ambiguous and cannot be reasonably inferred, mark the score `invalid: objective anchor ambiguous`, name the ambiguity, and return the output to the stage that defines its objective.
 - **Judge against the anchor:** judge got it, drawn, one idea, and misreads by whether the line moves a cold reader toward the intended perception change and the Target CTA. The release floor of this skill is unchanged and stays the minimum to ship. The target is every dimension at 5/5. Name every dimension below 5/5, with a few words on why, tied to the anchor.
-- **Ledger write:** after scoring, append one row for this output to the project's output score ledger (`output-score-ledger`), with the anchor, declared or inferred marking, dimension scores, total and scale, reader-test result, dimensions short of 5/5, release-floor result, and the producing skill versions. Record got it, drawn, one idea, and misread counts as the reader-test result; if no 30-point score exists for the line, leave the dimension columns blank rather than inventing scores.
-- **Research refresh:** then run the post-QA check of `research-skills-before-iterating-output`. A result below the release floor, two or more rework rounds on the same output, a repeated shortfall on the same dimension in the ledger, or new reader or user feedback triggers a craft research refresh of the skill behind the output before the output is regenerated from scratch.
+- **Ledger write:** after scoring, append one row for this output to the project's output score ledger (`deliverable-score-tracking`), with the anchor, declared or inferred marking, dimension scores, total and scale, reader-test result, dimensions short of 5/5, release-floor result, and the producing skill versions. Record got it, drawn, one idea, and misread counts as the reader-test result; if no 30-point score exists for the line, leave the dimension columns blank rather than inventing scores.
+- **Research refresh:** then run the post-QA check of `creative-skill-research-update-check`. A result below the release floor, two or more rework rounds on the same output, a repeated shortfall on the same dimension in the ledger, or new reader or user feedback triggers a craft research refresh of the skill behind the output before the output is regenerated from scratch.
 - **Requires STAC objective (v1.0.2):** before scoring, this skill requires a STAC Objective Record from `stac-objective-setting` v1.0.0: the objective in STAC form (Specific, Testable, Achievable, Consistent) and the scoring rubric derived from it and locked before drafting. Score each dimension against that locked objective and rubric, using its anchored levels. Every score cites its reader evidence; a dimension with no cited evidence scores 0. If no STAC record exists, apply the declared-or-inferred anchor rule above, and recommend writing the STAC record before the next draft.
 
 ## Procedure
@@ -199,10 +200,10 @@ END OUTPUT SPEC
 - To reader simulation and CTA tests: the shortlist, for deeper testing before approval.
 
 ## Skills Executed
-- `pre-flight-skill-discovery`: PASS: public and internal skill repositories scanned; existing copy skills reviewed; none owns the insight, volume, sound, and misread craft for short lines.
+- `skill-and-template-selection`: PASS: public and internal skill repositories scanned; existing copy skills reviewed; none owns the insight, volume, sound, and misread craft for short lines.
 - `meta-layer-skill-abstraction`: PASS: Layer 1, brand-agnostic, generic input slots.
-- `objective-first-rule-refactoring`: PASS: each stage states the reader objective it serves; counts are working defaults.
-- `decision-research-readiness-gate`: PASS: Required Evidence Inputs declared, HOLD rule set.
+- `skill-rule-revision-by-objective`: PASS: each stage states the reader objective it serves; counts are working defaults.
+- `decision-evidence-check`: PASS: Required Evidence Inputs declared, HOLD rule set.
 
 ## Required reading (part of this skill)
 

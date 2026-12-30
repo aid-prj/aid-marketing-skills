@@ -14,9 +14,9 @@ import tempfile
 import unittest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BH = os.path.join(ROOT, "skills", "brand-holotype", "template")
+BH = os.path.join(ROOT, "skills", "brand-holotype-model", "template")
 VL = os.path.join(ROOT, "skills", "value-proposition-canvas", "scripts", "check_value_language.py")
-FM = os.path.join(ROOT, "skills", "foundation-order-gate", "scripts", "check_foundation_mode.py")
+FM = os.path.join(ROOT, "skills", "creative-brief-prerequisite-check", "scripts", "check_foundation_mode.py")
 DP = os.path.join(ROOT, "skills", "positioning-conflict-resolution", "scripts", "check_dynamic_positioning.py")
 
 

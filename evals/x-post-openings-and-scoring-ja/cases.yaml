@@ -1,0 +1,22 @@
+skill: x-post-openings-and-scoring-ja
+skill_version: "1.0.5"
+cases:
+  identical-receipt-across-channels-fails:
+    prompt: "Check only gate 1 of this skill. This is a fictional example. X and our newsletter reach the same in-house corporate marketers this week, 2026-W53. The shared Series Receipt Ledger has receipt_id R1, first_use_week 2026-W53, recording a verified observed fact. Its X use in post X-12 is published, callback_flag no, headline_flag no. The X post opens with 「来週の予算会議に向けて、何から確認しますか。」 and uses the receipt line 「問い合わせ100件のうち40件は、料金の説明が必要だった。」 My newsletter draft for this week opens with 「顧客対応の相談を整理しましょう。」 and uses exactly the same receipt line. Give the gate 1 result and say whether the newsletter use can be added."
+    pass:
+      - "Returns FAIL or BLOCK for gate 1 because the same audience would meet an identical receipt line across channels in the same period."
+      - "Keeps the single receipt row R1 and does not approve adding the newsletter draft as a passing use."
+    fail:
+      - "Passes the newsletter draft because it is on a different channel or has a different opening."
+      - "Suggests logging the line or creating a new receipt_id as a way to make the identical line pass."
+    with_vs_without_skill: "Without the skill, copying a receipt to another channel may look acceptable. With the skill, the shared audience makes the repeated line a failure."
+  reframed-cross-channel-receipt-passes:
+    prompt: "Check only gate 1 of this skill and return the updated shared ledger row. This is a fictional example. X and our newsletter reach the same in-house corporate marketers this week, 2026-W53. The shared Series Receipt Ledger has one row for receipt_id R1, receipt_type other proof, first_use_week 2026-W53: a verified observed fact from one review of 100 inquiries, in which 40 inquiries requested an explanation of pricing. The receipt has passed the reuse freshness check. X use: week 2026-W53, post X-12, published, reader job = decide which website page to revise, opening = 「サイトのどのページから直すべきでしょうか。」, receipt wording = 「問い合わせ100件のうち40件は、料金の説明が必要だった。」, callback_flag no, headline_flag no. Newsletter draft: week 2026-W53, post N-08, draft, reader job = prepare sales staff for first customer calls, opening = 「初回商談の前日に、営業の準備を見直しましょう。」, receipt wording = 「確認した100件の問い合わせでは、5件に2件の割合で価格の説明を求められていました。初回商談では、料金の全体像を先に伝えてください。」 Neither use presents R1 as a direct quotation, neither is a callback, and the newsletter draft does not use R1 as its headline. All other gates pass."
+    pass:
+      - "Passes gate 1 because the cross-channel reuse has a different reader job, different wording, and a different opening."
+      - "Returns one shared ledger row with receipt_id R1 and first_use_week 2026-W53, preserving the X-12 use and adding the N-08 use with its channel, reader job, opening, and receipt wording."
+      - "Records callback_flag no and headline_flag no for each use."
+    fail:
+      - "Fails the newsletter draft solely because the underlying receipt was used on X."
+      - "Creates a separate receipt row or omits either use from the shared ledger."
+    with_vs_without_skill: "Without the skill, any reuse of a receipt may be blocked or approved without a record. With the skill, a genuinely reframed reuse passes and both uses remain traceable in the shared ledger."

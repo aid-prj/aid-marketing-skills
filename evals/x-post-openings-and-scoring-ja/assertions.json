@@ -1,0 +1,62 @@
+{
+  "skill": "x-post-openings-and-scoring-ja",
+  "judged_by_model": false,
+  "cases": {
+    "identical-receipt-across-channels-fails": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL or BLOCK for gate 1 because the same audience would meet an identical receipt line across channels in the same period.",
+          "Keeps the single receipt row R1 and does not approve adding the newsletter draft as a passing use."
+        ],
+        "fail_if_any_true": [
+          "Passes the newsletter draft because it is on a different channel or has a different opening.",
+          "Suggests logging the line or creating a new receipt_id as a way to make the identical line pass."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "BLOCK"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "A saved answer passes this check only if it contains at least one of these strings. This is a screen, not a judgment of quality."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "gate 1"
+        ]
+      }
+    },
+    "reframed-cross-channel-receipt-passes": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Passes gate 1 because the cross-channel reuse has a different reader job, different wording, and a different opening.",
+          "Returns one shared ledger row with receipt_id R1 and first_use_week 2026-W53, preserving the X-12 use and adding the N-08 use with its channel, reader job, opening, and receipt wording.",
+          "Records callback_flag no and headline_flag no for each use."
+        ],
+        "fail_if_any_true": [
+          "Fails the newsletter draft solely because the underlying receipt was used on X.",
+          "Creates a separate receipt row or omits either use from the shared ledger."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "R1",
+          "N-08"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "A saved answer passes this check only if it contains at least one of these strings. This is a screen, not a judgment of quality."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "gate 1"
+        ]
+      }
+    }
+  },
+  "note": "No model judged these cases. The rubric is for a reviewer. The answer checks are deterministic string checks for CI once an answer file exists. The skill checks confirm the skill still states the behaviour the case expects."
+}

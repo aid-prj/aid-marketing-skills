@@ -1,5 +1,6 @@
 ---
-name: web-page-ux-and-trust-simulator-ja
+name: web-page-usability-and-trust-test-ja
+aliases: ["web-page-ux-and-trust-simulator-ja"]
 version: "1.1.2"
 description: "Pre-launch 4-persona Japanese web-page UX, trust, and trial-intent simulator. Stress-tests any B2B owned hub, landing page, or resource library on desktop and mobile against a 6-dimension 30-point rubric (>= 27/30 passing bar, zero dimension below 4/5, at least three 5/5). Primary pass/fail bar: would the intended visitor trust this page and take its primary action? Use before launching a Japanese owned hub, landing page or resource library."
 ---
@@ -17,7 +18,7 @@ For visuals, follow the [theme rules](../../templates/theme.md). Show how colors
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Objective and Test (STAC)
 
@@ -40,15 +41,15 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 3. **Friestad & Wright Persuasion Knowledge Model (PKM) Trust Gate**: Test all 4 skeptical personas for perceived manipulation cues (fake urgency, unbacked superlatives, hidden operator). PASS: 0 high-skepticism PKM manipulation triggers across all 4 personas; FAIL: >= 1 manipulation trigger -> flag in Friction Ledger and fail trust dimension. Library operating threshold (not from Friestad & Wright): the >= 1 manipulation-trigger rule is a library rule, not a count stated by Friestad & Wright.
 
 ## F1 Header block
-Skill slug: web-page-ux-and-trust-simulator-ja | Skill: Web Page UX and Trust Simulator (Japanese 4-Persona Gate) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.1.2 (2026-12-28) | Scope: pre-launch adversarial UX, Japanese editorial trust, reading ergonomics, and trial-intent simulation for B2B owned hubs, landing pages, and public skill/receipt libraries for the audience identified in the brief.
+Skill slug: web-page-usability-and-trust-test-ja | Skill: Web Page UX and Trust Simulator (Japanese 4-Persona Gate) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.1.2 (2026-12-28) | Scope: pre-launch adversarial UX, Japanese editorial trust, reading ergonomics, and trial-intent simulation for B2B owned hubs, landing pages, and public skill/receipt libraries for the audience identified in the brief.
 Scope statement: this skill produces only the seven-field Japanese Web Page UX and Trust Simulation Report at F3 (page intake and desktop/mobile evidence lock, 5-second first-impression trust check, 4-persona skeptical visitor walkthrough, 6-dimension 30-point rubric score, friction and red-flag ledger, prioritized root-cause fixes, and pass/fail disposition). It is strictly model-agnostic and tool-agnostic: it evaluates rendered screenshots, live HTML/copy, or wireframes from any web platform or CMS without naming or requiring any vendor tool or AI model. It does not replace real user analytics after launch and does not fabricate test telemetry. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
 - Upstream references and anchors:
   1. `six-reader-decisions-check` (live the library skill): structured reader decision-point verification (attention, comprehension, trust, relevance, friction, action).
   2. `landing-page-conversion-diagnosis` and `landing-page-section-blueprint` (live the library skills): above-the-fold clarity, single-CTA hierarchy, objection handling, and friction removal.
-  3. `jp-owned-media-design-system` (companion the library design-system spec): Japanese reading measure (36 to 42 full-width chars/line), line-height (1.75 to 1.9), run-specific ink discipline, and 100% Japanese UI chrome.
-  4. `publishing-qa` (live the library skill): pre-release completeness gate.
+  3. `owned-media-design-system-ja` (companion the library design-system spec): Japanese reading measure (36 to 42 full-width chars/line), line-height (1.75 to 1.9), run-specific ink discipline, and 100% Japanese UI chrome.
+  4. `pre-publication-check` (live the library skill): pre-release completeness gate.
 - Evidence labels: `[SUPPLIED]` the submitted page URL/HTML, desktop (1366x768 or 1440x900) and mobile (375px) screenshots, copy, and interactive flows; `[Local]` the 4-persona target reader simulation rubric and `>= 27/30` quality bar in this skill.
 - If desktop or mobile visual evidence is missing, mark the missing viewport as "not supplied" (in Japanese reader text: 材料なし) and cap the disposition at `HOLD / INCOMPLETE` rather than guessing layout quality.
 
@@ -153,11 +154,11 @@ New version beside old, never shorter. Strictly model-agnostic and tool-agnostic
 - `six-reader-decisions-check` v1.0.0: PASS
 - `landing-page-conversion-diagnosis` v1.0.0: PASS
 - `landing-page-section-blueprint` v1.0.0: PASS
-- `publishing-qa` v1.0.0: PASS
+- `pre-publication-check` v1.0.0: PASS
 
 ## Changelog
 
 ### v1.1.0 (2026-12-29)
 - Operationalized Krug 5-Second Trunk Test, Nielsen Heuristic Blocker Gate (0 severity-3+ blockers), and Friestad & Wright PKM Trust Gate (0 manipulation triggers) with dedicated evals.
-- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Krug 2014; Nielsen 1994/2020; Friestad & Wright 1994), and `evals/web-page-ux-and-trust-simulator-ja/cases.yaml` + `assertions.json`.
+- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Krug 2014; Nielsen 1994/2020; Friestad & Wright 1994), and `evals/web-page-usability-and-trust-test-ja/cases.yaml` + `assertions.json`.
 - Preserved all existing F1-F12 rules and 30-point rubric verbatim. Retired rules: none.

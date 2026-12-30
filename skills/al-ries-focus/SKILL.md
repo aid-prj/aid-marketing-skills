@@ -1,5 +1,7 @@
 ---
-name: al-ries-focus
+name: focus-brand-strategy
+legacy_id: FW-POS-017
+aliases: ["al-ries-focus"]
 version: "0.1.6"
 description: "Narrow a business to one word and one scope, after Al Ries, and name what to give up. Use when a shop or company sells too many things to too many people."
 ---
@@ -15,10 +17,10 @@ description: "Narrow a business to one word and one scope, after Al Ries, and na
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Canonical slug: al-ries-focus | Framework: Focus, narrowing a company to own one word in the prospect's mind | Author credit: Al Ries, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.6 | Master: al-ries-focus Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: focus-brand-strategy | Framework: Focus, narrowing a company to own one word in the prospect's mind | Author credit: Al Ries, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.6 | Master: al-ries-focus Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary, Al Ries, Focus: The Future of Your Company Depends on It (HarperBusiness; hardcover 1996, ISBN 0-88730-764-7; first paperback 1997, ISBN 0-88730-863-5), read first hand on 2026-12-20 (Preface, Introduction, and chapters 1 opening, 5, 7, 8 opening, 9 opening, 15 in full). Two points are cross-checked secondary and marked as such in the Master wherever used: the second brand timing point (chapter 11) and the multistep focus formulation (chapter 12). No element of this skill rests on an unread chapter beyond those two marked points, and no quote is used beyond the short quotes read first hand.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a focus decision for one named company or brand, specified at F3. It fixes the one word to own, draws the narrowed scope, lists the sacrifice by name, plans depth inside the scope, names the enemy, sets the rule for opportunities outside the focus, and sets the refocus watch. It does not write positioning statements, mission statements, pricing, advertising, or channel plans; it never extends the focused name to an outside product; it never promises a sales, share, or profit result. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the inventory, audit, decision, depth, and watch steps the framework itself calls for. There is no other addition layer in this skill.
 
@@ -27,14 +29,14 @@ Pin: Al Ries, Focus: The Future of Your Company Depends on It, HarperBusiness, h
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **Focus (Al Ries)** (`al-ries-focus`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Narrow a business to one word and one scope, after Al Ries, and name what to give up. Use when a shop or company sells too many things to too many people):
+Before producing any final recommendation, diagnosis, or commitment with **Focus (Al Ries)** (`focus-brand-strategy`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Narrow a business to one word and one scope, after Al Ries, and name what to give up. Use when a shop or company sells too many things to too many people):
 
 1. **Verified customer-voice and win-loss evidence**: Primary customer interviews, win-loss notes, or switch interviews documenting why buyers chose, rejected, or replaced the offer (dated within 6 months).
 2. **Named competitive alternatives list**: Evidence-backed inventory of the actual alternatives buyers consider, including non-consumption and DIY workarounds (dated within 90 days).
 3. **Substantiated capability and proof points**: Verified product/service attributes, operational metrics, or third-party proof that back any claimed point of difference (dated within 6 months).
 4. **Target segment and category frame definition**: Confirmed target buyer profile, category entry context, and current brand perception baseline (dated within 6 months).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer win-loss or switch interviews, buyer-validated competitive alternatives audit, and internal proof-point verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
@@ -70,7 +72,7 @@ The ten items are produced in that order inside the framework output, and the cr
 Each item is answered yes or no against the finished output. Any no holds the output: fix the run in the same pass or state the hold plainly in the build record. The list, its items, and its answers never appear in a reader facing output.
 
 ## F5 Exclusions (named, from the Master section 13.3)
-Positioning as a separate framework (the positioning statement craft of al-ries-focus; this skill decides corporate focus and does not write positioning statements); The 22 Immutable Laws of Marketing, including its law of focus and law of sacrifice as there formulated (a different book; its formulations are never imported or blended); Differentiate or Die and Zag (neighbouring books, separate lines); brand architecture and portfolio management methods (house of brands design, endorsement systems; the multistep point here is only Ries's own, marked as a cross-checked point); mission, vision, and values statement writing (the umbrella error; never the output's form); pricing, advertising, and channel execution (downstream of the focus decision); guaranteed outcomes of any kind (no sales, share, profit, or valuation result is promised).
+Positioning as a separate framework (the positioning statement craft of focus-brand-strategy; this skill decides corporate focus and does not write positioning statements); The 22 Immutable Laws of Marketing, including its law of focus and law of sacrifice as there formulated (a different book; its formulations are never imported or blended); Differentiate or Die and Zag (neighbouring books, separate lines); brand architecture and portfolio management methods (house of brands design, endorsement systems; the multistep point here is only Ries's own, marked as a cross-checked point); mission, vision, and values statement writing (the umbrella error; never the output's form); pricing, advertising, and channel execution (downstream of the focus decision); guaranteed outcomes of any kind (no sales, share, profit, or valuation result is promised).
 
 ## F6 No additions rule
 The skill produces only the output specified at F3, in the reader layers of F8. No extra sections, no hand offs, no tactic or execution brief in front of or instead of the framework's own output. In particular, no output recommends an advertising campaign, sets a price, or promises that sales or share will rise by any amount.
@@ -107,7 +109,7 @@ Inventory the current scope in full (every product, market, and customer group n
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `al-ries-focus` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `focus-brand-strategy` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 - **Run-on:** Keep drafting. Retry rendering and show the filled picture inline. Text alone leaves image delivery open.
 

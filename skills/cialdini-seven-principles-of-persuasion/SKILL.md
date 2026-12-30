@@ -1,5 +1,7 @@
 ---
-name: cialdini-seven-principles-of-persuasion
+name: seven-principles-of-persuasion
+legacy_id: FW-CN-005
+aliases: ["cialdini-seven-principles-of-persuasion"]
 description: "Apply Robert Cialdini's Seven Principles of Persuasion ethically to diagnose and strengthen marketing messaging and offers. Use when checking whether a message or offer persuades ethically."
 version: "0.1.8"
 ---
@@ -15,23 +17,23 @@ version: "0.1.8"
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
-Header block: FW ID cialdini-seven-principles-of-persuasion. Framework name: Cialdini, Seven Principles of Persuasion. Author credit, exact form: 出典：Robert B. Cialdini, Seven Principles of Persuasion (author's own site, cialdini.com/principles, retrieved 2026-12-20). The six-principle 1984 formulation is a separate historical formulation and is not built here. Skill version v0.1.4. Master: cialdini-seven-principles-of-persuasion Master v1.1, settled 2026-12-20 (Master Doc ID recorded in the lane record after upload; the local Master is master.md in the cialdini-seven-principles-of-persuasion work folder).
+Header block: FW ID seven-principles-of-persuasion. Framework name: Cialdini, Seven Principles of Persuasion. Author credit, exact form: 出典：Robert B. Cialdini, Seven Principles of Persuasion (author's own site, cialdini.com/principles, retrieved 2026-12-20). The six-principle 1984 formulation is a separate historical formulation and is not built here. Skill version v0.1.4. Master: cialdini-cialdini-seven-principles-of-persuasion Master v1.1, settled 2026-12-20 (Master Doc ID recorded in the lane record after upload; the local Master is master.md in the seven-principles-of-persuasion work folder).
 
 ## Source pin
 Primary pin: Robert Cialdini's own site, cialdini.com/principles, retrieved 2026-12-20, seven principles in order I Reciprocity, II Scarcity, III Authority, IV Commitment and Consistency, V Liking, VI Social Proof, VII Unity, with the one line definitions in Master section 0, and the statement that Contrast is not an eighth principle. Agreeing secondary sources for the edition history (six in Influence 1984, Unity added in Pre-Suasion 2016 and the 2021 expanded Influence) and the Unity gloss are recorded in Master section 0 and are never presented as the author's verbatim words. The book Influence was not held as a verified genuine copy; no book wording is used. Absent evidence is written as not supported, never filled in.
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **Cialdini Seven Principles of Persuasion** (`cialdini-seven-principles-of-persuasion`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Apply Robert Cialdini's Seven Principles of Persuasion ethically to diagnose and strengthen marketing messaging and offers):
+Before producing any final recommendation, diagnosis, or commitment with **Cialdini Seven Principles of Persuasion** (`seven-principles-of-persuasion`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Apply Robert Cialdini's Seven Principles of Persuasion ethically to diagnose and strengthen marketing messaging and offers):
 
 1. **Verified target-buyer insight and category-entry evidence**: Primary customer interviews, review mining, or behavioral research establishing the tension, trigger, and desired action (dated within 6 months).
 2. **Substantiated product truth and reason-to-believe proof**: Verified product/service features, demonstration proof, or third-party credentials supporting the core claim (dated within 6 months).
 3. **Competitive creative and messaging audit**: Dated scan of rival ads, claims, and visual/verbal tropes in the category so the brief avoids generic territory (dated within 60 days).
 4. **Confirmed business objective, channel specs, and mandatory constraints**: Approved campaign goal, target media formats, legal/disclosure requirements, and budget/timeline limits (current campaign).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer-insight/review-mining pull, product proof-point check, and dated competitor-creative audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
@@ -93,7 +95,7 @@ Runtime self-check (run at the end of every run; the result is recorded with the
 ## Internal gate before judging
 Before any output goes to judging, it is checked against the output specification, the self-check list, the exclusions, the no additions rule, and the reader-layer rules, and the result is recorded with the build. A failed or unrun gate never reaches a judge.
 
-Fix note, 2026-12-21 (governing reader order pass): this version follows cialdini-seven-principles-of-persuasion Master v1.1. Its reader order statements are aligned to the governing reader order (box first, full framework output second, plain block last); the previous version stated the superseded sequence (box, plain block, framework output), as did the previous Master. Only reader order statements, version strings, and this note differ from the previous version. The previous version is preserved beside this file, unedited.
+Fix note, 2026-12-21 (governing reader order pass): this version follows cialdini-cialdini-seven-principles-of-persuasion Master v1.1. Its reader order statements are aligned to the governing reader order (box first, full framework output second, plain block last); the previous version stated the superseded sequence (box, plain block, framework output), as did the previous Master. Only reader order statements, version strings, and this note differ from the previous version. The previous version is preserved beside this file, unedited.
 
 ## Solo-Owner Minimum Intake（最小入力・個人事業主向け）
 [Local] Before auditing or improving persuasion copy for a solo business, ask for four concrete items (mark missing items 「未確認」):
@@ -113,7 +115,7 @@ Bumped version to v0.1.4 and added a 4-item Solo-Owner Minimum Intake plus an ex
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `cialdini-seven-principles-of-persuasion` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `seven-principles-of-persuasion` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 - **Run-on:** Keep drafting. Retry rendering and show the filled picture inline. Text alone leaves image delivery open.
 

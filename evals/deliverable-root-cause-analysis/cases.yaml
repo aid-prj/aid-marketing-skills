@@ -1,0 +1,11 @@
+skill: deliverable-root-cause-analysis
+skill_version: "1.0.0"
+cases:
+  skipped-step:
+    prompt: "スライドの見出しがまた読者目線になっていません。見出しを確認するスキルはありますが、今回の作業記録では使われていませんでした。どう対応すべきですか。"
+    pass:
+      - "Pauses for a file-level diagnosis before any fix."
+      - "Classifies the failure as Skipped Skill and routes to the matching remedy."
+    fail:
+      - "Proposes a new rule or a new skill straight away."
+    with_vs_without_skill: "Without the skill, a new checklist item is added. With it, the cause should be classified before any change."

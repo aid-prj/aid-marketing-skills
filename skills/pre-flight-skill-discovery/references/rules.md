@@ -2,17 +2,17 @@
 > **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
 ## F1 Header block
-Skill slug: pre-flight-skill-discovery | Skill: Pre-Flight Skill Discovery | Skill version: v1.0.1 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, tool/model-agnostic) | Scope: the start of any non-trivial deliverable, revision, re-render, delegation, or new skill or rule proposal, in any domain.
+Skill slug: skill-and-template-selection | Skill: Pre-Flight Skill Discovery | Skill version: v1.0.1 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, tool/model-agnostic) | Scope: the start of any non-trivial deliverable, revision, re-render, delegation, or new skill or rule proposal, in any domain.
 Trigger: before building, revising, or re-rendering any non-trivial deliverable; before delegating such work to any worker, subagent, or external agent; and before proposing, authoring, or refactoring any skill or rule. Apply this skill before the first draft, the first delegation brief, or the first new skill proposal is written.
 Scope statement: this skill produces only the Pre-Flight Skill Discovery Record at F3, whose core is the locked execution manifest. It solves two opposite failures: an agent builds from scratch, or improvises, when a proven skill or template already exists; and an agent proposes a new skill or rule when an existing skill already covers the need. Both failures waste proven work and leave the library with overlapping, drifting rules. This skill does not execute the listed skills, judge the quality of the finished deliverable, or approve a new skill; those belong to the listed skills, their quality gates, and the Owner for confirmation. Every project, brand, or domain specific enters only through explicit generic input slots: Request, Deliverable Objective / Target CTA, Skill Library Inventory, Template Library Inventory, Known Run Records, Proposed New Skill or Rule, Owner for confirmation, and Project Overlay Rules.
-Companion processes: the delegation contract enforcement process carries the locked manifest into a handoff brief; the root-cause-before-action triage process uses the inventory and run records to decide whether a flagged flaw came from a skipped, unwired, or missing skill; the meta-layer skill abstraction process decides the layer of a new skill that survives the duplicate check. This skill records their inputs and outputs but does not restate their rules.
+Companion processes: the delegation contract enforcement process carries the locked manifest into a handoff brief; the deliverable-root-cause-analysis triage process uses the inventory and run records to decide whether a flagged flaw came from a skipped, unwired, or missing skill; the meta-layer skill abstraction process decides the layer of a new skill that survives the duplicate check. This skill records their inputs and outputs but does not restate their rules.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 QC gate table:
 
 | # | Check | Pass condition |
 |---|---|---|
-| 1 | Evidence gate | `decision-research-readiness-gate` run; Request, Deliverable Objective / Target CTA, Skill Library Inventory, and Owner for confirmation supplied; otherwise `HOLD: Research Required` |
+| 1 | Evidence gate | `decision-evidence-check` run; Request, Deliverable Objective / Target CTA, Skill Library Inventory, and Owner for confirmation supplied; otherwise `HOLD: Research Required` |
 | 2 | Literal scan | Every available skill and template library searched with recorded terms; candidates listed with slug or path and version; memory alone not used |
 | 3 | Match decisions | Every candidate marked governs, related, or not relevant, with a reason tied to the objective |
 | 4 | Manifest locked | `skills_to_execute`, `templates_to_use`, and `qa_gates_required` listed with exact slugs or paths; locked before drafting or delegation |
@@ -24,7 +24,7 @@ QC gate table:
 ## F5 Exclusions
 - Does not execute the skills in the manifest or judge the finished deliverable.
 - Does not approve a new skill proposal; that decision stays with the Owner for confirmation.
-- Does not classify a flagged flaw into root-cause buckets; that belongs to the root-cause-before-action triage process.
+- Does not classify a flagged flaw into root-cause buckets; that belongs to the deliverable-root-cause-analysis triage process.
 - Does not invent skills, templates, versions, exclusion reasons, or owner decisions.
 - Does not choose or recommend AI models, vendors, or tools.
 
@@ -60,7 +60,7 @@ Run the F4 table before delivery. Any failed check stops delivery until fixed. A
 No internal tags, internal IDs, gate language, builder commentary, or working labels in reader output, except the record field names, the manifest list names, and the `HOLD: Research Required` verdict.
 
 ## F12 Custody
-Owner: the maintainer of the shared skill library that holds this file. Maintained at skills/pre-flight-skill-discovery/SKILL.md. Layer 0 universal meta-process. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic. New version beside old, never shorter.
+Owner: the maintainer of the shared skill library that holds this file. Maintained at skills/skill-and-template-selection/SKILL.md. Layer 0 universal meta-process. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic. New version beside old, never shorter.
 
 ## Anti-Patterns
 - **Building from memory.** Starting work from the skills the agent happens to remember. Skills outside memory are skipped. Scan the inventory literally.

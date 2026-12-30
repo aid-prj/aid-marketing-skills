@@ -1,5 +1,6 @@
 ---
-name: consent-first-lead-capture-and-onboarding-ja
+name: lead-signup-and-welcome-emails-ja
+aliases: ["consent-first-lead-capture-and-onboarding-ja"]
 version: "1.0.1"
 description: "Design non-spammy, consent-first lead capture forms and a Day 0 / Day 3 / Day 7 onboarding flow for Japanese B2B corporate marketers. Enforces APPI purpose-of-use clarity, zero dark patterns, immediate starter-kit delivery, verifiable proof follow-up, a 30-second feedback ask, and explicit NDA/confidentiality anonymization reminders before readers paste work data into AI workflows. Includes a >= 27/30 gate. Strictly model-agnostic, platform-agnostic, and tool-agnostic."
 ---
@@ -15,10 +16,10 @@ description: "Design non-spammy, consent-first lead capture forms and a Day 0 / 
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Skill: Consent-First Lead Capture and Onboarding (Japanese B2B) | Canonical slug: consent-first-lead-capture-and-onboarding-ja | Author credit: Library maintainers | Skill version: v1.0.1 (2026-12-28) | Scope: opt-in form design, consent microcopy, APPI/Specified Electronic Mail Act transparency, NDA/confidentiality anonymization guardrails, and Day 0 / Day 3 / Day 7 new-subscriber onboarding for Japanese corporate marketers.
+Skill: Consent-First Lead Capture and Onboarding (Japanese B2B) | Canonical slug: lead-signup-and-welcome-emails-ja | Author credit: Library maintainers | Skill version: v1.0.1 (2026-12-28) | Scope: opt-in form design, consent microcopy, APPI/Specified Electronic Mail Act transparency, NDA/confidentiality anonymization guardrails, and Day 0 / Day 3 / Day 7 new-subscriber onboarding for Japanese corporate marketers.
 Scope statement: this skill produces only the seven-field Consent-First Lead Capture and Onboarding Blueprint defined at F3. It governs how a skeptical corporate marketer chooses to opt in (zero pop-up spam, zero gated-PDF bait-and-switch, explicit frequency and unsubscribe promise) and what happens in their first 7 days (Day 0 starter kit -> Day 3 verified receipt -> Day 7 30-second feedback ask), always carrying an explicit NDA/anonymization reminder before any reader applies a template to company data. It complements `b2b-newsletter-sequence-ja` (which governs broader multi-stage lifecycle sequence architecture) by locking the opt-in boundary, legal consent UX, and Day 0-7 first-trial onboarding experience. Strictly model-agnostic, platform-agnostic, and tool-agnostic.
 
 ## F2 Source pin and evidence discipline
@@ -127,7 +128,7 @@ Output is valid only when Field 6 records a 6-dimension score and explicit PASS/
 Never print internal notes, personal names, AI vendor/model names, or fabricated signup metrics.
 
 ## F12 Custody
-Owned by the library in `aid-prj/aid-marketing-skills/skills/consent-first-lead-capture-and-onboarding-ja/SKILL.md`. Maintained as a platform-agnostic, model-agnostic v1.0.0 standard.
+Owned by the library in `aid-prj/aid-marketing-skills/skills/lead-signup-and-welcome-emails-ja/SKILL.md`. Maintained as a platform-agnostic, model-agnostic v1.0.0 standard.
 
 ## Procedure
 1. Read `[BRIEF]`, `[ASSET]`, and `[POLICY]`; mark missing inputs `[MISSING]`.
@@ -138,5 +139,5 @@ Owned by the library in `aid-prj/aid-marketing-skills/skills/consent-first-lead-
 6. Audit Field 5 trust invariants, score Field 6 (>= 27/30 gate), output Field 7, and run F4 self-check.
 
 ## Skills Executed
-- `platform-disclosure-rules` v1.0.0: PASS
-- `publishing-qa` v1.0.0: PASS
+- `sponsored-post-disclosure-check` v1.0.0: PASS
+- `pre-publication-check` v1.0.0: PASS

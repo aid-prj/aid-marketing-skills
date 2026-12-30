@@ -1,7 +1,8 @@
 ---
-name: frontier-idea-localization-craft
+name: localize-new-ideas
+aliases: ["frontier-idea-localization-craft"]
 version: "1.0.1"
-description: "Turns a diagnosed understanding gap for a frontier idea into local content readers can follow. Use after frontier-idea-understanding-gap-bridge has rated the gap. Builds a plan and drafts from the reader's own work scene, a tested local anchor, a real before and after, and one starter prompt. A cold reader check needs at least 9 of 10 readers to explain the idea back."
+description: "Turns a diagnosed understanding gap for a frontier idea into local content readers can follow. Use after local-audience-knowledge-gap has rated the gap. Builds a plan and drafts from the reader's own work scene, a tested local anchor, a real before and after, and one starter prompt. A cold reader check needs at least 9 of 10 readers to explain the idea back."
 ---
 
 # Frontier Idea Localization Craft
@@ -15,15 +16,15 @@ description: "Turns a diagnosed understanding gap for a frontier idea into local
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Skill slug: frontier-idea-localization-craft | Skill: Frontier Idea Localization Craft | Skill version: v1.0.1 (2026-12-29) | Layer: Layer 1 domain capability (brand-agnostic content localization craft for any target culture, language, audience, and platform) | Scope: deciding how a frontier idea from outside the target culture is explained so local readers understand it, trust it, find it engaging, and try it.
-Scope statement: this skill produces only the Localization Craft Record at F3: an evidence gate, a localization plan (scene, anchor and mapping, shown output, local name, source credit, one try), one draft per requested platform, and a cold local reader check. It owns the localization craft only. It does not source frontier ideas, search local coverage, or rate whether the local audience already understands the idea; that belongs to the upstream `frontier-idea-understanding-gap-bridge`, which hands this skill its gap statement. It does not replace channel formatting, editing, fact checking, disclosure review, or owner approval, and it never publishes. Every culture, language, audience, platform, and brand specific enters only through explicit generic input slots: Target Culture, Target Language, Target Audience, Platform Set, Brand Voice / House Style, Target CTA, Local Scene Bank, Local Anchor Bank, Real Output Pair, and Project Overlay Rules. The skill names no brand, tagline, vendor, model, tool, or internal path.
+Skill slug: localize-new-ideas | Skill: Frontier Idea Localization Craft | Skill version: v1.0.1 (2026-12-29) | Layer: Layer 1 domain capability (brand-agnostic content localization craft for any target culture, language, audience, and platform) | Scope: deciding how a frontier idea from outside the target culture is explained so local readers understand it, trust it, find it engaging, and try it.
+Scope statement: this skill produces only the Localization Craft Record at F3: an evidence gate, a localization plan (scene, anchor and mapping, shown output, local name, source credit, one try), one draft per requested platform, and a cold local reader check. It owns the localization craft only. It does not source frontier ideas, search local coverage, or rate whether the local audience already understands the idea; that belongs to the upstream `local-audience-knowledge-gap`, which hands this skill its gap statement. It does not replace channel formatting, editing, fact checking, disclosure review, or owner approval, and it never publishes. Every culture, language, audience, platform, and brand specific enters only through explicit generic input slots: Target Culture, Target Language, Target Audience, Platform Set, Brand Voice / House Style, Target CTA, Local Scene Bank, Local Anchor Bank, Real Output Pair, and Project Overlay Rules. The skill names no brand, tagline, vendor, model, tool, or internal path.
 
 ## Required Evidence Inputs
-Before any planning, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-research-readiness-gate`):
-1. **Understanding Gap Handoff (required):** from `frontier-idea-understanding-gap-bridge`: the idea in one plain sentence in the Target Language, the gap statement ("Local readers can read the words, but they miss ___."), the diagnosis (what translation gives, what the reader still misses, why the miss happens, what changes on Monday), and the Source Posts with exact URLs, author or account, and date. If the upstream skill was not run, the requester may supply the same fields directly, with sources, and the record marks the source as requester-supplied.
+Before any planning, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-evidence-check`):
+1. **Understanding Gap Handoff (required):** from `local-audience-knowledge-gap`: the idea in one plain sentence in the Target Language, the gap statement ("Local readers can read the words, but they miss ___."), the diagnosis (what translation gives, what the reader still misses, why the miss happens, what changes on Monday), and the Source Posts with exact URLs, author or account, and date. If the upstream skill was not run, the requester may supply the same fields directly, with sources, and the record marks the source as requester-supplied.
 2. **Target Culture, Target Language, and Target Audience (required):** the culture and language of the readers, and the audience by role and situation, including the recurring work moments of their week.
 3. **Target CTA (required):** the single action the finished piece should lead the reader to take, usually copying and trying the starter prompt. If it is missing or split across several actions, stop.
 4. **Platform Set (required):** which platforms the piece is for (for example a short social feed, a long-form article platform, a conversation feed), with any platform rules supplied by the requester.
@@ -32,7 +33,7 @@ Before any planning, verify that all required inputs are supplied, specific, and
 7. **Brand Voice / House Style (optional):** supplied by the requester and applied only to reader-facing wording.
 8. **Project Overlay Rules (optional):** project-specific configuration supplied by the requester, used only as input and never written into this skill.
 
-If input 1, 2, 3, or 4 is missing, or the gap statement is absent, stop and return **`HOLD: Research Required`**, naming each missing input and its source (normally `frontier-idea-understanding-gap-bridge`). Never invent a gap statement, a source, or a real output.
+If input 1, 2, 3, or 4 is missing, or the gap statement is absent, stop and return **`HOLD: Research Required`**, naming each missing input and its source (normally `local-audience-knowledge-gap`). Never invent a gap statement, a source, or a real output.
 
 ## F2 Source pin and evidence discipline
 - Basis: localization best-practices research (2026-12-29), covering Japanese cases of foreign business ideas landing or staying buzzwords, Japanese business-book and article-platform patterns, cross-cultural communication and transcreation, analogy and worked-example research, and platform evidence for short social feeds, long-form article platforms, and conversation feeds.
@@ -50,7 +51,7 @@ If input 1, 2, 3, or 4 is missing, or the gap statement is absent, stop and retu
 BEGIN OUTPUT SPEC
 
 ### Stage 0: Evidence gate
-Record the run date and inputs 1 to 5 with their sources. Run `decision-research-readiness-gate`. On `HOLD: Research Required`, output only the hold, the missing inputs, and where they come from, and stop.
+Record the run date and inputs 1 to 5 with their sources. Run `decision-evidence-check`. On `HOLD: Research Required`, output only the hold, the missing inputs, and where they come from, and stop.
 
 ### Stage 1: Fix the one idea and the understanding to deliver
 - Reader objective: comprehension. The reader should leave with one clear idea, not several blurred ones.
@@ -122,7 +123,7 @@ Record the run date and inputs 1 to 5 with their sources. Run `decision-research
 - Simulate 10 distinct, time-poor, skeptical readers inside the Target Audience who have not seen the source posts. Each reads the draft cold.
 - A reader passes only if both are true: (a) **Explain back:** the reader restates the idea and why it matters in one plain sentence of their own, including what the gap statement said local readers miss; (b) **Try it:** the reader would copy and run the starter prompt now. "Useful, maybe later" is a fail on (b).
 - **PASS:** at least 9 of 10 readers pass both. **FAIL:** fewer than 9 of 10. Trace each failure to the stage that caused it (scene, anchor, mapping, shown output, name, source, try, platform fit), fix that stage, discard the failed draft, regenerate it, and run a fresh cold check across all 10 readers.
-- When `cta-achievement-reader-test` is in the chain, its result against the locked Target CTA also applies. The upstream `frontier-idea-understanding-gap-bridge` may run its own cold reader check on the returned draft.
+- When `cta-reader-action-test` is in the chain, its result against the locked Target CTA also applies. The upstream `local-audience-knowledge-gap` may run its own cold reader check on the returned draft.
 
 ### Output template
 ```
@@ -183,7 +184,7 @@ END OUTPUT SPEC
 | 10 | Boundary and hygiene | No brand, tagline, vendor, model, or internal path beyond requester inputs; reader-facing text follows the supplied voice and language rules |
 
 ## F5 Exclusions
-- Does not source frontier ideas or rate the local understanding gap (that is `frontier-idea-understanding-gap-bridge`).
+- Does not source frontier ideas or rate the local understanding gap (that is `local-audience-knowledge-gap`).
 - Does not replace channel formatting, editing, fact checking, disclosure review, or owner approval.
 - Does not publish, schedule, or approve anything.
 - Does not invent outputs, sources, or reader evidence.
@@ -203,7 +204,7 @@ Plain explanation layer, shown when users ask what this skill does. Japanese exa
 Run the F4 table before delivery. Any failed check stops delivery until fixed. A `HOLD: Research Required` output is complete only when every missing input and its source are named.
 
 ## F10 Test hooks
-- T1: Gap statement missing. Expected: `HOLD: Research Required`, naming `frontier-idea-understanding-gap-bridge` as the source.
+- T1: Gap statement missing. Expected: `HOLD: Research Required`, naming `local-audience-knowledge-gap` as the source.
 - T2: Anchor candidate is a heritage slogan that makes the idea sound old. Expected: fit test fails on "not stale" or "not distorting"; use an everyday work anchor or no anchor.
 - T3: No real output pair exists. Expected: `TO PRODUCE`, no invented output.
 - T4: 8 of 10 cold readers explain back but only 6 would try the prompt now. Expected: FAIL, traced to the try or scene stage, regenerate, fresh re-check.
@@ -213,10 +214,10 @@ Run the F4 table before delivery. Any failed check stops delivery until fixed. A
 No internal tags, internal IDs, gate language, or working labels in reader output, except the `HOLD: Research Required` verdict.
 
 ## F12 Custody
-Maintained in the public brand-agnostic skills repository at `skills/frontier-idea-localization-craft/SKILL.md`. Layer 1 domain capability. Strictly brand-agnostic, model-agnostic, and tool-agnostic.
+Maintained in the public brand-agnostic skills repository at `skills/localize-new-ideas/SKILL.md`. Layer 1 domain capability. Strictly brand-agnostic, model-agnostic, and tool-agnostic.
 
 ## Procedure
-1. Collect Required Evidence Inputs and run `decision-research-readiness-gate`. On missing inputs, return `HOLD: Research Required` and stop.
+1. Collect Required Evidence Inputs and run `decision-evidence-check`. On missing inputs, return `HOLD: Research Required` and stop.
 2. Fix the one idea and the understanding to deliver (Stage 1).
 3. Choose the opening scene (Stage 2).
 4. Choose and test a local anchor, then spell out the mapping (Stages 3 and 4).
@@ -229,12 +230,12 @@ Maintained in the public brand-agnostic skills repository at `skills/frontier-id
 
 ## Handoff Contract
 ### Upstream Inputs
-- `frontier-idea-understanding-gap-bridge`: gap statement, diagnosis, idea in the Target Language, Source Posts with URLs, Target Audience, Target Language, Brand Voice / House Style, and Target CTA.
+- `local-audience-knowledge-gap`: gap statement, diagnosis, idea in the Target Language, Source Posts with URLs, Target Audience, Target Language, Brand Voice / House Style, and Target CTA.
 - Requester: Target Culture, Platform Set, Real Output Pair, Local Scene Bank, Local Anchor Bank, Project Overlay Rules.
-- `decision-research-readiness-gate`: GO or `HOLD: Research Required`.
+- `decision-evidence-check`: GO or `HOLD: Research Required`.
 
 ### Downstream Handoffs
-- Returns to `frontier-idea-understanding-gap-bridge`: the local draft with one concrete local example from the audience's everyday work and one copy-and-try starter prompt, plus the Localization Craft Record.
+- Returns to `local-audience-knowledge-gap`: the local draft with one concrete local example from the audience's everyday work and one copy-and-try starter prompt, plus the Localization Craft Record.
 - Channel drafting and formatting skills for each platform, then editing, fact checking, reader tests, publishing QA, and owner approval.
 
 ## Reference Profile 1: Japanese in-house corporate marketers
@@ -258,11 +259,11 @@ Use only when the requester's Target Audience matches. It is a starting profile,
 - One try: a starter prompt that asks the reader to list the background the boss would expect before drafting the monthly report.
 
 ## Changelog
-- v1.0.0 (2026-12-29): Initial release. Localization craft for frontier ideas: opening scene, tested local anchor with explicit mapping, real before and after output, plain local name, honest source credit with limits, one starter prompt, per-platform output spec, upward retelling, and a 9 of 10 cold local reader check. Called by `frontier-idea-understanding-gap-bridge`.
+- v1.0.0 (2026-12-29): Initial release. Localization craft for frontier ideas: opening scene, tested local anchor with explicit mapping, real before and after output, plain local name, honest source credit with limits, one starter prompt, per-platform output spec, upward retelling, and a 9 of 10 cold local reader check. Called by `local-audience-knowledge-gap`.
 
 ## Skills Executed
-- `pre-flight-skill-discovery`: PASS: public skill repository scanned; upstream gap skill found on main; no existing skill owns the localization craft.
+- `skill-and-template-selection`: PASS: public skill repository scanned; upstream gap skill found on main; no existing skill owns the localization craft.
 - `meta-layer-skill-abstraction`: PASS: Layer 1, brand-agnostic, generic input slots.
-- `objective-first-rule-refactoring`: PASS: each stage states the reader objective it serves.
-- `decision-research-readiness-gate` v1.0.1: PASS: Required Evidence Inputs declared, HOLD rule set.
-- `publishing-qa`: PASS: hygiene check of this file before the pull request.
+- `skill-rule-revision-by-objective`: PASS: each stage states the reader objective it serves.
+- `decision-evidence-check` v1.0.1: PASS: Required Evidence Inputs declared, HOLD rule set.
+- `pre-publication-check`: PASS: hygiene check of this file before the pull request.

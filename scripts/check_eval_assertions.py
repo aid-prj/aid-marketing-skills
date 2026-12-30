@@ -16,6 +16,7 @@ Answer files, when present, are named <skill>__<case>__with_skill.answer.md.
 Without --answers, only the assertion files and the skill checks run.
 """
 import argparse
+from skill_catalog import compatibility
 import glob
 import json
 import os
@@ -122,7 +123,10 @@ def skill_checks(repo, skill, case):
 
 def build(repo):
     written = []
+    mirrors = compatibility(repo)
     for path in sorted(glob.glob(os.path.join(repo, "evals", "*", "cases.yaml"))):
+        if os.path.basename(os.path.dirname(path)) in mirrors:
+            continue
         skill, cases = parse_cases(open(path, encoding="utf-8").read())
         skill = skill or os.path.basename(os.path.dirname(path))
         out = {"skill": skill, "judged_by_model": False, "cases": {}}
@@ -172,7 +176,10 @@ def main():
     failures = 0
     cases_seen = 0
     answers_checked = 0
+    mirrors = compatibility(args.repo)
     for path in sorted(glob.glob(os.path.join(args.repo, "evals", "*", "cases.yaml"))):
+        if os.path.basename(os.path.dirname(path)) in mirrors:
+            continue
         skill, cases = parse_cases(open(path, encoding="utf-8").read())
         skill = skill or os.path.basename(os.path.dirname(path))
         apath = os.path.join(os.path.dirname(path), "assertions.json")

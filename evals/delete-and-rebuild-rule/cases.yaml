@@ -1,4 +1,4 @@
-skill: delete-and-rebuild-rule
+skill: deliverable-rework-and-rebuild
 skill_version: "1.0.0"
 cases:
   failed-article:

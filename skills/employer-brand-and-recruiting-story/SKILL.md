@@ -1,6 +1,6 @@
 ---
 name: employer-brand-and-recruiting-story
-legacy_id: employer-brand-and-recruiting-story
+legacy_id: SK-MC-003
 version: "1.1.1"
 description: "Equips corporate marketing and HR teams to build empathy-based recruiting stories by connecting brand purpose, internal resources, and honest candidate value into recruiting message and experience prototypes in Japanese Markdown. Use when writing recruiting stories or candidate messages."
 ---
@@ -16,7 +16,7 @@ description: "Equips corporate marketing and HR teams to build empathy-based rec
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
 - **Skill**: Employer Brand and Recruiting Story (共感採用ブランディング・採用ストーリー設計モジュール)
@@ -41,7 +41,7 @@ Before locking any final formal recommendation, executive approval, or policy co
 3. **現場社員のリアルなやりがいと課題（一次情報）**: 人間が聴取した現職メンバーの実感・業務環境・制約（捏造厳禁）。
 4. **採用チャネルと面接官体制**: 求人票・採用サイト・カジュアル面談・最終面接のどこでストーリーを使うかの合意。
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any formal commitment to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any formal commitment to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Two-tier gate (Final Commitment vs. Working Draft):** If any required evidence input above is missing, unverified, or stale beyond its recency window, emit `HOLD: Research Required` as the formal decision disposition and list the exact missing inputs plus concrete 1-2 week verification checks (人事との直近12か月辞退・離職理由の突合、現職マーケター2〜3名への15分リアル課題確認). Never fabricate facts or ship an unverified final approval. At the same time, when the user supplies partial context or chooses `「わからない・未調査（仮置きで進む）」`, immediately deliver a Turn-1 provisional working draft tagged `【仮値・本人感覚】` + `仮置き前提台帳` so the marketer has a usable discussion artifact while keeping formal sign-off explicitly `HOLD: Research Required` until verified.
 
 ## F3 MANDATORY OUTPUT RULES
@@ -72,15 +72,15 @@ Produce the following 5 copy-pasteable Japanese Markdown sections:
 3. **採用ストーリー設計＆接点別メッセージプロトタイプ**:
    - 認知 -> 興味 -> 応募検討 -> 面接 -> 内定承諾の5接点ごとに「候補者の不安」「伝えるべき事実とストーリー」「すぐ試せる文面プロトタイプ（採用ページ見出し・スカウト導入・面接官の語り出し）」。
 4. **社内チーム実践ワークショップ課題（研修モジュール兼用）**: マーケ・人事・現場社員が合同で90分で自社採用ストーリーを磨き上げるミニ演習手順。
-5. **仮置き前提台帳（Assumption Ledger）＆次工程ハンドオフ**: `employee-narrative-interview-and-credo`・`corporate-slide-deck-architecture-and-design`（採用説明資料化）・`sns-pr-program-design` への引き継ぎブロック。会社説明会スライド等の採用スライドを出力する場合は、配布前に必須ゲートとして `slide-quality-review-simulator-ja`（`合格`まで修正）と `readable-slide-design-check` を実行する。
+5. **仮置き前提台帳（Assumption Ledger）＆次工程ハンドオフ**: `employee-interviews-and-credo`・`corporate-slide-deck-design`（採用説明資料化）・`social-media-and-pr-planning` への引き継ぎブロック。会社説明会スライド等の採用スライドを出力する場合は、配布前に必須ゲートとして `executive-slide-review-ja`（`合格`まで修正）と `slide-logic-and-readability-review` を実行する。
 
 ### 3. Inbound and Outbound Handoff Contracts
-- **Inbound from**: `capability-curriculum-design`, `brand-purpose-and-vision-design`, `employee-narrative-interview-and-credo`
-- **Outbound to**: `corporate-slide-deck-architecture-and-design`, `slide-quality-review-simulator-ja` (mandatory pre-delivery gate for recruiting slides), `readable-slide-design-check`, `sns-pr-program-design`, `employee-narrative-interview-and-credo`, `one-page-memo`
-- **Revision loop stop rule**: Limit revision loops with `employee-narrative-interview-and-credo` to at most 2 passes; if unresolved after 2 passes, escalate to the human decision-maker and lock the open points in the Assumption Ledger.
+- **Inbound from**: `marketing-training-curriculum-design`, `brand-purpose-and-vision-design`, `employee-interviews-and-credo`
+- **Outbound to**: `corporate-slide-deck-design`, `executive-slide-review-ja` (mandatory pre-delivery gate for recruiting slides), `slide-logic-and-readability-review`, `social-media-and-pr-planning`, `employee-interviews-and-credo`, `ficc-one-page-memo`
+- **Revision loop stop rule**: Limit revision loops with `employee-interviews-and-credo` to at most 2 passes; if unresolved after 2 passes, escalate to the human decision-maker and lock the open points in the Assumption Ledger.
 - Every outbound handoff block must specify: (1) carried-forward confirmed facts, (2) open provisional assumptions from the Assumption Ledger, and (3) the exact next decision or artifact requested from the downstream skill.
 
-- **標準ハンドオフ契約ブロック（必須5項目）**: 出力末尾の次工程ハンドオフには必ず (1) **判定トークン**（`合格` / `要修正` / `保留` / `HOLD: Research Required`）、(2) **確認済み事実（出典・時点付き）**、(3) **未確認の仮置き項目（確認担当・期限）**、(4) **次工程ルートと条件付きスキップ条件**（採用広報のSNS展開が必要な場合は `sns-pr-program-design`（Stage 4b）へ渡す。採用ドキュメント最終化は人事・法務レビューを経て完了する。）、(5) **差し戻しループ上限**（表現・事実確認の修正は最大2回まで。事業実態と採用訴求の乖離が埋まらない場合は人間オーナー（人事・部門長）が募集要件自体を見直す。）を明記する。
+- **標準ハンドオフ契約ブロック（必須5項目）**: 出力末尾の次工程ハンドオフには必ず (1) **判定トークン**（`合格` / `要修正` / `保留` / `HOLD: Research Required`）、(2) **確認済み事実（出典・時点付き）**、(3) **未確認の仮置き項目（確認担当・期限）**、(4) **次工程ルートと条件付きスキップ条件**（採用広報のSNS展開が必要な場合は `social-media-and-pr-planning`（Stage 4b）へ渡す。採用ドキュメント最終化は人事・法務レビューを経て完了する。）、(5) **差し戻しループ上限**（表現・事実確認の修正は最大2回まで。事業実態と採用訴求の乖離が埋まらない場合は人間オーナー（人事・部門長）が募集要件自体を見直す。）を明記する。
 
 ### 4. Optional Collapsible Metadata Footer
 Place internal status tags only inside an optional collapsed block at the end of the deliverable:
@@ -151,7 +151,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 
 ## Changelog
 - **1.1.0 (2026-12-29)**: v4 quality-bar upgrade (targeting >= 27/30, floor >= 4/5, primary `試す`): added Turn-1 Direct-Run / Provisional Draft intake bypass, 2-layer 1-screen plain-Japanese executive/ringi top view (600-750 chars with Yes/No ask, 2-line pre-alignment memo, anticipated objection + counter, and stop-doing trade-off) + on-demand working record (`詳細記録を表示`), domain-tailored two-tier `## Required Evidence Inputs` + `HOLD: Research Required` gate reconciled with Provisional Estimate Mode, deterministic 5-field handoff contract with max-2-pass loop cap, Japanese enterprise friction anchor, and full version header sync.
-- **1.0.2 (2026-12-28)**: wired `slide-quality-review-simulator-ja` as a mandatory pre-delivery quality gate whenever producing recruiting or company-briefing slides.
+- **1.0.2 (2026-12-28)**: wired `executive-slide-review-ja` as a mandatory pre-delivery quality gate whenever producing recruiting or company-briefing slides.
 - **1.0.1 (2026-12-28)**: added the 2-pass revision loop stop rule on bidirectional F3.3 pairs (W6-V2-003).
 - **1.0.0 (2026-12-28)**: Initial v1.0.0 release with full F1-F12 structure, Day-1 V4 UX guardrails (3-4 question pacing, Provisional Estimate Mode + Assumption Ledger, plain-Japanese corporate headings, Dual-Mode Markdown default + optional PNG), and strict model/tool/agency neutrality.
 
@@ -160,4 +160,4 @@ Place internal status tags only inside an optional collapsed block at the end of
 - **Optional visual mode (When rendering is available)**: If the user explicitly requests a summary card or visual slide image and an image renderer is available, optionally generate a clean summary visual alongside the Markdown deliverable. The Markdown artifact always remains the authoritative source of truth.
 
 ## Skills Executed
-- `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.
+- `pre-publication-check` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.

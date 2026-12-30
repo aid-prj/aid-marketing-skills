@@ -1,5 +1,6 @@
 ---
-name: visual-template-and-token-gate
+name: visual-template-and-brand-style-check
+aliases: ["visual-template-and-token-gate"]
 version: "1.0.2"
 description: "Layer 1 brand-agnostic mechanical pipeline and quality gate that prevents off-standard visuals structurally. Use before rendering, reviewing, or showing any HTML/CSS visual, profile header, carousel card, slide, framework sheet, diagram, or OGP card. Enforces a single design-token file, template-only rendering from a registry, measured live safe-zone crop overlays, side-by-side exemplar comparison, automated checks, and a 5-field visual manifest gate."
 ---
@@ -15,7 +16,7 @@ description: "Layer 1 brand-agnostic mechanical pipeline and quality gate that p
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Inputs / Outputs / Failure behaviour
 
@@ -32,15 +33,15 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 - A failed token lint, safe-zone check, or missing show-stage evidence fails the gate. The visual is not shown as ready.
 
 ## F1 Header block
-Skill slug: visual-template-and-token-gate | Skill: Visual Template and Token Gate | Skill version: v1.0.2 (2026-12-29) | Layer: Layer 1 brand-agnostic domain capability (brand-agnostic, model-agnostic, tool-agnostic) | Scope: structural enforcement of design tokens, registered templates, measured platform safe zones, side-by-side exemplar comparison, and non-maker visual review across all programmatic visual deliverables.
+Skill slug: visual-template-and-brand-style-check | Skill: Visual Template and Token Gate | Skill version: v1.0.2 (2026-12-29) | Layer: Layer 1 brand-agnostic domain capability (brand-agnostic, model-agnostic, tool-agnostic) | Scope: structural enforcement of design tokens, registered templates, measured platform safe zones, side-by-side exemplar comparison, and non-maker visual review across all programmatic visual deliverables.
 
 Core objective: make it structurally impossible to produce or show an off-standard visual, so brand consistency and real-page legibility are guaranteed by code rather than by memory or prose reminders.
 
 Companion skills (referenced, not duplicated):
-- `brand-visual-lock-and-series-consistency` (single approved master and series consistency)
-- `generated-asset-acceptance-check` v1.0.3 (non-maker visual final check, Japanese text proofing, rights/likeness, AI disclosure)
+- `brand-visual-consistency-check` (single approved master and series consistency)
+- `generated-image-and-video-review` v1.0.3 (non-maker visual final check, Japanese text proofing, rights/likeness, AI disclosure)
 - `carousel-and-diagram-sequence-brief` (one point per slide and sequence brief)
-- `visual-copy-conciseness` (copy density and aspect-ratio conventions)
+- `shorten-text-for-visuals` (copy density and aspect-ratio conventions)
 
 ## STAC Objective
 - **Specific:** Every programmatic visual is rendered exclusively from a registered template ID importing a single `design_tokens.json`, checked against measured live desktop and mobile safe zones, compared side by side with the relevant approved reference images registered for its template, and verified by an independent non-maker reviewer before being shown.
@@ -80,7 +81,7 @@ Freehand HTML/CSS authoring is blocked. `template_render.py` refuses to run unle
 A single approved reference supports a real side-by-side comparison. Record every reference actually used. Never duplicate a reference to fill space. When no approved reference exists, keep the comparison open, continue the draft and use first-of-type onboarding. A draft cannot serve as its own approved exemplar.
 
 ### Stage 3: Independent Non-Maker Visual Check
-Pass the rendered PNG, the safe-zone crop previews, and the side-by-side exemplar comparison sheet to a reviewer who did not produce the visual, using `generated-asset-acceptance-check` v1.0.3. Self-scoring is rejected mechanically.
+Pass the rendered PNG, the safe-zone crop previews, and the side-by-side exemplar comparison sheet to a reviewer who did not produce the visual, using `generated-image-and-video-review` v1.0.3. Self-scoring is rejected mechanically.
 
 ### Stage 4: Manifest Gate (`scripts/visual_gate.py`)
 Run `visual_gate.py MANIFEST --stage dispatch|show --registry REG --tokens TOK`.
@@ -90,4 +91,4 @@ Run `visual_gate.py MANIFEST --stage dispatch|show --registry REG --tokens TOK`.
 See `references/registry-schema.json` for the token and registry schemas and `references/dispatch-gate-wiring.md` for wiring into the dispatch quality gate manifest.
 
 ## F3 Credit Line
-Framework / Skill credit: Visual Template and Token Gate (visual-template-and-token-gate v1.0.1).
+Framework / Skill credit: Visual Template and Token Gate (visual-template-and-brand-style-check v1.0.1).

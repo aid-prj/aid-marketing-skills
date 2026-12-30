@@ -1,4 +1,4 @@
-skill: reuse-freshness-gate
+skill: reuse-suitability-check
 skill_version: "1.0.0"
 cases:
   locked-tagline-after-strategy-change:

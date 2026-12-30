@@ -1,6 +1,7 @@
 ---
-name: purpose-penetration-program-design
-legacy_id: purpose-penetration-program-design
+name: brand-purpose-employee-adoption-plan
+legacy_id: SK-IB-006
+aliases: ["purpose-penetration-program-design"]
 version: "1.1.1"
 description: "Designs a staged internal brand adoption program progressing from Recognition to Empathy, Daily Behavior, and Business Results, including internal touchpoint initiatives, manager 1-on-1 dialogue prompts, and an internal champion plan in Japanese Markdown. Use when planning how employees adopt the brand purpose."
 ---
@@ -16,11 +17,11 @@ description: "Designs a staged internal brand adoption program progressing from 
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
 - **Skill**: Purpose Penetration Program Design (パーパス・理念浸透プログラム設計)
-- **Canonical slug**: `purpose-penetration-program-design`
+- **Canonical slug**: `brand-purpose-employee-adoption-plan`
 - **Version**: `1.1.0`
 - **Chain home**: C13: Internal Brand, Purpose Alignment and Organizational Penetration (Stage 5)
 - **Target user**: Japanese in-house corporate marketers, brand managers, internal communications leads, and HR/org-development partners.
@@ -34,14 +35,14 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 ## Required Evidence Inputs
 
-Before locking any final formal recommendation, executive approval, or policy commitment with **Purpose Penetration Program Design (パーパス・理念浸透プログラム設計)** (`purpose-penetration-program-design`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date**:
+Before locking any final formal recommendation, executive approval, or policy commitment with **Purpose Penetration Program Design (パーパス・理念浸透プログラム設計)** (`brand-purpose-employee-adoption-plan`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date**:
 
 1. **確定パーパス・行動クレドおよびギャップマップ**: Stage 1〜4 の成果物（最新版・出典明記）。
 2. **現行の社内接点・会議体・評価制度の制約**: 朝礼・1on1・社内報の頻度と、人事評価制度を今期変更できるか否かの事実。
 3. **推進体制と現実の稼働工数**: ブランド推進担当・人事・各部門アンバサダーが割ける月間時間と予算上限。
 4. **経営スポンサーのコミット範囲**: 役員が自ら発信・参加できる月次接点の有無。
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any formal commitment to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any formal commitment to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Two-tier gate (Final Commitment vs. Working Draft):** If any required evidence input above is missing, unverified, or stale beyond its recency window, emit `HOLD: Research Required` as the formal decision disposition and list the exact missing inputs plus concrete 1-2 week verification checks (人事部門との評価制度改定可否の事前確認、管理職2〜3名への1on1運用負荷テスト). Never fabricate facts or ship an unverified final approval. At the same time, when the user supplies partial context or chooses `「わからない・未調査（仮置きで進む）」`, immediately deliver a Turn-1 provisional working draft tagged `【仮値・本人感覚】` + `仮置き前提台帳` so the marketer has a usable discussion artifact while keeping formal sign-off explicitly `HOLD: Research Required` until verified.
 
 ## F3 MANDATORY OUTPUT RULES
@@ -75,21 +76,21 @@ Produce the following 6 copy-pasteable Japanese Markdown sections:
 4. **社内推進リーダー（エバンジェリスト）運用設計**:
    - 選出基準（役職より現場信頼）、期待役割（月2〜4時間の上限設計）、孤立防止の横連絡会、上長からの公式承認の取り方。
 5. **人事評価・オンボーディング接続メモ（人事部門連携用）**: 評価制度を即座に変えられない場合でも、称賛・採用・新入社員導入へ接続する段階的提案。
-6. **仮置き前提台帳（Assumption Ledger）＆次工程ハンドオフ**: `internal-brand-penetration-measurement`（測定設計）および `boss-agreement-kit`（役員承認）への引き継ぎブロック。
+6. **仮置き前提台帳（Assumption Ledger）＆次工程ハンドオフ**: `empathy-action-state-grid`（測定設計）および `internal-approval-proposal`（役員承認）への引き継ぎブロック。
 
 ### 3. Inbound and Outbound Handoff Contracts
-- **Inbound from**: `employee-narrative-interview-and-credo`, `internal-brand-alignment-diagnosis`, `stakeholder-workshop-design-kit`
-- **Outbound to**: `internal-brand-penetration-measurement`, `boss-agreement-kit`, `corporate-managing-up-and-alignment`, `corporate-slide-deck-architecture-and-design`
+- **Inbound from**: `employee-interviews-and-credo`, `internal-brand-alignment-diagnosis`, `internal-brand-workshop-planning`
+- **Outbound to**: `empathy-action-state-grid`, `internal-approval-proposal`, `manager-alignment-and-budget-discussion`, `corporate-slide-deck-design`
 - Every outbound handoff block must specify: (1) carried-forward confirmed facts, (2) open provisional assumptions from the Assumption Ledger, and (3) the exact next decision or artifact requested from the downstream skill.
 
-- **標準ハンドオフ契約ブロック（必須5項目）**: 出力末尾の次工程ハンドオフには必ず (1) **判定トークン**（`合格` / `要修正` / `保留` / `HOLD: Research Required`）、(2) **確認済み事実（出典・時点付き）**、(3) **未確認の仮置き項目（確認担当・期限）**、(4) **次工程ルートと条件付きスキップ条件**（浸透プログラムの測定設計を行う `internal-brand-penetration-measurement`（Stage 6）へ渡す。役員承認が必要な場合は `one-page-memo` または `corporate-managing-up-and-alignment` と接続する。）、(5) **差し戻しループ上限**（施策負荷の調整は最大2回まで。現場工数超過が解消しない場合は人間オーナーが対象部門をパイロット2部門に絞る判断を行う。）を明記する。
+- **標準ハンドオフ契約ブロック（必須5項目）**: 出力末尾の次工程ハンドオフには必ず (1) **判定トークン**（`合格` / `要修正` / `保留` / `HOLD: Research Required`）、(2) **確認済み事実（出典・時点付き）**、(3) **未確認の仮置き項目（確認担当・期限）**、(4) **次工程ルートと条件付きスキップ条件**（浸透プログラムの測定設計を行う `empathy-action-state-grid`（Stage 6）へ渡す。役員承認が必要な場合は `ficc-one-page-memo` または `manager-alignment-and-budget-discussion` と接続する。）、(5) **差し戻しループ上限**（施策負荷の調整は最大2回まで。現場工数超過が解消しない場合は人間オーナーが対象部門をパイロット2部門に絞る判断を行う。）を明記する。
 
 ### 4. Optional Collapsible Metadata Footer
 Place internal status tags only inside an optional collapsed block at the end of the deliverable:
 ```markdown
 <details>
 <summary>運用メタデータ（任意・社内管理用）</summary>
-- skill: purpose-penetration-program-design
+- skill: brand-purpose-employee-adoption-plan
 - version: 1.1.0
 - mode: markdown_default
 - human_gate_required: true
@@ -134,7 +135,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 - Never reference specific consulting agencies, personal names, AI model names, or SaaS vendors in templates or examples.
 
 ## F12 Custody
-- Owned within `aid-prj/aid-marketing-skills` under `skills/purpose-penetration-program-design/SKILL.md`.
+- Owned within `aid-prj/aid-marketing-skills` under `skills/brand-purpose-employee-adoption-plan/SKILL.md`.
 - All changes require passing `aid_doc_check.py` v2.0 (exit 0) and maintaining `LEGACY_ID_MAP.csv` sync with zero duplicates.
 
 ## Procedure
@@ -142,7 +143,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 2. Map initiatives across the 4 progression stages (Recognition -> Empathy -> Daily Behavior -> Business Results) with realistic 90-day / 6-month / 12-month milestones.
 3. Anchor every initiative to existing company rituals to respect low-bandwidth teams and solo marketers.
 4. Write ready-to-use manager 1-on-1 dialogue prompts and champion governance rules with explicit time caps.
-5. Add HR/onboarding alignment memo, Assumption Ledger, and handoff to internal-brand-penetration-measurement.
+5. Add HR/onboarding alignment memo, Assumption Ledger, and handoff to empathy-action-state-grid.
 
 ## Elements
 - 4段階浸透ロードマップ（90日／半期／通期）

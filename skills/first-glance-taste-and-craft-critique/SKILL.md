@@ -1,5 +1,6 @@
 ---
-name: first-glance-taste-and-craft-critique
+name: first-impression-design-review
+aliases: ["first-glance-taste-and-craft-critique"]
 version: "1.0.1"
 description: "Inspects a rendered visual, slide, diagram, chart, or long-form deliverable before it is shown. Use before presenting finished work. Asks whether it looks publication-grade, whether every word earns its place, and whether a senior practitioner would share it. Anything short of a clear yes sends it back to be rebuilt."
 ---
@@ -15,7 +16,7 @@ description: "Inspects a rendered visual, slide, diagram, chart, or long-form de
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Inputs / Outputs / Failure behaviour
 
@@ -29,7 +30,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 - If the artifact was not rendered, do not pass it. Anything short of a clear yes fails.
 
 ## Required Evidence Inputs
-Before any decision output, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-research-readiness-gate`):
+Before any decision output, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-evidence-check`):
 1. **Rendered Artifact (required):** the actual rendered output as its audience will see it, such as image exports of slides, diagrams, or charts, or the rendered page of a long-form document, with its version or date. Source files, markup, or check exit codes alone do not satisfy this input. If missing, stop.
 2. **Deliverable Objective / Target CTA (required):** the outcome the deliverable must produce for its user, reader, or downstream system, and the action the user should take next (Target CTA), with any upstream strategy or framework it serves.
 3. **Target Reader (required):** who will see the artifact, in what context, and on which viewing conditions, such as desktop, phone width, print, or projected screen. If missing, stop.
@@ -39,13 +40,13 @@ Before any decision output, verify that all required inputs are supplied, specif
 7. **Owner for confirmation (required):** the role authorized to accept an artifact, or to accept a presentation with a recorded exception. Record the role in the working record.
 8. **Project Overlay Rules (optional):** any project-specific configuration supplied by the requester, used only as input and never written into this skill.
 
-Run `decision-research-readiness-gate` on these inputs. If input 1, 2, 3, or 7 is missing or unconfirmed, stop immediately and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. If the artifact cannot be viewed as rendered, return `HOLD: Research Required` and do not judge from source files. Never invent gate results, reader reactions, or owner decisions.
+Run `decision-evidence-check` on these inputs. If input 1, 2, 3, or 7 is missing or unconfirmed, stop immediately and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. If the artifact cannot be viewed as rendered, return `HOLD: Research Required` and do not judge from source files. Never invent gate results, reader reactions, or owner decisions.
 
 ## F3 MANDATORY OUTPUT RULES
 BEGIN OUTPUT SPEC
 
 ### Stage 0: Evidence gate
-Run `decision-research-readiness-gate` on the Required Evidence Inputs. On a missing or unconfirmed required input, output `HOLD: Research Required` with each gap named, as specified in Required Evidence Inputs.
+Run `decision-evidence-check` on the Required Evidence Inputs. On a missing or unconfirmed required input, output `HOLD: Research Required` with each gap named, as specified in Required Evidence Inputs.
 
 ### Step 1: Open the Rendered Artifact Cold
 - **Objective:** See exactly what the Target Reader will see, under the conditions in which they will see it.
@@ -72,7 +73,7 @@ Run `decision-research-readiness-gate` on the Required Evidence Inputs. On a mis
 ### Step 4: Diagnose and Rebuild on Fail
 - **Objective:** Fix the cause of the failed first impression, not only its most visible symptom.
 - **Why It Matters:** Cosmetic edits to a failed artifact often leave the underlying weakness, such as the wrong template or bloated copy, in place.
-- **Guiding Principle:** For each question that did not receive a clear yes, name the bottleneck observed, such as layout, hierarchy, framing, template fidelity, or wordiness, and point to the domain gate or template that addresses it. Rebuild using the real templates and the governing skills rather than patching the render by hand. If the failure suggests a system gap, route it through the root-cause-before-action triage process.
+- **Guiding Principle:** For each question that did not receive a clear yes, name the bottleneck observed, such as layout, hierarchy, framing, template fidelity, or wordiness, and point to the domain gate or template that addresses it. Rebuild using the real templates and the governing skills rather than patching the render by hand. If the failure suggests a system gap, route it through the deliverable-root-cause-analysis triage process.
 - **Example Implementation:** A rebuild note listing each failed question, the bottleneck, the gate or template to use, and the rebuilt version.
 
 ### Step 5: Re-Inspect Cold Until All Three Are Yes
@@ -90,7 +91,7 @@ Target Reader: <who, context, viewing conditions>
 Owner for confirmation: <role>
 Domain Taste and Design Gates: <slugs or paths, or none available>
 Gate Results: <results, or not yet run>
-Evidence gate: decision-research-readiness-gate = GO | HOLD: Research Required
+Evidence gate: decision-evidence-check = GO | HOLD: Research Required
 
 ## 1. Cold Inspection
 Rendered files viewed: <list> | Viewing conditions: <list> | First impression: <one line>
@@ -124,7 +125,7 @@ PASS / FAIL | Questions without a clear yes: <list>
 ```
 
 ## Procedure
-1. Collect the Required Evidence Inputs and run `decision-research-readiness-gate`. Stop on any missing input required to start.
+1. Collect the Required Evidence Inputs and run `decision-evidence-check`. Stop on any missing input required to start.
 2. Step 1: open the rendered artifact cold at every named viewing condition.
 3. Step 2: answer the three first-glance questions with observed evidence.
 4. Step 3: decide PASS or FAIL; any maybe or no is FAIL.
@@ -136,18 +137,18 @@ PASS / FAIL | Questions without a clear yes: <list>
 ### Upstream Inputs
 - Maker, requester, or maintainer: Rendered Artifact, Deliverable Objective / Target CTA, Target Reader, optional Brand Voice & House Style, Domain Taste and Design Gates, Gate Results, Owner for confirmation, optional Project Overlay Rules.
 - Domain taste and design gates: their results on this artifact.
-- `decision-research-readiness-gate`: GO or `HOLD: Research Required`.
+- `decision-evidence-check`: GO or `HOLD: Research Required`.
 - Trigger: before presenting any rendered visual, slide, diagram, chart, or long-form deliverable, and after every rebuild.
 
 ### Downstream Handoffs
 - Maker: receives rebuild notes on FAIL.
 - Root-cause-before-action triage process: receives a failed critique that suggests a system gap.
 - Owner for confirmation: receives the final verdict and any exception request.
-- `publishing-qa`: receives the passed artifact and its critique record before publication.
+- `pre-publication-check`: receives the passed artifact and its critique record before publication.
 
 ## Skills Executed
-- `decision-research-readiness-gate` v1.0.0: PASS
-- `publishing-qa` v0.1.7: PASS
+- `decision-evidence-check` v1.0.0: PASS
+- `pre-publication-check` v0.1.7: PASS
 
 ## Required reading (part of this skill)
 

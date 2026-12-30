@@ -1,5 +1,7 @@
 ---
-name: adjacency-profit-from-the-core
+name: profit-from-the-core
+legacy_id: FW-SC-033
+aliases: ["adjacency-profit-from-the-core"]
 version: "0.1.7"
 description: "Decide whether to grow in the core business or into a neighbouring one, and in what order, after Chris Zook with James Allen. Use when thinking of a new product line, area or customer group."
 ---
@@ -15,10 +17,10 @@ description: "Decide whether to grow in the core business or into a neighbouring
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Canonical slug: adjacency-profit-from-the-core | Framework: Adjacency / Profit from the Core (growth from a strong core into adjacent businesses) | Author credit: Chris Zook with James Allen, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.7 | Master: adjacency-profit-from-the-core Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: profit-from-the-core | Framework: Adjacency / Profit from the Core (growth from a strong core into adjacent businesses) | Author credit: Chris Zook with James Allen, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.7 | Master: adjacency-profit-from-the-core Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY. No primary is held in this line. The framework is carried by cross-checked secondary sources read first hand on 2026-12-20 (Bain & Company official insight page; Economist Intelligence Unit white paper written in co-operation with Bain; Strategist.ie library record; Management Magazine NZ interview with Chris Zook; Umbrex summary; published summaries of the authors' 2003 Harvard Business Review article). No element of this skill is presented as the author's verbatim words, and no run uses a direct quote from the book.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a growth-from-the-core decision for one named business, specified at F3. It defines the core, judges its full potential, lists adjacency candidates, judges each candidate's distance from the core on five shared dimensions, sequences the few chosen moves under the core protection rules, and checks the three redefinition triggers. It does not design a chosen move, set prices, plan marketing, value a candidate financially, or justify an unrelated diversification. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the definition checks, evidence gathering, and trigger checks the framework itself calls for. There is no other addition layer in this skill.
 
@@ -27,14 +29,14 @@ Pin: SECONDARY basis as listed at F1 and in the Master; the book of record is Ch
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **Adjacency / Profit from the Core** (`adjacency-profit-from-the-core`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Decide whether to grow in the core business or into a neighbouring one, and in what order, after Chris Zook with James Allen. Use when thinking of a new product line, area or...):
+Before producing any final recommendation, diagnosis, or commitment with **Adjacency / Profit from the Core** (`profit-from-the-core`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Decide whether to grow in the core business or into a neighbouring one, and in what order, after Chris Zook with James Allen. Use when thinking of a new product line, area or...):
 
 1. **Named competitor set and current market-move records**: Dated review of direct and indirect rivals' public offers, pricing, distribution, financial/filing disclosures, and recent launches (dated within 90 days).
 2. **Verified industry demand and structural trend data**: Primary trade statistics, government/association reports, or credible market-research series with source and publication date (dated within 12 months).
 3. **Internal company capability and performance baseline**: Verified revenue mix, win-loss rates against named rivals, cost structure, and resource constraints (last 4 quarters).
 4. **Channel, supplier, and regulatory context facts**: Documented distributor/platform terms, supplier dependencies, and active legal or regulatory changes affecting the category (dated within 6 months).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (dated competitor offer/pricing audit, primary industry-data verification, and internal win-loss/capability review). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
@@ -107,7 +109,7 @@ Define the core on facts first (profitable customers, differentiated capabilitie
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `adjacency-profit-from-the-core` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `profit-from-the-core` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 - **Run-on:** Keep drafting. Retry rendering and show the filled picture inline. Text alone leaves image delivery open.
 

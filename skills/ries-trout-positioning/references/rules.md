@@ -2,7 +2,7 @@
 > **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
 ## F1 Header block
-Canonical slug: ries-trout-positioning | Framework: Positioning (Ries and Trout), deciding the one position an offering owns in the prospect's mind | Author credit: Al Ries and Jack Trout, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.9 | Master: ries-trout-positioning Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: positioning | Framework: Positioning (Ries and Trout), deciding the one position an offering owns in the prospect's mind | Author credit: Al Ries and Jack Trout, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.9 | Master: ries-trout-ries-trout-positioning Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary, Al Ries and Jack Trout, Positioning: The Battle for Your Mind (McGraw-Hill; 2001 edition carrying the 20th Anniversary Edition print text; print ISBN 978-0-07-137358-6, eBook ISBN 978-0-07-170587-5; first edition 1981), read first hand on 2026-12-20: Introduction, Chapters 1, 3, 4, 6, 7, 8, and 24 in the passages the Master cites, Chapters 2, 5, 9, 12, and 23 in part. No element of this skill rests on an unread chapter passage, and no printed page number is claimed except where the chapter's own printed page is visible in the retrieved text layer.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a positioning decision for one named offering, specified at F3. It reads the position the offering already owns from marketplace evidence, draws the category ladder, chooses one target concept and one route, names the competitor, checks the name, fits money to scope, and states the holding terms and refusals. It does not improve or redesign the product, does not set prices, distribution, or media, does not write advertising copy, and never recommends extending a successful name into a different category. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the marketplace checks, ladder readings, and consistency checks the framework itself calls for. There is no other addition layer in this skill.
 
@@ -50,7 +50,7 @@ Every change is a new version saved as a new file beside the old; a new version 
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `ries-trout-positioning` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `positioning` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 - **Run-on:** Keep drafting. Retry rendering and show the filled picture inline. Text alone leaves image delivery open.
 
@@ -111,7 +111,7 @@ The verification checklists and test definitions below are embedded directly ins
 - D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
 
 ### Master Section 14 Fidelity Test Pack
-Source: ries-trout-positioning Master v1.0.docx (Drive ID `1yAjNxHfVgdG8kx7cBneFJnlb6lDjLoD9`), reproduced verbatim in original wording and order:
+Source: ries-trout-ries-trout-positioning Master v1.0.docx (Drive ID `1yAjNxHfVgdG8kx7cBneFJnlb6lDjLoD9`), reproduced verbatim in original wording and order:
 
 14. Fidelity test pack
 

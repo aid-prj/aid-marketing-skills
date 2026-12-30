@@ -8,25 +8,25 @@
 
 **Update for Router v6.0.46 (2026-12-29):** Objective: current wiring points to the current router and the current skill versions. Router v6.0.46 adds the run-on rule (Section 0R): the front door asks what problem to solve, then the chain runs without further stops.
 
-**Update for Router v6.0.45 (2026-12-29):** Objective: current wiring points to the current router and the current skill versions. Router v6.0.45 pins dispatch-quality-gate v2.5.9; historical entries keep their versions. See [Router v6 Section 7.12](Marketer_Problem_Spectrum_Chain_Router_v6.md#712-stage-level-contracts-for-the-per-piece-marketing-brief-v6048) for the handoffs and HOLD paths.
+**Update for Router v6.0.45 (2026-12-29):** Objective: current wiring points to the current router and the current skill versions. Router v6.0.45 pins delegation-and-release-quality-check v2.5.9; historical entries keep their versions. See [Router v6 Section 7.12](Marketer_Problem_Spectrum_Chain_Router_v6.md#712-stage-level-contracts-for-the-per-piece-marketing-brief-v6048) for the handoffs and HOLD paths.
 
-**Update for Router v6.0.44 (2026-12-29):** Objective: current wiring points to the current router and the current skill versions. Router v6.0.44 pins dispatch-quality-gate v2.5.8 and note-long-form-article-ja v0.8.3; historical entries keep their versions. See [Router v6 Section 7.12](Marketer_Problem_Spectrum_Chain_Router_v6.md#712-stage-level-contracts-for-the-per-piece-marketing-brief-v6048) for the handoffs and HOLD paths.
+**Update for Router v6.0.44 (2026-12-29):** Objective: current wiring points to the current router and the current skill versions. Router v6.0.44 pins delegation-and-release-quality-check v2.5.8 and note-long-form-article-ja v0.8.3; historical entries keep their versions. See [Router v6 Section 7.12](Marketer_Problem_Spectrum_Chain_Router_v6.md#712-stage-level-contracts-for-the-per-piece-marketing-brief-v6048) for the handoffs and HOLD paths.
 
-**Update for Router v6.0.43 (2026-12-29):** Objective: current wiring points to the current router and the current skill versions. Router v6.0.43 pins dispatch-quality-gate v2.5.7, which checks the skills used for a content brief and the SEO and title gates for Japanese Note articles; historical entries keep their versions. See [Router v6 Section 7.12](Marketer_Problem_Spectrum_Chain_Router_v6.md#712-stage-level-contracts-for-the-per-piece-marketing-brief-v6048) for the handoffs and HOLD paths.
+**Update for Router v6.0.43 (2026-12-29):** Objective: current wiring points to the current router and the current skill versions. Router v6.0.43 pins delegation-and-release-quality-check v2.5.7, which checks the skills used for a content brief and the SEO and title gates for Japanese Note articles; historical entries keep their versions. See [Router v6 Section 7.12](Marketer_Problem_Spectrum_Chain_Router_v6.md#712-stage-level-contracts-for-the-per-piece-marketing-brief-v6048) for the handoffs and HOLD paths.
 
 **Update for Router v6.0.42 (2026-12-29):** Objective: current wiring points to the current router and the current skill versions. Router v6.0.42 updates the reported current pins for reader simulation, research refresh, Japanese copywriting and delegation contracts; historical entries keep their versions. See [Router v6 Section 7.12](Marketer_Problem_Spectrum_Chain_Router_v6.md#712-stage-level-contracts-for-the-per-piece-marketing-brief-v6048) for the handoffs and HOLD paths.
 
-**Update for Router v6.0.41 (2026-12-29):** Objective: current wiring points to the current router and the current skill versions. Router v6.0.41 pins delete-and-rebuild-rule v1.0.1 in current failure-handling routes and perception-flow v0.3.3 in current Perception Flow Model routes; historical entries keep their versions. See [Router v6 Section 7.12](Marketer_Problem_Spectrum_Chain_Router_v6.md#712-stage-level-contracts-for-the-per-piece-marketing-brief-v6048) for the handoffs and HOLD paths.
+**Update for Router v6.0.41 (2026-12-29):** Objective: current wiring points to the current router and the current skill versions. Router v6.0.41 pins deliverable-rework-and-rebuild v1.0.1 in current failure-handling routes and perception-flow-model v0.3.3 in current Perception Flow Model routes; historical entries keep their versions. See [Router v6 Section 7.12](Marketer_Problem_Spectrum_Chain_Router_v6.md#712-stage-level-contracts-for-the-per-piece-marketing-brief-v6048) for the handoffs and HOLD paths.
 
-**Update for Router v6.0.40 (2026-12-29):** Objective: current wiring points to the current router. Router v6.0.40 pins perception-flow v0.3.2 and dispatch-quality-gate v2.5.6.
+**Update for Router v6.0.40 (2026-12-29):** Objective: current wiring points to the current router. Router v6.0.40 pins perception-flow-model v0.3.2 and delegation-and-release-quality-check v2.5.6.
 
 **Update for Router v6.0.39 (2026-12-29):** Objective: current wiring points to the current router and the current skill versions. Router v6.0.39 refreshes current skill pins; historical entries keep their versions.
 
-**Update for Router v6.0.38 (2026-12-29):** Objective: current wiring points to the current router. Router v6.0.38 wires seven new branding-grammar skills, routes Customer Journey Map versus Perception Flow Model selection, and pins workflow-iteration v0.4.5. See [Router v6 Section 7.12](Marketer_Problem_Spectrum_Chain_Router_v6.md#712-stage-level-contracts-for-the-per-piece-marketing-brief-v6048) for the handoffs and HOLD paths.
+**Update for Router v6.0.38 (2026-12-29):** Objective: current wiring points to the current router. Router v6.0.38 wires seven new branding-grammar skills, routes Customer Journey Map versus Perception Flow Model selection, and pins plan-campaign-improvements v0.4.5. See [Router v6 Section 7.12](Marketer_Problem_Spectrum_Chain_Router_v6.md#712-stage-level-contracts-for-the-per-piece-marketing-brief-v6048) for the handoffs and HOLD paths.
 
-**Update for Router v6.0.37 (2026-12-29):** Objective: every reader-facing piece starts from one locked, objective-linked brief. The inputs in this addendum feed `marketing-brief` v1.2.0, the required per-piece brief; passing the checks described in this addendum is not, by itself, permission to start drafting. Test: before outlining or drafting, the brief passes `check_marketing_brief.py`, its receiver has accepted it, and `dispatch-quality-gate` v2.5.9 has passed. See [Router v6 Section 7.12](Marketer_Problem_Spectrum_Chain_Router_v6.md#712-stage-level-contracts-for-the-per-piece-marketing-brief-v6048) for the handoffs and HOLD paths, and the Brief Reconciliation Rule in C5 Stage 2.
+**Update for Router v6.0.37 (2026-12-29):** Objective: every reader-facing piece starts from one locked, objective-linked brief. The inputs in this addendum feed `marketing-brief` v1.2.0, the required per-piece brief; passing the checks described in this addendum is not, by itself, permission to start drafting. Test: before outlining or drafting, the brief passes `check_marketing_brief.py`, its receiver has accepted it, and `delegation-and-release-quality-check` v2.5.9 has passed. See [Router v6 Section 7.12](Marketer_Problem_Spectrum_Chain_Router_v6.md#712-stage-level-contracts-for-the-per-piece-marketing-brief-v6048) for the handoffs and HOLD paths, and the Brief Reconciliation Rule in C5 Stage 2.
 
-**Update for Router v6.0.36 (2026-12-29):** Objective: current wiring points to the current router. Fix record: updated the link to Router v6 Section 7.12. Router v6.0.36 pins perception-flow v0.3.0.
+**Update for Router v6.0.36 (2026-12-29):** Objective: current wiring points to the current router. Fix record: updated the link to Router v6 Section 7.12. Router v6.0.36 pins perception-flow-model v0.3.0.
 
 **Document:** Chain_Router_Content_Entry_Pair_Wiring
 **Date:** 2026-12-29 (JST)
@@ -38,10 +38,10 @@
 
 Standing content-entry rule (2026-12-29): every chain or cross-cutting suite that produces a publishable content piece (long-form article, slide deck, short social post or thread, carousel, or another named reader-facing format) must run the two-step Layer 0 content entry pair before the first outline, structure, or draft stage of that piece.
 
-1. Stage 0: `friction-seed-stage-zero` v1.0.1. Output: the Friction Seed Record with fields `friction_source`, `banned_consensus_take`, `crucible_attack_and_defense`, and `surviving_thesis`. Halt: `HOLD: Research Required` when the friction source is missing or invented, or when a required input is missing.
-2. Stage 1: `insight-first-content-gate` v1.0.0. Consumes the Friction Seed Record. Runs the single-insight test, the Opposite Test, and the So What action test. Verdict: `PASS`, `HOLD`, or `HOLD: Research Required`. Structure, outline, and visual work may start only after `PASS`.
+1. Stage 0: `content-ideas-from-customer-problems` v1.0.1. Output: the Friction Seed Record with fields `friction_source`, `banned_consensus_take`, `crucible_attack_and_defense`, and `surviving_thesis`. Halt: `HOLD: Research Required` when the friction source is missing or invented, or when a required input is missing.
+2. Stage 1: `content-insight-check` v1.0.0. Consumes the Friction Seed Record. Runs the single-insight test, the Opposite Test, and the So What action test. Verdict: `PASS`, `HOLD`, or `HOLD: Research Required`. Structure, outline, and visual work may start only after `PASS`.
 
-Router v6 routes a case to a chain and runs that chain stage by stage, but it contains no reference to friction-seed-stage-zero or insight-first-content-gate. This addendum wires the pair into every content-producing chain and suite at stage level, so that a piece never starts from a bare topic, a framework name, or a consensus take.
+Router v6 routes a case to a chain and runs that chain stage by stage, but it contains no reference to content-ideas-from-customer-problems or content-insight-check. This addendum wires the pair into every content-producing chain and suite at stage level, so that a piece never starts from a bare topic, a framework name, or a consensus take.
 
 Optional input slot used by both skills, never written into this addendum as a house style: Brand Voice & House Style.
 
@@ -50,12 +50,12 @@ Optional input slot used by both skills, never written into this addendum as a h
 | Source | Ref | What was read |
 |---|---|---|
 | Router v6 | docs/Marketer_Problem_Spectrum_Chain_Router_v6.md on main | C1 to C21 stage lists, Section 4A.1, Section 4A.2, Section 7.1 contract schema, Section 7.2 chain contracts, Section 7.6 C16 to C21 contracts, HOLD and reject routes |
-| friction-seed-stage-zero v1.0.1 | skills/friction-seed-stage-zero/SKILL.md on main | Friction Seed Record fields, Required Evidence Inputs, `HOLD: Research Required`, handoff to the insight-first content gate |
-| insight-first-content-gate v1.0.0 | skills/insight-first-content-gate/SKILL.md on main | Opposite Test, So What action test, `PASS` / `HOLD` / `HOLD: Research Required`, return to Stage 0 when the thesis must change |
-| delete-and-rebuild-rule v1.0.0 | skills/delete-and-rebuild-rule/SKILL.md on main | Failed output is archived and regenerated from scratch; in-place patch is forbidden except the pre-release copy-level correction |
-| output-quality-reader-simulator-ja v1.0.2 | skills/output-quality-reader-simulator-ja/SKILL.md on main | Verdicts `合格` / `要修正` / `差し戻し`. Insight Depth Cap is not on main |
-| social-feed-skepticism-simulator-ja v1.0.1 | skills/social-feed-skepticism-simulator-ja/SKILL.md on main | Verdicts `合格` / `要修正` / `差し戻し`; `差し戻し` returns to the angle |
-| x-hook-and-post-scorer-ja v1.0.1 | skills/x-hook-and-post-scorer-ja/SKILL.md on main | Dispositions `PASS (ready for human approval)` and `REVISE BEFORE PUBLISH` |
+| content-ideas-from-customer-problems v1.0.1 | skills/content-ideas-from-customer-problems/SKILL.md on main | Friction Seed Record fields, Required Evidence Inputs, `HOLD: Research Required`, handoff to the insight-first content gate |
+| content-insight-check v1.0.0 | skills/content-insight-check/SKILL.md on main | Opposite Test, So What action test, `PASS` / `HOLD` / `HOLD: Research Required`, return to Stage 0 when the thesis must change |
+| deliverable-rework-and-rebuild v1.0.0 | skills/deliverable-rework-and-rebuild/SKILL.md on main | Failed output is archived and regenerated from scratch; in-place patch is forbidden except the pre-release copy-level correction |
+| content-reader-simulation-ja v1.0.2 | skills/content-reader-simulation-ja/SKILL.md on main | Verdicts `合格` / `要修正` / `差し戻し`. Insight Depth Cap is not on main |
+| social-post-skeptical-reader-test-ja v1.0.1 | skills/social-post-skeptical-reader-test-ja/SKILL.md on main | Verdicts `合格` / `要修正` / `差し戻し`; `差し戻し` returns to the angle |
+| x-post-openings-and-scoring-ja v1.0.1 | skills/x-post-openings-and-scoring-ja/SKILL.md on main | Dispositions `PASS (ready for human approval)` and `REVISE BEFORE PUBLISH` |
 
 ### 0.2 Merge-order and conflict notes
 
@@ -68,19 +68,19 @@ Open pull requests that this addendum does not edit:
 | #34 | docs/Chain_Router_v6_1_Research_Gate_Wiring.md | Adds a different file. No git conflict. If #34 lands, G0 Research Readiness and this pair both run: G0 checks evidence readiness; Stage 0/1 check the content thesis. A `HOLD: Research Required` from either gate stops the chain. |
 | #35 | docs/Marketer_Problem_Spectrum_Chain_Router_v6_1.md, docs/audits/SKILL_TO_CHAIN_AUDIT_2026-12-29.md | Different files. If #35 lands first, C6 gains Stages 2b, 5a, 6b, and 9b. This addendum still inserts the pair before C6 Stage 5 (Per article planning), which remains the first outline stage on v6. A later revision can name the new C6 stages if their order changes. |
 | #40 | docs/Marketer_Problem_Spectrum_Chain_Router_v6.md and several decision skills | This addendum does not edit v6. Stage names below are taken from current main v6. If #40 changes a stage name, the insertion stays "before the first outline, structure, or draft stage" of that chain. |
-| #56 | skills/corporate-slide-deck-architecture-and-design/SKILL.md, skills/output-quality-reader-simulator-ja/SKILL.md, skills/x-hook-and-post-scorer-ja/SKILL.md | Skill-level wiring only. This addendum is router-level and does not edit those three files. If #56 lands, Insight Depth Cap on the reader simulator routes a truism or failed So What back to this pair; Section 5 already routes those findings to Stage 0/1. |
+| #56 | skills/corporate-slide-deck-design/SKILL.md, skills/content-reader-simulation-ja/SKILL.md, skills/x-post-openings-and-scoring-ja/SKILL.md | Skill-level wiring only. This addendum is router-level and does not edit those three files. If #56 lands, Insight Depth Cap on the reader simulator routes a truism or failed So What back to this pair; Section 5 already routes those findings to Stage 0/1. |
 
 README.md and CHANGELOG.md are not edited. No open PR listed above edits them either, and neither file currently indexes router addenda.
 
 ## 1. Wiring rules
 
 1. **Pair before the first outline, structure, or draft.** On every wired chain or suite, Stage 0 then Stage 1 run after the named upstream stage and before the named first outline, structure, or draft stage. No v6 stage is renumbered, removed, or rewritten.
-2. **Stage 0 then Stage 1, never Stage 1 alone.** insight-first-content-gate returns `HOLD` when the Friction Seed Record is missing or incomplete, and sends the request back to friction-seed-stage-zero.
+2. **Stage 0 then Stage 1, never Stage 1 alone.** content-insight-check returns `HOLD` when the Friction Seed Record is missing or incomplete, and sends the request back to content-ideas-from-customer-problems.
 3. **Literal verdicts.** Stage 0 returns a Friction Seed Record, or `HOLD: Research Required`. Stage 1 returns `PASS`, `HOLD`, or `HOLD: Research Required`. Only Stage 1 `PASS` lets the next outline, structure, or draft stage start.
 4. **HOLD: Research Required stops the chain.** When Stage 0 or Stage 1 returns `HOLD: Research Required`, the holding stage does not run onward, no outline or draft starts, and the chain stops the same way other v6 HOLDs stop a stage: the missing input or source is named, the owner is told, and downstream stages wait. The chain does not invent a friction, a source, or a thesis to continue.
 5. **Stage 1 HOLD is not a research hold.** A truism, a failed So What test, a framework tour, or a missing Friction Seed Record returns `HOLD`. The work returns to Stage 0 when the thesis itself must change, or to the Owner for confirmation. Outline and draft stay blocked.
 6. **One pair run per distinct piece.** A later stage that writes a new piece (a social cut with its own claim, a newsletter issue, a deck built from a memo) runs the pair again unless it carries the same `surviving_thesis` and the same insight sentence, in which case the earlier `PASS` record is reused and named in the handoff.
-7. **QA stages keep their own verdicts.** Line edit, reader simulation, hook score, feed simulation, and publishing-qa keep their v6 verdicts. Those verdicts can send work back to Stage 0/1 (Section 5). They are not rewritten as Stage 1 verdicts.
+7. **QA stages keep their own verdicts.** Line edit, reader simulation, hook score, feed simulation, and pre-publication-check keep their v6 verdicts. Those verdicts can send work back to Stage 0/1 (Section 5). They are not rewritten as Stage 1 verdicts.
 8. **Crisis first still holds.** A live incident routes to C10. This pair never delays C10 stabilization.
 9. **Human decisions stay human.** Owner approval, publishing, and sending remain owner decisions.
 10. **Model-agnostic and tool-agnostic.** The pair uses dated outside sources the marketer can open. This addendum names no model and no vendor tool.
@@ -93,17 +93,17 @@ Each candidate was checked against the v6 stage text.
 
 | ID | Why it produces publishable content (v6 stage text) | Insertion |
 |---|---|---|
-| C5 Campaign, Creative and Media Execution | Stage 4 Creative runs insight-definition, product-truth-big-idea, workflow-creative, and copywriting. Stage 6 Production finishes articles, pages, ads, and the social execution output suite. | After Stage 3 Plan layer (perception-flow). Before Stage 4 Creative. |
-| C6 Owned Content, SEO/GEO and Organic Distribution Engine | Stage 5 Per article planning runs seo-writing-ja, article-outline-ja, and japanese-note-channel before writing. Stage 6 Writing runs note-long-form-article-ja. | After Stage 4 Calendar. Before Stage 5 Per article planning. |
+| C5 Campaign, Creative and Media Execution | Stage 4 Creative runs customer-insight-development, ad-ideas-from-product-facts, draft-campaign-creative, and copywriting. Stage 6 Production finishes articles, pages, ads, and the social execution output suite. | After Stage 3 Plan layer (perception-flow-model). Before Stage 4 Creative. |
+| C6 Owned Content, SEO/GEO and Organic Distribution Engine | Stage 5 Per article planning runs seo-writing-ja, article-outline-ja, and note-article-planning-and-preflight-ja before writing. Stage 6 Writing runs note-long-form-article-ja. | After Stage 4 Calendar. Before Stage 5 Per article planning. |
 | C16 Executive Memo and Deck Bulletproofing | Stage 1 builds or locks the one-page memo. Stage 3 builds the slide-by-slide blueprint when a deck is needed. | Memo: after Stage 0 Entry and intake, before Stage 1 memo build or lock. Deck (conditional): after Stage 2 approver-view review and line-editing-ja, before Stage 3 deck architecture. |
 | C17 B2B Landing Page Diagnosis and Trust Redesign | Stage 1 wireframe and copy redesign rebuilds section order, the above-the-fold message, and the copy pack for a page that will be published. Format is recorded as landing page (another named format on the pair skills). | After Stage 0b baseline diagnosis, and only when the Sweep verdict is FIX or REBUILD. Before Stage 1 wireframe and copy redesign. SHIP returns to C3 and does not run the pair. |
 | C18 Owned Media and B2B Newsletter Launch | Stage 4 newsletter sequence design drafts the welcome and nurture emails (one job per email, subject lines, bodies) before the 3-inbox test send. | After Stage 3 consent-first capture and onboarding. Before Stage 4 newsletter sequence design. |
 | C19 Anti-Slop Pre-Flight Publishing | Stage 0 requires a draft. Stage 5 owned-hub repurposing writes the hub edition, proof receipt card, and newsletter digest. The pair skills also trigger when a draft restates the common view. | After Stage 0 Entry and intake. Before Stage 1 line edit. Stage 5 reuses the `PASS` record when the digest carries the same insight sentence; a new claim runs the pair again before Stage 5. |
 | C20 Proof and Case-Study Packaging | Stage 1 builds the proof card or case-study card. Stage 4 writes the newsletter issue when distribution is requested. | Card: after Stage 0 Entry and intake, before Stage 1 receipt curation and packaging. Newsletter (conditional): after Stage 3 reader simulation `合格`, before Stage 4 newsletter issue. |
-| 4A.1 Social execution output suite | Track A writes native social posts and captions. Track B builds carousels. Called from C5 Stage 6, C6 Stage 9, and C15 Stage 4b. | After social-execution-packet-spec. Before social-native-post-and-caption-writing (Track A) and social-image-and-carousel-packet (Track B). Reuse the owning chain `PASS` when the post or carousel carries the same insight sentence. |
-| 4A.2 Universal executive slide deck pair | corporate-slide-deck-architecture-and-design writes the storyline and slide-by-slide blueprint. Called from C1, C9, C11, C13, C14, C15, and C16 Stage 3. | After the locked source (one-page-memo, ficc-strategy-quadrant text, boss-agreement-kit, or corporate-managing-up-and-alignment). Before corporate-slide-deck-architecture-and-design Step 2.1 Three Pre-Design Decisions, which locks decisions before outlining any slide. |
+| 4A.1 Social execution output suite | Track A writes native social posts and captions. Track B builds carousels. Called from C5 Stage 6, C6 Stage 9, and C15 Stage 4b. | After social-content-production-brief. Before social-post-and-caption-writing-ja (Track A) and social-image-and-carousel-brief (Track B). Reuse the owning chain `PASS` when the post or carousel carries the same insight sentence. |
+| 4A.2 Universal executive slide deck pair | corporate-slide-deck-design writes the storyline and slide-by-slide blueprint. Called from C1, C9, C11, C13, C14, C15, and C16 Stage 3. | After the locked source (ficc-one-page-memo, ficc-strategy-quadrant text, internal-approval-proposal, or manager-alignment-and-budget-discussion). Before corporate-slide-deck-design Step 2.1 Three Pre-Design Decisions, which locks decisions before outlining any slide. |
 
-C5 Stage 4 starts with insight-definition. That skill defines a customer insight from research. Stage 0 finds the real-world friction a content piece starts from. The pair still runs before Stage 4, so copywriting does not start from a bare topic. insight-definition may supply Outside Reality Sources and Evidence Store items to Stage 0; it does not replace Stage 0 or Stage 1.
+C5 Stage 4 starts with customer-insight-development. That skill defines a customer insight from research. Stage 0 finds the real-world friction a content piece starts from. The pair still runs before Stage 4, so copywriting does not start from a bare topic. customer-insight-development may supply Outside Reality Sources and Evidence Store items to Stage 0; it does not replace Stage 0 or Stage 1.
 
 ### 2.2 Excluded, with reason from v6 stage text
 
@@ -123,7 +123,7 @@ C5 Stage 4 starts with insight-definition. That skill defines a customer insight
 | C14 Marketing Organization, Brand Management System and Leader Advisory | Stages design the operating model and a leader advisory brief. An executive deck uses Section 4A.2. |
 | C15 Marketing Capability Building and Training Program Design | Stages design curriculum and practice materials. SNS PR packets hand to Section 4A.1, which is wired. |
 | C21 Visual Explainer and Business Manga QA | Stage 0 requires already-rendered diagram or manga pages. When only source text exists, v6 routes through the upstream creation bridge (C6 / framework-explainer-ja, then render) before C21 starts. C21 inspects; it does not outline or draft the explainer. If C21 Stage 3 `差し戻し` returns to the source explanation, the owning chain re-runs Stage 0/1 before any redraft (Section 5). |
-| 4A.1 Track C short-form vertical video | The pair skills name long-form articles, slide decks, short social posts and threads, and carousels. Track C is a video packet. If the requester records Format as short vertical video (another named format), the pair runs before short-form-vertical-video-packet. Otherwise Track C keeps its v6 upstream inputs and generated-asset-acceptance-check. |
+| 4A.1 Track C short-form vertical video | The pair skills name long-form articles, slide decks, short social posts and threads, and carousels. Track C is a video packet. If the requester records Format as short vertical video (another named format), the pair runs before vertical-video-production-brief. Otherwise Track C keeps its v6 upstream inputs and generated-image-and-video-review. |
 
 ## 3. Insertion points and handoff contracts
 
@@ -151,11 +151,11 @@ HandoffContract
 HandoffContract
   chain_id: (wired chain or suite)
   from_stage: named upstream v6 stage
-  to_stage: Stage 0 friction-seed-stage-zero
+  to_stage: Stage 0 content-ideas-from-customer-problems
   output_artifact: Content Request Packet
   output_fields: Content Request, Format, Target Reader, Deliverable Objective / Target CTA, Outside Reality Sources, Evidence Store, Senior Practitioner Profile, Owner for confirmation; optional Brand Voice & House Style; optional Project Overlay Rules
   input_required: the Stage 0 Required Evidence Inputs listed above
-  acceptance_check: decision-research-readiness-gate = GO; friction_source tied to a dated item in Outside Reality Sources or the Evidence Store; Friction Seed Record complete with friction_source, banned_consensus_take, crucible_attack_and_defense, surviving_thesis
+  acceptance_check: decision-evidence-check = GO; friction_source tied to a dated item in Outside Reality Sources or the Evidence Store; Friction Seed Record complete with friction_source, banned_consensus_take, crucible_attack_and_defense, surviving_thesis
   reject_route: missing friction source or required input: HOLD: Research Required, name each gap, stop. Thesis does not survive the Claim Crucible: revise from evidence or return to Principle 2 for a different friction. No outline starts.
   owner_gate: Owner for confirmation confirms the friction source and accepts or rejects the surviving thesis
   hold_propagation: HOLD: Research Required stops the chain. Downstream outline, structure, and draft stages do not run. Research returns to Stage 0.
@@ -166,8 +166,8 @@ HandoffContract
 ~~~
 HandoffContract
   chain_id: (wired chain or suite)
-  from_stage: Stage 0 friction-seed-stage-zero
-  to_stage: Stage 1 insight-first-content-gate
+  from_stage: Stage 0 content-ideas-from-customer-problems
+  to_stage: Stage 1 content-insight-check
   output_artifact: Friction Seed Record
   output_fields: friction_source (with locator and date), banned_consensus_take, crucible_attack_and_defense, surviving_thesis
   input_required: complete Friction Seed Record; Format; Target Reader; Deliverable Objective / Target CTA; Evidence Store; Senior Practitioner Profile; Owner for confirmation
@@ -182,7 +182,7 @@ HandoffContract
 ~~~
 HandoffContract
   chain_id: (wired chain or suite)
-  from_stage: Stage 1 insight-first-content-gate
+  from_stage: Stage 1 content-insight-check
   to_stage: named first outline, structure, or draft stage of the wired chain
   output_artifact: Insight-First Content Gate Record
   output_fields: insight sentence, opposite statement, who would defend it, action changed, evidence refs, structure role, verdict PASS
@@ -199,18 +199,18 @@ Each row uses CEP-01 to CEP-03. Only the chain-specific from_stage and to_stage 
 
 | # | chain_id | from_stage (before Stage 0) | to_stage after Stage 1 PASS | Notes |
 |---|---|---|---|---|
-| C5-CEP | C5 | Stage 3 Plan layer (perception-flow) | Stage 4 Creative (insight-definition -> product-truth-big-idea -> workflow-creative -> copywriting) | Pair runs before copywriting. Stage 5 Creative pre-test stays after Stage 4. |
-| C6-CEP | C6 | Stage 4 Calendar (monthly-marketing-calendar) | Stage 5 Per article planning (seo-writing-ja -> article-outline-ja -> japanese-note-channel) | Pair runs before article-outline-ja. Stage 6 Writing stays after Stage 5. |
-| C16-CEP-M | C16 | Stage 0 Entry and intake | Stage 1 memo build or lock (one-page-memo) | Pair runs before the memo is built or locked. |
-| C16-CEP-D | C16 | Stage 2 approver-view review, then line-editing-ja | Stage 3 deck architecture (corporate-slide-deck-architecture-and-design) | Conditional: runs only when a deck is needed and no deck or slide outline exists. Reuse the memo `PASS` when the deck carries the same insight sentence. |
-| C17-CEP | C17 | Stage 0b baseline diagnosis (landing-page-cro-and-design-qa-ja) | Stage 1 wireframe and copy redesign (b2b-landing-page-wireframe-and-copy-ja) | Runs only on FIX or REBUILD. SHIP returns to C3. |
+| C5-CEP | C5 | Stage 3 Plan layer (perception-flow-model) | Stage 4 Creative (customer-insight-development -> ad-ideas-from-product-facts -> draft-campaign-creative -> marketing-copywriting) | Pair runs before copywriting. Stage 5 Creative pre-test stays after Stage 4. |
+| C6-CEP | C6 | Stage 4 Calendar (monthly-marketing-calendar) | Stage 5 Per article planning (seo-writing-ja -> article-outline-ja -> note-article-planning-and-preflight-ja) | Pair runs before article-outline-ja. Stage 6 Writing stays after Stage 5. |
+| C16-CEP-M | C16 | Stage 0 Entry and intake | Stage 1 memo build or lock (ficc-one-page-memo) | Pair runs before the memo is built or locked. |
+| C16-CEP-D | C16 | Stage 2 approver-view review, then line-editing-ja | Stage 3 deck architecture (corporate-slide-deck-design) | Conditional: runs only when a deck is needed and no deck or slide outline exists. Reuse the memo `PASS` when the deck carries the same insight sentence. |
+| C17-CEP | C17 | Stage 0b baseline diagnosis (landing-page-conversion-and-design-review-ja) | Stage 1 wireframe and copy redesign (b2b-landing-page-wireframe-and-copy-ja) | Runs only on FIX or REBUILD. SHIP returns to C3. |
 | C18-CEP | C18 | Stage 3 consent-first capture and onboarding | Stage 4 newsletter sequence design (b2b-newsletter-sequence-ja) | Pair runs before email bodies and subject lines are drafted. Stages 1 and 2 stay platform and hub architecture decisions. |
 | C19-CEP | C19 | Stage 0 Entry and intake | Stage 1 line edit (line-editing-ja) | If the owning chain already holds a `PASS` for this draft and the thesis is unchanged, reuse that record and name it. Otherwise run the pair on the draft before line edit. |
-| C19-CEP-R | C19 | Stage 4 feed skepticism simulation, or Stage 2 when Stages 3 and 4 are skipped | Stage 5 owned-hub repurposing (note-to-owned-hub-repurposing-ja) | Conditional. Reuse `PASS` when the digest carries the same insight sentence. |
-| C20-CEP | C20 | Stage 0 Entry and intake | Stage 1 receipt curation and packaging (receipt-library-curation-and-packaging-ja) | Pair runs before the proof card is structured. Missing track evidence still HOLDs at Stage 1 under the v6 rule. |
+| C19-CEP-R | C19 | Stage 4 feed skepticism simulation, or Stage 2 when Stages 3 and 4 are skipped | Stage 5 owned-hub repurposing (note-article-repurposing-ja) | Conditional. Reuse `PASS` when the digest carries the same insight sentence. |
+| C20-CEP | C20 | Stage 0 Entry and intake | Stage 1 receipt curation and packaging (case-study-evidence-library-ja) | Pair runs before the proof card is structured. Missing track evidence still HOLDs at Stage 1 under the v6 rule. |
 | C20-CEP-N | C20 | Stage 3 reader simulation `合格` | Stage 4 newsletter issue (b2b-newsletter-writing-and-subject-line-ja) | Conditional. Reuse `PASS` when the issue carries the same insight sentence. |
-| 4A1-CEP | 4A.1 | social-execution-packet-spec | Track A social-native-post-and-caption-writing; Track B social-image-and-carousel-packet | Reuse the owning chain `PASS` when the post or carousel carries the same insight sentence. |
-| 4A2-CEP | 4A.2 | locked source | corporate-slide-deck-architecture-and-design, before Step 2.1 | Then readable-slide-design-check, unchanged. A provisional or HOLD memo still yields only a bannered provisional deck skeleton (v6 readiness rule). |
+| 4A1-CEP | 4A.1 | social-content-production-brief | Track A social-post-and-caption-writing-ja; Track B social-image-and-carousel-brief | Reuse the owning chain `PASS` when the post or carousel carries the same insight sentence. |
+| 4A2-CEP | 4A.2 | locked source | corporate-slide-deck-design, before Step 2.1 | Then slide-logic-and-readability-review, unchanged. A provisional or HOLD memo still yields only a bannered provisional deck skeleton (v6 readiness rule). |
 
 ### 3.3 HOLD propagation (same stop as other v6 HOLDs)
 
@@ -238,19 +238,19 @@ Each row uses CEP-01 to CEP-03. Only the chain-specific from_stage and to_stage 
 
 ## 5. Re-entry rules after downstream QA
 
-delete-and-rebuild-rule v1.0.2 is on main. When a deliverable fails a QA gate or receives substantive feedback, the failed output is archived and a new deliverable is regenerated from scratch. The failed output is not patched in place. The only exception is a pre-release copy-level correction that meets every condition in that skill.
+deliverable-rework-and-rebuild v1.0.2 is on main. When a deliverable fails a QA gate or receives substantive feedback, the failed output is archived and a new deliverable is regenerated from scratch. The failed output is not patched in place. The only exception is a pre-release copy-level correction that meets every condition in that skill.
 
 | Failure signal (main) | Route back |
 |---|---|
-| output-quality-reader-simulator-ja `差し戻し` | Archive the failed draft. Return to Stage 0 friction-seed-stage-zero, then Stage 1 insight-first-content-gate. After Stage 1 `PASS`, regenerate the outline and draft from scratch. Do not patch the failed draft. |
-| output-quality-reader-simulator-ja `要修正` | If the finding is a truism, a failed So What, a missing friction, or a thesis that restates `banned_consensus_take`, treat it as a failed output: archive, return to Stage 0/1, regenerate. If every copy-level exception condition holds, apply only that recorded correction. |
-| social-feed-skepticism-simulator-ja `差し戻し` | v6 returns to the angle. Under this addendum the angle is the surviving thesis. Archive the failed post or thread. Return to Stage 0/1. After `PASS`, regenerate the post from scratch. |
-| social-feed-skepticism-simulator-ja `要修正` | Same split as reader-simulator `要修正`. |
-| x-hook-and-post-scorer-ja `REVISE BEFORE PUBLISH` | If the hook or post fails because the claim is a truism, lacks a friction source, or does not change the reader's next action, archive and return to Stage 0/1, then regenerate. A hook rewrite that changes the claim is a failed output, not a copy-level correction. |
+| content-reader-simulation-ja `差し戻し` | Archive the failed draft. Return to Stage 0 content-ideas-from-customer-problems, then Stage 1 content-insight-check. After Stage 1 `PASS`, regenerate the outline and draft from scratch. Do not patch the failed draft. |
+| content-reader-simulation-ja `要修正` | If the finding is a truism, a failed So What, a missing friction, or a thesis that restates `banned_consensus_take`, treat it as a failed output: archive, return to Stage 0/1, regenerate. If every copy-level exception condition holds, apply only that recorded correction. |
+| social-post-skeptical-reader-test-ja `差し戻し` | v6 returns to the angle. Under this addendum the angle is the surviving thesis. Archive the failed post or thread. Return to Stage 0/1. After `PASS`, regenerate the post from scratch. |
+| social-post-skeptical-reader-test-ja `要修正` | Same split as reader-simulator `要修正`. |
+| x-post-openings-and-scoring-ja `REVISE BEFORE PUBLISH` | If the hook or post fails because the claim is a truism, lacks a friction source, or does not change the reader's next action, archive and return to Stage 0/1, then regenerate. A hook rewrite that changes the claim is a failed output, not a copy-level correction. |
 | C19 Stage 2 or Stage 4 `差し戻し` | v6 returns to drafting or to the angle. This addendum sends that return through Stage 0/1 before any new draft. |
 | C20 Stage 3 `差し戻し` | v6 returns to Stage 1. This addendum re-runs Stage 0/1 before Stage 1 packages a new card. |
 | C21 Stage 3 `差し戻し` to the source explanation | C21 itself stays a QA chain. The owning chain (C6, C5, or C19) archives the failed explainer text, re-runs Stage 0/1, regenerates the source explanation, then re-renders before C21 re-entry. |
-| Insight Depth Cap | Not on main. Open PR #56 adds it to output-quality-reader-simulator-ja: a truism or failed So What caps the score and routes back to this pair. Until #56 lands, the rows above already send those findings to Stage 0/1. |
+| Insight Depth Cap | Not on main. Open PR #56 adds it to content-reader-simulation-ja: a truism or failed So What caps the score and routes back to this pair. Until #56 lands, the rows above already send those findings to Stage 0/1. |
 
 Regeneration uses the original Content Request, Target Reader, Deliverable Objective / Target CTA, and Evidence Store. The archived draft is not passed to the new run as a base.
 
@@ -303,7 +303,7 @@ These scenarios are labelled as test-case data. They are not a real company's re
 
 ## Skills Executed
 
-- friction-seed-stage-zero v1.0.1: PASS: Friction Seed Record fields, `HOLD: Research Required`, and the handoff to the insight-first content gate were read from main and used literally.
-- insight-first-content-gate v1.0.0: PASS: `PASS` / `HOLD` / `HOLD: Research Required`, Opposite Test, and So What action test were read from main and used literally.
-- delete-and-rebuild-rule v1.0.0: PASS: failed-output archive and regenerate-from-scratch rule used for Section 5.
-- publishing-qa: hygiene of this document. Canonical aid_doc_check.py, aid_release_gate.py, and aid_chain_audit.py are not in this repository; see the pull request verification notes.
+- content-ideas-from-customer-problems v1.0.1: PASS: Friction Seed Record fields, `HOLD: Research Required`, and the handoff to the insight-first content gate were read from main and used literally.
+- content-insight-check v1.0.0: PASS: `PASS` / `HOLD` / `HOLD: Research Required`, Opposite Test, and So What action test were read from main and used literally.
+- deliverable-rework-and-rebuild v1.0.0: PASS: failed-output archive and regenerate-from-scratch rule used for Section 5.
+- pre-publication-check: hygiene of this document. Canonical aid_doc_check.py, aid_release_gate.py, and aid_chain_audit.py are not in this repository; see the pull request verification notes.

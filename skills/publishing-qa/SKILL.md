@@ -1,8 +1,9 @@
 ---
-name: publishing-qa
-legacy_id: publishing-qa
+name: pre-publication-check
+legacy_id: SK-A16
+aliases: ["publishing-qa"]
 version: "0.1.16"
-description: "Check one piece just before publishing: right version, images, links, credits, numbers and search fields. Use as the last gate for an article or page. For a queue of scheduled posts, use scheduled-queue-qa."
+description: "Check one piece just before publishing: right version, images, links, credits, numbers and search fields. Use as the last gate for an article or page. For a queue of scheduled posts, use scheduled-posts-check."
 ---
 
 # Publishing QA and Operations
@@ -18,7 +19,7 @@ For visuals, follow the [theme rules](../../templates/theme.md). Show how colors
 - A ready or not-ready result, with the problems found.
 
 **Failure behaviour**
-- If the body, images, or links cannot be checked, do not call it ready. A queue of scheduled posts goes to scheduled-queue-qa.
+- If the body, images, or links cannot be checked, do not call it ready. A queue of scheduled posts goes to scheduled-posts-check.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 BEGIN OUTPUT SPEC
@@ -36,15 +37,15 @@ END OUTPUT SPEC
 Master section 7 order: intake, versions, images, links and tags, credits, numbers, SEO fields, decision.
 
 ## Skills Executed
-- `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.
+- `pre-publication-check` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.
 
 ## Required Evidence Inputs
-Before issuing a `READY` or `STOP` decision, verify the following pre-publish records are supplied and current to the exact release candidate (gated by `decision-research-readiness-gate`):
+Before issuing a `READY` or `STOP` decision, verify the following pre-publish records are supplied and current to the exact release candidate (gated by `decision-evidence-check`):
 1. **Final candidate text and platform slot record:** exact release-candidate copy, title, tags, and target platform (X, Note, or owned hub).
-2. **Passed upstream verification records:** `fact-checking-ja` (source/rights and numbers/comparisons), `output-quality-reader-simulator-ja` (`>= 27/30`, `合格`), and for X/Threads `social-feed-skepticism-simulator-ja` (`>= 27/30`, `合格`) + `x-hook-and-post-scorer-ja`.
-3. **Finished image and disclosure records:** owner-approved finished PNG assets (approved run-specific theme) plus `platform-disclosure-rules` / `honesty-and-ai-disclosure` sign-off where applicable.
+2. **Passed upstream verification records:** `fact-checking-ja` (source/rights and numbers/comparisons), `content-reader-simulation-ja` (`>= 27/30`, `合格`), and for X/Threads `social-post-skeptical-reader-test-ja` (`>= 27/30`, `合格`) + `x-post-openings-and-scoring-ja`.
+3. **Finished image and disclosure records:** owner-approved finished PNG assets (approved run-specific theme) plus `sponsored-post-disclosure-check` / `claims-and-ai-disclosure-review` sign-off where applicable.
 4. **For a long-form Note article: the Objective-Driven Visual Decision Plan and the media type, render or embed state, alt text, Markdown twin or text summary, Visual Objective, and provenance or slide review record of every planned in-body asset, plus the 3-Part Dual-Audience Quality Bar record** (see Strategy- and Framework-Driven Visual Architecture Check and 3-Part Dual-Audience Quality Bar).
-5. **For a Note article that teaches a prompt, starter, or workflow:** the starter cold-run record with its verbatim output, the starter integrity and preview counts, and the `cta-achievement-reader-test` record for this exact release candidate (see Note Prompt-Article Pre-Publish Checks).
+5. **For a Note article that teaches a prompt, starter, or workflow:** the starter cold-run record with its verbatim output, the starter integrity and preview counts, and the `cta-reader-action-test` record for this exact release candidate (see Note Prompt-Article Pre-Publish Checks).
 
 If any required upstream verification record is missing or stale relative to the latest draft edit, issue **`HOLD: Research Required`** (mapped to `STOP` in Field 7) and name the missing gate.
 

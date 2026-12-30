@@ -1,6 +1,7 @@
 ---
-name: agency-upstream-capability-curriculum
-legacy_id: agency-upstream-capability-curriculum
+name: agency-briefing-and-proposal-review-training
+legacy_id: SK-MC-005
+aliases: ["agency-upstream-capability-curriculum"]
 version: "1.1.1"
 description: "Trains in-house corporate marketers (and co-working partner teams) to move upstream from tactical order-taking to business-problem framing, Brand Holotype Model alignment, strategic proposal evaluation, and shared brand-equity stewardship in Japanese Markdown. Use when an in-house team wants to move from taking orders to framing business problems."
 ---
@@ -16,11 +17,11 @@ description: "Trains in-house corporate marketers (and co-working partner teams)
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
 - **Skill**: Agency Upstream Capability Curriculum (外部パートナー上流連携・戦略オリエン高度化カリキュラム)
-- **Canonical slug**: `agency-upstream-capability-curriculum`
+- **Canonical slug**: `agency-briefing-and-proposal-review-training`
 - **Version**: `1.1.0`
 - **Chain home**: C15: Marketing Capability Building and Training Program Design (Stage 4c) / C9 Adjacent
 - **Target user**: Japanese in-house marketing managers, brand managers working with external agencies, and L&D owners building partner-management capability.
@@ -34,14 +35,14 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 ## Required Evidence Inputs
 
-Before locking any final formal recommendation, executive approval, or policy commitment with **Agency Upstream Capability Curriculum (外部パートナー上流連携・戦略オリエン高度化カリキュラム)** (`agency-upstream-capability-curriculum`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date**:
+Before locking any final formal recommendation, executive approval, or policy commitment with **Agency Upstream Capability Curriculum (外部パートナー上流連携・戦略オリエン高度化カリキュラム)** (`agency-briefing-and-proposal-review-training`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date**:
 
 1. **現在の代理店・外部パートナーとの協業課題**: 提案のズレ、手戻り回数、丸投げ発生など直近6か月以内の具体事象。
 2. **直近の自社オリエン書（ブリーフ）または依頼メモ実物**: 発注側が実際に渡した依頼内容の一次資料（匿名化済み）。
 3. **受講対象の発注担当者属性と業務時間**: 対象人数、経験年数、研修・演習に割ける現実時間。
 4. **経営・部門長が期待する外注活用方針**: 協業品質向上か、段階的な内製移管（C14 Stage 5b 連動）かの合意。
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any formal commitment to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any formal commitment to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Two-tier gate (Final Commitment vs. Working Draft):** If any required evidence input above is missing, unverified, or stale beyond its recency window, emit `HOLD: Research Required` as the formal decision disposition and list the exact missing inputs plus concrete 1-2 week verification checks (直近2件の自社オリエン書と代理店提案書の突合、発注担当者2名への手戻り原因15分ヒアリング). Never fabricate facts or ship an unverified final approval. At the same time, when the user supplies partial context or chooses `「わからない・未調査（仮置きで進む）」`, immediately deliver a Turn-1 provisional working draft tagged `【仮値・本人感覚】` + `仮置き前提台帳` so the marketer has a usable discussion artifact while keeping formal sign-off explicitly `HOLD: Research Required` until verified.
 
 ## F3 MANDATORY OUTPUT RULES
@@ -74,22 +75,22 @@ Produce the following 5 copy-pasteable Japanese Markdown sections:
    - **Module 4**: 施策後の学習を代理店任せにせず自社資産（学習台帳）へ蓄積する技術。
 3. **発注側（社内マーケ）自己点検チェックリスト**: 外部から良い提案が来ない原因のうち「自社側が隠している前提・決裁者の本音・予算制約」を先に解消する6項目。
 4. **合同振り返り・四半期QBRアジェンダテンプレート**: 毎回「納品物チェック」で終わらせず、顧客理解とブランド成長を議論する60分定例設計。
-5. **仮置き前提台帳（Assumption Ledger）＆次工程ハンドオフ**: `brief-response-proposal-practice`（実践ドリル）および `brand-management-skill-transfer-plan` への引き継ぎブロック。
+5. **仮置き前提台帳（Assumption Ledger）＆次工程ハンドオフ**: `marketing-brief-and-proposal-review-practice`（実践ドリル）および `brand-management-insourcing-plan` への引き継ぎブロック。
 
 ### 3. Inbound and Outbound Handoff Contracts
-- **Inbound from**: `capability-curriculum-design`, `brand-management-skill-transfer-plan`, `marketing-capability-maturity-assessment`
-- **Outbound to**: `brief-response-proposal-practice`, `brand-management-skill-transfer-plan`, `account-planning`, `boss-agreement-kit`
-- **Revision loop stop rule**: Limit revision loops with `brand-management-skill-transfer-plan` to at most 2 passes; if unresolved after 2 passes, escalate to the human decision-maker and lock the open points in the Assumption Ledger.
+- **Inbound from**: `marketing-training-curriculum-design`, `brand-management-insourcing-plan`, `marketing-team-maturity-assessment`
+- **Outbound to**: `marketing-brief-and-proposal-review-practice`, `brand-management-insourcing-plan`, `account-planning`, `internal-approval-proposal`
+- **Revision loop stop rule**: Limit revision loops with `brand-management-insourcing-plan` to at most 2 passes; if unresolved after 2 passes, escalate to the human decision-maker and lock the open points in the Assumption Ledger.
 - Every outbound handoff block must specify: (1) carried-forward confirmed facts, (2) open provisional assumptions from the Assumption Ledger, and (3) the exact next decision or artifact requested from the downstream skill.
 
-- **標準ハンドオフ契約ブロック（必須5項目）**: 出力末尾の次工程ハンドオフには必ず (1) **判定トークン**（`合格` / `要修正` / `保留` / `HOLD: Research Required`）、(2) **確認済み事実（出典・時点付き）**、(3) **未確認の仮置き項目（確認担当・期限）**、(4) **次工程ルートと条件付きスキップ条件**（オリエン設計力を固めた後、提案書を客観採点する `brief-response-proposal-practice`（Stage 4d）へ渡す。内製移管と連動する場合は C14 `brand-management-skill-transfer-plan` へ接続する。）、(5) **差し戻しループ上限**（`brand-management-skill-transfer-plan` とのカリキュラム調整は最大2回まで。権限移譲が伴う論点は人間オーナー（部門長）が確定する。）を明記する。
+- **標準ハンドオフ契約ブロック（必須5項目）**: 出力末尾の次工程ハンドオフには必ず (1) **判定トークン**（`合格` / `要修正` / `保留` / `HOLD: Research Required`）、(2) **確認済み事実（出典・時点付き）**、(3) **未確認の仮置き項目（確認担当・期限）**、(4) **次工程ルートと条件付きスキップ条件**（オリエン設計力を固めた後、提案書を客観採点する `marketing-brief-and-proposal-review-practice`（Stage 4d）へ渡す。内製移管と連動する場合は C14 `brand-management-insourcing-plan` へ接続する。）、(5) **差し戻しループ上限**（`brand-management-insourcing-plan` とのカリキュラム調整は最大2回まで。権限移譲が伴う論点は人間オーナー（部門長）が確定する。）を明記する。
 
 ### 4. Optional Collapsible Metadata Footer
 Place internal status tags only inside an optional collapsed block at the end of the deliverable:
 ```markdown
 <details>
 <summary>運用メタデータ（任意・社内管理用）</summary>
-- skill: agency-upstream-capability-curriculum
+- skill: agency-briefing-and-proposal-review-training
 - version: 1.1.0
 - mode: markdown_default
 - human_gate_required: true
@@ -134,7 +135,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 - Never reference specific consulting agencies, personal names, AI model names, or SaaS vendors in templates or examples.
 
 ## F12 Custody
-- Owned within `aid-prj/aid-marketing-skills` under `skills/agency-upstream-capability-curriculum/SKILL.md`.
+- Owned within `aid-prj/aid-marketing-skills` under `skills/agency-briefing-and-proposal-review-training/SKILL.md`.
 - All changes require passing `aid_doc_check.py` v2.0 (exit 0) and maintaining `LEGACY_ID_MAP.csv` sync with zero duplicates.
 
 ## Procedure
@@ -142,7 +143,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 2. Diagnose whether bottlenecks sit on the in-house briefing side, the partner proposal side, or shared KPI misalignment.
 3. Structure the 4 upstream capability modules anchored to Brand Holotype Model and customer perception flow.
 4. Include an honest in-house self-audit checklist so internal marketers fix their own briefing blind spots first.
-5. Provide a quarterly strategic review template, Assumption Ledger, and handoff to brief-response-proposal-practice.
+5. Provide a quarterly strategic review template, Assumption Ledger, and handoff to marketing-brief-and-proposal-review-practice.
 
 ## Elements
 - 上流協業ケイパビリティ4段階モデル

@@ -1,5 +1,6 @@
 ---
-name: diagram-clarity-and-taste-gate-ja
+name: diagram-and-chart-review-ja
+aliases: ["diagram-clarity-and-taste-gate-ja"]
 version: "1.0.1"
 description: "Pre-output clarity, honesty, and visual taste gate for Japanese marketing framework diagrams, architecture maps, and data charts. Adapts editorial diagram-design taste rules for dual-audience delivery (human readers and vision-based AI readers): enforces style-token lock, semantic pattern selection, complexity budgets, connector and label legibility, chart honesty checks, and mandatory paired Markdown twins. Use before delivering a Japanese framework diagram, map or chart."
 ---
@@ -7,7 +8,7 @@ description: "Pre-output clarity, honesty, and visual taste gate for Japanese ma
 # Diagram Clarity and Taste Gate (Japanese Dual-Audience QA)
 
 ## F1 Header block
-Skill slug: diagram-clarity-and-taste-gate-ja | Skill: Diagram Clarity and Taste Gate (Japanese Dual-Audience QA) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: pre-publish visual hierarchy, Japanese label legibility, connector hygiene, chart honesty, and paired Markdown twin verification for marketing framework sheets, process diagrams, and data visualizations.
+Skill slug: diagram-and-chart-review-ja | Skill: Diagram Clarity and Taste Gate (Japanese Dual-Audience QA) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: pre-publish visual hierarchy, Japanese label legibility, connector hygiene, chart honesty, and paired Markdown twin verification for marketing framework sheets, process diagrams, and data visualizations.
 Scope statement: this skill produces only the seven-field Diagram Clarity and Taste Gate report at F3 (asset intake and style-token lock, semantic pattern and complexity-budget audit, connector and Japanese label-legibility audit, anti-slop visual taste gate, chart honesty and encoding audit, dual-audience paired Markdown twin check, and pass/fix disposition). It is strictly model-agnostic and tool-agnostic: every rule applies to static SVG, PNG, PDF, slide graphics, or HTML diagrams authored in any drawing, charting, or publishing environment without naming or requiring any vendor tool. It does not invent data, does not replace upstream framework analysis, and does not perform statutory legal clearance. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -15,7 +16,7 @@ Scope statement: this skill produces only the seven-field Diagram Clarity and Ta
   1. `cathrynlavery/diagram-design` (MIT License): style-guide gate, semantic-pattern-first selection, universal anti-pattern list, complexity budget (max 9 nodes, max 12 transitions, max 2 accent elements, max 2 annotation callouts), mandatory connector rules, and pre-output taste gate checklist.
   2. `graphical-perception` (live the library skill): perceptual encoding accuracy (position along common scale over area or angle), honest baselines, and distortion-free labeling.
   3. `grid-systems` (live the library skill): structural grid alignment, hierarchy, and whitespace discipline.
-  4. `publishing-qa` (live the library skill): final pre-release asset completeness and consistency gate.
+  4. `pre-publication-check` (live the library skill): final pre-release asset completeness and consistency gate.
 - Evidence labels: `[SUPPLIED]` the submitted diagram asset, source data table, brand color tokens, and paired Markdown twin; `[Local]` Japanese dual-audience readability and honesty rules in this skill.
 - Missing source data or missing paired Markdown twin is recorded as "not supplied" (in Japanese reader text: 材料なし) and blocks a PASS verdict until resolved.
 
@@ -137,4 +138,4 @@ New version beside old, never shorter. Strictly model-agnostic and tool-agnostic
 ## Skills Executed
 - `graphical-perception` v1.0.0: PASS
 - `grid-systems` v1.0.0: PASS
-- `publishing-qa` v1.0.0: PASS
+- `pre-publication-check` v1.0.0: PASS

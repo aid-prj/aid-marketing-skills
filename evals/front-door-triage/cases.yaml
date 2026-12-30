@@ -1,4 +1,4 @@
-skill: front-door-triage
+skill: marketing-problem-triage
 skill_version: "0.5.0"
 cases:
   route-vague-problem:

@@ -40,16 +40,16 @@ class FirstPieceAndPrivatePinsTests(unittest.TestCase):
         self.versions = json.loads((TESTS / "fixtures" / "versions.json").read_text(encoding="utf-8"))
         self.versions.pop("project-overlay-skills", None)
         self.vfile = self.root / "versions.json"
-        onboarding = self.versions["aid-marketing-skills"]["output-type-onboarding"]
-        self.add_skill("output-type-onboarding", "aid-marketing-skills", onboarding["version"], onboarding["sha256"])
+        onboarding = self.versions["aid-marketing-skills"]["creative-template-and-example-development"]
+        self.add_skill("creative-template-and-example-development", "aid-marketing-skills", onboarding["version"], onboarding["sha256"])
         (self.run / "records" / "reader_test.json").write_text(json.dumps({
             "verdict": "PASS", "readers": "Target readers understood the message and named the next step."
         }), encoding="utf-8")
 
         # Isolate discovery from any private library beside the real checkout.
-        self.install = self.root / "installed" / "skills" / "dispatch-quality-gate"
+        self.install = self.root / "installed" / "skills" / "delegation-and-release-quality-check"
         shutil.copytree(SCRIPTS, self.install / "scripts", ignore=shutil.ignore_patterns("__pycache__"))
-        helper = TESTS.parent.parent / "output-type-onboarding" / "scripts" / "output_type_registry.py"
+        helper = TESTS.parent.parent / "creative-template-and-example-development" / "scripts" / "output_type_registry.py"
         if not helper.is_file():
             helper = SCRIPTS / "output_type_registry.py"
         shutil.copy2(helper, self.install / "scripts" / "output_type_registry.py")

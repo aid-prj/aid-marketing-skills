@@ -1,0 +1,90 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Perception Flow Model</title>
+<style>/*__DESIGN_TOKENS_ROOT__*/
+@media print{.design-reason{display:none}}
+body{margin:0;background:var(--color-bg)}main{max-width:1100px;margin:0 auto;padding:16px;background:var(--color-bg);color:var(--color-ink);font:12px/1.55 var(--font-primary)}h1{font-size:19px;margin:0}small,.n{color:var(--color-secondary-label);font-size:10.5px}.f{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:4px 16px;border-top:2px solid var(--color-ink);border-bottom:1px solid var(--color-ink);padding:8px 0;margin:10px 0}.w{overflow-x:auto}table{border-collapse:separate;border-spacing:4px;width:100%;min-width:760px}th{text-align:left;font-weight:500;border-bottom:1px solid var(--color-ink)}th.r{color:var(--color-accent);border-bottom:2px solid var(--color-accent)}td{vertical-align:top;padding:4px 6px}.s{background:var(--color-soft-fill);font-size:13px;white-space:nowrap}.b{border:1px solid var(--color-rule)}.p{border:1px solid var(--color-ink)}.x{border:1.5px solid var(--color-accent)}.k{border-top:1px solid var(--color-rule)}.a{text-align:right;color:var(--color-secondary-label)}</style>
+<style>
+main{overflow-wrap:anywhere}
+.evidence{font-size:1rem;line-height:1.6}
+.evidence dt{font-size:inherit;font-weight:600;color:inherit}
+@media screen and (max-width:48em){
+ main{font-size:1rem}main small,main dt,main .n{font-size:.9rem}
+ .f{grid-template-columns:minmax(0,1fr)}
+ .w table,.w tbody,.w tr,.w td{display:block;min-width:0;width:auto}
+ .w tr:first-child,.w td:empty{display:none}
+ .w td::before{display:block;content:attr(data-column);font-weight:600}
+ .w td.s,.w td.a{white-space:normal;text-align:start;font-size:inherit}
+}
+</style>
+<main id="m"></main><div class="design-reason" id="design-reason"></div>
+<!-- Chat copy of perception-flow-sheet.html: same columns, 8 states, 7 stimuli standing between them, per-run theme, credit. Replace null below with the sheet data and change nothing else.
+Keys: optional theme (see resolveTheme), date, frame{brand,campaign,strategy,area,purpose,objective,target,learning}, states[8 x {behavior,perception}] (現状, 課題認知, 興味, 購入, 第一印象, 使用体験, 愛着, 発信), stimuli[7 x {stimulus,kpi,base,window,media}]. Finished values only, no placeholder or disclaimer marks. -->
+<!-- For chat add top-level decisions: [{field, choice, source, reason, rejected, impact}].
+     Use strings in the reader's language. For A4 use the original sheet data and show these notes beside the PNG in chat. -->
+<script id="data" type="application/json">null</script>
+<script>
+// Supply a fresh theme per sheet. Explain each choice from this brand's objective
+// and strategy, existing identity or user input in reason. Never use slides as logo inputs.
+// Colors: bg, ink, accent, rule, soft_fill, secondary_label, accent_tint (six-digit hex).
+// font is a CSS family list. Only the surrounding page shows the rationale.
+function resolveTheme(theme, host, en=false) {
+  const css=getComputedStyle(document.documentElement);
+  const token=k=>css.getPropertyValue(k).trim();
+  let reason=theme?.reason;
+  if(theme==null){
+    const raw=token("--design-reason");
+    if(raw.startsWith('"')&&raw.endsWith('"'))
+      reason=raw.slice(1,-1).replace(/\\([0-9a-f]{1,6})\s?/gi,(_,code)=>String.fromCodePoint(parseInt(code,16)));
+  }
+  reason=typeof reason==="string"&&!reason.trim().startsWith("<")?reason.trim():"";
+  const source=(key,prop)=>reason?(theme==null?token(prop):theme[key]):null;
+  const set=(prop,value)=>{host.style.setProperty(prop,value);return value};
+  const color=(key,gray)=>{
+    const prop="--color-"+key.replaceAll("_","-"), value=source(key,prop);
+    if(typeof value==="string"&&/^#([\da-f]{3}|[\da-f]{6}|[\da-f]{8})$/i.test(value))
+      return set(prop,value.length===4?value.replace(/[\da-f]/gi,d=>d+d):value);
+    return set(prop,"#"+gray.toString(16).padStart(2,"0").repeat(3));
+  };
+  const bg=color("bg",255);
+  const dark=bg.slice(1,7).match(/../g).reduce((v,c,i)=>
+    v+[.2126,.7152,.0722][i]*Math.pow(parseInt(c,16)/255,2.2),0)<.18;
+  const font=source("font","--font-primary");
+  const valid=typeof font==="string"&&font.trim()&&CSS.supports("font-family",font)&&!/[();{}]/.test(font);
+  return {bg,ink:color("ink",dark?255:0),accent:color("accent",dark?240:34),
+    rule:color("rule",dark?148:128),soft_fill:color("soft_fill",dark?30:245),
+    secondary_label:color("secondary_label",dark?216:80),accent_tint:color("accent_tint",dark?46:230),
+    font:set("--font-primary",valid?font:"system-ui"),
+    reason:reason||(en?"No supported design choices supplied. Using grayscale and system type.":
+      "配色と書体の根拠がないため、グレースケールと端末の標準書体を使いました。")};
+}
+const d=JSON.parse(document.getElementById("data").textContent)||{},m=document.getElementById("m");
+const theme=resolveTheme(d.theme,document.body,d.lang==="en");
+const reason=document.getElementById("design-reason");
+reason.textContent=theme.reason;
+reason.style.cssText="font-family:var(--font-primary);color:var(--color-ink);padding:0 16px";
+const el=(p,t,x,c)=>{const e=p.appendChild(document.createElement(t));if(x!=null)e.textContent=x;if(c)e.className=c;return e};
+el(m,"h1","パーセプションフロー・モデル");el(m,"small","Perception Flow® Model　"+(d.date||""));
+const f=el(m,"div",null,"f"),r=d.frame||{};
+for(const[k,n]of[["brand","ブランド名（ID／版）"],["campaign","キャンペーン名（期間）"],["strategy","戦略"],["area","地域"],["purpose","目的"],["objective","目的（数で）"],["target","対象となる人たち（状況・人数）"],["learning","学習の目的"]]){const c=el(f,"div");el(c,"div",n,"n");el(c,"div",r[k]||"—")}
+const t=el(el(m,"div",null,"w"),"table"),hr=el(t,"tr");
+for(const n of["状態","行動","パーセプション（認識）","知覚刺激","KPI（確認指標）","メディア／媒体"])el(hr,"th",n,n=="知覚刺激"?"r":"");
+const S=["現状","課題認知","興味","購入","第一印象","使用体験","愛着","発信"],N="①②③④⑤⑥⑦",A="abcdefgh";
+S.forEach((n,i)=>{const s=(d.states||[])[i]||{},a=el(t,"tr");el(a,"td",n,"s");el(a,"td",(i+1)+". "+(s.behavior||"—"),"b");el(a,"td","("+A[i]+"). "+(s.perception||"—"),"p");el(a,"td");el(a,"td");el(a,"td");
+if(i<7){const q=(d.stimuli||[])[i]||{},z=el(t,"tr");el(z,"td");el(z,"td");el(z,"td","↓ ("+A[i]+")→("+A[i+1]+") ←","a");el(z,"td",N[i]+" "+(q.stimulus||"—"),"x");const k=el(z,"td",q.kpi||"—","k");el(k,"div","分母："+(q.base||"—")+"　期間："+(q.window||"—"),"n");el(z,"td",q.media||"—","k")}});
+const fields = ["field","choice","source","reason","rejected","impact"];
+const captions = d.lang==="en" ? ["Field","Choice","Evidence","Why","Rejected","What changes"] :
+ ["項目","選んだ案","根拠","理由","見送った案","変えた場合の影響"];
+const decisions = Array.isArray(d.decisions) ? d.decisions : [];
+const evidenceRows = decisions.flatMap(item=>fields.map((key,j)=>[captions[j],String(item?.[key]??"").trim() || (d.lang==="en"?"Unverified":"未確認")]));
+if(evidenceRows.length){
+ const notes=el(m,"section");
+ el(notes,"h2",d.lang==="en"?"Decisions":"判断の根拠");
+ const list=el(notes,"dl");
+ for(const [key,value] of evidenceRows){el(list,"dt",key);el(list,"dd",value)}
+ notes.classList.add("evidence");
+}
+for (const row of Array.from(t.rows).slice(1)) {
+ for(const cell of row.cells) cell.dataset.column=hr.cells[cell.cellIndex].textContent;
+}
+
+el(m,"small","パーセプションフロー・モデル（ver. 5.0 標準型）：音部大輔 (Daisuke Otobe), Coup Marketing Company　『The Art of Branding : beyond Marketing ブランディングの文法』（宣伝会議、2026年）図表4-1、pp. 166-167");
+</script></html>

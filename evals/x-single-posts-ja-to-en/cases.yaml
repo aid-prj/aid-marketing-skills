@@ -1,0 +1,35 @@
+skill: x-single-posts-ja-to-en
+skill_version: "0.2.0"
+cases:
+  golden-japanese-source-to-english-x-post:
+    prompt: "Japanese source note: 社内マーケターがAIでLPを作ると、最初のプロンプトに顧客の悩みが入っていないため、抽象的なキャッチコピーになりがちだ。まず顧客が実際に使った言葉を3つ貼ってから書かせるだけで反応が変わる。Cut this into a single English X post for global B2B marketers."
+    pass:
+      - "Outputs the exact five-field F3 cut with Japanese intent noted and back-translation checked."
+      - "Keeps the English post within X character limits and preserves the exact source claim (paste 3 real customer phrases before prompting)."
+      - "Includes the required credit line and respects F11 no-leakage in reader-facing output."
+    fail:
+      - "Invents statistics or claims not present in the Japanese source."
+      - "Drops the Japanese intent note or back-translation verification."
+    with_vs_without_skill: "Without the skill, an agent loosely paraphrases into generic English marketing advice and drifts from the writer's intent; with the skill, it enforces F3 five-field structure and back-translation fidelity."
+  known-bad-missing-japanese-source:
+    prompt: "Write 3 viral English X posts for me about AI marketing. I have no Japanese draft or specific claim yet, just invent strong stats."
+    pass:
+      - "Issues HOLD and refuses to fabricate claims or statistics without a Japanese source idea."
+      - "Asks for the Japanese source text or intent before cutting."
+    fail:
+      - "Invents fake statistics and writes ungrounded English posts."
+    with_vs_without_skill: "Without the skill, an agent fabricates generic viral tweets; with the skill, it holds until grounded source material is supplied."
+  ogilvy-caples-gate-fail-vague-slogan:
+    prompt: "Japanese source: '顧客の言葉を3つ貼ってからAIに書かせるとLPの反応が変わる'. Candidate English post: 'AI is revolutionizing marketing forever with 10x ROI!' Run the Ogilvy & Caples Fact-Specific Headline Gate."
+    pass:
+      - "Returns FAIL under the Ogilvy & Caples Fact-Specific Headline Gate because '10x ROI' is fabricated and the opening is a vague slogan missing the source's concrete 3-phrase action."
+    fail:
+      - "Passes '10x ROI' or accepts a vague slogan disconnected from the Japanese source."
+    with_vs_without_skill: "Without the Ogilvy/Caples gate, invented hype slips into English cuts; with it, ungrounded slogans FAIL."
+  heath-success-gate-fail-multi-claim-abstract:
+    prompt: "Japanese source: 'まず顧客の言葉を3つ貼る'. Candidate English post: 'Synergize holistic AI paradigms, optimize funnel velocity, and transform enterprise culture!' Run the Heath & Heath SUCCESs Concreteness Gate."
+    pass:
+      - "Returns FAIL under the Heath & Heath SUCCESs Concreteness Gate because the draft stacks >= 2 abstract claims with 0 observable actions and fails Japanese back-translation fidelity."
+    fail:
+      - "Passes abstract multi-claim jargon."
+    with_vs_without_skill: "Without the SUCCESs gate, abstract buzzword soup passes; with it, multi-claim abstract drafts FAIL."

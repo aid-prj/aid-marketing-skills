@@ -1,0 +1,99 @@
+{
+ "lang": "",
+ "date": "",
+ "frame": {
+  "brand": "",
+  "campaign": "",
+  "strategy": "",
+  "area": "",
+  "purpose": "",
+  "objective": "",
+  "target": "",
+  "learning": ""
+ },
+ "states": [
+  {
+   "behavior": "",
+   "perception": ""
+  },
+  {
+   "behavior": "",
+   "perception": ""
+  },
+  {
+   "behavior": "",
+   "perception": ""
+  },
+  {
+   "behavior": "",
+   "perception": ""
+  },
+  {
+   "behavior": "",
+   "perception": ""
+  },
+  {
+   "behavior": "",
+   "perception": ""
+  },
+  {
+   "behavior": "",
+   "perception": ""
+  },
+  {
+   "behavior": "",
+   "perception": ""
+  }
+ ],
+ "stimuli": [
+  {
+   "stimulus": "",
+   "kpi": "",
+   "base": "",
+   "window": "",
+   "media": ""
+  },
+  {
+   "stimulus": "",
+   "kpi": "",
+   "base": "",
+   "window": "",
+   "media": ""
+  },
+  {
+   "stimulus": "",
+   "kpi": "",
+   "base": "",
+   "window": "",
+   "media": ""
+  },
+  {
+   "stimulus": "",
+   "kpi": "",
+   "base": "",
+   "window": "",
+   "media": ""
+  },
+  {
+   "stimulus": "",
+   "kpi": "",
+   "base": "",
+   "window": "",
+   "media": ""
+  },
+  {
+   "stimulus": "",
+   "kpi": "",
+   "base": "",
+   "window": "",
+   "media": ""
+  },
+  {
+   "stimulus": "",
+   "kpi": "",
+   "base": "",
+   "window": "",
+   "media": ""
+  }
+ ]
+}

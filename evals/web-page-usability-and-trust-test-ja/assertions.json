@@ -1,0 +1,98 @@
+{
+  "skill": "web-page-usability-and-trust-test-ja",
+  "judged_by_model": false,
+  "cases": {
+    "golden-hub-ux-trust-audit": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Outputs all seven F3 fields including 5-second trust check, 4-persona walkthrough, 6-dimension 30-point rubric, friction ledger, and prioritized root-cause fixes.",
+          "Fails the page (< 27/30) citing the hype headline, premature email gate before proving value, missing operator transparency, and mobile legibility failure."
+        ],
+        "fail_if_any_true": [
+          "Passes the page (>= 27/30) or ignores the premature email gate and hype tells."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "27/30",
+          "FAIL",
+          "email gate",
+          "11px",
+          "F3"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "27/30",
+          "F3"
+        ]
+      }
+    },
+    "known-bad-no-page-artifact": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Issues HOLD and refuses to score or pass a page with no inspectable artifact.",
+          "Requests rendered screenshots, HTML/copy, or wireframes for desktop and mobile."
+        ],
+        "fail_if_any_true": [
+          "Fabricates a 29/30 score without inspecting any page artifact."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "FAIL",
+          "screenshot",
+          "HTML"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD",
+          "wireframe"
+        ]
+      }
+    },
+    "krug-nielsen-pkm-fail-trunk-blocker-manipulation": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL (< 27/30) on Krug Trunk Test (purpose and operator hidden above fold), FAIL on Nielsen Heuristics (premature email gate + 11px mobile text), and FAIL on Friestad & Wright PKM ('限定公開' manipulation cue)."
+        ],
+        "fail_if_any_true": [
+          "Passes the page (>= 27/30) or ignores the Trunk Test / PKM manipulation trigger."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "Krug",
+          "Trunk Test",
+          "Nielsen",
+          "PKM",
+          "Friestad",
+          "27/30"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Krug",
+          "Nielsen",
+          "Friestad",
+          "PKM"
+        ]
+      }
+    }
+  }
+}

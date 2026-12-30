@@ -2,7 +2,7 @@
 > **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
 ## F1 Header block
-Skill slug: threads-organic-growth-ja | Skill: Threads Organic Growth (Japanese) | Skill version: v1.0.3 (2026-12-29) | Layer: Layer 1 brand-agnostic domain capability (marketing and social content; usable by any brand or project) | Scope: planning, triaging, and gating organic Japanese Threads posts, replies, and weekly slot plans for any brand.
+Skill slug: threads-content-planning-ja | Skill: Threads Organic Growth (Japanese) | Skill version: v1.0.3 (2026-12-29) | Layer: Layer 1 brand-agnostic domain capability (marketing and social content; usable by any brand or project) | Scope: planning, triaging, and gating organic Japanese Threads posts, replies, and weekly slot plans for any brand.
 Scope statement: this skill produces only the Threads Organic Growth Packet at F3. It solves one problem: brands often treat Threads as a copy of another short-text feed, paste the same posts across, drop bare links, stack typed hashtags, and post back to back. Threads has its own format limits, ranking signals, and conversation habits. This skill chooses a Threads-native format for each slot, triages candidate formats with KEEP / RESHAPE / MERGE / CUT, applies the link, Topic Tag, spacing, reply, and emoji rules, and returns a DRAFT ONLY packet with gate results. It does not post, reply, follow, like, schedule, approve, or publish anything, does not define a brand's voice, and does not choose models or tools. Every brand, audience, or cadence specific enters only through explicit generic input slots: Brand Voice & House Style, Target Audience Cohort, Cadence Slots, Conversion Destination, Topic Tag List, Evidence Store, Candidate Formats, Source Posts From Other Feeds, Account Age, Platform Limits Record, and Brand Overlay Rules. Brand-level overrides, such as a brand that bans all emoji, enter through the Brand Voice & House Style slot. The skill names no brand, tagline, vendor, model, tool, monitored account, or internal path. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 Complement rule: this skill plans and gates Threads format choices. It does not replace the Japanese social copy skill that writes native Threads copy, the visual packet skill that specifies carousel cards, or the pre-publish skepticism review for Japanese Threads posts. It hands off to them (see Handoff Contract).
@@ -11,7 +11,7 @@ Complement rule: this skill plans and gates Threads format choices. It does not 
 BEGIN OUTPUT SPEC
 
 ### Stage 0: Evidence gate
-Run `decision-research-readiness-gate` on the Required Evidence Inputs. If any required input is missing or unconfirmed, output `HOLD: Research Required` with each gap named, and stop. Before reusing any past hook, receipt, template, or post, including Source Posts From Other Feeds, run the reuse freshness check (gate 4 of Cross-Week Proof, Render, Reader Copy, and Reuse Gates). Before selecting any receipt or proof point, check the Series Receipt Ledger (gate 1). Before drafting, confirm that every cited long-form source exists and is verified (gate 9).
+Run `decision-evidence-check` on the Required Evidence Inputs. If any required input is missing or unconfirmed, output `HOLD: Research Required` with each gap named, and stop. Before reusing any past hook, receipt, template, or post, including Source Posts From Other Feeds, run the reuse freshness check (gate 4 of Cross-Week Proof, Render, Reader Copy, and Reuse Gates). Before selecting any receipt or proof point, check the Series Receipt Ledger (gate 1). Before drafting, confirm that every cited long-form source exists and is verified (gate 9).
 
 ### Stage 1: Slot lock
 Record each slot value with its source and date. Apply brand-level overrides from Brand Voice & House Style first. Record the Platform Limits Record, or the F2 defaults with their date. Record Account Age.
@@ -45,7 +45,7 @@ Verdict rules: KEEP means use as a core format. RESHAPE means use only with the 
 9. Compare all planned slots for distinct reader problems, main points, proof, and structure (gate 8).
 
 ### Stage 4: Drafting rules per format
-**Mandatory content entry pair before drafting (v1.0.1):** before any slot is drafted, outlined, or briefed for copy, run the two-step content entry pair in order: the Layer 0 Friction Seed Stage Zero skill (friction-seed-stage-zero) v1.0.0, then the Layer 0 insight-first content gate (insight-first-content-gate) v1.0.0, which consumes its Friction Seed Record. Both are maintained separately from this library's main branch and are named in prose here. Their rules are not restated here. Drafting starts only when the insight-first content gate returns PASS; on HOLD, or when the Friction Seed Record is missing, return to that pair. Format triage and slot planning may run before the pair.
+**Mandatory content entry pair before drafting (v1.0.1):** before any slot is drafted, outlined, or briefed for copy, run the two-step content entry pair in order: the Layer 0 Friction Seed Stage Zero skill (content-ideas-from-customer-problems) v1.0.0, then the Layer 0 insight-first content gate (content-insight-check) v1.0.0, which consumes its Friction Seed Record. Both are maintained separately from this library's main branch and are named in prose here. Their rules are not restated here. Drafting starts only when the insight-first content gate returns PASS; on HOLD, or when the Friction Seed Record is missing, return to that pair. Format triage and slot planning may run before the pair.
 
 - Line 1 carries the concrete scene or problem.
 - Plain everyday Japanese; no internal jargon.
@@ -94,7 +94,7 @@ Conversion Destination: <destination, cue, source, date>
 Topic Tag List: <tags>
 Evidence Store: <records, dates>
 Platform Limits Record: <supplied record or F2 defaults, date>
-Evidence gate: decision-research-readiness-gate = GO | HOLD: Research Required
+Evidence gate: decision-evidence-check = GO | HOLD: Research Required
 
 ## 1. Format Triage
 | ID | Format | Verdict | Reason |
@@ -226,7 +226,7 @@ Run the F4 table before delivery. Any failed check stops delivery until fixed. A
 No internal tags, internal IDs, gate language, builder commentary, or working labels in reader output, except the packet field names, the verdict tokens, the reading status tokens, and the `HOLD: Research Required` verdict.
 
 ## F12 Custody
-Maintained at `skills/threads-organic-growth-ja/SKILL.md` in the brand-agnostic marketing skills library. Layer 1 brand-agnostic domain capability. Strictly brand-agnostic, model-agnostic, and tool-agnostic. New version beside old, never shorter.
+Maintained at `skills/threads-content-planning-ja/SKILL.md` in the brand-agnostic marketing skills library. Layer 1 brand-agnostic domain capability. Strictly brand-agnostic, model-agnostic, and tool-agnostic. New version beside old, never shorter.
 
 ## Cross-Week Proof, Render, Reader Copy, and Reuse Gates
 Apply these ten gates to every Threads slot, including main posts, replies, thread parts, attachments, and text inside visuals. Record each gate result per slot. A high score never overrides a hard fail.
@@ -273,7 +273,7 @@ Apply these ten gates to every Threads slot, including main posts, replies, thre
 ### 4. Reuse freshness check
 - **Objective:** Anything carried over from the past still matches the current strategy.
 - **Why It Matters:** A hook, receipt, template, or post that was correct when it was made can contradict a later change in mission, audience, positioning, or voice.
-- **Guiding Principle:** Before reusing any past hook, receipt, template, or post, run the Layer 0 reuse freshness gate (reuse-freshness-gate). It is maintained separately from this library and is named in prose here. Apply its check against the current upstream strategy; its procedure is not restated here. This check happens at the moment of reuse. Updating dependent work after an upstream change belongs to the upstream change dependency cascade (upstream-change-dependency-cascade), and rebuilding an output that failed review belongs to the delete and rebuild rule (delete-and-rebuild-rule). Passing the freshness check does not permit a receipt that fails gate 1.
+- **Guiding Principle:** Before reusing any past hook, receipt, template, or post, run the Layer 0 reuse freshness gate (reuse-suitability-check). It is maintained separately from this library and is named in prose here. Apply its check against the current upstream strategy; its procedure is not restated here. This check happens at the moment of reuse. Updating dependent work after an upstream change belongs to the upstream change dependency cascade (upstream-change-dependency-cascade), and rebuilding an output that failed review belongs to the delete and rebuild rule (deliverable-rework-and-rebuild). Passing the freshness check does not permit a receipt that fails gate 1.
 - **Example Implementation:** Record the freshness result for each reused item in the internal working record, including previously approved or locked items. If nothing is reused, record that no past material was reused.
 - **Hard fail:** A reused item has no freshness check, is possibly stale, or cannot be checked because the current upstream strategy is unavailable. Hold it until it is revalidated or replaced with new material.
 

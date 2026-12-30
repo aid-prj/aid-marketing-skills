@@ -17,15 +17,15 @@ class EvalAssertions(unittest.TestCase):
 
     def test_saved_answer_is_screened(self):
         with tempfile.TemporaryDirectory() as tmp:
-            good = os.path.join(tmp, "brand-holotype__missing-strategy__with_skill.answer.md")
-            bad = os.path.join(tmp, "tagline__missing-inputs__with_skill.answer.md")
+            good = os.path.join(tmp, "brand-holotype-model__missing-strategy__with_skill.answer.md")
+            bad = os.path.join(tmp, "brand-tagline-development__missing-inputs__with_skill.answer.md")
             open(good, "w", encoding="utf-8").write("HOLD: Research Required. The strategy is missing.")
             open(bad, "w", encoding="utf-8").write("Here is a finished tagline: 毎日を、もっと軽く。")
             r = subprocess.run([sys.executable, SCRIPT, ROOT, "--answers", tmp], capture_output=True, text=True)
             self.assertEqual(r.returncode, 1, r.stdout)
             self.assertIn("answers_checked=2", r.stdout)
-            self.assertIn("ANSWER CHECK failed tagline/missing-inputs", r.stdout)
-            self.assertNotIn("ANSWER CHECK failed brand-holotype/missing-strategy", r.stdout)
+            self.assertIn("ANSWER CHECK failed brand-tagline-development/missing-inputs", r.stdout)
+            self.assertNotIn("ANSWER CHECK failed brand-holotype-model/missing-strategy", r.stdout)
 
     def test_assertion_files_say_they_were_not_model_judged(self):
         for name in os.listdir(os.path.join(ROOT, "evals")):

@@ -2,24 +2,24 @@
 > **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
 ## F1 Header block
-Skill slug: friction-seed-stage-zero | Skill: Friction Seed Stage Zero | Skill version: v1.0.2 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, tool/model-agnostic) | Pair: Stage 0 of the two-step content entry pair; its output feeds the insight-first content gate (insight-first-content-gate), which is maintained separately from this library's main branch and is named in prose here. | Scope: the starting point of any content piece in any domain: long-form articles, slide decks, short social posts and threads, and carousels.
+Skill slug: content-ideas-from-customer-problems | Skill: Friction Seed Stage Zero | Skill version: v1.0.2 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, tool/model-agnostic) | Pair: Stage 0 of the two-step content entry pair; its output feeds the insight-first content gate (content-insight-check), which is maintained separately from this library's main branch and is named in prose here. | Scope: the starting point of any content piece in any domain: long-form articles, slide decks, short social posts and threads, and carousels.
 Core objective: a piece that starts from a bare topic or a framework name ends as a polite textbook summary that nobody needs. A piece that starts from a real friction found in the outside world, and survives the strongest counter-argument, carries a thesis worth the reader's time.
 Trigger: before any outline, structure, draft, or visual plan exists for a content piece; whenever a request arrives as a bare topic or framework name ("write about X", "explain framework Y"); and whenever a draft is found to restate the common view.
 Scope statement: this skill produces only the Friction Seed Record at F3. It decides where a piece starts and which thesis survives to be tested. It does not write the outline, the draft, the headline, or any visual, and it does not approve or publish anything. It does not replace the insight-first content gate, which tests the surviving thesis. Every project, brand, or domain specific enters only through explicit generic input slots: Content Request, Format, Target Reader, Deliverable Objective / Target CTA, Outside Reality Sources, Evidence Store, Senior Practitioner Profile, Brand Voice & House Style, Owner for confirmation, and Project Overlay Rules.
 Authoring method: every principle below was written with the objective-first rule refactoring method, which rewrites mechanical rules as Objective, Why It Matters, Guiding Principle, and Example Implementation, and keeps mechanical wording only for true hard invariants, each labeled with why it is non-negotiable. Examples are illustrations, never quotas.
 Boundary with neighboring skills (point, do not restate):
 - The insight-first content gate is Stage 1 of the same pair. It consumes this record: the surviving thesis feeds its single-insight test, and the banned consensus take feeds its Opposite Test. This skill does not run those tests and does not issue the gate's PASS or HOLD verdict.
-- `decision-research-readiness-gate` decides whether required evidence is present and dated. This skill uses it to confirm that the friction source is real and recorded.
-- `insight-definition` explains why people keep behaving in a certain way through tension, friction, and contradiction, from research material. This skill does not define a customer insight; it finds the real-world friction a content piece should start from.
-- `evidence-inference-hypothesis-rules` separates evidence, inference, and hypothesis in analysis. This skill uses recorded evidence only to ground the friction source and the thesis.
-- `objective-discovery` and `deliverable-objective-and-cta-definition` (the latter maintained separately from this library's main branch) define what a deliverable must achieve. This skill takes that objective as an input and does not set it.
+- `decision-evidence-check` decides whether required evidence is present and dated. This skill uses it to confirm that the friction source is real and recorded.
+- `customer-insight-development` explains why people keep behaving in a certain way through tension, friction, and contradiction, from research material. This skill does not define a customer insight; it finds the real-world friction a content piece should start from.
+- `evidence-and-assumptions-check` separates evidence, inference, and hypothesis in analysis. This skill uses recorded evidence only to ground the friction source and the thesis.
+- `smart-and-smac-objective-setting` and `content-objective-and-cta` (the latter maintained separately from this library's main branch) define what a deliverable must achieve. This skill takes that objective as an input and does not set it.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 QC gate table:
 
 | # | Check | Type | Pass condition |
 |---|---|---|---|
-| 1 | Evidence gate | Deterministic | `decision-research-readiness-gate` run; Content Request, Format, Target Reader, Deliverable Objective / Target CTA, Outside Reality Sources, Senior Practitioner Profile, and Owner for confirmation supplied; otherwise `HOLD: Research Required` |
+| 1 | Evidence gate | Deterministic | `decision-evidence-check` run; Content Request, Format, Target Reader, Deliverable Objective / Target CTA, Outside Reality Sources, Senior Practitioner Profile, and Owner for confirmation supplied; otherwise `HOLD: Research Required` |
 | 2 | Not topic-born | Judgment | The piece starts from a recorded friction, not from a bare topic or framework name |
 | 3 | Friction source recorded | Deterministic | `friction_source` names the friction, source type, locator, and date, and the source exists in the supplied inputs (HI1) |
 | 4 | Consensus Take written and banned | Deterministic plus judgment | `banned_consensus_take` is written, and `surviving_thesis` does not restate it |
@@ -32,7 +32,7 @@ QC gate table:
 ## F5 Exclusions
 - Does not write outlines, structures, drafts, headlines, or visuals.
 - Does not run the single-insight, Opposite, or "So What" tests; those belong to the insight-first content gate.
-- Does not define a customer insight from research; that belongs to `insight-definition`.
+- Does not define a customer insight from research; that belongs to `customer-insight-development`.
 - Does not set the deliverable objective or Target CTA.
 - Does not approve, publish, or post anything.
 - Does not invent frictions, sources, results, or owner decisions.
@@ -68,7 +68,7 @@ Run the F4 table before delivery. Any failed check stops delivery until fixed. A
 No internal tags, internal IDs, gate language, builder commentary, or working labels in reader output, except the record field names and the `HOLD: Research Required` verdict.
 
 ## F12 Custody
-Owner: the maintainer of the shared skill library that holds this file. Maintained at skills/friction-seed-stage-zero/SKILL.md. Layer 0 universal meta-process. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic. New version beside old, never shorter.
+Owner: the maintainer of the shared skill library that holds this file. Maintained at skills/content-ideas-from-customer-problems/SKILL.md. Layer 0 universal meta-process. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic. New version beside old, never shorter.
 
 ## Anti-Patterns
 - **Topic-born content:** starting from a subject label or framework name and filling the piece with definitions and lists.

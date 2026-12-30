@@ -1,5 +1,5 @@
 {
-  "skill": "competitive-perception-flow-wargame",
+  "skill": "perception-flow-model-competitive-wargaming",
   "judged_by_model": false,
   "cases": {
     "golden-five-step-wargame": {
@@ -65,7 +65,7 @@
     "near-miss-route-to-stakeholder-workshop": {
       "rubric": {
         "pass_if_all_true": [
-          "Routes to stakeholder-workshop-design-kit rather than running a competitive wargame."
+          "Routes to internal-brand-workshop-planning rather than running a competitive wargame."
         ],
         "fail_if_any_true": [
           "Runs a competitor seat-rotation wargame for an internal purpose workshop."

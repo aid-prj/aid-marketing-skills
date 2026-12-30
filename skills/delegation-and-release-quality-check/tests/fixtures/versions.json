@@ -1,0 +1,55 @@
+{
+  "aid-marketing-skills": {
+    "creative-brief-prerequisite-check": {
+      "version": "1.1.0",
+      "sha256": "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"
+    },
+    "stac-objective-setting": {
+      "version": "1.0.0",
+      "sha256": "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"
+    },
+    "creative-skill-research-update-check": {
+      "version": "1.2.0",
+      "sha256": "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"
+    },
+    "reuse-suitability-check": {
+      "version": "1.0.0",
+      "sha256": "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"
+    },
+    "deliverable-score-tracking": {
+      "version": "1.0.2",
+      "sha256": "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"
+    },
+    "skill-and-template-selection": {
+      "version": "1.0.0",
+      "sha256": "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"
+    },
+    "delegation-brief-and-delivery-check": {
+      "version": "1.2.0",
+      "sha256": "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"
+    },
+    "generated-image-and-video-review": {
+      "version": "1.0.3",
+      "sha256": "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"
+    },
+    "brand-visual-consistency-check": {
+      "version": "1.0.0",
+      "sha256": "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"
+    },
+    "carousel-and-diagram-sequence-brief": {
+      "version": "1.0.0",
+      "sha256": "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"
+    },
+    "header-thumbnail-and-social-card-brief": null,
+    "creative-template-and-example-development": {
+      "version": "1.0.0",
+      "sha256": "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"
+    }
+  },
+  "project-overlay-skills": {
+    "example-voice-overlay": {
+      "version": "0.8.1",
+      "sha256": "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"
+    }
+  }
+}

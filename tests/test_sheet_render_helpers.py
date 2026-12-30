@@ -11,8 +11,8 @@ import unittest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SHEETS = [
-    os.path.join(ROOT, "skills", "perception-flow", "template", "render_sheet.py"),
-    os.path.join(ROOT, "skills", "brand-holotype", "template", "render_sheet.py"),
+    os.path.join(ROOT, "skills", "perception-flow-model", "template", "render_sheet.py"),
+    os.path.join(ROOT, "skills", "brand-holotype-model", "template", "render_sheet.py"),
 ]
 
 

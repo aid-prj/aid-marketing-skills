@@ -1,4 +1,4 @@
-skill: perception-flow-three-stage-verification
+skill: perception-flow-model-three-stage-verification
 skill_version: "1.0.0"
 cases:
   golden-post-launch-mechanism-vs-intervention:

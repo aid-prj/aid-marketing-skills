@@ -1,7 +1,8 @@
 ---
-name: landing-page-in-five-steps
-version: "0.1.0"
+name: landing-page-build-from-mockup
 legacy_id: SK-EX-LP5
+aliases: ["landing-page-in-five-steps"]
+version: "0.1.0"
 description: "Make a landing page in five steps: purpose, finished image, code, real materials, phone view. Use to build one page with AI tools. For the text structure, use SK-EX-LP-BLUEPRINT. Draft."
 ---
 

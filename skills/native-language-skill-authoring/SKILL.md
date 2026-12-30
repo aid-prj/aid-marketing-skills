@@ -1,5 +1,6 @@
 ---
-name: native-language-skill-authoring
+name: skill-writing-language-selection
+aliases: ["native-language-skill-authoring"]
 version: "1.0.1"
 description: "Chooses and checks the language used to write and maintain reusable skill files. Use before deciding the authoring language, or when someone claims one language performs better. Sets rules for keys, slugs, and native-language rules, and requires a logged head-to-head run before a language advantage is claimed. Holds if the operator language is undefined."
 ---
@@ -15,10 +16,10 @@ description: "Chooses and checks the language used to write and maintain reusabl
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Required Evidence Inputs
-Before any decision output, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-research-readiness-gate`):
+Before any decision output, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-evidence-check`):
 1. **Target Operators & Native Language (required):** who reads, maintains, and corrects the skill, and the language they work in natively, with their working proficiency in any other candidate language. If the target operator language is missing or unconfirmed, stop.
 2. **Distribution Scope (required):** who else must read or reuse the skill: the same language community only, additional regions or languages, external contributors, or public release. If the distribution scope is missing or unconfirmed, stop.
 3. **Candidate Skill (required):** the skill to author or convert, with its current language, version, and date; or the brief for a new skill.
@@ -34,7 +35,7 @@ If input 1 (Target Operators & Native Language) or input 2 (Distribution Scope) 
 BEGIN OUTPUT SPEC
 
 ### Stage 0: Evidence gate
-Run `decision-research-readiness-gate` on the Required Evidence Inputs. If Target Operators & Native Language or Distribution Scope is missing or unconfirmed, output `HOLD: Research Required` with each gap named, and stop.
+Run `decision-evidence-check` on the Required Evidence Inputs. If Target Operators & Native Language or Distribution Scope is missing or unconfirmed, output `HOLD: Research Required` with each gap named, and stop.
 
 ### Stage 1: Authoring Language Decision Matrix
 Score each criterion for the candidate skill as favoring native language, favoring English, or neutral, with a one-line reason and its evidence label.
@@ -98,7 +99,7 @@ Execution Environment: <generic description and counting method>
 Existing Skill Library Conventions: <summary, or "none">
 Real Briefs: <1 to 2 briefs, source and date, or "not yet supplied">
 Scoring Rubric and Pass Bars: <rubric, checks, downstream pass bar, equivalence tolerance, pre-registration date>
-Evidence gate: decision-research-readiness-gate = GO | HOLD: Research Required
+Evidence gate: decision-evidence-check = GO | HOLD: Research Required
 
 ## 1. Authoring Language Decision Matrix
 | # | Criterion | Score (native / English / neutral) | Reason | Evidence label |
@@ -137,7 +138,7 @@ Credit: Library maintainers
 END OUTPUT SPEC
 
 ## Procedure
-1. Collect the Required Evidence Inputs and run `decision-research-readiness-gate`. If Target Operators & Native Language or Distribution Scope is missing or unconfirmed, return `HOLD: Research Required` and stop.
+1. Collect the Required Evidence Inputs and run `decision-evidence-check`. If Target Operators & Native Language or Distribution Scope is missing or unconfirmed, return `HOLD: Research Required` and stop.
 2. Stage 1: score the six-criterion decision matrix and choose one provisional outcome.
 3. Stage 2: apply the native-language contract rules to the native-language version.
 4. Stage 3: author the same contract in the native language and English; run both on identical real briefs under identical conditions with isolated runs and blind grading; log character count, token count, execution fidelity, and downstream CTA or rubric pass rate in the measured trade-off table. If Real Briefs or the rubric are missing, or a language advantage is claimed without this run, return `HOLD: Research Required` for the lock.
@@ -147,7 +148,7 @@ END OUTPUT SPEC
 ## Handoff Contract
 ### Upstream Inputs
 - Skill maintainer or requester: Target Operators & Native Language, Distribution Scope, Candidate Skill, Execution Environment, Existing Skill Library Conventions, Real Briefs, Scoring Rubric and Pass Bars, optional Project Overlay Rules.
-- `decision-research-readiness-gate`: GO or `HOLD: Research Required`.
+- `decision-evidence-check`: GO or `HOLD: Research Required`.
 - Trigger: before authoring a new skill for a team whose operators work in a non-English language, before converting an English skill to the operators' native language, or when a skill is prepared for distribution beyond its original language community.
 
 ### Downstream Handoffs
@@ -155,11 +156,11 @@ END OUTPUT SPEC
 - Skill prose and determinism audit: may review the locked native-language skill for prose that only restates existing checks, in the same language.
 - Downstream reader or CTA test: supplies the downstream target-reader CTA or rubric pass rate used in the trade-off table.
 - Owner approval: human-gate decisions stay with the owner.
-- `publishing-qa`: may confirm that a released skill carries its decision record and that any twin or index is in version sync.
+- `pre-publication-check`: may confirm that a released skill carries its decision record and that any twin or index is in version sync.
 
 ## Skills Executed
-- `decision-research-readiness-gate` v1.0.0: PASS
-- `publishing-qa` v0.1.7: PASS
+- `decision-evidence-check` v1.0.0: PASS
+- `pre-publication-check` v0.1.7: PASS
 
 ## Required reading (part of this skill)
 

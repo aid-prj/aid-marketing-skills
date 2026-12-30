@@ -1,6 +1,7 @@
 ---
-name: honesty-and-ai-disclosure
+name: claims-and-ai-disclosure-review
 legacy_id: SK-B02
+aliases: ["honesty-and-ai-disclosure"]
 description: "Check a text for promises, hidden facts and undisclosed AI use, and give honest wording. Use for customer-facing pages and messages. For ads and sponsored posts under platform rules, use SK-S15."
 version: "0.1.1"
 ---

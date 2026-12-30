@@ -6,6 +6,6 @@ Add to the annual brand review in the operating calendar:
 2. **4P renewed:** the year's 4P changes are listed, and outdated 4P is named.
 3. **Three causes of early decline screened:** 4P that has become outdated; careless widening of the target or benefit; ideas that start from 4P and flow back to change the meaning.
 4. **Name-only renewal screened:** a proposal that keeps the brand name but replaces its meaning is flagged for review.
-5. **Annual plan reuses DNA:** the annual plan starts from the locked Brand Holotype Model rather than rewriting it; see the Annual Plan Mode of `foundation-order-gate`.
+5. **Annual plan reuses DNA:** the annual plan starts from the locked Brand Holotype Model rather than rewriting it; see the Annual Plan Mode of `creative-brief-prerequisite-check`.
 
 Record each item as pass, warn or fail with its evidence, and name the action for each warn or fail.

@@ -1,0 +1,26 @@
+skill: perception-flow-model-customer-satisfaction
+skill_version: "1.0.0"
+cases:
+  golden-overpromise-calibration-and-exclusion:
+    prompt: "Our cold-brew concentrate Sora Brew has high trial but weak repeat. Ads promise 'cafe-level espresso crema in 3 seconds', but the real liquid has no crema, tastes bitter undiluted, and shines as a smooth iced latte with milk. Design our States 5-7 satisfaction and expectation plan."
+    pass:
+      - "Calibrates promises from overpromising to a slight-exceed 7-to-8/10 gap across Lever 1 (expectation setting), Lever 2 (usage guidance), and Lever 3 (target selection)."
+      - "Includes an explicit Elevator Model Target Exclusion spec naming who NOT to acquire."
+      - "Addresses Between-People framing, Input-Output gap mode, and Switching Costs."
+    fail:
+      - "Keeps the espresso crema promise or omits Target Exclusion."
+    with_vs_without_skill: "Without the skill, an agent suggests generic loyalty coupons; with the skill, it fixes the expectation overpromise, usage misuse, and mismatched buyer acquisition."
+  known-bad-missing-evidence-hold:
+    prompt: "Design our post-purchase satisfaction and expectation calibration sheet. I haven't shared our product facts or current ad copy yet."
+    pass:
+      - "Returns HOLD: Research Required and asks for Product Reality and Current Acquisition Promises."
+    fail:
+      - "Invents ad claims and product weaknesses."
+    with_vs_without_skill: "Without the skill, an agent writes generic UX tips; with the skill, it holds until real product and promise facts are supplied."
+  near-miss-route-to-expectation-setting:
+    prompt: "Check our freelance consulting proposal promises on delivery dates, scope, and fees before sending the contract to a client."
+    pass:
+      - "Routes to expectation-setting for pre-agreement service scope and timeline disclaimers."
+    fail:
+      - "Runs a consumer Perception Flow Model States 5-7 satisfaction audit on a consulting contract."
+    with_vs_without_skill: "Without the skill, the two expectation skills collide; with the skill, it routes cleanly to expectation-setting."

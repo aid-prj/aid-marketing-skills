@@ -1,4 +1,4 @@
-# Run manifest format (dispatch-quality-gate v2.5.9)
+# Run manifest format (delegation-and-release-quality-check v2.5.9)
 
 One file named `aid-run-manifest.yaml` per delegation brief and per deliverable, saved beside the brief or output.
 
@@ -11,7 +11,7 @@ The parser reads a subset of YAML: mappings, lists, lists of mappings, inline li
 | `deliverable.type` | One of `profile_visual`, `visual`, `profile_text`, `social_post`, `article`, `brief`, `internal_research`, `skill_change` | required | required |
 | `deliverable.platform`, `deliverable.language` | Platform and language of the deliverable. A Japanese Note article has `platform: note` and `language: ja`. See below. | platform required for content | platform required for content |
 | `deliverable.public_facing` | `true` or `false` | required | required |
-| `deliverable.foundation_sheet` | Objective: the foundation sheet can be completed before its downstream brief. Set to `perception-flow` or `brand-holotype` only when the internal deliverable is that foundation sheet itself. With a non-creative type and `public_facing: false`, no marketing brief is required. Reader-facing pieces still require a marketing brief. | optional | optional |
+| `deliverable.foundation_sheet` | Objective: the foundation sheet can be completed before its downstream brief. Set to `perception-flow-model` or `brand-holotype-model` only when the internal deliverable is that foundation sheet itself. With a non-creative type and `public_facing: false`, no marketing brief is required. Reader-facing pieces still require a marketing brief. | optional | optional |
 | `deliverable.shown_to_owner` | `true` or `false` | optional | optional |
 | `deliverable.maker` | Who makes the output | optional | required |
 | `foundation.result` | `GO`, `GO_INFERRED`, or `HOLD` | required | required |
@@ -27,7 +27,7 @@ The parser reads a subset of YAML: mappings, lists, lists of mappings, inline li
 | `research.status` | `planned` or `done` | planned or done | done |
 | `research.date` | Date of the research | when done | required |
 | `research.sources` | Sources consulted (or `planned_sources` at dispatch) | required | required |
-| `skills_loaded[]` | `name`, `repository`, `version` for every skill loaded; must include `foundation-order-gate` and `stac-objective-setting` unless those fields are N/A | required | required |
+| `skills_loaded[]` | `name`, `repository`, `version` for every skill loaded; must include `creative-brief-prerequisite-check` and `stac-objective-setting` unless those fields are N/A | required | required |
 | `reuse_freshness.result` | `Fresh` (or `revalidated`, `current`) | required | required |
 | `drafts[]` | `path`, `created_at` of each draft or output | optional | required, except for `brief` |
 | `reviewer.name`, `reviewer.verdict` | Reviewer other than the maker, and verdict | not checked | required |
@@ -42,7 +42,7 @@ Objective: a content brief records which skills shaped it, and Japanese Note art
 |---|---|---|
 | `SKILLS_USED` | A non-empty list for every `article`, `social_post` and `carousel`, for a creative deliverable whose `output_type.name` names an article, Note, slide, post or carousel in English or Japanese (日本語: スライド, プレゼン, 資料, 記事, コラム, 投稿, ポスト, スレッド, カルーセル, 連続画像, ノート記事, ノート投稿), and for every `brief`. Each entry is `{slug, version, step}`: the skill that shaped the brief, its version, and the step where it was used. All three fields are required. This record is separate from `skills_loaded`, which verifies the files loaded for the run. | `SKILLS_USED_MISSING` |
 | `seo_lock` | Japanese Note articles only: `{slug: seo-writing-ja, version: "<x.y.z>", lock_id: <lock id>}`, or `path` in place of `lock_id`. Alternatively, the string `"not supplied: <reason>"` with a non-empty reason. | `SEO_LOCK_MISSING` |
-| `title_gate` | Japanese Note articles only: `{version: "<x.y.z>", result: PASS}`, with the `japanese-note-channel` version used to check the title against its Field 2 gate (title length and front-loading). | `TITLE_GATE_MISSING` |
+| `title_gate` | Japanese Note articles only: `{version: "<x.y.z>", result: PASS}`, with the `note-article-planning-and-preflight-ja` version used to check the title against its Field 2 gate (title length and front-loading). | `TITLE_GATE_MISSING` |
 
 An article or brief is a Japanese Note article when `deliverable.platform` is `note` (or an existing `live_surface.items[]` entry has `platform: note`), or when `output_type.name` names a Japanese Note output such as `note-long-form-article-ja`, `note記事` or `ノート記事`. Declare `deliverable.language: ja`. Objective (v2.5.8): Note checks fail closed. After normalizing case, `ja`, `ja-JP`, `ja_JP`, `jpn` and `日本語` are Japanese, as are other `ja` and `jpn` tags. A Note article with no language is checked as Japanese. Only a recognized non-Japanese ISO 639-1 code, or a BCP 47 tag based on one (for example `en`, `en-US`, `zh-Hans`), skips the two Japanese Note checks. For every content deliverable, any other declared language is refused with `CONTENT_LANGUAGE_UNKNOWN`, and the Japanese Note checks still apply to a Note article. Every content deliverable must declare `deliverable.platform` or have a `live_surface.items[].platform`; otherwise the gate refuses with `CONTENT_PLATFORM_MISSING`. Internal foundation sheets that need no marketing brief are exempt.
 
@@ -108,7 +108,7 @@ The script reads the `Status:` line in the first 40 lines of each lock file. `PA
 
 Record planned questions to the owner under `owner_questions`. Each item is a question string or a mapping with `question`, optional `options`, and optional `category`. The gate classifies the question itself. Allowed categories are `strategy`, `money`, `legal`, and `irreversible`; `creative` fails. Unrecognized questions also fail closed. Attach approval packets with `approval_packet` or pass `--packet`.
 
-Creative deliverables must name an `output_type` registry entry with a registered template and an approved exemplar. The exception for the first reviewed piece of a new type is described in `HOWTO.md`. `--output-registry` or `DISPATCH_GATE_OUTPUT_REGISTRY` supplies a project registry. See `skills/output-type-onboarding/SKILL.md`. Internal briefs, internal research, and skill changes are exempt unless they declare an `output_type`.
+Creative deliverables must name an `output_type` registry entry with a registered template and an approved exemplar. The exception for the first reviewed piece of a new type is described in `HOWTO.md`. `--output-registry` or `DISPATCH_GATE_OUTPUT_REGISTRY` supplies a project registry. See `skills/creative-template-and-example-development/SKILL.md`. Internal briefs, internal research, and skill changes are exempt unless they declare an `output_type`.
 
 
 ## Objective Cascade and Fix Records (v2.1.0)
@@ -179,7 +179,7 @@ The gate reads `routes[<visual_identity.routing.image_class>].tool` and compares
 
 ### Perception Flow Model show packet (v2.4.0)
 
-Objective: internal foundation work can proceed with proportionate checks. For internal work, the record may declare `real_reader_reaction.reader_kind: ai_proxy_fresh_context`, and a one-point main-panel miss may carry `panel_overrides`, as defined in perception-flow `references/writing-stimuli.md`. The dispatch gate treats the work as public unless `deliverable.public_facing` is false. Accepted overrides are printed as separate warning lines.
+Objective: internal foundation work can proceed with proportionate checks. For internal work, the record may declare `real_reader_reaction.reader_kind: ai_proxy_fresh_context`, and a one-point main-panel miss may carry `panel_overrides`, as defined in perception-flow-model `references/writing-stimuli.md`. The dispatch gate treats the work as public unless `deliverable.public_facing` is false. Accepted overrides are printed as separate warning lines.
 
 Objective: no Perception Flow Model lock reaches the owner without a recorded real-reader reaction read by a non-maker.
 
@@ -194,18 +194,18 @@ perception_flow_packet:
 
 All three paths are required at `--stage show`. The block cannot be N/A.
 
-Backstop detection: at `--stage show`, the gate also treats the packet as a Perception Flow Model packet when a file in `drafts` or `approval_packet` is the Perception Flow Model lock itself (`pfm-lock.md`, `perception-flow-lock.md`, or the file named by `foundation.layers.perception_flow.path`) or a stimulus record or sheet (a JSON file with the perception-flow record fields or `stimuli`). Without `perception_flow_packet`, such a packet is refused. Only citing `foundation.layers.perception_flow` as an upstream input, which every manifest does, does not make a downstream packet a Perception Flow Model packet.
+Backstop detection: at `--stage show`, the gate also treats the packet as a Perception Flow Model packet when a file in `drafts` or `approval_packet` is the Perception Flow Model lock itself (`pfm-lock.md`, `perception-flow-lock.md`, or the file named by `foundation.layers.perception_flow.path`) or a stimulus record or sheet (a JSON file with the perception-flow-model record fields or `stimuli`). Without `perception_flow_packet`, such a packet is refused. Only citing `foundation.layers.perception_flow` as an upstream input, which every manifest does, does not make a downstream packet a Perception Flow Model packet.
 
-At `--stage dispatch`, this check does not run. At `--stage show`, the gate imports the sibling `perception-flow` checker (`scripts/check_stimulus_read_aloud.py`, or a copy beside the gate script for installed copies) and calls `check_show`, `check_blind_reaction` and the full `check`.
+At `--stage dispatch`, this check does not run. At `--stage show`, the gate imports the sibling `perception-flow-model` checker (`scripts/check_stimulus_read_aloud.py`, or a copy beside the gate script for installed copies) and calls `check_show`, `check_blind_reaction` and the full `check`.
 
 | Refusal code | Meaning |
 |---|---|
 | `AI_PROXY_TIER_A_REFUSED` | A declared fresh-context AI reader proxy was used for Tier A public work, which requires a human reader. |
 | `AI_PROXY_NOT_INTERNAL` | A fresh-context AI reader proxy was used without declaring internal work. |
-| `PANEL_OVERRIDE_REFUSED` | A recorded panel override does not meet the conditions in perception-flow `references/writing-stimuli.md`. |
+| `PANEL_OVERRIDE_REFUSED` | A recorded panel override does not meet the conditions in perception-flow-model `references/writing-stimuli.md`. |
 | `PF_MISSING_REAL_READER_READ` | The record is missing, or has no reaction from a real reader, read by a non-maker, with quotes. |
 | `PF_MISSING_BLIND_PRETEST` | The record or its blind reaction pretest is missing. |
-| `PF_FAILED_BLIND_PRETEST` | The blind reaction pretest fails the perception-flow checker. |
-| `PF_CHECK_FAILED` | The sheet or panel is missing, or the perception-flow checker reports another failure. |
+| `PF_FAILED_BLIND_PRETEST` | The blind reaction pretest fails the perception-flow-model checker. |
+| `PF_CHECK_FAILED` | The sheet or panel is missing, or the perception-flow-model checker reports another failure. |
 | `PF_CONTROL_SELECTED` | A winner, selection, lock or final box is a control item, including a renamed copy whose normalised text matches a control. |
-| `PF_CHECKER_UNAVAILABLE` | The current perception-flow checker is not installed. |
+| `PF_CHECKER_UNAVAILABLE` | The current perception-flow-model checker is not installed. |

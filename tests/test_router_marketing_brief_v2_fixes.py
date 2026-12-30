@@ -28,14 +28,14 @@ MB_CHECKER = MB_DIR / "scripts/check_marketing_brief.py"
 MB_TEMPLATE = MB_DIR / "assets/brief-template.md"
 MB_SKILL = MB_DIR / "SKILL.md"
 MB_GOOD = MB_DIR / "tests/fixtures/good_brief.md"
-DQG_DIR = ROOT / "skills/dispatch-quality-gate"
+DQG_DIR = ROOT / "skills/delegation-and-release-quality-check"
 DQG_SCRIPT = DQG_DIR / "scripts/aid_dispatch_gate.py"
 DQG_CHECKER = DQG_DIR / "scripts/check_marketing_brief.py"
 DQG_TEMPLATE = DQG_DIR / "assets/aid-run-manifest.template.yaml"
 MANIFEST_FORMAT = DQG_DIR / "references/manifest-format.md"
 DQG_FIX = DQG_DIR / "tests/fixtures"
-FDT_SKILL = ROOT / "skills/front-door-triage/SKILL.md"
-FDT_RULES = ROOT / "skills/front-door-triage/references/rules.md"
+FDT_SKILL = ROOT / "skills/marketing-problem-triage/SKILL.md"
+FDT_RULES = ROOT / "skills/marketing-problem-triage/references/rules.md"
 CHANGELOG = ROOT / "CHANGELOG.md"
 
 CASCADE = ("\n## Objective cascade\nStrategy -> Canonical Quadrant -> Brand Holotype Model -> "
@@ -136,8 +136,8 @@ class RouterMarketingBriefV2FixTests(Base):
         gate_ver = skill_version(DQG_DIR)
         text = ROUTER.read_text(encoding="utf-8")
         body = text[text.index("\n## 1."):]
-        pins = set(re.findall(r"dispatch-quality-gate`? v(\d+\.\d+\.\d+)", body))
-        self.assertEqual(pins, {gate_ver}, "router dispatch-quality-gate pins")
+        pins = set(re.findall(r"delegation-and-release-quality-check`? v(\d+\.\d+\.\d+)", body))
+        self.assertEqual(pins, {gate_ver}, "router delegation-and-release-quality-check pins")
         for p in ADDENDA + [FDT_SKILL, FDT_RULES, MANIFEST_FORMAT, DQG_TEMPLATE]:
             t = p.read_text(encoding="utf-8")
             if p in ADDENDA:
@@ -151,10 +151,10 @@ class RouterMarketingBriefV2FixTests(Base):
                             continue
                     kept.append(line)
                 t = "".join(kept)
-            found = set(re.findall(r"dispatch-quality-gate`? v(\d+\.\d+\.\d+)", t))
-            found |= set(re.findall(r"manifest format \(dispatch-quality-gate v(\d+\.\d+\.\d+)\)", t))
-            found |= set(re.findall(r"template, dispatch-quality-gate v(\d+\.\d+\.\d+)", t))
-            self.assertLessEqual(found, {gate_ver}, "stale dispatch-quality-gate pins in %s: %s" % (p.name, found))
+            found = set(re.findall(r"delegation-and-release-quality-check`? v(\d+\.\d+\.\d+)", t))
+            found |= set(re.findall(r"manifest format \(delegation-and-release-quality-check v(\d+\.\d+\.\d+)\)", t))
+            found |= set(re.findall(r"template, delegation-and-release-quality-check v(\d+\.\d+\.\d+)", t))
+            self.assertLessEqual(found, {gate_ver}, "stale delegation-and-release-quality-check pins in %s: %s" % (p.name, found))
         # Behavioral pair: the gate script reports the same version the documents pin.
         r = subprocess.run([sys.executable, str(DQG_SCRIPT), "--version"], capture_output=True, text=True)
         self.assertIn(gate_ver, r.stdout + r.stderr)
@@ -300,13 +300,13 @@ class RouterMarketingBriefV2FixTests(Base):
         rules = FDT_RULES.read_text(encoding="utf-8")
         f8 = rules[rules.index("Field 8."):]
         self.assertIn("marketing-brief", f8)
-        self.assertIn("dispatch-quality-gate", f8)
+        self.assertIn("delegation-and-release-quality-check", f8)
         mb_ver, gate_ver = skill_version(MB_DIR), skill_version(DQG_DIR)
         self.assertIn("marketing-brief` v%s" % mb_ver, f8)
-        self.assertIn("dispatch-quality-gate` v%s" % gate_ver, f8)
+        self.assertIn("delegation-and-release-quality-check` v%s" % gate_ver, f8)
         skill = FDT_SKILL.read_text(encoding="utf-8")
         self.assertIn("marketing-brief` v%s" % mb_ver, skill)
-        self.assertIn("dispatch-quality-gate` v%s" % gate_ver, skill)
+        self.assertIn("delegation-and-release-quality-check` v%s" % gate_ver, skill)
         # Behavioral pair: the route's next action leads to a gate that refuses a run without a brief.
         code, out, dst = self.run_fixture()
         mp = dst / "aid-run-manifest.yaml"

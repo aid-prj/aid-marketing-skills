@@ -1,4 +1,4 @@
-# Sources for workflow-iteration
+# Sources for plan-campaign-improvements
 
 Daisuke Otobe, 『ブランディングの文法』 (Sendenkaigi, 2026).
 

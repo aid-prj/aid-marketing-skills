@@ -1,6 +1,7 @@
 ---
-name: stakeholder-workshop-design-kit
-legacy_id: stakeholder-workshop-design-kit
+name: internal-brand-workshop-planning
+legacy_id: SK-IB-004
+aliases: ["stakeholder-workshop-design-kit"]
 version: "1.1.1"
 description: "Builds a complete human-facilitated internal brand/purpose workshop preparation kit (objectives, minute-by-minute agenda, pre-reads, psychological-safety discussion prompts, and post-session synthesis templates) in copy-pasteable Japanese Markdown. Use when preparing an internal brand or purpose workshop."
 ---
@@ -16,11 +17,11 @@ description: "Builds a complete human-facilitated internal brand/purpose worksho
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
 - **Skill**: Stakeholder Workshop Design Kit (社内ステークホルダー・ワークショップ設計キット)
-- **Canonical slug**: `stakeholder-workshop-design-kit`
+- **Canonical slug**: `internal-brand-workshop-planning`
 - **Version**: `1.1.0`
 - **Chain home**: C13: Internal Brand, Purpose Alignment and Organizational Penetration (Stage 3)
 - **Target user**: Japanese in-house corporate marketers, brand project leads, and internal workshop facilitators.
@@ -34,14 +35,14 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 ## Required Evidence Inputs
 
-Before locking any final formal recommendation, executive approval, or policy commitment with **Stakeholder Workshop Design Kit (社内ステークホルダー・ワークショップ設計キット)** (`stakeholder-workshop-design-kit`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date**:
+Before locking any final formal recommendation, executive approval, or policy commitment with **Stakeholder Workshop Design Kit (社内ステークホルダー・ワークショップ設計キット)** (`internal-brand-workshop-planning`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date**:
 
 1. **検証済みパーパス案または整合ギャップマップ**: Stage 1/2b の出力と、ワークショップで合意したい単一の論点（最新版）。
 2. **参加部門・役職構成と想定人数**: 営業・開発・CS・人事などの参加バランスと役職分布（開催前確認済み）。
 3. **開催制約（時間・形式・事前課題上限）**: 持ち時間（例：90分〜120分）、対面／オンライン形式、参加者の業務負荷上限。
 4. **社内ファシリテーターと意思決定オーナー**: 当日の進行役（人間主導）と、ワークショップ後の決裁者。
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any formal commitment to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any formal commitment to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Two-tier gate (Final Commitment vs. Working Draft):** If any required evidence input above is missing, unverified, or stale beyond its recency window, emit `HOLD: Research Required` as the formal decision disposition and list the exact missing inputs plus concrete 1-2 week verification checks (参加部門長の事前10分ヒアリング（地雷論点の把握）、会場／進行役の確保確認). Never fabricate facts or ship an unverified final approval. At the same time, when the user supplies partial context or chooses `「わからない・未調査（仮置きで進む）」`, immediately deliver a Turn-1 provisional working draft tagged `【仮値・本人感覚】` + `仮置き前提台帳` so the marketer has a usable discussion artifact while keeping formal sign-off explicitly `HOLD: Research Required` until verified.
 
 ## F3 MANDATORY OUTPUT RULES
@@ -73,21 +74,21 @@ Produce the following 6 copy-pasteable Japanese Markdown sections:
 4. **発散・収束ワーク用問いかけ集＆場づくりガード**:
    - 発言が偏らないルール（役職者後出し・個人付箋先行など）と、沈黙・反発が起きた際の人間ファシリテーター向け切り返し例。
 5. **終了後の発話統合・合意抽出シート**: 付箋や議事メモを「共通の価値観」「部門固有の課題」「即実行できる行動」「保留・経営判断事項」の4枠に整理するテンプレート。
-6. **仮置き前提台帳（Assumption Ledger）＆次工程ハンドオフ**: ワークショップ後の発話データを `employee-narrative-interview-and-credo` または `purpose-penetration-program-design` へ渡す引き継ぎ契約。
+6. **仮置き前提台帳（Assumption Ledger）＆次工程ハンドオフ**: ワークショップ後の発話データを `employee-interviews-and-credo` または `brand-purpose-employee-adoption-plan` へ渡す引き継ぎ契約。
 
 ### 3. Inbound and Outbound Handoff Contracts
-- **Inbound from**: `internal-brand-alignment-diagnosis`, `brand-purpose-and-vision-design`, `purpose-statement-validity-check`
-- **Outbound to**: `employee-narrative-interview-and-credo`, `purpose-penetration-program-design`, `one-page-memo`, `boss-agreement-kit`
+- **Inbound from**: `internal-brand-alignment-diagnosis`, `brand-purpose-and-vision-design`, `brand-purpose-statement-review`
+- **Outbound to**: `employee-interviews-and-credo`, `brand-purpose-employee-adoption-plan`, `ficc-one-page-memo`, `internal-approval-proposal`
 - Every outbound handoff block must specify: (1) carried-forward confirmed facts, (2) open provisional assumptions from the Assumption Ledger, and (3) the exact next decision or artifact requested from the downstream skill.
 
-- **標準ハンドオフ契約ブロック（必須5項目）**: 出力末尾の次工程ハンドオフには必ず (1) **判定トークン**（`合格` / `要修正` / `保留` / `HOLD: Research Required`）、(2) **確認済み事実（出典・時点付き）**、(3) **未確認の仮置き項目（確認担当・期限）**、(4) **次工程ルートと条件付きスキップ条件**（ワークショップ終了後、現場の語りを収集する `employee-narrative-interview-and-credo`（Stage 4）または浸透施策の `purpose-penetration-program-design`（Stage 5）へ渡す。）、(5) **差し戻しループ上限**（設計見直しは開催前最大2回まで。部門間の政治的対立が残る場合は人間オーナーによる事前個別根回しへ戻す。）を明記する。
+- **標準ハンドオフ契約ブロック（必須5項目）**: 出力末尾の次工程ハンドオフには必ず (1) **判定トークン**（`合格` / `要修正` / `保留` / `HOLD: Research Required`）、(2) **確認済み事実（出典・時点付き）**、(3) **未確認の仮置き項目（確認担当・期限）**、(4) **次工程ルートと条件付きスキップ条件**（ワークショップ終了後、現場の語りを収集する `employee-interviews-and-credo`（Stage 4）または浸透施策の `brand-purpose-employee-adoption-plan`（Stage 5）へ渡す。）、(5) **差し戻しループ上限**（設計見直しは開催前最大2回まで。部門間の政治的対立が残る場合は人間オーナーによる事前個別根回しへ戻す。）を明記する。
 
 ### 4. Optional Collapsible Metadata Footer
 Place internal status tags only inside an optional collapsed block at the end of the deliverable:
 ```markdown
 <details>
 <summary>運用メタデータ（任意・社内管理用）</summary>
-- skill: stakeholder-workshop-design-kit
+- skill: internal-brand-workshop-planning
 - version: 1.1.0
 - mode: markdown_default
 - human_gate_required: true
@@ -133,7 +134,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 - Never reference specific consulting agencies, personal names, AI model names, or SaaS vendors in templates or examples.
 
 ## F12 Custody
-- Owned within `aid-prj/aid-marketing-skills` under `skills/stakeholder-workshop-design-kit/SKILL.md`.
+- Owned within `aid-prj/aid-marketing-skills` under `skills/internal-brand-workshop-planning/SKILL.md`.
 - All changes require passing `aid_doc_check.py` v2.0 (exit 0) and maintaining `LEGACY_ID_MAP.csv` sync with zero duplicates.
 
 ## Procedure

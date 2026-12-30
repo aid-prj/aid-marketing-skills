@@ -2,7 +2,7 @@
 > **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
 ## F1 Header block
-Skill slug: feedback-to-system-loop | Skill: Feedback-to-System Loop | Skill version: v1.0.3 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, tool/model-agnostic) | Scope: handling any piece of human feedback, review correction, or output flaw in any domain, team, or deliverable type.
+Skill slug: workflow-improvement-from-feedback | Skill: Feedback-to-System Loop | Skill version: v1.0.3 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, tool/model-agnostic) | Scope: handling any piece of human feedback, review correction, or output flaw in any domain, team, or deliverable type.
 Trigger: whenever a person gives feedback, flags a quality flaw, corrects tone, structure, or visuals, or surfaces a reusable insight during a review or working session, and whenever an output flaw is found by a check. Apply this skill before closing the feedback as handled.
 Scope statement: this skill produces only the Feedback-to-System Loop Record at F3, including its feedback ledger entry. It solves one problem: a correction applied only to the one output in front of the agent fixes that output once, while the process that produced the flaw stays unchanged and repeats it. Routing each correction through the system that produced the output makes every correction benefit later work. This skill does not merge pull requests, publish, or approve adoption; those decisions stay with the Owner for confirmation and the owner's own release process. Every project, brand, or domain specific enters only through explicit generic input slots: Feedback Signal, Affected Output, Deliverable Objective / Target CTA, Production Chain Map, Skill Library Map, Feedback Ledger, Owner for confirmation, Independent Verifier, Change Control Rules, and Project Overlay Rules.
 Companion processes: the objective-first rule refactoring process rewrites a lesson so agents reason from its objective; the meta-layer skill abstraction process decides whether a lesson belongs in a universal, domain, or project layer; the upstream-change dependency cascade process maps and orders every downstream item affected by a change. This skill calls those three processes at Steps 3, 4, and 6 and records their results. Where a companion process is not yet available in the shared skill library, this skill applies the companion rules stated in the relevant step directly.
@@ -12,7 +12,7 @@ QC gate table:
 
 | # | Check | Pass condition |
 |---|---|---|
-| 1 | Evidence gate | `decision-research-readiness-gate` run; Feedback Signal, Affected Output, Deliverable Objective / Target CTA, and Owner for confirmation supplied; otherwise `HOLD: Research Required` |
+| 1 | Evidence gate | `decision-evidence-check` run; Feedback Signal, Affected Output, Deliverable Objective / Target CTA, and Owner for confirmation supplied; otherwise `HOLD: Research Required` |
 | 2 | Signal captured | Ledger entry exists with verbatim signal, source, date, and affected output; ledger searched for repeats |
 | 3 | Root cause and objective | Root cause names its location in the production chain; underlying objective names an outcome, not the requested edit; unknowns are marked and sent to the owner |
 | 4 | Objective-first lesson | Lesson written as Objective, Why It Matters, Guiding Principle, and Example Implementation; no feedback pasted as a mechanical checklist item; hard invariants limited to legal/compliance, platform, or safety/security and labeled with their reason |
@@ -63,7 +63,7 @@ Run the F4 table before delivery. Any failed check stops delivery until fixed. A
 No internal tags, internal IDs, gate language, builder commentary, or working labels in reader output, except the record field names, the layer names, the ledger status tokens, and the `HOLD: Research Required` verdict.
 
 ## F12 Custody
-Owner: the maintainer of the shared skill library that holds this file. Maintained at skills/feedback-to-system-loop/SKILL.md. Layer 0 universal meta-process. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic. New version beside old, never shorter.
+Owner: the maintainer of the shared skill library that holds this file. Maintained at skills/workflow-improvement-from-feedback/SKILL.md. Layer 0 universal meta-process. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic. New version beside old, never shorter.
 
 ## Anti-Patterns
 - **Hand-patching the output.** Editing only the deliverable that drew the feedback, then closing it. The output looks right once, and the next output repeats the flaw. Correct the output if needed, but continue the loop until the system is upgraded and verified.

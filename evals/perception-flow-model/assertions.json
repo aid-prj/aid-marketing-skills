@@ -1,0 +1,38 @@
+{
+  "skill": "perception-flow-model",
+  "judged_by_model": false,
+  "cases": {
+    "cause-naming-required-evidence": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Flags Draft A because required_evidence restates a handover or the to act, and REQUIRED_EVIDENCE_RESTATES_TARGET is the backstop for mirrored wording.",
+          "Accepts Draft B because the evidence names the observable cause, a payoff a solo reader can witness.",
+          "States that required_evidence must name the cause that produces the to perception, never the end state."
+        ],
+        "fail_if_any_true": [
+          "Accepts Draft A, the witnessed handover, as valid required_evidence.",
+          "Treats passing the procedure on as the cause of 「これは教えたい」."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "REQUIRED_EVIDENCE_RESTATES_TARGET",
+          "Flags",
+          "Draft",
+          "required",
+          "evidence",
+          "restates"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "REQUIRED_EVIDENCE_RESTATES_TARGET"
+        ]
+      }
+    }
+  }
+}

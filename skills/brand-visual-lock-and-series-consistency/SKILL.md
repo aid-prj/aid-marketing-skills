@@ -1,5 +1,6 @@
 ---
-name: brand-visual-lock-and-series-consistency
+name: brand-visual-consistency-check
+aliases: ["brand-visual-lock-and-series-consistency"]
 version: "1.0.3"
 description: "Layer 1 brand-agnostic skill that keeps every size, scene, or wording version of a brand visual consistent with one approved master. Every version is derived from the approved master, never from another version, and checked side by side against it. The brief has three parts: invariants, scene, and lighting that keeps the product's true colour. The fixed description stays identical, and only one named slot changes per version. Returns HOLD: Research Required when a required input is missing."
 ---
@@ -15,10 +16,10 @@ description: "Layer 1 brand-agnostic skill that keeps every size, scene, or word
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Skill slug: brand-visual-lock-and-series-consistency | Skill: Brand Visual Lock and Series Consistency | Skill version: v1.0.3 (2026-12-29) | Layer: Layer 1 brand-agnostic domain capability (brand-agnostic, model-agnostic, tool-agnostic) | Scope: planning and checking the size, scene, and wording versions of one approved brand visual, such as a key visual, banner, social image, cover, or product scene.
+Skill slug: brand-visual-consistency-check | Skill: Brand Visual Lock and Series Consistency | Skill version: v1.0.3 (2026-12-29) | Layer: Layer 1 brand-agnostic domain capability (brand-agnostic, model-agnostic, tool-agnostic) | Scope: planning and checking the size, scene, and wording versions of one approved brand visual, such as a key visual, banner, social image, cover, or product scene.
 
 **Visual source:** Explain each color, font and style beside the work using brand goals and strategy, client identity or user input. Neutral grayscale is the only fallback. Never take logo colors from slides. Keep the approved master intact.
 
@@ -29,10 +30,10 @@ Scope statement: this skill produces only the Series Consistency Record at F3. I
 ### Boundaries with neighboring skills
 | Skill | What it does | Boundary with this skill |
 |---|---|---|
-| `brand-holotype` | Builds the written Brand Holotype Model sheet | Supplies the brand sheet this skill reads. This skill does not define the brand. |
-| `social-image-and-carousel-packet` | Builds the execution packet for banners, images, carousels, covers, and thumbnails, including the Brand Visual Lock invariants and the series check against previous posts | This skill supplies the master, the three-part brief, and the version plan that the packet carries. It does not restate the packet's format, text-layer, or safe-zone rules. |
-| `generated-asset-acceptance-check` | Runs the acceptance gate on returned assets | Receives each version with its master and side-by-side result. |
-| `delete-and-rebuild-rule` | Governs what happens to an output that fails a quality gate | A version that fails the side-by-side check is handled by that rule, not patched from another version. |
+| `brand-holotype-model` | Builds the written Brand Holotype Model sheet | Supplies the brand sheet this skill reads. This skill does not define the brand. |
+| `social-image-and-carousel-brief` | Builds the execution packet for banners, images, carousels, covers, and thumbnails, including the Brand Visual Lock invariants and the series check against previous posts | This skill supplies the master, the three-part brief, and the version plan that the packet carries. It does not restate the packet's format, text-layer, or safe-zone rules. |
+| `generated-image-and-video-review` | Runs the acceptance gate on returned assets | Receives each version with its master and side-by-side result. |
+| `deliverable-rework-and-rebuild` | Governs what happens to an output that fails a quality gate | A version that fails the side-by-side check is handled by that rule, not patched from another version. |
 
 ## STAC objective
 Objective: before any version is made, the series has one locked STAC Objective Record from `stac-objective-setting`, written in its record format (Specific, Testable, Achievable, Consistent), so every version is judged against what the series must do for its reader.
@@ -46,13 +47,13 @@ If the series has no STAC Objective Record, write it with `stac-objective-settin
 
 ## Required Evidence Inputs
 1. **Approved Master (required):** the one approved visual that every version is derived from, with its approval record and date.
-2. **Brand Sheet (required):** the written Brand Holotype Model sheet from `brand-holotype`, or an equivalent written brand sheet supplied by the brand owner, with its visual identity and do's and don'ts.
+2. **Brand Sheet (required):** the written Brand Holotype Model sheet from `brand-holotype-model`, or an equivalent written brand sheet supplied by the brand owner, with its visual identity and do's and don'ts.
 3. **Brand Voice & House Style (required for wording versions):** the approved wording rules and fixed strings, such as the exact logo string and product names.
 4. **Real Product Reference (required when a product appears):** real photos of the product, packaging, and logo, with the product's true colour.
 5. **Version List (required):** each planned version, its type (size, scene, or wording), and the one named slot it changes.
 6. **STAC Objective Record (required):** the locked record for the series.
 
-If a required input is missing, unapproved, or stale, stop and return **`HOLD: Research Required`**, naming each missing input. If the brand sheet is missing, point to `brand-holotype`. Never approve a master, invent a product detail, or treat an earlier version as the master.
+If a required input is missing, unapproved, or stale, stop and return **`HOLD: Research Required`**, naming each missing input. If the brand sheet is missing, point to `brand-holotype-model`. Never approve a master, invent a product detail, or treat an earlier version as the master.
 
 ## F2 Source pin and evidence discipline
 - Basis: practitioner reports that edits made on top of earlier edits degrade logos, shapes, and proportions, and that a fixed description with one swapped line drifts less.
@@ -121,8 +122,8 @@ Risk tier: <from the shared visual final check, if recorded>
 AI assets that needed at least one manual fix: <count> of <AI assets reviewed>
 
 ## Handoff
-- To packet: social-image-and-carousel-packet
-- To acceptance: generated-asset-acceptance-check
+- To packet: social-image-and-carousel-brief
+- To acceptance: generated-image-and-video-review
 ```
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -148,7 +149,7 @@ AI assets that needed at least one manual fix: <count> of <AI assets reviewed>
 5. Plan each version from the master, changing only one named slot.
 6. Check each returned version side by side against the master, and reject any version derived from another version or with a changed invariant.
 6b. Record the manual fixes each AI asset needed (Rule 5).
-7. Hand the record to `social-image-and-carousel-packet` and `generated-asset-acceptance-check`.
+7. Hand the record to `social-image-and-carousel-brief` and `generated-image-and-video-review`.
 
 ## Behaviour evals
 See [evals/evals.md](evals/evals.md).

@@ -1,4 +1,4 @@
-"""Tests for the marketing brief check in aid_dispatch_gate.py (dispatch-quality-gate v2.2.0)."""
+"""Tests for the marketing brief check in aid_dispatch_gate.py (delegation-and-release-quality-check v2.2.0)."""
 import shutil
 import subprocess
 import sys

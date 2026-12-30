@@ -1,5 +1,6 @@
 ---
-name: delete-and-rebuild-rule
+name: deliverable-rework-and-rebuild
+aliases: ["delete-and-rebuild-rule"]
 version: "1.0.2"
 description: "Decides what happens when a deliverable fails a quality gate or gets substantive feedback. Use when an output fails review. Fixes the upstream skill or framework first, archives the failed output, and regenerates it from scratch, with provenance checked at the release gate. Separates true failures from narrow copy corrections."
 ---
@@ -15,7 +16,7 @@ description: "Decides what happens when a deliverable fails a quality gate or ge
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Inputs / Outputs / Failure behaviour
 
@@ -29,7 +30,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 - If the failed deliverable or the cause is unknown, hold and ask. Do not patch the failed output in place.
 
 ## Required Evidence Inputs
-Before any decision output, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-research-readiness-gate`):
+Before any decision output, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-evidence-check`):
 1. **Failure Signal (required):** the exact QA gate result or feedback, quoted verbatim where possible, with its source and date. For a proposed copy-level correction, the exact text and the verified source that shows the correct text.
 2. **Affected Output (required):** the actual deliverable, its type, version or date, and whether it has been released.
 3. **Deliverable Objective / Target CTA (required):** the outcome the deliverable must produce for its user, reader, or downstream system, and the action the reader should take next (Target CTA). For an output with no reader action, state the intended system outcome and record Target CTA as not applicable.
@@ -44,13 +45,13 @@ Before any decision output, verify that all required inputs are supplied, specif
 12. **Independent Verifier (required for regeneration):** a person or fresh run that did not produce the rebuilt deliverable.
 13. **Project Overlay Rules (optional):** any project-specific configuration supplied by the requester, used only as input and never written into this skill.
 
-Run `decision-research-readiness-gate` on these inputs. If a required input for the current stage is missing or unconfirmed, stop and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. While on hold, the affected output does not advance to release and is not edited. A copy-level correction needs only inputs 1, 2, 3, 6, 9, 10, and 11. Never invent failures, causes, source facts, upstream fixes, or provenance.
+Run `decision-evidence-check` on these inputs. If a required input for the current stage is missing or unconfirmed, stop and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. While on hold, the affected output does not advance to release and is not edited. A copy-level correction needs only inputs 1, 2, 3, 6, 9, 10, and 11. Never invent failures, causes, source facts, upstream fixes, or provenance.
 
 ## F3 MANDATORY OUTPUT RULES
 BEGIN OUTPUT SPEC
 
 ### Stage 0: Evidence gate
-Run `decision-research-readiness-gate` on the Required Evidence Inputs. On a missing or unconfirmed required input, output `HOLD: Research Required` with each gap named, as specified in Required Evidence Inputs.
+Run `decision-evidence-check` on the Required Evidence Inputs. On a missing or unconfirmed required input, output `HOLD: Research Required` with each gap named, as specified in Required Evidence Inputs.
 
 ### Classify the Signal
 - **Objective:** Rebuild every deliverable whose failure shows a problem in the process or in the deliverable's substance, without forcing a full rebuild for an isolated copying slip.
@@ -145,7 +146,7 @@ Release-gate check row:
 Failure Signal: <verbatim, source, date>
 Affected Output: <name, type, version or date, released yes/no>
 Deliverable Objective / Target CTA: <outcome and target action>
-Evidence gate: decision-research-readiness-gate = GO | HOLD: Research Required
+Evidence gate: decision-evidence-check = GO | HOLD: Research Required
 
 ## 1. Classification
 Classification: failed output | copy-level correction | no change needed
@@ -181,7 +182,7 @@ Independent verification: <verifier, result, date>
 END OUTPUT SPEC
 
 ## Procedure
-1. Collect the Required Evidence Inputs and run `decision-research-readiness-gate`. Stop on any missing input required for the stage.
+1. Collect the Required Evidence Inputs and run `decision-evidence-check`. Stop on any missing input required for the stage.
 2. Classify the signal. Apply a recorded copy-level correction only if every exception condition holds.
 3. For a failed output, fix the upstream skill or framework after diagnosis (Step 1).
 4. Archive the failed output completely (Step 2).
@@ -191,7 +192,7 @@ END OUTPUT SPEC
 ## Handoff Contract
 ### Upstream Inputs
 - Requester, reviewer, or QA gate: Failure Signal, Affected Output, Deliverable Objective / Target CTA, Target Reader, Verified Source Inputs, Producing Skill or Framework, Templates, Production Chain Map, Run Records, Archive Location, Owner for confirmation, Independent Verifier, optional Project Overlay Rules.
-- `decision-research-readiness-gate`: GO or `HOLD: Research Required`.
+- `decision-evidence-check`: GO or `HOLD: Research Required`.
 - Trigger: a failed QA gate, feedback asking for a change, a proposed copy-level correction, or a release check.
 
 ### Downstream Handoffs
@@ -200,12 +201,12 @@ END OUTPUT SPEC
 - Feedback-to-system loop: receives systemic changes for layering, wiring, cascade, and verification.
 - Builder of the new run: receives only the fixed skill or framework, templates, objective, Target Reader, verified source inputs, and forward requirements. It does not receive the archived output.
 - Independent Verifier: receives the new deliverable, the objective, and the provenance block.
-- Release gate, such as `publishing-qa` or `scheduled-queue-qa`: receives the new deliverable and its provenance block, and applies the release-gate check row.
+- Release gate, such as `pre-publication-check` or `scheduled-posts-check`: receives the new deliverable and its provenance block, and applies the release-gate check row.
 - Regression guardrail mining skill: may read archived outputs to find repeated defects.
 
 ## Skills Executed
-- `decision-research-readiness-gate` v1.0.0: PASS
-- `publishing-qa` v0.1.7: PASS
+- `decision-evidence-check` v1.0.0: PASS
+- `pre-publication-check` v0.1.7: PASS
 
 ## Required reading (part of this skill)
 

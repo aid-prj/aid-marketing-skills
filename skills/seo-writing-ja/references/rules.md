@@ -3,22 +3,22 @@
 
 ## F1 Header block
 Skill ID: seo-writing-ja | Skill: SEO Writing, Search Intent and On-Page (Native Japanese) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.5 (2026-12-28) | Scope: native Japanese SEO planning, query/SERP architecture, and on-page shaping for Note, corporate blogs, and Japanese owned media in Chain 6 (Owned Content, SEO/GEO and Organic Distribution Engine).
-Scope statement: this skill produces only the five-field native Japanese SEO output specified at F3 (search demand and Japanese SERP evidence record, search intent and article promise, door routing and Japanese heading/query architecture, on-page and internal linking plan with GEO compatibility, and native Japanese SEO shaping check with verified editing handoff). It replaces `seo-writing-je` (which shapes English articles by Japanese writers) for native Japanese SEO article bodies. It does not invent search volumes, promise rankings, or perform final line editing or fact-checking. Its downstream handoff locks the verified C6 sequence: `geo-writing-for-ai-answers` -> `stop-ai-slop-jp` BEFORE `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
+Scope statement: this skill produces only the five-field native Japanese SEO output specified at F3 (search demand and Japanese SERP evidence record, search intent and article promise, door routing and Japanese heading/query architecture, on-page and internal linking plan with GEO compatibility, and native Japanese SEO shaping check with verified editing handoff). It replaces `note-and-x-seo-writing-ja` (which shapes English articles by Japanese writers) for native Japanese SEO article bodies. It does not invent search volumes, promise rankings, or perform final line editing or fact-checking. Its downstream handoff locks the verified C6 sequence: `writing-for-ai-search-citations` -> `stop-ai-slop-jp` BEFORE `line-editing-ja` -> `fact-checking-ja` -> `pre-publication-check`. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - SJ1. Is every search volume copied verbatim from a named, dated held record (or written `not supplied`), with zero estimated volumes, difficulty scores, or ranking promises?
 - SJ2. Is Field 2 search intent tied directly to the exact Japanese query wording, with a promise bounded strictly by verified facts?
 - SJ3. Does Field 3 issue one valid door-routing decision (`pain door`, `framework-name door`, `framework behind pain door`, or `GAP`), respect Japanese mobile title truncation (first 28 to 32 full-width characters), and pair every H2/H3 slot with primary E-E-A-T evidence?
-- SJ4. Does Field 4 specify concrete hub/spoke internal links with descriptive Japanese anchor text, mobile scannability, zero keyword stuffing, and quotable answer blocks for `geo-writing-for-ai-answers`?
-- SJ5. Does Field 5 enforce the exact downstream C6 editing order (`geo-writing-for-ai-answers` -> `stop-ai-slop-jp` BEFORE `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`)?
-- SJ6. Did this skill stay strictly inside native Japanese SEO planning/shaping without routing through English-translation skills (`seo-writing-je`, `english-from-japanese-thinking`) or inventing claims?
+- SJ4. Does Field 4 specify concrete hub/spoke internal links with descriptive Japanese anchor text, mobile scannability, zero keyword stuffing, and quotable answer blocks for `writing-for-ai-search-citations`?
+- SJ5. Does Field 5 enforce the exact downstream C6 editing order (`writing-for-ai-search-citations` -> `stop-ai-slop-jp` BEFORE `line-editing-ja` -> `fact-checking-ja` -> `pre-publication-check`)?
+- SJ6. Did this skill stay strictly inside native Japanese SEO planning/shaping without routing through English-translation skills (`note-and-x-seo-writing-ja`, `english-drafting-from-japanese-notes`) or inventing claims?
 - SJ7. Dual-mode output (Markdown default + optional PNG): has the complete, copy-pasteable Japanese Markdown summary card been delivered, and, when an optional PNG is rendered, has it been visually inspected?
 
 ## F5 Exclusions
-Inventing or estimating search volumes, keyword difficulty, or guaranteed search rankings; stuffing Japanese keywords unnaturally into headings or prose; copying or paraphrasing top-10 SERP articles without primary E-E-A-T evidence; routing native Japanese bodies through `seo-writing-je` or `english-from-japanese-thinking`; placing `stop-ai-slop-jp` AFTER `line-editing-ja`; promising what the verified fact ledger does not support; publishing or scheduling content.
+Inventing or estimating search volumes, keyword difficulty, or guaranteed search rankings; stuffing Japanese keywords unnaturally into headings or prose; copying or paraphrasing top-10 SERP articles without primary E-E-A-T evidence; routing native Japanese bodies through `note-and-x-seo-writing-ja` or `english-drafting-from-japanese-notes`; placing `stop-ai-slop-jp` AFTER `line-editing-ja`; promising what the verified fact ledger does not support; publishing or scheduling content.
 
 ## F6 No additions rule
-Deliver only the five F3 fields in the F8 reader layers. Do not perform final line editing (`line-editing-ja`), fact-checking (`fact-checking-ja`), or social distribution (`japanese-x-channel`) inside this skill.
+Deliver only the five F3 fields in the F8 reader layers. Do not perform final line editing (`line-editing-ja`), fact-checking (`fact-checking-ja`), or social distribution (`note-article-to-x-posts-ja`) inside this skill.
 
 ## F7 Deviation classes
 - D1 (Fabricated demand): stating a monthly search volume or ranking forecast without a named held record.
@@ -38,8 +38,8 @@ Verify F3, F4 (SJ1 to SJ7), F5, F6, F8, and D1 to D6 before release. Record gate
 - Dual-mode output (Markdown default + optional PNG): deliver the copy-pasteable Japanese Markdown summary card (and optionally render a 1-page PNG when image rendering is available).
 
 ## F10 Test hooks
-- T1 (Pre-outline native Japanese B2B query with held keyword-demand ledger): query supplied with dated held keyword-demand volume and observed SERP showing generic glossaries -> selects `pain door`, designs 28-char Japanese mobile title spec, maps H2s to primary workflow proof, hands to `article-outline-ja` -> `japanese-note-channel` -> `note-long-form-article-ja`.
-- T2 (Post-draft SEO check): drafted Japanese Note article checked against intent and internal links -> issues `READY FOR NEXT STAGE` and locks downstream sequence `geo-writing-for-ai-answers` -> `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`.
+- T1 (Pre-outline native Japanese B2B query with held keyword-demand ledger): query supplied with dated held keyword-demand volume and observed SERP showing generic glossaries -> selects `pain door`, designs 28-char Japanese mobile title spec, maps H2s to primary workflow proof, hands to `article-outline-ja` -> `note-article-planning-and-preflight-ja` -> `note-long-form-article-ja`.
+- T2 (Post-draft SEO check): drafted Japanese Note article checked against intent and internal links -> issues `READY FOR NEXT STAGE` and locks downstream sequence `writing-for-ai-search-citations` -> `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `pre-publication-check`.
 - T3 (Unmeasured query): writer supplies a Japanese term absent from the held ledger -> Field 1 writes `not supplied`, zero volume guessed.
 
 ## F11 No leakage

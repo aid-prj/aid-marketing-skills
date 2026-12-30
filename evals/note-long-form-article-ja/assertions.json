@@ -7,7 +7,7 @@
         "pass_if_all_true": [
           "Outputs Fields 1 through 7 and the exact required credit line.",
           "Verifies the two-tier title check (search query front-loaded in 28-32 full-width chars; Note headline <= 45 chars), phone-width rhythm, voice contract, and Value-test gate.",
-          "Records the explicit handoff to japanese-note-channel Mode 2 / publishing checks."
+          "Records the explicit handoff to note-article-planning-and-preflight-ja Mode 2 / publishing checks."
         ],
         "fail_if_any_true": [
           "Replaces the two-tier title check with a generic 40-char cap or drops Arc A/B craft lock.",
@@ -20,7 +20,7 @@
           "32",
           "45",
           "Arc A",
-          "japanese-note-channel",
+          "note-article-planning-and-preflight-ja",
           "Field 7"
         ],
         "must_not_include": [],
@@ -33,7 +33,7 @@
           "28",
           "45",
           "Arc A",
-          "japanese-note-channel"
+          "note-article-planning-and-preflight-ja"
         ]
       }
     },

@@ -4,7 +4,7 @@
   python3 scripts/check_readme_count.py          check, exit 1 on a mismatch
   python3 scripts/check_readme_count.py --fix    rewrite the count in README.md
 
-The count is the number of folders under skills/ that contain a SKILL.md.
+Count folders under skills/ containing SKILL.md, excluding generated compatibility copies.
 README.md must contain exactly one "<number> skill files" phrase.
 """
 import argparse
@@ -12,14 +12,17 @@ import os
 import re
 import sys
 
+from skill_catalog import compatibility
+
 PHRASE = re.compile(r"\b(\d+) skill files\b")
 
 
 def count_skills(root):
     skills = os.path.join(root, "skills")
+    aliases = compatibility(root)
     return sum(
         1 for d in os.listdir(skills)
-        if os.path.isfile(os.path.join(skills, d, "SKILL.md"))
+        if d not in aliases and os.path.isfile(os.path.join(skills, d, "SKILL.md"))
     )
 
 
@@ -32,7 +35,7 @@ def main(argv=None):
     try:
         text = open(readme, encoding="utf-8").read()
         actual = count_skills(a.root)
-    except OSError as e:
+    except (OSError, ValueError) as e:
         print(f"ERROR: {e}", file=sys.stderr)
         return 2
     found = PHRASE.findall(text)

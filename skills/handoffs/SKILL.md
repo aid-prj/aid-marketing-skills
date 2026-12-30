@@ -1,7 +1,8 @@
 ---
-name: handoffs
-version: "0.1.0"
+name: project-handoff
 legacy_id: SK-B25
+aliases: ["handoffs"]
+version: "0.1.0"
 description: "Hand work over to a named person with the real file, its state, what is missing and a request to confirm. Use when a task moves to a colleague, another AI or a client."
 ---
 

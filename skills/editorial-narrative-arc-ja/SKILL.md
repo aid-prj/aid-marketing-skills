@@ -1,5 +1,7 @@
 ---
-name: editorial-narrative-arc-ja
+name: editorial-story-structure-ja
+legacy_id: SK-EN-001
+aliases: ["editorial-narrative-arc-ja"]
 version: "1.0.1"
 description: "Build a prose-first Japanese editorial story arc for Note and long-form marketing articles (Framework 4-beat Arc A or Case Study 5-beat Arc B). Bridges causal story structure, reader-as-hero guide stance, strategic critical-core logic, and case-study evidence limits into native Japanese H2 progression, concrete scene openers, single running examples, fabricated-scene labeling, and practice steps tied to a real reader situation. Use when planning the story arc of a Japanese Note or long-form article."
 ---
@@ -9,8 +11,8 @@ description: "Build a prose-first Japanese editorial story arc for Note and long
 Follow [run evidence](../../docs/run-evidence.md). Continue the supported draft across gaps, preserve unverified claims outside the copy and keep holds open. A draft is never approval. Show filled frameworks inline as pictures.
 
 ## F1 Header block
-Skill slug: editorial-narrative-arc-ja | Skill: Editorial Narrative Arc (Native Japanese) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: prose-first Japanese editorial story-arc architecture for Note articles and long-form Japanese marketing explainers and case studies for the audience in the brief.
-Scope statement: this skill produces only the seven-field Japanese editorial narrative-arc blueprint at F3 (narrative intake and upstream locks, arc selection gate, beat-by-beat narrative blueprint, Japanese editorial craft and H2 mapping, evidence and fabrication audit, prose-first and visual-companion boundary, and downstream handoff contract). It translates general narrative and strategy frameworks (`story-spine`, `storybrand-sb7`, `strategy-as-a-story`, `strategic-narrative-and-pr-story`, `case-study-writing`) into native Japanese Note prose craft before `article-outline-ja`, `japanese-note-channel`, `framework-explainer-ja`, and `note-long-form-article-ja` execute. It is strictly model-agnostic and tool-agnostic: every rule is written as editorial craft and works in any writing environment without naming or requiring any AI model or vendor tool. It does not write the full article body, does not generate manga panels or images, and does not replace `line-editing-ja`, `fact-checking-ja`, or `publishing-qa`. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
+Skill slug: editorial-story-structure-ja | Skill: Editorial Narrative Arc (Native Japanese) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: prose-first Japanese editorial story-arc architecture for Note articles and long-form Japanese marketing explainers and case studies for the audience in the brief.
+Scope statement: this skill produces only the seven-field Japanese editorial narrative-arc blueprint at F3 (narrative intake and upstream locks, arc selection gate, beat-by-beat narrative blueprint, Japanese editorial craft and H2 mapping, evidence and fabrication audit, prose-first and visual-companion boundary, and downstream handoff contract). It translates general narrative and strategy frameworks (`story-spine`, `storybrand-sb7`, `strategy-as-a-story`, `strategic-narrative-and-pr-story`, `case-study-writing`) into native Japanese Note prose craft before `article-outline-ja`, `note-article-planning-and-preflight-ja`, `framework-explainer-ja`, and `note-long-form-article-ja` execute. It is strictly model-agnostic and tool-agnostic: every rule is written as editorial craft and works in any writing environment without naming or requiring any AI model or vendor tool. It does not write the full article body, does not generate manga panels or images, and does not replace `line-editing-ja`, `fact-checking-ja`, or `pre-publication-check`. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
 - Upstream framework and channel anchors executed:
@@ -19,7 +21,7 @@ Scope statement: this skill produces only the seven-field Japanese editorial nar
   3. `strategy-as-a-story` v0.1.6 (Ken Kusunoki): irreversible causal sequence (order cannot be swapped without breaking meaning), critical core (identify the non-obvious choice that makes the strategy coherent in this case), and explicit refusals.
   4. `strategic-narrative-and-pr-story` v1.0.1: World Shift (trace the actual shift from the prior situation to the emerging one) and Structural Enemy (evidenced obstacle, never a personal attack).
   5. `case-study-writing` v0.1.3: single-case evidence discipline (illustrates a mechanism, never proves a general causal law; list claims left out; zero invented results, quotes, or numbers).
-  6. `article-outline-ja` v1.0.1, `japanese-note-channel` v0.2.0, `voice-system-builder`, and `content-type-optimizer` Step 2.5 (`SEEN` vs `INFERRED`, single-case observation caveat when studying an external Japanese serialized work-story source).
+  6. `article-outline-ja` v1.0.1, `note-article-planning-and-preflight-ja` v0.2.0, `brand-voice-and-writing-guide`, and `content-type-optimizer` Step 2.5 (`SEEN` vs `INFERRED`, single-case observation caveat when studying an external Japanese serialized work-story source).
 - Evidence labels: `[SUPPLIED]` verified case facts, completed framework runs, primary sources with dates, and active brand voice contract; `[Local]` Japanese editorial narrative-arc rules in this skill.
 - Absent evidence is written "not supplied" (in Japanese reader text: 材料なし), never invented. Every created illustrative scene must be labeled `架空の例` at the exact place it appears.
 
@@ -31,7 +33,7 @@ Field 1. Narrative intake and upstream locks:
 - **Article track and reader lock:** declare the track (`framework article`, `case study`, or `non-narrative corporate owned-media`), the target reader and real trigger (CEP) from the current brief, evidence source and date, and any explicit exclusions. Verify that the problem, example and next step suit that reader.
 - **Core takeaway (結論1文) and claim ceiling:** one plain Japanese sentence stating the judgment or practical move the reader gains, capped strictly at what the supplied facts or completed framework run establish.
 - **Upstream evidence lock:** (a) for a framework article, carry the completed framework run (full framework name such as Brand Holotype Model, source and version read, pass status, conclusion, certainty label, and open limits); (b) for a case study, carry the verified source facts, dated numbers, permitted names, and scope limits. If grounding is missing, hold the affected claim, research and draft supported parts of the arc.
-- **Active voice contract reference:** carry the dated Brand Voice & House Style input from `voice-system-builder`. Check self-reference, pronouns, register, emphasis, prohibited wording, CTA permissions and any approved closing line in its agreed position. Reject retired wording. Research missing details from current approved material and record unresolved items without inventing a house rule.
+- **Active voice contract reference:** carry the dated Brand Voice & House Style input from `brand-voice-and-writing-guide`. Check self-reference, pronouns, register, emphasis, prohibited wording, CTA permissions and any approved closing line in its agreed position. Reject retired wording. Research missing details from current approved material and record unresolved items without inventing a house rule.
 
 Field 2. Arc selection gate (hard gate before beat mapping):
 Choose the narrative method from the article’s job and findings. Record which finding supports the choice. For Arc A or B cover each causal function in order without mixing arcs. Beats are analysis steps, not a quota of sections, scenes or outputs. Derive the published structure from reader need. Use the non-narrative order when a story adds nothing.
@@ -57,11 +59,11 @@ Produce a beat table with one row per beat of the selected arc. Every row MUST s
 5. **Evidence slot and fact state:** exact verified fact, completed framework field, or explicit `架空の例` marker. No beat may sit without an evidence slot or an explicit `架空の例` label.
 
 Field 4. Japanese editorial craft and H2 mapping:
-- **Opening 120-character hook lock:** draft the opening beat plan so it satisfies `japanese-note-channel` Mode 1 (statement, not a question; one concrete detail the reader can picture or check; reader's move visible in the first screen; zero greeting, zero topic announcement, zero definition-first opening).
+- **Opening 120-character hook lock:** draft the opening beat plan so it satisfies `note-article-planning-and-preflight-ja` Mode 1 (statement, not a question; one concrete detail the reader can picture or check; reader's move visible in the first screen; zero greeting, zero topic announcement, zero definition-first opening).
 - **One locked running example (一貫した具体例):** name the realistic scenario or case grounded in the reader evidence carried across all beats. Never introduce a second competing example.
 - **Reconciliation with `article-outline-ja` governing order:** state whether the article body uses `手順・思考順型` (default for Arc A and Arc B narrative flow) or `結論先行型` (when a verdict-first summary paragraph sits in the opening 120 characters before the beats unfold) and explain the choice in one sentence.
 - **H2 mapping table:** associate each beat with the plain-Japanese heading or passage that carries it. Group beats when they answer the same reader question. Each heading names a concrete conclusion or content.
-  - **Supplied-outline preservation rule:** if `japanese-note-channel` Mode 1 or `article-outline-ja` has already locked H2 headings, keep those headings intact and map the beats onto them. Never silently overwrite a supplied outline.
+  - **Supplied-outline preservation rule:** if `note-article-planning-and-preflight-ja` Mode 1 or `article-outline-ja` has already locked H2 headings, keep those headings intact and map the beats onto them. Never silently overwrite a supplied outline.
 - **Closing practice step (自分の仕事で試す):** specify one concrete action the reader can take at the relevant moment, written as **verb + named object + small limit**, derived strictly from the framework or skill in the article.
 
 Field 5. Evidence, fabrication, and claim-ceiling audit:
@@ -76,10 +78,10 @@ Field 6. Prose-first and optional visual-companion boundary:
 Field 7. Downstream handoff and QA chain:
 Record the exact next skills in order and confirm no step is skipped:
 1. `article-outline-ja` (claim inventory, evidence slots, H2/H3 outline)
-2. `japanese-note-channel` Mode 1 (Pre-Draft Channel Spec: two-tier title gate 28 to 32 full-width SEO front-load / <=45 Note display, counted 120-char opening)
+2. `note-article-planning-and-preflight-ja` Mode 1 (Pre-Draft Channel Spec: two-tier title gate 28 to 32 full-width SEO front-load / <=45 Note display, counted 120-char opening)
 3. `framework-explainer-ja` (for Arc A framework explainers) and/or `note-long-form-article-ja` (full Japanese Note body)
-4. `japanese-note-channel` Mode 2 (Post-Draft Packaging & Publish Checklist)
-5. Editorial and compliance chain: `seo-writing-ja` (upstream search intent where applicable) -> `geo-writing-for-ai-answers` -> `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `platform-disclosure-rules` -> `publishing-qa`
+4. `note-article-planning-and-preflight-ja` Mode 2 (Post-Draft Packaging & Publish Checklist)
+5. Editorial and compliance chain: `seo-writing-ja` (upstream search intent where applicable) -> `writing-for-ai-search-citations` -> `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `sponsored-post-disclosure-check` -> `pre-publication-check`
 6. Record every executed skill and version in the deliverable's `Skills Executed` block.
 
 Credit: Library maintainers
@@ -89,7 +91,7 @@ END OUTPUT SPEC
 - Every beat in Field 3 passes the causal-link check (no coincidences, ending contrasts with opening).
 - Reader is hero; narrator is peer guide (no boastful brand-as-hero phrasing, voice and self-reference match the dated contract).
 - Arc A has exactly 4 beats or Arc B has exactly 5 beats; arcs are never mixed.
-- Supplied H2 headings from `japanese-note-channel` Mode 1 are preserved, never silently replaced.
+- Supplied H2 headings from `note-article-planning-and-preflight-ja` Mode 1 are preserved, never silently replaced.
 - One locked running example only; every created scene labeled `架空の例`; zero invented numbers, quotes, or company outcomes.
 - Single-case causal ceiling enforced for Arc B; claims left out listed in Field 5.
 - Zero manga panel instructions, zero AI model/vendor/seat names, zero em dashes (U+2014) or horizontal bars (U+2015), zero personal names, and zero internal IDs in reader text.
@@ -97,9 +99,9 @@ END OUTPUT SPEC
 
 ## F5 Exclusions
 - Does not write the full Note article body (handled by `note-long-form-article-ja`).
-- Does not lock the final Note title or publish checklist (handled by `japanese-note-channel`).
+- Does not lock the final Note title or publish checklist (handled by `note-article-planning-and-preflight-ja`).
 - Does not generate manga panels, character sheets, or image prompts (handled by `business-manga-explainer-ja`).
-- Does not verify external primary sources or statutory compliance (handled by `fact-checking-ja` and `platform-disclosure-rules`).
+- Does not verify external primary sources or statutory compliance (handled by `fact-checking-ja` and `sponsored-post-disclosure-check`).
 - Does not fabricate case outcomes, quotes, or statistics.
 
 ## F6 No additions rule
@@ -110,7 +112,7 @@ No extra beats beyond Arc A (4 beats) or Arc B (5 beats), no unverified claims, 
 - D2: Opening with a greeting, topic announcement, or textbook definition instead of a concrete work moment or case curiosity.
 - D3: Treating an unlabelled created scene as a real event, or inventing results/numbers/quotes.
 - D4: Claiming universal causation from a single case study.
-- D5: Silently overwriting supplied `japanese-note-channel` Mode 1 headings.
+- D5: Silently overwriting supplied `note-article-planning-and-preflight-ja` Mode 1 headings.
 - D6: Leaking manga panel/shot instructions, AI model/vendor names, em dashes, or internal IDs into prose blueprints.
 
 ## F8 Reader layers

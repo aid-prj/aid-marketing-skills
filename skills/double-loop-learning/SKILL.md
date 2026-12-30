@@ -16,11 +16,11 @@ description: "Diagnoses a recurring problem one layer up with single-loop and do
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
 Skill ID: this skill | Skill: Double-Loop Learning (Chris Argyris and Donald Schön) | Author credit: Chris Argyris and Donald Schön, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28) | Scope: reusable root-problem diagnosis for any organization, brand, or in-house marketing team.
-Scope statement: this skill produces only the root-problem diagnosis and one-layer-up rewrite specified at F3. It is Stage 0 of the Root-Problem Strategy Skill Group (current-reality-tree, then double-loop-learning, then meadows-leverage-points), which runs strictly before ficc-strategy-quadrant. It pairs with poka-yoke when the rewritten rule needs a device that stops the error recurring, and with a process-first workflow rebuild when the rewrite reaches the process design itself. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
+Scope statement: this skill produces only the root-problem diagnosis and one-layer-up rewrite specified at F3. It is Stage 0 of the Root-Problem Strategy Skill Group (current-reality-tree, then double-loop-learning, then leverage-points), which runs strictly before ficc-strategy-quadrant. It pairs with poka-yoke when the rewritten rule needs a device that stops the error recurring, and with a process-first workflow rebuild when the rewrite reaches the process design itself. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
 - Basis: [A] Chris Argyris and Donald Schön, Organizational Learning: A Theory of Action Perspective (Addison-Wesley, 1978), and Chris Argyris, "Double Loop Learning in Organizations", Harvard Business Review, September to October 1977. [Local] the evidence-verified Five Whys discipline and the Stage 0 routing are the library design choices, labelled as such and never presented as the authors' doctrine.
@@ -37,7 +37,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Doubl
 3. **Business strategy and marketing-mandate alignment**: Confirmed 12-month commercial priorities, executive expectations, and budget/hiring constraints (current fiscal year).
 4. **Existing workflow, tooling, and governance inventory**: Current approval paths, external-partner contracts, and policy or compliance requirements (dated within 90 days).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (org/workload baseline audit, skill-gap work-sample assessment, and leadership mandate/budget confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
@@ -57,7 +57,7 @@ Field 6. One-layer-up rewrite: the rule, policy, metric, incentive, or process s
 
 Field 7. Recurrence guard and pairing: how the rewritten rule will be checked after it is in use (the observable, its record, and the review point), and whether poka-yoke (a device that prevents or catches the error at the step) or a process-first workflow rebuild (a rebuild of the process design) is needed next, or neither, with the reason.
 
-Field 8. Handoff: the verified root problem and rewritten rule passed to meadows-leverage-points (to check the intervention sits at a strong enough level of the system), then to Stage 1 strategy construction. Where the mismatch came from a current-reality-tree run, name the root cause it handed over.
+Field 8. Handoff: the verified root problem and rewritten rule passed to leverage-points (to check the intervention sits at a strong enough level of the system), then to Stage 1 strategy construction. Where the mismatch came from a current-reality-tree run, name the root cause it handed over.
 
 Credit line, written exactly as the last line of the Field 1 to Field 8 output: Source: Chris Argyris and Donald Schön, Organizational Learning: A Theory of Action Perspective (Addison-Wesley, 1978); Chris Argyris, "Double Loop Learning in Organizations", Harvard Business Review (1977).
 END OUTPUT SPEC
@@ -70,7 +70,7 @@ END OUTPUT SPEC
 - DL5. Does Field 5 test each governing assumption against primary evidence and give a verdict of holds, fails, or not yet testable?
 - DL6. Does Field 6 rewrite a governing variable one layer up, rather than adding effort, reminders, or checks on the unchanged rule?
 - DL7. Does Field 7 name the recurrence check and the poka-yoke or process-first workflow rebuild pairing, or neither with the reason?
-- DL8. Does Field 8 hand off to meadows-leverage-points, and is the credit line exact and last?
+- DL8. Does Field 8 hand off to leverage-points, and is the credit line exact and last?
 
 ## F5 Exclusions
 - Symptom patches presented as solutions: more effort, more reminders, more approvals, or more training on top of an unchanged rule.
@@ -108,7 +108,7 @@ Every change is a new version saved as a new file beside the old; a new version 
 5. Test each governing assumption and give its verdict (Field 5).
 6. Write the one-layer-up rewrite as current rule and proposed rule (Field 6).
 7. Set the recurrence guard and decide the poka-yoke or process-first workflow rebuild pairing (Field 7).
-8. Hand off to meadows-leverage-points (Field 8). Build the reader layers, run F4 and F9, and record them.
+8. Hand off to leverage-points (Field 8). Build the reader layers, run F4 and F9, and record them.
 
 ## Elements
 Mismatch; single-loop fix; double-loop change; governing variables; espoused rule and rule in use; evidence-verified causal chain; assumption test; one-layer-up rewrite; recurrence guard.

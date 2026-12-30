@@ -1,5 +1,7 @@
 ---
-name: profit-per-owner-hour-plowhorse-check
+name: profit-per-owner-hour-and-plowhorse-analysis
+legacy_id: FW-OQA-028
+aliases: ["profit-per-owner-hour-plowhorse-check"]
 description: "Audit profit per owner hour and run a plowhorse check to identify busy products or services that drain time without leaving profit. Use when a busy product or service may not be earning its time."
 version: "0.1.4"
 ---
@@ -15,17 +17,17 @@ version: "0.1.4"
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
-Status: WORKING DRAFT v0.1.0. New skill, not in the library. Official Canonical slug: profit-per-owner-hour-plowhorse-check.
+Status: WORKING DRAFT v0.1.0. New skill, not in the library. Official Canonical slug: profit-per-owner-hour-and-plowhorse-analysis.
 
 ## F1 Header block
 
-- ID: profit-per-owner-hour-plowhorse-check
+- ID: profit-per-owner-hour-and-plowhorse-analysis
 - Working name: Profit per Owner Hour and Plowhorse Check. Japanese working name: オーナー1時間あたりの利益と、忙しいのに残らない商品の見直し.
 - Author credit: Library maintainers only, in the credit line at F3. The words "Plowhorse" and menu engineering come from restaurant menu analysis practice; this draft does not claim an author's wording and names no book as its source.
 - Skill version: v0.1.4 DRAFT (2026-12-26).
-- Companion to: profit-per-owner-hour-plowhorse-check Theory of Constraints v0.2.0, addition M. When profit-per-owner-hour-plowhorse-check finds that the owner's own hours are the constraint across several products or channels, this draft takes the ranking further to a keep, reprice, trim or close recommendation with a small test first.
+- Companion to: profit-per-owner-hour-and-plowhorse-analysis Theory of Constraints v0.2.0, addition M. When profit-per-owner-hour-and-plowhorse-analysis finds that the owner's own hours are the constraint across several products or channels, this draft takes the ranking further to a keep, reprice, trim or close recommendation with a small test first.
 - Job of this skill: for one owner who runs several products, menu items or sales channels, compare them by the money left per hour of the owner's own time, find the Plowhorse (busy, many owner hours, low money left per hour), check what would be lost by changing it, and give one recommendation per item with a small test first.
 - Scope statement: one business, the owner's own rough weekly figures. Not full bookkeeping, not tax, not price setting beyond a test, not a promise of any profit.
 
@@ -35,14 +37,14 @@ Figures come only from the owner's own numbers, marked as recorded, as the owner
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **Profit per Owner Hour and Plowhorse Check (オーナー1時間あたりの利益と、忙しいのに残らない商品の見直し)** (`profit-per-owner-hour-plowhorse-check`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Audit profit per owner hour and run a plowhorse check to identify busy products or services that drain time without leaving profit):
+Before producing any final recommendation, diagnosis, or commitment with **Profit per Owner Hour and Plowhorse Check (オーナー1時間あたりの利益と、忙しいのに残らない商品の見直し)** (`profit-per-owner-hour-and-plowhorse-analysis`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Audit profit per owner hour and run a plowhorse check to identify busy products or services that drain time without leaving profit):
 
 1. **Verified unit cost and margin floor**: Internal accounting, COGS/delivery-time ledger, or service cost sheet (dated within 90 days).
 2. **Willingness-to-pay and buyer budget signals**: Recent customer interviews, win-loss pricing feedback, quote acceptance logs, or structured price-sensitivity survey (dated within 6 months).
 3. **Dated competitor price and package benchmarks**: Direct audit of at least 3 named competitive alternatives' public price pages, quotes, or marketplace listings (dated within 60 days).
 4. **Current realized price and discount/leakage baseline**: Actual invoiced revenue, net realized price, and discount/rebate history from billing records (last 1 to 4 quarters).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (cost/margin floor audit, dated competitor price benchmark sweep, and buyer willingness-to-pay or win-loss price interviews). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
@@ -144,11 +146,11 @@ Every change is a new version saved as a new file beside the old. This draft wai
 ## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `profit-per-owner-hour-plowhorse-check` is **NOT complete** until a clean filled visual-summary card of the framework output has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the text output. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `profit-per-owner-hour-and-plowhorse-analysis` is **NOT complete** until a clean filled visual-summary card of the framework output has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the text output. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 - **Run-on:** Keep drafting. Retry rendering and show the filled picture inline. Text alone leaves image delivery open.
 
-**Template status:** No pre-built slide template exists for `profit-per-owner-hour-plowhorse-check` in the 249-framework slide index (Not yet listed in the 249-framework slide index.). Render a structured 1-page visual-summary card (`PNG`) containing the headline decision/finding, the key framework output elements, and any open hypotheses or next checks.
+**Template status:** No pre-built slide template exists for `profit-per-owner-hour-and-plowhorse-analysis` in the 249-framework slide index (Not yet listed in the 249-framework slide index.). Render a structured 1-page visual-summary card (`PNG`) containing the headline decision/finding, the key framework output elements, and any open hypotheses or next checks.
 
 **Visual rendering and verification rules:**
 1. Follow visual hierarchy: clear contrast and one accent from the brand (greys if unknown), reserved strictly for the core answer or key finding.

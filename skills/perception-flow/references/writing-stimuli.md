@@ -88,7 +88,7 @@ Premise change: the reaction gate in 0.2.27 and the earlier maker pretest both a
 3. Box writing method. Objective: the reader recognises themselves by checking the statement against their own work, not by being told a story. Write each box as a statement the reader can check against their own experience: present tense, about their work, verifiable as true or false for them. Generic example: "When you leave out the conditions in a request, the first draft comes back needing your own edits." The reader can answer whether this is true of their own drafts. State one habit, condition and result that the reader can verify. Non-examples: a past anecdote ("Last week I asked the tool for a draft and spent the evening fixing it") and a one-off 今回は ("this time") story both fail. Backstop: flag a box whose final clause is a capability or availability statement. The default pattern list is できます ("can do"), 試せます ("you can try"), 出せます ("you can produce"), 不要です ("not needed"), 戻りました ("it came back"), 使えます ("can use"), 頼めます ("can request"), and the English equivalents "you can", "can try", "is available", "not needed" and "no need". The list can be replaced with --capability-patterns PATTERNS.json, a JSON list of strings. A flag means rewrite the box as a checkable present-tense statement. Passing the backstop does not show that readers reacted.
 4. Real-reader read before show. Objective: the stimulus bar comes from real readers, so one real reader must react before a lock goes to the owner. Before the lock can go to the owner at the show stage, record real_reader_reaction: reader_kind "real", read_by_role "non-maker", and quotes, the real reader's own words. Check it with --show. A missing real-reader read is refused.
 
-    python3 skills/perception-flow/scripts/check_stimulus_read_aloud.py --show RECORD.json SHEET-DATA.json --panel PANEL.json
+    python3 skills/perception-flow-model/scripts/check_stimulus_read_aloud.py --show RECORD.json SHEET-DATA.json --panel PANEL.json
 
 Cross-reference: the reaction floor, adjacent-box distinctness, the action box result and maker-pretest honesty stay in the Reaction gate (v0.2.27) section above.
 
@@ -194,7 +194,7 @@ Run this for every stimulus after Procedure step 4 and before locking the sheet.
 
 Check the saved record with standard Python:
 
-    python3 skills/perception-flow/scripts/check_stimulus_read_aloud.py read-aloud.json sheet-data.json
+    python3 skills/perception-flow-model/scripts/check_stimulus_read_aloud.py read-aloud.json sheet-data.json
 
 The checker exits 1 when any stimulus is missing, a stimulus differs between the test record and the sheet, answers are missing, personas repeat, or a calibrated floor or the sequence rule fails. It also exits 1 when the record is not in the free-text format below, for example when a stimulus stores choices, scores or a pending status instead of a responses list, or when the record status is not complete. The error then names the documented format. It checks the record; judging what a reader meant remains the scorer's job, and a reviewer who did not write the stimuli should check that judgment.
 
@@ -444,7 +444,7 @@ Full bibliographic entry lives in [sources.md](sources.md).
 - These override and reader rules apply to the default check, `--show`, and the dispatch show gate. The separate `real_reader_reaction` requirement remains part of showing the work.
 
 ### Foundation sheets before the brief
-- **Objective:** The Perception Flow Model sheet can be completed before the marketing brief, because the brief comes after Strategy, the Canonical Quadrant, the Brand Holotype Model, and the Perception Flow Model. When showing the internal foundation sheet itself through dispatch-quality-gate, set `deliverable.foundation_sheet` to `perception-flow`. Reader-facing pieces built from that sheet still need a marketing brief.
+- **Objective:** The Perception Flow Model sheet can be completed before the marketing brief, because the brief comes after Strategy, the Canonical Quadrant, the Brand Holotype Model, and the Perception Flow Model. When showing the internal foundation sheet itself through delegation-and-release-quality-check, set `deliverable.foundation_sheet` to `perception-flow-model`. Reader-facing pieces built from that sheet still need a marketing brief.
 
 ### Transition 3 (Interest to Purchase): reasons to buy before reasons not to (book Chapter 6)
 

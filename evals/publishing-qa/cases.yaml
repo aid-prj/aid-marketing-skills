@@ -1,4 +1,4 @@
-skill: publishing-qa
+skill: pre-publication-check
 skill_version: "0.1.15"
 cases:
   pre-publish-check:

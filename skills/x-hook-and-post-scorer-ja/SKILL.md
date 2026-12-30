@@ -1,5 +1,6 @@
 ---
-name: x-hook-and-post-scorer-ja
+name: x-post-openings-and-scoring-ja
+aliases: ["x-hook-and-post-scorer-ja"]
 version: "1.0.6"
 description: "Generate evidence-backed Japanese hooks and score X posts or threads before publishing. Check audience fit, link placement, factual support, voice and mobile readability against a 30-point rubric (>= 27/30 passing bar)."
 ---
@@ -15,7 +16,7 @@ description: "Generate evidence-backed Japanese hooks and score X posts or threa
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F3 MANDATORY OUTPUT RULES
 BEGIN OUTPUT SPEC
@@ -83,7 +84,7 @@ Field 7. Publish disposition:
 - **Passing bar:** `>= 27/30` (90%+), zero dimension below `4/5`, at least three dimensions at `5/5`, Trial Intent `>= 4/5`, and zero `BLOCK` items in Field 3 or Field 4. A Field 4 hard fail overrides the total score.
 - Output exact disposition: `PASS (ready for human approval)` or `REVISE BEFORE PUBLISH` with the required fixes in priority order. If gate 1 or gate 9 requires it, return **`HOLD: Research Required`** instead.
 
-Credit: x-hook-and-post-scorer-ja
+Credit: x-post-openings-and-scoring-ja
 END OUTPUT SPEC
 
 ## Procedure
@@ -96,12 +97,12 @@ END OUTPUT SPEC
 7. Issue the Field 7 publish disposition and complete the F4 self-check.
 
 ## Skills Executed
-- `japanese-x-channel` v1.0.0: PASS
+- `note-article-to-x-posts-ja` v1.0.0: PASS
 - `social-hook-test` v1.0.0: PASS
-- `publishing-qa` v1.0.0: PASS
+- `pre-publication-check` v1.0.0: PASS
 
 ## Required Evidence Inputs
-Before scoring a Japanese social draft or generating hook variations, verify the following inputs are supplied and dated (gated by `decision-research-readiness-gate`):
+Before scoring a Japanese social draft or generating hook variations, verify the following inputs are supplied and dated (gated by `decision-evidence-check`):
 1. **Submitted draft post or thread with source claim sheet:** exact Japanese draft text plus the verified source facts behind every number, duration, or comparison.
 2. **Active voice and channel contract:** audience, register, allowed link placements and verified channel limits, each with its current source. This contract is supplied through Brand Voice & House Style and includes its required `self_reference_policy` (gate 5).
 3. **Conditional proof and reuse records:** When a slot points to a visual, supply the rendered PNG and its text twin. When any past hook, receipt, template, or post is reused, supply its origin and the current upstream strategy.

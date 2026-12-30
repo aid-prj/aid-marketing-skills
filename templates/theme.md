@@ -13,7 +13,7 @@ Fill a fresh `theme` object at the top level of each sheet. Keep `reason` a plai
 - In the chat templates, include `theme` with the content in the JSON data slot. For multiple slides supply a theme on each object. For print, include it in the data passed to `render_sheet.py` and show the returned reason with the image.
 - For `slide.html`, append `#theme=` followed by `encodeURIComponent(JSON.stringify(theme))` to the completed slide fragment or set `THEME` when rendering locally. Keep all original content fields in order. Use only public-safe text in links. Keep private material local.
 - For editable slide decks, replace the document theme colors and fonts from the brief before filling the worksheet. Use the rationale field to explain the choices.
-- For registered templates, use the [token schema](../skills/visual-template-and-token-gate/references/registry-schema.json). Supply the same roles in the corresponding core and structural color groups, the font in typography, and the reason with those tokens.
+- For registered templates, use the [token schema](../skills/visual-template-and-brand-style-check/references/registry-schema.json). Supply the same roles in the corresponding core and structural color groups, the font in typography, and the reason with those tokens.
 
 ## Logos
 

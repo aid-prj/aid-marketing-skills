@@ -1,7 +1,7 @@
 
 > **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
-## 出力仕様（boss-agreement-kit 上司の合意キット）
+## 出力仕様（internal-approval-proposal 上司の合意キット）
 
 出力は、完了したフレームワーク実行（またはフロントドアの結果）1件を、合意を取る相手に渡せる内部の説得材料に組み替えたもの。実行そのものの結論は変えない。書かれていない事実は作らず、分からないことは「要確認」と書く。数字は、もとの実行にあるものだけを使う。もとの実行にない予算・期待する結果・反対意見は作らず、「要確認（持ち主が入れる）」と書く。
 
@@ -12,7 +12,7 @@
 5. 予算：金額と、その出どころ（もとの実行のどの数字か）を書く。実行に金額がないときは「要確認（持ち主が入れる）」と書き、金額を作らない。
 6. 期待する結果：もとの実行が置いた数字と測り方だけを書く。実行にない成果の約束は書かない。測り方が実行にないときは「要確認」と書く。
 7. 想定される反対と答え：相手が言いそうな反対を、もとの実行が支える範囲で挙げ、それぞれに実行の事実で答える。実行が答えを持たない反対は「答えは要確認」と書く。反対を弱く書き換えない。
-8. 形式の選択：次の4つのうち1つを選び、選んだ理由を書く。迷ったら(a)にする。(a) 1枚の打ち合わせ用紙（ライブラリの書式）：1件のことを短く決めてもらうとき。(b) ピラミッド原則（pyramid-principle）：理由の組み立て自体が問われるとき。(c) SCQA（scqa-opening）：文書や話の導入だけが要るとき。(d) 打ち合わせ用紙と実施計画の別紙（ライブラリの書式）：実施計画・予算・日程まで見せる必要があるとき。「企画書を出して」と言われたときも、これを使う。(b)と(c)は、そのスキルの文章がこの会話で読めるときだけ選ぶ。読めないときは(a)を選び、次に貼るスキルの名前を1行で書く。(b)か(c)を選んだときも、相手に渡す1枚目として(a)の用紙を付ける。形式を変えても事実と結論は変えない。
+8. 形式の選択：次の4つのうち1つを選び、選んだ理由を書く。迷ったら(a)にする。(a) 1枚の打ち合わせ用紙（ライブラリの書式）：1件のことを短く決めてもらうとき。(b) ピラミッド原則（pyramid-principle）：理由の組み立て自体が問われるとき。(c) SCQA（scqa）：文書や話の導入だけが要るとき。(d) 打ち合わせ用紙と実施計画の別紙（ライブラリの書式）：実施計画・予算・日程まで見せる必要があるとき。「企画書を出して」と言われたときも、これを使う。(b)と(c)は、そのスキルの文章がこの会話で読めるときだけ選ぶ。読めないときは(a)を選び、次に貼るスキルの名前を1行で書く。(b)か(c)を選んだときも、相手に渡す1枚目として(a)の用紙を付ける。形式を変えても事実と結論は変えない。
 9. 形式に載せた本体：選んだ形式の出力仕様どおりに、項目2から7を載せる。本体の中で新しい事実・数字・主張を足さない。(b)と(c)の出力仕様は、それぞれのスキルにある。(a)と(d)の出力仕様は、次のとおり。項目6と7の置き場所も、ここで決める。
    用紙の置き方：「【ここから用紙】」と「【ここまで用紙】」の間に、そのまま渡せる形で書く。左に欄の名前、右に中身の2列の表にする。A4で1枚に収める（目安は600字まで）。用紙の中に、スキルの番号、この仕様の言葉、AIへの指示を書かない。確かめていない推測には、頭に「仮説：」と付ける。
    用紙の欄（この順で、全部書く）：
@@ -57,7 +57,7 @@ B. 上限つきの小さな試し（Bounded Small-Trial with Stop Rule）：も�
    試しの案を出すのは、決める人の気がかり（A）が「効果が分からないまま使うこと」や「損の大きさ」にあるとき、または持ち主が試しを望んだとき。もとの結論が「やる」のときは、試しの案は出さない。
 
 C. オーナー委任事項（Owner Mandate slots, v1.0.0 Corporate Executive Alignment & Decision-Mandate Layer; corporate Chain 9 runs with an agency, vendor, or partner only; the library design, not part of the Master v1.1 text; adds content inside existing items and never adds, removes, or reorders an item）：
-   - 項目1（件名と読み手と決めてほしいこと）：交渉を任される実行責任者（Driver, D）と、最終承認者（Approver, A）の役職を、`rapid-daci-decision-roles` で決めたとおりに書く。決まっていなければ「要確認」と書く。
+   - 項目1（件名と読み手と決めてほしいこと）：交渉を任される実行責任者（Driver, D）と、最終承認者（Approver, A）の役職を、`rapid-and-daci-decision-roles` で決めたとおりに書く。決まっていなければ「要確認」と書く。
    - 項目5（予算）：承認された予算の上限と、支払い・業務範囲の越えてはならない線（red lines）を書く。持ち主が金額を入れていないときは「要確認（持ち主が入れる）」と書き、金額を作らない。
    - 項目6（期待する結果）：契約に求める、最低限の効果測定・成果物の証明を書く。もとの実行に測り方がなければ「要確認」と書く。
    この3つは、項目の中に書く。新しい項目や別の節は作らない。個人事業の実行では、この3つは書かない。
@@ -127,14 +127,14 @@ This version (v0.2.0) differs from v0.1.2 in these places only: the title and he
 
 ## Amendment 2026-12-26 (v0.3.0 working draft: solo-owner fixes)
 
-This version (v0.3.0) was written on 2026-12-26 after a test on three article ideas. It starts from v0.2.0 (file boss-agreement-kit v0.2.0) and changes only these places: the title and version line, the second exception in Inputs, additions A and B after item 12 of the output specification, procedure steps 1, 8a and 8b, the new section Solo-Owner Intake, the two honesty and exclusion lines about pilots, and self-check lines BK10 to BK13. Everything else is unchanged and nothing was shortened. v0.2.0 stays untouched.
+This version (v0.3.0) was written on 2026-12-26 after a test on three article ideas. It starts from v0.2.0 (file internal-approval-proposal v0.2.0) and changes only these places: the title and version line, the second exception in Inputs, additions A and B after item 12 of the output specification, procedure steps 1, 8a and 8b, the new section Solo-Owner Intake, the two honesty and exclusion lines about pilots, and self-check lines BK10 to BK13. Everything else is unchanged and nothing was shortened. v0.2.0 stays untouched.
 
 Gaps fixed:
 1. A solo owner with no finished analysis could not start. v0.3.0 adds the Solo-Owner Intake, at most six questions, which builds an intake record carried as 仮の案.
 2. The kit never asked what the specific decider worries about. v0.3.0 adds the Blocker-Specific Concern Check, with examples for a spouse or family member who manages household money, a co-owner, a staff member, and a boss or business partner.
 3. A "not yet" ended with no reversible next step, because the skill banned any pilot conversion of a refusal. v0.3.0 allows a bounded small trial only beside the unchanged conclusion, labelled 案, with a cap, a stop rule and a check-in date, and leaves the choice to the decider.
 
-Retired formats: v0.2.0 already removed the pointers to the formats retired on 2026-12-21, and v0.3.0 adds none. The library copy boss-agreement-kit skill v0.1.2 still names the retired one-page memo format in its source basis and in item 8, and the 24 Dec sheet row still points to v0.1.2.
+Retired formats: v0.2.0 already removed the pointers to the formats retired on 2026-12-21, and v0.3.0 adds none. The library copy internal-approval-proposal skill v0.1.2 still names the retired one-page memo format in its source basis and in item 8, and the 24 Dec sheet row still points to v0.1.2.
 
 Status: self-run simulated smoke test only (see the handoff note). Not judged for fidelity, not run cold by a smaller model, not tried by a real owner.
 ---
@@ -144,7 +144,7 @@ Status: self-run simulated smoke test only (see the handoff note). Not judged fo
 These modes cover the memo and any additional summary only. Each framework used still requires its filled picture inline. Text completion applies only to the memo. Continue urgent work even if image delivery remains open.
 
 **DUAL-MODE OUTPUT RULE (完了条件・デュアルモード出力ルール / UX-LIB-01):**
-A run of `boss-agreement-kit` operates in **Dual-Mode Output**:
+A run of `internal-approval-proposal` operates in **Dual-Mode Output**:
 1. **Default Mode (Multi-Stage Chains & Text-Only Runtimes):** Deliver a clean, copy-pasteable Japanese Markdown executive memo and structured table ready for corporate ringi (稟議), chat/email alignment, or slide drafting. A text-only runtime completes cleanly in Default Mode and never aborts for lack of image rendering.
 2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the brand palette (else neutral greys) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
 
@@ -177,29 +177,29 @@ This self-contained design specification governs every visual deliverable (frame
 
 This production upgrade closes the Chain 9 (Agency, Vendor, Budget, and Proposal Audit) governance defects identified in the C7–C11 meta-audit while preserving 100% of the solo-owner intake, blocker-concern check, and bounded-trial rules above.
 
-### Mandatory Intake & Role Pairing (Before `negotiation` or Vendor Signing)
-1. **Corporate Strategy Intake:** For in-house corporate teams, ground Field 1-3 strategy context in `corporate-marketing-intake` rather than small-business `little-data-intake` (retain `little-data-intake` only for small-business cases).
-2. **Mandate Lock BEFORE `negotiation`:** Run `rapid-daci-decision-roles` TOGETHER WITH `boss-agreement-kit` strictly BEFORE entering `negotiation` with an agency, vendor, or partner. The agreement sheet MUST record the explicit **Owner Mandate**:
+### Mandatory Intake & Role Pairing (Before `negotiation-planning` or Vendor Signing)
+1. **Corporate Strategy Intake:** For in-house corporate teams, ground Field 1-3 strategy context in `corporate-marketing-intake` rather than small-business `small-business-market-research` (retain `small-business-market-research` only for small-business cases).
+2. **Mandate Lock BEFORE `negotiation-planning`:** Run `rapid-and-daci-decision-roles` TOGETHER WITH `internal-approval-proposal` strictly BEFORE entering `negotiation-planning` with an agency, vendor, or partner. The agreement sheet MUST record the explicit **Owner Mandate**:
    - Approved budget ceiling and payment/scope red lines.
    - Named Approver (A) and Driver (D) for vendor negotiation.
-   - Minimum acceptable measurement/deliverable proof required in the contract (closing the pre-signing measurement claim gap from `quote-and-proposal-audit` and `ad-lift-precision-gate`).
+   - Minimum acceptable measurement/deliverable proof required in the contract (closing the pre-signing measurement claim gap from `quote-and-proposal-audit` and `ad-lift-study-power-check`).
 3. **Decision-Quality & Commitment Gate (Before Signing):**
-   - For any material budget, multi-month retainer, or irreversible vendor commitment, run `strategic-decision-check` BEFORE final signature so the weakest of the 6 Decision Quality elements sets readiness.
-   - Immediately AFTER Owner approval and contract sign-off, log promised vendor outcomes, review date, and termination/kill criteria in `decision-journal-and-kill-criteria` so Chain 11 (`workflow-reporting`, `corporate-small-n-measurement`) can audit vendor delivery objectively at review time.
-   - Record the agreed baseline scope so any later vendor upsell or extra fee routes cleanly into `change-requests-and-scope-creep`.
+   - For any material budget, multi-month retainer, or irreversible vendor commitment, run `decision-quality-review` BEFORE final signature so the weakest of the 6 Decision Quality elements sets readiness.
+   - Immediately AFTER Owner approval and contract sign-off, log promised vendor outcomes, review date, and termination/kill criteria in `decision-journal-and-kill-criteria` so Chain 11 (`report-campaign-results`, `corporate-small-sample-measurement`) can audit vendor delivery objectively at review time.
+   - Record the agreed baseline scope so any later vendor upsell or extra fee routes cleanly into `client-scope-change-requests`.
 
 ### Executive Artifact Picker (v1.0.1, deterministic 3-row selection rule)
-Use this deterministic rule across `boss-agreement-kit`, `one-page-memo`, and `corporate-managing-up-and-alignment` so marketers never face an ambiguous 3-way exit:
+Use this deterministic rule across `internal-approval-proposal`, `ficc-one-page-memo`, and `manager-alignment-and-budget-discussion` so marketers never face an ambiguous 3-way exit:
 | Decision / Communication Context | Primary Artifact | Supporting Skill (only when needed) |
 | :--- | :--- | :--- |
-| (a) Informal boss / verbal consultation (口頭相談), single-owner decision, or rapid meeting sheet | `boss-agreement-kit` | `rapid-daci-decision-roles` only if decision authority is disputed |
-| (b) Formal ringi (稟議), budget approval, strategy lock, or multi-department sign-off | `one-page-memo` (draft first) | Attach `boss-agreement-kit` A4 paper alongside after memo lock (never reordering the 8 FICC beats); `rapid-daci-decision-roles` upstream if authority is disputed |
-| (c) Pre-meeting nemawashi (根回し), ongoing executive reporting, or priority/tradeoff script | `corporate-managing-up-and-alignment` | Hand off to `one-page-memo` when a formal decision paper is needed; `rapid-daci-decision-roles` only if authority is disputed |
+| (a) Informal boss / verbal consultation (口頭相談), single-owner decision, or rapid meeting sheet | `internal-approval-proposal` | `rapid-and-daci-decision-roles` only if decision authority is disputed |
+| (b) Formal ringi (稟議), budget approval, strategy lock, or multi-department sign-off | `ficc-one-page-memo` (draft first) | Attach `internal-approval-proposal` A4 paper alongside after memo lock (never reordering the 8 FICC beats); `rapid-and-daci-decision-roles` upstream if authority is disputed |
+| (c) Pre-meeting nemawashi (根回し), ongoing executive reporting, or priority/tradeoff script | `manager-alignment-and-budget-discussion` | Hand off to `ficc-one-page-memo` when a formal decision paper is needed; `rapid-and-daci-decision-roles` only if authority is disputed |
 
 ## One-Page Internal Decision Sheet for a Meeting the Requester Does Not Attend (v1.0.4, draft trial)
 - **Objective:** give the person who carries a proposal into an internal decision meeting, where the requester is not present, one page that answers that meeting's questions, and record afterwards what was actually agreed and who checks what by when.
 - **Why It Matters:** the requester does not hear the objections raised in that meeting, and a vague note such as "the internal reaction was good" hides who agreed, who was concerned, and what happens next.
-- **Relation to the existing formats:** this sheet is an optional companion for that meeting. It does not replace or reorder the four formats in item 8, the one-page meeting paper, or `one-page-memo`.
+- **Relation to the existing formats:** this sheet is an optional companion for that meeting. It does not replace or reorder the four formats in item 8, the one-page meeting paper, or `ficc-one-page-memo`.
 - **Draft trial first:** because this changes what the kit can output, use it on one draft case first and have the owner review that draft before it is used on further cases.
 - **Before the meeting, collect from the contact:** who will attend, by job role; objections raised on past investments of similar size; and how the contact would answer if asked why not choose a cheaper alternative.
 - **The page:** one page the contact can carry in, built from the supplied answers and the completed result this kit carries. It does not add facts.

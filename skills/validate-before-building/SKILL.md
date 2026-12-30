@@ -1,7 +1,8 @@
 ---
-name: validate-before-building
+name: pre-development-demand-validation
 legacy_id: SK-EX-VALIDATE-FIRST
-description: "Run a pre-launch corporate demand-validation gate before investing in product or service build, aligned with working-backwards PR/FAQ and discovery-synthesis-and-validation pre-registered PASS/KILL commitment thresholds."
+aliases: ["validate-before-building"]
+description: "Run a pre-launch corporate demand-validation gate before investing in product or service build, aligned with working-backwards PR/FAQ and customer-interviews-and-demand-validation pre-registered PASS/KILL commitment thresholds."
 version: "1.0.3"
 ---
 
@@ -16,9 +17,9 @@ version: "1.0.3"
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
-Status: PRODUCTION v1.0.0 (2026-12-28). Originally drafted 2026-12-21 from execution discovery (Row 13, queue entry Q13-01); upgraded 2026-12-28 to corporate production v1.0.0 per the Chain C2 to C6 meta-audit, aligned with working-backwards and discovery-synthesis-and-validation. Execution layer: the weekly update applies (Section W). This skill never launches live pages or contracts on its own; it structures the pre-build validation test, records observed commitments against pre-registered thresholds, and hands the Go/No-Go packet to the Owner.
+Status: PRODUCTION v1.0.0 (2026-12-28). Originally drafted 2026-12-21 from execution discovery (Row 13, queue entry Q13-01); upgraded 2026-12-28 to corporate production v1.0.0 per the Chain C2 to C6 meta-audit, aligned with working-backwards and customer-interviews-and-demand-validation. Execution layer: the weekly update applies (Section W). This skill never launches live pages or contracts on its own; it structures the pre-build validation test, records observed commitments against pre-registered thresholds, and hands the Go/No-Go packet to the Owner.
 
 ## F1 Header block
 
@@ -58,14 +59,14 @@ Drops, with reasons: none. The source's "Why it fits the reader" line is discove
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **Validate Before Building (Sell via PDF, Test via Landing Page)** (`validate-before-building`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Run a pre-launch corporate demand-validation gate before investing in product or service build, aligned with working-backwards PR/FAQ and discovery-synthesis-and-validation...):
+Before producing any final recommendation, diagnosis, or commitment with **Validate Before Building (Sell via PDF, Test via Landing Page)** (`pre-development-demand-validation`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Run a pre-launch corporate demand-validation gate before investing in product or service build, aligned with working-backwards PR/FAQ and customer-interviews-and-demand-validation...):
 
 1. **Decision question and falsifiable hypotheses**: Documented strategic or product decision the research must inform, with explicit criteria for what evidence would change the decision (current cycle).
 2. **Verified participant recruitment criteria and sample frame**: Defined target-buyer screening rules, actual customer/non-customer lists, and minimum sample size (dated within 30 days).
 3. **Existing internal behavioral and feedback baseline**: Summary of prior interviews, support tickets, churn notes, or usage logs so new research tests real gaps rather than repeating known facts (dated within 6 months).
 4. **Research ethics, consent, and privacy compliance rules**: Confirmed participant consent wording, recording permissions, and data-handling rules (current policy).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (prior-feedback audit, decision-question and kill-criteria sign-off, and verified participant screening frame). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
@@ -142,25 +143,25 @@ To serve Japanese in-house corporate product, new-business, B2B/SaaS, and B2C la
 
 1. **Mandatory Upstream Anchors (No Ungated Experiments):**
    - **Offer Anchor (`working-backwards`):** The validation artifact (PDF proposal, executive brief, or landing page) must match the customer problem, benefit, and pricing promise locked in the `working-backwards` PR/FAQ.
-   - **Pre-Registered Thresholds (`discovery-synthesis-and-validation`):** Before any validation move starts, import Field 5 from `discovery-synthesis-and-validation`: the falsifiable hypothesis, target cohort, primary commitment metric (Level 2 or Level 3 commitment preferred; vanity clicks alone are forbidden), numeric **PASS threshold**, numeric **KILL / PIVOT threshold**, timebox, and maximum budget cap. If formal discovery sample thresholds have not yet been met (UX-C4-01), keep full-build sign-off gated, **but do not dead-end the user**: draft a **Provisional PASS/KILL Threshold Table** tagged `[PROVISIONAL - NEEDS N MORE INTERVIEWS]` and a **1-Page Japanese Discovery Sprint Request (`追加検証2週間・予算申請メモ`)** so the team can secure committee approval for the missing interviews while locking the validation contract.
+   - **Pre-Registered Thresholds (`customer-interviews-and-demand-validation`):** Before any validation move starts, import Field 5 from `customer-interviews-and-demand-validation`: the falsifiable hypothesis, target cohort, primary commitment metric (Level 2 or Level 3 commitment preferred; vanity clicks alone are forbidden), numeric **PASS threshold**, numeric **KILL / PIVOT threshold**, timebox, and maximum budget cap. If formal discovery sample thresholds have not yet been met (UX-C4-01), keep full-build sign-off gated, **but do not dead-end the user**: draft a **Provisional PASS/KILL Threshold Table** tagged `[PROVISIONAL - NEEDS N MORE INTERVIEWS]` and a **1-Page Japanese Discovery Sprint Request (`追加検証2週間・予算申請メモ`)** so the team can secure committee approval for the missing interviews while locking the validation contract.
 2. **Corporate Validation Modes (extending the original 2 moves to enterprise/corporate realities):**
    - **Move 1 Corporate Equivalent (Direct Commercial Offer Test):** For B2B/enterprise, send a 1-to-3-page PDF proposal or executive solution brief with real scope, delivery timeline, and price to qualified target accounts (`monetizing-innovation` price band included) and record concrete commitments (paid pilot, signed LOI, formal procurement review, or explicit rejection reason).
-   - **Move 2 Corporate Equivalent (Controlled Market-Pull Test):** Run a focused landing page, waitlist-with-qualification, pre-order/deposit page, or concierge booking flow under corporate legal, brand, and disclosure approval (`platform-disclosure-rules`, `publishing-qa`). Never publish deceptive fake-door claims that damage corporate brand trust; state clearly when an offer is a limited pilot, pre-order, or early-access cohort.
+   - **Move 2 Corporate Equivalent (Controlled Market-Pull Test):** Run a focused landing page, waitlist-with-qualification, pre-order/deposit page, or concierge booking flow under corporate legal, brand, and disclosure approval (`sponsored-post-disclosure-check`, `pre-publication-check`). Never publish deceptive fake-door claims that damage corporate brand trust; state clearly when an offer is a limited pilot, pre-order, or early-access cohort.
 3. **Objective Scoring & Go / Pivot / Kill Gate:**
    - Compare observed commitments strictly against the pre-registered PASS and KILL thresholds without moving the goalposts after seeing results.
    - Issue one of three formal outcomes for Owner sign-off:
-     - **PASS - AUTHORIZE BUILD / OFFER LOCK:** Pre-registered commitment threshold met; hand off to `unit-economics-cac-roas-backwards` / `unit-economics-and-ltv`, `pre-mortem`, `strategic-decision-check`, Owner approval, and `decision-journal-and-kill-criteria`.
+     - **PASS - AUTHORIZE BUILD / OFFER LOCK:** Pre-registered commitment threshold met; hand off to `customer-acquisition-cost-limits-and-roas-targets` / `unit-economics-and-ltv`, `project-premortem`, `decision-quality-review`, Owner approval, and `decision-journal-and-kill-criteria`.
      - **INCONCLUSIVE - ONE SCOPED ITERATION MAX:** Sample fell short due to an identified execution flaw (for example, wrong audience list); allow at most one Owner-approved re-test with fixed budget and date.
-     - **KILL / PIVOT - DO NOT BUILD:** Commitments fell below the KILL threshold; halt build investment and route lessons back to `workflow-strategy` / `double-loop-learning`.
+     - **KILL / PIVOT - DO NOT BUILD:** Commitments fell below the KILL threshold; halt build investment and route lessons back to `plan-campaign-strategy` / `double-loop-learning`.
 
 ## Changelog
-- v1.0.0 (2026-12-28): Upgraded from DRAFT v0.1 to production v1.0.0; aligned with `working-backwards` PR/FAQ and `discovery-synthesis-and-validation` pre-registered numeric PASS/KILL thresholds; expanded solo-founder PDF/LP moves to corporate B2B/SaaS/B2C pilot, LOI, pre-order, and brand-safe validation modes; added explicit Go/Pivot/Kill Owner gate and `strategic-decision-check` / `decision-journal-and-kill-criteria` handoff.
+- v1.0.0 (2026-12-28): Upgraded from DRAFT v0.1 to production v1.0.0; aligned with `working-backwards` PR/FAQ and `customer-interviews-and-demand-validation` pre-registered numeric PASS/KILL thresholds; expanded solo-founder PDF/LP moves to corporate B2B/SaaS/B2C pilot, LOI, pre-order, and brand-safe validation modes; added explicit Go/Pivot/Kill Owner gate and `decision-quality-review` / `decision-journal-and-kill-criteria` handoff.
 - v0.1 (2026-12-21): Initial execution discovery draft.
 
 ## Terminal output: Dual-Mode Output (Markdown default + optional PNG visual card) / 最終出力：デュアルモード出力（Markdown標準＋任意PNGカード）
 
 **DUAL-MODE OUTPUT RULE (完了条件・デュアルモード出力ルール / UX-LIB-01):**
-A run of `validate-before-building` operates in **Dual-Mode Output**:
+A run of `pre-development-demand-validation` operates in **Dual-Mode Output**:
 1. **Default Mode (Multi-Stage Chains & Text-Only Runtimes):** Deliver a clean, copy-pasteable Japanese Markdown executive memo and structured table ready for corporate ringi (稟議), chat/email alignment, or slide drafting. A text-only runtime completes cleanly in Default Mode and never aborts for lack of image rendering.
 2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the brand palette (else neutral greys) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
 

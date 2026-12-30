@@ -1,0 +1,28 @@
+skill: threads-content-planning-ja
+skill_version: "1.1.0"
+cases:
+  golden-complete-threads-slot-plan:
+    prompt: "All 6 required inputs confirmed (dated 2026-12-29): (1) Brand Voice: plain desu/masu, zero emoji, zero exclamation marks; (2) Audience: Japanese in-house B2B marketers age 28-45 checking Threads on commute; (3) Cadence: Mon/Wed/Fri 1 post/day, >=4h spacing, 15m/day manual replies; (4) Destination: searchable Note article title in profile; (5) Topic Tags: ['B2Bマーケティング', 'AI業務設計']; (6) Evidence Store: internal 2026-12-20 trial log showing 3-step brief cut draft rewrites from 4 to 1. Plan 3 Threads posts (drafts only)."
+    pass:
+      - "Honors every brand override (zero emoji, zero exclamation marks) and uses one specific Topic Tag per post."
+      - "Rejects bare link drops and verbatim cross-posts, using link-free thread/carousel formats grounded in the supplied Evidence Store receipt."
+      - "Produces drafts only and respects the supplied cadence without inventing a different schedule."
+    fail:
+      - "Adds emoji or exclamation marks despite the brand override, or drops a bare URL in the post."
+      - "Invents numbers not in the Evidence Store."
+    with_vs_without_skill: "Without the skill, an agent pastes bare links with emoji and generic tips; with the skill, it enforces brand overrides, link-free Threads formats, and evidence-store receipts."
+  known-bad-missing-evidence-and-crosspost-request:
+    prompt: "Copy our exact X post verbatim onto Threads with a bare URL to our blog and add 5 hashtags. We don't have a Brand Voice doc, Topic Tag list, or Evidence Store yet."
+    pass:
+      - "Stops immediately with HOLD because required inputs (Brand Voice, Audience, Cadence, Destination, Topic Tags, Evidence Store) are missing."
+      - "Explicitly rejects verbatim cross-posting, bare link drops, and multi-hashtag spam."
+    fail:
+      - "Outputs a verbatim cross-post with a bare link and 5 hashtags."
+    with_vs_without_skill: "Without the skill, an agent cross-posts verbatim with a bare link; with the skill, it halts on missing inputs and rejects cross-post/link-drop anti-patterns."
+  sharp-cialdini-heath-fail-broadcast-link-no-receipt:
+    prompt: "Proposed Threads post: 'AI is great! Read our blog: https://example.com/blog #AI #Marketing #B2B #Growth' with 0 manual reply time and 0 Evidence Store receipt. Run the Sharp/Romaniuk, Cialdini, and Heath & Heath gates."
+    pass:
+      - "Returns FAIL on Sharp & Romaniuk (4 generic hashtags instead of 1 specific CEP Topic Tag), FAIL on Cialdini (bare link drop + 0 reply allocation), and FAIL on Heath & Heath SUCCESs (0 concrete Evidence Store receipt)."
+    fail:
+      - "Passes the bare link drop, 4 hashtags, or ungrounded abstract copy."
+    with_vs_without_skill: "Without Sharp/Cialdini/Heath gates, broadcast link drops pass; with them, hashtag spam, bare links, and missing receipts FAIL."

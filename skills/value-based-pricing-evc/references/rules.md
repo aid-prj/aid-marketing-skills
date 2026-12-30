@@ -3,7 +3,7 @@
 
 ## F1 Header block
 
-FW ID: value-based-pricing-evc | Framework: Value-based pricing / Economic Value to the Customer (EVC) / Economic Value Estimation (EVE) | Author credit: Thomas T. Nagle, Georg Müller and Evert Gruyaert, The Strategy and Tactics of Pricing (7th edition) | Skill version: v0.1.7 | Master: value-based-pricing-evc Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template) | Built.
+FW ID: economic-value-to-the-customer | Framework: Value-based pricing / Economic Value to the Customer (EVC) / Economic Value Estimation (EVE) | Author credit: Thomas T. Nagle, Georg Müller and Evert Gruyaert, The Strategy and Tactics of Pricing (7th edition) | Skill version: v0.1.7 | Master: value-based-pricing-evc Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template) | Built.
 
 ## F4 Mandatory self-check list (verbatim from the Master, section 13.1; run at the end of every output)
 
@@ -26,7 +26,7 @@ The contrastive pair that governs checks 2 and 4 (Master section 13.1): correct 
 - A saleable price, a discount recommendation, a willingness-to-pay figure, a price-sensitivity figure, a demand forecast: excluded outputs. Economic value never converts into a price inside this skill (Master sections 1, 6.4).
 - Cost-plus, customer-driven and share-driven pricing as value methods: excluded; Chapter 1 argues against all three (book pp. 4-7) [A].
 - Chapters 2-12 body content beyond Chapter 1 (communication strategies, structure tactics, policy, price level setting, financial analysis): located by contents only, never used (Master HOLD-3).
-- Any sealed value-based-pricing-evc test-case or answer-key Doc: never opened, attached or used, in any form (brief hard rule).
+- Any sealed economic-value-to-the-customer test-case or answer-key Doc: never opened, attached or used, in any form (brief hard rule).
 
 ## F6 No additions rule
 

@@ -1,4 +1,4 @@
-skill: brand-holotype-check
+skill: brand-holotype-model-check
 skill_version: "0.1.7"
 cases:
   review-definition:

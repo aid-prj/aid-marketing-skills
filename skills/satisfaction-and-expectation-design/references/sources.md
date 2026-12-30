@@ -1,4 +1,4 @@
-# Sources for satisfaction-and-expectation-design
+# Sources for perception-flow-model-customer-satisfaction
 
 Daisuke Otobe, 『ブランディングの文法』 (Sendenkaigi, 2026).
 

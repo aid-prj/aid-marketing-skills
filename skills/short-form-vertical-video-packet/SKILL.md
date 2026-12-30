@@ -1,5 +1,7 @@
 ---
-name: short-form-vertical-video-packet
+name: vertical-video-production-brief
+legacy_id: SK-SE-004
+aliases: ["short-form-vertical-video-packet"]
 version: "1.0.3"
 description: " Locks the first-2-second hook, builds a real story arc so clips are not pretty footage with no narrative, times every beat with start/end states, enforces on-screen Japanese text safe zones and sound-off subtitle pacing, locks voice/sound and product/logo continuity across cuts, and outputs concrete keep/remove retake criteria. Use when planning a short vertical video for Reels, TikTok or Shorts."
 ---
@@ -15,10 +17,10 @@ description: " Locks the first-2-second hook, builds a real story arc so clips a
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Skill: Short-Form Vertical Video Packet (6-30s 9:16 Hook, Story Arc, Beats & Continuity) | Slug: short-form-vertical-video-packet | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28) | Scope: Track C short-form vertical video execution for Chain C5 Stages 4 to 6 (after `communication-design-for-video`, `product-video-plan`, and `storyboard-and-shot-list`, which are existing upstream input skills; listing them in the chain router is maintained separately and does not change this input contract) and Chain C6 Stage 9 (organic short vertical video), adhering to `social-execution-packet-spec`.
+Skill: Short-Form Vertical Video Packet (6-30s 9:16 Hook, Story Arc, Beats & Continuity) | Slug: vertical-video-production-brief | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28) | Scope: Track C short-form vertical video execution for Chain C5 Stages 4 to 6 (after `video-creative-brief`, `product-video-plan`, and `storyboard-and-shot-list`, which are existing upstream input skills; listing them in the chain router is maintained separately and does not change this input contract) and Chain C6 Stage 9 (organic short vertical video), adhering to `social-content-production-brief`.
 Scope statement: this skill produces a generation-ready, vendor-neutral Execution Packet for 6 to 30 second `9:16` vertical videos (Reels, TikTok, YouTube Shorts, and short corporate/PR clips). It is strictly model-agnostic and tool-agnostic: it writes the script, first-2-second hook, narrative arc, timed beat sheet, continuity lock list, Japanese text safe zones, sound-off subtitle pacing, voice/sound direction, and concrete retake criteria in plain structured fields that any video engine or shooting/editing team can execute via an optional external adapter note. It never names AI video models, voice vendors, or editing apps, and never outputs engine-specific reference-tag syntax. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
@@ -57,7 +59,7 @@ Field 4. Timed Beat Sheet and Shot List (`timed_beat_sheet`):
   - `Capture Mode` (`REAL_CAPTURE`, `GENERATED_BG`, or `COMPOSITED_OVERLAY`).
 
 Field 5. Product, Logo, and Character Continuity Lock Across Cuts (`continuity_lock`):
-- 3 to 5 non-negotiable invariants carried across every cut from `brand-holotype` (Brand Holotype Model):
+- 3 to 5 non-negotiable invariants carried across every cut from `brand-holotype-model` (Brand Holotype Model):
   1. **Product geometry, colour, and label:** exact real-product reference; never redraw product shape between scenes.
   2. **Logo placement and lockup:** composited deterministically in post-layout, never generated inside footage.
   3. **Character / spokesperson consistency:** locked wardrobe, lighting direction, and identity (real capture preferred for lead human).
@@ -85,9 +87,9 @@ Field 8. Concrete Keep/Remove Single-Weakest-Point Retake Criteria (`retake_crit
   3. **Remove / Change instruction** (observable defect to remove, judged by "生活感から浮いていないか" and "生理的な違和感がないか").
 
 Field 9. Acceptance & Chain Handoff (`acceptance_and_handoff`):
-- Inbound: `communication-design-for-video`, `product-video-plan`, `storyboard-and-shot-list`, and C2 Stage 5 (`brand-holotype`).
-- Companion skills: `social-native-post-and-caption-writing` (TikTok/Reels caption), `social-image-and-carousel-packet` (9:16 cover/thumbnail).
-- Downstream QA: `generated-asset-acceptance-check` -> `google-abcd` / `rule-of-six-editing` (when ad/edit audit applies) -> `platform-disclosure-rules` -> `honesty-and-ai-disclosure` -> `publishing-qa` -> Owner approval.
+- Inbound: `video-creative-brief`, `product-video-plan`, `storyboard-and-shot-list`, and C2 Stage 5 (`brand-holotype-model`).
+- Companion skills: `social-post-and-caption-writing-ja` (TikTok/Reels caption), `social-image-and-carousel-brief` (9:16 cover/thumbnail).
+- Downstream QA: `generated-image-and-video-review` -> `google-abcd` / `rule-of-six-editing` (when ad/edit audit applies) -> `sponsored-post-disclosure-check` -> `claims-and-ai-disclosure-review` -> `pre-publication-check` -> Owner approval.
 
 Credit line (verbatim at bottom of working record):
 `Source: Library maintainers Short-Form Vertical Video Packet (v1.0.1) | Track C Execution Output`
@@ -106,7 +108,7 @@ END OUTPUT SPEC
 ## F5 Exclusions
 - Does not output engine-specific video prompt syntax, reference-tag dialects, or vendor parameter flags.
 - Does not replace long-form direct-response scripts or full film storyboards.
-- Does not render video files or execute post-generation clip inspection (handled by `generated-asset-acceptance-check`).
+- Does not render video files or execute post-generation clip inspection (handled by `generated-image-and-video-review`).
 
 ## F6 No additions rule
 - Never add product claims, testimonials, or statistics absent from the approved brief or source asset.
@@ -142,7 +144,7 @@ END OUTPUT SPEC
 3. **Build Timed Beat Sheet:** Write varied-length beats with explicit Start -> End states and observable visual conditions; avoid fragile generated close-ups.
 4. **Lock Continuity Across Cuts:** Specify 3 to 5 non-negotiable product, logo, character, and lighting invariants from Brand Holotype Model.
 5. **Specify Deterministic Japanese Telops, Subtitles & Audio:** Place all Japanese text inside 9:16 safe zones for sound-off readability; write exact voice/sound direction.
-6. **Attach Retake Criteria & QA Handoff:** Include timestamp-based single-weakest-point retake rules and route returned clips to `generated-asset-acceptance-check`.
+6. **Attach Retake Criteria & QA Handoff:** Include timestamp-based single-weakest-point retake rules and route returned clips to `generated-image-and-video-review`.
 
 ## Elements
 - Video Envelope and Hybrid Capture Decision (`video_envelope_and_capture`)
@@ -156,7 +158,7 @@ END OUTPUT SPEC
 - Acceptance & Chain Handoff (`acceptance_and_handoff`)
 
 ## Changelog
-- v1.0.1 (2026-12-28): Clarified that `communication-design-for-video`, `product-video-plan`, and `storyboard-and-shot-list` are existing upstream inputs; router listing is maintained separately.
+- v1.0.1 (2026-12-28): Clarified that `video-creative-brief`, `product-video-plan`, and `storyboard-and-shot-list` are existing upstream inputs; router listing is maintained separately.
 - v1.0.0 (2026-12-28): Initial release of vendor-neutral 6-30s 9:16 short-form vertical video Execution Packet skill.
 
 ## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）

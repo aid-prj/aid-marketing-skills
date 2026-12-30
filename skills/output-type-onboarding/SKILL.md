@@ -1,5 +1,6 @@
 ---
-name: output-type-onboarding
+name: creative-template-and-example-development
+aliases: ["output-type-onboarding"]
 version: "1.0.1"
 description: "Use before producing the first piece of a new output type, such as a new header, article format, carousel, slide, diagram, or video, and when improving the approved example for an existing type. Builds a reusable library from dated best-practice research, live platform measurements, a registered template, locked STAC criteria, and an approved exemplar, so readers receive consistent work that fits the place they see it."
 ---
@@ -15,9 +16,9 @@ description: "Use before producing the first piece of a new output type, such as
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
-- Skill slug: output-type-onboarding | Skill version: v1.0.1 (2026-12-29) | Layer: Layer 1 (brand-agnostic, domain-agnostic, tool-agnostic)
+- Skill slug: creative-template-and-example-development | Skill version: v1.0.1 (2026-12-29) | Layer: Layer 1 (brand-agnostic, domain-agnostic, tool-agnostic)
 
 ## Inputs / Outputs / Failure behaviour
 
@@ -42,7 +43,7 @@ Start from the locked upstream foundation: Strategy, Canonical Quadrant, Brand H
 
 Inputs:
 - The output type, its platform, and the reader objective it serves.
-- The project's output-type registry, a JSON file shaped like the template registry used by `visual-template-and-token-gate`. See [registry example](assets/output_type_registry.example.json).
+- The project's output-type registry, a JSON file shaped like the template registry used by `visual-template-and-brand-style-check`. See [registry example](assets/output_type_registry.example.json).
 - The locked foundation records.
 
 Outputs:
@@ -74,13 +75,13 @@ The registry extends the existing `templates` list. Keep existing identifiers, t
 ## Commands
 
 ```bash
-python3 skills/output-type-onboarding/scripts/output_type_registry.py register --registry <registry.json> --input <entry.json>
-python3 skills/output-type-onboarding/scripts/output_type_registry.py exemplar --registry <registry.json> --template-id <id> --input <candidate.json>
-python3 skills/output-type-onboarding/scripts/output_type_registry.py check --registry <registry.json> --template-id <id>
+python3 skills/creative-template-and-example-development/scripts/output_type_registry.py register --registry <registry.json> --input <entry.json>
+python3 skills/creative-template-and-example-development/scripts/output_type_registry.py exemplar --registry <registry.json> --template-id <id> --input <candidate.json>
+python3 skills/creative-template-and-example-development/scripts/output_type_registry.py check --registry <registry.json> --template-id <id>
 ```
 
-`dispatch-quality-gate` reads the same registry at dispatch and before showing a deliverable. If the deliverable type has no registered template or no approved exemplar, the gate fails.
+`delegation-and-release-quality-check` reads the same registry at dispatch and before showing a deliverable. If the deliverable type has no registered template or no approved exemplar, the gate fails.
 
 ## Changelog
 
-- v1.0.0 (2026-12-29): Initial release of output-type onboarding, the shared template and exemplar registry, exemplar promotion, and integration with `dispatch-quality-gate`.
+- v1.0.0 (2026-12-29): Initial release of output-type onboarding, the shared template and exemplar registry, exemplar promotion, and integration with `delegation-and-release-quality-check`.

@@ -1,5 +1,6 @@
 ---
-name: owned-hub-architecture-and-ja-localization
+name: owned-media-site-architecture-ja
+aliases: ["owned-hub-architecture-and-ja-localization"]
 version: "1.0.2"
 description: "Design information architecture, Japanese UI localization, and canonical SEO rules for a Japanese B2B owned hub. Structures Start Here front doors, proof libraries, and problem-spectrum archive taxonomies, eliminates unlocalized foreign UI strings, and prevents search cannibalization with discovery platforms. Includes a >= 27/30 architecture and localization gate. Strictly model-agnostic, platform-agnostic, and tool-agnostic. Use when designing the structure of a Japanese owned hub."
 ---
@@ -15,10 +16,10 @@ description: "Design information architecture, Japanese UI localization, and can
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Skill: Owned-Hub Information Architecture and Japanese Localization (B2B) | Canonical slug: owned-hub-architecture-and-ja-localization | Author credit: Library maintainers | Skill version: v1.0.2 (2026-12-28) | Scope: information architecture, Japanese UI localization audit, URL/taxonomy governance, and canonical SEO rules for a Japanese B2B owned hub paired with external discovery platforms.
+Skill: Owned-Hub Information Architecture and Japanese Localization (B2B) | Canonical slug: owned-media-site-architecture-ja | Author credit: Library maintainers | Skill version: v1.0.2 (2026-12-28) | Scope: information architecture, Japanese UI localization audit, URL/taxonomy governance, and canonical SEO rules for a Japanese B2B owned hub paired with external discovery platforms.
 Scope statement: this skill produces only the seven-field Owned-Hub Architecture and Localization Specification defined at F3. It governs page hierarchy, navigation, archive taxonomy, Japanese UI copy localization, and canonical/indexing rules so an owned hub feels like a credible native Japanese B2B publication and never cannibalizes discovery-platform search equity. It is strictly model-agnostic, platform-agnostic, and tool-agnostic: it never names, ranks, or recommends specific AI models, CMS vendors, or proprietary plugins, and works on any owned-media stack. It never fabricates traffic numbers, search volumes, or live analytics.
 
 ## F2 Source pin and evidence discipline
@@ -100,7 +101,7 @@ Gate rule:
 
 ### Field 7. Handoff and Skills Executed
 - Author credit: Library maintainers
-- Handoff targets: `jp-owned-media-design-system` (typography and visual tokens), `b2b-landing-page-wireframe-and-copy-ja` (front-door wireframe), `responsive-theme-customization-and-a11y-ja` (CSS overrides and a11y), `web-page-ux-and-trust-simulator-ja` (pre-launch trust simulation).
+- Handoff targets: `owned-media-design-system-ja` (typography and visual tokens), `b2b-landing-page-wireframe-and-copy-ja` (front-door wireframe), `responsive-web-theme-and-accessibility-ja` (CSS overrides and a11y), `web-page-usability-and-trust-test-ja` (pre-launch trust simulation).
 - Exact skills executed in this run.
 END OUTPUT SPEC
 
@@ -114,7 +115,7 @@ END OUTPUT SPEC
 
 ## F5 Exclusions
 - Does not choose which CMS or hosting vendor to buy (covered by `owned-media-platform-selection-ja`).
-- Does not define typography tokens or color palettes (covered by `jp-owned-media-design-system`).
+- Does not define typography tokens or color palettes (covered by `owned-media-design-system-ja`).
 - Does not write email DNS records or spam compliance specs (covered by `b2b-newsletter-deliverability-and-compliance-ja`).
 
 ## F6 No additions rule
@@ -145,7 +146,7 @@ Never print internal build notes, prompt scaffolding, vendor/model names, or unv
 - v1.0.0 (2026-12-28): Initial release.
 
 ## F12 Custody
-Owned by the library in `aid-prj/aid-marketing-skills/skills/owned-hub-architecture-and-ja-localization/SKILL.md`. Maintained as a platform-agnostic, model-agnostic v1.0.0 standard.
+Owned by the library in `aid-prj/aid-marketing-skills/skills/owned-media-site-architecture-ja/SKILL.md`. Maintained as a platform-agnostic, model-agnostic v1.0.0 standard.
 
 ## Procedure
 1. Read supplied `[BRIEF]` and `[SITE]` evidence; label any missing inputs `[MISSING]`.
@@ -158,6 +159,6 @@ Owned by the library in `aid-prj/aid-marketing-skills/skills/owned-hub-architect
 
 ## Skills Executed
 - `seo-writing-ja` v1.0.0: PASS
-- `geo-writing-for-ai-answers` v1.0.0: PASS
-- `platform-disclosure-rules` v1.0.0: PASS
-- `publishing-qa` v1.0.0: PASS
+- `writing-for-ai-search-citations` v1.0.0: PASS
+- `sponsored-post-disclosure-check` v1.0.0: PASS
+- `pre-publication-check` v1.0.0: PASS

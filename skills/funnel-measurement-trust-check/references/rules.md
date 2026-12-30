@@ -3,7 +3,7 @@
 
 ## F1 Header block
 Skill ID: this skill | Skill: Funnel Measurement Trust Check (Pre-Diagnosis Tracking, Denominator & Power Audit) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.5 (2026-12-28) | Scope: mandatory pre-diagnosis measurement integrity gate for Japanese in-house corporate marketing, growth, e-commerce, and B2B demand-generation teams operating Chain C3 (and pre-experiment checks in Chain C11).
-Scope statement: this skill audits whether reported funnel numbers can be trusted before any constraint diagnosis (`constraint-closest-to-sales`, `kpi-tree`), page diagnosis (`landing-page-conversion-diagnosis`), fix specification (`landing-page-section-blueprint`), or split test (`ab-testing`) runs. It checks event definitions, tracking and CRM sync integrity, attribution and traffic-mix comparability, denominator drift, and statistical sample power. It does NOT diagnose buyer psychology, rewrite landing pages, or design A/B test variants. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
+Scope statement: this skill audits whether reported funnel numbers can be trusted before any constraint diagnosis (`sales-bottleneck-diagnosis`, `kpi-tree`), page diagnosis (`landing-page-conversion-diagnosis`), fix specification (`landing-page-section-blueprint`), or split test (`ab-testing`) runs. It checks event definitions, tracking and CRM sync integrity, attribution and traffic-mix comparability, denominator drift, and statistical sample power. It does NOT diagnose buyer psychology, rewrite landing pages, or design A/B test variants. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - CI1: Are exact system-of-record names, event triggers, and numerator/denominator formulas listed for every funnel step in Field 1?
@@ -15,7 +15,7 @@ Scope statement: this skill audits whether reported funnel numbers can be truste
 - CI7: Is the delivered sheet completely free of internal IDs, evidence tags, seat names, and knowledge-state caveats?
 
 ## F5 Exclusions
-- Does NOT diagnose why buyers fail to convert (that belongs to `constraint-closest-to-sales` and `landing-page-conversion-diagnosis`).
+- Does NOT diagnose why buyers fail to convert (that belongs to `sales-bottleneck-diagnosis` and `landing-page-conversion-diagnosis`).
 - Does NOT design landing-page sections or copy fixes (that belongs to `landing-page-section-blueprint`).
 - Does NOT design or analyze A/B test variants (that belongs to `ab-testing`).
 - Does NOT modify tag managers, analytics properties, or CRM webhooks directly; it produces the audit record and fix specification.
@@ -33,7 +33,7 @@ No extra fields beyond Fields 1 to 6. No speculative buyer-psychology claims bef
 - **Delivered sheet (client/executive-ready):** Clean 1-page Measurement Trust Summary and PNG visual card in plain business Japanese (or English when requested), free of internal IDs, evidence tags, and caveats.
 
 ## F9 Internal self-check gate
-Run CI1 to CI7 before delivery. Any Class A or Class B failure halts handoff to `constraint-closest-to-sales` until resolved.
+Run CI1 to CI7 before delivery. Any Class A or Class B failure halts handoff to `sales-bottleneck-diagnosis` until resolved.
 
 ## F10 Test hooks
 - Test 1 (Mix-shift illusion): Site-wide CVR fell from 2.4% to 1.6% after a new YouTube/display campaign doubled top-of-funnel sessions while search CVR held steady at 3.1%. Verify Field 3 and Field 4 catch the denominator expansion and prevent an unnecessary LP redesign.
@@ -57,7 +57,7 @@ Every update is saved as a new semantic version with a changelog entry and is ne
 These modes cover the memo and any additional summary only. Each framework used still requires its filled picture inline. Text completion applies only to the memo. Continue urgent work even if image delivery remains open.
 
 **DUAL-MODE OUTPUT RULE (完了条件・デュアルモード出力ルール / UX-LIB-01):**
-A run of `funnel-measurement-trust-check` operates in **Dual-Mode Output**:
+A run of `funnel-measurement-audit` operates in **Dual-Mode Output**:
 1. **Default Mode (Multi-Stage Chains & Text-Only Runtimes):** Deliver a clean, copy-pasteable Japanese Markdown executive memo and structured table ready for corporate ringi (稟議), chat/email alignment, or slide drafting. A text-only runtime completes cleanly in Default Mode and never aborts for lack of image rendering.
 2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the brand palette (else neutral greys) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
 

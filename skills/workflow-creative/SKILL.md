@@ -1,6 +1,7 @@
 ---
-name: workflow-creative
+name: draft-campaign-creative
 legacy_id: WF-03
+aliases: ["workflow-creative"]
 description: "Step 3 of the campaign workflow: turn an approved strategy into draft creative and hand it to production. Use when the strategy is fixed."
 version: "0.4.9"
 ---
@@ -16,7 +17,7 @@ version: "0.4.9"
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 Apply C-E1 and every approval stop below to cleared creative work and formal handoff. Keep the HOLD, return record, named approver and all sign-off requirements. In parallel continue the internal draft from supported premises. Label it provisional. A draft, executive mandate or assumed input cannot grant approval, dispatch, publishing, sending, spending or consent.
 
@@ -35,19 +36,19 @@ Apply C-E1 and every approval stop below to cleared creative work and formal han
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **Workflow: Creative** (`workflow-creative`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Step 3 of the campaign workflow: turn an approved strategy into draft creative and hand it to production. Use when the strategy is fixed):
+Before producing any final recommendation, diagnosis, or commitment with **Workflow: Creative** (`draft-campaign-creative`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Step 3 of the campaign workflow: turn an approved strategy into draft creative and hand it to production. Use when the strategy is fixed):
 
 1. **Verified intake facts and current business bottleneck**: Documented team goal, current funnel or operational numbers, and confirmed constraints from intake records (dated within 30 days).
 2. **Evidence state of prerequisite upstream steps**: Explicit record of which upstream diagnosis, research, or strategy outputs already exist (with dates) versus which are missing (current cycle).
 3. **Available team capacity, timeline, and budget envelope**: Confirmed hours, skill availability, deadlines, and spend limits governing which workflow path is feasible (dated within 30 days).
 4. **Explicit success criterion for the routed engagement**: Agreed deliverable, decision owner, and definition of done before dispatching downstream skills (current cycle).
-5. **Written brand sheet**: The brand's written Brand Holotype Model sheet, as defined by [brand-holotype](../brand-holotype/SKILL.md), or an equivalent written brand sheet supplied by the brand owner (current cycle).
+5. **Written brand sheet**: The brand's written Brand Holotype Model sheet, as defined by [brand-holotype-model](../brand-holotype-model/SKILL.md), or an equivalent written brand sheet supplied by the brand owner (current cycle).
    - **Objective:** Every draft is recognizably on-brand from the first version.
    - **Why It Matters:** Drafts made without a written brand sheet come out generic and off-brand, and have to be redone.
-   - **Guiding Principle:** Before generating any draft, including creative ideas, headlines, body text, pictures, and layouts, read the written brand sheet and confirm that it contains voice, visual identity, do's and don'ts, and target. A blank field, a placeholder, or an oral description counts as missing. If the sheet is absent or any field is missing, stop and return `HOLD: Research Required`, name every missing field, and point to `brand-holotype` to build or complete the sheet. Do not infer missing brand decisions. This check applies to standard runs, solo mode, and the Lightweight Campaign Entry Bridge.
-   - **Example Implementation:** A client with a font and UI product requested ad drafts before any brand sheet existed. The request returned `HOLD: Research Required` and listed voice, visual identity, do's and don'ts, and target as missing, with a referral to `brand-holotype`. No ad draft was generated. Drafting could begin only after the client supplied a written brand sheet containing all four fields.
+   - **Guiding Principle:** Before generating any draft, including creative ideas, headlines, body text, pictures, and layouts, read the written brand sheet and confirm that it contains voice, visual identity, do's and don'ts, and target. A blank field, a placeholder, or an oral description counts as missing. If the sheet is absent or any field is missing, stop and return `HOLD: Research Required`, name every missing field, and point to `brand-holotype-model` to build or complete the sheet. Do not infer missing brand decisions. This check applies to standard runs, solo mode, and the Lightweight Campaign Entry Bridge.
+   - **Example Implementation:** A client with a font and UI product requested ad drafts before any brand sheet existed. The request returned `HOLD: Research Required` and listed voice, visual identity, do's and don'ts, and target as missing, with a referral to `brand-holotype-model`. No ad draft was generated. Drafting could begin only after the client supplied a written brand sheet containing all four fields.
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (intake fact-base verification, upstream-artifact inventory, and capacity/deadline constraint check). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
@@ -67,7 +68,7 @@ BEGIN OUTPUT SPEC
 [W] Table=Output specification | Field=Human approval point | Type=the owner approves the creative product in this draft form before production starts; no approval means no production | Allowed unknowns=none allowed to pass silently: if no approver is named in the hand, the creative hand is marked HOLD and returned to the strategy step | Dependencies=whole hand | Next decision=production starts only after this approval
 [W] Table=Output specification | Field=Time and cost (agency vs own route) | Type=deadline, and the time and money for each route as stated in the strategy hand or the brief; temporary input alias for this version only: accept the previous parenthetical label, namely the earlier Time and cost label that compared an agency with the originating organization, and read that field as Time and cost (agency vs own route); always write Time and cost (agency vs own route) in output, matching the strategy, creative, and production steps; this alias will be removed in the next minor version, v0.5.0 | Allowed unknowns=not supplied, route by route | Dependencies=the hand's stated limits | Next decision=a route is chosen on stated facts, never on an invented saving
 [W] Item=Decision trail | Value=Every fact in the hand traces to the strategy hand or is marked not supplied or provisional. A change to the decision, the target perception, or the observable reopens the strategy step, not this step; a change to the expression reopens this step and its approval.
-Credit: workflow-creative.
+Credit: draft-campaign-creative.
 END OUTPUT SPEC
 
 The twelve fields are produced in the block's order: Received strategy check; Decision carried in; Exclusions surfaced; Creative idea; Expression (the creative product); Perception move; Stop or refuse check; Claim check; Observable carried forward; Rejected directions; Human approval point; Time and cost (agency vs own route). After the framework output, every output carries the plain explanation block, then the multiple-choice next steps tied to the chain, and the credit line as the output's last element, character exact.

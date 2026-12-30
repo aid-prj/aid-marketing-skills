@@ -1,6 +1,6 @@
 ---
 name: training-subsidy-document-checklist
-legacy_id: training-subsidy-document-checklist
+legacy_id: SK-MC-007
 version: "1.1.1"
 description: "Prepares an internal administrative document checklist and HR/finance handoff pack for corporate training and reskilling subsidy preparation (curriculum alignment evidence, attendance/outcome logs, schedule proofs), explicitly stating official eligibility verification and filing stay human. Use when preparing documents for a training subsidy."
 ---
@@ -16,7 +16,7 @@ description: "Prepares an internal administrative document checklist and HR/fina
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
 - **Skill**: Training Subsidy Document Checklist (社内研修・リスキリング助成金 準備書類チェックリスト)
@@ -36,12 +36,12 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 Before locking any final formal recommendation, executive approval, or policy commitment with **Training Subsidy Document Checklist (社内研修・リスキリング助成金 準備書類チェックリスト)** (`training-subsidy-document-checklist`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date**:
 
-1. **承認済み研修カリキュラム・時間割（Stage 2/3成果物）**: `capability-curriculum-design` の総時間数・実施形式（OFF-JT／OJT）・対象者数（最新版）。
+1. **承認済み研修カリキュラム・時間割（Stage 2/3成果物）**: `marketing-training-curriculum-design` の総時間数・実施形式（OFF-JT／OJT）・対象者数（最新版）。
 2. **対象企業の区分・雇用保険適用状況**: 中小企業／大企業区分、対象受講者の雇用形態（正社員・有期等、人事確認済み）。
 3. **検討対象の公的助成金・制度名と公式要領の参照日**: 人材開発支援助成金などの制度名と、公式省庁・労働局要領の最終確認日（未確認項目は `【要公式確認】` 必須）。
 4. **社内手続き担当と外部専門家（社会保険労務士）体制**: 計画届・支給申請を担う人事担当者と社労士への相談期限。
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any formal commitment to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any formal commitment to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Two-tier gate (Final Commitment vs. Working Draft):** If any required evidence input above is missing, unverified, or stale beyond its recency window, emit `HOLD: Research Required` as the formal decision disposition and list the exact missing inputs plus concrete 1-2 week verification checks (厚生労働省・管轄労働局の最新公式要領の一次確認、人事部門および社会保険労務士への事前要件・計画届期限（原則開始1か月前等）の確認). Never fabricate facts or ship an unverified final approval. At the same time, when the user supplies partial context or chooses `「わからない・未調査（仮置きで進む）」`, immediately deliver a Turn-1 provisional working draft tagged `【仮値・本人感覚】` + `仮置き前提台帳` so the marketer has a usable discussion artifact while keeping formal sign-off explicitly `HOLD: Research Required` until verified.
 
 ## F3 MANDATORY OUTPUT RULES
@@ -72,15 +72,15 @@ Produce the following 5 copy-pasteable Japanese Markdown sections:
    - 主な準備項目：カリキュラム・シラバス（学習時間・到達目標明記）、実施スケジュール表、受講対象者名簿、出席・受講記録、演習成果物・修了確認記録、費用・支払い関連証跡、社内稟議・承認記録。
 3. **逆算タイムライン＆社内連携スケジュール（仮置き対応）**: 研修開始予定日から逆算した「事前相談 -> 計画書類整備 -> 実施中の記録ルール -> 終了後取りまとめ」のマイルストーン表（公的提出期限そのものは必ず公式要領で確認する旨を `【要公式確認】` で明示）。
 4. **人事・社労士への初回相談ブリーフ（そのまま送れる依頼文テンプレート）**: マーケティング側から人事・専門家へ必要情報を漏れなく渡すための1通メール／チャット文面。
-5. **仮置き前提台帳（Assumption Ledger）＆次工程ハンドオフ**: 未確定の研修時間・対象者条件を一覧化し、`capability-curriculum-design`（カリキュラム要件の調整が必要な場合）や `boss-agreement-kit`（社内稟議）へ渡す引き継ぎブロック。
+5. **仮置き前提台帳（Assumption Ledger）＆次工程ハンドオフ**: 未確定の研修時間・対象者条件を一覧化し、`marketing-training-curriculum-design`（カリキュラム要件の調整が必要な場合）や `internal-approval-proposal`（社内稟議）へ渡す引き継ぎブロック。
 
 ### 3. Inbound and Outbound Handoff Contracts
-- **Inbound from**: `capability-curriculum-design`, `practice-exercise-and-feedback-kit`, `marketer-development-plan`
-- **Outbound to**: `boss-agreement-kit`, `one-page-memo`, `capability-curriculum-design`
-- **Revision loop stop rule**: Limit revision loops with `capability-curriculum-design` to at most 2 passes; if unresolved after 2 passes, escalate to the human decision-maker and lock the open points in the Assumption Ledger.
+- **Inbound from**: `marketing-training-curriculum-design`, `marketing-training-exercises-and-feedback`, `in-house-marketer-development-plan`
+- **Outbound to**: `internal-approval-proposal`, `ficc-one-page-memo`, `marketing-training-curriculum-design`
+- **Revision loop stop rule**: Limit revision loops with `marketing-training-curriculum-design` to at most 2 passes; if unresolved after 2 passes, escalate to the human decision-maker and lock the open points in the Assumption Ledger.
 - Every outbound handoff block must specify: (1) carried-forward confirmed facts, (2) open provisional assumptions from the Assumption Ledger, and (3) the exact next decision or artifact requested from the downstream skill.
 
-- **標準ハンドオフ契約ブロック（必須5項目）**: 出力末尾の次工程ハンドオフには必ず (1) **判定トークン**（`合格` / `要修正` / `保留` / `HOLD: Research Required`）、(2) **確認済み事実（出典・時点付き）**、(3) **未確認の仮置き項目（確認担当・期限）**、(4) **次工程ルートと条件付きスキップ条件**（書類準備チェックリストを人事・社会保険労務士へ引き継ぎ、社内承認と `decision-journal-and-kill-criteria`（実施後レビュー日設定）へ渡す。）、(5) **差し戻しループ上限**（`capability-curriculum-design` との時間数・実施要件の整合調整は最大2回まで。公式要件の解釈が必要な場合は必ず人間（人事・社会保険労務士）の一次回答を待つ。）を明記する。
+- **標準ハンドオフ契約ブロック（必須5項目）**: 出力末尾の次工程ハンドオフには必ず (1) **判定トークン**（`合格` / `要修正` / `保留` / `HOLD: Research Required`）、(2) **確認済み事実（出典・時点付き）**、(3) **未確認の仮置き項目（確認担当・期限）**、(4) **次工程ルートと条件付きスキップ条件**（書類準備チェックリストを人事・社会保険労務士へ引き継ぎ、社内承認と `decision-journal-and-kill-criteria`（実施後レビュー日設定）へ渡す。）、(5) **差し戻しループ上限**（`marketing-training-curriculum-design` との時間数・実施要件の整合調整は最大2回まで。公式要件の解釈が必要な場合は必ず人間（人事・社会保険労務士）の一次回答を待つ。）を明記する。
 
 ### 4. Optional Collapsible Metadata Footer
 Place internal status tags only inside an optional collapsed block at the end of the deliverable:

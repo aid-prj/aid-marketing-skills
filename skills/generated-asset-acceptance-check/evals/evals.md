@@ -1,4 +1,4 @@
-# Behaviour evals: generated-asset-acceptance-check, shared visual final check
+# Behaviour evals: generated-image-and-video-review, shared visual final check
 
 Skill version under test: 1.0.5. These evals test the shared visual final check added in 1.0.3.
 

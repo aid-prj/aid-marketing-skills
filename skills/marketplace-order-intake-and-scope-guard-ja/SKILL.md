@@ -1,5 +1,6 @@
 ---
-name: marketplace-order-intake-and-scope-guard-ja
+name: marketplace-order-intake-and-scope-ja
+aliases: ["marketplace-order-intake-and-scope-guard-ja"]
 version: "1.0.2"
 description: "Handles buyer intake for fixed-package marketplace orders. Use before purchase and after an order arrives. Builds intake questions, states what is out of scope, stops or escalates confidential material, detects scope creep, and enforces revision caps. Returns Go, Hold, or Clarify. Drafts only; no buyer message is sent without owner approval."
 ---
@@ -15,14 +16,14 @@ description: "Handles buyer intake for fixed-package marketplace orders. Use bef
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Skill: Marketplace Order Intake and Scope Guard (JA) | Canonical slug: marketplace-order-intake-and-scope-guard-ja | Author credit: Library maintainers | Skill version: v1.0.2 (2026-12-28) | Scope: every fixed-package marketplace order, from a buyer's pre-purchase question through post-purchase intake, until the order is cleared to production or stopped.
+Skill: Marketplace Order Intake and Scope Guard (JA) | Canonical slug: marketplace-order-intake-and-scope-ja | Author credit: Library maintainers | Skill version: v1.0.2 (2026-12-28) | Scope: every fixed-package marketplace order, from a buyer's pre-purchase question through post-purchase intake, until the order is cleared to production or stopped.
 Scope statement: this skill turns a purchased order into a scope record checked against the approved scope row and the listing text. It builds the pre-purchase and post-purchase intake questionnaires, writes the scope-boundary notice (`今回含まないこと`), applies the confidential-material branch rules, detects scope creep, and enforces the revision cap. It issues one triage verdict: `Go`, `Hold`, or `Clarify`. It drafts buyer messages for owner approval and never sends them. It is strictly model-agnostic and tool-agnostic and never names or requires a specific AI model or vendor tool.
 
 ## Required Evidence Inputs
-Before any triage verdict, run `decision-research-readiness-gate` with this list. If any item is MISSING or STALE, stop and output `HOLD: Research Required` with the gate's research list. Do not clear an order to production.
+Before any triage verdict, run `decision-evidence-check` with this list. If any item is MISSING or STALE, stop and output `HOLD: Research Required` with the gate's research list. Do not clear an order to production.
 
 | # | Required evidence | Source | Recency rule |
 |---|---|---|---|
@@ -116,7 +117,7 @@ For each flag, draft options: keep within scope, or treat as a separate order or
 # 受注ヒアリング・スコープ判定
 
 ## 0. 証拠ゲート
-- decision-research-readiness-gate 判定: GO / HOLD: Research Required
+- decision-evidence-check 判定: GO / HOLD: Research Required
 - 証拠一覧 (E1 to E7): [source, date, state]
 
 ## 1. 購入前ヒアリング
@@ -145,7 +146,7 @@ For each flag, draft options: keep within scope, or treat as a separate order or
 [first reply draft; never sent by this skill]
 
 ## 8. 次工程
-- Go -> 制作（裏付けスキルチェーン） -> marketplace-delivery-and-revision-qc-gate-ja
+- Go -> 制作（裏付けスキルチェーン） -> marketplace-delivery-and-revision-check-ja
 - Clarify -> 買い手への確認（承認後）
 - Hold -> オーナー判断
 ```
@@ -189,11 +190,11 @@ Zero internal framework IDs, zero private file paths, zero real client names, ze
 ## F12 Custody
 - **Maintainer**: the library Skills Architecture
 - **Target Repo**: `aid-prj/aid-marketing-skills`
-- **Path**: `skills/marketplace-order-intake-and-scope-guard-ja/SKILL.md`
+- **Path**: `skills/marketplace-order-intake-and-scope-ja/SKILL.md`
 
 ## Changelog
 - v1.0.0 (2026-12-28): Initial release. Pre-purchase and post-purchase questionnaires, scope-boundary notice, confidential-material branch table, scope-creep detection, revision-cap enforcement, Go / Clarify / Hold triage.
 
 ## Skills Executed
-- `decision-research-readiness-gate` v1.0.0, aid-marketing-skills: PASS: Required Evidence Inputs section declared and wired to the HOLD: Research Required stop.
-- `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene check of this file before the pull request.
+- `decision-evidence-check` v1.0.0, aid-marketing-skills: PASS: Required Evidence Inputs section declared and wired to the HOLD: Research Required stop.
+- `pre-publication-check` v0.1.5, aid-marketing-skills: PASS: hygiene check of this file before the pull request.

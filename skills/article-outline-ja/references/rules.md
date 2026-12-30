@@ -3,27 +3,27 @@
 
 ## F1 Header block
 Skill ID: SK-W11-JA | Skill: Article Structure and Outlining (Native Japanese) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.5 (2026-12-28, Round 2 UX 90%-bar patch on v1.0.2: 1-Turn Direct Outline Mode, 2-line editorial sign-off boundary, and on-demand working section) | Scope: native Japanese article outlining for Note, corporate blogs, and long-form Japanese owned media in Chain 6 (Owned Content, SEO/GEO and Organic Distribution Engine).
-Scope statement: this skill produces only the five-field native Japanese outlining output specified at F3 (Japanese intake lock, claim inventory and evidence slots in Japanese reader order, H2/H3 section outline with running example and plain close slot, title-first handoff contract for `japanese-note-channel`, and outline readiness verdict). It replaces the wrong-language `article-outline-je` (which orders claims for English readers and drafts through `english-from-japanese-thinking`) for native Japanese articles. It does NOT write the full article body (that belongs to `note-long-form-article-ja` AFTER `japanese-note-channel` locks the final title). The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
+Scope statement: this skill produces only the five-field native Japanese outlining output specified at F3 (Japanese intake lock, claim inventory and evidence slots in Japanese reader order, H2/H3 section outline with running example and plain close slot, title-first handoff contract for `note-article-planning-and-preflight-ja`, and outline readiness verdict). It replaces the wrong-language `article-outline-ja-to-en` (which orders claims for English readers and drafts through `english-drafting-from-japanese-notes`) for native Japanese articles. It does NOT write the full article body (that belongs to `note-long-form-article-ja` AFTER `note-article-planning-and-preflight-ja` locks the final title). The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - AO1. Was Field 1 completed in full before outlining, holding cleanly if core takeaway or verified facts were missing?
 - AO2. Does Field 2 lock one native Japanese governing order (`結論先行型` or `手順・思考順型`) and ensure zero `keep` claims lack an exact Field 1 evidence slot?
 - AO3. Does Field 3 place every piece of evidence in the exact H2/H3 section where its claim is made, lock one running example, set a character-length target and center-of-gravity section, and include the plain close slot?
-- AO4. Are all H2/H3 working headings written in natural, concrete Japanese (never translated English essay structure and never routed through `english-from-japanese-thinking`)?
-- AO5. Does Field 4 package the exact title-first handoff to `japanese-note-channel` BEFORE `note-long-form-article-ja`, including the claim ceiling and connecting term?
+- AO4. Are all H2/H3 working headings written in natural, concrete Japanese (never translated English essay structure and never routed through `english-drafting-from-japanese-notes`)?
+- AO5. Does Field 4 package the exact title-first handoff to `note-article-planning-and-preflight-ja` BEFORE `note-long-form-article-ja`, including the claim ceiling and connecting term?
 - AO6. Did this skill stop cleanly at the outline without drafting the full article body?
 - AO7. Terminal PNG gate: has the 1-page visual summary card been rendered as a PNG, verified to exist, and visually inspected?
 
 ## F5 Exclusions
-Ordering claims for an English reader or routing through `english-from-japanese-thinking`; keeping any claim without a verified Field 1 evidence slot; writing the full Note/blog article body inside this skill; handing off directly to `note-long-form-article-ja` without locking the final title via `japanese-note-channel` first; introducing two competing running examples; inventing facts, quotes, or numbers; vague abstract H2 headings that hide the section's point.
+Ordering claims for an English reader or routing through `english-drafting-from-japanese-notes`; keeping any claim without a verified Field 1 evidence slot; writing the full Note/blog article body inside this skill; handing off directly to `note-long-form-article-ja` without locking the final title via `note-article-planning-and-preflight-ja` first; introducing two competing running examples; inventing facts, quotes, or numbers; vague abstract H2 headings that hide the section's point.
 
 ## F6 No additions rule
 Deliver only the five F3 fields in the F8 reader layers. Do not draft the full Japanese article body or X promotion threads here.
 
 ## F7 Deviation classes
-- D1 (English-order drift): importing English essay order or `article-outline-je` translation steps into a native Japanese outline.
+- D1 (English-order drift): importing English essay order or `article-outline-ja-to-en` translation steps into a native Japanese outline.
 - D2 (Floating claim): marking a claim `keep` with no named Field 1 fact or framework source.
-- D3 (Title-order reversal): routing straight to `note-long-form-article-ja` without passing through `japanese-note-channel` for final title lock.
+- D3 (Title-order reversal): routing straight to `note-long-form-article-ja` without passing through `note-article-planning-and-preflight-ja` for final title lock.
 - D4 (Premature drafting): writing full article paragraphs instead of a tight outline.
 - D5 (Split example): switching running examples mid-outline.
 - D6 (Leakage): leaking internal tags, IDs, or check codes into reader layers ① or ③ or onto the delivered PNG.
@@ -33,7 +33,7 @@ Deliver only the five F3 fields in the F8 reader layers. Do not draft the full J
 **Default writer-facing output (target 500 to 620 non-space Japanese characters)** comes first and delivers only five concise items, in this order:
 1. **タイトル案** (respecting the two-tier title gate: SEO <= 32 full-width chars / Note display <= 45 chars).
 2. **書き出し案** (within 120 Japanese characters, hook-first).
-3. **見出し構成** (paired cleanly with `editorial-narrative-arc-ja` Arc A or Arc B beats when narrative mode applies, zero internal arc labels exposed).
+3. **見出し構成** (paired cleanly with `editorial-story-structure-ja` Arc A or Arc B beats when narrative mode applies, zero internal arc labels exposed).
 4. **執筆メモ** (voice, target length, single locked running example, usable evidence boundary).
 5. **確認ポイント（言わないこと・OK境界）**: a compact 2-line editorial/manager sign-off check listing what the article explicitly will NOT claim and the non-sales boundary so an editor or boss can approve in 10 seconds.
 Keep internal outline labels, structural tags (for example the governing-order label and claim status labels), the intake lock, the claim status table, the downstream check order, and other metadata out of this writer-facing view.
@@ -50,7 +50,7 @@ Verify F3, F4 (AO1 to AO7), F5, F6, F8, and D1 to D6 before release. Record gate
 - Terminal PNG image gate: render and visually inspect the 1-page PNG visual summary card before marking the run complete.
 
 ## F10 Test hooks
-- T1 (Pain-door Japanese Note article): B2B marketer struggling with flat SEO inflow, completed framework run and verified facts supplied -> locks `結論先行型`, 4 concrete Japanese H2 sections with evidence slots, single B2B running example, hands to `japanese-note-channel` for final title lock before `note-long-form-article-ja`.
+- T1 (Pain-door Japanese Note article): B2B marketer struggling with flat SEO inflow, completed framework run and verified facts supplied -> locks `結論先行型`, 4 concrete Japanese H2 sections with evidence slots, single B2B running example, hands to `note-article-planning-and-preflight-ja` for final title lock before `note-long-form-article-ja`.
 - T2 (Missing facts): writer provides only a topic idea with zero verified facts -> Field 1 marks fact ledger "not supplied", Field 5 issues `HOLD`, zero outline invented.
 
 ## F11 No leakage
@@ -62,7 +62,7 @@ Every change is saved as a new semantic version with a changelog entry and is ne
 ## Elements
 - Native Japanese governing order lock (`結論先行型` vs. `手順・思考順型`).
 - Evidence-slotted claim inventory (`keep` / `demote` / `cut`).
-- H2/H3 mobile-scannable Japanese outline + single running example + title-first handoff to `japanese-note-channel`.
+- H2/H3 mobile-scannable Japanese outline + single running example + title-first handoff to `note-article-planning-and-preflight-ja`.
 
 ## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）
 

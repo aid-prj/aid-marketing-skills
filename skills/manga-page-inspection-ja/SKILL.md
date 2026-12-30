@@ -1,5 +1,6 @@
 ---
-name: manga-page-inspection-ja
+name: manga-page-review-ja
+aliases: ["manga-page-inspection-ja"]
 version: "1.0.1"
 description: "Mandatory page-by-page visual inspection and QA gate for Japanese business and marketing explainer manga. Adapts manga-production inspection discipline into a model-agnostic, tool-agnostic checklist covering right-to-left panel reading flow, speech-bubble readability and tail accuracy, character/clothing/background consistency, page-layout variety, and educational marketing payoff per page. Strictly model-agnostic and tool-agnostic. Use before delivering a Japanese explainer manga."
 ---
@@ -9,14 +10,14 @@ description: "Mandatory page-by-page visual inspection and QA gate for Japanese 
 For visuals, follow the [theme rules](../../templates/theme.md). Show how colors, type and style fit the brand strategy, identity or user input. Use neutral grayscale only as fallback. Never copy slide colors into logos.
 
 ## F1 Header block
-Skill slug: manga-page-inspection-ja | Skill: Business Manga Page Inspection (Japanese QA Gate) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: mandatory visual inspection of rendered Japanese business and marketing manga pages (every single page opened and visually verified) before publishing on Note, an owned hub, X, or PDF handouts.
+Skill slug: manga-page-review-ja | Skill: Business Manga Page Inspection (Japanese QA Gate) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: mandatory visual inspection of rendered Japanese business and marketing manga pages (every single page opened and visually verified) before publishing on Note, an owned hub, X, or PDF handouts.
 Scope statement: this skill produces only the seven-field Japanese Business Manga Page Inspection Report at F3 (manuscript intake and page-count parity, right-to-left panel flow and layout variety audit, speech-bubble readability and lettering audit, character/wardrobe/background continuity audit, educational payoff and marketing accuracy audit, page-by-page defect ledger with retake instructions, and 30-point gate score and publish disposition). It is strictly model-agnostic and tool-agnostic: it applies equally to hand-drawn, vector-assembled, or AI-assisted manga pages produced in any illustration workflow without naming or requiring any specific rendering engine or AI model. It does not write the original manga script or storyboard (handled by `business-manga-explainer-ja` and `storyboard-and-shot-list`). The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
 - Upstream references and anchors:
   1. `sa-san10/rimochan-nyamuru-manga-forge` (MIT License): mandatory eye-on-every-page inspection protocol (page count vs. rendered image count check, page-number order, readable Japanese dialogue, speech-bubble tail pointing to the actual speaker, character/clothing/season continuity, background density variation across panels, no repeated panel skeleton on adjacent pages, no literal parentheses drawn for inner monologue, and bubble avoidance around character faces).
   2. `business-manga-explainer-ja` (live the library skill): Japanese business manga structure, character roles, and framework-explainer pedagogy.
-  3. `storyboard-and-shot-list` and `publishing-qa` (live the library skills): shot continuity and final release verification.
+  3. `storyboard-and-shot-list` and `pre-publication-check` (live the library skills): shot continuity and final release verification.
 - Evidence labels: `[SUPPLIED]` the rendered page images (`page1` through `pageN`), the approved script/storyboard, and the character reference sheet; `[Local]` Japanese business manga QA and educational payoff rules in this skill.
 - Never approve a page that has not been visually inspected. If any page image is missing or unreadable, record "not supplied" (in Japanese reader text: 材料なし) and issue `BLOCK`.
 
@@ -126,4 +127,4 @@ New version beside old, never shorter. Strictly model-agnostic and tool-agnostic
 
 ## Skills Executed
 - `storyboard-and-shot-list` v1.0.0: PASS
-- `publishing-qa` v1.0.0: PASS
+- `pre-publication-check` v1.0.0: PASS

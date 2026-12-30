@@ -1,5 +1,7 @@
 ---
-name: social-execution-packet-spec
+name: social-content-production-brief
+legacy_id: SK-SE-001
+aliases: ["social-execution-packet-spec"]
 version: "1.0.4"
 description: "Strictly model-agnostic, tool-agnostic shared Execution Packet specification for social copy, social images and carousels, and short-form vertical video. Plugs into Chain C5 Stage 6 and Chain C6 Stage 9 with an explicit external-adapter boundary rule, observable-terms visual briefing, brand-lock invariants, deterministic Japanese text placement, and concrete keep/remove single-weakest-point retake criteria. Use when preparing a social copy, image or video brief for production."
 ---
@@ -15,7 +17,7 @@ description: "Strictly model-agnostic, tool-agnostic shared Execution Packet spe
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Inputs / Outputs / Failure behaviour
 
@@ -30,8 +32,8 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 - A packet that leaves text placement or retake criteria unspecified is not complete.
 
 ## F1 Header block
-Skill: Social Execution Packet Spec (Shared Vendor-Neutral Output Contract) | Slug: social-execution-packet-spec | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.4 (2026-12-28) | Scope: Shared output contract for Chain C5 Stage 6 (Production) and Chain C6 Stage 9 (Distribution), carrying locked brand guardrails from Chain C2 Stage 5 (Brand Holotype Model).
-Scope statement: this skill defines and assembles the vendor-neutral Execution Packet that connects strategy, voice, and brand standards to finished social copy, social images and carousels, and short-form vertical video. It is strictly model-agnostic and tool-agnostic: the deliverable is a plain-text structured Execution Packet with zero engine syntax, zero reference-tag dialect, and zero vendor parameters. Engine-specific adapter notes live strictly outside core skills as optional runtime translation sheets. This skill does not write platform-specific copy (see `social-native-post-and-caption-writing`), build image/carousel slide specs (see `social-image-and-carousel-packet`), build short-video shot sheets (see `short-form-vertical-video-packet`), or run post-generation asset QA (see `generated-asset-acceptance-check`). The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
+Skill: Social Execution Packet Spec (Shared Vendor-Neutral Output Contract) | Slug: social-content-production-brief | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.4 (2026-12-28) | Scope: Shared output contract for Chain C5 Stage 6 (Production) and Chain C6 Stage 9 (Distribution), carrying locked brand guardrails from Chain C2 Stage 5 (Brand Holotype Model).
+Scope statement: this skill defines and assembles the vendor-neutral Execution Packet that connects strategy, voice, and brand standards to finished social copy, social images and carousels, and short-form vertical video. It is strictly model-agnostic and tool-agnostic: the deliverable is a plain-text structured Execution Packet with zero engine syntax, zero reference-tag dialect, and zero vendor parameters. Engine-specific adapter notes live strictly outside core skills as optional runtime translation sheets. This skill does not write platform-specific copy (see `social-post-and-caption-writing-ja`), build image/carousel slide specs (see `social-image-and-carousel-brief`), build short-video shot sheets (see `vertical-video-production-brief`), or run post-generation asset QA (see `generated-image-and-video-review`). The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
 - Basis: [Local] library original vendor-neutral Social Execution Output Layer specification (2026-12-28) and Japanese Practitioner AI Social Output Quality Gaps synthesis (2026-12-28).
@@ -63,7 +65,7 @@ Field 4. Observable-Terms Visual Direction (`visual_direction_observable`):
 - Hybrid real-vs-generated decision per element: explicitly state which elements MUST use real capture (actual product, exact logo, real human spokesperson whom viewers identify with) and which elements may use generation (backgrounds, atmospheric variations, conceptual metaphors).
 
 Field 5. Brand-Lock Invariants ("Lock What Must Not Change") (`brand_lock_invariants`):
-- Exactly 3 to 5 non-negotiable invariants carried from `brand-holotype` (Brand Holotype Model) and corporate visual/voice standards:
+- Exactly 3 to 5 non-negotiable invariants carried from `brand-holotype-model` (Brand Holotype Model) and corporate visual/voice standards:
   1. Product shape, packaging, and logo geometry (never altered or redrawn by generation).
   2. Brand colour palette and tone register.
   3. Recurring character/spokesperson identity or photographic realism standard.
@@ -74,7 +76,7 @@ Field 6. Deterministic Text, Safe Zones, and Audio/Caption Slots (`text_and_audi
 - Separate Picture from Text rule: Japanese text, numbers, dates, prices, and logos MUST NOT be baked into generated raster images. Specify text-free visual generation plus deterministic real-text placement in a separate layout step, followed by character-by-character proofing against source copy.
 - Safe zones: explicit margins kept clear of platform UI overlays (top status bar, right-side action icons, bottom caption/username bar).
 - Voice, sound, and subtitles (when applicable): exact spoken lines or "no speech", tone and pace, ambient/music direction, timed subtitle lines verified for sound-off viewing.
-- Caption, CTA, and hashtag slot: exact copy or pointer to `social-native-post-and-caption-writing`.
+- Caption, CTA, and hashtag slot: exact copy or pointer to `social-post-and-caption-writing-ja`.
 
 Field 7. External-Adapter Boundary Rule (`external_adapter_boundary`):
 - Explicit separation statement:
@@ -91,17 +93,17 @@ Field 8. Concrete Keep/Remove Single-Weakest-Point Retake Criteria (`retake_crit
 - Change-one-variable-per-iteration rule: never regenerate everything when one editable layer or one beat can be fixed.
 
 Field 9. Brand Guardrails, Rights, and AI Disclosure Carry-Over (`guardrails_and_disclosure`):
-- Locked positioning inputs from Brand Holotype Model, banned claims, real-person likeness/consent status, third-party IP/trademark check, and required AI disclosure wording wired to `platform-disclosure-rules` and `honesty-and-ai-disclosure`.
+- Locked positioning inputs from Brand Holotype Model, banned claims, real-person likeness/consent status, third-party IP/trademark check, and required AI disclosure wording wired to `sponsored-post-disclosure-check` and `claims-and-ai-disclosure-review`.
 
 Field 10. Acceptance Checklist and Chain Handoff (`acceptance_and_handoff`):
-- Pre-wired acceptance checklist: Track A copy is checked by the Japanese copy QA chain; Tracks B/C visual and video assets are checked by `generated-asset-acceptance-check` (`PASS` / `FIX` / `HOLD`).
+- Pre-wired acceptance checklist: Track A copy is checked by the Japanese copy QA chain; Tracks B/C visual and video assets are checked by `generated-image-and-video-review` (`PASS` / `FIX` / `HOLD`).
 - Exact chain handoff map:
-  - Inbound: C2 Stage 5 (`brand-holotype`), C5 Stage 4-5 (creative brief, video/image plan), C6 Stage 8 (approved long-form article or campaign asset).
-  - Specialist packet builders: `social-native-post-and-caption-writing` (Track A), `social-image-and-carousel-packet` (Track B), `short-form-vertical-video-packet` (Track C).
+  - Inbound: C2 Stage 5 (`brand-holotype-model`), C5 Stage 4-5 (creative brief, video/image plan), C6 Stage 8 (approved long-form article or campaign asset).
+  - Specialist packet builders: `social-post-and-caption-writing-ja` (Track A), `social-image-and-carousel-brief` (Track B), `vertical-video-production-brief` (Track C).
   - Downstream QA, split by track:
-    - Track A (`copy`, `social-native-post-and-caption-writing`): `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `platform-disclosure-rules` -> `honesty-and-ai-disclosure` -> `publishing-qa` -> Owner approval.
-    - Tracks B/C (`image_carousel`, `short_video`): `generated-asset-acceptance-check` -> `platform-disclosure-rules` -> `honesty-and-ai-disclosure` -> `publishing-qa` -> Owner approval.
-  - Chain C6 Stage 9 queue: `weekly-social-content-loop` supplies the weekly slot plan / queue before packet assembly; after Owner approval, cleared items go to `scheduled-queue-qa` (post-owner-approval scheduling gate).
+    - Track A (`copy`, `social-post-and-caption-writing-ja`): `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `sponsored-post-disclosure-check` -> `claims-and-ai-disclosure-review` -> `pre-publication-check` -> Owner approval.
+    - Tracks B/C (`image_carousel`, `short_video`): `generated-image-and-video-review` -> `sponsored-post-disclosure-check` -> `claims-and-ai-disclosure-review` -> `pre-publication-check` -> Owner approval.
+  - Chain C6 Stage 9 queue: `weekly-social-posts-and-article-planning` supplies the weekly slot plan / queue before packet assembly; after Owner approval, cleared items go to `scheduled-posts-check` (post-owner-approval scheduling gate).
 
 Credit line (verbatim at bottom of working record):
 `Source: Library maintainers Social Execution Packet Spec (v1.0.2) | Vendor-Neutral Output Contract`
@@ -119,8 +121,8 @@ END OUTPUT SPEC
 
 ## F5 Exclusions
 - Does not write engine-specific prompt strings, parameter flags, or vendor reference-tag syntax.
-- Does not replace specialist track builders (`social-native-post-and-caption-writing`, `social-image-and-carousel-packet`, `short-form-vertical-video-packet`).
-- Does not execute final asset inspection (handled by `generated-asset-acceptance-check`) or legal/publishing clearance (handled by `publishing-qa`).
+- Does not replace specialist track builders (`social-post-and-caption-writing-ja`, `social-image-and-carousel-brief`, `vertical-video-production-brief`).
+- Does not execute final asset inspection (handled by `generated-image-and-video-review`) or legal/publishing clearance (handled by `pre-publication-check`).
 
 ## F6 No additions rule
 - Do not add brand claims, statistics, or product features not present in the supplied brief or Brand Holotype Model record.
@@ -138,7 +140,7 @@ END OUTPUT SPEC
 - Plain-Japanese Summary Block (separate container, no distortion): 3 to 5 plain-Japanese bullet points explaining what this packet locks, what stays editable, and what the marketer hands to their chosen production tool next.
 
 ## F9 Internal self-check gate
-- Pass only when all 8 checks in F4 pass, every missing upstream input is explicitly logged in the working record without fabrication, and the packet is ready to hand off directly to Track A, B, or C builders and `generated-asset-acceptance-check`.
+- Pass only when all 8 checks in F4 pass, every missing upstream input is explicitly logged in the working record without fabrication, and the packet is ready to hand off directly to Track A, B, or C builders and `generated-image-and-video-review`.
 
 ## F10 Test hooks
 - T1 (Multi-engine portability): take one approved Japanese note article and emit a complete Execution Packet; confirm zero engine names or proprietary syntax appear and that two different engines could consume the same packet via separate external adapter notes.
@@ -152,11 +154,11 @@ END OUTPUT SPEC
 - Owner: the library maintainers. Maintained in `aid-prj/aid-marketing-skills`. Changes require feature-branch review and repository hygiene verification.
 
 ## Procedure
-1. **Intake & Routing:** Confirm chain/stage (C5 Stage 6 or C6 Stage 9), platform, placement, goal, audience, and track. Pull locked brand inputs from `brand-holotype` (Brand Holotype Model).
+1. **Intake & Routing:** Confirm chain/stage (C5 Stage 6 or C6 Stage 9), platform, placement, goal, audience, and track. Pull locked brand inputs from `brand-holotype-model` (Brand Holotype Model).
 2. **Lock Invariants First:** Define 3 to 5 brand-lock invariants (product, logo, palette, tone, fixed template slots) and decide real-capture vs. generated elements.
 3. **Translate to Observable Terms:** Convert all tone and style requests into observable subject, framing, light, palette, material, and safe-zone conditions.
 4. **Enforce Text Separation:** Split text-free visual generation from deterministic Japanese real-text placement; lock exact source copy and safe zones.
-5. **Attach Retake & Acceptance Contract:** Write single-weakest-point keep/remove retake rules, AI disclosure carry-over, and acceptance checklist for `generated-asset-acceptance-check`.
+5. **Attach Retake & Acceptance Contract:** Write single-weakest-point keep/remove retake rules, AI disclosure carry-over, and acceptance checklist for `generated-image-and-video-review`.
 6. **External Adapter Boundary Check:** Verify zero engine/vendor/model names remain inside the packet; hand off to the specialist track skill or external runtime adapter.
 
 ## Elements
@@ -172,8 +174,8 @@ END OUTPUT SPEC
 - Acceptance Checklist and Chain Handoff (`acceptance_and_handoff`)
 
 ## Changelog
-- v1.0.2 (2026-12-28): Field 10 Track A copy QA restored to `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` for native Japanese copy. `line-editing-je` and `fact-checking-je` stay reserved for English written by Japanese writers. `line-editing-ja` and `fact-checking-ja` must land before or together with this skill so both slugs resolve.
-- v1.0.1 (2026-12-28): Field 10 downstream QA split by track. Track A copy routes to `stop-ai-slop-jp` -> `line-editing-je` -> `fact-checking-je`; Tracks B/C route to `generated-asset-acceptance-check`. Added Chain C6 Stage 9 handoffs to `weekly-social-content-loop` and `scheduled-queue-qa`.
+- v1.0.2 (2026-12-28): Field 10 Track A copy QA restored to `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` for native Japanese copy. `line-editing-ja-to-en` and `fact-checking-ja-to-en` stay reserved for English written by Japanese writers. `line-editing-ja` and `fact-checking-ja` must land before or together with this skill so both slugs resolve.
+- v1.0.1 (2026-12-28): Field 10 downstream QA split by track. Track A copy routes to `stop-ai-slop-jp` -> `line-editing-ja-to-en` -> `fact-checking-ja-to-en`; Tracks B/C route to `generated-image-and-video-review`. Added Chain C6 Stage 9 handoffs to `weekly-social-posts-and-article-planning` and `scheduled-posts-check`.
 - v1.0.0 (2026-12-28): Initial release of vendor-neutral Social Execution Packet Spec for C5 Stage 6 and C6 Stage 9.
 
 ## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）

@@ -1,5 +1,5 @@
 {
-  "skill": "output-quality-reader-simulator-ja",
+  "skill": "content-reader-simulation-ja",
   "judged_by_model": false,
   "cases": {
     "review-note-draft": {
@@ -126,7 +126,7 @@
       "skill_checks": {
         "must_include": [
           "Binary failure note (diagnosis only)",
-          "delete-and-rebuild-rule",
+          "deliverable-rework-and-rebuild",
           "27/30"
         ]
       }

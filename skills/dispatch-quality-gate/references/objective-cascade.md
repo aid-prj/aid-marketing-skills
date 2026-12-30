@@ -83,7 +83,7 @@ Briefs and fix records that lead with rules or bans and have no objective are re
 ## Companion Process Links (Cross-Reference Only)
 
 - **STAC format**: `stac-objective-setting` defines how each stage's STAC objective and scoring criteria are written and locked.
-- **Freshness at reuse**: `reuse-freshness-gate` verifies that carried-over locks, briefs, or assets are still fresh against current upstream locks; a stale `parent_objective_ref` here is a mechanical failure of that check.
+- **Freshness at reuse**: `reuse-suitability-check` verifies that carried-over locks, briefs, or assets are still fresh against current upstream locks; a stale `parent_objective_ref` here is a mechanical failure of that check.
 - **Downstream cascade on upstream change**: when any upstream stage objective changes, follow the Layer 0 upstream-change dependency cascade process to update dependent stages top-down before dispatching or showing downstream outputs.
 
 ## Mechanical Refusal Codes (`aid_dispatch_gate.py`)

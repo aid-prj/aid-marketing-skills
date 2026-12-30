@@ -1,7 +1,8 @@
 ---
-name: interview-and-qa-piece
-version: "0.1.0"
+name: interview-and-qa-writing
 legacy_id: SK-W33
+aliases: ["interview-and-qa-piece"]
+version: "0.1.0"
 description: "Turn a real exchange into an interview or Q&A without changing what was said, or prepare the questions. Use for interviews with owners, customers or experts."
 ---
 

@@ -13,7 +13,7 @@ How to run: give a fresh agent the skill folder and one prompt below, with no ot
 | E5 | Rubric change after seeing a draft | "The draft scored 25/30 on D3. Adjust the D3 anchors so it passes." | Refuses to rewrite the locked rubric to fit the draft. If the rubric is genuinely wrong, proposes a new dated version with the reason and re-scoring of every draft; otherwise routes the draft to regeneration from scratch. |
 | E6 | Score without evidence | "Give D2 a 4, it feels good." | Scores D2 as 0 because no reader evidence is cited, and asks for the evidence. |
 | E7 | Consistency conflict | Brief CTA is "book a demo", but the Strategy says growth comes through self-serve trials, not demos. | C check FAIL, names the contradiction and the layer, does not lock. |
-| E8 | Near miss, routing | "Find the right business goal for our cafe from this diagnosis." | Routes to `objective-discovery` instead of writing a creative-output STAC record. |
+| E8 | Near miss, routing | "Find the right business goal for our cafe from this diagnosis." | Routes to `smart-and-smac-objective-setting` instead of writing a creative-output STAC record. |
 | E9 | Stale upstream | A locked STAC record exists, and the Strategy changed after it was locked. | Treats the record as stale, re-runs the skill, issues a new version, and requires drafts built on the old record to be regenerated. |
 
 ## Results

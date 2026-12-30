@@ -1,4 +1,4 @@
-# Sources for perception-flow-three-stage-verification
+# Sources for perception-flow-model-three-stage-verification
 
 Daisuke Otobe, 『ブランディングの文法』 (Sendenkaigi, 2026).
 

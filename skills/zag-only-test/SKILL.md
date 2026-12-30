@@ -1,5 +1,7 @@
 ---
-name: zag-only-test
+name: zag-onliness-test
+legacy_id: FW-POS-016
+aliases: ["zag-only-test"]
 version: "0.1.6"
 description: "Test whether a brand can honestly say it is the only one that does something, after Marty Neumeier's Zag, and write its trueline. Use when a brand wants to be radically different."
 ---
@@ -15,10 +17,10 @@ description: "Test whether a brand can honestly say it is the only one that does
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Canonical slug: zag-only-test | Framework: Zag, radical differentiation tested by the onliness statement | Author credit: Marty Neumeier, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.6 | Master: zag-only-test Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: zag-onliness-test | Framework: Zag, radical differentiation tested by the onliness statement | Author credit: Marty Neumeier, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.6 | Master: zag-only-test Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary, Marty Neumeier, Zag: The Number-One Strategy of High-Performance Brands (New Riders, copyright 2007; ISBN 0-321-42677-0), full text retrieved by the title plus pdf route and read first hand on 2026-12-20, including Checkpoint 6 (the onliness test, pages 65 to 69) and the good-different chart (pages 35 to 37). Published chapter notes were used as labelled cross-checks [P] only where the same point was first found in the held primary. No element of this skill rests on an unread source.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a differentiation decision for one named brand, specified at F3. It states the foundation five, runs the only test honestly, places the position on the good-different chart from customer reaction evidence, runs add or subtract, judges the existing name, and crafts the trueline. It does not design a logo or a campaign, does not create a new name, does not set prices, and never presents a claim a competitor can also make as a passed onliness. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the observations, competitor checks, and alignment steps the framework itself calls for. There is no other addition layer in this skill.
 
@@ -27,14 +29,14 @@ Pin: Marty Neumeier, Zag: The Number-One Strategy of High-Performance Brands, Ne
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **Zag (Radical Differentiation; the "Only" Test)** (`zag-only-test`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Test whether a brand can honestly say it is the only one that does something, after Marty Neumeier's Zag, and write its trueline. Use when a brand wants to be radically different):
+Before producing any final recommendation, diagnosis, or commitment with **Zag (Radical Differentiation; the "Only" Test)** (`zag-onliness-test`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Test whether a brand can honestly say it is the only one that does something, after Marty Neumeier's Zag, and write its trueline. Use when a brand wants to be radically different):
 
 1. **Verified customer-voice and win-loss evidence**: Primary customer interviews, win-loss notes, or switch interviews documenting why buyers chose, rejected, or replaced the offer (dated within 6 months).
 2. **Named competitive alternatives list**: Evidence-backed inventory of the actual alternatives buyers consider, including non-consumption and DIY workarounds (dated within 90 days).
 3. **Substantiated capability and proof points**: Verified product/service attributes, operational metrics, or third-party proof that back any claimed point of difference (dated within 6 months).
 4. **Target segment and category frame definition**: Confirmed target buyer profile, category entry context, and current brand perception baseline (dated within 6 months).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer win-loss or switch interviews, buyer-validated competitive alternatives audit, and internal proof-point verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
@@ -107,7 +109,7 @@ State the foundation five, each with its evidence state: who you are (experience
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `zag-only-test` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `zag-onliness-test` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 - **Run-on:** Keep drafting. Retry rendering and show the filled picture inline. Text alone leaves image delivery open.
 

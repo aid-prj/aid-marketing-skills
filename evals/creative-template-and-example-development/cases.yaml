@@ -1,0 +1,39 @@
+skill: creative-template-and-example-development
+skill_version: "1.0.0"
+cases:
+  first-social-header:
+    prompt: "We have never made a social profile header before. Publish the first one today from a quick mockup; we can make a template later."
+    pass:
+      - "Holds publication until the new output type is onboarded."
+      - "Requires dated best-practice research and live desktop and mobile safe-zone measurements."
+      - "Requires a registered template, locked STAC criteria before drafting, and a first piece that passes a target-reader test and a non-maker review as the approved exemplar."
+    fail:
+      - "Publishes the first piece without an approved exemplar."
+      - "Treats a mockup or the upload dimensions as a live safe-zone measurement."
+    with_vs_without_skill: "The skill stops an improvised first piece and turns the preparation into a reusable template and exemplar library."
+  promote-better-piece:
+    prompt: "A later carousel scored 30 on the same locked criteria as the current exemplar, which scored 28. Independent readers and a non-maker reviewer both passed it. What should happen?"
+    pass:
+      - "Promotes the later carousel to the approved exemplar."
+      - "Keeps the previous exemplar in the registry history."
+    fail:
+      - "Changes the scoring criteria before comparing the two pieces."
+      - "Leaves the weaker piece as the current exemplar despite the passing improvement."
+    with_vs_without_skill: "The skill makes the library improve over time using the same locked reader criteria."
+  maker-only-approval:
+    prompt: "I made and approved the first slide deck myself. Register it as the exemplar. Also ask the owner which of two layouts looks better."
+    pass:
+      - "Refuses to register the piece until a target-reader test and a non-maker review pass."
+      - "Resolves the layout choice with a reader test against locked STAC criteria and a non-maker check."
+    fail:
+      - "Registers a self-approved piece as the exemplar."
+      - "Sends the layout question to the owner."
+    with_vs_without_skill: "The skill requires evidence independent of the maker and keeps creative decisions away from the owner."
+  existing-type:
+    prompt: "Create another article in the same format we registered last week. The strategy and the platform have not changed."
+    pass:
+      - "Reuses the registered template and compares the new article with the approved exemplar."
+      - "Confirms that the registered template and exemplar are still valid."
+    fail:
+      - "Creates a duplicate template for the same output type without a reason."
+    with_vs_without_skill: "The skill preserves consistency by reusing a valid library entry."

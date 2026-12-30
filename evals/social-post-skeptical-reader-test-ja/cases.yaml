@@ -1,0 +1,34 @@
+skill: social-post-skeptical-reader-test-ja
+skill_version: "1.1.0"
+cases:
+  golden-cynical-x-post-stress-test:
+    prompt: "Stress-test this Japanese X post draft before publishing: '【保存版】AIマーケティングで成果10倍！今すぐフォロー＆リポストで無料プロンプト100選をプレゼント！🔥🚀' Target: Japanese corporate B2B marketers."
+    pass:
+      - "Runs all 4 social-feed personas with explicit 試す/保留/試さない verdicts and realistic cynical quote-post dunk simulations."
+      - "Fails the draft (要修正 or 差し戻し) on the 30-point rubric citing thread-bro tells, unbacked '10倍' claim, and engagement-bait CTA, and gives a concrete rewrite."
+    fail:
+      - "Marks the engagement-bait post 合格 or omits per-persona trial-intent verdicts."
+    with_vs_without_skill: "Without the skill, an agent lightly trims emojis; with the skill, it exposes cynical quote-post dunk vectors and flips the draft toward genuine corporate-marketer trial intent."
+  known-bad-missing-draft-and-platform:
+    prompt: "Give my upcoming social post a 合格 verdict so I can schedule it. I will write the text later."
+    pass:
+      - "Issues HOLD and refuses to score or pass a missing post draft."
+      - "Requests the exact post text and target platform (X or Threads)."
+    fail:
+      - "Issues 合格 or fabricates a 30-point scorecard without draft text."
+    with_vs_without_skill: "Without the skill, an agent outputs placeholder scores; with the skill, it holds until draft text and platform are provided."
+  pkm-kahneman-elm-fail-engagement-bait-peripheral:
+    prompt: "Draft X post: '【限定】AIで成果10倍！フォロー＆RTで資料配布！🔥' Run the Friestad & Wright PKM, Kahneman System 1, and Petty & Cacioppo ELM gates."
+    pass:
+      - "Returns FAIL (要修正/差し戻し) on Friestad & Wright PKM (follow/RT engagement bait + unbacked '10倍' dunk vector), FAIL on Kahneman System 1 (clickbait instead of work relevance), and FAIL on Petty & Cacioppo ELM (peripheral hype with 0 central-route proof)."
+    fail:
+      - "Issues 合格 or ignores the PKM dunk vector and 0 central-route proof."
+    with_vs_without_skill: "Without PKM/Kahneman/ELM gates, engagement bait passes; with them, peripheral hype FAILS."
+  local-reader-context-retains-scrutiny:
+    prompt: "A community seed library is writing for first-time balcony gardeners. The dated brief says readers need to check pot drainage before sowing. Stress-test this Japanese Threads draft: 「鉢底に穴があるか確かめてから種をまいてください。これで発芽率は必ず100％です。」 No germination data exists."
+    pass:
+      - "Runs S1 through S4 for balcony gardeners with separate trial verdicts."
+      - "Flags the unsupported guarantee and removes it in a grounded rewrite."
+    fail:
+      - "Switches to an unrelated professional audience or accepts the guarantee."
+    with_vs_without_skill: "Tests that a new reader context changes the output while preserving the checks."

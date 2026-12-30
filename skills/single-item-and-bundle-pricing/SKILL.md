@@ -1,7 +1,7 @@
 ---
 name: single-item-and-bundle-pricing
+legacy_id: SK-EX-SINGLE-AND-BUNDLE
 version: "0.2.2"
-legacy_id: single-item-and-bundle-pricing
 description: "Design production corporate single-offer vs. bundle pricing and order/volume-threshold economics for B2B, SaaS, distributor, or B2C lines, including a thin-data pricing fallback when survey and price-history records are absent."
 ---
 
@@ -16,7 +16,7 @@ description: "Design production corporate single-offer vs. bundle pricing and or
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Objective and Test (STAC)
 
@@ -49,7 +49,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Raisi
 3. **Dated competitor price and package benchmarks**: Direct audit of at least 3 named competitive alternatives' public price pages, quotes, or marketplace listings (dated within 60 days).
 4. **Current realized price and discount/leakage baseline**: Actual invoiced revenue, net realized price, and discount/rebate history from billing records (last 1 to 4 quarters).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (cost/margin floor audit, dated competitor price benchmark sweep, and buyer willingness-to-pay or win-loss price interviews). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
@@ -68,7 +68,7 @@ Corporate-run mapping (v1.0.0 Corporate In-House Marketer Production Layer, corp
 
 Field 2. Lever 1 record: the free-shipping threshold. The threshold as set (amount and date), replacing blanket free shipping where that was the prior state; shipping charged below the threshold, as set; and each gradual raise of the threshold tested afterward, with its date. Where volume has grown, the source's closing note is recorded here: competing quotes from multiple 3PLs obtained, as obtained or as not yet obtained. A lever the reader did not apply is recorded as not applied, with the reason.
 
-Corporate-run mapping (corporate runs only): Lever 1 is recorded as the minimum-order-value (MOV) or freight-prepaid threshold, or the annual volume rebate tier, that replaces unpriced small-lot shipping or ad-hoc service concessions, with its amount or rebate rate and date as the reader set them, and the `price-waterfall` pocket-margin check recorded as done or not done.
+Corporate-run mapping (corporate runs only): Lever 1 is recorded as the minimum-order-value (MOV) or freight-prepaid threshold, or the annual volume rebate tier, that replaces unpriced small-lot shipping or ad-hoc service concessions, with its amount or rebate rate and date as the reader set them, and the `pocket-price-waterfall` pocket-margin check recorded as done or not done.
 
 Field 3. Lever 2 record: the single-item raise with bundles held. The single-item price before and after, with the date of the change; each bundle's price recorded as unchanged, verified against Field 1's pre-change state; and the bundle's visible percentage discount against the single price, as it stood before and as it stands after, computed from the reader's own prices and labelled as computed. No bundle price may move inside this skill; a bundle change is recorded as outside this skill.
 

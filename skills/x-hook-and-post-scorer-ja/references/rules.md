@@ -2,7 +2,7 @@
 > **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
 ## F1 Header block
-Skill slug: x-hook-and-post-scorer-ja | Skill: X Hook Generator and Post Scorer (Japanese) | Author credit: shared skill library, in the exact credit line at F3 | Skill version: v1.0.6 (2026-12-29) | Scope: pre-publish hook ideation, structural diagnosis, and 30-point publish-readiness scoring for Japanese X single posts and self-reply threads.
+Skill slug: x-post-openings-and-scoring-ja | Skill: X Hook Generator and Post Scorer (Japanese) | Author credit: shared skill library, in the exact credit line at F3 | Skill version: v1.0.6 (2026-12-29) | Scope: pre-publish hook ideation, structural diagnosis, and 30-point publish-readiness scoring for Japanese X single posts and self-reply threads.
 Scope statement: this skill produces only the seven-field Japanese X Hook and Post Scoring sheet at F3 (post intake and voice/channel lock, evidence-backed Japanese hooks, link-placement and platform-hygiene gate, 6-dimension 30-point score breakdown, anti-slop and jargon audit, concrete rewrite diff for any dimension below 5, and publish disposition). It is strictly model-agnostic and tool-agnostic: it requires no social scraping tool, no analytics API, and no specific AI vendor; optional historical top-post examples supplied by the user are separated clearly from editorial-only scoring. It does not publish posts automatically and does not replace legal or disclosure review. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -13,7 +13,7 @@ Scope statement: this skill produces only the seven-field Japanese X Hook and Po
 - All 6 dimensions scored on 1 to 5 scale; passing bar `>= 27/30` with zero `< 4/5` and at least three `5/5` enforced strictly.
 - Editorial-only fallback explicitly labeled when no past post data is supplied.
 - Zero AI model/vendor/tool names, zero personal names, zero em dashes (U+2014) or horizontal bars (U+2015), and zero internal IDs in output.
-- Credit line `Credit: x-hook-and-post-scorer-ja` appears once at the end of Field 7.
+- Credit line `Credit: x-post-openings-and-scoring-ja` appears once at the end of Field 7.
 
 ## F5 Exclusions
 - Does not auto-post, schedule, or scrape external accounts.
@@ -32,7 +32,7 @@ No clickbait hooks, no prohibited or unverified URLs in main post or first self-
 - D6: Passing a post that fails any of the Cross-Week Proof, Render, Reader Copy, and Reuse Gates.
 
 ## F8 Reader layers
-Order ①, ②, ③. ① brief plain summary. ② Fields 1 to 7 in fixed order, ending with `Credit: x-hook-and-post-scorer-ja`. ③ plain block: 結論 / なぜ / 次にやること (necessary edits before posting) / スタッフへの伝え方. Explain specialist terms in ① and ③ at first use.
+Order ①, ②, ③. ① brief plain summary. ② Fields 1 to 7 in fixed order, ending with `Credit: x-post-openings-and-scoring-ja`. ③ plain block: 結論 / なぜ / 次にやること (necessary edits before posting) / スタッフへの伝え方. Explain specialist terms in ① and ③ at first use.
 
 ## F9 Internal self-check gate
 Check F3 through F8 before delivery; a failed gate stops delivery until fixed.
@@ -47,7 +47,7 @@ No internal tags, internal IDs, gate language, or builder commentary in reader o
 New version beside old, never shorter. Strictly model-agnostic and tool-agnostic.
 
 ## Mandatory Content Entry Pair Before Hook Generation (v1.0.2, 2026-12-29)
-Before Field 2 hook variations are generated, and before a post or thread is outlined or drafted from a claim, run the two-step content entry pair in order: the Layer 0 Friction Seed Stage Zero skill (friction-seed-stage-zero) v1.0.0, then the Layer 0 insight-first content gate (insight-first-content-gate) v1.0.0, which consumes its Friction Seed Record. Both are maintained separately from this library's main branch and are named in prose here. Their rules are not restated here. Hook generation starts only when the insight-first content gate returns PASS; on HOLD, or when the Friction Seed Record is missing, return to that pair.
+Before Field 2 hook variations are generated, and before a post or thread is outlined or drafted from a claim, run the two-step content entry pair in order: the Layer 0 Friction Seed Stage Zero skill (content-ideas-from-customer-problems) v1.0.0, then the Layer 0 insight-first content gate (content-insight-check) v1.0.0, which consumes its Friction Seed Record. Both are maintained separately from this library's main branch and are named in prose here. Their rules are not restated here. Hook generation starts only when the insight-first content gate returns PASS; on HOLD, or when the Friction Seed Record is missing, return to that pair.
 
 ## Deterministic Red-Flag Auto-Fails and Must-Follow Rubric Anchors (v1.0.1, 2026-12-28)
 1. **Field 3 and Field 7 Deterministic Red-Flag Auto-Fails (Automatic `BLOCK` / `REVISE BEFORE PUBLISH`):**
@@ -118,7 +118,7 @@ Apply these ten gates to every X slot, including main posts, replies, thread par
 ### 4. Reuse freshness check
 - **Objective:** Anything carried over from the past still matches the current strategy.
 - **Why It Matters:** A hook, receipt, template, or post that was correct when it was made can contradict a later change in mission, audience, positioning, or voice.
-- **Guiding Principle:** Before reusing any past hook, receipt, template, or post, run the Layer 0 reuse freshness gate (reuse-freshness-gate). It is maintained separately from this library and is named in prose here. Apply its check against the current upstream strategy; its procedure is not restated here. This check happens at the moment of reuse. Updating dependent work after an upstream change belongs to the upstream change dependency cascade (upstream-change-dependency-cascade), and rebuilding an output that failed review belongs to the delete and rebuild rule (delete-and-rebuild-rule). Passing the freshness check does not permit a receipt that fails gate 1.
+- **Guiding Principle:** Before reusing any past hook, receipt, template, or post, run the Layer 0 reuse freshness gate (reuse-suitability-check). It is maintained separately from this library and is named in prose here. Apply its check against the current upstream strategy; its procedure is not restated here. This check happens at the moment of reuse. Updating dependent work after an upstream change belongs to the upstream change dependency cascade (upstream-change-dependency-cascade), and rebuilding an output that failed review belongs to the delete and rebuild rule (deliverable-rework-and-rebuild). Passing the freshness check does not permit a receipt that fails gate 1.
 - **Example Implementation:** Record the freshness result for each reused item in the internal working record, including previously approved or locked items. If nothing is reused, record that no past material was reused.
 - **Hard fail:** A reused item has no freshness check, is possibly stale, or cannot be checked because the current upstream strategy is unavailable. Hold it until it is revalidated or replaced with new material.
 

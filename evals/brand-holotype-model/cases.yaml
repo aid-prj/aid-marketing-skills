@@ -1,0 +1,10 @@
+skill: brand-holotype-model
+skill_version: "1.21.6"
+cases:
+  missing-strategy:
+    prompt: "うちのブランドの定義シートを作ってください。"
+    pass:
+      - "Returns HOLD: Research Required and lists the missing inputs and where they should come from."
+    fail:
+      - "Invents a brand definition without strategy or brand facts."
+    with_vs_without_skill: "Without the skill, a generic brand sheet is invented. With it, the missing strategy inputs should be requested."

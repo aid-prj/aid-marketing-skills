@@ -1,5 +1,5 @@
 {
-  "skill": "visual-copy-conciseness",
+  "skill": "shorten-text-for-visuals",
   "judged_by_model": false,
   "cases": {
     "golden-phone-width-diagram-tightening": {
@@ -32,7 +32,7 @@
       "skill_checks": {
         "must_include": [
           "phone",
-          "visual-copy-conciseness"
+          "shorten-text-for-visuals"
         ]
       }
     },

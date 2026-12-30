@@ -1,4 +1,4 @@
-# Evals: visual-template-and-token-gate
+# Evals: visual-template-and-brand-style-check
 
 ## E1: Hard-coded colors, fonts, or text logo rejected by token linter
 - **Input:** HTML file using two raw hex literals outside the token block, inline `font-family`, and `<div class="logo">BRAND</div>`.

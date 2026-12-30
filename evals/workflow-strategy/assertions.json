@@ -1,5 +1,5 @@
 {
-  "skill": "workflow-strategy",
+  "skill": "plan-campaign-strategy",
   "judged_by_model": false,
   "cases": {
     "golden-approved-brief-to-strategy-handoff": {
@@ -28,7 +28,7 @@
       "skill_checks": {
         "must_include": [
           "F3",
-          "workflow-strategy"
+          "plan-campaign-strategy"
         ]
       }
     },

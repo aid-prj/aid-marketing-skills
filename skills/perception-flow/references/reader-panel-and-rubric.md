@@ -75,8 +75,8 @@ Record the judgment on every response, with the evidence: the part of the answer
 - The non-maker reviewer writes and saves the non-maker record before opening the maker pretest.
 - Check one record, and check the pair:
 
-    python3 skills/perception-flow/scripts/check_stimulus_read_aloud.py RECORD.json SHEET-DATA.json --panel PANEL.json
-    python3 skills/perception-flow/scripts/check_stimulus_read_aloud.py --pair MAKER.json NONMAKER.json SHEET-DATA.json --panel PANEL.json
+    python3 skills/perception-flow-model/scripts/check_stimulus_read_aloud.py RECORD.json SHEET-DATA.json --panel PANEL.json
+    python3 skills/perception-flow-model/scripts/check_stimulus_read_aloud.py --pair MAKER.json NONMAKER.json SHEET-DATA.json --panel PANEL.json
 
 The checker exits 1 when a record has no panel_id, when its personas are not the locked panel, when a response has no judgment or its pass disagrees with its judgment, when a maker pretest mostly restates the scene, or when the maker and non-maker records name different panels. It checks the record and the panel match. Whether a judgment is right remains the scorer's responsibility, checked by the non-maker reviewer.
 
@@ -129,7 +129,7 @@ Every box needs at least 8 of 10 readers with understood true, in addition to th
 
 Secondary mechanical backstop: the form check refuses first-person markers, inner-state markers, a sentence-final narration ending, a sentence over 60 characters, or three or more commas in one sentence. It is a screen for narration and for wording that is hard to take in on one read. It is not the primary test. A form pass does not prove the shift, and the outcome test decides.
 
-    python3 skills/perception-flow/scripts/check_stimulus_read_aloud.py --form SHEET-DATA.json
+    python3 skills/perception-flow-model/scripts/check_stimulus_read_aloud.py --form SHEET-DATA.json
 
 
 ## Pre-panel gate before scoring

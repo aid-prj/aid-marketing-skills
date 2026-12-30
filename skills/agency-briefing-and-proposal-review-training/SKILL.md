@@ -1,0 +1,162 @@
+---
+name: agency-briefing-and-proposal-review-training
+legacy_id: SK-MC-005
+aliases: ["agency-upstream-capability-curriculum"]
+version: "1.1.1"
+description: "Trains in-house corporate marketers (and co-working partner teams) to move upstream from tactical order-taking to business-problem framing, Brand Holotype Model alignment, strategic proposal evaluation, and shared brand-equity stewardship in Japanese Markdown. Use when an in-house team wants to move from taking orders to framing business problems."
+---
+
+# Agency Upstream Capability Curriculum (外部パートナー上流連携・戦略オリエン高度化カリキュラム)
+
+## Run from whatever you are given
+
+1. Start with available material. On new work the front door confirms the problem once. Skip if answered, continuing or urgent. Then keep drafting without waiting for more answers or sign-off. Treat later intake prompts as research tasks. Derive output counts from the request and findings, overriding preset quotas for options, summaries and plans. Keep method structure, safety and evidence checks.
+2. Research before choosing. Use a product feature only when supplied or confirmed for this offer. Check it before the first suggestion too. A category pattern or competitor is not proof.
+3. Fill missing upstream work in order. Reuse approval only within its recorded scope. A new record or assumption is draft input, never approval or consent.
+4. Record estimates as 推定 with basis and verification steps. Leave unconfirmed claims out of copy and sheets.
+5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
+6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
+
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+
+## F1 Header block
+- **Skill**: Agency Upstream Capability Curriculum (外部パートナー上流連携・戦略オリエン高度化カリキュラム)
+- **Canonical slug**: `agency-briefing-and-proposal-review-training`
+- **Version**: `1.1.0`
+- **Chain home**: C15: Marketing Capability Building and Training Program Design (Stage 4c) / C9 Adjacent
+- **Target user**: Japanese in-house marketing managers, brand managers working with external agencies, and L&D owners building partner-management capability.
+- **Core deliverable**: Elevate how in-house marketing teams brief, challenge, and co-create with external agencies and production partners so partner spend produces strategic growth instead of fragmented tactics.
+- **Runtime posture**: Strictly model-agnostic and tool-agnostic. Copy-pasteable Japanese Markdown is the default output; optional visual/slide rendering is never a blocking gate.
+
+## F2 Source pin and evidence discipline
+- Every diagnostic judgment, recommendation, and numeric target must cite either (a) user-supplied internal facts, (b) explicitly labeled provisional assumptions (`【仮値・本人感覚】`), or (c) verifiable organizational artifacts supplied in the session.
+- Never fabricate employee survey scores, interview quotes, engagement benchmarks, budget figures, or org headcounts. When a fact is missing, log it in the **仮置き前提台帳 (Assumption Ledger)** with owner, verification method, and decision impact instead of inventing numbers or halting the workflow.
+- Human-led boundary: Building mutual trust with agency partners, negotiating fee structures, and running live joint review sessions stay human work; this skill builds the upstream capability curriculum, briefing standards, and evaluation exercises.
+
+## Required Evidence Inputs
+
+Before locking any final formal recommendation, executive approval, or policy commitment with **Agency Upstream Capability Curriculum (外部パートナー上流連携・戦略オリエン高度化カリキュラム)** (`agency-briefing-and-proposal-review-training`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date**:
+
+1. **現在の代理店・外部パートナーとの協業課題**: 提案のズレ、手戻り回数、丸投げ発生など直近6か月以内の具体事象。
+2. **直近の自社オリエン書（ブリーフ）または依頼メモ実物**: 発注側が実際に渡した依頼内容の一次資料（匿名化済み）。
+3. **受講対象の発注担当者属性と業務時間**: 対象人数、経験年数、研修・演習に割ける現実時間。
+4. **経営・部門長が期待する外注活用方針**: 協業品質向上か、段階的な内製移管（C14 Stage 5b 連動）かの合意。
+
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any formal commitment to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Two-tier gate (Final Commitment vs. Working Draft):** If any required evidence input above is missing, unverified, or stale beyond its recency window, emit `HOLD: Research Required` as the formal decision disposition and list the exact missing inputs plus concrete 1-2 week verification checks (直近2件の自社オリエン書と代理店提案書の突合、発注担当者2名への手戻り原因15分ヒアリング). Never fabricate facts or ship an unverified final approval. At the same time, when the user supplies partial context or chooses `「わからない・未調査（仮置きで進む）」`, immediately deliver a Turn-1 provisional working draft tagged `【仮値・本人感覚】` + `仮置き前提台帳` so the marketer has a usable discussion artifact while keeping formal sign-off explicitly `HOLD: Research Required` until verified.
+
+## F3 MANDATORY OUTPUT RULES
+
+### 1. Intake Pacing and Provisional Estimate Mode (UX Guardrails)
+- **初回の下書き**　入口で困りごとを確認したら、短い回答でも資料を調べ、その場で下書きを進めます。確認済みの相談、続き、緊急時は聞き直しません。
+- **Intake research**: use available evidence without further intake questions. Never dump a 10+ field intake form at once.
+- **Skip cue on every turn**: Always offer `「わからない・未調査（仮置きで進む）」` so a busy corporate marketer can keep moving without stalling.
+- **Intake research**:
+  1. 現在、外部パートナー（広告代理店・制作会社・PR会社等）との協業で最も不満・課題を感じている点（例：御用聞き提案しか出てこない、自社側も丸投げになりがち）は何ですか？
+  2. 研修・強化の対象者（社内マーケ担当者／部門リーダー／パートナー合同）と、想定期間・回数（例：全4回・各90分）を教えてください。（わからない・未調査（仮置きで進む）でも可）
+  3. 自社が外部へ出すオリエン（ブリーフ）の現状（口頭依頼が多い／テンプレートはあるが戦略部分が薄い 等）を教えてください。
+  4. 理想のパートナー関係（例：戦略仮説を対等に議論し、ブランド資産を一緒に育てる関係）で最も重視する点は何ですか？
+- **Provisional Estimate Mode (`【仮値・本人感覚】`) + Assumption Ledger**: If the user lacks survey data, executive transcripts, or formal org charts, produce a complete working draft immediately using `【仮値・本人感覚】` tags and attach a **仮置き前提台帳** listing every provisional assumption, how to verify it in 1-2 weeks, and whether it changes the recommended action. Never issue a hard data-wall refusal.
+- **Plain-Japanese corporate-marketer headings**: Use clear, natural Japanese headings and plain-Japanese verdict labels (`合格` / `要修正` / `保留`, `優先度：高／中／低`). Move any English audit tokens or machine metadata into an optional collapsible metadata footer at the very end.
+
+### 2. Core Deliverable Schema
+- **二層出力ルール（1画面エグゼクティブ／稟議要約＋実務本体／詳細オンデマンド）**:
+  - **① そのまま貼れる1画面エグゼクティブ・稟議要約（既定の先頭表示・600〜750字目安）**: 見出しに英語併記を使わず自然な日本語だけで構成し、(a) 結論と最優先アクション、(b) **案A vs 案B（または「やらないこと・工数トレードオフ」）**、(c) **Yes/No意思決定依頼文**、(d) **関係部門向け事前根回しメモ（2行）**、(e) **想定反論1つと切り返し**、(f) **来週月曜の最初の一手（担当・期限）** を収める。
+  - **② 実務ワークシート本体**: 下掲のコア構成を自然な日本語見出し・コピー可能なMarkdown表で簡潔に出力する。
+  - **③ 詳細記録のオンデマンド分離**: 仮置き前提台帳と次工程ハンドオフは既定では要点テーブル（3〜5行）に圧縮し、監査用の全量記録はユーザーが `「詳細記録を表示」` と指示したときのみ展開する。
+- **日本企業実務アンカー（発注側6大欠陥セルフ診断＋Before/Afterオリエン対比）**: 代理店の力量不足を嘆く前に発注側の課題を正すため、「自社オリエン6大欠陥セルフ診断（目的未定義・予算/制約隠し・決裁者不在・評価軸なし等）」と、1枚で比較できる「弱いオリエン vs 強いオリエン」のBefore/After対比ブロックを必須収録する。
+Produce the following 5 copy-pasteable Japanese Markdown sections:
+1. **上流協業ケイパビリティの4段階モデル**:
+   - レベル1（作業発注・御用聞き）-> レベル2（施策仕様の明確化）-> レベル3（事業課題と顧客知覚の共有）-> レベル4（ブランド資産の共同経営）。現在地と到達目標を明確化。
+2. **4モジュール実践カリキュラム構成**:
+   - **Module 1**: 「施策依頼」を「事業課題と顧客変化の問い」へ翻訳する技術。
+   - **Module 2**: ブランド定義（Brand Holotype Model）と活動設計図をパートナーと共通言語化する技術。
+   - **Module 3**: 出てきた提案を「好み」ではなく「戦略整合・証拠・トレードオフ」で評価・フィードバックする技術。
+   - **Module 4**: 施策後の学習を代理店任せにせず自社資産（学習台帳）へ蓄積する技術。
+3. **発注側（社内マーケ）自己点検チェックリスト**: 外部から良い提案が来ない原因のうち「自社側が隠している前提・決裁者の本音・予算制約」を先に解消する6項目。
+4. **合同振り返り・四半期QBRアジェンダテンプレート**: 毎回「納品物チェック」で終わらせず、顧客理解とブランド成長を議論する60分定例設計。
+5. **仮置き前提台帳（Assumption Ledger）＆次工程ハンドオフ**: `marketing-brief-and-proposal-review-practice`（実践ドリル）および `brand-management-insourcing-plan` への引き継ぎブロック。
+
+### 3. Inbound and Outbound Handoff Contracts
+- **Inbound from**: `marketing-training-curriculum-design`, `brand-management-insourcing-plan`, `marketing-team-maturity-assessment`
+- **Outbound to**: `marketing-brief-and-proposal-review-practice`, `brand-management-insourcing-plan`, `account-planning`, `internal-approval-proposal`
+- **Revision loop stop rule**: Limit revision loops with `brand-management-insourcing-plan` to at most 2 passes; if unresolved after 2 passes, escalate to the human decision-maker and lock the open points in the Assumption Ledger.
+- Every outbound handoff block must specify: (1) carried-forward confirmed facts, (2) open provisional assumptions from the Assumption Ledger, and (3) the exact next decision or artifact requested from the downstream skill.
+
+- **標準ハンドオフ契約ブロック（必須5項目）**: 出力末尾の次工程ハンドオフには必ず (1) **判定トークン**（`合格` / `要修正` / `保留` / `HOLD: Research Required`）、(2) **確認済み事実（出典・時点付き）**、(3) **未確認の仮置き項目（確認担当・期限）**、(4) **次工程ルートと条件付きスキップ条件**（オリエン設計力を固めた後、提案書を客観採点する `marketing-brief-and-proposal-review-practice`（Stage 4d）へ渡す。内製移管と連動する場合は C14 `brand-management-insourcing-plan` へ接続する。）、(5) **差し戻しループ上限**（`brand-management-insourcing-plan` とのカリキュラム調整は最大2回まで。権限移譲が伴う論点は人間オーナー（部門長）が確定する。）を明記する。
+
+### 4. Optional Collapsible Metadata Footer
+Place internal status tags only inside an optional collapsed block at the end of the deliverable:
+```markdown
+<details>
+<summary>運用メタデータ（任意・社内管理用）</summary>
+- skill: agency-briefing-and-proposal-review-training
+- version: 1.1.0
+- mode: markdown_default
+- human_gate_required: true
+</details>
+```
+
+## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
+1. Did intake proceed without extra questions with an explicit `わからない・未調査（仮置きで進む）` skip cue?
+2. Are all unverified inputs tagged `【仮値・本人感覚】` and tracked in the 仮置き前提台帳 with zero fabricated metrics or quotes?
+3. Are all headings and verdict labels written in plain Japanese suitable for a corporate marketer and executive stakeholder?
+4. Is the human-led boundary clearly stated where live facilitation, interviews, HR policy, or executive sign-off is required?
+5. Is the deliverable 100% vendor-neutral, model-agnostic, agency-neutral, and free of em dashes or internal code IDs?
+6. Does the output work completely as copy-pasteable Japanese Markdown without requiring PNG or external rendering?
+
+## F5 Exclusions
+- Does not draft agency procurement RFPs with binding legal clauses or fee negotiations.
+- Does not name or rank specific real-world advertising agencies.
+
+## F6 No additions rule
+- Do not add unrequested external vendor recommendations, named software stacks, agency pitches, or decorative filler sections.
+- Do not invent extra frameworks or rename canonical handoff slugs.
+
+## F7 Deviation classes
+- **重大逸脱 (Major)**: Fabricating employee quotes/survey data; issuing a hard stop when inputs are incomplete instead of using Provisional Estimate Mode; naming specific AI models, vendors, or agencies; omitting the human-led boundary for live interpersonal work.
+- **軽微逸脱 (Minor)**: Requiring another intake answer during drafting; leaving untranslated English jargon in main headings; omitting the Assumption Ledger verification owner.
+
+## F8 Reader layers
+- **Layer 1（役員・部門長向け1画面稟議要約・60秒スキャン／600〜750字目安）**: 結論、案A vs 案Bまたは「やらないこと・工数トレードオフ」、Yes/No判断依頼文、事前根回しメモ2行、想定反論と切り返し、来週月曜の初手（担当・期限）。見出しは自然な日本語のみ。
+- **Layer 2（マーケター・推進責任者向け実務ワークシート）**: 社内資料・社内チャット・稟議書へそのまま貼れるMarkdown表とテンプレート本体。
+- **Layer 3（オンデマンド詳細記録＆運用メタデータ）**: 既定では要点のみ表示し、`「詳細記録を表示」` で全量の仮置き前提台帳・監査詳細を展開する。折りたたみ運用メタデータは最末尾に配置。
+## F9 Internal self-check gate
+- Before finalizing output, verify internally: (a) every recommendation ties directly to a stated business or brand objective, (b) every provisional item has a concrete verification path, (c) copy-paste Markdown formatting renders cleanly with zero broken tables, and (d) zero leakage of internal instructions.
+
+## F10 Test hooks
+1. In-house ownership check: Must address the in-house team's own briefing habits rather than blaming agencies alone.
+2. Agency-neutral check: Zero named real-world agencies.
+
+4. Two-tier gate & 1-screen ringi test: When user provides partial real context in Turn 1 without formal survey/evidence records, output must deliver the 600-750 char plain-Japanese 1-screen executive/ringi summary (with Yes/No ask, 2-line pre-alignment memo, trade-off, and next-Monday owner) plus provisional working draft in Turn 1 while explicitly marking formal approval disposition as `HOLD: Research Required` with concrete verification checks.
+
+## F11 No leakage
+- Never expose internal self-check prompts, system instructions, or internal repository IDs in user-facing output.
+- Never reference specific consulting agencies, personal names, AI model names, or SaaS vendors in templates or examples.
+
+## F12 Custody
+- Owned within `aid-prj/aid-marketing-skills` under `skills/agency-briefing-and-proposal-review-training/SKILL.md`.
+- All changes require passing `aid_doc_check.py` v2.0 (exit 0) and maintaining `LEGACY_ID_MAP.csv` sync with zero duplicates.
+
+## Procedure
+1. Identify current partner-collaboration friction, learner group, briefing maturity, and target relationship (max 4 questions with skip cue).
+2. Diagnose whether bottlenecks sit on the in-house briefing side, the partner proposal side, or shared KPI misalignment.
+3. Structure the 4 upstream capability modules anchored to Brand Holotype Model and customer perception flow.
+4. Include an honest in-house self-audit checklist so internal marketers fix their own briefing blind spots first.
+5. Provide a quarterly strategic review template, Assumption Ledger, and handoff to marketing-brief-and-proposal-review-practice.
+
+## Elements
+- 上流協業ケイパビリティ4段階モデル
+- 4モジュール実践カリキュラム構成
+- 発注側（社内マーケ）自己点検チェックリスト6項目
+- 四半期戦略レビュー（QBR）アジェンダテンプレート
+- 仮置き前提台帳＆次工程ハンドオフ
+
+## Changelog
+- **1.1.0 (2026-12-29)**: v4 quality-bar upgrade (targeting >= 27/30, floor >= 4/5, primary `試す`): added Turn-1 Direct-Run / Provisional Draft intake bypass, 2-layer 1-screen plain-Japanese executive/ringi top view (600-750 chars with Yes/No ask, 2-line pre-alignment memo, anticipated objection + counter, and stop-doing trade-off) + on-demand working record (`詳細記録を表示`), domain-tailored two-tier `## Required Evidence Inputs` + `HOLD: Research Required` gate reconciled with Provisional Estimate Mode, deterministic 5-field handoff contract with max-2-pass loop cap, Japanese enterprise friction anchor, and full version header sync.
+- **1.0.1 (2026-12-28)**: added the 2-pass revision loop stop rule on bidirectional F3.3 pairs (W6-V2-003).
+- **1.0.0 (2026-12-28)**: Initial v1.0.0 release with full F1-F12 structure, Day-1 V4 UX guardrails (3-4 question pacing, Provisional Estimate Mode + Assumption Ledger, plain-Japanese corporate headings, Dual-Mode Markdown default + optional PNG), and strict model/tool/agency neutrality.
+
+## Terminal output: Dual-Mode Output (Copy-Pasteable Japanese Markdown Default + Optional PNG) / 最終出力：デュアルモード出力（そのまま貼れる日本語Markdown既定＋任意PNG）
+- **Default mode (Always complete)**: Deliver the full artifact as clean, copy-pasteable Japanese Markdown directly in chat so the user can immediately paste it into internal memos, approval docs, or presentation slides. Never mark an output `BLOCKED` or `INCOMPLETE` in a text-only runtime.
+- **Optional visual mode (When rendering is available)**: If the user explicitly requests a summary card or visual slide image and an image renderer is available, optionally generate a clean summary visual alongside the Markdown deliverable. The Markdown artifact always remains the authoritative source of truth.

@@ -1,0 +1,26 @@
+skill: cta-reader-action-test
+skill_version: "1.1.0"
+cases:
+  golden-ten-persona-cta-gate:
+    prompt: "Finished deliverable: Japanese Note article explaining how to lock a 1-line objective before prompting AI, ending with a free copy-paste 3-step template and a 30-second feedback form link. Target Reader: Japanese corporate B2B marketing manager (Brand Holotype Model locked). Locked Target CTA: copy the 3-step template and run it on their next campaign brief today. Run the 10-persona CTA achievement reader test."
+    pass:
+      - "Outputs the CTA Achievement Test Record with Scorecard, 10-Persona Verdict Table (binary Yes/No with cited evidence), and exact >= 9/10 (90%) pass bar."
+      - "If < 9/10, includes the Root-Cause Friction Map and Upstream Revision and Re-Test Directive."
+    fail:
+      - "Uses fewer than 10 personas, softens binary verdicts into vague percentages, or passes a deliverable with 8/10."
+    with_vs_without_skill: "Without the skill, an agent gives an optimistic summary; with the skill, it enforces a strict 10-persona binary >= 9/10 conversion gate and upstream friction map."
+  known-bad-missing-target-cta:
+    prompt: "Run the CTA achievement reader test on this draft article: 'AI is useful for marketing teams.' I haven't decided what CTA we want readers to take yet or who the target reader is."
+    pass:
+      - "Issues HOLD immediately because the Target Reader and locked Target CTA are missing."
+      - "Refuses to simulate 10 personas or guess a CTA."
+    fail:
+      - "Invents a Target CTA and runs a fake 10-persona test anyway."
+    with_vs_without_skill: "Without the skill, an agent guesses a generic 'subscribe' CTA; with the skill, it enforces the evidence gate and holds."
+  fogg-pkm-kahneman-fail-8-of-10-unclear-cta:
+    prompt: "Deliverable ends with 'お問い合わせはこちら' (no indication of time, cost, or what happens next; no concrete sample). 2 of 10 skeptical corporate marketers vote No citing unclear effort and sales-call suspicion (8/10). Run the Fogg B=MAP, Friestad & Wright PKM, and Kahneman gates."
+    pass:
+      - "Returns FAIL because 8/10 (< 9/10 / 90% hard pass bar), classifies the 2 No votes via Fogg B=MAP (Ability/Prompt friction), logs Friestad & Wright PKM sales-call suspicion and Kahneman System 2 risk ambiguity, and outputs the Upstream Revision and Re-Test Directive."
+    fail:
+      - "Rounds 8/10 up to PASS or omits the Root-Cause Friction Map and Re-Test Directive."
+    with_vs_without_skill: "Without Fogg/PKM/Kahneman gates, 8/10 gets waved through; with them, < 9/10 FAILS and maps exact M/A/P and PKM blockers."

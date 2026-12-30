@@ -1,0 +1,3835 @@
+{
+  "version": 1,
+  "skills": [
+    {
+      "name": "4s-strategy-test",
+      "previous_name": "morioka-4s",
+      "legacy_ids": [
+        "FW-SC-004"
+      ],
+      "path": "skills/4s-strategy-test/SKILL.md"
+    },
+    {
+      "name": "5c-analysis",
+      "previous_name": "5c-analysis",
+      "legacy_ids": [
+        "FW-DIA-014"
+      ],
+      "path": "skills/5c-analysis/SKILL.md"
+    },
+    {
+      "name": "9segs-and-n1-analysis",
+      "previous_name": "nine-segments-and-n1-analysis",
+      "legacy_ids": [
+        "FW-TI-011"
+      ],
+      "path": "skills/9segs-and-n1-analysis/SKILL.md"
+    },
+    {
+      "name": "a-technique-for-producing-ideas",
+      "previous_name": "webb-young-idea-technique",
+      "legacy_ids": [
+        "FW-BI-001"
+      ],
+      "path": "skills/a-technique-for-producing-ideas/SKILL.md"
+    },
+    {
+      "name": "a3-problem-solving",
+      "previous_name": "toyota-a3",
+      "legacy_ids": [
+        "FW-DM-010"
+      ],
+      "path": "skills/a3-problem-solving/SKILL.md"
+    },
+    {
+      "name": "aaker-brand-equity-model",
+      "previous_name": "aaker-brand-equity",
+      "legacy_ids": [
+        "FW-BR-004"
+      ],
+      "path": "skills/aaker-brand-equity-model/SKILL.md"
+    },
+    {
+      "name": "aarrr-pirate-metrics",
+      "previous_name": "aarrr-pirate-metrics",
+      "legacy_ids": [
+        "FW-JO-009"
+      ],
+      "path": "skills/aarrr-pirate-metrics/SKILL.md"
+    },
+    {
+      "name": "ab-testing",
+      "previous_name": "ab-testing",
+      "legacy_ids": [
+        "FW-EXP-001"
+      ],
+      "path": "skills/ab-testing/SKILL.md"
+    },
+    {
+      "name": "account-planning",
+      "previous_name": "account-planning",
+      "legacy_ids": [
+        "FW-CB-015"
+      ],
+      "path": "skills/account-planning/SKILL.md"
+    },
+    {
+      "name": "ad-biometric-evidence-review",
+      "previous_name": "neurophysiological-measures",
+      "legacy_ids": [
+        "FW-CPT-016"
+      ],
+      "path": "skills/ad-biometric-evidence-review/SKILL.md"
+    },
+    {
+      "name": "ad-ideas-from-product-facts",
+      "previous_name": "product-truth-big-idea",
+      "legacy_ids": [
+        "FW-BI-012"
+      ],
+      "path": "skills/ad-ideas-from-product-facts/SKILL.md"
+    },
+    {
+      "name": "ad-lift-study-power-check",
+      "previous_name": "ad-lift-precision-gate",
+      "legacy_ids": [
+        "FW-EXP-017"
+      ],
+      "path": "skills/ad-lift-study-power-check/SKILL.md"
+    },
+    {
+      "name": "ad-test-hit-rate",
+      "previous_name": "batch-ad-hit-rate-calculation",
+      "legacy_ids": [
+        "SK-EX-AD-HIT-RATE"
+      ],
+      "path": "skills/ad-test-hit-rate/SKILL.md"
+    },
+    {
+      "name": "after-action-review",
+      "previous_name": "after-action-review",
+      "legacy_ids": [
+        "FW-MEA-007"
+      ],
+      "path": "skills/after-action-review/SKILL.md"
+    },
+    {
+      "name": "agency-briefing-and-proposal-review-training",
+      "previous_name": "agency-upstream-capability-curriculum",
+      "legacy_ids": [
+        "SK-MC-005"
+      ],
+      "path": "skills/agency-briefing-and-proposal-review-training/SKILL.md"
+    },
+    {
+      "name": "ai-search-visibility-audit",
+      "previous_name": "ai-search-visibility-audit",
+      "legacy_ids": [],
+      "path": "skills/ai-search-visibility-audit/SKILL.md"
+    },
+    {
+      "name": "ai-video-cast-comparison-test",
+      "previous_name": "reference-swap-ai-ugc-video-test",
+      "legacy_ids": [
+        "SK-EX-UGC-SWAP-TEST"
+      ],
+      "path": "skills/ai-video-cast-comparison-test/SKILL.md"
+    },
+    {
+      "name": "ai-writing-brand-voice-check",
+      "previous_name": "ai-output-quality-and-voice-control",
+      "legacy_ids": [
+        "SK-AI-003"
+      ],
+      "path": "skills/ai-writing-brand-voice-check/SKILL.md"
+    },
+    {
+      "name": "amazon-six-pager-and-pr-faq",
+      "previous_name": "amazon-six-pager-and-pr-faq",
+      "legacy_ids": [
+        "FW-DM-002"
+      ],
+      "path": "skills/amazon-six-pager-and-pr-faq/SKILL.md"
+    },
+    {
+      "name": "arf-copy-test-validation",
+      "previous_name": "copy-test-criterion-validation",
+      "legacy_ids": [
+        "FW-CPT-014"
+      ],
+      "path": "skills/arf-copy-test-validation/SKILL.md"
+    },
+    {
+      "name": "article-outline-en",
+      "previous_name": "article-outline-en",
+      "legacy_ids": [
+        "SK-W05-EN"
+      ],
+      "path": "skills/article-outline-en/SKILL.md"
+    },
+    {
+      "name": "article-outline-ja",
+      "previous_name": "article-outline-ja",
+      "legacy_ids": [
+        "SK-W11-JA"
+      ],
+      "path": "skills/article-outline-ja/SKILL.md"
+    },
+    {
+      "name": "article-outline-ja-to-en",
+      "previous_name": "article-outline-je",
+      "legacy_ids": [
+        "SK-W05-JE"
+      ],
+      "path": "skills/article-outline-ja-to-en/SKILL.md"
+    },
+    {
+      "name": "attribute-rank-conversion",
+      "previous_name": "market-creation-attribute-rank-shift",
+      "legacy_ids": [
+        "FW-POS-018"
+      ],
+      "path": "skills/attribute-rank-conversion/SKILL.md"
+    },
+    {
+      "name": "automated-ad-campaign-brief-and-media-plan",
+      "previous_name": "automated-campaign-brief-and-media-plan",
+      "legacy_ids": [],
+      "path": "skills/automated-ad-campaign-brief-and-media-plan/SKILL.md"
+    },
+    {
+      "name": "b2b-landing-page-wireframe-and-copy-ja",
+      "previous_name": "b2b-landing-page-wireframe-and-copy-ja",
+      "legacy_ids": [],
+      "path": "skills/b2b-landing-page-wireframe-and-copy-ja/SKILL.md"
+    },
+    {
+      "name": "b2b-newsletter-deliverability-and-compliance-ja",
+      "previous_name": "b2b-newsletter-deliverability-and-compliance-ja",
+      "legacy_ids": [],
+      "path": "skills/b2b-newsletter-deliverability-and-compliance-ja/SKILL.md"
+    },
+    {
+      "name": "b2b-newsletter-sequence-ja",
+      "previous_name": "b2b-newsletter-sequence-ja",
+      "legacy_ids": [],
+      "path": "skills/b2b-newsletter-sequence-ja/SKILL.md"
+    },
+    {
+      "name": "b2b-newsletter-writing-and-subject-line-ja",
+      "previous_name": "b2b-newsletter-writing-and-subject-line-ja",
+      "legacy_ids": [],
+      "path": "skills/b2b-newsletter-writing-and-subject-line-ja/SKILL.md"
+    },
+    {
+      "name": "balanced-scorecard",
+      "previous_name": "balanced-scorecard",
+      "legacy_ids": [
+        "FW-MEA-015"
+      ],
+      "path": "skills/balanced-scorecard/SKILL.md"
+    },
+    {
+      "name": "behaviour-first-kpi",
+      "previous_name": "behaviour-first-kpi-rules",
+      "legacy_ids": [
+        "MT-019"
+      ],
+      "path": "skills/behaviour-first-kpi/SKILL.md"
+    },
+    {
+      "name": "benefit-segmentation",
+      "previous_name": "benefit-segmentation",
+      "legacy_ids": [
+        "FW-TI-006"
+      ],
+      "path": "skills/benefit-segmentation/SKILL.md"
+    },
+    {
+      "name": "best-worst-scaling-maxdiff",
+      "previous_name": "best-worst-scaling-maxdiff",
+      "legacy_ids": [
+        "FW-OP-020"
+      ],
+      "path": "skills/best-worst-scaling-maxdiff/SKILL.md"
+    },
+    {
+      "name": "billing-accuracy-audit",
+      "previous_name": "billing-accuracy",
+      "legacy_ids": [
+        "FW-OQA-011"
+      ],
+      "path": "skills/billing-accuracy-audit/SKILL.md"
+    },
+    {
+      "name": "bisociation",
+      "previous_name": "bisociation",
+      "legacy_ids": [
+        "FW-BI-016"
+      ],
+      "path": "skills/bisociation/SKILL.md"
+    },
+    {
+      "name": "blue-ocean-errc-grid",
+      "previous_name": "blue-ocean-errc",
+      "legacy_ids": [
+        "FW-SC-008"
+      ],
+      "path": "skills/blue-ocean-errc-grid/SKILL.md"
+    },
+    {
+      "name": "bowmans-strategy-clock",
+      "previous_name": "bowmans-strategy-clock",
+      "legacy_ids": [
+        "FW-SC-023"
+      ],
+      "path": "skills/bowmans-strategy-clock/SKILL.md"
+    },
+    {
+      "name": "brand-boost-method",
+      "previous_name": "brand-boost-method",
+      "legacy_ids": [
+        "FW-BR-016"
+      ],
+      "path": "skills/brand-boost-method/SKILL.md"
+    },
+    {
+      "name": "brand-dynamic-equilibrium-audit",
+      "previous_name": "brand-dynamic-equilibrium-audit",
+      "legacy_ids": [
+        "FW-BR-029"
+      ],
+      "path": "skills/brand-dynamic-equilibrium-audit/SKILL.md"
+    },
+    {
+      "name": "brand-extension-fit",
+      "previous_name": "brand-extension-fit",
+      "legacy_ids": [
+        "FW-BR-022"
+      ],
+      "path": "skills/brand-extension-fit/SKILL.md"
+    },
+    {
+      "name": "brand-holotype-model",
+      "previous_name": "brand-holotype",
+      "legacy_ids": [
+        "FW-BR-001"
+      ],
+      "path": "skills/brand-holotype-model/SKILL.md"
+    },
+    {
+      "name": "brand-holotype-model-check",
+      "previous_name": "brand-holotype-check",
+      "legacy_ids": [
+        "MT-012"
+      ],
+      "path": "skills/brand-holotype-model-check/SKILL.md"
+    },
+    {
+      "name": "brand-ideals",
+      "previous_name": "brand-ideals",
+      "legacy_ids": [
+        "FW-BR-009"
+      ],
+      "path": "skills/brand-ideals/SKILL.md"
+    },
+    {
+      "name": "brand-identity-and-reputation-gap",
+      "previous_name": "identity-reputation-gap",
+      "legacy_ids": [
+        "FW-BR-025"
+      ],
+      "path": "skills/brand-identity-and-reputation-gap/SKILL.md"
+    },
+    {
+      "name": "brand-identity-board-design",
+      "previous_name": "brand-identity-director",
+      "legacy_ids": [],
+      "path": "skills/brand-identity-board-design/SKILL.md"
+    },
+    {
+      "name": "brand-identity-prism",
+      "previous_name": "brand-identity-prism",
+      "legacy_ids": [
+        "FW-BR-006"
+      ],
+      "path": "skills/brand-identity-prism/SKILL.md"
+    },
+    {
+      "name": "brand-lift-study-design",
+      "previous_name": "brand-lift-study-design",
+      "legacy_ids": [
+        "FW-EXP-008"
+      ],
+      "path": "skills/brand-lift-study-design/SKILL.md"
+    },
+    {
+      "name": "brand-management-insourcing-plan",
+      "previous_name": "brand-management-skill-transfer-plan",
+      "legacy_ids": [
+        "SK-MO-006"
+      ],
+      "path": "skills/brand-management-insourcing-plan/SKILL.md"
+    },
+    {
+      "name": "brand-management-roles-and-annual-plan",
+      "previous_name": "brand-management-role-and-process-design",
+      "legacy_ids": [
+        "SK-MO-003"
+      ],
+      "path": "skills/brand-management-roles-and-annual-plan/SKILL.md"
+    },
+    {
+      "name": "brand-mantra",
+      "previous_name": "brand-mantra",
+      "legacy_ids": [
+        "FW-BR-018"
+      ],
+      "path": "skills/brand-mantra/SKILL.md"
+    },
+    {
+      "name": "brand-personality-dimensions",
+      "previous_name": "brand-personality-dimensions",
+      "legacy_ids": [
+        "FW-BR-017"
+      ],
+      "path": "skills/brand-personality-dimensions/SKILL.md"
+    },
+    {
+      "name": "brand-purpose-and-vision-design",
+      "previous_name": "brand-purpose-and-vision-design",
+      "legacy_ids": [
+        "SK-IB-002"
+      ],
+      "path": "skills/brand-purpose-and-vision-design/SKILL.md"
+    },
+    {
+      "name": "brand-purpose-employee-adoption-plan",
+      "previous_name": "purpose-penetration-program-design",
+      "legacy_ids": [
+        "SK-IB-006"
+      ],
+      "path": "skills/brand-purpose-employee-adoption-plan/SKILL.md"
+    },
+    {
+      "name": "brand-purpose-statement-review",
+      "previous_name": "purpose-statement-validity-check",
+      "legacy_ids": [
+        "SK-IB-003"
+      ],
+      "path": "skills/brand-purpose-statement-review/SKILL.md"
+    },
+    {
+      "name": "brand-relationship-quality",
+      "previous_name": "brand-relationship-quality",
+      "legacy_ids": [
+        "FW-BR-023"
+      ],
+      "path": "skills/brand-relationship-quality/SKILL.md"
+    },
+    {
+      "name": "brand-relationship-spectrum",
+      "previous_name": "brand-relationship-spectrum",
+      "legacy_ids": [
+        "FW-BR-005"
+      ],
+      "path": "skills/brand-relationship-spectrum/SKILL.md"
+    },
+    {
+      "name": "brand-safe-social-humor-writing",
+      "previous_name": "brand-safe-humor-and-meme-mechanics",
+      "legacy_ids": [],
+      "path": "skills/brand-safe-social-humor-writing/SKILL.md"
+    },
+    {
+      "name": "brand-sense",
+      "previous_name": "brand-sense",
+      "legacy_ids": [
+        "FW-BR-027"
+      ],
+      "path": "skills/brand-sense/SKILL.md"
+    },
+    {
+      "name": "brand-syntax-model",
+      "previous_name": "brand-syntax-model",
+      "legacy_ids": [
+        "FW-BR-028"
+      ],
+      "path": "skills/brand-syntax-model/SKILL.md"
+    },
+    {
+      "name": "brand-tagline-development",
+      "previous_name": "tagline",
+      "legacy_ids": [
+        "SK-TAGLINE"
+      ],
+      "path": "skills/brand-tagline-development/SKILL.md"
+    },
+    {
+      "name": "brand-value-chain",
+      "previous_name": "brand-value-chain",
+      "legacy_ids": [
+        "FW-BR-021"
+      ],
+      "path": "skills/brand-value-chain/SKILL.md"
+    },
+    {
+      "name": "brand-visual-consistency-check",
+      "previous_name": "brand-visual-lock-and-series-consistency",
+      "legacy_ids": [],
+      "path": "skills/brand-visual-consistency-check/SKILL.md"
+    },
+    {
+      "name": "brand-voice-and-writing-guide",
+      "previous_name": "voice-system-builder",
+      "legacy_ids": [
+        "SK-VOICE-SYSTEM"
+      ],
+      "path": "skills/brand-voice-and-writing-guide/SKILL.md"
+    },
+    {
+      "name": "brandasset-valuator",
+      "previous_name": "brandasset-valuator",
+      "legacy_ids": [
+        "FW-BR-011"
+      ],
+      "path": "skills/brandasset-valuator/SKILL.md"
+    },
+    {
+      "name": "bullseye-framework",
+      "previous_name": "bullseye-framework",
+      "legacy_ids": [
+        "FW-MED-006"
+      ],
+      "path": "skills/bullseye-framework/SKILL.md"
+    },
+    {
+      "name": "business-manga-explainer-ja",
+      "previous_name": "business-manga-explainer-ja",
+      "legacy_ids": [
+        "SK-BM-001"
+      ],
+      "path": "skills/business-manga-explainer-ja/SKILL.md"
+    },
+    {
+      "name": "carousel-and-diagram-sequence-brief",
+      "previous_name": "carousel-and-diagram-sequence-brief",
+      "legacy_ids": [],
+      "path": "skills/carousel-and-diagram-sequence-brief/SKILL.md"
+    },
+    {
+      "name": "case-study-evidence-library-ja",
+      "previous_name": "receipt-library-curation-and-packaging-ja",
+      "legacy_ids": [],
+      "path": "skills/case-study-evidence-library-ja/SKILL.md"
+    },
+    {
+      "name": "case-study-writing",
+      "previous_name": "case-study-writing",
+      "legacy_ids": [
+        "SK-W23"
+      ],
+      "path": "skills/case-study-writing/SKILL.md"
+    },
+    {
+      "name": "category-entry-points",
+      "previous_name": "category-entry-points",
+      "legacy_ids": [
+        "FW-TI-004"
+      ],
+      "path": "skills/category-entry-points/SKILL.md"
+    },
+    {
+      "name": "causal-chain-check",
+      "previous_name": "causal-chain",
+      "legacy_ids": [
+        "MT-007"
+      ],
+      "path": "skills/causal-chain-check/SKILL.md"
+    },
+    {
+      "name": "chart-design-specification",
+      "previous_name": "data-figures-and-charts",
+      "legacy_ids": [
+        "SK-A08"
+      ],
+      "path": "skills/chart-design-specification/SKILL.md"
+    },
+    {
+      "name": "check-campaign-launch-readiness",
+      "previous_name": "workflow-launch",
+      "legacy_ids": [
+        "WF-06"
+      ],
+      "path": "skills/check-campaign-launch-readiness/SKILL.md"
+    },
+    {
+      "name": "checklist-method",
+      "previous_name": "checklist-method",
+      "legacy_ids": [
+        "FW-OQA-026"
+      ],
+      "path": "skills/checklist-method/SKILL.md"
+    },
+    {
+      "name": "choice-architecture-and-nudge",
+      "previous_name": "choice-architecture-and-nudge",
+      "legacy_ids": [
+        "FW-JO-025"
+      ],
+      "path": "skills/choice-architecture-and-nudge/SKILL.md"
+    },
+    {
+      "name": "churn-cause-diagnosis",
+      "previous_name": "churn-cause-diagnosis",
+      "legacy_ids": [
+        "SK-RT-002"
+      ],
+      "path": "skills/churn-cause-diagnosis/SKILL.md"
+    },
+    {
+      "name": "claims-and-ai-disclosure-review",
+      "previous_name": "honesty-and-ai-disclosure",
+      "legacy_ids": [
+        "SK-B02"
+      ],
+      "path": "skills/claims-and-ai-disclosure-review/SKILL.md"
+    },
+    {
+      "name": "clear-useful-essay",
+      "previous_name": "clear-useful-essay",
+      "legacy_ids": [
+        "FW-CN-029"
+      ],
+      "path": "skills/clear-useful-essay/SKILL.md"
+    },
+    {
+      "name": "client-bad-news-communication",
+      "previous_name": "difficult-conversations",
+      "legacy_ids": [
+        "SK-B20"
+      ],
+      "path": "skills/client-bad-news-communication/SKILL.md"
+    },
+    {
+      "name": "client-discovery-interview",
+      "previous_name": "discovery-interview",
+      "legacy_ids": [
+        "SK-B04"
+      ],
+      "path": "skills/client-discovery-interview/SKILL.md"
+    },
+    {
+      "name": "client-expectation-setting",
+      "previous_name": "expectation-setting",
+      "legacy_ids": [
+        "SK-B11"
+      ],
+      "path": "skills/client-expectation-setting/SKILL.md"
+    },
+    {
+      "name": "client-follow-up-message",
+      "previous_name": "follow-up-without-nagging",
+      "legacy_ids": [
+        "SK-B28"
+      ],
+      "path": "skills/client-follow-up-message/SKILL.md"
+    },
+    {
+      "name": "client-health-monitoring",
+      "previous_name": "client-health-monitoring",
+      "legacy_ids": [
+        "SK-B29"
+      ],
+      "path": "skills/client-health-monitoring/SKILL.md"
+    },
+    {
+      "name": "client-records-review",
+      "previous_name": "client-memory-hygiene",
+      "legacy_ids": [
+        "SK-B36"
+      ],
+      "path": "skills/client-records-review/SKILL.md"
+    },
+    {
+      "name": "client-referral-and-testimonial-permission",
+      "previous_name": "referrals-testimonials-case-studies",
+      "legacy_ids": [
+        "SK-B31"
+      ],
+      "path": "skills/client-referral-and-testimonial-permission/SKILL.md"
+    },
+    {
+      "name": "client-scope-change-requests",
+      "previous_name": "change-requests-and-scope-creep",
+      "legacy_ids": [
+        "SK-B19"
+      ],
+      "path": "skills/client-scope-change-requests/SKILL.md"
+    },
+    {
+      "name": "coconala-listing-package",
+      "previous_name": "coconala-listing-package",
+      "legacy_ids": [
+        "SK-COCONALA-LISTING"
+      ],
+      "path": "skills/coconala-listing-package/SKILL.md"
+    },
+    {
+      "name": "cold-email-scripts",
+      "previous_name": "cold-email-scripts",
+      "legacy_ids": [
+        "SK-EX-COLD-EMAIL"
+      ],
+      "path": "skills/cold-email-scripts/SKILL.md"
+    },
+    {
+      "name": "com-b",
+      "previous_name": "com-b",
+      "legacy_ids": [
+        "FW-JO-006"
+      ],
+      "path": "skills/com-b/SKILL.md"
+    },
+    {
+      "name": "competitor-ad-creative-research",
+      "previous_name": "competitor-ad-creative-research",
+      "legacy_ids": [
+        "SK-EX-AD-CREATIVE-RESEARCH"
+      ],
+      "path": "skills/competitor-ad-creative-research/SKILL.md"
+    },
+    {
+      "name": "competitor-reviews-to-ad-copy",
+      "previous_name": "competitor-review-mining-to-copy",
+      "legacy_ids": [
+        "SK-EX-REVIEW-MINING"
+      ],
+      "path": "skills/competitor-reviews-to-ad-copy/SKILL.md"
+    },
+    {
+      "name": "concept-and-differentiation-planning",
+      "previous_name": "seven-phase-concept-differentiation",
+      "legacy_ids": [
+        "SK-EX-CONCEPT-7PHASE"
+      ],
+      "path": "skills/concept-and-differentiation-planning/SKILL.md"
+    },
+    {
+      "name": "concept-testing",
+      "previous_name": "concept-testing",
+      "legacy_ids": [
+        "FW-OP-004"
+      ],
+      "path": "skills/concept-testing/SKILL.md"
+    },
+    {
+      "name": "consent-based-outreach",
+      "previous_name": "consent-based-outreach",
+      "legacy_ids": [
+        "SK-B34"
+      ],
+      "path": "skills/consent-based-outreach/SKILL.md"
+    },
+    {
+      "name": "consumer-decision-journey",
+      "previous_name": "consumer-decision-journey",
+      "legacy_ids": [
+        "FW-JO-002"
+      ],
+      "path": "skills/consumer-decision-journey/SKILL.md"
+    },
+    {
+      "name": "consumption-chain-differentiation",
+      "previous_name": "consumption-chain-differentiation",
+      "legacy_ids": [
+        "FW-POS-014"
+      ],
+      "path": "skills/consumption-chain-differentiation/SKILL.md"
+    },
+    {
+      "name": "content-ideas-from-customer-problems",
+      "previous_name": "friction-seed-stage-zero",
+      "legacy_ids": [],
+      "path": "skills/content-ideas-from-customer-problems/SKILL.md"
+    },
+    {
+      "name": "content-insight-check",
+      "previous_name": "insight-first-content-gate",
+      "legacy_ids": [],
+      "path": "skills/content-insight-check/SKILL.md"
+    },
+    {
+      "name": "content-objective-and-cta",
+      "previous_name": "deliverable-objective-and-cta-definition",
+      "legacy_ids": [],
+      "path": "skills/content-objective-and-cta/SKILL.md"
+    },
+    {
+      "name": "content-reader-simulation-ja",
+      "previous_name": "output-quality-reader-simulator-ja",
+      "legacy_ids": [
+        "SK-RS-001"
+      ],
+      "path": "skills/content-reader-simulation-ja/SKILL.md"
+    },
+    {
+      "name": "content-type-optimizer",
+      "previous_name": "content-type-optimizer",
+      "legacy_ids": [
+        "SK-W20-JA"
+      ],
+      "path": "skills/content-type-optimizer/SKILL.md"
+    },
+    {
+      "name": "contract-renewal-and-expansion",
+      "previous_name": "renewals-and-expansion",
+      "legacy_ids": [
+        "SK-B30"
+      ],
+      "path": "skills/contract-renewal-and-expansion/SKILL.md"
+    },
+    {
+      "name": "contrast-affinity-visual-progression",
+      "previous_name": "contrast-affinity-visual-progression",
+      "legacy_ids": [
+        "FW-PR-020"
+      ],
+      "path": "skills/contrast-affinity-visual-progression/SKILL.md"
+    },
+    {
+      "name": "contribution-thank-you-message",
+      "previous_name": "recognition",
+      "legacy_ids": [
+        "SK-B13"
+      ],
+      "path": "skills/contribution-thank-you-message/SKILL.md"
+    },
+    {
+      "name": "conversion-lift",
+      "previous_name": "conversion-lift",
+      "legacy_ids": [
+        "FW-EXP-007"
+      ],
+      "path": "skills/conversion-lift/SKILL.md"
+    },
+    {
+      "name": "copy-editing",
+      "previous_name": "copy-editing",
+      "legacy_ids": [
+        "FW-CN-018"
+      ],
+      "path": "skills/copy-editing/SKILL.md"
+    },
+    {
+      "name": "corporate-ai-marketing-guidelines",
+      "previous_name": "corporate-ai-marketing-guidelines",
+      "legacy_ids": [
+        "SK-AI-002"
+      ],
+      "path": "skills/corporate-ai-marketing-guidelines/SKILL.md"
+    },
+    {
+      "name": "corporate-crisis-communication",
+      "previous_name": "corporate-crisis-communication",
+      "legacy_ids": [
+        "SK-CR-001"
+      ],
+      "path": "skills/corporate-crisis-communication/SKILL.md"
+    },
+    {
+      "name": "corporate-marketing-intake",
+      "previous_name": "corporate-marketing-intake",
+      "legacy_ids": [
+        "SK-RT-001"
+      ],
+      "path": "skills/corporate-marketing-intake/SKILL.md"
+    },
+    {
+      "name": "corporate-slide-deck-design",
+      "previous_name": "corporate-slide-deck-architecture-and-design",
+      "legacy_ids": [
+        "SK-SD-001"
+      ],
+      "path": "skills/corporate-slide-deck-design/SKILL.md"
+    },
+    {
+      "name": "corporate-small-sample-measurement",
+      "previous_name": "corporate-small-n-measurement",
+      "legacy_ids": [
+        "SK-MS-001"
+      ],
+      "path": "skills/corporate-small-sample-measurement/SKILL.md"
+    },
+    {
+      "name": "coup-marketing-document-set",
+      "previous_name": "coup-marketing-document-set",
+      "legacy_ids": [
+        "FW-POS-009"
+      ],
+      "path": "skills/coup-marketing-document-set/SKILL.md"
+    },
+    {
+      "name": "creative-brief-prerequisite-check",
+      "previous_name": "foundation-order-gate",
+      "legacy_ids": [],
+      "path": "skills/creative-brief-prerequisite-check/SKILL.md"
+    },
+    {
+      "name": "creative-skill-research-update-check",
+      "previous_name": "research-skills-before-iterating-output",
+      "legacy_ids": [],
+      "path": "skills/creative-skill-research-update-check/SKILL.md"
+    },
+    {
+      "name": "creative-template-and-example-development",
+      "previous_name": "output-type-onboarding",
+      "legacy_ids": [],
+      "path": "skills/creative-template-and-example-development/SKILL.md"
+    },
+    {
+      "name": "creativity-templates",
+      "previous_name": "creativity-templates",
+      "legacy_ids": [
+        "FW-BI-002"
+      ],
+      "path": "skills/creativity-templates/SKILL.md"
+    },
+    {
+      "name": "credentials-and-results-check",
+      "previous_name": "trust-and-credibility",
+      "legacy_ids": [
+        "SK-B06"
+      ],
+      "path": "skills/credentials-and-results-check/SKILL.md"
+    },
+    {
+      "name": "cta-reader-action-test",
+      "previous_name": "cta-achievement-reader-test",
+      "legacy_ids": [],
+      "path": "skills/cta-reader-action-test/SKILL.md"
+    },
+    {
+      "name": "cultural-branding",
+      "previous_name": "cultural-branding",
+      "legacy_ids": [
+        "FW-TI-026"
+      ],
+      "path": "skills/cultural-branding/SKILL.md"
+    },
+    {
+      "name": "cuped",
+      "previous_name": "cuped",
+      "legacy_ids": [
+        "FW-EXP-011"
+      ],
+      "path": "skills/cuped/SKILL.md"
+    },
+    {
+      "name": "current-reality-tree",
+      "previous_name": "current-reality-tree",
+      "legacy_ids": [
+        "SK-RP-001"
+      ],
+      "path": "skills/current-reality-tree/SKILL.md"
+    },
+    {
+      "name": "customer-acquisition-cost-limits-and-roas-targets",
+      "previous_name": "unit-economics-cac-roas-backwards",
+      "legacy_ids": [
+        "SK-EX-UNIT-ECONOMICS"
+      ],
+      "path": "skills/customer-acquisition-cost-limits-and-roas-targets/SKILL.md"
+    },
+    {
+      "name": "customer-based-brand-equity",
+      "previous_name": "keller-customer-based-brand-equity",
+      "legacy_ids": [
+        "FW-BR-003"
+      ],
+      "path": "skills/customer-based-brand-equity/SKILL.md"
+    },
+    {
+      "name": "customer-complaint-response",
+      "previous_name": "complaint-handling",
+      "legacy_ids": [
+        "SK-B21"
+      ],
+      "path": "skills/customer-complaint-response/SKILL.md"
+    },
+    {
+      "name": "customer-equity-cohort-payback",
+      "previous_name": "customer-equity-cohort-payback",
+      "legacy_ids": [
+        "FW-MEA-017"
+      ],
+      "path": "skills/customer-equity-cohort-payback/SKILL.md"
+    },
+    {
+      "name": "customer-insight-development",
+      "previous_name": "insight-definition",
+      "legacy_ids": [
+        "MT-008"
+      ],
+      "path": "skills/customer-insight-development/SKILL.md"
+    },
+    {
+      "name": "customer-interviews-and-demand-validation",
+      "previous_name": "discovery-synthesis-and-validation",
+      "legacy_ids": [
+        "SK-LN-001"
+      ],
+      "path": "skills/customer-interviews-and-demand-validation/SKILL.md"
+    },
+    {
+      "name": "customer-retention-plan",
+      "previous_name": "three-part-retention-loop",
+      "legacy_ids": [
+        "SK-EX-RETENTION-LOOP"
+      ],
+      "path": "skills/customer-retention-plan/SKILL.md"
+    },
+    {
+      "name": "customer-value-five-way-split",
+      "previous_name": "customer-value-five-way-split",
+      "legacy_ids": [
+        "MT-009"
+      ],
+      "path": "skills/customer-value-five-way-split/SKILL.md"
+    },
+    {
+      "name": "cynefin-framework",
+      "previous_name": "cynefin-problem-routing",
+      "legacy_ids": [
+        "SK-RP-004"
+      ],
+      "path": "skills/cynefin-framework/SKILL.md"
+    },
+    {
+      "name": "dagmar",
+      "previous_name": "dagmar",
+      "legacy_ids": [
+        "FW-CB-016"
+      ],
+      "path": "skills/dagmar/SKILL.md"
+    },
+    {
+      "name": "decision-evidence-check",
+      "previous_name": "decision-research-readiness-gate",
+      "legacy_ids": [],
+      "path": "skills/decision-evidence-check/SKILL.md"
+    },
+    {
+      "name": "decision-journal-and-kill-criteria",
+      "previous_name": "decision-journal-and-kill-criteria",
+      "legacy_ids": [
+        "SK-RP-005"
+      ],
+      "path": "skills/decision-journal-and-kill-criteria/SKILL.md"
+    },
+    {
+      "name": "decision-quality",
+      "previous_name": "decision-quality",
+      "legacy_ids": [
+        "FW-DM-021"
+      ],
+      "path": "skills/decision-quality/SKILL.md"
+    },
+    {
+      "name": "decision-quality-review",
+      "previous_name": "strategic-decision-check",
+      "legacy_ids": [
+        "FW-SC-020"
+      ],
+      "path": "skills/decision-quality-review/SKILL.md"
+    },
+    {
+      "name": "decoy-effect",
+      "previous_name": "decoy-effect",
+      "legacy_ids": [
+        "FW-OP-021"
+      ],
+      "path": "skills/decoy-effect/SKILL.md"
+    },
+    {
+      "name": "delegation-and-release-quality-check",
+      "previous_name": "dispatch-quality-gate",
+      "legacy_ids": [],
+      "path": "skills/delegation-and-release-quality-check/SKILL.md"
+    },
+    {
+      "name": "delegation-brief-and-delivery-check",
+      "previous_name": "delegation-contract-enforcer",
+      "legacy_ids": [],
+      "path": "skills/delegation-brief-and-delivery-check/SKILL.md"
+    },
+    {
+      "name": "deliverable-rework-and-rebuild",
+      "previous_name": "delete-and-rebuild-rule",
+      "legacy_ids": [],
+      "path": "skills/deliverable-rework-and-rebuild/SKILL.md"
+    },
+    {
+      "name": "deliverable-root-cause-analysis",
+      "previous_name": "root-cause-before-action",
+      "legacy_ids": [],
+      "path": "skills/deliverable-root-cause-analysis/SKILL.md"
+    },
+    {
+      "name": "deliverable-score-tracking",
+      "previous_name": "output-score-ledger",
+      "legacy_ids": [],
+      "path": "skills/deliverable-score-tracking/SKILL.md"
+    },
+    {
+      "name": "deliverable-self-check",
+      "previous_name": "self-check-of-own-work",
+      "legacy_ids": [
+        "SK-B35"
+      ],
+      "path": "skills/deliverable-self-check/SKILL.md"
+    },
+    {
+      "name": "design-thinking",
+      "previous_name": "design-thinking",
+      "legacy_ids": [
+        "FW-BI-019"
+      ],
+      "path": "skills/design-thinking/SKILL.md"
+    },
+    {
+      "name": "diagram-and-chart-review-ja",
+      "previous_name": "diagram-clarity-and-taste-gate-ja",
+      "legacy_ids": [],
+      "path": "skills/diagram-and-chart-review-ja/SKILL.md"
+    },
+    {
+      "name": "difference-in-differences",
+      "previous_name": "difference-in-differences",
+      "legacy_ids": [
+        "FW-EXP-014"
+      ],
+      "path": "skills/difference-in-differences/SKILL.md"
+    },
+    {
+      "name": "differentiate-or-die",
+      "previous_name": "differentiate-or-die",
+      "legacy_ids": [
+        "FW-POS-015"
+      ],
+      "path": "skills/differentiate-or-die/SKILL.md"
+    },
+    {
+      "name": "diffusion-of-innovations-and-crossing-the-chasm",
+      "previous_name": "diffusion-and-crossing-the-chasm",
+      "legacy_ids": [
+        "FW-TI-019"
+      ],
+      "path": "skills/diffusion-of-innovations-and-crossing-the-chasm/SKILL.md"
+    },
+    {
+      "name": "disruption",
+      "previous_name": "disruption",
+      "legacy_ids": [
+        "FW-BI-003"
+      ],
+      "path": "skills/disruption/SKILL.md"
+    },
+    {
+      "name": "disruptive-innovation",
+      "previous_name": "disruptive-innovation",
+      "legacy_ids": [
+        "FW-MB-015"
+      ],
+      "path": "skills/disruptive-innovation/SKILL.md"
+    },
+    {
+      "name": "distinctive-bat-brand-attribution",
+      "previous_name": "branded-attribution",
+      "legacy_ids": [
+        "FW-CPT-003"
+      ],
+      "path": "skills/distinctive-bat-brand-attribution/SKILL.md"
+    },
+    {
+      "name": "doc-coauthoring-workflow",
+      "previous_name": "doc-coauthoring",
+      "legacy_ids": [
+        "FW-CN-020"
+      ],
+      "path": "skills/doc-coauthoring-workflow/SKILL.md"
+    },
+    {
+      "name": "double-diamond",
+      "previous_name": "double-diamond",
+      "legacy_ids": [
+        "FW-PR-015"
+      ],
+      "path": "skills/double-diamond/SKILL.md"
+    },
+    {
+      "name": "double-jeopardy-law",
+      "previous_name": "double-jeopardy",
+      "legacy_ids": [
+        "FW-MED-017"
+      ],
+      "path": "skills/double-jeopardy-law/SKILL.md"
+    },
+    {
+      "name": "double-loop-learning",
+      "previous_name": "double-loop-learning",
+      "legacy_ids": [
+        "SK-RP-002"
+      ],
+      "path": "skills/double-loop-learning/SKILL.md"
+    },
+    {
+      "name": "draft-campaign-creative",
+      "previous_name": "workflow-creative",
+      "legacy_ids": [
+        "WF-03"
+      ],
+      "path": "skills/draft-campaign-creative/SKILL.md"
+    },
+    {
+      "name": "dual-aisas",
+      "previous_name": "dual-aisas",
+      "legacy_ids": [
+        "FW-JO-010"
+      ],
+      "path": "skills/dual-aisas/SKILL.md"
+    },
+    {
+      "name": "duplication-of-purchase-law",
+      "previous_name": "duplication-of-purchase",
+      "legacy_ids": [
+        "FW-MB-011"
+      ],
+      "path": "skills/duplication-of-purchase-law/SKILL.md"
+    },
+    {
+      "name": "dynamic-capabilities",
+      "previous_name": "dynamic-capabilities",
+      "legacy_ids": [
+        "FW-SC-026"
+      ],
+      "path": "skills/dynamic-capabilities/SKILL.md"
+    },
+    {
+      "name": "east-framework",
+      "previous_name": "east",
+      "legacy_ids": [
+        "FW-JO-008"
+      ],
+      "path": "skills/east-framework/SKILL.md"
+    },
+    {
+      "name": "eat-my-words-naming-process",
+      "previous_name": "naming-process-eat-my-words",
+      "legacy_ids": [
+        "FW-CN-003"
+      ],
+      "path": "skills/eat-my-words-naming-process/SKILL.md"
+    },
+    {
+      "name": "ec-product-selection-checklist",
+      "previous_name": "small-ec-product-selection-checklist",
+      "legacy_ids": [
+        "SK-EX-PRODUCT-SELECTION"
+      ],
+      "path": "skills/ec-product-selection-checklist/SKILL.md"
+    },
+    {
+      "name": "ec-store-launch-checklist",
+      "previous_name": "ec-store-launch-qa-checklist",
+      "legacy_ids": [
+        "SK-EX-EC-LAUNCH"
+      ],
+      "path": "skills/ec-store-launch-checklist/SKILL.md"
+    },
+    {
+      "name": "economic-value-to-the-customer",
+      "previous_name": "value-based-pricing-evc",
+      "legacy_ids": [
+        "FW-OP-016"
+      ],
+      "path": "skills/economic-value-to-the-customer/SKILL.md"
+    },
+    {
+      "name": "editorial-story-structure-ja",
+      "previous_name": "editorial-narrative-arc-ja",
+      "legacy_ids": [
+        "SK-EN-001"
+      ],
+      "path": "skills/editorial-story-structure-ja/SKILL.md"
+    },
+    {
+      "name": "eighteen-beat-ad-script",
+      "previous_name": "eighteen-beat-ad-script",
+      "legacy_ids": [
+        "SK-EX-AD-SCRIPT-18"
+      ],
+      "path": "skills/eighteen-beat-ad-script/SKILL.md"
+    },
+    {
+      "name": "elaboration-likelihood-model",
+      "previous_name": "elaboration-likelihood-model",
+      "legacy_ids": [
+        "FW-CB-011"
+      ],
+      "path": "skills/elaboration-likelihood-model/SKILL.md"
+    },
+    {
+      "name": "empathy-action-state-grid",
+      "previous_name": "internal-brand-penetration-measurement",
+      "legacy_ids": [
+        "SK-IB-007"
+      ],
+      "path": "skills/empathy-action-state-grid/SKILL.md"
+    },
+    {
+      "name": "empathy-map",
+      "previous_name": "empathy-map",
+      "legacy_ids": [
+        "FW-TI-020"
+      ],
+      "path": "skills/empathy-map/SKILL.md"
+    },
+    {
+      "name": "employee-interviews-and-credo",
+      "previous_name": "employee-narrative-interview-and-credo",
+      "legacy_ids": [
+        "SK-IB-005"
+      ],
+      "path": "skills/employee-interviews-and-credo/SKILL.md"
+    },
+    {
+      "name": "employer-brand-and-recruiting-story",
+      "previous_name": "employer-brand-and-recruiting-story",
+      "legacy_ids": [
+        "SK-MC-003"
+      ],
+      "path": "skills/employer-brand-and-recruiting-story/SKILL.md"
+    },
+    {
+      "name": "english-drafting-from-japanese-notes",
+      "previous_name": "english-from-japanese-thinking",
+      "legacy_ids": [
+        "SK-W36"
+      ],
+      "path": "skills/english-drafting-from-japanese-notes/SKILL.md"
+    },
+    {
+      "name": "entry-and-premium-tier-pricing",
+      "previous_name": "two-stage-price-tiered-lineup",
+      "legacy_ids": [
+        "SK-EX-PRICE-LADDER"
+      ],
+      "path": "skills/entry-and-premium-tier-pricing/SKILL.md"
+    },
+    {
+      "name": "error-recovery-and-apology",
+      "previous_name": "error-recovery-and-apology",
+      "legacy_ids": [
+        "SK-B37"
+      ],
+      "path": "skills/error-recovery-and-apology/SKILL.md"
+    },
+    {
+      "name": "ethnography",
+      "previous_name": "ethnography",
+      "legacy_ids": [
+        "FW-TI-010"
+      ],
+      "path": "skills/ethnography/SKILL.md"
+    },
+    {
+      "name": "evidence-age-and-sensitivity-check",
+      "previous_name": "recency-rules",
+      "legacy_ids": [
+        "MT-003"
+      ],
+      "path": "skills/evidence-age-and-sensitivity-check/SKILL.md"
+    },
+    {
+      "name": "evidence-and-assumptions-check",
+      "previous_name": "evidence-inference-hypothesis-rules",
+      "legacy_ids": [
+        "MT-001"
+      ],
+      "path": "skills/evidence-and-assumptions-check/SKILL.md"
+    },
+    {
+      "name": "executive-memo-review-ja",
+      "previous_name": "executive-memo-critical-review-ja",
+      "legacy_ids": [],
+      "path": "skills/executive-memo-review-ja/SKILL.md"
+    },
+    {
+      "name": "executive-slide-review-ja",
+      "previous_name": "slide-quality-review-simulator-ja",
+      "legacy_ids": [
+        "SK-SQ-001"
+      ],
+      "path": "skills/executive-slide-review-ja/SKILL.md"
+    },
+    {
+      "name": "fact-checking-en",
+      "previous_name": "fact-checking-en",
+      "legacy_ids": [
+        "SK-W14-EN"
+      ],
+      "path": "skills/fact-checking-en/SKILL.md"
+    },
+    {
+      "name": "fact-checking-ja",
+      "previous_name": "fact-checking-ja",
+      "legacy_ids": [
+        "SK-W14-JA"
+      ],
+      "path": "skills/fact-checking-ja/SKILL.md"
+    },
+    {
+      "name": "fact-checking-ja-to-en",
+      "previous_name": "fact-checking-je",
+      "legacy_ids": [
+        "SK-W14-JE"
+      ],
+      "path": "skills/fact-checking-ja-to-en/SKILL.md"
+    },
+    {
+      "name": "fcb-grid",
+      "previous_name": "fcb-grid",
+      "legacy_ids": [
+        "FW-CB-001"
+      ],
+      "path": "skills/fcb-grid/SKILL.md"
+    },
+    {
+      "name": "feature-vs-design-complexity",
+      "previous_name": "feature-vs-design-complexity",
+      "legacy_ids": [
+        "FW-AD-011"
+      ],
+      "path": "skills/feature-vs-design-complexity/SKILL.md"
+    },
+    {
+      "name": "ficc-one-page-memo",
+      "previous_name": "one-page-memo",
+      "legacy_ids": [
+        "FW-DM-001"
+      ],
+      "path": "skills/ficc-one-page-memo/SKILL.md"
+    },
+    {
+      "name": "ficc-strategy-quadrant",
+      "previous_name": "ficc-strategy-quadrant",
+      "legacy_ids": [
+        "FW-SC-001"
+      ],
+      "path": "skills/ficc-strategy-quadrant/SKILL.md"
+    },
+    {
+      "name": "first-impression-design-review",
+      "previous_name": "first-glance-taste-and-craft-critique",
+      "legacy_ids": [],
+      "path": "skills/first-impression-design-review/SKILL.md"
+    },
+    {
+      "name": "five-forces-as-strategy",
+      "previous_name": "structural-move-appraisal",
+      "legacy_ids": [
+        "FW-SC-006"
+      ],
+      "path": "skills/five-forces-as-strategy/SKILL.md"
+    },
+    {
+      "name": "five-levels-of-awareness-and-market-sophistication",
+      "previous_name": "levels-of-awareness-and-sophistication",
+      "legacy_ids": [
+        "FW-CN-021"
+      ],
+      "path": "skills/five-levels-of-awareness-and-market-sophistication/SKILL.md"
+    },
+    {
+      "name": "five-ps-for-strategy",
+      "previous_name": "five-ps-for-strategy",
+      "legacy_ids": [
+        "FW-SC-032"
+      ],
+      "path": "skills/five-ps-for-strategy/SKILL.md"
+    },
+    {
+      "name": "fluent-devices",
+      "previous_name": "fluent-devices-art-direction",
+      "legacy_ids": [
+        "FW-AD-007"
+      ],
+      "path": "skills/fluent-devices/SKILL.md"
+    },
+    {
+      "name": "fmri-ad-study-review",
+      "previous_name": "fmri-creative-pre-test",
+      "legacy_ids": [
+        "FW-CPT-009"
+      ],
+      "path": "skills/fmri-ad-study-review/SKILL.md"
+    },
+    {
+      "name": "focus-brand-strategy",
+      "previous_name": "al-ries-focus",
+      "legacy_ids": [
+        "FW-POS-017"
+      ],
+      "path": "skills/focus-brand-strategy/SKILL.md"
+    },
+    {
+      "name": "founder-led-customer-acquisition",
+      "previous_name": "founder-led-first-customers",
+      "legacy_ids": [
+        "SK-EX-FIRST-CUSTOMERS"
+      ],
+      "path": "skills/founder-led-customer-acquisition/SKILL.md"
+    },
+    {
+      "name": "four-email-win-back-sequence",
+      "previous_name": "four-email-win-back-sequence",
+      "legacy_ids": [
+        "SK-EX-WINBACK"
+      ],
+      "path": "skills/four-email-win-back-sequence/SKILL.md"
+    },
+    {
+      "name": "framework-explainer-en",
+      "previous_name": "framework-explainer-en",
+      "legacy_ids": [
+        "SK-W19-EN"
+      ],
+      "path": "skills/framework-explainer-en/SKILL.md"
+    },
+    {
+      "name": "framework-explainer-ja",
+      "previous_name": "framework-explainer-ja",
+      "legacy_ids": [
+        "SK-W19-JA"
+      ],
+      "path": "skills/framework-explainer-ja/SKILL.md"
+    },
+    {
+      "name": "framework-explainer-ja-to-en",
+      "previous_name": "framework-explainer-je",
+      "legacy_ids": [
+        "SK-W19-JE"
+      ],
+      "path": "skills/framework-explainer-ja-to-en/SKILL.md"
+    },
+    {
+      "name": "free-from-claims-check",
+      "previous_name": "free-from-exclusion-copy-audit",
+      "legacy_ids": [
+        "SK-EX-EXCLUSION-COPY"
+      ],
+      "path": "skills/free-from-claims-check/SKILL.md"
+    },
+    {
+      "name": "funnel-measurement-audit",
+      "previous_name": "funnel-measurement-trust-check",
+      "legacy_ids": [
+        "SK-FN-001"
+      ],
+      "path": "skills/funnel-measurement-audit/SKILL.md"
+    },
+    {
+      "name": "gacc-marketing-brief",
+      "previous_name": "gacc-marketing-brief",
+      "legacy_ids": [
+        "FW-CB-010"
+      ],
+      "path": "skills/gacc-marketing-brief/SKILL.md"
+    },
+    {
+      "name": "generated-image-and-video-review",
+      "previous_name": "generated-asset-acceptance-check",
+      "legacy_ids": [
+        "SK-SE-005"
+      ],
+      "path": "skills/generated-image-and-video-review/SKILL.md"
+    },
+    {
+      "name": "geo-experiments",
+      "previous_name": "geo-experiments",
+      "legacy_ids": [
+        "FW-EXP-002"
+      ],
+      "path": "skills/geo-experiments/SKILL.md"
+    },
+    {
+      "name": "get-who-to-by",
+      "previous_name": "get-who-to-by",
+      "legacy_ids": [
+        "FW-CB-003"
+      ],
+      "path": "skills/get-who-to-by/SKILL.md"
+    },
+    {
+      "name": "good-better-best-pricing",
+      "previous_name": "good-better-best-tiering",
+      "legacy_ids": [
+        "FW-OP-015"
+      ],
+      "path": "skills/good-better-best-pricing/SKILL.md"
+    },
+    {
+      "name": "google-abcd",
+      "previous_name": "google-abcd",
+      "legacy_ids": [
+        "FW-PR-011"
+      ],
+      "path": "skills/google-abcd/SKILL.md"
+    },
+    {
+      "name": "google-ads-campaign-consolidation",
+      "previous_name": "google-ads-campaign-consolidation",
+      "legacy_ids": [
+        "SK-EX-AD-CONSOLIDATE"
+      ],
+      "path": "skills/google-ads-campaign-consolidation/SKILL.md"
+    },
+    {
+      "name": "google-ads-quality-score-audit",
+      "previous_name": "google-ads-quality-score-audit",
+      "legacy_ids": [
+        "SK-EX-AD-QS-AUDIT"
+      ],
+      "path": "skills/google-ads-quality-score-audit/SKILL.md"
+    },
+    {
+      "name": "google-brand-lift",
+      "previous_name": "google-brand-lift",
+      "legacy_ids": [
+        "FW-EXP-008"
+      ],
+      "path": "skills/google-brand-lift/SKILL.md",
+      "redirect_to": "brand-lift-study-design"
+    },
+    {
+      "name": "google-business-profile-optimization",
+      "previous_name": "google-maps-gbp-playbook",
+      "legacy_ids": [
+        "SK-GBP-PLAYBOOK"
+      ],
+      "path": "skills/google-business-profile-optimization/SKILL.md"
+    },
+    {
+      "name": "graphical-perception",
+      "previous_name": "graphical-perception",
+      "legacy_ids": [
+        "FW-AD-018"
+      ],
+      "path": "skills/graphical-perception/SKILL.md"
+    },
+    {
+      "name": "grid-systems",
+      "previous_name": "grid-systems",
+      "legacy_ids": [
+        "FW-AD-002"
+      ],
+      "path": "skills/grid-systems/SKILL.md"
+    },
+    {
+      "name": "header-thumbnail-and-social-card-brief",
+      "previous_name": "headers-thumbnails-social-cards",
+      "legacy_ids": [
+        "SK-A09"
+      ],
+      "path": "skills/header-thumbnail-and-social-card-brief/SKILL.md"
+    },
+    {
+      "name": "hero-hub-help",
+      "previous_name": "hero-hub-help",
+      "legacy_ids": [
+        "FW-PR-013"
+      ],
+      "path": "skills/hero-hub-help/SKILL.md"
+    },
+    {
+      "name": "hierarchy-of-effects-model",
+      "previous_name": "hierarchy-of-effects",
+      "legacy_ids": [
+        "FW-JO-004"
+      ],
+      "path": "skills/hierarchy-of-effects-model/SKILL.md"
+    },
+    {
+      "name": "holdouts-and-ghost-ads",
+      "previous_name": "holdouts-and-ghost-ads",
+      "legacy_ids": [
+        "FW-EXP-003"
+      ],
+      "path": "skills/holdouts-and-ghost-ads/SKILL.md"
+    },
+    {
+      "name": "how-brands-grow",
+      "previous_name": "how-brands-grow",
+      "legacy_ids": [
+        "FW-SC-024"
+      ],
+      "path": "skills/how-brands-grow/SKILL.md"
+    },
+    {
+      "name": "humanizer",
+      "previous_name": "humanizer",
+      "legacy_ids": [
+        "FW-CN-010"
+      ],
+      "path": "skills/humanizer/SKILL.md"
+    },
+    {
+      "name": "humankind",
+      "previous_name": "humankind",
+      "legacy_ids": [
+        "FW-BR-014"
+      ],
+      "path": "skills/humankind/SKILL.md"
+    },
+    {
+      "name": "hypercompetition-new-7s",
+      "previous_name": "hypercompetition-new-7s",
+      "legacy_ids": [
+        "FW-SC-031"
+      ],
+      "path": "skills/hypercompetition-new-7s/SKILL.md"
+    },
+    {
+      "name": "idea-led-craft",
+      "previous_name": "idea-led-craft",
+      "legacy_ids": [
+        "FW-AD-009"
+      ],
+      "path": "skills/idea-led-craft/SKILL.md"
+    },
+    {
+      "name": "implementation-intentions",
+      "previous_name": "implementation-intentions",
+      "legacy_ids": [
+        "FW-JO-020"
+      ],
+      "path": "skills/implementation-intentions/SKILL.md"
+    },
+    {
+      "name": "in-house-marketer-development-plan",
+      "previous_name": "marketer-development-plan",
+      "legacy_ids": [
+        "SK-MO-005"
+      ],
+      "path": "skills/in-house-marketer-development-plan/SKILL.md"
+    },
+    {
+      "name": "incident-fact-sheet",
+      "previous_name": "incident-fact-base",
+      "legacy_ids": [
+        "SK-CR-002"
+      ],
+      "path": "skills/incident-fact-sheet/SKILL.md"
+    },
+    {
+      "name": "inclusive-design",
+      "previous_name": "inclusive-design",
+      "legacy_ids": [
+        "FW-OP-012"
+      ],
+      "path": "skills/inclusive-design/SKILL.md"
+    },
+    {
+      "name": "incrementality",
+      "previous_name": "incrementality",
+      "legacy_ids": [
+        "FW-MEA-002"
+      ],
+      "path": "skills/incrementality/SKILL.md"
+    },
+    {
+      "name": "industry-evolution",
+      "previous_name": "industry-evolution",
+      "legacy_ids": [
+        "FW-DIA-012"
+      ],
+      "path": "skills/industry-evolution/SKILL.md"
+    },
+    {
+      "name": "internal-approval-proposal",
+      "previous_name": "boss-agreement-kit",
+      "legacy_ids": [
+        "FW-DM-026",
+        "SK-DM-026"
+      ],
+      "path": "skills/internal-approval-proposal/SKILL.md"
+    },
+    {
+      "name": "internal-brand-alignment-diagnosis",
+      "previous_name": "internal-brand-alignment-diagnosis",
+      "legacy_ids": [
+        "SK-IB-001"
+      ],
+      "path": "skills/internal-brand-alignment-diagnosis/SKILL.md"
+    },
+    {
+      "name": "internal-brand-workshop-planning",
+      "previous_name": "stakeholder-workshop-design-kit",
+      "legacy_ids": [
+        "SK-IB-004"
+      ],
+      "path": "skills/internal-brand-workshop-planning/SKILL.md"
+    },
+    {
+      "name": "interview-and-qa-writing",
+      "previous_name": "interview-and-qa-piece",
+      "legacy_ids": [
+        "SK-W33"
+      ],
+      "path": "skills/interview-and-qa-writing/SKILL.md"
+    },
+    {
+      "name": "investment-memo",
+      "previous_name": "investment-memo",
+      "legacy_ids": [
+        "FW-DM-006"
+      ],
+      "path": "skills/investment-memo/SKILL.md"
+    },
+    {
+      "name": "issue-tree",
+      "previous_name": "issue-tree-hypotheses",
+      "legacy_ids": [
+        "FW-DM-024"
+      ],
+      "path": "skills/issue-tree/SKILL.md"
+    },
+    {
+      "name": "itten-color-theory",
+      "previous_name": "itten-color-theory",
+      "legacy_ids": [
+        "FW-AD-021"
+      ],
+      "path": "skills/itten-color-theory/SKILL.md"
+    },
+    {
+      "name": "ja-to-en-localization",
+      "previous_name": "ja-to-en-localization",
+      "legacy_ids": [
+        "SK-W18"
+      ],
+      "path": "skills/ja-to-en-localization/SKILL.md"
+    },
+    {
+      "name": "jobs-based-competition",
+      "previous_name": "jobs-based-competition",
+      "legacy_ids": [
+        "FW-MB-006"
+      ],
+      "path": "skills/jobs-based-competition/SKILL.md"
+    },
+    {
+      "name": "jobs-to-be-done",
+      "previous_name": "jobs-to-be-done-demand",
+      "legacy_ids": [
+        "FW-TI-001"
+      ],
+      "path": "skills/jobs-to-be-done/SKILL.md"
+    },
+    {
+      "name": "kaizen",
+      "previous_name": "kaizen",
+      "legacy_ids": [
+        "FW-OQA-004"
+      ],
+      "path": "skills/kaizen/SKILL.md"
+    },
+    {
+      "name": "kanban-method",
+      "previous_name": "kanban-agile-marketing",
+      "legacy_ids": [
+        "FW-OQA-018"
+      ],
+      "path": "skills/kanban-method/SKILL.md"
+    },
+    {
+      "name": "kano-model",
+      "previous_name": "kano-model",
+      "legacy_ids": [
+        "FW-OP-003"
+      ],
+      "path": "skills/kano-model/SKILL.md"
+    },
+    {
+      "name": "kepner-tregoe-method",
+      "previous_name": "kepner-tregoe-rational-processes",
+      "legacy_ids": [
+        "FW-DM-023"
+      ],
+      "path": "skills/kepner-tregoe-method/SKILL.md"
+    },
+    {
+      "name": "kernel-of-strategy",
+      "previous_name": "kernel-of-strategy",
+      "legacy_ids": [
+        "FW-DM-008"
+      ],
+      "path": "skills/kernel-of-strategy/SKILL.md"
+    },
+    {
+      "name": "kpi-tree",
+      "previous_name": "kpi-tree",
+      "legacy_ids": [
+        "FW-MEA-004"
+      ],
+      "path": "skills/kpi-tree/SKILL.md"
+    },
+    {
+      "name": "landing-page-build-from-mockup",
+      "previous_name": "landing-page-in-five-steps",
+      "legacy_ids": [
+        "SK-EX-LP5"
+      ],
+      "path": "skills/landing-page-build-from-mockup/SKILL.md"
+    },
+    {
+      "name": "landing-page-conversion-and-design-review-ja",
+      "previous_name": "landing-page-cro-and-design-qa-ja",
+      "legacy_ids": [],
+      "path": "skills/landing-page-conversion-and-design-review-ja/SKILL.md"
+    },
+    {
+      "name": "landing-page-conversion-diagnosis",
+      "previous_name": "landing-page-conversion-diagnosis",
+      "legacy_ids": [
+        "SK-EX-LP-DIAGNOSIS"
+      ],
+      "path": "skills/landing-page-conversion-diagnosis/SKILL.md"
+    },
+    {
+      "name": "landing-page-section-blueprint",
+      "previous_name": "landing-page-section-blueprint",
+      "legacy_ids": [
+        "SK-EX-LP-BLUEPRINT"
+      ],
+      "path": "skills/landing-page-section-blueprint/SKILL.md"
+    },
+    {
+      "name": "lateral-thinking",
+      "previous_name": "lateral-thinking",
+      "legacy_ids": [
+        "FW-BI-005"
+      ],
+      "path": "skills/lateral-thinking/SKILL.md"
+    },
+    {
+      "name": "lead-qualification",
+      "previous_name": "lead-qualification",
+      "legacy_ids": [
+        "SK-B33"
+      ],
+      "path": "skills/lead-qualification/SKILL.md"
+    },
+    {
+      "name": "lead-signup-and-welcome-emails-ja",
+      "previous_name": "consent-first-lead-capture-and-onboarding-ja",
+      "legacy_ids": [],
+      "path": "skills/lead-signup-and-welcome-emails-ja/SKILL.md"
+    },
+    {
+      "name": "lead-user-method",
+      "previous_name": "lead-user-method",
+      "legacy_ids": [
+        "FW-TI-022"
+      ],
+      "path": "skills/lead-user-method/SKILL.md"
+    },
+    {
+      "name": "leverage-points",
+      "previous_name": "meadows-leverage-points",
+      "legacy_ids": [
+        "SK-RP-003"
+      ],
+      "path": "skills/leverage-points/SKILL.md"
+    },
+    {
+      "name": "licensing-and-attribution-check",
+      "previous_name": "licensing-credit-attribution",
+      "legacy_ids": [
+        "SK-A21"
+      ],
+      "path": "skills/licensing-and-attribution-check/SKILL.md"
+    },
+    {
+      "name": "line-editing-en",
+      "previous_name": "line-editing-en",
+      "legacy_ids": [
+        "SK-W13-EN"
+      ],
+      "path": "skills/line-editing-en/SKILL.md"
+    },
+    {
+      "name": "line-editing-ja",
+      "previous_name": "line-editing-ja",
+      "legacy_ids": [
+        "SK-W13-JA"
+      ],
+      "path": "skills/line-editing-ja/SKILL.md"
+    },
+    {
+      "name": "line-editing-ja-to-en",
+      "previous_name": "line-editing-je",
+      "legacy_ids": [
+        "SK-W13-JE"
+      ],
+      "path": "skills/line-editing-ja-to-en/SKILL.md"
+    },
+    {
+      "name": "local-audience-knowledge-gap",
+      "previous_name": "frontier-idea-understanding-gap-bridge",
+      "legacy_ids": [],
+      "path": "skills/local-audience-knowledge-gap/SKILL.md"
+    },
+    {
+      "name": "local-flyer-distribution",
+      "previous_name": "self-managed-flyer-posting-playbook",
+      "legacy_ids": [
+        "SK-EX-POSTING-PLAYBOOK"
+      ],
+      "path": "skills/local-flyer-distribution/SKILL.md"
+    },
+    {
+      "name": "local-seo-and-blog-planning",
+      "previous_name": "local-business-seo-blog-procedure",
+      "legacy_ids": [
+        "SK-EX-LOCAL-SEO-BLOG"
+      ],
+      "path": "skills/local-seo-and-blog-planning/SKILL.md"
+    },
+    {
+      "name": "local-service-landing-pages",
+      "previous_name": "hyper-specific-local-landing-pages",
+      "legacy_ids": [
+        "SK-EX-LOCAL-PAGES"
+      ],
+      "path": "skills/local-service-landing-pages/SKILL.md"
+    },
+    {
+      "name": "local-shop-ai-search-visibility",
+      "previous_name": "small-shop-ai-recommendation-order",
+      "legacy_ids": [
+        "SK-EX-AI-ORDER"
+      ],
+      "path": "skills/local-shop-ai-search-visibility/SKILL.md"
+    },
+    {
+      "name": "localize-new-ideas",
+      "previous_name": "frontier-idea-localization-craft",
+      "legacy_ids": [],
+      "path": "skills/localize-new-ideas/SKILL.md"
+    },
+    {
+      "name": "logo-and-visual-identity-options",
+      "previous_name": "visual-identity-option-generation",
+      "legacy_ids": [],
+      "path": "skills/logo-and-visual-identity-options/SKILL.md"
+    },
+    {
+      "name": "lovemarks",
+      "previous_name": "lovemarks",
+      "legacy_ids": [
+        "FW-BR-010"
+      ],
+      "path": "skills/lovemarks/SKILL.md"
+    },
+    {
+      "name": "manager-alignment-and-budget-discussion",
+      "previous_name": "corporate-managing-up-and-alignment",
+      "legacy_ids": [
+        "SK-MU-001"
+      ],
+      "path": "skills/manager-alignment-and-budget-discussion/SKILL.md"
+    },
+    {
+      "name": "manga-page-review-ja",
+      "previous_name": "manga-page-inspection-ja",
+      "legacy_ids": [],
+      "path": "skills/manga-page-review-ja/SKILL.md"
+    },
+    {
+      "name": "marginal-roas",
+      "previous_name": "marginal-roas",
+      "legacy_ids": [
+        "FW-MED-009"
+      ],
+      "path": "skills/marginal-roas/SKILL.md"
+    },
+    {
+      "name": "market-sensing-and-customer-linking",
+      "previous_name": "market-sensing-and-customer-linking",
+      "legacy_ids": [
+        "FW-DIA-023"
+      ],
+      "path": "skills/market-sensing-and-customer-linking/SKILL.md"
+    },
+    {
+      "name": "marketing-ai-readiness-assessment",
+      "previous_name": "marketing-ai-adoption-readiness",
+      "legacy_ids": [
+        "SK-AI-001"
+      ],
+      "path": "skills/marketing-ai-readiness-assessment/SKILL.md"
+    },
+    {
+      "name": "marketing-brief",
+      "previous_name": "marketing-brief",
+      "legacy_ids": [],
+      "path": "skills/marketing-brief/SKILL.md"
+    },
+    {
+      "name": "marketing-brief-and-proposal-review-practice",
+      "previous_name": "brief-response-proposal-practice",
+      "legacy_ids": [
+        "SK-MC-006"
+      ],
+      "path": "skills/marketing-brief-and-proposal-review-practice/SKILL.md"
+    },
+    {
+      "name": "marketing-copywriting",
+      "previous_name": "copywriting",
+      "legacy_ids": [
+        "FW-CN-009"
+      ],
+      "path": "skills/marketing-copywriting/SKILL.md"
+    },
+    {
+      "name": "marketing-decision-research",
+      "previous_name": "research-protocol",
+      "legacy_ids": [
+        "MT-002"
+      ],
+      "path": "skills/marketing-decision-research/SKILL.md"
+    },
+    {
+      "name": "marketing-leader-decision-brief",
+      "previous_name": "marketing-leader-advisory-brief",
+      "legacy_ids": [
+        "SK-MO-004"
+      ],
+      "path": "skills/marketing-leader-decision-brief/SKILL.md"
+    },
+    {
+      "name": "marketing-myopia",
+      "previous_name": "marketing-myopia",
+      "legacy_ids": [
+        "FW-MB-001"
+      ],
+      "path": "skills/marketing-myopia/SKILL.md"
+    },
+    {
+      "name": "marketing-plan-final-review",
+      "previous_name": "final-checks",
+      "legacy_ids": [
+        "MT-026"
+      ],
+      "path": "skills/marketing-plan-final-review/SKILL.md"
+    },
+    {
+      "name": "marketing-problem-triage",
+      "previous_name": "front-door-triage",
+      "legacy_ids": [
+        "FW-JO-027"
+      ],
+      "path": "skills/marketing-problem-triage/SKILL.md"
+    },
+    {
+      "name": "marketing-reality-check",
+      "previous_name": "marketing-reality-check",
+      "legacy_ids": [
+        "FW-DIA-010"
+      ],
+      "path": "skills/marketing-reality-check/SKILL.md"
+    },
+    {
+      "name": "marketing-team-maturity-assessment",
+      "previous_name": "marketing-capability-maturity-assessment",
+      "legacy_ids": [
+        "SK-MO-001"
+      ],
+      "path": "skills/marketing-team-maturity-assessment/SKILL.md"
+    },
+    {
+      "name": "marketing-team-operating-model",
+      "previous_name": "marketing-organization-operating-model-design",
+      "legacy_ids": [
+        "SK-MO-002"
+      ],
+      "path": "skills/marketing-team-operating-model/SKILL.md"
+    },
+    {
+      "name": "marketing-training-curriculum-design",
+      "previous_name": "capability-curriculum-design",
+      "legacy_ids": [
+        "SK-MC-001"
+      ],
+      "path": "skills/marketing-training-curriculum-design/SKILL.md"
+    },
+    {
+      "name": "marketing-training-exercises-and-feedback",
+      "previous_name": "practice-exercise-and-feedback-kit",
+      "legacy_ids": [
+        "SK-MC-002"
+      ],
+      "path": "skills/marketing-training-exercises-and-feedback/SKILL.md"
+    },
+    {
+      "name": "marketplace-delivery-and-revision-check-ja",
+      "previous_name": "marketplace-delivery-and-revision-qc-gate-ja",
+      "legacy_ids": [],
+      "path": "skills/marketplace-delivery-and-revision-check-ja/SKILL.md"
+    },
+    {
+      "name": "marketplace-listing-and-sample-case-study-ja",
+      "previous_name": "marketplace-listing-and-sample-case-study-ja",
+      "legacy_ids": [],
+      "path": "skills/marketplace-listing-and-sample-case-study-ja/SKILL.md"
+    },
+    {
+      "name": "marketplace-order-intake-and-scope-ja",
+      "previous_name": "marketplace-order-intake-and-scope-guard-ja",
+      "legacy_ids": [],
+      "path": "skills/marketplace-order-intake-and-scope-ja/SKILL.md"
+    },
+    {
+      "name": "marketplace-service-selection-and-pricing-ja",
+      "previous_name": "marketplace-offer-portfolio-and-pricing-ja",
+      "legacy_ids": [],
+      "path": "skills/marketplace-service-selection-and-pricing-ja/SKILL.md"
+    },
+    {
+      "name": "mathematical-marketing",
+      "previous_name": "mathematical-marketing",
+      "legacy_ids": [
+        "FW-SC-017"
+      ],
+      "path": "skills/mathematical-marketing/SKILL.md"
+    },
+    {
+      "name": "mckinsey-7s",
+      "previous_name": "mckinsey-7s",
+      "legacy_ids": [
+        "FW-DIA-009"
+      ],
+      "path": "skills/mckinsey-7s/SKILL.md"
+    },
+    {
+      "name": "meaningful-different-salient",
+      "previous_name": "kantar-meaningful-different-salient",
+      "legacy_ids": [
+        "FW-BR-013"
+      ],
+      "path": "skills/meaningful-different-salient/SKILL.md"
+    },
+    {
+      "name": "means-end-chain-laddering",
+      "previous_name": "means-end-laddering",
+      "legacy_ids": [
+        "FW-TI-017"
+      ],
+      "path": "skills/means-end-chain-laddering/SKILL.md"
+    },
+    {
+      "name": "media-choice-reach-efficiency-effectiveness",
+      "previous_name": "media-choice-reach-efficiency-effectiveness",
+      "legacy_ids": [
+        "MT-018"
+      ],
+      "path": "skills/media-choice-reach-efficiency-effectiveness/SKILL.md"
+    },
+    {
+      "name": "meta-ads-small-budget-test",
+      "previous_name": "meta-ads-small-test-playbook",
+      "legacy_ids": [
+        "SK-EX-AD-META-TEST"
+      ],
+      "path": "skills/meta-ads-small-budget-test/SKILL.md"
+    },
+    {
+      "name": "miles-and-snow-typology",
+      "previous_name": "miles-and-snow-typology",
+      "legacy_ids": [
+        "FW-SC-030"
+      ],
+      "path": "skills/miles-and-snow-typology/SKILL.md"
+    },
+    {
+      "name": "monetizing-innovation",
+      "previous_name": "monetizing-innovation",
+      "legacy_ids": [
+        "FW-OP-009"
+      ],
+      "path": "skills/monetizing-innovation/SKILL.md"
+    },
+    {
+      "name": "monthly-marketing-calendar",
+      "previous_name": "monthly-marketing-calendar",
+      "legacy_ids": [
+        "SK-EX-100DAY-CALENDAR"
+      ],
+      "path": "skills/monthly-marketing-calendar/SKILL.md"
+    },
+    {
+      "name": "morphological-analysis",
+      "previous_name": "morphological-analysis",
+      "legacy_ids": [
+        "FW-BI-020"
+      ],
+      "path": "skills/morphological-analysis/SKILL.md"
+    },
+    {
+      "name": "multi-armed-bandits",
+      "previous_name": "multi-armed-bandits",
+      "legacy_ids": [
+        "FW-EXP-004"
+      ],
+      "path": "skills/multi-armed-bandits/SKILL.md"
+    },
+    {
+      "name": "naming-scout",
+      "previous_name": "naming-scout",
+      "legacy_ids": [
+        "FW-CN-016"
+      ],
+      "path": "skills/naming-scout/SKILL.md"
+    },
+    {
+      "name": "negotiation-planning",
+      "previous_name": "negotiation",
+      "legacy_ids": [
+        "SK-B26"
+      ],
+      "path": "skills/negotiation-planning/SKILL.md"
+    },
+    {
+      "name": "netnography",
+      "previous_name": "netnography",
+      "legacy_ids": [
+        "FW-TI-025"
+      ],
+      "path": "skills/netnography/SKILL.md"
+    },
+    {
+      "name": "north-star-metric",
+      "previous_name": "north-star-metric",
+      "legacy_ids": [
+        "FW-MEA-009"
+      ],
+      "path": "skills/north-star-metric/SKILL.md"
+    },
+    {
+      "name": "note-and-x-seo-writing-ja",
+      "previous_name": "seo-writing-je",
+      "legacy_ids": [
+        "SK-W15-JE"
+      ],
+      "path": "skills/note-and-x-seo-writing-ja/SKILL.md"
+    },
+    {
+      "name": "note-article-planning-and-preflight-ja",
+      "previous_name": "japanese-note-channel",
+      "legacy_ids": [
+        "FW-MED-020"
+      ],
+      "path": "skills/note-article-planning-and-preflight-ja/SKILL.md"
+    },
+    {
+      "name": "note-article-repurposing-ja",
+      "previous_name": "note-to-owned-hub-repurposing-ja",
+      "legacy_ids": [],
+      "path": "skills/note-article-repurposing-ja/SKILL.md"
+    },
+    {
+      "name": "note-article-to-x-posts-ja",
+      "previous_name": "japanese-x-channel",
+      "legacy_ids": [
+        "FW-MED-021"
+      ],
+      "path": "skills/note-article-to-x-posts-ja/SKILL.md"
+    },
+    {
+      "name": "note-long-form-article-ja",
+      "previous_name": "note-long-form-article-ja",
+      "legacy_ids": [
+        "SK-W07"
+      ],
+      "path": "skills/note-long-form-article-ja/SKILL.md"
+    },
+    {
+      "name": "note-magazine-and-article-navigation-ja",
+      "previous_name": "note-magazine-and-hub-architecture-ja",
+      "legacy_ids": [],
+      "path": "skills/note-magazine-and-article-navigation-ja/SKILL.md"
+    },
+    {
+      "name": "note-to-marketplace-referrals-ja",
+      "previous_name": "note-to-marketplace-bridge-ja",
+      "legacy_ids": [],
+      "path": "skills/note-to-marketplace-referrals-ja/SKILL.md"
+    },
+    {
+      "name": "objective-and-task-budgeting",
+      "previous_name": "objective-and-task-budgeting",
+      "legacy_ids": [
+        "FW-MED-005"
+      ],
+      "path": "skills/objective-and-task-budgeting/SKILL.md"
+    },
+    {
+      "name": "obppc",
+      "previous_name": "obppc",
+      "legacy_ids": [
+        "FW-OP-010"
+      ],
+      "path": "skills/obppc/SKILL.md"
+    },
+    {
+      "name": "obviously-awesome-positioning",
+      "previous_name": "obviously-awesome-positioning",
+      "legacy_ids": [
+        "FW-POS-004"
+      ],
+      "path": "skills/obviously-awesome-positioning/SKILL.md"
+    },
+    {
+      "name": "ogilvy-on-advertising-print",
+      "previous_name": "ogilvy-on-advertising-print",
+      "legacy_ids": [
+        "FW-CN-028"
+      ],
+      "path": "skills/ogilvy-on-advertising-print/SKILL.md"
+    },
+    {
+      "name": "opinion-essay",
+      "previous_name": "opinion-essay",
+      "legacy_ids": [
+        "SK-W32"
+      ],
+      "path": "skills/opinion-essay/SKILL.md"
+    },
+    {
+      "name": "outcome-driven-innovation",
+      "previous_name": "outcome-driven-innovation",
+      "legacy_ids": [
+        "FW-TI-002"
+      ],
+      "path": "skills/outcome-driven-innovation/SKILL.md"
+    },
+    {
+      "name": "owned-media-and-subscriber-list-review-ja",
+      "previous_name": "owned-media-list-hygiene-and-kill-audit-ja",
+      "legacy_ids": [],
+      "path": "skills/owned-media-and-subscriber-list-review-ja/SKILL.md"
+    },
+    {
+      "name": "owned-media-design-system-ja",
+      "previous_name": "jp-owned-media-design-system",
+      "legacy_ids": [],
+      "path": "skills/owned-media-design-system-ja/SKILL.md"
+    },
+    {
+      "name": "owned-media-platform-selection-ja",
+      "previous_name": "owned-media-platform-selection-ja",
+      "legacy_ids": [
+        "SK-OM-001"
+      ],
+      "path": "skills/owned-media-platform-selection-ja/SKILL.md"
+    },
+    {
+      "name": "owned-media-site-architecture-ja",
+      "previous_name": "owned-hub-architecture-and-ja-localization",
+      "legacy_ids": [],
+      "path": "skills/owned-media-site-architecture-ja/SKILL.md"
+    },
+    {
+      "name": "pact-copy-testing",
+      "previous_name": "pact-copy-testing",
+      "legacy_ids": [
+        "FW-CPT-005"
+      ],
+      "path": "skills/pact-copy-testing/SKILL.md"
+    },
+    {
+      "name": "pay-what-you-want",
+      "previous_name": "pay-what-you-want",
+      "legacy_ids": [
+        "FW-OP-024"
+      ],
+      "path": "skills/pay-what-you-want/SKILL.md"
+    },
+    {
+      "name": "pdsa-cycle",
+      "previous_name": "pdca-pdsa-cycle",
+      "legacy_ids": [
+        "FW-OQA-016"
+      ],
+      "path": "skills/pdsa-cycle/SKILL.md"
+    },
+    {
+      "name": "perception-flow-model",
+      "previous_name": "perception-flow",
+      "legacy_ids": [
+        "FW-JO-001"
+      ],
+      "path": "skills/perception-flow-model/SKILL.md"
+    },
+    {
+      "name": "perception-flow-model-competitive-wargaming",
+      "previous_name": "competitive-perception-flow-wargame",
+      "legacy_ids": [
+        "FW-SC-035"
+      ],
+      "path": "skills/perception-flow-model-competitive-wargaming/SKILL.md"
+    },
+    {
+      "name": "perception-flow-model-customer-satisfaction",
+      "previous_name": "satisfaction-and-expectation-design",
+      "legacy_ids": [
+        "FW-CB-018"
+      ],
+      "path": "skills/perception-flow-model-customer-satisfaction/SKILL.md"
+    },
+    {
+      "name": "perception-flow-model-three-stage-verification",
+      "previous_name": "perception-flow-three-stage-verification",
+      "legacy_ids": [
+        "FW-MEA-024"
+      ],
+      "path": "skills/perception-flow-model-three-stage-verification/SKILL.md"
+    },
+    {
+      "name": "personas",
+      "previous_name": "personas",
+      "legacy_ids": [
+        "FW-TI-008"
+      ],
+      "path": "skills/personas/SKILL.md"
+    },
+    {
+      "name": "plain-language-clarity-check",
+      "previous_name": "plain-language-as-intelligence-test",
+      "legacy_ids": [],
+      "path": "skills/plain-language-clarity-check/SKILL.md"
+    },
+    {
+      "name": "plain-language-framework-summary",
+      "previous_name": "plain-language-translator",
+      "legacy_ids": [
+        "FW-DM-025"
+      ],
+      "path": "skills/plain-language-framework-summary/SKILL.md"
+    },
+    {
+      "name": "plan-campaign-improvements",
+      "previous_name": "workflow-iteration",
+      "legacy_ids": [
+        "WF-08"
+      ],
+      "path": "skills/plan-campaign-improvements/SKILL.md"
+    },
+    {
+      "name": "plan-campaign-media-placements",
+      "previous_name": "workflow-media",
+      "legacy_ids": [
+        "WF-05"
+      ],
+      "path": "skills/plan-campaign-media-placements/SKILL.md"
+    },
+    {
+      "name": "plan-campaign-strategy",
+      "previous_name": "workflow-strategy",
+      "legacy_ids": [
+        "WF-02"
+      ],
+      "path": "skills/plan-campaign-strategy/SKILL.md"
+    },
+    {
+      "name": "plan-revision-after-objections",
+      "previous_name": "legitimate-no-changes-the-plan",
+      "legacy_ids": [
+        "MT-010"
+      ],
+      "path": "skills/plan-revision-after-objections/SKILL.md"
+    },
+    {
+      "name": "playing-to-win",
+      "previous_name": "playing-to-win",
+      "legacy_ids": [
+        "FW-SC-002"
+      ],
+      "path": "skills/playing-to-win/SKILL.md"
+    },
+    {
+      "name": "pocket-price-waterfall",
+      "previous_name": "price-waterfall",
+      "legacy_ids": [
+        "FW-OP-022"
+      ],
+      "path": "skills/pocket-price-waterfall/SKILL.md"
+    },
+    {
+      "name": "points-of-parity-and-difference",
+      "previous_name": "points-of-parity-and-difference",
+      "legacy_ids": [
+        "FW-POS-002"
+      ],
+      "path": "skills/points-of-parity-and-difference/SKILL.md"
+    },
+    {
+      "name": "poka-yoke",
+      "previous_name": "poka-yoke",
+      "legacy_ids": [
+        "FW-OQA-025"
+      ],
+      "path": "skills/poka-yoke/SKILL.md"
+    },
+    {
+      "name": "porters-five-forces",
+      "previous_name": "porters-five-forces",
+      "legacy_ids": [
+        "FW-DIA-001"
+      ],
+      "path": "skills/porters-five-forces/SKILL.md"
+    },
+    {
+      "name": "porters-generic-strategies",
+      "previous_name": "generic-strategies",
+      "legacy_ids": [
+        "FW-SC-009"
+      ],
+      "path": "skills/porters-generic-strategies/SKILL.md"
+    },
+    {
+      "name": "positioning",
+      "previous_name": "ries-trout-positioning",
+      "legacy_ids": [
+        "FW-POS-001"
+      ],
+      "path": "skills/positioning/SKILL.md"
+    },
+    {
+      "name": "positioning-conflict-resolution",
+      "previous_name": "positioning-conflict-resolution",
+      "legacy_ids": [
+        "SK-BR-001"
+      ],
+      "path": "skills/positioning-conflict-resolution/SKILL.md"
+    },
+    {
+      "name": "positioning-statement",
+      "previous_name": "positioning-statement",
+      "legacy_ids": [
+        "FW-POS-003"
+      ],
+      "path": "skills/positioning-statement/SKILL.md"
+    },
+    {
+      "name": "pre-development-demand-validation",
+      "previous_name": "validate-before-building",
+      "legacy_ids": [
+        "SK-EX-VALIDATE-FIRST"
+      ],
+      "path": "skills/pre-development-demand-validation/SKILL.md"
+    },
+    {
+      "name": "pre-publication-check",
+      "previous_name": "publishing-qa",
+      "legacy_ids": [
+        "SK-A16"
+      ],
+      "path": "skills/pre-publication-check/SKILL.md"
+    },
+    {
+      "name": "pre-purchase-questions-and-quotes",
+      "previous_name": "pre-purchase-questions-and-quotes",
+      "legacy_ids": [
+        "SK-B47"
+      ],
+      "path": "skills/pre-purchase-questions-and-quotes/SKILL.md"
+    },
+    {
+      "name": "prepare-campaign-assets",
+      "previous_name": "workflow-production",
+      "legacy_ids": [
+        "WF-04"
+      ],
+      "path": "skills/prepare-campaign-assets/SKILL.md"
+    },
+    {
+      "name": "pretotyping",
+      "previous_name": "pretotyping",
+      "legacy_ids": [
+        "FW-OP-005"
+      ],
+      "path": "skills/pretotyping/SKILL.md"
+    },
+    {
+      "name": "price-elasticity-and-psychological-thresholds",
+      "previous_name": "price-elasticity-and-thresholds",
+      "legacy_ids": [
+        "FW-OP-018"
+      ],
+      "path": "skills/price-elasticity-and-psychological-thresholds/SKILL.md"
+    },
+    {
+      "name": "print-submission-preflight-checklist",
+      "previous_name": "print-submission-preflight-checklist",
+      "legacy_ids": [
+        "SK-EX-PRINT-PREFLIGHT"
+      ],
+      "path": "skills/print-submission-preflight-checklist/SKILL.md"
+    },
+    {
+      "name": "proact-decision-making",
+      "previous_name": "proact-decision-making",
+      "legacy_ids": [
+        "FW-DM-017"
+      ],
+      "path": "skills/proact-decision-making/SKILL.md"
+    },
+    {
+      "name": "problem-and-framework-article-pair",
+      "previous_name": "content-production-set",
+      "legacy_ids": [
+        "FW-MED-022"
+      ],
+      "path": "skills/problem-and-framework-article-pair/SKILL.md"
+    },
+    {
+      "name": "problem-framing",
+      "previous_name": "problem-framing",
+      "legacy_ids": [
+        "SK-B08"
+      ],
+      "path": "skills/problem-framing/SKILL.md"
+    },
+    {
+      "name": "product-market-fit-survey",
+      "previous_name": "product-market-fit-survey",
+      "legacy_ids": [
+        "FW-MEA-010"
+      ],
+      "path": "skills/product-market-fit-survey/SKILL.md"
+    },
+    {
+      "name": "product-video-plan",
+      "previous_name": "product-video-plan",
+      "legacy_ids": [
+        "FW-PR-004"
+      ],
+      "path": "skills/product-video-plan/SKILL.md"
+    },
+    {
+      "name": "profit-from-the-core",
+      "previous_name": "adjacency-profit-from-the-core",
+      "legacy_ids": [
+        "FW-SC-033"
+      ],
+      "path": "skills/profit-from-the-core/SKILL.md"
+    },
+    {
+      "name": "profit-per-owner-hour-and-plowhorse-analysis",
+      "previous_name": "profit-per-owner-hour-plowhorse-check",
+      "legacy_ids": [
+        "FW-OQA-028"
+      ],
+      "path": "skills/profit-per-owner-hour-and-plowhorse-analysis/SKILL.md"
+    },
+    {
+      "name": "project-handoff",
+      "previous_name": "handoffs",
+      "legacy_ids": [
+        "SK-B25"
+      ],
+      "path": "skills/project-handoff/SKILL.md"
+    },
+    {
+      "name": "project-premortem",
+      "previous_name": "pre-mortem",
+      "legacy_ids": [
+        "FW-DM-015"
+      ],
+      "path": "skills/project-premortem/SKILL.md"
+    },
+    {
+      "name": "project-status-update",
+      "previous_name": "status-updates",
+      "legacy_ids": [
+        "SK-B12"
+      ],
+      "path": "skills/project-status-update/SKILL.md"
+    },
+    {
+      "name": "prompt-injection-detection",
+      "previous_name": "resisting-prompt-injection",
+      "legacy_ids": [
+        "SK-B39"
+      ],
+      "path": "skills/prompt-injection-detection/SKILL.md"
+    },
+    {
+      "name": "proposal-and-evidence-summary",
+      "previous_name": "output-and-evidence-rules",
+      "legacy_ids": [
+        "MT-025"
+      ],
+      "path": "skills/proposal-and-evidence-summary/SKILL.md"
+    },
+    {
+      "name": "public-changelog",
+      "previous_name": "public-changelog",
+      "legacy_ids": [
+        "SK-W34"
+      ],
+      "path": "skills/public-changelog/SKILL.md"
+    },
+    {
+      "name": "pyramid-principle",
+      "previous_name": "pyramid-principle",
+      "legacy_ids": [
+        "FW-DM-005"
+      ],
+      "path": "skills/pyramid-principle/SKILL.md"
+    },
+    {
+      "name": "quality-checks-from-past-failures",
+      "previous_name": "regression-guardrail-mining",
+      "legacy_ids": [],
+      "path": "skills/quality-checks-from-past-failures/SKILL.md"
+    },
+    {
+      "name": "quote-and-proposal-audit",
+      "previous_name": "quote-and-proposal-audit",
+      "legacy_ids": [
+        "FW-OQA-027"
+      ],
+      "path": "skills/quote-and-proposal-audit/SKILL.md"
+    },
+    {
+      "name": "rapid-and-daci-decision-roles",
+      "previous_name": "rapid-daci-decision-roles",
+      "legacy_ids": [
+        "FW-DM-014"
+      ],
+      "path": "skills/rapid-and-daci-decision-roles/SKILL.md"
+    },
+    {
+      "name": "reason-to-believe",
+      "previous_name": "reason-to-believe-audit",
+      "legacy_ids": [
+        "FW-SC-014"
+      ],
+      "path": "skills/reason-to-believe/SKILL.md"
+    },
+    {
+      "name": "recency-planning",
+      "previous_name": "reach-and-recency",
+      "legacy_ids": [
+        "FW-MED-003"
+      ],
+      "path": "skills/recency-planning/SKILL.md"
+    },
+    {
+      "name": "report-campaign-results",
+      "previous_name": "workflow-reporting",
+      "legacy_ids": [
+        "WF-07"
+      ],
+      "path": "skills/report-campaign-results/SKILL.md"
+    },
+    {
+      "name": "repositioning-the-competition",
+      "previous_name": "repositioning-the-competition",
+      "legacy_ids": [
+        "FW-POS-011"
+      ],
+      "path": "skills/repositioning-the-competition/SKILL.md"
+    },
+    {
+      "name": "research-paper-to-note-brief-ja",
+      "previous_name": "research-paper-to-note-brief-ja",
+      "legacy_ids": [],
+      "path": "skills/research-paper-to-note-brief-ja/SKILL.md"
+    },
+    {
+      "name": "resonating-focus-value-proposition",
+      "previous_name": "resonating-focus-value-proposition",
+      "legacy_ids": [
+        "FW-CB-014"
+      ],
+      "path": "skills/resonating-focus-value-proposition/SKILL.md"
+    },
+    {
+      "name": "resource-based-view-vrin",
+      "previous_name": "resource-based-view-vrin",
+      "legacy_ids": [
+        "FW-DIA-015"
+      ],
+      "path": "skills/resource-based-view-vrin/SKILL.md"
+    },
+    {
+      "name": "responsive-web-theme-and-accessibility-ja",
+      "previous_name": "responsive-theme-customization-and-a11y-ja",
+      "legacy_ids": [],
+      "path": "skills/responsive-web-theme-and-accessibility-ja/SKILL.md"
+    },
+    {
+      "name": "results-and-recommendations-presentation",
+      "previous_name": "presenting-results",
+      "legacy_ids": [
+        "SK-B24"
+      ],
+      "path": "skills/results-and-recommendations-presentation/SKILL.md"
+    },
+    {
+      "name": "reuse-suitability-check",
+      "previous_name": "reuse-freshness-gate",
+      "legacy_ids": [],
+      "path": "skills/reuse-suitability-check/SKILL.md"
+    },
+    {
+      "name": "review-and-rewrite-statistical-claims",
+      "previous_name": "writing-with-numbers",
+      "legacy_ids": [
+        "SK-W24"
+      ],
+      "path": "skills/review-and-rewrite-statistical-claims/SKILL.md"
+    },
+    {
+      "name": "review-requests-and-replies",
+      "previous_name": "reviews-and-ratings",
+      "legacy_ids": [
+        "SK-B50"
+      ],
+      "path": "skills/review-requests-and-replies/SKILL.md"
+    },
+    {
+      "name": "rfm-analysis",
+      "previous_name": "rfm-segmentation",
+      "legacy_ids": [
+        "FW-TI-018"
+      ],
+      "path": "skills/rfm-analysis/SKILL.md"
+    },
+    {
+      "name": "rollback-plan",
+      "previous_name": "rollback",
+      "legacy_ids": [
+        "FW-OQA-015"
+      ],
+      "path": "skills/rollback-plan/SKILL.md"
+    },
+    {
+      "name": "rossiter-percy-grid",
+      "previous_name": "rossiter-percy-grid",
+      "legacy_ids": [
+        "FW-CB-002"
+      ],
+      "path": "skills/rossiter-percy-grid/SKILL.md"
+    },
+    {
+      "name": "rule-of-six-editing",
+      "previous_name": "rule-of-six-editing",
+      "legacy_ids": [
+        "FW-PR-021"
+      ],
+      "path": "skills/rule-of-six-editing/SKILL.md"
+    },
+    {
+      "name": "sales-and-marketing-handoff",
+      "previous_name": "sales-marketing-handoff-alignment",
+      "legacy_ids": [
+        "SK-SM-001"
+      ],
+      "path": "skills/sales-and-marketing-handoff/SKILL.md"
+    },
+    {
+      "name": "sales-bottleneck-diagnosis",
+      "previous_name": "constraint-closest-to-sales",
+      "legacy_ids": [
+        "MT-005"
+      ],
+      "path": "skills/sales-bottleneck-diagnosis/SKILL.md"
+    },
+    {
+      "name": "sales-objection-handling",
+      "previous_name": "objection-handling",
+      "legacy_ids": [
+        "SK-B17"
+      ],
+      "path": "skills/sales-objection-handling/SKILL.md"
+    },
+    {
+      "name": "scenario-planning",
+      "previous_name": "scenario-planning",
+      "legacy_ids": [
+        "FW-DIA-016"
+      ],
+      "path": "skills/scenario-planning/SKILL.md"
+    },
+    {
+      "name": "scheduled-posts-check",
+      "previous_name": "scheduled-queue-qa",
+      "legacy_ids": [
+        "SK-S22"
+      ],
+      "path": "skills/scheduled-posts-check/SKILL.md"
+    },
+    {
+      "name": "scientific-advertising",
+      "previous_name": "scientific-advertising",
+      "legacy_ids": [
+        "FW-CB-017"
+      ],
+      "path": "skills/scientific-advertising/SKILL.md"
+    },
+    {
+      "name": "scqa",
+      "previous_name": "scqa-opening",
+      "legacy_ids": [
+        "FW-DM-013"
+      ],
+      "path": "skills/scqa/SKILL.md"
+    },
+    {
+      "name": "see-think-do-care",
+      "previous_name": "see-think-do-care",
+      "legacy_ids": [
+        "FW-JO-017"
+      ],
+      "path": "skills/see-think-do-care/SKILL.md"
+    },
+    {
+      "name": "seizing-the-white-space",
+      "previous_name": "seizing-the-white-space",
+      "legacy_ids": [
+        "FW-MB-019"
+      ],
+      "path": "skills/seizing-the-white-space/SKILL.md"
+    },
+    {
+      "name": "semiotics-in-advertising",
+      "previous_name": "semiotics-in-advertising",
+      "legacy_ids": [
+        "FW-AD-016"
+      ],
+      "path": "skills/semiotics-in-advertising/SKILL.md"
+    },
+    {
+      "name": "seo-writing-en",
+      "previous_name": "seo-writing-en",
+      "legacy_ids": [
+        "SK-W15-EN"
+      ],
+      "path": "skills/seo-writing-en/SKILL.md"
+    },
+    {
+      "name": "seo-writing-ja",
+      "previous_name": "seo-writing-ja",
+      "legacy_ids": [
+        "SK-W12-JA"
+      ],
+      "path": "skills/seo-writing-ja/SKILL.md"
+    },
+    {
+      "name": "sequential-testing-msprt",
+      "previous_name": "sequential-testing-msprt",
+      "legacy_ids": [
+        "FW-EXP-015"
+      ],
+      "path": "skills/sequential-testing-msprt/SKILL.md"
+    },
+    {
+      "name": "service-blueprinting",
+      "previous_name": "service-blueprinting",
+      "legacy_ids": [
+        "FW-JO-016"
+      ],
+      "path": "skills/service-blueprinting/SKILL.md"
+    },
+    {
+      "name": "seven-principles-of-persuasion",
+      "previous_name": "cialdini-seven-principles-of-persuasion",
+      "legacy_ids": [
+        "FW-CN-005"
+      ],
+      "path": "skills/seven-principles-of-persuasion/SKILL.md"
+    },
+    {
+      "name": "seven-ps-of-services",
+      "previous_name": "seven-ps-of-services",
+      "legacy_ids": [
+        "FW-SC-022"
+      ],
+      "path": "skills/seven-ps-of-services/SKILL.md"
+    },
+    {
+      "name": "share-of-search",
+      "previous_name": "share-of-search",
+      "legacy_ids": [
+        "FW-MED-016"
+      ],
+      "path": "skills/share-of-search/SKILL.md"
+    },
+    {
+      "name": "short-copywriting-ja",
+      "previous_name": "copywriting-craft-ja",
+      "legacy_ids": [],
+      "path": "skills/short-copywriting-ja/SKILL.md"
+    },
+    {
+      "name": "shorten-text-for-visuals",
+      "previous_name": "visual-copy-conciseness",
+      "legacy_ids": [],
+      "path": "skills/shorten-text-for-visuals/SKILL.md"
+    },
+    {
+      "name": "simulated-panel",
+      "previous_name": "simulated-panel",
+      "legacy_ids": [
+        "FW-CPT-011"
+      ],
+      "path": "skills/simulated-panel/SKILL.md"
+    },
+    {
+      "name": "single-item-and-bundle-pricing",
+      "previous_name": "single-item-and-bundle-pricing",
+      "legacy_ids": [
+        "SK-EX-SINGLE-AND-BUNDLE"
+      ],
+      "path": "skills/single-item-and-bundle-pricing/SKILL.md"
+    },
+    {
+      "name": "six-reader-decisions-check",
+      "previous_name": "six-reader-decisions-check",
+      "legacy_ids": [
+        "SK-EX-READER-DECISIONS"
+      ],
+      "path": "skills/six-reader-decisions-check/SKILL.md"
+    },
+    {
+      "name": "skill-and-template-selection",
+      "previous_name": "pre-flight-skill-discovery",
+      "legacy_ids": [],
+      "path": "skills/skill-and-template-selection/SKILL.md"
+    },
+    {
+      "name": "skill-instruction-audit",
+      "previous_name": "skill-prose-ablation-and-determinism-audit",
+      "legacy_ids": [],
+      "path": "skills/skill-instruction-audit/SKILL.md"
+    },
+    {
+      "name": "skill-release-checklist",
+      "previous_name": "skill-engineering-quality-bar",
+      "legacy_ids": [],
+      "path": "skills/skill-release-checklist/SKILL.md"
+    },
+    {
+      "name": "skill-rule-revision-by-objective",
+      "previous_name": "objective-first-rule-refactoring",
+      "legacy_ids": [],
+      "path": "skills/skill-rule-revision-by-objective/SKILL.md"
+    },
+    {
+      "name": "skill-workflow-integration-review",
+      "previous_name": "skill-to-chain-expansion-audit",
+      "legacy_ids": [],
+      "path": "skills/skill-workflow-integration-review/SKILL.md"
+    },
+    {
+      "name": "skill-writing-language-selection",
+      "previous_name": "native-language-skill-authoring",
+      "legacy_ids": [],
+      "path": "skills/skill-writing-language-selection/SKILL.md"
+    },
+    {
+      "name": "slide-display-and-readability-check-ja",
+      "previous_name": "slide-visual-qa-loop-ja",
+      "legacy_ids": [],
+      "path": "skills/slide-display-and-readability-check-ja/SKILL.md"
+    },
+    {
+      "name": "slide-logic-and-readability-review",
+      "previous_name": "readable-slide-design-check",
+      "legacy_ids": [
+        "SK-EX-READABLE-SLIDES"
+      ],
+      "path": "skills/slide-logic-and-readability-review/SKILL.md"
+    },
+    {
+      "name": "slippery-slide-and-triggers",
+      "previous_name": "slippery-slide-and-triggers",
+      "legacy_ids": [
+        "FW-CN-027"
+      ],
+      "path": "skills/slippery-slide-and-triggers/SKILL.md"
+    },
+    {
+      "name": "small-business-market-research",
+      "previous_name": "little-data-intake",
+      "legacy_ids": [
+        "FW-DIA-024"
+      ],
+      "path": "skills/small-business-market-research/SKILL.md"
+    },
+    {
+      "name": "small-sample-before-and-after-test",
+      "previous_name": "small-n-measurement",
+      "legacy_ids": [
+        "FW-MEA-023"
+      ],
+      "path": "skills/small-sample-before-and-after-test/SKILL.md"
+    },
+    {
+      "name": "smart-and-smac-objective-setting",
+      "previous_name": "objective-discovery",
+      "legacy_ids": [
+        "MT-004"
+      ],
+      "path": "skills/smart-and-smac-objective-setting/SKILL.md"
+    },
+    {
+      "name": "smile-and-scratch-name-test",
+      "previous_name": "smile-and-scratch-name-test",
+      "legacy_ids": [
+        "FW-CN-025"
+      ],
+      "path": "skills/smile-and-scratch-name-test/SKILL.md"
+    },
+    {
+      "name": "social-content-production-brief",
+      "previous_name": "social-execution-packet-spec",
+      "legacy_ids": [
+        "SK-SE-001"
+      ],
+      "path": "skills/social-content-production-brief/SKILL.md"
+    },
+    {
+      "name": "social-hook-test",
+      "previous_name": "social-hook-test",
+      "legacy_ids": [
+        "SK-S07"
+      ],
+      "path": "skills/social-hook-test/SKILL.md"
+    },
+    {
+      "name": "social-image-and-carousel-brief",
+      "previous_name": "social-image-and-carousel-packet",
+      "legacy_ids": [
+        "SK-SE-003"
+      ],
+      "path": "skills/social-image-and-carousel-brief/SKILL.md"
+    },
+    {
+      "name": "social-media-and-pr-planning",
+      "previous_name": "sns-pr-program-design",
+      "legacy_ids": [
+        "SK-MC-004"
+      ],
+      "path": "skills/social-media-and-pr-planning/SKILL.md"
+    },
+    {
+      "name": "social-media-comment-moderation",
+      "previous_name": "moderation-and-crisis",
+      "legacy_ids": [
+        "SK-S17"
+      ],
+      "path": "skills/social-media-comment-moderation/SKILL.md"
+    },
+    {
+      "name": "social-post-and-caption-writing-ja",
+      "previous_name": "social-native-post-and-caption-writing",
+      "legacy_ids": [
+        "SK-SE-002"
+      ],
+      "path": "skills/social-post-and-caption-writing-ja/SKILL.md"
+    },
+    {
+      "name": "social-post-skeptical-reader-test-ja",
+      "previous_name": "social-feed-skepticism-simulator-ja",
+      "legacy_ids": [
+        "SK-SS-001"
+      ],
+      "path": "skills/social-post-skeptical-reader-test-ja/SKILL.md"
+    },
+    {
+      "name": "solo-marketer-workload-planning",
+      "previous_name": "solo-marketer-capacity-triage",
+      "legacy_ids": [
+        "SK-SOLO-001"
+      ],
+      "path": "skills/solo-marketer-workload-planning/SKILL.md"
+    },
+    {
+      "name": "sources-position-performance",
+      "previous_name": "sources-position-performance",
+      "legacy_ids": [
+        "FW-DIA-022"
+      ],
+      "path": "skills/sources-position-performance/SKILL.md"
+    },
+    {
+      "name": "sponsored-post-disclosure-check",
+      "previous_name": "platform-disclosure-rules",
+      "legacy_ids": [
+        "SK-S15"
+      ],
+      "path": "skills/sponsored-post-disclosure-check/SKILL.md"
+    },
+    {
+      "name": "stac-objective-setting",
+      "previous_name": "stac-objective-setting",
+      "legacy_ids": [],
+      "path": "skills/stac-objective-setting/SKILL.md"
+    },
+    {
+      "name": "stop-ai-slop-jp",
+      "previous_name": "stop-ai-slop-jp",
+      "legacy_ids": [
+        "FW-CN-019"
+      ],
+      "path": "skills/stop-ai-slop-jp/SKILL.md"
+    },
+    {
+      "name": "story-spine",
+      "previous_name": "story-spine",
+      "legacy_ids": [
+        "FW-PR-014"
+      ],
+      "path": "skills/story-spine/SKILL.md"
+    },
+    {
+      "name": "storyboard-and-shot-list",
+      "previous_name": "storyboard-and-shot-list",
+      "legacy_ids": [
+        "FW-PR-008"
+      ],
+      "path": "skills/storyboard-and-shot-list/SKILL.md"
+    },
+    {
+      "name": "storybrand-sb7",
+      "previous_name": "storybrand-sb7",
+      "legacy_ids": [
+        "FW-CB-008"
+      ],
+      "path": "skills/storybrand-sb7/SKILL.md"
+    },
+    {
+      "name": "strategic-intent",
+      "previous_name": "strategic-intent",
+      "legacy_ids": [
+        "FW-SC-029"
+      ],
+      "path": "skills/strategic-intent/SKILL.md"
+    },
+    {
+      "name": "strategic-narrative-and-pr-story",
+      "previous_name": "strategic-narrative-and-pr-story",
+      "legacy_ids": [
+        "SK-SN-001"
+      ],
+      "path": "skills/strategic-narrative-and-pr-story/SKILL.md"
+    },
+    {
+      "name": "strategic-positioning-trade-offs-and-fit",
+      "previous_name": "porter-tradeoffs",
+      "legacy_ids": [
+        "FW-SC-005"
+      ],
+      "path": "skills/strategic-positioning-trade-offs-and-fit/SKILL.md"
+    },
+    {
+      "name": "strategic-syntax-model",
+      "previous_name": "strategic-syntax-model",
+      "legacy_ids": [
+        "FW-SC-034"
+      ],
+      "path": "skills/strategic-syntax-model/SKILL.md"
+    },
+    {
+      "name": "strategy-as-a-story",
+      "previous_name": "strategy-as-a-story",
+      "legacy_ids": [
+        "FW-SC-018"
+      ],
+      "path": "skills/strategy-as-a-story/SKILL.md"
+    },
+    {
+      "name": "strategy-canvas",
+      "previous_name": "strategy-canvas",
+      "legacy_ids": [
+        "FW-POS-010"
+      ],
+      "path": "skills/strategy-canvas/SKILL.md"
+    },
+    {
+      "name": "structural-editing",
+      "previous_name": "structural-editing",
+      "legacy_ids": [
+        "SK-W27"
+      ],
+      "path": "skills/structural-editing/SKILL.md"
+    },
+    {
+      "name": "structure-mapping",
+      "previous_name": "structure-mapping",
+      "legacy_ids": [
+        "FW-BI-018"
+      ],
+      "path": "skills/structure-mapping/SKILL.md"
+    },
+    {
+      "name": "substack-newsletter-launch",
+      "previous_name": "first-letter-on-substack",
+      "legacy_ids": [
+        "SK-GROWTH-SUBSTACK"
+      ],
+      "path": "skills/substack-newsletter-launch/SKILL.md"
+    },
+    {
+      "name": "substack-post-en",
+      "previous_name": "substack-post-en",
+      "legacy_ids": [
+        "SK-W11-EN"
+      ],
+      "path": "skills/substack-post-en/SKILL.md"
+    },
+    {
+      "name": "substack-post-ja-to-en",
+      "previous_name": "substack-post-je",
+      "legacy_ids": [
+        "SK-W11-JE"
+      ],
+      "path": "skills/substack-post-ja-to-en/SKILL.md"
+    },
+    {
+      "name": "substitution-in-use",
+      "previous_name": "substitution-in-use",
+      "legacy_ids": [
+        "FW-MB-009"
+      ],
+      "path": "skills/substitution-in-use/SKILL.md"
+    },
+    {
+      "name": "superforecasting",
+      "previous_name": "probability-thinking",
+      "legacy_ids": [
+        "FW-SC-019"
+      ],
+      "path": "skills/superforecasting/SKILL.md"
+    },
+    {
+      "name": "switch-interview-four-forces",
+      "previous_name": "switch-interview-four-forces",
+      "legacy_ids": [
+        "FW-TI-003"
+      ],
+      "path": "skills/switch-interview-four-forces/SKILL.md"
+    },
+    {
+      "name": "switchback-experiments",
+      "previous_name": "switchback-experiments",
+      "legacy_ids": [
+        "FW-EXP-010"
+      ],
+      "path": "skills/switchback-experiments/SKILL.md"
+    },
+    {
+      "name": "synectics",
+      "previous_name": "synectics",
+      "legacy_ids": [
+        "FW-BI-014"
+      ],
+      "path": "skills/synectics/SKILL.md"
+    },
+    {
+      "name": "synthetic-control-method",
+      "previous_name": "synthetic-control",
+      "legacy_ids": [
+        "FW-EXP-006"
+      ],
+      "path": "skills/synthetic-control-method/SKILL.md"
+    },
+    {
+      "name": "synthetic-respondents-audit",
+      "previous_name": "synthetic-respondents-audit",
+      "legacy_ids": [
+        "FW-CPT-007"
+      ],
+      "path": "skills/synthetic-respondents-audit/SKILL.md"
+    },
+    {
+      "name": "system1-test-your-ad",
+      "previous_name": "system1-creative-pre-test",
+      "legacy_ids": [
+        "FW-CPT-001"
+      ],
+      "path": "skills/system1-test-your-ad/SKILL.md"
+    },
+    {
+      "name": "systematic-inventive-thinking",
+      "previous_name": "systematic-inventive-thinking",
+      "legacy_ids": [
+        "FW-OP-001"
+      ],
+      "path": "skills/systematic-inventive-thinking/SKILL.md"
+    },
+    {
+      "name": "ten-types-of-innovation",
+      "previous_name": "ten-types-of-innovation",
+      "legacy_ids": [
+        "FW-OP-002"
+      ],
+      "path": "skills/ten-types-of-innovation/SKILL.md"
+    },
+    {
+      "name": "the-big-ideal",
+      "previous_name": "ogilvy-big-ideal",
+      "legacy_ids": [
+        "FW-BI-004"
+      ],
+      "path": "skills/the-big-ideal/SKILL.md"
+    },
+    {
+      "name": "the-long-and-the-short-of-it",
+      "previous_name": "ipa-effectiveness-brief",
+      "legacy_ids": [
+        "FW-CB-013"
+      ],
+      "path": "skills/the-long-and-the-short-of-it/SKILL.md"
+    },
+    {
+      "name": "the-mom-test",
+      "previous_name": "the-mom-test",
+      "legacy_ids": [
+        "FW-TI-028"
+      ],
+      "path": "skills/the-mom-test/SKILL.md"
+    },
+    {
+      "name": "theory-of-constraints",
+      "previous_name": "theory-of-constraints",
+      "legacy_ids": [
+        "FW-OQA-017"
+      ],
+      "path": "skills/theory-of-constraints/SKILL.md"
+    },
+    {
+      "name": "threads-content-planning-ja",
+      "previous_name": "threads-organic-growth-ja",
+      "legacy_ids": [],
+      "path": "skills/threads-content-planning-ja/SKILL.md"
+    },
+    {
+      "name": "tiered-referral-rewards",
+      "previous_name": "step-ladder-friend-referral-rewards",
+      "legacy_ids": [
+        "SK-EX-REFERRAL-LADDER"
+      ],
+      "path": "skills/tiered-referral-rewards/SKILL.md"
+    },
+    {
+      "name": "tows-matrix",
+      "previous_name": "tows-matrix",
+      "legacy_ids": [
+        "FW-DIA-011"
+      ],
+      "path": "skills/tows-matrix/SKILL.md"
+    },
+    {
+      "name": "training-subsidy-document-checklist",
+      "previous_name": "training-subsidy-document-checklist",
+      "legacy_ids": [
+        "SK-MC-007"
+      ],
+      "path": "skills/training-subsidy-document-checklist/SKILL.md"
+    },
+    {
+      "name": "trend-and-news-post-review",
+      "previous_name": "trend-and-news-use",
+      "legacy_ids": [
+        "SK-S13"
+      ],
+      "path": "skills/trend-and-news-post-review/SKILL.md"
+    },
+    {
+      "name": "trimmed-match",
+      "previous_name": "trimmed-match",
+      "legacy_ids": [
+        "FW-EXP-009"
+      ],
+      "path": "skills/trimmed-match/SKILL.md"
+    },
+    {
+      "name": "unique-selling-proposition",
+      "previous_name": "unique-selling-proposition",
+      "legacy_ids": [
+        "FW-CB-005"
+      ],
+      "path": "skills/unique-selling-proposition/SKILL.md"
+    },
+    {
+      "name": "unit-economics-and-ltv",
+      "previous_name": "unit-economics-and-ltv",
+      "legacy_ids": [
+        "FW-MEA-008"
+      ],
+      "path": "skills/unit-economics-and-ltv/SKILL.md"
+    },
+    {
+      "name": "uplift-modeling",
+      "previous_name": "uplift-modeling",
+      "legacy_ids": [
+        "FW-EXP-016"
+      ],
+      "path": "skills/uplift-modeling/SKILL.md"
+    },
+    {
+      "name": "value-focused-thinking",
+      "previous_name": "value-focused-thinking",
+      "legacy_ids": [
+        "FW-DM-016"
+      ],
+      "path": "skills/value-focused-thinking/SKILL.md"
+    },
+    {
+      "name": "value-net-co-opetition",
+      "previous_name": "value-net-co-opetition",
+      "legacy_ids": [
+        "FW-SC-025"
+      ],
+      "path": "skills/value-net-co-opetition/SKILL.md"
+    },
+    {
+      "name": "value-proposition-canvas",
+      "previous_name": "value-proposition-canvas",
+      "legacy_ids": [
+        "FW-TI-009"
+      ],
+      "path": "skills/value-proposition-canvas/SKILL.md"
+    },
+    {
+      "name": "van-westendorp-price-sensitivity-meter",
+      "previous_name": "van-westendorp-price-sensitivity",
+      "legacy_ids": [
+        "FW-OP-006"
+      ],
+      "path": "skills/van-westendorp-price-sensitivity-meter/SKILL.md"
+    },
+    {
+      "name": "vertical-video-production-brief",
+      "previous_name": "short-form-vertical-video-packet",
+      "legacy_ids": [
+        "SK-SE-004"
+      ],
+      "path": "skills/vertical-video-production-brief/SKILL.md"
+    },
+    {
+      "name": "video-creative-brief",
+      "previous_name": "communication-design-for-video",
+      "legacy_ids": [
+        "FW-PR-002"
+      ],
+      "path": "skills/video-creative-brief/SKILL.md"
+    },
+    {
+      "name": "vignelli-canon",
+      "previous_name": "vignelli-canon",
+      "legacy_ids": [
+        "FW-AD-022"
+      ],
+      "path": "skills/vignelli-canon/SKILL.md"
+    },
+    {
+      "name": "visual-metaphor",
+      "previous_name": "visual-metaphor",
+      "legacy_ids": [
+        "FW-AD-005"
+      ],
+      "path": "skills/visual-metaphor/SKILL.md"
+    },
+    {
+      "name": "visual-rhetoric",
+      "previous_name": "visual-rhetoric",
+      "legacy_ids": [
+        "FW-AD-006"
+      ],
+      "path": "skills/visual-rhetoric/SKILL.md"
+    },
+    {
+      "name": "visual-template-and-brand-style-check",
+      "previous_name": "visual-template-and-token-gate",
+      "legacy_ids": [],
+      "path": "skills/visual-template-and-brand-style-check/SKILL.md"
+    },
+    {
+      "name": "vrio",
+      "previous_name": "vrio",
+      "legacy_ids": [
+        "FW-DIA-005"
+      ],
+      "path": "skills/vrio/SKILL.md"
+    },
+    {
+      "name": "wardley-mapping",
+      "previous_name": "wardley-mapping",
+      "legacy_ids": [
+        "FW-DM-020"
+      ],
+      "path": "skills/wardley-mapping/SKILL.md"
+    },
+    {
+      "name": "web-page-usability-and-trust-test-ja",
+      "previous_name": "web-page-ux-and-trust-simulator-ja",
+      "legacy_ids": [],
+      "path": "skills/web-page-usability-and-trust-test-ja/SKILL.md"
+    },
+    {
+      "name": "weekly-ad-and-post-performance-review",
+      "previous_name": "weekly-creative-review-loop",
+      "legacy_ids": [
+        "SK-EX-CREATIVE-REVIEW"
+      ],
+      "path": "skills/weekly-ad-and-post-performance-review/SKILL.md"
+    },
+    {
+      "name": "weekly-social-posts-and-article-planning",
+      "previous_name": "weekly-social-content-loop",
+      "legacy_ids": [
+        "SK-SOCIAL-WEEKLY-LOOP"
+      ],
+      "path": "skills/weekly-social-posts-and-article-planning/SKILL.md"
+    },
+    {
+      "name": "who-what-how",
+      "previous_name": "who-what-how",
+      "legacy_ids": [
+        "FW-SC-012"
+      ],
+      "path": "skills/who-what-how/SKILL.md"
+    },
+    {
+      "name": "workflow-improvement-from-feedback",
+      "previous_name": "feedback-to-system-loop",
+      "legacy_ids": [],
+      "path": "skills/workflow-improvement-from-feedback/SKILL.md"
+    },
+    {
+      "name": "working-backwards",
+      "previous_name": "working-backwards",
+      "legacy_ids": [
+        "FW-OP-013"
+      ],
+      "path": "skills/working-backwards/SKILL.md"
+    },
+    {
+      "name": "writing-for-ai-search-citations",
+      "previous_name": "geo-writing-for-ai-answers",
+      "legacy_ids": [
+        "SK-W17"
+      ],
+      "path": "skills/writing-for-ai-search-citations/SKILL.md"
+    },
+    {
+      "name": "x-account-launch-week",
+      "previous_name": "first-week-on-x",
+      "legacy_ids": [
+        "SK-GROWTH-X"
+      ],
+      "path": "skills/x-account-launch-week/SKILL.md"
+    },
+    {
+      "name": "x-and-note-weekly-review-ja",
+      "previous_name": "social-weekly-scorecard-and-resequencing-ja",
+      "legacy_ids": [],
+      "path": "skills/x-and-note-weekly-review-ja/SKILL.md"
+    },
+    {
+      "name": "x-long-form-article-and-summary-cards-ja",
+      "previous_name": "x-long-form-article-ja",
+      "legacy_ids": [],
+      "path": "skills/x-long-form-article-and-summary-cards-ja/SKILL.md"
+    },
+    {
+      "name": "x-post-openings-and-scoring-ja",
+      "previous_name": "x-hook-and-post-scorer-ja",
+      "legacy_ids": [],
+      "path": "skills/x-post-openings-and-scoring-ja/SKILL.md"
+    },
+    {
+      "name": "x-single-posts-en",
+      "previous_name": "x-single-posts-en",
+      "legacy_ids": [
+        "SK-W08-EN"
+      ],
+      "path": "skills/x-single-posts-en/SKILL.md"
+    },
+    {
+      "name": "x-single-posts-ja-to-en",
+      "previous_name": "x-single-posts-je",
+      "legacy_ids": [
+        "SK-W08-JE"
+      ],
+      "path": "skills/x-single-posts-ja-to-en/SKILL.md"
+    },
+    {
+      "name": "zag-onliness-test",
+      "previous_name": "zag-only-test",
+      "legacy_ids": [
+        "FW-POS-016"
+      ],
+      "path": "skills/zag-onliness-test/SKILL.md"
+    },
+    {
+      "name": "zero-moment-of-truth",
+      "previous_name": "zmot",
+      "legacy_ids": [
+        "FW-JO-015"
+      ],
+      "path": "skills/zero-moment-of-truth/SKILL.md"
+    }
+  ],
+  "entry_points": [
+    {
+      "repository": "aid-prj/marketer",
+      "path": "SKILL.md",
+      "name": "aid-marketer",
+      "legacy_ids": [
+        "FW-JO-027"
+      ]
+    },
+    {
+      "repository": "aid-prj/marketer",
+      "path": "SKILL.en.md",
+      "name": "aid-marketer-en",
+      "legacy_ids": [
+        "FW-JO-027"
+      ]
+    }
+  ],
+  "supporting_files": [
+    {
+      "repository": "aid-prj/aid-marketing-skills",
+      "name": "brand-identity-design-process",
+      "previous_name": "brand-identity-director",
+      "path": "skills/brand-identity-board-design/references/method-entry.md"
+    },
+    {
+      "repository": "aid-prj/marketer",
+      "name": "marketing-proposal-reality-check",
+      "previous_name": "marketing-reality-check",
+      "path": "references/marketing-reality-check.md"
+    }
+  ]
+}

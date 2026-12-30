@@ -3,14 +3,14 @@
 
 ## F1 Header block
 
-- FW ID: constraint-closest-to-sales (twin identifier TT-05, Methods Index row 6; no renumbering)
+- FW ID: sales-bottleneck-diagnosis (twin identifier TT-05, Methods Index row 6; no renumbering)
 - Framework name: Diagnose from the constraint closest to sales (7 levels), Setting the Problem
 - Author credit, in the exact form the Master prescribes: the library (the owner), the library's own original method; Master Index row 445 records origin "mine". No external author is credited anywhere in this skill or its outputs.
 - Skill version: v0.4.9 (2026-12-20), the next release version after the base runtime v0.3.0-dev.3
 - Master: constraint-closest-to-sales Master v1.1, settled 2026-12-20 (Doc: see the settlement record)
 - Status: internal build under the 2026-12-20 takeover; Gate 1 self-checked in this build (record in the Build and sweep record section); Gate 3 judging is a separate step.
 
-## Output specification (constraint-closest-to-sales: Diagnose from the constraint closest to sales, 7 levels)
+## Output specification (sales-bottleneck-diagnosis: Diagnose from the constraint closest to sales, 7 levels)
 
 Produce exactly one diagnosis per declared scope, in the fields below, in this order. Write absent evidence as "not supplied" or "unresolved"; never fill a field by invention. Level names are the original's Japanese labels, verbatim, in the original order. Evidence statuses are exactly the four in field 3. Tactic selection, campaign or budget choice, execution sequencing, and unproved causal claims never appear in this output; they belong to a separate task.
 
@@ -25,7 +25,7 @@ Produce exactly one diagnosis per declared scope, in the fields below, in this o
 8. Validity conditions and falsifier: the conditions under which this diagnosis holds; one explicit disconfirming observation, with its matched scope and its implication (what would be downgraded or rejected if it were observed). "Monitor results" is not a falsifier. A null result under weak execution or incompatible periods is inconclusive, not a refutation.
 9. Next evidence request and reopening: the next material evidence request, smallest first; and the changes (fulfillment, offer or price, access, customer mix, alternatives, usage evidence, objective, or a failed predicted intermediate behavior) that would reopen this diagnosis.
 10. Credit line: end the framework output with this line, exactly:
-出典：constraint-closest-to-sales「売上にいちばん近い制約から診断する（7レベル）」はライブラリの独自メソッドです。
+出典：sales-bottleneck-diagnosis「売上にいちばん近い制約から診断する（7レベル）」はライブラリの独自メソッドです。
 
 ## F4 Mandatory self-check list (verbatim from the Master, section 13.1; run at the end of every output)
 
@@ -46,7 +46,7 @@ The output and the skill never import or produce any of the following:
 - Any eighth level, any renamed or reordered level, and any severity ranking or mathematical optimization claim about the levels.
 - A fifth evidence status, a numerical confidence scale, invented thresholds, cutoffs, sample-adequacy claims, or invented economics.
 - The developer candidate's EXPOSED illustration inputs (Inputs A to F): builder-authored illustrations, never examples, never test material (Master H-MT5-3).
-- Any sealed constraint-closest-to-sales test-case or answer-key material, in any form (Master H-MT5-4).
+- Any sealed sales-bottleneck-diagnosis test-case or answer-key material, in any form (Master H-MT5-4).
 - External validation, effect evidence, or performance claims for the method (Master H-MT5-2).
 - The original's section 13 depth self-check (eleven questions) as a substitute for the runtime self-check list in F4: the original's list is quality context, not this skill's runtime checks.
 

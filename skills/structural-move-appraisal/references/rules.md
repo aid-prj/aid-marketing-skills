@@ -2,7 +2,7 @@
 > **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
 ## Header block (F1)
-- **FW ID**: structural-move-appraisal
+- **FW ID**: five-forces-as-strategy
 - **Framework name**: Five Forces as Strategy (Strategy Core). Runtime name: five-forces-as-strategy (Structural move appraisal).
 - **Author credit (exact form prescribed by the Master)**: Michael E. Porter, “The Five Competitive Forces That Shape Strategy,” Harvard Business Review, January 2008, reprint R0801E. This is a library structural-appraisal application, not a new Porter framework.
 - **Skill version**: v0.7 (2026-12-20, the library rebuild build under a library decision of 2026-12-20 that the library does all secondary model tasks internally; supersedes v0.4; saved as a new Doc beside the old; never shorter than v0.4 - custody record at the end of this file).
@@ -67,7 +67,7 @@ Release checks, Master Part 13.1 (word for word):
 The base runtime's closing check, the same list in runtime form, is carried word for word at the end of the Runtime section. This list is run at the end of every output (F9). Nothing may be added to it and nothing dropped.
 
 ## Exclusions (F5) - named
-1. **structural-move-appraisal Five Forces diagnosis output (line 11)**: this skill appraises a supplied move against a dated diagnosis; it does not re-issue the diagnosis output, and it does not borrow the diagnosis skill's fields.
+1. **five-forces-as-strategy Five Forces diagnosis output (line 11)**: this skill appraises a supplied move against a dated diagnosis; it does not re-issue the diagnosis output, and it does not borrow the diagnosis skill's fields.
 2. **Sixth forces**: industry growth rate, technology or innovation, government, and complements are never forces; each is traced only through N, S, B, T and R (E0).
 3. **Scores and forecasts**: no summed force score, no force average, no attractiveness total, no margin percentage or ROI derived from a force label, no company-return forecast, no superiority claim.
 4. **Strategy selection and execution**: no choosing among alternatives the case did not supply, no rollout or implementation prescription, no campaign or conversion prediction, no tactic or execution brief in place of the appraisal.
@@ -133,7 +133,7 @@ The Master's Part 12 test pack (P00–P11, R01–R16) runs against this skill un
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `structural-move-appraisal` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `five-forces-as-strategy` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 - **Run-on:** Keep drafting. Retry rendering and show the filled picture inline. Text alone leaves image delivery open.
 

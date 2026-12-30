@@ -1,8 +1,8 @@
 ---
 name: seo-writing-ja
-legacy_id: seo-writing-ja
+legacy_id: SK-W12-JA
 version: "1.0.5"
-description: "Plan and shape native Japanese SEO articles around verified Japanese search demand, search intent, SERP structure, primary E-E-A-T evidence, and internal linking, with clean handoffs to geo-writing-for-ai-answers and stop-ai-slop-jp BEFORE line-editing-ja and fact-checking-ja."
+description: "Plan and shape native Japanese SEO articles around verified Japanese search demand, search intent, SERP structure, primary E-E-A-T evidence, and internal linking, with clean handoffs to writing-for-ai-search-citations and stop-ai-slop-jp BEFORE line-editing-ja and fact-checking-ja."
 ---
 
 # SEO Writing, Search Intent and On-Page (Native Japanese)
@@ -16,7 +16,7 @@ description: "Plan and shape native Japanese SEO articles around verified Japane
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F3 MANDATORY OUTPUT RULES
 BEGIN OUTPUT SPEC
@@ -41,25 +41,25 @@ Field 3. Door Routing and Native Japanese Query/Heading Architecture:
   - `framework-name door (フレームワーク名入口)`: allowed ONLY when Field 1 held demand shows real Japanese search volume for the framework name itself (in Provisional Search-Intent Mode with no held volume ledger, default safely to `pain door (痛み入口)`).
   - `framework behind pain door (痛み入口の奥に配置)`: framework name volume is zero/near-zero; assign the verified pain query to the title and H2s, and do not force the framework name as a search device.
   - `GAP`: no verified capability or matching framework supports the query; record the gap and do not shape an article.
-- **Japanese Title & First-Screen SEO Spec (handed to `article-outline-ja` and `japanese-note-channel`):**
-  - Two-tier Japanese title-length gate (both tiers carried explicitly into `article-outline-ja`, `japanese-note-channel`, and `note-long-form-article-ja`): (a) SEO search title tier: front-load the primary query and reader benefit within the first 28 to 32 full-width characters so mobile SERP truncation preserves both; (b) Note display headline tier: cap total title length at <=45 Japanese characters for Note and desktop cards.
+- **Japanese Title & First-Screen SEO Spec (handed to `article-outline-ja` and `note-article-planning-and-preflight-ja`):**
+  - Two-tier Japanese title-length gate (both tiers carried explicitly into `article-outline-ja`, `note-article-planning-and-preflight-ja`, and `note-long-form-article-ja`): (a) SEO search title tier: front-load the primary query and reader benefit within the first 28 to 32 full-width characters so mobile SERP truncation preserves both; (b) Note display headline tier: cap total title length at <=45 Japanese characters for Note and desktop cards.
   - First-screen intent payoff rule: the opening 120 characters must answer or directly address the searcher's query without slow narrative warm-up.
 - **H2/H3 Search-Intent Coverage & E-E-A-T Primary-Evidence Slots:** map each required searcher sub-question to a concrete Japanese H2/H3 slot and assign the primary E-E-A-T evidence that proves it (first-hand operating data, real workflow output, primary source citation, or named limitation - never generic rewrites of top-10 SERP summaries).
 
 Field 4. On-Page, Internal Linking, and GEO Compatibility Plan:
 - **Internal linking architecture:** exact hub-and-spoke links (which hub article this piece links UP to, which companion pain-door or proof articles it links ACROSS to, and descriptive Japanese anchor text - never bare "こちら" links).
 - **On-page hygiene (Japanese Note / blog):** clean URL slug (short ASCII or verified convention), meta description / lead snippet (90 to 120 Japanese characters carrying the exact promise and qualifier), scannable short Japanese paragraphs (2 to 4 lines on mobile), structured summary tables or bullet lists where comparison/steps help readers, and zero keyword stuffing.
-- **GEO compatibility bridge (`geo-writing-for-ai-answers`):** identify 2 to 3 self-contained, factual Japanese answer blocks (definition, comparison criterion, or step rule with primary source) that `geo-writing-for-ai-answers` will harden for AI-answer citation without conflicting with human readability.
+- **GEO compatibility bridge (`writing-for-ai-search-citations`):** identify 2 to 3 self-contained, factual Japanese answer blocks (definition, comparison criterion, or step rule with primary source) that `writing-for-ai-search-citations` will harden for AI-answer citation without conflicting with human readability.
 
 Field 5. Native Japanese SEO Shaping Verdict and Verified Editing Handoff:
-- **Mode:** `PRE-OUTLINE SPEC` (feeds `article-outline-ja` -> `japanese-note-channel` -> `note-long-form-article-ja`) or `POST-DRAFT SEO CHECK` (checks a drafted Japanese body against Fields 1 to 4 without adding ungrounded claims or robotic keyword repetition).
+- **Mode:** `PRE-OUTLINE SPEC` (feeds `article-outline-ja` -> `note-article-planning-and-preflight-ja` -> `note-long-form-article-ja`) or `POST-DRAFT SEO CHECK` (checks a drafted Japanese body against Fields 1 to 4 without adding ungrounded claims or robotic keyword repetition).
 - **SEO readiness verdict:** `READY FOR NEXT STAGE` or `REVISION REQUIRED` (naming exact intent mismatch, missing primary evidence, title truncation risk, or keyword stuffing to fix).
 - **Mandatory downstream C6 editing order (locked to prevent line-edit undo):**
-  1. `geo-writing-for-ai-answers` (AI-answer citation readiness)
+  1. `writing-for-ai-search-citations` (AI-answer citation readiness)
   2. **`stop-ai-slop-jp`** (AI-tell and unnatural phrasing removal - MUST run BEFORE line editing because it rewrites sentences)
   3. **`line-editing-ja`** (final Japanese prose polish, outputting `READY FOR FACT-CHECK`)
   4. **`fact-checking-ja`** (claim-by-claim source verification)
-  5. **`publishing-qa`** (release decision)
+  5. **`pre-publication-check`** (release decision)
 
 Credit line, written exactly as the last line of the framework output:
 出典：seo-writing-ja「日本語SEOライティング・検索意図設計（ネイティブ日本語版）」はライブラリの独自メソッドです。
@@ -69,8 +69,8 @@ END OUTPUT SPEC
 1. Record the exact Japanese query, held demand record (with date, or `not supplied`), observed SERP pattern, and current AI-answer presence (Field 1).
 2. Classify search intent from query wording and lock the fact-bounded one-sentence article promise (Field 2).
 3. Decide the door route (`pain door`, `framework-name door`, `framework behind pain door`, or `GAP`), Japanese title/first-screen spec, and H2/H3 E-E-A-T evidence slots (Field 3).
-4. Define hub/spoke internal links, Japanese on-page hygiene, and quotable answer blocks for `geo-writing-for-ai-answers` (Field 4).
-5. Issue the pre-outline or post-draft verdict and lock the downstream editing handoff (`geo-writing-for-ai-answers` -> `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`) (Field 5), run F4 self-check, verify Markdown summary card (plus optional PNG if available), and deliver in F8 layers.
+4. Define hub/spoke internal links, Japanese on-page hygiene, and quotable answer blocks for `writing-for-ai-search-citations` (Field 4).
+5. Issue the pre-outline or post-draft verdict and lock the downstream editing handoff (`writing-for-ai-search-citations` -> `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `pre-publication-check`) (Field 5), run F4 self-check, verify Markdown summary card (plus optional PNG if available), and deliver in F8 layers.
 
 ## Required reading (part of this skill)
 

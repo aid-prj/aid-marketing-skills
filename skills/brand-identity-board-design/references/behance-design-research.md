@@ -1,0 +1,10 @@
+
+# Behance as a visual research source
+
+Use Behance for fresh identity, new-brand and material redesign reference research when relevant. Start from the intended audience, touchpoint and desired recognition, not the most popular style. Search Creative Work by concrete terms and use relevant creative-field and location filters where useful: [Behance search guide](https://help.behance.net/hc/en-us/articles/204483864-Guide-Search-Filter-Creative-Work). Search in the market's language as well as English when it leads to relevant work. Treat Behance as one input alongside real category assets, competitors, local design and cross-category precedents. Likes, visibility and a beautiful board are not evidence of commercial effectiveness, correct audience, rights or feasibility.
+
+Open and visually read actual credited project pages. Separate actual applications, speculative mockups, AI-assisted work, inaccessible pages and known rights. For each consequential reference, record creator, direct project URL, visible mechanism, purpose it serves here, and what not to copy. Include references from a neighboring category that performs the same job (e.g. quick recognition or navigation at small sizes), not just direct lookalikes. If references are unavailable or off brief, record the gap and use verified alternatives. Do not pretend search results are inspected projects.
+
+Extract transferable relationships, not proprietary marks, illustrations, distinct artwork or a project’s overall visual signature. Examples: type-to-image hierarchy, balance of color areas, distance recognition, packaging system across variants, geometry across mobile and print. Mix independent sources, design an original system, and check for fixation or close imitation in the rendered result. Do not download or redistribute reference imagery unless permitted. Cite public sources and show permitted references as appropriate; do not imply creator affiliation, endorsement or license. Compare the design at its actual intended sizes and touchpoints.
+
+

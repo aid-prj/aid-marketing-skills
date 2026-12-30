@@ -1,7 +1,8 @@
 ---
-name: output-score-ledger
+name: deliverable-score-tracking
+aliases: ["output-score-ledger"]
 version: "1.0.3"
-description: "Keeps one score ledger per project for every scored creative or analytical output. Use when recording a score, or when checking repeated shortfalls. Records the objective anchor, dimension scores, reader-test result, release-floor result, and any research refresh. Repeated shortfalls trigger research-skills-before-iterating-output. The release floor stays the minimum to ship; 30/30 is the target."
+description: "Keeps one score ledger per project for every scored creative or analytical output. Use when recording a score, or when checking repeated shortfalls. Records the objective anchor, dimension scores, reader-test result, release-floor result, and any research refresh. Repeated shortfalls trigger creative-skill-research-update-check. The release floor stays the minimum to ship; 30/30 is the target."
 ---
 
 # Output Score Ledger
@@ -15,7 +16,7 @@ description: "Keeps one score ledger per project for every scored creative or an
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Inputs / Outputs / Failure behaviour
 
@@ -31,7 +32,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 - If the ledger cannot be read, stop and say so.
 
 ## F1 Header block
-Skill slug: output-score-ledger | Skill: Output Score Ledger | Skill version: v1.0.3 (2026-12-29) | Layer: Layer 1 brand-agnostic domain skill | Scope: every output that receives a quality score or reader test, in any project.
+Skill slug: deliverable-score-tracking | Skill: Output Score Ledger | Skill version: v1.0.3 (2026-12-29) | Layer: Layer 1 brand-agnostic domain skill | Scope: every output that receives a quality score or reader test, in any project.
 Core objective: make quality visible over time and turn every shortfall into a signal for improving the skill behind it. A score that is seen once and forgotten cannot show whether quality is compounding. A ledger that records the objective of each output, each dimension, and each shortfall shows which skill keeps falling short, and where.
 Scope statement: this skill defines the ledger file, its columns, the rules for writing a row after scoring, and the rules for reading the ledger to spot repeated shortfalls. It does not score outputs itself; the chain's QA and reader-test skills score, and this skill records. Every project specific enters only through generic input slots: Project Name, Ledger Path, Release Floor, Target Score, and Project Overlay Rules.
 
@@ -40,7 +41,7 @@ Scope statement: this skill defines the ledger file, its columns, the rules for 
 2. **Objective Anchor (required):** the output's objective, the Perception Flow Model stage it serves, the target perception change, and the Target CTA, from the locked deliverable objective brief or the calling stage. See Step 1 for missing anchors.
 3. **Scores (required):** the score per dimension and the total, with the scale used by the scoring skill, and the scoring skill's name and version.
 4. **Reader-Test Result (required when a reader test ran):** for example the share of simulated readers who achieved the Target CTA, or the trial-intent verdicts.
-5. **Refresh Decision (optional):** the Refresh Decision Record from `research-skills-before-iterating-output`, if the check has run.
+5. **Refresh Decision (optional):** the Refresh Decision Record from `creative-skill-research-update-check`, if the check has run.
 
 If input 1 or 3 is missing, do not write a row; return `HOLD: Research Required`.
 
@@ -95,7 +96,7 @@ Release floor: <from the scoring skills> | Target: 30/30 (every dimension 5/5)
 ### Step 5: Read the ledger for repeated shortfalls
 - Objective: catch a skill that keeps losing points in the same place, even when its outputs still ship.
 - Group rows by producing skill and dimension. A repeated shortfall exists when the same dimension is below 5/5 on two or more scored outputs from the same skill since that skill's last research receipt, or on two rounds of the same output.
-- When a repeated shortfall exists, name the skill and dimension and hand them to `research-skills-before-iterating-output` as Trigger T3.
+- When a repeated shortfall exists, name the skill and dimension and hand them to `creative-skill-research-update-check` as Trigger T3.
 - Report trends in plain language: which skills are moving toward 30/30, which dimensions keep falling short, and which refreshes were triggered.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -138,13 +139,13 @@ No internal framework IDs, private file paths, client names, personal names, or 
 1. Collect the scored output, its anchor, and its scores.
 2. Anchor the score (Step 1) and judge dimensions against the anchor (Step 2).
 3. Record shortfalls (Step 3) and append the row (Step 4).
-4. Read the ledger for repeated shortfalls (Step 5) and hand any to `research-skills-before-iterating-output`.
+4. Read the ledger for repeated shortfalls (Step 5) and hand any to `creative-skill-research-update-check`.
 
 ## Handoff Contract
 ### Upstream Inputs
 - QA and reader-test skills: scores, verdicts, and the objective anchor.
 ### Downstream Handoffs
-- `research-skills-before-iterating-output`: repeated shortfalls and ledger rows.
+- `creative-skill-research-update-check`: repeated shortfalls and ledger rows.
 - The project owner: plain-language trend summaries.
 
 ## Changelog
@@ -153,5 +154,5 @@ No internal framework IDs, private file paths, client names, personal names, or 
 - v1.0.0 (2026-12-29): Initial release of the per-project output score ledger with objective anchoring to the Perception Flow Model, declared or inferred marking, the invalid rule for genuinely ambiguous anchors, shortfall tracking against the 30/30 target, and repeated-shortfall handoff to the research refresh.
 
 ## Skills Executed
-- `objective-first-rule-refactoring`: PASS: each step states the objective it serves.
-- `publishing-qa`: PASS: hygiene and release gate check of this file before the integration pull request.
+- `skill-rule-revision-by-objective`: PASS: each step states the objective it serves.
+- `pre-publication-check`: PASS: hygiene and release gate check of this file before the integration pull request.

@@ -1,7 +1,8 @@
 ---
-name: writing-with-numbers
-version: "0.1.0"
+name: review-and-rewrite-statistical-claims
 legacy_id: SK-W24
+aliases: ["writing-with-numbers"]
+version: "0.1.0"
 description: "Check and rewrite sentences with statistics so that size, source and uncertainty are right. Use for articles and reports with figures."
 ---
 

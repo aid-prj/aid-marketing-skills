@@ -1,7 +1,8 @@
 ---
-name: three-part-retention-loop
+name: customer-retention-plan
+legacy_id: SK-EX-RETENTION-LOOP
+aliases: ["three-part-retention-loop"]
 version: "0.1.2"
-legacy_id: three-part-retention-loop
 description: "Design and run a production corporate B2B, B2C, or SaaS 3-part retention loop (onboarding-to-first-value education, pre-cancel/pre-renewal survey with flexible pause or buffer, and margin-checked value-add recognition) wired strictly after churn-cause-diagnosis."
 ---
 
@@ -16,13 +17,13 @@ description: "Design and run a production corporate B2B, B2C, or SaaS 3-part ret
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 Status: PRODUCTION v1.0.0 (2026-12-28; upgraded from v0.1 DRAFT built 2026-12-21 from execution discovery Row 11, queue entry Q11-02). Execution layer: weekly update applies (Section W). This skill sends nothing and changes nothing itself; it produces the governed run record of F3 and the corporate production layer below for Owner approval.
 
 ## F1 Header block
 
-- FW ID: three-part-retention-loop
+- FW ID: customer-retention-plan
 - Framework name: 3-Part Retention Loop (Post-Purchase Education Flow, Pre-Cancel Overstock Pause Email, Surprise Mystery Gift). Japanese working name: 解約を減らす3つの仕掛け.
 - Author credit: Library maintainers only, in the exact credit line at F3.
 - Skill version: v0.1.2 (2026-12-28; upgraded from v0.1 DRAFT 2026-12-21).
@@ -58,14 +59,14 @@ Drops, with reasons: none. Nothing in the held technique is dropped or weakened.
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **3-Part Retention Loop: Post-Purchase Education, Pre-Cancel Pause Email, Mystery Gift** (`three-part-retention-loop`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Design and run a production corporate B2B, B2C, or SaaS 3-part retention loop (onboarding-to-first-value education, pre-cancel/pre-renewal survey with flexible pause or buffer,...):
+Before producing any final recommendation, diagnosis, or commitment with **3-Part Retention Loop: Post-Purchase Education, Pre-Cancel Pause Email, Mystery Gift** (`customer-retention-plan`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Design and run a production corporate B2B, B2C, or SaaS 3-part retention loop (onboarding-to-first-value education, pre-cancel/pre-renewal survey with flexible pause or buffer,...):
 
 1. **Verified cohort retention and churn-rate baseline**: CRM or billing cohort curves showing renewal, repeat-purchase, and churn timing by segment (last 4 quarters).
 2. **Primary churn-cause and exit/win-back evidence**: Dated cancellation interviews, support tickets, NPS verbatims, or account-review notes explaining why customers stay or leave (dated within 6 months).
 3. **Customer lifetime value and incentive economics**: Verified gross margin per retained or referred customer and allowable retention/referral reward budget (dated within 90 days).
 4. **Active lifecycle touchpoint and consent status**: Current email/messaging deliverability, opt-in consent records, and existing onboarding/renewal cadence (checked within 30 days).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (cohort retention/churn pull, churn-interview or support-ticket diagnosis, and reward/margin unit-economics check). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
@@ -139,11 +140,11 @@ Order of work: set the post-purchase education flow and record its messages (Fie
 
 ## Corporate In-House Marketer Production Layer (v1.0.0, 2026-12-28)
 
-This production upgrade extends `three-part-retention-loop` from single-shop subscriptions to corporate B2B, SaaS, distributor, and repeat B2C account bases inside Chain 7 (Retention, Churn, and Customer Expansion), while keeping the original pinned 3-step sequence intact for DTC/subscription shops.
+This production upgrade extends `customer-retention-plan` from single-shop subscriptions to corporate B2B, SaaS, distributor, and repeat B2C account bases inside Chain 7 (Retention, Churn, and Customer Expansion), while keeping the original pinned 3-step sequence intact for DTC/subscription shops.
 
 ### Mandatory Upstream Gate: `churn-cause-diagnosis` (churn-cause-diagnosis)
 - Do NOT run this skill before `churn-cause-diagnosis` confirms Route A (Onboarding/First-Value, Habit, or Usage Drop) is the primary addressable churn driver.
-- If `churn-cause-diagnosis` attributes departure to price/ROI mismatch, escalate to Chain 8 (`price-waterfall`, `value-based-pricing-evc`). If it attributes departure to core product-fit failure, escalate to Chain 1 (`double-loop-learning`, `current-reality-tree`).
+- If `churn-cause-diagnosis` attributes departure to price/ROI mismatch, escalate to Chain 8 (`pocket-price-waterfall`, `economic-value-to-the-customer`). If it attributes departure to core product-fit failure, escalate to Chain 1 (`double-loop-learning`, `current-reality-tree`).
 
 ### Corporate B2B / SaaS / B2C Mapping of the 3 Retention Steps
 1. **Step 1 - Post-Purchase / Onboarding-to-First-Value Education Flow:**
@@ -157,13 +158,13 @@ This production upgrade extends `three-part-retention-loop` from single-shop sub
    - For B2B/Enterprise (subject to corporate anti-bribery and client gift-policy compliance): unannounced non-cash value-add such as a complimentary benchmark audit, priority training workshop, or custom usage insight report, checked against CS/delivery margin.
 
 ### Chain 7 Governance, Renewal Separation, and Commitment Handoff
-- **Renewal vs. Referral Separation:** Strictly obey `renewals-and-expansion` - never bundle a testimonial, review, or referral ask inside a renewal or pre-cancel conversation. Route referral asks to `referrals-testimonials-case-studies` only as a separate step after a verified delivered outcome.
-- **Decision, Risk, and Journal Sequence:** After designing the 3-part loop, pass through `proact-decision-making` -> `strategic-decision-check` -> `pre-mortem` -> `rollback` -> **Owner Approval** -> `decision-journal-and-kill-criteria` (Commitment Record with target renewal/retention threshold, cost ceiling, review date, and kill criteria) -> Chain 11 (`workflow-reporting` / `corporate-small-n-measurement`) at the review date.
+- **Renewal vs. Referral Separation:** Strictly obey `contract-renewal-and-expansion` - never bundle a testimonial, review, or referral ask inside a renewal or pre-cancel conversation. Route referral asks to `client-referral-and-testimonial-permission` only as a separate step after a verified delivered outcome.
+- **Decision, Risk, and Journal Sequence:** After designing the 3-part loop, pass through `proact-decision-making` -> `decision-quality-review` -> `project-premortem` -> `rollback-plan` -> **Owner Approval** -> `decision-journal-and-kill-criteria` (Commitment Record with target renewal/retention threshold, cost ceiling, review date, and kill criteria) -> Chain 11 (`report-campaign-results` / `corporate-small-sample-measurement`) at the review date.
 
 ## Changelog
 
 - v0.1 DRAFT (2026-12-21): Initial execution-layer build from Q11-02 discovery pin.
-- v1.0.1 (2026-12-28): Promoted to production for corporate B2B/B2C/SaaS scope; wired strictly after `churn-cause-diagnosis`, enforced renewal/referral separation, added corporate compliance checks, and wired `strategic-decision-check` -> `rollback` -> Owner approval -> `decision-journal-and-kill-criteria`.
+- v1.0.1 (2026-12-28): Promoted to production for corporate B2B/B2C/SaaS scope; wired strictly after `churn-cause-diagnosis`, enforced renewal/referral separation, added corporate compliance checks, and wired `decision-quality-review` -> `rollback-plan` -> Owner approval -> `decision-journal-and-kill-criteria`.
 - v1.0.0 patch (2026-12-28, C7-V3-001): F3 credit line updated from v0.1, 2026-12-21 to v1.0.0, 2026-12-28; F6 amended to charter the v1.0.0 Corporate In-House Marketer Production Layer for corporate runs.
 
 ## Terminal output: Visual summary card (Dual-Mode: Markdown Default + Optional PNG) / 最終出力：ビジュアル要約カード（デュアルモード：Markdown標準＋任意PNG）

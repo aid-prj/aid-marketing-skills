@@ -20,27 +20,27 @@ This update solves two needs for corporate marketers:
 
 For creation and Row 9A revalidation, a return to C2 Stage 5 follows [Section 0B](Marketer_Problem_Spectrum_Chain_Router_v6.md#0b-strategy-before-every-brand-sheet). Reuse the current approved strategy, complete any missing strategy decisions, then establish market, target and benefit before the brand sheet and Perception Flow Model. Resume the brief and tagline checks with the updated evidence.
 
-Chain 2 Stage 9 now runs perception-flow, then `tagline` v0.1.5, before saving the brand records and handing them to campaign and content work. In the Brand-to-Copy Chain, this is Stage 3: brand-holotype -> perception-flow -> tagline.
+Chain 2 Stage 9 now runs perception-flow-model, then `brand-tagline-development` v0.1.5, before saving the brand records and handing them to campaign and content work. In the Brand-to-Copy Chain, this is Stage 3: brand-holotype-model -> perception-flow-model -> brand-tagline-development.
 
 | Handoff part | What is passed or decided |
 |---|---|
-| Inputs | The completed Brand Holotype Model sheet that passed brand-holotype-check; the completed Perception Flow with its Stimulus 1 and underlying benefit proposal; the Perception Flow's Step 9 reality check record; the exact current tagline, if one exists |
+| Inputs | The completed Brand Holotype Model sheet that passed brand-holotype-model-check; the completed Perception Flow with its Stimulus 1 and underlying benefit proposal; the Perception Flow's Step 9 reality check record; the exact current tagline, if one exists |
 | Output | A **Tagline Derivation & Challenger Sheet** with a shortlist: the Lead Challenger (or Recommended Tagline) and distinct passing Alternative Readings. Aim for about three lines in total unless the brief asks otherwise. Never add lines to fill a quota. The owner approves one line, which is saved in `brand-voice-lock.md` for later campaign and content work |
 | One idea per line | Each tagline carries one positive promise in the customer's voice, because readers glance at it and need to remember it. Supporting ideas move to the bio or sub-line |
-| Missing or outdated brand sheet | Stop with `HOLD: Research Required`, name the problem, and return to Chain 2 Stage 5 to write or refresh the brand sheet. If the brand sheet is current but the Perception Flow needs work, return to perception-flow |
+| Missing or outdated brand sheet | Stop with `HOLD: Research Required`, name the problem, and return to Chain 2 Stage 5 to write or refresh the brand sheet. If the brand sheet is current but the Perception Flow needs work, return to perception-flow-model |
 
 ## 3. Rechecking an existing tagline
 
 Front-door Row 9A handles the question about an existing tagline or customer-facing slogan that may be outdated after a strategy or positioning change. The same path applies when the reuse-freshness check marks a locked tagline or slogan `Possibly Stale`.
 
-In the living-doc dependency cascade (Router Section 4C), locked taglines and customer-facing slogans are Tier 2 items that depend on `strategy-and-target-lock.md`, `brand-holotype-lock.md`, and `pfm-lock.md`. Their Originating Process is **`tagline` v0.1.5 Revalidation Mode**.
+In the living-doc dependency cascade (Router Section 4C), locked taglines and customer-facing slogans are Tier 2 items that depend on `strategy-and-target-lock.md`, `brand-holotype-lock.md`, and `pfm-lock.md`. Their Originating Process is **`brand-tagline-development` v0.1.5 Revalidation Mode**.
 
 This mode checks that the brand sheet and Perception Flow are current, compares the old and current customer benefits, and tests the existing line alongside new candidates. It gives the owner a ranked shortlist of about three supported lines with one recommendation and never declares a winner. The owner chooses. Until the owner chooses, the tagline is on hold and is not used in new deliverables. An existing line is replaced only after independent review and owner approval.
 
 ## 4. Where the changes are
 
 - Chain 2 Stage 9 and Router Section 7.8: the sequence and the handoff contracts.
-- Router Section 2.3 Row 9A and front-door-triage v0.4.3: the entry for rechecking an existing tagline.
+- Router Section 2.3 Row 9A and marketing-problem-triage v0.4.3: the entry for rechecking an existing tagline.
 - Router Section 4C: the dependency cascade.
 - docs/Chain_Router_v6_1_L0_Reuse_Freshness_Gate_Wiring.md: the return path for a possibly outdated locked tagline or slogan.
 
@@ -48,6 +48,6 @@ This wiring is documented and has not yet been verified by a dry run.
 
 ## Skills Executed
 
-- `tagline` v0.1.4, aid-marketing-skills: PASS: required inputs, delivered output, and Revalidation Mode read to define this wiring.
-- `reuse-freshness-gate` v1.0.0, aid-marketing-skills: PASS: freshness verdicts and return to the Originating Process read for the revalidation route.
-- front-door-triage v0.4.3, aid-marketing-skills: PASS: Row 9A and the tagline dependency synced with the router.
+- `brand-tagline-development` v0.1.4, aid-marketing-skills: PASS: required inputs, delivered output, and Revalidation Mode read to define this wiring.
+- `reuse-suitability-check` v1.0.0, aid-marketing-skills: PASS: freshness verdicts and return to the Originating Process read for the revalidation route.
+- marketing-problem-triage v0.4.3, aid-marketing-skills: PASS: Row 9A and the tagline dependency synced with the router.

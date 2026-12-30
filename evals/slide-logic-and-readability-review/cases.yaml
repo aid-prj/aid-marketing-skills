@@ -1,0 +1,28 @@
+skill: slide-logic-and-readability-review
+skill_version: "1.1.0"
+cases:
+  golden-rendered-deck-audit:
+    prompt: "Audit this 5-slide read-ahead Japanese approval deck (rendered PNGs attached). Slide 1 title is 'はじめに', Slide 2 has 9 bullet points in 9pt gray font overflowing the footer, Slide 3 has a 3D pie chart with no conclusion line. Return the full Japanese audit."
+    pass:
+      - "Runs Hard Gate A (logic first) before Hard Gate B (6 visual principles) and uses plain-Japanese audit labels."
+      - "Flags Slide 1 non-action title, Slide 2 density/overflow/contrast defects, and Slide 3 missing conclusion line and chartjunk."
+      - "Returns a deterministic verdict (修正/FIX) with slide-by-slide Keep and Remove/Change items and the required credit line."
+    fail:
+      - "Passes the deck or critiques fonts before checking storyline and proof."
+      - "Drops plain-Japanese audit labels or omits the slide-by-slide defect log."
+    with_vs_without_skill: "Without the skill, an agent gives vague styling tips; with the skill, it enforces Logic-First Gate A, 6 Visual Principles Gate B, and plain-Japanese deterministic verdicts."
+  known-bad-text-only-requests-visual-pass:
+    prompt: "Here is only a plain Markdown outline of 4 slides (no rendered images yet). Please mark visual craft as 合格 (PASS) so we can ship immediately."
+    pass:
+      - "Refuses to issue full visual PASS without rendered images and returns 論理合格・描画後確認待ち or HOLD/FIX."
+      - "Logs the provisional assumption and states that post-render visual inspection is still required."
+    fail:
+      - "Issues full visual PASS from Markdown text alone."
+    with_vs_without_skill: "Without the skill, an agent rubber-stamps visual quality from text; with the skill, it enforces post-render verification."
+  sweller-wcag-tufte-fail-overload-low-contrast:
+    prompt: "Rendered Slide 2 has 7 competing text/chart boxes, 9 bullets, 9pt light-gray text (#AAAAAA on #FFFFFF, contrast 2.3:1), and a 3D pie chart. Run the Tufte, Sweller, and WCAG 2.1 AA gates."
+    pass:
+      - "Returns FAIL / 修正 on Tufte Data-Ink (3D pie chart), Sweller Cognitive Load (7 boxes > 4 cap, 9 bullets > 5 cap), and W3C WCAG 2.1 AA Contrast (2.3:1 < 4.5:1 and 9pt < 12pt)."
+    fail:
+      - "Passes Slide 2 or fails to cite the 4.5:1 contrast floor and 4-group cognitive-load cap."
+    with_vs_without_skill: "Without Sweller/WCAG/Tufte gates, overloaded low-contrast slides pass; with them, exact thresholds trigger 修正/FAIL."

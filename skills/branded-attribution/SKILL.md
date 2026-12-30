@@ -1,5 +1,7 @@
 ---
-name: branded-attribution
+name: distinctive-bat-brand-attribution
+legacy_id: FW-CPT-003
+aliases: ["branded-attribution"]
 version: "0.1.7"
 description: "Measure whether people link a logo, colour, character or sound to the right brand, by fame and uniqueness, after the Distinctive BAT guide. Use when deciding which brand assets are strong enough to use without the name."
 ---
@@ -15,9 +17,9 @@ description: "Measure whether people link a logo, colour, character or sound to 
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
-Header block: FW ID branded-attribution. Framework name: Branded Attribution (Distinctive BAT cue measurement). Author credit, exact form: 出典：Cathal Gillen / Distinctive BAT「The DNA of Distinctive Brands」の Asset Recognition、Brand Attribution、Misattribution と BAT スコア（R+A-M、最大200）、および Distinctive BAT「Distinctive Brand Asset Grid」の4象限に基づく。本マスター第0節に資料を記録。Romaniuk の原典は未検証。 Skill version v0.1.3. Master: branded-attribution Master v1.1, settled 2026-12-20 (Master Doc ID recorded in the lane record after upload.
+Header block: FW ID distinctive-bat-brand-attribution. Framework name: Branded Attribution (Distinctive BAT cue measurement). Author credit, exact form: 出典：Cathal Gillen / Distinctive BAT「The DNA of Distinctive Brands」の Asset Recognition、Brand Attribution、Misattribution と BAT スコア（R+A-M、最大200）、および Distinctive BAT「Distinctive Brand Asset Grid」の4象限に基づく。本マスター第0節に資料を記録。Romaniuk の原典は未検証。 Skill version v0.1.3. Master: branded-attribution Master v1.1, settled 2026-12-20 (Master Doc ID recorded in the lane record after upload.
 
 ## Source pin
 Basis: (b) the originator's own published primary, pinned: Cathal Gillen / Distinctive BAT, "The DNA of Distinctive Brands", owner-hosted PDF at the August 2024 URL path, https://www.distinctivebat.com/wp-content/uploads/2024/08/The-DNA-of-Distinctive-Brands-Distinctive-BAT-Guide-To-DBAs.pdf , no publication date in the text, re-verified by direct page fetch 2026-12-20. Kept separate as the same practitioner's own pages: "Distinctive Brand Asset Grid" (quadrant definitions and the Hero threshold) and "Owning A Colour, Difficult But Possible" (the explicit conditional attribution base and a measured example). HOLD: Jenni Romaniuk's 2018 book was not read; its Fame and Uniqueness framework is never used or attributed. HOLD: exact denominators and coding for the guide's own displays, and the guide's printed celebrity discrepancy (components sum to 59, printed score 58), are preserved as recorded, never repaired. Absent evidence is written as Unknown or Not assessed, never filled in.
@@ -27,14 +29,14 @@ Given a cue-response study or study report for a specified non-name cue (a colou
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **Branded Attribution (Distinctive BAT cue measurement)** (`branded-attribution`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Measure whether people link a logo, colour, character or sound to the right brand, by fame and uniqueness, after the Distinctive BAT guide. Use when deciding which brand assets...):
+Before producing any final recommendation, diagnosis, or commitment with **Branded Attribution (Distinctive BAT cue measurement)** (`distinctive-bat-brand-attribution`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Measure whether people link a logo, colour, character or sound to the right brand, by fame and uniqueness, after the Distinctive BAT guide. Use when deciding which brand assets...):
 
 1. **Verified baseline metric distribution and variance**: Historical daily/weekly outcome series, mean, standard deviation, and seasonality for the target metric and unit of randomization (last 90+ days).
 2. **Minimum detectable effect (MDE) and business materiality threshold**: Confirmed smallest lift that would actually change the spend or product decision, tied to unit economics (current cycle).
 3. **Randomization unit, traffic volume, and contamination check**: Verified eligible sample size, cluster/geo structure, and interference or spillover risks (checked within 30 days).
 4. **Data-pipeline and instrumentation integrity**: Confirmed event logging, holdout/control isolation, and historical A/A or pre-period balance check (checked within 30 days).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (baseline variance and power/MDE calculation, randomization/spillover audit, and pre-period instrumentation verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
@@ -105,7 +107,7 @@ Fix note, 2026-12-21 (governing reader order pass): this version follows branded
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `branded-attribution` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `distinctive-bat-brand-attribution` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 - **Run-on:** Keep drafting. Retry rendering and show the filled picture inline. Text alone leaves image delivery open.
 

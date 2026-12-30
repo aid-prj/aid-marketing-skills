@@ -1,5 +1,6 @@
 ---
-name: delegation-contract-enforcer
+name: delegation-brief-and-delivery-check
+aliases: ["delegation-contract-enforcer"]
 version: "1.2.2"
 description: "Checks every handoff to a worker, subagent, teammate, or external agent. Use before dispatch and when delegated work comes back. The brief must name the objective and target action, the exact skill and template paths, the quality gates, and the proof-of-execution record required on return. Rejects a return that lacks that record or skipped a required step."
 ---
@@ -15,7 +16,7 @@ description: "Checks every handoff to a worker, subagent, teammate, or external 
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Inputs / Outputs / Failure behaviour
 
@@ -29,7 +30,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 - A brief missing any required part is refused. The receiver does not start from a summary in place of the skill files.
 
 ## Required Evidence Inputs
-Before any decision output, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-research-readiness-gate`):
+Before any decision output, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-evidence-check`):
 1. **Delegation Request (required):** the work to be delegated, quoted as supplied, with the delegator, the intended worker or worker type, and the date. If missing, stop.
 2. **Deliverable Objective / Target CTA (required):** the outcome the delegated deliverable must produce for its user, reader, or downstream system, and the action the user should take next (Target CTA), with any upstream strategy or framework it serves. For a deliverable with no reader action, state the intended system outcome and record Target CTA as not applicable.
 3. **Execution Manifest (required):** the locked list of `skills_to_execute`, `templates_to_use`, and `qa_gates_required` for this work, normally produced by the pre-flight skill discovery process. If missing, stop and request it.
@@ -40,22 +41,22 @@ Before any decision output, verify that all required inputs are supplied, specif
 8. **Owner for confirmation (required):** the role authorized to approve dispatch, accept a return, or accept a recorded exception. Record the role in the working record.
 9. **Project Overlay Rules (optional):** any project-specific configuration supplied by the requester, used only as input and never written into this skill.
 
-Run `decision-research-readiness-gate` on these inputs. If input 1, 2, 3, or 8 is missing or unconfirmed, stop immediately and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. If input 4, 6, or 7 is missing, return `HOLD: Research Required` for the dispatch check. Never invent skill paths, template paths, gate results, worker actions, or owner decisions.
+Run `decision-evidence-check` on these inputs. If input 1, 2, 3, or 8 is missing or unconfirmed, stop immediately and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. If input 4, 6, or 7 is missing, return `HOLD: Research Required` for the dispatch check. Never invent skill paths, template paths, gate results, worker actions, or owner decisions.
 
 ## F3 MANDATORY OUTPUT RULES
 BEGIN OUTPUT SPEC
 
 ### Stage 0: Evidence gate
-Run `decision-research-readiness-gate` on the Required Evidence Inputs. On a missing or unconfirmed required input, output `HOLD: Research Required` with each gap named, as specified in Required Evidence Inputs.
+Run `decision-evidence-check` on the Required Evidence Inputs. On a missing or unconfirmed required input, output `HOLD: Research Required` with each gap named, as specified in Required Evidence Inputs.
 
 ### Step 1: Write the Five-Part Handoff Contract
 - **Objective:** Give the worker everything needed to produce the intended deliverable without guessing or improvising.
 - **Why It Matters:** Drift begins in the brief. A brief that paraphrases skills, omits templates, or leaves gates unnamed invites the worker to fill the gaps with its own habits.
 - **Guiding Principle:** Every handoff brief specifies all five parts:
-  - **(a) Objective and Target CTA (Lead with Objective):** open the brief with the objective it serves (a `parent_objective_ref` into the chain per `dispatch-quality-gate` `references/objective-cascade.md`), the observable test that shows the objective is met, who the deliverable is for, the Target CTA, and (for fixes) which objective the failed output missed and at which stage. Mechanical rules or bans are allowed only as labelled backstops subordinate to the objective.
-  - **(b) Exact skill files to read and execute verbatim:** the exact `SKILL.md` paths of every governing skill, with versions, and an instruction to read and execute them verbatim. Never a hand-written summary or bullet paraphrase. If the worker cannot open the paths, embed the full text of each file. For any reader-facing or visual deliverable (in a chain or a one-off route), part (b) must include `foundation-order-gate` and `research-skills-before-iterating-output` (pre-design research step).
+  - **(a) Objective and Target CTA (Lead with Objective):** open the brief with the objective it serves (a `parent_objective_ref` into the chain per `delegation-and-release-quality-check` `references/objective-cascade.md`), the observable test that shows the objective is met, who the deliverable is for, the Target CTA, and (for fixes) which objective the failed output missed and at which stage. Mechanical rules or bans are allowed only as labelled backstops subordinate to the objective.
+  - **(b) Exact skill files to read and execute verbatim:** the exact `SKILL.md` paths of every governing skill, with versions, and an instruction to read and execute them verbatim. Never a hand-written summary or bullet paraphrase. If the worker cannot open the paths, embed the full text of each file. For any reader-facing or visual deliverable (in a chain or a one-off route), part (b) must include `creative-brief-prerequisite-check` and `creative-skill-research-update-check` (pre-design research step).
   - **(c) Exact template paths:** the exact paths of the templates, design systems, or reference assets to build from. When a template exists, state that ad-hoc substitutes are not allowed.
-  - **(d) Mandatory quality and taste gates:** every review, critique, taste, or mechanical gate that must pass before return, with pass conditions where defined. For any reader-facing or visual deliverable, part (d) must name `foundation-order-gate`, the pre-design research record, and a final check by someone other than the maker (for visuals: `generated-asset-acceptance-check`). For platform visuals, part (d) must also require live visible-area measurement and live-render verification at desktop and mobile widths (per `social-image-and-carousel-packet` and `headers-thumbnails-social-cards`).
+  - **(d) Mandatory quality and taste gates:** every review, critique, taste, or mechanical gate that must pass before return, with pass conditions where defined. For any reader-facing or visual deliverable, part (d) must name `creative-brief-prerequisite-check`, the pre-design research record, and a final check by someone other than the maker (for visuals: `generated-image-and-video-review`). For platform visuals, part (d) must also require live visible-area measurement and live-render verification at desktop and mobile widths (per `social-image-and-carousel-brief` and `header-thumbnail-and-social-card-brief`).
   - **(e) Required Proof-of-Execution provenance manifest on return:** the manifest the worker must return, listing the skills read and applied, the template used, the gates run with their results, the maker identity, the independent final reviewer identity, and the output files. A return whose final score or pass verdict was issued by the maker is rejected and redirected.
 - **Example Implementation:** The Handoff Contract Template below, filled from the Execution Manifest.
 
@@ -141,7 +142,7 @@ Open questions for the delegator: <none, or list>
 Delegation Request: <quoted, delegator, worker, date>
 Deliverable Objective / Target CTA: <outcome and target action>
 Owner for confirmation: <role>
-Evidence gate: decision-research-readiness-gate = GO | HOLD: Research Required
+Evidence gate: decision-evidence-check = GO | HOLD: Research Required
 
 ## 1. Handoff Contract
 <Handoff Contract Template, filled>
@@ -170,7 +171,7 @@ ACCEPTED FOR REVIEW / REJECTED AND REDIRECTED | Missing or skipped items: <list>
 ```
 
 ## Procedure
-1. Collect the Required Evidence Inputs and run `decision-research-readiness-gate`. Stop on any missing input required to start.
+1. Collect the Required Evidence Inputs and run `decision-evidence-check`. Stop on any missing input required to start.
 2. Step 1: write the five-part handoff contract from the locked Execution Manifest.
 3. Step 2: check the contract before dispatch.
 4. Dispatch only when the check passes or an owner exception is recorded.
@@ -182,19 +183,19 @@ ACCEPTED FOR REVIEW / REJECTED AND REDIRECTED | Missing or skipped items: <list>
 ### Upstream Inputs
 - Delegator or maintainer: Delegation Request, Deliverable Objective / Target CTA, Execution Manifest, Skill Library Inventory, Template Library Inventory, Required Quality and Taste Gates, Worker Access Conditions, Owner for confirmation, optional Project Overlay Rules.
 - Pre-flight skill discovery process: supplies the locked Execution Manifest.
-- `decision-research-readiness-gate`: GO or `HOLD: Research Required`.
+- `decision-evidence-check`: GO or `HOLD: Research Required`.
 - Trigger: before dispatching any non-trivial delegation brief, and when the delegated work is returned.
 
 ### Downstream Handoffs
 - Worker: receives the five-part handoff contract, and any redirect with missing items.
 - Named quality and taste gates, including the first-glance taste and craft critique process: receive the returned artifact and manifest.
 - Root-cause-before-action triage process: receives the contract and returned manifest as evidence when a delegated output is later flagged.
-- `handoffs`: may carry the transfer of the returned work item and its state.
+- `project-handoff`: may carry the transfer of the returned work item and its state.
 - Owner for confirmation: receives exceptions and the delivery decision.
 
 ## Skills Executed
-- `decision-research-readiness-gate` v1.0.0: PASS
-- `publishing-qa` v0.1.7: PASS
+- `decision-evidence-check` v1.0.0: PASS
+- `pre-publication-check` v0.1.7: PASS
 
 ## Required reading (part of this skill)
 

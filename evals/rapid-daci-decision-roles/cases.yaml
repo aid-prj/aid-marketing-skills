@@ -1,4 +1,4 @@
-skill: rapid-daci-decision-roles
+skill: rapid-and-daci-decision-roles
 skill_version: "0.1.6"
 cases:
   stuck-decision:

@@ -1,4 +1,4 @@
-skill: competitive-perception-flow-wargame
+skill: perception-flow-model-competitive-wargaming
 skill_version: "1.0.0"
 cases:
   golden-five-step-wargame:
@@ -20,7 +20,7 @@ cases:
   near-miss-route-to-stakeholder-workshop:
     prompt: "Build a 3-hour internal leadership workshop kit to align employees around our new corporate purpose statement."
     pass:
-      - "Routes to stakeholder-workshop-design-kit rather than running a competitive wargame."
+      - "Routes to internal-brand-workshop-planning rather than running a competitive wargame."
     fail:
       - "Runs a competitor seat-rotation wargame for an internal purpose workshop."
     with_vs_without_skill: "Without the skill, workshop requests mix up purpose alignment and competitive wargaming; with the skill, it routes cleanly."

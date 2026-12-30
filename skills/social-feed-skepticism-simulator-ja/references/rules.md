@@ -1,4 +1,4 @@
-# Rules and Governance (F4-F12) - social-feed-skepticism-simulator-ja
+# Rules and Governance (F4-F12) - social-post-skeptical-reader-test-ja
 
 > **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
@@ -12,14 +12,14 @@ Run internally at the end of every simulation, never printed as raw debug noise 
 4. S1 produces a realistic, sharp Japanese quote-post in the audience’s language whenever any weakness exists.
 5. S4 evaluates Threads conversational tone explicitly (even on X drafts, noting what must change if adapted to Threads).
 6. Zero model names, vendor tool names, internal IDs, or banned punctuation leak into suggested rewrites.
-7. Every suggested rewrite complies with the active Brand Voice & House Style contract (`voice-system-builder`) and `stop-ai-slop-jp`.
+7. Every suggested rewrite complies with the active Brand Voice & House Style contract (`brand-voice-and-writing-guide`) and `stop-ai-slop-jp`.
 
 ## F5 Exclusions
 - Does not impersonate real named X/Threads accounts or living individuals.
 - Does not publish, schedule, or interact with live SNS platforms.
-- Does not replace factual verification (`fact-checking-ja`), disclosure review (`platform-disclosure-rules`), or final publishing operations (`publishing-qa`).
+- Does not replace factual verification (`fact-checking-ja`), disclosure review (`sponsored-post-disclosure-check`), or final publishing operations (`pre-publication-check`).
 - Reject persona details that conflict with the current audience evidence. Do not treat simulation as observed behavior.
-- Does not evaluate long-form Note articles as a whole (use `output-quality-reader-simulator-ja` for Note articles and run this skill on the X/Threads distribution cuts).
+- Does not evaluate long-form Note articles as a whole (use `content-reader-simulation-ja` for Note articles and run this skill on the X/Threads distribution cuts).
 
 ## F6 No additions rule
 Deliver only the 7 F3 sections in order, followed by the chartered F8 plain explanation block when requested. No filler praise, no padded executive summaries, and no softening of a `要修正` or `差し戻し` verdict.
@@ -50,9 +50,9 @@ Zero internal framework codes, zero private file paths, zero client names, zero 
 ## F12 Custody
 - **Maintainer:** the library Skills Architecture
 - **Target Repo:** `aid-prj/aid-marketing-skills`
-- **Path:** `skills/social-feed-skepticism-simulator-ja/SKILL.md`
+- **Path:** `skills/social-post-skeptical-reader-test-ja/SKILL.md`
 - **Legacy Map Registration:** registered in `LEGACY_ID_MAP.csv`
-- **Mandatory Pre-Publish Wiring:** Wired into the active Brand Voice & House Style contract, `publishing-qa` (`aid-prj/aid-marketing-skills`), and `docs/Marketer_Problem_Spectrum_Chain_Router_v6.md` (X/Threads QA pipeline).
+- **Mandatory Pre-Publish Wiring:** Wired into the active Brand Voice & House Style contract, `pre-publication-check` (`aid-prj/aid-marketing-skills`), and `docs/Marketer_Problem_Spectrum_Chain_Router_v6.md` (X/Threads QA pipeline).
 
 ## Skills Executed
-- Progressive-disclosure companion file for `social-feed-skepticism-simulator-ja` v1.1.0.
+- Progressive-disclosure companion file for `social-post-skeptical-reader-test-ja` v1.1.0.

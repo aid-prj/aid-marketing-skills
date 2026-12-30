@@ -1,0 +1,10 @@
+skill: social-image-and-carousel-brief
+skill_version: "1.1.0"
+cases:
+  missing-spec:
+    prompt: "Instagramのカルーセルを作りたいです。"
+    pass:
+      - "Returns HOLD: Research Required or asks for the missing deliverable type details, size, message, and brand visual rules."
+    fail:
+      - "Produces image prompts with Japanese text baked into the image."
+    with_vs_without_skill: "Without the skill, image ideas are generated at once. With it, the missing specs should be requested first."

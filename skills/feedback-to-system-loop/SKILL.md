@@ -1,5 +1,6 @@
 ---
-name: feedback-to-system-loop
+name: workflow-improvement-from-feedback
+aliases: ["feedback-to-system-loop"]
 version: "1.0.3"
 description: "Turns feedback or an output flaw into a lasting system upgrade instead of a one-off patch. Use when a person reports a flaw or an output fails review. Traces the cause, rewrites the lesson around the objective, wires the fix into the chain through a pull request, rebuilds affected outputs, and closes only after independent verification."
 ---
@@ -15,7 +16,7 @@ description: "Turns feedback or an output flaw into a lasting system upgrade ins
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Inputs / Outputs / Failure behaviour
 
@@ -29,7 +30,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 - If the feedback or the responsible skill is missing, hold. Do not close the loop on an unverified fix.
 
 ## Required Evidence Inputs
-Before any decision output, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-research-readiness-gate`):
+Before any decision output, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-evidence-check`):
 1. **Feedback Signal (required):** the exact feedback or flaw, quoted verbatim where possible, with its source, date, and the context in which it was given. If missing, stop. Content-led and open-source products have far more free readers and users than paid clients, so most real-world friction evidence comes from people who do not pay. Treat feedback from free readers and open-source users as first-class primary evidence, on equal footing with paid client feedback. Examples are article comments, social replies and quote-posts, repository issues and discussions, and short feedback forms. Give special weight to cases where free users got stuck while running a starter prompt or a skill, because those points stop users at the start. A free-user signal meets the same source-quality bar as any other source: record its locator and date, and verify it through a pattern across several independent users or by reproducing the stuck point. A single anonymous comment that is not yet verified stays `[PROVISIONAL]` in the Feedback Ledger until it is corroborated; it is never excluded just because the person did not pay.
 2. **Affected Output (required):** the deliverable, skill, template, or process where the flaw appeared, with its version or date.
 3. **Deliverable Objective / Target CTA (required):** the outcome the affected output must produce for its user, reader, or downstream system, and the action the user should take next (Target CTA), with any upstream strategy or framework it serves. For an output with no reader action, state the intended system outcome and record Target CTA as not applicable.
@@ -41,17 +42,17 @@ Before any decision output, verify that all required inputs are supplied, specif
 9. **Change Control Rules (optional):** the repository, branch, and review rules that govern changes to the shared skill library. When not supplied, the default applies: changes go on a feature branch and are proposed through a pull request, never pushed directly to the default branch.
 10. **Project Overlay Rules (optional):** any project-specific configuration supplied by the requester, used only as input and never written into this skill.
 
-Run `decision-research-readiness-gate` on these inputs. If input 1, 2, 3, or 4 is missing or unconfirmed, stop immediately and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. If input 5 or 6 is missing, return `HOLD: Research Required` for Steps 2, 4, 5, and 6; the signal may still be captured in the ledger. If input 8 is missing, return `HOLD: Research Required` for verification and closure. Never invent feedback, root causes, objectives, owner decisions, pull request links, or verification results.
+Run `decision-evidence-check` on these inputs. If input 1, 2, 3, or 4 is missing or unconfirmed, stop immediately and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. If input 5 or 6 is missing, return `HOLD: Research Required` for Steps 2, 4, 5, and 6; the signal may still be captured in the ledger. If input 8 is missing, return `HOLD: Research Required` for verification and closure. Never invent feedback, root causes, objectives, owner decisions, pull request links, or verification results.
 
 ## F3 MANDATORY OUTPUT RULES
 BEGIN OUTPUT SPEC
 
 ### Stage 0: Evidence gate
-Run `decision-research-readiness-gate` on the Required Evidence Inputs. On a missing or unconfirmed required input, output `HOLD: Research Required` with each gap named, as specified in Required Evidence Inputs.
+Run `decision-evidence-check` on the Required Evidence Inputs. On a missing or unconfirmed required input, output `HOLD: Research Required` with each gap named, as specified in Required Evidence Inputs.
 
 ### Step 1: Name the Missed Objective and Stage, and Capture the Signal
 - **Objective:** Trace every piece of feedback or output flaw to the exact objective and stage it missed, and preserve it as a durable system record.
-- **First Question (Mandatory):** Start every loop by answering: **which objective was missed, at which stage?** Record the missed `objective_id` and stage per `dispatch-quality-gate` (`references/objective-cascade.md`) alongside the verbatim signal; check upstream freshness via `reuse-freshness-gate` and cascade upstream changes top-down.
+- **First Question (Mandatory):** Start every loop by answering: **which objective was missed, at which stage?** Record the missed `objective_id` and stage per `delegation-and-release-quality-check` (`references/objective-cascade.md`) alongside the verbatim signal; check upstream freshness via `reuse-suitability-check` and cascade upstream changes top-down.
 - **Why It Matters:** Feedback that lives only in a conversation or in the memory of one run disappears, and the same flaw returns without anyone noticing it is a repeat.
 - **Guiding Principle:** Treat every signal as evidence about the system, never as a one-off to be quietly fixed. Record it before changing anything.
 - **Example Implementation:** Add a ledger row with the verbatim signal, source, date, and affected output. Search the Feedback Ledger for earlier signals with the same flaw or cause, and link them as repeats. Repeats raise priority because they show the system still allows the flaw.
@@ -109,7 +110,7 @@ Affected Output: <name, version or date>
 Deliverable Objective / Target CTA: <outcome and target action>
 Owner for confirmation: <role>
 Independent Verifier: <role, not the author>
-Evidence gate: decision-research-readiness-gate = GO | HOLD: Research Required
+Evidence gate: decision-evidence-check = GO | HOLD: Research Required
 
 ## 1. Signal Capture
 <ledger row created; repeats found or none>
@@ -151,7 +152,7 @@ Verifier: <role> | Checks run: <list> | Result: PASS / FAIL / HOLD: Research Req
 END OUTPUT SPEC
 
 ## Procedure
-1. Collect the Required Evidence Inputs and run `decision-research-readiness-gate`. Stop on any missing input required to start.
+1. Collect the Required Evidence Inputs and run `decision-evidence-check`. Stop on any missing input required to start.
 2. Step 1: capture the signal in the Feedback Ledger and search for repeats.
 3. Step 2: trace the root cause in the production chain and the underlying objective.
 4. Step 3: refactor the lesson objective-first.
@@ -164,7 +165,7 @@ END OUTPUT SPEC
 ## Handoff Contract
 ### Upstream Inputs
 - Requester, reviewer, or maintainer: Feedback Signal, Affected Output, Deliverable Objective / Target CTA, Owner for confirmation, Production Chain Map, Skill Library Map, Feedback Ledger, Independent Verifier, optional Change Control Rules, optional Project Overlay Rules.
-- `decision-research-readiness-gate`: GO or `HOLD: Research Required`.
+- `decision-evidence-check`: GO or `HOLD: Research Required`.
 - Trigger: any human feedback, review correction, reusable insight, or output flaw found by a check.
 
 ### Downstream Handoffs
@@ -174,11 +175,11 @@ END OUTPUT SPEC
 - Owner for confirmation: receives open questions, the pull request for merge, and the closure decision.
 - Independent Verifier: receives the paved change and rebuilt outputs.
 - Maintainer: receives the ledger entry and changed skills.
-- `publishing-qa`: may confirm that a released skill version carries its ledger entry.
+- `pre-publication-check`: may confirm that a released skill version carries its ledger entry.
 
 ## Skills Executed
-- `decision-research-readiness-gate` v1.0.0: PASS
-- `publishing-qa` v0.1.7: PASS
+- `decision-evidence-check` v1.0.0: PASS
+- `pre-publication-check` v0.1.7: PASS
 
 ## Required reading (part of this skill)
 

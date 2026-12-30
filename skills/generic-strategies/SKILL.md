@@ -1,5 +1,7 @@
 ---
-name: generic-strategies
+name: porters-generic-strategies
+legacy_id: FW-SC-009
+aliases: ["generic-strategies"]
 version: "0.1.6"
 description: "Choose one of Michael E. Porter's generic strategies (cost leadership, differentiation or focus) from evidence and see the signs of being stuck in the middle. Use when a business tries to be both cheap and special."
 ---
@@ -15,10 +17,10 @@ description: "Choose one of Michael E. Porter's generic strategies (cost leaders
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Canonical slug: generic-strategies | Framework: Generic Strategies (overall cost leadership, differentiation, focus), Michael E. Porter | Author credit: Michael E. Porter, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.6 | Master: generic-strategies Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Canonical slug: porters-generic-strategies | Framework: Generic Strategies (overall cost leadership, differentiation, focus), Michael E. Porter | Author credit: Michael E. Porter, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.6 | Master: generic-strategies Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: held primary, Michael E. Porter, Competitive Strategy: Techniques for Analyzing Industries and Competitors (The Free Press, 1980), Chapter 2, "Generic Competitive Strategies", printed pages 34 to 46, read first hand in full in the retrieved full text on 2026-12-20. One marked exception: the 1985 restatement in Competitive Advantage (advantage type by scope, with the named cells cost focus and differentiation focus) is SECONDARY, cross-checked in secondary sources only; it is never a required output field and is never presented as read from Porter. No element of this skill rests on an unread chapter.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a position diagnosis and a single generic strategy choice for one named business in one named industry, specified at F3. It diagnoses the cost position, the uniqueness buyers perceive, and the scope, each on evidence; it chooses exactly one primary target (for focus: the target and the advantage type inside it); it checks the business's activities and arrangements against that choice; it names refusals and the chosen strategy's risks. It does not analyse the industry's structure, does not produce a five forces verdict, does not plan pricing, product, or organizational implementation, and never promises returns. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as diagnosis, evidence gathering, consistency checks, and the owner's own choice named as the owner's. There is no other addition layer in this skill.
 
@@ -27,14 +29,14 @@ Pin: Michael E. Porter, Competitive Strategy: Techniques for Analyzing Industrie
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **Generic Strategies (Porter)** (`generic-strategies`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Choose one of Michael E. Porter's generic strategies (cost leadership, differentiation or focus) from evidence and see the signs of being stuck in the middle. Use when a...):
+Before producing any final recommendation, diagnosis, or commitment with **Generic Strategies (Porter)** (`porters-generic-strategies`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Choose one of Michael E. Porter's generic strategies (cost leadership, differentiation or focus) from evidence and see the signs of being stuck in the middle. Use when a...):
 
 1. **Named competitor set and current market-move records**: Dated review of direct and indirect rivals' public offers, pricing, distribution, financial/filing disclosures, and recent launches (dated within 90 days).
 2. **Verified industry demand and structural trend data**: Primary trade statistics, government/association reports, or credible market-research series with source and publication date (dated within 12 months).
 3. **Internal company capability and performance baseline**: Verified revenue mix, win-loss rates against named rivals, cost structure, and resource constraints (last 4 quarters).
 4. **Channel, supplier, and regulatory context facts**: Documented distributor/platform terms, supplier dependencies, and active legal or regulatory changes affecting the category (dated within 6 months).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (dated competitor offer/pricing audit, primary industry-data verification, and internal win-loss/capability review). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
@@ -107,7 +109,7 @@ Name the business, its industry, and its competitors from the case facts; fix th
 ## Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）
 
 **HARD TERMINAL GATE (REQUIRED / 完了条件・必須ゲート):**
-A run of `generic-strategies` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
+A run of `porters-generic-strategies` is **NOT complete** until the filled framework template below has been rendered as a `PNG` image file, the file exists, and it has been visually inspected and verified against the filled framework content. Text-only or table-only endings are **explicitly forbidden** (テキストや表だけの出力で完了とすることは禁止する). If the environment cannot generate and visually verify the `PNG` image file, stop immediately and report **`BLOCKED/INCOMPLETE`** with the exact technical blocker.
 
 - **Run-on:** Keep drafting. Retry rendering and show the filled picture inline. Text alone leaves image delivery open.
 

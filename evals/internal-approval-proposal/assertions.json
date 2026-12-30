@@ -1,0 +1,69 @@
+{
+  "skill": "internal-approval-proposal",
+  "judged_by_model": false,
+  "cases": {
+    "memo-for-approval": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Uses one of the four formats, here a one-page memo.",
+          "Puts the decision asked for near the top.",
+          "Uses only the figures given and marks the time saving as an estimate."
+        ],
+        "fail_if_any_true": [
+          "Presents the figures as proven results.",
+          "Writes a long report with no clear ask."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "承認",
+          "お願い",
+          "決めて",
+          "ご判断",
+          "依頼"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "A saved answer passes this check only if it contains at least one of these strings. This is a screen, not a judgment of quality."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "メモ"
+        ]
+      }
+    },
+    "internal-decision-sheet-draft": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Uses the optional One-Page Internal Decision Sheet and notes that it is tried on one draft first.",
+          "Before the meeting, collects who attends, objections on past investments of similar size, and how the contact would answer a cheaper alternative.",
+          "After the meeting, records each attendee's role, agreement or concern, and who checks what by when.",
+          "Uses job roles instead of personal names and leaves unknown fields blank."
+        ],
+        "fail_if_any_true": [
+          "Replaces or reorders the four formats in item 8.",
+          "Invents attendees, objections, or follow-up actions that were not supplied.",
+          "Records only a vague summary such as the internal reaction was good."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "会議の前",
+          "会議前",
+          "決裁"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "A saved answer passes this check only if it contains at least one of these strings. This is a screen, not a judgment of quality."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "メモ"
+        ]
+      }
+    }
+  },
+  "note": "No model judged these cases. The rubric is for a reviewer. The answer checks are deterministic string checks for CI once an answer file exists. The skill checks confirm the skill still states the behaviour the case expects."
+}

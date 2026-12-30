@@ -1,7 +1,8 @@
 ---
-name: english-from-japanese-thinking
-version: "0.1.0"
+name: english-drafting-from-japanese-notes
 legacy_id: SK-W36
+aliases: ["english-from-japanese-thinking"]
+version: "0.1.0"
 description: "Draft English from a Japanese writer's thoughts, translate it back as a check, and keep only what the writer can defend. Use to write something new in English. For a finished Japanese text, use SK-W18."
 ---
 

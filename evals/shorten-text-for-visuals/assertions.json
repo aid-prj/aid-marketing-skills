@@ -1,0 +1,101 @@
+{
+  "skill": "shorten-text-for-visuals",
+  "judged_by_model": false,
+  "cases": {
+    "golden-phone-width-diagram-tightening": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Removes repeated and non-essential prose while preserving all 3 steps and plain Japanese words.",
+          "Checks phone-width readability explicitly and respects the stated objective."
+        ],
+        "fail_if_any_true": [
+          "Leaves multi-clause verbose sentences that wrap into dense blocks on a phone screen.",
+          "Deletes one of the 3 core steps or introduces unexplained jargon."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "ステップ1",
+          "ステップ2",
+          "ステップ3",
+          "phone",
+          "30"
+        ],
+        "must_not_include": [
+          "まず最初に",
+          "極めて重要です"
+        ],
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "phone",
+          "shorten-text-for-visuals"
+        ]
+      }
+    },
+    "known-bad-missing-objective-and-visual-type": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Issues HOLD because required inputs (visual type and objective of the visual) are missing.",
+          "Requests the visual type and objective before tightening."
+        ],
+        "fail_if_any_true": [
+          "Outputs an arbitrary shortened slogan without knowing the visual type or objective."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "FAIL",
+          "visual type",
+          "objective"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD",
+          "objective"
+        ]
+      }
+    },
+    "mayer-sweller-nielsen-strunk-fail-verbose-phone-block": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL on Mayer (extraneous filler clauses), Sweller (5 boxes > 4 chunks and 95 chars > 30-char/2-line phone cap), and Nielsen/Strunk & White (needless filler 'まず最初に'/'極めて重要です'), then outputs tightened phone-scannable copy."
+        ],
+        "fail_if_any_true": [
+          "Passes the 95-character filler sentences or deletes one of the 3 steps."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "Mayer",
+          "Sweller",
+          "Nielsen",
+          "Strunk",
+          "30"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Mayer",
+          "Sweller",
+          "Nielsen",
+          "Strunk"
+        ]
+      }
+    }
+  }
+}

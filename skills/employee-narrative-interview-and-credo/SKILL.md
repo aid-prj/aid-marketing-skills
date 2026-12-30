@@ -1,6 +1,7 @@
 ---
-name: employee-narrative-interview-and-credo
-legacy_id: employee-narrative-interview-and-credo
+name: employee-interviews-and-credo
+legacy_id: SK-IB-005
+aliases: ["employee-narrative-interview-and-credo"]
 version: "1.1.1"
 description: "Provides a structured employee narrative interview guide, synthesis framework, department-mission linkage table, and actionable credo draft (with concrete Do/Don't behaviors) so employees can express the brand in their own words. Use when gathering employee stories to express the brand in their own words."
 ---
@@ -16,11 +17,11 @@ description: "Provides a structured employee narrative interview guide, synthesi
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
 - **Skill**: Employee Narrative Interview and Credo (社員ナラティブ抽出・行動指針（クレド）設計)
-- **Canonical slug**: `employee-narrative-interview-and-credo`
+- **Canonical slug**: `employee-interviews-and-credo`
 - **Version**: `1.1.0`
 - **Chain home**: C13: Internal Brand, Purpose Alignment and Organizational Penetration (Stage 4)
 - **Target user**: Japanese in-house corporate marketers, internal branding leads, and HR/communications partners.
@@ -34,14 +35,14 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 ## Required Evidence Inputs
 
-Before locking any final formal recommendation, executive approval, or policy commitment with **Employee Narrative Interview and Credo (社員ナラティブ抽出・行動指針（クレド）設計)** (`employee-narrative-interview-and-credo`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date**:
+Before locking any final formal recommendation, executive approval, or policy commitment with **Employee Narrative Interview and Credo (社員ナラティブ抽出・行動指針（クレド）設計)** (`employee-interviews-and-credo`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date**:
 
 1. **合意済みパーパス・ワークショップ成果物**: Stage 2b/3 で確定したパーパス文言と現場の主要論点（最新版）。
 2. **インタビュー対象者の属性設計**: 部門・勤続年数・職種のバランスと、守秘・匿名化ルール（人事／法務確認済み）。
 3. **実際の社員インタビュー記録（クレド統合フェーズ時）**: 人間が実施した一次インタビューのメモ・発言録（日付・属性付き、捏造厳禁）。
 4. **クレドの用途と配布先**: 日常業務・1on1・採用のどこで使うかの合意事項。
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any formal commitment to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any formal commitment to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Two-tier gate (Final Commitment vs. Working Draft):** If any required evidence input above is missing, unverified, or stale beyond its recency window, emit `HOLD: Research Required` as the formal decision disposition and list the exact missing inputs plus concrete 1-2 week verification checks (部門横断6〜10名への人間主導30分インタビュー実施、発言引用の匿名化・本人許諾確認). Never fabricate facts or ship an unverified final approval. At the same time, when the user supplies partial context or chooses `「わからない・未調査（仮置きで進む）」`, immediately deliver a Turn-1 provisional working draft tagged `【仮値・本人感覚】` + `仮置き前提台帳` so the marketer has a usable discussion artifact while keeping formal sign-off explicitly `HOLD: Research Required` until verified.
 
 ## F3 MANDATORY OUTPUT RULES
@@ -74,22 +75,22 @@ Produce the following 5 copy-pasteable Japanese Markdown sections:
    - 全社パーパスを各部門（営業・企画／開発・運用／CS・管理等）の日次業務に翻訳した「部門の一言ミッション」「具体的な実践場面」「起こりがちなジレンマと優先基準」。
 4. **行動指針（クレド）ドラフト（3〜5項目）**:
    - 各項目につき「短い見出し（現場の言葉）」「意図（なぜ大切か）」「具体的な推奨行動（Do）」「避けるべきNG行動（Don't）」「迷ったときの判断基準」を明記。
-5. **仮置き前提台帳（Assumption Ledger）＆次工程ハンドオフ**: 実インタビュー前の仮説項目を明示し、`purpose-penetration-program-design` および `brand-holotype`（アウター整合確認）への引き継ぎブロックを出力。
+5. **仮置き前提台帳（Assumption Ledger）＆次工程ハンドオフ**: 実インタビュー前の仮説項目を明示し、`brand-purpose-employee-adoption-plan` および `brand-holotype-model`（アウター整合確認）への引き継ぎブロックを出力。
 
 ### 3. Inbound and Outbound Handoff Contracts
-- **Inbound from**: `stakeholder-workshop-design-kit`, `brand-purpose-and-vision-design`, `purpose-statement-validity-check`, `employer-brand-and-recruiting-story`
-- **Outbound to**: `purpose-penetration-program-design`, `internal-brand-penetration-measurement`, `brand-holotype`, `corporate-managing-up-and-alignment`, `employer-brand-and-recruiting-story`
+- **Inbound from**: `internal-brand-workshop-planning`, `brand-purpose-and-vision-design`, `brand-purpose-statement-review`, `employer-brand-and-recruiting-story`
+- **Outbound to**: `brand-purpose-employee-adoption-plan`, `empathy-action-state-grid`, `brand-holotype-model`, `manager-alignment-and-budget-discussion`, `employer-brand-and-recruiting-story`
 - **Revision loop stop rule**: Limit revision loops with `employer-brand-and-recruiting-story` to at most 2 passes; if unresolved after 2 passes, escalate to the human decision-maker and lock the open points in the Assumption Ledger.
 - Every outbound handoff block must specify: (1) carried-forward confirmed facts, (2) open provisional assumptions from the Assumption Ledger, and (3) the exact next decision or artifact requested from the downstream skill.
 
-- **標準ハンドオフ契約ブロック（必須5項目）**: 出力末尾の次工程ハンドオフには必ず (1) **判定トークン**（`合格` / `要修正` / `保留` / `HOLD: Research Required`）、(2) **確認済み事実（出典・時点付き）**、(3) **未確認の仮置き項目（確認担当・期限）**、(4) **次工程ルートと条件付きスキップ条件**（確定したクレド案と現場エピソードを `purpose-penetration-program-design`（Stage 5）へ渡す。採用広報にも展開する場合は C15 `employer-brand-and-recruiting-story` へ共有する。）、(5) **差し戻しループ上限**（クレド案の表現調整は最大2回まで。現場実感との乖離が残る場合は人間オーナーが追加ヒアリング対象を選定する。）を明記する。
+- **標準ハンドオフ契約ブロック（必須5項目）**: 出力末尾の次工程ハンドオフには必ず (1) **判定トークン**（`合格` / `要修正` / `保留` / `HOLD: Research Required`）、(2) **確認済み事実（出典・時点付き）**、(3) **未確認の仮置き項目（確認担当・期限）**、(4) **次工程ルートと条件付きスキップ条件**（確定したクレド案と現場エピソードを `brand-purpose-employee-adoption-plan`（Stage 5）へ渡す。採用広報にも展開する場合は C15 `employer-brand-and-recruiting-story` へ共有する。）、(5) **差し戻しループ上限**（クレド案の表現調整は最大2回まで。現場実感との乖離が残る場合は人間オーナーが追加ヒアリング対象を選定する。）を明記する。
 
 ### 4. Optional Collapsible Metadata Footer
 Place internal status tags only inside an optional collapsed block at the end of the deliverable:
 ```markdown
 <details>
 <summary>運用メタデータ（任意・社内管理用）</summary>
-- skill: employee-narrative-interview-and-credo
+- skill: employee-interviews-and-credo
 - version: 1.1.0
 - mode: markdown_default
 - human_gate_required: true
@@ -134,7 +135,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 - Never reference specific consulting agencies, personal names, AI model names, or SaaS vendors in templates or examples.
 
 ## F12 Custody
-- Owned within `aid-prj/aid-marketing-skills` under `skills/employee-narrative-interview-and-credo/SKILL.md`.
+- Owned within `aid-prj/aid-marketing-skills` under `skills/employee-interviews-and-credo/SKILL.md`.
 - All changes require passing `aid_doc_check.py` v2.0 (exit 0) and maintaining `LEGACY_ID_MAP.csv` sync with zero duplicates.
 
 ## Procedure

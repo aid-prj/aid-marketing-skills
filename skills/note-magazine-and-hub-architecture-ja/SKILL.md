@@ -1,5 +1,6 @@
 ---
-name: note-magazine-and-hub-architecture-ja
+name: note-magazine-and-article-navigation-ja
+aliases: ["note-magazine-and-hub-architecture-ja"]
 version: "1.0.2"
 description: "Design and maintain a Japanese Note creator's multi-article library topology: 1 pinned Start-Here orientation article (1,200 to 1,800 chars, #はじめてのnote eligible), free Theme Magazines organized by reader need and supported inventory, top-pinned entry articles and reading order inside every Magazine, Keyword Page 1-per-creator tag spread, and cross-surface series code parity with X. Use when organizing a note creator's articles into magazines and a start-here page."
 ---
@@ -17,19 +18,19 @@ For visuals, follow the [theme rules](../../templates/theme.md). Show how colors
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Skill slug: note-magazine-and-hub-architecture-ja | Skill: Note Magazine and Hub Architecture (Japanese Corporate Marketers) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28) | Scope: multi-article Note creator-page hub design, Start-Here orientation specification, free Theme Magazine taxonomy, top-pinned entry ordering, Keyword Page tag spread, and cross-surface series parity with X for Japanese corporate B2B/B2C marketers.
+Skill slug: note-magazine-and-article-navigation-ja | Skill: Note Magazine and Hub Architecture (Japanese Corporate Marketers) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-28) | Scope: multi-article Note creator-page hub design, Start-Here orientation specification, free Theme Magazine taxonomy, top-pinned entry ordering, Keyword Page tag spread, and cross-surface series parity with X for Japanese corporate B2B/B2C marketers.
 Scope statement: this skill produces only the seven-field Note Magazine and Hub Architecture blueprint at F3. It is strictly model-agnostic and tool-agnostic: it does not edit live Note accounts, does not publish articles, and does not alter locked body text of already-approved launch articles. It operates additively on creator-page topology, Magazine grouping, pin order, and tag spread. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
-- Basis: [Local] the library Must-Follow 100 Implementation Spec (2026-12-28), official Note Help Center documentation (creator pin max 1, Magazine pinning, free Magazines, Keyword Page 1-per-creator cap, Search display), `japanese-note-channel`, and `note-long-form-article-ja`.
+- Basis: [Local] the library Must-Follow 100 Implementation Spec (2026-12-28), official Note Help Center documentation (creator pin max 1, Magazine pinning, free Magazines, Keyword Page 1-per-creator cap, Search display), `note-article-planning-and-preflight-ja`, and `note-long-form-article-ja`.
 - Evidence labels (working record only): `[SUPPLIED]` dated Note Help Center rules, active published/staged Note article inventory, confirmed audience job taxonomy, and locked visual/series naming tokens; `[Local]` hub topology, Magazine job-grouping, tag-spread, and cross-surface parity rules.
 - Every live Note account UI action (creating Magazines, pinning articles, setting tags) stays under publication hold until Owner review.
 
 ## Required Evidence Inputs
-Before designing or updating a Note Magazine and hub architecture, verify all four inputs are supplied and dated (gated by `decision-research-readiness-gate`):
+Before designing or updating a Note Magazine and hub architecture, verify all four inputs are supplied and dated (gated by `decision-evidence-check`):
 1. **Official Note Help Center documentation record (dated within 90 days):** confirmed rules for creator-page pinning (max 1 pinned article), free Theme Magazines, Magazine top-pinning and custom ordering, and Keyword Page 1-per-creator cap.
 2. **Current published and staged Note article inventory:** exact titles, status (locked vs. draft), primary discovery surface (`GOOGLE SEARCH` or `NOTE SUGGESTIONS`), and current or planned tags.
 3. **Target reader job-to-be-done taxonomy:** verify the audience and tasks against the current brief and reader evidence. Flag examples that miss that audience.
@@ -131,6 +132,6 @@ Owner: the library maintainers. Maintained in `aid-prj/aid-marketing-skills`. St
 7. Attach Days 31 to 90 gated evolution hooks and publication hold handoff in Field 7; complete F4 self-check.
 
 ## Skills Executed
-- `decision-research-readiness-gate` v1.0.0: PASS
-- `japanese-note-channel` v0.2.1: PASS
-- `publishing-qa` v0.1.7: PASS
+- `decision-evidence-check` v1.0.0: PASS
+- `note-article-planning-and-preflight-ja` v0.2.1: PASS
+- `pre-publication-check` v0.1.7: PASS

@@ -1,6 +1,7 @@
 ---
-name: sns-pr-program-design
-legacy_id: sns-pr-program-design
+name: social-media-and-pr-planning
+legacy_id: SK-MC-004
+aliases: ["sns-pr-program-design"]
 version: "1.1.1"
 description: "Guides corporate teams to design results-oriented SNS and PR programs covering target strategy, core concept, narrative/experience design, KPI tree, and a small-scale 4-week test-marketing playbook in tool-agnostic Japanese Markdown. Use when designing an SNS or PR program."
 ---
@@ -16,11 +17,11 @@ description: "Guides corporate teams to design results-oriented SNS and PR progr
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
 - **Skill**: SNS and PR Program Design (成果につながる企業SNS広報・テストマーケティング設計モジュール)
-- **Canonical slug**: `sns-pr-program-design`
+- **Canonical slug**: `social-media-and-pr-planning`
 - **Version**: `1.1.0`
 - **Chain home**: C15: Marketing Capability Building and Training Program Design (Stage 4b) / C5-C6 Bridge
 - **Target user**: Japanese in-house corporate SNS/PR leads, brand marketers, and internal DX/marketing training cohorts.
@@ -34,14 +35,14 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 ## Required Evidence Inputs
 
-Before locking any final formal recommendation, executive approval, or policy commitment with **SNS and PR Program Design (成果につながる企業SNS広報・テストマーケティング設計モジュール)** (`sns-pr-program-design`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date**:
+Before locking any final formal recommendation, executive approval, or policy commitment with **SNS and PR Program Design (成果につながる企業SNS広報・テストマーケティング設計モジュール)** (`social-media-and-pr-planning`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date**:
 
 1. **SNS PRで支えたい事業・採用・ブランド目的**: C15 育成／採用広報または事業課題との接続目標（最新版）。
 2. **運用担当者の現実稼働と承認体制**: 専任か兼務か（週あたり割ける時間）、投稿前チェックの承認者とリードタイム。
 3. **過去アカウント実績または競合・業界の一次観察**: 既存投稿の反応・フォロワー属性、または対象読者が反応している一次事例（直近6か月以内）。
 4. **法務・広報ガイドラインと発信禁止領域**: 炎上リスク・機密情報・景表法など社内広報ルール（最新版）。
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any formal commitment to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any formal commitment to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Two-tier gate (Final Commitment vs. Working Draft):** If any required evidence input above is missing, unverified, or stale beyond its recency window, emit `HOLD: Research Required` as the formal decision disposition and list the exact missing inputs plus concrete 1-2 week verification checks (広報・法務ガイドラインの最新確認、運用担当者の週次稼働上限（時間）の合意、対象読者接点の一次観察). Never fabricate facts or ship an unverified final approval. At the same time, when the user supplies partial context or chooses `「わからない・未調査（仮置きで進む）」`, immediately deliver a Turn-1 provisional working draft tagged `【仮値・本人感覚】` + `仮置き前提台帳` so the marketer has a usable discussion artifact while keeping formal sign-off explicitly `HOLD: Research Required` until verified.
 
 ## F3 MANDATORY OUTPUT RULES
@@ -73,21 +74,21 @@ Produce the following 5 copy-pasteable Japanese Markdown sections:
    - いいね数だけの虚栄指標を避け、保存・プロフィール遷移・指名検索・問い合わせ／応募など次行動へつながる計測設計。
 4. **4週間スモール・テストマーケティング実践計画**:
    - 使える時間の範囲で、仮説の違いがわかる切り口を比較検証する4週間スプリント表（仮説／検証投稿テーマ／判定指標／4週目の継続・撤退判断基準）。
-5. **仮置き前提台帳（Assumption Ledger）＆次工程ハンドオフ**: 具体的な投稿制作へ進む場合は `social-execution-packet-spec`・`social-native-post-and-caption-writing`・`social-image-and-carousel-packet`・`short-form-vertical-video-packet` へ接続する引き継ぎブロック。
+5. **仮置き前提台帳（Assumption Ledger）＆次工程ハンドオフ**: 具体的な投稿制作へ進む場合は `social-content-production-brief`・`social-post-and-caption-writing-ja`・`social-image-and-carousel-brief`・`vertical-video-production-brief` へ接続する引き継ぎブロック。
 
 ### 3. Inbound and Outbound Handoff Contracts
-- **Inbound from**: `capability-curriculum-design`, `brand-holotype`, `corporate-marketing-intake`, `employer-brand-and-recruiting-story`
-- **Outbound to**: `social-execution-packet-spec`, `social-native-post-and-caption-writing`, `social-image-and-carousel-packet`, `short-form-vertical-video-packet`, `presenting-results`
+- **Inbound from**: `marketing-training-curriculum-design`, `brand-holotype-model`, `corporate-marketing-intake`, `employer-brand-and-recruiting-story`
+- **Outbound to**: `social-content-production-brief`, `social-post-and-caption-writing-ja`, `social-image-and-carousel-brief`, `vertical-video-production-brief`, `results-and-recommendations-presentation`
 - Every outbound handoff block must specify: (1) carried-forward confirmed facts, (2) open provisional assumptions from the Assumption Ledger, and (3) the exact next decision or artifact requested from the downstream skill.
 
-- **標準ハンドオフ契約ブロック（必須5項目）**: 出力末尾の次工程ハンドオフには必ず (1) **判定トークン**（`合格` / `要修正` / `保留` / `HOLD: Research Required`）、(2) **確認済み事実（出典・時点付き）**、(3) **未確認の仮置き項目（確認担当・期限）**、(4) **次工程ルートと条件付きスキップ条件**（4週間スプリント設計が承認されたら、実制作は `social-execution-packet-spec` 等の SNS 実行スイート（C6 / C5 接続）へ渡す。）、(5) **差し戻しループ上限**（運用設計の負荷調整は最大2回まで。承認にかかる時間と作業量から見て予定した本数を出せない場合は、本人が運用できる範囲に媒体を絞る。）を明記する。
+- **標準ハンドオフ契約ブロック（必須5項目）**: 出力末尾の次工程ハンドオフには必ず (1) **判定トークン**（`合格` / `要修正` / `保留` / `HOLD: Research Required`）、(2) **確認済み事実（出典・時点付き）**、(3) **未確認の仮置き項目（確認担当・期限）**、(4) **次工程ルートと条件付きスキップ条件**（4週間スプリント設計が承認されたら、実制作は `social-content-production-brief` 等の SNS 実行スイート（C6 / C5 接続）へ渡す。）、(5) **差し戻しループ上限**（運用設計の負荷調整は最大2回まで。承認にかかる時間と作業量から見て予定した本数を出せない場合は、本人が運用できる範囲に媒体を絞る。）を明記する。
 
 ### 4. Optional Collapsible Metadata Footer
 Place internal status tags only inside an optional collapsed block at the end of the deliverable:
 ```markdown
 <details>
 <summary>運用メタデータ（任意・社内管理用）</summary>
-- skill: sns-pr-program-design
+- skill: social-media-and-pr-planning
 - version: 1.1.0
 - mode: markdown_default
 - human_gate_required: true
@@ -132,7 +133,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 - Never reference specific consulting agencies, personal names, AI model names, or SaaS vendors in templates or examples.
 
 ## F12 Custody
-- Owned within `aid-prj/aid-marketing-skills` under `skills/sns-pr-program-design/SKILL.md`.
+- Owned within `aid-prj/aid-marketing-skills` under `skills/social-media-and-pr-planning/SKILL.md`.
 - All changes require passing `aid_doc_check.py` v2.0 (exit 0) and maintaining `LEGACY_ID_MAP.csv` sync with zero duplicates.
 
 ## Procedure

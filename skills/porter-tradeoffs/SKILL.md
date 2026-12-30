@@ -1,12 +1,14 @@
 ---
-name: porter-tradeoffs
+name: strategic-positioning-trade-offs-and-fit
+legacy_id: FW-SC-005
+aliases: ["porter-tradeoffs"]
 version: "0.7.1"
 description: "Diagnoses whether a company's stated strategy is a real strategy in Porter's sense, only operational effectiveness, or straddling, and says what to fix first. Use when someone asks whether a strategy is really a strategy, whether rivals could copy it, or what it trades off. It does not design a new strategy."
 metadata:
   version: "0.7.1"
 ---
 
-Part 1 of 4 - porter-tradeoffs v0.7.1 (SKILL.md, Header through Procedure Step 4)
+Part 1 of 4 - strategic-positioning-trade-offs-and-fit v0.7.1 (SKILL.md, Header through Procedure Step 4)
 
 ---
 name: fw-sc-005-porter-tradeoffs
@@ -24,7 +26,7 @@ version: 0.7.0
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Objective and Test (STAC)
 
@@ -83,7 +85,7 @@ Tests:
 
 ### Step 4. Unique activities (pp. 64–65, 68)
 List the activities that are different, or similar but done differently, and say for each what in the position it serves. This is the "tailored set" (A, p. 68). Name the rival practice it differs from where the case gives one (the library).
-Part 2 of 4 - porter-tradeoffs v0.7.1 (SKILL.md, Procedure Steps 5 through 11 including Step 10a)
+Part 2 of 4 - strategic-positioning-trade-offs-and-fit v0.7.1 (SKILL.md, Procedure Steps 5 through 11 including Step 10a)
 
 ### Step 5. Trade-offs and what they cost a copier (pp. 65, 68–70, 74–75, 77)
 For each candidate trade-off, fill one row:
@@ -106,7 +108,7 @@ Steps 6 to 11 are in [references/rules.md](references/rules.md), under "Steps 6 
 
 The files below are part of this skill, not optional background. Read each one at the point named and follow it exactly. If a file cannot be read, stop and say so instead of continuing without it.
 
-- [references/rules.md](references/rules.md): read before you produce the output, and again before you finish. It holds: Steps 6 to 11 (continued from SKILL.md); Header Block (F1); Job (read this first); Required Evidence Inputs; MANDATORY OUTPUT RULES (F3 - verbatim from Master references); Exclusions, Named (F5); No Additions Rule (F6); Deviation Classes (F7, D1–D21); Load before the first answer; Where it sits in the chain (internal; never name these in an answer); Inputs; Short forms and follow-ups (the library); Output format (the library - ordered per F8); Plain-explanation output rule (the library) (the library, updated in v0.6.0 per F8); Evidence and inference labels (the library); When the inputs are thin (the library); Failure modes to avoid; Self-checks (run internally before sending; never print them; any "no" = fix first); Package record & custody (F12); Reference Files Attached / Carried in Full (porter-tradeoffs v0.6.0); Gate 1 / F9 Custody Check Summary (v0.6.0); Solo-Owner Minimum Intake（最小入力・個人事業主向け）; Unverified & Honesty Gate（未確認データの扱い）; Amendment 2026-12-26 (Batch 3 solo-owner usability & fault fix: 0.6.5); Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）; Delivered-Sheet Gate (2026-12-27 Standing Override).
+- [references/rules.md](references/rules.md): read before you produce the output, and again before you finish. It holds: Steps 6 to 11 (continued from SKILL.md); Header Block (F1); Job (read this first); Required Evidence Inputs; MANDATORY OUTPUT RULES (F3 - verbatim from Master references); Exclusions, Named (F5); No Additions Rule (F6); Deviation Classes (F7, D1–D21); Load before the first answer; Where it sits in the chain (internal; never name these in an answer); Inputs; Short forms and follow-ups (the library); Output format (the library - ordered per F8); Plain-explanation output rule (the library) (the library, updated in v0.6.0 per F8); Evidence and inference labels (the library); When the inputs are thin (the library); Failure modes to avoid; Self-checks (run internally before sending; never print them; any "no" = fix first); Package record & custody (F12); Reference Files Attached / Carried in Full (strategic-positioning-trade-offs-and-fit v0.6.0); Gate 1 / F9 Custody Check Summary (v0.6.0); Solo-Owner Minimum Intake（最小入力・個人事業主向け）; Unverified & Honesty Gate（未確認データの扱い）; Amendment 2026-12-26 (Batch 3 solo-owner usability & fault fix: 0.6.5); Terminal output: Filled framework slide image (PNG hard gate) / 最終出力：フレームワーク画像（PNG必須ゲート）; Delivered-Sheet Gate (2026-12-27 Standing Override).
 - [references/background.md](references/background.md): read when you need the source, evidence labels or a worked example. It holds: Source Pin and Tags on the Rules in This File (F2).
 - [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Version note (2026-12-27); Version note (2026-12-28).
 
@@ -114,5 +116,5 @@ The files below are part of this skill, not optional background. Read each one a
 
 ### v0.7.0 (2026-12-29)
 - Operationalized Porter 1996 Trade-Off & Non-Straddling Gate (>= 1 verified trade-off or explicit OE/straddling diagnosis) with dedicated eval; removed decorative Porter 1985 citation.
-- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Porter 1996; Porter 1985), and `evals/porter-tradeoffs/cases.yaml` + `assertions.json`.
+- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Porter 1996; Porter 1985), and `evals/strategic-positioning-trade-offs-and-fit/cases.yaml` + `assertions.json`.
 - Preserved all existing Procedure steps (Steps 0-11) and `references/` files verbatim. Retired rules: none.

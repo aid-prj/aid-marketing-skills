@@ -24,10 +24,10 @@ def filled_a4(directory):
 class Handoffs(unittest.TestCase):
     @unittest.skipUnless(shutil.which("node"), "Node needed for the template scripts")
     def test_a4_accepts_model_data_and_rejects_chat_notes(self):
-        for name in ("brand-holotype", "perception-flow"):
+        for name in ("brand-holotype-model", "perception-flow-model"):
             directory = ROOT / "skills" / name / "template"
             with self.subTest(model=name):
-                raw = (directory / (name + "-sheet.html")).read_text(encoding="utf8")
+                raw = (directory / (name.removesuffix("-model") + "-sheet.html")).read_text(encoding="utf8")
                 script, = re.findall(r"<script>(.*?)</script>", raw, re.S)
                 # Exercise each template's own validator before its browser entry point.
                 validator, entry, _ = script.partition("(async")
@@ -50,7 +50,7 @@ assert.match(errs[0], /^decisions:/);
     def test_route_record_can_retain_each_special_route(self):
         docs = ROOT / "docs"
         router = (docs / "Marketer_Problem_Spectrum_Chain_Router_v6.md").read_text(encoding="utf8")
-        triage = (ROOT / "skills/front-door-triage/references/rules.md").read_text(encoding="utf8")
+        triage = (ROOT / "skills/marketing-problem-triage/references/rules.md").read_text(encoding="utf8")
         rows = set(re.findall(r"^\| (\d+[A-Z]?) \|", router.split("### 2.3 ")[1].split("### 2.4 ")[0], re.M))
         for row in ("9A", "13A"):
             self.assertIn(row, rows)
@@ -80,7 +80,7 @@ const getComputedStyle=()=>({getPropertyValue:()=>""});
 """
         files = [ROOT / "templates/chat-slide.html"]
         files.extend(ROOT / "skills" / name / "template/chat-sheet.html"
-                     for name in ("perception-flow", "brand-holotype"))
+                     for name in ("perception-flow-model", "brand-holotype-model"))
         for path in files:
             with self.subTest(path=path):
                 help_text = path.read_text(encoding="utf8").split('<script id=', 1)[0]
@@ -104,7 +104,7 @@ class BrowserHandoffs(unittest.TestCase):
         decision = {key: key + "_evidence" for key in keys}
         pages = [ROOT / "templates/chat-slide.html"]
         pages.extend(ROOT / "skills" / name / "template/chat-sheet.html"
-                     for name in ("brand-holotype", "perception-flow"))
+                     for name in ("brand-holotype-model", "perception-flow-model"))
         with sync_playwright() as pw:
             browser = pw.chromium.launch(executable_path=exe)
             try:
@@ -158,7 +158,7 @@ class BrowserHandoffs(unittest.TestCase):
                                     "el => el.getBoundingClientRect().right <= innerWidth && el.scrollWidth <= el.clientWidth"))
                             if path.name == "chat-slide.html":
                                 self.assertTrue(page.locator("img").evaluate("el=>el.complete && el.naturalWidth>0"))
-                            if path.parent.parent.name == "perception-flow":
+                            if path.parent.parent.name == "perception-flow-model":
                                 self.assertTrue(page.locator(".w").evaluate("el => el.scrollWidth <= el.clientWidth"))
                             self.assertTrue(page.screenshot(full_page=True).startswith(b"\x89PNG"))
                         page.close()

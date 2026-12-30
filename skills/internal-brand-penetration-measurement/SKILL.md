@@ -1,6 +1,7 @@
 ---
-name: internal-brand-penetration-measurement
-legacy_id: internal-brand-penetration-measurement
+name: empathy-action-state-grid
+legacy_id: SK-IB-007
+aliases: ["internal-brand-penetration-measurement"]
 version: "1.1.1"
 description: "Designs an internal brand penetration measurement system built on the Empathy x Action 2x2 State Grid, including a 5-to-10-minute anonymous employee pulse survey, segment readout template, quarterly action rules, and outer-brand alignment handoff. Use when measuring how far the brand has spread among employees."
 ---
@@ -16,11 +17,11 @@ description: "Designs an internal brand penetration measurement system built on 
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
 - **Skill**: Internal Brand Penetration Measurement (社内ブランド浸透度測定・共感×行動グリッド設計)
-- **Canonical slug**: `internal-brand-penetration-measurement`
+- **Canonical slug**: `empathy-action-state-grid`
 - **Version**: `1.1.0`
 - **Chain home**: C13: Internal Brand, Purpose Alignment and Organizational Penetration (Stage 6)
 - **Target user**: Japanese in-house corporate marketers, brand managers, corporate planning leads, and HR analytics partners.
@@ -34,14 +35,14 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 ## Required Evidence Inputs
 
-Before locking any final formal recommendation, executive approval, or policy commitment with **Internal Brand Penetration Measurement (社内ブランド浸透度測定・共感×行動グリッド設計)** (`internal-brand-penetration-measurement`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date**:
+Before locking any final formal recommendation, executive approval, or policy commitment with **Internal Brand Penetration Measurement (社内ブランド浸透度測定・共感×行動グリッド設計)** (`empathy-action-state-grid`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date**:
 
-1. **浸透プログラムの目標行動と施策一覧**: `purpose-penetration-program-design` のフェーズ目標と重点行動（最新版）。
+1. **浸透プログラムの目標行動と施策一覧**: `brand-purpose-employee-adoption-plan` のフェーズ目標と重点行動（最新版）。
 2. **既存の社内調査・ESアンケート運用仕様**: 実施頻度・回答率・既存設問数・相乗り可能枠（直近12か月以内）。
 3. **組織規模と部署別人数（匿名性ガード用）**: 回答集計単位ごとの人数一覧（`n>=5` の秘匿基準確認用）。
 4. **レビュー会議体と意思決定ルール**: 測定結果を見て施策継続・修正・中止を判断する経営／推進会議の周期。
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any formal commitment to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any formal commitment to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Two-tier gate (Final Commitment vs. Working Draft):** If any required evidence input above is missing, unverified, or stale beyond its recency window, emit `HOLD: Research Required` as the formal decision disposition and list the exact missing inputs plus concrete 1-2 week verification checks (人事・総務への既存ES設問3問相乗り可否確認、部署別人数による `n>=5` 集計単位の確定). Never fabricate facts or ship an unverified final approval. At the same time, when the user supplies partial context or chooses `「わからない・未調査（仮置きで進む）」`, immediately deliver a Turn-1 provisional working draft tagged `【仮値・本人感覚】` + `仮置き前提台帳` so the marketer has a usable discussion artifact while keeping formal sign-off explicitly `HOLD: Research Required` until verified.
 
 ## F3 MANDATORY OUTPUT RULES
@@ -78,11 +79,11 @@ Produce the following 5 copy-pasteable Japanese Markdown sections:
    - 個人特定を防ぐ最小集計単位（例：n=5未満は非表示）ルールと、部門差を「犯人捜し」にせず構造課題として報告する読み解き枠。
 4. **四半期レビュー＆次アクション判定基準**:
    - スコア変化に応じた「継続／施策修正／前提見直し」の分岐ルールと、社員への結果フィードバック（言いっぱなし防止）手順。
-5. **アウターブランディング整合チェックリスト＆仮置き前提台帳**: 社内の語りと社外の発信（C2 `brand-holotype` / C5・C6）に矛盾がないか点検する5項目と、C11（`presenting-results` 等）への引き継ぎブロック。
+5. **アウターブランディング整合チェックリスト＆仮置き前提台帳**: 社内の語りと社外の発信（C2 `brand-holotype-model` / C5・C6）に矛盾がないか点検する5項目と、C11（`results-and-recommendations-presentation` 等）への引き継ぎブロック。
 
 ### 3. Inbound and Outbound Handoff Contracts
-- **Inbound from**: `purpose-penetration-program-design`, `employee-narrative-interview-and-credo`, `internal-brand-alignment-diagnosis`
-- **Outbound to**: `brand-holotype`, `presenting-results`, `one-page-memo`, `corporate-slide-deck-architecture-and-design`
+- **Inbound from**: `brand-purpose-employee-adoption-plan`, `employee-interviews-and-credo`, `internal-brand-alignment-diagnosis`
+- **Outbound to**: `brand-holotype-model`, `results-and-recommendations-presentation`, `ficc-one-page-memo`, `corporate-slide-deck-design`
 - Every outbound handoff block must specify: (1) carried-forward confirmed facts, (2) open provisional assumptions from the Assumption Ledger, and (3) the exact next decision or artifact requested from the downstream skill.
 
 - **標準ハンドオフ契約ブロック（必須5項目）**: 出力末尾の次工程ハンドオフには必ず (1) **判定トークン**（`合格` / `要修正` / `保留` / `HOLD: Research Required`）、(2) **確認済み事実（出典・時点付き）**、(3) **未確認の仮置き項目（確認担当・期限）**、(4) **次工程ルートと条件付きスキップ条件**（測定設計確定後、経営承認と `decision-journal-and-kill-criteria`（レビュー日設定）へ渡し、次回レビュー時点で C11 へ接続する。外部発信との整合確認は C2 または C5 へ渡す。）、(5) **差し戻しループ上限**（設問・KPI調整は最大2回まで。調査負荷や匿名性懸念が残る場合は人間オーナー（人事・法務）の承認を待ってから実施する。）を明記する。
@@ -92,7 +93,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 ```markdown
 <details>
 <summary>運用メタデータ（任意・社内管理用）</summary>
-- skill: internal-brand-penetration-measurement
+- skill: empathy-action-state-grid
 - version: 1.1.0
 - mode: markdown_default
 - human_gate_required: true
@@ -137,7 +138,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 - Never reference specific consulting agencies, personal names, AI model names, or SaaS vendors in templates or examples.
 
 ## F12 Custody
-- Owned within `aid-prj/aid-marketing-skills` under `skills/internal-brand-penetration-measurement/SKILL.md`.
+- Owned within `aid-prj/aid-marketing-skills` under `skills/empathy-action-state-grid/SKILL.md`.
 - All changes require passing `aid_doc_check.py` v2.0 (exit 0) and maintaining `LEGACY_ID_MAP.csv` sync with zero duplicates.
 
 ## Procedure

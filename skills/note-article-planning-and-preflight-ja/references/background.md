@@ -1,0 +1,2 @@
+## F2 Source pin
+Pin: the library basis in Master source-gate.md: the article production waterfall skill, the library learning autoapply intake (note writing learnings carried as reflected into the waterfall; Drive-only sources unconfirmed, no rule rests on them alone), note.com editor behaviour as recorded in the project records (no table block, tables as figures or plain lines), and content plan v9 article forms T-PAIN and T-HUB. Labels: [Local] local design and project record. Absent evidence: "not supplied".

@@ -4,11 +4,11 @@
 For visuals, follow the [theme rules](../../../templates/theme.md). Show how colors, type and style fit the brand strategy, identity or user input. Use neutral grayscale only as fallback. Never copy slide colors into logos.
 
 ## F1 Header block
-Skill: Corporate Slide Deck Architecture and Design (Universal Corporate Deck System) | Slug: corporate-slide-deck-architecture-and-design | Author credit: shared skill library, in the exact credit line at F3 | Skill version: v1.0.6 (2026-12-29) | Scope: Universal slide-deck architecture and design for any corporate marketing presentation: executive or ringi approval (稟議・経営承認), strategy readout (戦略共有), B2B/B2C sales briefing (営業・商談共有), monthly KPI review (月次KPI報告), campaign plan (施策・キャンペーン計画), and external partner pitch (社外パートナー提案).
-Scope statement: this skill designs the complete logical architecture, storyline, slide-by-slide blueprint, and tool-neutral execution packet for any corporate marketing slide deck. It is strictly model-agnostic and tool-agnostic: the resulting Japanese Markdown Execution Packet works identically in any presentation editor, slide suite, or AI deck workflow with zero vendor or model lock-in. It enforces Logical Structure First, Visuals Second as a hard gate: no slide layout or visual specification is finalized until the plain-text storyline passes the horizontal and vertical proof tests. It never fabricates missing numbers (provisional values are explicitly tagged and tracked in an Assumption Ledger) and hands off finished slides to `readable-slide-design-check` for the final `PASS` / `FIX` / `HOLD` acceptance gate. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
+Skill: Corporate Slide Deck Architecture and Design (Universal Corporate Deck System) | Slug: corporate-slide-deck-design | Author credit: shared skill library, in the exact credit line at F3 | Skill version: v1.0.6 (2026-12-29) | Scope: Universal slide-deck architecture and design for any corporate marketing presentation: executive or ringi approval (稟議・経営承認), strategy readout (戦略共有), B2B/B2C sales briefing (営業・商談共有), monthly KPI review (月次KPI報告), campaign plan (施策・キャンペーン計画), and external partner pitch (社外パートナー提案).
+Scope statement: this skill designs the complete logical architecture, storyline, slide-by-slide blueprint, and tool-neutral execution packet for any corporate marketing slide deck. It is strictly model-agnostic and tool-agnostic: the resulting Japanese Markdown Execution Packet works identically in any presentation editor, slide suite, or AI deck workflow with zero vendor or model lock-in. It enforces Logical Structure First, Visuals Second as a hard gate: no slide layout or visual specification is finalized until the plain-text storyline passes the horizontal and vertical proof tests. It never fabricates missing numbers (provisional values are explicitly tagged and tracked in an Assumption Ledger) and hands off finished slides to `slide-logic-and-readability-review` for the final `PASS` / `FIX` / `HOLD` acceptance gate. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F3 MANDATORY OUTPUT RULES
-Credit line (required once in every delivery): `Credit: corporate-slide-deck-architecture-and-design`
+Credit line (required once in every delivery): `Credit: corporate-slide-deck-design`
 
 ### 1. Intake Pacing and Provisional Estimate Mode (UX Guardrails)
 - **Intake research**: never overwhelm a user with a long multi-field questionnaire. use available evidence without further intake questions, prioritizing the final approver, the single decision ask, and the reading mode.
@@ -19,7 +19,7 @@ Credit line (required once in every delivery): `Credit: corporate-slide-deck-arc
 ### 2. Hard Gate: Logical Structure First, Visuals Second (All 8 Logic Principles)
 Complete Steps 2.1 through 2.8 in order before specifying slide layouts or visual styling.
 
-**Mandatory content entry pair before Step 2.1 (v1.0.4):** before Step 2.1 (Three Pre-Design Decisions) and before any outline or layout, run the two-step content entry pair in order: the Layer 0 Friction Seed Stage Zero skill (friction-seed-stage-zero) v1.0.0, then the Layer 0 insight-first content gate (insight-first-content-gate) v1.0.0, which consumes its Friction Seed Record. Both are maintained separately from this library's main branch and are named in prose here. Their rules are not restated here. Step 2.1 starts only when the insight-first content gate returns PASS; on HOLD, or when the Friction Seed Record is missing, return to that pair.
+**Mandatory content entry pair before Step 2.1 (v1.0.4):** before Step 2.1 (Three Pre-Design Decisions) and before any outline or layout, run the two-step content entry pair in order: the Layer 0 Friction Seed Stage Zero skill (content-ideas-from-customer-problems) v1.0.0, then the Layer 0 insight-first content gate (content-insight-check) v1.0.0, which consumes its Friction Seed Record. Both are maintained separately from this library's main branch and are named in prose here. Their rules are not restated here. Step 2.1 starts only when the insight-first content gate returns PASS; on HOLD, or when the Friction Seed Record is missing, return to that pair.
 
 #### 2.1 Three Pre-Design Decisions (Logic Principle 1: 着手前の3決定)
 Lock these three decisions before outlining any slide:
@@ -128,19 +128,19 @@ Deliver the finished architecture as a copy-pasteable Japanese Markdown packet c
    - `Visual & Density Notes` (4-color emphasis target, whitespace/wrap guardrails)
    - `Speaker / Read-Ahead Note` (concise context for live talk or standalone reading)
 5. **Assumption Ledger (`前提・仮値台帳`)**: every `【仮値・本人感覚】` / `【要確認】` item, impact, owner, and confirmation deadline.
-6. **Next-Step Handoff (Mandatory Pre-Delivery Gate)**: explicit instruction to run `slide-quality-review-simulator-ja` (simulated Japanese executive presentation craft reviewer) BEFORE finalizing, exporting, or distributing (fixing any `差し戻し` or `要修正` defects and re-running until `合格` or `論理合格・描画後確認待ち` pre-render), and then run `readable-slide-design-check` on the Markdown Execution Packet now, and again on the rendered slides before distribution. A Markdown-only packet can receive `論理合格・描画後確認待ち` (English key `LOGIC PASS - VISUAL CHECK PENDING`, optional footer only) when Gate A and every observable Gate B principle pass; rendered-only checks (colors, density and font size, wrapping and overflow) stay marked `描画後確認` until the rendered slides are checked.
+6. **Next-Step Handoff (Mandatory Pre-Delivery Gate)**: explicit instruction to run `executive-slide-review-ja` (simulated Japanese executive presentation craft reviewer) BEFORE finalizing, exporting, or distributing (fixing any `差し戻し` or `要修正` defects and re-running until `合格` or `論理合格・描画後確認待ち` pre-render), and then run `slide-logic-and-readability-review` on the Markdown Execution Packet now, and again on the rendered slides before distribution. A Markdown-only packet can receive `論理合格・描画後確認待ち` (English key `LOGIC PASS - VISUAL CHECK PENDING`, optional footer only) when Gate A and every observable Gate B principle pass; rendered-only checks (colors, density and font size, wrapping and overflow) stay marked `描画後確認` until the rendered slides are checked.
 
 ### 7. Inbound and Outbound Handoff Contracts
 - **Direct inbound contracts**:
-  - From `one-page-memo`: import the 1-page conclusion, evidence pillars, and decision ask directly into the 5 Premises and Text Skeleton. First read the inbound memo's Field 10 readiness verdict. Accept only a locked Field 9 memo whose Field 10 verdict is `READY FOR DECISION MEETING` or `READY FOR BOSS-AGREEMENT-KIT ATTACHMENT`. If the inbound memo is a `【仮ドラフト・要裏付け】` preview or Field 10 is `HOLD - MISSING EVIDENCE OR UNVERIFIED STRATEGY`, emit only a bannered provisional deck skeleton (`【仮ドラフト・要裏付け】`), carry every `[要確認: ...]` slot into the Assumption Ledger as `【要確認】`, and state that formal ringi use waits for memo lock.
-  - From `boss-agreement-kit`: import the boss's approval criteria, risk mitigations, and champion line into the 3 Pre-Design Decisions.
-  - From `corporate-managing-up-and-alignment`: import stakeholder map and objection list into the Final Approver criteria and Storyline Review check #5.
-  - From `sales-marketing-handoff-alignment`: import shared funnel definitions, lead criteria, and SLA gaps into B2B/B2C sales briefing slides.
-  - From `presenting-results`: import verified KPI variance, attribution notes, and next-period actions into monthly KPI review or executive readout slides.
+  - From `ficc-one-page-memo`: import the 1-page conclusion, evidence pillars, and decision ask directly into the 5 Premises and Text Skeleton. First read the inbound memo's Field 10 readiness verdict. Accept only a locked Field 9 memo whose Field 10 verdict is `READY FOR DECISION MEETING` or `READY FOR BOSS-AGREEMENT-KIT ATTACHMENT`. If the inbound memo is a `【仮ドラフト・要裏付け】` preview or Field 10 is `HOLD - MISSING EVIDENCE OR UNVERIFIED STRATEGY`, emit only a bannered provisional deck skeleton (`【仮ドラフト・要裏付け】`), carry every `[要確認: ...]` slot into the Assumption Ledger as `【要確認】`, and state that formal ringi use waits for memo lock.
+  - From `internal-approval-proposal`: import the boss's approval criteria, risk mitigations, and champion line into the 3 Pre-Design Decisions.
+  - From `manager-alignment-and-budget-discussion`: import stakeholder map and objection list into the Final Approver criteria and Storyline Review check #5.
+  - From `sales-and-marketing-handoff`: import shared funnel definitions, lead criteria, and SLA gaps into B2B/B2C sales briefing slides.
+  - From `results-and-recommendations-presentation`: import verified KPI variance, attribution notes, and next-period actions into monthly KPI review or executive readout slides.
 - **Mandatory outbound contract**:
-  - First run `slide-quality-review-simulator-ja` as a mandatory pre-delivery quality gate on the Markdown Execution Packet (and again after visual rendering), looping on any `差し戻し` / `要修正` until `合格` (or `論理合格・描画後確認待ち` pre-render).
-  - **Hard rule on failure (v1.0.5):** whenever the deck, its Execution Packet, or any slide fails a QA gate or receives substantive feedback, apply the Layer 0 delete and rebuild rule (delete-and-rebuild-rule) v1.0.1 instead of editing the failed output in place. This skill is maintained separately from this library's main branch and is named in prose here; its rules are not restated here.
-  - Then hand off the Markdown Execution Packet now, and the rendered slides before distribution, to `readable-slide-design-check` for the paired `PASS` / `FIX` / `HOLD` acceptance gate (plus `論理合格・描画後確認待ち` for a Markdown-only packet) before external or executive distribution.
+  - First run `executive-slide-review-ja` as a mandatory pre-delivery quality gate on the Markdown Execution Packet (and again after visual rendering), looping on any `差し戻し` / `要修正` until `合格` (or `論理合格・描画後確認待ち` pre-render).
+  - **Hard rule on failure (v1.0.5):** whenever the deck, its Execution Packet, or any slide fails a QA gate or receives substantive feedback, apply the Layer 0 delete and rebuild rule (deliverable-rework-and-rebuild) v1.0.1 instead of editing the failed output in place. This skill is maintained separately from this library's main branch and is named in prose here; its rules are not restated here.
+  - Then hand off the Markdown Execution Packet now, and the rendered slides before distribution, to `slide-logic-and-readability-review` for the paired `PASS` / `FIX` / `HOLD` acceptance gate (plus `論理合格・描画後確認待ち` for a Markdown-only packet) before external or executive distribution.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 1. Are all 3 Pre-Design Decisions (final approver, standalone pages, 1 factual champion line) and all 5 Premises explicitly locked?
@@ -155,7 +155,7 @@ Deliver the finished architecture as a copy-pasteable Japanese Markdown packet c
 ## F5 Exclusions
 - Does NOT recommend, require, or lock the user into any specific presentation software, slide vendor, or AI model.
 - Does NOT fabricate statistics, market sizes, financial projections, or customer quotes.
-- Does NOT replace final visual rendering inspection (owned by `readable-slide-design-check`), legal/compliance sign-off, or brand identity creation.
+- Does NOT replace final visual rendering inspection (owned by `slide-logic-and-readability-review`), legal/compliance sign-off, or brand identity creation.
 - Does NOT block progress when data is partial; uses Provisional Estimate Mode and Assumption Ledger instead.
 
 ## F6 No additions rule
@@ -184,7 +184,7 @@ Deliver the finished architecture as a copy-pasteable Japanese Markdown packet c
 - Never expose internal self-check scratchpads, raw framework IDs, or personal/client/vendor names in user-facing output.
 
 ## F12 Custody
-- Owned and maintained by the maintainer of the shared skill library under the corporate marketing execution skill suite. Paired directly with `readable-slide-design-check` for end-to-end slide quality assurance.
+- Owned and maintained by the maintainer of the shared skill library under the corporate marketing execution skill suite. Paired directly with `slide-logic-and-readability-review` for end-to-end slide quality assurance.
 
 ## Elements
 - 3 Pre-Design Decisions Brief (final approver, standalone pages, 1 factual champion line)

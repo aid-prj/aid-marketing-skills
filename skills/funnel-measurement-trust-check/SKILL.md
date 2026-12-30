@@ -1,6 +1,7 @@
 ---
-name: funnel-measurement-trust-check
+name: funnel-measurement-audit
 legacy_id: SK-FN-001
+aliases: ["funnel-measurement-trust-check"]
 version: "1.0.5"
 description: "Audit funnel tracking integrity, attribution comparability, denominator definitions, and statistical sample power BEFORE running funnel bottleneck diagnosis, page fixes, or A/B tests."
 ---
@@ -16,18 +17,18 @@ description: "Audit funnel tracking integrity, attribution comparability, denomi
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **Funnel Measurement Trust Check (Pre-Diagnosis Tracking, Denominator & Power Audit)** (`funnel-measurement-trust-check`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Audit funnel tracking integrity, attribution comparability, denominator definitions, and statistical sample power BEFORE running funnel bottleneck diagnosis, page fixes, or A/B...):
+Before producing any final recommendation, diagnosis, or commitment with **Funnel Measurement Trust Check (Pre-Diagnosis Tracking, Denominator & Power Audit)** (`funnel-measurement-audit`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Audit funnel tracking integrity, attribution comparability, denominator definitions, and statistical sample power BEFORE running funnel bottleneck diagnosis, page fixes, or A/B...):
 
 1. **Verified raw metric definitions and data-source lineage**: Documented formulas, tracking systems, and attribution windows for every metric in the tree or funnel (checked within 30 days).
 2. **Dated historical time-series across funnel stages**: Consistent multi-period performance data (at least 3 to 12 months) segmented by channel or cohort, reconciled with finance/CRM.
 3. **Data-trust and measurement-gap audit**: Known tracking blind spots, missing offline conversions, bot/spam filtering status, and sample-size limits (checked within 30 days).
 4. **Business North Star and decision-owner linkage**: Confirmed commercial goal the KPI tree serves and who owns each controllable lever (current planning cycle).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (metric-definition and CRM/finance reconciliation, multi-period time-series export, and tracking-gap audit). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
@@ -74,8 +75,8 @@ Field 5. Sample Size and Statistical Power Gate (Plain-Japanese Quick-Lookup Rul
   - `UNDERPOWERED FOR A/B TEST`: required sample exceeds the decision window; prohibit blind split testing and route to qualitative/evidence-based single-constraint fix with before/after monitoring and guardrail metrics.
 
 Field 6. Measurement Trust Verdict and Routing Handoff: issue exactly one verdict and the concrete next-step handoff:
-- `TRUSTED - PROCEED TO CONSTRAINT DIAGNOSIS`: definitions match, no material instrumentation or mix distortion found; hand off verified step table to `constraint-closest-to-sales` and `kpi-tree`.
-- `PROVISIONAL - PROCEED WITH EXPLICIT CAVEATS`: minor gaps or mix shifts identified and isolated (for example, segment by high-intent channel only); state the exact filtered slice allowed into `constraint-closest-to-sales`.
+- `TRUSTED - PROCEED TO CONSTRAINT DIAGNOSIS`: definitions match, no material instrumentation or mix distortion found; hand off verified step table to `sales-bottleneck-diagnosis` and `kpi-tree`.
+- `PROVISIONAL - PROCEED WITH EXPLICIT CAVEATS`: minor gaps or mix shifts identified and isolated (for example, segment by high-intent channel only); state the exact filtered slice allowed into `sales-bottleneck-diagnosis`.
 - `UNTRUSTED - INSTRUMENTATION FIX REQUIRED BEFORE DIAGNOSIS`: material tracking break, >10% unexplained CRM mismatch, or denominator distortion found; STOP funnel diagnosis as a final judgment, issue the prioritized tracking-fix ticket list, and set the re-audit date. Alongside that ticket list and re-audit date, always append a clearly bannered **Provisional Bottleneck Hypothesis Preview** headed `[暫定仮説プレビュー：計測修正完了まで最終判断は保留]`: list the candidate bottleneck hypotheses the available (untrusted) numbers and qualitative signals suggest, each tagged as a hypothesis with the tracking fix that would confirm or reject it, so the team can prepare internal alignment before the re-audit without treating any number as final.
 
 Credit line (fixed, verbatim, at the close of every output):

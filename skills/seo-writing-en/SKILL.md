@@ -1,7 +1,7 @@
 ---
 name: seo-writing-en
-version: "0.1.0"
 legacy_id: SK-W15-EN
+version: "0.1.0"
 description: "Shape an English article for Medium or Substack to what people search for: intent, title, opening and structure. Use for native English writing. For a Japanese writer, use SK-W15-JE."
 ---
 

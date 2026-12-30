@@ -1,7 +1,8 @@
 ---
-name: substack-post-je
-version: "0.1.0"
+name: substack-post-ja-to-en
 legacy_id: SK-W11-JE
+aliases: ["substack-post-je"]
+version: "0.1.0"
 description: "Prepare an English Substack post for a Japanese writer, with a check before sending and account set-up. Use when the writer works from Japanese. For native English writers, use SK-W11-EN."
 ---
 

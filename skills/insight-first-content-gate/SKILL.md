@@ -1,7 +1,8 @@
 ---
-name: insight-first-content-gate
+name: content-insight-check
+aliases: ["insight-first-content-gate"]
 version: "1.0.1"
-description: "Checks that a piece has one non-obvious, evidence-backed insight before structure or outline work. Use after friction-seed-stage-zero and before outlining an article, slide deck, post, thread, or carousel. Requires a passed so-what test. Returns PASS or HOLD. Holds if the friction seed record is missing."
+description: "Checks that a piece has one non-obvious, evidence-backed insight before structure or outline work. Use after content-ideas-from-customer-problems and before outlining an article, slide deck, post, thread, or carousel. Requires a passed so-what test. Returns PASS or HOLD. Holds if the friction seed record is missing."
 ---
 
 # Insight-First Content Gate
@@ -15,10 +16,10 @@ description: "Checks that a piece has one non-obvious, evidence-backed insight b
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Required Evidence Inputs
-Before any verdict is produced, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-research-readiness-gate`):
+Before any verdict is produced, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-evidence-check`):
 1. **Friction Seed Record (required):** the record from the Friction Seed Stage Zero skill, with `friction_source` (including its locator and date), `banned_consensus_take`, `crucible_attack_and_defense`, and `surviving_thesis`. If the record is missing, incomplete, or has no `surviving_thesis`, stop and return **HOLD**.
 2. **Format (required):** long-form article, slide deck, short social post or thread, carousel, or another named format.
 3. **Target Reader (required):** who the piece is for, their role and situation, and what they already believe. If missing, stop, because non-obviousness is judged from the reader's side.
@@ -29,13 +30,13 @@ Before any verdict is produced, verify that all required inputs are supplied, sp
 8. **Owner for confirmation (required):** the role authorized to confirm the insight, accept a HOLD, and decide what happens next.
 9. **Project Overlay Rules (optional):** any project-specific configuration supplied by the requester, used only as input and never written into this skill.
 
-Run `decision-research-readiness-gate` on these inputs. If the Friction Seed Record is missing or incomplete, return **HOLD** and send the request back to the Friction Seed Stage Zero skill. If input 2, 3, 4, 5, 6, or 8 is missing or unconfirmed, stop immediately and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. Never invent the Friction Seed Record, evidence, the reader's next action, or owner decisions.
+Run `decision-evidence-check` on these inputs. If the Friction Seed Record is missing or incomplete, return **HOLD** and send the request back to the Friction Seed Stage Zero skill. If input 2, 3, 4, 5, 6, or 8 is missing or unconfirmed, stop immediately and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. Never invent the Friction Seed Record, evidence, the reader's next action, or owner decisions.
 
 ## F3 MANDATORY OUTPUT RULES
 BEGIN OUTPUT SPEC
 
 ### Stage 1a: Evidence gate and seed intake
-Run `decision-research-readiness-gate` on the Required Evidence Inputs. If the Friction Seed Record is missing or incomplete, output HOLD and return the request to the Friction Seed Stage Zero skill. On any other missing or unconfirmed required input, output `HOLD: Research Required` with each gap named.
+Run `decision-evidence-check` on the Required Evidence Inputs. If the Friction Seed Record is missing or incomplete, output HOLD and return the request to the Friction Seed Stage Zero skill. On any other missing or unconfirmed required input, output `HOLD: Research Required` with each gap named.
 
 ### Stage 1b: Apply the four rules
 Each rule states Objective, Why It Matters, Guiding Principle, and Example Implementation.
@@ -85,7 +86,7 @@ Friction Seed Record: present / missing | friction_source: <from record> | survi
 Format: <long-form article / slide deck / short social post or thread / carousel / other>
 Target Reader: <role, situation, current belief>
 Deliverable Objective / Target CTA: <outcome and next concrete action>
-Evidence gate: decision-research-readiness-gate = GO | HOLD: Research Required
+Evidence gate: decision-evidence-check = GO | HOLD: Research Required
 
 ## 1. Gate Output
 - insight sentence: <one plain sentence, built from surviving_thesis>
@@ -108,7 +109,7 @@ Evidence gate: decision-research-readiness-gate = GO | HOLD: Research Required
 END OUTPUT SPEC
 
 ## Procedure
-1. Collect the Required Evidence Inputs, including the Friction Seed Record, and run `decision-research-readiness-gate`. Stop on a missing seed record or any other missing required input.
+1. Collect the Required Evidence Inputs, including the Friction Seed Record, and run `decision-evidence-check`. Stop on a missing seed record or any other missing required input.
 2. Rule 1: build the insight sentence from `surviving_thesis`, check that it is single, plain, and surprising, and run the Opposite Test from `banned_consensus_take`.
 3. Rule 2: run the So What action test.
 4. Rule 3: record what the structure must carry and prove, and name padding.
@@ -119,16 +120,16 @@ END OUTPUT SPEC
 ### Upstream Inputs
 - The Friction Seed Stage Zero skill: the Friction Seed Record (`friction_source`, `banned_consensus_take`, `crucible_attack_and_defense`, `surviving_thesis`).
 - Requester: Format, Target Reader, Deliverable Objective / Target CTA, Evidence Store, Senior Practitioner Profile, optional Brand Voice & House Style, Owner for confirmation, optional Project Overlay Rules.
-- `decision-research-readiness-gate`: GO or `HOLD: Research Required`.
+- `decision-evidence-check`: GO or `HOLD: Research Required`.
 
 ### Downstream Handoffs
 - On PASS, the outlining, structure, or design skill for the format: receives the insight sentence, evidence refs, and structure role before any outline or layout.
-- `output-quality-reader-simulator-ja`: later checks the finished draft, including whether it stayed true to the passed insight.
+- `content-reader-simulation-ja`: later checks the finished draft, including whether it stayed true to the passed insight.
 - On HOLD, the Friction Seed Stage Zero skill or the Owner for confirmation: receives the failed rule and what must change.
 
 ## Skills Executed
-- `decision-research-readiness-gate` v1.0.0: PASS
-- `publishing-qa` v0.1.7: PASS
+- `decision-evidence-check` v1.0.0: PASS
+- `pre-publication-check` v0.1.7: PASS
 
 ## Required reading (part of this skill)
 

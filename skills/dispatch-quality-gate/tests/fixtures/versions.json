@@ -1,6 +1,6 @@
 {
   "aid-marketing-skills": {
-    "foundation-order-gate": {
+    "creative-brief-prerequisite-check": {
       "version": "1.1.0",
       "sha256": "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"
     },
@@ -8,31 +8,31 @@
       "version": "1.0.0",
       "sha256": "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"
     },
-    "research-skills-before-iterating-output": {
+    "creative-skill-research-update-check": {
       "version": "1.2.0",
       "sha256": "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"
     },
-    "reuse-freshness-gate": {
+    "reuse-suitability-check": {
       "version": "1.0.0",
       "sha256": "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"
     },
-    "output-score-ledger": {
+    "deliverable-score-tracking": {
       "version": "1.0.2",
       "sha256": "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"
     },
-    "pre-flight-skill-discovery": {
+    "skill-and-template-selection": {
       "version": "1.0.0",
       "sha256": "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"
     },
-    "delegation-contract-enforcer": {
+    "delegation-brief-and-delivery-check": {
       "version": "1.2.0",
       "sha256": "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"
     },
-    "generated-asset-acceptance-check": {
+    "generated-image-and-video-review": {
       "version": "1.0.3",
       "sha256": "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"
     },
-    "brand-visual-lock-and-series-consistency": {
+    "brand-visual-consistency-check": {
       "version": "1.0.0",
       "sha256": "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"
     },
@@ -40,8 +40,8 @@
       "version": "1.0.0",
       "sha256": "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"
     },
-    "headers-thumbnails-social-cards": null,
-    "output-type-onboarding": {
+    "header-thumbnail-and-social-card-brief": null,
+    "creative-template-and-example-development": {
       "version": "1.0.0",
       "sha256": "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"
     }

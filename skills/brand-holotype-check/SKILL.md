@@ -1,8 +1,9 @@
 ---
-name: brand-holotype-check
+name: brand-holotype-model-check
 legacy_id: MT-012
+aliases: ["brand-holotype-check"]
 version: "0.1.8"
-description: "Check an existing brand definition on the eight elements of 音部大輔's Brand Holotype Model and list what to mend. Use to review a finished definition. To write one, use brand-holotype."
+description: "Check an existing brand definition on the eight elements of 音部大輔's Brand Holotype Model and list what to mend. Use to review a finished definition. To write one, use brand-holotype-model."
 ---
 
 # Brand Holotype Model 8-element check
@@ -16,12 +17,12 @@ description: "Check an existing brand definition on the eight elements of 音部
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
 
-- Framework: MT-012, Brand Holotype Model 8-element check (method). The check companion to brand-holotype-check Brand Holotype Model.
-- Author credit: Brand Holotype Model is by 音部大輔 (Daisuke Otobe). The element definitions follow the settled brand-holotype-check Master.
+- Framework: MT-012, Brand Holotype Model 8-element check (method). The check companion to brand-holotype-model-check Brand Holotype Model.
+- Author credit: Brand Holotype Model is by 音部大輔 (Daisuke Otobe). The element definitions follow the settled brand-holotype-model-check Master.
 - Skill version: v0.1.8 (2026-12-20).
 Master version: v1.0.
 - Job: given a drafted set of eight Brand Holotype Model elements for one brand, check each element against its definition, check the causal fit and contradictions between elements, and return a verdict per element plus a fix list. This skill checks a draft. It does not author one.
@@ -29,7 +30,7 @@ Master version: v1.0.
 ## F2 Source pin and evidence discipline
 
 - Source pin: 「Brand Holotype & Perception Flow Operating Framework」, native operating framework file, references/originals/native/brand_holotype_perception_flow_framework.md. Operative sections for this skill: section 1 (the eight elements, §1.1 to §1.8), section 2 (coherence and the stable layer), section 9 (terminology), section 10 (output structure), section 11 (quality checks).
-- Element ground truth: the settled brand-holotype-check Master and skill v1.8.1 govern what each element must hold. This skill's Master (MT-012 Master v1.0) governs the check.
+- Element ground truth: the settled brand-holotype-model-check Master and skill v1.8.1 govern what each element must hold. This skill's Master (MT-012 Master v1.0) governs the check.
 - Evidence labels: [A] pinned source, [C] author case, [I] interpretation, [P] named practitioner material, [Local] local design choice. Labels live in builder records, never in reader-facing output.
 - Absent evidence is written 未確認 or 欠落, never filled in. No numeric score exists in the source; none is produced.
 
@@ -119,7 +120,7 @@ The Master's §14 test pack runs against this skill unchanged. The pack itself i
 
 ## F11 No leakage
 
-Internal tags, rule numbers, other skills' framework IDs (beyond the F1 header's naming of brand-holotype-check as this method's companion), and builder commentary never appear in reader-facing output. In outputs, the framework under check is named only inside the prescribed credit line.
+Internal tags, rule numbers, other skills' framework IDs (beyond the F1 header's naming of brand-holotype-model-check as this method's companion), and builder commentary never appear in reader-facing output. In outputs, the framework under check is named only inside the prescribed credit line.
 
 ## F12 Custody
 
@@ -150,7 +151,7 @@ Every change is a new version saved as a new file and a new Doc beside the old. 
 - **Exit save (`brand-holotype-lock.md`):** Upon a passing check, confirm and save `brand-holotype-lock.md` as the canonical Markdown twin beside the rendered Brand Holotype Model PNG in the user's persistent workspace, project knowledge, project files, shared drive, or agent memory.
 - **Load -> Detect Delta -> Versioned Update:** Before writing, load the existing `brand-holotype-lock.md` when present. When new relevant input arrives, detect the delta against the loaded `brand-holotype-lock.md`, write or propose a dated versioned update stating what changed, why, and the effective date, and preserve prior decision history rather than silently overwriting.
 
-Upstream-change cascade rule: when `brand-holotype-lock.md` changes, show the user the existing dependent canonical outputs (`pfm-lock.md`, `brand-voice-lock.md`, `content-type-optimizer`, and `social-execution-packet-spec`), ask which ones to cascade-update now, apply dated versioned updates to approved docs, and mark every deferred dependent doc `STALE (upstream brand-holotype-lock.md changed YYYY-MM-DD)`.
+Upstream-change cascade rule: when `brand-holotype-lock.md` changes, show the user the existing dependent canonical outputs (`pfm-lock.md`, `brand-voice-lock.md`, `content-type-optimizer`, and `social-content-production-brief`), ask which ones to cascade-update now, apply dated versioned updates to approved docs, and mark every deferred dependent doc `STALE (upstream brand-holotype-lock.md changed YYYY-MM-DD)`.
 
 ## Changelog
 
@@ -168,7 +169,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 ## Terminal output: Dual-Mode Output (Markdown default + optional PNG visual card) / 最終出力：デュアルモード出力（Markdown標準＋任意PNGカード）
 
 **DUAL-MODE OUTPUT RULE (完了条件・デュアルモード出力ルール / UX-LIB-01):**
-A run of `brand-holotype-check` operates in **Dual-Mode Output**:
+A run of `brand-holotype-model-check` operates in **Dual-Mode Output**:
 1. **Default Mode (Multi-Stage Chains & Text-Only Runtimes):** Deliver a clean, copy-pasteable Japanese Markdown executive memo and structured table ready for corporate ringi (稟議), chat/email alignment, or slide drafting. A text-only runtime completes cleanly in Default Mode and never aborts for lack of image rendering.
 2. **Optional Visual Card Mode (PNG):** When explicitly requested by the user or at final chain exit in a runtime that supports image rendering, render a 1-page visual-summary card (`PNG`) matching the brand palette (else neutral greys) and visually inspect it for legibility, zero clipping, and zero overlap before delivery.
 

@@ -1,4 +1,4 @@
-skill: price-waterfall
+skill: pocket-price-waterfall
 skill_version: "0.2.0"
 cases:
   golden-b2b-pocket-price-waterfall:

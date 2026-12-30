@@ -1,6 +1,7 @@
 ---
-name: workflow-iteration
+name: plan-campaign-improvements
 legacy_id: WF-08
+aliases: ["workflow-iteration"]
 version: "0.4.6"
 description: "Decide from a campaign report what to keep, adjust, or reopen for the next cycle, with clear ownership and boundaries. Use after reporting."
 ---
@@ -16,7 +17,7 @@ description: "Decide from a campaign report what to keep, adjust, or reopen for 
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
 FW ID: WF-08 | Framework: Iteration Decision Step (corporate campaign iteration workflow) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v0.4.6 | Master: WF-08 Master v1.4 (2026-12-20; v1.1, v1.2 and v1.3 cures 2026-12-20), local a working file | Template: Framework Study Master v1.4.
@@ -27,14 +28,14 @@ Pin: the WF-08 framework row drafted under the library workflow amendments of 20
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **Workflow: Iteration** (`workflow-iteration`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Decide from a campaign report what to keep, adjust, or reopen for the next cycle, with clear ownership and boundaries. Use after reporting):
+Before producing any final recommendation, diagnosis, or commitment with **Workflow: Iteration** (`plan-campaign-improvements`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Decide from a campaign report what to keep, adjust, or reopen for the next cycle, with clear ownership and boundaries. Use after reporting):
 
 1. **Verified intake facts and current business bottleneck**: Documented team goal, current funnel or operational numbers, and confirmed constraints from intake records (dated within 30 days).
 2. **Evidence state of prerequisite upstream steps**: Explicit record of which upstream diagnosis, research, or strategy outputs already exist (with dates) versus which are missing (current cycle).
 3. **Available team capacity, timeline, and budget envelope**: Confirmed hours, skill availability, deadlines, and spend limits governing which workflow path is feasible (dated within 30 days).
 4. **Explicit success criterion for the routed engagement**: Agreed deliverable, decision owner, and definition of done before dispatching downstream skills (current cycle).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (intake fact-base verification, upstream-artifact inventory, and capacity/deadline constraint check). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
@@ -113,20 +114,20 @@ v0.4.0 (2026-12-21): reissued against Master v1.4 under the value fix (governed 
 This section is a library routing layer added in v0.4.3. It does not add to, remove from, or reorder the F3 six-field output, F4 self-check, or F5 exclusions, which stand as issued.
 
 When processing a reporting hand in Chain 1:
-1. Receive the outcome report from workflow-reporting together with the locked Commitment Record in decision-journal-and-kill-criteria (and any after-action-review or pdca-pdsa-cycle learning notes).
+1. Receive the outcome report from report-campaign-results together with the locked Commitment Record in decision-journal-and-kill-criteria (and any after-action-review or pdsa-cycle learning notes).
 2. Complete or trigger the Review Record in decision-journal-and-kill-criteria so actual outcomes are compared against the locked pre-commitment prediction without retroactive edits.
-3. Whenever the outcome review invalidates a load-bearing governing assumption or triggers a pre-agreed kill/rollback criterion, do NOT settle for a single-loop tactical tweak: carry the reopen-strategy route directly back to workflow-strategy Stage 0 double-loop-learning with the broken assumption, triggered kill criterion, and observed evidence attached in the destination hand.
+3. Whenever the outcome review invalidates a load-bearing governing assumption or triggers a pre-agreed kill/rollback criterion, do NOT settle for a single-loop tactical tweak: carry the reopen-strategy route directly back to plan-campaign-strategy Stage 0 double-loop-learning with the broken assumption, triggered kill criterion, and observed evidence attached in the destination hand.
 
 ## Changelog
 
 v0.4.0 (2026-12-21): reissued against Master v1.4 under the value fix (governed partly read: the settled step reached the solo reader mainly as pipeline paperwork). One addition: the solo mode section, the runtime form of the Master v1.4 amendment of 2026-12-21, marked as the library's extension on its face. F3 is the Master's section 2S unchanged, F4 and F5 unchanged; no check, decision word, or exclusion was added, dropped, or weakened.
 
-v0.4.3 (2026-12-28): added frontmatter version field in parity with F1, replaced the reviewer seat name in the F2 source pin with "the recorded WF amendments" so the file passes the document check, and added the Post-Decision Feedback Loop routing layer handing invalidated governing assumptions and triggered kill criteria directly to decision-journal-and-kill-criteria (Review Record) and workflow-strategy Stage 0 double-loop-learning. F3, F4, and F5 unchanged; no earlier content removed.
+v0.4.3 (2026-12-28): added frontmatter version field in parity with F1, replaced the reviewer seat name in the F2 source pin with "the recorded WF amendments" so the file passes the document check, and added the Post-Decision Feedback Loop routing layer handing invalidated governing assumptions and triggered kill criteria directly to decision-journal-and-kill-criteria (Review Record) and plan-campaign-strategy Stage 0 double-loop-learning. F3, F4, and F5 unchanged; no earlier content removed.
 
 ## Post-Launch Mechanism vs Intervention Learning Cross-Link (Additive, 2026-12-29)
 
 Source: 『ブランディングの文法』 (Daisuke Otobe, Sendenkaigi, 2026), pp. 315-321. See [Page-cite verification](references/sources.md).
 
-- **Prepare for the Second Repetition:** Objective: turn iteration into cumulative organizational learning rather than blame/credit reporting. Before locking the WF-08 iteration set, invoke `perception-flow-three-stage-verification` (Stage 3 Post-Launch) whenever a Perception Flow Model governed the campaign, and separate every learning into **Mechanism** (reusable consumer/market causality) vs **Intervention** (the team's 4P lever to repeat or fix in Cycle 2).
+- **Prepare for the Second Repetition:** Objective: turn iteration into cumulative organizational learning rather than blame/credit reporting. Before locking the WF-08 iteration set, invoke `perception-flow-model-three-stage-verification` (Stage 3 Post-Launch) whenever a Perception Flow Model governed the campaign, and separate every learning into **Mechanism** (reusable consumer/market causality) vs **Intervention** (the team's 4P lever to repeat or fix in Cycle 2).
 
-v0.4.5 (2026-12-29): Added cross-link to `perception-flow-three-stage-verification` for Post-Launch Mechanism vs Intervention learning (pp. 315-321). F3, F4, and F5 unchanged.
+v0.4.5 (2026-12-29): Added cross-link to `perception-flow-model-three-stage-verification` for Post-Launch Mechanism vs Intervention learning (pp. 315-321). F3, F4, and F5 unchanged.

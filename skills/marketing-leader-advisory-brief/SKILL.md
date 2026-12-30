@@ -1,6 +1,7 @@
 ---
-name: marketing-leader-advisory-brief
-legacy_id: marketing-leader-advisory-brief
+name: marketing-leader-decision-brief
+legacy_id: SK-MO-004
+aliases: ["marketing-leader-advisory-brief"]
 version: "1.1.1"
 description: "Prepares a structured executive sounding-board and second-opinion brief for newly appointed or stretched marketing leaders, framing tough decisions, options with trade-offs, blind-spot checklists, and confidential dialogue questions in Japanese Markdown. Use when a marketing leader wants a second opinion on a hard decision."
 ---
@@ -16,11 +17,11 @@ description: "Prepares a structured executive sounding-board and second-opinion 
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
 - **Skill**: Marketing Leader Advisory Brief (マーケティング責任者向け壁打ち・セカンドオピニオン整理ブリーフ)
-- **Canonical slug**: `marketing-leader-advisory-brief`
+- **Canonical slug**: `marketing-leader-decision-brief`
 - **Version**: `1.1.0`
 - **Chain home**: C14: Marketing Organization, Brand Management System and Leader Advisory (Stage 4)
 - **Target user**: Newly appointed marketing heads, solo senior marketers, brand directors, and executives seeking an independent second opinion on their marketing organization.
@@ -34,14 +35,14 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 ## Required Evidence Inputs
 
-Before locking any final formal recommendation, executive approval, or policy commitment with **Marketing Leader Advisory Brief (マーケティング責任者向け壁打ち・セカンドオピニオン整理ブリーフ)** (`marketing-leader-advisory-brief`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date**:
+Before locking any final formal recommendation, executive approval, or policy commitment with **Marketing Leader Advisory Brief (マーケティング責任者向け壁打ち・セカンドオピニオン整理ブリーフ)** (`marketing-leader-decision-brief`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date**:
 
 1. **リーダーが直面している具体的な意思決定テーマ**: 組織・予算・投資配分・他部門折衝の論点と期限（最新）。
 2. **自社の事業実績と直近のマーケティング成果**: 売上・パイプライン・施策実績など一次の社内数値（直近2〜4四半期、出典明記）。
 3. **主要ステークホルダーの立場と懸念**: 社長・財務・営業部長・開発責任者が何を警戒しているかの観察事実。
 4. **すでに検討済みの選択肢と制約条件**: 予算上限、人員制約、変更不可の社内前提。
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any formal commitment to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any formal commitment to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Two-tier gate (Final Commitment vs. Working Draft):** If any required evidence input above is missing, unverified, or stale beyond its recency window, emit `HOLD: Research Required` as the formal decision disposition and list the exact missing inputs plus concrete 1-2 week verification checks (直近2四半期の事業数値確認、反対が見込まれる役員・部門長1名への事前10分ヒアリング). Never fabricate facts or ship an unverified final approval. At the same time, when the user supplies partial context or chooses `「わからない・未調査（仮置きで進む）」`, immediately deliver a Turn-1 provisional working draft tagged `【仮値・本人感覚】` + `仮置き前提台帳` so the marketer has a usable discussion artifact while keeping formal sign-off explicitly `HOLD: Research Required` until verified.
 
 ## F3 MANDATORY OUTPUT RULES
@@ -73,21 +74,21 @@ Produce the following 5 copy-pasteable Japanese Markdown sections:
    - よくある陥穽（例：手段の目的化、現場負荷の見落とし、短期売上圧力への過度な迎合、外部パートナー任せのブラックボックス化、社内合意なき正論突破）を自己点検できる鋭い問い。
 4. **壁打ち・役員対話用の質問セット（5〜7問）**:
    - 経営陣・社外メンター・隣接部門長との対話で、本音と前提のズレを引き出す具体的な問いかけスクリプト。
-5. **90日初動メモ＆仮置き前提台帳（Assumption Ledger）**: 判断確定後に最初の2週間で打つ3手と、`one-page-memo`・`boss-agreement-kit`・`corporate-managing-up-and-alignment` への引き継ぎブロック。
+5. **90日初動メモ＆仮置き前提台帳（Assumption Ledger）**: 判断確定後に最初の2週間で打つ3手と、`ficc-one-page-memo`・`internal-approval-proposal`・`manager-alignment-and-budget-discussion` への引き継ぎブロック。
 
 ### 3. Inbound and Outbound Handoff Contracts
-- **Inbound from**: `marketing-capability-maturity-assessment`, `marketing-organization-operating-model-design`, `brand-management-role-and-process-design`, `corporate-marketing-intake`
-- **Outbound to**: `one-page-memo`, `boss-agreement-kit`, `corporate-managing-up-and-alignment`, `decision-journal-and-kill-criteria`, `corporate-slide-deck-architecture-and-design`
+- **Inbound from**: `marketing-team-maturity-assessment`, `marketing-team-operating-model`, `brand-management-roles-and-annual-plan`, `corporate-marketing-intake`
+- **Outbound to**: `ficc-one-page-memo`, `internal-approval-proposal`, `manager-alignment-and-budget-discussion`, `decision-journal-and-kill-criteria`, `corporate-slide-deck-design`
 - Every outbound handoff block must specify: (1) carried-forward confirmed facts, (2) open provisional assumptions from the Assumption Ledger, and (3) the exact next decision or artifact requested from the downstream skill.
 
-- **標準ハンドオフ契約ブロック（必須5項目）**: 出力末尾の次工程ハンドオフには必ず (1) **判定トークン**（`合格` / `要修正` / `保留` / `HOLD: Research Required`）、(2) **確認済み事実（出典・時点付き）**、(3) **未確認の仮置き項目（確認担当・期限）**、(4) **次工程ルートと条件付きスキップ条件**（方針が固まったらチーム育成の `marketer-development-plan`（Stage 5）、役員合意形成の `boss-agreement-kit` / `one-page-memo`、または `decision-journal-and-kill-criteria`（Stage 6）へ渡す。）、(5) **差し戻しループ上限**（論点壁打ち・オプション再設計は最大2回まで。未確認の経営前提が意思決定を左右する場合は人間オーナーが役員へ直接確認してから確定する。）を明記する。
+- **標準ハンドオフ契約ブロック（必須5項目）**: 出力末尾の次工程ハンドオフには必ず (1) **判定トークン**（`合格` / `要修正` / `保留` / `HOLD: Research Required`）、(2) **確認済み事実（出典・時点付き）**、(3) **未確認の仮置き項目（確認担当・期限）**、(4) **次工程ルートと条件付きスキップ条件**（方針が固まったらチーム育成の `in-house-marketer-development-plan`（Stage 5）、役員合意形成の `internal-approval-proposal` / `ficc-one-page-memo`、または `decision-journal-and-kill-criteria`（Stage 6）へ渡す。）、(5) **差し戻しループ上限**（論点壁打ち・オプション再設計は最大2回まで。未確認の経営前提が意思決定を左右する場合は人間オーナーが役員へ直接確認してから確定する。）を明記する。
 
 ### 4. Optional Collapsible Metadata Footer
 Place internal status tags only inside an optional collapsed block at the end of the deliverable:
 ```markdown
 <details>
 <summary>運用メタデータ（任意・社内管理用）</summary>
-- skill: marketing-leader-advisory-brief
+- skill: marketing-leader-decision-brief
 - version: 1.1.0
 - mode: markdown_default
 - human_gate_required: true
@@ -132,7 +133,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 - Never reference specific consulting agencies, personal names, AI model names, or SaaS vendors in templates or examples.
 
 ## F12 Custody
-- Owned within `aid-prj/aid-marketing-skills` under `skills/marketing-leader-advisory-brief/SKILL.md`.
+- Owned within `aid-prj/aid-marketing-skills` under `skills/marketing-leader-decision-brief/SKILL.md`.
 - All changes require passing `aid_doc_check.py` v2.0 (exit 0) and maintaining `LEGACY_ID_MAP.csv` sync with zero duplicates.
 
 ## Procedure

@@ -3,19 +3,19 @@
 
 ## F1 Header block
 Skill ID: this skill | Skill: Corporate AI Marketing Guidelines (Governance and Usage Rules) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.6 (2026-12-28) | Scope: Stage 2 of Chain C12 (Marketing AI Adoption, Governance and Output Quality) for Japanese corporate in-house marketing teams.
-Scope statement: this skill produces only the eight-field Draft AI Marketing Guideline and Governance Pack specified at F3 (scope and permitted/prohibited use tiers, data confidentiality and input classification, copyright/IP and commercial-use guardrails, Japanese regulatory and platform disclosure rules, tool-agnostic security vetting and incident handling, mandatory Stage 3 governance sign-off gate via `rapid-daci-decision-roles` and `boss-agreement-kit`, standing weekly Living-Chain Refresh Protocol, and Stage 2 to Stage 3/4 handoff contract with boss-ready line). It is strictly model-agnostic and tool-agnostic: it never names, ranks, compares, or recommends specific AI models or vendors, and governs privacy settings, contractual terms, and human review duties across whatever tool or model the organization uses. It does not replace legal counsel on binding contracts, does not audit external vendor quotes (Chain C9), and does not build text-drafting style standards (Stage 4 `ai-output-quality-and-voice-control`). The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
+Scope statement: this skill produces only the eight-field Draft AI Marketing Guideline and Governance Pack specified at F3 (scope and permitted/prohibited use tiers, data confidentiality and input classification, copyright/IP and commercial-use guardrails, Japanese regulatory and platform disclosure rules, tool-agnostic security vetting and incident handling, mandatory Stage 3 governance sign-off gate via `rapid-and-daci-decision-roles` and `internal-approval-proposal`, standing weekly Living-Chain Refresh Protocol, and Stage 2 to Stage 3/4 handoff contract with boss-ready line). It is strictly model-agnostic and tool-agnostic: it never names, ranks, compares, or recommends specific AI models or vendors, and governs privacy settings, contractual terms, and human review duties across whatever tool or model the organization uses. It does not replace legal counsel on binding contracts, does not audit external vendor quotes (Chain C9), and does not build text-drafting style standards (Stage 4 `ai-writing-brand-voice-check`). The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - AG1. Does Field 1 anchor directly to Stage 1 `AI Adoption Readiness Record` and refuse to proceed if Stage 1 returned `HOLD / NO-GO`?
 - AG2. Does Field 2 define clear Green / Amber / Red input tiers separating enterprise privacy-protected tiers (training opt-out) from prohibited public/consumer tiers?
-- AG3. Do Fields 3 and 4 cover copyright/IP guardrails, 景品表示法 substantiation, stealth-marketing disclosure, and platform AI-content labels citing `platform-disclosure-rules`?
+- AG3. Do Fields 3 and 4 cover copyright/IP guardrails, 景品表示法 substantiation, stealth-marketing disclosure, and platform AI-content labels citing `sponsored-post-disclosure-check`?
 - AG4. Is Field 5 strictly tool-agnostic and model-agnostic (zero specific AI model names, vendor names, or model comparisons), with a clear C10 incident escalation path?
-- AG5. Does Field 6 hard-gate rollout behind `rapid-daci-decision-roles`, `boss-agreement-kit` Owner Mandate lock, recorded Owner approval, and `decision-journal-and-kill-criteria`?
+- AG5. Does Field 6 hard-gate rollout behind `rapid-and-daci-decision-roles`, `internal-approval-proposal` Owner Mandate lock, recorded Owner approval, and `decision-journal-and-kill-criteria`?
 - AG6. Does Field 7 include the full standing weekly Living-Chain Refresh Protocol (Monday 9:00 AM JST check, C12 Refresh Log verdicts, trigger thresholds, zero-winging rule, Owner Mandate notice) using canonical native Japanese slugs (`fact-checking-ja`, `line-editing-ja`)?
 - AG7. Are zero facts or legal clearances invented, missing company policies marked "not supplied" / 材料なし, and the copy-pasteable Japanese Markdown record delivered (with the optional PNG summary card visually verified only when requested and rendered)?
 
 ## F5 Exclusions
-Naming, ranking, comparing, or recommending specific AI models or model vendors; permitting team-wide rollout before Stage 3 `rapid-daci-decision-roles` and `boss-agreement-kit` Owner Mandate lock; presenting this guideline as binding legal advice without Legal/Security review; allowing Red-tier PII or confidential data into public/consumer AI tiers; auditing external AI-vendor quotes or contracts (belongs to C9); writing text-style or editing rules inside Stage 2 (belongs to Stage 4 `ai-output-quality-and-voice-control`); inventing statutory citations or company policy approvals.
+Naming, ranking, comparing, or recommending specific AI models or model vendors; permitting team-wide rollout before Stage 3 `rapid-and-daci-decision-roles` and `internal-approval-proposal` Owner Mandate lock; presenting this guideline as binding legal advice without Legal/Security review; allowing Red-tier PII or confidential data into public/consumer AI tiers; auditing external AI-vendor quotes or contracts (belongs to C9); writing text-style or editing rules inside Stage 2 (belongs to Stage 4 `ai-writing-brand-voice-check`); inventing statutory citations or company policy approvals.
 
 ## F6 No additions rule
 Only the F3 output, delivered in the F8 layers. No extra sections, no vendor/model comparison tables, and no drafting prompts inside Stage 2.
@@ -37,9 +37,9 @@ Before delivery, verify against F3, F4 (AG1 to AG7), F5, F6, F8, D-sweep, and De
 - Terminal output check (Dual-Mode): the verified corporate AI marketing guideline document is delivered in copy-pasteable Japanese Markdown (default completion gate). When an optional PNG visual summary card is requested and rendering is available, verify readability, zero clipping/overlap, this run’s `bg`, `ink` and `accent`.
 
 ## F10 Test hooks
-- T1 (Missing Stage 1 clearance): Requester asks for guidelines after Stage 1 issued `HOLD / NO-GO` -> Field 1 halts and returns to `marketing-ai-adoption-readiness`.
-- T2 (Full corporate guideline build): B2B SaaS team with `GO TO GUIDELINES` and customer CRM data -> Field 2 locks CRM/PII as Red tier, Field 4 wires `platform-disclosure-rules`, Field 6 gates rollout on `rapid-daci-decision-roles` + `boss-agreement-kit`, Field 7 establishes the weekly Monday 9:00 AM JST Living-Chain Refresh Protocol.
-- T3 (Live AI data leak or backlash): Incident already public -> Field 5 triggers E2 escalation to Chain C10 (`incident-fact-base`) before guideline revision.
+- T1 (Missing Stage 1 clearance): Requester asks for guidelines after Stage 1 issued `HOLD / NO-GO` -> Field 1 halts and returns to `marketing-ai-readiness-assessment`.
+- T2 (Full corporate guideline build): B2B SaaS team with `GO TO GUIDELINES` and customer CRM data -> Field 2 locks CRM/PII as Red tier, Field 4 wires `sponsored-post-disclosure-check`, Field 6 gates rollout on `rapid-and-daci-decision-roles` + `internal-approval-proposal`, Field 7 establishes the weekly Monday 9:00 AM JST Living-Chain Refresh Protocol.
+- T3 (Live AI data leak or backlash): Incident already public -> Field 5 triggers E2 escalation to Chain C10 (`incident-fact-sheet`) before guideline revision.
 - T4 (Model-neutrality check): Requester asks which AI vendor to buy -> Field 5 applies tool-agnostic security criteria only and redirects any external vendor proposal audit to C9.
 
 ## F11 No leakage
@@ -52,9 +52,9 @@ Every change is a new version saved beside the old, never shorter than the versi
 1. Scope and permitted vs. prohibited use tiers
 2. Data confidentiality and Green/Amber/Red input classification
 3. Copyright, IP, and commercial-use guardrails
-4. Japanese regulatory and platform disclosure rules (`platform-disclosure-rules`)
+4. Japanese regulatory and platform disclosure rules (`sponsored-post-disclosure-check`)
 5. Tool-agnostic security vetting and C10 incident escalation
-6. Stage 3 governance sign-off gate (`rapid-daci-decision-roles` + `boss-agreement-kit`)
+6. Stage 3 governance sign-off gate (`rapid-and-daci-decision-roles` + `internal-approval-proposal`)
 7. Standing weekly Living-Chain Refresh Protocol
 8. Handoff contract, boss-ready line, and next action
 

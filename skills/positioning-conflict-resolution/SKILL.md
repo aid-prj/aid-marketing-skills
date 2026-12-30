@@ -2,7 +2,7 @@
 name: positioning-conflict-resolution
 legacy_id: SK-BR-001
 version: "1.2.1"
-description: "Reconcile conflicting positioning outputs from obviously-awesome-positioning, ries-trout-positioning, and differentiate-or-die using an explicit evidence-weighted tie-break hierarchy before authoring the Brand Holotype Model."
+description: "Reconcile conflicting positioning outputs from obviously-awesome-positioning, positioning, and differentiate-or-die using an explicit evidence-weighted tie-break hierarchy before authoring the Brand Holotype Model."
 ---
 
 # Positioning Conflict Resolution (Multi-Framework Positioning Tie-Break Protocol)
@@ -16,11 +16,11 @@ description: "Reconcile conflicting positioning outputs from obviously-awesome-p
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Objective and Test (STAC)
 
-- **Specific:** Reconcile conflicting positioning outputs from `obviously-awesome-positioning`, `ries-trout-positioning`, and `differentiate-or-die` using the explicit evidence-weighted tie-break hierarchy before authoring the Brand Holotype Model, including field-sales Japanese translation (UX-C2-03).
+- **Specific:** Reconcile conflicting positioning outputs from `obviously-awesome-positioning`, `positioning`, and `differentiate-or-die` using the explicit evidence-weighted tie-break hierarchy before authoring the Brand Holotype Model, including field-sales Japanese translation (UX-C2-03).
 - **Testable:** Output passes when (1) Required Evidence Inputs (customer-voice/win-loss evidence dated within 6 months) are verified, (2) every conflict between upstream frameworks is resolved explicitly via the evidence-weighted hierarchy rather than averaging or blending incompatible positions, (3) field-sales Japanese presentation holds, and (4) missing customer win-loss evidence or conflicting unverified claims trigger `HOLD`.
 - **Achievable:** Deterministic positioning tie-break packet upstream of Brand Holotype Model authoring.
 - **Consistent:** Preserves every existing Required Evidence Input, F3 rule, UX-C2-03 rule, Procedure, and `references/` file verbatim.
@@ -40,20 +40,20 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **Positioning Conflict Resolution (Multi-Framework Positioning Tie-Break Protocol)** (`positioning-conflict-resolution`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Reconcile conflicting positioning outputs from obviously-awesome-positioning, ries-trout-positioning, and differentiate-or-die using an explicit evidence-weighted tie-break...):
+Before producing any final recommendation, diagnosis, or commitment with **Positioning Conflict Resolution (Multi-Framework Positioning Tie-Break Protocol)** (`positioning-conflict-resolution`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Reconcile conflicting positioning outputs from obviously-awesome-positioning, positioning, and differentiate-or-die using an explicit evidence-weighted tie-break...):
 
 1. **Verified customer-voice and win-loss evidence**: Primary customer interviews, win-loss notes, or switch interviews documenting why buyers chose, rejected, or replaced the offer (dated within 6 months).
 2. **Named competitive alternatives list**: Evidence-backed inventory of the actual alternatives buyers consider, including non-consumption and DIY workarounds (dated within 90 days).
 3. **Substantiated capability and proof points**: Verified product/service attributes, operational metrics, or third-party proof that back any claimed point of difference (dated within 6 months).
 4. **Target segment and category frame definition**: Confirmed target buyer profile, category entry context, and current brand perception baseline (dated within 6 months).
 
-- **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
+- **Pre-decision check:** Run `decision-evidence-check` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer win-loss or switch interviews, buyer-validated competitive alternatives audit, and internal proof-point verification). Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
 ## F3 MANDATORY OUTPUT RULES
 BEGIN OUTPUT SPEC
-Field 1. Input Inventory and Evidence Lock: list the three upstream positioning outputs (`obviously-awesome-positioning`, `ries-trout-positioning`, `differentiate-or-die`) and the supporting buyer evidence records (`jobs-to-be-done-demand`, `jobs-based-competition`, `kantar-meaningful-different-salient`, win/loss logs, or interview summaries). Record each item's status (`supplied` or `not supplied`), date, and core decision line verbatim. 1-Upstream + Internal-Option Mode (UX-C2-01): if at least one completed upstream positioning output is supplied alongside one or more explicit internal drafts or rival positioning options, proceed directly with side-by-side reconciliation instead of stopping. Only return upstream when zero positioning options are supplied.
+Field 1. Input Inventory and Evidence Lock: list the three upstream positioning outputs (`obviously-awesome-positioning`, `positioning`, `differentiate-or-die`) and the supporting buyer evidence records (`jobs-to-be-done`, `jobs-based-competition`, `meaningful-different-salient`, win/loss logs, or interview summaries). Record each item's status (`supplied` or `not supplied`), date, and core decision line verbatim. 1-Upstream + Internal-Option Mode (UX-C2-01): if at least one completed upstream positioning output is supplied alongside one or more explicit internal drafts or rival positioning options, proceed directly with side-by-side reconciliation instead of stopping. Only return upstream when zero positioning options are supplied.
 
 Field 2. Divergence Classification Table: compare the three outputs across five fixed dimensions: (a) Market Category Frame, (b) Competitive Alternative / Rival Leader Named, (c) Target Buyer / Mental Ladder Context, (d) Core Differentiating Idea / Owned Concept, and (e) Proof / Reason to Believe. Classify every difference strictly as:
 - `ALIGNED`: outputs agree in substance.
@@ -61,8 +61,8 @@ Field 2. Divergence Classification Table: compare the three outputs across five 
 - `GENUINE COLLISION`: outputs directly contradict each other (for example, competing in an existing category vs. creating a new category, or claiming two mutually exclusive target buyers or differentiating ideas).
 
 Field 3. Four-Tier Evidence-Weighted Tie-Break Analysis: for every `GENUINE COLLISION`, apply the four tiers in strict order and record the exact rule that settled it:
-- **Tier 1 (Direct Buyer-Evidence Disqualification):** Test each colliding option against verified buyer switching records, job statements (`jobs-to-be-done-demand`), observed competitive alternatives (`jobs-based-competition`), and buyer perception data (`kantar-meaningful-different-salient`). Disqualify any option contradicted by observed buyer behaviour.
-- **Tier 2 (Role-Authority Partition):** When evidence does not disqualify either option, assign authority by framework specialty: `obviously-awesome-positioning` governs Market Category and Competitive Alternatives; `ries-trout-positioning` governs Mental Slot and Competitive Route against the incumbent leader; `differentiate-or-die` governs the Single Differentiating Idea and Proof.
+- **Tier 1 (Direct Buyer-Evidence Disqualification):** Test each colliding option against verified buyer switching records, job statements (`jobs-to-be-done`), observed competitive alternatives (`jobs-based-competition`), and buyer perception data (`meaningful-different-salient`). Disqualify any option contradicted by observed buyer behaviour.
+- **Tier 2 (Role-Authority Partition):** When evidence does not disqualify either option, assign authority by framework specialty: `obviously-awesome-positioning` governs Market Category and Competitive Alternatives; `positioning` governs Mental Slot and Competitive Route against the incumbent leader; `differentiate-or-die` governs the Single Differentiating Idea and Proof.
 - **Tier 3 (Strategic Defensibility Tie-Break):** If a collision remains within the same layer, resolve in this exact priority order: (1) verifiable, hard-to-copy proof beats unproved aspiration; (2) winnable existing category or sub-category beats inventing a new category unless the existing category is structurally locked by a dominant leader and budget/time horizon explicitly support category creation; (3) one sharp differentiating idea with explicit sacrifice beats a blended multi-benefit claim; (4) higher gross-margin and commercial feasibility beat vanity reach.
 - **Tier 4 (Irreducible Trade-Off Escalation):** If two options remain tied on evidence and represent a genuine strategic bet (such as segment focus vs. category creation), DO NOT blend them. Record both options with their required sacrifices, risks, and Owner decision question, and set the verdict to `OWNER TRADE-OFF REQUIRED`.
 
@@ -74,12 +74,12 @@ Field 4. Reconciled Positioning Contract: state the single governing positioning
 5. Verifiable Proof / Credentials (tagged with evidence source).
 6. Explicit Sacrifices (claims, segments, and rival-chasing angles deliberately rejected).
 
-Field 5. Brand Holotype Model Handoff Mapping: map Field 4 directly into the pre-authoring input fields required by `brand-holotype` (Brand Holotype Model) so no element is invented or lost at the handoff, and name the exact checks `brand-holotype-check` must verify once the eight Brand Holotype Model elements are drafted.
+Field 5. Brand Holotype Model Handoff Mapping: map Field 4 directly into the pre-authoring input fields required by `brand-holotype-model` (Brand Holotype Model) so no element is invented or lost at the handoff, and name the exact checks `brand-holotype-model-check` must verify once the eight Brand Holotype Model elements are drafted.
 
 Field 6. Resolution Verdict and Gate Status: issue exactly one verdict:
-- `RECONCILED - READY FOR BRAND HOLOTYPE MODEL`: all collisions resolved by Tiers 1 to 3 with verified buyer evidence; proceed to `brand-holotype`.
-- `OWNER TRADE-OFF REQUIRED`: Tier 4 strategic bet requires explicit Owner choice before `brand-holotype` runs.
-- `HOLD - BUYER EVIDENCE REQUIRED`: Tier 1 cannot run for final sign-off because buyer/switching evidence is thin or missing; keep final sign-off gated and return to `corporate-marketing-intake` or `research-protocol`, **AND** emit a clearly bannered **Provisional Positioning Comparison + Top 3 Buyer Verification Questions** (`[暫定プレビュー：購買切替データ未取得のため最終承認は保留]`) so the marketer can run next week's internal alignment meeting without walking in empty-handed.
+- `RECONCILED - READY FOR BRAND HOLOTYPE MODEL`: all collisions resolved by Tiers 1 to 3 with verified buyer evidence; proceed to `brand-holotype-model`.
+- `OWNER TRADE-OFF REQUIRED`: Tier 4 strategic bet requires explicit Owner choice before `brand-holotype-model` runs.
+- `HOLD - BUYER EVIDENCE REQUIRED`: Tier 1 cannot run for final sign-off because buyer/switching evidence is thin or missing; keep final sign-off gated and return to `corporate-marketing-intake` or `marketing-decision-research`, **AND** emit a clearly bannered **Provisional Positioning Comparison + Top 3 Buyer Verification Questions** (`[暫定プレビュー：購買切替データ未取得のため最終承認は保留]`) so the marketer can run next week's internal alignment meeting without walking in empty-handed.
 
 Credit line (fixed, verbatim, at the close of every output):
 `Author credit: Library maintainers - Positioning Conflict Resolution` (for Japanese delivered sheets: `提供：ライブラリ管理者`).
@@ -90,12 +90,12 @@ Credit line (fixed, verbatim, at the close of every output):
 END OUTPUT SPEC
 
 ## Procedure
-1. Collect the completed outputs of `obviously-awesome-positioning`, `ries-trout-positioning`, and `differentiate-or-die`, plus all available buyer evidence (`jobs-to-be-done-demand`, `jobs-based-competition`, `kantar-meaningful-different-salient`, win/loss records).
+1. Collect the completed outputs of `obviously-awesome-positioning`, `positioning`, and `differentiate-or-die`, plus all available buyer evidence (`jobs-to-be-done`, `jobs-based-competition`, `meaningful-different-salient`, win/loss records).
 2. Populate Field 1 and verify at least two positioning outputs exist.
 3. Build the five-dimension Divergence Classification Table in Field 2.
 4. Run every `GENUINE COLLISION` through Tiers 1 to 4 in Field 3 without skipping or blending.
 5. Lock the six-line Reconciled Positioning Contract in Field 4 (or record the Tier 4 Owner Trade-Off Packet).
-6. Map Field 4 into the `brand-holotype` (Brand Holotype Model) input contract in Field 5.
+6. Map Field 4 into the `brand-holotype-model` (Brand Holotype Model) input contract in Field 5.
 7. Issue the Field 6 verdict, run F4 self-check (CI1 to CI7), and deliver the dual-mode terminal output (copy-pasteable Japanese Markdown summary by default; optional visually verified PNG card when requested in a rendering-capable runtime).
 
 ## Dynamic positioning tie-breaker (v1.2.0)

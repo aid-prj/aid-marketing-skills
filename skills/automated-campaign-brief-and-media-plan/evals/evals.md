@@ -1,4 +1,4 @@
-# Behaviour evals: automated-campaign-brief-and-media-plan
+# Behaviour evals: automated-ad-campaign-brief-and-media-plan
 
 Skill version under test: 1.0.0.
 

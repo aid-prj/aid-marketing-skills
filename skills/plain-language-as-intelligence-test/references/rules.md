@@ -2,15 +2,15 @@
 > **Run-on rule:** Continue the working draft under [SKILL.md](../SKILL.md). Keep unverified facts, holds, permissions and image delivery separate from draft progress.
 
 ## F1 Header block
-Skill slug: plain-language-as-intelligence-test | Skill: Plain Language as Intelligence Test | Skill version: v1.0.1 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, language-agnostic, tool/model-agnostic) | Scope: the wording of any claim, strategy, plan, recommendation, explanation, or deliverable text, in any domain and any language, including prose, slide and diagram labels, briefs, and memos.
+Skill slug: plain-language-clarity-check | Skill: Plain Language as Intelligence Test | Skill version: v1.0.1 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, domain-agnostic, brand-agnostic, language-agnostic, tool/model-agnostic) | Scope: the wording of any claim, strategy, plan, recommendation, explanation, or deliverable text, in any domain and any language, including prose, slide and diagram labels, briefs, and memos.
 Core objective: dense jargon and compressed compounds hide muddled thinking. True mastery expresses sophisticated strategy in plain, everyday words that a smart reader grasps immediately, without dumbing down the insight.
 Trigger: before a claim, strategy, plan, or explanation is presented, approved, or handed to a downstream skill; whenever a reviewer says a text is hard to follow, sounds impressive but says little, or sounds dumbed down; and whenever a rewrite into plain words is requested.
 Scope statement: this skill produces only the Plain Language as Intelligence Test Record at F3. It tests whether the thinking behind a text is clear enough to be said plainly, and rewrites wording so a smart reader grasps it at once while the insight stays intact. It does not change the strategy, decide what the claim should be, or approve or publish the text. When the thinking itself is unfinished, it returns the passage upstream instead of polishing it. Every project, brand, domain, or language specific enters only through explicit generic input slots: Text Under Review, Deliverable Objective / Target CTA, Target Reader, Reader Working Vocabulary, Language Pack, Upstream Thinking Record, Required Text, Brand Voice & House Style, Owner for confirmation, and Project Overlay Rules.
 Authoring method: every principle below was written with the objective-first rule refactoring method, which rewrites mechanical rules as Objective, Why It Matters, Guiding Principle, and Example Implementation, and keeps mechanical wording only for true hard invariants, each labeled with why it is non-negotiable. Examples are illustrations, never quotas.
 Boundary with neighboring skills (point, do not restate):
-- `plain-language-translator` turns one finished analysis result into a fixed plain summary for a reader who does not know the field's terms, and adds nothing to that result. This skill tests and rewrites the wording of the thinking itself, and may send unfinished thinking back upstream.
-- `line-editing-ja`, `line-editing-je`, `copy-editing`, and `humanizer` edit finished drafts for grammar, naturalness, consistency, and machine-sounding phrasing. This skill runs before or alongside them and judges whether the claim can be said plainly at all; sentence-level polish stays with those skills.
-- `framework-explainer-ja`, `framework-explainer-en`, and `framework-explainer-je` teach one framework as its source defines it, with a plain gloss at first use. This skill does not teach frameworks; it tests whether an explanation of any idea is plain and still complete.
+- `plain-language-framework-summary` turns one finished analysis result into a fixed plain summary for a reader who does not know the field's terms, and adds nothing to that result. This skill tests and rewrites the wording of the thinking itself, and may send unfinished thinking back upstream.
+- `line-editing-ja`, `line-editing-ja-to-en`, `copy-editing`, and `humanizer` edit finished drafts for grammar, naturalness, consistency, and machine-sounding phrasing. This skill runs before or alongside them and judges whether the claim can be said plainly at all; sentence-level polish stays with those skills.
+- `framework-explainer-ja`, `framework-explainer-en`, and `framework-explainer-ja-to-en` teach one framework as its source defines it, with a plain gloss at first use. This skill does not teach frameworks; it tests whether an explanation of any idea is plain and still complete.
 - `clear-useful-essay` audits an essay for truth, importance, newness, and spoken language. This skill focuses on the link between plain wording and clear thinking, and on keeping the insight when wording is simplified.
 - The visual copy conciseness skill decides how much copy a visual needs and prefers plain words inside visual zones. This skill supplies the plain-language judgment for any text, visual or not, and does not decide visual length, layout, or aspect ratio.
 - The native-language skill authoring skill decides which language a team uses to write reusable skill files. This skill judges the plainness of wording within whatever language is used.
@@ -21,7 +21,7 @@ QC gate table:
 
 | # | Check | Type | Pass condition |
 |---|---|---|---|
-| 1 | Evidence gate | Deterministic | `decision-research-readiness-gate` run; Text Under Review, Deliverable Objective / Target CTA, Target Reader, and Owner for confirmation supplied; otherwise `HOLD: Research Required` |
+| 1 | Evidence gate | Deterministic | `decision-evidence-check` run; Text Under Review, Deliverable Objective / Target CTA, Target Reader, and Owner for confirmation supplied; otherwise `HOLD: Research Required` |
 | 2 | Coverage | Deterministic | Every passage in the Text Under Review has a row in the Before/After Rewrite Table |
 | 3 | Explain-it-plainly test | Judgment | Every core claim has a plain statement, or is returned upstream with the unclear part named |
 | 4 | Insight preserved | Judgment | Every rewritten row records "Insight preserved?" as yes; any no is fixed by restoring the lost insight, stakes, causal link, condition, or certainty in plain words |
@@ -38,7 +38,7 @@ QC gate table:
 - Does not change the strategy or decide what the claim should be; unfinished thinking is returned upstream.
 - Does not approve, publish, or adopt the rewritten text.
 - Does not replace sentence-level line editing, grammar correction, or translation.
-- Does not produce the fixed plain summary of a finished analysis result; that belongs to `plain-language-translator`.
+- Does not produce the fixed plain summary of a finished analysis result; that belongs to `plain-language-framework-summary`.
 - Does not set visual length, layout, or aspect ratio.
 - Does not invent the reader's vocabulary, specifics, or owner decisions.
 - Does not choose or recommend AI models, vendors, or tools.
@@ -77,7 +77,7 @@ Run the F4 table before delivery. Any failed check stops delivery until fixed. A
 No internal tags, internal IDs, gate language, builder commentary, or working labels in reader output, except the record field names and the `HOLD: Research Required` verdict.
 
 ## F12 Custody
-Owner: the maintainer of the shared skill library that holds this file. Maintained at skills/plain-language-as-intelligence-test/SKILL.md. Layer 0 universal meta-process. Strictly project-agnostic, domain-agnostic, brand-agnostic, language-agnostic, and tool/model-agnostic. New version beside old, never shorter.
+Owner: the maintainer of the shared skill library that holds this file. Maintained at skills/plain-language-clarity-check/SKILL.md. Layer 0 universal meta-process. Strictly project-agnostic, domain-agnostic, brand-agnostic, language-agnostic, and tool/model-agnostic. New version beside old, never shorter.
 
 ## Anti-Patterns
 - **Jargon fog:** stacking specialist terms and compressed compounds so the text sounds expert while the claim stays unclear.

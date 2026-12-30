@@ -1,5 +1,5 @@
 ## F2 Source pin and evidence discipline
-- Basis: root-cause-before-action standard (2026-12-29): when a flaw is flagged, the agent pauses before acting, inspects the actual files and records of the failed run, classifies the failure into one of four buckets, and applies only the remedy that matches that bucket.
+- Basis: deliverable-root-cause-analysis standard (2026-12-29): when a flaw is flagged, the agent pauses before acting, inspects the actual files and records of the failed run, classifies the failure into one of four buckets, and applies only the remedy that matches that bucket.
 - Evidence labels (working record only): `[SUPPLIED]` a dated document, record, or quoted feedback the requester provides; `[OWNER CONFIRMED]` a recorded decision by the Owner for confirmation; `[MEASURED]` a result from a recorded check, search, or file inspection; `[PROVISIONAL]` a candidate not yet verified; `[UNKNOWN]` a cause or bucket that cannot be decided from evidence; `[MISSING]` a required input not supplied.
 - Discipline:
   1. **Files over impressions.** The diagnosis reads the actual output file, brief, skills, templates, and run records, not a recollection of them.

@@ -71,10 +71,10 @@ To prevent Chain C3 bottleneck fixes from turning into blind whole-page redesign
    - **Target Binding Block(s) Only:** Name the exact hero part (1 to 4) or below-fold block(s) (1 to 15) being modified, mapped directly to the single gap from `landing-page-conversion-diagnosis`.
    - **Explicit Non-Touch List:** List every surrounding section, navigation element, and page layout component that MUST remain unchanged so the test isolates the diagnosed cause.
    - **Before / After Copy & Proof Delta:** Side-by-side current text vs. proposed replacement text, with every claim tagged to verified internal/public proof (zero invented testimonials, stats, or logos).
-   - **Compliance & Brand Check:** Confirm alignment with corporate brand voice, legal/disclosure rules (`platform-disclosure-rules`), and `publishing-qa` pre-release criteria.
+   - **Compliance & Brand Check:** Confirm alignment with corporate brand voice, legal/disclosure rules (`sponsored-post-disclosure-check`), and `pre-publication-check` pre-release criteria.
 3. **Mandatory Release, Approval & Kill-Gate Handoff:**
-   - **Pre-Release Gates:** Every Mode A or Mode B output must pass (a) `publishing-qa` (links, form submit to CRM, mobile/desktop rendering, tracking tags intact) and (b) explicit **Owner Approval** before going live.
-   - **Experiment vs. Guarded Release Routing:** Check Field 5 of `funnel-measurement-trust-check`. If `POWERED FOR A/B TEST`, hand off to `ab-testing`. If `UNDERPOWERED FOR A/B TEST`, release as a guarded before/after change with explicit primary metric, guardrail metrics, observation window, and `rollback` trigger.
+   - **Pre-Release Gates:** Every Mode A or Mode B output must pass (a) `pre-publication-check` (links, form submit to CRM, mobile/desktop rendering, tracking tags intact) and (b) explicit **Owner Approval** before going live.
+   - **Experiment vs. Guarded Release Routing:** Check Field 5 of `funnel-measurement-audit`. If `POWERED FOR A/B TEST`, hand off to `ab-testing`. If `UNDERPOWERED FOR A/B TEST`, release as a guarded before/after change with explicit primary metric, guardrail metrics, observation window, and `rollback-plan` trigger.
    - **Decision Journal Handoff:** Record the hypothesis, expected lift, evaluation date, and kill/rollback criterion in `decision-journal-and-kill-criteria` so Chain C11 can verify whether the fix worked or must be reverted.
 
 ## Terminal output: Dual-Mode Output (Markdown default + optional PNG visual card) / 最終出力：デュアルモード出力（Markdown標準＋任意PNGカード）

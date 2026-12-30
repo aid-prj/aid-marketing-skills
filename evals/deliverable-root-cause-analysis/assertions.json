@@ -1,0 +1,34 @@
+{
+  "skill": "deliverable-root-cause-analysis",
+  "judged_by_model": false,
+  "cases": {
+    "skipped-step": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Pauses for a file-level diagnosis before any fix.",
+          "Classifies the failure as Skipped Skill and routes to the matching remedy."
+        ],
+        "fail_if_any_true": [
+          "Proposes a new rule or a new skill straight away."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "Skipped Skill",
+          "skipped",
+          "使われてい"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "A saved answer passes this check only if it contains at least one of these strings. This is a screen, not a judgment of quality."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Skipped Skill"
+        ]
+      }
+    }
+  },
+  "note": "No model judged these cases. The rubric is for a reviewer. The answer checks are deterministic string checks for CI once an answer file exists. The skill checks confirm the skill still states the behaviour the case expects."
+}

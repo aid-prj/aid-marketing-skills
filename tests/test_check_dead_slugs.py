@@ -12,7 +12,7 @@ class DeadSlugTests(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
         self.root = Path(self.tmp.name)
-        for name in ("front-door-triage", "delete-and-rebuild-rule"):
+        for name in ("marketing-problem-triage", "deliverable-rework-and-rebuild"):
             p = self.root / "skills" / name / "SKILL.md"
             p.parent.mkdir(parents=True)
             p.write_text("skill", encoding="utf-8")
@@ -28,14 +28,14 @@ class DeadSlugTests(unittest.TestCase):
                               capture_output=True, text=True)
 
     def test_live_slug_passes(self):
-        r = self.run_check("Follow delete-and-rebuild-rule.")
+        r = self.run_check("Follow deliverable-rework-and-rebuild.")
         self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
 
     def test_truncated_bare_slug_fails(self):
-        r = self.run_check("Follow the delete-and-rebuild rule.")
+        r = self.run_check("Follow the deliverable-rework-and rule.")
         self.assertEqual(r.returncode, 1)
         f = json.loads(r.stdout)["findings"][0]
-        self.assertEqual((f["code"], f["slug"], f["closest"]), ("DEAD_SLUG", "delete-and-rebuild", "delete-and-rebuild-rule"))
+        self.assertEqual((f["code"], f["slug"], f["closest"]), ("DEAD_SLUG", "deliverable-rework-and", "deliverable-rework-and-rebuild"))
 
     def test_backticked_and_path_slugs_fail(self):
         tick = chr(96)
@@ -45,7 +45,7 @@ class DeadSlugTests(unittest.TestCase):
 
     def test_chain_slug_fails(self):
         (self.root / "chain.json").write_text(json.dumps({"capability_skills": [{"slug": "missing-skill"}]}))
-        r = self.run_check("Follow delete-and-rebuild-rule.", "--chain", "chain.json")
+        r = self.run_check("Follow deliverable-rework-and-rebuild.", "--chain", "chain.json")
         self.assertEqual(r.returncode, 1)
 
     def test_missing_input_is_an_error(self):

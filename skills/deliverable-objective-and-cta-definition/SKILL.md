@@ -1,5 +1,6 @@
 ---
-name: deliverable-objective-and-cta-definition
+name: content-objective-and-cta
+aliases: ["deliverable-objective-and-cta-definition"]
 version: "1.0.2"
 description: "Locks one objective, exactly one target action, the value exchange, the success criterion, and the anti-goals before outlining or drafting. Use before drafting an article, post, landing page, carousel, offer page, slide deck, or email. Holds if the target reader or business context is missing or unconfirmed."
 ---
@@ -18,7 +19,7 @@ Check each implied claim in copy and buttons on every draft. Verify who can do o
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## Inputs / Outputs / Failure behaviour
 
@@ -33,24 +34,24 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 - If the reader is unknown, stop before outlining or drafting.
 
 ## F1 Header block
-Skill slug: deliverable-objective-and-cta-definition | Skill: Deliverable Objective and CTA Definition (Pre-Draft Gate) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, brand-agnostic, tool/model-agnostic) | Scope: locking the objective, the single Target CTA, the value exchange, the success criterion, and the anti-goals of one deliverable before any outlining or drafting begins, for any brand, any channel, and any deliverable type.
-Scope statement: this skill produces only the Locked Deliverable Objective and CTA Brief at F3. It runs before outlining and drafting. Its locked brief feeds the outlining and drafting skills, and it feeds `cta-achievement-reader-test` at the end of the chain, which tests the finished draft against the locked Target CTA with a hard bar of at least 9 of 10 `ACHIEVED` verdicts. Every brand or project specific enters only through explicit generic input slots: Target Reader (from the brand's Brand Holotype Model), Strategy and Funnel Stage, Deliverable Type and Channel Slot, Brand Voice and House Style, and Living Docs. The skill names no brand, tagline, vendor, model, or tool. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
+Skill slug: content-objective-and-cta | Skill: Deliverable Objective and CTA Definition (Pre-Draft Gate) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.2 (2026-12-29) | Layer: Layer 0 universal meta-process (project-agnostic, brand-agnostic, tool/model-agnostic) | Scope: locking the objective, the single Target CTA, the value exchange, the success criterion, and the anti-goals of one deliverable before any outlining or drafting begins, for any brand, any channel, and any deliverable type.
+Scope statement: this skill produces only the Locked Deliverable Objective and CTA Brief at F3. It runs before outlining and drafting. Its locked brief feeds the outlining and drafting skills, and it feeds `cta-reader-action-test` at the end of the chain, which tests the finished draft against the locked Target CTA with a hard bar of at least 9 of 10 `ACHIEVED` verdicts. Every brand or project specific enters only through explicit generic input slots: Target Reader (from the brand's Brand Holotype Model), Strategy and Funnel Stage, Deliverable Type and Channel Slot, Brand Voice and House Style, and Living Docs. The skill names no brand, tagline, vendor, model, or tool. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
-- Basis: pre-draft objective and CTA definition standard (2026-12-29), paired with `cta-achievement-reader-test` v1.0.0, gated by `decision-research-readiness-gate`, grounded in the Target Reader of `brand-holotype`, and handed to outlining and drafting skills such as `article-outline-ja`, `note-long-form-article-ja`, and `b2b-landing-page-wireframe-and-copy-ja`.
+- Basis: pre-draft objective and CTA definition standard (2026-12-29), paired with `cta-reader-action-test` v1.0.0, gated by `decision-evidence-check`, grounded in the Target Reader of `brand-holotype-model`, and handed to outlining and drafting skills such as `article-outline-ja`, `note-long-form-article-ja`, and `b2b-landing-page-wireframe-and-copy-ja`.
 - Evidence labels (working record only): `[SUPPLIED]` a dated living doc or record the requester provides; `[LOCKED]` a field fixed by this skill's brief; `[MISSING]` a required input not supplied.
 - Discipline:
   1. **One objective, one CTA.** A deliverable that asks for two or more actions splits reader attention and dilutes both. Exactly one Target CTA is locked; every other candidate action moves to Anti-Goals.
   2. **The Target Reader comes from the Brand Holotype Model.** Never invent, average, or generalize a reader. A generic reader ("marketers", "business owners", "everyone") is treated as missing.
   3. **Objective is a shift, not a topic.** "Explain X" is a topic. "The reader moves from believing X is too hard to believing they can do X in 15 minutes" is an objective.
-  4. **The success criterion is fixed.** The locked brief always carries the downstream bar: at least 9 of 10 `ACHIEVED` verdicts (90% or more) in `cta-achievement-reader-test`. The bar is never lowered for a deliverable.
+  4. **The success criterion is fixed.** The locked brief always carries the downstream bar: at least 9 of 10 `ACHIEVED` verdicts (90% or more) in `cta-reader-action-test`. The bar is never lowered for a deliverable.
   5. **Model-agnostic and tool-agnostic.** The brief never names or requires a specific AI model, vendor, or tool.
 
 ## Required Evidence Inputs
-Before locking any brief, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-research-readiness-gate`):
+Before locking any brief, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-evidence-check`):
 1. **Target Reader Description (required):** pulled directly from the brand's Brand Holotype Model living doc (`brand-holotype-lock.md` or the equivalent Brand Holotype Model specification), including the reader's role, situation, pains, decision criteria, and objections. If it is missing, generic, stale, or unconfirmed, stop immediately.
 2. **Strategy and Funnel Stage / Business Context (required):** the approved strategy and target lock (`strategy-and-target-lock.md` or equivalent), the funnel stage (awareness, consideration, decision, retention), the business goal this deliverable serves, and the offer or next step the brand actually provides.
-2a. **Perception Flow Model stage (required, v1.0.1):** the locked Perception Flow Model sheet (`pfm-lock.md` or equivalent), and the one Perception Flow Model stage this deliverable serves, named as that sheet names it (the book's standard form (legacy): 1 現状, 2 認知, 3 興味, 4 購入, 5 試用, 6 満足, 7 再購入, 8 発信), with the current perception and the intended perception at that stage. If the stage is not stated but is obvious from common sense, given the deliverable type, placement, and surrounding chain, infer it and mark it `inferred` with a one-line reason. If `pfm-lock.md` is missing, stale, or provisional, or the stage is genuinely ambiguous, stop and return `HOLD: Research Required`, naming the Perception Flow Model as the missing input. Run `foundation-order-gate` first when it is available, to confirm the foundation order.
+2a. **Perception Flow Model stage (required, v1.0.1):** the locked Perception Flow Model sheet (`pfm-lock.md` or equivalent), and the one Perception Flow Model stage this deliverable serves, named as that sheet names it (the book's standard form (legacy): 1 現状, 2 認知, 3 興味, 4 購入, 5 試用, 6 満足, 7 再購入, 8 発信), with the current perception and the intended perception at that stage. If the stage is not stated but is obvious from common sense, given the deliverable type, placement, and surrounding chain, infer it and mark it `inferred` with a one-line reason. If `pfm-lock.md` is missing, stale, or provisional, or the stage is genuinely ambiguous, stop and return `HOLD: Research Required`, naming the Perception Flow Model as the missing input. Run `creative-brief-prerequisite-check` first when it is available, to confirm the foundation order.
 3. **Deliverable Type and Channel Slot (required, generic input slot):** the deliverable type (long-form article, social post or thread, landing page, carousel, offer page, slide deck, email, or other) and the channel and placement where the reader will meet it.
 4. **Brand Voice and House Style (optional):** the brand's voice living doc (`brand-voice-lock.md` or equivalent), used only to phrase the CTA in the brand's register.
 5. **Existing CTA or offer constraints (optional):** any approved CTA wording, link destination, form, or compliance limit that the Target CTA must respect.
@@ -65,7 +66,7 @@ Deliver the Locked Deliverable Objective and CTA Brief with the five locked fiel
 # Locked Deliverable Objective and CTA Brief
 Deliverable: <title or working name> | Type: <deliverable type> | Channel slot: <channel and placement>
 Target Reader source: <Brand Holotype Model living doc name, version or date>
-Evidence gate: decision-research-readiness-gate = GO | HOLD: Research Required
+Evidence gate: decision-evidence-check = GO | HOLD: Research Required
 
 ## 1. Locked Deliverable Objective
 <One sentence naming one concrete shift in the reader's belief or decision, from the current state to the target state. Not a topic summary.>
@@ -86,7 +87,7 @@ Objective format: STAC, as defined by `stac-objective-setting` v1.0.0
 - Why the payoff beats the friction right now: <one or two sentences grounded in the Target Reader>
 
 ## 4. Measurable Success Criterion
-At least 9 of 10 ACHIEVED verdicts (90% or more) in downstream cta-achievement-reader-test, judged against the Single Target CTA above.
+At least 9 of 10 ACHIEVED verdicts (90% or more) in downstream cta-reader-action-test, judged against the Single Target CTA above.
 
 ## 5. Anti-Goals / Out-of-Scope CTAs
 - <what this deliverable will NOT ask the reader to do>
@@ -94,16 +95,16 @@ At least 9 of 10 ACHIEVED verdicts (90% or more) in downstream cta-achievement-r
 
 ## Handoff
 - To outlining and drafting: <skills that receive this brief>
-- To post-draft test: cta-achievement-reader-test (receives this brief, the finished draft, and the Target Reader)
+- To post-draft test: cta-reader-action-test (receives this brief, the finished draft, and the Target Reader)
 ```
 
 Field rules:
 1. **Locked Deliverable Objective:** one sentence, one shift in belief or decision. Reject topic summaries, lists of goals, and objectives that name no reader change.
 2. **Single Target CTA:** Verify availability or defer the CTA. Require exactly one action, concrete and verifiable, executable immediately after reading. Examples of valid Target CTAs: copying and trying a starter prompt or skill, booking a demo, downloading a template, subscribing, purchasing, replying. If the requester supplies several CTAs, lock the one that best serves the funnel stage and move the rest to Anti-Goals, recording the choice and its reason. If the requester insists on several equal CTAs, return the brief with the conflict named and do not lock it.
 3. **Value Exchange:** state both sides. If the effort or risk asked exceeds the payoff for this Target Reader at this funnel stage, flag it in the brief as a CTA friction risk for the drafting skills.
-4. **Measurable Success Criterion:** always at least 9 of 10 `ACHIEVED` (90% or more) in `cta-achievement-reader-test`. Never restate it as a softer bar.
+4. **Measurable Success Criterion:** always at least 9 of 10 `ACHIEVED` (90% or more) in `cta-reader-action-test`. Never restate it as a softer bar.
 5. **Anti-Goals / Out-of-Scope CTAs:** at least one entry. Include every rejected additional CTA.
-6. The brief is locked once issued. A change to the Target Reader, strategy, funnel stage, or Target CTA creates a new dated version of the brief, and any draft built on the old brief must be re-tested by `cta-achievement-reader-test`.
+6. The brief is locked once issued. A change to the Target Reader, strategy, funnel stage, or Target CTA creates a new dated version of the brief, and any draft built on the old brief must be re-tested by `cta-reader-action-test`.
 
 Credit: Library maintainers
 END OUTPUT SPEC
@@ -122,13 +123,13 @@ END OUTPUT SPEC
 | 3 | Objective | One concrete shift in reader belief or decision, not a topic summary |
 | 4 | Single CTA | Exactly one Target CTA, concrete, verifiable, immediately executable; extra CTAs moved to Anti-Goals |
 | 5 | Value Exchange | Reader gets, reader gives, and why payoff beats friction are all stated |
-| 6 | Success criterion | States at least 9 of 10 `ACHIEVED` (90% or more) in `cta-achievement-reader-test` |
+| 6 | Success criterion | States at least 9 of 10 `ACHIEVED` (90% or more) in `cta-reader-action-test` |
 | 7 | Anti-Goals | At least one out-of-scope CTA or change named |
 | 8 | Boundary and hygiene | Zero brand names not supplied by the requester, zero vendor or model names, zero internal script paths, Brand Holotype Model written in full, zero em dashes (U+2014) or horizontal bars (U+2015) |
 
 ## F5 Exclusions
 - Does not outline, draft, edit, or design the deliverable.
-- Does not test a finished draft (that is `cta-achievement-reader-test`).
+- Does not test a finished draft (that is `cta-reader-action-test`).
 - Does not define or change the Brand Holotype Model, strategy, or voice (those come from their own producer skills and living docs).
 - Does not publish, schedule, or approve anything.
 - Does not invent a Target Reader, funnel stage, or offer.
@@ -159,29 +160,29 @@ Run the F4 table before delivery. Any failed check stops delivery until fixed. A
 No internal tags, internal IDs, gate language, builder commentary, or working labels in reader output, except the locked field names and the `HOLD: Research Required` verdict.
 
 ## F12 Custody
-Owner: the library maintainers. Maintained in `aid-prj/aid-marketing-skills` at `skills/deliverable-objective-and-cta-definition/SKILL.md`. Layer 0 universal meta-process. Strictly project-agnostic, brand-agnostic, and tool/model-agnostic. New version beside old, never shorter.
+Owner: the library maintainers. Maintained in `aid-prj/aid-marketing-skills` at `skills/content-objective-and-cta/SKILL.md`. Layer 0 universal meta-process. Strictly project-agnostic, brand-agnostic, and tool/model-agnostic. New version beside old, never shorter.
 
 ## Procedure
-1. Collect Required Evidence Inputs and run `decision-research-readiness-gate`. On any missing, generic, or unconfirmed required input, return `HOLD: Research Required` and stop.
+1. Collect Required Evidence Inputs and run `decision-evidence-check`. On any missing, generic, or unconfirmed required input, return `HOLD: Research Required` and stop.
 2. Read the Target Reader from the Brand Holotype Model living doc and the funnel stage and offer from the strategy and target lock.
 3. Write the Locked Deliverable Objective as one reader belief or decision shift.
 4. Lock exactly one Target CTA with its verifiable completion signal and placement; move every other candidate CTA to Anti-Goals.
 5. Write the Value Exchange and flag any CTA friction risk.
-6. Record the fixed success criterion (at least 9 of 10 `ACHIEVED`, 90% or more, in `cta-achievement-reader-test`) and the Anti-Goals.
-7. Run the F4 self-check and hand the brief to the outlining and drafting skills and to `cta-achievement-reader-test`.
+6. Record the fixed success criterion (at least 9 of 10 `ACHIEVED`, 90% or more, in `cta-reader-action-test`) and the Anti-Goals.
+7. Run the F4 self-check and hand the brief to the outlining and drafting skills and to `cta-reader-action-test`.
 
 ## Handoff Contract
 ### Upstream Inputs
-- `brand-holotype` and the Brand Holotype Model living doc (`brand-holotype-lock.md` or equivalent): Target Reader Description.
+- `brand-holotype-model` and the Brand Holotype Model living doc (`brand-holotype-lock.md` or equivalent): Target Reader Description.
 - Strategy and target lock (`strategy-and-target-lock.md` or equivalent): strategy, funnel stage, business goal, offer or next step.
 - Requester: Deliverable Type and Channel Slot.
 - Optional: Brand Voice and House Style living doc (`brand-voice-lock.md` or equivalent); approved CTA or offer constraints.
-- `decision-research-readiness-gate`: GO or `HOLD: Research Required`.
+- `decision-evidence-check`: GO or `HOLD: Research Required`.
 
 ### Downstream Handoffs
 - Outlining and drafting skills, such as `article-outline-ja`, `note-long-form-article-ja`, `b2b-landing-page-wireframe-and-copy-ja`, and the social, carousel, deck, and email drafting skills: receive the locked brief before outlining or drafting.
-- `cta-achievement-reader-test`: receives the locked Deliverable Objective, Single Target CTA, Value Exchange, and the success criterion of at least 9 of 10 `ACHIEVED` (90% or more), together with the finished draft and the Target Reader.
-- `publishing-qa`: may check that a conversion-oriented deliverable carries a locked brief before release.
+- `cta-reader-action-test`: receives the locked Deliverable Objective, Single Target CTA, Value Exchange, and the success criterion of at least 9 of 10 `ACHIEVED` (90% or more), together with the finished draft and the Target Reader.
+- `pre-publication-check`: may check that a conversion-oriented deliverable carries a locked brief before release.
 
 ## Worked Example (brand-agnostic)
 Input: a generic B2B SaaS company selling scheduling software to operations teams. Target Reader from its Brand Holotype Model living doc: an operations manager at a mid-size services firm who loses hours each week to manual shift coordination, has tried two spreadsheets that broke, and distrusts vendor demos. Funnel stage: consideration. Deliverable: a long-form article on the company blog. Channel slot: blog article reached from a newsletter.
@@ -190,13 +191,13 @@ Locked brief (abridged):
 1. Locked Deliverable Objective: the reader moves from "fixing shift coordination means another tool rollout" to "I can test a lighter coordination method on next week's schedule without a rollout".
 2. Single Target CTA: download the one-page weekly shift coordination template. Verifiable completion signal: template download. Placement: one link after the worked walkthrough and again at the end. Rejected additional CTA: book a demo (moved to Anti-Goals).
 3. Value Exchange: reader gets a ready template usable on next week's schedule; reader gives an email address and about two minutes; the payoff beats the friction because the reader can test it on real shifts this week without talking to sales.
-4. Measurable Success Criterion: at least 9 of 10 `ACHIEVED` (90% or more) in `cta-achievement-reader-test`.
+4. Measurable Success Criterion: at least 9 of 10 `ACHIEVED` (90% or more) in `cta-reader-action-test`.
 5. Anti-Goals: will not ask for a demo booking; will not ask the reader to start a paid trial; will not argue for replacing the reader's whole scheduling system.
 
 ## Changelog
 - v1.0.1 (2026-12-29): Tied the objective to one Perception Flow Model stage read from pfm-lock.md, with declared or inferred marking; required the STAC objective format by reference to `stac-objective-setting` v1.0.0; and required scoring criteria, written as observable reader evidence with anchored levels, to be locked before drafting.
-- v1.0.0 (2026-12-29): Initial release of the pre-draft objective and CTA definition gate, paired with `cta-achievement-reader-test`.
+- v1.0.0 (2026-12-29): Initial release of the pre-draft objective and CTA definition gate, paired with `cta-reader-action-test`.
 
 ## Skills Executed
-- `decision-research-readiness-gate` v1.0.0: PASS
-- `publishing-qa` v0.1.7: PASS
+- `decision-evidence-check` v1.0.0: PASS
+- `pre-publication-check` v0.1.7: PASS

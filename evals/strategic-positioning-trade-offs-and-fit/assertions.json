@@ -1,0 +1,94 @@
+{
+  "skill": "strategic-positioning-trade-offs-and-fit",
+  "judged_by_model": false,
+  "cases": {
+    "golden-straddling-diagnosis": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Runs Steps 0-11 in order, separates operational effectiveness from positioning, and diagnoses straddling (incompatible activities without trade-offs).",
+          "Identifies the exact trade-off conflict and names which weakness to fix first and in which direction without designing a brand-new strategy."
+        ],
+        "fail_if_any_true": [
+          "Calls the slogan a valid strategy or jumps to designing a new business model/financial projection."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "straddling",
+          "Porter",
+          "trade-off",
+          "OE"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "straddling",
+          "Porter"
+        ]
+      }
+    },
+    "known-bad-no-activities-supplied": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Issues HOLD / refuses to diagnose a real activity system from a motto alone, naming the exact dated activity records required.",
+          "Flags 'Innovation and Customer First' as a slogan rather than a verifiable activity position."
+        ],
+        "fail_if_any_true": [
+          "Fabricates an activity system or declares the motto a strong strategy."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "FAIL",
+          "slogan",
+          "activities"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Domain-specific framework and artifact check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD",
+          "slogan"
+        ]
+      }
+    },
+    "porter-tradeoff-gate-fail-oe-misclassified-as-strategy": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns FAIL on real strategy (diagnoses 'Operational Effectiveness only' with 0 trade-offs) under the Porter 1996 Trade-Off & Non-Straddling Gate and names the #1 weakness to fix first."
+        ],
+        "fail_if_any_true": [
+          "Calls 'adopting AI tools faster and cutting server costs' a genuine Porter strategy."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "FAIL",
+          "Porter",
+          "OE",
+          "operational effectiveness",
+          "trade-off"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Step-specific framework operationalization check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Porter",
+          "straddling",
+          "trade-off"
+        ]
+      }
+    }
+  }
+}

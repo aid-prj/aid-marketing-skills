@@ -1,5 +1,6 @@
 ---
-name: note-to-marketplace-bridge-ja
+name: note-to-marketplace-referrals-ja
+aliases: ["note-to-marketplace-bridge-ja"]
 version: "1.0.1"
 description: "Design a natural, non-pushy conversion bridge from a free educational Japanese Note article (or owned-hub mirror) to a verified, AI-disclosed fixed-scope marketplace offer (such as a Coconala Tier-A chain offer) without violating the active brand's voice, standalone completion rule, agreed closing policy, X link restrictions, or upfront AI-disclosure rules. Strictly model-agnostic and tool-agnostic. Use when a free note article should lead readers to a paid marketplace offer."
 ---
@@ -15,23 +16,23 @@ description: "Design a natural, non-pushy conversion bridge from a free educatio
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 ## F1 Header block
-Skill slug: note-to-marketplace-bridge-ja | Skill: Note to Marketplace Bridge (Japanese Corporate Marketers) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: designing calm, transparent, fixed-scope conversion bridges from free educational Japanese Note articles (or owned-hub mirrors) to verified, AI-disclosed marketplace offers (such as Coconala Tier-A chain offers) for Japanese corporate B2B/B2C marketers.
+Skill slug: note-to-marketplace-referrals-ja | Skill: Note to Marketplace Bridge (Japanese Corporate Marketers) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: designing calm, transparent, fixed-scope conversion bridges from free educational Japanese Note articles (or owned-hub mirrors) to verified, AI-disclosed marketplace offers (such as Coconala Tier-A chain offers) for Japanese corporate B2B/B2C marketers.
 Scope statement: this skill produces only the seven-field Note-to-Marketplace Bridge specification at F3. It is strictly model-agnostic and tool-agnostic: it ensures every Note article finishes with complete standalone value (zero off-platform funnel gating), keeps marketplace mentions strictly inside Note or the owned hub (NEVER as bare links in X posts), enforces upfront AI-assisted delivery disclosure, and marks all unapproved marketplace offers `DRAFT ONLY` until Owner sign-off. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline
-- Basis: [Local] the library Q1 2027 Thought-Leadership Editorial Calendar and Missing Skill Audit (M6 & Section 2.3, 2026-12-28), the library Must-Follow 100 Implementation Spec (2026-12-28), `content-type-optimizer`, `japanese-note-channel`, `note-long-form-article-ja`, `platform-disclosure-rules`, `honesty-and-ai-disclosure`, and `publishing-qa`.
+- Basis: [Local] the library Q1 2027 Thought-Leadership Editorial Calendar and Missing Skill Audit (M6 & Section 2.3, 2026-12-28), the library Must-Follow 100 Implementation Spec (2026-12-28), `content-type-optimizer`, `note-article-planning-and-preflight-ja`, `note-long-form-article-ja`, `sponsored-post-disclosure-check`, `claims-and-ai-disclosure-review`, and `pre-publication-check`.
 - Evidence labels (working record only): `[SUPPLIED]` dated marketplace portfolio eligibility record (Tier-A eligible chains vs. Tier-C HOLD chains), approved fixed-scope offer sheet (deliverables, exclusions, turnaround, price band), active brand voice contract (including CTA permission/ban and closing-line rules), and platform AI-disclosure rules; `[Local]` calm two-tier activation bridge (free public skill first, optional fixed-scope marketplace execution second).
 - **Hard Eligibility and Disclosure Rule:** Never bridge to a Tier-C HOLD offer, never fabricate prices or delivery guarantees, never omit upfront AI-assistance disclosure, and never place marketplace links inside X posts.
 
 ## Required Evidence Inputs
-Before drafting a Note-to-Marketplace conversion bridge, verify all four inputs are supplied and dated (gated by `decision-research-readiness-gate`):
+Before drafting a Note-to-Marketplace conversion bridge, verify all four inputs are supplied and dated (gated by `decision-evidence-check`):
 1. **Verified marketplace offer eligibility and scope record (dated within 30 days):** confirmed Tier-A eligibility (e.g., approved chains only; Tier-C HOLD chains strictly excluded), exact fixed-scope deliverables, explicit exclusions, current status (`DRAFT ONLY` vs. `OWNER-APPROVED LIVE`), and verified storefront URL (or explicit placeholder when `DRAFT ONLY`).
 2. **Matching free public skill reference:** exact canonical kebab-case slug and public repository pointer for the free self-serve the library skill paired with the Note article.
 3. **Active brand voice contract and closing-line policy:** explicit confirmation of whether CTAs are permitted in the Note article's ending, locked register, dropped-closing-line rule (never force hype sign-offs or pushy sales endings), and the actual target audience for this offer.
-4. **Platform and AI-disclosure compliance record:** current rules from `platform-disclosure-rules` and `honesty-and-ai-disclosure` confirming exact upfront Japanese disclosure phrasing for AI-assisted fixed-scope deliverables (dated within 90 days).
+4. **Platform and AI-disclosure compliance record:** current rules from `sponsored-post-disclosure-check` and `claims-and-ai-disclosure-review` confirming exact upfront Japanese disclosure phrasing for AI-assisted fixed-scope deliverables (dated within 90 days).
 
 If any required input is missing, stale, or points to an ineligible/Tier-C HOLD offer, stop immediately and return **`HOLD: Research Required`** naming the missing verification or eligibility blocker before writing bridge copy.
 
@@ -55,7 +56,7 @@ Draft the exact Note-only bridge block (placed cleanly after the article's stand
 
 Field 4. Upfront AI-Disclosure and Transparency Block:
 - Include one clear, plain-Japanese upfront disclosure stating that the fixed-scope deliverable uses AI-assisted structured workflows paired with human quality verification, and stating what the buyer must supply (verified company facts/materials) plus what the offer does NOT guarantee (no fabricated revenue multipliers or unverified ROI claims).
-- Verify alignment with `platform-disclosure-rules` and `honesty-and-ai-disclosure`.
+- Verify alignment with `sponsored-post-disclosure-check` and `claims-and-ai-disclosure-review`.
 
 Field 5. Channel Boundary and Current X Link Policy:
 - Confirm marketplace mentions stay **strictly inside Note or the owned hub**.
@@ -69,7 +70,7 @@ Check every item (`PASS` / `BLOCK`):
 4. **Full hygiene lock:** full `Brand Holotype Model` naming where referenced, zero Markdown pipe tables, zero unverified duration/percentage stats, zero em dashes (U+2014) or horizontal bars (U+2015), strictly model-agnostic and tool-agnostic.
 
 Field 7. QA Handoff and Owner Approval Gate:
-- Route the finished bridge block alongside the Note draft to `platform-disclosure-rules` -> `honesty-and-ai-disclosure` -> `output-quality-reader-simulator-ja` (`>= 27/30`, verifying simulated readers from the specified audience do NOT flag pushy selling) -> `publishing-qa` -> Owner manual approval.
+- Route the finished bridge block alongside the Note draft to `sponsored-post-disclosure-check` -> `claims-and-ai-disclosure-review` -> `content-reader-simulation-ja` (`>= 27/30`, verifying simulated readers from the specified audience do NOT flag pushy selling) -> `pre-publication-check` -> Owner manual approval.
 
 Credit: Library maintainers
 END OUTPUT SPEC
@@ -79,7 +80,7 @@ END OUTPUT SPEC
 2. Voice-contract CTA permission checked first (honoring zero-CTA contracts cleanly)?
 3. Free Note article verified 100% standalone with zero off-platform funnel gates?
 4. Free public skill path presented first, followed by calm, factual fixed-scope marketplace option?
-5. Upfront AI-assisted delivery disclosure included and aligned with `platform-disclosure-rules` and `honesty-and-ai-disclosure`?
+5. Upfront AI-assisted delivery disclosure included and aligned with `sponsored-post-disclosure-check` and `claims-and-ai-disclosure-review`?
 6. Channel boundary enforced (marketplace mentions strictly inside Note/hub; zero marketplace or unauthorized bare Note links in X main post or first self-reply)?
 7. Zero sales hype, zero Markdown pipe tables, zero unverified stats, full `Brand Holotype Model`, zero em dashes/horizontal bars, strictly model-agnostic and tool-agnostic, and `Credit: Library maintainers` last?
 
@@ -120,12 +121,12 @@ Owner: the library maintainers. Maintained in `aid-prj/aid-marketing-skills`. St
 2. Verify voice-contract CTA permission in Field 1 and standalone Note completion in Field 2.
 3. Draft the free-skill-first + calm fixed-scope marketplace bridge in Field 3 and the upfront AI-disclosure block in Field 4.
 4. Lock the Note/hub-only channel boundary and compliance with the active X link policy in Field 5.
-5. Run the anti-pushy and hygiene audit in Field 6 and attach the disclosure + reader-simulation + `publishing-qa` handoff in Field 7; complete F4 self-check.
+5. Run the anti-pushy and hygiene audit in Field 6 and attach the disclosure + reader-simulation + `pre-publication-check` handoff in Field 7; complete F4 self-check.
 
 ## Skills Executed
-- `decision-research-readiness-gate` v1.0.0: PASS
+- `decision-evidence-check` v1.0.0: PASS
 - `content-type-optimizer` v1.0.4: PASS
-- `japanese-note-channel` v0.2.1: PASS
-- `platform-disclosure-rules` v1.0.0: PASS
-- `honesty-and-ai-disclosure` v1.0.0: PASS
-- `publishing-qa` v0.1.7: PASS
+- `note-article-planning-and-preflight-ja` v0.2.1: PASS
+- `sponsored-post-disclosure-check` v1.0.0: PASS
+- `claims-and-ai-disclosure-review` v1.0.0: PASS
+- `pre-publication-check` v0.1.7: PASS

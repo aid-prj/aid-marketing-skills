@@ -1,4 +1,4 @@
-# brand-management-role-and-process-design: sources
+# brand-management-roles-and-annual-plan: sources
 
 ## Page-cite verification
 

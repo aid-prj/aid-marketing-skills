@@ -17,9 +17,9 @@ version: 1.0.0
 ## Output Spec (F3)
 - Search query MUST be front-loaded in 28-32 full-width characters.
 - Note headline must be 45 characters or fewer.
-- Choose Arc A or Arc B from `editorial-narrative-arc-ja`.
+- Choose Arc A or Arc B from `editorial-story-structure-ja`.
 - Hold output (HOLD: Framework Run Required) if no framework run is attached.
-- Hand off to `japanese-note-channel` Mode 1 before publishing.
+- Hand off to `note-article-planning-and-preflight-ja` Mode 1 before publishing.
 """
 
 
@@ -79,12 +79,12 @@ version: 1.1.0
 ## Output Spec (F3)
 - Search query MUST be front-loaded in 28-32 full-width characters.
 - Note headline must be 45 characters or fewer.
-- Choose Arc A or Arc B from `editorial-narrative-arc-ja`.
+- Choose Arc A or Arc B from `editorial-story-structure-ja`.
 - Hold output (HOLD: Framework Run Required) if no framework run is attached.
 
 ## Changelog
 - v1.1.0:
-  - RETIRED: Hand off to `japanese-note-channel` Mode 1 before publishing. | Reason: Objective now routes through unified dispatch-quality-gate instead of direct Mode 1 handoff.
+  - RETIRED: Hand off to `note-article-planning-and-preflight-ja` Mode 1 before publishing. | Reason: Objective now routes through unified delegation-and-release-quality-check instead of direct Mode 1 handoff.
 """
         res = crp.check_skill_preservation(
             "sample-article-skill",
@@ -105,11 +105,11 @@ version: 1.1.0
 ## Output Spec (F3)
 - Search query MUST be front-loaded in 28-32 full-width characters.
 - Note headline must be 45 characters or fewer.
-- Choose Arc A or Arc B from `editorial-narrative-arc-ja`.
+- Choose Arc A or Arc B from `editorial-story-structure-ja`.
 - Hold output (HOLD: Framework Run Required) if no framework run is attached.
 
 ## Changelog
-- v1.1.0: Removed Hand off to `japanese-note-channel` Mode 1 before publishing.
+- v1.1.0: Removed Hand off to `note-article-planning-and-preflight-ja` Mode 1 before publishing.
 """
         res = crp.check_skill_preservation(
             "sample-article-skill",
@@ -197,7 +197,7 @@ class TestFrequencyQuantifierSoftening(unittest.TestCase):
 
 class TestVersionPinChanges(unittest.TestCase):
     PATH = "references/rules.md"
-    OLD = "- Always hand the brief to `dispatch-quality-gate` v2.5.6 before drafting, using contract 1.2.0."
+    OLD = "- Always hand the brief to `delegation-and-release-quality-check` v2.5.6 before drafting, using contract 1.2.0."
 
     def _status(self, lines, new_path=None):
         content = lines if lines.startswith("## ") else "## Rules\n" + lines + "\n"

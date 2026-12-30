@@ -1,5 +1,6 @@
 ---
-name: decision-research-readiness-gate
+name: decision-evidence-check
+aliases: ["decision-research-readiness-gate"]
 version: "1.0.2"
 description: "Pre-decision evidence gate that runs before any strategy, pricing, offer, channel, positioning, portfolio, or chain-routing decision. Builds an Evidence Brief that separates verified facts (with source and date) from critical unknowns that could flip the decision, issues a binary GO or HOLD: Research Required verdict, and lists the exact research queries and checks to run on HOLD. Strictly model-agnostic and tool-agnostic."
 ---
@@ -17,7 +18,7 @@ Distinguish material consulted before a choice from support found later. If the 
 5. A missing-input stop here or in references redirects drafting to research. Repair and retest. Keep unresolved checks open through handoff. Continue the draft without treating it as cleared.
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
-Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+Unchanged: the holds in `pre-publication-check`, `fact-checking-ja`, `delegation-and-release-quality-check`, `consent-based-outreach`, `corporate-crisis-communication`, `social-media-comment-moderation` and `prompt-injection-detection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 **In this skill:** Run the part (d) research yourself. Keep missing evidence in part (b). Give the actual readiness verdict, with GO only when supported. Continue the draft on verified ground, keeping any hold attached to the affected decision.
 
@@ -33,7 +34,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 - If evidence is thin or undated, HOLD. Do not recommend the decision.
 
 ## F1 Header block
-Skill: Decision Research Readiness Gate (意思決定前リサーチ準備ゲート) | Canonical slug: decision-research-readiness-gate | Author credit: Library maintainers | Skill version: v1.0.2 (2026-12-28) | Scope: the mandatory pre-decision gate for every decision-making the library skill and every decision-making step inside a chain (strategy, pricing, offer, channel, positioning, portfolio, chain routing, and any other choice that commits a direction, a price, or a public statement).
+Skill: Decision Research Readiness Gate (意思決定前リサーチ準備ゲート) | Canonical slug: decision-evidence-check | Author credit: Library maintainers | Skill version: v1.0.2 (2026-12-28) | Scope: the mandatory pre-decision gate for every decision-making the library skill and every decision-making step inside a chain (strategy, pricing, offer, channel, positioning, portfolio, chain routing, and any other choice that commits a direction, a price, or a public statement).
 Scope statement: this skill decides one thing only: whether the evidence in hand is good enough to let a decision skill produce a final recommendation. It produces an Evidence Brief with four fixed parts: (a) verified facts, each with its source and date; (b) critical unknowns that could flip the decision; (c) a binary verdict, `GO` or `HOLD: Research Required`; and (d) the exact research queries and checks to run when the verdict is HOLD. It does not make the downstream decision, does not write the recommendation, and does not perform the research itself; it names the research and hands it to the research step. It is strictly model-agnostic and tool-agnostic: it works with any research source the operator can actually open (official platform pages, internal records, public listings, buyer-supplied documents) and never names or requires a specific AI model, search product, or vendor tool.
 
 ## Required Evidence Inputs
@@ -162,10 +163,10 @@ Zero internal framework IDs, zero private file paths, zero real client names, ze
 ## F12 Custody
 - **Maintainer**: the library Skills Architecture
 - **Target Repo**: `aid-prj/aid-marketing-skills`
-- **Path**: `skills/decision-research-readiness-gate/SKILL.md`
+- **Path**: `skills/decision-evidence-check/SKILL.md`
 
 ## Changelog
 - v1.0.0 (2026-12-28): Initial release of the pre-decision research readiness gate with Evidence Brief parts (a) to (d), binary GO / HOLD: Research Required verdict, default recency rules, and mandatory wiring for decision-making skills.
 
 ## Skills Executed
-- `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene check of this file (dash, name, seat-name, internal-ID, and tagline checks) before the pull request.
+- `pre-publication-check` v0.1.5, aid-marketing-skills: PASS: hygiene check of this file (dash, name, seat-name, internal-ID, and tagline checks) before the pull request.

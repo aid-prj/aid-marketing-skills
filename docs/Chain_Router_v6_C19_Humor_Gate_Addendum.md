@@ -6,12 +6,12 @@
 **Date:** 2026-12-29 (JST)
 **Applies to:** Marketer_Problem_Spectrum_Chain_Router_v6 (docs/Marketer_Problem_Spectrum_Chain_Router_v6.md), which this addendum extends and does not replace
 **Type:** Additive addendum. Router v6 is not edited by this document. Every rule here is written as an insertion at a named v6 stage, so it can land beside other open router addenda without a text conflict.
-**Audit decision:** EXISTING CHAIN UPGRADE PROPOSED (skill-to-chain-expansion-audit v1.0.2, merge trigger)
+**Audit decision:** EXISTING CHAIN UPGRADE PROPOSED (skill-workflow-integration-review v1.0.2, merge trigger)
 **Chain IDs:** no new chain, no renumbering, no new routing row
 
 ## 0. Why this upgrade
 
-A merged skill, brand-safe-humor-and-meme-mechanics v1.0.1 (Layer 1, brand-agnostic), adds checks that Chain 19 does not have today: a Punch-Up-Only and off-limits check, a hard Never Explain the Joke gate, a Word Economy and brand voice check, and an Evidence-Backed Emoji/Symbol Gate that defaults any emoji or symbol with an unverified audience reading to zero.
+A merged skill, brand-safe-social-humor-writing v1.0.1 (Layer 1, brand-agnostic), adds checks that Chain 19 does not have today: a Punch-Up-Only and off-limits check, a hard Never Explain the Joke gate, a Word Economy and brand voice check, and an Evidence-Backed Emoji/Symbol Gate that defaults any emoji or symbol with an unverified audience reading to zero.
 
 Chain 19 exists to stop posts that read as AI-made or that draw cold, cynical, or angry reactions before they go out. Humor, dry-wit, meme-format, and 大喜利 posts are the post type most likely to be misread, to punch at the wrong target, or to be dragged out by an explanation after the punchline. Today C19 sends such a post through the same line edit, reader simulation, hook score, and feed skepticism stages as any other post, and none of those stages checks punch direction, a post-punchline explanation, or emoji reading risk. This upgrade adds that missing check as one conditional stage.
 
@@ -20,34 +20,34 @@ Chain 19 exists to stop posts that read as AI-made or that draw cold, cynical, o
 | Source | Ref | What was read |
 |---|---|---|
 | Router v6 | aid-marketing-skills main, docs/Marketer_Problem_Spectrum_Chain_Router_v6.md | Chain 19 stages, stop rules, verification bar, deliverable, and next-chain handoff; Section 10 skill status |
-| brand-safe-humor-and-meme-mechanics v1.0.0 | aid-marketing-skills main (merged with PR #45) | Required Evidence Inputs, Stages 0 to 7, QC Gate Table, Handoff Contract |
-| Stage skills named below | aid-marketing-skills main | Current versions: line-editing-ja v1.1.1, fact-checking-ja v1.0.1, output-quality-reader-simulator-ja v1.0.2, x-hook-and-post-scorer-ja v1.0.1, social-feed-skepticism-simulator-ja v1.0.1, social-native-post-and-caption-writing v1.0.2, voice-system-builder v1.0.1, decision-research-readiness-gate v1.0.1, publishing-qa v0.1.8 |
+| brand-safe-social-humor-writing v1.0.0 | aid-marketing-skills main (merged with PR #45) | Required Evidence Inputs, Stages 0 to 7, QC Gate Table, Handoff Contract |
+| Stage skills named below | aid-marketing-skills main | Current versions: line-editing-ja v1.1.1, fact-checking-ja v1.0.1, content-reader-simulation-ja v1.0.2, x-post-openings-and-scoring-ja v1.0.1, social-post-skeptical-reader-test-ja v1.0.1, social-post-and-caption-writing-ja v1.0.2, brand-voice-and-writing-guide v1.0.1, decision-evidence-check v1.0.1, pre-publication-check v0.1.8 |
 | Open pull requests | aid-marketing-skills, open list on 2026-12-29 | No open pull request adds a chain ID or a routing row that this addendum touches |
 
 ## 1. User need served (JP)
 
 - **Trigger user need (JP), quoted from the skill's stated job:** 「ユーモア・ドライウィット・ミーム・大喜利の短い投稿を、ブランドを傷つけずに出したい」
-- **Source:** brand-safe-humor-and-meme-mechanics v1.0.1, Handoff Contract, Upstream Inputs, trigger line: "when a brand wants short humor, dry-wit, meme-format, or 大喜利 posts for a social feed".
+- **Source:** brand-safe-social-humor-writing v1.0.1, Handoff Contract, Upstream Inputs, trigger line: "when a brand wants short humor, dry-wit, meme-format, or 大喜利 posts for a social feed".
 - **Why it belongs in C19 and not a new chain:** the trigger need of C19 already covers catching cold or cynical reactions before publishing, and its exit artifact (AntiSlopPreflightPack) is the right exit for a humor post too. A new chain would duplicate C19 (fails I2 Non-overlapping), so the audit proposes an upgrade instead.
 
-## 2. Upgrade record (skill-to-chain-expansion-audit Section 4)
+## 2. Upgrade record (skill-workflow-integration-review Section 4)
 
 | Field | Value |
 |---|---|
 | Chain ID | C19 (Anti-Slop Pre-Flight Publishing) |
 | Stage | New conditional Stage 1H, inserted after Stage 1 (line edit and fact check) and before Stage 2 (reader simulation) |
 | Old skill and version | None. No stage checked humor-specific risks |
-| New skill and version | brand-safe-humor-and-meme-mechanics v1.0.1 |
+| New skill and version | brand-safe-social-humor-writing v1.0.1 |
 | Why the upgrade improves the job | Adds a missing quality check for the post type with the highest misread risk, before the costlier simulation stages run |
 | Contracts that change | Stage 1 to Stage 1H, and Stage 1H to Stage 2. All other C19 contracts are unchanged |
 | Renumbering | None. Stage numbers 1 to 6 keep their v6 meaning |
 
 ## 3. Inserted stage
 
-**Stage 1H, humor safety gate (conditional: the draft is a humor, dry-wit, meme-format, or 大喜利 post for X, Threads, or another short social feed).** brand-safe-humor-and-meme-mechanics runs its Stage 0 evidence gate and its checking Stages 3 to 7 on the edited draft: Punch-Up-Only and off-limits check, Never Explain the Joke gate (including any self-reply), Word Economy and brand voice check, Evidence-Backed Emoji/Symbol Gate, and receipt and slot cap check. Skipped for every non-humor post, Note article, and page.
+**Stage 1H, humor safety gate (conditional: the draft is a humor, dry-wit, meme-format, or 大喜利 post for X, Threads, or another short social feed).** brand-safe-social-humor-writing runs its Stage 0 evidence gate and its checking Stages 3 to 7 on the edited draft: Punch-Up-Only and off-limits check, Never Explain the Joke gate (including any self-reply), Word Economy and brand voice check, Evidence-Backed Emoji/Symbol Gate, and receipt and slot cap check. Skipped for every non-humor post, Note article, and page.
 
 - When the draft has not been written yet, the author may use the skill's Stage 1 and Stage 2 to draft candidates first, inside the owning chain (C5 or C6), and then enter C19 with the chosen draft. C19 itself still never drafts from nothing.
-- The skill's Brand Voice & House Style input is a generic slot. It is filled by the brand's own voice rules (for example from voice-system-builder). Carry the audience, voice and permitted targets from the accepted brief and dated evidence. Use the same audience in the reader and feed simulations. Test the actual references and language against the off-limits list, and omit symbols with unverified readings.
+- The skill's Brand Voice & House Style input is a generic slot. It is filled by the brand's own voice rules (for example from brand-voice-and-writing-guide). Carry the audience, voice and permitted targets from the accepted brief and dated evidence. Use the same audience in the reader and feed simulations. Test the actual references and language against the off-limits list, and omit symbols with unverified readings.
 
 ## 4. Handoff contracts
 
@@ -64,11 +64,11 @@ Chain 19 exists to stop posts that read as AI-made or that draw cold, cynical, o
 
 ## 6. Changes to the C19 record in v6 (read with this addendum)
 
-- **Skill versions:** add brand-safe-humor-and-meme-mechanics v1.0.0.
+- **Skill versions:** add brand-safe-social-humor-writing v1.0.0.
 - **Verification bar:** add "Stage 1H, when run: every QC gate PASS, zero post-punchline sentences, zero unverified emoji or symbols".
 - **Expected deliverable:** AntiSlopPreflightPack adds the Brand-Safe Humor Draft Packet when Stage 1H runs.
 - **Next-chain handoff:** unchanged.
-- **Social execution output suite:** social-native-post-and-caption-writing may receive a humor draft that passed Stage 1H for placement in the wider post plan. No suite stage changes.
+- **Social execution output suite:** social-post-and-caption-writing-ja may receive a humor draft that passed Stage 1H for placement in the wider post plan. No suite stage changes.
 
 ## 7. Inclusion check for the upgrade
 
@@ -90,6 +90,6 @@ Unverified. A C19 dry run with one humor draft (Stage 1H run) and one non-humor 
 
 ## Skills Executed
 
-- `skill-to-chain-expansion-audit` v1.0.1, aid-marketing-skills: PASS: merge-trigger audit of PR #45; decision EXISTING CHAIN UPGRADE PROPOSED; nine inclusion checks scored in Section 7.
-- `decision-research-readiness-gate` v1.0.1, aid-marketing-skills: GO: audit evidence E1 (router v6 on main), E2 (skill inventory on main), E3 (PR #45 change set), and E7 (open pull request list) read from current repository state on 2026-12-29.
+- `skill-workflow-integration-review` v1.0.1, aid-marketing-skills: PASS: merge-trigger audit of PR #45; decision EXISTING CHAIN UPGRADE PROPOSED; nine inclusion checks scored in Section 7.
+- `decision-evidence-check` v1.0.1, aid-marketing-skills: GO: audit evidence E1 (router v6 on main), E2 (skill inventory on main), E3 (PR #45 change set), and E7 (open pull request list) read from current repository state on 2026-12-29.
 - Mechanical checks: aid_doc_check.py with the public repository boundary rule, and aid_release_gate.py as a doc deliverable, both run on this file before the pull request.

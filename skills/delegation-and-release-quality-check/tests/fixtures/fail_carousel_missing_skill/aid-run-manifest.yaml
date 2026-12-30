@@ -1,0 +1,70 @@
+manifest_version: "2.0"
+run_id: example-carousel-01
+deliverable:
+  platform: website
+  id: example-profile-header-01
+  type: carousel
+  public_facing: true
+  shown_to_owner: true
+  maker: design-seat
+foundation:
+  result: GO
+  checked_at: "2026-12-29 08:50 JST"
+  layers:
+    strategy: {path: ../pass_show_article/locks/strategy-lock.md, lock_status: locked}
+    canonical_quadrant: {path: ../pass_show_article/locks/canonical-quadrant-lock.md, lock_status: locked}
+    brand_holotype: {path: ../pass_show_article/locks/brand-holotype-lock.md, lock_status: locked}
+    perception_flow: {path: ../pass_show_article/locks/perception-flow-lock.md, lock_status: locked}
+stac_objective:
+  path: ../pass_show_article/records/STAC_objective.md
+  locked_at: "2026-12-29 09:00 JST"
+scoring_criteria:
+  path: ../pass_show_article/records/scoring_criteria.md
+  locked_at: "2026-12-29 09:00 JST"
+research:
+  status: done
+  date: "2026-12-29 08:55 JST"
+  sources:
+    - measured live profile page at desktop and mobile widths
+SKILLS_USED:
+  - {slug: marketing-brief, version: "1.2.0", step: brief}
+skills_loaded:
+  - {name: creative-brief-prerequisite-check, repository: aid-marketing-skills, version: "1.1.0", sha256: "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"}
+  - {name: stac-objective-setting, repository: aid-marketing-skills, version: "1.0.0", sha256: "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"}
+  - {name: creative-skill-research-update-check, repository: aid-marketing-skills, version: "1.2.0", sha256: "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"}
+  - {name: generated-image-and-video-review, repository: aid-marketing-skills, version: "1.0.3", sha256: "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"}
+  - {name: brand-visual-consistency-check, repository: aid-marketing-skills, version: "1.0.0", sha256: "404ed079c1dcdf65780f6470922af34ca380e287711eb718a7e8426751e33688"}
+reuse_freshness:
+  result: Fresh
+drafts:
+  - {path: ../pass_show_article/drafts/draft_v1.md, created_at: "2026-12-29 10:00 JST"}
+reviewer:
+  name: independent-reviewer
+  verdict: PASS
+  review_file: ../pass_show_article/records/review_independent.md
+live_surface:
+  items:
+    - platform: example-profile
+      evidence_source: live_platform_page
+      desktop_screenshot: ../pass_show_article/evidence/live_desktop.png
+      mobile_screenshot: ../pass_show_article/evidence/live_mobile.png
+      measured_visible_area: {desktop: "1440x240 px", mobile: "390x63 px"}
+      content_inside_visible_area: true
+visual_design:
+  template_id: carousel-v1
+  template_path: ../pass_show_article/records/template_header.html
+  tokens_path: ../pass_show_article/records/design_tokens.json
+  token_lint_result: PASS
+  exemplar_comparison_path: ../pass_show_article/records/exemplar_comparison.md
+  exemplar_verdict: PASS
+score_ledger:
+  path: ../pass_show_article/ledgers/score_ledger.md
+  row_ref: example-article-01
+output_type:
+  name: carousel
+  registry: ../pass_show_article/output_type_registry.json
+  template_id: carousel-v1
+owner_questions: []
+
+marketing_brief:
+  path: marketing_brief.md
