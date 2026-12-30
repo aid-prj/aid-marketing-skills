@@ -42,6 +42,8 @@ Before producing any final recommendation, diagnosis, or commitment with **SKILL
 
 ## Procedure (how the skill runs)
 
+Use [five steps](references/build.md) throughout steps 1 to 4.
+
 1. Pin the scope: the canonical-source boundary, the objective interpreted into marketing-role units (people, counts, usage, not a revenue figure alone), the target, geography, time and learning purpose; collect the actual current evidence. Hold on missing decisive scope (Master section 7, step 1).
 2. Follow the Perception Flow Model v5.0 two-pass build order (book pp. 251-269; [references/sources.md](references/sources.md)): first draft the four core anchor states from consumer research (`現状 -> 興味 -> 購入 -> 愛着`), then logically fill the four bridge states (`使用体験 -> 発信 -> 第一印象 -> 課題認知`). Apply the Elevator Model by recording who to avoid acquiring (`target_exclusion`, book p. 174).
 3. Write the eight state records of F3: behavior and perception separately, actual versus intended distinct, evidence and owner or uncertainty per state; a state with no evidence is Not assessed, never invented.

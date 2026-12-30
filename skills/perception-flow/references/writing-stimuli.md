@@ -7,6 +7,22 @@ Each of the seven stimulus boxes holds the thing the target reader actually meet
 A box that only describes a kind of stimulus, such as "open with a scene where the reader pauses before a meeting", tells the writer what to plan but gives the reader nothing to react to. The team then cannot tell whether the stimulus works until the article or advertisement is already made.
 
 
+## 移行ごとの刺激と媒体
+
+音部大輔『ブランディングの文法』第6章に基づく。以下は [作成手順の第4段階](build.md) で使う問い。答えは今回の対象者、利用状況、戦略、利用できる資源から決める。既存の文章検査とは別に、本人が接点で何を経験するかも確かめる。
+
+| 移行 | 何を知覚すれば次の認識に進むか | どんな場で届くか |
+| --- | --- | --- |
+| ① 現状 → 課題認知 | 今の対処で解決しきれない仕組みを、本人が何から確かめられるか。 | その説明を信頼できる情報源はどこか。必要な速さと範囲で届くか。 |
+| ② 課題認知 → 興味 | その課題について本人が得るベネフィットは何か。どの機能が裏づけになるか。 | 本人が解決策を探すとき、自分に関係があると理解し、根拠も確認できる場はどこか。 |
+| ③ 興味 → 購入 | 欲しい理由を今買うきっかけに変えるものは何か。意向があるのに進めない具体的な事実があるか。 | 実際に選ぶ人が判断し、手続きする場所と時機に届くか。 |
+| ④ 購入 → 第一印象 | 購入時の期待が受け取り時にどう変わるか。先に届く感覚がどの期待を形づくるか。 | 入手経路ごとに、受け渡しから開封、初回接触まで、本人が実際に触れる順で確認できるか。 |
+| ⑤ 第一印象 → 使用体験 | 何が手がかりになれば自然に正しい使い方を選べ、期待した結果を実感できるか。 | 操作や利用の瞬間に、迷う場所でその手がかりに気づけるか。 |
+| ⑥ 使用体験 → 愛着 | 習慣、自分で関わる余地、使い続ける利便のどれが満足を支えるか。離れにくくしていないか。 | 繰り返し使う環境や再購入の時点で、その利点を本人が確かめられるか。 |
+| ⑦ 愛着 → 発信 | 誰と何を分かち合いたいか。なじみのある話題に新しさがあり、自分らしく人に語り直せるか。 | 既存の利用者同士が出会う場や日常の会話で、伝えたくなるときに材料が手に入るか。 |
+
+ブランドの人格とベネフィットを保ち、接点ごとの役割に合わせて内容と表現を選ぶ。文言の一致も不一致も、それだけでは合否の根拠にならない。
+
 ## What the stimulus field is
 
 Objective: the stimulus is a statement that creates the desired perception shift in the reader's mind. Each box serves one locked transition, from that box's before perception to its after perception. Write the box by starting from that shift and asking what statement, read once, would cause it.

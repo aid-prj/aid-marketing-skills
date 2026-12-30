@@ -102,6 +102,12 @@ Layer note: these fields are Layer 1 and brand-agnostic. The personality text, t
 
 ## Procedure
 
+### Commissioning a creative stimulus
+
+Use [the Ver.4.0 companion](assets/creative-brief-template.md) for each commissioned stimulus (音部大輔『ブランディングの文法』第6章, 図表6-2). Keep the chain brief and its existing contract. Carry the same project ID, model version, stimulus number, adjacent perceptions and observable actions into both records. Verify the numbers and meaning against the source flow. A single purpose for one piece does not mandate identical wording at different touchpoints. Express the personality as how a person would behave and speak in this situation. Brief the outcome and constraints while leaving room for the specialist to choose the execution.
+
+Check the companion with `python3 skills/marketing-brief/scripts/check_creative_brief_v4.py FILE.md` from the repository root. Use `--require-approved` when checking for recorded acceptance. This checks structure only. Verify the actual approvals against their records. Keep the existing marketing brief checker and dispatch checks for the chain brief. Complete the draft with missing evidence or signatures recorded as pending. Neither the draft nor a structural pass gives permission to start commissioned work, send anything or promise payment.
+
 1. Confirm the upstream strategy record exists and is current. If not, hold.
 2. Write section 1 and section 2 first, so the brief starts from the problem and the strategy.
 3. Write the three objectives in section 3, and check that each lower level serves the one above it.

@@ -481,6 +481,12 @@ Upstream-change cascade rule: when `brand-holotype-lock.md` changes, show the us
 - **Rule:** a Benefit, Equity or other box written as a "<modifier>価値" label (for example a functional, emotional or experiential value label) is rewritten as a benefit seen from the consumer's side before the sheet is locked. Source: 音部大輔『ブランディングの文法 意味と市場の創造』（宣伝会議, 2026）, pp. 115-116.
 - **Mechanical backstop:** `skills/value-proposition-canvas/scripts/check_value_language.py` flags the label form in a text export of the sheet. A flag is a prompt to rewrite, not a judgement that the rewrite is good.
 
+### Carry the benefit into each handoff
+
+音部大輔『ブランディングの文法』第2章。機能・性能はブランドが何をするか、ベネフィットはその結果、どんな状況で本人に何ができ、何を感じられるかで書き分ける。機能から具体的な使用場面をたどり、個人の能力を使う・温存する・高める喜び、人との関係で得る喜び、他者の体験を自分のことのように味わう喜びを検討する。分類名を答えにせず、本人が実感できる変化を選ぶ。
+
+認識の流れ、制作依頼、接点の表現に渡すときも、便益を指す「価値」はベネフィットと明記する。ブランドの価値観、金銭的評価、固有のモデル名や既存の項目名は保持する。ブランドの人格を保ちながら、各接点でどの認識を変えるかに応じて、伝える内容と表現を決める。
+
 ### T5.4 Meaning continuity and name-only renewal
 - **Objective:** brand meaning compounds in memory when it stays consistent, so spending works as investment.
 - **Rule:** when a renewal, relaunch or extension keeps the brand name but replaces its meaning (target or benefit), flag it as a name-only renewal in the working record and route it to review. Removing an old meaning and building a new one under the same name can cost more than a new name, because the meanings conflict. Source: 音部大輔『ブランディングの文法 意味と市場の創造』（宣伝会議, 2026）, pp. 80-85.

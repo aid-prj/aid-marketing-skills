@@ -68,6 +68,16 @@ If the request is only to choose between a customer journey map and a Perception
 
 ## Procedure
 
+### Evidence to collect for each phase
+
+Apply 音部大輔『ブランディングの文法』第7章 to the marketing activity. Keep the same model revision, learning objective and transition identifiers across phases. Start with available records and prepare the complete plan. For a phase that has not happened, specify what to observe, who will check it, when, the decision threshold and the action it would change. Never turn a plan into a measured finding or require a reply to finish the draft.
+
+- **Before.** Reconstruct the path of actual loyal users, from prior habit and the episode that started the search, through first interest, media encountered, purchase trigger, first impression and use, to satisfaction, attachment, what losing the brand would change and what they shared with whom. Compare the sequences across people. Look for a common perception change and the closest non-users by situation, motivation and desired benefit. Separate what people experienced from the stimuli the team must still design. Treat logs as observable behaviour and mark inferred motives. With no loyal users, specify the test and leave the hypothesis unverified. For a large commitment, pretest comprehension, change in intention, delayed recall and the relevant product, price and distribution experience. Before execution exists, test the proposed motive, benefit and price together.
+- **During.** Identify the earliest responders and compare their expected and observed path against the same denominator and time window. Separate delivery, quality and response before changing volume or clarity. Specify a warning threshold, the person acting on it and what to change. Check whether a local signal holds for later responders. Revisit the strategy if the objective or total available resources changed materially.
+- **After.** For each supported result, connect the stimulus actually delivered to the perception, observed action and outcome. Identify evidence for each link, plausible competing explanations and how to distinguish them. Do not infer causation from sequence alone. Compare delivery with the brief. Record the reusable mechanism separately from the team's intervention, then record what to keep, what to change, who will try it next and the next test. Feed lessons into procedures without assigning personal credit or blame.
+
+A campaign result, a reader simulation and an independent inspection of the artifact answer different questions. None substitutes for either of the others.
+
 1. **Validate inputs and select stage(s)** (`PRE_LAUNCH`, `IN_FLIGHT`, `POST_LAUNCH`, or `FULL_PLAN`). Return `HOLD: Research Required` if required evidence is missing.
 2. **If Pre-Launch:** check loyalist archetype fit, score 4P stimulus quality per transition against Action Standards, and issue Go / Fix-Stimulus / No-Go report.
 3. **If In-Flight:** inspect "1st Fish" early-buyer evidence to pinpoint the first stalling transition; if an unexpected event occurred, run the Two-Pillar VUCA Triage (Objective changed? Resources changed?) and output an In-Flight Triage Card.
