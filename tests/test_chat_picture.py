@@ -53,6 +53,31 @@ class ChatPicture(unittest.TestCase):
         with Image.open(self.png, formats=["PNG"]) as picture:
             picture.verify()
 
+    def test_chat_copy_keeps_every_pixel_and_never_overwrites(self):
+        notes = (SCRIPT.parents[1] / "docs" / "run-evidence.md").read_text(encoding="utf-8")
+        section = notes.split("### Recover a missing picture", 1)[1]
+        code = section.split("```python\n", 1)[1].split("```", 1)[0]
+        program = self.src.with_name("copy_page.py")
+        program.write_text(code + "\nchat_copy('data.png', 'retry.png', 9, (220, 220, 220, 255))\n",
+                           encoding="utf-8")
+        original = Image.new("RGBA", (32, 48), (10, 20, 30, 255))
+        original.putpixel((31, 47), (90, 80, 70, 50))
+        original.save(self.png)
+        untouched = self.png.read_bytes()
+        def run():
+            return subprocess.run([sys.executable, program.name], cwd=program.parent,
+                                  capture_output=True, text=True)
+        result = run()
+        self.assertEqual(result.returncode, 0, result.stderr)
+        out = program.with_name("retry.png")
+        with Image.open(out) as copy:
+            self.assertEqual(copy.size, (50, 66))
+            self.assertEqual(copy.crop((9, 9, 41, 57)).tobytes(), original.tobytes())
+        first = out.read_bytes()
+        self.assertNotEqual(run().returncode, 0)
+        self.assertEqual(out.read_bytes(), first)
+        self.assertEqual(self.png.read_bytes(), untouched)
+
     def test_empty_and_unfilled_fields(self):
         for fields in ([], [["A", ""]], [["A", "TBD"]], [["A"]]):
             with self.subTest(fields=fields):

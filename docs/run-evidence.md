@@ -94,6 +94,36 @@ If an individual sheet cannot be repaired in this turn, run `python3 scripts/cha
 
 On a host supporting sandbox image Markdown, use `python3 scripts/chat_reply.py record.json --images OUTPUT_DIRECTORY`. Insert each emitted line as its own paragraph in the answer, next to its decision notes. Do not wrap image lines in code. Add `--reply reply.md` to the same command to check the proposed response body in UTF-8 before returning that exact body. Repair missing, reused, blank, broken or fenced images at their source. With native image attachments, attach the inspected files in the same order. If a file is unavailable, still attach all working pictures and name the missing ones. Neither the exit status nor Markdown proves visibility. Inspect the posted pictures when possible. If only text is available, resume the missing images from the saved fields when the capability returns. Never repeat the problem question just to attach them.
 
+### Recover a missing picture
+
+If only the label, file card or error appears, compare the posted pictures with the expected pages. Keep the visible ones. For the missing page, check the original PNG and fields first. Fix any rendering error at its source. For a correct PNG, make a fresh chat copy with additional outer space under a new name. Renaming alone can leave the same failure. Preserve every pixel of the sheet, including the credit. Leave the print original untouched.
+
+Run this locally in the same chat with the inspected input and a new output path in its attachment directory. Set the margin from the sheet's available space and legibility at chat width. Use its existing paper color.
+
+```python
+from pathlib import Path
+from PIL import Image, ImageOps
+
+def chat_copy(source, destination, margin, paper):
+    if type(margin) is not int or margin < 1:
+        raise ValueError("Choose a positive margin in pixels.")
+    with Image.open(source, formats=["PNG"]) as original:
+        w, h = original.size
+        if (w + 2 * margin) * (h + 2 * margin) > Image.MAX_IMAGE_PIXELS:
+            raise ValueError("Use a smaller margin or split the view at a field boundary.")
+        sheet = original.convert("RGBA")
+    padded = ImageOps.expand(sheet, border=margin, fill=paper)
+    with Path(destination).open("xb") as output:
+        padded.save(output, format="PNG")
+    with Image.open(destination, formats=["PNG"]) as saved:
+        area = (margin, margin, margin + w, margin + h)
+        if saved.size != padded.size or saved.crop(area).tobytes() != sheet.tobytes():
+            raise ValueError("Chat copy failed readback.")
+    return destination
+```
+
+Open and display the new PNG in the notebook. Check readability after fitting it to the chat. Update the affected page's attachment path and embed the new file as its own image paragraph, with a blank line on each side. Keep decision notes separate. If the host reports that the image is unavailable and offers Retry, use it when accessible. Check the picture in the actual reply. Record initial visibility and recovery separately. If the picture still cannot be seen, mark it pending and continue the draft.
+
 ## Verify changes
 
 Record the public revisions of the entry and library. Reopen both and affected dependencies after a revision change in a running chat. Keep valid project decisions. Exercise the route through its exit, the counterexample, control, continuation and visible result. In separate fresh real chats use only public links with different businesses. Record the request, differences attributable to evidence, failures and retest for each of the seven checks. Keep automated tests, simulations and real chats separate. Earlier untested routes stay open until observed.
