@@ -25,7 +25,7 @@ BT = chr(96)
 
 # Plain gate results below are diagnostics. They cannot authorize a creative handoff.
 STANDING_RULES = [
-    "For creative choices this rule precedes the numbered rules. Follow docs/creative-decisions.md. Ask once for the illustrated board choice and wait unless delegated or unattended. Require a checked choice on the brief. A manifest-only PASS is insufficient.",
+    "For creative choices this rule precedes the numbered rules. Follow docs/creative-decisions.md. The team chooses the references on the illustrated board. Require a checked choice on the brief. A manifest-only PASS is insufficient.",
     "Resume the saved business, route, output and stage. Reopen the active entry, router and docs/run-evidence.md on revision change. Retain valid approvals and distinguish drafts, rejected work and missing observations.",
     "1. Foundation order first: Strategy -> Canonical Quadrant -> Brand Holotype Model -> Perception Flow Model -> Brief. Never infer a Perception Flow Model stage when the sheet itself is not LOCKED.",
     "2. Lock STAC objective and scoring criteria BEFORE any draft. A lock time later than a draft is a hard FAIL.",
@@ -33,7 +33,7 @@ STANDING_RULES = [
     "4. Generate every delegation brief with aid_brief_build.py from a PASSing dispatch manifest; never write briefs from memory. Receivers refuse briefs without an attached PASS receipt.",
     "5. Every deliverable shown to the owner or published requires a non-maker reviewer who writes a separate review file, plus live-page desktop and mobile verification for visuals.",
     "6. Delete and rebuild from scratch on QA failure: fix the upstream skill first, never patch a failed output in place.",
-    "7. Never ask the owner creative questions. Decide them with a target-reader test against locked STAC criteria and a non-maker check.",
+    "7. Decide tactics with a target-reader test against locked STAC criteria and a non-maker check. Group strategic questions with recommendations and reasons. Ask once about complete alternatives. If unanswered, continue with the recommended draft as unapproved. Require explicit final approval separately before paying, sending, publishing or irreversible changes.",
     "8. Onboard every new output type with output-type-onboarding before its first piece ships.",
     "9. For saved commits (frozen_main_sha), every skill hash must match that commit. A later file change with the same version is a warning; a newer skill version fails and requires a re-run. With no saved commit, compare directly with current main.",
     '10. For the first piece of a new output type, set output_type.first_piece: true and record a passing output_type.reader_test and a passing non-maker reviewer. It can then be shown with a pending-exemplar notice. Register it on approval. Refuse first_piece if that template already has an approved exemplar.',

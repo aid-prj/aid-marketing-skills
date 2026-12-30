@@ -1,5 +1,7 @@
 Before naming or revising, use the [creative decision procedure](creative-decisions.md). Offer to prepare and run any permitted reading test yourself. Ask only for indispensable evidence or permission. Do not contact anyone.
 
+**Controlling rule for every stage.** Apply the [agency policy](creative-decisions.md#agency-decisions-take-precedence) before any audience-facing decision or rewrite. The agency selects examples and tactics. Treat reference-choice waits as internal checks. Ask once about finished alternatives. If nobody can answer continue unapproved drafts, never spend, send or publish. Start [ad production](ad-production.md) on any ad request, even without a brief.
+
 # Brand Naming Quadrant (the naming fit loop)
 
 A library addition that every naming skill and chain runs. It decides which names pass, as a closed loop in place of a flat checklist. The naming methods in this library stay whole and unchanged: their audits run as their authors wrote them and feed the loop as inputs and checks.
