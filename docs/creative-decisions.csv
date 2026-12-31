@@ -622,7 +622,7 @@ D620,N,戦略（誰に・何を・なぜ選ぶか）,写真・絵・人物・サ
 D621,K,戦略（誰に・何を・なぜ選ぶか）,良し悪しの判定方法・合格線・承認,良し悪しの判定方法・合格線・承認,skills/stac-objective-setting/SKILL.md,5f0cee218b1a5f3a
 D622,N,戦略（誰に・何を・なぜ選ぶか）,長さ・文字数・本数・枚数,長さ・文字数・本数・枚数,skills/personas/SKILL.md,5cea1aa1d69b5256
 D623,N,戦略（誰に・何を・なぜ選ぶか）,改行・段落・文の長さ,改行・段落・文の長さ,skills/perception-flow/references/writing-stimuli.md,9c5ffe09d96f1700
-D624,K,戦略（誰に・何を・なぜ選ぶか）,リンクの置き方,想起の確認,skills/category-entry-points/SKILL.md,7f7f0abee1d1bdaa
+D624,K,戦略（誰に・何を・なぜ選ぶか）,リンクの置き方,想起の確認,skills/category-entry-points/references/output-spec.md,7f7f0abee1d1bdaa
 D625,A,戦略（誰に・何を・なぜ選ぶか）,何を一番伝えるか（価値・ひと言・ビッグアイデア）,何を一番伝えるか（価値・ひと言・ビッグアイデア）,skills/webb-young-idea-technique/SKILL.md,05f88ed2bd65b455
 D626,N,戦略（誰に・何を・なぜ選ぶか）,名前,名前,skills/benefit-segmentation/SKILL.md,944cbf85473cc1b4
 D627,E,戦略（誰に・何を・なぜ選ぶか）,商品・特典・組み合わせの出し方,商品・特典・組み合わせの出し方,skills/brand-syntax-model/SKILL.md,edd4294afd827eec
@@ -631,14 +631,14 @@ D629,K,戦略（誰に・何を・なぜ選ぶか）,その他,再検討する�
 D630,A,戦略（誰に・何を・なぜ選ぶか）,何と比べ、どの位置を取るか,何と比べ、どの位置を取るか,skills/obviously-awesome-positioning/SKILL.md,1711d70d434d30cc
 D631,A,戦略（誰に・何を・なぜ選ぶか）,価格の決め方・見せ方,認識をどう変えるか,skills/dispatch-quality-gate/scripts/check_marketing_brief.py,c96507c55b0819d9
 D632,A,戦略（誰に・何を・なぜ選ぶか）,どの困りごと・本音・場面を取り上げるか,どの困りごと・本音・場面を取り上げるか,skills/discovery-synthesis-and-validation/SKILL.md,152af5e9ead8477d
-D633,K,戦略（誰に・何を・なぜ選ぶか）,根拠として何を見せるか（事例・数字・声）,根拠として何を見せるか（事例・数字・声）,skills/perception-flow/SKILL.md,548293babe7b5a6f
+D633,K,戦略（誰に・何を・なぜ選ぶか）,根拠として何を見せるか（事例・数字・声）,根拠として何を見せるか（事例・数字・声）,skills/perception-flow/references/witnessed-event.md,548293babe7b5a6f
 D634,K,戦略（誰に・何を・なぜ選ぶか）,読みやすさ・伝わるかの確認,読みやすさ・伝わるかの確認,skills/kantar-meaningful-different-salient/SKILL.md,9afb40acc3db5ba6
 D635,K,戦略（誰に・何を・なぜ選ぶか）,参考例・見本の選び方と見せ方,参考例・見本の選び方と見せ方,skills/research-protocol/SKILL.md,8c4a48deba769b9e
 D636,K,戦略（誰に・何を・なぜ選ぶか）,依頼者への返し方（要約・説明・次の手順・図の添付）,依頼者への返し方（要約・説明・次の手順・図の添付）,skills/front-door-triage/SKILL.md,7b076e751075c784
 D637,A,戦略（誰に・何を・なぜ選ぶか）,構成・順番・話の流れ,構成・順番・話の流れ,skills/strategic-syntax-model/SKILL.md,5d328fc357d9676e
-D638,N,戦略（誰に・何を・なぜ選ぶか）,タグライン・コピーの決め台詞,タグライン・コピーの決め台詞,skills/perception-flow/SKILL.md,5dc7531fb30b2828
+D638,N,戦略（誰に・何を・なぜ選ぶか）,タグライン・コピーの決め台詞,タグライン・コピーの決め台詞,skills/perception-flow/references/witnessed-event.md,5dc7531fb30b2828
 D639,A,戦略（誰に・何を・なぜ選ぶか）,いつ・どの頻度で出すか,いつ・どの頻度で出すか,skills/differentiate-or-die/SKILL.md,1dd38a16883d0f3d
-D640,N,戦略（誰に・何を・なぜ選ぶか）,動画の長さ・絵コンテ・編集・音・語り,読み手の内心の表し方,skills/perception-flow/SKILL.md,e8aa1e518dd795ab
+D640,N,戦略（誰に・何を・なぜ選ぶか）,動画の長さ・絵コンテ・編集・音・語り,読み手の内心の表し方,skills/perception-flow/references/witnessed-event.md,e8aa1e518dd795ab
 D641,N,戦略（誰に・何を・なぜ選ぶか）,声とトーン,声とトーン,skills/evidence-inference-hypothesis-rules/SKILL.md,6ad6b031a1b00c4d
 D642,N,戦略（誰に・何を・なぜ選ぶか）,言い回し・言葉選び・使わない言葉・言語,言い回し・言葉選び・使わない言葉・言語,skills/positioning-statement/SKILL.md,4d09de0a15a3571f
 D643,K,タグライン・コピー,良し悪しの判定方法・合格線・承認,良し悪しの判定方法・合格線・承認,skills/tagline/SKILL.md,9237d19b11fa5c20

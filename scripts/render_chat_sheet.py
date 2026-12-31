@@ -60,6 +60,12 @@ def render(data, target, font_file=None):
     if "credit" in data:
         words.append(filled(data["credit"]))
     notes = {k: filled(data[k]) for k in ("source", "reason", "rejected", "impact")}
+    japanese = re.search(r"[぀-ヿ一-鿿]", "".join(words))
+    # A reading copy of another sheet sets show_notes to false. A decision sheet shows them.
+    shown = [] if data.get("show_notes") is False else list(zip(
+        ("根拠", "選んだ理由", "選ばなかったもの", "これで変わること") if japanese else
+        ("Source", "Why this", "Not chosen", "What it changes"), notes.values()))
+    words += [v for pair in shown for v in pair]
     theme = data.get("theme") or {}
     if not isinstance(theme.get("reason"), str) or not theme["reason"].strip():
         theme = {}
@@ -126,9 +132,17 @@ def render(data, target, font_file=None):
         cursor += margin // 2
         add(label, 43)
         add(value, 51)
+    if shown:
+        cursor += margin // 2
+        rules.append(cursor)
+        cursor += margin // 2
+        for label, value in shown:
+            add(label, 32)
+            add(value, 40)
+            cursor += margin // 4
     if "credit" in data:
         cursor += margin // 2
-        add(words[-1], 40)
+        add(filled(data["credit"]), 40)
     height = cursor + margin
     if width * height > Image.MAX_IMAGE_PIXELS:
         raise ValueError("Split at a field boundary and preserve the title and credit.")
@@ -145,7 +159,7 @@ def render(data, target, font_file=None):
         if saved.tobytes() != im.tobytes():
             raise ValueError("Image readback failed.")
     return dict(png=str(target), title=title, fields=len(rows), notes=notes,
-                theme_reason=theme.get("reason") or "No identity supplied. Neutral grayscale and local type.",
+                notes_shown=bool(shown), theme_reason=theme.get("reason") or "No identity supplied. Neutral grayscale and local type.",
                 next_step="Inspect and embed this actual image inline. Chat display is unverified.")
 
 
