@@ -120,7 +120,7 @@ Field 6. Search intent record (Step 5). The live search source used, named hones
 
 Field 7. Week 1 Draft and Numbered-Fixes Record (Steps 6 and 7). Week 1 draft outline and key messages linked directly to the Field 5 brief and Field 6 search intent (or missing citations named). Any editorial revisions are logged as a concise numbered fix list (avoiding blind full-rewrites) with a before-and-after change check. *(Teams using the optional power-user multi-file appendix may run Week 1 in a separate fresh builder session.)*
 
-Field 8. Weekly routine, downstream handoff, and hold line. The Monday weekly routine status against the ~30-minute benchmark; downstream editorial handoff readiness (stop-ai-slop-jp, line-editing-ja, fact-checking-ja for Japanese deliverables; line-editing-en and fact-checking-en for English deliverables); every missing file, unrun step, or failed check; and the run's hold position. No piece count, traffic, inquiry, or sales outcome is promised; the practitioner source's fictional example may be named only as fictional.
+Field 8. Weekly routine, downstream handoff, and hold line. The Monday weekly routine status against the ~30-minute benchmark; downstream editorial handoff readiness (ja-en-anti-slop, line-editing-ja, fact-checking-ja for Japanese deliverables; line-editing-en and fact-checking-en for English deliverables); every missing file, unrun step, or failed check; and the run's hold position. No piece count, traffic, inquiry, or sales outcome is promised; the practitioner source's fictional example may be named only as fictional.
 
 出典行：最後に次の1行をそのまま書く。
 出典：ライブラリ管理者「Monthly Marketing Calendar (Plan a Month of Marketing)」v0.3.1、2026-12-28。戦略起点の月間スロット設計、1枚月間コンテンツ計画表、および企業マーケティングチーム・外部パートナー連携対応ルールは[Local]による標準化設計である。

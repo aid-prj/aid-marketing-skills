@@ -2,7 +2,7 @@
 name: humanizer
 legacy_id: FW-CN-010
 version: "0.1.8"
-description: "Edit an English draft so it stops sounding machine-written, after blader's Humanizer, without changing what it says. Use when text reads like AI. For Japanese text, use FW-CN-019."
+description: "Edit an English draft so it stops sounding machine-written, after blader's Humanizer, without changing what it says. Use when text reads like AI. For Japanese, use ja-en-anti-slop."
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
@@ -77,7 +77,7 @@ Each item is answered yes or no against the finished output. Any "no" holds the 
 - Changing the writer's position, claims, facts or conclusion, and strengthening or softening any of them.
 - Fact-checking as a deliverable; objections to the writer's position belong to a separate review, never inside the rewrite.
 - Copy-editing corrections as a deliverable (FW-CN-018 Copy Editing, a separate line): error and consistency fixing is not imported; a correction is made only where a tell edit itself requires it.
-- Japanese-prose tell catalogues (FW-CN-019 stop-ai-slop-jp, a separate line): the 26 patterns are English-prose patterns; no Japanese tell is imported as an author rule.
+- Japanese-prose tell catalogues (ja-en-anti-slop, a separate line): the 26 patterns are English-prose patterns; no Japanese tell is imported as an author rule.
 - Any pattern, count or rule from a Humanizer version other than v5.0.1 (earlier versions carried 33 and 29 patterns and a different fact rule).
 - Wikipedia page wording quoted beyond the pinned SKILL.md's own statement of basis.
 - The author's v5.0.1 add-a-fact permission: excluded from the library runs by the [Local] safeguard stated at F1 and Master §13.2.

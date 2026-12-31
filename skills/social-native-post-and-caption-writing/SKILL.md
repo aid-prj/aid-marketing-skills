@@ -1,7 +1,7 @@
 ---
 name: social-native-post-and-caption-writing
 version: "1.0.4"
-description: " Enforces Facts-First / Zero-Added-Opinions drafting, a structured human voice pass wired to stop-ai-slop-jp -> line-editing-ja -> fact-checking-ja -> publishing-qa, and a Full-Week Series Variation Audit that counts repeated openings and closings across a week. Use when writing Japanese social posts or captions."
+description: " Enforces Facts-First / Zero-Added-Opinions drafting, a structured human voice pass wired to ja-en-anti-slop -> line-editing-ja -> fact-checking-ja -> publishing-qa, and a Full-Week Series Variation Audit that counts repeated openings and closings across a week. Use when writing Japanese social posts or captions."
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
@@ -40,7 +40,7 @@ Scope statement: this skill produces finished, native Japanese social copy for t
   1. Single posts can read smoothly while a full week of posts repeats the same opening pattern (such as consecutive `〜していますか？` hooks), creating unmistakable "AIっぽさ" across the feed.
   2. AI drafts frequently preserve numbers accurately while inventing impressions, feelings, or examples the writer never stated ("数字は全部合っていたのに、言っていない感想が足されていた").
   3. Skipping first-hand facts and a human voice pass produces "誰の投稿でもない文章" that readers scroll past.
-- Canonical downstream QA chain (fixed order): `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`. Company-level voice standards come upstream from `ai-output-quality-and-voice-control`. If that upstream skill is not present in the working tree, use the voice reference samples supplied in Field 1 and mark the upstream standard as not supplied; do not invent a substitute. Land the change that adds `ai-output-quality-and-voice-control` before or together with this skill so the slug resolves.
+- Canonical downstream QA chain (fixed order): `ja-en-anti-slop` -> `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`. Company-level voice standards come upstream from `ai-output-quality-and-voice-control`. If that upstream skill is not present in the working tree, use the voice reference samples supplied in Field 1 and mark the upstream standard as not supplied; do not invent a substitute. Land the change that adds `ai-output-quality-and-voice-control` before or together with this skill so the slug resolves.
 - Evidence labels (working record only): [SUPPLIED] writer's first-hand facts, approved source article, voice reference samples, Brand Holotype Model positioning; [Local] platform constraints, series variation caps, and audit rubric.
 
 ## F3 MANDATORY OUTPUT RULES
@@ -87,7 +87,7 @@ Field 6. Source-to-Draft Traceability Table (`source_traceability`):
 
 Field 7. Canonical QA Handoff and Disclosure Wiring (`qa_handoff`):
 - Fixed per-draft QA sequence:
-  1. `stop-ai-slop-jp` (remove AI-writing tells without altering facts)
+  1. `ja-en-anti-slop` (remove AI-writing tells without altering facts)
   2. `line-editing-ja` (natural Japanese rhythm and concision)
   3. `fact-checking-ja` (verify every number, date, quote, and source)
   4. `publishing-qa` (final release, rights, and `platform-disclosure-rules` / `honesty-and-ai-disclosure` check)
@@ -106,7 +106,7 @@ Field 1 does not need a writer with a personal story. Where there is none, or th
 3. Opening and closing pattern tags assigned to every post?
 4. Full-Week Series Variation Audit table run with question-form openings capped at `max(1, floor(0.40 * N))` and at most 2 per week (max 1 for 3-4 posts; max 2 for 5-7 posts), and no opening type over 40%?
 5. Human Voice Pass includes the 3-point check (number sources, zero exaggeration, own words)?
-6. Downstream QA sequence written in exact canonical order (`stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`)?
+6. Downstream QA sequence written in exact canonical order (`ja-en-anti-slop` -> `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`)?
 7. Strictly model-agnostic and tool-agnostic (zero AI model, vendor, or seat names)?
 8. Zero em dashes (U+2014) or horizontal bars (U+2015), and Brand Holotype Model written in full?
 
@@ -124,7 +124,7 @@ Field 1 does not need a writer with a personal story. Where there is none, or th
 - D1 (Added opinion / hallucinated impression): inserting any feeling, impression, or example not in the Fact Sheet. Hard fail; delete immediately.
 - D2 (Series sameness): shipping a week of posts where question-form openings exceed `max(1, floor(0.40 * N))` (also capped at 2 per week) or one opening pattern dominates (>40%). Hard fail; rewrite flagged openings.
 - D3 (Platform cloning): copying identical text across X, Threads, Instagram, and LinkedIn without native adaptation.
-- D4 (QA sequence drift): skipping or reordering `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`.
+- D4 (QA sequence drift): skipping or reordering `ja-en-anti-slop` -> `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`.
 - D5 (Engine coupling): naming any AI model, vendor, or seat.
 
 ## F8 Reader layers
@@ -151,7 +151,7 @@ Field 1 does not need a writer with a personal story. Where there is none, or th
 3. **Draft with Varied Openings:** Write native Japanese drafts using varied opening types (A to F) and exact character/fold discipline; supply distinct opening options when useful for lead posts.
 4. **Run Source Traceability & Human Voice Pass:** Verify every fact/number traces to Field 1, delete any added impression, and mark 1 to 2 spots for the marketer's own spoken phrasing.
 5. **Run Full-Week Series Variation Audit:** Lay out the week side by side, count opening/closing patterns, enforce caps, and rewrite any cluster of repeated patterns.
-6. **Hand Off to Canonical QA:** Route approved drafts through `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`.
+6. **Hand Off to Canonical QA:** Route approved drafts through `ja-en-anti-slop` -> `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`.
 
 ## Elements
 - First-Hand Fact Sheet (`primary_fact_sheet`)

@@ -2,6 +2,11 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2026-12-31: one skill for AI-sounding writing
+
+- Added [ja-en-anti-slop](./skills/ja-en-anti-slop/SKILL.md) 1.0.0. It joins Minoru's unslop (finishing Japanese and English drafts) and the Japanese review that was `stop-ai-slop-jp`, with the five checks. The review, its rules, source notes and history moved there whole. No text was removed.
+- [stop-ai-slop-jp](./skills/stop-ai-slop-jp/SKILL.md) is now a short page that points to the new skill, so old links and FW-CN-019 keep working. Skills and routing documents now name the new skill.
+
 ## 2026-12-31: an insight step before the customer journey
 
 - [insight-definition](./skills/insight-definition/SKILL.md) 0.1.8 now sets the first state of a customer journey from real voices: [the method](./skills/insight-definition/references/journey-start.md) keeps quotes apart from readings, looks for counter-evidence and offers about three starting states to pick from. It needs only ordinary web search.

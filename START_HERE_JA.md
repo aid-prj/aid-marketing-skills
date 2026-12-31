@@ -92,6 +92,6 @@ Chain 1 で「施策の前に原因と未確認事実を整理する感覚」が
 
 ## Skills Executed
 - `voice-system-builder`（ブランドごとの文体・トーン設計と禁止表現ルール適用）
-- `stop-ai-slop-jp`（具体性・水増し排除・AI臭チェック）
+- `ja-en-anti-slop`（具体性・水増し排除・AI臭チェック）
 - `platform-disclosure-rules`（守秘義務・匿名化・モデル中立表記）
 - `publishing-qa`（公開前衛生チェック）

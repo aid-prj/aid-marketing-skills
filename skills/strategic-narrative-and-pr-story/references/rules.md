@@ -20,7 +20,7 @@ Scope statement: this skill produces only the ten-field Strategic Narrative and 
 - Not a press release generator, ad copywriter, or single-post social writer; sits above individual campaigns as the master narrative spine and hands execution to C5 and C6 content and PR execution and Japanese writing/QA skills.
 - Never attacks named competitors, individuals, or customers personally; the enemy is always a broken status quo or structural assumption.
 - Never invents market trends, statistics, customer quotes, awards, or milestones; absent proof stays marked "not supplied" (要確認) and held out of external messaging.
-- Never bypasses the Chain C1 strategy lock, the Chain C2 Stage 5 Brand Holotype Model where required, or pre-release verification (`stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`).
+- Never bypasses the Chain C1 strategy lock, the Chain C2 Stage 5 Brand Holotype Model where required, or pre-release verification (`ja-en-anti-slop` -> `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`).
 - Strictly model-agnostic and tool-agnostic: never names, compares, or recommends specific AI models or software vendors.
 
 ## F6 Corporate Production Layer additions (v1.0.0)
@@ -28,7 +28,7 @@ Scope statement: this skill produces only the ten-field Strategic Narrative and 
   1. Deterministic inbound contract after Chain C2 Stage 5 (Brand Holotype Model via `brand-holotype`), with the Chain C1 strategy lock (`ficc-strategy-quadrant`, Stage 0 Root-Problem) and `corporate-marketing-intake`, optional entry after Chain C1 for an executive or movement narrative, and the E5 strategy-verification gate.
   2. Four-part Narrative-to-Channel Translation Matrix (PR & Media 4-lens cards, Executive & Internal Alignment, Customer & Brand Story handoffs, and Build-in-Public Editorial Beat Map).
   3. Explicit Anti-Hype Guardrail Table tying every narrative claim to verified [SUPPLIED] proof points and `fact-checking-ja`.
-  4. Outbound wiring into C5 and C6 content and PR execution (Chain C2 Stage 8 where leadership sign-off is pending), `one-page-memo`, `corporate-managing-up-and-alignment`, `storybrand-sb7`, `story-spine`, and the Japanese QA route `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`, with `strategy-as-a-story` as an upstream consistency anchor and `ai-output-quality-and-voice-control` as the team standard, plus the four-condition Delivered-Sheet Gate at F9.
+  4. Outbound wiring into C5 and C6 content and PR execution (Chain C2 Stage 8 where leadership sign-off is pending), `one-page-memo`, `corporate-managing-up-and-alignment`, `storybrand-sb7`, `story-spine`, and the Japanese QA route `ja-en-anti-slop` -> `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`, with `strategy-as-a-story` as an upstream consistency anchor and `ai-output-quality-and-voice-control` as the team standard, plus the four-condition Delivered-Sheet Gate at F9.
 
 ## F7 Output packaging
 Deliver the response in three clean parts:
@@ -61,7 +61,7 @@ Before releasing any output, verify every gate:
 - Terminal PNG image gate (when a visual summary card is requested): the PNG exists on disk and passes visual inspection; if rendering fails, stop and report `BLOCKED/INCOMPLETE`.
 
 ## F10 Test hooks
-- T1 (Chain C2 Stage 5 to C5 and C6 full narrative build): Chain C1 strategy lock (`ficc-strategy-quadrant`, Stage 0 Root-Problem) and Chain C2 Stage 5 Brand Holotype Model (`brand-holotype`) arrive, and leadership sign-off for external PR rollout is recorded -> Fields 1 to 9 construct the narrative spine and four-channel translation matrix; Field 10 issues `READY FOR C5 AND C6 CHANNEL EXECUTION` and routes external drafts through `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`.
+- T1 (Chain C2 Stage 5 to C5 and C6 full narrative build): Chain C1 strategy lock (`ficc-strategy-quadrant`, Stage 0 Root-Problem) and Chain C2 Stage 5 Brand Holotype Model (`brand-holotype`) arrive, and leadership sign-off for external PR rollout is recorded -> Fields 1 to 9 construct the narrative spine and four-channel translation matrix; Field 10 issues `READY FOR C5 AND C6 CHANNEL EXECUTION` and routes external drafts through `ja-en-anti-slop` -> `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`.
 - T2 (Competitor-attack guardrail): Requester submits draft framing "Legacy Competitor X is incompetent and overcharges clients" -> F4 and Field 3 reject the personal/competitor attack and reframe the enemy as the structural legacy incentive model that rewards hours billed over measurable customer outcomes.
 - T3 (Anti-hype and missing proof hold): Requester claims "Industry's first solution that guarantees 3x ROI" with zero verified data -> Field 4 places the superlative in the Hype Separation Box, Field 5 marks the claim `HOLD - UNVERIFIED CLAIM`, and Field 10 issues `HOLD - MISSING EVIDENCE OR UNVERIFIED STRATEGY` until verified via `fact-checking-ja`.
 - T4 (PR media angle 4-lens check): Corporate launch has only a product feature list -> Field 6 connects the launch to Japanese 社会課題・時流接続 across 社会性, 新規性, 当事者性, and ニュースフック, producing trade and business press angle cards backed by verified field evidence.

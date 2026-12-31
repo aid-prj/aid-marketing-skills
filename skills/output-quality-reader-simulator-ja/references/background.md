@@ -1,5 +1,5 @@
 ## F2 Source pin and evidence discipline
-- Basis: Output Quality Reader Simulation Standard (2026-12-28), synthesizing `slide-quality-review-simulator-ja`, `voice-system-builder` (Brand Voice & House Style contract), `stop-ai-slop-jp`, `japanese-note-channel`, `editorial-narrative-arc-ja`, and `publishing-qa`.
+- Basis: Output Quality Reader Simulation Standard (2026-12-28), synthesizing `slide-quality-review-simulator-ja`, `voice-system-builder` (Brand Voice & House Style contract), `ja-en-anti-slop`, `japanese-note-channel`, `editorial-narrative-arc-ja`, and `publishing-qa`.
 - Evidence discipline:
   1. **Trial intent beats smooth prose ("試す" is the bar)**: a grammatically clean article that feels abstract, unprovable, or intimidating to try in the target situation fails the gate even when it sounds polished.
   2. **Verbatim grounding over vague impressions**: never output generic praise or soft filler ("もう少し具体例を", "少し硬い"). Every persona critique must cite the exact heading, paragraph, or post number, quote the friction line verbatim, name the exact blocker, protect what already works (`守る箇所`), and supply a paste-ready Before -> After rewrite.

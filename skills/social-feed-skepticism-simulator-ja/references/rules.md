@@ -12,7 +12,7 @@ Run internally at the end of every simulation, never printed as raw debug noise 
 4. S1 produces a realistic, sharp Japanese quote-post in the audience’s language whenever any weakness exists.
 5. S4 evaluates Threads conversational tone explicitly (even on X drafts, noting what must change if adapted to Threads).
 6. Zero model names, vendor tool names, internal IDs, or banned punctuation leak into suggested rewrites.
-7. Every suggested rewrite complies with the active Brand Voice & House Style contract (`voice-system-builder`) and `stop-ai-slop-jp`.
+7. Every suggested rewrite complies with the active Brand Voice & House Style contract (`voice-system-builder`) and `ja-en-anti-slop`.
 
 ## F5 Exclusions
 - Does not impersonate real named X/Threads accounts or living individuals.
