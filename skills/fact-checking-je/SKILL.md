@@ -5,7 +5,7 @@ legacy_id: SK-W14-JE
 description: "Check facts, names, numbers and quotations in English text written from Japanese, including drift in translation. Use before publishing. For native English drafts, use SK-W14-EN."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Fact-Checking and Citations (Japanese-writer variant)

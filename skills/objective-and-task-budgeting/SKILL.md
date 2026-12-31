@@ -5,7 +5,7 @@ version: "0.1.7"
 description: "Set a promotion budget from a measurable goal, the tasks it needs and their cost, and name the gap if it is not affordable. Use when asking how much to spend on marketing."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Objective-and-Task Budgeting

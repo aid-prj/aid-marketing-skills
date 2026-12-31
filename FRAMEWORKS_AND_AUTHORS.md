@@ -59,7 +59,7 @@
 | Creative Brief (GACC) | クリエイティブブリーフ | FW-CB-010 (`gacc-marketing-brief`) | Emily Kramer, MKT1 Newsletter (2021) | skills/gacc-marketing-brief/SKILL.md:L11 |
 | Diagnose from the Constraint Closest to Sales | 売上に最も近い制約からの診断 | MT-005 (`constraint-closest-to-sales`) | not recorded | not recorded |
 | Distinctive Brand Assets | ディスティンクティブブランドアセット | FW-CPT-003 (`branded-attribution`) (measured inside) | not recorded | not recorded |
-| Golden Circle | ゴールデンサークル | FW-POS-007 (Drive only; not in repo) | Simon Sinek | Drive: FW-POS-007 Golden Circle skill v0.1 (2026-12-20) (1DJ9MlXuUaBCfrtOc16nhTKusZv6CaMOWfIZ_ilx6_yM):L7 |
+| Golden Circle | ゴールデンサークル | FW-POS-007 (Drive only; not in repo) | Simon Sinek | Drive: FW-POS-007 Golden Circle skill v0.1 (2026-12-20) (not public):L7 |
 | IPA Effectiveness Brief (Binet and Field) | ロングアンドショート | FW-CB-013 (`ipa-effectiveness-brief`) | Les Binet and Peter Field (IPA) | skills/ipa-effectiveness-brief/SKILL.md:L14 |
 | Moments of Truth | モーメントオブトゥルース | FW-JO-001 (`perception-flow`) (FW-JO-001 orbit) | not recorded | not recorded |
 | North Star Metric | ノーススターメトリック | FW-MEA-009 (`north-star-metric`) | Amplitude (John Cutler et al.) | skills/north-star-metric/SKILL.md:L11 |
@@ -145,11 +145,11 @@
 | Wardley Mapping | ウォードリーマップ | FW-DM-020 (`wardley-mapping`) | Simon Wardley | skills/wardley-mapping/SKILL.md:L36 |
 | 3C Analysis (Strategic Triangle) | 3C分析 | FW-DIA-014 (`5c-analysis`) (taught inside the 5C run) | not recorded | not recorded |
 | Consideration-Set Competition | 検討セット競争 | FW-POS-010 (`strategy-canvas`) (FW-POS-010 orbit) | not recorded | not recorded |
-| Designing Brand Identity | ブランドデザイン（ウィーラー） | FW-AD-024 (Drive only; not in repo) | Alina Wheeler | Drive: FW-AD-024 skill v0.1 (2026-12-20) (1F6w9WsATK2A6XtgX_f8dpcFnUfYiOeoF0WBsBuLlDxE):L7 |
+| Designing Brand Identity | ブランドデザイン（ウィーラー） | FW-AD-024 (Drive only; not in repo) | Alina Wheeler | Drive: FW-AD-024 skill v0.1 (2026-12-20) (not public):L7 |
 | Naming Process | ネーミング | FW-CN-003 (`naming-process-eat-my-words`) | Alexandra Watkins (Eat My Words) | skills/naming-process-eat-my-words/SKILL.md:L13 |
 | Project Proposal (Kikakusho) | 企画書 | FW-DM-005 (`pyramid-principle`) (FW-DM-005 orbit) | not recorded | not recorded |
 | Targeting by Need | ニーズによるターゲティング | FW-SC-001 (`ficc-strategy-quadrant`) (inside) | not recorded | not recorded |
-| Vision Ladder | ビジョンラダー | FW-BR-002 / `vision-ladder` (Drive only; outside repo) | FICC | Drive: FW-BR-002 Skill v0.1.0: Vision Ladder and Brand Purpose (185DYap-LANAe0X_S2xDcs5rLAf_YYF4GZZHZ8LUTo1o):L5 |
+| Vision Ladder | ビジョンラダー | FW-BR-002 / `vision-ladder` (Drive only; outside repo) | FICC | Drive: FW-BR-002 Skill v0.1.0: Vision Ladder and Brand Purpose (not public):L5 |
 | Hierarchy of Effects | 効果階層モデル | FW-JO-004 (`hierarchy-of-effects`) | Lavidge and Steiner | skills/hierarchy-of-effects/SKILL.md:L11 |
 | Implementation Intentions (If-Then Plans) | 実行意図 | FW-JO-020 (`implementation-intentions`) | Gollwitzer, P. M., and Gollwitzer, P. M., and Sheeran, P | skills/implementation-intentions/SKILL.md:L10 |
 | Bisociation | バイソシエーション | FW-BI-016 (`bisociation`) | Arthur Koestler | skills/bisociation/SKILL.md:L10 |

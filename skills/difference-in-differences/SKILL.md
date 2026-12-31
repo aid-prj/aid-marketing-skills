@@ -4,7 +4,7 @@ version: "0.1.10"
 description: "Estimate an effect by comparing before and after in a changed group with an unchanged one, after Card and Krueger and later authors. Use when a change was not randomised but a fair comparison group exists."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Difference-in-Differences
@@ -184,7 +184,7 @@ This self-contained design specification governs every visual deliverable (frame
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
 - **Typography and Design Standards:**
-  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable `font` rendering.
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `not public`). Japanese outputs require Japanese-capable `font` rendering.
 
 ## Version note (2026-12-28)
 - v0.1.6 (2026-12-28): specialist reviewer batch 1 class fix applied: Item 3 (verbatim S1-S5); Item 3 (verbatim D1-D21); Item 3 (Sec 14 NOT HELD note); Item 4 (design tokens + release-gate check + aid_design_standards v1.2).

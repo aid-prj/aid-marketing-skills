@@ -4,7 +4,7 @@ version: "1.0.2"
 description: "Audits newly added or upgraded skills, daily, on merge, or weekly, to decide whether they unlock new chains or upgrade existing chains in the chain router, using strict inclusion criteria and stop gates. Use when new or upgraded skills may change the chain router."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Skill-to-Chain Expansion Audit (スキル追加に伴うチェーン拡張監査)

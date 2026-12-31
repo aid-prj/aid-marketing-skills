@@ -5,7 +5,7 @@ legacy_id: SK-EX-EC-LAUNCH
 description: "Take one product through seven stages to an online launch: scouting, saturation, supplier, shop set-up, copy, full-cost price and test order. Use when opening an online shop. Draft."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # 7-Stage EC Store Launch & QA Checklist

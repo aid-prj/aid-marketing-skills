@@ -5,7 +5,7 @@ version: "0.2.1"
 description: "Trace what is really left of the list price after discounts, rebates and extras, after Marn, Rosiello, Roegner and Zawada. Use when sales are fine but profit is thin."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Price Waterfall

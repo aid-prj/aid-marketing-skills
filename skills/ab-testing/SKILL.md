@@ -5,7 +5,7 @@ version: "0.1.10"
 description: "Design and read an A/B test (randomised controlled trial): one change, one main measure, sample size fixed beforehand, validity checks. Use when two versions of a page, ad or email can be shown to random visitors."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # A-B Testing and Randomized Controlled Trials (RCTs)
@@ -203,7 +203,7 @@ The verification checklists and test definitions below are embedded directly ins
 - S5 No apparatus leakage: No self-check items or answers, no gate language, no element or edge IDs, and no builder commentary appear in any reader-facing output; the self-check result lives in the working record only.
 
 ### Master Section 14 Fidelity Test Pack
-Source: ab-testing Master v1.0 A-B Testing and RCTs (Drive ID `1X0sIxbw9nbPC4s_QXjknH3Wmp5HhvtM_fAdXGNUozG8`), reproduced verbatim in original wording and order:
+Source: ab-testing Master v1.0 A-B Testing and RCTs (Drive ID `not public`), reproduced verbatim in original wording and order:
 
 ## 14 Fidelity test pack (written first, from the Master's own content; stays in the Master; never copied into the runtime skill)
 
@@ -266,7 +266,7 @@ This self-contained design specification governs every visual deliverable (frame
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
 - **Typography and Design Standards:**
-  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable `font` rendering.
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `not public`). Japanese outputs require Japanese-capable `font` rendering.
 
 ## Version note (2026-12-28)
 - v0.1.5 (2026-12-28): Batch 1 class fix applied: Item 3 (verbatim S1-S5); Item 3 (verbatim Sec 14); Item 4 (design tokens + Sheet Legibility Gate + aid_design_standards v1.2).

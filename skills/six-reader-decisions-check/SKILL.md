@@ -5,7 +5,7 @@ legacy_id: SK-EX-READER-DECISIONS
 description: "Check a post or article against six decisions a reader makes, from stopping to acting, and rewrite what fails. Use before publishing on social media or a blog. Draft."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Six Reader Decisions Check and Rewrite

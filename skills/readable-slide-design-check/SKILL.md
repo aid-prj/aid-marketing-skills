@@ -5,7 +5,7 @@ version: "1.1.2"
 description: "Checks finished corporate marketing slides and returns PASS, FIX, or HOLD. Use when reviewing a finished slide deck. Tests the storyline, the proof, and whether a page stands alone, then checks layout, charts, color, density, grouping, and Japanese text overflow."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Readable Slide Design Check (PASS / FIX / HOLD Slide Acceptance Gate)

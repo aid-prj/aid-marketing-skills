@@ -4,7 +4,7 @@ version: "1.0.3"
 description: "Conversion rate optimization (CRO) and design-taste QA for Japanese B2B owned hubs, Start Here pages, and landing pages. Combines 7-layer CRO conversion order, Persuade vs. Read mode critique/audit/polish separation, hero-first cold review, anti-generic-template checks, and a recorded Sweep verdict (SHIP/FIX/REBUILD/RECAPTURE) on a >= 27/30 bar. Strictly model-agnostic and tool-agnostic. Use before launching or revising a Japanese landing page or owned hub."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Landing Page CRO and Design QA (Japanese B2B Owned Hubs)

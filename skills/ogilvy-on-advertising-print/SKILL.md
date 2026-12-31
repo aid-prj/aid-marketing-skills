@@ -5,7 +5,7 @@ version: "0.1.6"
 description: "Specify or audit one print ad by David Ogilvy's reported evidence on headline, picture, body copy, layout and type, after the homework, positioning and promise are settled. Use for newspaper, magazine, poster or flyer ads."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Ogilvy on Advertising, copy and layout evidence (David Ogilvy)

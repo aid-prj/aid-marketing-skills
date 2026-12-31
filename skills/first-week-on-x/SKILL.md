@@ -5,7 +5,7 @@ version: "0.6.1"
 description: "Finish the first week on X for any account: an honest word on whether it fits, the profile, one pinned post, launch posts, whom to answer and how, and an amount one person can keep. Starts from the account's own strategy and voice. Use for 'should we be on X?', 'start our X' or 'what do I post on X?'. Xの最初の1週間を、そのアカウント自身の言葉で仕上げる。"
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # The first week on X, finished / Xの最初の1週間を仕上げる

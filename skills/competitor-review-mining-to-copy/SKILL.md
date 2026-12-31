@@ -5,7 +5,7 @@ legacy_id: SK-EX-REVIEW-MINING
 description: "Collect complaints from rivals' reviews in customers' exact words and pair them with what you really do better. Use before writing ads or a first sales page. Draft."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Competitor Review Mining to Copy Table

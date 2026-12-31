@@ -4,7 +4,7 @@ version: "0.1.6"
 description: "Set measures for a strategy from four views: financial, customer, internal processes, learning and growth, after Kaplan and Norton. Use when a business is run on sales figures alone."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Balanced Scorecard

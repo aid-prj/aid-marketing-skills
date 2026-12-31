@@ -5,7 +5,7 @@ version: "1.0.2"
 description: "Chooses where to intervene in a system with Meadows' leverage points, from weak parameter tweaks to stronger changes in rules, goals, and paradigms. Use after a root cause is found, to check that the planned fix is not a weak tweak. Comes after current-reality-tree and double-loop-learning, and before ficc-strategy-quadrant."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Meadows' Leverage Points (Places to Intervene in a System)

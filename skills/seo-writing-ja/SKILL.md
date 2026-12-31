@@ -5,7 +5,7 @@ version: "1.0.5"
 description: "Plan and shape native Japanese SEO articles around verified Japanese search demand, search intent, SERP structure, primary E-E-A-T evidence, and internal linking, with clean handoffs to geo-writing-for-ai-answers and stop-ai-slop-jp BEFORE line-editing-ja and fact-checking-ja."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # SEO Writing, Search Intent and On-Page (Native Japanese)

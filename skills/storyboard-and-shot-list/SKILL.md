@@ -5,7 +5,7 @@ version: "0.1.8"
 description: "Turn one scene into panels and a shot list and check that the shots connect, after Steven D. Katz. Use when a script is ready and filming comes next."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 For ads, apply [model and connection rules](../../docs/ad-models.md) outside the neutral packet before generation, retries or acceptance.
 

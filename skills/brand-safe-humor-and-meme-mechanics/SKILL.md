@@ -4,7 +4,7 @@ version: "1.0.1"
 description: "Drafts short, brand-safe humor, dry wit, meme, and 大喜利 posts for social feeds. Use when writing a joke post that must not explain itself after the punchline, and when an emoji's reading is uncertain. Holds if audience evidence or brand voice is missing. Drafts only."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Brand-Safe Humor and Meme Mechanics

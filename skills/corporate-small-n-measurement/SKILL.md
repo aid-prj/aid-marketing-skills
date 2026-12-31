@@ -5,7 +5,7 @@ version: "1.0.5"
 description: "Measure and make disciplined directional decisions on low-sample corporate B2B, enterprise, ABM, distributor, or pilot initiatives where randomised holdouts or geo-experiments lack statistical power, feeding cleanly into decision-journal-and-kill-criteria before workflow-iteration."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Corporate Small-N Measurement & Directional Decision Rules

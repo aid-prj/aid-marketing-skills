@@ -4,7 +4,7 @@ version: "0.1.7"
 description: "Cut a finished Japanese note article into Japanese X posts, with a claim sheet and character count. Use after the article is finished. For English posts, use x-single-posts-en or x-single-posts-je."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Japanese X channel skill

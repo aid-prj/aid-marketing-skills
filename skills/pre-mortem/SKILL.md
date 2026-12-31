@@ -4,7 +4,7 @@ version: "0.1.6"
 description: "Imagine a plan has already failed and list why, with Gary Klein's premortem, then change the plan and set warning signs. Use just before committing to a launch, campaign or investment."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Pre-Mortem (Project Premortem)

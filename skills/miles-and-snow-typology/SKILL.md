@@ -4,7 +4,7 @@ version: "0.1.6"
 description: "Read which type an organisation is (defender, prospector, analyzer or reactor) from how it solves three problems, after Miles and Snow. Use when strategy and the way of working do not match."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Miles and Snow Typology

@@ -4,7 +4,7 @@ version: "0.1.6"
 description: "Choose one of Michael E. Porter's generic strategies (cost leadership, differentiation or focus) from evidence and see the signs of being stuck in the middle. Use when a business tries to be both cheap and special."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Generic Strategies (Porter)

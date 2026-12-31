@@ -133,7 +133,7 @@ The verification checklists and test definitions below are embedded directly ins
 - S5 No apparatus leakage: No self-check items or answers, no gate language, no element or edge IDs, and no builder commentary appear in any reader-facing output; the self-check result lives in the working record only.
 
 ### Master Section 14 Fidelity Test Pack
-Source: stop-ai-slop-jp Master v1.0 stop-ai-slop-jp (source-file ID `16N4pjX2qqftR9usBtV8FLlD9TsIfzuyeMamuP-SAIcM`), reproduced verbatim in original wording and order:
+Source: stop-ai-slop-jp Master v1.0 stop-ai-slop-jp (source-file ID `not public`), reproduced verbatim in original wording and order:
 
 # **14. Fidelity test pack (written FIRST from the primary; stays in this Master; never copied into the runtime skill)**
 
@@ -201,4 +201,4 @@ This self-contained design specification governs every visual deliverable (frame
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
 - **Typography and Design Standards:**
-  - Governed by `aid_design_standards` (`v1.2`, source-file ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable `font` rendering.
+  - Governed by `aid_design_standards` (`v1.2`, source-file ID `not public`). Japanese outputs require Japanese-capable `font` rendering.

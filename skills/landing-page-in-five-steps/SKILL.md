@@ -5,7 +5,7 @@ legacy_id: SK-EX-LP5
 description: "Make a landing page in five steps: purpose, finished image, code, real materials, phone view. Use to build one page with AI tools. For the text structure, use SK-EX-LP-BLUEPRINT. Draft."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # LP in 5 Steps: Purpose, Finished Image, Then Code

@@ -4,7 +4,7 @@ version: "1.0.3"
 description: "Turns feedback or an output flaw into a lasting system upgrade instead of a one-off patch. Use when a person reports a flaw or an output fails review. Traces the cause, rewrites the lesson around the objective, wires the fix into the chain through a pull request, rebuilds affected outputs, and closes only after independent verification."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Feedback-to-System Loop

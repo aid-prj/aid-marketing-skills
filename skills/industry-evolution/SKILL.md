@@ -4,7 +4,7 @@ version: "0.1.6"
 description: "Forecast how an industry's structure may change, after Porter, and list the signs to watch. Use for questions about where a trade is heading. For how profit is shared today, use porters-five-forces."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Industry Evolution

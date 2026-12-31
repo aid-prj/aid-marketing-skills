@@ -5,7 +5,7 @@ legacy_id: two-stage-price-tiered-lineup
 description: "Design a production corporate tiered pricing lineup (Entry/Core Offer + High-Ticket Flagship/Enterprise Anchor) for B2B, SaaS, distributor, or B2C lines, paired with good-better-best-tiering and wired into Owner approval, decision-journal-and-kill-criteria, and rollback. Use when designing an entry offer and a higher-priced flagship."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Two-Stage Price-Tiered Product Lineup (Entry + High-Ticket Anchor)

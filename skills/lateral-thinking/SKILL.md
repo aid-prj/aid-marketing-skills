@@ -4,7 +4,7 @@ version: "0.1.6"
 description: "Generate new ideas for one focus with Edward de Bono's lateral thinking: name the current pattern, challenge its assumptions, run deliberate operations and list candidates. Use when obvious answers keep coming back. It selects nothing."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Lateral Thinking

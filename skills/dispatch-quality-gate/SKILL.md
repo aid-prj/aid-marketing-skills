@@ -4,7 +4,7 @@ version: "2.5.9"
 description: "Layer 0 unified mechanical gate checking aid-run-manifest.yaml before delegation (--stage dispatch) and before showing or publishing (--stage show). Unifies one-off visual receipts and visual design checks, generates briefs with embedded SKILL.md texts and PASS receipt (aid_brief_build.py), and writes session re-anchors (aid_reanchor.py)."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 For creative work, run [the combined entry](../../scripts/creative_dispatch.py) for dispatch and show, including rework, with the private board record and image folder. A prior manifest check alone cannot clear the new creative decision. The team chooses references using the shared [creative rules](../../docs/creative-decisions.md). The client chooses among complete alternatives after seeing the work. The reference board records the research and never grants release authority.

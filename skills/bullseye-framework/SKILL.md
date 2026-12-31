@@ -4,7 +4,7 @@ version: "0.1.6"
 description: "Find the channel that works by listing many, testing a few cheaply and focusing on one, after Weinberg and Mares's Bullseye. Use when a new business does not know where to look for customers."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Bullseye Framework

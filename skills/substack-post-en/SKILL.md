@@ -5,7 +5,7 @@ legacy_id: SK-W11-EN
 description: "Prepare a Substack post for native English readers: title, section, body for email, Notes and close. Use for an English draft. For a Japanese writer, use SK-W11-JE."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Substack Posts (Native-English Variant)

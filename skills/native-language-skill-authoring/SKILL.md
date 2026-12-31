@@ -4,7 +4,7 @@ version: "1.0.1"
 description: "Chooses and checks the language used to write and maintain reusable skill files. Use before deciding the authoring language, or when someone claims one language performs better. Sets rules for keys, slugs, and native-language rules, and requires a logged head-to-head run before a language advantage is claimed. Holds if the operator language is undefined."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Native-Language Skill Authoring

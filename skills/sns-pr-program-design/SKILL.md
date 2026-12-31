@@ -5,7 +5,7 @@ version: "1.1.1"
 description: "Guides corporate teams to design results-oriented SNS and PR programs covering target strategy, core concept, narrative/experience design, KPI tree, and a small-scale 4-week test-marketing playbook in tool-agnostic Japanese Markdown. Use when designing an SNS or PR program."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # SNS and PR Program Design (成果につながる企業SNS広報・テストマーケティング設計モジュール)

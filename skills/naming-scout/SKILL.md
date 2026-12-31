@@ -4,7 +4,7 @@ version: "0.1.5"
 description: "Find a usable name after the Naming Scout workflow: short interview, metaphor territories, rounds of names, a brand filter, then domain and other checks. Use when a name must also be available as a domain or account."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Naming Scout
@@ -21,7 +21,7 @@ description: "Find a usable name after the Naming Scout workflow: short intervie
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 Header: FW ID naming-scout. Framework name: Naming Scout. Author credit: Naming Scout v1.0.1, by me-shaon (Ahmed Shamim). Skill version v0.1.2. Master: naming-scout Master v1.0 (settled 2026-12-20, local master.md in this lane; Drive Doc ID recorded in the lane state record after upload).
-Source pin: me-shaon, Naming Scout v1.0.0, GitHub commit 1d733e58b253f39d229bcb007d2482f166bc4f14, MIT License. Held basis: Drive zip E2E7E9_me-shaon-naming-scout.zip, fetched 2026-12-18, copied unchanged. Evidence labels: [P] pinned primary. [Local] prior the library identification record for this exact ID. No secondary sources.
+Source pin: me-shaon, Naming Scout v1.0.0, GitHub commit not public, MIT License. Held basis: Drive zip E2E7E9_me-shaon-naming-scout.zip, fetched 2026-12-18, copied unchanged. Evidence labels: [P] pinned primary. [Local] prior the library identification record for this exact ID. No secondary sources.
 
 ## Any product, service or company (applies to every line of this skill)
 
@@ -63,7 +63,7 @@ The fields follow Master §2S. This library adapts the quantities to the viable 
 [Local] Table=Output specification | Field=切り捨てた名前 | Type=relevant cuts recorded separately, each with the territory it came from and the specific defect that killed it; "a bit generic" is not a reason | Allowed unknowns=none | Dependencies=element Q and its automatic cuts | Next decision=the only evidence the shortlist was chosen rather than generated
 [Local] Table=Output specification | Field=未確認 | Type=everything that was not verified: each unrun check axis named, each unknown state counted separately, and what the user should check themselves; unknown is never written as available, parked is never written as available, and no trademark clearance is ever stated | Allowed unknowns=this field is where unknowns live; it is never empty in a run where tools did not run | Dependencies=element V | Next decision=the user knows exactly what remains unproven before spending anything
 出典行：最後に次の1行をそのまま書く。
-出典：Naming Scout v1.0.0（me-shaon／Ahmed Shamim、GitHub、コミット 1d733e58b253f39d229bcb007d2482f166bc4f14、MITライセンス、2026年12月18日にDrive保管コピーで取得）。
+出典：Naming Scout v1.0.0（me-shaon／Ahmed Shamim、GitHub、コミット not public、MITライセンス、2026年12月18日にDrive保管コピーで取得）。
 
 ## Procedure
 

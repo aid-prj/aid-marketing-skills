@@ -4,7 +4,7 @@ version: "0.1.6"
 description: "Test whether a brand can honestly say it is the only one that does something, after Marty Neumeier's Zag, and write its trueline. Use when a brand wants to be radically different."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Zag (Radical Differentiation; the "Only" Test)

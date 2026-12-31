@@ -16,7 +16,7 @@ import json, os, sys
 # Only the listed pre-existing files lacked room for this exact mandatory
 # cross-library pointer. Their prior content ceilings, including any spare
 # room, still apply. Count duplicates, different wording and all new skills.
-ENTRY = b'\n**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.\n'
+ENTRY = b'\n**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.\n'
 SHARED_ENTRY = frozenset(['b2b-landing-page-wireframe-and-copy-ja', 'brand-holotype', 'consent-based-outreach', 'copywriting-craft-ja', 'cta-achievement-reader-test', 'deliverable-objective-and-cta-definition', 'foundation-order-gate', 'frontier-idea-localization-craft', 'meta-ads-small-test-playbook', 'perception-flow', 'positioning-statement', 'reference-swap-ai-ugc-video-test', 'social-feed-skepticism-simulator-ja', 'social-image-and-carousel-packet'])
 
 

@@ -5,7 +5,7 @@ version: "1.0.8"
 description: "Build a verified minimum corporate fact sheet for Japanese in-house marketing teams (B2B, B2C, SaaS, or brand teams) before chain routing or diagnosis. Captures commercial baseline, customer and channel evidence, stakeholder constraints, and open unknowns without diagnosing or choosing tactics."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Corporate Marketing Intake (In-House B2B/B2C/SaaS Fact Sheet)

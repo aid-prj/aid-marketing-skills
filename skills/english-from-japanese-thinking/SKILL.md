@@ -5,7 +5,7 @@ legacy_id: SK-W36
 description: "Draft English from a Japanese writer's thoughts, translate it back as a check, and keep only what the writer can defend. Use to write something new in English. For a finished Japanese text, use SK-W18."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # English Drafting from Japanese Thinking (JE only)

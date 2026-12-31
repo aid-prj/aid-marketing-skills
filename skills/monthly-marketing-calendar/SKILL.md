@@ -5,7 +5,7 @@ version: "0.3.5"
 description: "Plan a month of strategy-first, multi-channel marketing in seven steps with an AI assistant, from offer and strategy lock to a checked first week. Works for in-house corporate marketing teams managing external agencies as well as small businesses. Use when planning a month of marketing activity."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Plan a Month of Marketing

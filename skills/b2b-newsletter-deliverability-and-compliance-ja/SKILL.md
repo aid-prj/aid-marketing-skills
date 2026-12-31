@@ -4,7 +4,7 @@ version: "1.0.1"
 description: "Configure and audit domain authentication (SPF, DKIM, DMARC), Japan Specified Electronic Mail Act (特定電子メール法) legal compliance, one-click unsubscribe headers, and a mandatory 3-address Japanese corporate-inbox spam test before publishing any newsletter signup link. Includes a >= 27/30 deliverability and compliance PASS/HOLD gate. Strictly model-agnostic, platform-agnostic, and tool-agnostic."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # B2B Newsletter Deliverability and Legal Compliance (Japanese Corporate Inbox)

@@ -5,7 +5,7 @@ legacy_id: SK-EX-AD-HIT-RATE
 description: "Count how many ads in a test batch really worked, with minimum spend, goal and seven-day window fixed first. Use after a batch of test ads. Draft."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Batch Ad Hit-Rate Calculation

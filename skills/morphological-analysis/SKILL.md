@@ -4,7 +4,7 @@ version: "0.1.6"
 description: "Lay out every combination of a problem's parts with Zwicky and Ritchey's morphological analysis, remove the ones that contradict each other, and show what is left. Use for product, package or offer options with several dimensions."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Morphological Analysis

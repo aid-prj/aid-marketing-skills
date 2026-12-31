@@ -4,7 +4,7 @@ version: "1.0.1"
 description: "Use before producing the first piece of a new output type, such as a new header, article format, carousel, slide, diagram, or video, and when improving the approved example for an existing type. Builds a reusable library from dated best-practice research, live platform measurements, a registered template, locked STAC criteria, and an approved exemplar, so readers receive consistent work that fits the place they see it."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Output Type Onboarding
@@ -80,7 +80,7 @@ Outputs:
 
 7. **Improve the library.** Score each later piece on the same locked criteria. Run the `exemplar` command for a later passing piece. It is promoted when its total score is higher and no dimension is worse than the current exemplar. Keep the previous exemplar as history. A tie, a lower score, or a piece that improves one dimension while weakening another leaves the current exemplar in place.
 
-Decide creative choices, such as taglines, sub-lines, banner content, and layouts, through target-reader tests against the locked criteria and a non-maker check. Do not ask the owner to choose them.
+Decide creative choices, such as taglines, sub-lines, banner content, and layouts, through target-reader tests against the locked criteria and a non-maker check. Do not ask the owner to decide tactics such as layout or length. Show about three finished candidates that pass and let the owner choose among them.
 
 ## Existing Registries
 

@@ -4,7 +4,7 @@ version: "0.1.6"
 description: "Work through one problem on one page with Toyota's A3: background, current state, goal, analysis, countermeasures, plan and follow-up. Use when solving a work problem and getting agreement at the same time."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Toyota A3 (A3 problem solving)

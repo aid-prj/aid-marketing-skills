@@ -5,7 +5,7 @@ legacy_id: SK-B34
 description: "Write one first message to one person or business only where there is a lawful, recorded reason to contact them. Use before any cold contact. For the cold email method itself, use this skill."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Outbound Outreach (Consent-Based)

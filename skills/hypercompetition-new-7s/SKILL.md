@@ -4,7 +4,7 @@ version: "0.1.7"
 description: "Plan a series of short-lived advantages in a fast-moving market, after Richard A. D'Aveni's new 7S. Use when rivals copy everything within months."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Hypercompetition (new 7S)

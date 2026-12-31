@@ -4,7 +4,7 @@ version: "0.1.6"
 description: "Read whether a brand's loyalty is normal for its size, after McPhee and Ehrenberg, and decide whether the problem is too few buyers. Use when someone wants a loyalty programme for a small brand."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Double Jeopardy

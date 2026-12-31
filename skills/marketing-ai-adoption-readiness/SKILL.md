@@ -5,7 +5,7 @@ version: "1.0.5"
 description: "Corporate marketing AI adoption diagnostic and workflow scoping for Japanese in-house teams. Starts from corporate-marketing-intake and Stage 0 root problem, audits marketing workflows to separate high-leverage AI tasks from high-risk or low-fit tasks, sets human-in-the-loop checkpoints, and blocks AI-for-AI's-sake rollouts. Strictly model-agnostic and tool-agnostic. Use when a marketing team is deciding where AI fits in its work."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Marketing AI Adoption Readiness (Corporate Diagnostic and Workflow Scoping)

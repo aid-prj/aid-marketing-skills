@@ -4,7 +4,7 @@ version: "0.1.6"
 description: "Judge whether a resource can support lasting advantage with the resource-based view (valuable, rare, hard to imitate, no substitute), after Wernerfelt and Barney. Use for skills, location, relationships or know-how. For the question of organisation, use vrio."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Resource-Based View (RBV / VRIN)

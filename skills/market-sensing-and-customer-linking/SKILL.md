@@ -4,7 +4,7 @@ version: "0.1.7"
 description: "Audit how well an organisation notices changes in its market and keeps close ties with customers, after George S. Day. Use when a business is often surprised by customers or rivals."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Market-sensing and customer-linking capability audit

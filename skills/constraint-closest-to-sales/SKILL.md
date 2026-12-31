@@ -5,7 +5,7 @@ version: "0.4.9"
 description: "Find the one thing that holds sales back, looking first at what lies closest to the sale, on seven levels. Use when sales are weak and nobody knows whether to fix the offer and price, how to buy, first use, repeat buying, preference or awareness."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Diagnose from the constraint closest to sales (7 levels)

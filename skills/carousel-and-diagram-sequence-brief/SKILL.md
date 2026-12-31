@@ -4,7 +4,7 @@ version: "1.0.1"
 description: "Layer 1 brand-agnostic skill that writes the slide-by-slide brief for a carousel or diagram sequence before design. One point per slide, the line-length limit of the social image and carousel packet, and a check for wording that promises results. Aspect ratio follows the locked convention by reference: finished slides 16:9, explanatory diagrams and comparison charts 4:5 (1080x1350). Returns HOLD: Research Required when a required input is missing."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Carousel and Diagram Sequence Brief

@@ -5,7 +5,7 @@ version: "0.1.5"
 description: "Audit one graph with Cleveland and McGill's graphical perception: name the comparison the reader must make, which visual task it now needs, and a chart form that makes it easier to read accurately. Use when a chart is hard to read or misleads. To specify a new chart from data, use SK-A08."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Graphical perception and encoding accuracy

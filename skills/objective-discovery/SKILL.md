@@ -5,7 +5,7 @@ version: "0.1.10"
 description: "Find the right objective from a diagnosis and write it so that it can be measured (SMART and SMAC). Use when a request names an activity but no goal."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Objective Discovery (SMART/SMAC)

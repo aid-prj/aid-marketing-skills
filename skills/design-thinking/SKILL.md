@@ -4,7 +4,7 @@ version: "0.1.5"
 description: "Frame a design challenge and plan a prototype test with the Stanford d.school's five modes: empathize, define, ideate, prototype, test. Use when improving a service, product or experience for real users with a small, quick test. For a whole project from discovery to delivery, use double-diamond."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Design Thinking (d.school five-mode model)

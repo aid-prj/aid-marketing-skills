@@ -4,7 +4,7 @@ version: "0.1.6"
 description: "Give craft direction for one piece or set so every visual and verbal choice serves one idea: message, insight, central idea, craft table, what to cut, and whether it travels to other formats. Use when a design looks good but its idea is unclear, or before briefing a designer."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Idea-Led Craft

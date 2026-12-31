@@ -4,7 +4,7 @@ version: "0.1.7"
 description: "Design a test that runs ads in some areas and not in others, after Vaver, Koehler and Au, with a check of precision before it starts. Use when people cannot be split one by one but regions can."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Geo Experiments

@@ -432,7 +432,7 @@ NOT HELD: Master Section 13.1 runtime self-check list is not held in the accessi
 - D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
 
 ### Master Section 14 Fidelity Test Pack
-Source: points-of-parity-and-difference Master v1.0 (settled 2026-12-20) (Drive ID `1QatxYpFHNCe5mi3ZfkYPYSrKmH0a2mGSlxkNKnekowg`), reproduced verbatim in original wording and order:
+Source: points-of-parity-and-difference Master v1.0 (settled 2026-12-20) (Drive ID `not public`), reproduced verbatim in original wording and order:
 
 ## 14 Fidelity test pack (written from the held article and the reviews; stays in the Master; never copied into the runtime SKILL.md)
 
@@ -480,4 +480,4 @@ This self-contained design specification governs every visual deliverable (frame
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
 - **Typography and Design Standards:**
-  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable `font` rendering.
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `not public`). Japanese outputs require Japanese-capable `font` rendering.

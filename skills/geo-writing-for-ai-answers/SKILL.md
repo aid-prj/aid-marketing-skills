@@ -5,7 +5,7 @@ legacy_id: geo-writing-for-ai-answers
 description: "Shape a page so that AI answers can quote it: clear definition, direct answer, named sources. Use when you want to be cited by AI search. For ordinary search, use line-editing-en or line-editing-ja."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # GEO Writing (Being Cited by AI Answers)

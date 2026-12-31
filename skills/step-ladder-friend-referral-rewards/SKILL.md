@@ -5,7 +5,7 @@ legacy_id: SK-EX-REFERRAL-LADDER
 description: "Design friend referral rewards as visible steps instead of one goal. Use for a shop, salon or service whose referral offer is not used. Draft."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Step-Ladder Friend Referral Rewards

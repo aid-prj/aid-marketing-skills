@@ -4,7 +4,7 @@ version: "0.1.9"
 description: "Check whether the parts of a strategy cause one another and lead to lasting profit, after Ken Kusunoki, including the critical core that rivals find foolish. Use when a plan is a list of separate good ideas."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Competitive Strategy as a Story

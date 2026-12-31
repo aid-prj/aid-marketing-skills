@@ -146,7 +146,7 @@ Per the standing Condition 4 no-marks rule (2026-12-27) and the specialist revie
 ## Working Verification Material (Self-Contained; Never Printed in Reader Output)
 
 ### Master Section 14 Fidelity Pack and Part 12.1 Smoke Fixtures
-Source: hero-hub-help Master v1.1 (Drive ID `1gHR9fuuMHRR5BUbaiVRzeDmccnhLP07OM3x5XFNDkkY`), reproduced verbatim in original wording and order:
+Source: hero-hub-help Master v1.1 (Drive ID `not public`), reproduced verbatim in original wording and order:
 
 ## 14 Fidelity pack (development specification; keys pending)
 
@@ -166,4 +166,4 @@ This self-contained design specification governs every visual deliverable (frame
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
 - **Typography and Design Standards:**
-  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable `font` rendering.
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `not public`). Japanese outputs require Japanese-capable `font` rendering.

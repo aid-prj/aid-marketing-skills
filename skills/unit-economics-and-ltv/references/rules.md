@@ -104,7 +104,7 @@ The verification checklists and test definitions below are embedded directly ins
 - D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
 
 ### Master Section 14 Fidelity Test Pack
-Source: unit-economics-and-ltv Master v1.0 (Drive ID `1dlDuwDtBx2cnWCgF-pAawyfFsUPqmjhL0G9LGg1Tkp0`), reproduced verbatim in original wording and order:
+Source: unit-economics-and-ltv Master v1.0 (Drive ID `not public`), reproduced verbatim in original wording and order:
 
 ## **14 Fidelity test pack**
 
@@ -136,7 +136,7 @@ This self-contained design specification governs every visual deliverable (frame
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
 - **Typography and Design Standards:**
-  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable `font` rendering.
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `not public`). Japanese outputs require Japanese-capable `font` rendering.
 
 ## Canonical Living-Doc Exit Save and Delta-Update Contract
 

@@ -4,7 +4,7 @@ version: "1.0.1"
 description: "Engineering quality bar for a library of AI agent skills: valid frontmatter, descriptions that route correctly, small context footprint, explicit inputs, outputs and failure behaviour, tested helper scripts, eval cases, CI checks, versioning and changelog, repository hygiene, security, and intact references between skills and routers. Use before merging skill changes, when auditing a skills repository, or when a skill fails to load, is picked for the wrong task, or points to a missing skill."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Skill Engineering Quality Bar

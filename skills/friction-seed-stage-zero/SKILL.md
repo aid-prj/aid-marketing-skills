@@ -4,7 +4,7 @@ version: "1.0.2"
 description: "Starts content from a real-world friction, not from a bare topic. Use before outlining an article, slide deck, social post, thread, or carousel. Records the source, bans the consensus take, and tests the thesis against a strong counter-argument. Passes the record to insight-first-content-gate. Holds if the friction source is missing or invented."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Friction Seed Stage Zero

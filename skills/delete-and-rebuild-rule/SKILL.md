@@ -4,7 +4,7 @@ version: "1.0.2"
 description: "Decides what happens when a deliverable fails a quality gate or gets substantive feedback. Use when an output fails review. Fixes the upstream skill or framework first, archives the failed output, and regenerates it from scratch, with provenance checked at the release gate. Separates true failures from narrow copy corrections."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Delete and Rebuild Rule

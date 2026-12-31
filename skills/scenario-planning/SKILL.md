@@ -4,7 +4,7 @@ version: "1.2.3"
 description: Scenario Planning (Schwartz, The Art of the Long View). Builds a small set of plausible futures from a focal decision, splits forces into predetermined elements and critical uncertainties, and tests the decision against every scenario. Use when a decision with a long horizon must be made under genuine uncertainty.
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Scenario Planning, Skill

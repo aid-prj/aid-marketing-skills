@@ -4,7 +4,7 @@ version: "0.1.6"
 description: "Work out where growth can come from through preference, awareness and distribution, after Tsuyoshi Morioka and Seiki Imanishi, with a demand forecast. Use when a business can estimate its market and wants numbers behind its strategy."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Katana, Mathematical Marketing

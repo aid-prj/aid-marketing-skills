@@ -5,7 +5,7 @@ version: "1.0.3"
 description: "Diagnoses a recurring problem one layer up with single-loop and double-loop learning: name the mismatch, surface the governing policies, metrics, assumptions, and incentives, test them with evidence, and rewrite the rule that produced the error. Use before strategy work when the same problem keeps returning after fixes."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Double-Loop Learning (Single-Loop vs. Double-Loop Learning)

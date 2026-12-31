@@ -4,7 +4,7 @@ version: "0.1.6"
 description: "Count one group of customers through acquisition, activation, retention, referral and revenue, after Dave McClure, and find the weakest step. Use for apps, online services and shops that have numbers for each step."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # AARRR (Pirate Metrics)

@@ -5,7 +5,7 @@ legacy_id: SK-EX-AD-QS-AUDIT
 description: "Audit a running Google Ads account on 30 points about ads, keywords and landing pages and list fixes in order. Use when clicks are expensive or Quality Score is low. Draft."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Google Ads Quality Score 30-Point Audit

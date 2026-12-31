@@ -4,7 +4,7 @@ version: "0.1.6"
 description: "State a business's ideal, the way it improves people's lives, after Jim Stengel's Grow, and check how far daily work follows it. Use when a business wants a higher purpose tied to growth and to what it really does."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Brand Ideals

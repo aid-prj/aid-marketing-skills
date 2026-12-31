@@ -5,7 +5,7 @@ version: "1.1.1"
 description: "Provides a structured employee narrative interview guide, synthesis framework, department-mission linkage table, and actionable credo draft (with concrete Do/Don't behaviors) so employees can express the brand in their own words. Use when gathering employee stories to express the brand in their own words."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Employee Narrative Interview and Credo (社員ナラティブ抽出・行動指針（クレド）設計)

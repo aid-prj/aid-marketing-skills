@@ -5,7 +5,7 @@ legacy_id: SK-EX-AI-ORDER
 description: "Put a small shop's work in order so that AI assistants and local search can recommend it: basics, local ads, customer voices, case stories, upkeep. Use when an owner asks how to be recommended by AI. Draft."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Small-Shop Order of Work for AI Recommendations

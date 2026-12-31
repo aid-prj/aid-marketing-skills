@@ -4,7 +4,7 @@ version: "1.0.1"
 description: "Checks that a piece has one non-obvious, evidence-backed insight before structure or outline work. Use after friction-seed-stage-zero and before outlining an article, slide deck, post, thread, or carousel. Requires a passed so-what test. Returns PASS or HOLD. Holds if the friction seed record is missing."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Insight-First Content Gate

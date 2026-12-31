@@ -4,7 +4,7 @@ version: "1.0.1"
 description: "Scans existing skills and templates before building, revising, or delegating a deliverable, and before proposing a new skill. Use before starting non-trivial work. Locks which skills, templates, and gates will be used, and records why a matching skill was excluded. Holds if required inputs are missing."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Pre-Flight Skill Discovery

@@ -4,7 +4,7 @@ version: "0.1.7"
 description: "Estimate the effect on one treated area or shop by weighting untreated ones into a comparison, after Abadie and co-authors. Use when only one place changed and long data from others exist."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Synthetic Control

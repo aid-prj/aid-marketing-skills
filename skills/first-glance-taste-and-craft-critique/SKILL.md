@@ -4,7 +4,7 @@ version: "1.0.1"
 description: "Inspects a rendered visual, slide, diagram, chart, or long-form deliverable before it is shown. Use before presenting finished work. Asks whether it looks publication-grade, whether every word earns its place, and whether a senior practitioner would share it. Anything short of a clear yes sends it back to be rebuilt."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # First-Glance Taste and Craft Critique

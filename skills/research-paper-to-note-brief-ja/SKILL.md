@@ -4,7 +4,7 @@ version: "1.0.2"
 description: "Turn primary academic or industry research papers into verified, zero-pipe-table Japanese Note editorial briefs for the Long-Form Writer Seat. Enforces full-text primary-source figure verification (mandatory HOLD: Research Required when only secondary summaries, press releases, or overview pages were read), explicit sample/task/date limitation disclosure, Fact vs. Reconstruction separation, and strictly model-agnostic / tool-agnostic craft."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Research Paper to Note Brief (Japanese Corporate Marketers)

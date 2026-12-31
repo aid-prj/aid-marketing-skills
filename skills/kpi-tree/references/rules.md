@@ -130,7 +130,7 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 The verification checklists and test definitions below are embedded directly inside this skill so a runner can execute and certify every named check from the pack alone. Per F9/F11/S5, working verification checks and results live in internal working records only and are never printed in reader-facing outputs.
 
 ### Master Section 13.1 Runtime Self-Check List
-Source: kpi-tree Master v1.0 (settled 2026-12-20) (Drive ID `1aQdbUVpZoD_ZMSWECxjf66Zba7n-k69Lkife1SGoaVs`), reproduced verbatim in original wording and order:
+Source: kpi-tree Master v1.0 (settled 2026-12-20) (Drive ID `not public`), reproduced verbatim in original wording and order:
 
 ## 13.1 Self-check (the Master's runtime self-check list; candidate Part 13.1, carried verbatim; the skill reproduces it in full, in this order, and runs it at the end of every output)
 
@@ -147,7 +147,7 @@ Source: kpi-tree Master v1.0 (settled 2026-12-20) (Drive ID `1aQdbUVpZoD_ZMSWECx
 | [Local] 5 | Are provenance,uncertainty and unassessed/causal boundaries explicit? | Withdrawunsupportedclaim;E10/sourcegate. |
 
 ### Master Section 14 Fidelity Test Pack
-Source: kpi-tree Master v1.0 (settled 2026-12-20) (Drive ID `1aQdbUVpZoD_ZMSWECxjf66Zba7n-k69Lkife1SGoaVs`), reproduced verbatim in original wording and order:
+Source: kpi-tree Master v1.0 (settled 2026-12-20) (Drive ID `not public`), reproduced verbatim in original wording and order:
 
 ## 14 Fidelity test pack (written at settlement from the Master's own content; stays in the Master; never copied into the runtime SKILL.md)
 
@@ -183,7 +183,7 @@ The source's own worked material: the three hypothetical initiative illustration
 
 ### 14.4 Test briefs
 
-The run's three cold cases from the queue's test cases Doc (1zBQoPA8-IImhPu81lZ_Qaj8trVcxkcJBmZxoF7fkZoo): C13 (service, SaaS for restaurants; one-person marketer), C15 (service/retail, three internal-medicine clinics), C12 (B2B, parts manufacturer). Sealed answer Docs are never opened or used. The candidate's dev smokes KTSM1-KTSM6 are exposed fixtures and never enter this pack's scored run.
+The run's three cold cases from the queue's test cases Doc (not public): C13 (service, SaaS for restaurants; one-person marketer), C15 (service/retail, three internal-medicine clinics), C12 (B2B, parts manufacturer). Sealed answer Docs are never opened or used. The candidate's dev smokes KTSM1-KTSM6 are exposed fixtures and never enter this pack's scored run.
 If those case documents cannot be opened, write three cases for the run instead, chosen so that they differ in what is sold, who pays and how revenue arrives. Keep each expected answer away from the session that runs the skill, and record which cases were used.
 
 ### 14.5 Pass bar
@@ -208,4 +208,4 @@ This self-contained design specification governs every visual deliverable (frame
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
 - **Typography and Design Standards:**
-  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable `font` rendering.
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `not public`). Japanese outputs require Japanese-capable `font` rendering.

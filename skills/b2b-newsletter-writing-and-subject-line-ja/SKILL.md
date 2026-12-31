@@ -4,7 +4,7 @@ version: "1.0.1"
 description: "Writes and pre-send tests concise Japanese B2B newsletter issues and subject lines that readers open and act on: front-loaded subject lines, preview text, plain-text parity, no spam triggers, and a simulated open and click check. Use when writing or checking a Japanese B2B newsletter issue or its subject line."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # B2B Newsletter Issue Writing and Subject-Line Gate (Japanese Corporate Inbox)

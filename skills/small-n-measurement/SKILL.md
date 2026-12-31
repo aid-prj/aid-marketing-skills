@@ -5,7 +5,7 @@ version: "0.1.7"
 description: "Read one before-and-after change in a small shop's own counts against a rule written down beforehand. Use when numbers are too small for statistics and the owner asks whether a change helped."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Small-N Measurement (one before-and-after test)

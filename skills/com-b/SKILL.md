@@ -4,7 +4,7 @@ version: "0.1.6"
 description: "Diagnose why a behaviour does not happen with COM-B (capability, opportunity, motivation), after Michie, van Stralen and West, and choose fitting types of action. Use when people know about something and still do not do it."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # COM-B

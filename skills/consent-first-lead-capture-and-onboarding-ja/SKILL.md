@@ -4,7 +4,7 @@ version: "1.0.1"
 description: "Design non-spammy, consent-first lead capture forms and a Day 0 / Day 3 / Day 7 onboarding flow for Japanese B2B corporate marketers. Enforces APPI purpose-of-use clarity, zero dark patterns, immediate starter-kit delivery, verifiable proof follow-up, a 30-second feedback ask, and explicit NDA/confidentiality anonymization reminders before readers paste work data into AI workflows. Includes a >= 27/30 gate. Strictly model-agnostic, platform-agnostic, and tool-agnostic."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Consent-First Lead Capture and Onboarding (Japanese B2B)

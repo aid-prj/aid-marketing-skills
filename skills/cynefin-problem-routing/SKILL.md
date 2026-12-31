@@ -5,7 +5,7 @@ version: "1.0.4"
 description: "Classify an incoming business or marketing problem into Clear, Complicated, Complex, Chaotic, or Confused using Dave Snowden's Cynefin framework BEFORE entering Stage 0 root-cause diagnosis. Routes Clear and Complicated problems into Stage 0 (current-reality-tree, double-loop-learning, meadows-leverage-points), Complex problems into safe-to-fail probes (pdca-pdsa-cycle, pretotyping) before causal diagnosis, and Chaotic problems into immediate stabilization first."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Cynefin Problem Routing (Pre-Stage 0 Domain-Type Classification)

@@ -4,7 +4,7 @@ version: "0.1.6"
 description: "Measure one brand against its competitors on Young and Rubicam's four pillars (differentiation, relevance, esteem, knowledge) and place it on the power grid. Use when survey or comparable evidence exists and you want to know which pillar fails first."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # BrandAsset Valuator (BAV)

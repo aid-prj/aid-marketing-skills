@@ -5,7 +5,7 @@ version: "1.1.1"
 description: "Architects a multi-phase corporate marketing and new-business capability training curriculum (learning outcomes, session syllabus, applied capstone on the company's own brand, and human-led delivery plan) in copy-pasteable Japanese Markdown. Use when designing a marketing training curriculum."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Capability Curriculum Design (社内マーケティング・新規事業育成カリキュラム設計)

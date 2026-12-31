@@ -4,7 +4,7 @@ version: "0.1.6"
 description: "Compress an existing positioning into a three to five word internal brand mantra after Kevin Lane Keller, and screen one proposed action against it. Use when staff need a short phrase for what fits the brand. It is not an advertising tagline."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Keller, Brand Mantras

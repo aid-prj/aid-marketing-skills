@@ -4,7 +4,7 @@ version: "1.0.4"
 description: "Runs the Saturday scorecard for Japanese X and note results and decides how to re-sequence next week's calendar: bookmark and like ratios, profile-to-follow conversion, note completion by traffic source, re-sequencing triggers, and monthly checks. Use on the weekly review of X and note results."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Social Weekly Scorecard and Re-Sequencing (Japanese X and Note)

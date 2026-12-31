@@ -4,7 +4,7 @@ version: "0.3.3"
 description: "Run a naming project through Alexandra Watkins's five stages: brief, creative territory, candidates, twelve-point evaluation and a list for legal screening. Use when naming a business, product or service from the beginning. To check names you already have, use smile-and-scratch-name-test."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Naming Process (Alexandra Watkins, Eat My Words)

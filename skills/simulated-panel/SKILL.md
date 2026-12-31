@@ -4,7 +4,7 @@ version: "0.1.6"
 description: "Run one ad version past a small panel of simulated readers under a fixed task, after Argyle and co-authors, and record the verdict under a strict limit on what may be claimed. Use for a rough first check before asking real people."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Simulated Panel

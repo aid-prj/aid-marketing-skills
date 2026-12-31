@@ -5,7 +5,7 @@ version: "1.1.1"
 description: "Diagnoses gaps between stated brand purpose, department missions, management signals, and daily employee behavior for Japanese corporate marketers. Produces an Alignment Gap Map, Department Misalignment Table, and Prioritized Intervention Shortlist in copy-pasteable Japanese Markdown with Provisional Estimate Mode fallback. Use when checking whether departments live the stated brand purpose."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Internal Brand Alignment Diagnosis (社内ブランド整合・理念浸透ギャップ診断)

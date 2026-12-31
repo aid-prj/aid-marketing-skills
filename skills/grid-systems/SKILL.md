@@ -5,7 +5,7 @@ version: "0.1.7"
 description: "Set up a layout grid for one printed or screen piece with Müller-Brockmann's grid systems: format, content list, text setting, margins, columns, fields and a placement table. Use when a page, flyer, slide or screen looks untidy or needs a consistent layout before it is designed."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Grid Systems

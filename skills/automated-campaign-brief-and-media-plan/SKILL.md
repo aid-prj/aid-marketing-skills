@@ -4,7 +4,7 @@ version: "1.0.1"
 description: "Layer 1 brand-agnostic, platform-agnostic campaign brief and media plan template for automated and algorithm-driven ad campaigns. Separates customer mindset and intent, exclusions with explicit reasons, hard brand and offer rules (always/never and exact brand spelling) vs. directional preferences, and isolated budget and bidding guardrails. Returns HOLD: Research Required when brand sheet or commercial inputs are missing."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Automated Campaign Brief and Media Plan

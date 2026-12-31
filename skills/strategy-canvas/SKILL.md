@@ -4,7 +4,7 @@ version: "0.1.9"
 description: "Draw the value curves of a market and design a different one, after W. Chan Kim and Renée Mauborgne. Use when all rivals compete on the same things. To design the four actions with costs and tests, use blue-ocean-errc."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Strategy Canvas / Value Curve

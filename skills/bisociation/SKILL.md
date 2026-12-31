@@ -4,7 +4,7 @@ version: "0.1.7"
 description: "Find a big idea by joining the product's own world with a distant one, after Arthur Koestler's bisociation: candidate worlds, trials, the chosen link and fit checks. Use when an ad for one product and one message needs a surprising but fitting combination."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Bisociation

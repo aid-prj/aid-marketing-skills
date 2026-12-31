@@ -4,7 +4,7 @@ version: "0.1.9"
 description: "Split the market into nine groups by awareness, use and preference, then study single real customers, after 西口一希. Use to find which group to move and an idea that could move it."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # M-Force 9 Segments and N1 Analysis

@@ -5,7 +5,7 @@ version: "0.1.7"
 description: "Choose among media or touchpoints for one objective by reach times efficiency times effectiveness. Use when comparing flyers, search ads, social media, events and others. It sets no goal and makes no material."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Media choice, Reach × Efficiency × Effectiveness
