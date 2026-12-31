@@ -1,7 +1,7 @@
 ---
 name: insight-definition
 legacy_id: MT-008
-version: "0.1.7"
+version: "0.1.8"
 description: "Explain why people keep behaving in a certain way through tension, friction and contradiction, and state an insight at its true strength. Use when research exists but no insight has been put into words."
 ---
 
@@ -39,6 +39,10 @@ Scope statement, on the skill's face: this skill produces only the Master's own 
 ## F2 Source pin and evidence discipline
 Pin: Methods Index row TT-08, and 08_Marketing_Foundation.md sections 1 and 2 in the installed Marketer (9,301 bytes, SHA-256 41d26f80f31e492a914a653491c3c45810346b5132379cc973e43a1a1442e9e9). Evidence labels: [A] held primary; [Local] the library design choice. Absent evidence is written "not supplied", in Japanese reader text as 材料にない or 分からない, never filled in. A claim whose support cannot be named is not an observed fact. One person's words support that person only. The business's own claim supports only what the business says, never what customers in general feel.
 
+## Setting the first state of a customer journey
+
+When this skill runs between the Brand Holotype Model and the Perception Flow Model, follow [journey start](references/journey-start.md) first: gather real voices, offer about three starting states and let the owner pick. F3 to F9 then apply to the insight statement of the picked one. A missing input does not stop this step.
+
 ## Required Evidence Inputs
 
 Before producing any final recommendation, diagnosis, or commitment with **Insight definition (tension, friction, contradiction)** (`insight-definition`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Explain why people keep behaving in a certain way through tension, friction and contradiction, and state an insight at its true strength. Use when research exists but no...):
@@ -52,24 +56,9 @@ Before producing any final recommendation, diagnosis, or commitment with **Insig
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (prior-feedback audit, decision-question and kill-criteria sign-off, and verified participant screening frame). Never fabricate assumptions or output a final recommendation on unverified premises. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
-## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-BEGIN OUTPUT SPEC
-出力は次の順序と項目で構成する。
+## F3 MANDATORY OUTPUT RULES
 
-1. 対象行：説明する行動（続いている選択、または続いている不選択）を一文で書く。誰の行動か、材料の出所（誰の、どんな記録か）と件数、決める人の名前、実施する日を書く。
-2. 決めること：問い「なぜ現状の行動が続いているのか」への現時点の答えの強さを一文で書く（材料で裏づけられた発見か、仮説どまりか）。やらないことも同じ行に書く。
-3. 材料の切り分け：観察事実、解釈、未確認を分けて書く。事業者の主張は顧客の言葉として書かない。商品名や立場だけから作った困りごとは書かない。
-4. 七つの要素ごとの所見：未充足欲求、憧れ、機会、緊張、矛盾、習慣、摩擦の順に、材料が示すことを書く。材料にない要素は「材料にない」と書く。要素ごとに、根拠にした材料を添える。
-5. 三つの問い：「何に心が動くか」「何が自分らしいか」「なぜ今選ぶか」に、材料から答える。材料から答えられない問いは「分からない」と書く。
-6. インサイト文：現在の選択や不選択を説明する発見を一文で書く。強い説明が複数ある場合は、競合する仮説として並べて書き、一つに決めない。文ごとに、発見か仮説かを明記する。
-7. 退けた読み：一般的な共感文として退けた読みと、すべてを問題や不安に翻訳した読みを、名前を挙げて書く。退けた理由も書く。
-8. 次に確かめること：インサイト文を確かめる、または崩すために、次に集める材料や観察を書く。施策や商品の決定はここでは書かない。
-9. やらないこと：この方法で扱わないものを名前で挙げる（例：共感文の作成、動機の割合や順位の主張、購入直前の困りごとの発明、施策そのものの決定）。
-10. 出典行：最後に次の行をそのまま置く。
-出典：Methods Index TT-08「インサイトの定義（緊張・摩擦・矛盾）」。定義の本文は、インストール済みMarketerの企画GPT基礎資料（references/originals/kikaku/08_Marketing_Foundation.md）第2節による。作成：ライブラリ管理者。
-END OUTPUT SPEC
-七つの要素を見終えたら、どれにも入らない理由が材料にないかを確かめる。本人の気持ちの外にある理由（決める人、決まり、選べる範囲、知っているかどうか）も含めて見る。あれば、項目4の最後に「七つの外」として根拠と一緒に書く。同じ材料が二つの要素に当てはまるときは、行動をよりよく説明するほうに一度だけ書き、もう一方にはその旨を書く。
-The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
+The verbatim Master specification is in [references/output-spec.md](references/output-spec.md). Read it before you produce the output and follow it exactly. It is part of this skill.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)
 1. 説明する行動が、続いている選択か不選択か、一文で書けているか。材料の出所と件数が書けているか。

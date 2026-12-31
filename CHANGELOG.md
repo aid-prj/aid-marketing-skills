@@ -2,6 +2,13 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2026-12-31: an insight step before the customer journey
+
+- [insight-definition](./skills/insight-definition/SKILL.md) 0.1.8 now sets the first state of a customer journey from real voices: [the method](./skills/insight-definition/references/journey-start.md) keeps quotes apart from readings, looks for counter-evidence and offers about three starting states to pick from. It needs only ordinary web search.
+- [perception-flow](./skills/perception-flow/SKILL.md) 0.3.8 and Router v6 run that step before the journey is drawn.
+- The output specification of insight-definition moved word for word to its references folder. No text was removed.
+- Not yet run on three different businesses or on a smaller model.
+
 ## 2026-12-31: mend weak brand sheets, and a strategy slide
 
 - [brand-holotype](./skills/brand-holotype/SKILL.md) 1.24.0: a weak connection is changed, not only marked, and the sheet loops with fresh readers until they get who it is for, why this brand and why not the rival. [brand-holotype-check](./skills/brand-holotype-check/SKILL.md) 0.1.9 gives a working version with its fix list.
