@@ -72,7 +72,7 @@ Before running the test, verify that all required inputs are supplied, specific,
 4. **Locked Deliverable Objective and Value Exchange (recommended):** from the same locked brief, used to judge whether the draft serves the intended reader shift.
 5. **Brand Voice and House Style (optional):** the brand's voice living doc (`brand-voice-lock.md` or equivalent), used only to judge whether tone breaks trust for this Target Reader.
 
-If the Target Reader from the Brand Holotype Model is missing, generic, or unconfirmed, or the locked Target CTA is missing, ambiguous, or split across several CTAs, stop immediately and return **`HOLD: Research Required`**, naming each missing input and its source (the Brand Holotype Model living doc, or `deliverable-objective-and-cta-definition` for the locked Target CTA). Never infer a Target CTA from the draft.
+If the Target Reader from the Brand Holotype Model is missing, generic, or unconfirmed, or the locked Target CTA is missing, ambiguous, or split across several CTAs, stop immediately and return **`HOLD: Research Required`**, naming each missing input and its source (the Brand Holotype Model living doc, or `deliverable-objective-and-cta-definition` for the locked Target CTA). Never infer a Target CTA from the draft. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 
 ## F3 MANDATORY OUTPUT RULES
 BEGIN OUTPUT SPEC
@@ -158,7 +158,7 @@ END OUTPUT SPEC
 - **Requires STAC objective (v1.0.3):** before scoring, this skill requires a STAC Objective Record from `stac-objective-setting` v1.0.0: the objective in STAC form (Specific, Testable, Achievable, Consistent) and the scoring rubric derived from it and locked before drafting. Score each dimension against that locked objective and rubric, using its anchored levels. Every score cites its reader evidence; a dimension with no cited evidence scores 0. If no STAC record exists, apply the declared-or-inferred anchor rule above, and recommend writing the STAC record before the next draft.
 
 ## Procedure
-1. Collect Required Evidence Inputs and run `decision-research-readiness-gate`. If the Target Reader from the Brand Holotype Model or the locked Target CTA is missing, generic, or unconfirmed, return `HOLD: Research Required` and stop.
+1. Collect Required Evidence Inputs and run `decision-research-readiness-gate`. If the Target Reader from the Brand Holotype Model or the locked Target CTA is missing, generic, or unconfirmed, return `HOLD: Research Required` and stop. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 2. Confirm the Target CTA, Deliverable Objective, Value Exchange, and success criterion against the locked brief from `deliverable-objective-and-cta-definition`.
 3. Instantiate 10 distinct skeptical personas inside the Brand Holotype Model Target Reader.
 4. Run each persona cold through the full deliverable and record profile, reading mode, binary verdict, verbatim friction point, and reason.

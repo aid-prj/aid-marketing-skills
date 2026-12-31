@@ -1,6 +1,6 @@
 id,method,output,decision,operation,source,line_key
 D001,A,広告,誰に届けるか,誰に届けるか,skills/rossiter-percy-grid/SKILL.md,bffe34ae47487b7b
-D002,K,広告,ブランドの定義・人格・らしさ,広告案に必要な前提の有無,skills/creativity-templates/SKILL.md,ea929266f9fd237b
+D002,K,広告,ブランドの定義・人格・らしさ,広告案に必要な前提の有無,skills/creativity-templates/SKILL.md,33a0febea47522d5
 D003,C,広告,キャプション・説明文・検索語,キャプション・説明文・検索語,skills/ogilvy-on-advertising-print/SKILL.md,2ba5988428d58bcd
 D004,A,広告,どの場所で出すか,どの場所で出すか,skills/fluent-devices-art-direction/SKILL.md,d306996a06665063
 D005,K,広告,言ってよい範囲と不確かな点の書き方,言ってよい範囲と不確かな点の書き方,skills/fluent-devices-art-direction/SKILL.md,e1fe15449a69d644
@@ -77,7 +77,7 @@ D075,N,記事（note・ブログ・SEO・Substack）,動画の長さ・絵コン
 D076,N,記事（note・ブログ・SEO・Substack）,声とトーン,声とトーン,skills/line-editing-je/SKILL.md,8f51ff05dddb3208
 D077,B,記事（note・ブログ・SEO・Substack）,言い回し・言葉選び・使わない言葉・言語,言い回し・言葉選び・使わない言葉・言語,skills/ai-output-quality-and-voice-control/SKILL.md,f443e24c1a0a2d8f
 D078,A,ブランド定義・人格・声,誰に届けるか,誰に届けるか,skills/voice-system-builder/SKILL.md,1cb7bb3e1e83ccf0
-D079,N,ブランド定義・人格・声,ブランドの定義・人格・らしさ,ブランドの定義・人格・らしさ,skills/workflow-creative/SKILL.md,22a49c49233ac470
+D079,N,ブランド定義・人格・声,ブランドの定義・人格・らしさ,ブランドの定義・人格・らしさ,skills/workflow-creative/SKILL.md,1830944ca74a8a83
 D080,K,ブランド定義・人格・声,言ってよい範囲と不確かな点の書き方,言ってよい範囲と不確かな点の書き方,skills/ogilvy-big-ideal/SKILL.md,d6853128da436bd0
 D081,N,ブランド定義・人格・声,何を題材にするか・シリーズ,何を題材にするか・シリーズ,skills/brand-dynamic-equilibrium-audit/SKILL.md,1dc2423f58cdfc3b
 D082,K,ブランド定義・人格・声,出典・クレジットの表示,出典・クレジットの表示,scripts/neutralize_brand_mentions.py,3535f5af7f70f70a
@@ -445,7 +445,7 @@ D443,K,その他,言ってよい範囲と不確かな点の書き方,言って�
 D444,N,その他,締め・次の一歩の示し方,締め・次の一歩の示し方,skills/humanizer/SKILL.md,80a98a5d498b2e96
 D445,N,その他,何を題材にするか・シリーズ,何を題材にするか・シリーズ,skills/output-score-ledger/SKILL.md,e6df1f91861b9236
 D446,K,その他,出典・クレジットの表示,出典・クレジットの表示,skills/corporate-ai-marketing-guidelines/SKILL.md,10040ae30230748f
-D447,N,その他,行動の呼びかけ（文言・位置・ボタン）,行動の呼びかけ（文言・位置・ボタン）,skills/cta-achievement-reader-test/SKILL.md,9033f5dc11c252b8
+D447,N,その他,行動の呼びかけ（文言・位置・ボタン）,行動の呼びかけ（文言・位置・ボタン）,skills/cta-achievement-reader-test/SKILL.md,e49af72869637189
 D448,N,その他,会話・返信・質問の言い方,会話・返信・質問の言い方,skills/brand-lift-study-design/SKILL.md,b8fb739f0e37c7da
 D449,N,その他,形式（何を作るか）,形式（何を作るか）,skills/ja-to-en-localization/SKILL.md,76bb358fd6c03478
 D450,K,その他,何を目指し、どれから手を付けるか（方針・推薦）,評価目的と合格条件の確認,skills/root-cause-before-action/SKILL.md,e737b4a54ee947b2
@@ -673,7 +673,7 @@ D671,N,スレッド・Threads,改行・段落・文の長さ,改行・段落・�
 D672,B,スレッド・Threads,リンクの置き方,リンクの置き方,skills/x-hook-and-post-scorer-ja/SKILL.md,02454bb4a5c76ebd
 D673,B,スレッド・Threads,何を一番伝えるか（価値・ひと言・ビッグアイデア）,何を一番伝えるか（価値・ひと言・ビッグアイデア）,skills/insight-first-content-gate/SKILL.md,c8b7dbe4e8f4749e
 D674,B,スレッド・Threads,何案出し、どれを推すか,カルーセルの枚数,skills/threads-organic-growth-ja/references/rules.md,78fe17d7833a850c
-D675,B,スレッド・Threads,その他,長文添付と分量,skills/threads-organic-growth-ja/references/rules.md,afc260c75fd66ef8
+D675,B,スレッド・Threads,その他,長文添付と分量,skills/threads-organic-growth-ja/references/rules.md,96b9a8fb9c91a70c
 D676,K,スレッド・Threads,根拠として何を見せるか（事例・数字・声）,根拠として何を見せるか（事例・数字・声）,skills/threads-organic-growth-ja/SKILL.md,c9ed478bcbed67bf
 D677,N,スレッド・Threads,参考例・見本の選び方と見せ方,書き手の名乗り方,skills/threads-organic-growth-ja/references/rules.md,c96c25b3f87aa3ba
 D678,B,スレッド・Threads,構成・順番・話の流れ,構成・順番・話の流れ,skills/x-hook-and-post-scorer-ja/SKILL.md,b07756b4069bad55
@@ -683,7 +683,7 @@ D681,B,スレッド・Threads,タイトル・見出し・件名,タイトル・�
 D682,N,スレッド・Threads,声とトーン,声とトーン,skills/threads-organic-growth-ja/SKILL.md,a8874c6f2aa86722
 D683,B,スレッド・Threads,言い回し・言葉選び・使わない言葉・言語,言い回し・言葉選び・使わない言葉・言語,skills/threads-organic-growth-ja/references/rules.md,305320eeca759ed3
 D684,B,動画,誰に届けるか,誰に届けるか,skills/product-video-plan/SKILL.md,36506e5e0a6679f9
-D685,N,動画,ブランドの定義・人格・らしさ,ブランドの定義・人格・らしさ,skills/reference-swap-ai-ugc-video-test/SKILL.md,c328d9219b4e15be
+D685,N,動画,ブランドの定義・人格・らしさ,ブランドの定義・人格・らしさ,skills/reference-swap-ai-ugc-video-test/SKILL.md,5cfc9d91c1284111
 D686,B,動画,キャプション・説明文・検索語,キャプション・説明文・検索語,skills/social-native-post-and-caption-writing/SKILL.md,dc4769766e354137
 D687,B,動画,どの場所で出すか,どの場所で出すか,skills/short-form-vertical-video-packet/SKILL.md,b8a643aa31399885
 D688,B,動画,締め・次の一歩の示し方,締め・次の一歩の示し方,skills/short-form-vertical-video-packet/SKILL.md,5f22da062bf44cf6
@@ -743,7 +743,7 @@ D741,N,ロゴ・見た目の体系,文字（書体・大きさ・太さ・強調
 D742,N,ロゴ・見た目の体系,動画の長さ・絵コンテ・編集・音・語り,動画の長さ・絵コンテ・編集・音・語り,skills/idea-led-craft/SKILL.md,9451103eeb839d2d
 D743,B,X長文記事,誰に届けるか,誰に届けるか,skills/x-long-form-article-ja/SKILL.md,a8732e327c5e6394
 D744,B,X長文記事,どの場所で出すか,どの場所で出すか,skills/first-week-on-x/references/rules.md,f6a568dc666bc48d
-D745,B,X長文記事,形式（何を作るか）,形式（何を作るか）,skills/x-long-form-article-ja/SKILL.md,a3f849322371a084
+D745,B,X長文記事,形式（何を作るか）,形式（何を作るか）,skills/x-long-form-article-ja/SKILL.md,1ff3fc7293e191f4
 D746,B,X長文記事,小見出し・区切り,小見出し・区切り,skills/x-long-form-article-ja/SKILL.md,4bde800626f30ca7
 D747,B,X長文記事,冒頭・1行目・つかみ,冒頭・1行目・つかみ,skills/x-long-form-article-ja/SKILL.md,c6793b727725b1c4
 D748,B,X長文記事,写真・絵・人物・サムネ・表紙,写真・絵・人物・サムネ・表紙,skills/x-long-form-article-ja/SKILL.md,5df2020bf706754d
@@ -775,7 +775,7 @@ D773,B,X単発投稿,リンクの置き方,リンクの置き方,skills/x-long-f
 D774,B,X単発投稿,何を一番伝えるか（価値・ひと言・ビッグアイデア）,何を一番伝えるか（価値・ひと言・ビッグアイデア）,skills/x-long-form-article-ja/SKILL.md,7b7a38b4bd2d3c78
 D775,K,X単発投稿,何案出し、どれを推すか,何案出し、どれを推すか,skills/x-hook-and-post-scorer-ja/SKILL.md,b677d60608816bbd
 D776,B,X単発投稿,どの困りごと・本音・場面を取り上げるか,どの困りごと・本音・場面を取り上げるか,skills/first-week-on-x/SKILL.md,38a715ba6e9414e0
-D777,K,X単発投稿,根拠として何を見せるか（事例・数字・声）,根拠として何を見せるか（事例・数字・声）,skills/x-hook-and-post-scorer-ja/SKILL.md,2550084346e471cf
+D777,K,X単発投稿,根拠として何を見せるか（事例・数字・声）,根拠として何を見せるか（事例・数字・声）,skills/x-hook-and-post-scorer-ja/SKILL.md,0dc029d2b5032c53
 D778,K,X単発投稿,読みやすさ・伝わるかの確認,読みやすさ・伝わるかの確認,skills/first-week-on-x/references/rules.md,8146872d96437ca8
 D779,K,X単発投稿,参考例・見本の選び方と見せ方,参考例・見本の選び方と見せ方,skills/first-week-on-x/references/rules.md,dde1bfb93b393518
 D780,B,X単発投稿,依頼者への返し方（要約・説明・次の手順・図の添付）,読者が他の人に伝える動機,skills/first-week-on-x/references/rules.md,6a23b21d60de9d42

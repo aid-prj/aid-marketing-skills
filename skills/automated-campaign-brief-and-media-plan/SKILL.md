@@ -55,7 +55,7 @@ Before writing a campaign brief and media plan, verify these inputs are supplied
 3. **Budget, flight dates, and commercial guardrails (required for the Media Plan section):** total budget, flight window, target CPA/ROAS or efficiency ceiling, and measurement window.
 4. **Locked STAC Objective Record (required):** from `stac-objective-setting`.
 
-If input 1, 2, or 4 is missing, stop and return `HOLD: Research Required`, naming every missing item. If input 3 is missing, the brief sections (Sections 1 to 3 below) may be drafted as `PROVISIONAL - MEDIA PLAN HELD`, while Section 4 (Budget and Bidding Settings) stays held until commercial guardrails are supplied.
+If input 1, 2, or 4 is missing, stop and return `HOLD: Research Required`, naming every missing item. If input 3 is missing, the brief sections (Sections 1 to 3 below) may be drafted as `PROVISIONAL - MEDIA PLAN HELD`, while Section 4 (Budget and Bidding Settings) stays held until commercial guardrails are supplied. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 
 ## F2 Source pin and evidence discipline
 - Basis: official platform guidance for instructing automated ad-campaign systems using natural-language briefs: describe buyer mindset and intent in plain words, explain why inclusions and exclusions apply, separate mandatory rules from directional preferences, avoid bare keyword lists and subjective filler adjectives, and keep bidding/budget constraints out of the targeting brief.

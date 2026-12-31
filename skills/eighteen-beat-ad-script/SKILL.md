@@ -64,7 +64,7 @@ Evidence discipline: the symptoms, failed alternatives, mechanisms, timeline, an
 - **Written brand sheet**: The brand's written Brand Holotype Model sheet, as defined by [brand-holotype](../brand-holotype/SKILL.md), or an equivalent written brand sheet supplied by the brand owner (current cycle).
    - **Objective:** Every video ad script or long sales post a reader or viewer sees is recognizably on-brand from the first version.
    - **Why It Matters:** Drafts made without a written brand sheet come out generic and off-brand, and have to be redone.
-   - **Guiding Principle:** Before writing any beat, in either the full-length form or the compressed local-shop form, read the written brand sheet and confirm that it contains voice, visual identity, do's and don'ts, and target. A blank field, a placeholder, or an oral description counts as missing. If the sheet is absent or any field is missing, stop and return `HOLD: Research Required`, name every missing field, and point to `brand-holotype` to build or complete the sheet. Do not infer missing brand decisions. The offer's stated audience does not replace the target in the written brand sheet.
+   - **Guiding Principle:** Before writing any beat, in either the full-length form or the compressed local-shop form, read the written brand sheet and confirm that it contains voice, visual identity, do's and don'ts, and target. A blank field, a placeholder, or an oral description counts as missing. If the sheet is absent or any field is missing, stop and return `HOLD: Research Required`, name every missing field, and point to `brand-holotype` to build or complete the sheet. Do not infer missing brand decisions. The offer's stated audience does not replace the target in the written brand sheet. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 
 ## F3 MANDATORY OUTPUT RULES
 
@@ -132,7 +132,7 @@ This skill sits on advertising practice and claim rules that move. Its last-chec
 
 ## Procedure
 
-Order of work: first run the written brand sheet check in F2 and stop if it returns `HOLD: Research Required`; record the offer and the target length (Field 1); write the eighteen beats in the source's order from the reader's real facts (Field 2), applying the F2 caution rule as each beat is reached; record every compression (Field 3); close with the hold and open line (Field 4); then run the F4 self-check and record it with the build.
+Order of work: first run the written brand sheet check in F2 and stop if it returns `HOLD: Research Required`; record the offer and the target length (Field 1); write the eighteen beats in the source's order from the reader's real facts (Field 2), applying the F2 caution rule as each beat is reached; record every compression (Field 3); close with the hold and open line (Field 4); then run the F4 self-check and record it with the build. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 
 ## Changelog
 

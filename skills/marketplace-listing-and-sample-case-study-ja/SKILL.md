@@ -35,7 +35,7 @@ Skill: Marketplace Listing and Sample Case Study (JA) | Canonical slug: marketpl
 Scope statement: the existing Coconala listing package skill covers Coconala only and excludes CrowdWorks. This skill closes that gap by defining a shared listing core plus platform adapters for Coconala and for CrowdWorks fixed packages. It mandates upfront AI-involvement disclosure in the settled neutral sense: a structured AI marketing process enables low pricing, fast turnaround, and transparent review before delivery. It mandates a real sample case study built from a verified chain output, showing the actual problem-to-framework or before-and-after transformation. A blank template alone never satisfies the sample requirement. It produces drafts for owner review. It publishes, posts, edits, and messages nothing. It is strictly model-agnostic and tool-agnostic: disclosure refers to "a structured AI marketing process" and never names an AI model, vendor, or tool.
 
 ## Required Evidence Inputs
-Before writing any listing, run `decision-research-readiness-gate` with this list. If any item is MISSING or STALE, stop and output `HOLD: Research Required` with the gate's research list. Do not output a final listing pack.
+Before writing any listing, run `decision-research-readiness-gate` with this list. If any item is MISSING or STALE, stop and output `HOLD: Research Required` with the gate's research list. Do not output a final listing pack. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 
 | # | Required evidence | Source | Recency rule |
 |---|---|---|---|

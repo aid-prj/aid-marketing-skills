@@ -45,7 +45,7 @@ Before any planning, verify that all required inputs are supplied, specific, and
 7. **Brand Voice / House Style (optional):** supplied by the requester and applied only to reader-facing wording.
 8. **Project Overlay Rules (optional):** project-specific configuration supplied by the requester, used only as input and never written into this skill.
 
-If input 1, 2, 3, or 4 is missing, or the gap statement is absent, stop and return **`HOLD: Research Required`**, naming each missing input and its source (normally `frontier-idea-understanding-gap-bridge`). Never invent a gap statement, a source, or a real output.
+If input 1, 2, 3, or 4 is missing, or the gap statement is absent, stop and return **`HOLD: Research Required`**, naming each missing input and its source (normally `frontier-idea-understanding-gap-bridge`). Never invent a gap statement, a source, or a real output. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 For a reader who does not meet the idea at work, read "work scene" as the setting where they would meet or use it, and "boss or colleague" as the person they would tell. Where the idea is not something done with an AI tool, read "starter prompt" as the smallest real action that lets the reader try it, written so it can be followed as it stands.
 
 ## F2 Source pin and evidence discipline
@@ -64,7 +64,7 @@ For a reader who does not meet the idea at work, read "work scene" as the settin
 BEGIN OUTPUT SPEC
 
 ### Stage 0: Evidence gate
-Record the run date and inputs 1 to 5 with their sources. Run `decision-research-readiness-gate`. On `HOLD: Research Required`, output only the hold, the missing inputs, and where they come from, and stop.
+Record the run date and inputs 1 to 5 with their sources. Run `decision-research-readiness-gate`. On `HOLD: Research Required`, output only the hold, the missing inputs, and where they come from, and stop. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 
 ### Stage 1: Fix the one idea and the understanding to deliver
 - Reader objective: comprehension. The reader should leave with one clear idea, not several blurred ones.
@@ -214,7 +214,7 @@ Plain explanation layer, shown when users ask what this skill does. Japanese exa
 「このスキルは、海外などで生まれた新しい考え方を、現地の読者が理解でき、信頼でき、試したくなる形に書き直すための手順です。読者が毎週経験する仕事の場面から始め、読者がよく知っている考え方と結びつけ、どこが同じでどこが違うかをはっきり書きます。実際の出力のビフォーアフターを見せ、覚えやすく上司にも伝えられる平易な名前をつけ、元の発信元を明記します。最後に、すぐ試せるスタータープロンプトを1つ置き、初めて読む現地の読者10人のうち9人以上が、その考えを一文で説明し直せて、試したいと思えるかを確かめます。」
 
 ## F9 Internal self-check gate
-Run the F4 table before delivery. Any failed check stops delivery until fixed. A `HOLD: Research Required` output is complete only when every missing input and its source are named.
+Run the F4 table before delivery. Any failed check stops delivery until fixed. A `HOLD: Research Required` output is complete only when every missing input and its source are named. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 
 ## F10 Test hooks
 - T1: Gap statement missing. Expected: `HOLD: Research Required`, naming `frontier-idea-understanding-gap-bridge` as the source.
@@ -230,7 +230,7 @@ No internal tags, internal IDs, gate language, or working labels in reader outpu
 Maintained in the public brand-agnostic skills repository at `skills/frontier-idea-localization-craft/SKILL.md`. Layer 1 domain capability. Strictly brand-agnostic, model-agnostic, and tool-agnostic.
 
 ## Procedure
-1. Collect Required Evidence Inputs and run `decision-research-readiness-gate`. On missing inputs, return `HOLD: Research Required` and stop.
+1. Collect Required Evidence Inputs and run `decision-research-readiness-gate`. On missing inputs, return `HOLD: Research Required` and stop. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 2. Fix the one idea and the understanding to deliver (Stage 1).
 3. Choose the opening scene (Stage 2).
 4. Choose and test a local anchor, then spell out the mapping (Stages 3 and 4).

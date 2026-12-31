@@ -81,7 +81,7 @@ If item 1 or item 3 is missing, the gate returns `HOLD: Research Required` with 
 
 ### 2. Binary verdict rule
 - `GO`: every required input is PRESENT and within its recency rule, and no remaining unknown could flip the decision. The requesting skill may proceed to its final recommendation.
-- `HOLD: Research Required`: any required input is MISSING or STALE, or any critical unknown remains. The requesting skill must stop before its final recommendation, hand off to the research step with part (d), and re-run this gate when the research returns.
+- `HOLD: Research Required`: any required input is MISSING or STALE, or any critical unknown remains. The requesting skill must stop before its final recommendation, hand off to the research step with part (d), and re-run this gate when the research returns. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 - There is no third verdict. "Probably fine", "assume", and "proceed with caveats" are not allowed. Non-critical unknowns may be carried as labelled assumptions only on GO.
 
 ### 3. Default recency rules (used when the requesting skill sets none)

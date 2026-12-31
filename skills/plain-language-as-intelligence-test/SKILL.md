@@ -54,7 +54,7 @@ Before any decision output, verify that all required inputs are supplied, specif
 9. **Owner for confirmation (required):** the role authorized to confirm the Target Reader and vocabulary, accept an upstream return, and approve the rewritten text.
 10. **Project Overlay Rules (optional):** any project-specific configuration supplied by the requester, used only as input and never written into this skill.
 
-Run `decision-research-readiness-gate` on these inputs. If input 1, 2, 3, or 9 is missing or unconfirmed, stop immediately and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. If input 4, 5, 6, or 7 is not supplied and not explicitly marked as stated above, return `HOLD: Research Required` for that input. Never invent the reader's vocabulary, the upstream thinking, required wording, or owner decisions.
+Run `decision-research-readiness-gate` on these inputs. If input 1, 2, 3, or 9 is missing or unconfirmed, stop immediately and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. If input 4, 5, 6, or 7 is not supplied and not explicitly marked as stated above, return `HOLD: Research Required` for that input. Never invent the reader's vocabulary, the upstream thinking, required wording, or owner decisions. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 
 ## F3 MANDATORY OUTPUT RULES
 BEGIN OUTPUT SPEC

@@ -64,13 +64,13 @@ Before any writing, verify that all required inputs are supplied, specific, and 
 10. **Brand Voice / House Style (optional):** supplied by the requester and applied only to reader-facing wording, including banned words and punctuation.
 11. **Project Overlay Rules (optional):** project-specific configuration supplied by the requester, used only as input and never written into this skill.
 
-If input 1, 2, 3, 4, 5, or 6 is missing, stale, or too vague to use, stop and return **`HOLD: Research Required`**, naming each missing input and where it should come from. Never invent reader language, a core promise, or a brand decision.
+If input 1, 2, 3, 4, 5, or 6 is missing, stale, or too vague to use, stop and return **`HOLD: Research Required`**, naming each missing input and where it should come from. Never invent reader language, a core promise, or a brand decision. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 
 ## F3 MANDATORY OUTPUT RULES
 BEGIN OUTPUT SPEC
 
 ### Stage 0: Evidence gate
-Record the run date and inputs 1 to 6 with their sources and dates. Run `decision-research-readiness-gate`. On `HOLD: Research Required`, output only the hold, the missing inputs, and where they come from, and stop. Confirm the upstream inputs are current; if an upstream strategy or brand input changed after an input was made, treat that input as stale.
+Record the run date and inputs 1 to 6 with their sources and dates. Run `decision-research-readiness-gate`. On `HOLD: Research Required`, output only the hold, the missing inputs, and where they come from, and stop. Confirm the upstream inputs are current; if an upstream strategy or brand input changed after an input was made, treat that input as stale. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 
 ### Stage 1: Fix the one promise and the line's job
 - Reader objective: comprehension. A reader who glances at the line should take away one promise.

@@ -42,7 +42,7 @@ This applies to every line in this skill and its files. The work may be for good
 1. **Mental Availability & Category Entry Points (CEPs)** - Byron Sharp, *How Brands Grow: What Marketers Don't Know*, Oxford University Press, 2010; Jenni Romaniuk, *Better Brand Health: Measures and Metrics for a How Brands Grow World*, Oxford University Press, 2023. *Governs:* anchoring organic Threads topics and native Topic Tags in real buyer situations rather than generic brand chatter.
 2. **Reciprocity & Conversational Social Proof** - Robert B. Cialdini, *Influence: The Psychology of Persuasion* (Rev. ed.), Harper Business, 2006. *Governs:* prioritizing genuine manual outbound replies and conversational thread structure over broadcast link drops.
 3. **Concrete Memorability (SUCCESs)** - Chip Heath and Dan Heath, *Made to Stick: Why Some Ideas Survive and Others Die*, Random House, 2007. *Governs:* crafting link-free multi-part threads and carousels around one concrete receipt from the Evidence Store.
-4. **When Not to Use:** Do not use to auto-publish, invent fixed cadences when Cadence Slots are missing, or cross-post X/Note text verbatim (stop with `HOLD` if any required input is missing).
+4. **When Not to Use:** Do not use to auto-publish, invent fixed cadences when Cadence Slots are missing, or cross-post X/Note text verbatim (stop with `HOLD` if any required input is missing). (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 
 ## Framework Operational Gates (Mandatory Before Release)
 
@@ -70,10 +70,10 @@ Before any draft output, verify that all required inputs are supplied, specific,
 13. **Current Upstream Strategy (required when any past material is reused):** the current strategy and the origin of each past hook, receipt, template, or post proposed for reuse.
 14. **Brand Overlay Rules (optional):** any other project-specific configuration supplied by the requester, used only as input and never written into this skill.
 
-If input 1 (Brand Voice & House Style), input 2 (Target Audience Cohort), input 3 (Cadence Slots), input 4 (Conversion Destination), input 5 (Topic Tag List), input 6 (Evidence Store), or input 11 (Series Receipt Ledger) is missing or unconfirmed, stop immediately and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. Never invent brand voice rules, audience traits, cadence, receipts, numbers, or evidence.
+If input 1 (Brand Voice & House Style), input 2 (Target Audience Cohort), input 3 (Cadence Slots), input 4 (Conversion Destination), input 5 (Topic Tag List), input 6 (Evidence Store), or input 11 (Series Receipt Ledger) is missing or unconfirmed, stop immediately and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. Never invent brand voice rules, audience traits, cadence, receipts, numbers, or evidence. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 
 ## Procedure
-1. Collect the Required Evidence Inputs and run `decision-research-readiness-gate`. If any required input is missing or unconfirmed, return `HOLD: Research Required` and stop.
+1. Collect the Required Evidence Inputs and run `decision-research-readiness-gate`. If any required input is missing or unconfirmed, return `HOLD: Research Required` and stop. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 2. Stage 1: lock slots and apply brand-level overrides.
 3. Stage 2: triage candidate formats with KEEP / RESHAPE / MERGE / CUT.
 4. Stage 3: build the slot plan inside the Cadence Slots, with spacing, Topic Tags, reply loops, humor share, and controlled tests.

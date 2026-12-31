@@ -48,7 +48,7 @@ Source basis: Daisuke Otobe, 『ブランディングの文法』 (Sendenkaigi, 
 
 ### Failure Behaviour
 
-If the Own Draft Perception Flow Model or at least two Named Competitor Profiles are missing, stop and output `HOLD: Research Required` naming the missing inputs. Never wargame against vague "generic competitors."
+If the Own Draft Perception Flow Model or at least two Named Competitor Profiles are missing, stop and output `HOLD: Research Required` naming the missing inputs. Never wargame against vague "generic competitors." (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 
 ## Core Rules
 

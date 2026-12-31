@@ -52,7 +52,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Copy-
 4. **Measurement validity and decision-threshold rules**: Pre-agreed pass/fail score cutoffs and documented evidence that the chosen test metric correlates with in-market sales or lift (current cycle).
 
 - **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
-- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (campaign-brief lock, category/account norm lookup, sample-size/budget feasibility check, and pass/fail cutoff agreement). Never fabricate assumptions or output a final recommendation on unverified premises.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (campaign-brief lock, category/account norm lookup, sample-size/budget feasibility check, and pass/fail cutoff agreement). Never fabricate assumptions or output a final recommendation on unverified premises. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
@@ -129,7 +129,7 @@ Every change is a new version saved as a new Doc beside the old; a new version i
 
 ## Procedure (how the skill runs; Master section 7 order)
 1. Name the validation target exactly as supplied.
-2. Fix the criterion: sales outcome, products or offers, measurement, window. If no criterion independent of the test exists, stop at HOLD and state what criterion would be needed.
+2. Fix the criterion: sales outcome, products or offers, measurement, window. If no criterion independent of the test exists, stop at HOLD and state what criterion would be needed. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 3. Count distinct commercial pairs and method or measure cells separately.
 4. Count directional wins, then significant wins at the stated level, then the index against that level's random level.
 5. Assign each measure its type (persuasion, salience, recall, communication, liking, diagnostics) and read types separately; split recall by cue level.

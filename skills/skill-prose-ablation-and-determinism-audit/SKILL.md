@@ -54,7 +54,7 @@ Before any audit output, verify that all required inputs are supplied, specific,
 5. **Replicate Count (optional):** isolated runs per variant. Default 3.
 6. **Project Overlay Rules (optional):** any project-specific configuration supplied by the requester, used only as input and never written into this skill.
 
-If input 3 (Real Briefs) or input 4 (Scoring Rubric and Keep Threshold) is missing, synthetic, or unconfirmed, stop immediately and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. If input 1 or 2 is missing, also return `HOLD: Research Required`. Never invent briefs, never grade from memory, and never set the keep threshold after seeing results.
+If input 3 (Real Briefs) or input 4 (Scoring Rubric and Keep Threshold) is missing, synthetic, or unconfirmed, stop immediately and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. If input 1 or 2 is missing, also return `HOLD: Research Required`. Never invent briefs, never grade from memory, and never set the keep threshold after seeing results. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 
 ## F2 Source pin and evidence discipline
 - Basis: determinism ladder and ablation-before-keeping standard (2026-12-29): every rule is either mechanically checkable, a matter of judgment, or a human gate; prose is kept only when a measured, blinded comparison shows it lifts outcomes.
@@ -72,7 +72,7 @@ If input 3 (Real Briefs) or input 4 (Scoring Rubric and Keep Threshold) is missi
 BEGIN OUTPUT SPEC
 
 ### Stage 0: Evidence gate
-Run `decision-research-readiness-gate` on the Required Evidence Inputs. On any missing required input, output `HOLD: Research Required` with each gap named, and stop.
+Run `decision-research-readiness-gate` on the Required Evidence Inputs. On any missing required input, output `HOLD: Research Required` with each gap named, and stop. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 
 ### Stage 1: Rule Inventory and Determinism Tagging
 1. Split the Target Skill by section.
@@ -183,7 +183,7 @@ Only the Skill Prose Ablation and Determinism Audit Report at F3, in its section
 Order: (1) 3-line plain summary (at most 2 numbers), (2) the Skill Prose Ablation and Determinism Audit Report with its six sections and handoff block, ending with `Credit: Library maintainers`, (3) plain action block: conclusion / why / next steps (up to 3) / how to brief the skill maintainer. At most 3 specialist terms in (1) and (3), explained at first use.
 
 ## F9 Internal self-check gate
-Run the F4 table before delivery. Any failed check stops delivery until fixed. A `HOLD: Research Required` output is complete only when every missing input and its source are named.
+Run the F4 table before delivery. Any failed check stops delivery until fixed. A `HOLD: Research Required` output is complete only when every missing input and its source are named. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 
 ## F10 Test hooks
 - T1: Real Briefs missing, or only synthetic briefs supplied: returns `HOLD: Research Required` and runs no ablation.
@@ -199,7 +199,7 @@ No internal tags, internal IDs, gate language, builder commentary, or working la
 Owner: the library maintainers. Maintained in `aid-prj/aid-marketing-skills` at `skills/skill-prose-ablation-and-determinism-audit/SKILL.md`. Layer 0 universal meta-process. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic. New version beside old, never shorter.
 
 ## Procedure
-1. Collect the Required Evidence Inputs and run `decision-research-readiness-gate`. On any missing required input, especially Real Briefs or the Scoring Rubric and Keep Threshold, return `HOLD: Research Required` and stop.
+1. Collect the Required Evidence Inputs and run `decision-research-readiness-gate`. On any missing required input, especially Real Briefs or the Scoring Rubric and Keep Threshold, return `HOLD: Research Required` and stop. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 2. Stage 1: inventory every rule by section and tag each `checkable`, `judgment`, or `human-gate`; record guard status for checkable rules.
 3. Stage 2: propose the earliest deterministic check for each unguarded checkable rule; flag prose that restates an existing check for removal.
 4. Stage 3: build Full, Domain-Only, and Minimal variants; pre-register the keep rule; run 3 isolated runs per variant on 1 to 2 real briefs; grade blind; decide KEEP, PRUNE, or MOVE TO CHECK per section.

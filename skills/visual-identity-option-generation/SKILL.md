@@ -54,7 +54,7 @@ Core objective: a visual-identity or logo-lockup option set that reaches the own
   6. Live-Size Reader Test and Non-Maker Pick Record (live desktop and mobile test evidence and independent reviewer pick).
 
 **Failure behaviour**
-- If any required input in `Required Evidence Inputs` or the `Project image routing config` is missing, stop and return `HOLD: Research Required`. Never invent a tagline, palette, logo asset, or tool choice.
+- If any required input in `Required Evidence Inputs` or the `Project image routing config` is missing, stop and return `HOLD: Research Required`. Never invent a tagline, palette, logo asset, or tool choice. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 - If the image tool used does not match the `Project image routing config` for the image class, stop and re-run on the routed tool.
 - If any prompt sent only a fragment (such as a partial wordmark without the real logo and tagline), discard the run and rebuild from the full brief and real assets.
 - If the option pool fails the pre-scoring stylistic-range check (for example, one typeface hand at different weights), do not score or show it; widen the directions and regenerate.

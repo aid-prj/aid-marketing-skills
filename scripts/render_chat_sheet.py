@@ -75,7 +75,8 @@ def render(data, target, font_file=None):
             for token in re.findall(r"[a-zA-Z0-9]+|.", paragraph):
                 parts = list(token) if ft.getlength(token) > usable - size else [token]
                 for part in parts:
-                    if line and ft.getlength(line + part) > usable - size // 2:
+                    closing = part in "、。，．,.」』）】〕》！？!?）)]・：；ー"
+                    if line and not closing and ft.getlength(line + part) > usable - size // 2:
                         put(line.rstrip())
                         line = ""
                     line = (line + part) if line else part.lstrip()

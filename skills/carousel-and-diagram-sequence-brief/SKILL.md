@@ -64,7 +64,7 @@ If the sequence has no STAC Objective Record, write it with `stac-objective-sett
 5. **STAC Objective Record (required):** the locked record for the sequence.
 6. **Placement (required):** where the sequence will be shown, and any platform limit on slide count or ratio.
 
-If a required input is missing or stale, stop and return **`HOLD: Research Required`**, naming each missing input. If the brand sheet is missing, point to `brand-holotype`. Never invent source facts, proof, or results.
+If a required input is missing or stale, stop and return **`HOLD: Research Required`**, naming each missing input. If the brand sheet is missing, point to `brand-holotype`. Never invent source facts, proof, or results. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 
 ## F2 Source pin and evidence discipline
 - Basis: practitioner guidance that carousel slides holding several points each force the text to shrink, and that wording promising results damages trust.

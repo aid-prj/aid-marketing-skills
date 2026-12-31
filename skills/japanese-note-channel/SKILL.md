@@ -65,7 +65,7 @@ Before running Mode 1 (Pre-Draft Channel Spec) or Mode 2 (Post-Draft Packaging a
 3. **Brand Voice & House Style specification:** the generic brand-supplied Tone & Manner input (pronoun and politeness rules, audience definition, the brand's own closing line if any, banned words, and series-level constraints), supplied and dated.
 4. **Current Note creator-page and Magazine inventory:** active Note Magazines, internal cross-link candidate articles, and locked `1280 x 670` branded header assets (verified within 90 days against Note Help Center rules).
 
-If any required input is missing or stale, stop and return **`HOLD: Research Required`** naming the exact missing record before finalizing the Mode 1 or Mode 2 specification.
+If any required input is missing or stale, stop and return **`HOLD: Research Required`** naming the exact missing record before finalizing the Mode 1 or Mode 2 specification. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 
 ## Required reading (part of this skill)
 

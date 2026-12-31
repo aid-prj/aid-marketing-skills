@@ -48,7 +48,7 @@ Source basis: Daisuke Otobe, 『ブランディングの文法』 (Sendenkaigi, 
 
 ### Failure Behaviour
 
-If the Locked Perception Flow Model or the required Stage-Specific Evidence for an active evaluation is missing, stop and output `HOLD: Research Required` naming the missing records. Never declare a campaign "success" or "failure" from top-line sales alone without stage-level perception/behavior evidence.
+If the Locked Perception Flow Model or the required Stage-Specific Evidence for an active evaluation is missing, stop and output `HOLD: Research Required` naming the missing records. Never declare a campaign "success" or "failure" from top-line sales alone without stage-level perception/behavior evidence. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 
 If the request is only to choose between a customer journey map and a Perception Flow Model, use the routing section below. This comparison needs the stakeholder objective and, if available, the existing map; it does not require a locked Perception Flow Model or campaign data.
 

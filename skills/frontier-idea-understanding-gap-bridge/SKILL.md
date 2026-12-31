@@ -45,7 +45,7 @@ Before any rating or diagnosis, verify that all required inputs are supplied, sp
 7. **Target CTA (optional):** the action the finished content should lead the reader to take, usually copying and trying a starter prompt.
 8. **Project Overlay Rules (optional):** project-specific configuration supplied by the requester, used only as input and never written into this skill.
 
-If input 1, 2, or 3 is missing, stop and return **`HOLD: Research Required`**, naming each missing input. If input 4 or 5 is missing, or the local evidence is older than the recency rule in F2, return **`HOLD: Research Required`** before any GAP, PARTIAL, or SATURATED rating, and list the exact local queries and surfaces to check. Never rate the zeitgeist from memory, from the source language alone, or from the existence of machine translation.
+If input 1, 2, or 3 is missing, stop and return **`HOLD: Research Required`**, naming each missing input. If input 4 or 5 is missing, or the local evidence is older than the recency rule in F2, return **`HOLD: Research Required`** before any GAP, PARTIAL, or SATURATED rating, and list the exact local queries and surfaces to check. Never rate the zeitgeist from memory, from the source language alone, or from the existence of machine translation. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 Choose the local surfaces from where this audience actually learns about the subject, and add any that the three named here leave out. Where the idea is not tried with an AI tool, read "starter prompt" as the smallest real action that lets the reader try it, and read "on Monday" as the next time the reader meets the situation.
 
 ## F2 Source pin and evidence discipline
@@ -62,7 +62,7 @@ Choose the local surfaces from where this audience actually learns about the sub
 ## F3 MANDATORY OUTPUT RULES
 
 ### Stage 0: Evidence gate
-Record the run date and inputs 1 to 5. Run `decision-research-readiness-gate`. On `HOLD: Research Required`, output only the hold record with the missing inputs and the local queries to run, and stop.
+Record the run date and inputs 1 to 5. Run `decision-research-readiness-gate`. On `HOLD: Research Required`, output only the hold record with the missing inputs and the local queries to run, and stop. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 
 ### Stage 1: Gather the frontier idea (a)
 - Record each Source Post: exact URL, account or author, date, and the sentence or short passage that carries the idea.
@@ -201,7 +201,7 @@ Zero internal framework IDs, zero private file paths, zero client names, zero pe
 - Layer 1 domain capability. Strictly brand-agnostic, model-agnostic, and tool-agnostic.
 
 ## Procedure
-1. Collect the Required Evidence Inputs and run `decision-research-readiness-gate`. On HOLD, output the hold record and stop.
+1. Collect the Required Evidence Inputs and run `decision-research-readiness-gate`. On HOLD, output the hold record and stop. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 2. Stage 1: gather the frontier idea from Source Posts with exact URLs.
 3. Stage 2: run the zeitgeist check in the Target Language and rate GAP, PARTIAL, or SATURATED.
 4. Stage 3: diagnose the understanding gap.

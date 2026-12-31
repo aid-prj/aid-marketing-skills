@@ -53,7 +53,7 @@ Before any mining output, verify that all required inputs are supplied, specific
 4. **Workflow Stage Map (optional):** the ordered stages of the workflow, used to place each check at the earliest stage that can catch its defect.
 5. **Project Overlay Rules (optional):** any project-specific configuration supplied by the requester, used only as input and never written into this skill.
 
-If input 1 (Defect Ledger / Review Archive) is missing or has no concrete defect examples, stop immediately and return **`HOLD: Research Required`**, naming the missing archive and the records that must supply it. If input 2 is missing, also return `HOLD: Research Required`. Never reconstruct past defects from memory.
+If input 1 (Defect Ledger / Review Archive) is missing or has no concrete defect examples, stop immediately and return **`HOLD: Research Required`**, naming the missing archive and the records that must supply it. If input 2 is missing, also return `HOLD: Research Required`. Never reconstruct past defects from memory. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 
 ## F2 Source pin and evidence discipline
 - Basis: regression-driven guardrail and shift-left standard (2026-12-29): every correction is traced to the step that let the defect through, and a new guardrail counts only after it has been seen catching the real defect.
@@ -70,7 +70,7 @@ If input 1 (Defect Ledger / Review Archive) is missing or has no concrete defect
 BEGIN OUTPUT SPEC
 
 ### Stage 0: Evidence gate
-Run `decision-research-readiness-gate` on the Required Evidence Inputs. On any missing required input, output `HOLD: Research Required` with each gap named, and stop.
+Run `decision-research-readiness-gate` on the Required Evidence Inputs. On any missing required input, output `HOLD: Research Required` with each gap named, and stop. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 
 ### Stage 1: Defect Collection and Root-Cause Clustering
 1. Collect every past defect from the Defect Ledger / Review Archive with its source, date, and concrete example.
@@ -185,7 +185,7 @@ Only the Regression Guardrail Mining Report and Defect-to-Guardrail Ledger at F3
 Order: (1) 3-line plain summary (at most 2 numbers), (2) the Regression Guardrail Mining Report with its five sections and handoff block, ending with `Credit: Library maintainers`, (3) plain action block: conclusion / why / next steps (up to 3) / how to brief the check owner. At most 3 specialist terms in (1) and (3), explained at first use.
 
 ## F9 Internal self-check gate
-Run the F4 table before delivery. Any failed check stops delivery until fixed. A `HOLD: Research Required` output is complete only when every missing input and its source are named.
+Run the F4 table before delivery. Any failed check stops delivery until fixed. A `HOLD: Research Required` output is complete only when every missing input and its source are named. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 
 ## F10 Test hooks
 - T1: No past defect or review records supplied: returns `HOLD: Research Required` and mines nothing.
@@ -201,7 +201,7 @@ No internal tags, internal IDs, gate language, builder commentary, or working la
 Owner: the library maintainers. Maintained in `aid-prj/aid-marketing-skills` at `skills/regression-guardrail-mining/SKILL.md`. Layer 0 universal meta-process, with an optional Layer 1 brand-agnostic marketing defect catalog. Strictly project-agnostic, brand-agnostic, and tool/model-agnostic. New version beside old, never shorter.
 
 ## Procedure
-1. Collect the Required Evidence Inputs and run `decision-research-readiness-gate`. If the Defect Ledger / Review Archive is missing or has no concrete examples, return `HOLD: Research Required` and stop.
+1. Collect the Required Evidence Inputs and run `decision-research-readiness-gate`. If the Defect Ledger / Review Archive is missing or has no concrete examples, return `HOLD: Research Required` and stop. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 2. Stage 1: collect defects, deduplicate symptoms, count occurrences, and cluster by root cause.
 3. Stage 2: mark guard status; propose the simplest check and a failing fixture for each unguarded cluster; accept only after red, green, and earliest-stage placement.
 4. Stage 3: compute coverage against the Coverage Target Bar; build the prioritized unguarded backlog and the Defect-to-Guardrail Ledger.

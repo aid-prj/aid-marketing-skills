@@ -75,7 +75,7 @@ GitHubの操作や環境構築は不要です。ふだん業務で使ってい�
 
 Chain 1 で「施策の前に原因と未確認事実を整理する感覚」がつかめたら、状況に合わせて次のスキル連鎖へ進んでください。最初から一覧を眺める必要はありません。
 
-- 課題別の全体マップ（Chain Router）： [docs/Marketer_Problem_Spectrum_Chain_Router_v5.md](docs/Marketer_Problem_Spectrum_Chain_Router_v5.md)
+- 課題別の全体マップ（Chain Router）： [docs/Marketer_Problem_Spectrum_Chain_Router_v5.md](docs/Marketer_Problem_Spectrum_Chain_Router_v5.md) （前の版の記録です。読むのは下の v6）
   - いまの版はこちらです： [docs/Marketer_Problem_Spectrum_Chain_Router_v6.md](docs/Marketer_Problem_Spectrum_Chain_Router_v6.md)（v5は前の版の記録です）
 - Chain 1 の基盤スキル（より深く使いたい方向け）：
   - [skills/corporate-marketing-intake/SKILL.md](skills/corporate-marketing-intake/SKILL.md)

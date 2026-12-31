@@ -35,6 +35,7 @@ Scope statement: this skill produces only the seven-field Japanese editorial nar
   6. `article-outline-ja` v1.0.1, `japanese-note-channel` v0.2.0, `voice-system-builder`, and `content-type-optimizer` Step 2.5 (`SEEN` vs `INFERRED`, single-case observation caveat when studying an external Japanese serialized work-story source).
 - Evidence labels: `[SUPPLIED]` verified case facts, completed framework runs, primary sources with dates, and active brand voice contract; `[Local]` Japanese editorial narrative-arc rules in this skill.
 - Absent evidence is written "not supplied" (in Japanese reader text: 材料なし), never invented. Every created illustrative scene must be labeled `架空の例` at the exact place it appears.
+- In delivered reader text, use a real case or the owner's own run, so that no `架空の例` label is needed. An invented scene, with its label, stays in drafts and the working record; replace it with a real one before delivery, and never deliver an invented scene as if it were real.
 
 ## F3 MANDATORY OUTPUT RULES
 BEGIN OUTPUT SPEC
@@ -60,6 +61,7 @@ Choose the narrative method from the article’s job and findings. Record which 
   4. **Beat 4 (Application / 当てはめる):** The narrator applies the framework to the documented decision (inputs, steps, checks) so the analysis can be re-run on the reader's own work, not only admired as hindsight.
   5. **Beat 5 (Explanation / 説明できた):** The narrator walks through the case using the method to explain how the mechanism worked, staying strictly inside the verified case record and capping claims at single-case mechanism illustration.
 - **Non-narrative governing order:** When the article is an institutional statement, FAQ, or pure checklist, record `Non-narrative` here and hand straight to `article-outline-ja` (`結論先行型` or `手順・思考順型`).
+- **Supplied structure:** when the person or the plan supplies the structure (a case outline, a how-to with a form, a lookup page), record it as `Supplied structure`, keep it, and hand to `article-outline-ja`; the arc gates pass it.
 
 Field 3. Beat-by-beat narrative blueprint (causal and role audit):
 Produce a beat table with one row per beat of the selected arc. Every row MUST specify:

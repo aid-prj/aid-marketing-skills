@@ -49,7 +49,7 @@ Source basis: Daisuke Otobe, 『ブランディングの文法』 (Sendenkaigi, 
 
 ### Failure Behaviour
 
-If Target Consumer Evidence or Category Evaluation Criteria are missing, stop and output `HOLD: Research Required` stating which evidence is needed. Never guess a brand's consumer-side meaning solely from internal product specs.
+If Target Consumer Evidence or Category Evaluation Criteria are missing, stop and output `HOLD: Research Required` stating which evidence is needed. Never guess a brand's consumer-side meaning solely from internal product specs. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 
 ## Building a brand sheet
 

@@ -67,7 +67,7 @@ Scope statement: this skill produces only the Reuse Freshness Record at F3. Most
 5. **Originating Process (required):** the skill or process that created the item and can revalidate it.
 6. **Owner for confirmation (required):** the role that decides among revalidated options and is told when a stale item was about to reach a live surface.
 
-If a required input is missing or unconfirmed, stop and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. Do not apply the item while it is on hold. Never invent origin dates, upstream versions, or revalidation records.
+If a required input is missing or unconfirmed, stop and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. Do not apply the item while it is on hold. Never invent origin dates, upstream versions, or revalidation records. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 
 ## F2 Source pin and evidence discipline
 - Basis: reuse freshness standard (2026-12-29): past items are checked against current upstream inputs when they are applied, not only when new content is generated.
@@ -165,7 +165,7 @@ Only the Reuse Freshness Record at F3, in its section order. No extra commentary
 Order: (1) 3-line plain summary (at most 2 numbers), (2) the Reuse Freshness Record with its sections, (3) plain action block: conclusion / why / next steps (up to 3) / how to brief the Owner for confirmation. At most 3 specialist terms in (1) and (3), explained at first use.
 
 ## F9 Internal self-check gate
-Run the F4 table before delivery. Any failed check stops delivery until fixed. A `HOLD: Research Required` output is complete only when every missing input and its source are named.
+Run the F4 table before delivery. Any failed check stops delivery until fixed. A `HOLD: Research Required` output is complete only when every missing input and its source are named. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 
 ## F10 Test hooks
 - T1: Current Upstream Inputs missing: returns `HOLD: Research Required` and does not apply the item.
@@ -182,7 +182,7 @@ No internal tags, internal IDs, gate language, builder commentary, or working la
 Owner: the maintainer of the shared skill library that holds this file. Maintained at skills/reuse-freshness-gate/SKILL.md. Layer 0 universal meta-process. Strictly project-agnostic, domain-agnostic, brand-agnostic, and tool/model-agnostic. New version beside old, never shorter.
 
 ## Procedure
-1. Collect the Required Evidence Inputs. Stop with `HOLD: Research Required` if any required input is missing.
+1. Collect the Required Evidence Inputs. Stop with `HOLD: Research Required` if any required input is missing. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 2. Identify each past item, its origin, and the upstream inputs it depends on.
 3. Compare each item with the current upstream inputs and any prior revalidation.
 4. Record `Fresh` items with a reason, or hold `Possibly Stale` items and return them for revalidation.

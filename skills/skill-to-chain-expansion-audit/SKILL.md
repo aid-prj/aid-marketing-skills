@@ -35,7 +35,7 @@ Skill: Skill-to-Chain Expansion Audit | Canonical slug: skill-to-chain-expansion
 Scope statement: this skill replaces judgment calls about chain expansion with a repeatable procedure. It inventories skill changes since the last audit, maps them to Japanese corporate marketer jobs-to-be-done, tests each candidate chain against strict inclusion criteria, assigns chain IDs without colliding with existing IDs, drafts router changes on a feature branch, and reports the result. It never merges to main and never edits the router on main directly. It is strictly model-agnostic and tool-agnostic and never names or requires a specific AI model or vendor tool.
 
 ## Required Evidence Inputs
-Before any expansion decision, run `decision-research-readiness-gate` with this list. If any item is MISSING or STALE, stop and output `HOLD: Research Required` with the gate's research list. Do not propose or wire chains.
+Before any expansion decision, run `decision-research-readiness-gate` with this list. If any item is MISSING or STALE, stop and output `HOLD: Research Required` with the gate's research list. Do not propose or wire chains. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 
 | # | Required evidence | Source | Recency rule |
 |---|---|---|---|
