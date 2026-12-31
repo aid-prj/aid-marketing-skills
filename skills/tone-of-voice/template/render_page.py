@@ -114,6 +114,18 @@ def draw(d, regular, bold):
         raise SystemExit("This font lacks: " + " ".join(lost[:20]) + ". Give one that has them with --font.")
 
     def wrap(text, ft, width):
+        lines = fill(text, ft, width)
+        # one or two characters alone on the last line: take a little more down from the line above
+        for tighter in range(1, 9):
+            if len(lines) < 2 or len(re.sub(r"[。、.,!?！？）」)]", "", lines[-1])) > 2:
+                break
+            closer = fill(text, ft, width * (1 - tighter * .03))
+            if len(closer) > len(lines):
+                break
+            lines = closer
+        return lines
+
+    def fill(text, ft, width):
         lines = []
         for para in text.split("\n"):
             tokens = re.findall(r"[A-Za-z0-9’'\-]+|.", para)
