@@ -1,6 +1,6 @@
 ---
 name: visual-template-and-token-gate
-version: "1.0.2"
+version: "1.0.3"
 description: "Layer 1 brand-agnostic mechanical pipeline and quality gate that prevents off-standard visuals structurally. Use before rendering, reviewing, or showing any HTML/CSS visual, profile header, carousel card, slide, framework sheet, diagram, or OGP card. Enforces a single design-token file, template-only rendering from a registry, measured live safe-zone crop overlays, side-by-side exemplar comparison, automated checks, and a 5-field visual manifest gate."
 ---
 
@@ -45,7 +45,7 @@ This applies to every line in this skill and its files. The work may be for good
 - A failed token lint, safe-zone check, or missing show-stage evidence fails the gate. The visual is not shown as ready.
 
 ## F1 Header block
-Skill slug: visual-template-and-token-gate | Skill: Visual Template and Token Gate | Skill version: v1.0.2 (2026-12-29) | Layer: Layer 1 brand-agnostic domain capability (brand-agnostic, model-agnostic, tool-agnostic) | Scope: structural enforcement of design tokens, registered templates, measured platform safe zones, side-by-side exemplar comparison, and non-maker visual review across all programmatic visual deliverables.
+Skill slug: visual-template-and-token-gate | Skill: Visual Template and Token Gate | Skill version: v1.0.3 (2026-12-31) | Layer: Layer 1 brand-agnostic domain capability (brand-agnostic, model-agnostic, tool-agnostic) | Scope: structural enforcement of design tokens, registered templates, measured platform safe zones, side-by-side exemplar comparison, and non-maker visual review across all programmatic visual deliverables.
 
 Core objective: make it structurally impossible to produce or show an off-standard visual, so brand consistency and real-page legibility are guaranteed by code rather than by memory or prose reminders.
 
@@ -78,7 +78,7 @@ All visual HTML/CSS must import the brand's single `design_tokens.json` via CSS 
 - supplies visual tokens without a `reason`, or leaves color placeholders unfilled,
 - hard-codes raw hex, `rgb()`, `rgba()`, or `hsl()` colors outside the generated `:root` token block,
 - uses any color outside the approved palette for the surface mode (`standard`, `framework_sheet`, or `logo`),
-- hard-codes raw `font-family` stacks or uses unapproved fonts, or
+- hard-codes raw `font-family` stacks or uses unapproved fonts (a brand with another face for its logo or tagline declares it as `typography.<role>` with `css_variable` and `stack`, and that variable passes only while it holds that stack), or
 - fakes a brand logo using typed text instead of an `<img>` or `<svg>` asset from `design_tokens.json`.
 
 ### Stage 2: Template-Only Render Pipeline (`scripts/template_render.py`)
