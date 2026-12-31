@@ -2,6 +2,11 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2027-01-01: the competitor is settled before the brand sheet
+
+- brand-holotype 1.30.0: `references/competitor-choice.md` finds what the reader would really hand in, buy or do without the offer, and tells the source of growth, category competitor, benefit competitor and tools apart. Router Section 0B runs it before the sheet.
+- positioning-statement 1.10.0: the comparison comes from the sheet; a different finding is reported for the person to decide.
+
 ## 2027-01-01: a horizontal slide for every output, and four checks for positioning
 
 - Every chain skill without its own sheet now has `template/slide.json`, drawn by `scripts/render_slide.py` as a 16:9 slide; rules in `templates/slide.md`, pointed to from `docs/run-evidence.md`.
