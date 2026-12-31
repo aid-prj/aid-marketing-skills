@@ -2,6 +2,10 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2027-01-01: how polite a brand is, is decided and checked
+
+- [tone-of-voice](./skills/tone-of-voice/SKILL.md) 1.2.0: politeness is settled on its own, from the reader and the trade, and no longer follows from the personality. A reader in the customer's place marks every sample line as too casual, right or too stiff before the page is shown.
+
 ## 2027-01-01: the competitor is settled before the brand sheet
 
 - brand-holotype 1.30.0: `references/competitor-choice.md` finds what the reader would really hand in, buy or do without the offer, and tells the source of growth, category competitor, benefit competitor and tools apart. Router Section 0B runs it before the sheet.

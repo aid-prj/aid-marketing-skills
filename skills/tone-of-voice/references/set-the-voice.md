@@ -74,7 +74,7 @@ THE PIECES           for each pick (two or three, and the owner's own writing fi
                      link · who · the passage itself, letter by letter, 40 to 150 words (Japanese: 80 to 300 characters) ·
                      what it does to a reader, one sentence · what we leave behind (trick, subject, words)
 STAYS IN EVERY TEXT  one plain sentence each, with 3 to 6 words quoted from a piece as proof
-                     1 distance:       how close to the reader, what is never said to them
+                     1 distance:       how close to the reader, how polite (which step, and why), what is never said to them
                      2 sentences:      Japanese: です・ます, plain, or mixed, and when it changes. Long or short, how joined
                      3 words:          five they'd use, five they'd never use (from their own writing; else "guess")
                      4 how sure:       says it flat, or says how they know
