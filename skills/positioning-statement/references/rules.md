@@ -11,7 +11,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Posit
 4. **Target segment and category frame definition**: Confirmed target buyer profile, category entry context, and current brand perception baseline (dated within 6 months).
 
 - **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
-- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (customer win-loss or switch interviews, buyer-validated competitive alternatives audit, and internal proof-point verification). Never fabricate assumptions or output a final recommendation on unverified premises.
+- **Hold rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, mark the run `HOLD: Research Required` in the working record and keep drafting a provisional sentence. List the exact missing inputs and the concrete research checks to run first (customer win-loss or switch interviews, buyer-validated competitive alternatives audit, and internal proof-point verification). While the hold stands, do not call the sentence final or release it. Never fabricate assumptions or output a final recommendation on unverified premises.
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
 ## Terminal output: Dual-Mode Output (Markdown default + optional PNG visual card) / 最終出力：デュアルモード出力（Markdown標準＋任意PNGカード）
@@ -76,7 +76,7 @@ MANDATORY OUTPUT RULES (rebuild v1.5.0, strictly enforcing Master v1.0 & full sw
   * Non-prescribed sections or hand-offs to other frameworks not in the Master's output specification
   * Unexplained marketing/English jargon in ① and ③ (ターゲット, カテゴリー, ポイント・オブ・ディファレンス, インサイト, サポート・ステートメント, エンゲージメント)
 - NO CUSTOM STRUCTURE & BOUNDARIES (F6 / D10/D12/D13/D14/D18): Use only the exact output fields prescribed. Keep actor/job and field boundaries strict (do not collapse actor and job, borrowed vs owned assets, or support vs point of difference). Keep short-sentence fields compact - never expand a one-sentence field into multiple lines or concepts. Do not let the output drift into a tactic/execution brief that displaces the positioning statement.
-- CREDIT RULE (D7/D8): Credit Bobby J. Calder exactly as prescribed, and state that he did not endorse this skill. Citations require short verbatim FOUND quotes and printed page numbers; no invented labels not in the source.
+- CREDIT RULE (D7/D8): Credit Bobby J. Calder exactly as prescribed. Add no endorsement sentence or any other disclaimer to what the reader sees. Citations require short verbatim FOUND quotes and printed page numbers; no invented labels not in the source.
 - CLOSING RULE: End with relevant next-step choices, one marked recommended, plus 「ほかのこと」.
 
 
@@ -127,15 +127,15 @@ The library additions (label them as the library, never as Calder)
 
 Review check (run before returning; never print it)
 * Fidelity: one clean single-language sentence (statement AND diagnosis free of English-template hybrids); all three parts identifiable; target says to whom as the first element (「[Target] にとって、」); category is a familiar frame; difference is a real, meaningful experience within that category (never temporary seasonal capacity or scheduling convenience); no vague words; written for the team, not as copy; support/personality never replace the difference; alternatives shown; zero internal tags leaked. Any fatal miss: fix before output.
-* Plain-explanation check (the library): a reviewer who has not seen ② reads only ① and ③ as a small shop owner with no marketing background and answers: (1) Can I restate it in my own words? (2) Do I know what to do this week? (3) Does it match the full framework output (②)? All three must pass.
+* Plain-explanation check (the library): a reviewer who has not seen ② reads only ① and ③ as a person who does this business’s daily work and has no marketing background and answers: (1) Can I restate it in my own words? (2) Do I know what to do this week? (3) Does it match the full framework output (②)? All three must pass.
 * Comprehension: ① ≤2 numbers; ③ ≤3 per item; terms explained; same action in ① and ③; nothing in ① ③ that is not in ②.
 
 Added after the first reader test (2026-12-19, nothing above changed)
 * R1. In ①, say once, in plain words, what the sentence is for: it is used inside the business to decide things, and it is not shown to customers. Never write 「考えをそろえる」 or 「中心にする」 without saying who uses it and what it changes (for example 「迷ったときはこの考えに合うかどうかで決める」).
 * R2. 今日決めること names exactly which sentence is being decided and who decides.
-* R3. Every action that changes how staff work says when it starts (this week, or after a named talk). If the work is not changing yet, say so in ① (「お店のやり方は、まだ変えません」).
+* R3. Every action that changes how staff or anyone else works says when it starts (this week, or after a named talk). If the work is not changing yet, say so in ① (「いまのやり方は、まだ変えません」).
 * R4. Every 【要確認】 says who checks it and by when.
-* R5. Pick the worry for よくある心配と答え from the reader's day-to-day work (time, queue, staff burden) before a strategic worry; put the strategic point (for example 「おいしい」は違いになりにくい) as one sentence in なぜ.
+* R5. Pick the worry for よくある心配と答え from the reader's day-to-day work (time, workload, or the burden on whoever does the work) before a strategic worry; put the strategic point (for example 「おいしい」は違いになりにくい) as one sentence in なぜ.
 * R6. ② gives one line saying the ①③ conclusion is the plain restatement of the ② sentence. No number may appear in the sentence that the brief does not give (A1).
 
 Added after the source-fidelity review (2026-12-19, nothing above changed)
@@ -143,27 +143,39 @@ Added after the source-fidelity review (2026-12-19, nothing above changed)
 * R8. Competitor check for the chosen difference (Calder p.97: different from others in the same category): say whether the brief shows the named competitor lacks it. If the brief does not say, put 「（競合）も同じことをしていないか」 on 要確認 and keep the difference marked provisional in ① ② ③.
 * R9. ③ keeps every limit word ② uses (「一部の」「常連さんの話では」「まだ分からない」). If ② marks something 推論 or 要確認, ③ may not state it as settled.
 * R10. Time, effort and money figures that the brief does not give are marked 目安 (estimate).
-* R11. ② ends with one line: スキル名と版 (fw-pos-003-positioning-statement 1.5.0) and the credit line.
+* R11. ② ends with one line: スキル名と版 (positioning-statement and the version number) and the credit line.
   * Take the version for this line from the front matter of SKILL.md at the time of the run, here and in the Output Form.
 * R12. ① says once that the sentence is used inside the business and is not shown to customers (R1), so it never ends up on a label or poster as copy.
+
+## Read-once rule (every statement, 1.8.0)
+
+A statement the team cannot take in at one reading will not be used to decide anything. This applies to the chosen sentence and to every alternative shown.
+
+* Keep it one sentence, and short. Say the target, the category and the difference once each, in everyday words.
+* Do not chain clauses. A second reason, a "among these, because" construction (「〜の中でも〜ので〜」) or a stack of modifiers before one noun means the sentence is carrying too much: cut back to the one difference that decides.
+* The category is a phrase the reader would say themselves.
+* Where a benefit is already locked or decided for this brand, write the difference so that the sentence ends on that benefit, in its own words. End every alternative on the same benefit, so that only what differs has to be compared.
+* On anything shown for a choice, set out what all options share once, then only the part that differs.
+* Test it before showing: a fresh reader who has not seen the brief reads each sentence once, then says who it is for, what it is compared with and what they get. If an answer is wrong or they had to read again, shorten and test again. Where no fresh reader is available, say that it was not tested.
 
 ## Output Form (Moved verbatim from SKILL.md)
 
 OUTPUT FORM - STRICT MANDATORY STRUCTURE (the library; comprehension-rules-text v1.1 + v1.2 rules 39-43)
+Fit every example word in this form to the business at hand: a shop, staff and a queue are examples, not what this business is.
 For a non-marketer reader (default), output in this exact order: ① → ③ → ②. For an expert who explicitly asks for it, ① and ③ may be shorter; ② never changes.
 
 ① まず3行 (box)
 * 結論 (1 sentence): what the business is, in plain words. State once, in plain words, what the sentence is for: it is used inside the business to decide things, and it is not shown to customers (never write 「考えをそろえる」 or 「中心にする」 without saying who uses it and what it changes, e.g., 「迷ったときはこの考えに合うかどうかで決める」).
-* 今週やること (1): who does what; uses only what the reader already has. If work is not changing yet, say so (「お店のやり方は、まだ変えません」).
+* 今週やること (1): who does what; uses only what the reader already has. If work is not changing yet, say so (「いまのやり方は、まだ変えません」).
 * 今日決めること (if any): names exactly which sentence is being decided and who decides.
 (Constraints: at most 2 numbers; zero marketing terms; zero internal codes; zero hybrid English templates.)
 
 ③ やさしい説明 (always after the full framework output exists internally, never instead of it)
 * 結論 (1 sentence): the same plain conclusion as ①.
 * なぜ (2-3 sentences): the real reason, in everyday words, tied to the brief's facts; keep the same certainty and every limit word ② uses (e.g., 「今来ている常連さんの話から見た考え」「まだ分からない」). Put strategic points (e.g., 「『おいしい』はどの店も言えるので違いになりにくい」) here as one sentence.
-* よくある心配と答え (1): the reader's likeliest day-to-day worry (time, queue, staff burden) before any strategic worry, answered directly.
+* よくある心配と答え (1): the reader's likeliest day-to-day worry (time, workload, or the burden on whoever does the work) before any strategic worry, answered directly.
 * 次にやること (up to 3, this week): who, when, what, effort and money (unbriefed figures marked 目安). The first action needs nothing the reader does not already have. Say in one sentence what it will and will not find out.
-* スタッフへの伝え方 (2-3 sentences they can say as is). Every action that changes how staff work says when it starts (this week, or after a named talk).
+* 一緒に進める人への伝え方 (2-3 sentences they can say as is to the people who work on this with them: colleagues, partners or staff, named as this business names them; leave it out for a person working alone). Every action that changes how staff work says when it starts (this week, or after a named talk).
 (Constraints: at most 3 numbers per item; at most 3 terms, each explained the first time; zero unexplained jargon, zero evidence tags, zero rule numbers, zero internal codes, zero other framework names, zero hybrid English templates. No new claims, no softening of ②'s limits.)
 
 ② 詳しい分析 - heading starts 「ここから先は、確かめたい人と専門家向けです」
@@ -171,12 +183,13 @@ For a non-marketer reader (default), output in this exact order: ① → ③ →
 * 誰に（ターゲット）: target + psychological insight, the brief fact it rests on, and evidence state (事実 / 見立て / 要確認).
 * 何の店・何の商品として比べられるか（カテゴリー）: specific, familiar comparison frame, why customers use it, and evidence state (事実 / 見立て / 要確認).
 * ほかとの違い（ポイント・オブ・ディファレンス）: the personally meaningful experience it points to, the brief fact behind it, evidence state (事実 / 見立て / 要確認), and the **競合チェック**: state explicitly whether the brief shows the named competitor lacks it (if not, mark provisional in ① ③ ② and add to 要確認).
+* ポジショニングマップ（2軸の図・必須）: the picture and, in words, what each axis rests on, which positions are judgment, and which axis pairs were dropped. It follows references/clear-statement-and-map.md and is not an extra section or an imported framework.
 * 検討したほかの案: actual alternatives considered (each written as clean single-language Japanese, never a hybrid English template) and why each was dropped, written in plain reader-facing words ONLY (no internal rule codes or framework IDs).
 * 信じてもらえる理由（サポート・ステートメント／任意）: optional and separate; never replaces the point of difference. Omit or mark 「記載なし（任意）」 if the brief does not supply one.
 * 要確認リスト（不確実・未解決事項）: every 【要確認】 item (including missing insight, competitor check 「（競合）も同じことをしていないか」, operational impact, unverified facts) with who checks it and by when.
 * 検証メモ（リンク・不変条件監査）: brief compact check confirming (a) ターゲット・カテゴリー・違いの3要素が1つの自然な文に揃い、英語テンプレート混在の崩れた文になっていないか, (b) 顧客向けコピーではなく社内判断用か, (c) 前提に無い数字・過大な断定が含まれていないか, (d) ①③が②以上に言い切っていないか.
 * 対象期間・見直し時期（ホライズン）: state plainly that this sentence is set before marketing starts and revisited as the business matures (Calder pp.94, 99-100); mark unresolved holds if key facts are missing.
 * スキル名と版・出典表記（exact credit line）:
-  スキル名と版：fw-pos-003-positioning-statement 1.5.0
-  考え方：Bobby J. Calder（Kellogg on Marketing 第2版, 2010, 第5章）. このスキルはCalder氏の公認ではありません。
+  スキル名と版：positioning-statement 〈version from the front matter of SKILL.md〉
+  考え方：Bobby J. Calder（Kellogg on Marketing 第2版, 2010, 第5章）.
 * 次に進める選択肢（1つに「おすすめ」を付け、最後に「ほかのこと」を置く）

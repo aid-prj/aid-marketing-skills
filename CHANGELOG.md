@@ -2,6 +2,11 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2027-01-01: a positioning statement is read once
+
+- [positioning-statement](./skills/positioning-statement/SKILL.md) 1.8.0: each statement is one short sentence that ends on the decided benefit and is checked with a fresh reader; the output no longer assumes a shop; a two-axis map is now part of the step, with axes that must rest on how people choose and must not build the win in; an internal statement needs no reference works; the version line reads the current number; missing evidence holds release without stopping the draft; the non-endorsement sentence is gone and the credit stays.
+- Tried once on one business with AI readers, not with real people or a smaller model.
+
 ## 2027-01-01: two brand architects, for a person and for a company or product
 
 - New [aid-personal-brand-architect](./skills/aid-personal-brand-architect/SKILL.md) 1.0.0: builds a person's own brand from very little input.
