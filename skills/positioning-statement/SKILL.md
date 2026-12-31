@@ -3,8 +3,8 @@ name: positioning-statement
 legacy_id: positioning-statement
 description: "Writes a brand positioning statement the way Bobby J. Calder sets it out: one sentence with a target insight, the category customers compare with, and a meaningful point of difference, written for the team. Use when someone asks for a positioning statement, or to check or rewrite one."
 metadata:
-  version: "1.9.0"
-version: "1.9.0"
+  version: "1.10.0"
+version: "1.10.0"
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
@@ -60,7 +60,7 @@ Header Block (F1/F2)
 * FW ID: positioning-statement
 * Framework name: Positioning Statement (Calder 2010)
 * Author credit (exact): Bobby J. Calder, "Writing a Brand Positioning Statement and Translating It into Brand Design," chapter 5 in Alice M. Tybout and Bobby J. Calder (eds.), Kellogg on Marketing, 2nd ed., Hoboken, NJ: John Wiley & Sons, 2010, pp.92–111. DOI 10.1002/9781119199892.ch5.
-* Skill version: 1.9.0 (2027-01-01)
+* Skill version: 1.10.0 (2027-01-01)
 * Master version: Framework Study Master v1.0 (template v1.3 + v1.4 §16–17), 2026-12-19
 * Evidence labels: [A] the pinned source says it (page given) · [C] the author's own worked case · [I] my interpretation · [Local] our own design choice, not Calder's. Absent evidence is written "not supplied", never filled in.
 

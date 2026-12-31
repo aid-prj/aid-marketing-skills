@@ -6,6 +6,11 @@ This list covers the library as a whole. The newest version is at the top.
 
 - [tone-of-voice](./skills/tone-of-voice/SKILL.md) 1.2.0: politeness is settled on its own, from the reader and the trade, and no longer follows from the personality. A reader in the customer's place marks every sample line as too casual, right or too stiff before the page is shown.
 
+## 2027-01-01: the competitor is settled before the brand sheet
+
+- brand-holotype 1.30.0: `references/competitor-choice.md` finds what the reader would really hand in, buy or do without the offer, and tells the source of growth, category competitor, benefit competitor and tools apart. Router Section 0B runs it before the sheet.
+- positioning-statement 1.10.0: the comparison comes from the sheet; a different finding is reported for the person to decide.
+
 ## 2027-01-01: the voice page is a horizontal slide that reads like a person wrote it
 
 - [tone-of-voice](./skills/tone-of-voice/SKILL.md) 1.1.0: the page is a 16:9 slide with less on it and larger type, in a real text face. It shows the brand's personality from the brand sheet beside the voice phrase. What only writers need stands on a second slide.

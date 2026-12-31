@@ -41,3 +41,7 @@ From A.G. Lafley and Roger L. Martin, *Playing to Win* (Harvard Business Review 
 4. **Head-on.** Find the strongest alternative and the axis it wins on. Say whether the statement attacks it there. If it does, show the other ground or route on offer, or name the risk being taken.
 
 Show the findings on their own slide beside the map: [template/slide-checks.json](../template/slide-checks.json), drawn as [templates/slide.md](../../../templates/slide.md) sets out.
+
+## The competitor comes from the sheet (added 2027-01-01)
+
+The comparison in the statement is the competitor settled before the brand sheet, as [competitor-choice.md](../../brand-holotype/references/competitor-choice.md) sets out. Where no sheet exists, settle it that way first. If your research points to another rival, say so, show both with what each rests on, and let the person decide before the sentence changes.
