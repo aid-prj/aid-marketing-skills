@@ -303,7 +303,7 @@ D301,N,図解・グラフ・シートの画像,写真・絵・人物・サムネ
 D302,K,図解・グラフ・シートの画像,良し悪しの判定方法・合格線・承認,良し悪しの判定方法・合格線・承認,skills/diagram-clarity-and-taste-gate-ja/SKILL.md,f77bcc187e2dfed1
 D303,N,図解・グラフ・シートの画像,レイアウト・余白・情報の置き方,レイアウト・余白・情報の置き方,skills/diagram-clarity-and-taste-gate-ja/SKILL.md,a4e24af5fd03c656
 D304,N,図解・グラフ・シートの画像,長さ・文字数・本数・枚数,長さ・文字数・本数・枚数,skills/visual-copy-conciseness/SKILL.md,81558cbc391783fd
-D305,N,図解・グラフ・シートの画像,改行・段落・文の長さ,改行・段落・文の長さ,scripts/render_chat_sheet.py,23643372cd7a0e02
+D305,N,図解・グラフ・シートの画像,改行・段落・文の長さ,改行・段落・文の長さ,scripts/render_chat_sheet.py,4260ea967d05b029
 D306,N,図解・グラフ・シートの画像,リンクの置き方,線と矢印の向き,skills/diagram-clarity-and-taste-gate-ja/SKILL.md,081742ace839b252
 D307,N,図解・グラフ・シートの画像,ロゴ・固有の目印・見た目の体系,ロゴ・固有の目印・見た目の体系,skills/diagram-clarity-and-taste-gate-ja/SKILL.md,8bb61f1ae3aefeef
 D308,N,図解・グラフ・シートの画像,何を一番伝えるか（価値・ひと言・ビッグアイデア）,何を一番伝えるか（価値・ひと言・ビッグアイデア）,skills/visual-metaphor/SKILL.md,6f0bb7ae2443ec9c
@@ -466,7 +466,7 @@ D464,N,その他,どの困りごと・本音・場面を取り上げるか,ど�
 D465,K,その他,根拠として何を見せるか（事例・数字・声）,根拠として何を見せるか（事例・数字・声）,skills/humanizer/SKILL.md,bb064cf330c90608
 D466,K,その他,読みやすさ・伝わるかの確認,読みやすさ・伝わるかの確認,skills/native-language-skill-authoring/SKILL.md,943a3b4db9ee309a
 D467,K,その他,参考例・見本の選び方と見せ方,参考例・見本の選び方と見せ方,skills/research-skills-before-iterating-output/SKILL.md,53981ae8bdc417d4
-D468,K,その他,依頼者への返し方（要約・説明・次の手順・図の添付）,依頼者への返し方（要約・説明・次の手順・図の添付）,skills/licensing-credit-attribution/SKILL.md,98ee6e8612072123
+D468,K,その他,依頼者への返し方（要約・説明・次の手順・図の添付）,依頼者への返し方（要約・説明・次の手順・図の添付）,skills/licensing-credit-attribution/SKILL.md,5bb15439211bd020
 D469,N,その他,構成・順番・話の流れ,構成・順番・話の流れ,skills/insight-first-content-gate/SKILL.md,86fb39e5a26d2fe5
 D470,K,その他,タグライン・コピーの決め台詞,タグライン・コピーの決め台詞,skills/reuse-freshness-gate/SKILL.md,c6885bbc0fbd601f
 D471,K,その他,いつ・どの頻度で出すか,復旧条件の確認,skills/rollback/SKILL.md,5e6c547304acdc8e

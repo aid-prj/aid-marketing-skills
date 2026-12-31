@@ -14,3 +14,5 @@ From a brand's diagnosis, build its marketing strategy as one connected set of c
 
 ## Version note (2026-12-27)
 - v1.3.4 (2026-12-27): wired to the 249-framework slide template (3 slides) and enforced the hard PNG image terminal gate (text-only and table-only endings forbidden; BLOCKED/INCOMPLETE if PNG cannot be rendered and visually verified); added terminal PNG gate check to self-check.
+
+- RETIRED: [Local] Credit: FICC (戦略クアドラント® is FICC's registered trademark and framework; 森 啓子 / Keiko Mori, 2025-06-23 article). | Reason: this outside credit and name were removed from the skill at the library owner's request (2026-12-31).

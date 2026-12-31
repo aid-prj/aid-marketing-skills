@@ -56,3 +56,5 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 - v0.9.5 (2026-12-27): Version number skipped/unrecorded in repo history between v0.9.4 and v0.9.6 (noted for continuity; v0.9.6 settlement is not reopened).
 - v0.9.8 (2026-12-28): Standardized framework name to Brand Holotype Model in full per owner naming rule.
 - v0.9.9 (2026-12-28): Cosmetic patch only (Grok Board item 22): aligned title line and F1 Skill Version line with frontmatter version (v0.9.9) and recorded missing version notes (v0.9.5 continuity note and v0.9.8 entry). No framework content changed. The v0.9.6 settlement is not reopened; Run 29 should stage on this repo-current file (v0.9.9).
+
+- RETIRED: FICC is not credited here (FICC is credited only for the strategy quadrant). | Reason: the strategy quadrant now carries no outside credit, so the sentence was reworded (2026-12-31).

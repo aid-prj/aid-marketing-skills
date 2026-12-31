@@ -6,7 +6,7 @@ Before naming or revising, use the [creative decision procedure](creative-decisi
 
 A library addition that every naming skill and chain runs. It decides which names pass, as a closed loop in place of a flat checklist. The naming methods in this library stay whole and unchanged: their audits run as their authors wrote them and feed the loop as inputs and checks.
 
-The quadrant is FICC's Strategy Quadrant® (戦略クアドラント®). The naming adaptation below is this library's own; no study tests it as a whole. It puts meaning at the centre, where a node-for-node copy of the quadrant would put it fourth. Where a skill allows no other parts in its output, the loop's result is still shown, under its own heading.
+The quadrant follows the strategy loop (戦略の輪). The naming adaptation below is this library's own; no study tests it as a whole. It puts meaning at the centre, where a node-for-node copy of the quadrant would put it fourth. Where a skill allows no other parts in its output, the loop's result is still shown, under its own heading.
 
 ## The first gate: where the words come from
 
@@ -41,9 +41,9 @@ Each captures one part; none works alone as a self-correcting system.
 
 ## 2. The quadrant
 
-The strategy quadrant locks only when a central purpose anchors four nodes joined by causal arrows. Naming uses the same structure with **the meaning at the hub**: the benefit and core tension the name must carry. Every node connects to it and every arrow is read against it, so sound, shape and culture have to add to that meaning, not merely avoid clashing with it. This departs from a node-for-node mapping of the FICC quadrant in one place: meaning is not left to the fourth node.
+The strategy quadrant locks only when a central purpose anchors four nodes joined by causal arrows. Naming uses the same structure with **the meaning at the hub**: the benefit and core tension the name must carry. Every node connects to it and every arrow is read against it, so sound, shape and culture have to add to that meaning, not merely avoid clashing with it. This departs from a node-for-node mapping of the strategy quadrant in one place: meaning is not left to the fourth node.
 
-| FICC Strategy Quadrant® | Brand Naming Quadrant | Gate question (if "no", the loop breaks) |
+| Strategy loop | Brand Naming Quadrant | Gate question (if "no", the loop breaks) |
 |---|---|---|
 | Centre: 大義・ビジネス目的 (central purpose) | Centre, the hub: the meaning the name must carry, from the brand core tension (核心の緊張・約束) | Can the meaning be said in one plain sentence that comes from the strategy, not a list of product keywords? |
 | Node 1: 競合・収益源 (competitors and market) | Node 1: cultural and category code (文化・カテゴリー文脈) | What naming tropes, prefixes and suffixes, and language habits fill this category today? |
@@ -190,7 +190,7 @@ Run these on the logo sheet and the brand boards before showing them, beside the
 
 ## Sources
 
-- FICC Strategy Quadrant® (戦略クアドラント®): [ficc-strategy-quadrant](../skills/ficc-strategy-quadrant/SKILL.md).
+- Strategy loop (戦略の輪): [ficc-strategy-quadrant](../skills/ficc-strategy-quadrant/SKILL.md).
 - Lexicon Branding's sound research and country checks: UCLA Magazine, https://newsroom.ucla.edu/magazine/david-placek-lexicon-brand-naming ; The Hustle, https://thehustle.co/lexicon-branding-febreze-sonos-sound-science
 - Igor International, name taxonomy, https://igorinternational.com/process/blank-name-taxonomy.php
 - Abercrombie & Fitch Co. v. Hunting World, 537 F.2d 4 (2d Cir. 1976).

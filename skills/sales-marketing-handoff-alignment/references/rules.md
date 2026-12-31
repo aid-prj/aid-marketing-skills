@@ -91,7 +91,7 @@ Field 5. Step 5 Executive Sign-Off Package (`ExecutiveSignOffRecord`, shared by 
   1. Package the completed Mode A (`AlignmentStageRecord`, `SharedLeadDefinition`, `MutualSLA`, `SharedOutcomeMetric`) or Mode B (`AlignmentStageRecord`, `TradePitchSheet`, `BrandPromoGuardrailAgreement`, `FieldEnablementAndFeedbackPack`) outputs as one decision bundle.
   2. **`rapid-daci-decision-roles`** names exactly one executive decider and the roles around that decision before any memo is written.
   3. **Decision check**: run `strategic-decision-check` where the chain requires it, and confirm the named decider, decision scope, and supplied evidence are clear enough to request approval.
-  4. **`one-page-memo`** (2016 FICC persuasion structure) locks the one-page executive decision request: exact decision requested (approve the shared definition, SLA/guardrails, and shared metric, or approve a 1 to 2 month pilot on one segment/region), three-beat problem framing (leak/friction evidence and cost of leaving the hole unowned), Action-Before-Result one-phrase solution, cost/risk kept inside the tolerable range, and concrete immediate agreement.
+  4. **`one-page-memo`** (2016 eight-part persuasion structure) locks the one-page executive decision request: exact decision requested (approve the shared definition, SLA/guardrails, and shared metric, or approve a 1 to 2 month pilot on one segment/region), three-beat problem framing (leak/friction evidence and cost of leaving the hole unowned), Action-Before-Result one-phrase solution, cost/risk kept inside the tolerable range, and concrete immediate agreement.
   5. **`boss-agreement-kit`** is attached alongside the one-page memo for internal approval-sheet packaging and meeting alignment. Use **`corporate-managing-up-and-alignment`** for the ongoing upward alignment rhythm around that request; it does not replace the named decider.
   6. **Owner approval**: the named decider records approval, conditional approval, or rejection. Do not treat a drafted memo as approval.
   7. **`decision-journal-and-kill-criteria`** records the executive decision, review date, and revise/kill criterion only after that owner approval is recorded. If approval details are missing, hold the journal entry.
@@ -146,7 +146,7 @@ Verdict wording: `HYPOTHESIS DRAFT - AWAITING FIELD-SALES AGREEMENT` is the Mode
 ## F6 Corporate Production Layer additions (v1.0.0)
 - Unifies B2B Lead-to-Revenue Handoff (Mode A, Chain C3 Conditional Stage 5H) and B2C/FMCG Brand-to-Sales & Trade Alignment (Mode B, Chain C2/C1 execution bridge) under one shared Kotler alignment diagnosis (Step 1) and one shared executive sign-off gate (Step 5).
 - Enforces two-sided SAL acceptance (silence = recorded breach), closed-list rejection/loss codes (Mode A: `R1` to `R8`, `L1` to `L5`) and closed-list field-feedback codes (Mode B: `F1` to `F6`), and post-handoff shared outcome metrics.
-- Wires Step 5 directly to both `one-page-memo` (FICC persuasion structure) and `boss-agreement-kit`, plus `rapid-daci-decision-roles`, `corporate-managing-up-and-alignment`, and `decision-journal-and-kill-criteria`.
+- Wires Step 5 directly to both `one-page-memo` (eight-part persuasion structure) and `boss-agreement-kit`, plus `rapid-daci-decision-roles`, `corporate-managing-up-and-alignment`, and `decision-journal-and-kill-criteria`.
 - Enforces strict model-agnostic, tool-agnostic, and anti-fabrication discipline across both modes, plus the four-condition Delivered-Sheet Gate at F9.
 
 ## F7 Output packaging

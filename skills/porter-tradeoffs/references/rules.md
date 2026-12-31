@@ -113,7 +113,7 @@ When `references/concepts.md` is absent, work from the steps in SKILL.md and thi
 ## Where it sits in the chain (internal; never name these in an answer)
 - Upstream: Five Forces (porter-tradeoffs) and Five Forces as Strategy (porter-tradeoffs) describe the industry. This skill can use their output as context but does not need it.
 - This skill: is the company's current strategy a real one, where is it weak, and what should be fixed first?
-- Downstream: the FICC Strategy Quadrant (porter-tradeoffs) builds or rebuilds strategy using this diagnosis. Brand Holotype Model (porter-tradeoffs) comes after strategy.
+- Downstream: the strategy loop (porter-tradeoffs) builds or rebuilds strategy using this diagnosis. Brand Holotype Model (porter-tradeoffs) comes after strategy.
 - The skills meant in this section are `porters-five-forces` (upstream, industry structure), `structural-move-appraisal` (upstream, one structural move), `ficc-strategy-quadrant` (downstream) and `brand-holotype` (after strategy).
 
 ## Inputs

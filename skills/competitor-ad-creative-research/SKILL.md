@@ -1,8 +1,8 @@
 ---
 name: competitor-ad-creative-research
-version: "0.1.1"
+version: "0.1.2"
 legacy_id: SK-EX-AD-CREATIVE-RESEARCH
-description: "Collect a brand's or rival's longest-running Meta ads and real customer quotes to learn hooks and angles. Use before writing new ads. Draft."
+description: "Collect a brand's or rival's longest-running Meta ads and real customer quotes to learn hooks and angles. Use before writing new ads. Also studies unpaid work that did better than its maker's usual, what failed, and what people use instead (work-and-alternatives mode). Draft."
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
@@ -33,12 +33,24 @@ This applies to every line in this skill and its files. The work may be for good
 - A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
 - Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
+## Work-and-alternatives mode: what worked beyond paid ads
+
+[Library addition, not from the source post.] Use it when the job is to learn what worked, what failed or what people use instead, and the examples are not only paid ads: router Section 0S item 10 step (1), Section 0T, or a direct request. Read [the work-and-alternatives mode](references/work-and-alternatives.md) before starting. In short:
+
+- **No named brand is needed.** Finding what people use instead is the first step.
+- **Alternatives:** what each is, its price as shown, its use as counted by someone, and why people leave it.
+- **Work of any form:** each piece's result is set against the same maker's usual result. A large number alone proves nothing.
+- **Failures** are looked for as hard as successes.
+- **Precedence.** In this mode these lines take precedence over Fields 1 to 7, the fixed prompt, Required Evidence Inputs with its stop rule, and the limits in F1, F5, F6 and the Procedure that keep this skill to ads. The rules against invention, paid collection and account changes stay in force.
+
+When paid ads matter too, run the ad part as written and keep its record separate.
+
 ## F1 Header block
 
 - FW ID: this skill
 - Framework name: Competitor Top-Ad and Customer-Quote Creative Research Prompt. Japanese working name: 競合の勝ち広告とお客様の声 調べプロンプト.
 - Author credit: Library maintainers only, in the exact credit line at F3.
-- Skill version: v0.1.1 DRAFT (2026-12-28; v0.1 built 2026-12-21).
+- Skill version: v0.1.2 DRAFT (2026-12-31; v0.1.1 2026-12-28; v0.1 built 2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post carrying one exact prompt, held in the discovery Doc export, and the prompt is carried character for character.
 - Last checked against sources: 2026-12-21.
 - Job of this skill: given one brand or competitor the reader wants to learn from, run the source's research-only prompt in an AI assistant with an ad-library research tool connected (or in the manual fallback form at F2), and produce the research record of F3: top active Meta ads with their copy, format, run time, and source links; the hooks and angles read from them; available verified customer quotes with links, and viable creative ideas based on those examples, which the reader then approves or edits.
@@ -69,6 +81,8 @@ Evidence discipline: the prompt is carried character for character (D19 binds on
 
 Before producing any final recommendation, diagnosis, or commitment with **Competitor Top-Ad and Customer-Quote Creative Research** (`competitor-ad-creative-research`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Collect a brand's or rival's longest-running Meta ads and real customer quotes to learn hooks and angles. Use before writing new ads. Draft):
 
+[Scope] In work-and-alternatives mode none of the four inputs below is needed and the hard stop does not apply.
+
 1. **Named competitor set and current market-move records**: Dated review of direct and indirect rivals' public offers, pricing, distribution, financial/filing disclosures, and recent launches (dated within 90 days).
 2. **Verified industry demand and structural trend data**: Primary trade statistics, government/association reports, or credible market-research series with source and publication date (dated within 12 months).
 3. **Internal company capability and performance baseline**: Verified revenue mix, win-loss rates against named rivals, cost structure, and resource constraints (last 4 quarters).
@@ -79,6 +93,8 @@ Before producing any final recommendation, diagnosis, or commitment with **Compe
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
 ## F3 MANDATORY OUTPUT RULES
+
+[Scope] This specification is for the ad part. Work-and-alternatives mode hands over the record described in its [own page](references/work-and-alternatives.md).
 
 BEGIN OUTPUT SPEC
 The output is one research record with the following fields in this order, followed by the credit line as the last line.
@@ -170,3 +186,4 @@ Order of work: fix the target and the run's form (Field 1); record the prompt as
 ## Version note (2026-12-28)
 
 - v0.1.1 (2026-12-28): added the section "Added step 2026-12-28 (v0.1.1): look at rivals' ads in free public ad libraries". Nothing taken out; the source prompt and Fields 1 to 7 are unchanged.
+- v0.1.2 (2026-12-31): added work-and-alternatives mode ([references/work-and-alternatives.md](references/work-and-alternatives.md)) and scope lines at the required inputs and the output rules. Nothing taken out; the source prompt, Fields 1 to 7 and the credit line are unchanged.

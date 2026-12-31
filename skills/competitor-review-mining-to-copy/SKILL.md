@@ -1,8 +1,8 @@
 ---
 name: competitor-review-mining-to-copy
-version: "0.1.1"
+version: "0.1.2"
 legacy_id: SK-EX-REVIEW-MINING
-description: "Collect complaints from rivals' reviews in customers' exact words and pair them with what you really do better. Use before writing ads or a first sales page. Draft."
+description: "Collect complaints from rivals' reviews in customers' exact words and pair them with what you really do better. Use before writing ads or a first sales page. Also gathers people's own words with no copy at the end (gathering-only mode). Draft."
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
@@ -33,12 +33,25 @@ This applies to every line in this skill and its files. The work may be for good
 - A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
 - Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
+## Gathering-only mode, and counting people
+
+[Library addition, not from the source post.] Use gathering-only mode when the job is to collect what people say and no copy was asked for: router Section 0T, research before a strategy, or a request for complaints alone. Read [the gathering-only mode](references/gathering-only.md) before starting. In short:
+
+- **Output:** Fields 1, 2, 3 and 6, then the credit line. No copy table and no copy, not even as a suggestion.
+- **No reviews is not a stop.** Say so in Field 1, then collect words about what these people use or do instead, named as such.
+- **A fifth question,** beside the source's four: *what do the people around them ask, or refuse?* Always ask it when the buyer needs someone else's agreement, money or cooperation.
+- **Who is speaking** is checked for every quote. Someone who sells to these people is not one of them, and is kept apart and not counted.
+- **Count people, not posts.** One person who says it three times is one.
+- **Precedence.** In this mode these lines take precedence over every stop below, Required Evidence Inputs, and Fields 4 and 5. A voice heard once stays in the bank.
+
+The speaker check and the counting rule hold in the full run too. There the fifth question's answers go under their own heading after the source's four and may be ranked and paired too.
+
 ## F1 Header block
 
 - FW ID: this skill
 - Framework name: Competitor Review Mining to a Ranked Complaint-to-Differentiator Copy Table. Japanese working name: 競合レビュー採掘とコピー表.
 - Author credit: Library maintainers only, in the exact credit line at F3.
-- Skill version: v0.1 DRAFT (2026-12-21).
+- Skill version: v0.1.2 DRAFT (2026-12-31; v0.1 built 2026-12-21).
 - Master equivalent: the held discovery source pinned at F2. There is no book or Master document for this line; the source is one practitioner's X post, held in the discovery Doc export, and every step below carries that pin.
 - Last checked against sources: 2026-12-21.
 - Job of this skill: when the reader is launching a product or writing a first batch of ads or sales copy, mine competitors' reviews for customers' exact complaint wording, rank the complaints, pair each top complaint with the reader's real differentiator and its proof, and turn the top rows into the first copy, producing the run record of F3.
@@ -67,6 +80,8 @@ Evidence discipline: complaint wording is quoted from real reviews the reader ac
 ## Required Evidence Inputs
 
 Before producing any final recommendation, diagnosis, or commitment with **Competitor Review Mining to Copy Table** (`competitor-review-mining-to-copy`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Collect complaints from rivals' reviews in customers' exact words and pair them with what you really do better. Use before writing ads or a first sales page. Draft):
+
+[Scope] In gathering-only mode none of the four inputs below is needed and the hard stop does not apply.
 
 1. **Named competitor set and current market-move records**: Dated review of direct and indirect rivals' public offers, pricing, distribution, financial/filing disclosures, and recent launches (dated within 90 days).
 2. **Verified industry demand and structural trend data**: Primary trade statistics, government/association reports, or credible market-research series with source and publication date (dated within 12 months).
@@ -98,6 +113,7 @@ Field 6. Hold and open line. Every unfilled row, every unsupplied fact, and any 
 出典：ライブラリ管理者「this skill 競合レビュー採掘とコピー表」v0.1、2026-12-21。土台はXの実務投稿1件（DTC Midas @DTCMidas、2026-09-08、保存385件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、例は出典の例として明記した。内容は2026-12-21時点の記録であり、使用前に再確認する。
 END OUTPUT SPEC
 [Local] Review sources: the named set is the source's own. First find where buyers of this category write about what they bought or used, and read those places, naming each one in Field 1. Record that no competitor reviews exist only after that search; then also search for buyers' public words about the alternatives they use today, name them as such, and keep them apart from competitor reviews.
+[Local] With no competitor reviews the run does not end: it goes on with those words about the alternatives, and the table keeps only rows they support. This takes precedence over the stops in F2, Field 1 and the Procedure. Filling the table from imagination or another category stays forbidden. Reading public posts and forums where buyers write is allowed; the S15 exclusion is about importing that other technique.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
 
@@ -108,6 +124,8 @@ END OUTPUT SPEC
 - CL5. Does every Field 5 piece name the table row it came from?
 - CL6. Does Field 6 name every unfilled row, unsupplied fact, and any stop?
 - CL7. Is the credit line exact and last?
+- CL8. [Local] Does every quote name the speaker's role, with sellers uncounted, and is every count a number of people?
+- CL9. [Local] In gathering-only mode: no copy, table or stop, and the fifth question answered or searched? CL4 and CL5 do not apply, and voices heard once stay in the bank.
 
 ## F5 Exclusions
 
@@ -148,3 +166,9 @@ This skill sits on review platforms whose terms and displays change, and on clai
 ## Procedure
 
 Order of work: record the ground, or stop where no competitor reviews exist (Field 1); collect the exact wording under the four questions (Field 2); group and rank by frequency (Field 3); build the two-column table (Field 4); write the first copy from the top rows (Field 5); close with the hold and open line (Field 6); then run the F4 self-check and record it with the build.
+
+In gathering-only mode: Fields 1, 2, 3 and 6, then the self-check.
+
+## Version note
+
+- v0.1.2 (2026-12-31): added gathering-only mode ([references/gathering-only.md](references/gathering-only.md)), the fifth question, the speaker check, counting by people, and going on when there are no reviews. Nothing taken out; the source's steps and credit line are unchanged.

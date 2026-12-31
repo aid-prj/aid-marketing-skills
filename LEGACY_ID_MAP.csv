@@ -197,7 +197,7 @@ FW-PR-014,story-spine,Story Spine,skills/FW-PR-014/SKILL.md,skills/story-spine/S
 FW-PR-015,double-diamond,Double Diamond,skills/FW-PR-015/SKILL.md,skills/double-diamond/SKILL.md,framework
 FW-PR-020,contrast-affinity-visual-progression,"Contrast, Affinity and Visual Progression",skills/FW-PR-020/SKILL.md,skills/contrast-affinity-visual-progression/SKILL.md,framework
 FW-PR-021,rule-of-six-editing,Rule of Six (editing),skills/FW-PR-021/SKILL.md,skills/rule-of-six-editing/SKILL.md,framework
-FW-SC-001,ficc-strategy-quadrant,FICC Strategy Quadrant (戦略クアドラント),skills/FW-SC-001/SKILL.md,skills/ficc-strategy-quadrant/SKILL.md,framework
+FW-SC-001,ficc-strategy-quadrant,Strategy Loop (戦略の輪),skills/FW-SC-001/SKILL.md,skills/ficc-strategy-quadrant/SKILL.md,framework
 FW-SC-002,playing-to-win,Playing to Win (戦略の5つの選択),skills/FW-SC-002/SKILL.md,skills/playing-to-win/SKILL.md,framework
 FW-SC-004,morioka-4s,Morioka 4S,skills/FW-SC-004/SKILL.md,skills/morioka-4s/SKILL.md,framework
 FW-SC-005,porter-tradeoffs,Porter trade-offs / What Is Strategy? (v0.6.5),skills/FW-SC-005/SKILL.md,skills/porter-tradeoffs/SKILL.md,framework
@@ -379,7 +379,7 @@ SK-MS-001,corporate-small-n-measurement,Corporate Small-N Measurement and Direct
 SK-AI-001,marketing-ai-adoption-readiness,Marketing AI Adoption Readiness (Corporate Diagnostic and Workflow Scoping),skills/SK-AI-001/SKILL.md,skills/marketing-ai-adoption-readiness/SKILL.md,execution skill
 SK-AI-002,corporate-ai-marketing-guidelines,Corporate AI Marketing Guidelines (Governance and Usage Rules),skills/SK-AI-002/SKILL.md,skills/corporate-ai-marketing-guidelines/SKILL.md,execution skill
 SK-AI-003,ai-output-quality-and-voice-control,AI Output Quality and Voice Control (Corporate Brand-Voice System),skills/SK-AI-003/SKILL.md,skills/ai-output-quality-and-voice-control/SKILL.md,execution skill
-FW-DM-001,one-page-memo,One-Page Memo (FICC Persuasion Architecture),skills/FW-DM-001/SKILL.md,skills/one-page-memo/SKILL.md,framework
+FW-DM-001,one-page-memo,One-Page Memo (Persuasion Architecture),skills/FW-DM-001/SKILL.md,skills/one-page-memo/SKILL.md,framework
 SK-MU-001,corporate-managing-up-and-alignment,Corporate Managing Up and Upward Alignment (Executive Context and Budget Defense),skills/SK-MU-001/SKILL.md,skills/corporate-managing-up-and-alignment/SKILL.md,execution skill
 SK-SN-001,strategic-narrative-and-pr-story,Strategic Narrative and PR Story Architecture,skills/SK-SN-001/SKILL.md,skills/strategic-narrative-and-pr-story/SKILL.md,execution skill
 SK-SOLO-001,solo-marketer-capacity-triage,Solo-Marketer Capacity Triage,skills/SK-SOLO-001/SKILL.md,skills/solo-marketer-capacity-triage/SKILL.md,corporate solo-marketer capacity triage skill

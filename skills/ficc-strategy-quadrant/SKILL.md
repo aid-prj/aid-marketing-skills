@@ -2,7 +2,7 @@
 name: ficc-strategy-quadrant
 version: "1.3.13"
 legacy_id: ficc-strategy-quadrant
-description: "Builds a brand's marketing strategy as FICC's Strategy Quadrant (戦略クアドラント): a purpose at the centre and four connected choices (source of sales growth, unique function or resource, benefit, and target defined by desire), with each link argued and audited. Not for diagnosis alone. Use when building a brand's marketing strategy from its diagnosis."
+description: "Builds a brand's marketing strategy as a strategy loop (戦略の輪): a purpose at the centre and four connected choices (source of sales growth, unique function or resource, benefit, and target defined by desire), with each link argued and audited. Not for diagnosis alone. Use when building a brand's marketing strategy from its diagnosis."
 metadata:
   version: "1.3.13"
 ---
@@ -10,7 +10,7 @@ metadata:
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
-# FICC Strategy Quadrant (戦略クアドラント)
+# Strategy Loop (戦略の輪)
 
 ## Run from whatever you are given
 
@@ -39,7 +39,7 @@ This applies to every line in this skill and its files. The work may be for good
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **FICC Strategy Quadrant (戦略クアドラント)** (`ficc-strategy-quadrant`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: From a brand's diagnosis, build its marketing strategy as FICC's Strategy Quadrant® (戦略クアドラント®): a purpose at the centre and four connected choices (source of sales growth,...):
+Before producing any final recommendation, diagnosis, or commitment with **Strategy Loop (戦略の輪)** (`ficc-strategy-quadrant`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: From a brand's diagnosis, build its marketing strategy as FICC's Strategy Quadrant® (戦略クアドラント®): a purpose at the centre and four connected choices (source of sales growth,...):
 
 1. **Verified core-business performance and constraint diagnosis**: Current revenue, margin, retention, and operational bottleneck data from internal financial and CRM systems (last 4 quarters).
 2. **Evidence-backed market and competitive landscape**: Dated customer demand signals, competitor positioning, and structural industry shifts (dated within 6 months).
@@ -61,7 +61,7 @@ Before producing any final recommendation, diagnosis, or commitment with **FICC 
 
 ## Build procedure (Steps 0–9)
 
-* [Local] The steps are the library's, in FICC's arrow order (or portfolio-led starting point per E7). Each step makes one choice and closes one arrow against the choice before it.
+* [Local] The steps are the library's, in the arrow order (or portfolio-led starting point per E7). Each step makes one choice and closes one arrow against the choice before it.
 
 ### Step 0. Diagnosis in & Scope record
 
@@ -94,6 +94,7 @@ Before producing any final recommendation, diagnosis, or commitment with **FICC 
 * Choose the function or resource that lets the brand serve the source chosen in Step 2 better than the providers who hold it now. Name it concretely: a technology, a contract, data, a process, a network, a culture, an installed base.
 * Close arrow C → R 「模倣できない」 (E1): can the providers named in Step 2 not copy this function or resource, under what conditions, and for how long? A difference, ownership, or difficulty is not yet non-imitation; say what stops them.
 * If they could copy it, choose another function or resource, or change Step 2.
+* [Local] [Library addition] Where the function or resource is the owner's settled choice, keep it even if the providers could copy it: record the gap and the condition under which the arrow holds, as Step 1 does for an authorised purpose. In that case this takes precedence over choosing another one.
 
 ### Step 4. ベネフィット (B: what the brand offers, made deliverable by that function or resource)
 
@@ -110,7 +111,7 @@ Before producing any final recommendation, diagnosis, or commitment with **FICC 
 ### Step 6. Close the loop & execute mandatory audits (E1–E7, V1–V5, Per-Field Source-and-Claims)
 
 * Close the last arrow, T → C 「購入・検討する」 (E4): does this target in fact buy or consider the source chosen in Step 2? Keep purchase evidence, consideration evidence and assumption apart. If the target does not buy or consider that source, change Step 2 or Step 5.
-* Walk all four arrows forwards with FICC's labels and audit E1–E7 (status: holds / holds if [named condition] / broken, so [choice] was changed to [new choice] / unknown - [conditional answer + settling observation]):
+* Walk all four arrows forwards with the arrow labels and audit E1–E7 (status: holds / holds if [named condition] / broken, so [choice] was changed to [new choice] / unknown - [conditional answer + settling observation]):
    * E1 (C → R 「模倣できない」, constrains): If the relevant alternative set changes, non-imitation must be rechecked.
    * E2 (R → B 「提供可能にする」, enables): If a required capability changes, feasible benefit scope must be rechecked.
    * E3 (B → T 「欲求を刺激する」, must-match): If the proposed outcome changes, recipient desire must be rechecked.
@@ -146,7 +147,7 @@ Before producing any final recommendation, diagnosis, or commitment with **FICC 
 
 ## Failure modes
 
-### FICC's own (the states the quadrant is meant to prevent)
+### The method's own (the states the loop is meant to prevent)
 
 * [A] F1. Marketing investment goes on without the company re-recognising its strengths: 「自社の強みや独自性を再認識することなく」. (Q-intro)
 * [A] F2. Brand strategy and marketing strategy are split (「分断」). (Q-s1; E/SB-1)

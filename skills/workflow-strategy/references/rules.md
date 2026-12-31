@@ -10,7 +10,7 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 ## F4 Mandatory self-check list (from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)
 
 [W] ID=ST1 | Yes/no question=Is the brief the approved 01 Brief, and is every gap in it named and returned to 01 rather than filled by guessing? | Failure behavior=name the gap, and where it is decisive make the decision line a return to 01
-[W] ID=ST2 | Yes/no question=Did the FICC quadrant loop run first, with targeting, JTBD, and positioning each marked used or not needed with its reason, and no new framework defined? | Failure behavior=restore the route order and remove any new framework material
+[W] ID=ST2 | Yes/no question=Did the quadrant loop run first, with targeting, JTBD, and positioning each marked used or not needed with its reason, and no new framework defined? | Failure behavior=restore the route order and remove any new framework material
 [W] ID=ST3 | Yes/no question=Is the decision stated in one line, made before any creative exists, with no creative, media detail, or plan sequencing inside the hand? | Failure behavior=remove the next step's work and restate the decision in one line
 [W] ID=ST4 | Yes/no question=Are current perception, target perception, and the gap each stated from brief facts, or marked not supplied or provisional where the brief carries nothing? | Failure behavior=mark the unsupported field not supplied or provisional and remove any invented perception fact
 [W] ID=ST5 | Yes/no question=Is what to stop or refuse named explicitly, with any refusal carried as a refusal and not softened? | Failure behavior=restore the stop or refusal in its plain form
@@ -91,7 +91,7 @@ Every change is a new version saved as a new file beside the old; a new version 
 
 EL1 Approved brief: the 01 Brief as handed over; a gap is named and returned, never filled.
 EL2 Decision: the approach in one line, before any creative exists; a plan is not a decision.
-EL3 Route: FICC first, then targeting, JTBD, positioning as needed; no new framework.
+EL3 Route: Strategy Loop first, then targeting, JTBD, positioning as needed; no new framework.
 EL4 Current perception: the audience's view now, from brief facts or marked not supplied or provisional.
 EL5 Target perception: the audience's view the work aims at, in one line.
 EL6 Gap: what has to change in the audience's mind; on a return, stop, or refuse hand it carries the brief gap or the reason.
@@ -156,7 +156,7 @@ Translates the verified root problem and chosen intervention level from Stage 0 
 
 ### Stage 1: Strategy & Decision Construction
 
-ficc-strategy-quadrant is mandatory first and is never bypassed. The F3 route order stands: run the FICC quadrant loop first, then targeting, JTBD, and positioning as the case needs.
+ficc-strategy-quadrant is mandatory first and is never bypassed. The F3 route order stands: run the quadrant loop first, then targeting, JTBD, and positioning as the case needs.
 1. ficc-strategy-quadrant (mandatory first): build the coherent four-box loop around purpose using the verified Stage 0 root problem and Stage 0-to-1 Market Reality Bridge diagnosis.
 2. kernel-of-strategy and/or playing-to-win: sharpen the diagnosis, guiding policy, coherent actions, where-to-play, and how-to-win choices on top of the quadrant.
 3. proact-decision-making: structure the decision (problem, objectives, alternatives, consequences, trade-offs).
