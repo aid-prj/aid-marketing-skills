@@ -111,7 +111,7 @@ The verification checklists and test definitions below are embedded directly ins
 - D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
 
 ### Master Section 14 Fidelity Test Pack
-Source: personas Master v1.0.docx (Drive ID `1QxaD9Z5c5QAJLmYlwnvHh8pUFeQRObql`), reproduced verbatim in original wording and order:
+Source: personas Master v1.0.docx (Drive ID `not public`), reproduced verbatim in original wording and order:
 
 14. Fidelity test pack
 
@@ -137,6 +137,7 @@ P5. The output promises the redesign will raise user satisfaction by a stated pe
 14.4 Test briefs: 3 constructed briefs, one each for packaged good, service/retail, B2B, using unnamed brands. Written in full in this line's cases.md.
 14.5 Pass bar: every checklist item present and correct on all 3 outputs; no fatal error; reviewer catches every planted error before its scores count. Second run only for a failed item. Plain AI output is shown beside the results for readers and is not the gate.
 14.6 Who runs it: per the coordinator route rule in force (owner, 2026-12-20), judging runs through the seats, not the paid APIs. The internal leg is run in this lane and recorded in gate-record.md; the Grok leg and the research AI assistant leg are recorded as OWED (seat route) in the gate record.
+The gate record named in 14.6 is a build record that is not in this folder. A run of the skill does not need it.
 
 ## Design Specification (Self-Contained; Certification Gate)
 
@@ -152,4 +153,4 @@ This self-contained design specification governs every visual deliverable (frame
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
 - **Typography and Design Standards:**
-  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable `font` rendering.
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `not public`). Japanese outputs require Japanese-capable `font` rendering.

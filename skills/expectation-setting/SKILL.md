@@ -5,9 +5,20 @@ legacy_id: SK-B11
 description: "Check what an offer promises about results, time and scope, and write what the client can expect. Use before a job starts."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Expectation Setting
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## F1 Header block
 FW ID: SK-B11 | Framework: Expectation setting | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.0 | Master: SK-B11 Master v1.1 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
@@ -26,6 +37,7 @@ Field 5. Honesty check: every statement in Field 4 traces to a Field 2 entry mar
 Field 6. Decision and limits: what was made (a text, a text with refused elements removed and named, or no text, held) and why, in one line each for what carried, what was rewritten into the honest form, what was refused and why, and what is held and which owner decision would settle it; what remains unknown or unsupplied; and one sentence on what this run does not do (it does not promise an outcome no held record supports, does not state a market price or range, does not invent a period, does not soften a refused promise into vaguer wording, does not check acceptance after delivery, does not write landing page copy, and does not publish, post, or schedule anything).
 Credit line, written exactly as the last line of every output: 出典：ライブラリ管理者、Expectation setting, 2026-12-20. ライブラリ内製であり、外部の著者の理論ではない。
 END OUTPUT SPEC
+[Local] In every field, "recorded hypothesis prices" and "pricing record" mean the prices this business itself has marked as still being tested, in its own record. A settled price is stated exactly as supplied and is not called a hypothesis. Where no price is under test, leave the hypothesis wording out. Where a neighbouring skill named here is not in the library, name the job that remains and leave it outside this output.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - CL1. Is the request quoted in Field 1 word for word, and is the offer recorded point by point as supplied, with every missing point marked not supplied and the scope settled state recorded point by point?

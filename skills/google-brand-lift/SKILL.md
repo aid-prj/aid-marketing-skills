@@ -5,7 +5,8 @@ description: "Legacy alias pointer. This former vendor-named slug now resolves t
 version: "0.1.10"
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Legacy Alias Pointer: google-brand-lift -> brand-lift-study-design
 
@@ -23,8 +24,19 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 This directory is a legacy alias only. The skill formerly published under this slug was renamed to `brand-lift-study-design` (BC-R2-005, 2026-12-28) so that the slug, directory, and metadata stay vendor-neutral.
 
 - Canonical skill: `skills/brand-lift-study-design/SKILL.md` (v0.1.8).
+- Use the version installed at that path, whatever version number is written here.
 - Any request, handoff, or router entry that names `google-brand-lift` is served by `brand-lift-study-design` without change to inputs, outputs, or methodology.
 - Do not edit this pointer as if it were the skill; make all changes in `brand-lift-study-design`.
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## Required Evidence Inputs
 

@@ -5,7 +5,8 @@ version: "0.1.7"
 description: "Set up a layout grid for one printed or screen piece with Müller-Brockmann's grid systems: format, content list, text setting, margins, columns, fields and a placement table. Use when a page, flyer, slide or screen looks untidy or needs a consistent layout before it is designed."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Grid Systems
 
@@ -19,6 +20,16 @@ description: "Set up a layout grid for one printed or screen piece with Müller-
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## F1 Header block
 - Framework ID: FW-AD-002
@@ -147,6 +158,7 @@ A run of `FW-AD-002` is **NOT complete** until the filled framework template bel
 - **Core question:** How do we line up the words and pictures on a page?
 - **Template slide count:** 5
 - **Visual layout and drawing structure:** a page with nine equal boxes true to scale and the five settings in order; then the same page with six things placed in the boxes
+- **Drawing note:** the scene, items and counts in the layout line above come from the template's own sample. Keep the structure and draw this run's own page size, field count and content items.
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).

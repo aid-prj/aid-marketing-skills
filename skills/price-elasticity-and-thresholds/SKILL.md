@@ -5,7 +5,8 @@ version: "0.1.10"
 description: "Measure how sales react to a price change and whether the first digit or a price ending in 9 makes a difference. Use before raising or lowering a price, if past prices and sales are known."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Price elasticity and psychological pricing thresholds
 
@@ -25,6 +26,16 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 - Skill version: v0.1.10
 - Master: price-elasticity-and-thresholds Master v1.0 (settled 2026-12-20), local text at a working file. Master Doc ID: not held in the local record.
 - Source pin: held primary, the abstract of Anderson and Simester, "Effects of $9 Price Endings on Retail Sales: Evidence from Field Experiments", Quantitative Marketing and Economics 1, 93 to 110, 2003 [A], and the abstract of Thomas and Morwitz, "Heuristics in Numerical Cognition: Implications for Pricing" (SSRN, 2008) [A]; cross-checked secondary for the elasticity formula and midpoint form, the band reading, the five determinants, and the left-digit firing condition [SECONDARY]. Evidence labels used in this skill: [A] held primary, [C] author's documented case, [I] interpretation, [P] named practitioner material, [Local] local design choice. Absent evidence is written "not supplied", never filled in.
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## What this skill does
 
@@ -138,7 +149,7 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 The verification checklists and test definitions below are embedded directly inside this skill so a runner can execute and certify every named check from the pack alone. Per F9/F11/S5, working verification checks and results live in internal working records only and are never printed in reader-facing outputs.
 
 ### Master Section 13.1 Runtime Self-Check List
-Source: price-elasticity-and-thresholds Master v1.0.docx (Drive ID `1oWGUkAxo6W9opLhKtFwubj4c--K8MjOn`), reproduced verbatim in original wording and order:
+Source: price-elasticity-and-thresholds Master v1.0.docx (Drive ID `not public`), reproduced verbatim in original wording and order:
 
 13.1 Runtime self-check list (the Master's list, in order)
 
@@ -154,7 +165,7 @@ Source: price-elasticity-and-thresholds Master v1.0.docx (Drive ID `1oWGUkAxo6W9
 出典行が指定どおりに最後に置けているか。測った結果を、別の商品や将来の約束のように書いていないか。
 
 ### Master Section 14 Fidelity Test Pack
-Source: price-elasticity-and-thresholds Master v1.0.docx (Drive ID `1oWGUkAxo6W9opLhKtFwubj4c--K8MjOn`), reproduced verbatim in original wording and order:
+Source: price-elasticity-and-thresholds Master v1.0.docx (Drive ID `not public`), reproduced verbatim in original wording and order:
 
 14. Fidelity test pack
 
@@ -189,7 +200,7 @@ This self-contained design specification governs every visual deliverable (frame
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
 - **Typography and Design Standards:**
-  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable `font` rendering.
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `not public`). Japanese outputs require Japanese-capable `font` rendering.
 
 ## Version note (2026-12-28)
 - v0.1.5 (2026-12-28): the library class self-containment and design-token specification aligned with aid_design_standards v1.2.

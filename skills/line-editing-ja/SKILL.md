@@ -4,7 +4,8 @@ version: "1.3.1"
 description: "Line-edit native Japanese drafts for Japanese corporate readers with a modular prose quality pack: paragraph-level argument progression, cognitive rhythm waves, strict meaning-preserving clarity, naturalness scoring, register consistency, banned jargon removal, and anti-slop verification. Pairs with stop-ai-slop-jp. Strictly model-agnostic and tool-agnostic. Use when editing a Japanese draft line by line."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Line Editing (Native Japanese Prose Quality Pack)
 
@@ -22,6 +23,16 @@ For every cut, record what the line was meant to do for the reader. Give the dra
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## Inputs / Outputs / Failure behaviour
 
@@ -93,6 +104,7 @@ Field 7. Handoff and Release Readiness: one readiness verdict (`READY FOR FACT-C
 
 Credit line, written exactly as the last line of the Field 1 to Field 7 output: 出典：ライブラリ管理者「line-editing-ja Line Editing (Native Japanese Prose Quality Pack)」v1.3.0、2026-12-29。ライブラリ内製であり、外部の著者の理論ではない。
 END OUTPUT SPEC
+Surface and reader for any draft: if none of the three modes in Field 1 fits the surface, name the surface and set its rules from how it is read (where, how long, before which action) and from the limits it imposes, then apply the eight checks at that length. Wherever a line says "Japanese corporate marketer", judge as the reader named for this draft.
 
 ## Procedure
 1. Lock the surface, use-case mode, and brand voice contract (Field 1).

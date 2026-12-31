@@ -4,7 +4,8 @@ version: "1.0.2"
 description: "Design information architecture, Japanese UI localization, and canonical SEO rules for a Japanese B2B owned hub. Structures Start Here front doors, proof libraries, and problem-spectrum archive taxonomies, eliminates unlocalized foreign UI strings, and prevents search cannibalization with discovery platforms. Includes a >= 27/30 architecture and localization gate. Strictly model-agnostic, platform-agnostic, and tool-agnostic. Use when designing the structure of a Japanese owned hub."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Owned-Hub Information Architecture and Japanese Localization (B2B)
 
@@ -18,6 +19,16 @@ description: "Design information architecture, Japanese UI localization, and can
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## F1 Header block
 Skill: Owned-Hub Information Architecture and Japanese Localization (B2B) | Canonical slug: owned-hub-architecture-and-ja-localization | Author credit: Library maintainers | Skill version: v1.0.2 (2026-12-28) | Scope: information architecture, Japanese UI localization audit, URL/taxonomy governance, and canonical SEO rules for a Japanese B2B owned hub paired with external discovery platforms.
@@ -105,6 +116,8 @@ Gate rule:
 - Handoff targets: `jp-owned-media-design-system` (typography and visual tokens), `b2b-landing-page-wireframe-and-copy-ja` (front-door wireframe), `responsive-theme-customization-and-a11y-ja` (CSS overrides and a11y), `web-page-ux-and-trust-simulator-ja` (pre-launch trust simulation).
 - Exact skills executed in this run.
 END OUTPUT SPEC
+
+How to fill Fields 1 to 3 for this hub: the reader is this company's own buyer or user, in that person's trade. The core pages and top-level categories come from what that reader has to decide, check or do before and after buying, sorted by one stated question so that each page has one place. The proof and guide pages hold the kinds of proof and help this company really has. Front door, operator information and legal pages stay.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - Verify all 7 fields exist in order.

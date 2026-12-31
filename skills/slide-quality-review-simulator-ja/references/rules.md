@@ -65,6 +65,7 @@ If ANY **Fatal Red Flag** fires, the overall verdict is automatically `差し戻
 6. **[MAJOR] メッセージと本文の矛盾・重複**: body evidence contradicts the top message or merely parrots it word-for-word.
 7. **[MAJOR] 均一AI量産レイアウト**: 3+ consecutive slides using identical generic card/bullet boxes with zero visual emphasis hierarchy.
 8. **[MAJOR] 浮いた要素の存在**: icons, boxes, or sub-topics on a slide with no logical role in that page's single message.
+デッキの目的と実際の読み手を先に確定し、決裁を求めない資料では「決裁者3問」と赤旗1を「この読み手が見終えた後に、何を理解し、信じ、行うか」が分かるかで判定する。D7の色と書体は、そのブランドの文書化された基準で判定し、基準があるのに本書の色と違うことだけを理由に減点しない。連携先スキルとルーターは、本書の版番号ではなくリポジトリの現行版を使う。
 
 #### Verdict Thresholds (総合判定基準)
 - **`合格`**: Total >= 32/35 (91%+) AND every scored dimension >= 4/5 AND at least 4 dimensions at 5/5 AND zero Fatal/Major Red Flags.

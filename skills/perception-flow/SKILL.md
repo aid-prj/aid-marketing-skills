@@ -5,7 +5,8 @@ description: "Map and design customer perception shifts step by step using the P
 version: "0.3.7"
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # SKILL: perception-flow Perception Flow® Model （パーセプションフロー・モデル) v0.3.5
 
@@ -21,6 +22,16 @@ version: "0.3.7"
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 **In this skill:** with no Brand Holotype Model, build it first. Fill every state and stimulus with your best design, and list what is assumed (budget and calendar too) in the working record instead of leaving `Not assessed` or stopping. The customer-voice file and reader panel are not entry conditions: use the real customer language you can find, however little, and carry on.
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## Show the filled sheet in the conversation
 
@@ -78,6 +89,8 @@ The files below are part of this skill, not optional background. Read each one a
 - Use `--blind-only BLIND.json` to validate a standalone blind pretest file without a full maker record (`standalone_read` may live inside `blind_reaction_pretest` or at top level).
 
 ## Witnessed-event form and intended-shift scoring (v0.2.31, evidence checks v0.2.32)
+
+- **Reading the stimulus rules for any offer:** the reader is the locked Target Reader of this brand, and "work" or "task" means the moment of that reader's life or job in which the offer matters. A stimulus may be any of the 4P. Where it is not words, write the observable event the reader meets, and test that description. `solo_viable` means that one such reader can take the box 7 step alone with what they have; it does not call for a sole trader.
 
 - Objective: every box causes its intended perception shift in at least 6 of 10 blind readers.
 - Boxes 3 to 7 require `statement_form: "witnessed_event"` and a declared `observed_event`. A general claim, capability statement or comparison in those boxes fails `GENERAL_CLAIM_IN_EVENT_BOX`. The per-box form policy is configurable data (`form_policy` or `--form-policy`).

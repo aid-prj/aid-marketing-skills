@@ -1,6 +1,6 @@
 # Brand Holotype Model Locked Sheet Specification (Template v1.7, Skill v1.22.4)
 
-**Status:** LOCKED (Owner Role-row fix 2026-12-28 04:43 JST: the Role row inside `大義` is a permanent field, always rendered. Owner correction 2026-12-27 20:22 JST: original figure `brand-holotype-original-template.jpg`, Drive ID `1jev64BPRx6egCLbgpOV7fmZIIzjYHZ_r`, governs structure and content only; the run’s theme governs visual design).
+**Status:** LOCKED (Owner Role-row fix 2026-12-28 04:43 JST: the Role row inside `大義` is a permanent field, always rendered. Owner correction 2026-12-27 20:22 JST: original figure `brand-holotype-original-template.jpg`, Drive ID `not public`, governs structure and content only; the run’s theme governs visual design).
 **Template file:** `template/brand-holotype-sheet.html`
 **Current template (v1.7, 2026-12-30, runtime theme):** SHA-256 `ed657b40ea11ea7238c141701b3a4434ea4379764898bf6313dc143bbfb2ea71`. Section 6 governs the look; the v1.4 line below is kept as history.
 **Template SHA-256:** `50ea21b3b0ecae4d27543cef9b8576e3ccbc2d71f1915afdcb86c666a2df962a`

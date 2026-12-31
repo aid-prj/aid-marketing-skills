@@ -18,6 +18,7 @@ Tools the source names: spreadsheet, search ads （リスティング広告）.
 Tool dependency judgment (the wide-acceptance rule): a spreadsheet is a generic, widely available category and no step requires a named product; search ads are the traffic source the diagnosis presupposes, a standard platform service the reader already uses if this case applies. Pass.
 
 Recorded caution from the discovery record, carried in full and never presented as the source's own words: the procedure focuses on high-intent search-ad and comparison traffic; if traffic itself is near zero, diagnose discovery (Row 1 / Row 29) first. Consequence recorded: Field 1 carries that branch check, and a run whose traffic is near zero stops there and names the prior job instead of building the table.
+"Row 1 / Row 29" are build labels, not files. Diagnose discovery with the library skill that fits how this offer's buyers look for it.
 
 Evidence discipline: a fact the reader does not supply is recorded as not supplied and never filled. A competitor's offer enters the table only as the reader found it on that competitor's page. A CVR figure enters the record only as the reader counted it, before or after the fix; no figure is stated as an expected improvement, because the source names none.
 

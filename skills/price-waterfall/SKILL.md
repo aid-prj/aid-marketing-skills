@@ -5,7 +5,8 @@ version: "0.2.1"
 description: "Trace what is really left of the list price after discounts, rebates and extras, after Marn, Rosiello, Roegner and Zawada. Use when sales are fine but profit is thin."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Price Waterfall
 
@@ -19,6 +20,16 @@ description: "Trace what is really left of the list price after discounts, rebat
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## Objective and Test (STAC)
 
@@ -85,6 +96,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Price
 - On-invoice elements （請求書に載る値引き）: deductions itemized on the invoice itself: standard, special, large volume, promotional, and end-customer discounts, and on-invoice promotions [A].
 - Invoice price （請求書価格）: list price minus the on-invoice elements; the figure this framework says must never be judged by [A].
 - Off-invoice elements （請求書に載らない漏れ）: cash discounts, receivables carrying cost, annual volume bonuses and rebates, cooperative advertising, merchandising allowances, off-invoice promotions, freight, consignment cost, market-development funds, on-line order discounts, performance penalties, slotting allowances, stocking allowances [A, the authors' catalogue].
+- When the sale has no invoice, or another party takes its share before the money arrives: use the price the buyer is shown as the invoice price, trace every deduction from there to the money received in the payout records, and name any element the catalogue above does not hold as [Local], found in the records.
 - Pocket price （手元価格）: invoice price minus the off-invoice elements; the revenue actually kept from the transaction [A].
 - Pocket price band （手元価格の幅）: the distribution of pocket prices across all transactions of the one product in the period; built only from per transaction pocket prices, never from the average [A].
 - Pocket margin （手元利益）: pocket price minus direct product costs and the costs incurred specifically to serve the individual account; computed only where those costs vary by account; where costs are uniform, pocket price is an adequate measure [A].

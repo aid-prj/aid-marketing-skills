@@ -5,7 +5,8 @@ legacy_id: MT-002
 description: "Decide what to research for one marketing decision, find the evidence and say what it changes. Use before a strategy or plan. To test how old the evidence may be, use MT-003."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Research protocol (K02)
 
@@ -23,6 +24,16 @@ Before any reply including the initial problem question, start with the supplied
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## F1. Header block
 - FW ID: MT-002
@@ -135,6 +146,7 @@ Every change is a new version saved as a new file beside the old. A new version 
 1. Write the decision and the starting idea as its proposer stated it.
 2. Write the chain, ACTION, MECHANISM, RESULT, with what must be true under each arrow.
 3. Judge the research scope for this case, foundation topics first, then the rest of the list, applicable or not applicable with reasons.
+   If the protocol's scope list is not open to you, make the list from the chain in Field 2. For each arrow, ask what must be known about the people involved, what they do now instead, the offer itself, how it reaches them, and the rules and events around it. Write each answer needed as a topic.
 4. Research the applicable topics externally, in relevant local languages as well as English where sources exist, and record every material item with class, source type and preference standing. Where no research could be run, say so and record the case's supplied facts only, labelled as supplied.
 5. Name the weak links in order and derive one question per weak link; route each question externally, to the user, or to explicit unknown.
 6. State what the research changed: stands, changes, or killed, with the evidence.

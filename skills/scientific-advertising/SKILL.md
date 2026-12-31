@@ -1,10 +1,11 @@
 ---
 name: scientific-advertising
 version: "0.1.6"
-description: "Write or check one sales message by writing AI assistant C. Hopkins's Scientific Advertising: reasons why, specific facts, headline, full story, offer and a keyed test. Use for direct response ads, mail and sales pages."
+description: "Write or check one sales message by Claude C. Hopkins's Scientific Advertising: reasons why, specific facts, headline, full story, offer and a keyed test. Use for direct response ads, mail and sales pages."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Scientific Advertising
 
@@ -19,22 +20,32 @@ description: "Write or check one sales message by writing AI assistant C. Hopkin
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 
-Canonical slug: scientific-advertising | Framework: Scientific Advertising (reason-why copy and test discipline) | Author credit: writing AI assistant C. Hopkins, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.6 (first compiled skill for this line; no prior skill exists) | Master: scientific-advertising Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
+Canonical slug: scientific-advertising | Framework: Scientific Advertising (reason-why copy and test discipline) | Author credit: Claude C. Hopkins, in the exact form of the credit line prescribed in the Master's section 2 | Skill version: v0.1.6 (first compiled skill for this line; no prior skill exists) | Master: scientific-advertising Master v1.0 (settled 2026-12-20)| Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the Scientific Advertising output specified at F3 with its reader and sale task, reason-why claim set, headline audit, full story check, service and offer, specificity audit, test plan and hold line. The Master limits the framework to one message for one reader and its keyed test. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it sits in its own container, the Master states it is explanatory and not the Master's framework content, nothing in it is presented as the Master's content, it does not distort the framework output, and its next steps stay inside the Master's scope as checks and preparations the framework itself calls for. There is no other addition layer in this skill.
 
 ## F2 Source pin and evidence discipline
 
-- Pin: writing AI assistant C. Hopkins, Scientific Advertising (1923, Lord & Thomas), held primary retrieved by the title-plus-pdf route and verified genuine (title page, copyright line 1923 Lord & Thomas, readable text layer, 21 chapters in the original order, reprint pagination p.5 to p.77). Rules are pinned by chapter: ch.1 (laws from traced tests), ch.2 (salesmanship in print), ch.3 (offer service), ch.4 (mail order measurement), ch.5 (headlines), ch.6 (psychology, supporting), ch.7 (being specific), ch.8 (tell your full story), ch.11 (information), ch.12 (strategy, supporting), ch.13 (samples), ch.15 (test campaigns).
+- Pin: Claude C. Hopkins, Scientific Advertising (1923, Lord & Thomas), held primary retrieved by the title-plus-pdf route and verified genuine (title page, copyright line 1923 Lord & Thomas, readable text layer, 21 chapters in the original order, reprint pagination p.5 to p.77). Rules are pinned by chapter: ch.1 (laws from traced tests), ch.2 (salesmanship in print), ch.3 (offer service), ch.4 (mail order measurement), ch.5 (headlines), ch.6 (psychology, supporting), ch.7 (being specific), ch.8 (tell your full story), ch.11 (information), ch.12 (strategy, supporting), ch.13 (samples), ch.15 (test campaigns).
 - The retrieved copy is a modern reprint (RWP Group imprint). Its imprint matter is not Hopkins and is never used. No introduction or commentary by a later editor is present in the copy, and none is used. No other Hopkins work is a source for this skill.
 - Evidence labels: [A] held primary, [I] interpretation, [Local] local design. Every sourced rule carries its chapter locator. Absent evidence is written "not supplied", never filled in.
 - Paraphrase rule: this skill paraphrases Hopkins. Short chapter anchored phrases may be used to name a rule; no passage is presented as a long verbatim quotation.
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **Scientific Advertising** (`scientific-advertising`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Write or check one sales message by writing AI assistant C. Hopkins's Scientific Advertising: reasons why, specific facts, headline, full story, offer and a keyed test. Use for direct...):
+Before producing any final recommendation, diagnosis, or commitment with **Scientific Advertising** (`scientific-advertising`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Write or check one sales message by Claude C. Hopkins's Scientific Advertising: reasons why, specific facts, headline, full story, offer and a keyed test. Use for direct...):
 
 1. **Verified target-buyer insight and category-entry evidence**: Primary customer interviews, review mining, or behavioral research establishing the tension, trigger, and desired action (dated within 6 months).
 2. **Substantiated product truth and reason-to-believe proof**: Verified product/service features, demonstration proof, or third-party credentials supporting the core claim (dated within 6 months).
@@ -57,8 +68,9 @@ BEGIN OUTPUT SPEC
 7. Test plan: before any large spend, the small test that will be run first, stating (a) the keying, the coupon, code, or other mark that traces each reply or sale back to this exact message; (b) the one thing being tested, with everything else held the same; (c) the measure, cost per reply and cost per sale where the case supplies prices, otherwise the reply and sale counts to be recorded; (d) the decision rule, what result would make the message the one to scale, change, or drop, and when the result will be read. A plan that changes two or more things at once, or that cannot trace its replies, is marked as failing this item.
 8. Hold and unresolved line: every item whose evidence is not supplied or only provisional is named here, and the whole output is marked settled or provisional accordingly. An output with no specific fact under its main claim, or with no traceable test plan, is a hold for scaling, even where the message itself may be drafted.
 出典行：最後に次の1行をそのまま書く。
-出典：『Scientific Advertising』（writing AI assistant C. Hopkins、1923年、Lord & Thomas刊）。原典に基づく。
+出典：『Scientific Advertising』（Claude C. Hopkins、1923年、Lord & Thomas刊）。原典に基づく。
 END OUTPUT SPEC
+Author name: the author is Claude C. Hopkins. Write Claude C. Hopkins in every output, the credit line included.
 
 The items are produced in the block's order: the reader and sale task; the reason-why claim set; the headline audit; the full story check; the service and offer; the specificity audit; the test plan; the hold and unresolved line; and the credit line as the output's last element, character exact.
 

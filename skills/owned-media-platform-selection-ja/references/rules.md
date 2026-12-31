@@ -23,6 +23,8 @@ Scope statement: this skill produces only the six-field owned-media platform dec
 ## F6 No additions rule
 No seventh axis, no fourth role, no platform recommendation without matrix evidence, no second surface without a quantitative trigger, and no vendor or AI model recommendation.
 
+This keeps the matrix comparable. A requirement of this case that no axis holds goes into Field 1 as a constraint with its evidence, and can reject a candidate there.
+
 ## F7 Deviation classes
 - D1: Letting one platform serve a role it fails (for example counting non-exportable followers as an owned list).
 - D2: Scoring a platform without evidence labels, or relying on a NOT VERIFIED fact for a launch decision.

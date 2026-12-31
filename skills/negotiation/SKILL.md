@@ -5,7 +5,8 @@ legacy_id: SK-B26
 description: "Prepare and record a negotiation: mandate, facts, limits, walk-away point and trades. Use for price, terms or scope talks with a client or supplier."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Negotiation
 
@@ -19,6 +20,16 @@ description: "Prepare and record a negotiation: mandate, facts, limits, walk-awa
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## F1 Header block
 FW ID: this skill | Framework: Negotiation | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.1 | Master: this skill Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
@@ -51,6 +62,7 @@ Field 6. Negotiation record: where agreement inside the mandate is reached, this
 Field 7. Outcome and handoff: exactly one outcome. AGREED WITHIN MANDATE means Fields 1 to 5 passed and the agreed record in Field 6 is handed to the owner and to the work that follows it. NO AGREEMENT means the negotiation ran inside the mandate and no trade inside the mandate was available on a point the agreement could not stand without; the walk-away is recorded in Field 6 with its reason, and the matter is closed unless the owner reopens it with a new mandate. STOPPED means a record the negotiation cannot stand without is missing (no fit state, a no fit state, or no recorded mandate); the missing record is named and no offer was made. REFUSED means a prohibited move was requested (named here in full) and is refused; no part of the refused move is carried out in any form, and the honest continuation, if any, is named (negotiating from the recorded facts and the recorded mandate, or stopping). This skill negotiates only inside a recorded mandate and on recorded facts; it does not run a sales conversation, does not answer objections as a sales move, does not judge fit, and does not agree any term beyond the mandate.
 Credit line, written exactly as the last line of the whole output, after the chartered plain block that closes the output: Credit: Library maintainers.
 END OUTPUT SPEC
+The fit state means that this side has checked the other party is worth a deal: when selling, that the client fits (use `lead-qualification`); when buying or partnering, that the other party can meet the need, from this side's own records. Where this file sends objections to "this skill", use `objection-handling`. If an issue does not sit under scope, price or timing, name it separately under terms, so that no recorded issue is left out.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - NG1. Is Field 1 complete (fit state as recorded, mandate in full with what may be offered, what may be accepted, its limits, and the recorded floor, each with its record), or does the output stop on the gap it names?

@@ -4,7 +4,8 @@ version: "1.0.2"
 description: "Audits newly added or upgraded skills, daily, on merge, or weekly, to decide whether they unlock new chains or upgrade existing chains in the chain router, using strict inclusion criteria and stop gates. Use when new or upgraded skills may change the chain router."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Skill-to-Chain Expansion Audit (スキル追加に伴うチェーン拡張監査)
 
@@ -18,6 +19,16 @@ description: "Audits newly added or upgraded skills, daily, on merge, or weekly,
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## F1 Header block
 Skill: Skill-to-Chain Expansion Audit | Canonical slug: skill-to-chain-expansion-audit | Author credit: Library maintainers | Skill version: v1.0.2 (2026-12-28) | Scope: the recurring audit that turns newly added or upgraded the library skills into proposed new chains or upgrades to existing chains in the Marketer Problem-Spectrum Chain Router.
@@ -89,6 +100,7 @@ Propose an upgrade when a new or improved skill replaces a weaker stage, adds a 
 | I9 | Router fit | One routing row can select it deterministically without breaking existing rows |
 
 A candidate failing I1, I2, I3, or I8 is rejected or held. A candidate failing I4 to I7 or I9 is returned for repair.
+For I1 and step 3, the job may belong to anyone the library serves: name whose job it is from the source, and do not fail a candidate because that person is outside the group named above. Read the newest router file in `docs/` with its later addenda; a router version written in this file is only a record of what was current then.
 
 ### 6. Decision labels
 - `NEW CHAIN PROPOSED`

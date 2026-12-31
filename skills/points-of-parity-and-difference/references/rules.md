@@ -48,6 +48,7 @@ Any NO requires repair or an explicit unresolved hold. These self-checks do not 
 - The Wiley 2005 chapter's additions (explicit target/reason-to-believe formulation, its goal/abstraction/extension exposition) presented as 2002 article elements.
 - Kotler and Keller's Marketing Management restatement merged into Keller 2002 (its desirable/deliverable/differentiating wording and its correlational POP class are not this line's criteria).
 - A positioning statement, tagline, strategy selection, market selection or success prediction: this skill prepares the evidence-bounded configuration and the hand-off line; points-of-parity-and-difference writes the statement (Master Part A, Parts 0-1; base step 7).
+- The statement itself is written by the `positioning-statement` skill. Where this file names this skill as the writer of the statement or the receiver of the hand-off, read `positioning-statement`.
 - Market sizing, causal advertising-effect estimates, factual product certification and segment selection (Master Part A, Part 1).
 - Compensatory scoring: any aggregate score or total that lets a failed or unknown decisive filter disappear (Master Part A, Part 3 gate ledger; section 14, PE5).
 - Source cases and constructed illustrations (Subway, FedEx, Envoy/Palm, the bookkeeping outputs PP-V1/V2, the worked pairs) used as test inputs or as evidence about a real business.
@@ -431,7 +432,7 @@ NOT HELD: Master Section 13.1 runtime self-check list is not held in the accessi
 - D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
 
 ### Master Section 14 Fidelity Test Pack
-Source: points-of-parity-and-difference Master v1.0 (settled 2026-12-20) (Drive ID `1QatxYpFHNCe5mi3ZfkYPYSrKmH0a2mGSlxkNKnekowg`), reproduced verbatim in original wording and order:
+Source: points-of-parity-and-difference Master v1.0 (settled 2026-12-20) (Drive ID `not public`), reproduced verbatim in original wording and order:
 
 ## 14 Fidelity test pack (written from the held article and the reviews; stays in the Master; never copied into the runtime SKILL.md)
 
@@ -479,4 +480,4 @@ This self-contained design specification governs every visual deliverable (frame
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
 - **Typography and Design Standards:**
-  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable `font` rendering.
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `not public`). Japanese outputs require Japanese-capable `font` rendering.

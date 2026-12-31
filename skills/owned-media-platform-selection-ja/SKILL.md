@@ -4,7 +4,8 @@ version: "1.0.2"
 description: "Chooses where a Japanese corporate brand publishes long-form owned media, hosts its front door and proof library, and keeps direct contact with readers. Compares discovery, owned hub and newsletter roles, scores options on six axes, and sets rollout and stop criteria in a one-page decision sheet. Use when choosing where to publish long-form owned media."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Owned-Media Platform Selection (Japanese Corporate Marketers)
 
@@ -18,6 +19,16 @@ description: "Chooses where a Japanese corporate brand publishes long-form owned
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## Required Evidence Inputs
 
@@ -121,6 +132,8 @@ Field 7. Downstream handoff and decision record:
 
 Credit: Library maintainers
 END OUTPUT SPEC
+
+How to fill Fields 1 to 5 for this brand: "corporate marketer" in the reader, discovery and inbox lines means this brand's own target reader. Test discovery where that reader looks, and test delivery at the kinds of addresses that reader uses. The primary measure is the verified action that matters for this offer. A requirement that none of the six axes holds is written in Field 1 as a constraint with its evidence, and a candidate that fails it is rejected by that constraint.
 
 ## Procedure
 1. Lock Field 1: decision statement, primary operating measure, audience and constraints, candidates including the status quo, and asset inventory.

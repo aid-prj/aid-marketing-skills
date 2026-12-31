@@ -5,7 +5,8 @@ legacy_id: SK-COCONALA-LISTING
 description: "Write a complete listing for a service on Coconala: title, catch copy, who it is for, service text, price check, FAQ and image plan. Use when offering a skill on ココナラ. Draft."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Coconala Listing Package
 
@@ -23,6 +24,16 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 Status: DRAFT v0.3, built 2026-12-21 in the judge-and-fix loop; supersedes the v0.2 draft, which stands as drafted with its verdict beside it (fidelity-verdict-v0.2.md, FAIL on four minor points). v0.3 corrects those four points only; everything else is carried from v0.2 unchanged, including the settled rules from the rule reconciliation of 2026-12-21 and the two Coconala Kindle books read in full as named sources (F2, sources 8 and 9). Fidelity: this version is judged in fidelity-verdict-v0.3.md. The value read (another reader, 2026-12-21, yes) was read on v0.2 and carries to v0.3, whose changes are corrections of record, not of substance. Execution layer: the weekly update applies (Section W). This skill publishes nothing, posts nothing, and sends nothing.
 
 Changes in v0.3, in short (the four corrections from fidelity-verdict-v0.2.md): the pre-send check is named as the source names it, the pre-send check (§6, five items), in F2 source 5, Field 12(f), and CL12, replacing the unsupported label "six-point"; Field 12(f)'s first check item is restored to the source's wording, no 【】 placeholders remain; the pin dates for source 7's fees and AI checks are corrected per file (v1.6, 2026-12-08; v1.7, 2026-12-09) in F1 and F2; and Field 9(3)'s free-revision scope restores the corpus's third member, obvious typos, beside factual errors and transcription slips. The credit line is updated to v0.3. Nothing else changed.
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## Required Evidence Inputs
 

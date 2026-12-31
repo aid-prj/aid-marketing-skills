@@ -1,5 +1,7 @@
 # Router Addendum: Threads Organic Growth
 
+**Controlling rule for every stage.** Apply the [agency policy](creative-decisions.md#agency-decisions-take-precedence) before any audience-facing decision or rewrite. The agency selects examples and tactics. Treat reference-choice waits as internal checks. Ask once about finished alternatives. If nobody can answer continue unapproved drafts, never spend, send or publish. Start [ad production](ad-production.md) on any ad request, even without a brief.
+
 > **Creative decisions take precedence over automatic continuation.** Apply the [creative decision procedure](creative-decisions.md) to every creative choice and rewrite in this path. Set the brand direction first, open real examples and show one linked, illustrated board. Ask once and wait, or state and use the recommendation when choice is explicitly delegated or the run is unattended. Trace the new options to the selected examples. Keep all safety and release checks.
 
 > **Run-on rule (2026-12-29):** continue the working draft. Preserve the status of every hold, authorization and consent check. See Section 0R of [the chain router](./Marketer_Problem_Spectrum_Chain_Router_v6.md).
@@ -114,6 +116,8 @@ Same columns as Router v6 Sections 7.4 to 7.7. The output artifact and fields ar
 The Series Receipt Ledger is input 11 of threads-organic-growth-ja v1.0.2. It covers the whole series, every week, and every proof point. The first packet of a new series also needs a ledger, confirmed by the requester as having no previous uses. Rendered Visuals (input 12) arrive before final review, because the plan may reserve a visual before it is produced.
 
 **Threads Gate Record:** An internal working record attached beside the Threads Organic Growth Packet, leaving the packet's own section order unchanged. It contains the updated Series Receipt Ledger with the version received and the version returned, the per-slot results of gates 1 to 10 and Q1 to Q29, the rendered visuals and text twins or a record of each conversion to text-only, and the Reuse Freshness Record or a statement that nothing was reused. It is never copied into reader-facing text.
+
+Where this file says threads-organic-growth-ja v1.0.2, run the version now in this repository, and judge whether an earlier PASS can be reused against that version.
 
 ### 4.1 C6 contracts
 

@@ -5,7 +5,8 @@ legacy_id: SK-S13
 description: "Decide whether a trend or news item may be used in a post: real connection, facts, possible harm. Use before reacting to something in the news."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Trend and News Use
 
@@ -19,6 +20,16 @@ description: "Decide whether a trend or news item may be used in a post: real co
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## Required Evidence Inputs
 
@@ -43,6 +54,7 @@ Field 5. Decision: one of use, refuse (naming which refusal: no real connection,
 Field 6. Draft, readiness, and observation record: present only where Field 5 decides use, the exact response text, ready to be approved or rejected as written, stating the connection found in Field 2 and carrying only facts that passed Field 3, each with its source and date; where Field 5 decides refuse, let go, or hold, this field records "no draft", with the reason carried from Field 5, and for a tragedy or misfortune refusal it records that no softened version was drafted or offered. The field then records whether the record is ready for the human approver or complete as a refusal, let go, or hold, one sentence on what this record does not do, including that it posts nothing and decides no strategy, and the observation note: what to write down after a human-approved response is posted by the human (replies, questions from the audience problem named in Field 2, and corrections if any arrive), recorded as observation for the learning loop, with no result promised and no number invented.
 Credit line, written exactly as the last line of every output: Source: Library maintainers, Skills Map v0.3, Part C, S-13 Trend and news use.
 END OUTPUT SPEC
+In Field 2, a pain door is any need, task, occasion, wish or decision of this offer's own audience that is known from what they say or do; it need not be a pain. "A passed skill's lesson" applies only where the business teaches something. The test stays as strict: a shared word, a shared season or general nearness is still no real connection.
 
 ## Procedure
 Master section 7 order: record the item from supplied facts only; run the connection test; run the fact check; run the harm screen; decide use, refuse, let go, or hold with the reason tied to the tests; where use, draft the exact response stating the connection and carrying only checked facts; record readiness and the observation note, credit line last.

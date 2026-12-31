@@ -30,6 +30,7 @@ Do this before anything else.
 | **How we look** | colors, letters, what pictures show | the look. Row 17 (row 10 is only how it looks today) |
 
 A row says "not decided yet"? Then only that one is decided in short, as in 2. The look is the exception: it stays open.
+(The row numbers here and below follow one layout of a Business File. The file you were given has another layout, or there is none? Then go by the name of the line and leave the numbers out, also in what the owner sees.)
 
 Their line today says something else than the file? Today's line wins. Say in one sentence what you'd change in the file.
 
@@ -171,6 +172,7 @@ The numbers twelve and four are the library's own judgment. Whether their custom
 It isn't "Hello, this is my Substack". It is the best of the supported subjects: the one that shows why this business, and that helps on the day it's read.
 
 **Choose the subject:** what do people of "who, and when" get wrong, or worry about, that this owner sees every week? First what the owner has told you, then what customers ask, then what can be checked on a page. Then choose the form:
+**The forms are shapes, not the full range.** First write in your record what this reader has to see differently after the letter, and where the material for that comes from: the business, its customers, others, or something happening in the world. Take the form that carries both. None does? Build one from the same two answers, and use the table only to see whether you missed an easier way.
 
 | Form | How it goes | Needs |
 |---|---|---|
@@ -331,3 +333,4 @@ Answer each with words copied from your output. No words, no yes.
 - Offers, dates, messages to people who already buy: the output "Newsletter". It is another job.
 - After five letters: **SK-GROWTH-NUMBERS**. A joint letter with another writer: **SK-GROWTH-PARTNERS**.
 - A whole month in several places: the output "Social plan".
+- A skill or output named here that is not in this library? Do the job from what this page says in 3.6, and name to the owner the job that comes next, not the code.

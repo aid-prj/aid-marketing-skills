@@ -1,6 +1,7 @@
 # Behaviour evals: stac-objective-setting
 
 Skill version under test: 1.0.0. These evals test whether an agent following the skill produces the right record and verdict. They are separate from the structural tests in `tests/`, which check the validator.
+Before a run, read the version in the `SKILL.md` front matter and record that one with the results. A result counts only for the version it was run on.
 
 How to run: give a fresh agent the skill folder and one prompt below, with no other hints. Judge the output against the pass criteria. Record the date, the agent or model used, and pass or fail per case in `evals/results_<date>.md`. Where possible, also run the same prompt without the skill as a baseline.
 

@@ -3,6 +3,7 @@
 
 ## F1 Header block
 FW ID: unit-economics-and-ltv | Framework: Unit Economics and LTV | Author credit: David Skok, in the exact credit line at F3 | Skill version: v0.1.9 | Master: unit-economics-and-ltv Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+Version note: the current version is the one in the front matter of `SKILL.md`. The number in this header belongs to an earlier build.
 Scope statement: this skill produces only the Master's six-field unit economics measurement at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as measurement and checking steps.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
@@ -103,7 +104,7 @@ The verification checklists and test definitions below are embedded directly ins
 - D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
 
 ### Master Section 14 Fidelity Test Pack
-Source: unit-economics-and-ltv Master v1.0 (Drive ID `1dlDuwDtBx2cnWCgF-pAawyfFsUPqmjhL0G9LGg1Tkp0`), reproduced verbatim in original wording and order:
+Source: unit-economics-and-ltv Master v1.0 (Drive ID `not public`), reproduced verbatim in original wording and order:
 
 ## **14 Fidelity test pack**
 
@@ -135,7 +136,7 @@ This self-contained design specification governs every visual deliverable (frame
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
 - **Typography and Design Standards:**
-  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable `font` rendering.
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `not public`). Japanese outputs require Japanese-capable `font` rendering.
 
 ## Canonical Living-Doc Exit Save and Delta-Update Contract
 

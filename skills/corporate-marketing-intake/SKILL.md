@@ -5,7 +5,8 @@ version: "1.0.8"
 description: "Build a verified minimum corporate fact sheet for Japanese in-house marketing teams (B2B, B2C, SaaS, or brand teams) before chain routing or diagnosis. Captures commercial baseline, customer and channel evidence, stakeholder constraints, and open unknowns without diagnosing or choosing tactics."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Corporate Marketing Intake (In-House B2B/B2C/SaaS Fact Sheet)
 
@@ -21,6 +22,16 @@ description: "Build a verified minimum corporate fact sheet for Japanese in-hous
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 **In this skill:** fill the record yourself from what was given and what you find, instead of asking the intake questions. Mark each guess as assumed, hand the record to the next step, and continue.
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## Required Evidence Inputs
 
@@ -88,6 +99,7 @@ END OUTPUT SPEC
 ## Procedure
 1. Read the raw request and any attached internal documents or notes from `front-door-triage` R0.
 2. Confirm corporate scope (B2B, B2C, SaaS, brand, or multi-unit company). If local small business, redirect to `little-data-intake`.
+   - Where the case is neither clearly corporate nor a local small business, choose by the records: if internal sales, customer or budget records exist or can be asked for, stay here; if only public sources exist, use `little-data-intake`. Record the choice and its reason. In Field 1, state who buys and how they pay as two separate facts.
 3. On Turn 1, when the requester asks for a deliverable, return the short provisional draft with `[要確認: ...]` gaps first. Then apply the Interactive Pacing Rule: place at most 3 to 4 plain-Japanese questions per turn under the draft, starting with the 3-question Fast-Track Core (今回決めたいことと期限 / 決める人と気がかり / 今わかる範囲の数字・感覚). Allow skipping unavailable items directly to Field 5.
 4. Populate Field 1 verbatim/faithfully in the requester's words, separating executive wishes from facts, and record rough verbal figures tagged `【仮値・本人感覚】` under Provisional Estimate Mode when same-day deadlines apply.
 5. Extract every supplied commercial number into Field 2 and every customer/channel/competitor record into Field 3, tagging source and date; mark every missing relevant record "not supplied".

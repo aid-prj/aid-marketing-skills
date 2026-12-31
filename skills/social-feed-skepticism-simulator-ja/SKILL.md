@@ -5,7 +5,8 @@ version: "1.1.2"
 description: "Strictly model-agnostic, tool-agnostic Japanese X and Threads adversarial feed-skepticism simulator. Stress-tests any Japanese X post, X thread, or Threads post through 4 simulated perspectives from the target audience (cynical X quote-tweeter, mobile thumb-scroller, credibility skeptic, and Threads-native conversational peer) using a 6-dimension 30-point rubric and a mandatory 'Would I Actually Try It?' trial-intent gate before publishing."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Social Feed Skepticism Simulator (日本語X・Threads 批判的タイムライン検証シミュレーター)
 
@@ -21,6 +22,16 @@ For a [preflight rebuild](../../docs/preflight-rebuild.md), check comparable fee
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## Objective and Test (STAC)
 
@@ -54,6 +65,7 @@ Scope statement: this skill simulates four readers from the brief’s audience s
   3. **Zero fabrication and strict evidence check**: any unverified number, ambiguous sample (e.g., presenting simulated verification as real external users), or ungrounded absolute claim triggers an immediate F2 penalty and Fatal Dunk Vector flag.
   4. **Model-agnostic and tool-agnostic**: never recommend a specific AI model, vendor, or proprietary scheduling tool. Every diagnostic check and rewrite must work inside whatever tool the marketer already uses.
   5. **Audience check**: ground S1–S4 in the same intended audience. Cite the current brief or dated reader evidence behind each context. Vary objections and conditions of use, without assuming any age, occupation or setting. Label reactions as simulations. Record any missing audience evidence as provisional.
+     - This lock holds only when the post is written for marketers. For any other post, keep the four reading positions (the public sceptic, the hurried scroller, the person whose reputation is at stake, the native conversational peer) and rebuild each from the post's actual target readers, using what is known or can be found about them. Read "marketer" and "work" in the rubric, gates and pass bar as that reader and their situation, and read `試す` as the one action this post asks for.
 - Absent evidence: mark any missing context (e.g., target platform not specified, missing attached image description, or unverified claim source) explicitly as `not supplied` and evaluate conservatively.
 
 ## F3 MANDATORY OUTPUT RULES

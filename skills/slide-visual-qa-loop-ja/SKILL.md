@@ -4,7 +4,8 @@ version: "1.1.2"
 description: "Mandatory three-layer visual QA loop and Japanese business slide rhythm gate (.pptx and HTML decks). Combines Content & Japanese Page-Strength Rhythm QA (one-sentence promise, core contrast, Strong/Medium/Quiet pacing, one hero element, anti-small-gray-text rules), File & Japanese Font-Substitution QA, and Rendered-Image Visual Defect Inspection until zero critical defects and >= 27/30. Complementary to readable-slide-design-check. Use before delivering Japanese business slides."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Slide Visual QA Loop and Japanese Page Rhythm
 
@@ -18,6 +19,16 @@ description: "Mandatory three-layer visual QA loop and Japanese business slide r
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## Objective and Test (STAC)
 
@@ -112,6 +123,7 @@ Field 7. Release Verdict and Handoff:
 
 Credit line, written exactly as the last line of the Field 1 to Field 7 output: 出典：「slide-visual-qa-loop-ja Slide Visual QA Loop and Japanese Page Rhythm」v1.0.0、2026-12-28。このスキルライブラリ独自の手法であり、外部の著者の理論ではない。
 END OUTPUT SPEC
+Take page-strength pacing from the length and purpose of this deck, and take colour, surface and decoration rules from the brand's written visual standard where it has one. The legibility, contrast, overflow and one-hero checks stay as written for every brand.
 
 ## Required reading (part of this skill)
 

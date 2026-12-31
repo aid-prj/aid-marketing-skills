@@ -5,7 +5,8 @@ description: "Plan and interpret a vendor-neutral Brand Lift survey/experiment s
 version: "0.1.11"
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Brand Lift Study Design (Vendor-Neutral Multi-Channel Methodology)
 
@@ -19,6 +20,16 @@ version: "0.1.11"
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## F1 Header block
 Skill slug: brand-lift-study-design | Framework: Brand Lift Study Design (Vendor-Neutral Multi-Channel Perception Lift) | Author credit: Standard exposed-vs-baseline brand-lift survey methodology (multi-channel, vendor-neutral), in the exact credit line at F3 | Skill version: v0.1.11 | Master: brand-lift-study-design Master v1.0 (2026-12-20, generalized 2026-12-28) | Template: Framework Study Master v1.4.
@@ -50,6 +61,7 @@ Field 5. Validity and contamination checks, before any decision: the baseline gr
 Field 6. Result and decision: each metric's lift figures with uncertainty, one decision (continue, adjust creative or targeting and rerun, or hold for more responses), and one sentence on what the result does not show, including that Brand Lift measures perception survey answers, not clicks, purchases, or sales.
 Credit line, written exactly as the last line of every output: 出典：Brand Lift Study Design（露出群・非露出群の比較調査によるブランドリフト測定手法、媒体非依存設計）。
 END OUTPUT SPEC
+Where a medium cannot withhold the message from eligible people one by one, build the baseline with the randomized holdout or matched-market survey design named in F2, and record in Field 2 which design was used and why. The number of metrics and competitor answers follows what the survey tool, the sample and the decision can carry.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - BL1. Are the groups exposed versus eligible baseline, both shown the same survey?
@@ -121,6 +133,7 @@ Aligned stale title version (v0.1.0) and header version (v0.1.3) to v0.1.4, adde
 - **Core question:** Did our video ad change what people say?
 - **Template slide count:** 5
 - **Visual layout and drawing structure:** two groups get the same question on a phone, with the answer that counts marked before the start; then one bar of respondents for each question: said so anyway, added by the video, room left
+- **Medium in the question and drawing:** name the medium or media this study really measures, and draw the way the survey is really given. Do this wherever the two lines above say video or phone.
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).

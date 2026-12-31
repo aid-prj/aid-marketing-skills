@@ -5,9 +5,20 @@ legacy_id: SK-W05-JE
 description: "Outline an article for a Japanese writer: claims, places for evidence, outline, draft check. Use before writing from Japanese notes. For native English writers, use SK-W05-EN."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Article Structure and Outlining (Japanese-writer variant)
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## F1 Header block
 FW ID: SK-W05-JE | Framework: Article structure and outlining, Japanese-writer variant | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.0 | Master: SK-W05-JE Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
@@ -15,6 +26,7 @@ Scope statement: this skill produces only the Master's six-field outlining outpu
 
 ## F2 Source pin
 Pin: channel drafting plan 2026-12-20, Sections 5.5 (SK-W05 job), 5.1 and the built SK-W36 lane (the JE drafting route, passed), and 4.2 (the Erika workflow record); the outlining rules are the library design, marked [Local] in the Master. Labels: [A] primary, [Local] local design. Absent evidence: "not supplied".
+The codes in this file are older skill IDs. SK-W36 is `english-from-japanese-thinking`, SK-W15 is `seo-writing-je` and SK-W13-JE is `line-editing-je`; look up any other code in `LEGACY_ID_MAP.csv` at the repository root, and if it is not listed, do that step from this file's own rules.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 BEGIN OUTPUT SPEC

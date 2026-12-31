@@ -70,6 +70,7 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 4. **Look from the brand (2026-12-30):** no fixed colour, font or style. Take them from the person's input, the client's identity or the strategy, say why, else neutral greys.
 
 ## Must-Follow Discovery-Surface, Depth, and In-App Completion Rules (v0.2.1, 2026-12-28)
+The audience, palette, weekly mix and cadence, length range, tags, footer and deferred formats in this section are settings for one account. For any other account, set each one from its Brand Voice & House Style specification, its readers and its own results on note, and keep the purpose of each rule: complete value inside the article, a recognisable header, a varied feed and a useful next read.
 1. **Discovery-Surface and Depth Rules (Mode 1 Lock):**
    - **Explicit discovery-surface declaration:** Declare `GOOGLE SEARCH` or `NOTE SUGGESTIONS` in Field 1 before drafting begins.
    - **Depth:** use the stated length budget when supplied. Otherwise cover the evidence, its limits, the reader’s actual question and the promised benefit. Verify the answer survives a cold read without a follow-up click. Cut padding.

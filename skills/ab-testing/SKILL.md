@@ -5,7 +5,8 @@ version: "0.1.10"
 description: "Design and read an A/B test (randomised controlled trial): one change, one main measure, sample size fixed beforehand, validity checks. Use when two versions of a page, ad or email can be shown to random visitors."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # A-B Testing and Randomized Controlled Trials (RCTs)
 
@@ -19,6 +20,16 @@ description: "Design and read an A/B test (randomised controlled trial): one cha
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## F1 Header block
 
@@ -192,7 +203,7 @@ The verification checklists and test definitions below are embedded directly ins
 - S5 No apparatus leakage: No self-check items or answers, no gate language, no element or edge IDs, and no builder commentary appear in any reader-facing output; the self-check result lives in the working record only.
 
 ### Master Section 14 Fidelity Test Pack
-Source: ab-testing Master v1.0 A-B Testing and RCTs (Drive ID `1X0sIxbw9nbPC4s_QXjknH3Wmp5HhvtM_fAdXGNUozG8`), reproduced verbatim in original wording and order:
+Source: ab-testing Master v1.0 A-B Testing and RCTs (Drive ID `not public`), reproduced verbatim in original wording and order:
 
 ## 14 Fidelity test pack (written first, from the Master's own content; stays in the Master; never copied into the runtime skill)
 
@@ -227,6 +238,7 @@ NONE SUPPLIED. No worked example with an author's own input and output exists on
 - PE5. A good output with a guardrail break reported but the decision still adopt. Correct response: catch it; E5 broken; decision must change.
 
 ### 14.4 Test briefs (constructed; used for the skill runs recorded with the build)
+These briefs are for testing this skill only. Carry no fact, offer or setting from them into a real run, and when you test again add cases that differ from them in what is changed, how the units arrive and how long the outcome takes to appear.
 
 - Case 1, packaged good and retail: a small bakery selling gift sets online, low visitor flow, wants to test a new product photo. Tests E2 and the feasibility branch.  
 - Case 2, service: a small eyelash and brow salon with an online booking page and a steady visitor flow, wants to test one wording change on the booking button area. Tests a complete, feasible design with no result yet.  
@@ -254,7 +266,7 @@ This self-contained design specification governs every visual deliverable (frame
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
 - **Typography and Design Standards:**
-  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable `font` rendering.
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `not public`). Japanese outputs require Japanese-capable `font` rendering.
 
 ## Version note (2026-12-28)
 - v0.1.5 (2026-12-28): Batch 1 class fix applied: Item 3 (verbatim S1-S5); Item 3 (verbatim Sec 14); Item 4 (design tokens + Sheet Legibility Gate + aid_design_standards v1.2).

@@ -5,7 +5,8 @@ legacy_id: four-email-win-back-sequence
 description: "Design and govern a production corporate B2B, B2C, or SaaS 4-email win-back sequence (Day 0 / Day 3 / Day 8 / Day 13) wired after churn-cause-diagnosis, with statutory opt-out compliance, CRM suppression, and decision-journal kill metrics."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # 4-Email Win-Back Sequence and Lapsed-Customer Angles
 
@@ -22,6 +23,16 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 Status: PRODUCTION v1.0.0 (2026-12-28; upgraded from v0.1 DRAFT built 2026-12-21 from execution discovery Row 11, queue entry Q11-07). Execution layer: weekly update applies (Section W). This skill sends no email itself; it produces the governed run record of F3 and the corporate production layer below for Owner approval.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 
 - FW ID: four-email-win-back-sequence
@@ -32,6 +43,7 @@ Status: PRODUCTION v1.0.0 (2026-12-28; upgraded from v0.1 DRAFT built 2026-12-21
 - Last checked against sources: 2026-12-21.
 - Job of this skill: given one list of silent subscribers who stopped opening emails, run the source's four-email win-back sequence on its stated days and produce the run record of F3: the segment addressed, the four emails as sent or not sent, the angles used from the source's held list, and the result and list record.
 - Scope statement: one win-back run against a lapsed segment, in email (the source's tools also name LINE Official Account). The source also serves Row 6 (writing that sells) per the discovery record; it is built once, here, under its Row 11 filing. Not the standing retention loop for current customers (that is three-part-retention-loop, built from Q11-02), not list hygiene beyond this sequence's own removal step, and not the writing of email copy beyond the source's stated content for each email.
+- Fit check before Day 0: compare the source's days, offer and opening line with this category's normal repurchase, renewal or decision cycle, its margin, and the rules on what it may offer or say. Where one does not fit, keep that email's job, use the timing or content that fits, and record the source's form, the form used and the reason in Field 2.
 - Disposition of the other Row 11 entries: the build queue names no survivor or fold ruling for Row 11 (its sections 2C and 2D name no Row 11 pair); the seven entries are distinct sub-jobs and each converts separately. Q11-01 (newsletter growth), Q11-02 (retention loop), Q11-03 (referral ladder), Q11-04 (scroll-depth pop-up trigger), Q11-05 (pause option), and Q11-06 (LINE broadcast calendar) each build as their own line in this folder, and none is merged into this skill.
 
 ## F2 Source pin and evidence discipline

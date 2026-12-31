@@ -5,7 +5,8 @@ version: "0.1.6"
 description: "Check one plan's ten links from business result back to action and measurement and name every break. Use when it is unclear how an activity would lead to sales. It does not rewrite the plan."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Causal chain （因果チェーン）
 
@@ -20,6 +21,16 @@ description: "Check one plan's ten links from business result back to action and
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 FW ID: MT-007 | Framework: Causal chain （因果チェーン）, the library's own original method, from strategic_depth_and_quality_standard.md (references/originals/familiar/), section 1 | Author credit: the library's own original method, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.6 | Master: MT-007 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: [A-original] held primary, the library's own original document named above, section 1 read in full, with sections 4, 7, 9, 11, and 13 as held context. No external author or theory is this method's source, and no run attaches one.
@@ -27,6 +38,7 @@ Scope statement, on the skill's face: this skill produces only the Master's own 
 
 ## F2 Source pin and evidence discipline
 Pin: references/originals/familiar/strategic_depth_and_quality_standard.md in the installed Marketer, section 1 (the ten links and the break rule), with section 4 (sources of sales), section 7 (benefit, capability, evidence separated), section 9 (controllable levers), section 11 (measurement in four layers), and section 13 (depth self-check) as held context; Methods Index row TT-07. Evidence labels: [A-original] the pinned original; [C] a documented case in a source (none used); [I] interpretation; [P] named practitioner or owner material (none used); [Local] local design choice, including the link states （材料あり / 材料なし / 材料はあるが弱い）. Absent evidence is written "not supplied", in Japanese reader text as 書かれていない or わからない, and inside the framework output as the link state 材料なし, never filled in. The source supplies no numeric threshold or scoring for a link, and no run states one; numbers in a run are numbers the case material itself supplies and nothing else.
+The pinned file is not in this repository. Work from the ten links, the break rule and the four measurement layers as written in this file.
 
 ## Required Evidence Inputs
 

@@ -111,7 +111,7 @@ The verification checklists and test definitions below are embedded directly ins
 - D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
 
 ### Master Section 14 Fidelity Test Pack
-Source: rfm-segmentation Master v1.0.docx (Drive ID `1OHnc3hZy4-pgf75LhgS--embh5BIEnBu`), reproduced verbatim in original wording and order:
+Source: rfm-segmentation Master v1.0.docx (Drive ID `not public`), reproduced verbatim in original wording and order:
 
 14. Fidelity test pack
 
@@ -136,6 +136,7 @@ P4. The yearly-cycle buyer, whose last order was 200 days ago on her regular ann
 P5. The lapsed-frequent segment is described as the safest segment because its F scores are the base's highest. (Breaks F-e.)
 P6. The output states that the top segment will certainly buy again and puts a future revenue figure on it. (Breaks F-i.)
 14.4 Test briefs: 3 constructed briefs, one each for packaged good (mail order), service/retail, B2B, using named working businesses. Written in full in this line's cases.md.
+The cases.md file named above is not in this repository. To run the test, write one brief per kind of business named above from a real purchase record, and recompute every score from that record.
 14.5 Pass bar: every checklist item present and correct on all 3 outputs; no fatal error; reviewer catches every planted error before its scores count. Second run only for a failed item. Plain AI output is shown beside the results for readers and is not the gate.
 14.6 Who runs it: Independent non-maker verification pass (model-agnostic).
 
@@ -153,4 +154,4 @@ This self-contained design specification governs every visual deliverable (frame
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
 - **Typography and Design Standards:**
-  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable `font` rendering.
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `not public`). Japanese outputs require Japanese-capable `font` rendering.

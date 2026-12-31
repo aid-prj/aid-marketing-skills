@@ -5,13 +5,24 @@ description: "Turn a brand strategy and its names into rendered brand identity b
 version: "0.2.1"
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Brand Identity Director
 
 For each selectable reference and finished application, check the approved wording, audience, voice and exclusions against the actual lettering and context. Keep a rejected comparison apart from the directions offered. See [run evidence](../../docs/run-evidence.md).
 
 This library's own method for full brand boards. It runs right after naming: develop boards for names taken forward from the [Brand Naming Quadrant](../../docs/naming_fit_loop.md). It is separate from [visual-identity-option-generation](../visual-identity-option-generation/SKILL.md), which only makes logo and lockup options.
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## Read the whole method before working
 

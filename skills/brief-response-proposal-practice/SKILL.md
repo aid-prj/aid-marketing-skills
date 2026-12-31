@@ -5,7 +5,8 @@ version: "1.1.1"
 description: "Provides a hands-on practice kit for writing crystal-clear 1-page marketing briefs and rigorously evaluating/refining strategic proposal responses using a structured Brief Rubric, Proposal Critique Scorecard, and Red-Team Drills in Japanese Markdown."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Brief Response and Proposal Practice (マーケティング・ブリーフ作成＆提案評価実践ドリル)
 
@@ -20,10 +21,21 @@ description: "Provides a hands-on practice kit for writing crystal-clear 1-page 
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 - **Skill**: Brief Response and Proposal Practice (マーケティング・ブリーフ作成＆提案評価実践ドリル)
 - **Canonical slug**: `brief-response-proposal-practice`
 - **Version**: `1.1.0`
+- The `version` field in the front matter is the current one. Use it wherever this file asks for a version, including the metadata block.
 - **Chain home**: C15: Marketing Capability Building and Training Program Design (Stage 4d)
 - **Target user**: Japanese in-house marketers, brand managers, marketing team leads, and training cohorts practicing briefing and proposal review.
 - **Core deliverable**: Build repeatable muscle memory for writing unambiguous marketing briefs and giving sharp, constructive, logic-based feedback on proposals.
@@ -73,6 +85,7 @@ Produce the following 5 copy-pasteable Japanese Markdown sections:
    - 曖昧ブリーフの典型欠陥（「ターゲットが広すぎる」「手段を先に指定している」「成功基準がない」）を5項目で即検出するチェック表。
 3. **提案書クリティーク・スコアカード（好み排除の6軸評価）**:
    - 表形式（評価軸：課題理解の深さ／戦略の一貫性／顧客証拠の妥当性／ブランド整合性／実行現実性／計測・撤退設計 × 判定 × 具体的な差し戻し質問）。
+   - この6軸と、上の「日本企業実務アンカー」の6軸は中身が一部違う。同じことを見る軸はまとめ、片方にしかない軸も落とさず表に入れる。配点と合格基準は、この案件の目的と決裁者が重く見る点から決める。
 4. **実践レッドチーム演習ドリル（45分ミニ演習）**:
    - よくある「見栄えは良いが中身が薄い提案」に対し、受講者が15分で3つの鋭い質問と改善指示（残す点／削る点／補う根拠）を書く演習キット＋模範講評。
 5. **仮置き前提台帳（Assumption Ledger）＆次工程ハンドオフ**: 実務提案を経営合意資料へ仕上げる場合は `one-page-memo`・`corporate-slide-deck-architecture-and-design`・`readable-slide-design-check` へ渡す引き継ぎブロック。 提案スライドを書き出す・提出する場合は、必須ゲートとして `slide-quality-review-simulator-ja`（`合格`になるまで修正ループ）および `readable-slide-design-check` を通過させる。

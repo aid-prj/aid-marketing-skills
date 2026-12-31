@@ -3,6 +3,7 @@
 Skill version under test: 1.0.5. These evals test the shared visual final check added in 1.0.3.
 
 How to run: give a fresh agent the skill folder and one prompt below, with no other hints. Judge the output against the pass criteria. Record the date, the agent or model used, and pass or fail per case in `evals/results_<date>.md`. Where possible, also run the same prompt without the skill as a baseline.
+Run the cases on the version in the front matter of `SKILL.md` and record that version with each result.
 
 | ID | Type | Prompt | Pass criteria |
 |---|---|---|---|

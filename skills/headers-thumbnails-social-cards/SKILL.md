@@ -5,7 +5,8 @@ legacy_id: headers-thumbnails-social-cards
 description: "Specify one header image, thumbnail or social card: what it shows, its words, order of importance and credit. Use before the image is made. It does not make the image."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Headers, thumbnails and social cards
 
@@ -19,6 +20,16 @@ description: "Specify one header image, thumbnail or social card: what it shows,
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## Inputs / Outputs / Failure behaviour
 
@@ -48,6 +59,7 @@ BEGIN OUTPUT SPEC
 [Local] Item=Decision trail | Value=Every word traces to the finished piece or reads not supplied. A change to the piece title, the connecting term, the figure, or any claimed result reopens this specification; a change to layout alone does not, unless it changes the reading order.
 Credit: Library maintainers.
 END OUTPUT SPEC
+Where the surface does not belong to an article, the approved message and copy for that product, campaign, profile or place take the role of the finished piece and its title, and the connecting term is the word its audience uses for what is shown. "Library logo" means this business's own mark, placed by its own rules. "Standing route" means the way this business gets that kind of picture; name the route actually used. Where a surface needs no large word or second-language line, say so in the words field.
 
 The ten fields are produced in the block's order: Surface request check; Decision; Surface and size status; Words on the image; Visual hierarchy and composition; Image source and rendering route; Figure and credit inheritance; Honesty and claim check; Owner presentation gate; Handoff to renderer. Every output opens with the decision in one line, then carries the framework output in that field order, then the plain explanation block, and the credit line as the output's last element, character exact.
 

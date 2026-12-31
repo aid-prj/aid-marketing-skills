@@ -5,9 +5,20 @@ legacy_id: SK-W19-EN
 description: "Write an article that teaches one checked marketing framework to native English readers without distorting it. Use for educational posts. For a Japanese writer, use SK-W19-JE."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Framework Explainers (Teaching Writing), Native-English Variant
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## F1 Header block
 FW ID: SK-W19-EN | Skill: Framework explainers (teaching writing), native-English variant | Author credit: in the exact credit line at F3 | Skill version: v0.1.0 | Master: SK-W19-EN Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
@@ -15,6 +26,7 @@ Scope statement: this skill produces only the Master's six-field explainer packa
 
 ## F2 Source pin
 Pin: channel plan Section 5.5 (SK-W19) held; the carried framework's own Master, passed skill, and gate record, read first-hand in the run; template v1.4 sections 15 to 17; FW-DM-025 (passed) for the plain layer's no-new-claims rule. Labels: [A] plan, template, and framework Master facts, [Local] local craft design. Absent evidence: "not supplied".
+If the framework's Master or gate record is not available to this run, do not refuse for that reason alone. Use the framework's own skill in this library and its named original source as the record, state what was read, and list what could not be checked. The variant SK-W19-JE named in the description is `framework-explainer-je`.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 BEGIN OUTPUT SPEC

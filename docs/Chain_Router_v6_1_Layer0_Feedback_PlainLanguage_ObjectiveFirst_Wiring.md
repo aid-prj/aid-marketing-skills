@@ -1,5 +1,7 @@
 # Chain Router v6.1 Layer 0 Feedback, Plain-Language and Objective-First Gate Wiring (Additive Addendum to Router v6)
 
+**Controlling rule for every stage.** Apply the [agency policy](creative-decisions.md#agency-decisions-take-precedence) before any audience-facing decision or rewrite. The agency selects examples and tactics. Treat reference-choice waits as internal checks. Ask once about finished alternatives. If nobody can answer continue unapproved drafts, never spend, send or publish. Start [ad production](ad-production.md) on any ad request, even without a brief.
+
 > **Creative decisions take precedence over automatic continuation.** Apply the [creative decision procedure](creative-decisions.md) to every creative choice and rewrite in this path. Set the brand direction first, open real examples and show one linked, illustrated board. Ask once and wait, or state and use the recommendation when choice is explicitly delegated or the run is unattended. Trace the new options to the selected examples. Keep all safety and release checks.
 
 > **Run-on rule (2026-12-29):** continue the working draft. Preserve the status of every hold, authorization and consent check. See Section 0R of [the chain router](./Marketer_Problem_Spectrum_Chain_Router_v6.md).
@@ -332,6 +334,8 @@ In Router v6, Chain 12 assesses AI adoption readiness (Stage 1), drafts guidelin
 ### 3.2 Additive Stage-Level Contracts for Chain 12 (Extending Router v6 Section 7.4)
 
 The contracts below extend Router v6 Section 7.4 and the C12 Regression Guardrail Loop Addendum additively without modifying any existing C12 contract row.
+
+The IDs C12-L0-06 to C12-L0-08 are also used, for different contracts, in the Layer 0 Reuse Freshness Gate wiring. Both sets apply; name the file with the ID when you cite one.
 
 | # | From | To | Gate Wired | Output Artifact and Fields | Acceptance Check | Reject Route |
 |---|---|---|---|---|---|---|

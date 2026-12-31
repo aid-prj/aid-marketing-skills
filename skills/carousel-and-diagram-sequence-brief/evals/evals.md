@@ -1,4 +1,5 @@
 # Behaviour evals: carousel-and-diagram-sequence-brief
+Before a run, read the `version` in the skill's front matter and record that as the version under test. The number below is the version these cases were first written for.
 
 Skill version under test: 1.0.0. These evals test whether an agent following the skill writes a sequence brief with one point per slide, readable lines, supported wording, and the right aspect ratio.
 

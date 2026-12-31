@@ -4,7 +4,8 @@ version: "1.0.1"
 description: "Turns a diagnosed understanding gap for a frontier idea into local content readers can follow. Use after frontier-idea-understanding-gap-bridge has rated the gap. Builds a plan and drafts from the reader's own work scene, a tested local anchor, a real before and after, and one starter prompt. A cold reader check needs at least 9 of 10 readers to explain the idea back."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Frontier Idea Localization Craft
 
@@ -18,6 +19,16 @@ description: "Turns a diagnosed understanding gap for a frontier idea into local
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## F1 Header block
 Skill slug: frontier-idea-localization-craft | Skill: Frontier Idea Localization Craft | Skill version: v1.0.1 (2026-12-29) | Layer: Layer 1 domain capability (brand-agnostic content localization craft for any target culture, language, audience, and platform) | Scope: deciding how a frontier idea from outside the target culture is explained so local readers understand it, trust it, find it engaging, and try it.
@@ -35,6 +46,7 @@ Before any planning, verify that all required inputs are supplied, specific, and
 8. **Project Overlay Rules (optional):** project-specific configuration supplied by the requester, used only as input and never written into this skill.
 
 If input 1, 2, 3, or 4 is missing, or the gap statement is absent, stop and return **`HOLD: Research Required`**, naming each missing input and its source (normally `frontier-idea-understanding-gap-bridge`). Never invent a gap statement, a source, or a real output.
+For a reader who does not meet the idea at work, read "work scene" as the setting where they would meet or use it, and "boss or colleague" as the person they would tell. Where the idea is not something done with an AI tool, read "starter prompt" as the smallest real action that lets the reader try it, written so it can be followed as it stands.
 
 ## F2 Source pin and evidence discipline
 - Basis: localization best-practices research (2026-12-29), covering Japanese cases of foreign business ideas landing or staying buzzwords, Japanese business-book and article-platform patterns, cross-cultural communication and transcreation, analogy and worked-example research, and platform evidence for short social feeds, long-form article platforms, and conversation feeds.

@@ -139,6 +139,7 @@ Field 10. Chain C1 / Chain C9 Handoff Contract and Verdict (チェーン連携�
   - `HANDOFF C9` = 外注見積の確認へ進む
 - **Optional metadata footer:** place the English verdict tokens and mode tokens (`TRIAGED`, `DECIDER CONFIRMATION NEEDED`, `CAPACITY STILL OVER`, `RETURN TO STAGE 0`, `HANDOFF C9`, `Solo-Marketer Mode`, `SoloMarketerCapacityRecord`) only in an optional metadata footer kept separate from user-facing output. Never place that footer on a delivered sheet.
 END OUTPUT SPEC
+In Field 7, build the number ladder from the steps by which this business's buyers actually move from first contact to purchase and repeat, with one measured number per step; use the inquiry and meeting steps only where the business sells that way. Where one person decides alone, that person is the decider in every field, and their own dated decision counts as the confirmation.
 
 Credit: Goldratt (Theory of Constraints), Collins ("How Do You Do Stop Doing?"), Porter (1996, "What Is Strategy?"), Moore (2005, *Dealing with Darwin*, adapted), Klein (2007, "Performing a Project Premortem"), Kanban University (WIP limits and pull rule), and Japanese corporate solo-marketer working practice; the library Corporate Production Layer v1.0.0 (2026-12-28).
 

@@ -1,5 +1,65 @@
 # Content kinds: the whole range to choose from
 
+The title above is from the earlier version. The range now comes from the grid below, built for each business from its own research. The list further down is only the last check for misses.
+
+## How kinds are made (read this first)
+
+A kind is not picked from a list. It is made for this business where two questions cross: which change in the reader's perception the piece has to cause, and where its material comes from. Each crossing is something to research, in this business's own category.
+
+### Before the grid
+
+- **Whose change.** Name each group of people the business needs something from, buyers or not, from the person's facts and the run's finds. A group with a different journey gets its own pass through the grid.
+- **What must be said anyway.** Notices and facts that the law, safety, the platform or a regulator requires for this offer, including what to tell people when something goes wrong with it, are not chosen by the grid. Look them up and plan them beside it.
+
+### Question 1: which change it has to cause
+
+Take the eight states of the Perception Flow Model (Daisuke Otobe, 音部大輔) from the `perception-flow` skill, written for this group, and the seven changes between them:
+
+| | From | To |
+|---|---|---|
+| ① | 現状 (where they are now) | 課題認知 (they see the problem or want as theirs) |
+| ② | 課題認知 | 興味 (they look into an answer) |
+| ③ | 興味 | 購入 (they buy or commit) |
+| ④ | 購入 | 第一印象 (their first impression after it) |
+| ⑤ | 第一印象 | 使用体験 (they use it and see what it does) |
+| ⑥ | 使用体験 | 愛着 (they keep it and come back) |
+| ⑦ | 愛着 | 発信 (they tell others) |
+
+Add one more column, **keep**: nothing has to change, and the reader only has to go on remembering and liking. It is this file's addition, not part of the model. Without it, a piece that moves nobody to a new state but holds a place in their mind has nowhere to go.
+
+### Question 2: where the material comes from
+
+One of four, decided by whom or what the piece is about:
+
+- **The business:** what it makes, does, decides, knows and offers, and the people who work in it.
+- **Its customers:** what buyers and users do, ask, say and make.
+- **Third parties:** people and organisations that are neither, when they speak about, judge, work with or appear beside the business.
+- **Events in the world:** what happens whether or not anyone mentions this business, including dates, seasons and news.
+
+When two fit, choose the one without which the piece would not exist.
+
+### Each crossing is a research question
+
+For every crossing, ask: **for this group at this state, what from this source would bring about this change, and what have others, in this category and outside it, published that did it?** One search may answer several crossings.
+
+Then fill the grid. A kind is written in the category's own words, with the find that shows it working or the person's fact it rests on, what the reader sees, tries or takes, the next real piece, and how often a new one is likely. A crossing with no find and no piece stays empty, with a few words on why.
+
+### Keep it free of overlaps and gaps
+
+- A kind sits in one crossing: the change it is judged by, and its source.
+- Two kinds are one when a single piece would satisfy both, or when both would be made the same way from the same material, even from different crossings or for different groups. Merge them, and keep the crossing whose change the plan needs most. Compare every pair before showing the list.
+- Read the columns: a change the plan needs that has no kind is a gap. Research it again.
+- Read the rows: a source the business has and never uses is researched once more.
+- Read the finds: something buyers or users say they need to know before buying, while using or before coming back, and that no kind answers, is a gap.
+
+### From grid to plan
+
+The grid is for finding, not for publishing everything. Publish only as many kinds as the people who make and check them can keep up, taken from the person's facts or the finds. Put first the changes that are holding this business back now, and keep the rest as a list for later, each with its crossing and what would bring it in. A change that happens rarely or only on a date is planned by its date, not as a regular kind.
+
+## Last check for misses: the earlier list
+
+Open this only after the grid is filled. The list below mixes source, timing, action, reuse and people, so its lines overlap, it leaves things out, and it leans toward a business that has expertise and writes about it. A line counts only when it points to a piece for a crossing the grid left empty: put that piece there, with its find or fact. Never add a kind because it is on the list. Where the lines below say to go through every line and mark it, that is this check. Its formats and how often a kind fills up are examples from one setting: take both from the run's finds. This file has no numbered list of posts for bracketed numbers to point at: take real posts from the run's research.
+
 Read this for every publishing plan, after you have written the kinds that come from the business's own material and from the successful posts you opened. It is there so that no kind is missed. It is not a menu: a kind goes into the plan only when you can name its next real piece.
 
 ## A kind, a container and a network are three different things

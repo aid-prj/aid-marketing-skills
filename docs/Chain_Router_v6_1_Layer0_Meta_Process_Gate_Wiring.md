@@ -1,5 +1,7 @@
 # Chain Router v6.1 Layer 0 Meta-Process Gate Wiring (Additive Addendum to Router v6)
 
+**Controlling rule for every stage.** Apply the [agency policy](creative-decisions.md#agency-decisions-take-precedence) before any audience-facing decision or rewrite. The agency selects examples and tactics. Treat reference-choice waits as internal checks. Ask once about finished alternatives. If nobody can answer continue unapproved drafts, never spend, send or publish. Start [ad production](ad-production.md) on any ad request, even without a brief.
+
 > **Creative decisions take precedence over automatic continuation.** Apply the [creative decision procedure](creative-decisions.md) to every creative choice and rewrite in this path. Set the brand direction first, open real examples and show one linked, illustrated board. Ask once and wait, or state and use the recommendation when choice is explicitly delegated or the run is unattended. Trace the new options to the selected examples. Keep all safety and release checks.
 
 > **Run-on rule (2026-12-29):** continue the working draft. Preserve the status of every hold, authorization and consent check. See Section 0R of [the chain router](./Marketer_Problem_Spectrum_Chain_Router_v6.md).
@@ -88,6 +90,8 @@ Every chain runs `L0-G1` at entry and `L0-G4` on any failure. `L0-G2` fires when
 ## 2. Explicit Stage-to-Stage Handoff Contracts
 
 Each contract below follows the Router v6 Section 7.1 `HandoffContract` schema and uses the exact input, output, status, and handoff field names defined in the four `SKILL.md` files on `main`.
+
+Two processes named in the return routes, `upstream-change-dependency-cascade` and `meta-layer-skill-abstraction`, have no skill folder in this library. For the first, use the cascade in Router v6 Section 4C and Step 6 of `feedback-to-system-loop`; for the second, use Step 4 of `feedback-to-system-loop`.
 
 ### 2.1 Gate L0-G1: `pre-flight-skill-discovery` v1.0.1
 

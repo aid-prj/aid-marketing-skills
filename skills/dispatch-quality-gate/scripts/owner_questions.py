@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Classify planned questions to the owner before a brief or approval packet moves on.
 
-Only strategy, money, legal, and irreversible decisions go to the owner.
-Creative decisions are made by a target-reader test against locked STAC criteria
-plus a check by someone who did not make the work.
+The client chooses among complete, reviewed works. A structured choice is
+separate from tactical decisions, payments and external approvals. Review
+tactics against the locked criteria with target readers and a non-maker.
 """
 import re
 from pathlib import Path
@@ -59,6 +59,96 @@ STRATEGY = [
 ]
 ALLOWED = ("strategy", "money", "legal", "irreversible")
 
+# An option is a whole deliverable or complete concept. These production
+# details stay with the team even when a question has a strategic label.
+TACTICS = [
+    r"\b(?:layouts?|colou?rs?|palettes?|fonts?|typefaces?|typography|timing|"
+    r"length|duration|references?|examples?|inspiration|aspect ratio|type size)\b",
+    r"レイアウト|配色|色味|色使い|何色|どの色|フォント|書体|文字サイズ|文字数|長さ|"
+    r"何秒|尺を|タイミング|投稿時刻|参考例|実例|見本|参考資料",
+]
+ACTION = [
+    r"\b(?:publish\w*|release|send\w*|posting|pay\w*|spend\w*|charg\w*|buy|approve\w*)\b",
+    r"\b(?:we|you|to|and|or) post\b",
+    r"公開|入稿|配信|送信|支払|決済|出稿|課金|承認|購入|発注",
+]
+
+
+def _present(value):
+    return isinstance(value, str) and value.strip() and value.strip().lower() not in {
+        "?", "tbd", "none", "unknown", "n/a", "未定", "不明",
+    }
+
+
+def finished_choice(item, question, where):
+    """Check one client invitation. Only the full show gate binds it to the actual works."""
+    ids = item.get("options")
+    if (has(question, TACTICS + ACTION + MONEY + IRREVERSIBLE + LEGAL_STRONG)
+            or not has(question, [r"\b(?:which|choose|pick|select|prefer|choice)\b", r"どれ|どちら|どの|選|何案|いずれ"])
+            or len(re.findall(r"[?？]", question)) > 1 or "\n" in question):
+        raise ValueError("Ask once about complete alternatives only. Separate approvals and tactics.")
+    if (not isinstance(ids, list) or len(ids) < 2
+            or not all(_present(i) and i == i.strip() for i in ids)
+            or len(set(ids)) != len(ids)):
+        raise ValueError("Supply distinct finished option IDs from the same comparison.")
+    if not all(_present(item.get(k)) for k in ("stage", "reason")) or item.get("recommendation") not in ids:
+        raise ValueError("Identify the stage, recommend one listed option and explain why.")
+    if item.get("status") not in ("supported", "unproven"):
+        raise ValueError("Disclose the evidence status. Never imply approval.")
+    if any(k in item for k in ("approved", "payment", "publish", "send", "consent", "authorization")):
+        raise ValueError("A creative choice cannot grant consent or authorize an external action.")
+    return dict(field=where, question=question, category="finished_creative",
+                stage=item["stage"], options=ids, options_key=item.get("options_key"),
+                recommendation=item["recommendation"],
+                reason=item["reason"], status=item["status"])
+
+
+def bind_choice(question, record, evidence):
+    """Bind to the finish check's last batch, never to a rejected draft or reference."""
+    creative = record["creative"]
+    p = record.get("preflight")
+    if p:
+        rows = p["rounds"][-1] if p["rounds"] else []
+        recommended = p["selected"] or p.get("preferred")
+    else:
+        rows = creative["options"]
+        recommended = creative["preferred"]
+    if (question["stage"] != creative["stage"]
+            or set(question["options"]) != {r["id"] for r in rows}
+            or recommended != question["recommendation"]):
+        raise ValueError("Use the checked final comparison, its complete set and its recommendation.")
+    if (not _present(question["options_key"]) or evidence.get("options_key") != question["options_key"]
+            or evidence.get("status") != question["status"] or evidence.get("choice") != "pending"):
+        raise ValueError("Match the evidence and ask only for an outstanding finished choice.")
+
+
+def approval_request(item, question, where):
+    """Check the scope of a request, never grant permission."""
+    action = item.get("action")
+    actions = {"pay": [r"\b(?:spend|pay|charge|cost|payment|budget)\b", r"費用|支払|課金|予算|決済"],
+               "publish": [r"\b(?:post|publish|release)\w*\b", r"公開|投稿|入稿|出稿"],
+               "send": [r"\bsend\w*\b", r"送信|送付|配信"]}
+    # A scoped verb may accompany a noun naming the work. Do not infer
+    # publication authority from the mere mention of a post in a send request.
+    verbs = {"pay": [r"\b(?:spend|pay|charge|payment)\w*\b", r"支払|課金|決済"],
+             "publish": [r"\b(?:publish\w*|release|and post|or post)\b", r"公開|入稿|出稿"],
+             "send": actions["send"]}
+    if (not isinstance(action, str) or action not in actions or not has(question, actions[action])
+            or any(has(question, words) for name, words in verbs.items() if name != action)
+            or not all(_present(item.get(k)) for k in ("scope", "destination"))
+            or has(question, TACTICS + [r"\b(?:which|choose|pick|select|prefer)\b", r"どれ|どちら|どの|選"])
+            or item.get("options") or len(re.findall(r"[?？]", question)) > 1
+            or any(k in item for k in ("approved", "consent", "authorization"))):
+        raise ValueError("Request a separate decision for one specific action and destination.")
+    if action == "pay":
+        import math
+        cost, cap = item.get("estimate"), item.get("cap")
+        if (not _present(item.get("currency")) or not all(
+                type(n) in (int, float) and n > 0 and (type(n) is int or math.isfinite(n))
+                for n in (cost, cap)) or cost > cap):
+            raise ValueError("Show the expected cost, spending limit and currency before asking.")
+    return dict(field=where, question=question, category="final_approval", action=action)
+
 
 def has(text, patterns):
     return any(re.search(p, text, re.I) for p in patterns)
@@ -80,6 +170,9 @@ def classify(question, declared=None):
     lines = [" ".join(line.split()) for line in text.splitlines()]
     if lines and all(any(p.fullmatch(line) for p in PUBLICATION_APPROVAL) for line in lines):
         return "irreversible"
+    if has(text, TACTICS) and has(text, [r"\b(?:which|what|choose|pick|select|prefer|use)\b",
+                                          r"どの|どれ|どちら|選|使|何秒|何色"]):
+        return "creative"
     if has(text, CREATIVE):
         # A rights, spending, or irreversible decision about an existing asset remains the owner's.
         # A choice between creative options does not become the owner's because it mentions strategy or cost.
@@ -166,6 +259,16 @@ def collect(data, root, parse_yaml, errors):
                 # A nested mapping is supported as category -> questions? Keep one question per item.
                 text = item.get("question") or item.get("text") or item.get("prompt")
                 if isinstance(text, str) and text.strip():
+                    if item.get("category") in ("finished_creative", "final_approval"):
+                        found.append((where, text.strip(), item))
+                        continue
+                    if item.get("category") == "strategy" and "stage" in item and not all(
+                            _present(item.get(k)) for k in ("stage", "recommendation", "reason")):
+                        errors.append("%s needs a strategic recommendation and reason." % where)
+                        continue
+                    if isinstance(item.get("category"), dict):
+                        errors.append("%s has a malformed category." % where)
+                        continue
                     opts = item.get("options")
                     if isinstance(opts, list) and opts:
                         text = text + " Options: " + " | ".join(str(o) for o in opts)
@@ -240,6 +343,13 @@ def evaluate(data, root, parse_yaml, packets=()):
         classified.extend(extra[1])
         errors.extend(extra[0])
     for where, question, declared in found:
+        if isinstance(declared, dict):
+            try:
+                validator = finished_choice if declared["category"] == "finished_creative" else approval_request
+                classified.append(validator(declared, question, where))
+            except ValueError as error:
+                errors.append("%s: %s" % (where, error))
+            continue
         if declared is not None and str(declared).strip().lower() not in ALLOWED + ("creative",):
             errors.append("%s has unknown category %r. Use strategy, money, legal, irreversible, or creative." % (where, declared))
             continue
@@ -247,4 +357,12 @@ def evaluate(data, root, parse_yaml, packets=()):
         classified.append({"field": where, "question": question, "category": category})
         if category == "creative":
             errors.append("%s is a creative question for the owner: %s. %s" % (where, question, FIX))
+    stages = [q["stage"].strip().casefold() for q in classified if q["category"] == "finished_creative"]
+    if len(set(stages)) != len(stages):
+        errors.append("Combine all finished alternatives for each stage in one choice, including attached packets.")
+    actions = [q["action"] for q in classified if q["category"] == "final_approval"]
+    if "pay" in actions and actions.count("pay") > 1:
+        errors.append("Group the total estimated spend and limit in one request.")
+    if stages and (actions or any(q["category"] in ("money", "irreversible") for q in classified)):
+        errors.append("Keep the finished choice separate from a later request to act.")
     return errors, classified

@@ -5,7 +5,8 @@ legacy_id: SK-EX-POSTING-PLAYBOOK
 description: "Plan and record handing out your own flyers: versions by area, how to drop them, and a decision after one week. Use for ポスティング by a local shop. Draft."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Self-Managed Flyer Posting: Variants by Area, Unfolded Drops, the One-Week Cut
 
@@ -21,6 +22,16 @@ description: "Plan and record handing out your own flyers: versions by area, how
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Batch 3, Row 5, flyers and print). Source: queue entry Q05-04. Fidelity self-check written beside this file (fidelity-self-check-this skillv0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill publishes nothing and hires nobody itself; it produces the distribution record of F3, and the reader walks the areas and drops the flyers by their own hand, or records the agency decision the source prices.
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## F1 Header block
 
@@ -94,6 +105,7 @@ Field 5. Labour and permission record. The labour as it actually fell: drops per
 出典行：最後に次の1行をそのまま書く。
 出典：ライブラリ管理者「this skill 自分で配るポスティング10のルール」v0.1、2026-12-21。土台はXの実務投稿1件（宮下聖也 @miya_jusei、2024-06-25、保存130件）であり、外部の著者の理論ではない。10のルールは投稿の順序のままに記し、数値はすべて著者の実務の数値として記した。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
 END OUTPUT SPEC
+Where this file gives "this skill" as the place for flyer design, shape choice, door hangers or any other job outside the ten rules, no skill name was recorded. Look for one in the library index by the job; if none fits, record the job as open and carry on with the distribution record.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
 

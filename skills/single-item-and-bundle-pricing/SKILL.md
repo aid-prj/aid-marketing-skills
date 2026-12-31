@@ -5,7 +5,8 @@ legacy_id: single-item-and-bundle-pricing
 description: "Design production corporate single-offer vs. bundle pricing and order/volume-threshold economics for B2B, SaaS, distributor, or B2C lines, including a thin-data pricing fallback when survey and price-history records are absent."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Raising the Single-Item Price While Holding the Bundle Price Flat, with a Free-Shipping Threshold
 
@@ -19,6 +20,16 @@ description: "Design production corporate single-offer vs. bundle pricing and or
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## Objective and Test (STAC)
 
@@ -39,6 +50,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 1. **Nagle & Müller Economic Value Estimation (EVE) & Margin Gate**: Compute unit and bundle contribution margin (Price - COGS - shipping/fulfillment) and verify price fences before recommending any price change. PASS: bundle contribution margin per order >= single-item contribution margin AND free-shipping threshold sits >= 1.15x single-item price; FAIL: bundle dilutes contribution margin or cost/shipping inputs are missing -> `HOLD`. Library operating threshold (not from Nagle & Müller): the >= 1.15x free-shipping threshold is a library pricing rule, not a figure stated by Nagle & Müller.
 2. **Ramanujam & Tacke Willingness-to-Pay (WTP) Packaging Gate**: Verify the bundle groups complementary items/quantities matched to a distinct buyer WTP segment rather than an arbitrary flat discount. PASS: bundle discount stays <= 20% off sum-of-singles with a stated segment use case; FAIL: arbitrary > 20% discount or unsegmented bundle stuffing -> FAIL and redesign. Library operating threshold (not from Ramanujam & Tacke): the <= 20% bundle-discount cap is a library pricing rule, not a figure stated by Ramanujam & Tacke.
 3. **Simon Price-Anchoring Mix-Shift Gate**: Verify the single-item price raise creates a clear reference anchor favoring the flat-priced bundle. PASS: per-unit savings on the bundle >= 10% vs. the raised single-item price AND rollback/kill criteria are locked for Owner approval; FAIL: < 10% anchor spread or missing rollback criteria. Library operating threshold (not from Simon): the >= 10% anchor-spread minimum is a library pricing rule, not a figure stated by Simon.
+Setting the three limits: the 1.15x, 20% and 10% figures are placeholders for limits this business has to set. Work each one out from its own contribution margin per order, the spread of its present order sizes, and the smallest price gap its buyers have been seen to respond to, or a bounded test where no record exists. Write the limit and its basis before judging, and give PASS or FAIL against that limit. Where the offer has no shipping, the first gate uses the order size or commitment that covers the cost of serving one order.
 
 Status: PRODUCTION v1.0.0 (2026-12-28; upgraded from v0.1 DRAFT built 2026-12-21 from execution discovery Row 7, queue entry Q07-03). Execution layer: weekly update applies (Section W). This skill sets no live price itself; it produces the governed run record of F3 and the corporate production layer below for Owner approval.
 

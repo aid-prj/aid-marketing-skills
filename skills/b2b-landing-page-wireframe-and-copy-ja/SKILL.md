@@ -4,7 +4,8 @@ version: "1.0.3"
 description: "Plans and writes wireframes and Japanese copy for B2B start-here hubs and landing pages before visual styling. Use when a B2B landing page needs a clear first screen, one call to action, a copy-paste starter block, proof cards, and a reusable next-time template. Includes a 27/30 wireframe and copy gate."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # B2B Landing Page Wireframe and Copy (Japanese Owned Hubs)
 
@@ -23,6 +24,16 @@ Check each implied claim in copy and buttons on every draft. Verify who can do o
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 Apply this scope throughout F1–F12, scoring, self-checks and handoff. Use the actual audience. Only a verified starter offer activates the starter, trial, AI comparison and blank template rules. Otherwise use Field 3 and dimension 3 for the real next step, usability and confidentiality. Require dated proof for both sides of the relevant comparison. Hold unsupported actions. Verify timing, signup, tool compatibility and materials separately before writing them. Keep every safety and proof check.
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## F1 Header block
 Skill: B2B Landing Page Wireframe and Copy (Japanese Owned Hubs) | Canonical slug: b2b-landing-page-wireframe-and-copy-ja | Author credit: Library maintainers | Skill version: v1.0.3 (2026-12-29) | Scope: structural wireframe, section order, above-the-fold value proposition, single-CTA hierarchy, copy-paste starter block, side-by-side proof card copy, and reusable next-time template for Japanese B2B landing pages and Start Here hub pages.
@@ -48,6 +59,7 @@ Before producing any final recommendation, diagnosis, or commitment with **B2B L
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
 ## F3 MANDATORY OUTPUT RULES
+The page is for the offer and buyer role in `[BRIEF]`. Where the fields below speak of a corporate marketer, a starter prompt, an AI tool, an AI output or a trial, use the role, the first step, the proof and the single action this offer really has. If the offer cannot be tried on the page, keep the job of each block (a low-effort first step, a comparison the reader can check, something useful to keep for next time), give it the form that fits this offer, and score that job in Field 6.
 BEGIN OUTPUT SPEC
 Every execution of this skill MUST output exactly these seven fields in order, with zero extra sections and zero omitted fields.
 

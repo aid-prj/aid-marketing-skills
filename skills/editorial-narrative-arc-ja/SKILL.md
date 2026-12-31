@@ -4,11 +4,22 @@ version: "1.0.1"
 description: "Build a prose-first Japanese editorial story arc for Note and long-form marketing articles (Framework 4-beat Arc A or Case Study 5-beat Arc B). Bridges causal story structure, reader-as-hero guide stance, strategic critical-core logic, and case-study evidence limits into native Japanese H2 progression, concrete scene openers, single running examples, fabricated-scene labeling, and practice steps tied to a real reader situation. Use when planning the story arc of a Japanese Note or long-form article."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Editorial Narrative Arc (Native Japanese)
 
 Follow [run evidence](../../docs/run-evidence.md). Continue the supported draft across gaps, preserve unverified claims outside the copy and keep holds open. A draft is never approval. Show filled frameworks inline as pictures.
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## F1 Header block
 Skill slug: editorial-narrative-arc-ja | Skill: Editorial Narrative Arc (Native Japanese) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: prose-first Japanese editorial story-arc architecture for Note articles and long-form Japanese marketing explainers and case studies for the audience in the brief.
@@ -86,6 +97,7 @@ Record the exact next skills in order and confirm no step is skipped:
 
 Credit: Library maintainers
 END OUTPUT SPEC
+[Local] What is fixed in Field 2 is the job of each beat and its order. Who narrates, what went wrong, what was looked into, what method came out of it and what it produced are taken from this article's own supplied facts and reader, and may have nothing to do with AI output or in-house marketing. The two arcs cover teaching a framework and explaining one case. For any other narrative article, record in Field 2 that neither arc fits, state the article's job, and plan the beats with `story-spine`.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - Every beat in Field 3 passes the causal-link check (no coincidences, ending contrasts with opening).

@@ -5,7 +5,8 @@ version: "0.1.5"
 description: "Test candidate names with Alexandra Watkins's SMILE and SCRATCH: five qualities a good name has and seven faults that rule it out. Use when a shortlist of names exists and you must choose or drop."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # SMILE and SCRATCH name tests
 
@@ -21,6 +22,16 @@ description: "Test candidate names with Alexandra Watkins's SMILE and SCRATCH: f
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 Header block: FW ID FW-CN-025. Framework name: SMILE and SCRATCH name tests. Author credit, exact form: 出典：Alexandra Watkins, SMILE & SCRATCH Test (Eat My Words, eatmywords.com/free-name-evaluation-test, retrieved 2026-12-20) and Hello, My Name Is Awesome, 2nd edition, chapter 1. This test is not an Igor International framework. Skill version v0.1.3. Master: FW-CN-025 Master v1.1, settled 2026-12-20 (Master Doc ID recorded in the lane record after upload.
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## Source pin
 Primary pins: Eat My Words, "The Eat My Words SMILE & SCRATCH Test", eatmywords.com/free-name-evaluation-test, retrieved 2026-12-20 (the twelve expansions with one line glosses); Eat My Words, "Coming up with a Brand Name in Five Easy Steps", eatmywords.com, published 2022-02-09, updated 2023-08-15, retrieved 2026-12-20 (fuller glosses and the decision guidance); Hello, My Name Is Awesome, 2nd edition, chapter 1 preview PDF hosted on eatmywords.com, retrieved 2026-12-20 (SMILE order and expansions, the ideal of all five attributes, coined names held workable when intuitive to spell and say). Agreeing secondary sources (Publishers Weekly review; Penguin Random House book page) are recorded in Master section 0 and are never presented as the author's verbatim words. The Igor Naming Guide was retrieved and searched in full text and contains no such test; Igor is not the source. The full book beyond chapter 1 and the firm's proprietary process are HOLD and are never used. Absent evidence is written as not confirmed, never filled in.

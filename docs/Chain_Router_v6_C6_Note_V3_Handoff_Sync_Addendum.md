@@ -1,5 +1,7 @@
 # Chain Router v6 C6 Note V3 Handoff Sync Addendum
 
+**Controlling rule for every stage.** Apply the [agency policy](creative-decisions.md#agency-decisions-take-precedence) before any audience-facing decision or rewrite. The agency selects examples and tactics. Treat reference-choice waits as internal checks. Ask once about finished alternatives. If nobody can answer continue unapproved drafts, never spend, send or publish. Start [ad production](ad-production.md) on any ad request, even without a brief.
+
 > **Creative decisions take precedence over automatic continuation.** Apply the [creative decision procedure](creative-decisions.md) to every creative choice and rewrite in this path. Set the brand direction first, open real examples and show one linked, illustrated board. Ask once and wait, or state and use the recommendation when choice is explicitly delegated or the run is unattended. Trace the new options to the selected examples. Keep all safety and release checks.
 
 > **Run-on rule (2026-12-29):** continue the working draft. Preserve the status of every hold, authorization and consent check. See Section 0R of [the chain router](./Marketer_Problem_Spectrum_Chain_Router_v6.md).
@@ -134,6 +136,8 @@ These versions supersede the C6 pins still written in Router v6 Stage 5, Stage 6
 ## 3. Additive C6 sequence changes
 
 These insertions sit on the existing Router v6 C6 stage numbers. They do not renumber Stages 1 to 10. If open PR #35 later lands Stages 2b, 5a, 6b, or 9b, these handoffs still attach to Stages 3, 5, 6, and 8.
+
+Two names to keep apart: Router v6 later gave the label Stage 5b to the frontier idea understanding gap check. In this addendum, Stage 5b always means the Starter Cold-Run Record; when both run, the gap check comes before outlining and the cold run after Mode 1. The versions in Section 1 record the build commit; run the skills as they are in this repository.
 
 **Stage 3, Voice system (updated handoff, same stage):** `voice-system-builder` v1.0.1 still builds the voice system. Stage 3 now also locks the dated **Brand Voice & House Style** specification: pronoun and politeness rules, audience definition, banned words, bold and call-to-action permissions, series-level constraints, and the brand's own closing line if the brand supplied one. Match each to the current brief and dated reader or account evidence. Record where each came from, including any applicable link policy. Recheck them at packaging and release. If the specification is missing, undated, or stale, Stage 3 returns `HOLD: Research Required` and does not invent a house style.
 

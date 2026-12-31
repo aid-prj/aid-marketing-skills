@@ -4,7 +4,8 @@ version: "1.2.1"
 description: "Checks, before any brief, outline, or draft, that the foundation exists in order: Strategy, Canonical Quadrant, Brand Holotype Model, Perception Flow Model, then the brief. Use before starting a brief or draft. Also checks that the brief has one STAC objective tied to a Perception Flow stage and one target action. Returns GO, GO with an inferred objective, or HOLD."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Foundation Order Gate
 
@@ -23,6 +24,16 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 **In this skill:** Save the calling stage. Build missing or stale layers and check provisional layers with their own skills in order (Strategy, Canonical Quadrant, Brand Holotype Model, Perception Flow Model, brief). Write the objective and scoring anchors before drafting. Report what was built and assumed. Assess GO on the actual evidence. Continue drafting separately from clearance.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## Inputs / Outputs / Failure behaviour
 
 **Inputs**
@@ -39,6 +50,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 Skill slug: foundation-order-gate | Skill: Foundation Order Gate | Skill version: v1.2.1 (2026-12-29) | Layer: Layer 1 brand-agnostic gate | Scope: every brief, locked deliverable objective, outline, or first draft of a reader-facing deliverable, including one-off and visual deliverables outside any numbered chain, in any project.
 Core objective: every brief and draft rests on the decisions that come before it, and carries an objective that can be tested on every draft before it ships. A draft made without its foundation invents strategy, audience, or intended perception change on the spot, and a score made without a locked objective can be argued after the fact.
 Scope statement: this skill checks order, presence, and objective quality. It does not build strategy, the Canonical Quadrant, the Brand Holotype Model, the Perception Flow Model, or the brief; it sends the work back to the stage that does. It does not define the STAC objective format; that format is defined by `stac-objective-setting` v1.0.0. Every project specific enters only through generic input slots: Foundation Records, Brief or Deliverable Request, Objective Record, Scoring Plan, and Owner for confirmation.
+Use the version of `stac-objective-setting` that is installed in this library, whatever version number is written in this file.
 
 ### Why each layer comes before the next
 | Order | Layer | Why it must come before the next layer |

@@ -4,7 +4,8 @@ version: "0.1.6"
 description: "Decide the brief and concept for one video before production: route, audience and meeting point, one change, claim and support, tasks for production. Use at the start of a video project. For a product demo plan, use product-video-plan."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Communication Design for Video (CD for Video)
 
@@ -18,6 +19,16 @@ description: "Decide the brief and concept for one video before production: rout
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## F1 Header block
 Canonical slug: communication-design-for-video | Framework: Communication Design for Video, the library's communication design procedure for video (operative version v1.1.0) | Author credit: Library maintainers, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.6 | Master: communication-design-for-video Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
@@ -56,6 +67,8 @@ BEGIN OUTPUT SPEC
 10. 出典行：最後に次の行をそのまま置く。
 出典：ライブラリ管理者『Communication Design for Video』（映像のコミュニケーションデザイン）。公開資料に基づく統合であり、特定の代理店の普遍的な手順ではない。
 END OUTPUT SPEC
+進め方の選び方：広告とドキュメンタリーは、よく使う2つの進め方であり、動画の全種類ではない。先に「見た人に何が起きればこの動画は役目を果たすか」と「何を元に作るか（主張と根拠か、記録された事実か、手順や実物か、作り手の表現か）」を決める。どちらの進め方にも当てはまらないときは、その役目を進め方の名前として対象行に書き、同じ4部のブリーフを使う。
+企画フレームワークの候補：framework-selection と verification の参照ファイルはこのリポジトリにない。候補は、同じ役目と同じ障壁を扱った公開事例や文献をこの実行で調べて2つか3つ選び、出典と種別を記録する。
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

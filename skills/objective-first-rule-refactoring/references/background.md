@@ -6,6 +6,8 @@
   2. **No invented objectives.** If the objective cannot be reconstructed from evidence, record it as unknown. A plausible guess may be written only as a question to the Owner for confirmation.
   3. **Current validity.** An objective that was valid when the rule was written must still apply to the current Deliverable Objective / Target CTA and environment.
   4. **Invariants are exceptions.** Only legal or compliance requirements, platform technical constraints, and safety or security boundaries qualify as hard invariants. Preference, habit, and house style do not.
+
+     Decide by the test in SKILL.md: someone other than the requester sets the constraint, and the requester alone cannot waive it. A binding constraint from another source that meets the test also qualifies.
   5. **Trace every rule.** Every original rule appears in the classification table, including rules retained unchanged and rules removed.
   6. **Model-agnostic and tool-agnostic.** Any execution environment and any grader the requester chooses may be used.
 

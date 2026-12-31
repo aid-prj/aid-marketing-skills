@@ -1,5 +1,7 @@
 # Chain Router v6.0.3 CTA Objective Pair Wiring (Additive Addendum to Router v6)
 
+**Controlling rule for every stage.** Apply the [agency policy](creative-decisions.md#agency-decisions-take-precedence) before any audience-facing decision or rewrite. The agency selects examples and tactics. Treat reference-choice waits as internal checks. Ask once about finished alternatives. If nobody can answer continue unapproved drafts, never spend, send or publish. Start [ad production](ad-production.md) on any ad request, even without a brief.
+
 > **Creative decisions take precedence over automatic continuation.** Apply the [creative decision procedure](creative-decisions.md) to every creative choice and rewrite in this path. Set the brand direction first, open real examples and show one linked, illustrated board. Ask once and wait, or state and use the recommendation when choice is explicitly delegated or the run is unattended. Trace the new options to the selected examples. Keep all safety and release checks.
 
 > **Run-on rule (2026-12-29):** continue the working draft. Preserve the status of every hold, authorization and consent check. See Section 0R of [the chain router](./Marketer_Problem_Spectrum_Chain_Router_v6.md).
@@ -88,6 +90,8 @@ Every chain in Router v6 (C1 through C21) calls this pair when its trigger occur
 | **L0-G10** | `cta-achievement-reader-test` v1.0.0 | **Post-draft:** after the draft clears its chain's own quality checks, and **before the final publishing or approval gate** | CTA Achievement Test Record | PASS needs at least 9 of 10 `ACHIEVED`. FAIL stops release, returns the Root-Cause Friction Map, and starts `L0-G4` then `delete-and-rebuild-rule`. Missing Target Reader or locked Target CTA returns `HOLD: Research Required`. |
 
 A piece that asks the reader for no action records both gates as not applicable, with the reason. The skip is recorded. It is not silent.
+
+When this buyer's final act happens later, elsewhere, or through someone else, the Target CTA is the step the reader can take at the moment of contact, and ACHIEVED is judged on that step. The ten readers vary along this target reader's own life and buying situation, not along job titles, unless the offer is bought at work.
 
 ### 1.1 Which Chains Produce Reader-Facing Deliverables
 

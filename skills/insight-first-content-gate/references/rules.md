@@ -8,6 +8,7 @@ Trigger: as soon as a Friction Seed Record exists and before any structure, outl
 Scope statement: this skill produces only the Insight-First Content Gate Record at F3, ending in PASS or HOLD. It does not mine the friction, write the outline, draft the piece, design visuals, or approve or publish anything. It does not stand alone: without the Friction Seed Record it returns HOLD. Every project, brand, or domain specific enters only through explicit generic input slots: Friction Seed Record, Format, Target Reader, Deliverable Objective / Target CTA, Evidence Store, Senior Practitioner Profile, Brand Voice & House Style, Owner for confirmation, and Project Overlay Rules.
 Authoring method: every rule below was written with the objective-first rule refactoring method, which rewrites mechanical rules as Objective, Why It Matters, Guiding Principle, and Example Implementation, and keeps mechanical wording only for true hard invariants, each labeled with why it is non-negotiable. Examples are illustrations, never quotas.
 Boundary with neighboring skills (point, do not restate):
+- Current location of the paired skill: `friction-seed-stage-zero` is in this library; open it by that slug.
 - The Friction Seed Stage Zero skill is Stage 0 of the same pair. It finds the real-world friction, writes and bans the Consensus Take, and runs the Claim Crucible. This gate starts from its record and does not repeat that mining.
 - `decision-research-readiness-gate` decides whether required evidence is present and dated. This gate uses it to confirm that the insight is evidence-backed, not invented.
 - `insight-definition` explains why people keep behaving in a certain way, from research material. This gate does not produce a customer insight; it tests whether a content piece has one non-obvious insight worth building.
@@ -84,6 +85,7 @@ Owner: the maintainer of the shared skill library that holds this file. Maintain
 - **Format exemption:** skipping the gate because the piece is short or visual.
 
 ## 1. Gate Output
+The lines below are one filled example that shows the form of each field. Fill every field from this run's own record; never carry over the example's subject, reader, evidence or verdict.
 - insight sentence: Report the result that matches the campaign's promise, because a rise in clicks can hide a fall in the result the campaign was meant to produce.
 - opposite statement: Report every metric, and more clicks always mean a better campaign.
 - who would defend it: a marketing manager who puts clicks at the top of the monthly report.

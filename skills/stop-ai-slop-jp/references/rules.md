@@ -90,6 +90,7 @@ Every change is a new version saved as a new Doc beside the old; a new version i
 1. 直したい日本語の原稿（そのまま貼り付け）。
 2. 公開する場所（note、X、メルマガ、LP、店頭POPなど）。
 3. 読む相手と普段の話し方（例：丁寧なです・ます、親しみやすい口調、専門語は避けたい）。
+この3点は、個人事業主に限らず、企業の担当者、代理店、団体など、どの書き手の原稿にも使う。組織の原稿では、普段の話し方の代わりに、その組織の表記・トーンの基準を使う。F8 が参照する Master の置き換え表は公開されていないので、専門語はその読み手が普段使う言葉に言い換える。
 Rule: never use em dashes ( - ) in Japanese output, and never invent new facts or numbers while removing AI-slop phrasing.
 
 ## Amendment 2026-12-26 (Batch 1A solo-owner usability & fault fix: v0.1.4)
@@ -132,7 +133,7 @@ The verification checklists and test definitions below are embedded directly ins
 - S5 No apparatus leakage: No self-check items or answers, no gate language, no element or edge IDs, and no builder commentary appear in any reader-facing output; the self-check result lives in the working record only.
 
 ### Master Section 14 Fidelity Test Pack
-Source: stop-ai-slop-jp Master v1.0 stop-ai-slop-jp (source-file ID `16N4pjX2qqftR9usBtV8FLlD9TsIfzuyeMamuP-SAIcM`), reproduced verbatim in original wording and order:
+Source: stop-ai-slop-jp Master v1.0 stop-ai-slop-jp (source-file ID `not public`), reproduced verbatim in original wording and order:
 
 # **14. Fidelity test pack (written FIRST from the primary; stays in this Master; never copied into the runtime skill)**
 
@@ -200,4 +201,4 @@ This self-contained design specification governs every visual deliverable (frame
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
 - **Typography and Design Standards:**
-  - Governed by `aid_design_standards` (`v1.2`, source-file ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable `font` rendering.
+  - Governed by `aid_design_standards` (`v1.2`, source-file ID `not public`). Japanese outputs require Japanese-capable `font` rendering.

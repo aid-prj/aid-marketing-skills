@@ -8,6 +8,7 @@ run_id: <output-id>
 deliverable:
   id: <output-id>
   type: <profile_visual | visual | carousel | profile_text | social_post | article | brief | internal_research | skill_change>
+  # visual_identity is also an accepted type.
   public_facing: <true | false>
   shown_to_owner: <true | false>
   maker: <role or seat that makes the output>
@@ -104,9 +105,11 @@ score_ledger:
   row_ref: <text that identifies this output's row in the ledger>
 
 # Every planned question to the owner. Leave empty when there are none.
-# Creative questions fail: decide them with a reader test and a non-maker check.
+# Decide tactics with research, a reader test and a non-maker check.
+# For one finished choice use the structured fields in references/manifest-format.md.
+# A later request for final approval must describe the actual action separately.
 owner_questions: []
-# - {question: <question>, category: <strategy | money | legal | irreversible | creative>}
+# - {question: <question>, category: <strategy | money | legal | irreversible | finished_creative | final_approval>}
 
 # Optional approval packets to scan for owner questions (.yaml, .json, .md):
 # approval_packet: <path to approval packet>

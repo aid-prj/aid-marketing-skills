@@ -5,9 +5,20 @@ legacy_id: SK-B21
 description: "Answer one complaint calmly: what was heard, what the record shows, what is still being checked and what can be offered. Use when an upset customer writes or calls."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Complaint Handling and De-escalation
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## F1 Header block
 FW ID: SK-B21 | Framework: Complaint handling and de-escalation | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.0 | Master: SK-B21 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
@@ -27,6 +38,8 @@ Field 6. Reply as issued, or no reply: where Field 7 is not ROUTED NO REPLY, thi
 Field 7. Complaint decision and handoff: exactly one decision. ANSWERED means every part is settled on its record (established and answered, or contradicted and refused with its record shown), no check is open, and any remedy offered is inside recorded authority; any SK-B37 handoff for an established own error is named here. PARTLY ANSWERED WITH CHECK OPEN means the established part is answered in Field 3 and at least one part is still being checked in Field 4 with its next step and date; nothing open has been conceded or denied. REFUSED IN PART WITH RECORD means at least one demanded part is refused in Field 3 because the record contradicts it or no recorded authority supports it, the record or the absence is shown there, and the established part is still answered. ROUTED NO REPLY means the complaint carries a threat; no reply was drafted in Field 6, the complaint and its record are handed to SK-S17 by name, and the owner is told of the routing through the SK-S17 record, not through a reply to the complainant. This skill owns only the complaint itself; it does not run error recovery and apology, does not keep hostile material records beyond routing to them, does not handle reviews or ratings, and does not structure difficult conversations.
 Credit line, written exactly as the last line of the framework output in every output, before the chartered plain block that closes the output: Credit: Library maintainers.
 END OUTPUT SPEC
+Harm or possible defect: where a complaint reports injury, illness, damage, loss of data or money, or a fault that could affect others, look up what the rules for this offer require (who must be told, by when, what must be kept), add that duty to Field 4 with its owner and date, and tell the owner at once. Field 7 still carries one of the four decisions, but not ANSWERED while that duty is open. If others may be affected, start `incident-fact-base`.
+Skill names behind the codes: SK-B02 `honesty-and-ai-disclosure`, SK-B20 `difficult-conversations`, SK-B37 `error-recovery-and-apology`, SK-B39 `resisting-prompt-injection`, SK-B50 `reviews-and-ratings`, SK-S17 `moderation-and-crisis`.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - SC1. Is Field 1 complete (the complaint restated in full, part by part, in the complainant's order, the feeling stated as felt and separated from each factual part and each demand, and any threat wording quoted exactly and flagged)?

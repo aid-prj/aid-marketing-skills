@@ -78,6 +78,7 @@ Before a brief is sent, build it with `dispatch-quality-gate`'s `scripts/aid_bri
 When the work comes back, run `aid_dispatch_gate.py --stage show` before it is shown to its owner. A non-zero exit means the work is not ready: return it with the missing steps named. Do not edit the manifest to fake a PASS; do the missing step.
 
 ## Anti-Excuse Table
+Row 13A is a row of the routing table in `skills/front-door-triage/references/rules.md`.
 
 | Excuse | Why it fails | Required action |
 |---|---|---|
@@ -87,8 +88,10 @@ When the work comes back, run `aid_dispatch_gate.py --stage show` before it is s
 | "The Perception Flow Model stage is obvious, so we can infer it before the sheet is locked." | Guessing invents strategy on the spot. | Hold until the Perception Flow Model sheet is locked. |
 | "We are in a hurry, so the maker can score it themselves." | Makers see what they intended, not what the reader sees. | Get a separate review file from a non-maker reviewer. |
 | "We can backfill the research record after showing the draft." | Post-hoc research justifies an existing draft instead of shaping it. | Record research first; a missing research record holds the output. |
-| "Let me just ask the owner which tagline or layout they prefer." | Creative choices can be tested with the target readers. | Decide with a reader test against the locked STAC criteria and a non-maker check. |
+| Asking the client to make production decisions | Research, reader tests and a non-maker review guide the team's execution. | Apply the locked STAC criteria, then offer a single choice between complete alternatives with a recommendation and reason. |
 
 ## Questions to the Owner
 
-Bring the owner only decisions about strategy, money, legal matters, or irreversible actions. Never ask the owner to choose a tagline, sub-line, banner content, layout, or any other creative option. List every planned question under `owner_questions` in the run manifest or packet; `dispatch-quality-gate` rejects creative questions.
+Bring important strategic tradeoffs to the client as a group, with a recommendation and a reason. Decide references, layout, type, color, length and timing within the team. After review, present the complete alternatives for the requested work together. Include their evidence and explain the recommended choice. Ask once at this stage, using the [finished choice format](../../dispatch-quality-gate/references/manifest-format.md) under `owner_questions`. A complete wording option can be the commissioned work. A component choice inside a larger work stays with the team.
+
+On return, compare the selected work, evidence and approval scope to the actual instruction. Keep unresolved client choices marked unapproved when continuing with the recommendation. Do not repeat a settled decision. Preserve legal, safety, rights and consent checks. Show the estimated total, currency and limit once before any spend. Obtain explicit approval separately for the actual spend, final sending, publication or irreversible action. Silence, an unavailable client, a creative preference or a gate result cannot authorize them.

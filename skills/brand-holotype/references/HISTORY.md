@@ -564,7 +564,7 @@ What the book was checked to say about these elements (paraphrase, never quotati
 - Personality embodies the Values in 大義 and helps keep touchpoints consistent. Icons are perceptible signs used over time and judged important to keep. Functions support the benefit and the realisation of equity (S5: Column 6, UI 303-304).
 - The same function can support different benefits depending on how the receiver sees it (S6: Column 3, UI 288).
 - Once defined, the brand definition is kept for at least several years; building it is cross-functional (S7: Column 6, UI 304).
-- The author's listing order puts 機能・性能 eighth. The installed original and the library display put it fifth. The listing order is not a filling order or a causal order (Order: Column 6 prose). [Rule 5 annotation, v1.19.0, 2026-12-27: verified against brand-holotype-original-template.jpg (source file ID 1jev64BPRx6egCLbgpOV7fmZIIzjYHZ_r), the published original figure places 機能・性能 eighth (bottom-right of the 4-box bottom tier); Section T4 locked template v1.0 follows the original figure verbatim.]
+- The author's listing order puts 機能・性能 eighth. The installed original and the library display put it fifth. The listing order is not a filling order or a causal order (Order: Column 6 prose). [Rule 5 annotation, v1.19.0, 2026-12-27: verified against brand-holotype-original-template.jpg (source file ID not public), the published original figure places 機能・性能 eighth (bottom-right of the 4-box bottom tier); Section T4 locked template v1.0 follows the original figure verbatim.]
 
 
 

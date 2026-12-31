@@ -11,6 +11,7 @@ Author of the framework: 音部大輔 (Daisuke Otobe), Coup Marketing Company.
 Template file: `template/perception-flow-sheet.html`, SHA-256 `5e0d34da37ea621f76c341ceb71f103cafa90a6b42c1f261a138f46b6f5f97a2` (template v1.5, skill v0.3.0).
 
 This page describes the template. It does not replace it. A sheet is drawn by the file, never from this description.
+Section T and its parts (T4, T5, T8), named below as parts of SKILL.md, are in [references/rules.md](references/rules.md).
 
 ## 1. The page
 

@@ -4,7 +4,8 @@ version: "0.1.7"
 description: "Judge and set up a pay-what-you-want offer with its conditions and measurement. Use when an event, museum, café or creator thinks of letting people choose the price."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Pay What You Want
 
@@ -24,6 +25,16 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 - Skill version: v0.1.7
 - Master: pay-what-you-want Master v1.0 (settled 2026-12-20), local text at a working file. Master Doc ID: not held in the local record.
 - Source pin: held primary, the full postprint of Kim, Natter and Spann, "Pay What You Want: A New Participative Pricing Mechanism", Journal of Marketing, Vol. 73 (January 2009), pages 44 to 58, postprint final version dated July 4, 2008, retrieved as a PDF and verified by its postprint notice, title, affiliations and body text [A]; cross-checked secondary for one neighbouring case only, Gneezy, Gneezy, Nelson and Brown (2010), Science 329, pages 325 to 327, via its PubMed abstract (PMID 20647467) and the Berkeley Haas newsroom report [SECONDARY]. Evidence labels used in this skill: [A] held primary, [C] author's documented case, [I] interpretation, [P] named practitioner material, [Local] local design choice. Absent evidence is written "not supplied", never filled in.
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## What this skill does
 

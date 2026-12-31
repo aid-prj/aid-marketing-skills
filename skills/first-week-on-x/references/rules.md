@@ -30,6 +30,7 @@ Do this before anything else.
 | **How we look** | colors, letters, what pictures show | the look. Row 17 (row 10 is only how it looks today) |
 
 A row says "not decided yet"? Then only that one is decided in short, as in 2. The look is the exception: it stays open.
+(The row numbers here and below follow one layout of a Business File. The file you were given has another layout, or there is none? Then go by the name of the line and leave the numbers out, also in what the owner sees.)
 
 Their line today says something else than the file? Today's line wins. Say in one sentence what you'd change in the file.
 
@@ -186,6 +187,7 @@ How it adds up: 10 minutes for a post that is written already, 15 for one you st
 ### 3.4 Launch posts
 
 **First: what does the reader have in their hand afterwards?** Write that in your record in one line. "They know us now" isn't an answer. Then take the form that shows it, and that shows **why us**. Vary the forms to suit the buyer situations. Do not add filler to show variety.
+**The forms are shapes, not the full range.** Write beside that line what this reader has to see or feel differently after the post, and where the material for it comes from: the account itself, its customers, others, or something happening in the world. The three posts differ in at least one of these two answers. Take the form that carries both. None does? Build one from the same two answers, and use the table only to see whether you missed one. "In their hand" can also be a pleasure, if people come to this kind of account for that.
 
 | Form | First line | Then | Picture | Good for |
 |---|---|---|---|---|
@@ -369,3 +371,4 @@ Answer each with words copied from your output. No words, no yes.
 - After seven days: **SK-GROWTH-NUMBERS**. Somebody else's audience: **SK-GROWTH-PARTNERS**.
 - A whole month in several places: the output "Social plan".
 - The same profile for other places: the output "Profile texts".
+- A skill or output named here that is not in this library? Do the job from what this page says in 3.6, and name to the owner the job that comes next, not the code.

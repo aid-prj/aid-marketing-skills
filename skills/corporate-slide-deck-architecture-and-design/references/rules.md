@@ -20,6 +20,7 @@ Credit line (required once in every delivery): `Credit: corporate-slide-deck-arc
 Complete Steps 2.1 through 2.8 in order before specifying slide layouts or visual styling.
 
 **Mandatory content entry pair before Step 2.1 (v1.0.4):** before Step 2.1 (Three Pre-Design Decisions) and before any outline or layout, run the two-step content entry pair in order: the Layer 0 Friction Seed Stage Zero skill (friction-seed-stage-zero) v1.0.0, then the Layer 0 insight-first content gate (insight-first-content-gate) v1.0.0, which consumes its Friction Seed Record. Both are maintained separately from this library's main branch and are named in prose here. Their rules are not restated here. Step 2.1 starts only when the insight-first content gate returns PASS; on HOLD, or when the Friction Seed Record is missing, return to that pair.
+Both skills are in this library, in `skills/friction-seed-stage-zero` and `skills/insight-first-content-gate`. Open them there and use the current version.
 
 #### 2.1 Three Pre-Design Decisions (Logic Principle 1: 着手前の3決定)
 Lock these three decisions before outlining any slide:
@@ -98,6 +99,7 @@ Select one primary Reading Mode and enforce its density and typography caps acro
 ### 4. Vertical Proof Test and Logic-Driven Layout Selector
 - **Vertical proof test (mandatory on every slide)**: every chart, table, diagram, and bullet on a slide MUST directly prove that slide's action title. Enforce MECE grouping, explicit causal or evidence links, and zero orphaned facts.
 - **Logic-driven layout selection**: choose visual layouts *strictly* to mirror the logical relationship of the slide. Never use decorative templates or generic bullet walls.
+- **Relationship not in the table below**: name the logical relationship the slide has to prove, then choose the layout that makes that relationship visible, and state the proof element it needs. Do not force the slide into the nearest row.
 
 | Logical Relationship on Slide | Mandatory Layout Pattern | Required Proof Element |
 |---|---|---|
@@ -140,6 +142,7 @@ Deliver the finished architecture as a copy-pasteable Japanese Markdown packet c
 - **Mandatory outbound contract**:
   - First run `slide-quality-review-simulator-ja` as a mandatory pre-delivery quality gate on the Markdown Execution Packet (and again after visual rendering), looping on any `差し戻し` / `要修正` until `合格` (or `論理合格・描画後確認待ち` pre-render).
   - **Hard rule on failure (v1.0.5):** whenever the deck, its Execution Packet, or any slide fails a QA gate or receives substantive feedback, apply the Layer 0 delete and rebuild rule (delete-and-rebuild-rule) v1.0.1 instead of editing the failed output in place. This skill is maintained separately from this library's main branch and is named in prose here; its rules are not restated here.
+    The delete and rebuild rule is in this library, in `skills/delete-and-rebuild-rule`. Open it there and use the current version.
   - Then hand off the Markdown Execution Packet now, and the rendered slides before distribution, to `readable-slide-design-check` for the paired `PASS` / `FIX` / `HOLD` acceptance gate (plus `論理合格・描画後確認待ち` for a Markdown-only packet) before external or executive distribution.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)

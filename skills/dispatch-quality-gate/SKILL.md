@@ -4,11 +4,22 @@ version: "2.5.9"
 description: "Layer 0 unified mechanical gate checking aid-run-manifest.yaml before delegation (--stage dispatch) and before showing or publishing (--stage show). Unifies one-off visual receipts and visual design checks, generates briefs with embedded SKILL.md texts and PASS receipt (aid_brief_build.py), and writes session re-anchors (aid_reanchor.py)."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
-For creative work, run [the combined entry](../../scripts/creative_dispatch.py) for dispatch and show, including rework, with the private board record and image folder. A prior manifest check alone cannot clear the new creative decision. Keep the user's single reference selection separate from the owner-questions file and from release. The board itself is an evidence review before dispatch, not an approved creative.
+For creative work, run [the combined entry](../../scripts/creative_dispatch.py) for dispatch and show, including rework, with the private board record and image folder. A prior manifest check alone cannot clear the new creative decision. The team chooses references using the shared [creative rules](../../docs/creative-decisions.md). The client chooses among complete alternatives after seeing the work. The reference board records the research and never grants release authority.
 
 # Dispatch Quality Gate
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## Header
 
@@ -38,6 +49,9 @@ Written rules decay over long sessions. This gate moves quality enforcement out 
 | Visuals (`visual`, `profile_visual`, `visual_identity`, `carousel`) | `generated-asset-acceptance-check`, `brand-visual-lock-and-series-consistency` (plus `visual-identity-option-generation` for `visual_identity`) |
 | Carousels (`carousel`) | `carousel-and-diagram-sequence-brief` |
 
+
+An output in another form (printed, physical, spoken, filmed, live or built into a product) runs under the listed type whose checks fit what the audience meets, with its real form named in `output_type.name`. Record how it was checked in the place and form where the audience meets it. If the script cannot take that evidence, report the check as open; do not mark it passed.
+
 ## Hard Checks (No Soft Warnings for Core Violations)
 
 1. **Foundation order**: all four lock files (`strategy`, `canonical_quadrant`, `brand_holotype`, `perception_flow`) must exist and read `LOCKED` on disk. `GO_INFERRED` is forbidden when `perception_flow` is not `LOCKED`.
@@ -50,7 +64,7 @@ Written rules decay over long sessions. This gate moves quality enforcement out 
 7. **Visual design plug-in & one-off receipt**: validates `visual_design` (template, tokens, token lint, exemplar comparison, optional `--visual-gate-script` hook) and `one_off_visual_receipt` when present.
 8. **Append-only failure log**: pass `--failure-log <path>` to log every missed step and `--summarize-failures <path>` to surface repeated misses and the skill to fix.
 
-9. **Owner-question filter**: every planned question to the owner in the manifest or an attached approval packet is classified as strategy, money, legal, irreversible, or creative. A creative question fails, even if it is labelled as another category. Decide it with a target-reader test against the locked STAC criteria and a non-maker check. Use `--owner-packet` to check a standalone approval packet.
+9. **Owner-question filter**: group important strategic decisions with a recommendation and reason. Invite one choice among the finished alternatives for a stage with `finished_creative`. Resolve tactical questions within the team using evidence, target-reader testing against the locked STAC criteria and a non-maker check. If unable to obtain an answer, carry the recommendation forward as unapproved draft work. Record legal and rights constraints. Before spending, sending, publishing or any irreversible action obtain separate explicit approval for its exact scope. A choice never authorizes the action. Check a standalone comparison with `--owner-packet` and the actual creative record and images as described in [manifest format](references/manifest-format.md).
 10. **Output-type library**: every creative deliverable names `output_type` with a project registry. No registered template or no approved exemplar is a hard **FAIL** until `output-type-onboarding` is complete. Dispatch may send the first piece only after research, live measurement, template registration, and the STAC lock are recorded. With `output_type.first_piece: true`, that first piece may be shown after a passing reader test and non-maker review, and is registered as the exemplar on approval. Refuse this exception once an approved exemplar exists.
 
 11. **Marketing brief (v2.2.0)**: objective: the maker starts from a written brief that states the audience change the work must cause and how it will be judged, so the work aims at the right outcome and reviewers judge it against the brief. For reader-facing creative deliverables and for `deliverable.type: brief`, the manifest must name `marketing_brief.path`. The gate runs `marketing-brief`'s checker (` scripts/check_marketing_brief.py `, also bundled beside the gate script for installed copies) on that file. A missing brief fails with `MARKETING_BRIEF_MISSING`; a brief that lacks a required decision fails with `MARKETING_BRIEF_INCOMPLETE` and each problem named. The checker uses the earliest draft time to confirm the success criteria were locked and the brief accepted before drafting. `marketing_brief.require_cascade: true` also requires the objective cascade section, which project overlays use. `internal_research` and `skill_change` may set `marketing_brief: {na: true, na_reason: not_reader_facing}`. Objective: foundation sheets are completed before the brief is written. An internal, non-creative deliverable that declares `deliverable.foundation_sheet` as `perception-flow` or `brand-holotype`, with `public_facing: false`, needs no marketing brief. Reader-facing pieces still require one.

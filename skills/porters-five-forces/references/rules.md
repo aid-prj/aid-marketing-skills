@@ -67,6 +67,7 @@ The following are excluded by the Master and prohibited in any output of this sk
 2. **Scores and ratings arithmetic**: adding qualitative force ratings into an overall score; giving the five forces equal weight by default; asking the user to assign a force rating. (Master, CAUSAL SPINE; SCOPE AND EVIDENCE.)
 3. **Extra forces**: government, technology, growth, macro conditions and complements treated as additional forces. They are influences on the five mechanisms, with the affected force, actor, alternative and economic channel specified. (Master, FACTORS AND INTERACTIONS.) Factor-list frameworks (for example PESTEL) are not imported as a substitute structure.
 4. **Structural-move appraisal (porters-five-forces)**: appraising whether a structural move is worth making belongs to line 12's skill. This skill diagnoses and hands off exposure contrasts only; it never appraises a move. (Brief for this line; D18.)
+   - The skill for that appraisal is `structural-move-appraisal`. Where this file writes "porters-five-forces" for the appraisal of a move, read that name.
 5. **Category-name scoping**: defining the industry by a familiar category name instead of transactions and feasible alternatives; silently combining segments whose competitive conditions differ; mixing local rivalry, global supplier facts and a different business's returns. (Master, SCOPE AND EVIDENCE.)
 6. **Size-based inference**: inferring extraction or power from actor size, reputation, concentration, growth or profitability alone. (Master, CAUSAL SPINE.)
 7. **Double counting**: counting buyer backward integration both as a substitute and as buyer leverage without explaining the overlap; assigning one shared driver's effect to several forces without re-establishing each link; counting one observed concession across several claims. (Master, SUBSTITUTES; FACTORS AND INTERACTIONS.)
@@ -185,6 +186,7 @@ Checked in full on every build and every output of this skill:
 ## Preserved Reference Layer
 - `references/` - the 0.3.0 study and navigation layer (index, master-00 to master-11, master-final, master-status, source-scope, worked-pair), reproduced byte-identical from package 0.3.0. It is a 1979-scoped study layer: where it conflicts with Master Working v0.8, the Master governs (see the Full-Sweep Log).
 - `history/SKILL-0.3.0.md` - the superseded 0.3.0 runtime, verbatim.
+- When the study layer or the history file is not in this folder, run from this file and [background.md](background.md), and do not rebuild the missing files from memory.
 - The Master's plain-explanation section, reproduced in full below, is the source from which every ③ block of this skill is drawn (Master template §15 content for this framework).
 
 ### The Master's plain-explanation section (reproduced in full from Master Working v0.8)

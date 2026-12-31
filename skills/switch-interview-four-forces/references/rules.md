@@ -24,6 +24,7 @@ Each item is answered yes or no against the finished output. Any "no" triggers t
 - Christensen's 2016 circumstance/progress school (the broader progress/experience inquiry routed at Part 1; a separate queue line's Master): its definitions, job vocabulary and protocol are not imported. Shared JTBD vocabulary does not authorize merging (candidate Part 0, school/version boundary).
 - Ulwick's outcome-driven method (2002): outcome rating, importance/satisfaction scoring and prioritization are excluded; no numeric scale of any kind enters this framework (candidate Parts 0, 1, 3).
 - switch-interview-four-forces Jobs to Be Done vocabulary beyond what this Master itself carries: no job statement, no job map, no switch-interview-four-forces fields or terms are imported (brief's named failure for this line; lines 3 and 5 are separate queue lines with their own Master).
+  In this library the separate Jobs to Be Done skills are `jobs-to-be-done-demand`, `jobs-based-competition` and `outcome-driven-innovation`; the exclusion above means those, not this skill.
 - SWOT and any company-level competitive-position analysis: the unit is a single customer's decision to switch in a specific moment (candidate Part 0, [A] unit boundary).
 - Numerical force scoring: no force points, no weights, no computed balance, no conversion probability or population prevalence claim. The equation Push + Pull > Anxiety + Habit is the source's symbolic heuristic only (candidate Part 3, quantitative spine).
 - Feature-opinion polling treated as switch evidence; hypothetical purchase intent treated as an episode (candidate Parts 1, 8).
@@ -164,4 +165,4 @@ This self-contained design specification governs every visual deliverable (frame
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
 - **Typography and Design Standards:**
-  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable `font` rendering.
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `not public`). Japanese outputs require Japanese-capable `font` rendering.

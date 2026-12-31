@@ -4,7 +4,8 @@ version: "0.1.6"
 description: "Design an offer by eliminating, reducing, raising and creating factors, after W. Chan Kim and Renée Mauborgne, and check focus, divergence and message. Use to leave head-on competition. To map the market first, use strategy-canvas."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Blue Ocean Strategy and ERRC
 
@@ -18,6 +19,16 @@ description: "Design an offer by eliminating, reducing, raising and creating fac
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## F1 Header block
 Canonical slug: blue-ocean-errc | Framework: Blue Ocean Strategy and the ERRC grid (the four actions framework) | Author credit: W. Chan Kim and Renée Mauborgne, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.6 | Master: blue-ocean-errc Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
@@ -46,7 +57,7 @@ BEGIN OUTPUT SPEC
 
 1. 対象行：対象の商品またはサービスの名前、属する業界、想定する買い手と、まだ買っていない人（非顧客）の範囲、決める人の名前、適用を始める日。
 2. 決めること：新しい価値曲線をどう作るかを一文で書く。やらないことも同じ行に書く。
-3. 現在の戦略キャンバス：その業界が競っている要素をすべて挙げ、要素ごとに、自社と主な競合の提供水準（高・中・低のどれか）と、その根拠（事実か、推定か）を書く。根拠のない要素は「根拠なし」と書き、要素の確定を先に置く。
+3. 現在の戦略キャンバス：その業界が競っている要素をすべて挙げ、要素ごとに、自社と主な競合の提供水準（高・中・低のどれか）と、その根拠（事実か、推定か）を書く。根拠のない要素は「根拠なし」と書き、要素の確定を先に置く。競合をまだ見ていないときは、書き始める前に、同じ客が比べそうな競合を三つ選び、それぞれのページを開いて、要素と値段を写す。ページに書いてあることは「事実」、そこから考えた水準は「推定」、どちらもない物は「根拠なし」。ページを開けないときは、開けなかったと書いて先へ進む。
 4. ERRCグリッド：なくす・減らす・上げる・作るの4欄を作り、各欄に要素名と、その判断の理由（買い手の価値が上がるか、コストが下がるか）と、根拠の状態を書く。4欄すべてに最低1項目を置く。置けない欄がある場合は、その理由を書き、「価値イノベーションとは言えない」と明記する。
 5. 新しい価値曲線：ERRCの後で、各要素の提供水準がどう変わるかを、要素の一覧と同じ順序で書く。作る要素は新しい要素として加える。なくす要素は「なし」と書く。
 6. コストと価値の対応：なくす・減らすことで下がるコストの項目と、上げる・作ることに回す先を対応させて書く。金額の根拠がない項目は「金額は未検証」と書く。コストの下げ先のない上げる・作るだけの計画は、その旨を書く。
@@ -99,7 +110,7 @@ Internal tags, element and edge IDs, self-check item numbers, rule numbers, gate
 Every change is a new version saved as a new file beside the old; a new version is never shorter than the version it replaces.
 
 ## Procedure (Master section 7 order)
-Name the offering, the industry, the buyers, and the noncustomer range. List the factors the industry competes on and invests in; for each factor record the industry's level, the firm's level, and the main competitors' levels, each with its evidence state (fact, estimate, or 根拠なし). State where the current curves converge, factor by factor. Run the four questions in order (eliminate, reduce, raise, create); for each candidate item write the factor, the reason (which taken-for-granted cost, overdesign, buyer compromise, or noncustomer barrier it answers), and its evidence state. Fill the ERRC grid: all four cells carry an item or an explicit empty declaration with the value innovation consequence stated. Pair the sides: each raise and create item names the eliminate or reduce item whose cost drop funds it, or is marked unfunded, with 金額は未検証 where no amount is evidenced. Restate the new value curve factor by factor in the factor list's order, created factors added, eliminated factors as なし. Answer the three tests on the drawn curve with verdicts and grounds; a failed test sends the grid back for that quality only, at most twice, after which the failed verdict stands. Write the noncustomer line with its evidence states. Branches: a factor with no evidence blocks only the placements that depend on it, and the factor check is written in its place with an owner; a missing competitor picture blocks the divergence verdict only, recorded as 不合格 (根拠なし); an owner item with no funding stays in the grid, marked unfunded, with the value innovation claim withheld for that item.
+Name the offering, the industry, the buyers, and the noncustomer range. List the factors the industry competes on and invests in; for each factor record the industry's level, the firm's level, and the main competitors' levels, each with its evidence state (fact, estimate, or 根拠なし). If no rival has been looked at yet, open three rivals' own pages first and record their factors and prices. State where the current curves converge, factor by factor. Run the four questions in order (eliminate, reduce, raise, create); for each candidate item write the factor, the reason (which taken-for-granted cost, overdesign, buyer compromise, or noncustomer barrier it answers), and its evidence state. Fill the ERRC grid: all four cells carry an item or an explicit empty declaration with the value innovation consequence stated. Pair the sides: each raise and create item names the eliminate or reduce item whose cost drop funds it, or is marked unfunded, with 金額は未検証 where no amount is evidenced. Restate the new value curve factor by factor in the factor list's order, created factors added, eliminated factors as なし. Answer the three tests on the drawn curve with verdicts and grounds; a failed test sends the grid back for that quality only, at most twice, after which the failed verdict stands. Write the noncustomer line with its evidence states. Branches: a factor with no evidence blocks only the placements that depend on it, and the factor check is written in its place with an owner; a missing competitor picture blocks the divergence verdict only, recorded as 不合格 (根拠なし); an owner item with no funding stays in the grid, marked unfunded, with the value innovation claim withheld for that item.
 
 ## Version note
 - v0.1.3 (2026-12-27): made the rendered filled-slide image file (PNG) a hard terminal gate; closed the table fallback exit and link-only text ending; added terminal image gate check to F9.

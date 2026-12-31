@@ -5,13 +5,25 @@ legacy_id: SK-W34
 description: "Write public update notes that say what changed, for whom, and what does not work yet. Use when a product, page or tool gets a new version."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Public Changelogs and Update Notes
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## F1 Header block
 FW ID: SK-W34 | Framework: Public changelogs and update notes | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.0 | Master: SK-W34 Master v1.1 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field changelog check at F3 (draft intake, per-change record, verdict per item, the finished note, honesty check, decision and limits). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as checking and record-gathering steps. This skill announces recorded changes, versions, and results; it does not decide what changes, run tests, fix defects, or publish anything.
+Where this file says "the library" as the author of a note, read it as the organisation that publishes the update, under the name its readers know. Follow that organisation's own rule on naming people, and leave out any wording its records mark internal.
 
 ## F2 Source pin
 Pin: Skills Map v0.3, Part C W-34 entry, plus the lane charter for this line (a changelog entry records what actually changed, at the version the project's own record states, in the order it happened; a change with no record behind it is not announced; results are reported honestly, including losses and reversals, and a skill that failed a retest is recorded as failed, never quietly dropped from the list; update notes display as the library, never a personal name; the internal North Star wording never appears in public notes). Band B caveat: the Map is a planning draft flagging its entrants UNVERIFIED; this skill rests on the Map entry alone. Not held: Keep a Changelog convention; Linear changelog style; Stripe changelog style. No rule rests on any of them. Labels: [Local] library original. Absent evidence: "no record supplied", "no version in the record", "no date or order in the record", "no result in the record".

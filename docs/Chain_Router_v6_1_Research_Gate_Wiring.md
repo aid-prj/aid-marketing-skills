@@ -1,5 +1,7 @@
 # Chain Router v6.1 Research Gate Wiring (Additive Addendum to Router v6)
 
+**Controlling rule for every stage.** Apply the [agency policy](creative-decisions.md#agency-decisions-take-precedence) before any audience-facing decision or rewrite. The agency selects examples and tactics. Treat reference-choice waits as internal checks. Ask once about finished alternatives. If nobody can answer continue unapproved drafts, never spend, send or publish. Start [ad production](ad-production.md) on any ad request, even without a brief.
+
 > **Creative decisions take precedence over automatic continuation.** Apply the [creative decision procedure](creative-decisions.md) to every creative choice and rewrite in this path. Set the brand direction first, open real examples and show one linked, illustrated board. Ask once and wait, or state and use the recommendation when choice is explicitly delegated or the run is unattended. Trace the new options to the selected examples. Keep all safety and release checks.
 
 > **Run-on rule (2026-12-29):** continue the working draft. Preserve the status of every hold, authorization and consent check. See Section 0R of [the chain router](./Marketer_Problem_Spectrum_Chain_Router_v6.md).
@@ -132,6 +134,8 @@ RouteRecord (v6.1 additions; all v6 fields unchanged)
 
 Each list below is copied from the `## Required Evidence Inputs` section of the named skill on main after PR #31. Where several skills declare the same four items, they share one list code. Stage tables in Section 4 refer to these lists by code and name the gated skill version.
 
+These lists show the kind of evidence each decision needs. When a list and the skill's current file differ, use the skill's file. Where this business has no such record or system, take the closest thing it has or that can be found and record it, and set how recent it must be by how fast this market moves instead of holding on the number of days shown.
+
 ### 3.1 Strategy, decision, and routing lists
 
 **S1 Strategy list** (ficc-strategy-quadrant v1.3.13, kernel-of-strategy v0.1.9, playing-to-win v0.5.4, strategic-decision-check v0.1.6, constraint-closest-to-sales v0.4.9, current-reality-tree v1.0.2, meadows-leverage-points v1.0.2, theory-of-constraints v0.2.4, working-backwards v0.1.7, scenario-planning v1.2.3, marketing-leader-advisory-brief v1.1.1)
@@ -250,6 +254,8 @@ Each list below is copied from the `## Required Evidence Inputs` section of the 
 | 3 | Confirmed delivery capacity, scope boundaries, and floor terms | Verified team bandwidth, minimum acceptable price or margin, and non-negotiable legal or SLA terms | Dated within 60 days |
 | 4 | Sales-to-marketing handoff and SLA baseline | Measured lead response time, qualification conversion rate, and pipeline-stage definitions across teams | Last 90 days |
 
+List C4 is written for selling to accounts. For a campaign brief to people or to a market, fill the same four lines with who buys and who does not, the words and occasions in which they choose or reject this kind of offer, what the business can supply and promise, and how interest is passed on to the place where it is bought.
+
 **F1 Page and funnel diagnosis list** (landing-page-conversion-diagnosis v1.0.4, landing-page-section-blueprint v1.0.4)
 
 | # | Required input | Source | Recency rule |
@@ -322,6 +328,8 @@ Each list below is copied from the `## Required Evidence Inputs` section of the 
 | 1 | Submitted draft post or thread with source claim sheet | Exact Japanese draft text plus the verified source facts behind every number, duration, or comparison | Current release candidate |
 | 2 | Active voice and channel contract | Locked Japanese corporate marketer audience, plain peer register, and link-placement rule | Current cycle |
 | 3 | Optional dated past-post history | Past-post metrics, only if historical comparison is requested | Dated within 90 days, otherwise editorial-only fallback |
+
+In line 2 the audience and register are the ones locked for this brand; "Japanese corporate marketer" is one brand's setting.
 
 **J1 japanese-x-channel list** (japanese-x-channel v0.1.7)
 

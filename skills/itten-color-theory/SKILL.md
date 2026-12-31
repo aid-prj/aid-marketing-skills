@@ -5,7 +5,8 @@ version: "0.1.5"
 description: "Audit the colours of one piece or one shared palette with Johannes Itten's colour theory: palette list, circle relations, the seven contrasts, balance of areas and how colours change each other. Use when choosing or checking brand, flyer or web colours."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Itten Color Theory (The Art of Color)
 
@@ -19,6 +20,16 @@ description: "Audit the colours of one piece or one shared palette with Johannes
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## F1 Header block
 FW ID: FW-AD-021 | Framework: Itten Color Theory (The Art of Color) | Author credit: Johannes Itten, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.5 | Master: FW-AD-021 Master v1.0 (settled 2026-12-20), template of record Framework Study Master v1.4 (the Framework Study Master template)
@@ -80,6 +91,7 @@ Every change is a new version saved as a new Doc beside the old; a new version i
 6. Write Field 6, one decision per color or pair, each citing its field.
 7. Write Field 7 and run the F4 self-check. Any no returns the output to the step that item names.
 Element questions, decision policy (keep, adjust, remove, with owner kept recorded), missing data behaviour (not supplied, dependent judgment held), and routing (meaning questions to the colour meaning framework; no palette back upstream; production values to production) are as stated in Master section 11, which this skill follows without paraphrasing its output specification.
+Where a line here sends you to the Master for detail this file does not carry, work from the definitions and rules in this skill and from the public source it names, and record any detail still missing as not supplied; never supply it from memory. If the self-check list cannot be opened, check the output against each of the seven fields and each named exclusion.
 
 Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order (Master master.md). No other content is changed.
 ---

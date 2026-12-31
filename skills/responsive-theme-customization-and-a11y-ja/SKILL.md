@@ -4,7 +4,8 @@ version: "1.0.2"
 description: "Customize any owned-media web theme with a minimal, upgrade-safe CSS override layer, mobile-first Japanese corporate reading layout for social referral traffic, WCAG 2.1 AA accessibility, and Core Web Vitals speed budgets. Avoids fragile theme forks and complements jp-owned-media-design-system. Includes a >= 27/30 theme and a11y QA gate. Strictly model-agnostic, platform-agnostic, and tool-agnostic. Use when adjusting an owned-media web theme for mobile, accessibility or speed."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Responsive Theme Customization and Accessibility QA (Japanese Owned Media)
 
@@ -20,6 +21,16 @@ For visuals, follow the [theme rules](../../templates/theme.md). Show how colors
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## F1 Header block
 Skill: Responsive Theme Customization and Accessibility QA (Japanese Owned Media) | Canonical slug: responsive-theme-customization-and-a11y-ja | Author credit: Library maintainers | Skill version: v1.0.2 (2026-12-28) | Scope: minimal maintainable CSS override architecture, mobile-first phone layout for social referral traffic, WCAG 2.1 AA accessibility verification, and Core Web Vitals performance budgets on any owned-media web theme.
@@ -103,6 +114,8 @@ Gate rule:
 - Handoff targets: `landing-page-cro-and-design-qa-ja` (CRO and design-taste sweep), `web-page-ux-and-trust-simulator-ja` (desktop + mobile 4-persona trust simulation).
 - Exact skills executed in this run.
 END OUTPUT SPEC
+The eight checks in Field 4 are a first pass, not the whole of WCAG 2.1 Level AA. Open the published standard, list every Level A and AA criterion that applies to what the page contains, check those too, and claim AA only when all of them have an observed result. Where a check here belongs to a different level, record its true level.
+Colours, fonts, reading measure and page elements in Fields 2 and 3 come from this site's own design tokens, content and page purpose; a colour code or component named there applies only when this site uses it.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - Verify all 7 fields exist in order.

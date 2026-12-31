@@ -24,6 +24,7 @@ Record one risk tier for each asset before it is generated:
 | Real product | Images that show the real product | Real product photos; stricter check below |
 
 If no tier was recorded before generation, return `HOLD` and record the tier before the check continues.
+The tiers are set by one question: how far would harm spread if this asset were wrong? When an asset fits more than one tier, use the strictest. When it fits none, answer that question for this business, its rules and the people shown or affected, and use the tier whose check is strict enough.
 
 ### Stricter check for brand and real-product tiers
 - Any product, packaging, or logo shown is the real photo, composited as `social-image-and-carousel-packet` requires, not a generated redraw.
@@ -32,6 +33,7 @@ If no tier was recorded before generation, return `HOLD` and record the tier bef
 
 ### Non-maker final check
 - The final check is done by a person who did not make the asset. Record both maker identity and final checker identity and confirm they differ. A maker self-check or self-score never counts as the final check, and the asset stays unreleased.
+- Where the maker works alone, ask someone outside the making of it to view it cold, and record who they are. A separate AI review may add findings but does not replace that person.
 
 ### Layout rationale
 - The maker writes one sentence explaining why the layout serves the objective in the asset's STAC Objective Record. If the maker cannot write it, the asset returns for review.

@@ -4,7 +4,8 @@ version: "1.0.1"
 description: "Connect a business objective to brand meaning and 4P using the Strategic Syntax Model: reinterpret monetary targets into consumer units, mine resources across 4P, brand equity, and target consumers, and select the highest resource-advantage path. Use before campaign or annual planning when translating revenue goals into brand strategy. For campaign step-2 execution from an approved brief, see workflow-strategy."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Strategic Syntax Model
 
@@ -20,6 +21,16 @@ description: "Connect a business objective to brand meaning and 4P using the Str
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 Layer: Layer 1 brand-agnostic domain capability. All brand specifics enter through generic input slots (Business Objective, Brand Context Pack, Resource Inventory, Market Evidence).
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## Objective
 
@@ -83,6 +94,7 @@ Use the [brand sequence](../../docs/Marketer_Problem_Spectrum_Chain_Router_v6.md
 4. **Step 3 - Search Three Resource Buckets (pp. 131-132, 143-145):** map internal and external assets across 4P, Brand Equity, and Target Consumers, noting overlooked assets that can be reframed.
    - Count time, experience, technology, past work, channel relations, loyal users and even a competitor's activity as possible resources; a resource often does not look like one (Chapter 3).
 5. **Step 4 - Select Resource-Advantage Path (pp. 132-133, 146-149):** compare candidate reinterpretations against competitors using resource concentration and Lanchester First/Second Law dynamics. Pick one path and state why alternatives were rejected.
+   - Before picking, multiply out each path and compare the result with the gap in the objective, showing the sum and the period. A path that does not close the gap is not the answer yet: change a lever within what the evidence supports, combine paths, or report the shortfall. The worked example below shows the form of the record only; do not reuse its levers or conclusion.
    - If no candidate has a resource advantage, do not force one: go back to the reinterpretations, look for resources not yet seen, or build them (Chapter 3).
 6. **Step 5 - Draft Strategy Prose (pp. 133-134):** write a concise one-paragraph strategy statement connecting Objective, Consumer-Unit Reinterpretation, and Resource Advantage.
    - A drafting shape from the book: "By [when], to achieve [higher purpose], to make [reinterpreted purpose] happen, concentrate on [the resource that gives the advantage]." It is a tool for drafting, not a substitute for thinking: if the sentence reads wrong, go back to the reinterpretation or the resources.
@@ -113,7 +125,7 @@ Use the [brand sequence](../../docs/Marketer_Problem_Spectrum_Chain_Router_v6.md
 ## Worked Example (Generic)
 
 - **Input:** Regional specialty coffee roaster ("Harbor Roast") aims to add JPY 120M in annual recurring revenue within 12 months (SMAC). Existing direct-to-consumer subscribers = 1,800; monthly spend = JPY 3,200. Assets: 24-hour roast-to-ship fulfillment, 42% repeat rate among remote workers, zero mass-TV budget.
-- **Reinterpretation:** Option A (broad mass awareness to add 4,000 casual buyers) fails the Lanchester Second Law check against national chains. Option B (increase monthly frequency from 1.0 to 1.4 packs via weekday morning ritual bundles + add 1,100 remote-worker subscribers via employer-perk referrals, keeping Benefit Attractiveness at JPY 3,400) wins on localized resource advantage (Lanchester First Law) using fresh-roast speed and loyal subscriber networks.
+- **Reinterpretation:** Option A (broad mass awareness to add 4,000 casual buyers) fails the Lanchester Second Law check against national chains. Option B (increase monthly frequency from 1.0 to 1.4 packs via weekday morning ritual bundles + add 1,600 remote-worker subscribers via employer-perk referrals, moving monthly spend per pack from JPY 3,200 to 3,400, which adds about JPY 125M a year) wins on localized resource advantage (Lanchester First Law) using fresh-roast speed and loyal subscriber networks.
 - **Handoff:** Locks strategy prose and passes Concept/Target to `brand-syntax-model` and 4P orchestration to `perception-flow`.
 
 ## Cross-References

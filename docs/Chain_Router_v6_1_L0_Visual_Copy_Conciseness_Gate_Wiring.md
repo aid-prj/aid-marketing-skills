@@ -1,5 +1,7 @@
 # Chain Router v6.1 L0 Visual Copy Conciseness Gate Wiring (Additive Addendum to Router v6)
 
+**Controlling rule for every stage.** Apply the [agency policy](creative-decisions.md#agency-decisions-take-precedence) before any audience-facing decision or rewrite. The agency selects examples and tactics. Treat reference-choice waits as internal checks. Ask once about finished alternatives. If nobody can answer continue unapproved drafts, never spend, send or publish. Start [ad production](ad-production.md) on any ad request, even without a brief.
+
 > **Creative decisions take precedence over automatic continuation.** Apply the [creative decision procedure](creative-decisions.md) to every creative choice and rewrite in this path. Set the brand direction first, open real examples and show one linked, illustrated board. Ask once and wait, or state and use the recommendation when choice is explicitly delegated or the run is unattended. Trace the new options to the selected examples. Keep all safety and release checks.
 
 > **Run-on rule (2026-12-29):** continue the working draft. Preserve the status of every hold, authorization and consent check. See Section 0R of [the chain router](./Marketer_Problem_Spectrum_Chain_Router_v6.md).
@@ -96,6 +98,8 @@ Every chain in Router v6 (C1 through C21) inherits `L0-G11`. No chain needs to c
 The skill's scope is the text placed inside any visual that a reader takes in at a glance: slides, diagrams, charts, carousel cards, framework sheets, comparison cards, and summary cards. The gate applies to each such visual separately, including each card of a carousel and each slide of a deck.
 
 The gate does not decide whether a visual should exist at all; that belongs to the upstream visual decision for the deliverable. It does not edit the prose body of an article or document outside a visual, does not choose colors, fonts, or layout systems, and does not render images.
+
+The 390px and desktop proof is for visuals read on a screen. Where the reader meets the visual somewhere else, run the same proof at that surface's real size and viewing distance, and record the screen rows as not applicable with the reason.
 
 ### 1.2 Result handling (all chains)
 

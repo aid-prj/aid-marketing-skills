@@ -5,7 +5,8 @@ legacy_id: SK-W23
 description: "Write a case study only from recorded facts and permitted names, and list what was left out. Use when a finished job may be published. To ask for permission, use SK-B31."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Case Studies
 
@@ -20,9 +21,20 @@ description: "Write a case study only from recorded facts and permitted names, a
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 FW ID: SK-W23 | Framework: Case studies | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.1 | Master: SK-W23 Master v1.1 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field case study run at F3 (case record intake, support check, verdict, the piece or the refusal or stop record, claims left out, decision and limits). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as checking and evidence-gathering steps. This skill writes a readable piece from a case record; it does not admit cases to the case bank (SK-A14), and it does not report or write up tournament results (SK-A01, SK-W04).
+Skill IDs in this file: SK-B31 is `referrals-testimonials-case-studies` and SK-W24 is `writing-with-numbers`. SK-A14, SK-A01 and SK-W04 are not in this repository; treat them only as a statement of what this skill does not do.
 
 ## F2 Source pin
 Pin: Skills Map v0.3, Part C W-23 entry, plus two held local records: SK-A14 Case-Bank Building (passed; the bank as inventory, and its refusal of an exposed case) and SK-W24 Writing with Numbers (passed; a figure travels with its record), plus the lane charter for this line (a case study states only what its record supports; no invented outcomes; no effect claim without a base and a window; no identifying anonymised case; no case from an exposed or contaminated record). Band B caveat: the Map is a planning draft flagging its entrants UNVERIFIED; this skill rests on the Map entry and the held local records alone. Not held: case study formats from HBS cases; agency case study practice; the case library task as a separate document. No rule rests on any of them. Labels: [Local] library original. Absent evidence: "permission not supplied", "source not supplied", "no base supplied", "no window supplied", "exposure status not supplied".

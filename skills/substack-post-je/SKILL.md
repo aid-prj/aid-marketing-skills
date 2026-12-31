@@ -5,9 +5,20 @@ legacy_id: SK-W11-JE
 description: "Prepare an English Substack post for a Japanese writer, with a check before sending and account set-up. Use when the writer works from Japanese. For native English writers, use SK-W11-EN."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Substack Posts (Japanese-Writer Variant)
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## F1 Header block
 FW ID: SK-W11-JE | Skill: Substack posts, Japanese-writer variant | Author credit: in the exact credit line at F3 | Skill version: v0.1.0 | Master: SK-W11-JE Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
@@ -15,6 +26,7 @@ Scope statement: this skill produces only the Master's seven-field Substack post
 
 ## F2 Source pin
 Pin: Substack writer documentation and support pages, Yasui Takashi operating record, draft 38 and draft 39 drafts, all held via the channel plan Sections 3.3, 4.1, 5.3 (see Master source-gate). Labels: [A] held platform and operating record, [Local] local design. Absent evidence: "not supplied".
+The drafts and the operating record named here are maintainers' records and are not in this library; no run needs them. Take platform facts from Substack's own current help pages. SK-W36 is `english-from-japanese-thinking` in this library.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 BEGIN OUTPUT SPEC
@@ -27,6 +39,7 @@ Field 6. Pre-send check and send decision: the test-send result, the deliberate-
 Field 7. JE setup and first-month record: for a Japanese writer, the subscribe versus follow distinction stated in plain words, the welcome email state (written, checked, or not supplied), the drafting route through SK-W36 (facts first, back-translation check, defendability pass) or not supplied where the brief does not use it, and the first-month discovery state. Native-speaker assumptions are never imported into this field.
 Credit line, written exactly as the last line of every output: 出典：Substack writer documentation and support pages (Sections, subtitles, and email delivery, held via channel plan Section 3.3, 2026-12-20); Yasui Takashi, Substack no susume operating record (note, held via channel plan Sections 3.3 and 4.1); draft 38 and draft 39 Substack drafts as worked examples (held).
 END OUTPUT SPEC
+Field 1 speaks of "the concept term the post teaches". When a post does not teach a concept, use the name of whatever the post is really about, in the words its readers use, and keep the rest of the field as written.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - SS1. Is the title a drafted field naming the concept term, with its promise kept by the body?

@@ -46,7 +46,7 @@ This self-contained design specification governs every visual deliverable (frame
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
 - **Typography and Design Standards:**
-  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable `font` rendering.
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `not public`). Japanese outputs require Japanese-capable `font` rendering.
 
 ## Mandatory output rules (continued from SKILL.md)
 
@@ -59,6 +59,7 @@ MANDATORY OUTPUT RULES (rebuild v1.5.0, strictly enforcing Master v1.0 & full sw
   * This rule applies equally to **the diagnosis, alternative drafts, component breakdowns, and analysis in ②** - NEVER write the diagnosis or evaluation in a broken English-template hybrid. Every sentence in the statement, diagnosis, and analysis must be clean, grammatical, single-language prose.
 - SPECIFIC CATEGORY RULE (F6 / D3 - preserves C15 pass): The category must be a specific, familiar frame of reference that customers actually use to compare in reality (literal or evocative). It must NOT be a generic placeholder like 「いつもの内科クリニック」 or a bare industry code.
 - MEANINGFUL POD RULE (F7/F8 / D4 - kills C15 seasonal-capacity collapse): The point of difference must distinguish the brand within that category and be framed as a personally meaningful experience rooted in customer reality. It must NOT be framed as a temporary convenience such as seasonal capacity, open appointment slots, calendar availability, or scheduling convenience (e.g., 「秋以外は空き枠がある」「今なら予約が取りやすい」), nor as a feature list or vague praise (no "high quality", "reliable", "great service", 「品質が良い」, 「接客が良い」, 「おいしい」 alone). Temporary capacity or seasonal slots may be mentioned only as operational context or in the next-step plan, NEVER as the point of difference.
+- LASTING CONVENIENCE: the rule above bars a temporary gap. Availability, speed or ease that the business is built to deliver all the time may be the point of difference when customers value it, a brief fact supports it, and it is written as the experience it gives.
 - NO INTERNAL TAG LEAKS (F11 / D21): You must NEVER leak internal tags, internal rule names, system codes, or framework IDs (e.g., positioning-statement, positioning-statement, ルール5, ライブラリルールA1, F1–F14, A1–A3, R1–R12, D1–D21) anywhere in the reader-facing text or in rejected-alternative reasons (only the prescribed スキル名と版 line in ② may name the skill). When explaining why an alternative was dropped, use plain reader-facing language only.
 - STEADY QUALITY RULE (D20 - preserves C13 pass): Sentence craftsmanship, structural formatting (explicit 「[Target] にとって、」 form), and confidence levels must remain uniform across all outputs and cases. Do not produce noticeably weaker cases or employ excessive hedging in one output compared to others. If facts are missing, place them in the required 要確認 list; do not weaken the main statement's grammatical structure.
 - THREE-PART CHECK: Before output, verify the single sentence contains all three identifiable parts: (1) target carrying a psychological insight, not only demographics, with no audience size, market attractiveness, or media burden; (2) a familiar category customers use to compare; (3) a point of difference that points to a real, personally meaningful experience and uses no vague words or temporary capacity.
@@ -143,6 +144,7 @@ Added after the source-fidelity review (2026-12-19, nothing above changed)
 * R9. ③ keeps every limit word ② uses (「一部の」「常連さんの話では」「まだ分からない」). If ② marks something 推論 or 要確認, ③ may not state it as settled.
 * R10. Time, effort and money figures that the brief does not give are marked 目安 (estimate).
 * R11. ② ends with one line: スキル名と版 (fw-pos-003-positioning-statement 1.5.0) and the credit line.
+  * Take the version for this line from the front matter of SKILL.md at the time of the run, here and in the Output Form.
 * R12. ① says once that the sentence is used inside the business and is not shown to customers (R1), so it never ends up on a label or poster as copy.
 
 ## Output Form (Moved verbatim from SKILL.md)

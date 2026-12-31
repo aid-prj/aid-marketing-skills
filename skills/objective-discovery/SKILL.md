@@ -5,7 +5,8 @@ version: "0.1.10"
 description: "Find the right objective from a diagnosis and write it so that it can be measured (SMART and SMAC). Use when a request names an activity but no goal."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Objective Discovery (SMART/SMAC)
 
@@ -20,6 +21,16 @@ description: "Find the right objective from a diagnosis and write it so that it 
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 FW ID: MT-004 | Framework: Objective Discovery (SMART/SMAC) | Author credit: Brand Holotype & Perception Flow Operating Framework, section 6 Objective Discovery, in the exact form of the credit line prescribed in the Master section 2S | Skill version: v0.1.10 | Master: MT-004 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 
@@ -27,6 +38,8 @@ Scope statement (on the skill's face): this skill produces only the Master's own
 
 ## F2 Source pin and evidence discipline
 Pin: Brand Holotype & Perception Flow Operating Framework section 6, held local file references/originals/native/brand_holotype_perception_flow_framework.md, indexed as row TT-04 in Methods Index.
+
+The pinned file and index are not part of this repository. Everything a run needs from them is carried in the output rules and procedure below, so do not look for the file or stop for it.
 Evidence labels: [A] verified source statement, [C] source case, [P] named secondary, [I] interpretation, [Local] constructed safeguard. Every sourced rule carries its locator. Absent evidence is written not supplied, in Japanese reader text as まだ分からない or 材料なし, never filled in. The source does not expand SMART or SMAC, so no expansion is ever written.
 
 ## Required Evidence Inputs

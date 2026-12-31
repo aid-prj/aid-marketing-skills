@@ -7,7 +7,8 @@ metadata:
 version: "1.7.2"
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Positioning Statement (Calder 2010)
 
@@ -21,6 +22,16 @@ version: "1.7.2"
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## Objective and Test (STAC)
 
@@ -78,9 +89,11 @@ You MUST execute this exact sequence silently before producing the final visible
    - GATE 1 (Order & Structure - D5/D10/D12): Are ① まず3行 and ③ やさしい説明 strictly placed BEFORE ② 詳しい分析? Are all required fields and audits present in exact prescribed order with no custom grid or extra sections?
    - GATE 2 (F1 One Sentence, One Language - D1): Is the positioning statement exactly ONE clean, natural Japanese sentence? Are the diagnosis, alternatives, and component breakdowns ALSO written in clean, natural single-language Japanese with ZERO hybrid English-template scaffolding ("To...", "our brand is the...", "that...")?
    - GATE 3 (F2/F3 Target Placement - D2): Does the sentence explicitly start with 「[Target] にとって、」? Is the target the clearly identifiable FIRST independent element, NOT embedded inside a relative clause?
+     - In any other language, GATE 2 and GATE 3 ask for the same thing in that language: one natural sentence that opens by saying to whom it is addressed.
    - GATE 4 (F4/F5 Target Content): Does the target carry a psychological insight (or mark it 要確認)? Is it free of audience size, market attractiveness, and media?
    - GATE 5 (F6 Category - D3): Is the category a specific, familiar frame of reference that customers actually compare with in reality, NOT a generic placeholder?
    - GATE 6 (F7/F8 Point of Difference - D4): Does it distinguish within that category and point to a real, personally meaningful experience? Is it free of vague words ("high quality", "reliable", "great service", 「おいしい」 alone) and NOT a temporary seasonal capacity or scheduling convenience?
+     - Separate a passing gap in the calendar from availability, speed or ease that the business is built to deliver all the time. The second can be the point of difference when customers value it and a brief fact supports it.
    - GATE 7 (F9 Internal Use): Is it written for the team (not as consumer copy/tagline), and does ① state once that it is used inside the business and not shown to customers?
    - GATE 8 (F10/F11 Alternatives & Simultaneous Set): Are the actual alternatives considered shown with plain-language rejection reasons, considering all three parts together?
    - GATE 9 (F12/F13 Support & Personality - D18): Are support statement and personality kept optional/separate and never replacing the category or point of difference?
@@ -98,6 +111,7 @@ You MUST execute this exact sequence silently before producing the final visible
 OUTPUT FORM - STRICT MANDATORY STRUCTURE: moved verbatim to `references/rules.md` under `## Output Form (Moved verbatim from SKILL.md)` (read and follow ① -> ③ -> ② exactly).
 
 Credit: method by Bobby J. Calder (Kellogg School of Management), "Writing a Brand Positioning Statement and Translating It into Brand Design". This skill is a library working build, not the author's tool. Load references/calder-2010-rules.md before the first answer; it holds every author rule with its page.
+The text of `calder-2010-rules.md` is inside [references/background.md](references/background.md); read it there.
 
 Author rules, library additions, the review check, and later additions are in [references/rules.md](references/rules.md), under "Author rules and later additions (continued from SKILL.md)". The embedded Calder reference is in [references/background.md](references/background.md). The embedded changelog is in [references/HISTORY.md](references/HISTORY.md).
 

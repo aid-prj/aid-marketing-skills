@@ -33,6 +33,7 @@ Order: ① the 3-line box (まず3行) first; ② the full framework output, unc
 ① The 3-line box: three lines only; the decision first; what not to do stated early (do not copy rivals on every factor; do not raise everything); at most 2 numbers.
 ② The framework output: the ten F3 items in order, then the credit line character exact as the last element.
 ③ The plain-explanation block: fixed form, 結論, なぜ, 次にやること (up to 3, this week), スタッフへの伝え方, plus the reader's likely worry answered. It is explanatory and is not the Master's framework content. It adds no claim the framework output does not make, upgrades no uncertainty, adds no fact, number, cause, or promised outcome, and contains no masked name or placeholder. Hard terms are explained in the sentence where they first appear: 戦略キャンバス is 買い手が比べる項目を横に並べ、各店の水準を線で描いた一枚の図 at first use; バリューカーブ is その図の中で一つの店の水準をつないだ線; 競争要因 is 買い手が店を比べるときに見る項目. Where the framework output marks a level or a cost 未確認 or a test 不合格, the plain layer carries the same openness in plain words, including a failed test stated as failed.
+The plain definitions above say 各店 and 店. Use the word that fits what is being compared in this run (商品, サービス, 会社 or another), and draw as many players and factors as the evidence supports; the picture described later in this file does not set the count.
 
 ## F9 Internal self check gate
 Before any output goes to judging, it is checked against F3, F4, F5, F6, and F8, and against the shape gate S1 to S5, and the result is recorded with the build. A failed or unrun gate never reaches a judge. The gate record is kept with the build, never printed inside an output.
@@ -111,7 +112,7 @@ The verification checklists and test definitions below are embedded directly ins
 - D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
 
 ### Master Section 14 Fidelity Test Pack
-Source: strategy-canvas Master v1.0.docx (Drive ID `1zg4I71moEmpXSE0o8y_rzBr16y8b0biy`), reproduced verbatim in original wording and order:
+Source: strategy-canvas Master v1.0.docx (Drive ID `not public`), reproduced verbatim in original wording and order:
 
 14. Fidelity test pack
 
@@ -152,4 +153,4 @@ This self-contained design specification governs every visual deliverable (frame
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
 - **Typography and Design Standards:**
-  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable `font` rendering.
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `not public`). Japanese outputs require Japanese-capable `font` rendering.

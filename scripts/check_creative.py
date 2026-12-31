@@ -11,11 +11,13 @@ from pathlib import Path
 import re
 import unicodedata
 if __package__:
+    from .creative_evidence import assess, finish
     from .render_reference_board import _source
     from .chat_reply import picture_lines, check_claims
     from .check_preflight import filled, key, require
     from .render_reference_board import verify
 else:
+    from creative_evidence import assess, finish
     from render_reference_board import _source
     from chat_reply import picture_lines, check_claims
     from check_preflight import filled, key, require
@@ -105,7 +107,16 @@ def prepare(record, folder):
         if link:
             outcome_links[card["id"]] = link
     refs = {v["id"]: v for v in board["examples"]}
+    assessment = assess(c)
+    if "evidence" in c:
+        c.setdefault("mode", "agency")
     mode = c["mode"]
+    if mode == "agency":
+        # Reuse the automatic presentation branch without attributing a
+        # delegation or a tactical question to the person. Preserve the
+        # agency identity on the record and in the scoped fingerprint.
+        mode = "delegated"
+        c = dict(c, delegation=board["reason"], automatic_note=board["reason"])
     require(mode in ("interactive", "delegated", "unattended"), "Select an explicit mode")
     if mode == "interactive":
         question = plain(c["question"])
@@ -124,6 +135,8 @@ def prepare(record, folder):
     parts = [*lines[:-1], *notes]
     scope = {k: c[k] for k in ("stage", "reader", "placement", "exclude", "strategy",
                                "brand", "mode", "board", "image")}
+    if "evidence" in c:
+        scope["evidence"] = c["evidence"]
     if "manifest" in c or "manifest_scope" in c:
         plain(c.get("manifest"))
         identity = c.get("manifest_scope")
@@ -135,6 +148,7 @@ def prepare(record, folder):
              for name in [*(files[k] for k in sheets), c["image"]]]]
     receipt = sha256(json.dumps(data, sort_keys=True, allow_nan=False).encode()).hexdigest()
     return dict(receipt=receipt, message="\n\n".join(parts), refs=refs,
+                evidence=assessment,
                 notes=notes, info=info, sheets=lines[:-1])
 
 
@@ -182,6 +196,11 @@ def trace_options(record, prepared, picks, folder):
         batches = [c["options"]]
         require(batches[0], "Missing creative options")
     observed = {d for i in picks if refs[i]["result"] == "observed" for d in refs[i]["decisions"]}
+    # N is tested on our own variations. The original's business result
+    # cannot be used as evidence that its design caused growth.
+    references_only = {name for name, spec in prepared["evidence"]["decisions"].items()
+                       if spec["method"] == "N"}
+    observed.update(references_only)
     if observed != set(c["board"]["decisions"]):
         plain(c["provisional"])
         if p:
@@ -222,6 +241,10 @@ def trace_options(record, prepared, picks, folder):
                 ref = source["ref"]
                 require(ref in picks and decision in refs[ref]["decisions"],
                         "Unchosen source or wrong decision")
+                if decision in references_only:
+                    require(source.get("original") is True, "Check independence from the original")
+                    parts.append(links[ref] + "  " + plain(source["change"]))
+                    continue
                 # A different source on the same board cannot lend its outcome
                 # to the one actually used for this decision in the chosen work.
                 if ident == winner and refs[ref]["result"] != "observed":
@@ -251,6 +274,9 @@ def check(record, folder, stage="finish"):
                 result["notes"].insert(-1, plain(c["choice"]["automatic_note"]))
             if stage == "finish":
                 result["sources"] = trace_options(record, result, picks, folder)
+                notice = finish(c, record.get("preflight"), result["evidence"], result["sources"])
+                if notice:
+                    result["notes"].insert(-1, notice)
         else:
             raise ValueError("Unknown decision stage")
         return result
@@ -346,6 +372,7 @@ if __name__ == "__main__":
     parser.add_argument("--images", type=Path, required=True)
     parser.add_argument("--stage", choices=["board", "choose", "finish"], required=True)
     parser.add_argument("--receipt", type=Path, help="Fresh private board receipt path")
+    parser.add_argument("--evidence-out", type=Path, help="Fresh private finish evidence file")
     args = parser.parse_args()
     try:
         obj = json.loads(args.record.read_text(encoding="utf-8"))
@@ -356,6 +383,12 @@ if __name__ == "__main__":
                     handle.write(result["receipt"] + "\n")
             print(result["message"])
         elif args.stage == "finish":
+            if result["evidence"]["status"] != "supported":
+                import sys
+                print("Unproven evidence. Draft comparison only.", file=sys.stderr)
+            if args.evidence_out:
+                with args.evidence_out.open("x", encoding="utf-8") as handle:
+                    json.dump(result["evidence"], handle, ensure_ascii=False)
             print(json.dumps(result["sources"], ensure_ascii=False))
     except (OSError, TypeError, ValueError, KeyError) as error:
         parser.error(str(error))

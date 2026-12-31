@@ -13,6 +13,7 @@ Boundary with neighboring skills (point, do not restate):
 - `insight-definition` explains why people keep behaving in a certain way through tension, friction, and contradiction, from research material. This skill does not define a customer insight; it finds the real-world friction a content piece should start from.
 - `evidence-inference-hypothesis-rules` separates evidence, inference, and hypothesis in analysis. This skill uses recorded evidence only to ground the friction source and the thesis.
 - `objective-discovery` and `deliverable-objective-and-cta-definition` (the latter maintained separately from this library's main branch) define what a deliverable must achieve. This skill takes that objective as an input and does not set it.
+- `insight-first-content-gate` and `deliverable-objective-and-cta-definition` are both in this library now; run them from `skills/`.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 QC gate table:

@@ -66,6 +66,7 @@ The following frameworks, taxonomies, terms, and moves are **explicitly excluded
 6. **Custom Direct/Related grid** - excluded (D10). Must use only the Master's **functional / social / emotional** dimensions with per-dimension evidence states (`evidenced`, `contradicted`, `unknown`).
 7. **Product features, benefits, category names, or vague filler inside job statements** - excluded (`使いやすい`, `便利`, `コスパ`, `"convenient"`, `"high quality"`, `"delicious"`, `"save time"`, `"be happy"`, or un-evidenced stock motives like `"wants to feel confident"`).
 8. **Force-fitting & deterministic claims** - excluded: collapsing contrasting episodes into one job (`P6-E1`), filling unknown dimensions with invented motives (`INV3`), declaring a job settled or "most important" without per-dimension evidence/claim trail/rival explanations/uncertainty (`D17`), treating a recommendation as an implementation or measured result (`INV6`), or claiming unread `B16` (*Competing Against Luck*) coverage.
+Separate skills for the excluded methods: Switch / Four Forces is `switch-interview-four-forces`, and Outcome-Driven Innovation is `outcome-driven-innovation`. Run the three plain-block tests in the self-check list as the person who will actually read this output.
 
 ---
 
@@ -238,4 +239,4 @@ This self-contained design specification governs every visual deliverable (frame
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
 - **Typography and Design Standards:**
-  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable `font` rendering.
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `not public`). Japanese outputs require Japanese-capable `font` rendering.

@@ -7,7 +7,7 @@
 - Framework name: IPA Effectiveness Brief. The line's queue label is "IPA Effectiveness Brief / Binet & Field Fame-Brand-Activation model"; that label is not a model the authors name. There is no author-named Fame→Brand→Activation sequence in the source, and this skill never presents one (see F5).
 - Author credit: Les Binet and Peter Field, The Long and the Short of It: Balancing Short and Long-Term Marketing Strategies (IPA, 2013)
 - Skill version: 0.1.10 (fault fix of 2026-12-28; 0.1.6 was the template-wide pass of 2026-12-27; F12 rebuild, 2026-12-20; v0.1 was the first compiled skill for this line)
-- Master: ipa-effectiveness-brief Master v1.1 (settled 2026-12-20), Doc ID 11rcCTAewM5E5Nu9Q7FuZK6c2cnUgG6eKsIeLRwfRBeU
+- Master: ipa-effectiveness-brief Master v1.1 (settled 2026-12-20), Doc ID not public
 - Job of this skill: given one brand, company or campaign and its evidence, produce the effectiveness brief of F3: separate brand-building and activation hypotheses, a prospect scope, an evidence record, balance options without a fixed allocation, and a balanced scorecard, followed by the reader layers of F8.
 
 ## 出力仕様（ipa-effectiveness-brief IPAエフェクティブネス・ブリーフ）

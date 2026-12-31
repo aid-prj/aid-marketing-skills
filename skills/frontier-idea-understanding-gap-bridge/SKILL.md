@@ -4,7 +4,8 @@ version: "1.0.1"
 description: "Decides whether a frontier idea from outside a market is worth bringing to that market because readers lack the applied understanding, not just a translation. Use when considering an outside idea for local readers. Gathers sources, rates the local gap, and hands the diagnosis to frontier-idea-localization-craft. Holds if the evidence is missing or stale."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Frontier Idea Understanding Gap Bridge
 
@@ -18,6 +19,16 @@ description: "Decides whether a frontier idea from outside a market is worth bri
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## F1 Header block
 Skill slug: frontier-idea-understanding-gap-bridge | Skill: Frontier Idea Understanding Gap Bridge | Skill version: v1.0.1 (2026-12-29) | Layer: Layer 1 domain capability (brand-agnostic content research and topic selection for any market, language, and audience) | Scope: sourcing a frontier idea, checking how far it has entered the target market's shared understanding, diagnosing the understanding gap, handing the gap to the localization craft step, and checking that a cold local reader understands and tries it.
@@ -35,6 +46,7 @@ Before any rating or diagnosis, verify that all required inputs are supplied, sp
 8. **Project Overlay Rules (optional):** project-specific configuration supplied by the requester, used only as input and never written into this skill.
 
 If input 1, 2, or 3 is missing, stop and return **`HOLD: Research Required`**, naming each missing input. If input 4 or 5 is missing, or the local evidence is older than the recency rule in F2, return **`HOLD: Research Required`** before any GAP, PARTIAL, or SATURATED rating, and list the exact local queries and surfaces to check. Never rate the zeitgeist from memory, from the source language alone, or from the existence of machine translation.
+Choose the local surfaces from where this audience actually learns about the subject, and add any that the three named here leave out. Where the idea is not tried with an AI tool, read "starter prompt" as the smallest real action that lets the reader try it, and read "on Monday" as the next time the reader meets the situation.
 
 ## F2 Source pin and evidence discipline
 - Basis: understanding-gap content standard (2026-12-29): the edge of frontier content in another language is the understanding gap, not the language gap, because automatic translation moves words but not applied understanding.

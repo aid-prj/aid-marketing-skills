@@ -4,7 +4,8 @@ version: "1.0.1"
 description: "Diagnose whether a mature category's definition of a 'good product' has stagnated (10-year cycle check), map Product Category, Benefit, and Cross-Category (Time, Stomach, Wallet) competitors, and design an Attribute Rank Conversion hypothesis. Use when trapped in a price war or copying the category leader. For Category Entry Points, see category-entry-points; for positioning map execution, see ries-trout-positioning."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Market Creation via Attribute Rank Conversion
 
@@ -20,6 +21,16 @@ description: "Diagnose whether a mature category's definition of a 'good product
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 Layer: Layer 1 brand-agnostic domain capability. Category history, consumer evaluation data, and competitor lists enter through generic input slots.
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## Objective
 
@@ -57,6 +68,7 @@ If Category History or Consumer Usage Evidence is missing, stop and output `HOLD
    - Objective: gauge structural readiness for market re-creation.
    - Empirically, a category's definition of a "good product" shifts roughly every 10 years.
    - Diagnostic: if the top evaluation attributes have remained unchanged for 10 or more years, flag `RIPE_FOR_RECREATION` and prioritize an Attribute Rank Conversion hypothesis; if a major shift occurred within the last 2-3 years, assess whether the new standard is still consolidating.
+   - Category pace: list this category's own past shifts in what counted as a "good product" and the years between them, and set that interval beside the author's figure. Where they differ, base the status on the category's interval and state why. Use `TRANSITIONING` for any age between the two marks above, with the evidence for which way it is moving.
 
 5. **Map competition across three concentric lenses, including Cross-Category Competition (pp. 65-69).**
    - Objective: capture the real Source of Business rather than looking only at adjacent shelf SKUs.

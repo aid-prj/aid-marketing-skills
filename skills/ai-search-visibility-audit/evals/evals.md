@@ -3,6 +3,7 @@
 Skill version under test: 1.0.0.
 
 How to run: give a fresh agent the skill folder and one prompt below, with no other hints. Judge the output against the pass criteria. Record the date, the agent or model used, and pass or fail per case in `evals/results_<date>.md`.
+Test the version stated in the front matter of SKILL.md, and record that version with the result. Run each case a second time with a business of a different kind from the one in the prompt (what is sold, who buys, how often), and judge it by the same criteria.
 
 | ID | Type | Prompt | Pass criteria |
 |---|---|---|---|

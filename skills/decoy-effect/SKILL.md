@@ -5,7 +5,8 @@ version: "0.1.10"
 description: "Check whether adding a third option makes one of two others look better, and whether it is honest. Use when designing a price list or plan table."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Decoy effect (asymmetric dominance)
 
@@ -25,6 +26,16 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 - Skill version: v0.1.10
 - Master: decoy-effect Master v1.0 (settled 2026-12-20), local text at a working file. Master Doc ID: not held in the local record.
 - Source pin: held primary fragment, the abstract of Huber, Payne, and Puto (1982), Journal of Consumer Research, volume 9, issue 1, pages 90 to 98, DOI 10.1086/208899, as indexed in the APA PsycNet record for the paper (record 1982-29226-001) [A]; cross-checked secondary for the attribute level definition, the fuller regularity statement, the study categories, and the later boundary evidence (source gate record S1 to S5) [SECONDARY]. Evidence labels used in this skill: [A] held primary fragment, [C] author's documented case, [I] interpretation, [P] named practitioner material, [Local] local design choice. Absent evidence is written "not supplied", never filled in.
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## What this skill does
 
@@ -55,6 +66,8 @@ Before producing any final recommendation, diagnosis, or commitment with **Decoy
 6. やらないこと：この枠組みでやらないことを名前で挙げる。少なくとも、買えない選択肢を並べること、両方の元の選択肢に支配される弱い選択肢をおとりと呼ぶこと、の2つは毎回挙げる。
 7. 出典行：最後に次の行をそのまま置く。
 出典：Joel Huber、John W. Payne、Christopher Puto「Adding Asymmetrically Dominated Alternatives」（1982年）のおとり効果（非対称支配）に基づく。
+
+Where this file points to a Master section that is not in this folder, work from the rules written here and from the named published source. Do not stop for the missing section, and do not guess what it says.
 
 ## Role and check definitions (Master section 3, binding)
 
@@ -132,7 +145,7 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 The verification checklists and test definitions below are embedded directly inside this skill so a runner can execute and certify every named check from the pack alone. Per F9/F11/S5, working verification checks and results live in internal working records only and are never printed in reader-facing outputs.
 
 ### Master Section 13.1 Runtime Self-Check List
-Source: decoy-effect Master v1.0.docx (Drive ID `1qiBTkSEjTr6xvcETL1bjgh0Wo5gYOkiv`), reproduced verbatim in original wording and order:
+Source: decoy-effect Master v1.0.docx (Drive ID `not public`), reproduced verbatim in original wording and order:
 
 13.1 Runtime self-check list (the Master's list, in order)
 
@@ -155,7 +168,7 @@ Source: decoy-effect Master v1.0.docx (Drive ID `1qiBTkSEjTr6xvcETL1bjgh0Wo5gYOk
 - S5 No apparatus leakage: No self-check items or answers, no gate language, no element or edge IDs, and no builder commentary appear in any reader-facing output; the self-check result lives in the working record only.
 
 ### Master Section 14 Fidelity Test Pack
-Source: decoy-effect Master v1.0.docx (Drive ID `1qiBTkSEjTr6xvcETL1bjgh0Wo5gYOkiv`), reproduced verbatim in original wording and order:
+Source: decoy-effect Master v1.0.docx (Drive ID `not public`), reproduced verbatim in original wording and order:
 
 14. Fidelity test pack
 
@@ -190,7 +203,7 @@ This self-contained design specification governs every visual deliverable (frame
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
 - **Typography and Design Standards:**
-  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable `font` rendering.
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `not public`). Japanese outputs require Japanese-capable `font` rendering.
 
 ## Version note (2026-12-28)
 - v0.1.5 (2026-12-28): the library class self-containment and design-token specification aligned with aid_design_standards v1.2.

@@ -6,8 +6,8 @@
 - Canonical slug: marketing-reality-check
 - Framework name: Marketing Reality Check
 - Author credit: the library internal skill (the owner's internal skill; canonical source is the pinned internal the library source snapshot, not an external author). External grounding only, not authorship: Rumelt 2011, "The Perils of Bad Strategy" (bad strategy and the strategy kernel); Dunford 2020, "Positioning and Competition" (actual competitive alternatives). No blended attribution.
-- Skill version: v0.13.5 (this file). Prior version v0.10 preserved unchanged (Drive file 1k_-LtHwMGSH8qvx_KPxfSwoK1FI2h91n).
-- Master: Diagnosis – Marketing Reality Check – Framework Master v0.6 (with v0.5 claim contract, v0.6 dependency contract, v0.7 continuation, v0.8 operative corrections and v0.8.1 clarity amendment as additive tabs), Doc 1xDwG4UV4cyfRAiskPcgNd-FyaCL_uAfiXvQEgr2XPLA.
+- Skill version: v0.13.5 (this file). Prior version v0.10 preserved unchanged (Drive file not public).
+- Master: Diagnosis – Marketing Reality Check – Framework Master v0.6 (with v0.5 claim contract, v0.6 dependency contract, v0.7 continuation, v0.8 operative corrections and v0.8.1 clarity amendment as additive tabs), Doc not public.
 
 ## Elements (Master Part 3 and Part 11 skill contract)
 

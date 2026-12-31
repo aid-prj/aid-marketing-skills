@@ -8,3 +8,4 @@ Pin: original method of the shared skill library. Bases:
 Labels: [ORIGINAL] throughout for local routing design; [A] for pinned Cynefin domain definitions; [SUPPLIED] for case facts. Absent evidence: "not supplied".
 
 - **Entry Step Roadmap (directors, 1 line):** in the same Turn 1 opening, directly after the value pitch, show busy directors the remaining path in one plain-Japanese line: 「このあと、3問の確認、戦略の整理、1枚メモの仮ドラフトの順で進めます。」 Do not add steps, codes, or skill names to that line.
+- Write that line from the steps this case will actually take, in the person's language; the wording above fits only a strategy case that ends in a memo. The version numbers and chain range in the list of bases record what existed on those dates; run the versions installed in this library.

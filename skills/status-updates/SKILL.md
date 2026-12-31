@@ -5,9 +5,20 @@ legacy_id: SK-B12
 description: "Write a project update in which every item rests on evidence, with what is late or blocked said plainly. Use during a job. For passing work on to someone else, use SK-B25."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Status Updates and Pushing Projects Forward
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## F1 Header block
 FW ID: SK-B12 | Framework: Status updates and pushing projects forward | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.0 | Master: SK-B12 Master v1.1 (2026-12-20, reader order patch 2026-12-21), local a working file | Template: Framework Study Master v1.4.
@@ -26,6 +37,7 @@ Field 5. Truth check: every done claim in Field 4 traces to evidence named in Fi
 Field 6. Decision and limits: what the update reports, in one line (what changed, the state of each item in short, and what is needed); what was refused and the record that refused it, where a refusal was made; what was held and the evidence that would settle it, where a hold was made; for each blocked item, its smallest unblocking step and its owner; what decisions are named as the owner's or another named person's, with later steps gated on them; what remains unknown or unsupplied; and one sentence on what this run does not do (it does not report a state the record does not support, does not call a blocked item on track, does not use a colour label or a percentage complete, does not leave a blocked item as pending without its owner, blocker, workaround, and next check, does not push by pressure, threat, or an invented deadline or consequence, does not hand work over, does not order or escalate the queue, does not write a follow-up chase, does not set a time contract or a reporting cadence, and does not publish, post, send, or schedule anything).
 Credit line, written exactly as the last line of every output: 出典：ライブラリ管理者、Status updates and pushing projects forward, 2026-12-20. ライブラリ内製であり、外部の著者の理論ではない。
 END OUTPUT SPEC
+Old IDs in this file: SK-B25 is `handoffs` and SK-B28 is `follow-up-without-nagging`. SK-B10 (ordering the work queue) and SK-B05 (the time contract) are not in this repository; where one of those jobs is needed, name it as open and ask the owner of the work to set it.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - QS1. Is the request quoted in Field 1 word for word, and is the work record recorded item by item as supplied, with every missing point marked not supplied?

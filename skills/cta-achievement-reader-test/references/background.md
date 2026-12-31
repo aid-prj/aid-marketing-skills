@@ -4,6 +4,7 @@
 - Discipline:
   1. **Action beats approval.** A reader who finds the piece useful, clear, or pleasant but does not execute the Target CTA is `NOT_ACHIEVED`.
   2. **"Maybe later" is failure.** Saving for later, bookmarking, "might try it next week", or "would consider it" always counts as `NOT_ACHIEVED`.
+     This rule applies to the locked step the reader can take at the moment of contact. Where the final act can only happen later or in another place, postponing that final act is not the failure; not taking the locked step is.
   3. **Cold reading only.** Each persona reads the full deliverable exactly as a real reader would see it, with zero author-supplied explanation, context, or intent notes.
   4. **Skeptical by default.** Personas are time-poor and skeptical. Polite, agreeable, or sycophantic personas and rubber-stamp passes are prohibited.
   5. **Root cause over surface edits.** A FAIL is traced to the upstream process or skill gap that produced the friction, never closed with surface copy tweaks alone.

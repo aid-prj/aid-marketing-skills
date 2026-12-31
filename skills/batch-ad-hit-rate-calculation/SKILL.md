@@ -5,7 +5,8 @@ legacy_id: SK-EX-AD-HIT-RATE
 description: "Count how many ads in a test batch really worked, with minimum spend, goal and seven-day window fixed first. Use after a batch of test ads. Draft."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Batch Ad Hit-Rate Calculation
 
@@ -22,6 +23,16 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 12, knowing if it worked). Source: queue entry Q12-02 (one technique merged from two posts by the same author, as the discovery record merges them). Fidelity self-check written beside this file (fidelity-self-check-this skillv0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill launches no ad itself; it produces the judgement record of F3 from the reader's own ad account figures.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 
 - FW ID: this skill
@@ -33,6 +44,7 @@ Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 12, knowi
 - Job of this skill: given a batch of test ads and the reader's target new customer CPA, fix the source's three benchmarks before judging anything (a minimum spend of 4x the target CPA, one North Star KPI goal, and a 7-day testing window), then count the hits and produce the hit-rate record of F3.
 - Scope statement: the batch judgement of test ads over one testing period. The discovery record also files this entry as serving Row 8 (ads on a small budget); it is built once, here, under its Row 12 filing. Not the weekly creative review (that is this skill, built from Q12-01), not the target CPA's own derivation from unit economics (this skill, built from Q12-05; this skill takes the reader's target CPA as given), and not the launching or editing of any ad.
 - Disposition of the other Row 12 entries: the build queue names no survivor, fold, or cluster ruling for Row 12 in its sections 2C and 2D; the six entries are distinct sub-jobs and each converts separately. Q12-01 (weekly creative review), Q12-03 (KPI spreadsheet tracker), Q12-04 (Search Console page-2 rewrite), Q12-05 (unit economics) and Q12-06 (Excel dashboard rules) each build as their own line in this folder, and none is merged into this skill.
+- Names for the neighbouring jobs: the weekly creative review (Q12-01) is `weekly-creative-review-loop`, and deriving the target CPA (Q12-05) is `unit-economics-cac-roas-backwards`.
 
 ## F2 Source pin and evidence discipline
 
@@ -74,6 +86,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Batch
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
 ## F3 MANDATORY OUTPUT RULES
+The 4x threshold and the 7-day window are the source author's and stay as written. Before the batch starts, record how long this offer's buyers usually take from ad to purchase and where that purchase is counted. If it takes longer than the window or is not counted in the ad account, choose the KPI goal from the earliest action that can be counted and is known to lead to a purchase, say so in Field 1, and keep the final sales reading open in Field 4.
 
 BEGIN OUTPUT SPEC
 The output is one hit-rate judgement record with the following fields in this order, followed by the credit line as the last line. An ad not yet qualified is recorded as not yet qualified, never skipped silently and never judged.

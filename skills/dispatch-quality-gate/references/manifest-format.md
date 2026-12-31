@@ -5,6 +5,7 @@ One file named `aid-run-manifest.yaml` per delegation brief and per deliverable,
 The parser reads a subset of YAML: mappings, lists, lists of mappings, inline lists `[a, b]`, inline mappings `{a: 1, b: 2}`, quoted and plain scalars, and `#` comments.
 
 ## Fields
+`deliverable.type` also accepts `visual_identity` and `carousel`, in addition to the values in the table.
 
 | Field | Content | dispatch | show |
 |---|---|---|---|
@@ -106,7 +107,13 @@ The script reads the `Status:` line in the first 40 lines of each lock file. `PA
 
 ## Owner Questions and Output Types
 
-Record planned questions to the owner under `owner_questions`. Each item is a question string or a mapping with `question`, optional `options`, and optional `category`. The gate classifies the question itself. Allowed categories are `strategy`, `money`, `legal`, and `irreversible`; `creative` fails. Unrecognized questions also fail closed. Attach approval packets with `approval_packet` or pass `--packet`.
+Record the planned client questions under `owner_questions`. Attach additional packets with `approval_packet` or `--packet`. Use structured YAML or JSON for finished choices and final approvals. The older text classifier recognizes strategy, money, legal and irreversible decisions. It continues to reject open-ended production questions and unknown labels. A text classification alone is never authority to act.
+
+1. Group important strategic tradeoffs. Include `category: strategy`, `stage`, `question`, `recommendation` and `reason`. The team resolves references, layout, type, color, timing, length and similar execution details from evidence and the brief. Review rights, consent and other restrictions before any action.
+2. Apply the [shared rules](../../../docs/creative-decisions.md) first. For a complete creative comparison, set `category: finished_creative`, use the exact `creative.stage` for `stage`, and include one `question`. Set `options` to the distinct IDs of **all** final alternatives from `creative.options` or the last scored round. Keep the full alternatives, their sources and results together in the comparison. Set `recommendation` to the preferred option ID. Provide its `reason` and the comparison's checked `status` (`supported` or `unproven`). Show the evidence gap if unproven. Include one such question per stage, across all packets. Never present an internal ID as the client-facing choice.
+   For a bound comparison, copy `options_key` from the finish check's `evidence`. A changed alternative requires a fresh, checked comparison even when its ID stays the same.
+3. For a private comparison, run `python3 scripts/aid_dispatch_gate.py --owner-packet PACKET --creative-record RECORD --creative-images FOLDER` from this skill directory. The command verifies the current comparison and pending choice without issuing a dispatch, show or release receipt. Omitting the last two arguments checks packet structure only. At the show gate a finished choice needs the matching checked record. A legacy record can inform a draft, but needs evidence verification before a client choice. Do not infer client acceptance. Once the choice is answered, save its actual scope in `creative.selection` and remove the pending question from the next packet. When nobody can respond, preserve the recommended draft as unapproved and keep working within scope.
+4. A later, separate `final_approval` request needs `question`, `action` (`pay`, `send` or `publish`), exact `scope` and `destination`. Before paying, group the projected costs in one request with `currency`, numeric `estimate` and numeric `cap`. A request, a gate pass or a preferred option grants no authority. Require explicit approval for the exact operation, and renew it if the scope or cost exceeds authorization.
 
 Creative deliverables must name an `output_type` registry entry with a registered template and an approved exemplar. The exception for the first reviewed piece of a new type is described in `HOWTO.md`. `--output-registry` or `DISPATCH_GATE_OUTPUT_REGISTRY` supplies a project registry. See `skills/output-type-onboarding/SKILL.md`. Internal briefs, internal research, and skill changes are exempt unless they declare an `output_type`.
 
@@ -120,6 +127,7 @@ Manifests at `manifest_version: "2.1"` (or any manifest carrying `objective_casc
 - `backstop_rules`: optional list of mechanical backstop entries (`label: backstop`, `rule`). Rules or bans without a declared objective are refused.
 
 ## Marketing brief (v2.5.5)
+Use the version of `marketing-brief` that is in this library now; the number in the table shows when the row was written.
 
 | Field | Content | dispatch | show |
 |---|---|---|---|

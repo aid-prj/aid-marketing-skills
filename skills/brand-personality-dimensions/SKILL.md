@@ -4,7 +4,8 @@ version: "1.2.5"
 description: "Describe a brand's personality on Jennifer L. Aaker's five dimensions: sincerity, excitement, competence, sophistication and ruggedness. Use when asking what kind of person the brand would be, before setting tone or look."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Brand Personality Dimensions (Aaker 1997)
 
@@ -22,6 +23,16 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 Header: FW ID brand-personality-dimensions. Framework name: Brand Personality Dimensions (5 dimensions). Author credit: Jennifer L. Aaker, as prescribed by the Master. Skill version: v1.2.5. Master: brand-personality-dimensions Master v1.0, settled 2026-12-20 (local master.md in this lane; template of record the Framework Study Master template).
 Source pin: primary held, Jennifer L. Aaker, "Dimensions of Brand Personality", Journal of Marketing Research, Vol. 34, No. 3 (August 1997), pp. 347-356, read in full on 2026-12-20 (settlement record in the Master). The culture limit rests on Aaker, Benet-Martinez and Garolera (2001), abstract only, marked secondary wherever it appears. Evidence labels used in this skill file only: [A] the held 1997 paper, with page locator; [secondary] the 2001 abstract record; [Local] the library working rule. In outputs, absent evidence is written "not supplied", never filled in.
 Charter statement: this skill is bounded to profiling perceived brand personality on the paper's five dimensions, fifteen facets and 42 traits. It states on its face that the Master limits the framework to that scope, that the plain explanation block at the end of every output is explanatory and is not the Master's framework content, and that the excluded frameworks and moves named below are not part of this skill.
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## Required Evidence Inputs
 

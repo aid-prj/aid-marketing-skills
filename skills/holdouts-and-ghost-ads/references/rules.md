@@ -88,6 +88,7 @@ Every change is a new version saved as a new file beside the old; a new version 
 ## Elements (labels and definitions carried from the Master §3)
 
 Random assignment; holdout (withheld group); exposed treatment subset; ghost ads; predicted ghost ads; substitute ad (PSA) design; delivery optimization symmetry; lift on identified subsets. Definitions, evidence needs, and missing input actions are as recorded in the Master §3 table, which is the record.
+Where a line here sends you to the Master for detail this file does not carry, work from the definitions and rules in this skill and from the public source it names, and record any detail still missing as not supplied; never supply it from memory.
 
 ## Terminal output: Dual-Mode Markdown Default + Optional Framework Slide Image (PNG) / 最終出力：Markdown標準出力＋任意フレームワーク画像（PNG）
 
@@ -131,7 +132,7 @@ The verification checklists and test definitions below are embedded directly ins
 - S5 No apparatus leakage: No self-check items or answers, no gate language, no element or edge IDs, and no builder commentary appear in any reader-facing output; the self-check result lives in the working record only.
 
 ### Master Section 14 Fidelity Test Pack
-Source: holdouts-and-ghost-ads Master v1.0 (source-file ID `1-VgPMSpuqgKJ-Yk0KGctlmScjgjeG1zfZUnsTYXlwLg`), reproduced verbatim in original wording and order:
+Source: holdouts-and-ghost-ads Master v1.0 (source-file ID `not public`), reproduced verbatim in original wording and order:
 
 ## **14 Fidelity test pack (written first, from the first hand source; stays in the Master; never copied into the runtime skill)**
 
@@ -209,4 +210,4 @@ This self-contained design specification governs every visual deliverable (frame
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
 - **Typography and Design Standards:**
-  - Governed by `aid_design_standards` (`v1.2`, source-file ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable `font` rendering.
+  - Governed by `aid_design_standards` (`v1.2`, source-file ID `not public`). Japanese outputs require Japanese-capable `font` rendering.

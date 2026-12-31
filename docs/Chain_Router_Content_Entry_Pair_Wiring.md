@@ -1,5 +1,7 @@
 # Chain Router Content Entry Pair Wiring (Additive Addendum to Router v6)
 
+**Controlling rule for every stage.** Apply the [agency policy](creative-decisions.md#agency-decisions-take-precedence) before any audience-facing decision or rewrite. The agency selects examples and tactics. Treat reference-choice waits as internal checks. Ask once about finished alternatives. If nobody can answer continue unapproved drafts, never spend, send or publish. Start [ad production](ad-production.md) on any ad request, even without a brief.
+
 > **Creative decisions take precedence over automatic continuation.** Apply the [creative decision procedure](creative-decisions.md) to every creative choice and rewrite in this path. Set the brand direction first, open real examples and show one linked, illustrated board. Ask once and wait, or state and use the recommendation when choice is explicitly delegated or the run is unattended. Trace the new options to the selected examples. Keep all safety and release checks.
 
 > **Run-on rule (2026-12-29):** continue the working draft. Preserve the status of every hold, authorization and consent check. See Section 0R of [the chain router](./Marketer_Problem_Spectrum_Chain_Router_v6.md).
@@ -44,6 +46,8 @@ Standing content-entry rule (2026-12-29): every chain or cross-cutting suite tha
 2. Stage 1: `insight-first-content-gate` v1.0.0. Consumes the Friction Seed Record. Runs the single-insight test, the Opposite Test, and the So What action test. Verdict: `PASS`, `HOLD`, or `HOLD: Research Required`. Structure, outline, and visual work may start only after `PASS`.
 
 Router v6 routes a case to a chain and runs that chain stage by stage, but it contains no reference to friction-seed-stage-zero or insight-first-content-gate. This addendum wires the pair into every content-producing chain and suite at stage level, so that a piece never starts from a bare topic, a framework name, or a consensus take.
+
+The two steps are written for pieces that argue or explain. Name the piece's job first, from its crossing in the content-kinds grid. When its job is to announce, offer, instruct, warn or simply be enjoyed, the seed is the dated real fact or occasion behind it, the gate tests the one thing the reader must notice, do or feel and whether the evidence supports it, and a missing opposite or thesis is not a HOLD.
 
 Optional input slot used by both skills, never written into this addendum as a house style: Brand Voice & House Style.
 
@@ -255,6 +259,8 @@ delete-and-rebuild-rule v1.0.2 is on main. When a deliverable fails a QA gate or
 | Insight Depth Cap | Not on main. Open PR #56 adds it to output-quality-reader-simulator-ja: a truism or failed So What caps the score and routes back to this pair. Until #56 lands, the rows above already send those findings to Stage 0/1. |
 
 Regeneration uses the original Content Request, Target Reader, Deliverable Objective / Target CTA, and Evidence Store. The archived draft is not passed to the new run as a base.
+
+The Insight Depth Cap is now in `skills/output-quality-reader-simulator-ja/references/rules.md`; follow it there.
 
 ## 6. Dry-run scenarios (Japanese in-house corporate marketers)
 

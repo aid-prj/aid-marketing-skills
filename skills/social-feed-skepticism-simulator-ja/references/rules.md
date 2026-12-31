@@ -19,6 +19,7 @@ Run internally at the end of every simulation, never printed as raw debug noise 
 - Does not publish, schedule, or interact with live SNS platforms.
 - Does not replace factual verification (`fact-checking-ja`), disclosure review (`platform-disclosure-rules`), or final publishing operations (`publishing-qa`).
 - Reject persona details that conflict with the current audience evidence. Do not treat simulation as observed behavior.
+- The exclusion above covers only the library's own launch copy. For every other user, simulate the readers the post is really for, whoever they are.
 - Does not evaluate long-form Note articles as a whole (use `output-quality-reader-simulator-ja` for Note articles and run this skill on the X/Threads distribution cuts).
 
 ## F6 No additions rule

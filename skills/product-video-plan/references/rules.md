@@ -60,6 +60,7 @@ A run of `product-video-plan` is **NOT complete** until the filled framework tem
 - **Core question:** Which moment makes people get it?
 - **Template slide count:** 5
 - **Visual layout and drawing structure:** a phone showing the actual product demonstration, beside a five-line plan; then the running time cut into its parts at their real length, a picture under each
+- **What to draw in it:** this run's own decisive scene, its own video length and its own part times. The scene and the length named in the line above show where things go, not what to show.
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
@@ -111,7 +112,7 @@ The verification checklists and test definitions below are embedded directly ins
 - D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
 
 ### Master Section 14 Fidelity Test Pack
-Source: product-video-plan Master v1.0.docx (Drive ID `17lyLOArNjKXd-htUv45gVXcssBLGR-wC`), reproduced verbatim in original wording and order:
+Source: product-video-plan Master v1.0.docx (Drive ID `not public`), reproduced verbatim in original wording and order:
 
 14. Fidelity test pack
 
@@ -152,4 +153,4 @@ This self-contained design specification governs every visual deliverable (frame
   - Minimum type sizes: **A4** `8.5pt` fields, `8pt` KPI, `7pt` sub-labels, `6.5pt` footer; **16:9** `13pt` body, `11pt` labels/hints, `10pt` credit.
   - Zero clipping, zero text overflow, zero overlapping elements.
 - **Typography and Design Standards:**
-  - Governed by `aid_design_standards` (`v1.2`, Drive ID `1gf5d4kmr_5h-MYU_Vb3eiG89uisPDwra`). Japanese outputs require Japanese-capable `font` rendering.
+  - Governed by `aid_design_standards` (`v1.2`, Drive ID `not public`). Japanese outputs require Japanese-capable `font` rendering.

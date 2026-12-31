@@ -5,7 +5,8 @@ legacy_id: SK-W08-JE
 description: "Write single English X posts for a Japanese writer, with the intent noted in Japanese and checked afterwards. Use when the source or the thinking is Japanese. For an English source, use SK-W08-EN."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # X single posts (Japanese-writer variant)
 
@@ -19,6 +20,16 @@ description: "Write single English X posts for a Japanese writer, with the inten
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## Objective and Test (STAC)
 
@@ -54,6 +65,8 @@ Field 4. Weighted count: for each post, its weighted character count under the X
 Field 5. Intent check: for each post, a short Japanese back-translation of the English post, compared against Field 1, with the result kept or held. A post whose back-translation adds, drops, or changes a claim is held and cut again. A post is kept only if the writer can defend every sentence in Japanese. No claim appears in a post that Field 1 does not carry.
 Credit line, written exactly as the last line of every output: 出典：SK-W08-JE X single posts, from the X counting rules in the Channel drafting plan 2026-12-20, Section 3.1, and the draft 39 paired draft sets (Drive held, custody check owed), drafted by the SK-W36 method (momong, "I Think in Japanese and Publish in English", Medium, December 2026).
 END OUTPUT SPEC
+
+**When the source is not advice:** use one of the four cutting forms only when the source piece really supports it. Otherwise ask what the source gives a reader, write the single idea that serves its purpose best, and name the form actually used in the Field 2 cut map. Each post must differ from the others in what the reader takes from it.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - SC1. Does each post carry one idea only, statable in one sentence in Field 2?

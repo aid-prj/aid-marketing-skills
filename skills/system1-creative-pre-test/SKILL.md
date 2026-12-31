@@ -5,7 +5,8 @@ version: "0.1.9"
 description: "Record a pre-test and launch decision for one finished ad in one version, after System1 Group's emotion-based testing. Use when test results exist or are planned and you must decide to run, fix or stop."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # System1 Creative Pre-Test
 
@@ -19,6 +20,16 @@ description: "Record a pre-test and launch decision for one finished ad in one v
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## F1 Header block
 
@@ -77,6 +88,7 @@ Each item is answered yes or no against the finished output. Any "no" holds the 
 ## F5 Exclusions (named; from the Master, section 13.3)
 
 - system1-creative-pre-test Fluent Devices and the distinctive asset disciplines (Distinctive Asset Grid / Distinctive Brand Assets, separate disciplines not currently in the library Drive library / 未収録): separate lines; their questions are not answered here, and no device or asset result is imported as a pre-test state.
+  In this library, direction for a recurring character, scene or phrase is the separate skill `fluent-devices-art-direction`.
 - Test Your Brand and brand tracking: a different System1 platform and stage; its brand Star translation is not used for a creative piece.
 - Computing, estimating, or reconstructing a Star Rating, Spike Rating, or Fluency Rating, and converting an AI screening range into one.
 - Rational message testing and purchase intention questions as the basis of a state: the method measures feeling.
@@ -161,6 +173,7 @@ Working rules that bind every run:
 ## Elements in brief (the Master, section 3, governs)
 
 V Creative version; A Audience showing; E Emotion state; J Emotional journey; B Branding recognition; R Reasons in their own words; S Published metrics (record only). Definitions, evidence needs, missing input behaviour, and confusables are as the Master states them.
+The Master is not in this library. The F3 fields and the procedure above say what each element needs and what to write when it is missing; use those.
 
 ## Changelog
 
@@ -176,6 +189,7 @@ Fix note (2026-12-21, pair-agreement audit): the reader order statement in this 
 
 ## Unverified & Honesty Gate for Solo Owners（未測定スコアの扱い）
 [Local] When no paid System1 showing exists, never invent Star/Spike/Fluency numbers. Record 「未測定（Not measured）」 in the metric row exactly as F3 requires, and in the plain-explanation block give a practical 5-person real-reaction check (show the ad silently for 5 seconds to 5 target customers, ask what they felt first and whether they remembered the shop name) before spending ad budget.
+This applies to any organisation without a paid test, not only a solo owner. Set how many people see the ad, how it is shown and for how long from the real audience and the real placement, and ask whether they knew whose ad it was (brand, product or organisation name). Count it as a reaction check, never as a System1 result.
 
 ## Amendment 2026-12-26 (Batch 1A solo-owner usability & fault fix: v0.1.4)
 Aligned the title version (previously stale v0.1.0) to v0.1.4, removed broken cross-references to nonexistent Drive skill IDs (for Distinctive Asset Grid and Distinctive Brand Assets), added a 3-item Solo-Owner Minimum Intake, and added an explicit Unverified & Honesty Gate guiding solo owners without paid System1 panel scores to a 5-person reaction check. All Master F3 rules and prior amendments are preserved untouched.

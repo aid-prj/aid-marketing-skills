@@ -5,7 +5,8 @@ version: "1.2.1"
 description: "Reconcile conflicting positioning outputs from obviously-awesome-positioning, ries-trout-positioning, and differentiate-or-die using an explicit evidence-weighted tie-break hierarchy before authoring the Brand Holotype Model."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Positioning Conflict Resolution (Multi-Framework Positioning Tie-Break Protocol)
 
@@ -19,6 +20,16 @@ description: "Reconcile conflicting positioning outputs from obviously-awesome-p
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## Objective and Test (STAC)
 
@@ -90,6 +101,7 @@ Credit line (fixed, verbatim, at the close of every output):
 - Lead every Japanese output with a plain-Japanese executive summary (`結論と合意ポイント`) in business Japanese; move English audit codes (`ALIGNED`, `COMPLEMENTARY LAYER`, `GENUINE COLLISION`, `CI1-CI7`) into an optional collapsible audit footer (`<details><summary>検証メモ（任意）</summary>...</details>`).
 - **営業本部向け翻訳メモ（3行固定）:** Close the reader-facing summary with a 3-line plain-Japanese talking-point block for field sales: (1) なぜ値引きではなくこの立ち位置で勝てるのか, (2) 競合と比較されたときの1行反論トーク, (3) 次の商談で顧客に確認する1つの質問.
 END OUTPUT SPEC
+Who the closing three lines are for: name the people or surfaces that will have to defend this position to a buyer in this business, and write the three lines for them, in the language they use. Line 1 answers the pressure they really meet, which may or may not be price. Where nobody sells in person, write the lines for the place where the buyer compares. The gate on UX-C2-03 passes on this form.
 
 ## Procedure
 1. Collect the completed outputs of `obviously-awesome-positioning`, `ries-trout-positioning`, and `differentiate-or-die`, plus all available buyer evidence (`jobs-to-be-done-demand`, `jobs-based-competition`, `kantar-meaningful-different-salient`, win/loss records).

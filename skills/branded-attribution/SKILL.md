@@ -4,7 +4,8 @@ version: "0.1.7"
 description: "Measure whether people link a logo, colour, character or sound to the right brand, by fame and uniqueness, after the Distinctive BAT guide. Use when deciding which brand assets are strong enough to use without the name."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Branded Attribution (Distinctive BAT cue measurement)
 
@@ -20,6 +21,17 @@ description: "Measure whether people link a logo, colour, character or sound to 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
 Header block: FW ID branded-attribution. Framework name: Branded Attribution (Distinctive BAT cue measurement). Author credit, exact form: 出典：Cathal Gillen / Distinctive BAT「The DNA of Distinctive Brands」の Asset Recognition、Brand Attribution、Misattribution と BAT スコア（R+A-M、最大200）、および Distinctive BAT「Distinctive Brand Asset Grid」の4象限に基づく。本マスター第0節に資料を記録。Romaniuk の原典は未検証。 Skill version v0.1.3. Master: branded-attribution Master v1.1, settled 2026-12-20 (Master Doc ID recorded in the lane record after upload.
+The `version` field in the front matter is the current version, not the one printed in the line above.
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## Source pin
 Basis: (b) the originator's own published primary, pinned: Cathal Gillen / Distinctive BAT, "The DNA of Distinctive Brands", owner-hosted PDF at the August 2024 URL path, https://www.distinctivebat.com/wp-content/uploads/2024/08/The-DNA-of-Distinctive-Brands-Distinctive-BAT-Guide-To-DBAs.pdf , no publication date in the text, re-verified by direct page fetch 2026-12-20. Kept separate as the same practitioner's own pages: "Distinctive Brand Asset Grid" (quadrant definitions and the Hero threshold) and "Owning A Colour, Difficult But Possible" (the explicit conditional attribution base and a measured example). HOLD: Jenni Romaniuk's 2018 book was not read; its Fame and Uniqueness framework is never used or attributed. HOLD: exact denominators and coding for the guide's own displays, and the guide's printed celebrity discrepancy (components sum to 59, printed score 58), are preserved as recorded, never repaired. Absent evidence is written as Unknown or Not assessed, never filled in.
@@ -57,6 +69,7 @@ Step 6. Complete the fact sheet and holds, name the next observation, and run th
 6. Misattribution is never plotted as a third grid axis, and never assumed to equal 100 minus Attribution.
 7. The grid and the score frame a diagnostic question only. They never issue a keep-or-drop order on their own, and a cue serving reach or meaning is judged on that role separately.
 8. No Romaniuk Fame or Uniqueness content, threshold or attribution appears anywhere in an output.
+   This rule also governs the words "fame and uniqueness" in the front matter description. Measure and report Recognition, Attribution and Misattribution only.
 9. No sales effect, legal ownership claim or complete-ad effectiveness conclusion is drawn from this measurement. Those questions are routed away, named in Field 5.
 10. Nothing unassessed is scored, ranked or averaged into a total.
 

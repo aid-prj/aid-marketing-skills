@@ -5,7 +5,8 @@ legacy_id: SK-W08-EN
 description: "Cut a finished piece into single X posts for native English readers, with claims and counts checked. Use for an English source. For a Japanese writer posting in English, use SK-W08-JE."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # X Single Posts (Native English)
 
@@ -19,6 +20,16 @@ description: "Cut a finished piece into single X posts for native English reader
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## Objective and Test (STAC)
 
@@ -55,6 +66,8 @@ Field 5. Red flag post: one post naming one warning sign the source piece suppor
 Field 6. Weighted count record and decision: for each post in Fields 2 to 5, its weighted count (280 maximum; each link counts as 23 characters, each emoji as 2, every other character as 1 unless X weighting gives it 2), pass or over stated per post, then one decision: ready, ready with named posts held, or held in full, with the reason.
 Credit line, written exactly as the last line of every output: Source: X platform counting rules (weighted 280 characters per post; each link counts as 23 characters, each emoji as 2), Channel Drafting Plan Section 3.1, 2026-12-20; and draft 39 paired draft sets (B2 cutting forms), worked examples held in Drive, custody check owed.
 END OUTPUT SPEC
+
+**When the source is not advice:** a form in Fields 2 to 5 is used only when the source piece really supports it. Otherwise ask what the source gives a reader (a judgment, a fact, a change, a use, an occasion, an invitation or something else it contains), write the single idea that serves its purpose best, and label the field with the form actually used. Leave a field as refused when no further distinct idea exists. Each post must differ from the others in what the reader takes from it.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - XW1. Is every post at or under 280 weighted, with links priced at 23 and emoji at 2?

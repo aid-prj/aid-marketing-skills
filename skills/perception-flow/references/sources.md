@@ -43,6 +43,7 @@ Sources:
 
 - Page images of the primary canonical source. For numbered body pages, printed page = image file number minus 2 (for example, `page-286.png` shows printed p. 284). Chapter opening pages and the chart 4-1 spread (pp. 166-167) carry no printed folio; their numbers follow their position between numbered pages.
 - `CITATION_CHECK.md` (2026-12-29), used as a cross-check for every book citation on this branch. The printed folio and the content shown on the page image take precedence.
+- The page images, `CITATION_CHECK.md` and its C-numbers are working records that are not in this repository. Check a cite against the printed page of the primary canonical source.
 
 Conflict: `CITATION_CHECK.md` C149 places the three reasons the model works on pp. 182-187. A second reading of the images showed that this discussion ends on p. 186; p. 187 begins the Customer Journey Map comparison. The corrected citation ends at p. 186.
 

@@ -8,6 +8,8 @@ A stimulus passes only when the readers who will actually meet it reach the next
 
 ## (a) The fixed reader panel
 
+**Build the panel from this brand's target.** The ten people are the locked Target Reader in ten different situations. Where the target is not a person at work, `industry` holds the life situation or place of use, `role` holds the person's part in choosing, paying or using, and `ai_stance` holds how the person now deals with the need and how far they trust that. Find the skeptic types in what real target readers say against this kind of offer; the types and industries listed below come from one case. For each type set `designed_stages` to the transitions where that doubt has to be answered. The floors below assume five named skeptics and five others, so lock that split.
+
 Before any stimulus is drafted, define ten distinct simulated target readers and lock them in a panel file stored with the working record or lock. Do not change the panel after drafting starts. A changed panel is a new panel with a new panel_id, and every stimulus is tested again.
 
 Each persona records:
@@ -52,6 +54,8 @@ An answer that repeats the target wording without showing the reader got there f
 Worked examples, generic, for a bicycle shop reader moving from "the brake noise is normal" to "the noise comes from how I brake, so I should change how I brake":
 
 Every box is a present-tense statement about the reader's work that the reader can check as true or false. Objective: the reader recognises themselves by checking the statement against their own work, not by being told a story. Before scoring answers, refuse a box that tells a past anecdote or a 今回は ("this time") story, or that does not declare `statement_form: "checkable_statement"` with a `reader_check`.
+
+This rule holds for boxes 1 and 2 only. Boxes 3 to 7 declare `witnessed_event` with `observed_event`, as SKILL.md (v0.2.31) and writing-stimuli.md say; the ban on a past anecdote and a 今回は story holds for every box.
 
 Non-example: 「下り坂で、ブレーキを最後まで一気に握った。キーッと鳴り、家に着くまで鳴り続けた。」 (*"On the downhill slope, I pulled the brake hard all at once. It squeaked and kept squeaking until I got home."*) fails because it tells a past anecdote.
 
@@ -163,6 +167,8 @@ Per-box floors stay, so a weak box cannot hide behind the sequence. An objection
 ### Screened reaction panel (locked before drafting)
 - Define and lock 10 distinct reaction readers before drafting starts, separate from the shift panel.
 - Every reaction reader must be screened as a target reader who genuinely experiences the problem (for example, someone who redoes AI drafts at work): record `screened_has_problem: true` and `problem_evidence` (or `ai_stance`) on each reader.
+
+  The problem is the one this brand's flow starts from. `ai_stance`, `ai_use`, redo evidence, company size and role are screened only where the target is defined by them; otherwise record the evidence of the problem and the criteria that define this target.
 - Record `reaction_panel_file`, its 64-hex `reaction_panel_sha256`, and the locked `reaction_floor` in the lock before drafting.
 - Embed that exact `reaction_panel` in the blind packet (`blind_reaction_pretest.reaction_panel`). The checker refuses any reaction record scored on a different panel ID set, including maker and blind runs with mismatched reader IDs (`REACTION_PANEL_ID_MISMATCH`, `READER_ID_MISMATCH`).
 

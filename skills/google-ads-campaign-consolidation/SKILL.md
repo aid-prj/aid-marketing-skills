@@ -5,7 +5,8 @@ legacy_id: SK-EX-AD-CONSOLIDATE
 description: "Merge many small Google Ads campaigns into one main campaign, then raise the budget in two phases. Use when a budget is split too thin across campaigns. Draft."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Google Ads Campaign Consolidation and Two-Phase Scaling
 
@@ -22,6 +23,16 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Batch 2, Row 8, ads on a small budget). Source: queue entry Q08-07. Fidelity self-check written beside this file (fidelity-self-check-this skillv0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill publishes nothing and changes no ad account by itself; it produces the consolidation plan and the scaling record, and the reader (or the operating seat under the reader's approval) makes the account changes, including every pause and budget move the plan calls for.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 
 - FW ID: this skill
@@ -32,6 +43,8 @@ Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Batch 2, Row 
 - Last checked against sources: 2026-12-21.
 - Job of this skill: given one Google Ads account whose budget is split across many campaigns, and the last 30 days of its campaign data as the reader supplies it, produce (a) the consolidation plan in the source's four steps (audit, pick the primary campaign, pause the fragmented set, concentrate the budget without raising total spend) and (b) the two-phase scaling record (hold flat to break-even, then raise in steps), with the source's review triggers carried.
 - Scope statement: Google Ads accounts that already run and are fragmented. Not a first setup (this skill), not a Quality Score audit (this skill), and not Meta ads. The source is framed around e-commerce DTC accounts at $500 to $2,000 or more a day; for a small local business the skill carries the source's own transferable core, as the queue's caution states it: the 1 to 2 campaign cap and the 14-day stability rule, applied at the reader's figures. The source's dollar thresholds are applied as the source states them and are never silently rescaled; where the reader's account sits far below them, Field 2 records that and applies the cap and stability rules in the reader's numbers, saying so.
+- Where the account does not record sales value, read "break-even ROAS" as the reader's own break-even cost for one qualified result, and read each ROAS threshold as the same relative move in that cost. Where results arrive later than the source's review periods, count the days from when results are known, and record that. This reading is [Local] and adds no step.
+- The Quality Score audit is `google-ads-quality-score-audit`. The first-setup line named here is not in this library.
 - Disposition of the other Row 8 entries: Q08-07 is this skill. The queue records it as distinct from Q08-04 (the starter) and Q08-02 (the audit); all convert separately. Q08-01, Q08-03, Q08-05 (inside this skill), and Q08-06 convert separately in this same batch.
 
 ## F2 Source pin and evidence discipline

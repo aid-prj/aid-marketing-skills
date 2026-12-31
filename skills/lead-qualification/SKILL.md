@@ -5,7 +5,8 @@ legacy_id: SK-B33
 description: "Decide whether an inquiry fits what you can deliver and write a yes or a kind no. Use when a new inquiry comes in."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Lead Qualification and Fit (Saying No Well)
 
@@ -19,6 +20,16 @@ description: "Decide whether an inquiry fits what you can deliver and write a ye
 6. Render each filled framework as a picture and display it inline. Verify the image. Text, code and links alone leave delivery incomplete. See [run evidence](../../docs/run-evidence.md). On the finished draft, identify the assumption that matters most and seek approval within scope.
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## F1 Header block
 FW ID: this skill | Framework: Lead qualification and fit (saying no well) | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.1 | Master: this skill Master v1.1 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
@@ -50,6 +61,8 @@ Field 5. Honesty check: every statement in Field 4 traces to a Field 2 entry; no
 Field 6. Decision and limits: the overall verdict and why, in one line each for what fit, what fit with named limits and which limits, what was fit-later and which pass is missing, and what was no fit and why; what remains unknown or unsupplied, including capacity where it is not recorded; the next route (a fit or fit with named limits verdict routes to this skill Expectation setting for the expectation text; a fit-later verdict is held in the record until the named pass is recorded, then re-run as a new run; a no fit verdict closes the request as supplied); and one sentence on what this run does not do (it does not classify the enquiry or draft the first response, does not write an expectation text, does not promise an outcome, a capacity figure, a price beyond the recorded hypothesis prices, or a date for a future pass, does not soften a no, and does not publish, post, or schedule anything).
 Credit line, written exactly as the last line of every output: 出典：ライブラリ管理者、Lead qualification and fit, 2026-12-20. ライブラリ内製であり、外部の著者の理論ではない。
 END OUTPUT SPEC
+Whose offer this judges: the business that received the inquiry. Read "the library" as that business; "skill" as any product, service or capability it sells; "passed" as available to sell and deliver now; "in build or judging" as not yet available; and "scope record", "price record" and "capacity record" as that business's own. State each price with the status its own record gives it (fixed, quoted, or under test).
+Before Field 2, write from those records what makes an inquiry a fit for this business: what it can deliver, for whom, under which legal or professional conditions, and at what minimum terms. For an accepted request, the skill `expectation-setting` writes the expectation text.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - CL1. Is the request quoted in Field 1 word for word, and are the requester, the situation, and each need element recorded as supplied, with the records supplied listed one by one and every missing record marked not supplied?
