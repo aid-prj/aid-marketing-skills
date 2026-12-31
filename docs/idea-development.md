@@ -36,6 +36,8 @@ Eligibility comes before preference. Before collecting any response, fix the pas
 
 Readers see the rough or the piece alone, with no brief, pitch or recommendation, in rotated order. Ask, in this order: What happened? What is offered? Why would it matter to you? Which moment told you? Record their words, then judge. Where no person is available, use separate fresh contexts and label every response simulated. A simulation is not a human test. A second reviewer who has not seen the recommendation checks the recommended one.
 
+**Run it in the same reply, before recommending.** Do not hand the test to the person as their next task, and do not ship "not tested yet" as the result when simulation is possible. Where no separate context exists, read each rough again as ten named readers from the audience, one at a time, from the rough alone. Label these simulated and made by the maker, which is weaker evidence. Write down each reader's answers before judging, redevelop what fails, and tell the person in one line what readers got and that no person has been tested.
+
 Rank only the candidates that pass. A vote among candidates that all fail selects nothing. An untested candidate is untested, never passed.
 
 ## 4. When none pass, make something else
