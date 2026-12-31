@@ -23,6 +23,12 @@ A request to make a draft natural that also asks why (理由も) stays in Finish
 
 Keep the meaning. In Finish, hand over the finished text alone: scores, findings and notes on what changed belong to a review. Add no disclaimers the draft did not have. The two lines at the top of this page are for choices of new work; finishing keeps the writer's structure, so it opens no examples and asks for no pick.
 
+Finishing is a wording pass. The files below are used only for how to find and fix AI tells:
+
+- Draw no pictures and use none of their output formats (no scores, boxes, notes on what was not checked or credit line), and do not report a finish as incomplete for lacking them.
+- Where they would stop, mark 【要確認】 or refuse to polish because a stance or fact is missing, finish the wording anyway, leave that point as written and ask about it after the text.
+- A sales word that states nothing anyone could check is an AI tell and may go. A promise of an effect or result is a claim: keep it and ask.
+
 - **Japanese draft.** Run passes 3 to 7 of the procedure in [references/japanese-review.md](references/japanese-review.md), with [references/rules.md](references/rules.md) and the source named in [references/background.md](references/background.md). Hand over only the rewritten text. As that review's decision trail says, a fix that would change the meaning stays out of the text: leave the wording and ask about it after the text.
 - **English draft.** Use [humanizer](../humanizer/SKILL.md) for the English AI tells and hand over only its rewritten text. Then run the five checks below.
 - **Both languages in one draft.** Treat each part in its own language and keep the parts in order. Do not translate.
