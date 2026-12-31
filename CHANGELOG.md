@@ -2,6 +2,10 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2026-12-31: a brand's second face passes the visual check
+
+- [visual-template-and-token-gate](./skills/visual-template-and-token-gate/SKILL.md) 1.0.3: a logo or tagline face declared in the design tokens now passes the token check. The check had rejected every face but the main one. A declared variable that holds a different font still fails.
+
 ## 2026-12-31: held fixes from a full chain run
 
 - [category-entry-points](./skills/category-entry-points/SKILL.md) 0.1.10: names no channel or place for a moment until media selection is approved, and `scripts/render_slide_link.cjs` draws its slide locally. The output specification moved word for word to its references folder. No text was removed.
