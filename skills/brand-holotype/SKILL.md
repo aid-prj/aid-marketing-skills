@@ -2,7 +2,7 @@
 name: brand-holotype
 legacy_id: brand-holotype
 description: "Define a brand's Brand Holotype Model (ブランド・ホロタイプ・モデル, 音部大輔) after strategy is set: the eight-element fixed definition (purpose and cause, market and competitors, target, benefit, features, equity, personality, icon) that every later expression and decision is judged against, delivered as a checked sheet and a verified filled template image. Use when a brand definition must be written, rebuilt, checked, or kept consistent over time, or when later work needs the locked brand sheet."
-version: "1.27.0"
+version: "1.28.0"
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
@@ -69,6 +69,25 @@ Before naming the benefit, climb [the benefit ladder](references/benefit-ladder.
 6. Run the wording check below on the version you are about to show, and again after any change of words.
 
 Before asking for approval, also draw the sheet with the four connections as one slide, so the reader sees which arrows hold: add `links` (four `{mark, note}` in loop order, `holds: false` for one that fails) to the sheet data and run `python3 template/render_loop_sheet.py run.json out.png`. This is a checking slide; the delivered print sheet keeps its own layout.
+
+## Suggest what would make it click (required before asking for approval)
+
+Do this on every sheet, after the loop above, also when the sheet already passes: a loop can hold and still not pull. Each suggestion comes from this run's purpose, research and owner.
+
+For each of the four areas, give a missing or better element. Where none is found, say what was tried.
+
+| Area | Ask | Arrow to check first |
+|---|---|---|
+| 市場・競合 | Is there a source of the same benefit the sheet has not named (a rival, a substitute, doing it alone, doing nothing) that is larger or easier to win from? | 模倣できない |
+| ターゲット消費者 | Who wants this benefit more, or at a moment closer to acting, than the person described? | 購入・検討する |
+| ベネフィット | Is there a want higher on [the ladder](references/benefit-ladder.md) that this product can honestly help with? | 欲求を刺激する |
+| 機能・性能 | Walk the target's whole job toward the benefit, from before they start to what happens after the result and the next time round. At which step does the product give no help, or weak help? | 提供可能にする |
+
+Sort each function suggestion: it exists and the sheet does not name it, it exists but is weak or hard to reach, or it is not built. Open the product to tell which; where it cannot be opened, go by what the owner and public pages say and write the sort as 推定.
+
+For each suggestion write old → new, the arrow it makes hold or pull harder, what it takes, and how to check it. Order them by the failing arrow they fix, then by how much of the target they touch, saying where that is judgement. Recommend one set and run the loop above again with it in.
+
+A function that is not built is a product suggestion, not a sheet line. It goes on the sheet when it exists, marked as not yet proven until use shows it. The sheet changes only on the owner's yes; when the owner asks for the gaps to be filled, build them and then show the sheet.
 
 ## Wording check: one voice per box (required before asking for approval)
 

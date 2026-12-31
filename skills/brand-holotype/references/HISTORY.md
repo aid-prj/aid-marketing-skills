@@ -1,5 +1,6 @@
 # brand-holotype history
 
+- 1.28.0 (2027-01-01): Objective: a sheet that holds also gets suggestions that would make it click. Added a required step that names a missing or better element in each of the four areas (market and competition, target, benefit, functions), sorts function gaps into unnamed, weak and not built, and keeps unbuilt functions off the sheet. Method only. No rule was removed.
 - 1.27.0 (2027-01-01): Objective: the sheet claims only what the product does and every line is clear on first reading. Added two rules to the wording check and reworded one template subtitle so it names the arrows it means. No rule was removed.
 - 1.26.0 (2026-12-31): Objective: the benefit is something the buyer wants, delivered by the functions, not a justification. Added references/benefit-ladder.md and its pointer. No text was removed.
 - 1.25.0 (2026-12-31): Objective: every box reads in its own voice with no spare words. Added the wording check to SKILL.md and to the mend loop. No text was removed.
