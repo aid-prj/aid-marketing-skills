@@ -2,6 +2,11 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2026-12-31: a last pass before anything is shown
+
+- [The stage board](./docs/creative-decisions.md#the-last-pass-before-anything-is-shown), which every skill opens before a creative choice, now ends each finished piece with five checks: purpose, cut, hierarchy, keep and proof. Cutting never takes out an article's pictures and examples or the explanation a strategy needs.
+- Not yet run on a smaller model.
+
 ## 2026-12-31: finishing text without a licence removed
 
 - [ja-en-anti-slop](./skills/ja-en-anti-slop/SKILL.md) 2.0.0 no longer holds the Japanese and English finishing rules that came from another author without a licence. Finishing a Japanese draft now runs the Japanese review's passes; an English draft goes to [humanizer](./skills/humanizer/SKILL.md); the five checks run on both. The skill no longer translates between the two languages.
