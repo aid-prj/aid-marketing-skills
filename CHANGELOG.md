@@ -2,6 +2,11 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2026-12-31: the brand sheet's benefit must be wanted
+
+- [brand-holotype](./skills/brand-holotype/SKILL.md) 1.26.0 and [brand-holotype-check](./skills/brand-holotype-check/SKILL.md) 0.1.12: before naming a benefit, [the benefit ladder](./skills/brand-holotype/references/benefit-ladder.md) asks why until it reaches something the buyer wants. A benefit that only justifies a purchase, or that no function delivers, goes on the fix list. No text was removed.
+- Not yet run on three different businesses or on a smaller model.
+
 ## 2026-12-31: a wording check for the brand sheet
 
 - [brand-holotype](./skills/brand-holotype/SKILL.md) 1.25.0 and [brand-holotype-check](./skills/brand-holotype-check/SKILL.md) 0.1.11: every box is checked for whose voice it is in, whether it fits that box's definition, and which words can go. No text was removed.
