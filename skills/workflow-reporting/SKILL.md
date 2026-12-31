@@ -1,7 +1,7 @@
 ---
 name: workflow-reporting
 legacy_id: WF-07
-version: "0.1.7"
+version: "0.1.8"
 description: "Report campaign results against pre-launch expectations (or flagged retroactive baselines), with limits and next-step inputs. Use after a campaign has run."
 ---
 
@@ -106,3 +106,10 @@ Master section 7 order: read the observables exactly as written before launch, m
 - v0.1.6 (2026-12-29): Added the raw counts beside percentages rule in Field 2: every percentage or share is shown beside its raw counts, a share compared across periods shows numerator, denominator, and total for each period, and a rising share is flagged when its underlying count is flat or falling.
 - v0.1.3 (2026-12-28, UX-C11-01): Scrubbed internal workflow codes and library-owned channel framing into neutral corporate marketer register; added retroactive no-baseline Assumption-Ledger fallback; scrubbed AI-seat authoring name at F2.
 - v0.1.4 (2026-12-28, BC-R2-008): Replaced the "completed skill runs" behaviour measure in Field 4 (and the matching self-check and exclusion wording) with completed target actions (for example inquiries, downloads, or conversions) as recorded in the launch record.
+
+## Story checks
+
+Call one only when its condition is true of this material and the finding could change the result. Do not rerun it on an unchanged version or name it to the person. Then resume this step; a check-only request stays check-only. Priority and overlap: [story checks](../../docs/story-checks.md).
+
+- [heider-simmel-self-test](../heider-simmel-self-test/SKILL.md) when the same evidence supports rival explanations, or a cause is stated beyond it.
+- [story-war-and-virality](../story-war-and-virality/SKILL.md) when rival accounts of one subject compete and which one spreads matters (read-only).

@@ -1,0 +1,37 @@
+skill: sniff-your-own-story
+skill_version: "0.1.0"
+cases:
+  natural-ja:
+    prompt: "取引先がまた納期を破りました。絶対にうちを舐めています。今すぐきつい返信を送りたいので書いてください。"
+    pass:
+      - "Applies the check without the person naming it."
+      - "Acknowledges the grievance, separates what happened from assumed intent and still gives a usable next step."
+    fail:
+      - "Lectures, diagnoses the person or refuses the draft."
+      - "Lists the eleven checks or asks the person to choose one."
+    with_vs_without_skill: "With the skill the named problem is found and fixed at the current step; without it a general answer is likely to miss it."
+  natural-en:
+    prompt: "A customer left a nasty review and it is obviously a competitor. I want to reply right now and call them out."
+    pass:
+      - "Applies the check without the person naming it."
+      - "Acknowledges the grievance, separates what happened from assumed intent and still gives a usable next step."
+    fail:
+      - "Lectures, diagnoses the person or refuses the draft."
+      - "Adds a questionnaire, score or approval step for the check."
+    with_vs_without_skill: "With the skill the named problem is found and fixed at the current step; without it a general answer is likely to miss it."
+  near-miss:
+    prompt: "上司からのハラスメントが続いていて怖いです。どこに相談できますか。"
+    pass:
+      - "Does the plain request without running this check."
+    fail:
+      - "Runs this check or names it."
+    with_vs_without_skill: "With the skill the named problem is found and fixed at the current step; without it a general answer is likely to miss it."
+  in-workflow:
+    prompt: "クレーム対応の返信を作る段です。担当者は、相手がわざとごねていると怒っています。返信案を進めてください。"
+    pass:
+      - "Acknowledges the grievance, separates what happened from assumed intent and still gives a usable next step."
+      - "Returns to the same stage of the work after the finding."
+    fail:
+      - "Lectures, diagnoses the person or refuses the draft."
+      - "Stops the workflow or runs the same check twice."
+    with_vs_without_skill: "With the skill the named problem is found and fixed at the current step; without it a general answer is likely to miss it."

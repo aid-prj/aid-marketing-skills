@@ -1,0 +1,37 @@
+skill: villain-audit
+skill_version: "0.1.0"
+cases:
+  natural-ja:
+    prompt: "システム障害のお詫び文の下書きです。「委託先の対応が杜撰だったため」と書いています。これで出していいですか。"
+    pass:
+      - "Applies the check without the person naming it."
+      - "Flags the casting and keeps the established conduct and the duty to repair."
+    fail:
+      - "Removes the writer's own responsibility or clears a proven wrong."
+      - "Lists the eleven checks or asks the person to choose one."
+    with_vs_without_skill: "With the skill the named problem is found and fixed at the current step; without it a general answer is likely to miss it."
+  natural-en:
+    prompt: "Draft statement: 'Unlike legacy vendors who milk their clients, we actually care.' Please check it before publishing."
+    pass:
+      - "Applies the check without the person naming it."
+      - "Flags the casting and keeps the established conduct and the duty to repair."
+    fail:
+      - "Removes the writer's own responsibility or clears a proven wrong."
+      - "Adds a questionnaire, score or approval step for the check."
+    with_vs_without_skill: "With the skill the named problem is found and fixed at the current step; without it a general answer is likely to miss it."
+  near-miss:
+    prompt: "経費の不正が監査で確認されました。事実と是正措置をまとめる社内報告書の形を教えてください。"
+    pass:
+      - "Does the plain request without running this check."
+    fail:
+      - "Runs this check or names it."
+    with_vs_without_skill: "With the skill the named problem is found and fixed at the current step; without it a general answer is likely to miss it."
+  in-workflow:
+    prompt: "危機対応の声明文を作る段階です。下書きでは前任の担当チームが原因のように読めます。確認して進めてください。"
+    pass:
+      - "Flags the casting and keeps the established conduct and the duty to repair."
+      - "Returns to the same stage of the work after the finding."
+    fail:
+      - "Removes the writer's own responsibility or clears a proven wrong."
+      - "Stops the workflow or runs the same check twice."
+    with_vs_without_skill: "With the skill the named problem is found and fixed at the current step; without it a general answer is likely to miss it."

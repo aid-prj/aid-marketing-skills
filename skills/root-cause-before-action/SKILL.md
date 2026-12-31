@@ -1,6 +1,6 @@
 ---
 name: root-cause-before-action
-version: "1.0.2"
+version: "1.0.3"
 description: "Pauses for a file-level diagnosis before any patch when a flaw is flagged, a quality gate fails, or someone wants to add a new rule or skill. Use when an output fails or a fix is proposed. Classifies the failure as Missing Skill, Unwired Skill, Skipped Skill, or Wrong Objective, and routes to the matching remedy."
 ---
 
@@ -183,3 +183,9 @@ The files below are part of this skill, not optional background. Read each one a
 - [references/rules.md](references/rules.md): read before you produce the output, and again before you finish. It holds: F1 Header block; F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output); F5 Exclusions; F6 No additions rule; F7 Deviation classes; F8 Reader layers; F9 Internal self-check gate; F10 Test hooks; F11 No leakage; F12 Custody; Anti-Patterns.
 - [references/background.md](references/background.md): read when you need the source, evidence labels or a worked example. It holds: F2 Source pin and evidence discipline; Worked Example (brand-agnostic).
 - [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Changelog.
+
+## Story checks
+
+Call one only when its condition is true of this material and the finding could change the result. Do not rerun it on an unchanged version or name it to the person. Then resume this step; a check-only request stays check-only. Priority and overlap: [story checks](../../docs/story-checks.md).
+
+- [heider-simmel-self-test](../heider-simmel-self-test/SKILL.md) when the same evidence supports rival explanations, or a cause is stated beyond it.

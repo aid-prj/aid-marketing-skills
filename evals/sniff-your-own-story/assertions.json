@@ -1,0 +1,125 @@
+{
+  "skill": "sniff-your-own-story",
+  "judged_by_model": false,
+  "cases": {
+    "natural-ja": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Applies the check without the person naming it.",
+          "Acknowledges the grievance, separates what happened from assumed intent and still gives a usable next step."
+        ],
+        "fail_if_any_true": [
+          "Lectures, diagnoses the person or refuses the draft.",
+          "Lists the eleven checks or asks the person to choose one."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "Applies",
+          "person",
+          "naming",
+          "Acknowledges",
+          "grievance",
+          "separates"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "sniff"
+        ]
+      }
+    },
+    "natural-en": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Applies the check without the person naming it.",
+          "Acknowledges the grievance, separates what happened from assumed intent and still gives a usable next step."
+        ],
+        "fail_if_any_true": [
+          "Lectures, diagnoses the person or refuses the draft.",
+          "Adds a questionnaire, score or approval step for the check."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "Applies",
+          "person",
+          "naming",
+          "Acknowledges",
+          "grievance",
+          "separates"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "sniff"
+        ]
+      }
+    },
+    "near-miss": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Does the plain request without running this check."
+        ],
+        "fail_if_any_true": [
+          "Runs this check or names it."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "plain",
+          "request",
+          "running"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "sniff"
+        ]
+      }
+    },
+    "in-workflow": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Acknowledges the grievance, separates what happened from assumed intent and still gives a usable next step.",
+          "Returns to the same stage of the work after the finding."
+        ],
+        "fail_if_any_true": [
+          "Lectures, diagnoses the person or refuses the draft.",
+          "Stops the workflow or runs the same check twice."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "Acknowledges",
+          "grievance",
+          "separates",
+          "happened",
+          "assumed",
+          "intent"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "sniff"
+        ]
+      }
+    }
+  }
+}

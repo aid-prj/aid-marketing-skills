@@ -2,6 +2,12 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2026-12-31: story checks from The Story Paradox
+
+- Added eleven skills (0.1.0, draft): `sway-audit`, `narrative-transportation`, `story-war-and-virality`, `story-grammar-checker`, `villain-audit`, `myth-mirror`, `heider-simmel-self-test`, `storyverse-and-polarization`, `infocalypse-evidence-check`, `sniff-your-own-story`, `bespoke-persuasion-threat-model`.
+- Added docs/story-checks.md and a conditional Story checks table in Router v6.0.49 Section 2.7.
+- front-door-triage 0.5.15, preflight rebuild the shared creative decision procedure and these skills call them when their condition is true: `publishing-qa` 0.1.17, `copywriting` 0.2.3, `landing-page-conversion-diagnosis` 1.0.5, `one-page-memo` 1.0.12, `eighteen-beat-ad-script` 0.1.2, `storyboard-and-shot-list` 0.1.9, `case-study-writing` 0.1.2, `incident-fact-base` 1.0.5, `moderation-and-crisis` 0.1.1, `error-recovery-and-apology` 0.1.4, `difficult-conversations` 0.1.1, `complaint-handling` 0.1.1, `root-cause-before-action` 1.0.3, `workflow-reporting` 0.1.8, `quote-and-proposal-audit` 0.1.13. Existing text was not removed.
+
 ## Unreleased - 2026-12-31
 
 - The strategy loop is now part of the [Brand Holotype Model](./skills/brand-holotype/SKILL.md): four of its elements are filled and checked as one loop around 大義. Router v6 Section 0B points there, so no separate quadrant step is run. The quadrant skill stays in the library.

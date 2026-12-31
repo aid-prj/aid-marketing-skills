@@ -10,6 +10,10 @@ For a supplied draft in any business, language or channel, apply this at entry, 
 
 **Do the work in this turn.** Freeze the input. Research real work before judging. Render the first filled sheet now and each subsequent one as used. Score the untouched text. On failure rebuild about three complete alternatives, rescore each and repeat on failure. Recommend one, with a precise hold if needed. Show actual pictures and offer to make the next asset yourself.
 
+## Story checks before release
+
+While diagnosing, apply any [story check](story-checks.md) whose condition is true of this draft: usually [sway-audit](../skills/sway-audit/SKILL.md) on a persuasive piece, plus one story, blame, evidence or anger check if that problem is present. Findings become part of why the original loses trust and what the rebuild must fix. They add no score, report section or approval.
+
 ## Before judging
 
 1. Separate the verbatim original, facts about this exact offer, proposed claims, reader problem, objective, channel and intended action. Recover approved inputs within scope. Fill missing upstream work under [run evidence](run-evidence.md). Mark estimates with their basis and leave unknowns explicit. Freeze reader, objective, action, voice, placement, length and rubrics. A missing channel allows provisional comparison only. Never assume a platform or change the objective to get a pass.

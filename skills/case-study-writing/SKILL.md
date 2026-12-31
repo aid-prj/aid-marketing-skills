@@ -1,6 +1,6 @@
 ---
 name: case-study-writing
-version: "0.1.1"
+version: "0.1.2"
 legacy_id: SK-W23
 description: "Write a case study only from recorded facts and permitted names, and list what was left out. Use when a finished job may be published. To ask for permission, use SK-B31."
 ---
@@ -91,3 +91,10 @@ New version beside old, never shorter. Master Index not edited.
 Master section 7 order: list the record, run the support check, give one verdict, write the piece or the refusal or stop record from the verdict only, list the claims left out, record the decision with limits.
 
 Fix note, 2026-12-21 (governing reader order pass): this version follows SK-W23 Master v1.1. Its reader order statements are aligned to the governing reader order (box first, full framework output second, plain block last); the previous version stated the superseded sequence (box, plain block, framework output), as did the previous Master. Only reader order statements, version strings, and this note differ from the previous version. The previous version is preserved beside this file, unedited.
+
+## Story checks
+
+Call one only when its condition is true of this material and the finding could change the result. Do not rerun it on an unchanged version or name it to the person. Then resume this step; a check-only request stays check-only. Priority and overlap: [story checks](../../docs/story-checks.md).
+
+- [narrative-transportation](../narrative-transportation/SKILL.md) when the work is a story, or a draft tells its conclusion outright and loses readers.
+- [story-grammar-checker](../story-grammar-checker/SKILL.md) when a story falls flat, resolves by luck, or may be more dramatic than the facts.

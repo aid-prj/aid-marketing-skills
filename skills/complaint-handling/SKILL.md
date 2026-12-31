@@ -1,6 +1,6 @@
 ---
 name: complaint-handling
-version: "0.1.0"
+version: "0.1.1"
 legacy_id: SK-B21
 description: "Answer one complaint calmly: what was heard, what the record shows, what is still being checked and what can be offered. Use when an upset customer writes or calls."
 ---
@@ -77,3 +77,9 @@ New version beside old, never shorter. Master Index not edited.
 
 ## Procedure
 Master section 7 order: hear, check, answer, open checks, remedy, reply or routing, decision.
+
+## Story checks
+
+Call one only when its condition is true of this material and the finding could change the result. Do not rerun it on an unchanged version or name it to the person. Then resume this step; a check-only request stays check-only. Priority and overlap: [story checks](../../docs/story-checks.md).
+
+- [sniff-your-own-story](../sniff-your-own-story/SKILL.md) when the author is angry or certain of bad intent and about to act.

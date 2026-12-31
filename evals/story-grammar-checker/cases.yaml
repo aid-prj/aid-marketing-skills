@@ -1,0 +1,37 @@
+skill: story-grammar-checker
+skill_version: "0.1.0"
+cases:
+  natural-ja:
+    prompt: "PR動画の絵コンテです。最初からみんな笑顔で、最後まで順調です。どこか物足りないのですが。"
+    pass:
+      - "Applies the check without the person naming it."
+      - "Identifies missing or luck-resolved trouble and what the shape distorts."
+    fail:
+      - "Invents conflict or treats a gripping story as evidence of truth."
+      - "Lists the eleven checks or asks the person to choose one."
+    with_vs_without_skill: "With the skill the named problem is found and fixed at the current step; without it a general answer is likely to miss it."
+  natural-en:
+    prompt: "Our case study says the client had a problem and then luckily a big order arrived and saved them. Does the story work?"
+    pass:
+      - "Applies the check without the person naming it."
+      - "Identifies missing or luck-resolved trouble and what the shape distorts."
+    fail:
+      - "Invents conflict or treats a gripping story as evidence of truth."
+      - "Adds a questionnaire, score or approval step for the check."
+    with_vs_without_skill: "With the skill the named problem is found and fixed at the current step; without it a general answer is likely to miss it."
+  near-miss:
+    prompt: "製品の仕様を表にまとめてください。重さ1.2kg、幅30cm、電池8時間。"
+    pass:
+      - "Does the plain request without running this check."
+    fail:
+      - "Runs this check or names it."
+    with_vs_without_skill: "With the skill the named problem is found and fixed at the current step; without it a general answer is likely to miss it."
+  in-workflow:
+    prompt: "広告の絵コンテ審査の段です。問題が偶然解決する構成になっています。審査を進めてください。"
+    pass:
+      - "Identifies missing or luck-resolved trouble and what the shape distorts."
+      - "Returns to the same stage of the work after the finding."
+    fail:
+      - "Invents conflict or treats a gripping story as evidence of truth."
+      - "Stops the workflow or runs the same check twice."
+    with_vs_without_skill: "With the skill the named problem is found and fixed at the current step; without it a general answer is likely to miss it."

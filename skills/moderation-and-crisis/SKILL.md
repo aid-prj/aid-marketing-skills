@@ -1,6 +1,6 @@
 ---
 name: moderation-and-crisis
-version: "0.1.0"
+version: "0.1.1"
 legacy_id: SK-S17
 description: "Decide how to treat a hostile, false or viral comment: draft a reply, stay silent or pass it to the owner. Use when a comment section goes wrong. For a normal complaint, use this skill."
 ---
@@ -86,3 +86,12 @@ New version beside old, never shorter. Master Index not edited.
 
 ## Procedure
 Master section 7 order: preserve the record, classify and run the escalation check, choose the one decision, produce the matching Field 4 artefact from Field 1 facts only, write the refusals and holds, close with the next check and the separate counts.
+
+## Story checks
+
+Call one only when its condition is true of this material and the finding could change the result. Do not rerun it on an unchanged version or name it to the person. Then resume this step; a check-only request stays check-only. Priority and overlap: [story checks](../../docs/story-checks.md).
+
+- [villain-audit](../villain-audit/SKILL.md) when a person, firm or group is cast as the one to blame (established misconduct and remedies stay as they are).
+- [story-war-and-virality](../story-war-and-virality/SKILL.md) when rival accounts of one subject compete and which one spreads matters (read-only).
+- [sniff-your-own-story](../sniff-your-own-story/SKILL.md) when the author is angry or certain of bad intent and about to act.
+- [bespoke-persuasion-threat-model](../bespoke-persuasion-threat-model/SKILL.md) when targeted or coordinated narrative manipulation is suspected (defensive only).

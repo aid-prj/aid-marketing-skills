@@ -2,6 +2,9 @@
 
 **Ad generation takes precedence.** Apply [the model and connection rules](ad-models.md) for new assets, retakes, handoffs and final checks. Local motion files below are private previews only. Ask for any missing connection, then continue preparation. A technical pass cannot certify a provider delivery.
 
+
+**Story checks run by themselves.** When the material in hand meets a condition in [story checks](story-checks.md), and the finding could change the work, apply that check at the current step without being asked or naming it, then continue. A check-only request stays check-only. They add no question, score or approval.
+
 ## Agency decisions take precedence
 
 This controls all direct skills, chains, reviews, rewrites and unlisted choices. It supersedes conflicting votes on sources or tactics, waits for draft approval and automatic sign-off. The **agency selects references**. Read retained reference-choice waits as internal checks. The client chooses finished alternatives. Preserve safety, rights, factual checks, costs and release gates.
