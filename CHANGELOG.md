@@ -2,6 +2,11 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2027-01-01: the brand sheet suggests what would make it click
+
+- [brand-holotype](./skills/brand-holotype/SKILL.md) 1.28.0: on every sheet, also one that passes, it suggests a missing or better element for market and competition, target, benefit and functions, says which connection each one works on, and keeps a function that is not built off the sheet.
+- Not yet run on three different businesses or on a smaller model.
+
 ## 2027-01-01: the brand sheet keeps examples out of features
 
 - [brand-holotype](./skills/brand-holotype/SKILL.md) 1.27.0 and [brand-holotype-check](./skills/brand-holotype-check/SKILL.md) 0.1.13: an example the owner gives never becomes a function on the sheet, and every line must be clear to a first-time reader. The loop slide's subtitle now names the four arrows it means.
