@@ -20,7 +20,7 @@
 | Ogilvy on Advertising | オグルヴィ | FW-CN-028 (`ogilvy-on-advertising-print`) | David Ogilvy | skills/ogilvy-on-advertising-print/SKILL.md:L13 |
 | Good-Better-Best tiering | グッドベターベスト | FW-OP-015 (`good-better-best-tiering`) | Rafi Mohammed | skills/good-better-best-tiering/SKILL.md:L13 |
 | Schwartz's Five Levels of Awareness | シュワルツの5段階 | FW-CN-021 (`levels-of-awareness-and-sophistication`) | Eugene M. Schwartz | skills/levels-of-awareness-and-sophistication/SKILL.md:L31 |
-| FICC Strategy Quadrant | 戦略クアドラント | FW-SC-001 (`ficc-strategy-quadrant`) | FICC (Keiko Mori / 森 啓子) | skills/ficc-strategy-quadrant/SKILL.md:L35 |
+| Strategy Loop | 戦略の輪 | FW-SC-001 (`ficc-strategy-quadrant`) | — | skills/ficc-strategy-quadrant/SKILL.md:L35 |
 | Jobs to Be Done | ジョブ理論 | FW-TI-001 (`jobs-to-be-done-demand`) | Clayton M. Christensen, Scott Cook, Taddy Hall, Karen Dillon, and David S. Duncan | skills/jobs-to-be-done-demand/SKILL.md:L12 |
 | Brand Holotype Model | ブランド・ホロタイプ・モデル | FW-BR-001 (`brand-holotype`) | Daisuke Otobe (音部大輔, Coup Marketing) | skills/brand-holotype/SKILL.md:L17 |
 | Service Blueprint | サービスブループリント | FW-JO-016 (`service-blueprinting`) | Bitner, Ostrom and Morgan | skills/service-blueprinting/SKILL.md:L10 |

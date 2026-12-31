@@ -95,6 +95,51 @@ class ChatPicture(unittest.TestCase):
             notebook.Image.assert_called_once_with(data=self.png.read_bytes(), format="png", embed=True)
             notebook.display.assert_called_once_with(notebook.Image.return_value)
 
+    def drawn_lines(self, value, size=51):
+        """The lines the renderer draws for one field value."""
+        from runpy import run_path
+        from unittest.mock import patch
+        from PIL import ImageDraw
+        drawn = []
+        with patch.object(ImageDraw.ImageDraw, "text",
+                          lambda _, xy, text, **kw: drawn.append((text, kw["font"].size))):
+            run_path(str(SCRIPT))["render"](
+                dict(self.data, fields=[["A", value]]), self.png)
+        self.png.unlink()
+        return [text for text, font_size in drawn if font_size == size]
+
+    def test_lines_keep_numbers_whole_and_brackets_with_their_text(self):
+        import re
+        samples = [
+            "Teams used it in 43.9% of cases (n=540) for ¥500,000 (guide price), don't split.",
+            "全体の68.5%で（一部を含む）、費用は１，２００円（税込）。「違う」という声は2027年に10人。",
+        ]
+        try:
+            self.drawn_lines(samples[1])
+        except ValueError as exc:
+            if "Missing glyph" in str(exc):
+                samples.pop()  # no Japanese font on this machine
+        starts = re.compile(r"[%％、。，．,.）)」』]")
+        ends = re.compile(r"[（(「『¥]$")
+        number = re.compile(r"\d[.,，]?$")
+        rest = re.compile(r"[\d.,，%％円年人]")
+        for sample in samples:
+            # Shift the text along so every break point meets the right edge.
+            for lead in range(45):
+                value = "a" * lead + " " + sample
+                with self.subTest(value=value):
+                    lines = self.drawn_lines(value)
+                    self.assertEqual("".join("".join(lines).split()), "".join(value.split()))
+                    for line, following in zip(lines, lines[1:]):
+                        self.assertIsNone(starts.match(following), lines)
+                        self.assertIsNone(ends.search(line), lines)
+                        self.assertFalse(number.search(line) and rest.match(following), lines)
+
+    def test_text_wider_than_a_line_is_still_drawn_whole(self):
+        for value in ("W" * 200 + ".", "1," * 90 + "1%", "(" * 90 + "a"):
+            with self.subTest(value=value):
+                self.assertEqual("".join(self.drawn_lines(value)), value)
+
     def test_empty_and_unfilled_fields(self):
         for fields in ([], [["A", ""]], [["A", "TBD"]], [["A"]]):
             with self.subTest(fields=fields):

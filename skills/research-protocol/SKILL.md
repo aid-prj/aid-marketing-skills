@@ -1,8 +1,8 @@
 ---
 name: research-protocol
-version: "0.1.1"
+version: "0.1.4"
 legacy_id: MT-002
-description: "Decide what to research for one marketing decision, find the evidence and say what it changes. Use before a strategy or plan. To test how old the evidence may be, use MT-003."
+description: "Decide what to research for one marketing decision, find the evidence and say what it changes. Use before a strategy or plan. To test how old the evidence may be, use MT-003. Also gathers a numbered bank of dated facts before any decision or idea exists (fact-bank mode)."
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
@@ -35,11 +35,22 @@ This applies to every line in this skill and its files. The work may be for good
 - A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
 - Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
+## Fact-bank mode: collecting facts before a decision or an idea exists
+
+[Library addition, not part of the Master.] Use it when the job is to collect what is true about someone's world, a market or a subject: router Section 0T, or any request to gather facts with no decision to test yet. Use the rest of this skill when a decision or an idea is to be tested. Write the chosen mode in the record.
+
+Read [the fact-bank mode](references/fact-bank-mode.md) before starting and again before handing over. In short:
+
+- **Start** from whose world is mapped and the period. No decision, starting idea, chain, participant list, consent wording or past interviews are needed.
+- **Output** is the map, the numbered entries, the figures that disagree, and the gaps. Each entry has: number, find, source and link, source type, dates, how it was seen, who was asked or measured, the exact question for a survey figure, and what it changes.
+- **Never stop.** A missing input, a closed page or an empty part is written under the gaps and the work goes on.
+- **Precedence.** In this mode these lines take precedence over Required Evidence Inputs with its stop rule, F3, F4, F6, F8 and the Procedure. The evidence discipline in F2, the source preference order, and the consent, privacy, legal and safety limits stay in force.
+
 ## F1. Header block
 - FW ID: MT-002
 - Framework name: Research protocol (K02)
 - Author credit, exact form: Method: Research protocol (K02), from the Research Protocol in the installed Marketer (references/originals/kikaku/02_Research_Protocol.md), Methods Index TT-02.
-- Skill version: v0.1.1
+- Skill version: v0.1.4
 - Master: MT-002 Master v1.0, settled 2026-12-20; Drive Doc ID recorded by the coordinator after upload)
 
 ## F2. Source pin and evidence discipline
@@ -51,6 +62,8 @@ This applies to every line in this skill and its files. The work may be for good
 
 Before producing any final recommendation, diagnosis, or commitment with **Research protocol (K02)** (`research-protocol`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Decide what to research for one marketing decision, find the evidence and say what it changes. Use before a strategy or plan. To test how old the evidence may be, use MT-003):
 
+[Scope] In fact-bank mode none of the four inputs below is needed, the pre-decision check is not run, and the hard stop does not apply. They belong to a run that tests a decision.
+
 1. **Decision question and falsifiable hypotheses**: Documented strategic or product decision the research must inform, with explicit criteria for what evidence would change the decision (current cycle).
 2. **Verified participant recruitment criteria and sample frame**: Defined target-buyer screening rules, actual customer/non-customer lists, and minimum sample size (dated within 30 days).
 3. **Existing internal behavioral and feedback baseline**: Summary of prior interviews, support tickets, churn notes, or usage logs so new research tests real gaps rather than repeating known facts (dated within 6 months).
@@ -61,6 +74,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Resea
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
 ## F3. MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
+[Scope] This specification is for a run that tests a decision. A fact-bank run uses the output shape in [the fact-bank mode](references/fact-bank-mode.md) instead.
 BEGIN OUTPUT SPEC
 MANDATORY OUTPUT RULES (verbatim from the Master, section 2S)
 Every run produces exactly these parts, in this order, and no other parts.
@@ -165,7 +179,9 @@ Placement; external first; kill permission; chain and weak links; foundation bef
 
 - **Exit save (`evidence-and-customer-bank.md`):** Append verified research findings, customer quotes, and source dates to `evidence-and-customer-bank.md` in the user's persistent workspace, project knowledge, project files, shared drive, or agent memory.
 - **Load -> Detect Delta -> Versioned Update:** Before writing, load the existing `evidence-and-customer-bank.md` when present. When new relevant input arrives, detect the delta against the loaded `evidence-and-customer-bank.md`, write or propose a dated versioned update stating what changed, why, and the effective date, and preserve prior decision history rather than silently overwriting.
+- **One bank, not two:** In fact-bank mode the numbered bank is the content of `evidence-and-customer-bank.md`. Append its entries there under their own numbers and do not start a second bank.
 
 ## Changelog
+- v0.1.4 (2026-12-31): Added fact-bank mode with its own output shape ([references/fact-bank-mode.md](references/fact-bank-mode.md)), scope lines at the required inputs and the output specification, and one rule on keeping a single bank. No text was removed. The header and F1 still said 0.1.1 while this list was at v0.1.3; all three now match.
 - v0.1.3 (2026-12-29): Added Canonical Living-Doc Exit Save (`evidence-and-customer-bank.md`) and Load -> Detect Delta -> Versioned Update contract.
 - v0.1.0, 2026-12-20: built from Master v1.0.

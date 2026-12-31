@@ -1,6 +1,6 @@
 ---
 name: strategic-syntax-model
-version: "1.0.1"
+version: "1.0.2"
 description: "Connect a business objective to brand meaning and 4P using the Strategic Syntax Model: reinterpret monetary targets into consumer units, mine resources across 4P, brand equity, and target consumers, and select the highest resource-advantage path. Use before campaign or annual planning when translating revenue goals into brand strategy. For campaign step-2 execution from an approved brief, see workflow-strategy."
 ---
 
@@ -60,6 +60,7 @@ If any required evidence input is missing, undated, or contradicts the locked Br
 2. **Translate monetary objectives into consumer units before touching 4P (pp. 139-140).**
    - Objective: make business goals actionable through brand meaning and consumer behavior instead of financial abstractions.
    - Reinterpret the monetary target into three consumer levers: Benefit Attractiveness (in monetary willingness-to-pay), Target Consumer Headcount, and Purchase or Usage Frequency.
+   - [Library addition] **When the person pays no money** (a free offer, a public service, a cause, an internal change), read Benefit Attractiveness as what the person gives up and what they save: time, effort, data, risk, standing with others, and money or work no longer needed elsewhere. State it in the unit found (hours, steps, a fee avoided), against what they do today. Do not put a price on it that nobody pays. If someone else funds the offer, keep that payer as a separate line with their own willingness to pay. For such offers this takes precedence over "in monetary willingness-to-pay" here, in the inputs table and in the output table.
    - Backstop: block any plan that jumps straight from a monetary objective to ad, price, or product tactics without showing the consumer-unit reinterpretation (the Objective-to-4P jump anti-pattern, pp. 150-151).
 
 3. **Mine resources across three buckets, including the brand-equity feedback loop (pp. 143-145).**
@@ -94,6 +95,13 @@ Use the [brand sequence](../../docs/Marketer_Problem_Spectrum_Chain_Router_v6.md
 4. **Step 3 - Search Three Resource Buckets (pp. 131-132, 143-145):** map internal and external assets across 4P, Brand Equity, and Target Consumers, noting overlooked assets that can be reframed.
    - Count time, experience, technology, past work, channel relations, loyal users and even a competitor's activity as possible resources; a resource often does not look like one (Chapter 3).
 5. **Step 4 - Select Resource-Advantage Path (pp. 132-133, 146-149):** compare candidate reinterpretations against competitors using resource concentration and Lanchester First/Second Law dynamics. Pick one path and state why alternatives were rejected. With no base rate (a new offer), any path can be made to close the gap: compare instead how many visits or contacts each path needs, say so, and name the first real figure to collect.
+   - [Library addition] **Comparing paths when no base rate exists.** Turn the sum around. For each path, write the chain of steps from first contact to the result in the objective, then the rate each step would need for the path to reach the goal with the people, time and money available.
+     - Compare the paths on: how many people are in that situation within the period; how many contacts each result needs; the highest step rate it depends on; and how many of its steps nobody has seen happen.
+     - Set each needed rate beside the closest observed one, naming what was observed, for whom, and how it differs. With nothing close, write "none found". Give a low and a high case, never one guess presented as a rate.
+     - A path can be ruled out here only when even its high case falls short, or when it needs more people than there are. Otherwise mark it "cannot be judged yet".
+     - Among the paths left, prefer the one with stronger evidence that people have the problem and act on it, fewer unseen steps, and a cheaper and earlier first test. State that this is the reason, not a forecast.
+     - Name the first real figure to collect, when it will be in, and the value that would make you change path.
+     - A change that lifts every path by the same amount (an easier last step, a shorter form) does not decide between them. Take it out of the comparison and apply it to whichever is picked.
    - Before picking, multiply out each path and compare the result with the gap in the objective, showing the sum and the period. A path that does not close the gap is not the answer yet: change a lever within what the evidence supports, combine paths, or report the shortfall. The worked example below shows the form of the record only; do not reuse its levers or conclusion.
    - If no candidate has a resource advantage, do not force one: go back to the reinterpretations, look for resources not yet seen, or build them (Chapter 3).
 6. **Step 5 - Draft Strategy Prose (pp. 133-134):** write a concise one-paragraph strategy statement connecting Objective, Consumer-Unit Reinterpretation, and Resource Advantage.
@@ -110,6 +118,9 @@ Use the [brand sequence](../../docs/Marketer_Problem_Spectrum_Chain_Router_v6.md
 - **Consumer-Unit Reinterpretation Table:**
   | Option | Benefit Attractiveness (WTP) | Target Headcount | Frequency | Market Creation (WHERE) | Verdict |
   | --- | --- | --- | --- | --- | --- |
+- **Evidence and sum for each option** (library addition; same options, same order):
+  | Option | Evidence for (source, date) | Evidence against, or none found after searching | The sum, with observed and estimated figures marked | Result against the goal and period (closes / short by / cannot be judged yet) |
+  | --- | --- | --- | --- | --- |
 - **Three-Bucket Resource Audit:**
   - 4P Capabilities: [...]
   - Brand Meaning / Equity Feedback Assets: [...]
@@ -121,6 +132,8 @@ Use the [brand sequence](../../docs/Marketer_Problem_Spectrum_Chain_Router_v6.md
   - 4P Embodiment handoff -> `perception-flow`
   - Objective-to-4P Jump Guard: PASS | FAIL
 ```
+
+For an offer with no price, head the benefit column "Given up / saved" in place of "WTP". A sheet shown to the person carries the evidence and sum columns too; a verdict without them is not finished.
 
 ## Worked Example (Generic)
 
