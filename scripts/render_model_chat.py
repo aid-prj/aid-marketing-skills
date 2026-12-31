@@ -104,7 +104,8 @@ def mobile(data, out, cause):
                   "The Art of Branding : beyond Marketing ブランディングの文法 (宣伝会議, 2026), chart 4-1, pp. 166-167" if en else
                   "パーセプションフロー・モデル（ver. 5.0 標準型）：音部大輔 (Daisuke Otobe), Coup Marketing Company　"
                   "『The Art of Branding : beyond Marketing ブランディングの文法』（宣伝会議、2026年）図表4-1、pp. 166-167")
-    sheet = dict(title=title + ("\nDraft" if en else "\n下書き"), credit=credit,
+    draft = data.get("reader_test_stamp") or ("Draft" if en else "下書き")
+    sheet = dict(title=title + "\n" + draft, credit=credit,
                  fields=list(reading_fields(data)), theme=data.get("theme"),
                  source="Input sheet", reason=cause, rejected="Omitting or shrinking fields",
                  impact="Reading view only. Keep print validation and approvals open.",

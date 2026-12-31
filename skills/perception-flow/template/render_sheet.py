@@ -113,10 +113,13 @@ def main():
         if mode:
             sys.path.insert(0, str(here.parents[2] / "scripts"))
             from render_model_chat import prepare, mobile
+            stamp = data.pop("reader_test_stamp", None) if isinstance(data, dict) else None
             try:
                 data = prepare(here, data)
             except (TypeError, ValueError) as exc:
                 sys.exit(str(exc))
+            if stamp:
+                data["reader_test_stamp"] = stamp
             if mode == "--mobile":
                 return mobile(data, out, "Narrow display")
             query = "?chat=1"

@@ -92,15 +92,7 @@ The files below are part of this skill, not optional background. Read each one a
 
 ## Witnessed-event form and intended-shift scoring (v0.2.31, evidence checks v0.2.32)
 
-- **Reading the stimulus rules for any offer:** the reader is the locked Target Reader of this brand, and "work" or "task" means the moment of that reader's life or job in which the offer matters. A stimulus may be any of the 4P. Where it is not words, write the observable event the reader meets, and test that description. `solo_viable` means that one such reader can take the box 7 step alone with what they have; it does not call for a sole trader.
-
-- Objective: every box causes its intended perception shift in at least 6 of 10 blind readers.
-- Boxes 3 to 7 require `statement_form: "witnessed_event"` and a declared `observed_event`. A general claim, capability statement or comparison in those boxes fails `GENERAL_CLAIM_IN_EVENT_BOX`. The per-box form policy is configurable data (`form_policy` or `--form-policy`).
-- Past or completed witnessed endings are allowed in event boxes only. Inner-state narration, quoted inner thoughts, ad-style before/after wording, 今回は anecdotes, hook questions, and an anonymised or hidden company name (`COMPANY_NAME_HIDDEN` backstop) stay refused.
-- Each blind reaction records `reaction_type`: `intended_shift`, `recognition_only` or `none`. Only `intended_shift` counts toward the 6/10 floor. `recognition_only` is logged separately and cannot pass boxes 2 to 7 (`RECOGNITION_ONLY_NOT_SHIFT`). Agreement is computed on `intended_shift`.
-- A term from a locked upstream record is accepted in any box only as a documented deliberate paraphrase: source record ID or file, lock version or date, and the source text cited. Undocumented entries fail `DELIBERATE_PARAPHRASE_UNDOCUMENTED`. The CTA-only `--brand-terms` mechanism stays for everything else.
-- Each transition lists `required_evidence` entries with stable ids; each candidate declares `evidence_id` and a literal `evidence_span`, and a blind verifier records `evidence_judgement` for the selected candidate. Boxes 6 and 7 together cover the request-and-verify pair. Box 7 declares `solo_viable: true` and a rationale, and must work for a solo practitioner.
-- A transition's `required_evidence` names the observable cause that produces the `to` perception, never the literal act or end state in the `to` text. Objective: when the evidence describes the end state, every candidate reads as a report of that end state, and readers it does not apply to have nothing to react to. Backstop traced to that objective: `REQUIRED_EVIDENCE_RESTATES_TARGET` flags a description whose key verb or noun mirrors the `to` clause. See references/writing-stimuli.md.
+The rules are in [references/witnessed-event.md](references/witnessed-event.md). Read it before you write or score stimuli and follow it exactly. It is part of this skill.
 
 ## Control items for panel calibration (v0.2.32)
 
@@ -109,4 +101,9 @@ The files below are part of this skill, not optional background. Read each one a
 
 ## Perception Flow Model v5.0 upgrades (v0.3.0)
 
-The rules are in [references/v5-upgrades.md](references/v5-upgrades.md). Read it before you build or check a flow and follow it exactly. It is part of this skill.
+- **Objective:** Reason from the latest canonical Perception Flow Model v5.0 framework (book pp. 166-298; full bibliographic entry in [references/sources.md](references/sources.md)) while keeping all v0.2.32 stimulus, tournament, blind-panel, control-item, and evidence-span checks intact.
+- **Canonical eight states:** `現状 -> 課題認知 -> 興味 -> 購入 -> 第一印象 -> 使用体験 -> 愛着 -> 発信` with terminal advocacy loop `h -> ①-⑦へ` (book pp. 166-167, 177-178; locked sheet template v1.5 in [template-spec.md](template-spec.md)).
+- **Elevator Model, Step 4 checklist, and Transition 7 advocacy criteria:** Define `target_exclusion` (book p. 174), pass the 5-item Step 4 stimulus checklist (book p. 280), and score Transition 7 against the 4 advocacy ("gossip") criteria (book p. 279; see [references/writing-stimuli.md](references/writing-stimuli.md)).
+- **Read-aloud order, 3 KPI types, plane check, and 50-touchpoint media grid:** Trace `a -> 1 -> ① -> b -> 2 -> ② ... -> h -> 8` aloud (book pp. 283-284), tag every KPI with one of the 3 canonical types plus objective roll-up and the "plane check" (book pp. 284-288), and choose media across `paid / owned / earned / その他` (including AI advice) under the "symphony, not unison" rule (book pp. 297-298; see [references/rules.md](references/rules.md)).
+- **Deterministic check:** Run `python3 skills/perception-flow/scripts/check_stimulus_read_aloud.py --v5-check RECORD.json` (or include `"pfm_version": "5.0"` in the record) to verify the v5.0 stage split, read-aloud order, 3 KPI types, plane check, Step 4 checklist, 4 advocacy criteria, and target exclusion mechanically. The default check and the show gate also reject the superseded 2021 labels with `LEGACY_LABELS_UNDECLARED`, unless the record or sheet sets `"legacy_variant": true`.
+- **Companion skills:** see `satisfaction-and-expectation-design`, `competitive-perception-flow-wargame`, and `perception-flow-three-stage-verification`.
