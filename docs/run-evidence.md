@@ -89,6 +89,19 @@ On continuation restore the selected route, stage and dependencies. Compare curr
 
 Compare each selectable example with the accepted audience, promise, exclusions, voice and identity. Repeat on the finished artifact and supporting line. Keep contrary research as evidence against the choice, outside the options.
 
+## Keep a progress log
+
+Each business keeps one log, so a later chat starts where this one stopped. This applies to every stage, inside a chain or in one skill alone.
+
+- **Find it first.** Look for the log in the person's connected storage (Google Drive or whatever else is connected), then in the assistant's memory, then in what the person pasted or attached. Read it and check it against current facts as under Continue the right work.
+- **Where it goes.** In a connected storage, one document for the business, updated and not copied. With none, in memory where the assistant keeps it between chats. With neither, end the reply with a short log block for the person to keep and paste next time.
+- **Ask to connect once.** Where the assistant can connect a storage such as Google Drive and none is connected, ask once in one line, say what would be kept there, and carry on with the work in the same reply. The work never waits for it. After a no, don't ask again.
+- **What it holds.** Date, stage, what was decided and whether it is approved or still a draft, sources, the measurement promise, results as reported, the next step. No passwords, card or account numbers, and nothing about people that the job doesn't need.
+- **When.** After each stage's output and when results arrive.
+- **Say what happened.** Say in one line where it was saved. Never say it was saved unless the write succeeded. The log stays the person's own: don't share it or change who can open it.
+
+The log records. It approves nothing: publishing, sending, spending and anything that cannot be undone still wait for the owner's yes.
+
 ## Check the purpose
 
 State the outcome or failure the check protects against. Try a plausible wrong answer satisfying the surface rule and a supported answer that should pass. Repair the producer or check when either verdict is wrong and rerun from there. A missing observation or a failed protected gate stays open even after a draft is complete.
