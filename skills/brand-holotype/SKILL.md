@@ -2,7 +2,7 @@
 name: brand-holotype
 legacy_id: brand-holotype
 description: "Define a brand's Brand Holotype Model (ブランド・ホロタイプ・モデル, 音部大輔) after strategy is set: the eight-element fixed definition (purpose and cause, market and competitors, target, benefit, features, equity, personality, icon) that every later expression and decision is judged against, delivered as a checked sheet and a verified filled template image. Use when a brand definition must be written, rebuilt, checked, or kept consistent over time, or when later work needs the locked brand sheet."
-version: "1.29.0"
+version: "1.30.0"
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
@@ -40,6 +40,10 @@ Apply the [brand sequence](../../docs/Marketer_Problem_Spectrum_Chain_Router_v6.
 For chat, append `--chat` to the render command. Keep 推定 or 未確認 in cells. Only final print forbids these marks. See [rules](references/rules.md).
 
 Fill `template/sheet-data.example.json` with finished values, preserve every field and credit, and use the run's [theme](../../templates/theme.md). Render the A4 PNG with `template/render_sheet.py`. For a browser copy, replace only `null` in [the chat template](template/chat-sheet.html) with the sheet data plus decision notes. Capture the filled result as an image. Check the actual picture and attach it inline with decisions, reasons, sources and rejected options beside it. An HTML page or text fallback alone leaves the picture outstanding. Keep the original A4 data free of chat-only fields.
+
+## Settle the competitor before the sheet (required)
+
+Before 市場・競合 is filled, find what this reader would actually hand in, buy or do without the offer, and tell the candidates apart: [references/competitor-choice.md](references/competitor-choice.md). Where research cannot settle it, mark it 推定. Positioning comes after the sheet and takes its competitor from it.
 
 ## The four connections inside the sheet
 
