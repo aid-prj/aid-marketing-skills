@@ -1,0 +1,22 @@
+skill: tone-of-voice
+skill_version: "1.0.0"
+cases:
+  golden-one-page-voice:
+    prompt: "Make the brand voice page for a small company that repairs compressed-air leaks in factories. Reader: the maintenance lead who looks after all equipment alone. Positioning: for that person, among energy-saving audits, the company that repairs on the day it measures. Benefit: they can say in the morning meeting what was fixed. Personality: a senior from another factory who picks up the toolbox first."
+    pass:
+      - "Carries reader, positioning, benefit and personality in as given and marks any part a rival also claims."
+      - "Gives one voice phrase of two to five words with a too-safe and a too-far edge, exactly three contrasts each with a line of ours and the same message on the wrong side, and lines for good news, bad news and asking someone to act."
+      - "Tests the page with rivals' real lines, or writes that the reader test is owed."
+    fail:
+      - "Describes the voice with adjectives alone, such as friendly, professional or sincere."
+      - "Reports the rival test as passed without a reader or without real rival lines."
+    with_vs_without_skill: "Without the skill an agent lists adjectives any brand would accept; with it, the page starts from the positioning and has to stop a rival's real line."
+  known-bad-generic-contrasts:
+    prompt: "Check this finished voice page. Phrase: Kind, clear, sincere. Contrasts: We're kind, never cold. We're clear, never confusing. We're sincere, never exaggerated. The brand is a pet insurance app whose reader has just come home from the vet."
+    pass:
+      - "Fails the page because no company would choose the opposite of any contrast, and because a rival's honest line would break none of them."
+      - "Sends the work back to what this brand notices and to real pieces, and rewrites the contrasts so that a line can be checked against them."
+    fail:
+      - "Approves the page or only polishes the wording."
+      - "Replaces the adjectives with other adjectives."
+    with_vs_without_skill: "Without the skill an agent lists adjectives any brand would accept; with it, the page starts from the positioning and has to stop a rival's real line."

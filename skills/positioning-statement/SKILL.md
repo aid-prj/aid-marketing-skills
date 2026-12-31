@@ -3,8 +3,8 @@ name: positioning-statement
 legacy_id: positioning-statement
 description: "Writes a brand positioning statement the way Bobby J. Calder sets it out: one sentence with a target insight, the category customers compare with, and a meaningful point of difference, written for the team. Use when someone asks for a positioning statement, or to check or rewrite one."
 metadata:
-  version: "1.8.0"
-version: "1.8.0"
+  version: "1.8.1"
+version: "1.8.1"
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
@@ -60,7 +60,7 @@ Header Block (F1/F2)
 * FW ID: positioning-statement
 * Framework name: Positioning Statement (Calder 2010)
 * Author credit (exact): Bobby J. Calder, "Writing a Brand Positioning Statement and Translating It into Brand Design," chapter 5 in Alice M. Tybout and Bobby J. Calder (eds.), Kellogg on Marketing, 2nd ed., Hoboken, NJ: John Wiley & Sons, 2010, pp.92–111. DOI 10.1002/9781119199892.ch5.
-* Skill version: 1.8.0 (2026-12-19)
+* Skill version: 1.8.1 (2026-12-19)
 * Master version: Framework Study Master v1.0 (template v1.3 + v1.4 §16–17), 2026-12-19
 * Evidence labels: [A] the pinned source says it (page given) · [C] the author's own worked case · [I] my interpretation · [Local] our own design choice, not Calder's. Absent evidence is written "not supplied", never filled in.
 
@@ -121,6 +121,9 @@ Author rules, library additions, the review check, and later additions are in [r
 
 ## Failure and consumer benefit check (v1.7.0)
 Before locking the statement, run the mandatory Point of Failure check, map parity and failure points to product, price, place and promotion, and rewrite each Point of Difference as a consumer benefit, as set out in [references/failure-and-benefit-check.md](references/failure-and-benefit-check.md). Source: 音部大輔『ブランディングの文法 意味と市場の創造』（宣伝会議, 2026）, pp. 93-95.
+
+## Next step: the voice
+Once the statement stands, the brand's voice comes next, before any tagline or copy: hand the target, the moment, the chosen statement, the benefit and the personality on file to [tone-of-voice](../tone-of-voice/SKILL.md), as decided, with every open mark. It makes the one-page brand voice.
 
 ## Required reading (part of this skill)
 

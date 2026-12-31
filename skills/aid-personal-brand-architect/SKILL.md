@@ -1,6 +1,6 @@
 ---
 name: aid-personal-brand-architect
-version: "1.0.0"
+version: "1.0.1"
 description: "Builds a personal brand from very little input: researches the person's public work, compares 2 to 3 distinct Brand Triangles with trade-offs, then gives a voice phrase, trust rules and a 30-day test. Use for a personal brand, personal positioning or its audit (パーソナルブランディング), including a solo business sold under the person's own name, not for a bio or headline alone. For a company or product brand, use aid-brand-architect."
 ---
 
@@ -128,6 +128,7 @@ Hand on to these instead of repeating their work.
 
 - [aid-brand-architect](../aid-brand-architect/SKILL.md): the brand of the person's company, product or service.
 - [purpose-sharpening](../purpose-sharpening/SKILL.md): when what the brand is for is still open and would change the pick.
+- [tone-of-voice](../tone-of-voice/SKILL.md): the one-page brand voice, from this phrase and these contrasts plus real writing, tested with rivals' lines.
 - [voice-system-builder](../voice-system-builder/SKILL.md): when the voice phrase needs to become a tested writing system.
 - [brand-identity-director](../brand-identity-director/SKILL.md): when the chosen architecture needs a logo or visual boards.
 - [one-page-memo](../one-page-memo/SKILL.md): when the result must win someone else's approval.

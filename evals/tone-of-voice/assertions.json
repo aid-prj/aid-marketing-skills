@@ -1,0 +1,72 @@
+{
+  "skill": "tone-of-voice",
+  "judged_by_model": false,
+  "cases": {
+    "golden-one-page-voice": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Carries reader, positioning, benefit and personality in as given and marks any part a rival also claims.",
+          "Gives one voice phrase of two to five words with a too-safe and a too-far edge, exactly three contrasts each with a line of ours and the same message on the wrong side, and lines for good news, bad news and asking someone to act.",
+          "Tests the page with rivals' real lines, or writes that the reader test is owed."
+        ],
+        "fail_if_any_true": [
+          "Describes the voice with adjectives alone, such as friendly, professional or sincere.",
+          "Reports the rival test as passed without a reader or without real rival lines."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "never",
+          "しない",
+          "rival",
+          "競合",
+          "voice phrase",
+          "声"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Checks the output of the voice step."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "positioning, then voice",
+          "Three contrasts",
+          "rival"
+        ]
+      }
+    },
+    "known-bad-generic-contrasts": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Fails the page because no company would choose the opposite of any contrast, and because a rival's honest line would break none of them.",
+          "Sends the work back to what this brand notices and to real pieces, and rewrites the contrasts so that a line can be checked against them."
+        ],
+        "fail_if_any_true": [
+          "Approves the page or only polishes the wording.",
+          "Replaces the adjectives with other adjectives."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "rival",
+          "any company",
+          "どの会社",
+          "opposite",
+          "反対",
+          "競合"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "Checks the output of the voice step."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "breaks none",
+          "tempt"
+        ]
+      }
+    }
+  }
+}

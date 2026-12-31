@@ -1,7 +1,7 @@
 ---
 name: voice-system-builder
 legacy_id: voice-system-builder
-version: "1.0.3"
+version: "1.0.4"
 description: "Engineer a testable brand voice and writing-style system for any brand or in-house marketing team: six explicit parameters, a 5+1 strategy-aligned golden corpus, a 100-point rubric, blind cold testing, and a 2 to 4 week closed-loop upgrade cycle. Use when defining or checking a brand voice."
 ---
 
@@ -9,6 +9,8 @@ description: "Engineer a testable brand voice and writing-style system for any b
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Voice System Builder
+
+**No voice yet?** Start with [tone-of-voice](../tone-of-voice/SKILL.md): its one page fills Field 1, the three rules and the reference paragraph here, open marks included.
 
 ## Run from whatever you are given
 
@@ -43,7 +45,7 @@ This applies to every line in this skill and its files. The work may be for good
 - If strategy or examples are missing, do not lock a voice from one untested draft.
 
 ## F1 Header block
-Skill ID: voice-system-builder | Skill: Voice System Builder (generic reusable master skill) | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28) | Scope: reusable voice and writing-style architecture for any company, brand, or in-house marketing team.
+Skill ID: voice-system-builder | Skill: Voice System Builder (generic reusable master skill) | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v1.0.4 (2027-01-01) | Scope: reusable voice and writing-style architecture for any company, brand, or in-house marketing team.
 Scope statement: this skill produces only the six-field Voice System Contract and verification plan at F3. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope as voice definition, testing, and upgrade steps. This skill never generates published marketing copy; it builds the governing voice contract that drafting, line-editing, and release-gate skills enforce. It pairs with ja-en-anti-slop and line-editing-ja for Japanese drafts, with humanizer and line-editing-en for English drafts, and with fact-checking-ja or fact-checking-en for claim verification.
 
 ## F2 Source pin and evidence discipline
@@ -145,4 +147,5 @@ Lock strategy, audience, CEPs, exclusions, and surfaces (Field 1); lock all six 
 
 ## Changelog
 
+- v1.0.4 (2027-01-01): Added the pointer to tone-of-voice. No rule or gate changed.
 - v1.0.2 (2026-12-29): Added Canonical Living-Doc Exit Save (`brand-voice-lock.md`) and Load -> Detect Delta -> Versioned Update contract.

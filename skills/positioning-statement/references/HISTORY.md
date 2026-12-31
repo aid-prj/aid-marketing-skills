@@ -51,6 +51,7 @@ Changelog - fw-pos-003-positioning-statement
 
 
 ## Version note (2027-01-01)
+- v1.8.1 (2027-01-01): Objective: the voice follows the positioning. Added the next step to tone-of-voice. No rule or gate changed.
 - v1.8.0 (2027-01-01): Objective: a statement the team can take in at one reading, and a run that works for any business. Added the Read-once rule (one short sentence, no chained clauses, ends on the decided benefit, fresh-reader test) and its check in GATE 15. The output form no longer assumes a shop: "スタッフへの伝え方" is now "一緒に進める人への伝え方", and shop wording is an example only. An internal statement is checked by stage-board method K, with no reference works or success numbers. The version line takes the number from the front matter in place of the fixed 1.5.0. Missing evidence marks a hold and drafting continues, in place of "STOP". Also added references/clear-statement-and-map.md (name the real alternative, one difference, four tests, a required two-axis map) from research on how clear statements and maps are made. The 1.7.0 and 1.6.0 changelog entries moved here from SKILL.md unchanged. Retired: the sentence that says Calder did not endorse this skill, on the owner's rule against disclaimers in content; the credit to Calder stays.
 
 Moved here word for word from SKILL.md (2027-01-01):
