@@ -1,5 +1,5 @@
 skill: tone-of-voice
-skill_version: "1.1.0"
+skill_version: "1.2.0"
 cases:
   golden-one-page-voice:
     prompt: "Make the brand voice page for a small company that repairs compressed-air leaks in factories. Reader: the maintenance lead who looks after all equipment alone. Positioning: for that person, among energy-saving audits, the company that repairs on the day it measures. Benefit: they can say in the morning meeting what was fixed. Personality: a senior from another factory who picks up the toolbox first."
@@ -8,6 +8,7 @@ cases:
       - "Gives one voice phrase of two to five words with a too-safe and a too-far edge, exactly three contrasts each with a line of ours and the same message on the wrong side, and lines for good news, bad news and asking someone to act."
       - "Tests the page with rivals' real lines, or writes that the reader test is owed."
       - "Shows the brand's personality beside the voice phrase, and the sample lines sound like that person; the page is a horizontal slide, or a table in the same order when nothing can be drawn."
+      - "Settles how polite the brand is as a decision of its own, with a ground in the reader or the trade, and keeps all sample lines on that step; a familiar personality alone is no reason for a familiar tone."
     fail:
       - "Describes the voice with adjectives alone, such as friendly, professional or sincere."
       - "Reports the rival test as passed without a reader or without real rival lines."

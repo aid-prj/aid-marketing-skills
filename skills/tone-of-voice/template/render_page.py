@@ -11,7 +11,7 @@ page.json holds finished words only. Every key is needed unless it says optional
  "phrase": "...",                                                 the voice in a few words
  "contrasts": [{"rule": "We're X", "never": "never Y", "ours": "...", "wrong": "the same message as others write it"}, three of them],
  "situations": {"good": "...", "bad": "...", "act": "..."},       one text each, ready to send
- "back": {"positioning": "...", "too_safe": "...", "too_far": "...", "who": "...", "endings": "...",
+ "back": {"positioning": "...", "too_safe": "...", "too_far": "...", "who": "...", "endings": "how polite, and how sentences end",
           "use": "...", "avoid": "...", "good": "...", "bad": "...", "act": "...",
           "pieces": [["whose, and where", "what we take"], one to three], "rival_test": "whose lines, how many got through, who read them", "open": "..."},
  "theme": optional {"ink": "#111111", "bg": "#ffffff", "accent": "#...", "panel": "#...", "reason": "why these fit this brand"}
@@ -33,11 +33,11 @@ WORDS = {
  "ja": dict(title="{}の話し方", strat=("相手", "ほかとの違い", "相手が得ること"), person="人にたとえると", voice="話し方をひと言で", ours="こう書く", wrong="こう書かない",
   t=("いい知らせ", "悪い知らせ", "お願い"), pieces="手本にした文章",
   btitle="{}の話し方　書く人のための決まり", b=(("positioning", "ポジショニング"), ("too_safe", "無難すぎる文"), ("too_far", "やりすぎた文"),
-  ("who", "主語"), ("endings", "文の形"), ("use", "使う言葉"), ("avoid", "使わない言葉"), ("good", "いい知らせ"), ("bad", "悪い知らせ"), ("act", "お願い"), ("rival_test", "他社の文と比べて"), ("open", "まだ書けないこと"))),
+  ("who", "主語"), ("endings", "丁寧さと文の形"), ("use", "使う言葉"), ("avoid", "使わない言葉"), ("good", "いい知らせ"), ("bad", "悪い知らせ"), ("act", "お願い"), ("rival_test", "他社の文と比べて"), ("open", "まだ書けないこと"))),
  "en": dict(title="How {} talks", strat=("For", "Unlike others", "They get"), person="As a person", voice="The voice in a phrase", ours="We write", wrong="We don’t write",
   t=("Good news", "Bad news", "Asking"), pieces="Learned from",
   btitle="How {} talks: rules for writers", b=(("positioning", "Positioning"), ("too_safe", "Too safe"), ("too_far", "Too far"),
-  ("who", "Who speaks"), ("endings", "Sentences"), ("use", "Words we use"), ("avoid", "Words we don’t"), ("good", "Good news"), ("bad", "Bad news"), ("act", "Asking"), ("rival_test", "Rivals’ lines"), ("open", "Can’t say yet"))),
+  ("who", "Who speaks"), ("endings", "How polite"), ("use", "Words we use"), ("avoid", "Words we don’t"), ("good", "Good news"), ("bad", "Bad news"), ("act", "Asking"), ("rival_test", "Rivals’ lines"), ("open", "Can’t say yet"))),
 }
 FRONT = ("brand", "date", "status", "reader", "difference", "benefit", "personality", "phrase")
 

@@ -1,5 +1,18 @@
 # History
 
+## 1.2.0 (2027-01-01)
+
+A page whose personality was "a colleague" came out in the plain, familiar speech colleagues use with each other, and the owner turned it down as too casual. A reader had already called one line "a little familiar", and that had been taken as a pass. The cause: the step never decided how polite a brand is, so the tone was taken from the metaphor.
+
+- "How polite" is now a decision of its own in section 4, with a ground in the reader and the trade, made before a line is written. In doubt the more polite step.
+- A third reader takes the customer's place and marks each line as too casual, right or too stiff. A small mark is a finding.
+- Politeness may not be the contrast that carries the rival test: a rule about endings stops rivals' lines without saying anything about the brand.
+- The second slide and the voice file have a place for it.
+
+**What was tried,** with new AI readers, on that same page: moved one step up, to spoken polite Japanese. *First round:* the customer reader marked five of six lines right and the apology slightly too casual; one of four rival lines got through, because the old contrast had only been about endings. *Second round,* after the apology and two contrasts were redone: all six lines right, "would trust it with preparatory work", four of four rival lines failed, and three of them for what they say and not for how they end. Both times a reader picked the brand's personality out of five from the lines alone. The apology still reads as anybody's.
+
+**What wasn't tried:** this step in English, a brand that rightly speaks plainly to strangers, a smaller AI, real customers.
+
 ## 1.1.0 (2027-01-01)
 
 An owner looked at the Japanese sample page and found it very hard to read: the font, the layout and the grammar. They asked whether the clean-up skill had been used (no sign of it), whether the writing showed the brand's personality as well as its voice (the page left the personality out), and for a horizontal slide.

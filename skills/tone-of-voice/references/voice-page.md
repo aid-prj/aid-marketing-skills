@@ -31,6 +31,7 @@ Copy these lines into the voice file **as they stand**, each with the document a
    - The person in the personality line walks into that moment. What do they notice first, and what do they leave unsaid? → what we notice, how feeling shows
    - Which part of the usual sound has this reader stopped hearing? → where we stand apart
 3. **Write the direction** in two or three sentences from those answers. It isn't shown on the page. It filters the board.
+   Then settle **how polite** the brand is, by "How polite" in section 4. It's decided here, before a line is written.
 4. **Real pieces.** Go through 1.1 to 1.5 of [set the voice](set-the-voice.md). The pieces come from inside the direction. The brand's own living text comes first, however short it is: take all there is. When you choose for an absent owner, the board is for you: open until two or three pieces fit, and list the ones you left out.
 5. **Three contrasts,** by section 4.
 6. **The voice phrase,** last, out of the three.
@@ -60,7 +61,7 @@ The language is settled first, by "One language for the whole piece of work" in 
 |---|---|---|
 | **Positioning** | the approved statement, whole | two or three lines |
 | **Too safe / too far** | how you'd spot a text that is too tame for this brand, and one that overdoes it | two lines, J 19 · E 38 each |
-| **For every writer** | who speaks ("I", "we", nobody) · how sentences end · about five words we use · about five we don't | one or two lines each |
+| **For every writer** | who speaks ("I", "we", nobody) · how polite, and how sentences end · about five words we use · about five we don't | one or two lines each |
 | **What moves on which day** | good news, bad news, asking: what comes first, what goes up or down | one line each |
 | **Where it comes from** | the two or three real pieces that were picked: whose, and what we take. The full link stands in the voice file | two lines each |
 | **Rival test, and what isn't known yet** | whose lines, how many no contrast could stop, who read them · drafts, estimates, tests that are owed | one line each |
@@ -88,6 +89,15 @@ A line that needs a fact uses one from the record. There is none? Write it with 
 
 **Personality and voice are two things, and every line needs both.** The personality is who is standing there. The voice is how that person talks to this reader. Take each of our lines and ask: *would this person say it, and would they say it like this?* A line that is honest and short, but that any tidy tradesman could have sent, has the voice and no person in it. What would this one do, notice or leave out that others wouldn't? Put that into the line. A polite word at the end, or half a line about the reader's situation stuck in front of a company notice, doesn't put a person in it.
 - **Read the six lines one after another.** The same beat in all of them (a short sentence, then a short sentence) sounds like a machine with a rule. Let one run on where this person would.
+
+**How polite is a decision of its own.** The personality says who is standing there. It doesn't say how that person speaks to somebody they've never met. "A colleague" or "a friend next door" is about what they notice and how they help. Most readers meet the brand as strangers, many of them at work, with their own name on what they do with it. A brand that takes the familiar tone of its metaphor sounds pushy or not to be relied on, however kind the words are.
+
+- **Find the reader's own measure.** How do people who respect each other, and have just met, write to each other in this trade? Open two or three real texts of that kind. Then the owner's words on the subject, and the brand's living texts.
+- **Lay out the steps of your language.** Japanese: plain talk (だ, タメ口) · です・ます as spoken · です・ます with respectful forms (いただく, ご覧ください) · service keigo (いたします, ございます). English: slang and dropped words · plain with contractions · full sentences, no contractions · formal. Write one of our lines on two neighbouring steps, once as bad news and once as a request, and take the step on which this reader would neither draw back nor feel kept at the counter.
+- **In doubt, take the more polite of the two.** Warmth can be added by what we notice and offer. A tone that was too familiar can't be taken back. The plain, familiar step needs a ground: the owner chose it, or this reader's own world talks like that to strangers. A picked piece in that tone isn't a ground by itself: its writer speaks to followers or tells a story.
+- **The step holds everywhere**: good news, bad news and requests stand on the same one, or one step up where money, safety or a mistake is involved. Never one down. An article that tells a story may have its own form. Write that down as an exception, with the place it's allowed.
+- **Politeness isn't distance.** After moving up a step, read the six lines again: is the person still there? Then the help sits in the words. Gone? It was only in the endings. Go back to what they notice.
+- **It can't be the contrast that does the work.** "We don't use です・ます" stops most rivals' lines and says nothing about the brand. Take it away and run the rival test in your head: the other two must still stop something.
 
 - A rule must be true of our own lines too. "Don't open with a request" above a sample that opens with a request teaches the opposite.
 - On the slide each "never" is said in the words of this brand's work, not as a slogan. The wrong line fails for that one reason and no other: a stranger sees at once what's wrong with it.
@@ -158,6 +168,14 @@ A page about language has to be good language itself. All the text goes through 
 
 4. **A second reader** gets only our lines, without the page, and describes who wrote them: age, work, manner, how they stand to the reader. Then they choose from five personalities, with ours among them and one that is close. They pick another, or say of most lines "anybody would say that"? Rewrite the lines from the person, not from the rule.
 
+5. **A third reader is the customer.** Give them the reader line from the strategy as their own job and day, say that they've never heard of this brand, and show them only our lines, bad news and request included:
+
+> You get these from a company you don't know, while you're working. For each line: too casual, right, or too stiff? Copy the word that did it. Would you forward it to your boss or a customer as it stands? Would you trust it with your work?
+
+> 仕事中に、知らない会社からこの文が届きました。一行ずつ「くだけすぎ／ちょうどいい／かたすぎ」を付け、そう感じた言葉を写してください。このまま上司やお客さまに見せられますか。自分の仕事を任せられそうですか。
+
+One "too casual" or "too stiff" that names a word is enough to change that line. Two in the six, or "I wouldn't show this to anybody", and the step was wrong: go back to "How polite". "Mostly fine, a little familiar in places" is a finding, not a pass.
+
 Mend what they mark, then ask a new reader about the changed lines. Their wording is a suggestion: keep an approved line and the owner's own words.
 
 ## 8. Check, draw, show, save
@@ -172,6 +190,7 @@ Before you show it:
 - [ ] No fact is used in more than two boxes. Guesses are marked where they stand.
 - [ ] The three situations are there, and sound like one person.
 - [ ] The personality on the slide is the one from the brand sheet, and a reader who saw only our lines described that person.
+- [ ] How polite: the step is written down with its ground, all six lines stand on it, and a reader in the customer's place marked none of them too casual or too stiff.
 - [ ] Every line went through the clean-up skill, and a stranger read both slides. Nothing they stumbled over is left.
 - [ ] Looked at in half size: the phrase is seen first, no line breaks inside a word or a phrase, nothing is crowded.
 - [ ] Rival test: done, with its result, or "owed".
