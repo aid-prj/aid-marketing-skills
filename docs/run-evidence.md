@@ -150,7 +150,7 @@ Opening raw links in a browser leaves a separate code tool without local files. 
 If the code tool cannot fetch files, use its available local copies of the same revision or the source text already opened. Try the supported in-chat rendering path for each missing output. Keep the original templates, labels, attribution and checks. Record the attempted operation and concrete obstacle for each failure. Never infer that all rendering is unavailable from a missing dependency on one path.
 
 1. At each step list the frameworks actually used. Render one filled picture for each, using only this run's fields, original labels, order and attribution. An optional summary card is separate.
-2. For general frameworks, use [render_chat_sheet.py](../scripts/render_chat_sheet.py) with Pillow. Write UTF-8 JSON containing `title`, ordered `fields` (pairs of label and value), `source`, `reason`, `rejected`, `impact`, the applicable `credit` and the supported `theme`. Run `python3 scripts/render_chat_sheet.py sheet.json sheet.png` with fresh local paths. For missing glyphs select a suitable local file with `--font-file`. Keep the evidence returned alongside the picture. For model-specific sheets use the dedicated templates below.
+2. For general frameworks, use [render_chat_sheet.py](../scripts/render_chat_sheet.py) with Pillow. Write UTF-8 JSON containing `title`, ordered `fields` (pairs of label and value), `source`, `reason`, `rejected`, `impact`, the applicable `credit` and the supported `theme`. The four notes are drawn at the foot of the picture, so write them for the person who will read it: name the source with its date, and mark an estimate 推定 (in the reader's language). Set `show_notes` to `false` only for a reading copy of a sheet that already carries its own evidence. Run `python3 scripts/render_chat_sheet.py sheet.json sheet.png` with fresh local paths. For missing glyphs select a suitable local file with `--font-file`. Keep the evidence returned alongside the picture. For model-specific sheets use the dedicated templates below.
 3. Open each PNG and compare it to its fields, check credit, legibility and cropping. Repair and render again if needed. Attach the actual picture inline with the chat's image facility. Where supported, insert a Markdown image for the real attachment (for example `![Filled sheet](sandbox:/mnt/data/sheet.png)` when that file exists). Do not invent a path or upload case data to an external image service.
 4. Match the pictures to the frameworks. If local rendering is unavailable, use an available in-chat renderer or capture the filled chat template. Verify the content. A link, code, HTML, text fallback, reference photo or a file alone leaves the display check open. Check actual chat visibility when accessible and distinguish attachment from verified display. Keep drafting even if image delivery remains incomplete.
 
@@ -286,6 +286,12 @@ def render(data, target, font_file=None):
     if "credit" in data:
         words.append(filled(data["credit"]))
     notes = {k: filled(data[k]) for k in ("source", "reason", "rejected", "impact")}
+    japanese = re.search(r"[぀-ヿ一-鿿]", "".join(words))
+    # A reading copy of another sheet sets show_notes to false. A decision sheet shows them.
+    shown = [] if data.get("show_notes") is False else list(zip(
+        ("根拠", "選んだ理由", "選ばなかったもの", "これで変わること") if japanese else
+        ("Source", "Why this", "Not chosen", "What it changes"), notes.values()))
+    words += [v for pair in shown for v in pair]
     theme = data.get("theme") or {}
     if not isinstance(theme.get("reason"), str) or not theme["reason"].strip():
         theme = {}
@@ -352,9 +358,17 @@ def render(data, target, font_file=None):
         cursor += margin // 2
         add(label, 43)
         add(value, 51)
+    if shown:
+        cursor += margin // 2
+        rules.append(cursor)
+        cursor += margin // 2
+        for label, value in shown:
+            add(label, 32)
+            add(value, 40)
+            cursor += margin // 4
     if "credit" in data:
         cursor += margin // 2
-        add(words[-1], 40)
+        add(filled(data["credit"]), 40)
     height = cursor + margin
     if width * height > Image.MAX_IMAGE_PIXELS:
         raise ValueError("Split at a field boundary and preserve the title and credit.")
@@ -371,7 +385,7 @@ def render(data, target, font_file=None):
         if saved.tobytes() != im.tobytes():
             raise ValueError("Image readback failed.")
     return dict(png=str(target), title=title, fields=len(rows), notes=notes,
-                theme_reason=theme.get("reason") or "No identity supplied. Neutral grayscale and local type.",
+                notes_shown=bool(shown), theme_reason=theme.get("reason") or "No identity supplied. Neutral grayscale and local type.",
                 next_step="Inspect and embed this actual image inline. Chat display is unverified.")
 
 

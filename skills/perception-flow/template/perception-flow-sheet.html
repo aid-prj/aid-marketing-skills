@@ -83,7 +83,7 @@ function check(d){
    return false;
   });
   for(const k of ks){const v=o[k];if(typeof v!="string"||!v.trim())say(p+"."+k,'empty. Write the finished value. The sheet is not drawn with a gap or a mark in its place');else if(/[〈〉]|\bTBD\b|\bTODO\b|^[\-–.…?？]+$/i.test(v.trim()))say(p+"."+k,"placeholder left in");else if(MARK.test(v))say(p+"."+k,"a disclaimer mark ("+v.match(MARK)[0].trim()+"). The delivered sheet states finished values only: establish the value, or write the plan's working value with no mark; if it cannot be set, no sheet is made and the gap goes in the working record");else if(/\n/.test(v))say(p+"."+k,"line break. The sheet breaks lines itself")}return true};
- for(const k of Object.keys(d))if(!["theme","lang","date","frame","states","stimuli"].includes(k))say(k,"this part does not exist on the sheet");
+ for(const k of Object.keys(d))if(!["theme","lang","date","frame","states","stimuli","reader_test_stamp"].includes(k))say(k,"this part does not exist on the sheet");
  if(!/^\d{4}-\d{2}-\d{2}$/.test(d.date||""))say("date","write YYYY-MM-DD");
  if(draft)only(d.frame,KEYS.frame,"frame");
  else
@@ -136,6 +136,7 @@ function draw(d){const E=!d,lg=E?(new URLSearchParams(location.search).get("lang
   box(C[5][0],y,C[5][1],.75,ROLE.rule);if(i==6)box(C[5][0],y+RH-.75,C[5][1],.75,ROLE.rule);cell(E?null:"stimuli["+(i+1)+"].kpi",E?N.k:s.kpi,C[5][0],y,C[5][1]-4,RH,{px:0,soft:1,pre:"("+ROM[i]+").",z:8.5,ld:10.4,gap:lg=="ja"?"　":"   ",tail:E?[T.base+"　　",T.win]:[T.base+s.base,T.win+s.window],...hc});if(!E){drawn["stimuli["+(i+1)+"].base"]=s.base;drawn["stimuli["+(i+1)+"].window"]=s.window}
   box(C[6][0],y,C[6][1],.75,ROLE.rule);if(i==6)box(C[6][0],y+RH-.75,C[6][1],.75,ROLE.rule);cell(E?null:"stimuli["+(i+1)+"].media",E?N.m:s.media,C[6][0],y,C[6][1],RH,{px:0,...hc})}
  plain(T.credit,28,581,6.8,0,MUTE);
+ if(!E && d.reader_test_stamp){g.fillStyle=ACCENT;g.fillRect(28,72,300,17);plain(d.reader_test_stamp,34,84.5,11,1,PAPER)}
  if(E)return;if(wid(T.credit,6.8)>786)say("credit","font problem: the credit does not fit");
 }
 (async()=>{let d=null,bad=0;try{d=JSON.parse(document.getElementById("data").textContent)}catch(x){say("data","not valid JSON: "+x.message);bad=1}

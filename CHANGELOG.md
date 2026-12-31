@@ -7,6 +7,21 @@ This list covers the library as a whole. The newest version is at the top.
 - [The stage board](./docs/creative-decisions.md#the-last-pass-before-anything-is-shown), which every skill opens before a creative choice, now ends each finished piece with five checks: purpose, cut, hierarchy, keep and proof. Cutting never takes out an article's pictures and examples or the explanation a strategy needs.
 - Not yet run on a smaller model.
 
+## 2026-12-31: held fixes from a full chain run
+
+- [category-entry-points](./skills/category-entry-points/SKILL.md) 0.1.10: names no channel or place for a moment until media selection is approved, and `scripts/render_slide_link.cjs` draws its slide locally. The output specification moved word for word to its references folder. No text was removed.
+- [brand-holotype](./skills/brand-holotype/SKILL.md) 1.24.1: the four connections are also drawn as one checking slide, and an approved purpose is never dropped. [brand-holotype-check](./skills/brand-holotype-check/SKILL.md) 0.1.10 says which verdict wins when two fit.
+- [one-page-memo](./skills/one-page-memo/SKILL.md) 1.0.14: a memo that asks for money or approval gets one backup page.
+- [brand-syntax-model](./skills/brand-syntax-model/SKILL.md) 1.0.2: the brand grammar is drawn as a one-page slide, and the front door now runs this step.
+- [perception-flow](./skills/perception-flow/SKILL.md) 0.3.9: a journey sheet whose reader test has not run or has not passed is stamped as a draft. One section moved word for word to its references folder. No text was removed.
+
+## 2026-12-31: a request for money gets its return in the first reply
+
+- [one-page-memo](./skills/one-page-memo/SKILL.md) 1.0.13: two sums come before the memo when it asks for money. A missing return is estimated and marked, not left blank. The delivered memo has a place for the return, and states which of its two length and order rules wins. The slide outline comes only when slides are asked for.
+- [unit-economics-cac-roas-backwards](./skills/unit-economics-cac-roas-backwards/SKILL.md) 1.1.2: a budget payback sum, and which rule wins between "never estimated" and a marked estimate.
+- [purpose-sharpening](./skills/purpose-sharpening/SKILL.md) 0.1.2, front-door-triage 0.5.16 and Router v6.0.50: Row 10D-2 for a budget or plan to be approved with no memo yet, in four stages, without spending a reply on the purpose.
+- `scripts/render_chat_sheet.py` and its offline copy draw the source, the reason, what was not chosen and what it changes at the foot of each picture. Before, they were required and then left out. Existing skill text was not removed.
+
 ## 2026-12-31: finishing text without a licence removed
 
 - [ja-en-anti-slop](./skills/ja-en-anti-slop/SKILL.md) 2.0.0 no longer holds the Japanese and English finishing rules that came from another author without a licence. Finishing a Japanese draft now runs the Japanese review's passes; an English draft goes to [humanizer](./skills/humanizer/SKILL.md); the five checks run on both. The skill no longer translates between the two languages.

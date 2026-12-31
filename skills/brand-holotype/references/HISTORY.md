@@ -1,5 +1,7 @@
 # brand-holotype history
 
+- 1.24.1 (2026-12-31): Objective: the reader sees which connections hold, and an approved purpose is never lost. Added a checking slide of the four connections (`template/render_loop_sheet.py`) and the approved-purpose rule. No text was removed.
+
 History file for skills/brand-holotype. Moved out of SKILL.md on 2026-12-29 so the skill loads without its superseded copies. The text below is the block that stood between F12 and the Canonical Living-Doc Exit Save section, kept word for word. It is history: the governing rules are in SKILL.md, which overrides conflicting instructions here.
 
 # brand-holotype history

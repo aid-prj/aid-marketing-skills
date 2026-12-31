@@ -1,7 +1,7 @@
 ---
 name: brand-holotype-check
 legacy_id: MT-012
-version: "0.1.9"
+version: "0.1.10"
 description: "Check an existing brand definition on the eight elements of 音部大輔's Brand Holotype Model and list what to mend. Use to review a finished definition. To write one, use brand-holotype."
 ---
 
@@ -111,6 +111,8 @@ Every change is a new version saved as a new file and a new Doc beside the old. 
 4. Write the fix list in impact order. Contradictions and definition failures outrank wording weaknesses.
 5. Give the overall verdict by the Master's rule: まだ使えない when any element fails its definition test or a contradiction stands; 直せば使える when the failures are named and fixable without new strategy decisions; 使える when every element passes or is honestly 未確認 with no contradiction. If fewer than eight elements are supplied, record each missing one as 欠落 and cap the verdict at 直せば使える.
 6. Close with the decisions left to the business, the items held as 未確認, and the prescribed credit line.
+
+Verdict order: where both 「まだ使えない」 and 「直せば使える」 fit, use 「直せば使える」 when every failure is named and can be mended without a new strategy decision.
 
 Mend, do not only mark (2026-12-31): also test the four connections in `brand-holotype`. A connection that fails or is only conditional goes on the fix list, and 使える is not given while one remains. Then follow [the mend steps](../brand-holotype/references/mend.md): after the check output, give a working version marked as a candidate, with its fix list. For that working version only, this overrides F5 "silently repairing" and F6; the draft as written is still what gets judged.
 

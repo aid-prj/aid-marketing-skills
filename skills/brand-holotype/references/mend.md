@@ -17,7 +17,7 @@ For dates, use the plan's next dated goal. If there is none, propose a date and 
 
 6. Approved lines change only on the owner's yes. Until then the working version is a proposal.
 
-The delivered print sheet keeps its own layout and marks rule. The fix list and the check notes sit beside it, not on the sheet.
+The delivered print sheet keeps its own layout and marks rule. The fix list and the check notes sit beside it, not on the sheet. On the loop slide, show a mark only where a connection does not yet hold.
 
 ## How a sheet gets to click (working order)
 

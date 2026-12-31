@@ -1,0 +1,125 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Brand Holotype Model</title>
+<style>/*__DESIGN_TOKENS_ROOT__*/
+body{margin:0;background:var(--color-bg)}#out{display:block;width:100%;max-width:1920px;margin:0 auto}
+@media print{.design-reason{display:none}}</style>
+<img id="out" alt=""><div class="design-reason" id="design-reason"></div>
+<!-- One 16:9 working slide: the Brand Holotype Model (音部大輔) with its four connections drawn as a loop
+(market and rivals -> features -> benefit -> target -> market; the cause defines all four).
+It is for checking the links before approval; the locked print sheet (brand-holotype-sheet.html) is unchanged.
+Data: the same JSON as sheet-data.example.json, plus links: four {mark, note} in loop order. Break lines by phrase with \n. -->
+<script id="data" type="application/json">null</script>
+<script>
+// Supply a fresh theme per sheet. Explain each choice from this brand's objective
+// and strategy, existing identity or user input in reason. Never use slides as logo inputs.
+// Colors: bg, ink, accent, rule, soft_fill, secondary_label, accent_tint (six-digit hex).
+// font is a CSS family list. Only the surrounding page shows the rationale.
+function resolveTheme(theme, host, en=false) {
+  const css=getComputedStyle(document.documentElement);
+  const token=k=>css.getPropertyValue(k).trim();
+  let reason=theme?.reason;
+  if(theme==null){
+    const raw=token("--design-reason");
+    if(raw.startsWith('"')&&raw.endsWith('"'))
+      reason=raw.slice(1,-1).replace(/\\([0-9a-f]{1,6})\s?/gi,(_,code)=>String.fromCodePoint(parseInt(code,16)));
+  }
+  reason=typeof reason==="string"&&!reason.trim().startsWith("<")?reason.trim():"";
+  const source=(key,prop)=>reason?(theme==null?token(prop):theme[key]):null;
+  const set=(prop,value)=>{host.style.setProperty(prop,value);return value};
+  const color=(key,gray)=>{
+    const prop="--color-"+key.replaceAll("_","-"), value=source(key,prop);
+    if(typeof value==="string"&&/^#([\da-f]{3}|[\da-f]{6}|[\da-f]{8})$/i.test(value))
+      return set(prop,value.length===4?value.replace(/[\da-f]/gi,d=>d+d):value);
+    return set(prop,"#"+gray.toString(16).padStart(2,"0").repeat(3));
+  };
+  const bg=color("bg",255);
+  const dark=bg.slice(1,7).match(/../g).reduce((v,c,i)=>
+    v+[.2126,.7152,.0722][i]*Math.pow(parseInt(c,16)/255,2.2),0)<.18;
+  const font=source("font","--font-primary");
+  const valid=typeof font==="string"&&font.trim()&&CSS.supports("font-family",font)&&!/[();{}]/.test(font);
+  return {bg,ink:color("ink",dark?255:0),accent:color("accent",dark?240:34),
+    rule:color("rule",dark?148:128),soft_fill:color("soft_fill",dark?30:245),
+    secondary_label:color("secondary_label",dark?216:80),accent_tint:color("accent_tint",dark?46:230),
+    font:set("--font-primary",valid?font:"system-ui"),
+    reason:reason||(en?"No supported design choices supplied. Using grayscale and system type.":
+      "配色と書体の根拠がないため、グレースケールと端末の標準書体を使いました。")};
+}
+(()=>{
+const d=JSON.parse(document.getElementById("data").textContent), blank=d===null||d.blank===true, v=d||{}, en=v.lang==="en";
+const T=resolveTheme(v.theme,document.body,en), errors=[];
+document.getElementById("design-reason").textContent=T.reason;
+const L={name:"ブランド・ホロタイプ・モデル",credit:"Brand Holotype Model：音部大輔 (Daisuke Otobe), Coup Marketing Company『The Art of Marketing マーケティングの技法』（宣伝会議、2021年）に基づく"};
+const get=(o,k)=>typeof o?.[k]==="string"&&o[k].trim()?o[k].trim():"";
+const need=(o,k,n)=>{const x=get(o,k);if(!x&&!blank)errors.push(n+": missing");return x};
+const taigi=v.taigi||{},market=v.market||{},target=v.target||{};
+const links=Array.isArray(v.links)?v.links:[];
+if(!blank&&links.length!==4)errors.push("links: give four {mark, note} in loop order; leave mark and note empty where the link holds");
+const W=1920,H=1080,c=document.createElement("canvas");c.width=W*2;c.height=H*2;const g=c.getContext("2d");g.scale(2,2);
+g.fillStyle=T.bg;g.fillRect(0,0,W,H);g.textBaseline="alphabetic";
+// One type scale: title, strategy sentence, body, label, note. Size and weight step down together.
+const TITLE=40,HERO=32,STEP=26,BODY=24,NOTE=18,MIN=22;
+const font=(z,b)=>g.font=(b===true?"700 ":b?b+" ":"400 ")+z+"px "+T.font;
+// Break between words, and keep closing marks with the text before and opening marks with the text after.
+const seg=new Intl.Segmenter(en?"en":"ja",{granularity:"word"});
+const wrap=(t,w)=>{const out=[];for(const p of t.split("\n")){const u=[];
+ for(const {segment:s} of seg.segment(p)){const q=u[u.length-1];
+  if(q!==undefined&&(!en&&(/[0-9０-９]$/.test(q)&&/^[人件枚分年月日社回行版個台本名歳円%％]/.test(s)||/(^|[^\u4e00-\u9fff])[逆再未非各]$/.test(q)&&/^[\u4e00-\u9fff]/.test(s))||/^[、。，．！？」』）)】］”’,.!?:;ー・]/.test(s)||/[「『（(【［“‘]$/.test(q)||!en&&/^[\u3040-\u309f]{1,3}$/.test(s)&&/[^、。」』）］]$/.test(q)&&q.length<9))u[u.length-1]+=s;else u.push(s)}
+ let l="";for(let s of u){if(l&&g.measureText(l+s.trimEnd()).width>w){out.push(l.trimEnd());l=""}
+  while(g.measureText(s.trimEnd()).width>w&&s.length>1){let n=s.length;while(n>1&&g.measureText(s.slice(0,n)).width>w)n--;out.push(s.slice(0,n));s=s.slice(n)}l+=s}
+ out.push(l.trimEnd())}return out};
+const text=(name,t,x,y,w,h,z,min,o={})=>{let lines,lh;for(;;z--){font(z,o.bold);lines=wrap(t,w);lh=z*(o.lh||1.45);if(lines.length*lh<=h+1||z<=min)break}
+ if(lines.length*lh>h+1)errors.push(name+": overflows its place. Shorten the wording without dropping its meaning.");
+ g.fillStyle=o.color||T.ink;g.textAlign=o.align||"left";const ax=o.align==="right"?x+w:o.align==="center"?x+w/2:x;
+ lines.forEach((l,i)=>g.fillText(l,ax,y+i*lh+z*1.08));g.textAlign="left";return y+lines.length*lh};
+const one=(t,x,y,w,z,o)=>text("label",t,x,y,w,z*1.45,z,NOTE,o);
+const path=(p,w=1.5,col=T.ink)=>{g.strokeStyle=col;g.lineWidth=w;g.beginPath();p.forEach(([x,y],i)=>i?g.lineTo(x,y):g.moveTo(x,y));g.stroke()};
+const arrow=(p,w=1.5,col=T.ink)=>{path(p,w,col);const [a,b]=p.slice(-2),t=Math.atan2(b[1]-a[1],b[0]-a[0]),s=11;path([[b[0]-s*Math.cos(t-.5),b[1]-s*Math.sin(t-.5)],b,[b[0]-s*Math.cos(t+.5),b[1]-s*Math.sin(t+.5)]],w,col)};
+const box=(x,y,w,h)=>{g.strokeStyle=T.ink;g.lineWidth=1.5;g.strokeRect(x,y,w,h)};
+const M=60,R=1820,PAD=20,MUTE={color:T.secondary_label},BOLD={bold:true};
+const body=(name,t,x,y,w,h,o={})=>text(name,t,x,y,w,h,BODY,MIN,{lh:1.32,...o});
+const step=(t,x,y,w,o={})=>text("label",t,x,y,w,STEP*1.4,STEP,BODY-2,{bold:true,...o});
+const wide=(t,z,b)=>{font(z,b);return g.measureText(t).width};
+one(L.name,M,26,900,TITLE,BOLD);
+text("brand",get(v,"brand")+"\u3000"+get(v,"date"),1000,38,R-1000,34,BODY,NOTE,{align:"right"});
+g.fillStyle=T.accent;g.fillRect(M,84,R-M,4);
+// 大義: the centre that defines the four connected boxes
+step("大義",M,98,120,{color:T.accent});one("4つのつながりは、すべて大義から決まる",M+92,106,700,NOTE,MUTE);
+const rows=(list,x,vx,w)=>{let y=140;for(const [label,k] of list){const t=k==="purpose"?get(taigi,k):need(taigi,k,"taigi."+k);if(!t)continue;
+ one(label,x,y+6,vx-x-8,NOTE,MUTE);y=body("taigi."+k,t,vx,y,w,68)+5}return y};
+rows([["Purpose","purpose"],["Vision","vision"],["Mission","mission"]],M,M+100,900);
+rows([["Value","value"],["Role","role"]],1110,1190,R-1190);
+const head=(t,x,y,w)=>text("label",t,x+PAD,y+10,w-PAD*2,40,STEP,BODY,BOLD);
+const sub=(t,x,y)=>one(t,x+PAD,y,460,NOTE,MUTE);
+// middle tier
+const y1=282,h1=296,X=[60,710,1360],W1=500;
+X.forEach(x=>box(x,y1,W1,h1));
+head("市場・競合",X[0],y1,W1);sub("製品カテゴリー市場",X[0],y1+56);
+let y=body("market.category",need(market,"category_market","market.category_market"),X[0]+PAD,y1+80,W1-PAD*2,66);
+sub("ベネフィット市場",X[0],y+16);body("market.benefit",need(market,"benefit_market","market.benefit_market"),X[0]+PAD,y+40,W1-PAD*2,y1+h1-y-44);
+head("ターゲット消費者",X[1],y1,W1);sub("ブランド・ターゲット",X[1],y1+56);
+y=body("target.brand",need(target,"brand_target","target.brand_target"),X[1]+PAD,y1+80,W1-PAD*2,130);
+sub("プロモーション・ターゲット",X[1],y+12);body("target.promotion",need(target,"promotion_target","target.promotion_target"),X[1]+PAD,y+36,W1-PAD*2,y1+h1-y-38);
+head("ベネフィット",X[2],y1,W1);body("benefit",need(v,"benefit","benefit"),X[2]+PAD,y1+62,W1-PAD*2,h1-70);
+// bottom tier
+const y2=660,h2=250,X2=[60,520,980,1440],W2=420;
+[["エクイティ","equity"],["パーソナリティ","personality"],["アイコン","icon"],["機能・性能","function_performance"]].forEach(([l,k],i)=>{
+ box(X2[i],y2,W2,h2);head(l,X2[i],y2,W2);body(k,need(v,k,k),X2[i]+PAD,y2+62,W2-PAD*2,h2-70)});
+// the loop
+const mark=i=>get(links[i],"mark"),markStyle=i=>({bold:true,color:links[i]?.holds===false?T.accent:T.ink});
+const lab=(t,x,y,w,align,o)=>text("link",t,x,y,w,30,22,NOTE,{align,...o});
+arrow([[310,y1+h1],[310,618],[1500,618],[1500,y2-2]],2.5,T.accent);
+lab("① 模倣できない → 独自機能・資源",330,586,560,"left",{bold:true});lab(mark(0),900,586,200,"left",markStyle(0));
+arrow([[1800,y2],[1800,y1+h1+3]],2.5,T.accent);
+lab("② 提供可能にする",1520,586,265,"right",{bold:true});lab(mark(1),1520,624,265,"right",markStyle(1));
+[[X[2],X[1]+W1,2,"③ 欲求を","刺激する"],[X[1],X[0]+W1,3,"④ 購入・","検討する"]].forEach(([from,to,i,a,b])=>{
+ const cx=(from+to)/2,my=y1+150;arrow([[from,my],[to+3,my]],2.5,T.accent);
+ lab(a,cx-72,my-70,144,"center",{bold:true});lab(b,cx-72,my-42,144,"center",{bold:true});lab(mark(i),cx-72,my+12,144,"center",markStyle(i))});
+// what each mark rests on
+const lone=links.filter(k=>get(k,"note")).length===1;
+links.forEach((k,i)=>{if(!get(k,"note"))return;const x=lone||i<2?M:980,yy=lone?930:930+(i%2)*40;
+ text("note","①②③④"[i===2?2:i===3?3:i]+"\u3000"+get(k,"mark")+"："+get(k,"note"),x,yy,lone?1790:890,34,22,NOTE)});
+one(L.credit,M,1034,1800,16,MUTE);
+const png=errors.length?null:c.toDataURL("image/png");if(png){const i=document.getElementById("out");i.src=png;i.alt=L.name+" "+(v.brand||"")}
+else document.getElementById("design-reason").textContent=errors.join("\n");
+window.RESULT={ok:!errors.length,errors,blank,png,reason:T.reason};
+})();
+</script></html>
