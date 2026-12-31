@@ -12,3 +12,6 @@
 
 ## Version note (2026-12-31, merge)
 - ja-en-anti-slop 1.0.0: stop-ai-slop-jp 0.1.13 and unslop-ja-en were joined. The former SKILL.md is references/japanese-review.md; rules.md, background.md and this history moved with it. Where the review or its pinned primary clashes with the finishing rules, SKILL.md section "Which rule wins" decides. No text was removed.
+
+## Version note (2026-12-31, removal)
+- ja-en-anti-slop 2.0.0: the finishing text that came from another author without a licence was removed at the owner's request, with the rules that existed only to let it win a clash. The Japanese review's own rules apply again as written. Finishing now runs the Japanese review's passes, or humanizer for English, then the five checks.
