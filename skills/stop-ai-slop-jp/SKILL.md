@@ -1,7 +1,7 @@
 ---
 name: stop-ai-slop-jp
 legacy_id: stop-ai-slop-jp
-version: "0.1.12"
+version: "0.1.13"
 description: "Review a Japanese draft and remove the marks of AI writing, after Daichi Nagashima's stop-ai-slop-jp. Use when 日本語の文章 sounds stiff, uniform or AIっぽい. For English, use the English AI-slop review skill."
 ---
 
@@ -70,12 +70,14 @@ The five fields are produced in the block's order: 判定； 指摘リスト; �
 8. Run the full 35-item quick check in its five groups; score the five axes （立場、リズム、主体性、具体性、削減） at 1 to 10 each; state the total and, below 35 of 50, the rewrite verdict.
 9. Assemble the output in the F8 layer order, run F4, record it through F9, and close ② with the credit line character-exact.
 
+Library additions (2026-12-31): while doing passes 3 to 7, also run the five checks under "Library additions (2026-12-31)" in [references/rules.md](references/rules.md): 作業の残り、指す先と呼び名、翻訳調と言わない組み合わせ、確かめていない数と主張、読点とかっこの詰め込み. They are this library's own checks, kept apart from the pinned primary, and their findings go into the existing 指摘リスト and 書き換え文.
+
 Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order. No other content is changed.
 
 ## Required reading (part of this skill)
 
 The files below are part of this skill, not optional background. Read each one at the point named and follow it exactly. If a file cannot be read, stop and say so instead of continuing without it.
 
-- [references/rules.md](references/rules.md): read before you produce the output, and again before you finish. It holds: F1 Header block; F4 Mandatory self-check list (verbatim from the Master, §13.1; run at the end of every output, recorded with the build, never printed in an output); F5 Exclusions (named; from the Master, §9 and §13.2); F6 No additions rule; F7 Deviation classes (carried verbatim; checked on every build and every output); F8 Reader layers (fixed shape; Master §15 and §16); F9 Internal self-check gate; F10 Test hooks; F11 No leakage; F12 Custody; Solo-Owner Minimum Intake（最小入力・個人事業主向け）; Amendment 2026-12-26 (Batch 1A solo-owner usability & fault fix: v0.1.4); Terminal output: Dual-Mode Markdown Default + Optional Visual Summary Card (PNG) / 最終出力：Markdown標準出力＋任意ビジュアル要約カード（PNG）; Delivered-Sheet Gate (2026-12-27 Standing Override); Working Verification Material (Self-Contained; Never Printed in Reader Output); Design Specification (Self-Contained; Certification Gate).
+- [references/rules.md](references/rules.md): read before you produce the output, and again before you finish. It holds: F1 Header block; F4 Mandatory self-check list (verbatim from the Master, §13.1; run at the end of every output, recorded with the build, never printed in an output); F5 Exclusions (named; from the Master, §9 and §13.2); F6 No additions rule; F7 Deviation classes (carried verbatim; checked on every build and every output); F8 Reader layers (fixed shape; Master §15 and §16); F9 Internal self-check gate; F10 Test hooks; F11 No leakage; F12 Custody; Solo-Owner Minimum Intake（最小入力・個人事業主向け）; Amendment 2026-12-26 (Batch 1A solo-owner usability & fault fix: v0.1.4); Terminal output: Dual-Mode Markdown Default + Optional Visual Summary Card (PNG) / 最終出力：Markdown標準出力＋任意ビジュアル要約カード（PNG）; Delivered-Sheet Gate (2026-12-27 Standing Override); Working Verification Material (Self-Contained; Never Printed in Reader Output); Design Specification (Self-Contained; Certification Gate); Library additions (2026-12-31): 仕上げ前の5点検.
 - [references/background.md](references/background.md): read when you need the source, evidence labels or a worked example. It holds: F2 Source pin and evidence discipline.
-- [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Version note (2026-12-27); Version note (2026-12-28).
+- [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Version note (2026-12-27); Version note (2026-12-28); Version note (2026-12-31).
