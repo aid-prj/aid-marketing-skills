@@ -1,7 +1,7 @@
 ---
 name: brand-holotype-check
 legacy_id: MT-012
-version: "0.1.8"
+version: "0.1.9"
 description: "Check an existing brand definition on the eight elements of 音部大輔's Brand Holotype Model and list what to mend. Use to review a finished definition. To write one, use brand-holotype."
 ---
 
@@ -36,6 +36,7 @@ This applies to every line in this skill and its files. The work may be for good
 - Framework: MT-012, Brand Holotype Model 8-element check (method). The check companion to brand-holotype-check Brand Holotype Model.
 - Author credit: Brand Holotype Model is by 音部大輔 (Daisuke Otobe). The element definitions follow the settled brand-holotype-check Master.
 - Skill version: v0.1.8 (2026-12-20).
+- Skill version: v0.1.9 (2026-12-31), the current one.
 Master version: v1.0.
 - Job: given a drafted set of eight Brand Holotype Model elements for one brand, check each element against its definition, check the causal fit and contradictions between elements, and return a verdict per element plus a fix list. This skill checks a draft. It does not author one.
 
@@ -47,26 +48,9 @@ Master version: v1.0.
 - Evidence labels: [A] pinned source, [C] author case, [I] interpretation, [P] named practitioner material, [Local] local design choice. Labels live in builder records, never in reader-facing output.
 - Absent evidence is written 未確認 or 欠落, never filled in. No numeric score exists in the source; none is produced.
 
-## F3 MANDATORY OUTPUT RULES (verbatim from the Master, §2S)
+## F3 MANDATORY OUTPUT RULES
 
-BEGIN OUTPUT SPEC
-出力は次の順で出す。① まず3行、③ 平らな説明、② 詳しい点検結果。
-
-① まず3行: 判定を一文で言い、今週直すことを一つ書き、今日決めることがあればそれを書く。
-
-③ 平らな説明: 結論、なぜ、次にやること (3つまで)、スタッフへの伝え方の順で書く。②が言っていないことを言わない。
-
-② 詳しい点検結果は、次の5つの部分をこの順で持つ。
-
-1. 判定のまとめ: 全体の判定を「使える」「直せば使える」「まだ使えない」のどれか一つで書き、要素ごとの判定の数を添える。
-2. 要素ごとの点検: 大義、市場・競合、ターゲット消費者、ベネフィット（便益）、機能・性能、エクイティ、パーソナリティ（人格）、アイコンの順で、各要素について (a) 書かれていること、(b) 定義に合っているか、(c) 根拠があるか未確認か、(d) 判定 (よい、直す、未確認のまま残す) を書く。
-3. 要素のあいだの点検: 市場・競合とターゲット消費者とベネフィットと機能・性能のつながり、ベネフィットと機能・性能の対 (「I can X because Y enables it.」の形で書けるか)、大義が外向きか、エクイティの現在と目標が分かれているか、パーソナリティがターゲット消費者とベネフィットから導かれているか、アイコンが継続性の資産か、安定層 (大義、エクイティ、パーソナリティ、アイコン) と施策や案の矛盾がないか、を点検し、矛盾があれば要素名を挙げて書く。
-4. 直すことの一覧: 影響の大きい順に、各項目で要素名、問題、直すために必要な証拠または書き直しを書く。
-5. 決めること: 店や会社の側が決めることと、未確認のまま残すことを分けて書く。
-
-最後に次の出典行をそのまま置く。
-出典：Brand Holotype Model（音部大輔）の8要素にもとづく点検。要素の定義は「Brand Holotype & Perception Flow Operating Framework」第1節による。
-END OUTPUT SPEC
+The verbatim Master rules are in [references/output-rules.md](references/output-rules.md). Read them before you produce the output and follow them exactly. They are part of this skill.
 
 ## F4 Mandatory self-check list (verbatim from the Master, §13.1; run at the end of every output, recorded with the build, never shown in the output)
 
@@ -94,29 +78,9 @@ END OUTPUT SPEC
 
 The skill produces only the output in F3. No extra sections, no hand-offs, no tactic or execution brief in front of or behind the check output. Candidate rewrites appear only inside the fix list (② part 4), marked as candidates.
 
-## F7 Deviation classes (carried verbatim; checked on every build and every output)
+## F7 Deviation classes
 
-- D1. Framework sentence not one clean sentence in one language (hybrid template, broken syntax).
-- D2. Positioning target component misplaced / not identifiable as the first of the three parts.
-- D3. Positioning category too generic to function as a frame of reference.
-- D4. Point of difference framed as a temporary convenience (capacity, season, schedule) instead of a personally meaningful experience.
-- D5. Plain block / 3-line summary not placed first; technical body leads.
-- D6. Unexplained jargon left in the output.
-- D7. Credit line wording/format deviates from the prescribed exact credit line.
-- D8. Citations without the required short FOUND quotes; invented labels not in the source.
-- D9. Importing excluded frameworks or taxonomies the Master explicitly keeps out.
-- D10. Custom grid/fields instead of the Master's required dimensions and exact output fields; per-dimension evidence states missing.
-- D11. Skipping the Master's output specification: required audits, per-field evidence trail, horizon/UNRESOLVED hold missing.
-- D12. Non-prescribed sections or hand-offs added.
-- D13. Output drifts into a tactic/execution brief, displacing the framework's own output.
-- D14. Compact-field expansion (a short-sentence field expanded into multiple lines/concepts).
-- D15. Runtime self-check section omitted in one case; format uneven across cases.
-- D16. Inventing an extra checklist item not in the Master.
-- D17. Declaring a job/claim settled or "most important" without per-dimension evidence, claim trail, rival explanations, uncertainty marking.
-- D18. Actor/job or field boundaries blurred.
-- D19. Invented or unmarked facts (not tied to brief facts, not marked provisional / 要確認).
-- D20. Uneven craftsmanship across the 3 cases (one output weaker or hedged).
-- D21. Internal tags, rule numbers, or builder labels leaking into reader-facing output.
+The verbatim list is in [references/deviation-classes.md](references/deviation-classes.md). Check it on every build and every output. It is part of this skill.
 
 ## F8 Reader layers (fixed shape; Master §15 and §16)
 
@@ -148,6 +112,8 @@ Every change is a new version saved as a new file and a new Doc beside the old. 
 5. Give the overall verdict by the Master's rule: まだ使えない when any element fails its definition test or a contradiction stands; 直せば使える when the failures are named and fixable without new strategy decisions; 使える when every element passes or is honestly 未確認 with no contradiction. If fewer than eight elements are supplied, record each missing one as 欠落 and cap the verdict at 直せば使える.
 6. Close with the decisions left to the business, the items held as 未確認, and the prescribed credit line.
 
+Mend, do not only mark (2026-12-31): also test the four connections in `brand-holotype`. A connection that fails or is only conditional goes on the fix list, and 使える is not given while one remains. Then follow [the mend steps](../brand-holotype/references/mend.md): after the check output, give a working version marked as a candidate, with its fix list. For that working version only, this overrides F5 "silently repairing" and F6; the draft as written is still what gets judged.
+
 ## Definition tests (brief; the Master's §3 is the record)
 
 - 大義: outward role toward society, visible in long-term choices, constraints, sacrifices, investments. A slogan with no choices behind it fails. Values or inner essence in this box is a confusion.
@@ -169,6 +135,7 @@ Upstream-change cascade rule: when `brand-holotype-lock.md` changes, show the us
 ## Changelog
 
 
+- v0.1.9 (2026-12-31): The check now also tests the four connections and, for a weak one, gives a working version with its fix list. Two verbatim blocks moved word for word to references.
 - v0.1.7 (2026-12-29): Added Canonical Living-Doc Exit Save (`brand-holotype-lock.md`) and Load -> Detect Delta -> Versioned Update contract with upstream-change cascade and STALE marker rule.
 - v0.1.5 (2026-12-28): Standardized framework name to Brand Holotype Model in full per owner naming rule.
 - v0.1.0, 2026-12-20: first build from MT-012 Master v1.0, under the prevention pack (F rules, section F plain-layer rules, section G shape gate, F4 amendment).

@@ -506,3 +506,6 @@ Upstream-change cascade rule: when `brand-holotype-lock.md` changes, show the us
 
 ### T5.6 Confirmed by the 2026 edition
 - The consumer-subject Benefit and brand-subject Equity split, and the eight-box structure, match the 2026 edition. Source: 音部大輔『ブランディングの文法 意味と市場の創造』（宣伝会議, 2026）, pp. 98-107. No rule change.
+
+## Mend a weak connection (2026-12-31)
+When a connection or an element of the sheet fails, or holds only on a condition, follow [mend](mend.md) before asking for approval. When the boxes pass but the sheet does not yet convince, follow its working order, [How a sheet gets to click](mend.md#how-a-sheet-gets-to-click-working-order).
