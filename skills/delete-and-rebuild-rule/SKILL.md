@@ -57,7 +57,7 @@ Before any decision output, verify that all required inputs are supplied, specif
 12. **Independent Verifier (required for regeneration):** a person or fresh run that did not produce the rebuilt deliverable.
 13. **Project Overlay Rules (optional):** any project-specific configuration supplied by the requester, used only as input and never written into this skill.
 
-Run `decision-research-readiness-gate` on these inputs. If a required input for the current stage is missing or unconfirmed, stop and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. While on hold, the affected output does not advance to release and is not edited. A copy-level correction needs only inputs 1, 2, 3, 6, 9, 10, and 11. Never invent failures, causes, source facts, upstream fixes, or provenance.
+Run `decision-research-readiness-gate` on these inputs. If a required input for the current stage is missing or unconfirmed, stop and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. While on hold, the affected output does not advance to release and is not edited. A copy-level correction needs only inputs 1, 2, 3, 6, 9, 10, and 11. Never invent failures, causes, source facts, upstream fixes, or provenance. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 
 ## F3 MANDATORY OUTPUT RULES
 BEGIN OUTPUT SPEC

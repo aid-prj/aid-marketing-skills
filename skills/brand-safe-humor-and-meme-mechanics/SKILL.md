@@ -43,13 +43,13 @@ Before any draft output, verify that all required inputs are supplied, specific,
 9. **Slot Cap (optional):** the share of posts that may be humor, and spacing rules such as never two humor posts in a row.
 10. **Brand Overlay Rules (optional):** any other project-specific configuration supplied by the requester, used only as input and never written into this skill.
 
-If input 1 (Brand Voice & House Style), input 2 (Target Audience Cohort), or input 3 (Cohort Emoji and Symbol Evidence, when an emoji or symbol is proposed and the brand does not ban all emoji and symbols) is missing or unconfirmed, stop immediately and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. If input 4 (Platform) or input 5 (Punch Targets) is missing, also return **`HOLD: Research Required`**. Never invent brand voice rules, cohort readings, receipts, or evidence.
+If input 1 (Brand Voice & House Style), input 2 (Target Audience Cohort), or input 3 (Cohort Emoji and Symbol Evidence, when an emoji or symbol is proposed and the brand does not ban all emoji and symbols) is missing or unconfirmed, stop immediately and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. If input 4 (Platform) or input 5 (Punch Targets) is missing, also return **`HOLD: Research Required`**. Never invent brand voice rules, cohort readings, receipts, or evidence. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 
 ## F3 MANDATORY OUTPUT RULES
 BEGIN OUTPUT SPEC
 
 ### Stage 0: Evidence gate
-Run `decision-research-readiness-gate` on the Required Evidence Inputs. If Brand Voice & House Style, Target Audience Cohort, or required Cohort Emoji and Symbol Evidence is missing or unconfirmed, output `HOLD: Research Required` with each gap named, and stop. Do the same if Platform or Punch Targets is missing.
+Run `decision-research-readiness-gate` on the Required Evidence Inputs. If Brand Voice & House Style, Target Audience Cohort, or required Cohort Emoji and Symbol Evidence is missing or unconfirmed, output `HOLD: Research Required` with each gap named, and stop. Do the same if Platform or Punch Targets is missing. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 
 ### Stage 1: Slot lock
 Record each slot value with its source and date. Apply brand-level overrides from Brand Voice & House Style first. Merge the Off-Limits List with the default list in Stage 3. Choose the Meme Format Library (supplied, or the default eight formats).
@@ -176,7 +176,7 @@ END OUTPUT SPEC
 | Q13 | Draft status | checkable | Packet marked DRAFT ONLY; nothing posted, scheduled, or published |
 
 ## Procedure
-1. Collect the Required Evidence Inputs and run `decision-research-readiness-gate`. If Brand Voice & House Style, Target Audience Cohort, or required Cohort Emoji and Symbol Evidence is missing or unconfirmed, return `HOLD: Research Required` and stop.
+1. Collect the Required Evidence Inputs and run `decision-research-readiness-gate`. If Brand Voice & House Style, Target Audience Cohort, or required Cohort Emoji and Symbol Evidence is missing or unconfirmed, return `HOLD: Research Required` and stop. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 2. Stage 1: lock slots and apply brand-level overrides.
 3. Stage 2: pick one punch target and one format; write the ordinary version, shift one thing, turn explanation into a scene, write distinct supported candidates, and choose one.
 4. Stage 3: run the Punch-Up-Only and off-limits check.

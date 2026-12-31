@@ -51,7 +51,7 @@ Before any decision output, verify that all required inputs are supplied, specif
 6. **Edge-Case Test Set (required before verification):** edge cases drawn from real situations, with the expected decision for each and the grading rubric. If no edge-case set exists, verification returns `HOLD: Research Required`; a provisional refactor may still be recorded.
 7. **Project Overlay Rules (optional):** any project-specific configuration supplied by the requester, used only as input and never written into this skill.
 
-Run `decision-research-readiness-gate` on these inputs. If input 1, 2, or 3 is missing or unconfirmed, stop immediately and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. If input 4 or 5 is not supplied, return `HOLD: Research Required` for that input. If input 6 is missing, return `HOLD: Research Required` for verification and adoption. Never invent objectives, evidence, constraints, owner decisions, or test results.
+Run `decision-research-readiness-gate` on these inputs. If input 1, 2, or 3 is missing or unconfirmed, stop immediately and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. If input 4 or 5 is not supplied, return `HOLD: Research Required` for that input. If input 6 is missing, return `HOLD: Research Required` for verification and adoption. Never invent objectives, evidence, constraints, owner decisions, or test results. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 
 ## F3 MANDATORY OUTPUT RULES
 BEGIN OUTPUT SPEC

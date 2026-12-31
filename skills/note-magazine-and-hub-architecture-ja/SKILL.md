@@ -48,7 +48,7 @@ Before designing or updating a Note Magazine and hub architecture, verify all fo
 3. **Target reader job-to-be-done taxonomy:** verify the audience and tasks against the current brief and reader evidence. Flag examples that miss that audience.
 4. **Locked visual and series naming tokens:** brand palette (`bg`, `ink`, `accent`), `1280 x 670` header lock, and X series codes for cross-surface parity.
 
-If any required input is missing or older than its recency window, stop immediately and return **`HOLD: Research Required`** naming each missing/stale input and the exact verification check needed before issuing an architecture blueprint.
+If any required input is missing or older than its recency window, stop immediately and return **`HOLD: Research Required`** naming each missing/stale input and the exact verification check needed before issuing an architecture blueprint. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 
 ## F3 MANDATORY OUTPUT RULES
 BEGIN OUTPUT SPEC

@@ -49,7 +49,7 @@ Source basis: Daisuke Otobe, 『ブランディングの文法』 (Sendenkaigi, 
 
 ### Failure Behaviour
 
-If Product Reality or Current Acquisition Promises are missing, stop and output `HOLD: Research Required` listing the missing inputs. Never calibrate expectations without knowing what the product actually delivers in real use.
+If Product Reality or Current Acquisition Promises are missing, stop and output `HOLD: Research Required` listing the missing inputs. Never calibrate expectations without knowing what the product actually delivers in real use. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 
 ## Core Rules
 

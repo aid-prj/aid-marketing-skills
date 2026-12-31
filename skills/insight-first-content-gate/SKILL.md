@@ -32,7 +32,7 @@ This applies to every line in this skill and its files. The work may be for good
 
 ## Required Evidence Inputs
 Before any verdict is produced, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-research-readiness-gate`):
-1. **Friction Seed Record (required):** the record from the Friction Seed Stage Zero skill, with `friction_source` (including its locator and date), `banned_consensus_take`, `crucible_attack_and_defense`, and `surviving_thesis`. If the record is missing, incomplete, or has no `surviving_thesis`, stop and return **HOLD**.
+1. **Friction Seed Record (required):** the record from the Friction Seed Stage Zero skill, with `friction_source` (including its locator and date), `banned_consensus_take`, `crucible_attack_and_defense`, and `surviving_thesis`. If the record is missing, incomplete, or has no `surviving_thesis`, stop and return **HOLD**. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 2. **Format (required):** long-form article, slide deck, short social post or thread, carousel, or another named format.
 3. **Target Reader (required):** who the piece is for, their role and situation, and what they already believe. If missing, stop, because non-obviousness is judged from the reader's side.
 4. **Deliverable Objective / Target CTA (required):** the outcome the piece must produce and the concrete action the reader should take next. If missing, stop, because the So What test needs the reader's next action.
@@ -42,7 +42,7 @@ Before any verdict is produced, verify that all required inputs are supplied, sp
 8. **Owner for confirmation (required):** the role authorized to confirm the insight, accept a HOLD, and decide what happens next.
 9. **Project Overlay Rules (optional):** any project-specific configuration supplied by the requester, used only as input and never written into this skill.
 
-Run `decision-research-readiness-gate` on these inputs. If the Friction Seed Record is missing or incomplete, return **HOLD** and send the request back to the Friction Seed Stage Zero skill. If input 2, 3, 4, 5, 6, or 8 is missing or unconfirmed, stop immediately and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. Never invent the Friction Seed Record, evidence, the reader's next action, or owner decisions.
+Run `decision-research-readiness-gate` on these inputs. If the Friction Seed Record is missing or incomplete, return **HOLD** and send the request back to the Friction Seed Stage Zero skill. If input 2, 3, 4, 5, 6, or 8 is missing or unconfirmed, stop immediately and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. Never invent the Friction Seed Record, evidence, the reader's next action, or owner decisions. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 
 ## F3 MANDATORY OUTPUT RULES
 BEGIN OUTPUT SPEC

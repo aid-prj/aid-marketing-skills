@@ -65,7 +65,7 @@ If the series has no STAC Objective Record, write it with `stac-objective-settin
 5. **Version List (required):** each planned version, its type (size, scene, or wording), and the one named slot it changes.
 6. **STAC Objective Record (required):** the locked record for the series.
 
-If a required input is missing, unapproved, or stale, stop and return **`HOLD: Research Required`**, naming each missing input. If the brand sheet is missing, point to `brand-holotype`. Never approve a master, invent a product detail, or treat an earlier version as the master.
+If a required input is missing, unapproved, or stale, stop and return **`HOLD: Research Required`**, naming each missing input. If the brand sheet is missing, point to `brand-holotype`. Never approve a master, invent a product detail, or treat an earlier version as the master. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 
 ## F2 Source pin and evidence discipline
 - Basis: practitioner reports that edits made on top of earlier edits degrade logos, shapes, and proportions, and that a fixed description with one swapped line drifts less.

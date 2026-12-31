@@ -122,6 +122,7 @@ def main():
             print("BLOCKED/INCOMPLETE:", (str(e) or type(e).__name__).splitlines()[0])
             message = getattr(failure, "stderr", None) or str(failure)
             print("Local Canvas failed:", message.splitlines()[0])
+            print("If the drawing library (@napi-rs/canvas) is installed elsewhere, set NODE_PATH to its node_modules folder.")
             sys.exit(2)
         print("Used local Canvas. Inspect type, wrapping and the actual inline attachment.")
     if not r["ok"]:

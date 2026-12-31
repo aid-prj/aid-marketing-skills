@@ -53,7 +53,7 @@ Before producing an AI Search Visibility Audit Record, confirm every required in
 3. **Brand and competitor entity list (required):** the exact brand name(s), owned domain(s), off-site profile pages, and named comparison competitors, grounded in the Brand Holotype Model sheet (`brand-holotype`) when available.
 4. **Check environment log (required for live checks, or requested from the vendor when auditing an external report):** check date, geographic location/region, account/personalization state, memory state, and whether each query ran in a fresh unpersonalized or temporary session.
 
-If input 1, 2, or 3 is missing, stop and return `HOLD: Research Required`, naming each missing input. Do not invent query sets, guess engine counts, or treat a logged-in personalized chat as a clean baseline.
+If input 1, 2, or 3 is missing, stop and return `HOLD: Research Required`, naming each missing input. Do not invent query sets, guess engine counts, or treat a logged-in personalized chat as a clean baseline. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 
 ## F2 Source pin and evidence discipline
 - Basis: practitioner evidence on AI search reporting discrepancies (pages retrieved in answer generation versus pages linked/cited to the user) and platform search documentation on ranking factors (relevance, recency, intent) and query personalization (memory, prior turns, custom instructions, location).

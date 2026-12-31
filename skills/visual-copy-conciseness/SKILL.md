@@ -74,7 +74,7 @@ Before any copy decision, verify that all required inputs are supplied, specific
 7. **Brand Palette / Visual Style (optional):** the brand's own colors, type, and visual conventions, used only as input for the rendered proof and never written into this skill.
 8. **Markdown Twin Convention (optional):** where the paired Markdown twin is stored and how it is bound to the image. Default: the twin records the SHA-256 of the final image file.
 
-Run `decision-research-readiness-gate` on these inputs. If input 1, 2, 3, 4, or 6 is missing or unconfirmed, stop and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. Never invent the objective, the reader, required text, or proof results.
+Run `decision-research-readiness-gate` on these inputs. If input 1, 2, 3, 4, or 6 is missing or unconfirmed, stop and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. Never invent the objective, the reader, required text, or proof results. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 
 ## Procedure
 1. Collect the Required Evidence Inputs and run `decision-research-readiness-gate`. Stop on any missing required input.

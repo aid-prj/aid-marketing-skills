@@ -35,7 +35,7 @@ Skill: Marketplace Delivery and Revision QC Gate (JA) | Canonical slug: marketpl
 Scope statement: this skill checks a finished marketplace deliverable against five gates: skills actually executed, the >= 27/30 quality and actionability bar, zero fabricated claims or statistics, exact compliance with the buyer brief and scope boundaries, and hygiene and disclosure. It also classifies revision requests as in-scope or out-of-scope and drafts the matching response. It outputs a `Ship` / `Revise` / `Hold` QC scorecard and an owner approval packet. `Ship` means ready for owner review, never delivered. Nothing is delivered, sent, or accepted on the platform without owner sign-off. It is strictly model-agnostic and tool-agnostic and never names or requires a specific AI model or vendor tool.
 
 ## Required Evidence Inputs
-Before any QC verdict, run `decision-research-readiness-gate` with this list. If any item is MISSING or STALE, stop and output `HOLD: Research Required` with the gate's research list. Do not issue `Ship`.
+Before any QC verdict, run `decision-research-readiness-gate` with this list. If any item is MISSING or STALE, stop and output `HOLD: Research Required` with the gate's research list. Do not issue `Ship`. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 
 | # | Required evidence | Source | Recency rule |
 |---|---|---|---|

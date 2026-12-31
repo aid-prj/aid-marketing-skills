@@ -119,7 +119,7 @@ Before cutting any Japanese X post or thread, verify the following inputs are su
 2. **Active brand voice and channel policy contract:** record the intended reader, situation and register from the accepted brief and dated reader language. Verify the account’s link rules and platform limits for the intended placement, and pass the source, date and decision into review. Test examples against this audience.
 3. **Verified figures and primary-source pointers:** every number or before/after measurement slated for a hook must carry a dated primary source or be omitted.
 
-If any required input is missing or stale, stop and return **`HOLD: Research Required`** naming the exact missing input and verification check needed before drafting posts.
+If any required input is missing or stale, stop and return **`HOLD: Research Required`** naming the exact missing input and verification check needed before drafting posts. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 
 ## Must-Follow X Craft, Self-Contained Teaser, and Directional Ranking Rules (v0.1.6, 2026-12-28)
 The audience, hook frames, scenes, closing question and link placement in this section, and the audience scope in Required Evidence Inputs, are settings for one account. For any other account, take the audience and scenes from the article's own reader and the link rule from that brand's channel policy; build the first line from the strongest claim in Field 1, in whatever frame carries it honestly.

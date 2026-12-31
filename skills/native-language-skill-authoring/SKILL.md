@@ -41,13 +41,13 @@ Before any decision output, verify that all required inputs are supplied, specif
 7. **Scoring Rubric and Pass Bars (required before locking a language, pre-registered):** the rubric or deterministic checks used to grade execution fidelity, the downstream target-reader CTA or rubric pass bar (generic slot, for example at least 90%, or 9 of 10, on a CTA achievement reader test), and the tolerance within which the two language versions count as equivalent.
 8. **Project Overlay Rules (optional):** any project-specific configuration supplied by the requester, used only as input and never written into this skill.
 
-If input 1 (Target Operators & Native Language) or input 2 (Distribution Scope) is missing or unconfirmed, stop immediately and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. If input 6 or input 7 is missing when a language is about to be locked, or whenever a language-performance advantage is claimed without a logged head-to-head run, return **`HOLD: Research Required`** for the lock decision; a provisional candidate outcome may still be recorded, clearly marked provisional. Never invent operator languages, scopes, briefs, or measurements.
+If input 1 (Target Operators & Native Language) or input 2 (Distribution Scope) is missing or unconfirmed, stop immediately and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. If input 6 or input 7 is missing when a language is about to be locked, or whenever a language-performance advantage is claimed without a logged head-to-head run, return **`HOLD: Research Required`** for the lock decision; a provisional candidate outcome may still be recorded, clearly marked provisional. Never invent operator languages, scopes, briefs, or measurements. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 
 ## F3 MANDATORY OUTPUT RULES
 BEGIN OUTPUT SPEC
 
 ### Stage 0: Evidence gate
-Run `decision-research-readiness-gate` on the Required Evidence Inputs. If Target Operators & Native Language or Distribution Scope is missing or unconfirmed, output `HOLD: Research Required` with each gap named, and stop.
+Run `decision-research-readiness-gate` on the Required Evidence Inputs. If Target Operators & Native Language or Distribution Scope is missing or unconfirmed, output `HOLD: Research Required` with each gap named, and stop. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 
 ### Stage 1: Authoring Language Decision Matrix
 Score each criterion for the candidate skill as favoring native language, favoring English, or neutral, with a one-line reason and its evidence label.
@@ -150,7 +150,7 @@ Credit: Library maintainers
 END OUTPUT SPEC
 
 ## Procedure
-1. Collect the Required Evidence Inputs and run `decision-research-readiness-gate`. If Target Operators & Native Language or Distribution Scope is missing or unconfirmed, return `HOLD: Research Required` and stop.
+1. Collect the Required Evidence Inputs and run `decision-research-readiness-gate`. If Target Operators & Native Language or Distribution Scope is missing or unconfirmed, return `HOLD: Research Required` and stop. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 2. Stage 1: score the six-criterion decision matrix and choose one provisional outcome.
 3. Stage 2: apply the native-language contract rules to the native-language version.
 4. Stage 3: author the same contract in the native language and English; run both on identical real briefs under identical conditions with isolated runs and blind grading; log character count, token count, execution fidelity, and downstream CTA or rubric pass rate in the measured trade-off table. If Real Briefs or the rubric are missing, or a language advantage is claimed without this run, return `HOLD: Research Required` for the lock.

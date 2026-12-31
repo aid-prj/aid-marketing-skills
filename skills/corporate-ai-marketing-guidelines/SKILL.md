@@ -41,13 +41,13 @@ Before producing any final recommendation, diagnosis, or commitment with **Corpo
 4. **Existing workflow, tooling, and governance inventory**: Current approval paths, external-partner contracts, and policy or compliance requirements (dated within 90 days).
 
 - **Pre-decision check:** Run `decision-research-readiness-gate` before finalizing any recommendation to separate verified facts (with source and date) from critical unknowns that could flip the decision.
-- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (org/workload baseline audit, skill-gap work-sample assessment, and leadership mandate/budget confirmation). Never fabricate assumptions or output a final recommendation on unverified premises.
+- **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (org/workload baseline audit, skill-gap work-sample assessment, and leadership mandate/budget confirmation). Never fabricate assumptions or output a final recommendation on unverified premises. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
 ## F3 MANDATORY OUTPUT RULES
 BEGIN OUTPUT SPEC
 Field 1. Scope, covered teams, and permitted vs. prohibited use tiers:
-- Anchor directly to the Stage 1 `AI Adoption Readiness Record` from `marketing-ai-adoption-readiness` (verify `readiness_verdict` is `GO TO GUIDELINES` or `PILOT ONLY (PROBE FIRST)`; if Stage 1 returned `HOLD / NO-GO`, stop and return to Stage 1).
+- Anchor directly to the Stage 1 `AI Adoption Readiness Record` from `marketing-ai-adoption-readiness` (verify `readiness_verdict` is `GO TO GUIDELINES` or `PILOT ONLY (PROBE FIRST)`; if Stage 1 returned `HOLD / NO-GO`, stop and return to Stage 1). (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 - Define who the guideline covers (in-house marketing staff, contractors, and agency partners handling company assets under company rules).
 - Separate usage into three clear operational tiers:
   - **Permitted (HITL required)**: workflows approved as `AI-CANDIDATE (HITL)` in Stage 1, strictly inside approved enterprise privacy-protected accounts with mandatory human review.

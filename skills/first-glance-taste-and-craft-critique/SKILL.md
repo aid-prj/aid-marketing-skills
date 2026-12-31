@@ -52,7 +52,7 @@ Before any decision output, verify that all required inputs are supplied, specif
 7. **Owner for confirmation (required):** the role authorized to accept an artifact, or to accept a presentation with a recorded exception. Record the role in the working record.
 8. **Project Overlay Rules (optional):** any project-specific configuration supplied by the requester, used only as input and never written into this skill.
 
-Run `decision-research-readiness-gate` on these inputs. If input 1, 2, 3, or 7 is missing or unconfirmed, stop immediately and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. If the artifact cannot be viewed as rendered, return `HOLD: Research Required` and do not judge from source files. Never invent gate results, reader reactions, or owner decisions.
+Run `decision-research-readiness-gate` on these inputs. If input 1, 2, 3, or 7 is missing or unconfirmed, stop immediately and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. If the artifact cannot be viewed as rendered, return `HOLD: Research Required` and do not judge from source files. Never invent gate results, reader reactions, or owner decisions. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 
 ## F3 MANDATORY OUTPUT RULES
 BEGIN OUTPUT SPEC

@@ -46,7 +46,7 @@ Before drafting a Note-to-Marketplace conversion bridge, verify all four inputs 
 3. **Active brand voice contract and closing-line policy:** explicit confirmation of whether CTAs are permitted in the Note article's ending, locked register, dropped-closing-line rule (never force hype sign-offs or pushy sales endings), and the actual target audience for this offer.
 4. **Platform and AI-disclosure compliance record:** current rules from `platform-disclosure-rules` and `honesty-and-ai-disclosure` confirming exact upfront Japanese disclosure phrasing for AI-assisted fixed-scope deliverables (dated within 90 days).
 
-If any required input is missing, stale, or points to an ineligible/Tier-C HOLD offer, stop immediately and return **`HOLD: Research Required`** naming the missing verification or eligibility blocker before writing bridge copy.
+If any required input is missing, stale, or points to an ineligible/Tier-C HOLD offer, stop immediately and return **`HOLD: Research Required`** naming the missing verification or eligibility blocker before writing bridge copy. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 
 ## F3 MANDATORY OUTPUT RULES
 BEGIN OUTPUT SPEC

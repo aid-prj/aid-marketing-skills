@@ -132,7 +132,7 @@ Before running an edit, verify the following inputs are supplied and dated (gate
 2. **Brand Voice & House Style specification:** the generic brand-supplied Tone & Manner input (pronoun and politeness rules, audience definition, the brand's own closing line if any, banned words, and series-level constraints). When the draft is a Japanese Note article, this is the same specification handed through from `note-long-form-article-ja`.
 3. **For a Japanese Note article:** the drafted body from `note-long-form-article-ja` and its internal source index, so rhythm and numeral checks can be collated.
 
-If any required input is missing or stale, stop and return **`HOLD: Research Required`** naming the exact missing input before editing.
+If any required input is missing or stale, stop and return **`HOLD: Research Required`** naming the exact missing input before editing. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 
 ## Upstream and Downstream Wiring (v0.2.0, 2026-12-29)
 Brand-agnostic: this skill is reusable by any company or brand and never hard-codes a brand's pronoun, audience, or closing line.

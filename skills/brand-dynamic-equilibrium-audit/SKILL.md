@@ -49,7 +49,7 @@ Source basis: Daisuke Otobe, 『ブランディングの文法』 (Sendenkaigi, 
 ### Failure Behaviour
 Set the look-back period by how often this category renews its product, price, channels and communication; three years is the usual case. For a brand younger than that, audit from its launch. State the period used. For a service or an organisation, read the 4P as what people receive, what they give up for it, where they get it and how they hear of it.
 
-If Locked Brand DNA or the 4P history is missing, stop and output `HOLD: Research Required` naming the missing records. Never score Dynamic Equilibrium from a single ad or an undated summary.
+If Locked Brand DNA or the 4P history is missing, stop and output `HOLD: Research Required` naming the missing records. Never score Dynamic Equilibrium from a single ad or an undated summary. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 
 ## Core Rules
 

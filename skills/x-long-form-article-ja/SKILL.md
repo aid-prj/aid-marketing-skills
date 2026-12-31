@@ -63,7 +63,7 @@ Scope statement: this skill produces only the seven-field X Long-Form Article Ex
 
 ## Required Evidence Inputs
 Before drafting a native X long-form Article, verify all four inputs are supplied and dated (gated by `decision-research-readiness-gate`):
-1. **Verified X Article composer access record for the target account (dated within 30 days):** explicit confirmation that the target X account has active native X Article composer access and knows current cover-image and formatting constraints. **If this input is missing, unverified, or stale, STOP immediately and return `HOLD: Research Required`** (and note the safe fallback: reshape into a Note + X pair or a standalone X carousel until composer access is verified).
+1. **Verified X Article composer access record for the target account (dated within 30 days):** explicit confirmation that the target X account has active native X Article composer access and knows current cover-image and formatting constraints. **If this input is missing, unverified, or stale, STOP immediately and return `HOLD: Research Required`** (and note the safe fallback: reshape into a Note + X pair or a standalone X carousel until composer access is verified). (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 2. **Verified source claim sheet and primary citations:** every fact, figure, case detail, and scope limit dated and traceable to primary sources (zero unverified duration or lift claims; unverified figures labeled `未確認` and excluded from settled claims).
 3. **Locked Brand Holotype Model and visual evidence:** identify the audience and use context from the current brief and dated research. Source any visual tokens or account marks from approved material and the theme rules.
 4. **Active voice and channel policy:** verify register, self-reference, link permissions for each placement, zero clickbait and manual X publishing.
@@ -73,7 +73,7 @@ BEGIN OUTPUT SPEC
 Deliver all seven fields in exact order.
 
 Field 1. Composer-Access Gate and Topic Lock:
-- Record target account handle, dated X Article composer-access verification status (`VERIFIED` -> proceed; `MISSING` / `UNVERIFIED` / `STALE` -> stop with `HOLD: Research Required` and specify the fallback reshape path).
+- Record target account handle, dated X Article composer-access verification status (`VERIFIED` -> proceed; `MISSING` / `UNVERIFIED` / `STALE` -> stop with `HOLD: Research Required` and specify the fallback reshape path). (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 - Lock target reader and supporting evidence, single core thesis, observed entry moment, and evidence mode (`確認済み` primary facts vs. `仮説` working inferences).
 
 Field 2. Native X Article Structure and Full Japanese Body:

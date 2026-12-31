@@ -49,7 +49,7 @@ Before running the Saturday scorecard or issuing any re-sequencing trigger, veri
 3. **Active week's published slate log:** exact post kind, `INTRO` / `RETURN` tag, series code, and format for every X and Note item published in the 7-day window.
 4. **Prior 2 weeks' scorecard history:** required before firing any 3-run bottom-quartile kill or rework gate. If fewer than 3 clean measured runs exist for a format, the kill/rework gate MUST return **`HOLD: Insufficient Runs`** rather than guessing.
 
-If Inputs 1, 2, or 3 are missing or older than 7 days, stop immediately and return **`HOLD: Research Required`** listing the exact missing metric records before scoring or re-sequencing.
+If Inputs 1, 2, or 3 are missing or older than 7 days, stop immediately and return **`HOLD: Research Required`** listing the exact missing metric records before scoring or re-sequencing. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 
 ## F3 MANDATORY OUTPUT RULES
 BEGIN OUTPUT SPEC

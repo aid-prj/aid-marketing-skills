@@ -48,7 +48,7 @@ Source basis: Daisuke Otobe, 『ブランディングの文法』 (Sendenkaigi, 
 
 ### Failure Behaviour
 
-If Category History or Consumer Usage Evidence is missing, stop and output `HOLD: Research Required` listing the missing facts. Never declare a category ripe for re-creation without dated attribute history.
+If Category History or Consumer Usage Evidence is missing, stop and output `HOLD: Research Required` listing the missing facts. Never declare a category ripe for re-creation without dated attribute history. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 
 ## Core Rules
 

@@ -68,7 +68,7 @@ Before running this skill, the caller must supply:
 3. Structured slot payload JSON for the chosen registered `template_id`.
 4. Live-page safe-zone measurement evidence (URL, viewport, rendered bounding box, and `object-fit` / crop behavior) for any platform surface that crops uploaded images.
 
-If any required input is missing, or if a platform safe zone is marked `unmeasured`, return **HOLD: Research Required** and stop before showing the deliverable. Never substitute upload-dimension guesses or hand-coded freehand HTML.
+If any required input is missing, or if a platform safe zone is marked `unmeasured`, return **HOLD: Research Required** and stop before showing the deliverable. Never substitute upload-dimension guesses or hand-coded freehand HTML. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 
 ## Workflow (4 Mechanical Stages)
 
