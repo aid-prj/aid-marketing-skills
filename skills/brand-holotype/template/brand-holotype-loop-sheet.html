@@ -82,7 +82,7 @@ one(L.name,M,26,900,TITLE,BOLD);
 text("brand",get(v,"brand")+"\u3000"+get(v,"date"),1000,38,R-1000,34,BODY,NOTE,{align:"right"});
 g.fillStyle=T.accent;g.fillRect(M,84,R-M,4);
 // 大義: the centre that defines the four connected boxes
-step("大義",M,98,120,{color:T.accent});one("4つのつながりは、すべて大義から決まる",M+92,106,700,NOTE,MUTE);
+step("大義",M,98,120,{color:T.accent});one("下の①〜④のつながりは、すべて大義から決まる",M+92,106,700,NOTE,MUTE);
 const rows=(list,x,vx,w)=>{let y=140;for(const [label,k] of list){const t=k==="purpose"?get(taigi,k):need(taigi,k,"taigi."+k);if(!t)continue;
  one(label,x,y+6,vx-x-8,NOTE,MUTE);y=body("taigi."+k,t,vx,y,w,68)+5}return y};
 rows([["Purpose","purpose"],["Vision","vision"],["Mission","mission"]],M,M+100,900);

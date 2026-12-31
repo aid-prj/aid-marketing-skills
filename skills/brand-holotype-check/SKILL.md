@@ -1,7 +1,7 @@
 ---
 name: brand-holotype-check
 legacy_id: MT-012
-version: "0.1.12"
+version: "0.1.13"
 description: "Check an existing brand definition on the eight elements of 音部大輔's Brand Holotype Model and list what to mend. Use to review a finished definition. To write one, use brand-holotype."
 ---
 
@@ -118,7 +118,7 @@ Mend, do not only mark (2026-12-31): also test the four connections in `brand-ho
 
 Wording check (2026-12-31): also run [the wording check](../brand-holotype/SKILL.md) in `brand-holotype` on every box. List each line that speaks in the wrong voice, holds another box's content or carries a word that can be removed, with the fixed line. 使える is not given while one remains.
 
-Benefit (2026-12-31): a benefit that only justifies a purchase, or that no function delivers, goes on the fix list ([benefit ladder](../brand-holotype/references/benefit-ladder.md)).
+Benefit (2026-12-31): a benefit that only justifies a purchase, or that no function delivers, goes on the fix list ([benefit ladder](../brand-holotype/references/benefit-ladder.md)). So does a function taken from an owner's example, and a line a first-time reader cannot explain.
 
 ## Definition tests (brief; the Master's §3 is the record)
 

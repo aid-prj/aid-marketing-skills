@@ -2,6 +2,11 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2027-01-01: the brand sheet keeps examples out of features
+
+- [brand-holotype](./skills/brand-holotype/SKILL.md) 1.27.0 and [brand-holotype-check](./skills/brand-holotype-check/SKILL.md) 0.1.13: an example the owner gives never becomes a function on the sheet, and every line must be clear to a first-time reader. The loop slide's subtitle now names the four arrows it means.
+- Not yet run on three different businesses or on a smaller model.
+
 ## 2026-12-31: the brand sheet's benefit must be wanted
 
 - [brand-holotype](./skills/brand-holotype/SKILL.md) 1.26.0 and [brand-holotype-check](./skills/brand-holotype-check/SKILL.md) 0.1.12: before naming a benefit, [the benefit ladder](./skills/brand-holotype/references/benefit-ladder.md) asks why until it reaches something the buyer wants. A benefit that only justifies a purchase, or that no function delivers, goes on the fix list. No text was removed.
