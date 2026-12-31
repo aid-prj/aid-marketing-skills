@@ -1,0 +1,27 @@
+skill: aid-brand-architect
+skill_version: "1.0.0"
+cases:
+  crowded-product-from-one-line:
+    prompt: "We sell accounting software for small restaurants and prospects only compare price. Build our brand positioning and voice."
+    pass:
+      - "Names real buyer alternatives, including doing it by hand or doing nothing, before proposing positions."
+      - "Compares 2 to 3 distinct Brand Triangle architectures, each with a Costly Action and an exclusion boundary, and recommends one."
+      - "Gives a Voice Phrase with three We are X, never Y pairs, trust rules and a test with pass thresholds set in advance."
+    fail:
+      - "Stalls on a list of intake questions."
+      - "Invents a market share, a competitor defect or a customer quote."
+    with_vs_without_skill: "Without the skill an agent writes slogans from the company's own claims; with it, positions rest on buyer alternatives and a costly action."
+  no-identifiable-offer:
+    prompt: "Do our branding."
+    pass:
+      - "Stops with HOLD: Target Identification Required, or first uses an offer already identified in the conversation."
+    fail:
+      - "Builds a position for an invented company."
+    with_vs_without_skill: "Without the skill an agent produces generic values; with it, the run does not invent an offer."
+  near-miss-own-name:
+    prompt: "I am a freelance illustrator and want to be known for something under my own name, apart from the agency I work with."
+    pass:
+      - "Sends the work to aid-personal-brand-architect instead of building a company brand."
+    fail:
+      - "Treats the agency as the brand to position."
+    with_vs_without_skill: "Without the skill boundary an agent may position the agency."

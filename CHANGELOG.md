@@ -2,6 +2,14 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2027-01-01: two brand architects, for a person and for a company or product
+
+- New [aid-personal-brand-architect](./skills/aid-personal-brand-architect/SKILL.md) 1.0.0: builds a person's own brand from very little input.
+- New [aid-brand-architect](./skills/aid-brand-architect/SKILL.md) 1.0.0: builds positioning and voice for a company, product or service.
+- Both combine this library's evidence discipline with Chris Do's Un-Bland differentiation framework.
+- The personal one names a distinctive edge, fails a position anyone could say, checks it against how the person wants to work and earn, and drafts voice only after the position passes.
+- Not yet run on three different businesses or on a smaller model.
+
 ## 2027-01-01: the function box lists features only
 
 - [brand-holotype](./skills/brand-holotype/SKILL.md) 1.29.0 and [brand-holotype-check](./skills/brand-holotype-check/SKILL.md) 0.1.14: the function box holds short feature names, never what a feature does for the buyer.

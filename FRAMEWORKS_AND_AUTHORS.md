@@ -266,6 +266,8 @@
 | Plain-Language Translator Layer | 平易な言葉への変換層 | FW-DM-025 (`plain-language-translator`) | not recorded | not recorded |
 | Boss-Agreement Kit | 上司の合意キット | FW-DM-026 (`boss-agreement-kit`) | Barbara Minto (Pyramid Principle / SCQA basis) | skills/boss-agreement-kit/SKILL.md:L58 |
 | Front Door (Triage Orchestration) | フロントドア | FW-JO-027 (`front-door-triage`) | not recorded | not recorded |
+| Personal Brand Architect | パーソナルブランド設計 | `aid-personal-brand-architect` | Chris Do (Un-Bland framework), with this library's evidence rules | skills/aid-personal-brand-architect/SKILL.md:L31 |
+| Brand Architect | ブランド設計 | `aid-brand-architect` | Chris Do (Un-Bland framework), with this library's evidence rules | skills/aid-brand-architect/SKILL.md:L31 |
 
 ## Counts
 

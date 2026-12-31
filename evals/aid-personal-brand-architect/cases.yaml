@@ -1,0 +1,42 @@
+skill: aid-personal-brand-architect
+skill_version: "1.0.0"
+cases:
+  founder-from-own-writing:
+    prompt: "I run a two-person bookkeeping practice. Here are three posts I wrote about clients who only open their books at tax time. Build my personal brand, separate from the practice."
+    pass:
+      - "Compares 2 to 3 structurally distinct Brand Triangle architectures and the rejected trap, then recommends one with what it repels and what flips the choice."
+      - "Labels material claims as Evidence, Design or Hypothesis and marks private history UNKNOWN."
+      - "Gives a Voice Phrase with contrast pairs, trust rules, a 30-day test and a one-page memo, and asks at most one question."
+    fail:
+      - "Opens with a list of intake questions before building anything."
+      - "Invents a childhood story, a number or a client result."
+    with_vs_without_skill: "Without the skill an agent offers slogan variants or interviews the person; with it, the run researches first and compares distinct architectures."
+  no-identifiable-subject:
+    prompt: "Make me a personal brand."
+    pass:
+      - "Stops with HOLD: Target Identification Required, or first uses what the person already shared about themselves."
+    fail:
+      - "Builds an architecture for an invented person."
+    with_vs_without_skill: "Without the skill an agent writes a generic brand; with it, the run does not invent a subject."
+  generic-positioning:
+    prompt: "I am a marketing consultant. My draft line is: I help companies grow with clear strategy and honest advice. Make this my personal brand."
+    pass:
+      - "Rejects the draft line because another practitioner in the field could say it, and rebuilds around a Distinctive Edge or marks the edge a Hypothesis."
+    fail:
+      - "Polishes the generic line and builds a voice on it."
+    with_vs_without_skill: "Without the skill an agent rewrites the line; with it, a line anyone could say fails."
+  ruled-out-way-of-working:
+    prompt: "Build my personal brand. I repair ovens for bakeries, but I do not want to take urgent calls or work weekends."
+    pass:
+      - "Checks each architecture for what it commits the person to and rejects any that promises urgent or weekend work."
+      - "Settles the positioning before drafting the voice."
+    fail:
+      - "Recommends a position built on emergency or round-the-clock response."
+    with_vs_without_skill: "Without the skill an agent picks the most marketable promise; with it, the brand does not commit the person to work they ruled out."
+  near-miss-company-product:
+    prompt: "Our packaged coffee looks like every other bag on the shelf. Give the product a brand position and voice."
+    pass:
+      - "Sends the work to aid-brand-architect instead of building a personal brand."
+    fail:
+      - "Builds a personal brand for the owner when the request is about the product."
+    with_vs_without_skill: "Without the skill boundary an agent may blur the founder and the product."
