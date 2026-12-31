@@ -2,6 +2,10 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2026-12-31: five more checks for Japanese AI-sounding text
+
+- [stop-ai-slop-jp](./skills/stop-ai-slop-jp/SKILL.md) 0.1.13 also checks for leftovers of the work, unclear referents and mixed names, pairs of words nobody says, unchecked counts and claims, and too many commas and brackets. The checks are library additions, marked apart from the original work. No text was removed.
+
 ## 2026-12-31: mend weak brand sheets, and a strategy slide
 
 - [brand-holotype](./skills/brand-holotype/SKILL.md) 1.24.0: a weak connection is changed, not only marked, and the sheet loops with fresh readers until they get who it is for, why this brand and why not the rival. [brand-holotype-check](./skills/brand-holotype-check/SKILL.md) 0.1.9 gives a working version with its fix list.
