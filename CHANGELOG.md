@@ -6,6 +6,7 @@ This list covers the library as a whole. The newest version is at the top.
 
 - [category-entry-points](./skills/category-entry-points/SKILL.md) 0.1.10: names no channel or place for a moment until media selection is approved, and `scripts/render_slide_link.cjs` draws its slide locally. The output specification moved word for word to its references folder. No text was removed.
 - [brand-syntax-model](./skills/brand-syntax-model/SKILL.md) 1.0.2: the brand grammar is drawn as a one-page slide, and the front door now runs this step.
+- [perception-flow](./skills/perception-flow/SKILL.md) 0.3.9: a journey sheet whose reader test has not run or has not passed is stamped as a draft. One section moved word for word to its references folder. No text was removed.
 
 ## 2026-12-31: a request for money gets its return in the first reply
 

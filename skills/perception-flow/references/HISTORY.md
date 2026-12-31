@@ -1,5 +1,7 @@
 ## Changelog
 
+- **v0.3.9 (2026-12-31):** Objective: a sheet whose reader test has not run or not passed never looks finished. The renderer stamps it as a draft. The v5.0 upgrades section moved word for word to `references/v5-upgrades.md`. No text was removed.
+
 - **v0.3.6 (2026-12-29):** Objective: the sheet reaches a reader in a chat that cannot run code. Added `template/chat-sheet.html`, a short copy of the locked sheet that takes the same data, and the Chat sheet section. The locked template is unchanged.
 
 - **v0.3.3 (2026-12-29):**

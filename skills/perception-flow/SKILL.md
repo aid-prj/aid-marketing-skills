@@ -2,7 +2,7 @@
 name: perception-flow
 legacy_id: perception-flow
 description: "Map and design customer perception shifts step by step using the Perception Flow Model (パーセプションフロー・モデル)."
-version: "0.3.8"
+version: "0.3.9"
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
@@ -38,6 +38,8 @@ This applies to every line in this skill and its files. The work may be for good
 For chat, append `--chat` to the render command. Keep 推定 or 未確認 in cells. Only final print forbids these marks. See [rules](references/rules.md).
 
 Fill `template/sheet-data.example.json` with finished values, preserve every field and credit, and use the run's [theme](../../templates/theme.md). Render the A4 PNG with `template/render_sheet.py`. For a browser copy, replace only `null` in [the chat template](template/chat-sheet.html) with the sheet data plus decision notes. Capture the filled result as an image. Check the actual picture and attach it inline with decisions, reasons, sources and rejected options beside it. An HTML page or text fallback alone leaves the picture outstanding. Keep the original A4 data free of chat-only fields.
+
+The renderer runs the reader-test checker on the test files saved beside the run (record.json, panel.json, voc.json, reaction_panel.json, lock.json, candidates.json, and transitions.md when used). If the test has not run or has not passed, it stamps the sheet as a draft. A stamped sheet is never handed over as finished: say which boxes failed and why.
 
 ## Required Evidence Inputs
 
@@ -107,9 +109,4 @@ The files below are part of this skill, not optional background. Read each one a
 
 ## Perception Flow Model v5.0 upgrades (v0.3.0)
 
-- **Objective:** Reason from the latest canonical Perception Flow Model v5.0 framework (book pp. 166-298; full bibliographic entry in [references/sources.md](references/sources.md)) while keeping all v0.2.32 stimulus, tournament, blind-panel, control-item, and evidence-span checks intact.
-- **Canonical eight states:** `現状 -> 課題認知 -> 興味 -> 購入 -> 第一印象 -> 使用体験 -> 愛着 -> 発信` with terminal advocacy loop `h -> ①-⑦へ` (book pp. 166-167, 177-178; locked sheet template v1.5 in [template-spec.md](template-spec.md)).
-- **Elevator Model, Step 4 checklist, and Transition 7 advocacy criteria:** Define `target_exclusion` (book p. 174), pass the 5-item Step 4 stimulus checklist (book p. 280), and score Transition 7 against the 4 advocacy ("gossip") criteria (book p. 279; see [references/writing-stimuli.md](references/writing-stimuli.md)).
-- **Read-aloud order, 3 KPI types, plane check, and 50-touchpoint media grid:** Trace `a -> 1 -> ① -> b -> 2 -> ② ... -> h -> 8` aloud (book pp. 283-284), tag every KPI with one of the 3 canonical types plus objective roll-up and the "plane check" (book pp. 284-288), and choose media across `paid / owned / earned / その他` (including AI advice) under the "symphony, not unison" rule (book pp. 297-298; see [references/rules.md](references/rules.md)).
-- **Deterministic check:** Run `python3 skills/perception-flow/scripts/check_stimulus_read_aloud.py --v5-check RECORD.json` (or include `"pfm_version": "5.0"` in the record) to verify the v5.0 stage split, read-aloud order, 3 KPI types, plane check, Step 4 checklist, 4 advocacy criteria, and target exclusion mechanically. The default check and the show gate also reject the superseded 2021 labels with `LEGACY_LABELS_UNDECLARED`, unless the record or sheet sets `"legacy_variant": true`.
-- **Companion skills:** see `satisfaction-and-expectation-design`, `competitive-perception-flow-wargame`, and `perception-flow-three-stage-verification`.
+The rules are in [references/v5-upgrades.md](references/v5-upgrades.md). Read it before you build or check a flow and follow it exactly. It is part of this skill.
