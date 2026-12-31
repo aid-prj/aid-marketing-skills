@@ -47,7 +47,7 @@ function prepareLocalType(createCanvas, data) {
 
 async function render() {
   const kind = process.argv[2];
-  if (!["brand-holotype", "perception-flow", "strategic-syntax-model"].includes(kind)) throw Error("Unknown template");
+  if (!["brand-holotype", "perception-flow", "strategic-syntax-model", "brand-syntax-model"].includes(kind)) throw Error("Unknown template");
   const { createCanvas } = require("@napi-rs/canvas");
   const filename = path.join(__dirname, "..", "skills", kind, "template", kind + "-sheet.html");
   const html = fs.readFileSync(filename, "utf8");

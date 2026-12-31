@@ -117,6 +117,10 @@ For forward work, use the [brand sequence](../../docs/Marketer_Problem_Spectrum_
 - **Alignment Verdict & Next Step:** PASS | FAIL (rework item) -> handoff to `brand-holotype` / `perception-flow`
 ```
 
+## The sheet as one slide
+
+Draw the filled sheet with `python3 skills/brand-syntax-model/template/render_sheet.py run.json sheet.png` (keys are listed at the top of the template). It reads in the grammar's order: WHO and WHAT, then WHERE with the yardstick now and the one to move to set side by side, then HOW, the POP, POF and POD check, and what is still unconfirmed. Break long lines by phrase. The layout is this library's own, not a copy of the book's figure.
+
 ## Worked Example (Generic)
 
 - **Case (Reverse-Engineering):** "Luma Clean", a concentrated botanical dish liquid sold in refillable glass bottles at hardware stores.
