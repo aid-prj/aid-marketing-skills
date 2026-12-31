@@ -100,7 +100,7 @@ Field 5. Claim Fidelity and Anti-Slop Audit:
 
 Field 6. Pre-Publish QA Chain Handoff:
 - Route the finished X Article + wrapper post + any planned cards through the locked C19/C21 verification chain:
-  1. `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja`
+  1. `ja-en-anti-slop` -> `line-editing-ja` -> `fact-checking-ja`
   2. `x-hook-and-post-scorer-ja` (`>= 27/30`) + `social-feed-skepticism-simulator-ja` (`>= 27/30`, `合格`)
   3. For relevant visuals run `diagram-clarity-and-taste-gate-ja` and `generated-asset-acceptance-check`. Always run `output-quality-reader-simulator-ja` (`>= 27/30`, `合格`)
   4. `publishing-qa` -> Owner manual approval (100% manual X publishing).

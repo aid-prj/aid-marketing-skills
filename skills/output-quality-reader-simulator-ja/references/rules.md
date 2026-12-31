@@ -137,7 +137,7 @@ Credit: output-quality-reader-simulator-ja
 ```
 
 ### 6. Inbound and Outbound Wiring Contract
-- **Mandatory Pre-Publish Gate Role**: this skill MUST run after editorial copy QA (`stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja`) and BEFORE `publishing-qa` and Owner publication approval on every Japanese Note article, framework explainer, X post, and X thread.
+- **Mandatory Pre-Publish Gate Role**: this skill MUST run after editorial copy QA (`ja-en-anti-slop` -> `line-editing-ja` -> `fact-checking-ja`) and BEFORE `publishing-qa` and Owner publication approval on every Japanese Note article, framework explainer, X post, and X thread.
 - **Upstream Callers**:
   - `note-long-form-article-ja` (mandatory handoff in Field 7 before `publishing-qa`)
   - `framework-explainer-ja` (mandatory handoff in Field 7 before `publishing-qa`)

@@ -113,7 +113,7 @@ Field 10. Acceptance Checklist and Chain Handoff (`acceptance_and_handoff`):
   - Inbound: C2 Stage 5 (`brand-holotype`), C5 Stage 4-5 (creative brief, video/image plan), C6 Stage 8 (approved long-form article or campaign asset).
   - Specialist packet builders: `social-native-post-and-caption-writing` (Track A), `social-image-and-carousel-packet` (Track B), `short-form-vertical-video-packet` (Track C).
   - Downstream QA, split by track:
-    - Track A (`copy`, `social-native-post-and-caption-writing`): `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `platform-disclosure-rules` -> `honesty-and-ai-disclosure` -> `publishing-qa` -> Owner approval.
+    - Track A (`copy`, `social-native-post-and-caption-writing`): `ja-en-anti-slop` -> `line-editing-ja` -> `fact-checking-ja` -> `platform-disclosure-rules` -> `honesty-and-ai-disclosure` -> `publishing-qa` -> Owner approval.
     - Tracks B/C (`image_carousel`, `short_video`): `generated-asset-acceptance-check` -> `platform-disclosure-rules` -> `honesty-and-ai-disclosure` -> `publishing-qa` -> Owner approval.
   - Chain C6 Stage 9 queue: `weekly-social-content-loop` supplies the weekly slot plan / queue before packet assembly; after Owner approval, cleared items go to `scheduled-queue-qa` (post-owner-approval scheduling gate).
 
@@ -187,8 +187,8 @@ In Field 8, judge a retake against this brand's written visual standard and the 
 - Acceptance Checklist and Chain Handoff (`acceptance_and_handoff`)
 
 ## Changelog
-- v1.0.2 (2026-12-28): Field 10 Track A copy QA restored to `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` for native Japanese copy. `line-editing-je` and `fact-checking-je` stay reserved for English written by Japanese writers. `line-editing-ja` and `fact-checking-ja` must land before or together with this skill so both slugs resolve.
-- v1.0.1 (2026-12-28): Field 10 downstream QA split by track. Track A copy routes to `stop-ai-slop-jp` -> `line-editing-je` -> `fact-checking-je`; Tracks B/C route to `generated-asset-acceptance-check`. Added Chain C6 Stage 9 handoffs to `weekly-social-content-loop` and `scheduled-queue-qa`.
+- v1.0.2 (2026-12-28): Field 10 Track A copy QA restored to `ja-en-anti-slop` -> `line-editing-ja` -> `fact-checking-ja` for native Japanese copy. `line-editing-je` and `fact-checking-je` stay reserved for English written by Japanese writers. `line-editing-ja` and `fact-checking-ja` must land before or together with this skill so both slugs resolve.
+- v1.0.1 (2026-12-28): Field 10 downstream QA split by track. Track A copy routes to `ja-en-anti-slop` -> `line-editing-je` -> `fact-checking-je`; Tracks B/C route to `generated-asset-acceptance-check`. Added Chain C6 Stage 9 handoffs to `weekly-social-content-loop` and `scheduled-queue-qa`.
 - v1.0.0 (2026-12-28): Initial release of vendor-neutral Social Execution Packet Spec for C5 Stage 6 and C6 Stage 9.
 
 ## Terminal output: Visual summary card (PNG hard gate) / 最終出力：ビジュアル要約カード（PNG必須ゲート）

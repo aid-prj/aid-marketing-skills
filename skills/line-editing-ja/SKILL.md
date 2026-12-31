@@ -1,7 +1,7 @@
 ---
 name: line-editing-ja
 version: "1.3.1"
-description: "Line-edit native Japanese drafts for Japanese corporate readers with a modular prose quality pack: paragraph-level argument progression, cognitive rhythm waves, strict meaning-preserving clarity, naturalness scoring, register consistency, banned jargon removal, and anti-slop verification. Pairs with stop-ai-slop-jp. Strictly model-agnostic and tool-agnostic. Use when editing a Japanese draft line by line."
+description: "Line-edit native Japanese drafts for Japanese corporate readers with a modular prose quality pack: paragraph-level argument progression, cognitive rhythm waves, strict meaning-preserving clarity, naturalness scoring, register consistency, banned jargon removal, and anti-slop verification. Pairs with ja-en-anti-slop. Strictly model-agnostic and tool-agnostic. Use when editing a Japanese draft line by line."
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
@@ -52,7 +52,7 @@ Field 1. Edit Lock, Use-Case Mode, and Surface Contract:
 - Active brand voice contract carried (or explicitly marked "not supplied").
 - Locked pronoun and register rule (for example: `わたし` + `だ・である` plain spoken, or `私たち` + `です・ます` polite).
 - Banned-word list and formatting rules (bold limits, lists, hashtags, emoji, punctuation).
-- Confirmation of whether `stop-ai-slop-jp` was run before this pass (with its 5-axis score if supplied, or marked "pending").
+- Confirmation of whether `ja-en-anti-slop` was run before this pass (with its 5-axis score if supplied, or marked "pending").
 - If no draft text is supplied, hold in this field.
 
 Field 2. Eight-Point Japanese Prose Quality Diagnosis (citing exact lines from the draft):
@@ -82,7 +82,7 @@ Field 2. Eight-Point Japanese Prose Quality Diagnosis (citing exact lines from t
 7. Banned Insider Jargon and Abstract Marketing-Speak:
    - Flag every word on the brand contract's banned list plus unexplained insider buzzwords, proposing plain concrete Japanese replacements that preserve exact meaning.
 8. Punctuation, Symbols, Formatting Compliance, and Anti-Slop Pairing:
-   - Check for banned em dashes (U+2014) and horizontal bars (U+2015), unauthorized bolding, decorative emoji, stray hashtags, misused `「」` versus `『』` quotation marks, raw Markdown tables on surfaces that forbid them, and remaining AI-slop tells (balanced three-part symmetry, generic abstract openings, synthetic emotional sign-offs) from `stop-ai-slop-jp`.
+   - Check for banned em dashes (U+2014) and horizontal bars (U+2015), unauthorized bolding, decorative emoji, stray hashtags, misused `「」` versus `『』` quotation marks, raw Markdown tables on surfaces that forbid them, and remaining AI-slop tells (balanced three-part symmetry, generic abstract openings, synthetic emotional sign-offs) from `ja-en-anti-slop`.
 
 Field 3. Edited Japanese Text (Full Clean Copy): the complete line-edited Japanese text ready for the next gate, preserving every verified fact, number, quotation inside `「」`, and certainty qualifier unchanged. Where a sentence cannot be tightened without knowing the writer's real stance or a missing concrete detail, leave meaning intact and place `【要確認：書き手の判断】` at that spot rather than inventing prose.
 
@@ -98,7 +98,7 @@ Field 5. Diagnostic Naturalness Score and 30-Point Quality Check:
   5. Register, Voice & Formatting Compliance (1-5)
   6. Reader Trial-Intent Readiness ("Would the intended reader keep reading and take the action this draft is meant to support?") (1-5)
 
-Field 6. Compliance and Pairing Checklist Summary: pass/fail summary for (a) register consistency across the whole text, (b) banned-word count = 0, (c) em dash U+2014 and horizontal bar U+2015 count = 0, (d) surface formatting compliance (bold, lists, hashtags, emoji, tables), (e) zero factual meaning or certainty drift, (f) `stop-ai-slop-jp` pairing status, and (g) 30-point bar result (>= 27/30 PASS or REWORK).
+Field 6. Compliance and Pairing Checklist Summary: pass/fail summary for (a) register consistency across the whole text, (b) banned-word count = 0, (c) em dash U+2014 and horizontal bar U+2015 count = 0, (d) surface formatting compliance (bold, lists, hashtags, emoji, tables), (e) zero factual meaning or certainty drift, (f) `ja-en-anti-slop` pairing status, and (g) 30-point bar result (>= 27/30 PASS or REWORK).
 
 Field 7. Handoff and Release Readiness: one readiness verdict (`READY FOR FACT-CHECK` / `READY FOR RELEASE GATE` / `RETURN TO WRITER`), the exact remaining `【要確認：書き手の判断】` markers if any, and one sentence stating what this pass did not do (it did not verify factual accuracy, did not rewrite the overall document strategy, and did not publish or schedule anything).
 
@@ -108,7 +108,7 @@ Surface and reader for any draft: if none of the three modes in Field 1 fits the
 
 ## Procedure
 1. Lock the surface, use-case mode, and brand voice contract (Field 1).
-2. Run the eight-point Japanese Prose Quality Diagnosis against the draft and `stop-ai-slop-jp` output (Field 2).
+2. Run the eight-point Japanese Prose Quality Diagnosis against the draft and `ja-en-anti-slop` output (Field 2).
 3. Produce the clean line-edited Japanese text without changing factual meaning or certainty strength (Field 3).
 4. Compile the before-and-after change log and separate meaning-changing suggestions (Field 4).
 5. Score the auxiliary naturalness diagnostic and the library 30-point prose bar (Field 5).

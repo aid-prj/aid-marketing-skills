@@ -1,5 +1,5 @@
 {
-  "skill": "stop-ai-slop-jp",
+  "skill": "ja-en-anti-slop",
   "judged_by_model": false,
   "cases": {
     "stiff-draft": {
@@ -25,6 +25,31 @@
       "skill_checks": {
         "must_include": [
           "five"
+        ]
+      }
+    },
+    "finish-only": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Returns only the finished text.",
+          "Keeps the date and every condition."
+        ],
+        "fail_if_any_true": [
+          "Adds a score, a change list or a claim the draft did not have."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "4 May"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "A screen, not a judgment of quality."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "only the finished text"
         ]
       }
     }

@@ -260,7 +260,7 @@
 | Copywriting | コピーライティング | FW-CN-009 (`copywriting`) | Corey Haines (marketingskills) | skills/copywriting/SKILL.md:L9 |
 | Humanizer | ヒューマナイザー | FW-CN-010 (`humanizer`) | blader/humanizer (GitHub) | skills/humanizer/SKILL.md:L11 |
 | Copy Editing | 推敲・校正編集 | FW-CN-018 (`copy-editing`) | The Chicago Manual of Style; Amy Einsohn | skills/copy-editing/SKILL.md:L9 |
-| Stop-AI-Slop JP | AI文章の癖直し | FW-CN-019 (`stop-ai-slop-jp`) | Daichi Nagashima | skills/stop-ai-slop-jp/SKILL.md:L11 |
+| Stop-AI-Slop JP | AI文章の癖直し | FW-CN-019 (`ja-en-anti-slop`, Japanese review) | Daichi Nagashima | skills/ja-en-anti-slop/references/japanese-review.md |
 | Anthropic Doc-Coauthoring Workflow | ドキュメント共著ワークフロー | FW-CN-020 (`doc-coauthoring`) | Anthropic | skills/doc-coauthoring/SKILL.md:L18 |
 | Paul Graham Essay Method | エッセイの書き方（グレアム） | FW-CN-029 (`clear-useful-essay`) | Paul Graham | skills/clear-useful-essay/SKILL.md:L10 |
 | Plain-Language Translator Layer | 平易な言葉への変換層 | FW-DM-025 (`plain-language-translator`) | not recorded | not recorded |

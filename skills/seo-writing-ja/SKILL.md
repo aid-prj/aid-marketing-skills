@@ -2,7 +2,7 @@
 name: seo-writing-ja
 legacy_id: seo-writing-ja
 version: "1.0.5"
-description: "Plan and shape native Japanese SEO articles around verified Japanese search demand, search intent, SERP structure, primary E-E-A-T evidence, and internal linking, with clean handoffs to geo-writing-for-ai-answers and stop-ai-slop-jp BEFORE line-editing-ja and fact-checking-ja."
+description: "Plan and shape native Japanese SEO articles around verified Japanese search demand, search intent, SERP structure, primary E-E-A-T evidence, and internal linking, with clean handoffs to geo-writing-for-ai-answers and ja-en-anti-slop BEFORE line-editing-ja and fact-checking-ja."
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
@@ -69,7 +69,7 @@ Field 5. Native Japanese SEO Shaping Verdict and Verified Editing Handoff:
 - **SEO readiness verdict:** `READY FOR NEXT STAGE` or `REVISION REQUIRED` (naming exact intent mismatch, missing primary evidence, title truncation risk, or keyword stuffing to fix).
 - **Mandatory downstream C6 editing order (locked to prevent line-edit undo):**
   1. `geo-writing-for-ai-answers` (AI-answer citation readiness)
-  2. **`stop-ai-slop-jp`** (AI-tell and unnatural phrasing removal - MUST run BEFORE line editing because it rewrites sentences)
+  2. **`ja-en-anti-slop`** (AI-tell and unnatural phrasing removal - MUST run BEFORE line editing because it rewrites sentences)
   3. **`line-editing-ja`** (final Japanese prose polish, outputting `READY FOR FACT-CHECK`)
   4. **`fact-checking-ja`** (claim-by-claim source verification)
   5. **`publishing-qa`** (release decision)
@@ -89,7 +89,7 @@ END OUTPUT SPEC
 2. Classify search intent from query wording and lock the fact-bounded one-sentence article promise (Field 2).
 3. Decide the door route (`pain door`, `framework-name door`, `framework behind pain door`, or `GAP`), Japanese title/first-screen spec, and H2/H3 E-E-A-T evidence slots (Field 3).
 4. Define hub/spoke internal links, Japanese on-page hygiene, and quotable answer blocks for `geo-writing-for-ai-answers` (Field 4).
-5. Issue the pre-outline or post-draft verdict and lock the downstream editing handoff (`geo-writing-for-ai-answers` -> `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`) (Field 5), run F4 self-check, verify Markdown summary card (plus optional PNG if available), and deliver in F8 layers.
+5. Issue the pre-outline or post-draft verdict and lock the downstream editing handoff (`geo-writing-for-ai-answers` -> `ja-en-anti-slop` -> `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`) (Field 5), run F4 self-check, verify Markdown summary card (plus optional PNG if available), and deliver in F8 layers.
 
 ## Required reading (part of this skill)
 

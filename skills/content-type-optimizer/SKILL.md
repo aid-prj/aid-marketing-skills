@@ -110,7 +110,7 @@ Tier bands: **>=80** Immediate Sprint (Layer 1), **60 to 79** Active Backlog (La
 
 Field 6. Asset Assembly, Independent Verification & Synchronized Release Protocol (Steps 4 to 6):
 - **Step 4 Assembly:** bind Capability + Source + Hybrid Distribution assets into the assigned Step 2 format (handing off to `hero-hub-help`, `see-think-do-care`, `monthly-marketing-calendar`, `seo-writing-ja`, `article-outline-ja`, `japanese-note-channel`, and `note-long-form-article-ja`).
-- **Step 5 Independent QC:** non-maker verification in strict locked sequence (preventing line-edit undo): AI-answer readiness (`geo-writing-for-ai-answers`) -> AI-tell removal (`stop-ai-slop-jp`, MUST run BEFORE line editing) -> native Japanese prose polish (`line-editing-ja`) -> factual and regulatory verification (`fact-checking-ja`) -> disclosure checks (`platform-disclosure-rules`, `honesty-and-ai-disclosure`) -> release QA (`publishing-qa`).
+- **Step 5 Independent QC:** non-maker verification in strict locked sequence (preventing line-edit undo): AI-answer readiness (`geo-writing-for-ai-answers`) -> AI-tell removal (`ja-en-anti-slop`, MUST run BEFORE line editing) -> native Japanese prose polish (`line-editing-ja`) -> factual and regulatory verification (`fact-checking-ja`) -> disclosure checks (`platform-disclosure-rules`, `honesty-and-ai-disclosure`) -> release QA (`publishing-qa`).
 - **Step 6 Synchronized Release:** publish the long-form stock anchor first, then release native short-form hooks and log release metadata.
 
 Field 7. Closed-Loop Feedback Cycle & Kill Criteria (Step 7): fixed 2-to-4-week review rhythm wired into `decision-journal-and-kill-criteria` and Chain 11 (`workflow-reporting`, `workflow-iteration`):

@@ -9,3 +9,6 @@
 
 ## Version note (2026-12-31)
 - v0.1.13: Added five library checks in rules.md (leftovers of work; unclear referents and mixed names; translated-sounding pairs; unchecked counts and claims; comma and bracket clutter), in the library's own wording and marked apart from the pinned primary. No text was removed.
+
+## Version note (2026-12-31, merge)
+- ja-en-anti-slop 1.0.0: stop-ai-slop-jp 0.1.13 and unslop-ja-en were joined. The former SKILL.md is references/japanese-review.md; rules.md, background.md and this history moved with it. Where the review or its pinned primary clashes with the finishing rules, SKILL.md section "Which rule wins" decides. No text was removed.

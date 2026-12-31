@@ -94,7 +94,7 @@ Record the exact next skills in order and confirm no step is skipped:
 2. `japanese-note-channel` Mode 1 (Pre-Draft Channel Spec: two-tier title gate 28 to 32 full-width SEO front-load / <=45 Note display, counted 120-char opening)
 3. `framework-explainer-ja` (for Arc A framework explainers) and/or `note-long-form-article-ja` (full Japanese Note body)
 4. `japanese-note-channel` Mode 2 (Post-Draft Packaging & Publish Checklist)
-5. Editorial and compliance chain: `seo-writing-ja` (upstream search intent where applicable) -> `geo-writing-for-ai-answers` -> `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `platform-disclosure-rules` -> `publishing-qa`
+5. Editorial and compliance chain: `seo-writing-ja` (upstream search intent where applicable) -> `geo-writing-for-ai-answers` -> `ja-en-anti-slop` -> `line-editing-ja` -> `fact-checking-ja` -> `platform-disclosure-rules` -> `publishing-qa`
 6. Record every executed skill and version in the deliverable's `Skills Executed` block.
 
 Credit: Library maintainers

@@ -59,7 +59,7 @@ Later merges on `main` kept those rules and raised the versions further (PR #46 
 | Stage 5 | Runs `japanese-note-channel` for form and final title, and does not pass a Brand Voice & House Style specification into Mode 1 |
 | Stage 5 to Stage 6 | No stage or sub-step locks the article's starter, runs it cold, or keeps the verbatim output |
 | Stage 6 inputs named by the router | Writing is named; the Brand Voice & House Style specification and the starter cold-run record are not named as required inputs |
-| Stage 8 | `stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `cta-achievement-reader-test` v1.0.0 -> `publishing-qa`. Punctuation spacing is not named. `output-quality-reader-simulator-ja` is not named. The two reader records are not required as separate artifacts. The starter cold-run record is not passed into `publishing-qa` |
+| Stage 8 | `ja-en-anti-slop` -> `line-editing-ja` -> `fact-checking-ja` -> `cta-achievement-reader-test` v1.0.0 -> `publishing-qa`. Punctuation spacing is not named. `output-quality-reader-simulator-ja` is not named. The two reader records are not required as separate artifacts. The starter cold-run record is not passed into `publishing-qa` |
 
 A C6 run that follows Router v6 as written can reach Stage 6 without the Brand Voice & House Style specification. `japanese-note-channel` Mode 1 and `note-long-form-article-ja` then return `HOLD: Research Required`. A prompt-teaching article can reach Stage 6 without a cold-run record and then returns `HOLD: Cold Run Required`. Stage 8 can reach `publishing-qa` without the Note prompt-article records that v0.1.13 requires, and `publishing-qa` then issues `STOP`. The version label is stale, and the handoff itself is incomplete.
 

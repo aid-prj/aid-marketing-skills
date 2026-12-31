@@ -73,7 +73,7 @@ Field 6. Downstream Review Points and Pass Order (`review_points`):
   2. **Pass D2 - Invented-experience, fabricated quote, and invented number check**: inventory every episode, quote, number, and example person in the draft; every item must trace to the Pre-Draft Brief or a supplied source; delete or mark `【要確認】` anything ungrounded; verify all numbers and citations through `fact-checking-ja`.
   3. **Pass D3 - Japanese syntax and translationese pass**: replace 「〜において」 with 「〜で」, 「〜することによって」 with 「〜すると」, 「〜を通じて」 with 「〜で」 or a concrete verb; open stiff 「名詞＋を行う」 phrases into direct verbs; check excessive kanji density and break 3+ connective chains (「また」「さらに」「加えて」).
   4. **Pass D4 - Read-aloud rhythm check and breaking symmetric bullet blocks**: measure and report sentence-length variation (shortest and longest sentence per paragraph group) to eliminate uniform monotonous cadence; flag 3+ identical sentence endings in a row; break symmetric 3-item bullet blocks and strip unrequested headings, bold, or divider lines on prose surfaces.
-  5. **Pass D5 - Stock-phrase cleanup last and final release checks**: run `stop-ai-slop-jp` (fixed contract untouched) FIRST to catch remaining AI-slop tells, followed by `line-editing-ja` for native Japanese sentence rhythm and register polish, then `publishing-qa` for the final pre-release gate, closing with human read-aloud sign-off.
+  5. **Pass D5 - Stock-phrase cleanup last and final release checks**: run `ja-en-anti-slop` (fixed contract untouched) FIRST to catch remaining AI-slop tells, followed by `line-editing-ja` for native Japanese sentence rhythm and register polish, then `publishing-qa` for the final pre-release gate, closing with human read-aloud sign-off.
 
 Field 7. Acceptance Thresholds by Content Type (`thresholds_by_content_type`):
 - Define explicit pass/fail acceptance checks per active surface:
@@ -82,14 +82,14 @@ Field 7. Acceptance Thresholds by Content Type (`thresholds_by_content_type`):
   - Zero sentence-ending runs of 3 or more identical endings.
   - Visible sentence-length variation reported per paragraph group (shortest vs. longest sentence).
   - Zero hits from the Negative-Constraint List (`banned_patterns`).
-  - `stop-ai-slop-jp` five-axis total at or above **35 / 50**.
+  - `ja-en-anti-slop` five-axis total at or above **35 / 50**.
   - `voice-system-builder` rubric score at or above **85 / 100** where a brand voice system is active.
   - `publishing-qa` pre-release check passed.
   - **Detector exclusion rule**: automated AI-text detector scores are NEVER used as an acceptance gate.
 
 Field 8. Sample Set, Drift Logging, and Continuous Refresh Loop (`sample_set`, Drift Log, Boss-Ready Line):
-- **Single-Pass Combined Sample QA Checklist Option (UX-C12-04)**: for Stage 5 pilot samples under time constraints, allow running a single combined QA pass covering `stop-ai-slop-jp`, `line-editing-ja`, `fact-checking-ja`, and `publishing-qa` on the sample set instead of four separate sequential stops, while preserving each pass's pass/fail criteria.
-- **Sample Set (Stage 5 handoff)**: name the concrete sample pieces tested through Stage 5 (`stop-ai-slop-jp` -> `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`). Any sample failing Field 7 thresholds returns to Stage 4 to tighten Fields 1, 4, or 5 before team rollout.
+- **Single-Pass Combined Sample QA Checklist Option (UX-C12-04)**: for Stage 5 pilot samples under time constraints, allow running a single combined QA pass covering `ja-en-anti-slop`, `line-editing-ja`, `fact-checking-ja`, and `publishing-qa` on the sample set instead of four separate sequential stops, while preserving each pass's pass/fail criteria.
+- **Sample Set (Stage 5 handoff)**: name the concrete sample pieces tested through Stage 5 (`ja-en-anti-slop` -> `line-editing-ja` -> `fact-checking-ja` -> `publishing-qa`). Any sample failing Field 7 thresholds returns to Stage 4 to tighten Fields 1, 4, or 5 before team rollout.
 - **Drift Logging protocol**: log recurring editorial fixes, newly emerging Japanese AI-phrasing patterns, translationese drift, and surface-specific quality failures (strictly tool-agnostic; no vendor/model scoring). Any editorial fix recurring **2 or more times** is promoted permanently into Field 1 (rejected/approved pair), Field 4 (`banned_patterns`), or Field 7 thresholds, and fed back into Chain C12's weekly Monday 9:00 AM JST **Living-Chain Refresh Protocol** (and the 2 to 4 week `voice-system-builder` review cycle where active).
 - **Exit handoff**: feeds the checked standard and passed sample set into C12 Stage 6 `AIAdoptionGovernancePack` (handing off to C11 at the review date and to C6 for governed owned-media production).
 - **Boss-ready line and next action**: one concise sentence for leadership stating how AI-assisted drafts are anchored to real company prose and verified before publication, plus one concrete action for this week naming who runs the first sample-set check.
@@ -102,7 +102,7 @@ END OUTPUT SPEC
 1. Verify Stage 3 Locked AI Governance Mandate and collect 1 to 3 real company-published reference texts per active surface (Field 1, using `voice-system-builder` golden corpus where available).
 2. Build the Pre-Draft Brief Template (stance, trade-offs, primary facts, reader/moment, surface) (Field 2) and assemble the paste-ready, model-agnostic Japanese Drafting Instruction Block (Field 3).
 3. Lock company-specific bans plus the corporate default Negative-Constraint List (Field 4), Structural Skeleton Rule (uneven section weight), and Surface Format Contract (Field 5).
-4. Configure the separated findings-only Downstream Review Passes in exact order: D1 structure/facts (`fact-checking-ja`) -> D2 fabricated-experience check -> D3 translationese -> D4 read-aloud rhythm and symmetric-block break -> D5 `stop-ai-slop-jp` BEFORE `line-editing-ja`, then `publishing-qa` (Field 6).
+4. Configure the separated findings-only Downstream Review Passes in exact order: D1 structure/facts (`fact-checking-ja`) -> D2 fabricated-experience check -> D3 translationese -> D4 read-aloud rhythm and symmetric-block break -> D5 `ja-en-anti-slop` BEFORE `line-editing-ja`, then `publishing-qa` (Field 6).
 5. Set per-surface Acceptance Thresholds (Field 7), name the Stage 5 Sample Set, and initialize the Drift Log connected to C12's weekly Living-Chain Refresh Protocol (Field 8).
 6. Run F4 self-check (AQ1 to AQ7), verify zero model/vendor names and canonical `-ja` slugs, deliver the copy-pasteable Japanese Markdown record (render and visually verify the optional PNG summary card only when requested), and deliver in F8 layers.
 
