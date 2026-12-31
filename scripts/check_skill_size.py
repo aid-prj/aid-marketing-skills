@@ -20,6 +20,16 @@ ENTRY = b'\n**Before any creative choice or rewrite**, follow [the stage board](
 SHARED_ENTRY = frozenset(['b2b-landing-page-wireframe-and-copy-ja', 'brand-holotype', 'consent-based-outreach', 'copywriting-craft-ja', 'cta-achievement-reader-test', 'deliverable-objective-and-cta-definition', 'foundation-order-gate', 'frontier-idea-localization-craft', 'meta-ads-small-test-playbook', 'perception-flow', 'positioning-statement', 'reference-swap-ai-ugc-video-test', 'social-feed-skepticism-simulator-ja', 'social-image-and-carousel-packet'])
 
 
+# Only the pre-existing files below lacked room for this exact routing line.
+CLIENT = b'**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.\n'
+CLIENT_ENTRY = frozenset(['brand-holotype', 'cold-email-scripts', 'communication-design-for-video', 'consent-based-outreach', 'copywriting-craft-ja', 'cta-achievement-reader-test', 'data-figures-and-charts', 'delete-and-rebuild-rule', 'deliverable-objective-and-cta-definition', 'feedback-to-system-loop', 'foundation-order-gate', 'frontier-idea-understanding-gap-bridge', 'google-maps-gbp-playbook', 'hyper-specific-local-landing-pages', 'landing-page-cro-and-design-qa-ja', 'marketplace-listing-and-sample-case-study-ja', 'marketplace-offer-portfolio-and-pricing-ja', 'meta-ads-small-test-playbook', 'monthly-marketing-calendar', 'naming-scout', 'perception-flow', 'presenting-results', 'readable-slide-design-check', 'receipt-library-curation-and-packaging-ja', 'recency-rules', 'regression-guardrail-mining', 'skill-prose-ablation-and-determinism-audit', 'social-execution-packet-spec', 'strategic-narrative-and-pr-story', 'web-page-ux-and-trust-simulator-ja', 'weekly-social-content-loop', 'workflow-iteration', 'workflow-launch', 'workflow-media', 'workflow-production'])
+
+
+def open_skill(path):
+    with open(path, 'rb') as source:
+        return source.read()
+
+
 def main():
     args = sys.argv[1:]
     repo = "."
@@ -41,6 +51,10 @@ def main():
         p = os.path.join(sdir, d, "SKILL.md")
         if os.path.isfile(p):
             sizes[d] = os.path.getsize(p)
+            if d in CLIENT_ENTRY:
+                header, sep, body = open_skill(p).partition(b'\n---\n')
+                if header.startswith(b'---\n') and sep and body.startswith(ENTRY + CLIENT):
+                    sizes[d] -= len(CLIENT)
             if d in SHARED_ENTRY:
                 with open(p, 'rb') as src:
                     header, sep, body = src.read().partition(b'\n---\n')

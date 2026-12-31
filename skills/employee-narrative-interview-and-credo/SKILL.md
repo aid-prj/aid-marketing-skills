@@ -6,6 +6,7 @@ description: "Provides a structured employee narrative interview guide, synthesi
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Employee Narrative Interview and Credo (社員ナラティブ抽出・行動指針（クレド）設計)
 

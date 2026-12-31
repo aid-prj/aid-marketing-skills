@@ -824,6 +824,10 @@ def check_board_scope(rep, opts, manifest, stage, dtype):
         if (creative["manifest"] != Path(rep.manifest).name or creative["manifest_scope"] != scope):
             raise ValueError("The choice must match this run and deliverable")
         checked = check(obj, Path(images), "choose" if stage == "dispatch" else "finish")
+        if stage == "show":
+            rep.finish_check = (obj, checked.get("evidence", {}))
+            if checked.get("evidence", {}).get("status") != "supported":
+                rep.warn("Example evidence is unproven or legacy. Keep this work provisional.")
         if stage == "show" and (creative.get("provisional") or
                 ("preflight" in obj and check_preflight(obj)["selected"] is None)):
             raise ValueError("Return the provisional comparison only")
@@ -1410,6 +1414,16 @@ def check_owner_questions(rep, m, root, packets=()):
         rep.fail("owner_questions", str(e))
         return []
     errs, classified = helper.evaluate(m, root, parse_yaml, packets)
+    for q in classified:
+        if q["category"] != "finished_creative":
+            continue
+        try:
+            if hasattr(rep, "finish_check"):
+                helper.bind_choice(q, *rep.finish_check)
+            elif m:
+                raise ValueError("Check the finished options and images at show before client selection.")
+        except (ValueError, KeyError, TypeError, AttributeError) as error:
+            errs.append("Finished choice does not match this work: %s" % error)
     for e in errs:
         rep.fail("owner_questions", e)
     return classified
@@ -2983,6 +2997,27 @@ def main(argv=None):
         if not packets:
             ap.error("--owner-packet needs at least one packet file")
         rep = Report(", ".join(packets))
+        # An internal comparison can be inspected while release is still on
+        # hold. This branch never issues a dispatch, show or release receipt.
+        if a.creative_record or a.creative_images:
+            if not a.creative_record or not a.creative_images:
+                ap.error("Supply both --creative-record and --creative-images")
+            scripts = Path(__file__).resolve().parents[3] / "scripts"
+            sys.path.insert(0, str(scripts))
+            try:
+                if not (scripts / "check_creative.py").is_file():
+                    raise ValueError("Use the complete creative decision verifier")
+                from check_creative import check
+                from check_preflight import check_preflight
+                record = json.loads(Path(a.creative_record).read_text(encoding="utf-8"))
+                result = check(record, Path(a.creative_images), "finish")
+                if "preflight" in record:
+                    check_preflight(record)
+                rep.finish_check = (record, result.get("evidence", {}))
+            except (OSError, ImportError, ValueError, KeyError, TypeError, AttributeError) as error:
+                rep.fail("research", "Comparison evidence incomplete: %s" % error)
+            finally:
+                sys.path.pop(0)
         classified = check_owner_questions(rep, {}, a.root or os.getcwd(), packets)
         if a.json:
             print(json.dumps({"result": "FAIL" if rep.missing else "PASS", "owner_questions": classified,

@@ -5,6 +5,7 @@ description: "Pre-output clarity, honesty, and visual taste gate for Japanese ma
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Diagram Clarity and Taste Gate (Japanese Dual-Audience QA)
 

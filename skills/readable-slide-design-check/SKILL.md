@@ -6,6 +6,7 @@ description: "Checks finished corporate marketing slides and returns PASS, FIX, 
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Readable Slide Design Check (PASS / FIX / HOLD Slide Acceptance Gate)
 

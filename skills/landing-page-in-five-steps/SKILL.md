@@ -6,6 +6,7 @@ description: "Make a landing page in five steps: purpose, finished image, code, 
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # LP in 5 Steps: Purpose, Finished Image, Then Code
 

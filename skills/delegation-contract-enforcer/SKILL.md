@@ -5,8 +5,11 @@ description: "Checks every handoff to a worker, subagent, teammate, or external 
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 On a creative handoff require both an actual dispatch receipt and CREATIVE_CHOICE: CHECKED from the same record. Refuse a diagnostic or HOLD, even if a manifest check passed. Confirm the matching board selection and recheck the transformed work at show.
+
+The team owns research and tactical decisions. The receipt verifies that work. Present complete alternatives together for one client choice, with a recommendation, rationale and evidence for each. Keep that choice separate from the reference board, strategic decisions and approval to act. If no answer is available, advance the recommended draft as unapproved, preserving all holds on external actions. Apply the [shared decision rules](../../docs/creative-decisions.md) to each revision and [check the packet](../dispatch-quality-gate/references/manifest-format.md) before handoff.
 
 # Delegation Contract Enforcer
 

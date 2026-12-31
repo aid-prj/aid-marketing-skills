@@ -6,6 +6,7 @@ description: "Structures a phased capability-transfer plan so an in-house corpor
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Brand Management Skill Transfer Plan (ブランドマネジメント内製化・スキル移管計画)
 

@@ -6,6 +6,7 @@ description: "Specify one chart or data figure from supplied numbers: chart type
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Data figures and charts (radar, leaderboards)
 

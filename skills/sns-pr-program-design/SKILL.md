@@ -6,6 +6,7 @@ description: "Guides corporate teams to design results-oriented SNS and PR progr
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # SNS and PR Program Design (成果につながる企業SNS広報・テストマーケティング設計モジュール)
 

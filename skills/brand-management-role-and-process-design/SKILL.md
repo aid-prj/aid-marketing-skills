@@ -6,6 +6,7 @@ description: "Defines the in-house Brand Manager role charter, annual brand plan
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Brand Management Role and Process Design (ブランドマネジメント役割・年間運用プロセス設計)
 

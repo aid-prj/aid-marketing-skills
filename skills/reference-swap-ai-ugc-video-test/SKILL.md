@@ -6,6 +6,8 @@ description: "Plan short user-style videos with a changed person by AI, post the
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+[Ads](../../docs/ad-models.md)
 
 # Reference-Swap AI UGC Video Test, Organic First, Paid Behind the Winner
 

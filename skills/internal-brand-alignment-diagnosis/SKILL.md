@@ -6,6 +6,7 @@ description: "Diagnoses gaps between stated brand purpose, department missions, 
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Internal Brand Alignment Diagnosis (社内ブランド整合・理念浸透ギャップ診断)
 

@@ -6,6 +6,7 @@ description: "Prepares a structured executive sounding-board and second-opinion 
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Marketing Leader Advisory Brief (マーケティング責任者向け壁打ち・セカンドオピニオン整理ブリーフ)
 

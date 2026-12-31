@@ -6,6 +6,7 @@ description: "6-criteria acceptance gate (合格 / 要修正 / 保留) that stre
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Purpose Statement Validity Check (パーパス・理念文の妥当性検証ゲート)
 

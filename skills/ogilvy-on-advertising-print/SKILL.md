@@ -6,6 +6,7 @@ description: "Specify or audit one print ad by David Ogilvy's reported evidence 
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Ogilvy on Advertising, copy and layout evidence (David Ogilvy)
 

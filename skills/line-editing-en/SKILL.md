@@ -6,6 +6,7 @@ description: "Edit an English draft line by line and remove signs of AI writing 
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Line Editing and AI-Tell Removal (Native English)
 

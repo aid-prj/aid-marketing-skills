@@ -5,6 +5,7 @@ description: "Inspects a rendered visual, slide, diagram, chart, or long-form de
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # First-Glance Taste and Craft Critique
 

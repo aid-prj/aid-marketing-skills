@@ -5,6 +5,7 @@ description: "Turn primary academic or industry research papers into verified, z
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Research Paper to Note Brief (Japanese Corporate Marketers)
 

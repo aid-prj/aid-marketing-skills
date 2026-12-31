@@ -1,5 +1,41 @@
 # Choose the references before making the work
 
+**Ad generation takes precedence.** Apply [the model and connection rules](ad-models.md) for new assets, retakes, handoffs and final checks. Local motion files below are private previews only. Ask for any missing connection, then continue preparation. A technical pass cannot certify a provider delivery.
+
+## Agency decisions take precedence
+
+This controls all direct skills, chains, reviews, rewrites and unlisted choices. It supersedes conflicting votes on sources or tactics, waits for draft approval and automatic sign-off. The **agency selects references**. Read retained reference-choice waits as internal checks. The client chooses finished alternatives. Preserve safety, rights, factual checks, costs and release gates.
+
+Reopen approved decisions and evidence. Fill missing strategy, quadrant, Brand Holotype Model and Perception Flow Model in order. Draw each filled sheet. Label estimates with reasons and unknowns explicitly. Reflow or supply a working PNG without certifying print layout.
+
+Before choosing anything seen, read or heard, define audience, perception change, brand fit and exclusions. Map each operation by placement in [the index](creative-decisions.csv) using [lookup](decision-lookup.md). Split combined choices. Record classification and basis for unlisted operations. A check never replaces creative research.
+
+Find work that succeeded with these readers. Open each original and independently recheck its result. Record brand, author, date, placement and precise observation. Inspect visuals for visual decisions and playback for motion and sound. Exclude snippets, illustrative samples, spec work and uninspected links. Try alternate publications then different works. State any shortfall, mark unproven and keep drafting. Without an attributable original continue preparation and research but never claim completion. Other brands cannot substantiate our claims.
+
+In a check, a missing destination limits invitations and release. Assess writing separately. If all three miss, rebuild three with a different angle or order and score each again in this response. Return to the cause and try another structure, including an approach independent of missing facts, before identifying the necessary factual gap. Never inflate scores. Show each score, numbered inspiration, figure or unknown and adaptation next to the option. Check and embed strategy, quadrant, brand, flow and comparison PNGs individually in the body.
+
+### Qualification per decision
+
+Seek at least three distinct works from at least two independent brands per creative decision. Count mirrors, reposts and resizes once. State actual counts if short. Choose the method before ranking. Use like periods and units. Do not switch to rescue a failure.
+
+| Method | Requirement |
+| --- | --- |
+| A | Published improvement in sales, share or signups with period, magnitude, unit and source. Do not attribute the campaign's result to one component. |
+| B | Response to a post or video. Open the same author's last 20 prior comparable items. Exclude the candidate. Use one metric and observation basis. Require at least three times the average of positions 10 and 11 sorted by count. Missing items and zero denominators cannot prove a multiple. |
+| C | Same ad still active today after at least 30 days. Verify identity, first run and current observation dates. Duration is a proxy only. |
+| D | Verify top ten organic placement today for the actual search term in its locale and device context. Record query, date, market, position and URL. |
+| E | Verify published units sold, backers or review counts with product, scope, date and source. Reviews do not establish sales. |
+| N | No honest attributable number. Call these references. Prefer verified use over at least three years by growing businesses. Test our options on at least ten target readers. Vary order, record each judgment, separate meaning and discovery and label AI panels simulated. Never call preferences proven performance. |
+| K | Source, readability and rule checks only. Pass or fail with a reason, repair and recheck. No success number or creative quota. |
+
+### From research to delivery
+
+Decide sources, layout, type, color, format, length, timing and implementation from evidence, design and judgment. Group only major strategy questions with a recommendation and reason. Make about three complete distinct solutions borrowing structure, mechanism and relative emphasis only. Do not reuse words, images or brand assets. For names show about sixteen original name marks on one legible landscape image. Screen the full board before testing the shortlist. Respect explicit counts. Tie each option to numbered real works, state what changed and give the number or honest evidence gap. Use named links, pictures and one compact comparison for a stage.
+
+Recommend one eligible result and ask once for a choice among finished alternatives. If delegated, unattended or nobody can answer, disclose the recommendation and continue unapproved reversible work including local files. Require separate explicit authorization for the actual spend, publication or transmission. From any route continue ads through [file production](ad-production.md). Return the result, brief reasons, work, actual pictures and next thing we will make. Omit internal labels, raw URLs, logs and empty cells.
+
+Use [the evidence check](evidence-fields.md) before creation, on return and before delivery. Recheck changed work and sources. If unavailable perform the checks directly. In reviews replace withdrawn claims with specific supported details fulfilling their function. Score the unchanged original and every alternative identically. Recommend only a writing pass. Rebuild from failed decisions until one passes or a specific missing fact prevents progress. Judge actual action separately.
+
 Fix and rerun recoverable failures now. Try the same original, another authorized publication and other relevant works in turn. Disclose unknown effects, then develop provisional options after selection. Redraw broken images from their fields. Keep the selected sources fixed. Omit unverified invitations and finish the alternatives and rescoring. Rebuild from the decision while writing remains fixable. Do not return a process report. Follow [the recovery procedure](creative-record.md#recover-and-continue) before treating a missing input as a blocker.
 
 This controls every creative decision, in every business, language, channel and stage. It takes precedence over immediate drafting, automatic continuation, a single output, optional inspiration, brainstorming exemptions, generic instructions against questions, approval shortcuts, quotas, and returning a failed draft to a writer. It applies on direct calls, one-offs, reviews, handoffs and retries. It never overrides safety, product evidence, permission, rights or a locked decision. No posting, sending or external changes.

@@ -6,6 +6,7 @@ description: "Designs an in-house marketing operating model covering structure o
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, ask once and wait unless delegated or unattended. Trace every option.
+**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # Marketing Organization Operating Model Design (マーケティング組織・オペレーティングモデル設計)
 
