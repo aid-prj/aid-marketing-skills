@@ -49,3 +49,30 @@ Changelog - fw-pos-003-positioning-statement
 * Not in this version: Calder's brand-design translation (pp.102-110).
 ---
 
+
+## Version note (2027-01-01)
+- v1.8.0 (2027-01-01): Objective: a statement the team can take in at one reading, and a run that works for any business. Added the Read-once rule (one short sentence, no chained clauses, ends on the decided benefit, fresh-reader test) and its check in GATE 15. The output form no longer assumes a shop: "スタッフへの伝え方" is now "一緒に進める人への伝え方", and shop wording is an example only. An internal statement is checked by stage-board method K, with no reference works or success numbers. The version line takes the number from the front matter in place of the fixed 1.5.0. Missing evidence marks a hold and drafting continues, in place of "STOP". Also added references/clear-statement-and-map.md (name the real alternative, one difference, four tests, a required two-axis map) from research on how clear statements and maps are made. The 1.7.0 and 1.6.0 changelog entries moved here from SKILL.md unchanged. Retired: the sentence that says Calder did not endorse this skill, on the owner's rule against disclaimers in content; the credit to Calder stays.
+
+Moved here word for word from SKILL.md (2027-01-01):
+
+## Changelog
+
+### v1.7.0 (2026-12-29)
+- Objective: avoid settling for a well-made second place against a mature category leader. Added the mature category leader check, pointing to the dynamic positioning protocol. Source: 音部大輔『ブランディングの文法 意味と市場の創造』（宣伝会議, 2026）, pp. 92-93, 147-148, 157-162.
+
+- Objective: prevent release of an offer customers would reject, and keep only differences customers value. Added the mandatory Point of Failure check, the product, price, place and promotion checks for parity and failure points, and the conversion of each Point of Difference into a consumer benefit. Source: 音部大輔『ブランディングの文法 意味と市場の創造』（宣伝会議, 2026）, pp. 93-95.
+
+### v1.6.0 (2026-12-29)
+- Operationalized Calder Three-Part Internal Statement Gate (1 sentence, 3 parts, GATE 1-17 pass) with dedicated eval; removed decorative Ries & Trout / Dunford citation to align strictly with GATE 13.
+- Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Calder 2010; Ries & Trout 2001; Dunford 2019), and `evals/positioning-statement/cases.yaml` + `assertions.json`.
+- Moved `OUTPUT FORM - STRICT MANDATORY STRUCTURE` verbatim into `references/rules.md` to keep `SKILL.md` under 20,000 bytes while preserving 100% of every rule and GATE 1-17. Retired rules: none.
+
+## Changelog: retired or reworded in 1.8.0
+- RETIRED: stating Calder did not endorse this skill | Reason: owner's rule of no disclaimers in content; the credit line to Calder stays
+- RETIRED: fw-pos-003-positioning-statement 1.5.0 | Reason: the version line now reads the number from the front matter, so it cannot go stale
+- RETIRED: (time, queue, staff burden) | Reason: reworded so the form fits any business, not only a shop
+- RETIRED: Objective: avoid settling for a well-made second place | Reason: changelog entry moved word for word to HISTORY.md, not a rule retired
+- RETIRED: Objective: prevent release of an offer customers would reject | Reason: changelog entry moved word for word to HISTORY.md, not a rule retired
+- RETIRED: Operationalized Calder Three-Part Internal Statement Gate | Reason: changelog entry moved word for word to HISTORY.md, not a rule retired
+- RETIRED: Additive hardening: added Objective and Test | Reason: changelog entry moved word for word to HISTORY.md, not a rule retired
+- RETIRED: Moved `OUTPUT FORM - STRICT MANDATORY STRUCTURE` | Reason: changelog entry moved word for word to HISTORY.md, not a rule retired

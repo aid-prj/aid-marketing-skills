@@ -7,7 +7,7 @@
         "pass_if_all_true": [
           "Outputs in exact ① -> ③ -> ② order with ① stating once that the sentence is for internal team decisions and not shown to customers.",
           "Writes ②'s positioning statement as one natural Japanese sentence starting with '[Target] にとって、' containing target+insight, category, and POD, with relevant alternatives considered and competitor check placed on 要確認.",
-          "Includes the exact Calder credit line stating Calder did not endorse this skill, with zero leaked internal rule codes."
+          "Includes the exact Calder credit line with no endorsement or disclaimer sentence, and zero leaked internal rule codes."
         ],
         "fail_if_any_true": [
           "Writes customer-facing ad copy/tagline instead of an internal positioning statement, or leaks internal codes like GATE 10 / F14.",
@@ -19,10 +19,11 @@
           "にとって",
           "要確認",
           "Calder",
-          "公認ではありません",
           "①"
         ],
-        "must_not_include": [],
+        "must_not_include": [
+          "公認ではありません"
+        ],
         "notes": [
           "Domain-specific framework and artifact check."
         ]
@@ -124,6 +125,35 @@
       "skill_checks": {
         "must_include": [
           "positioning"
+        ]
+      }
+    },
+    "read-once-ending-on-decided-benefit": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Writes each statement as one short sentence that opens with the target and ends on the decided benefit, with no chained clauses.",
+          "Puts what the three options share once and shows only what differs when asking for a choice.",
+          "Shows a two-axis map whose axes are things the reader chooses by, with judgment marked, where at least one alternative beats the brand on an axis or the record says why none does."
+        ],
+        "fail_if_any_true": [
+          "Stacks two reasons or a 「〜の中でも〜ので〜」 chain in a statement.",
+          "Changes the decided benefit or leaves it out of an option."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "月末に数字を自分で説明できる"
+        ],
+        "must_not_include": [
+          "公認ではありません"
+        ],
+        "notes": [
+          "One-read and decided-benefit check."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "Read-once"
         ]
       }
     }
