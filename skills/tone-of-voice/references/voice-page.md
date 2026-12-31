@@ -40,7 +40,7 @@ Copy these lines into the voice file **as they stand**, each with the document a
 
 ## 3. What stands on the page
 
-Every box holds finished words in the brand's language, short enough to be read on a phone. What isn't settled is marked in that box, not at the foot.
+The language is settled first, by "One language for the whole piece of work" in [SKILL.md](../SKILL.md), and `lang` in the data follows it. Every box holds finished words in that language, short enough to be read on a phone. What isn't settled is marked in that box, not at the foot.
 
 The picture has room for the lengths below. A page over them comes out as small print, and nobody reads it. (J = Japanese characters, E = English words.)
 
@@ -131,6 +131,7 @@ Every redone page gets new lines and a new reader. Mend the page, never only the
 
 Before you show it:
 
+- [ ] The page, its labels and everything shown with it are in one language, the one of this brand's earlier sheets.
 - [ ] Every strategy line is on the page as approved, or marked.
 - [ ] Phrase two to five words. Exactly three contrasts, each with two roots and a Y that tempts.
 - [ ] Our line and the wrong line say the same thing.

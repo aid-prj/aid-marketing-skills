@@ -1,5 +1,5 @@
 skill: tone-of-voice
-skill_version: "1.0.0"
+skill_version: "1.0.1"
 cases:
   golden-one-page-voice:
     prompt: "Make the brand voice page for a small company that repairs compressed-air leaks in factories. Reader: the maintenance lead who looks after all equipment alone. Positioning: for that person, among energy-saving audits, the company that repairs on the day it measures. Benefit: they can say in the morning meeting what was fixed. Personality: a senior from another factory who picks up the toolbox first."

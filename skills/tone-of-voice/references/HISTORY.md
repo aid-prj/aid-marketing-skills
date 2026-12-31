@@ -1,5 +1,10 @@
 # History
 
+## 1.0.1 (2027-01-01)
+
+- One language for the whole piece of work: page, samples, pictures and voice file. An owner whose brand works in Japanese had been shown a sample in English.
+- The drawn page no longer leaves one or two characters alone on the last line of a box.
+
 ## 1.0.0 (2027-01-01)
 
 First version in this library. The skill was built on 25 December 2026 as one file and kept outside the library. Its text is all here, sorted into files by job: part 1 is `set-the-voice.md`, part 2 `write-a-text.md`, part 3 `test-and-mend.md`, then the shelf and the thirty tips. Nothing was dropped; headings, links and a few joining words changed.

@@ -2,6 +2,10 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2027-01-01: the voice page keeps to one language
+
+- [tone-of-voice](./skills/tone-of-voice/SKILL.md) 1.0.1: the page, its samples and its pictures stay in the language of the brand's earlier sheets, whatever language the chat is in. The drawn page no longer leaves one or two characters alone on a last line.
+
 ## 2027-01-01: the brand's voice on one page
 
 - New [tone-of-voice](./skills/tone-of-voice/SKILL.md) 1.0.0: sets a brand's voice from its positioning and from real writing, and writes every later text in it. It comes right after positioning and before any tagline or copy.

@@ -1,6 +1,6 @@
 ---
 name: tone-of-voice
-version: "1.0.0"
+version: "1.0.1"
 description: "Set a brand's voice from its positioning and from real writing, put it on one page (voice phrase, three \"We're X, never Y\" contrasts, good news, bad news, asking to act), and write every later text in it without sounding like AI. Use when someone wants a brand voice or tone of voice, before writing posts, articles, mails or notices for a brand, or when a text sounds generic or like AI."
 ---
 
@@ -14,6 +14,8 @@ A brand gets its voice once. The owner points at real writing, you save what the
 Why real writing: tell an AI "warm but professional" and it writes the average of everything warm and professional. That average is what people mean by "sounds like AI". A real piece shows what no adjective can. So **the picked pieces stand in front of you, as they are, while you write.** The description comes with them, never instead of them.
 
 **Write the brand's texts in the reader's language.** This file is English only so that every AI can follow it. Japanese brand, Japanese text, Japanese questions to the owner.
+
+**One language for the whole piece of work.** The page, every sample, every picture and the voice file stay in one language, settled before the first one is made, in this order: what the person asked for; the language of the sheets already made for this brand; the language the brand's readers read. The language somebody types in the chat decides your reply and nothing else. Showing how the page looks with a made-up brand? That sample keeps to the same language too. If the owner can't read the readers' language, put a translation beside the page and leave the page as it is.
 
 **Where this step sits:** strategy, brand sheet, **positioning, then voice,** then tagline, content plan and copy. A voice made before the positioning is a matter of taste. No positioning yet? Draft it with `positioning-statement`, mark it, and go on.
 
