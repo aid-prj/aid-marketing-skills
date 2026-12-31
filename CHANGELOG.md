@@ -2,6 +2,13 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2027-01-01: the brand's voice on one page
+
+- New [tone-of-voice](./skills/tone-of-voice/SKILL.md) 1.0.0: sets a brand's voice from its positioning and from real writing, and writes every later text in it. It comes right after positioning and before any tagline or copy.
+- Its result is [one page](./skills/tone-of-voice/references/voice-page.md), drawn as a picture: a voice phrase with its two edges, what comes from the strategy, three "We're X, never Y" contrasts with sample lines, the same voice for good news, bad news and asking someone to act, rules for every writer, the real pieces it comes from, and a test with rivals' own lines.
+- Wired into the router (Section 0B, C2, C6), positioning-statement 1.8.1, voice-system-builder 1.0.4, front-door-triage 0.5.17 and the two brand architects 1.0.1. No text was removed from any of them.
+- Run on three made-up businesses with AI readers; two of the three first pages failed the rival test and were redone. Not yet tried with a real owner, real customers or a smaller model.
+
 ## 2027-01-01: a positioning statement is read once
 
 - [positioning-statement](./skills/positioning-statement/SKILL.md) 1.8.0: each statement is one short sentence that ends on the decided benefit and is checked with a fresh reader; the output no longer assumes a shop; a two-axis map is now part of the step, with axes that must rest on how people choose and must not build the win in; an internal statement needs no reference works; the version line reads the current number; missing evidence holds release without stopping the draft; the non-endorsement sentence is gone and the credit stays.

@@ -1,6 +1,6 @@
 ---
 name: aid-brand-architect
-version: "1.0.0"
+version: "1.0.1"
 description: "Builds brand positioning and voice for a company, product or service from very little input: audits real buyer alternatives, compares 2 to 3 distinct Brand Triangles backed by a costly action, then gives a voice phrase, trust rules and a market test. Use to build or rebuild a brand position and its voice (ブランド構築). Not for a tagline, logo, voice guide, recruiting brand or one-line statement alone, or a person's own brand."
 ---
 
@@ -124,6 +124,7 @@ Hand on to these instead of repeating their work.
 - [positioning-statement](../positioning-statement/SKILL.md): the one-sentence internal positioning statement.
 - [brand-mantra](../brand-mantra/SKILL.md): a three to five word internal phrase for what fits the brand.
 - [tagline](../tagline/SKILL.md): a customer-facing line, once the brand definition and perception flow exist.
+- [tone-of-voice](../tone-of-voice/SKILL.md): the one-page brand voice, from this phrase and these contrasts plus real writing, tested with rivals' lines.
 - [voice-system-builder](../voice-system-builder/SKILL.md): when the voice phrase needs to become a tested writing system.
 - [brand-identity-director](../brand-identity-director/SKILL.md): logo and visual boards.
 - [employer-brand-and-recruiting-story](../employer-brand-and-recruiting-story/SKILL.md): a recruiting or employer brand.

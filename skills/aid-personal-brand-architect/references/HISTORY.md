@@ -1,5 +1,9 @@
 # History
 
+## 1.0.1 (2027-01-01)
+
+- Added tone-of-voice to the neighbouring skills, before voice-system-builder. Nothing else changed.
+
 ## 1.0.0 (2027-01-01)
 
 First version, taken from the combined specification for the personal and company brand architect skills. The body from Overview to Gotchas is that text. Changes made to fit this library:
