@@ -2,6 +2,15 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2027-01-01: the function box lists features only
+
+- [brand-holotype](./skills/brand-holotype/SKILL.md) 1.29.0 and [brand-holotype-check](./skills/brand-holotype-check/SKILL.md) 0.1.14: the function box holds short feature names, never what a feature does for the buyer.
+
+## 2027-01-01: a progress log carries the work between chats
+
+- [Carry a decision from one stage to the next](./docs/run-evidence.md), which every skill links, now says how to keep one log per business: connected storage, memory or a block the person keeps, asking to connect once without holding the work.
+- Not yet tried in a real chat with a connector or on a smaller model.
+
 ## 2027-01-01: the brand sheet suggests what would make it click
 
 - [brand-holotype](./skills/brand-holotype/SKILL.md) 1.28.0: on every sheet, also one that passes, it suggests a missing or better element for market and competition, target, benefit and functions, says which connection each one works on, and keeps a function that is not built off the sheet.

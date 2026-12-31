@@ -1,7 +1,7 @@
 ---
 name: brand-holotype-check
 legacy_id: MT-012
-version: "0.1.13"
+version: "0.1.14"
 description: "Check an existing brand definition on the eight elements of 音部大輔's Brand Holotype Model and list what to mend. Use to review a finished definition. To write one, use brand-holotype."
 ---
 
@@ -126,7 +126,7 @@ Benefit (2026-12-31): a benefit that only justifies a purchase, or that no funct
 - 市場・競合: named as where incremental sales come from (the Source of Business). Rivals, another category, substitute behaviour, postponement and non-consumption all qualify. A category name alone fails.
 - ターゲット消費者: need, social role, identity project, related behaviour and wanted result first; demographics afterwards, for sizing only. Demographics alone do not pass.
 - ベネフィット: value arising in the consumer (gets, feels, becomes, achieves, expresses, is enabled to do). If the sentence's subject is the product, it belongs to 機能・性能 and is flagged.
-- 機能・性能: the capability that enables the Benefit, with a meaningful difference and a reason to believe against the chosen Source of Business. An unlinked feature list is flagged item by item.
+- 機能・性能: the capability that enables the Benefit, with a meaningful difference and a reason to believe against the chosen Source of Business. An unlinked feature list is flagged item by item. The box holds short feature names only; each link to the Benefit is shown in the notes beside the sheet, and wording that says what a feature does for the buyer is flagged as a result.
 - エクイティ: associations already in consumers' memory, with what they enable. Current and wanted are recorded separately; an unresearched current side stays 未確認.
 - パーソナリティ: derived from Target Consumer plus Benefit plus the relationship needed for trust. Free-standing attractive adjectives are flagged.
 - アイコン: continuity assets. Test question: if this changed greatly, would customers still experience the same brand. New proposals are candidates (仮), not settled Icons.
