@@ -22,6 +22,11 @@ class LastPass(unittest.TestCase):
         self.assertIn("pictures and examples", section)
         self.assertIn("a strategy keeps the explanation", section)
 
+    def test_wording_is_read_for_speaker_and_box(self):
+        section = self.section()
+        self.assertIn("whose point of view is speaking", section)
+        self.assertIn("defined to hold", section)
+
     def test_every_skill_reaches_the_document(self):
         missing = [p.parent.name for p in ROOT.glob("skills/*/SKILL.md")
                    if "docs/creative-decisions.md" not in p.read_text(encoding="utf-8")]
