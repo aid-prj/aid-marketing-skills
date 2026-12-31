@@ -11,6 +11,7 @@
 - v0.1.3 / v0.1.4 (2026-12-27): Added the PNG visual-summary image terminal gate (superseded by UX-LIB-01 Dual-Mode Output) and Delivered-Sheet Gate.
 
 ## Changelog
+- v0.5.16 (2026-12-31): Objective: a one-page request for money no longer starts the full default chain. Added Row 10D-2, matching Router v6.0.50. No text was removed.
 - v0.5.15 (2026-12-31): Objective: story checks apply when they would change the route or carried result. Added the conditional calls in SKILL.md. Routing rows, fields and gates are unchanged.
 - v0.5.14 (2026-12-31): Objective: the chain starts from a purpose the person picked. Added the pointer to Router v6 Section 0P and purpose-sharpening. Routing rows are unchanged.
 - v0.5.13 (2026-12-29): Objective: a chain run shows each framework sheet with its reasons. Added the pointer to Router v6 Section 0S. Routing rows are unchanged.

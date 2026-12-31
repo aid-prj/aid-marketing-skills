@@ -1,6 +1,6 @@
 ---
 name: brand-syntax-model
-version: "1.0.1"
+version: "1.0.2"
 description: "Map or reverse-engineer a brand through the Brand Syntax Model grammar: WHO and WHAT (Brand as Meaning) first, WHERE (Marketing as Market Creation) second, and HOW (4P or 7P Embodiment) third. Use when structuring a brand architecture or analyzing a competitor case without copying surface 4P tactics. For the P&G Who-What-How triad check on a one-page plan, see who-what-how."
 ---
 
@@ -116,6 +116,10 @@ For forward work, use the [brand sequence](../../docs/Marketer_Problem_Spectrum_
   - POD -> Benefit Conversion (linked to WHAT): [...]
 - **Alignment Verdict & Next Step:** PASS | FAIL (rework item) -> handoff to `brand-holotype` / `perception-flow`
 ```
+
+## The sheet as one slide
+
+Draw the filled sheet with `python3 skills/brand-syntax-model/template/render_sheet.py run.json sheet.png` (keys are listed at the top of the template). It reads in the grammar's order: WHO and WHAT, then WHERE with the yardstick now and the one to move to set side by side, then HOW, the POP, POF and POD check, and what is still unconfirmed. Break long lines by phrase. The layout is this library's own, not a copy of the book's figure.
 
 ## Worked Example (Generic)
 

@@ -15,6 +15,30 @@ Use Playwright and Chrome or Chromium. Node with @napi-rs/canvas is an optional 
 import subprocess
 import base64, json, os, re, shutil, sys, tempfile, pathlib
 
+STAMPS = {
+    "not_run": {"ja": "読者テスト未実施（下書き）", "en": "DRAFT: reader test not run"},
+    "failed": {"ja": "読者テスト未合格（下書き）", "en": "DRAFT: reader test not passed"},
+}
+TEST_FILES = (("--panel", "panel.json"), ("--voc", "voc.json"), ("--reaction-panel", "reaction_panel.json"),
+              ("--lock", "lock.json"), ("--candidates", "candidates.json"))
+def reader_test_status(here, source, files):
+    """passed only when the skill's own checker passes on the test files saved beside the run."""
+    folder = source.parent
+    record = pathlib.Path(files.get("record", folder / "record.json"))
+    paths = {flag: pathlib.Path(files.get(flag[2:].replace("-", "_"), folder / name)) for flag, name in TEST_FILES}
+    if not record.is_file() or record.resolve() == source or not all(p.is_file() for p in paths.values()):
+        return "not_run"
+    command = [sys.executable, "-B", str(here.parent / "scripts" / "check_stimulus_read_aloud.py"), str(record), str(source)]
+    for flag, path in paths.items():
+        command += [flag, str(path)]
+    for name in ("transitions.md", "brand_terms.json"):
+        if (folder / name).is_file():
+            command += ["--transitions" if name == "transitions.md" else "--brand-terms", str(folder / name)]
+    try:
+        done = subprocess.run(command, capture_output=True, timeout=60)
+    except (OSError, subprocess.SubprocessError):
+        return "failed"
+    return "passed" if done.returncode == 0 else "failed"
 def main():
     if len(sys.argv) < 3: sys.exit(__doc__)
     here = pathlib.Path(__file__).resolve().parent
@@ -78,13 +102,24 @@ def main():
                 for e in blocking:
                     print(e)
                 sys.exit(1)
+        # Objective: a sheet whose reader test has not run or has not passed never looks finished.
+        # The status is decided here, from the saved test files, never from the run data.
+        if isinstance(data, dict):
+            status = reader_test_status(here, source, files)
+            data = {k: v for k, v in data.items() if k != "reader_test_stamp"}
+            if status != "passed":
+                data["reader_test_stamp"] = STAMPS[status]["en" if data.get("lang") == "en" else "ja"]
+                print(f"READER TEST {status.upper().replace('_', ' ')}: the sheet is stamped as a draft. Do not hand it over as finished.")
         if mode:
             sys.path.insert(0, str(here.parents[2] / "scripts"))
             from render_model_chat import prepare, mobile
+            stamp = data.pop("reader_test_stamp", None) if isinstance(data, dict) else None
             try:
                 data = prepare(here, data)
             except (TypeError, ValueError) as exc:
                 sys.exit(str(exc))
+            if stamp:
+                data["reader_test_stamp"] = stamp
             if mode == "--mobile":
                 return mobile(data, out, "Narrow display")
             query = "?chat=1"

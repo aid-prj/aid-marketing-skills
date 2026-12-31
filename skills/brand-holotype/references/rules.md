@@ -478,6 +478,8 @@ Upstream-change cascade rule: when `brand-holotype-lock.md` changes, show the us
 - **Template:** template v1.4, SHA-256 `50ea21b3b0ecae4d27543cef9b8576e3ccbc2d71f1915afdcb86c666a2df962a` (see `template-spec.md` section 4).
 - **Current template v1.7 (2026-12-30, runtime theme):** SHA-256 `ed657b40ea11ea7238c141701b3a4434ea4379764898bf6313dc143bbfb2ea71` (see `template-spec.md` section 6).
 
+- **An approved purpose is never dropped:** where the owner has approved a purpose and Vision, Mission and Value do not state it, show it in the `Purpose` row in the owner's words and record the approval as the reason.
+
 ### T5.2 Three benefit archetypes as an audit lens
 - **Objective:** the Benefit box names something the consumer gains, and teams often stop at product functions. The lens widens the search before the benefit is chosen.
 - **Rule:** before the Benefit box is locked, check the candidate benefits against three archetypes and record which ones were considered: personal pleasure (using, conserving or strengthening one's own abilities), social pleasure (building, keeping or improving relationships with other people and society), and vicarious pleasure (enjoying, through empathy or immersion, something one cannot do oneself). Source: 音部大輔『ブランディングの文法 意味と市場の創造』（宣伝会議, 2026）, pp. 110-114, where the author presents the three as a hypothesis useful as a reference axis.

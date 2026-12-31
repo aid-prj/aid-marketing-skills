@@ -1,7 +1,7 @@
 ---
 name: category-entry-points
 legacy_id: category-entry-points
-version: "0.1.9"
+version: "0.1.10"
 description: "List the moments that make people think of a category and choose which ones a brand should be linked with, after Jenni Romaniuk. Use when people know the brand but do not think of it at the right time."
 ---
 
@@ -33,6 +33,7 @@ This applies to every line in this skill and its files. The work may be for good
 
 ## F1 Header block
 FW ID: category-entry-points | Framework: Category Entry Points (CEPs), the cues category buyers use to access their memories when faced with a buying situation | Author credit: Jenni Romaniuk, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.9 | Master: category-entry-points Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
+Skill version: v0.1.10 (2026-12-31), the current one.
 Basis, on the skill's face: held primary, Jenni Romaniuk, Category Entry Points in a B2B World (The B2B Institute at LinkedIn, 2022), full report read first hand; foundation paper Romaniuk and Sharp (2004) on brand salience held locally and read first hand. Better Brand Health (2023) and Building Distinctive Brand Assets (2018) are not held and no element of this skill rests on them.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a CEP portfolio for one named category and brand, specified at F3. It decides which buying situations the brand prioritises building memory links to, which it drops and why, through which touchpoints each priority situation is shown together with the brand, and how the links are measured. It does not design the product, the price, or distribution; it does not design the colours, shapes, or sounds that identify the brand; it does not write benefit claims as entry points. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the elicitation, record, sequencing, and survey steps the framework itself calls for. There is no other addition layer in this skill.
 
@@ -52,24 +53,11 @@ Before producing any final recommendation, diagnosis, or commitment with **Categ
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (brand-tracking or share-of-search pull, CRM/panel penetration analysis, and category entry point / distinctive-asset audit). Never fabricate assumptions or output a final recommendation on unverified premises. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
-## F3 MANDATORY OUTPUT RULES (verbatim from the Master, section 2)
-BEGIN OUTPUT SPEC
-出力は次の順序と項目で構成する。
+## F3 MANDATORY OUTPUT RULES
 
-1. 対象行：対象の品目（カテゴリー）とブランドの名前、決める人の名前、適用を始める日。
-2. 決めること：どの買う場面（カテゴリー・エントリー・ポイント、以下CEP）を優先してブランドと結びつけるかを一文で書く。やらないことも同じ行に書く。
-3. CEPの一覧：候補のCEPをすべて挙げ、それぞれに、買い手の言葉で書いた場面、7つのWのどれに当たるか（When、Where、While、With what、Why、How feeling、With/for whom）、そのCEPの出どころ（買い手への調査、販売の現場の記録、仮説のどれか）を書く。調査で確かめていないCEPは「未確認」と書く。ブランドの特徴や売り文句をCEPとして書かない。
-4. 現在の結びつき：CEPごとに、買い手がその場面でこのブランドを思い出すかどうかを書く。測った値がある場合は、期待値との差と、精神的な有利（メンタルアドバンテージ）、不利、期待どおりのどれに当たるか（差がプラスマイナス5ポイント以内なら期待どおり）を書く。測っていない場合は「未測定」と書き、思い込みで結びつきの強さを書かない。
-5. 優先順位：3つのC（Credibility できることか、Competitiveness 競合が混み合っていないか、Commonality その場面がよく起き、売りにつながるか）で候補を落としていき、残った優先CEPを5つから8つまでのロングショートリストとして書く。候補がもともと少ない場合は、無理に数を増やさず、残った数だけを書く。落としたCEPは、どのCで落としたかを理由とともに書く。
-6. 組み込み方：優先CEPごとに、その場面をブランドと同時に示す接点（広告、店頭、ウェブサイト、営業の会話のどれか）を書く。1つの広告や訴求では、CEPは1つだけに絞る。複数のCEPは、時期や媒体を分けて順に広げる形で書く。
-7. 測り方：買い手への調査（CEPを見せて、思い出すブランドをいくつでも選んでもらう方式）で測る3つの値（メンタルマーケットシェア、メンタルペネトレーション、ネットワークサイズ）の測り方と、次に測る時期を書く。まだ測っていない場合は「未測定」と書き、調査の手順（誰に、何を聞くか）を先に置く。アクセス数や売上だけで結びつきを測ったことにしない。
-8. やらないこと：この仕組みで扱わないものを名前で挙げる（例：商品そのものの改良、価格や置き場所の計画、ブランドを識別する色や形などの資産の設計、売り文句としての差別化の主張）。
-9. 記録の項目：候補CEPとその出どころ、落としたCEPと理由（3つのCのどれか）、優先CEPのリスト、CEPごとに使った接点と時期、次回の測定の時期と結果。この項目で記録する、と書く。
-10. 出典行：最後に次の行をそのまま置く。
-出典：Jenni Romaniuk『Category Entry Points in a B2B World』（The B2B Institute at LinkedIn、2022年）。カテゴリー・エントリー・ポイントは、買い手が買う場面で記憶を引き出す手がかりである。
-END OUTPUT SPEC
-項目3の出どころは、挙げた3つに限らない。買い手本人の言葉や行動が残っている公開の記録も使い、何を見たかを書く。項目6の接点も、かっこの中から選ぶのではなく、この品目の買い手がその場面で実際に触れるものを調べて書く。
-The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
+The verbatim Master specification is in [references/output-spec.md](references/output-spec.md). Read it before you produce the output and follow it exactly. It is part of this skill.
+
+**Channels wait for media selection (governs item 6 and the slide).** This skill chooses moments, not media. Unless a media selection is already approved, name no channel, place or format for any moment: item 6 gives only the order, one moment per piece with the brand identified, and says that media selection chooses where each is shown.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)
 1. CEPの一覧が、買い手の言葉で書いた買う場面になっていて、ブランドの特徴や売り文句がCEPとして混ざっていないか。各CEPに7つのWのどれかと、出どころが書けているか。未確認のものは「未確認」と書けているか。
@@ -130,6 +118,7 @@ Name the category, the brand, and the decider, and fix the buyer population (cat
 - **場面**：お客さまが商品を思い出す「どんな時」。5つから7つ。1つ13字まで。1番は、最初に見せると決めた場面。残した場面、落とした場面の順
 - **しるし**：場面のあとに「=」と、1文字ずつ。順番は、うちにできる、強い相手がいない、よく起きる。合えば o、合わなければ x。x が出たら、そこで止める（1つめで x、2つめで ox、3つめで oox）。まだ分からない時は、いちばんありそうな方を付ける。1番は、いつも ooo
 - **見せる場所か、落とす理由**：しるしのあとに「=」と、15字まで。残すなら「残す。」、落とすなら「落とす。」で始める
+- 見せる場所（媒体）は、媒体選定が承認されるまで書かない。残す場面も「残す。」のあとに残す理由を書く。一番下の行にも、媒体や記事の名前を入れない。
 - **いま思い出す人**：調べた数がある時だけ、うしろに「=」と「60人中14人」のように足す。なければ何も足さない。スライドには「未測定」と出る
 - 欄には、その欄が聞いていることだけを、短い文で書く。答えに書いたことと同じにする。分からない欄には「不明」と書き、作らない。
 - リンクのすぐ下に、「予想で書いたところ：」と1行だけ足す。調べても、聞いてもいない欄の名前を、「、」でならべる。
