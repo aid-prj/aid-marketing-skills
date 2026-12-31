@@ -5,6 +5,8 @@ This list covers the library as a whole. The newest version is at the top.
 ## 2026-12-31: held fixes from a full chain run
 
 - [category-entry-points](./skills/category-entry-points/SKILL.md) 0.1.10: names no channel or place for a moment until media selection is approved, and `scripts/render_slide_link.cjs` draws its slide locally. The output specification moved word for word to its references folder. No text was removed.
+- [brand-holotype](./skills/brand-holotype/SKILL.md) 1.24.1: the four connections are also drawn as one checking slide, and an approved purpose is never dropped. [brand-holotype-check](./skills/brand-holotype-check/SKILL.md) 0.1.10 says which verdict wins when two fit.
+- [one-page-memo](./skills/one-page-memo/SKILL.md) 1.0.14: a memo that asks for money or approval gets one backup page.
 - [brand-syntax-model](./skills/brand-syntax-model/SKILL.md) 1.0.2: the brand grammar is drawn as a one-page slide, and the front door now runs this step.
 - [perception-flow](./skills/perception-flow/SKILL.md) 0.3.9: a journey sheet whose reader test has not run or has not passed is stamped as a draft. One section moved word for word to its references folder. No text was removed.
 

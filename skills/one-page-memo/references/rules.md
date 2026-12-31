@@ -186,3 +186,11 @@ Internal tags, rule numbers, skill IDs, evidence status labels, and builder comm
 
 ## F12 Custody
 Every change is saved as a new version beside the old, never shorter than the version it replaces. Keep `LEGACY_ID_MAP.csv` synchronized whenever IDs or slugs are added or changed, with zero duplicate IDs or slugs.
+
+## Approval backup page (2026-12-31)
+When the memo asks for money or for approval, put one backup page behind it. It does not replace any field above.
+1. A cost breakdown whose lines add up to the amount asked for.
+2. The other options the approver is likely to name, doing nothing included, each compared on a figure with its source and date, or marked unconfirmed.
+3. The questions the approver is likely to ask, each answered from the memo's own numbers.
+Every conversion rate used is stated as an assumption, and the high and low cases say what drives them.
+The return is shown on gross profit, not sales. Every outside figure keeps its source and date beside it.

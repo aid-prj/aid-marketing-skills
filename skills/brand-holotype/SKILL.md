@@ -2,7 +2,7 @@
 name: brand-holotype
 legacy_id: brand-holotype
 description: "Define a brand's Brand Holotype Model (ブランド・ホロタイプ・モデル, 音部大輔) after strategy is set: the eight-element fixed definition (purpose and cause, market and competitors, target, benefit, features, equity, personality, icon) that every later expression and decision is judged against, delivered as a checked sheet and a verified filled template image. Use when a brand definition must be written, rebuilt, checked, or kept consistent over time, or when later work needs the locked brand sheet."
-version: "1.24.0"
+version: "1.24.1"
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
@@ -64,6 +64,8 @@ This step is not optional. Run it on every brand sheet, inside a chain or alone.
 3. If the reader misses any of the three, or the check finds something the run can mend, change the sheet and repeat from step 2 with a new reader.
 4. Stop only when one fresh reader gets all three and the check has nothing left that the run can mend. If two rounds in a row change no choice, stop, say what still fails and ask the owner. What only the owner can decide, or only real use can prove, goes to the owner as one question, written as a requirement with a date. Never report such a point as passed.
 5. Record each round: what was said or found, what changed, and the result. Where no fresh reader is possible, say so and do not report the sheet as clicked.
+
+Before asking for approval, also draw the sheet with the four connections as one slide, so the reader sees which arrows hold: add `links` (four `{mark, note}` in loop order, `holds: false` for one that fails) to the sheet data and run `python3 template/render_loop_sheet.py run.json out.png`. This is a checking slide; the delivered print sheet keeps its own layout.
 
 ## Required Evidence Inputs
 
