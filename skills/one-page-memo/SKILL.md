@@ -1,6 +1,6 @@
 ---
 name: one-page-memo
-version: "1.0.12"
+version: "1.0.13"
 description: "Builds a one-page persuasion memo with an eight-part persuasion structure before any slide work. Use when a proposal needs approval, including strategy approval, budget gates, and sales-marketing sign-off. Covers the recipient, the title, the purpose, the problem, the solution, concerns, and the agreement asked for."
 ---
 
@@ -45,6 +45,7 @@ Before producing any final recommendation, diagnosis, or commitment with **One-P
 - **Existing HOLD contract preserved:** this gate runs before the memo is locked. When it returns `HOLD: Research Required` because figures behind the ask are missing or stale, the existing Field 9 Provisional 1-Page Preview and Field 10 `HOLD - MISSING EVIDENCE OR UNVERIFIED STRATEGY` rules still apply unchanged for internal discussion; formal ringi sign-off and slide production stay held until the gate returns GO.
 
 ## Procedure
+0. When the memo asks for money, do two sums before writing: what the amount is made of, with [objective-and-task-budgeting](../objective-and-task-budgeting/SKILL.md), and how it comes back, with the budget payback sum in [unit-economics-cac-roas-backwards](../unit-economics-cac-roas-backwards/references/rules.md). Reuse either one if it is already done. Missing figures are estimated and marked, as line 4 above says. Do not hand over a blank where the return should be.
 1. Read verified inputs from `corporate-marketing-intake` and the upstream chain (Chain C1 strategy outputs or Chain C9 `quote-and-proposal-audit` + budget checks). If strategy is unverified in a C9 case, fire E5 to Chain C1 and hold.
 2. Build Field 1 (Recipient Understanding Profile): map logical criteria, emotional/sensory priorities, terminology literacy, and tone calibration without using a fixed template.
 3. Draft Field 2 (Curiosity-Calibrated Title) and Field 3 (Proposal Purpose strictly distinct from downstream campaign goals, plus content inclusion/exclusion filter).

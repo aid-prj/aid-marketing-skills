@@ -1,6 +1,6 @@
 ---
 name: purpose-sharpening
-version: "0.1.1"
+version: "0.1.2"
 description: "Sharpen the purpose before choosing frameworks: write two or three customer-side purposes that differ in who changes and how, run each thinly through strategy, 4P, perception change and market, rewrite the purpose where the choices split, and hand over a purpose card to pick from. Use after the front door and before a chain or framework skill, when what counts as success is not settled and would change what gets done."
 ---
 
@@ -34,6 +34,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 - Writing and rewriting a purpose is a strategy decision, not a creative choice. It needs no reference board.
 - When the person is there, end the reply at the card and one question. Write the later stages from the one picked.
+- Exception: when the person needs something approved, by an amount or a date, and the recommended purpose is easy to change later, do not spend a reply on the pick. Deliver the document they asked for on the recommended purpose, marked not approved, and list the others in one line each so a number is enough to switch.
 - Only when the run is unattended, or the person has handed the choice back, continue with the recommended purpose and keep it marked as not approved.
 - Ask nothing else. Where the front door has not run, take the request as the stated goal. The person can correct the goal or a fact in the same answer as the pick.
 - Where research cannot be done in this run, say so in the reply, mark what rests on it as 推定 (in the reader's language), and name the one fact that would most likely change the pick.

@@ -38,6 +38,25 @@ class ChatPicture(unittest.TestCase):
         self.assertNotEqual(self.render().returncode, 0)
         self.assertEqual(self.png.read_bytes(), original)
 
+    def test_source_and_reason_are_drawn_on_the_picture(self):
+        def draw(**change):
+            self.png.unlink(missing_ok=True)
+            self.data.update(change)
+            result = self.render()
+            self.assertEqual(result.returncode, 0, result.stderr)
+            with Image.open(self.png) as image:
+                return json.loads(result.stdout)["notes_shown"], image.size[1], image.tobytes()
+        shown, height, pixels = draw()
+        self.assertTrue(shown)
+        for note in ("source", "reason", "rejected", "impact"):
+            with self.subTest(note=note):
+                before = self.data[note]
+                self.assertNotEqual(draw(**{note: "XYZ"})[2], pixels)
+                self.data[note] = before
+        shown, short, _ = draw(show_notes=False)
+        self.assertFalse(shown)
+        self.assertLess(short, height)
+
     def test_offline_source_matches_and_runs_without_a_repository(self):
         notes = (SCRIPT.parents[1] / "docs" / "run-evidence.md").read_text(encoding="utf-8")
         section = notes.split("## Offline PNG renderer\n", 1)[1]

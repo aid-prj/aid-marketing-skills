@@ -3,7 +3,7 @@
 **Controlling rule for every stage.** Apply the [agency policy](creative-decisions.md#agency-decisions-take-precedence) before any audience-facing decision or rewrite. The agency selects examples and tactics. Treat reference-choice waits as internal checks. Ask once about finished alternatives. If nobody can answer continue unapproved drafts, never spend, send or publish. Start [ad production](ad-production.md) on any ad request, even without a brief.
 
 **Document:** Marketer_Problem_Spectrum_Chain_Router_v6
-**Version:** 6.0.49 (previous version: 6.0.48)
+**Version:** 6.0.50 (previous version: 6.0.49)
 **Date:** 2026-12-31 (JST)
 **Supersedes:** Marketer_Problem_Spectrum_Chain_Router_v5 (kept unchanged in this repository at docs/Marketer_Problem_Spectrum_Chain_Router_v5.md)
 **Type:** Router and chain library revision on feature branch feat/chains-c13-to-c18-router-20261228, branched from aid-marketing-skills main bab4fc3. main was not touched. Nothing was published. The six new chains are built but not yet dry-run verified (Section 9).
@@ -76,7 +76,7 @@ Unchanged: publishing, sending, spending, price changes, public statements and a
 
 ## 0P. Sharpen the purpose before choosing frameworks (applies to every chain and stage below)
 
-Where no approved purpose covers the work and two reasonable purposes would lead to different choices, run [purpose-sharpening](../skills/purpose-sharpening/SKILL.md) after the front door and before the first stage of the chain. It covers research, planning, making, running and measuring alike. It returns a purpose card, not a plan. Ask once which purpose to adopt and end the reply there; a delegated choice or an unattended run continues with the recommended one, marked not approved. This pick is a major strategy decision, and for this one choice it takes precedence over lines that say not to stop or wait, including Sections 0K, 0R and 0S. Every later stage reads the card: its purpose, what it turns down, and the fact that would reopen it. Skip it for an approved purpose, a single fact lookup or faithful rendering, a job where the choices would not change, and a live incident. Where Section 0B then applies, the card feeds its Strategy step: the picked candidate is run through the full Strategic Syntax Model.
+Where no approved purpose covers the work and two reasonable purposes would lead to different choices, run [purpose-sharpening](../skills/purpose-sharpening/SKILL.md) after the front door and before the first stage of the chain. It covers research, planning, making, running and measuring alike. It returns a purpose card, not a plan. Ask once which purpose to adopt and end the reply there; a delegated choice or an unattended run continues with the recommended one, marked not approved. This pick is a major strategy decision, and for this one choice it takes precedence over lines that say not to stop or wait, including Sections 0K, 0R and 0S. Exception: at Row 10D-2, where the recommended purpose is easy to change later, deliver the memo on it in the same reply and list the other purposes by number. Every later stage reads the card: its purpose, what it turns down, and the fact that would reopen it. Skip it for an approved purpose, a single fact lookup or faithful rendering, a job where the choices would not change, and a live incident. Where Section 0B then applies, the card feeds its Strategy step: the picked candidate is run through the full Strategic Syntax Model.
 
 ## 0B. Strategy before every brand sheet
 
@@ -223,6 +223,7 @@ Stage 4L is named 4L so it stays distinct from any later Stage 4A insertion afte
 
 ### 0V6.5 Changelog
 
+- v6.0.50 (2026-12-31): Objective: a person who needs an amount approved gets the memo with its return in the first reply. Added Row 10D-2 and the C16 short route, and an exception in Section 0P. No text was removed.
 - v6.0.49 (2026-12-31): Objective: eleven story checks run by themselves when they would improve the work. Added the Story checks table to Section 2.7 and docs/story-checks.md. No routing row, chain or gate changed.
 - v6.0.48, addition of 2026-12-31: Objective: two people who build a bank from the same request get banks that can be compared and joined. Section 0T gains entry fields, how to draw the map, what counts as a new kind of find and a new way of searching, how to label figures that disagree, which skill runs each pass, and how passes are merged. Section 0S item 10 names the gathering mode of each skill in step (1). Pinned strategic-syntax-model v1.0.2. Retired rules: none.
 - v6.0.48 (2026-12-29): Objective: a chain run derives its plan from its own research, so two businesses get two different plans. Section 0S now holds method only: each framework sets its research questions, finds become the reason for each decision, the data rule (given, found, guessed from related data) applies to every field, and trace and swap checks run before delivery. The former presets moved word for word to docs/not_read_by_runs/removed-2026-12-29.md.
@@ -493,6 +494,7 @@ For review of supplied copy before publication, distribution or sending, apply [
 | 10B | Marketing organization setup or redesign, marketing operating model, brand management system or brand manager role, or leader advisory and second opinion for a marketing head (not a training program, which is Row 10C) | **C14** Marketing Organization, Brand Management System and Leader Advisory |
 | 10C | Marketing capability building, team training program, curriculum and practice design, employer brand or recruiting story for marketing talent, SNS PR program as a capability pilot, upstream briefing capability, or training subsidy document preparation | **C15** Marketing Capability Building and Training Program Design (shared Stage 1 entry marketing-capability-maturity-assessment with C14) |
 | 10D | An internal ringi, proposal memo, or executive or proposal deck already exists or is being drafted, and the request is to test and fix it from the approver's or executive's view before submission (not an external vendor proposal to audit, which stays Row 6, and not a strategy that is still undecided, which stays Row 14) | **C16** Executive Memo and Deck Bulletproofing |
+| 10D-2 | A budget or plan the person has already chosen must be approved inside their own organisation, and no memo exists yet (a memo or deck already in hand stays Row 10D; an outside proposal to audit stays Row 6; what to do is still undecided, stays Row 14) | **C16**, short route (Section 4, C16) |
 | 10E | Strategy locked AND locked Brand Holotype Model present (confirm at Stage 0 before copy or redesign; if missing, escalate to C1 or C2), AND a landing page, Start Here page, or owned-hub page already receives traffic, but inquiries, signups, or trials do not grow, and the request is to diagnose and redesign that page for clarity and trust (not a funnel drop across several steps, which stays Row 12) | **C17** B2B Landing Page Diagnosis and Trust Redesign |
 | 10F | Strategy locked AND locked Brand Holotype Model present (confirm at Stage 0 before hub copy or sequence design; if missing, escalate to C1 or C2), AND the team wants to depend less on social platforms by launching its own owned hub and a consent-based newsletter, and the hub or list does not exist yet (not running an existing owned content engine, which stays Row 11) | **C18** Owned Media and B2B Newsletter Launch |
 | 10G | A finished or nearly finished Japanese post, thread, Note article, or page must be checked before publishing for AI-sounding tone, cold reactions, quote-post criticism, or being scrolled past (not a team-wide AI adoption or rules problem, which stays Row 6A) | **C19** Anti-Slop Pre-Flight Publishing |
@@ -521,6 +523,7 @@ Save the matched row, output and next step before going upstream. For drafts, wo
 - C13 boundary (v5): Row 10A matches internal alignment and penetration. External market positioning, brand definition for buyers, or brand architecture stays Row 10 (C2). When C13 finishes, outer alignment hands to C2 or C5.
 - C14 and C15 boundary (v5): Row 10B matches organization, operating model, brand management system, and leader advisory. Row 10C matches capability building and training. Both chains start at the shared Stage 1 entry marketing-capability-maturity-assessment. When the maturity record shows the binding need is the other chain, the case moves there after Stage 1 without rerunning the assessment. A solo capacity overload is still Row 2A first.
 - C15 and C6 boundary (v5): building the team's own capability to plan and run SNS PR is Row 10C (C15). Producing and distributing owned content itself stays Row 11 (C6). C15 Stage 4b hands finished SNS PR packets to the social execution output suite.
+- Row 10D-2 (v6.0.50): an amount or a date to get approved is an answered problem, so do not send it to Row 14 for want of a full strategy record. Where the plan itself is still open, Row 14 applies.
 - C16 boundary (v6): Row 10D matches checking and fixing an internal memo or deck before submission. An external agency or vendor proposal to audit stays Row 6 (C9). If the decision the memo argues for is not yet made, or the root problem is unclear, Row 14 sends the case to C1, and C1 hands its locked memo to C16. A live public incident stays Row 1 (C10).
 - C17 boundary (v6): Row 10E matches one page that gets traffic but does not convert, where the work is page clarity, trust, design, and accessibility. A drop across several funnel steps, lead handling, or pipeline stays Row 12 (C3). C3 hands a page-level fix to C17 when its bottleneck report names the landing page. If traffic itself is the problem, the case goes to C6 or C5 by its binding level.
 - C18 boundary (v6): Row 10F matches launching an owned hub and newsletter that do not exist yet. Running, planning, or distributing an existing owned content engine stays Row 11 (C6). C18 hands the launched hub to C6 for ongoing content production.
@@ -548,7 +551,7 @@ RouteRecord
   paused_chain: chain ID interrupted by a crisis | none
   paused_stage: stage interrupted by a crisis | none
   signals: {S1, S2, S3, S4, S5}
-  matched_row: 1..14, or 2A, 6A, 10A, 10B, 10C, 10D, 10E, 10F, 10G, 10H, 10I
+  matched_row: 1..14, or 2A, 6A, 10A, 10B, 10C, 10D, 10D-2, 10E, 10F, 10G, 10H, 10I
   stage_0s_required: true when matched_row is 2A | false otherwise
   entry_handoff: artifacts passed into the selected chain's entry gate
   owner_decisions_pending: list
@@ -1019,6 +1022,12 @@ Apply the [creative decision procedure](creative-decisions.md) before choosing m
 - **Trigger (EN):** "I want to stress-test tomorrow's ringi or proposal deck from the executive's point of view." "My approval memo keeps coming back with questions."
 - **Not C16:** an external agency or vendor proposal to audit (C9, Row 6); a decision or strategy not yet made (C1, Row 14).
 - **Skill versions:** one-page-memo v1.0.8, executive-memo-critical-review-ja v1.0.0, corporate-slide-deck-architecture-and-design v1.0.2, slide-quality-review-simulator-ja v1.0.1, slide-visual-qa-loop-ja v1.0.1, diagram-clarity-and-taste-gate-ja v1.0.0, line-editing-ja v1.1.0.
+- **Short route, Row 10D-2 (no memo yet):** four stages, one reply.
+  1. **Purpose:** use the approved purpose, or the one purpose-sharpening recommends, marked not approved.
+  2. **Budget:** objective-and-task-budgeting breaks the amount into the tasks it pays for. Lines without a quote are marked 推定.
+  3. **Payback:** the budget payback sum in unit-economics-cac-roas-backwards.
+  4. **Memo:** one-page-memo, with the return in it.
+  The other stages below, the per-piece brief, the readiness gate and the foundation load do not hold this draft; missing layers are recorded. Run Stage 2 (approver-view review) on the memo before it is formally submitted, and Stages 3 onward only when slides are asked for.
 - **Ordered stages:**
   0. **Entry and intake:** RouteRecord with matched_row 10D or E16. Required facts: the memo or deck draft (or the decision to argue), the approver role, the decision asked, the submission deadline, and any figures with their sources. Missing draft: the requester supplies it; the chain does not invent one. corporate-marketing-intake runs only when business facts behind the ask are thin. **Foundation load (v6.0.15):** also load saved `strategy-and-target-lock.md`, `brand-holotype-lock.md`, and `pfm-lock.md`, and confirm the Canonical Quadrant saved with the strategy record, so the memo or deck is checked against the locked strategy, brand, and intended perception change. If a layer is missing, record it and route the gap to C1 or C2 (E18); the review itself continues, because C16 checks an existing deliverable, but any rewrite of the memo's core message or ask holds until the missing layer is locked.
   1. **Stage 1, memo build or lock:** one-page-memo builds the one-page persuasion memo when no memo exists, or locks the supplied memo against its ten-field record. Output: Locked One-Page Memo.
@@ -1659,7 +1668,7 @@ python3 skills/perception-flow/scripts/check_stimulus_read_aloud.py read-aloud.j
 
 If the existing revision limit of the chain is reached, the work stays on hold under that chain's existing hold rule. Other owner gates for publication or approval are unchanged.
 
-### 7.12 Stage-level contracts for the per-piece marketing brief (v6.0.49)
+### 7.12 Stage-level contracts for the per-piece marketing brief (v6.0.50)
 
 Apply the [creative decision procedure](creative-decisions.md) before fixing creative choices in the brief. Carry the chosen evidence into dispatch and compare the returned work to it.
 

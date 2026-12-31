@@ -107,6 +107,7 @@ def mobile(data, out, cause):
     sheet = dict(title=title + ("\nDraft" if en else "\n下書き"), credit=credit,
                  fields=list(reading_fields(data)), theme=data.get("theme"),
                  source="Input sheet", reason=cause, rejected="Omitting or shrinking fields",
-                 impact="Reading view only. Keep print validation and approvals open.")
+                 impact="Reading view only. Keep print validation and approvals open.",
+                 show_notes=False)
     result = render(sheet, Path(out))
     print(json.dumps(result, ensure_ascii=False))

@@ -2,7 +2,7 @@
 name: unit-economics-cac-roas-backwards
 legacy_id: SK-EX-UNIT-ECONOMICS
 description: "Work backwards from commercial value and gross margin to maximum allowable CAC, CPL/cost-per-SQL, payback period, and break-even/target ROAS across corporate B2B pipeline, SaaS/subscription, e-commerce, and brand campaigns. Pairs with unit-economics-and-ltv for full cohort LTV analysis. Use when setting the most a business can pay to win a customer."
-version: "1.1.1"
+version: "1.1.2"
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
@@ -70,6 +70,8 @@ Before producing any final recommendation, diagnosis, or commitment with **Worki
 
 BEGIN OUTPUT SPEC
 The output is one unit-economics calculation record with the following fields in this order, followed by the credit line as the last line. A figure not supplied is recorded as not supplied and the calculation stops there, never estimated.
+
+Which rule wins: that line holds for the locked record. In a working draft, the estimate rule in "Run from whatever you are given" (line 4) comes first wherever a figure is missing, including in Fields 1 to 6, the operational gates and the self-check. Record the figure as not supplied, put the nearest dated evidence beside it as an estimate marked 推定 with its basis and link, and carry the sum to the end. The result stays an estimate and the `HOLD` on the final ceiling stays. Stop only where no evidence at all can be found, and name the figure that would restart it. When the request is to get money approved, use the budget payback sum in [references/rules.md](references/rules.md).
 
 Field 1. Step 1, Average Order Value. The reader's AOV, as the reader's real figure in the reader's currency, and the ground it rests on as the reader states it (for example, the reader's own sales over their own period), or as not supplied.
 

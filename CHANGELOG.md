@@ -2,6 +2,13 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2026-12-31: a request for money gets its return in the first reply
+
+- [one-page-memo](./skills/one-page-memo/SKILL.md) 1.0.13: two sums come before the memo when it asks for money. A missing return is estimated and marked, not left blank. The delivered memo has a place for the return, and states which of its two length and order rules wins. The slide outline comes only when slides are asked for.
+- [unit-economics-cac-roas-backwards](./skills/unit-economics-cac-roas-backwards/SKILL.md) 1.1.2: a budget payback sum, and which rule wins between "never estimated" and a marked estimate.
+- [purpose-sharpening](./skills/purpose-sharpening/SKILL.md) 0.1.2, front-door-triage 0.5.16 and Router v6.0.50: Row 10D-2 for a budget or plan to be approved with no memo yet, in four stages, without spending a reply on the purpose.
+- `scripts/render_chat_sheet.py` and its offline copy draw the source, the reason, what was not chosen and what it changes at the foot of each picture. Before, they were required and then left out. Existing skill text was not removed.
+
 ## 2026-12-31: one skill for AI-sounding writing
 
 - Added [ja-en-anti-slop](./skills/ja-en-anti-slop/SKILL.md) 1.0.0. It joins Minoru's unslop (finishing Japanese and English drafts) and the Japanese review that was `stop-ai-slop-jp`, with the five checks. The review, its rules, source notes and history moved there whole. No text was removed.
