@@ -1,5 +1,18 @@
 # History
 
+## 1.1.0 (2027-01-01)
+
+An owner looked at the Japanese sample page and found it very hard to read: the font, the layout and the grammar. They asked whether the clean-up skill had been used (no sign of it), whether the writing showed the brand's personality as well as its voice (the page left the personality out), and for a horizontal slide.
+
+- The page is now a horizontal slide, 16:9, with the brand's personality beside the voice phrase. The five boxes meant only for writers (the two edges, the rules, the pieces, the rival test, what's open) moved to a second slide behind it.
+- The tool needs a real text face with a real bold, sets large type, breaks lines only where the writer does, and refuses a slide that is too full. It names the rows to cut.
+- New section 7: the clean-up skill on every line, reading aloud, a stranger who marks each odd line, and a second stranger who describes the writer from our lines alone.
+- A "never" has to be something that can be judged inside one line.
+
+**What was tried,** with new AI readers and the three made-up businesses. *A:* the reader picked the brand's personality out of five from the lines alone, in two rounds; four real rival lines each broke a rule and none of ours did; the last proofreader left one line to mend on the slide. *C:* the personality was picked; three of three rival lines failed, though one contrast decided nothing. *B:* the reader picked the wrong person. After the lines were redone, the right one was picked by a small margin and four of four rival lines failed, but one line still read as a company notice with a kind phrase in front. So a regulated business needs more rounds than one.
+
+**What wasn't tried:** the same list as for 1.0.0, below.
+
 ## 1.0.1 (2027-01-01)
 
 - One language for the whole piece of work: page, samples, pictures and voice file. An owner whose brand works in Japanese had been shown a sample in English.

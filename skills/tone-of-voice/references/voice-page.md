@@ -1,4 +1,4 @@
-# The one-page brand voice
+# The one-page brand voice (a horizontal slide)
 
 **What it's for:** somebody who has never met the brand, a person or an AI, reads this one page and writes a line the brand would sign. The strategy says what is true of the brand. This page says how that sounds.
 
@@ -36,27 +36,36 @@ Copy these lines into the voice file **as they stand**, each with the document a
 6. **The voice phrase,** last, out of the three.
 7. **The three situations,** by section 5.
 8. **The rival test,** by section 6. What fails is redone from step 5, or from step 2.
-9. **Draw it, show it, save it,** by section 7.
+9. **Draw it, show it, save it,** by section 8. Before that, section 7: the language.
 
 ## 3. What stands on the page
 
-The language is settled first, by "One language for the whole piece of work" in [SKILL.md](../SKILL.md), and `lang` in the data follows it. Every box holds finished words in that language, short enough to be read on a phone. What isn't settled is marked in that box, not at the foot.
+The language is settled first, by "One language for the whole piece of work" in [SKILL.md](../SKILL.md), and `lang` in the data follows it. Every box holds finished words in that language. What isn't settled is marked in that box, not at the foot.
 
-The picture has room for the lengths below. A page over them comes out as small print, and nobody reads it. (J = Japanese characters, E = English words.)
+**It's a horizontal slide (16:9), read at a glance.** What a writer needs every day stands on it. What they look up stands on a second slide behind it. Too much for the slide? Cut words. The type never gets smaller. (J = Japanese characters, E = English letters with spaces. A line is one line on the slide. One line too many anywhere and the slide is refused.)
+
+**The slide**
 
 | Box | What goes in | How long |
 |---|---|---|
-| **Voice phrase** | two to five words that hold all three contrasts | J 15 · E 2 to 5 |
-| **Too safe / too far** | how you'd spot a text that is too tame for this brand, and one that overdoes it | J 40 · E 15 each |
-| **From the strategy** | reader and moment · positioning · benefit · who speaks | one sentence each · J 60 · E 25 |
-| **Three contrasts** | "We're X, never Y" · one line written our way · the same message on the wrong side | rule J 25 · E 10, lines J 40 · E 15 each |
-| **Same voice, another day** | good news · bad news · asking someone to act: what goes up or down, and one line | J 30 and 50 · E 12 and 22 |
-| **For every writer** | who speaks ("I", "we", nobody) · how sentences end · about five words we use · about five we don't | J 30 · E 12 each |
-| **Where it comes from** | the two or three real pieces that were picked: whose, site, what we take. The full link stands in the voice file | J 25 · E 8 each |
-| **Rival test** | against whom, who read it, how many of their lines no contrast could stop, rounds, date | one line |
-| **Still open** | drafts, estimates, tests that are owed | one line, or "nothing" |
+| **From the strategy** | who it's for · what's different · what they get. Name what is sold: a stranger must know the business from this row | one line J 19 · E 38, two at most |
+| **Personality** | who this would be as a person, from the brand sheet. Shorter if it has to be, never another person | two lines, J 14 · E 27 each |
+| **Voice phrase** | two to five words that hold all three contrasts, beside the person who talks like that | J 15 · E 2 to 5 |
+| **Three contrasts** | "We're X" · "never Y" · one text written our way · the same message on the wrong side | X J 13 · E 26, Y J 20 · E 42, ours two lines J 16 · E 33, wrong two lines J 20 · E 42 |
+| **Same voice, another day** | good news · bad news · asking someone to act: one text each, ready to send | two lines, J 17 · E 35 each |
 
-A line that needs a fact uses one from the record. There is none? Write it with a gap that can be seen: `[NEED: date]`, 「［要確認：日付］」. A line with two gaps shows no voice: take another event. **Use a different fact in each line.** Three limits repeated in every box look like a brand with nothing else to say. A guess is marked in its own box ("guess", 「推測」).
+**The slide behind it**
+
+| Box | What goes in | How long |
+|---|---|---|
+| **Positioning** | the approved statement, whole | two or three lines |
+| **Too safe / too far** | how you'd spot a text that is too tame for this brand, and one that overdoes it | two lines, J 19 · E 38 each |
+| **For every writer** | who speaks ("I", "we", nobody) · how sentences end · about five words we use · about five we don't | one or two lines each |
+| **What moves on which day** | good news, bad news, asking: what comes first, what goes up or down | one line each |
+| **Where it comes from** | the two or three real pieces that were picked: whose, and what we take. The full link stands in the voice file | two lines each |
+| **Rival test, and what isn't known yet** | whose lines, how many no contrast could stop, who read them · drafts, estimates, tests that are owed | one line each |
+
+A line that needs a fact uses one from the record. There is none? Write it with a gap that can be seen: `[NEED: date]`, 「［要確認：日付］」. A line with two gaps shows no voice: take another event. **Use a different fact in each line.** Three limits repeated in every box look like a brand with nothing else to say. A guess is marked in its own box ("guess", 「推測」). No room for the mark on the slide? It stands on the slide behind, and the line on the front is worded so that it's true without it. Marks and the "never" lines don't count as a use of the fact.
 
 ## 4. Three contrasts and a phrase
 
@@ -67,6 +76,7 @@ A line that needs a fact uses one from the record. There is none? Write it with 
 - **The three look at different sides:** one at what we say or leave out, one at how we stand to the reader, one at **how a sentence of ours sounds**. Without the last, an honest line in the manner of a ministry gets through.
 - **Say it the way you'd tell a new colleague,** in the natural form of your language. "We're X, never Y" is the thought, not a mould to pour words into. Somebody who hears it once can repeat it and knows what to do.
 - **Each contrast does its own work.** Write one line that passes the first and breaks the second, and so on round. You can't? Two of them are the same. Merge them and look for the missing one. The five questions in section 2 show which side of the voice has none yet.
+- **The "never" can be judged inside one line.** "We don't hide it in the small print" is about where a thing stands, and "we never say X" about a sentence nobody writes: neither stops anything. Name what a line of the usual sound really does.
 - **Give each a check anybody can make by looking:** "the first sentence holds a number or a name", not "sounds confident". It stays in the voice file, beside the contrast.
 - **The two sample lines say the same thing,** so that only the voice differs. (Is leaving something out the fault itself? Then the wrong line leaves it out.) A stranger must understand ours at first reading: who does what, who pays, what "it" is. Our line passes the plain test of [part 2](write-a-text.md), step 7: something of this brand is left when politeness, dialect and shortness are taken away.
 
@@ -74,14 +84,21 @@ A line that needs a fact uses one from the record. There is none? Write it with 
 
 - Somebody who sees only the phrase can say what it asks a writer to do. "Say it first" — say what?
 - It's for the people who write. It isn't a tagline, and it never goes out.
-- The two edges come from the phrase: one force alone is too safe, the other alone is too far. Say what you'd *see* in the text.
+- The two edges come from the phrase: one force alone is too safe, the other alone is too far. Check that the example really shows its edge: leaving the hard part out is too safe, nothing but the hard part is too far. Say what you'd *see* in the text.
+
+**Personality and voice are two things, and every line needs both.** The personality is who is standing there. The voice is how that person talks to this reader. Take each of our lines and ask: *would this person say it, and would they say it like this?* A line that is honest and short, but that any tidy tradesman could have sent, has the voice and no person in it. What would this one do, notice or leave out that others wouldn't? Put that into the line. A polite word at the end, or half a line about the reader's situation stuck in front of a company notice, doesn't put a person in it.
+- **Read the six lines one after another.** The same beat in all of them (a short sentence, then a short sentence) sounds like a machine with a rule. Let one run on where this person would.
+
+- A rule must be true of our own lines too. "Don't open with a request" above a sample that opens with a request teaches the opposite.
+- On the slide each "never" is said in the words of this brand's work, not as a slogan. The wrong line fails for that one reason and no other: a stranger sees at once what's wrong with it.
+- Good news has to be news to this reader. A line that praises us, or explains why the news is good for them, isn't something a person says. The fact is enough.
 
 ## 5. Same voice, another day
 
 The voice stays, the volume moves. For each situation, start with **what the reader feels when it reaches them**, then say which contrast leads, what goes up, what goes down, and write one line about something this brand really has to say.
 
 - **Good news.** The pull is to celebrate ourselves. Say what changed for the reader. Praise stays with them or with what happened.
-- **Bad news** (a delay, a rise, a fault, a no). What happened, what it means for them, what we do and by when. No joke that needs a good mood. No "we apologise for any inconvenience" in place of the facts. Where people could be hurt, or law or a regulator is involved, the rules for that come first and the page doesn't apply.
+- **Bad news** (a delay, a rise, a fault, a no). What happened, what it means for them, what we do and by when. Two lines hold two of these: on the slide, take what happened and what we do. The whole text stands in the voice file. No joke that needs a good mood. No "we apologise for any inconvenience" in place of the facts. Where people could be hurt, or law or a regulator is involved, the rules for that come first and the page doesn't apply.
 - **Asking someone to act.** What they get, what happens right after they press or call, and that they can leave it. Never hurry anybody with a deadline that isn't real.
 
 Is there a fourth that this brand meets every week, such as a complaint, a technical answer or a refusal? Put it in the voice file with its line, and on the page only if it matters more than one of the three.
@@ -127,7 +144,23 @@ Change the voice file in the same round: contrasts, roots, checks, and why the o
 
 Every redone page gets new lines and a new reader. Mend the page, never only the line that was caught, and never write a contrast against one rival's sentence: it has to stop the next one too. Write the last result on the page as it is, with the number of rounds, also when a line still gets through. **No reader to be had?** Do step 4 yourself and write "reader test owed". Your own reading isn't a pass.
 
-## 7. Check, draw, show, save
+## 7. Make it read like a person wrote it
+
+A page about language has to be good language itself. All the text goes through this, labels and rules as much as samples, after the contrasts stand and before it's drawn for the owner:
+
+1. **The clean-up skill.** Run [ja-en-anti-slop](../../ja-en-anti-slop/SKILL.md) in "finish" on every line of both slides (Japanese: its passes 3 to 7 and the five checks. English: only the tells listed in `humanizer`, none of its cards or reports, then the five checks). A line that would change its meaning stays, and is asked about.
+2. **Aloud.** Read every line as a full sentence. A missing "what", "who" or particle that you can fill in because you know the work will stop a stranger. Shortened is fine. Broken isn't. In Japanese, look for words with two readings (入れます: いれます or はいれます) and write the one meant.
+3. **A reader who doesn't know the brand** gets the drawn slides and nothing else:
+
+> Copy every line, and mark it: natural, unnatural, or not understood at first reading. For the last two, write how a person would really say it. Which label doesn't tell you what it is? What did you see first, second, third? What was hard to read? After ten seconds: how should this brand write?
+
+> 書いてある言葉を一行ずつ写し、「自然／不自然／一度で分からない」を付けてください。あとの二つは、人が実際に言う形に直してください。何を指すか分からない項目名はどれですか。最初に目に入った順に三つ。読みにくかった所。10秒見て、このブランドはどう書けばいいと思いましたか。
+
+4. **A second reader** gets only our lines, without the page, and describes who wrote them: age, work, manner, how they stand to the reader. Then they choose from five personalities, with ours among them and one that is close. They pick another, or say of most lines "anybody would say that"? Rewrite the lines from the person, not from the rule.
+
+Mend what they mark, then ask a new reader about the changed lines. Their wording is a suggestion: keep an approved line and the owner's own words.
+
+## 8. Check, draw, show, save
 
 Before you show it:
 
@@ -138,10 +171,13 @@ Before you show it:
 - [ ] No adjective stands alone. No phrase from somebody else's piece stands in our lines. (The brand's own words may.)
 - [ ] No fact is used in more than two boxes. Guesses are marked where they stand.
 - [ ] The three situations are there, and sound like one person.
+- [ ] The personality on the slide is the one from the brand sheet, and a reader who saw only our lines described that person.
+- [ ] Every line went through the clean-up skill, and a stranger read both slides. Nothing they stumbled over is left.
+- [ ] Looked at in half size: the phrase is seen first, no line breaks inside a word or a phrase, nothing is crowded.
 - [ ] Rival test: done, with its result, or "owed".
 - [ ] Nothing invented. No line from another brand's page, and none from this skill's own texts.
 
-**Draw it.** Fill the data and run `python3 template/render_page.py page.json page.png` (the fields are described at the top of that file; it won't overwrite a picture, and it names the characters its font lacks: give another with `--font`). For a narrow phone, the shared renderer [render_chat_sheet.py](../../../scripts/render_chat_sheet.py) takes the same boxes as an ordered list. No Python here? Write the page out as a table with the same boxes in the same order, and say that the picture is missing. Colours and typeface come from the brand's own identity with a reason, otherwise grey.
+**Draw it.** Fill the data and run `python3 template/render_page.py page.json page.png --back behind.png` (the fields are described at the top of that file). It draws 1920 × 1080. It refuses a line that doesn't fit, a slide that is too full, and a machine that only has a stand-in typeface: `--fetch-font` gets an open one. In Japanese put the line breaks in yourself, where a reader would pause. For a narrow phone, the shared renderer [render_chat_sheet.py](../../../scripts/render_chat_sheet.py) takes the same boxes as an ordered list. No Python here? Make the same slide by hand in what you have, or write the boxes out as a table in the same order, and say that the picture is missing. Colours and typeface come from the brand's own identity with a reason, otherwise grey.
 
 **Show** the picture, then at most: what was decided and why, what you'd like looked at first, and one question: 「この中で、絶対に言わない一文はどれですか？」 / "Which of these lines would you never say?" Go on with the next work as a draft while it's open.
 
