@@ -230,6 +230,10 @@ Open and display the new PNG in the notebook. Check readability after fitting it
 
 Record the public revisions of the entry and library. Reopen both and affected dependencies after a revision change in a running chat. Keep valid project decisions. Exercise the route through its exit, the counterexample, control, continuation and visible result. In separate fresh real chats use only public links with different businesses. Record the request, differences attributable to evidence, failures and retest for each of the seven checks. Keep automated tests, simulations and real chats separate. Earlier untested routes stay open until observed.
 
+## A horizontal slide for every output
+
+Besides the filled framework or the written output, deliver each step's output as one horizontal 16:9 slide, as [templates/slide.md](../templates/slide.md) sets out, with the layout in the skill's `template/slide.json`. A skill with its own locked sheet keeps that sheet as its slide.
+
 ## Offline PNG renderer
 
 A chat may read public text while its separate Python runtime cannot download files. Use this included copy of `scripts/render_chat_sheet.py` in that case. Save just the source block to that path in a fresh directory. Run it there on each actual filled JSON record with the output path in this chat's attachment folder. Use the same field checks, include the original attribution, and inspect the PNG before inserting it in the response. Run a real render before reporting any limitation. If a font is missing, try a locally installed font for the language with `--font-file`.

@@ -1,0 +1,21 @@
+{
+ "_fill": "Slide 1 of 2, the statement and its map. title: the chosen statement, word for word. boxes: who it is for, what it is compared with, the difference, what the person gets, and what the offer is. map: the two axes the person chooses by, one point per real alternative, the brand now (role \"now\") and where it aims (role \"aim\"). takeaway: what is still untested on this slide, if anything. credit: the source of the method used. Rules: templates/slide.md.",
+ "lang": "",
+ "layout": "map",
+ "kind": "",
+ "title": "",
+ "brand": "",
+ "date": "",
+ "map": {
+  "x": {"low": "", "high": ""},
+  "y": {"low": "", "high": ""},
+  "points": [
+   {"name": "", "x": null, "y": null, "role": "other"},
+   {"name": "", "x": null, "y": null, "role": "now"},
+   {"name": "", "x": null, "y": null, "role": "aim"}
+  ]
+ },
+ "boxes": [["", ""], ["", ""], ["", ""], ["", ""], ["", ""]],
+ "takeaway": "",
+ "credit": ""
+}

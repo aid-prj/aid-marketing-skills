@@ -30,3 +30,14 @@ Draw it as a picture and show it with the sentences.
 7. **Readable at a glance.** One dot and one short name per alternative, both ends of each axis named in everyday words, the brand the only accent. Use the approved look. Say in one line beside the map what the product is, so a new reader knows what is being placed.
 
 Sources for the map: "The Seven MUST DOs of Perceptual Maps" (perceptualmaps.com: determinant attributes, indirect competitors, several maps, not price with quality); OpenStax, Principles of Marketing 5.6 (determinant attributes).
+
+## Four checks beside the statement (required, added 1.9.0, 2027-01-01)
+
+From A.G. Lafley and Roger L. Martin, *Playing to Win* (Harvard Business Review Press, 2013): where to play, how rivals respond and what would have to be true. Run all four on the chosen statement, and on each finished alternative that is still in the running. They test the choice. They add nothing to the sentence, and they don't change a statement the person has locked: report what they find and let the person decide.
+
+1. **Where it does not play.** Beside who it is for, name who and what is left out, on each dimension that applies to this business (place, kind of offer, buyer group, channel, stage). A choice with nothing left out is not yet a choice. Where the leaving out is new, offer it as a choice for the person to make.
+2. **What would have to be true.** List the conditions under which this statement works: about the buyers, what they value, what the business must be able to do, what it costs, and what rivals do. Put the most doubted first and give the cheapest real test for it. Mark each one tested, with the evidence, or untested. A guess is never marked tested.
+3. **How rivals respond.** For each real alternative on the map, say what it would likely do and what happens to the statement then. A statement that holds only if every rival stands still fails this check.
+4. **Head-on.** Find the strongest alternative and the axis it wins on. Say whether the statement attacks it there. If it does, show the other ground or route on offer, or name the risk being taken.
+
+Show the findings on their own slide beside the map: [template/slide-checks.json](../template/slide-checks.json), drawn as [templates/slide.md](../../../templates/slide.md) sets out.
