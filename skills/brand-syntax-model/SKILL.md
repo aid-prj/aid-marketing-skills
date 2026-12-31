@@ -1,6 +1,6 @@
 ---
 name: brand-syntax-model
-version: "1.0.1"
+version: "1.0.2"
 description: "Map or reverse-engineer a brand through the Brand Syntax Model grammar: WHO and WHAT (Brand as Meaning) first, WHERE (Marketing as Market Creation) second, and HOW (4P or 7P Embodiment) third. Use when structuring a brand architecture or analyzing a competitor case without copying surface 4P tactics. For the P&G Who-What-How triad check on a one-page plan, see who-what-how."
 ---
 
