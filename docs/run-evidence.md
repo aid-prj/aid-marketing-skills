@@ -245,6 +245,35 @@ def filled(value):
     return value.strip()
 
 
+CLOSING = "、。，．,.」』）】〕》〉｝］}!?！？)]・：；:;ー…%％‰°℃”’"
+OPENING = "（(「『【〔《〈｛［{[“‘¥￥$＄€£₩#＃"
+
+
+def holds_together(tokens, i):
+    """Whether a line must not break between tokens i - 1 and i."""
+    a, b = tokens[i - 1], tokens[i]
+    before = tokens[i - 2] if i > 1 else " "
+    after = tokens[i + 1] if i + 1 < len(tokens) else " "
+    def opens(k):  # a straight quote opens at a start, after a space or a bracket
+        return tokens[k] in "\"'" and (
+            k == 0 or tokens[k - 1].isspace() or tokens[k - 1] in OPENING)
+    if b in CLOSING or b in "\"'" and not opens(i):
+        return True
+    if a.isspace():
+        return False
+    if b.isspace():  # a mark set off by a space stays with the text before it
+        return after in CLOSING
+    if a in OPENING or opens(i - 1) or b in "-‐":
+        return True
+    if a in "'’" and before[-1].isalpha() and b[0].isalpha() and b.isascii():
+        return True
+    if a[-1].isdigit():  # a number keeps its unit, separators and range
+        return b[0].isdigit() or "一" <= b <= "鿿" or b in "/~〜～–−" and after[0].isdigit()
+    if b[0].isdigit():
+        return a in ".．,，:：/~〜～–-−" and before[-1].isdigit() or a in "+-−±＋－"
+    return False
+
+
 def render(data, target, font_file=None):
     if target.exists():
         raise ValueError("Choose a fresh output path.")
@@ -298,11 +327,18 @@ def render(data, target, font_file=None):
             cursor += max(bottom - top, size) + size // 3
         for paragraph in text.splitlines():
             line = ""
-            for token in re.findall(r"[a-zA-Z0-9]+|.", paragraph):
-                parts = list(token) if ft.getlength(token) > usable - size else [token]
+            tokens = re.findall(r"[a-zA-Z0-9]+|.", paragraph)
+            runs = []
+            for i, token in enumerate(tokens):
+                if i and holds_together(tokens, i):
+                    runs[-1] += token
+                else:
+                    runs.append(token)
+            for run in runs:
+                # Only a run wider than a line is cut between its characters.
+                parts = list(run) if ft.getlength(run) > usable - size else [run]
                 for part in parts:
-                    closing = part in "、。，．,.」』）】〕》！？!?）)]・：；ー"
-                    if line and not closing and ft.getlength(line + part) > usable - size // 2:
+                    if line and ft.getlength(line + part) > usable - size // 2:
                         put(line.rstrip())
                         line = ""
                     line = (line + part) if line else part.lstrip()

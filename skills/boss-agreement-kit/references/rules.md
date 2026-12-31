@@ -193,7 +193,7 @@ Use this deterministic rule across `boss-agreement-kit`, `one-page-memo`, and `c
 | Decision / Communication Context | Primary Artifact | Supporting Skill (only when needed) |
 | :--- | :--- | :--- |
 | (a) Informal boss / verbal consultation (口頭相談), single-owner decision, or rapid meeting sheet | `boss-agreement-kit` | `rapid-daci-decision-roles` only if decision authority is disputed |
-| (b) Formal ringi (稟議), budget approval, strategy lock, or multi-department sign-off | `one-page-memo` (draft first) | Attach `boss-agreement-kit` A4 paper alongside after memo lock (never reordering the 8 FICC beats); `rapid-daci-decision-roles` upstream if authority is disputed |
+| (b) Formal ringi (稟議), budget approval, strategy lock, or multi-department sign-off | `one-page-memo` (draft first) | Attach `boss-agreement-kit` A4 paper alongside after memo lock (never reordering the 8 memo beats); `rapid-daci-decision-roles` upstream if authority is disputed |
 | (c) Pre-meeting nemawashi (根回し), ongoing executive reporting, or priority/tradeoff script | `corporate-managing-up-and-alignment` | Hand off to `one-page-memo` when a formal decision paper is needed; `rapid-daci-decision-roles` only if authority is disputed |
 
 ## One-Page Internal Decision Sheet for a Meeting the Requester Does Not Attend (v1.0.4, draft trial)

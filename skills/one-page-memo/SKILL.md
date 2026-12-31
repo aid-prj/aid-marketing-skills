@@ -1,13 +1,13 @@
 ---
 name: one-page-memo
 version: "1.0.12"
-description: "Builds a one-page persuasion memo with the FICC eight-part structure before any slide work. Use when a proposal needs approval, including strategy approval, budget gates, and sales-marketing sign-off. Covers the recipient, the title, the purpose, the problem, the solution, concerns, and the agreement asked for."
+description: "Builds a one-page persuasion memo with an eight-part persuasion structure before any slide work. Use when a proposal needs approval, including strategy approval, budget gates, and sales-marketing sign-off. Covers the recipient, the title, the purpose, the problem, the solution, concerns, and the agreement asked for."
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
-# One-Page Memo (FICC Persuasion Architecture)
+# One-Page Memo (Persuasion Architecture)
 
 ## Run from whatever you are given
 
@@ -32,7 +32,7 @@ This applies to every line in this skill and its files. The work may be for good
 
 ## Required Evidence Inputs
 
-Before producing any final recommendation, diagnosis, or commitment with **One-Page Memo (FICC Persuasion Architecture)** (`one-page-memo`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: framing the recommendation a one-page memo argues for, including the decision asked and the figures behind the ask, C16 Stage 1 memo build or lock):
+Before producing any final recommendation, diagnosis, or commitment with **One-Page Memo (Persuasion Architecture)** (`one-page-memo`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: framing the recommendation a one-page memo argues for, including the decision asked and the figures behind the ask, C16 Stage 1 memo build or lock):
 
 1. **The decision asked and the approver role**: what the recipient is asked to approve, and the approver's role and decision rights, from the C16 Stage 0 entry facts or the requester brief (latest version for this submission).
 2. **Figures behind the ask `[SUPPLIED]`**: every WOW Fact, cost-of-inaction figure, ROI figure, precedent, or prior recipient statement the memo relies on, each with its source and date (dated within 60 days).

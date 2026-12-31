@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Draw a filled FICC Strategy Quadrant as a PNG: four boxes, a centre and four arrows.
+"""Draw a filled strategy loop as a PNG: four boxes, a centre and four arrows.
 
 Usage: python3 render_quadrant.py data.json out.png [--font /path/to/font]
 
@@ -8,6 +8,7 @@ data.json holds only what this run found for this brand:
   note (optional source or credit line added under the standard credit).
 """
 import json
+import re
 import subprocess
 import sys
 
@@ -15,7 +16,6 @@ from PIL import Image, ImageDraw, ImageFont
 
 W, H = 2400, 1500
 INK, ACCENT, GREY, RULE = "#111111", "#C62128", "#5A5A5A", "#BDBDBD"
-CREDIT = "戦略クアドラント®はFICCの登録商標です。出典：FICC「戦略クアドラント®」とは？（森 啓子、2025年6月23日）"
 KEYS = ("title", "purpose", "source", "resource", "benefit", "target")
 CLOSING = "、。，．,.」』）】〕》！？!?)]・：；ー"
 
@@ -29,17 +29,43 @@ def find_font(explicit=None):
     return path
 
 
+OPENING = "([{「『（【〈《〔“‘"
+# A Latin word or a number stays whole with its sign and unit; other characters wrap one by one.
+TOKEN = re.compile(r"[A-Za-z0-9¥$€£%.,:;'’/+\-–_@#&=®]+ ?|[\s\S]")
+
+
+def tokens(paragraph):
+    out = []
+    pending = ""
+    for piece in TOKEN.findall(paragraph):
+        if piece in OPENING or piece == '"' and not pending and (not out or out[-1].endswith(" ")):
+            pending += piece
+        elif out and not pending and (piece.strip() in CLOSING or piece == '"') and piece.strip():
+            out[-1] += piece
+        else:
+            out.append(pending + piece)
+            pending = ""
+    if pending:
+        out.append(pending)
+    return out
+
+
 def wrap(text, font, width):
     lines = []
     for paragraph in str(text).split("\n"):
         line = ""
-        for char in paragraph:
-            if line and char not in CLOSING and font.getlength(line + char) > width:
-                lines.append(line)
-                line = char
-            else:
-                line += char
-        lines.append(line)
+        for token in tokens(paragraph):
+            if line and font.getlength(line + token.rstrip()) > width:
+                lines.append(line.rstrip())
+                line = ""
+            while len(token) > 1 and font.getlength(token.rstrip()) > width:
+                cut = len(token) - 1
+                while cut > 1 and font.getlength(token[:cut]) > width:
+                    cut -= 1
+                lines.append(token[:cut])
+                token = token[cut:]
+            line += token
+        lines.append(line.rstrip())
     return lines
 
 
@@ -103,7 +129,6 @@ def draw(data, out, font_file=None):
     arrow((right - 60, 1130), (left + bw + 90, 1130), "欲求を刺激する", (cx, 1090), "mm")
     arrow((left + 200, 890), (left + 200, 660), "購入・検討する", (left + 230, 775), "lm")
     pen.line((80, 1380, W - 80, 1380), fill=RULE, width=2)
-    pen.text((80, 1400), CREDIT, font=font(28), fill=GREY)
     if data.get("note"):
         pen.text((80, 1445), str(data["note"]), font=font(26), fill=GREY)
     image.save(out)

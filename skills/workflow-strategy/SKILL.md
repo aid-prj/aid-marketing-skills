@@ -73,7 +73,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Workf
 BEGIN OUTPUT SPEC
 [W] Table=Output specification | Field=Received brief check | Type=the approved 01 Brief named as received, with each gap in it named, or none | Allowed unknowns=a gap is named and returned to 01, never filled by guessing | Dependencies=the approved brief as handed over | Next decision=a brief with a decisive gap stops this step and goes back to 01
 [W] Table=Output specification | Field=Decision | Type=the approach decided, in one line, before any creative exists | Allowed unknowns=none: where no approach can be decided on the brief as received, the decision line reads return to 01, or stop, or refuse, with the reason | Dependencies=received brief check and route taken | Next decision=the plan step works from this decision and from no other
-[W] Table=Output specification | Field=Route taken | Type=the FICC quadrant loop first, then targeting, JTBD, and positioning, each marked used or not needed for this case, with the reason in one line | Allowed unknowns=none | Dependencies=the brief's facts | Next decision=shows which existing strategy skills did the work; no new framework is defined here
+[W] Table=Output specification | Field=Route taken | Type=the quadrant loop first, then targeting, JTBD, and positioning, each marked used or not needed for this case, with the reason in one line | Allowed unknowns=none | Dependencies=the brief's facts | Next decision=shows which existing strategy skills did the work; no new framework is defined here
 [W] Table=Output specification | Field=Current perception | Type=how the audience thinks of the business now, from brief facts only | Allowed unknowns=not supplied, or provisional marked provisional, where the brief carries no perception evidence | Dependencies=brief facts | Next decision=the starting point the plan must move from
 [W] Table=Output specification | Field=Target perception | Type=how the audience is to think of the business after the work, in one line | Allowed unknowns=none where a decision is made; not applicable where the decision is return, stop, or refuse | Dependencies=decision | Next decision=the aim the plan step builds toward
 [W] Table=Output specification | Field=Gap | Type=the distance between current perception and target perception, stated as what has to change in the audience's mind | Allowed unknowns=not applicable where the decision is return, stop, or refuse; there the gap field states the brief gap or the reason instead | Dependencies=current and target perception | Next decision=the plan step sizes its work against this gap
@@ -93,14 +93,14 @@ The eleven fields are produced in the block's order: Received brief check; Decis
 ## Procedure (how the skill runs; Master section 7 order)
 
 Step 1: read the approved 01 Brief as received and check it for gaps. A decisive gap stops the step: write the return hand and end.
-Step 2: run the FICC quadrant loop first, through the existing FICC skill. Record its reading in the route field.
+Step 2: run the quadrant loop first, through the existing quadrant skill. Record its reading in the route field.
 Step 3: run targeting, JTBD, and positioning only as the case needs, through the existing skills; mark each used or not needed, with the reason.
 Step 4: write the decision in one line, then current perception, target perception, and the gap, from brief facts only.
 Step 5: write what to stop or refuse, named one by one; a refusal is written as a refusal.
 Step 6: name the observable, the plan-layer reference, the approval point, and time and cost as stated in the brief. Assemble in the section 2S order, run the F4 self-check, and record it through F9.
 Working rules that bind every run:
 - A decisive brief gap returns the hand to 01 (Master edge S-E1); nothing is guessed.
-- The FICC quadrant loop runs first (Master edge S-E2); later routes follow only as needed.
+- The quadrant loop runs first (Master edge S-E2); later routes follow only as needed.
 - Target perception and gap follow from the decision (Master edge S-E3).
 - Nothing stopped or refused is revived downstream (Master edge S-E4).
 - Measurement reports against the observable named here and no other (Master edge S-E5).

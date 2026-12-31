@@ -2,7 +2,7 @@
 name: brand-holotype
 legacy_id: brand-holotype
 description: "Define a brand's Brand Holotype Model (ブランド・ホロタイプ・モデル, 音部大輔) after strategy is set: the eight-element fixed definition (purpose and cause, market and competitors, target, benefit, features, equity, personality, icon) that every later expression and decision is judged against, delivered as a checked sheet and a verified filled template image. Use when a brand definition must be written, rebuilt, checked, or kept consistent over time, or when later work needs the locked brand sheet."
-version: "1.22.4"
+version: "1.23.0"
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
@@ -21,7 +21,7 @@ version: "1.22.4"
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
-**In this skill:** with no strategy or Canonical Quadrant, run those steps first. List the brand tracking, sales and trademark records you do not have as assumed or unchecked, and still write all eight elements. The delivered sheet carries no guess marks.
+**In this skill:** with no strategy or Canonical Quadrant, run those steps first. List the brand tracking, sales and trademark records you do not have as assumed or unchecked, and still write all eight elements. The delivered sheet carries no guess marks. The Canonical Quadrant is [the four connections](#the-four-connections-inside-the-sheet) below, not a separate step.
 
 ## Any product, service or company (applies to every line of this skill)
 
@@ -40,6 +40,20 @@ Apply the [brand sequence](../../docs/Marketer_Problem_Spectrum_Chain_Router_v6.
 For chat, append `--chat` to the render command. Keep 推定 or 未確認 in cells. Only final print forbids these marks. See [rules](references/rules.md).
 
 Fill `template/sheet-data.example.json` with finished values, preserve every field and credit, and use the run's [theme](../../templates/theme.md). Render the A4 PNG with `template/render_sheet.py`. For a browser copy, replace only `null` in [the chat template](template/chat-sheet.html) with the sheet data plus decision notes. Capture the filled result as an image. Check the actual picture and attach it inline with decisions, reasons, sources and rejected options beside it. An HTML page or text fallback alone leaves the picture outstanding. Keep the original A4 data free of chat-only fields.
+
+## The four connections inside the sheet
+
+Four of the sheet's elements are one loop around 大義. Check the loop before the sheet is drawn, and do not run a separate quadrant step for it.
+
+| Loop choice | Box on the sheet | Arrow to the next choice | The arrow holds only if |
+|---|---|---|---|
+| 競合・収益源 (where the growth comes from, sized against the objective) | 市場・競合 | 模倣できない → 独自機能・資源 | the providers holding that source cannot copy the function or resource |
+| 独自機能・資源 | 機能・性能 | 提供可能にする → ベネフィット | the function really produces the benefit within its limits |
+| ベネフィット | ベネフィット | 欲求を刺激する → ターゲット | there is evidence of desire, not only of relevance |
+| ターゲット (defined by the desire) | ターゲット消費者 | 購入・検討する → 競合・収益源 | this target does buy or consider that source |
+| 大義・ビジネス目的 (centre) | 大義 | defines all four | all four can be defended under one purpose |
+
+In the notes beside the sheet, say whether each arrow holds, and give the source of growth with its sum and the option not chosen. [Steps 1 to 9 here](../ficc-strategy-quadrant/SKILL.md) show how to work each choice.
 
 ## Required Evidence Inputs
 

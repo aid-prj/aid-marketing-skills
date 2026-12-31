@@ -1,7 +1,8 @@
 # Changelog: brand-holotype
 
-Current version: 1.22.4 (frontmatter).
+Current version: 1.23.0 (frontmatter).
 
+- v1.23.0 (2026-12-31): The sheet now shows how four of its elements connect as one loop around 大義, so no separate quadrant step is run.
 - v1.22.4 (2026-12-30): Template v1.7 uses the current brief’s colors and font with a visible reason. Empty data slots replace the example answers.
 
 - v1.22.3 (2026-12-29): Objective: the sheet reaches a reader in a chat that cannot run code. Added `template/chat-sheet.html`, a short copy of the locked sheet that takes the same data, and the Chat sheet section. The locked template is unchanged.

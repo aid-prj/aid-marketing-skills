@@ -20,7 +20,6 @@
 
 ### Credit
 
-* [Local] Credit: FICC (戦略クアドラント® is FICC's registered trademark and framework; 森 啓子 / Keiko Mori, 2025-06-23 article).
 * [Local] Brand Holotype Model and the Perception Flow Model, named in Hand-off, are by 音部大輔. He is credited for those two only.
 
 ### Sources and locators (used in the tags below)
@@ -121,7 +120,7 @@ Every output MUST include all 13 sections in this exact order. Do NOT skip, merg
    * T：ターゲット: who, defined by 欲求 and use situation (with payer/user distinction if applicable), with count or estimate.
 5. **つながりの点検（必須の表）:**
 
-| つながりの番号 | 関係（戦略クアドラントの呼び方） | 状態（成り立つ / 条件つきで成り立つ / 崩れて変更 / 不明・条件つき） | 根拠・理由 | 例外・見直しの条件 |
+| つながりの番号 | 関係（戦略の輪の呼び方） | 状態（成り立つ / 条件つきで成り立つ / 崩れて変更 / 不明・条件つき） | 根拠・理由 | 例外・見直しの条件 |
 |---|---|---|---|---|
 | つながり1 | 競合・収益源 → 独自機能・資源 「模倣できない」（制約する） |  |  |  |
 | つながり2 | 独自機能・資源 → ベネフィット 「提供可能にする」（可能にする） |  |  |  |
@@ -236,7 +235,7 @@ Custody codes for the three mandatory audit tables. Keep this footer optional an
 
 Code and English-label map for the Dual-Layer Display Rule (internal record only):
 
-- Section 5 column つながりの番号 = Edge ID; 関係（戦略クアドラントの呼び方） = Relation / FICC Label; 状態 = Status; 根拠・理由 = Evidence / Reason; 例外・見直しの条件 = Exception / Reopen Condition
+- Section 5 column つながりの番号 = Edge ID; 関係（戦略の輪の呼び方） = Relation / FICC Label; 状態 = Status; 根拠・理由 = Evidence / Reason; 例外・見直しの条件 = Exception / Reopen Condition
 - つながり1 = E1 (C → R); つながり2 = E2 (R → B); つながり3 = E3 (B → T); つながり4 = E4 (T → C); つながり5 = E5 (P → {C, R, B, T}); つながり6 = E6 (Enterprise → Business); つながり7 = E7 (Portfolio → Starting element)
 - Section 6 column 前提の番号 = ID; 確かめる問い = Invariant Question; 結果 = Result; 理由・条件 = Justification / Condition
 - 前提1 = V1; 前提2 = V2; 前提3 = V3; 前提4 = V4; 前提5 = V5
@@ -254,7 +253,7 @@ A run of `ficc-strategy-quadrant` is **NOT complete** until the filled framework
 - **Run-on:** Keep drafting. Retry rendering and show the filled picture inline. Text alone leaves image delivery open.
 
 **Designed template specification (249-framework slide library):**
-- **Framework:** FICC Strategy Quadrant® / FICC戦略クアドラント®
+- **Framework:** Strategy Loop / 戦略の輪
 - **Subject:** Strategy
 - **Core question:** Whose wish do we answer, and why us?
 - **Template slide count:** 3
