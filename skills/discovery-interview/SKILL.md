@@ -52,6 +52,17 @@ Before producing any final recommendation, diagnosis, or commitment with **Disco
 - **Hard-stop rule:** If any required evidence input above is missing, unverified, or stale beyond its recency window, **STOP** and output `HOLD: Research Required`. List the exact missing inputs and the concrete research checks to run first (prior-feedback audit, decision-question and kill-criteria sign-off, and verified participant screening frame). Never fabricate assumptions or output a final recommendation on unverified premises. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 - **Run-on:** Do the research, record gaps and continue drafting. Preserve the actual verdict and permission limits.
 
+## Buyer discovery check (selling to organisations)
+
+Use for a sales or client-intake talk with an organisation. It works inside Fields 1 to 6 and adds none.
+
+- Where the question set does not already get these, ask plainly, not guessing as the expert: what set this off now; what a finished, good result looks like; how they will decide whom to hire.
+- Before proposing scope, say their problem back in their own plain words and ask them to confirm or correct it. Record the reply in Field 3; no reply means unconfirmed.
+- At a pause or a hedged yes, ask what is behind it. Polite agreement is not a commitment.
+- Don't use when: the talk is not about buying or scoping work, or the person asked only to edit their own questions.
+
+Lineage: playback draws on Kevin Daley (Socratic Selling), probing on Chris Voss and Kier McLaren.
+
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 BEGIN OUTPUT SPEC
 Field 1. Opening contract: the request as supplied, quoted word for word; the downstream need as supplied (the decisions and facts a later step needs, listed one by one, or "not supplied"); the person to be interviewed exactly as the supplied material names them, or "not supplied"; the purpose stated to the person at the start, in the words the run will use; the stated number of questions and the stated time bound, or "not supplied" where the request gives neither; and whether recording or note taking was agreed, as supplied or "not supplied". No interview opens without a stated purpose, a stated number of questions, and a stated time bound in this field: where the request supplies none, this field sets a bounded default for this run (at most 8 questions, at most 30 minutes) and records it as this run's bound, not as the person's agreement.

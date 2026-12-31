@@ -75,6 +75,17 @@ Field 9. Decision trail: field, then element, then the source or evidence state 
 7. Place the audit on the Value Cascade: its home is value creation; name the choices it does not touch, with price setting a later separate choice. Mention the Strategic Pricing Pyramid only under its edition bound (Hogan and Nagle 2005 / 5th edition) [secondary], or omit Field 7.
 8. Close with the HOLD and uncertainty audit (every HOLD touched, every not-supplied member, the settling or reopening observation) and the decision trail. Then assemble the reader layers of F8, run the F4 self-check in full and the F9 gate, and record the gate result with the build. Stop rule: any step that would need a Chapter 2 body rule, worked number or case stops at the hold and flags it; the audit continues only on what the held and [secondary] material supports. (Here a stop holds the final verdict and the release only, not the draft: record the gap, use the closest evidence, mark it and continue. Never state anything unverified as fact; consent, rights, legal, privacy and safety limits stay as written.)
 
+## Buyer stakes check before a price is quoted
+
+Run this beside the procedure, before any price or scope is recommended. It adds a check and changes no output field: record its result inside the fields the output already has.
+
+- Set the buyer's whole outlay against the size of the buyer's operation (or of the budget unit that pays), the other needs competing for the same working money, and what doing nothing would cost this buyer over the next three to nine months (or the period this buyer's own cycle makes realistic).
+- If the buyer's operation cannot plausibly earn the outlay back, recommend a smaller scope that it can, or recommend declining, and say why in plain words. A sale the buyer cannot carry tends to end in haggling or regret.
+- If the seller has no verified market price for this size of buyer, do not state one fixed figure. Draft the two questions the seller can put to the buyer (the budget range, and the commercial result expected), and until they are answered show a range marked 推定 with its basis. This holds the fixed figure only, not the draft.
+- Don't use when: the item is a low-priced impulse purchase with a posted price, or the person asked only for a narrow edit of an existing price sheet or message.
+
+Lineage: this check draws on Blair Enns (Pricing Creativity) and Peter Drucker on profit and risk. The wording and the steps are this library's own, not theirs.
+
 ## Required reading (part of this skill)
 
 The files below are part of this skill, not optional background. Read each one at the point named and follow it exactly. If a file cannot be read, stop and say so instead of continuing without it.
