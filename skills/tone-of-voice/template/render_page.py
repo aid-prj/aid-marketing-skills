@@ -1,263 +1,227 @@
 #!/usr/bin/env python3
-"""Draw the one-page brand voice as a PNG (one tall page, 2400 x 3394).
+"""Draw the brand voice as one horizontal slide (16:9), and a second slide behind it for the people who write.
 
-  python3 render_page.py page.json page.png [--font FILE] [--bold FILE] [--force]
+  python3 render_page.py page.json page.png [--back behind.png] [--font FILE] [--bold FILE] [--fetch-font] [--force]
 
-page.json holds finished words only. Every key below is needed unless it says optional.
+page.json holds finished words only. Every key is needed unless it says optional.
 {
- "lang": "ja" or "en",
- "brand": "...", "date": "...", "status": "draft" or "approved ..." in the page's language,
- "phrase": "...", "too_safe": "...", "too_far": "...",
- "strategy": {"reader": "...", "positioning": "...", "benefit": "...", "speaker": "..."},
- "contrasts": [{"rule": "We're X, never Y", "ours": "...", "wrong": "..."}, three of them],
- "situations": {"good": {"shift": "...", "line": "..."}, "bad": {...}, "act": {...}},
- "writers": {"who": "...", "endings": "...", "use": "...", "avoid": "..."},
- "pieces": [["whose, and where", "what we take"], two or three],
- "rival_test": "...", "open": "...",
- "theme": optional {"ink": "#111111", "bg": "#ffffff", "accent": "#...", "reason": "why these fit this brand"}
+ "lang": "ja" or "en", "brand": "...", "date": "...", "status": "draft" or "approved" in the page's language,
+ "reader": "...", "difference": "...", "benefit": "...",          from the strategy, one short line each
+ "personality": "...",                                            who this would be as a person, from the brand sheet
+ "phrase": "...",                                                 the voice in a few words
+ "contrasts": [{"rule": "We're X", "never": "never Y", "ours": "...", "wrong": "the same message as others write it"}, three of them],
+ "situations": {"good": "...", "bad": "...", "act": "..."},       one text each, ready to send
+ "back": {"positioning": "...", "too_safe": "...", "too_far": "...", "who": "...", "endings": "...",
+          "use": "...", "avoid": "...", "good": "...", "bad": "...", "act": "...",
+          "pieces": [["whose, and where", "what we take"], one to three], "rival_test": "whose lines, how many got through, who read them", "open": "..."},
+ "theme": optional {"ink": "#111111", "bg": "#ffffff", "accent": "#...", "panel": "#...", "reason": "why these fit this brand"}
 }
-Needs Pillow and a font that has the page's language. Prints what to shorten when a box is too full.
-Colours without a reason fall back to grey.
+Put \\n where a reader would pause, in any language. Japanese lines break only after 、 or 。 or there. A line that doesn't fit is refused, never squeezed:
+the slide has to be read at a glance, so the type keeps its size and the words get fewer.
+Needs Pillow and a real text face with its own bold. --fetch-font gets Noto Sans JP (SIL Open Font License) once.
 """
-import argparse, json, pathlib, re, subprocess, sys
+import argparse, json, pathlib, re, subprocess, urllib.request
 from PIL import Image, ImageDraw, ImageFont
 
-sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[3] / "scripts"))
-try:
-    from render_chat_sheet import holds_together
-except ImportError:  # the file was fetched alone
-    def holds_together(tokens, i):
-        return tokens[i] in "、。，．,.」』）!?！？)ー…%：:;" or tokens[i - 1] in "（(「『"
-
-W, H, M = 2400, 3394, 120
+W, H, M, GAP = 1920, 1080, 80, 56
+COL = (W - 2 * M - 2 * GAP) // 3
+NOTO = "https://raw.githubusercontent.com/google/fonts/main/ofl/notosansjp/NotoSansJP%5Bwght%5D.ttf"
+# faces with a drawn bold that read well small. Fallback faces (IPA, WenQuanYi, Unifont, Droid) are left out on purpose.
+FACES = {"ja": ("Noto Sans JP", "Noto Sans CJK JP", "Source Han Sans JP", "Hiragino Sans", "BIZ UDPGothic", "Yu Gothic", "Meiryo"),
+         "en": ("Inter", "Noto Sans", "Source Sans 3", "Helvetica Neue", "Arial", "Liberation Sans", "DejaVu Sans")}
 WORDS = {
- "ja": dict(kind="ブランドの声", safe="おとなしすぎる", far="やりすぎ", strat="戦略から",
-  s=("読む人と、その場面", "ポジショニング", "ベネフィット", "話している人"),
-  con="3つの線引き", ours="うちの書き方", wrong="うちではない", sit="同じ声で、別の日",
-  t=("いい知らせ", "悪い知らせ", "動いてもらう"), wri="書く人みんなが守ること",
-  w=("主語", "文の終わり", "使う言葉", "使わない言葉"), pie="元にした本物の文章",
-  test="競合の文で試した結果", open="まだ決まっていないこと"),
- "en": dict(kind="Brand voice", safe="Too safe", far="Too far", strat="From the strategy",
-  s=("Reader, and the moment", "Positioning", "Benefit", "Who is speaking"),
-  con="Three contrasts", ours="Our way", wrong="Not us", sit="Same voice, another day",
-  t=("Good news", "Bad news", "Asking someone to act"), wri="For every writer",
-  w=("Who speaks", "Sentences", "Words we use", "Words we don't"), pie="The real pieces it comes from",
-  test="Rival test", open="Still open"),
+ "ja": dict(title="{}の話し方", strat=("相手", "ほかとの違い", "相手が得ること"), person="人にたとえると", voice="話し方をひと言で", ours="こう書く", wrong="こう書かない",
+  t=("いい知らせ", "悪い知らせ", "お願い"), pieces="手本にした文章",
+  btitle="{}の話し方　書く人のための決まり", b=(("positioning", "ポジショニング"), ("too_safe", "無難すぎる文"), ("too_far", "やりすぎた文"),
+  ("who", "主語"), ("endings", "文の形"), ("use", "使う言葉"), ("avoid", "使わない言葉"), ("good", "いい知らせ"), ("bad", "悪い知らせ"), ("act", "お願い"), ("rival_test", "他社の文と比べて"), ("open", "まだ書けないこと"))),
+ "en": dict(title="How {} talks", strat=("For", "Unlike others", "They get"), person="As a person", voice="The voice in a phrase", ours="We write", wrong="We don’t write",
+  t=("Good news", "Bad news", "Asking"), pieces="Learned from",
+  btitle="How {} talks: rules for writers", b=(("positioning", "Positioning"), ("too_safe", "Too safe"), ("too_far", "Too far"),
+  ("who", "Who speaks"), ("endings", "Sentences"), ("use", "Words we use"), ("avoid", "Words we don’t"), ("good", "Good news"), ("bad", "Bad news"), ("act", "Asking"), ("rival_test", "Rivals’ lines"), ("open", "Can’t say yet"))),
 }
+FRONT = ("brand", "date", "status", "reader", "difference", "benefit", "personality", "phrase")
 
 
 def check(d):
     """Return what is missing or out of bounds. An empty list means the data may be drawn."""
     bad = []
-    def need(value, name):
-        if not isinstance(value, str) or not value.strip() or re.fullmatch(r"(?i)\s*(tbd|todo|未入力|[.…ー—\-]+|<[^>]*>)\s*", value):
+    def need(v, name):
+        if not isinstance(v, str) or not v.strip() or re.fullmatch(r"(?i)\s*(tbd|todo|未入力|[.…ー—\-]+|<[^>]*>)\s*", v):
             bad.append(name + ": empty")
-    for k in ("brand", "date", "status", "phrase", "too_safe", "too_far", "rival_test", "open"):
-        need(d.get(k), k)
-    for group, keys in (("strategy", ("reader", "positioning", "benefit", "speaker")),
-                        ("writers", ("who", "endings", "use", "avoid"))):
-        for k in keys:
-            need((d.get(group) or {}).get(k), group + "." + k)
-    contrasts = d.get("contrasts") or []
-    if len(contrasts) != 3:
-        bad.append("contrasts: exactly three are needed, %d given" % len(contrasts))
-    for n, c in enumerate(contrasts, 1):
-        for k in ("rule", "ours", "wrong"):
-            need(c.get(k), "contrasts %d %s" % (n, k))
-        if c.get("ours") and c.get("ours") == c.get("wrong"):
-            bad.append("contrasts %d: both lines are the same" % n)
-    for s in ("good", "bad", "act"):
-        for k in ("shift", "line"):
-            need(((d.get("situations") or {}).get(s) or {}).get(k), "situations.%s.%s" % (s, k))
-    pieces = d.get("pieces") or []
-    if not 1 <= len(pieces) <= 3:
-        bad.append("pieces: name the one to three pieces that were picked")
-    for n, p in enumerate(pieces, 1):
-        if not isinstance(p, (list, tuple)) or len(p) != 2:
-            bad.append("pieces %d: give whose it is, and what we take" % n)
-        else:
-            need(p[0], "pieces %d whose" % n); need(p[1], "pieces %d take" % n)
-    phrase = d.get("phrase") or ""
-    if d.get("lang") == "en" and not 2 <= len(phrase.split()) <= 5:
-        bad.append("phrase: two to five words")
-    if d.get("lang", "ja") == "ja" and len(re.sub(r"[、。\s]", "", phrase)) > 18:
-        bad.append("phrase: too long to be remembered (about 15 characters)")
-    if d.get("lang", "ja") not in WORDS:
+    if d.get("lang") not in WORDS:
         bad.append("lang: ja or en. For another language add its labels to WORDS")
+    for k in FRONT: need(d.get(k), k)
+    cs = d.get("contrasts") or []
+    if len(cs) != 3: bad.append("contrasts: exactly three are needed, %d given" % len(cs))
+    for n, c in enumerate(cs, 1):
+        for k in ("rule", "never", "ours", "wrong"): need(c.get(k), "contrasts %d %s" % (n, k))
+        if c.get("ours") and c.get("ours") == c.get("wrong"): bad.append("contrasts %d: both lines are the same" % n)
+    for k in ("good", "bad", "act"): need((d.get("situations") or {}).get(k), "situations." + k)
+    b = d.get("back") or {}
+    for k, _ in WORDS["en"]["b"]: need(b.get(k), "back." + k)
+    ps = b.get("pieces") or []
+    if not 1 <= len(ps) <= 3 or any(not isinstance(p, (list, tuple)) or len(p) != 2 for p in ps):
+        bad.append("back.pieces: one to three pairs of whose it is and what we take")
+    phrase = str(d.get("phrase") or "")
+    if d.get("lang") == "en" and not 2 <= len(phrase.split()) <= 5: bad.append("phrase: two to five words")
+    if d.get("lang") == "ja" and len(re.sub(r"[、。\s]", "", phrase)) > 15: bad.append("phrase: too long to be remembered (15 characters at most)")
     return bad
 
 
-def find(style, sample):
-    lang = ":lang=ja" if re.search(r"[぀-ヿ一-鿿]", sample) else ""
-    out = subprocess.check_output(["fc-match", "-f", "%{file}\n%{index}", "sans" + style + lang], text=True)
-    path, _, index = out.partition("\n")
-    return path, int(index or 0)
-
-
-def draw(d, regular, bold):
-    L = WORDS[d.get("lang", "ja")]
-    theme = d.get("theme") or {}
-    theme = theme if str(theme.get("reason", "")).strip() else {}
-    bg, ink, accent = theme.get("bg", "#ffffff"), theme.get("ink", "#1a1a1a"), theme.get("accent", "#1a1a1a")
-    soft, grey, rule = "#f2f2f2", "#626262", "#c4c4c4"
-    everything = json.dumps(d, ensure_ascii=False) + "".join(str(v) for v in L.values())
-    faces = {}
+def faces(lang, args):
+    """Two loaders, regular and bold. A variable font serves both."""
+    if args.font:
+        reg, bold = args.font, args.bold or args.font
+    else:
+        cache = pathlib.Path.home() / ".cache" / "brand-voice-page" / "NotoSansJP.ttf"
+        reg = bold = None
+        for name in FACES[lang]:
+            got = []
+            for style in ("Regular", "Bold"):
+                try:
+                    out = subprocess.check_output(["fc-match", "-f", "%{family}\n%{file}\n%{style}", name + ":style=" + style], text=True).split("\n")
+                except (OSError, subprocess.CalledProcessError):
+                    out = ["", "", ""]
+                if name.lower() in out[0].lower() and style.lower() in out[2].lower(): got.append(out[1])
+            if len(got) == 2 and got[0] != got[1]: reg, bold = got; break
+        if not reg and args.fetch_font and not cache.exists():
+            cache.parent.mkdir(parents=True, exist_ok=True)
+            cache.write_bytes(urllib.request.urlopen(NOTO, timeout=120).read())
+        if not reg and cache.exists(): reg = bold = str(cache)
+        if not reg:
+            raise SystemExit("NOT DRAWN. No readable %s text face with its own bold on this machine. Run again with --fetch-font (Noto Sans JP, open licence), "
+                             "or name one with --font and --bold. Don't fall back to a system stand-in: it is what makes a page hard to read." % lang)
+    def load(path, weight, size):
+        f = ImageFont.truetype(path, size)
+        try: f.set_variation_by_axes([weight])
+        except (OSError, AttributeError, NotImplementedError): pass
+        return f
+    store = {}
     def font(size, b=False):
-        if (size, b) not in faces:
-            path, index = (bold if b else regular)
-            faces[size, b] = ImageFont.truetype(path, size, index=index)
-        return faces[size, b]
-    fake = bold == regular  # no bold cut on this machine: thicken the strokes a little
-    probe = font(40); blank = bytes(probe.getmask(chr(0x10ffff)))
-    lost = sorted({c for c in everything if not c.isspace() and ord(c) > 32 and bytes(probe.getmask(c)) == blank})
-    if lost:
-        raise SystemExit("This font lacks: " + " ".join(lost[:20]) + ". Give one that has them with --font.")
+        if (size, b) not in store: store[size, b] = load(bold if b else reg, 700 if b else 400, size)
+        return store[size, b]
+    return font
 
-    def wrap(text, ft, width):
-        lines = fill(text, ft, width)
-        # one or two characters alone on the last line: take a little more down from the line above
-        for tighter in range(1, 9):
-            if len(lines) < 2 or len(re.sub(r"[。、.,!?！？）」)]", "", lines[-1])) > 2:
-                break
-            closer = fill(text, ft, width * (1 - tighter * .03))
-            if len(closer) > len(lines):
-                break
-            lines = closer
-        return lines
 
-    def fill(text, ft, width):
-        lines = []
+class Page:
+    def __init__(self, d, font):
+        t = d.get("theme") or {}
+        t = t if str(t.get("reason", "")).strip() else {}
+        self.bg, self.ink, self.accent, self.panel = (t.get(k, v) for k, v in (("bg", "#ffffff"), ("ink", "#141414"), ("accent", "#141414"), ("panel", "#f1f1f1")))
+        self.grey, self.rule, self.ja, self.font = "#505050", "#cfcfcf", d["lang"] == "ja", font
+        self.img = Image.new("RGB", (W, 6000), self.bg); self.g = ImageDraw.Draw(self.img); self.wide = []
+
+    def lines(self, text, ft, width):
+        out = []
         for para in text.split("\n"):
-            tokens = re.findall(r"[A-Za-z0-9’'\-]+|.", para)
-            runs = []
-            for i, t in enumerate(tokens):
-                if i and holds_together(tokens, i): runs[-1] += t
-                else: runs.append(t)
+            bits = [b for b in (re.findall(r"[^、。！？]*[、。！？]+[」）]*|[^、。！？]+$", para) if self.ja else re.findall(r"\S+\s*", para))]
             line = ""
-            for r in runs:
-                if line and ft.getlength((line + r).rstrip()) > width:
-                    lines.append(line.rstrip()); line = r.lstrip()
-                else: line += r
-            lines.append(line.rstrip())
-        return lines
+            for b in bits:
+                if line and ft.getlength((line + b).rstrip()) > width: out.append(line.rstrip()); line = b
+                else: line += b
+            out.append(line.rstrip())
+        return out
 
-    def attempt(z):
-        img = Image.new("RGB", (W, H), bg); g = ImageDraw.Draw(img)
-        def put(x, y, width, text, size, colour=ink, b=False, lead=1.5):
-            ft = font(size, b)
-            for l in wrap(text, ft, width):
-                g.text((x, y), l, font=ft, fill=colour, stroke_width=(max(1, size // 40) if b and fake else 0), stroke_fill=colour)
-                y += int(size * lead)
-            return y
-        small, label = int(z * .84), int(z * .8)
-        inner = W - 2 * M
-        def heading(y, text):
-            g.rectangle((M, y, W - M, y + 5), fill=ink)
-            return put(M, y + 24, inner, text, int(z * .95), ink, True) + 10
-        # head
-        g.text((M, 84), d["brand"] + "  " + L["kind"], font=font(small, True), fill=ink, stroke_width=1 if fake else 0)
-        right = d["status"] + "  " + d["date"]
-        g.text((W - M - font(small).getlength(right), 84), right, font=font(small), fill=grey)
-        big = 150
-        while big > 96 and len(wrap(d["phrase"], font(big, True), inner)) > 1: big -= 6
-        y = put(M, 170, inner, d["phrase"], big, accent, True, 1.3) + 24
-        half = (inner - 80) // 2
-        a = put(M, y, half, L["safe"], label, grey); b_ = put(M + half + 80, y, half, L["far"], label, grey)
-        y = max(put(M, a, half, d["too_safe"], small), put(M + half + 80, b_, half, d["too_far"], small)) + 34
-        # strategy
-        y = heading(y, L["strat"])
-        keys = ("reader", "positioning", "benefit", "speaker")
-        for r in (0, 2):
-            ends = []
-            for c in (0, 1):
-                x = M + c * (half + 80)
-                e = put(x, y, half, L["s"][r + c], label, grey)
-                ends.append(put(x, e, half, d["strategy"][keys[r + c]], z))
-            y = max(ends) + 18
-        y += 16
-        # contrasts
-        y = heading(y, L["con"])
-        rw = int(inner * .27); cw = (inner - rw - 120) // 2
-        x1, x2 = M + rw + 60, M + rw + 60 + cw + 60
-        put(x1, y, cw, L["ours"], label, grey); y = put(x2, y, cw, L["wrong"], label, grey) + 6
-        for n, c in enumerate(d["contrasts"]):
-            if n: g.rectangle((M, y, W - M, y + 2), fill=rule); y += 22
-            y = max(put(M, y, rw, c["rule"], z, accent, True),
-                    put(x1, y, cw, c["ours"], z), put(x2, y, cw, c["wrong"], z, grey)) + 18
-        y += 16
-        # situations
-        y = heading(y, L["sit"])
-        tw = (inner - 120) // 3; pad = 36
-        def situation(x, y0, name, s, paint=True):
-            e = put(x + pad, y0 + 28, tw - 2 * pad, name, z, accent, True)
-            e = put(x + pad, e + 4, tw - 2 * pad, s["shift"], small, grey)
-            return put(x + pad, e + 12, tw - 2 * pad, s["line"], z) + 28
-        top = y
-        cells = [(M + i * (tw + 60), L["t"][i], d["situations"][k]) for i, k in enumerate(("good", "bad", "act"))]
-        bottom = max(situation(x, top, n, s) for x, n, s in cells)
-        for x, n, s in cells:
-            g.rectangle((x, top, x + tw, bottom), fill=soft)
-            situation(x, top, n, s)
-        y = bottom + 44
-        # writers and pieces
-        start = y
-        def block(x, text):
-            g.rectangle((x, start, x + half, start + 5), fill=ink)
-            return put(x, start + 24, half, text, int(z * .95), ink, True) + 10
-        yl = block(M, L["wri"]); lw = int(half * .3)
-        for name, k in zip(L["w"], ("who", "endings", "use", "avoid")):
-            yl = max(put(M, yl, lw - 20, name, label, grey), put(M + lw, yl, half - lw, d["writers"][k], small)) + 8
-        x = M + half + 80; yr = block(x, L["pie"])
-        for n, (who, take) in enumerate(d["pieces"], 1):
-            yr = put(x, yr, half, "%d  %s" % (n, who), small, ink, True)
-            yr = put(x, yr, half, take, small) + 10
-        y = max(yl, yr) + 28
-        # foot
-        g.rectangle((M, y, W - M, y + 2), fill=rule); y += 22
-        fw = int(inner * .27)
-        for name, k in ((L["test"], "rival_test"), (L["open"], "open")):
-            y = max(put(M, y, fw, name, label, grey), put(M + fw + 60, y, inner - fw - 60, d[k], small)) + 8
-        return img, y
+    def put(self, x, y, width, text, size, colour=None, b=False, lead=1.5):
+        ft = self.font(size, b)
+        for l in self.lines(text, ft, width):
+            if ft.getlength(l) > width: self.wide.append("%s (%d%% too long)" % (l, round(ft.getlength(l) * 100 / width - 100) or 1))
+            self.g.text((x, y), l, font=ft, fill=colour or self.ink); y += round(size * lead)
+        return y
 
-    for z in range(54, 41, -2):
-        img, end = attempt(z)
-        if end <= H - 70:
-            return img, z
-    # name the boxes that are furthest over the room they have (Japanese characters, or half a letter each)
-    size = lambda v: len(v) if re.search(r"[぀-ヿ一-鿿]", v) else len(v) // 2
-    boxes = [("too_safe", d["too_safe"], 40), ("too_far", d["too_far"], 40)]
-    boxes += [("strategy." + k, v, 60) for k, v in d["strategy"].items() if k in ("reader", "positioning", "benefit", "speaker")]
-    for n, c in enumerate(d["contrasts"], 1):
-        boxes += [("contrasts %d rule" % n, c["rule"], 25), ("contrasts %d ours" % n, c["ours"], 40), ("contrasts %d wrong" % n, c["wrong"], 40)]
-    for k, v in d["situations"].items():
-        boxes += [("situations.%s.shift" % k, v["shift"], 30), ("situations.%s.line" % k, v["line"], 50)]
-    boxes += [("writers." + k, v, 30) for k, v in d["writers"].items()]
-    boxes += [("pieces %d %s" % (n, w), v, 25) for n, p in enumerate(d["pieces"], 1) for w, v in zip(("whose", "take"), p)]
-    boxes += [(k, d[k], 70) for k in ("rival_test", "open")]
-    over = sorted(((size(v) - room, name) for name, v, room in boxes if size(v) > room), reverse=True)[:6]
-    raise SystemExit("NOT DRAWN. The page is about %d%% too full. Shorten these first: %s. A page that has to be small print isn't read."
-                     % (max(1, round((end - H + 70) * 100 / H)), ", ".join("%s (%d over)" % (n, o) for o, n in over) or "the longest boxes"))
+    def label(self, x, y, text, size=24, colour=None):
+        self.g.text((x, y), text, font=self.font(size, True), fill=colour or self.grey)
+        return y + round(size * 1.55)
+
+    def line(self, y, thick=2, colour=None, x=M, width=W - 2 * M):
+        self.g.rectangle((x, y, x + width, y + thick), fill=colour or self.rule)
+
+    def done(self, y, what, room=H - 44):
+        if self.wide:
+            raise SystemExit("NOT DRAWN (%s). These lines don't fit. Say it in fewer words, or put \\n where a reader would pause:\n - %s" % (what, "\n - ".join(self.wide)))
+        if y > room:
+            raise SystemExit("NOT DRAWN (%s). About %d lines too many for one slide. Cut words. The type stays as it is." % (what, -(-(y - room) // 44)))
+        return self.img.crop((0, 0, W, H))
+
+
+def front(d, font, air=0):
+    L, p = WORDS[d["lang"]], Page(d, font)
+    xs = [M + i * (COL + GAP) for i in range(3)]
+    right = d["status"] + "  " + d["date"]
+    p.g.text((W - M - font(22).getlength(right), 66), right, font=font(22), fill=p.grey)
+    p.put(M, 40, W // 2, L["title"].format(d["brand"]), 44, None, True)
+    # what the strategy decided
+    y = max(p.put(x, p.label(x, 122, n), COL, d[k], 28, None, False, 1.4) for x, n, k in zip(xs, L["strat"], ("reader", "difference", "benefit"))) + 18
+    # the person, and the way that person talks: read first
+    top, left = y, COL + GAP
+    for paint in (False, True):
+        if paint: p.g.rectangle((0, top, W, bottom), fill=p.panel)
+        a = p.put(M, p.label(M, top + 22, L["person"]) + 4, left - 20, d["personality"], 36, None, True, 1.45)
+        big = 76
+        room = W - M - xs[1]
+        while big > 60 and max(font(big, True).getlength(l) for l in d["phrase"].split("\n")) > room: big -= 2
+        b = p.put(xs[1], p.label(xs[1], top + 22, L["voice"]) - 2, room, d["phrase"], big, p.accent, True, 1.3)
+        bottom = max(a, b) + 20
+    # three contrasts, side by side
+    y = bottom + 28 + air
+    ends = [p.put(x, p.put(x, y, COL, "%d  %s" % (n, c["rule"]), 38, p.accent, True, 1.4), COL, c["never"], 26, p.grey) for n, (x, c) in enumerate(zip(xs, d["contrasts"]), 1)]
+    y = max(ends) + 8 + air
+    y = max(p.put(x, p.label(x, y, L["ours"], 24, p.ink), COL, c["ours"], 33, None, False, 1.45) for x, c in zip(xs, d["contrasts"])) + 10
+    y = max(p.put(x, p.label(x, y, L["wrong"]), COL, c["wrong"], 26, p.grey, False, 1.45) for x, c in zip(xs, d["contrasts"])) + 16 + air
+    # the same voice on three different days
+    p.line(y, 3, p.ink); y += 20 + air
+    y = max(p.put(x, p.label(x, y, n, 28, p.ink), COL, d["situations"][k], 31, None, False, 1.45) for x, n, k in zip(xs, L["t"], ("good", "bad", "act")))
+    rows = {"contrasts, our lines": [c["ours"] for c in d["contrasts"]], "contrasts, wrong lines": [c["wrong"] for c in d["contrasts"]], "situations": list(d["situations"].values())}
+    sizes = {"contrasts, our lines": 33, "contrasts, wrong lines": 26, "situations": 31}
+    tall = [k for k, v in rows.items() if max(len(p.lines(t, font(sizes[k]), COL)) for t in v) > 2]
+    img = p.done(y, "slide" + (", more than two lines in: " + "; ".join(tall) if tall else ""))
+    spare = (H - 56 - y) // 4
+    return front(d, font, min(spare, 18)) if not air and spare > 4 else img
+
+
+def back(d, font):
+    L, p, b = WORDS[d["lang"]], Page(d, font), d["back"]
+    p.put(M, 48, W - 2 * M, L["btitle"].format(d["brand"]), 40, None, True)
+    right = d["status"] + "  " + d["date"]
+    p.g.text((W - M - font(22).getlength(right), 66), right, font=font(22), fill=p.grey)
+    names, half = dict(L["b"]), (W - 2 * M - 90) // 2
+    y = p.put(M, p.label(M, 136, names["positioning"]), W - 2 * M, b["positioning"], 32) + 20
+    p.line(y, 3, p.ink); y += 28
+    def column(x, y, groups):
+        for n, g in enumerate(groups):
+            if n: p.line(y + 4, 2, None, x, half); y += 26
+            for name, text in g:
+                p.g.text((x, y + 9), name, font=font(24, True), fill=p.grey)
+                who, _, take = text.partition("\0")  # whose piece it is stands in bold above what we take
+                if take: y = p.put(x + 240, y, half - 240, who, 28, None, True, 1.4)
+                y = p.put(x + 240, y, half - 240, take or text, 30, None, False, 1.45) + 12
+        return y
+    pick = lambda *ks: [(names[k], b[k]) for k in ks]
+    l = column(M, y, [pick("too_safe", "too_far"), pick("who", "endings", "use", "avoid")])
+    pieces = [(L["pieces"] if not i else "", who + "\0" + take) for i, (who, take) in enumerate(b["pieces"])]
+    r = column(M + half + 90, y, [pick("good", "bad", "act"), pieces, pick("rival_test", "open")])
+    return p.done(max(l, r), "slide behind, %s column" % ("left" if l > r else "right"))
 
 
 def main():
-    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("data"); p.add_argument("out"); p.add_argument("--font"); p.add_argument("--bold")
-    p.add_argument("--force", action="store_true", help="draw over a picture that is already there")
-    a = p.parse_args()
+    a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    a.add_argument("data"); a.add_argument("out"); a.add_argument("--back"); a.add_argument("--font"); a.add_argument("--bold")
+    a.add_argument("--fetch-font", action="store_true", help="download Noto Sans JP once if no good face is installed")
+    a.add_argument("--force", action="store_true", help="draw over a picture that is already there")
+    a = a.parse_args()
     d = json.loads(pathlib.Path(a.data).read_text(encoding="utf-8"))
     faults = check(d)
-    if faults:
-        raise SystemExit("NOT DRAWN. Mend these:\n" + "\n".join(" - " + f for f in faults))
-    if pathlib.Path(a.out).exists() and not a.force:
-        raise SystemExit(a.out + " exists already. Choose a new name, or add --force to draw over it.")
-    sample = json.dumps(d, ensure_ascii=False)
-    regular = (a.font, 0) if a.font else find("", sample)
-    bold = (a.bold, 0) if a.bold else (regular if a.font else find(":bold", sample))
-    img, z = draw(d, regular, bold)
-    img.save(a.out)
-    print("Saved %s. Smallest main text %d px on a 2400 px wide page. Open it and read every box." % (a.out, z))
-    if not str((d.get("theme") or {}).get("reason", "")).strip():
-        print("Grey, because no brand colours with a reason were given.")
+    if faults: raise SystemExit("NOT DRAWN. Mend these:\n" + "\n".join(" - " + f for f in faults))
+    for o in (a.out, a.back):
+        if o and pathlib.Path(o).exists() and not a.force: raise SystemExit(o + " exists already. Choose a new name, or add --force to draw over it.")
+    font = faces(d["lang"], a)
+    probe = font(40); blank = bytes(probe.getmask(chr(0x10ffff)))
+    lost = sorted({c for c in json.dumps(d, ensure_ascii=False) if not c.isspace() and ord(c) > 32 and bytes(probe.getmask(c)) == blank})
+    if lost: raise SystemExit("This font lacks: " + " ".join(lost[:20]) + ". Give one that has them with --font.")
+    pages = [(front(d, font), a.out)] + ([(back(d, font), a.back)] if a.back else [])
+    for img, o in pages: img.save(o)
+    print("Saved %s. Now look at it at half size and read every line." % ", ".join(o for _, o in pages))
+    if not str((d.get("theme") or {}).get("reason", "")).strip(): print("Black and grey, because no brand colours with a reason were given.")
 
 
 if __name__ == "__main__":

@@ -111,4 +111,4 @@ Show the owner these two texts with the page from 1.7, not the sheet. "Which sen
 
 ## 1.7 Write the one page
 
-The voice file is for the one who writes. **The page is for everybody else:** the owner who approves it, a colleague, an agency, another AI. Fill it from the file by [the one-page brand voice](voice-page.md), run its rival test, and show it as a picture.
+The voice file is for the one who writes. **The page is for everybody else:** the owner who approves it, a colleague, an agency, another AI. Fill it from the file by [the one-page brand voice](voice-page.md), run its rival test, and send all its text through the clean-up and the two readers of its section 7, and show it as a picture: a horizontal slide, with the brand's personality on it.
