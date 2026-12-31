@@ -21,6 +21,16 @@ description: "Builds a practical role-based competency matrix, 90-day and 6-mont
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 - **Skill**: Marketer Development Plan (社内マーケター育成計画・コンピテンシー設計)
 - **Canonical slug**: `marketer-development-plan`
@@ -67,9 +77,11 @@ Before locking any final formal recommendation, executive approval, or policy co
   - **② 実務ワークシート本体**: 下掲のコア構成を自然な日本語見出し・コピー可能なMarkdown表で簡潔に出力する。
   - **③ 詳細記録のオンデマンド分離**: 仮置き前提台帳と次工程ハンドオフは既定では要点テーブル（3〜5行）に圧縮し、監査用の全量記録はユーザーが `「詳細記録を表示」` と指示したときのみ展開する。
 - **日本企業実務アンカー（営業異動メンバー向け70:20:10実務OJT設計）**: 座学偏重の研修リストを禁止し、営業・他部門からの異動者が90日で最初の実務成果を出せる「70（自社実務案件）:20（上長・同僚レビュー）:10（基礎インプット）」と、観察可能な到達行動チェックリストを必須出力する。
+- **対象者と配分の決め方**: 上の「営業異動メンバー」と70:20:10は一例として扱う。育成対象者の実際の経歴、いま任されている仕事、使える時間から、実務・レビュー・学習の配分と最初の成果物を決め、その根拠を書く。
 Produce the following 5 copy-pasteable Japanese Markdown sections:
 1. **役割別マーケター・コンピテンシーマトリクス**:
    - 初任者／中堅実務者／ブランド・戦略リーダーの3階層 × 6能力（顧客理解・課題定義・ブランド設計・施策実行・数値検証・社内合意形成）で「到達行動基準（観察できる成果物レベル）」を定義。
+   - 階層と能力は、この会社のマーケティングが実際に担う仕事を、市場を知る、選ぶ、つくる、届ける、確かめる、の順に書き出して照合する。担っている仕事に対応する能力がなければ足し、担っていない能力は対象外と書く。担当者が少なければ、階層を実在する役割に合わせる。
 2. **メンバー別／層別スキルギャップ診断テンプレート**: 現在地（自力可／支援ありで可／未経験）と優先育成テーマ上位2件を特定する簡易シート。
 3. **90日・180日OJT＆実践マイルストーン計画**:
    - 座学偏重を避け、実務案件（70% OJT：20% 上司フィードバック：10% 体系学習）で伸ばす段階計画表（月次テーマ／実務課題／合格の目安／上司の関与ポイント）。

@@ -90,6 +90,7 @@ Every change is a new version saved as a new Doc beside the old; a new version i
 1. 直したい日本語の原稿（そのまま貼り付け）。
 2. 公開する場所（note、X、メルマガ、LP、店頭POPなど）。
 3. 読む相手と普段の話し方（例：丁寧なです・ます、親しみやすい口調、専門語は避けたい）。
+この3点は、個人事業主に限らず、企業の担当者、代理店、団体など、どの書き手の原稿にも使う。組織の原稿では、普段の話し方の代わりに、その組織の表記・トーンの基準を使う。F8 が参照する Master の置き換え表は公開されていないので、専門語はその読み手が普段使う言葉に言い換える。
 Rule: never use em dashes ( - ) in Japanese output, and never invent new facts or numbers while removing AI-slop phrasing.
 
 ## Amendment 2026-12-26 (Batch 1A solo-owner usability & fault fix: v0.1.4)

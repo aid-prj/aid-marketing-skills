@@ -23,6 +23,16 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 13, opening a business). Source: queue entry Q13-02. Fidelity self-check written beside this file (fidelity-self-check-this skillv0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill changes nothing in any tool itself; it produces the run record of F3, and the reader sends the messages, joins the communities, and watches the sessions by their own hand.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 
 - FW ID: this skill
@@ -33,6 +43,8 @@ Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 13, openi
 - Last checked against sources: 2026-12-21.
 - Job of this skill: given a business that has just opened or is about to, run the source's three stages in the source's order (the founder personally wins the first 100 customers by direct messages; customers 100 to 1,000 come through direct two-way conversations inside relevant communities; real first-time usage is watched live so the exact friction points are found), and produce the run record of F3.
 - Scope statement: the first-customer acquisition and the live first-use observation only. Not pre-build validation (the row's validate-first line, this skill), not a full launch plan (the row's launch prompt line, this skill), and not ongoing marketing after the first 1,000.
+- For a business that is neither a software startup nor a local shop, keep the three stages and record the reader's own ground: where the first buyers of this category already talk or meet, and the setting in which the product or service is first used and can be watched with permission. This counts as record form, not as an added step. Where the category restricts direct approaches or observation, record the permitted form used.
+- Validation before building is covered by `validate-before-building`. The launch prompt line named here is not in this library.
 - Disposition of the other Row 13 entries: the build queue names no survivor or fold ruling inside Row 13 (its sections 2C and 2D name no Row 13 cluster or silo pair); the three entries are distinct sub-jobs and each converts separately. Q13-01 (validate before building) and Q13-03 (the 10-part launch prompt) each build as their own line in this folder, and neither is merged into this skill.
 
 ## F2 Source pin and evidence discipline

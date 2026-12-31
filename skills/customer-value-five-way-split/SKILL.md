@@ -21,6 +21,16 @@ description: "Separate what customers want, what the business can do, the suppor
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 FW ID: MT-009 (twin identifier TT-09) | Framework: Customer value 5-way split | Author credit: in the exact form of the credit line prescribed in the Master section 2 (Methods Index TT-09; rule text from the installed Marketer's 企画GPT foundation document, references/originals/kikaku/08_Marketing_Foundation.md, section 2; 作成：ライブラリ管理者) | Skill version: v0.1.6 | Master: MT-009 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: [A] held primary. The method's name, group, question, and original file are held in Methods Index row TT-09; the full rule text is held in the named original, 08_Marketing_Foundation.md section 2 (the five categories, their definitions, and the barrier positioning rule), bounded by its section 1 and final check. The row's Notes field carries the section heading only; the body rests on the named original, recorded in the lane's source-gate.md and on the Master's face.
@@ -30,6 +40,8 @@ Scope statement, on the skill's face: this skill produces only the Master's own 
 Pin: Methods Index row TT-09, and 08_Marketing_Foundation.md sections 1, 2, and 7 and the final check in the installed Marketer (9,301 bytes, SHA-256 41d26f80f31e492a914a653491c3c45810346b5132379cc973e43a1a1442e9e9). Evidence labels: [A] held primary; [Local] the library design choice. Absent evidence is written "not supplied", in Japanese reader text as 材料にない or 根拠がない, never filled in. A maker's own claim supports only what the maker presents. One person's words support that person only. No number, share, or effect is invented to complete a category.
 
 ## Required Evidence Inputs
+
+For this skill, gather evidence for each of the five categories first: what customers say and do, what the business can do now, the proof behind each claim, what stops people who want it, and the company's own conditions. Use the finance and channel records below only for the last category, and only where they bear on it.
 
 Before producing any final recommendation, diagnosis, or commitment with **Customer value 5-way split** (`customer-value-five-way-split`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Separate what customers want, what the business can do, the support for it, the barriers and the company's own conditions. Use when a value statement mixes benefits with...):
 

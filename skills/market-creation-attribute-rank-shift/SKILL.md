@@ -22,6 +22,16 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 Layer: Layer 1 brand-agnostic domain capability. Category history, consumer evaluation data, and competitor lists enter through generic input slots.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## Objective
 
 Help marketers escape mature-category price wars by diagnosing static evaluation criteria and proposing a new definition of a "good product" through Attribute Rank Conversion, instead of chasing the category leader on the leader's own top attributes.
@@ -58,6 +68,7 @@ If Category History or Consumer Usage Evidence is missing, stop and output `HOLD
    - Objective: gauge structural readiness for market re-creation.
    - Empirically, a category's definition of a "good product" shifts roughly every 10 years.
    - Diagnostic: if the top evaluation attributes have remained unchanged for 10 or more years, flag `RIPE_FOR_RECREATION` and prioritize an Attribute Rank Conversion hypothesis; if a major shift occurred within the last 2-3 years, assess whether the new standard is still consolidating.
+   - Category pace: list this category's own past shifts in what counted as a "good product" and the years between them, and set that interval beside the author's figure. Where they differ, base the status on the category's interval and state why. Use `TRANSITIONING` for any age between the two marks above, with the evidence for which way it is moving.
 
 5. **Map competition across three concentric lenses, including Cross-Category Competition (pp. 65-69).**
    - Objective: capture the real Source of Business rather than looking only at adjacent shelf SKUs.

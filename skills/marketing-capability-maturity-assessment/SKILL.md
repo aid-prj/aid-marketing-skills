@@ -21,6 +21,16 @@ description: "Assesses an in-house corporate marketing organization across 6 cap
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 - **Skill**: Marketing Capability Maturity Assessment (マーケティング組織・ケイパビリティ成熟度診断)
 - **Canonical slug**: `marketing-capability-maturity-assessment`
@@ -67,6 +77,7 @@ Before locking any final formal recommendation, executive approval, or policy co
   - **② 実務ワークシート本体**: 下掲のコア構成を自然な日本語見出し・コピー可能なMarkdown表で簡潔に出力する。
   - **③ 詳細記録のオンデマンド分離**: 仮置き前提台帳と次工程ハンドオフは既定では要点テーブル（3〜5行）に圧縮し、監査用の全量記録はユーザーが `「詳細記録を表示」` と指示したときのみ展開する。
 - **日本企業実務アンカー（小規模チームへの大企業型組織図禁止と90日Level 2計画）**: 1〜5名の立ち上げ期チームに対して機能別大企業組織図を押し付けることを禁止し、現状レベル（Level 1〜5）から1段階上だけを狙う現実的な「90日Level 2到達計画」と「今期やらないこと3つ」を必ず提示する。
+- **到達レベルの決め方**: 90日の到達目標は、診断で出た現在レベルの1段階上とする（上の「Level 2」は現在がLevel 1の場合）。人数が6名以上、または立ち上げ期を過ぎた組織でも、「やらないこと」は必ず出す。
 Produce the following 5 copy-pasteable Japanese Markdown sections:
 1. **エグゼクティブ診断サマリー（60秒サマリー）**: 総合成熟度レベル（レベル1：属人・受託型 〜 レベル5：投資・再現性運用型）、現在地の一言評価、最優先で手当てすべきボトルネック上位3件。
 2. **6領域・5段階成熟度スコアカード**:
@@ -78,6 +89,7 @@ Produce the following 5 copy-pasteable Japanese Markdown sections:
      4. **施策実行・部門連携**: 営業・製品・CSと接続して実行できるか。
      5. **データ計測・PDCA**: マーケティング費を「コスト」ではなく「投資」として検証できるか。
      6. **人材・仕組みの再現性**: 担当者異動で知識が消えない体制があるか。
+     - **領域とレベルの点検**: 採点の前に、この組織のマーケティングが担う仕事（市場を知る、選ぶ、つくる、届ける、確かめる）を書き出し、6領域に入らない仕事があれば領域を足す。各領域のレベル1〜5は、観察できる状態を1行ずつ先に定義し、上のレベルが下のレベルを含むようにしてから判定する。
 3. **ボトルネック上位3件の根本原因分析**: 各課題について「症状」「放置した場合の事業リスク」「90日以内の現実的改善アクション」「やらないこと（背伸び禁止）」を明記。
 4. **次ルート分岐ガイド**: 組織設計が必要なら `marketing-organization-operating-model-design`、ブランド管理体制なら `brand-management-role-and-process-design`、育成・研修なら `capability-curriculum-design`（C15）へ案内。
 5. **仮置き前提台帳（Assumption Ledger）＆次工程ハンドオフ**: 未確認項目・確認方法・次スキルへの引き継ぎブロック。

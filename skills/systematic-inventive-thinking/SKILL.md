@@ -26,6 +26,16 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 - Master: systematic-inventive-thinking Master v1.0 (settled 2026-12-20), local text at a working file. Master Doc ID: not held in the local record.
 - Source pin: held primary, the Introduction of Inside the Box (Profile Books, 2013, ISBN 978 1 84668 624 5), printed pages 1 to 7 as retrieved from the publisher preview PDF, for the five technique definitions, the lineage, and the documented cases [A]; cross-checked secondary for the working sequence, the filter order, and per technique handling, from the authors' HBR 2003 abstract (PubMed PMID 12632810) [SECONDARY], Drew Boyd's own step articles on drewboyd.com [P], and page referenced reading notes on the book [SECONDARY]. Evidence labels used in this skill: [A] held primary, [C] author's documented case, [I] interpretation, [P] named practitioner material, [Local] local design choice. Absent evidence is written "not supplied", never filled in.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## What this skill does
 
 Given an existing product, service, or process, it lists the components (internal and external), applies one of the five SIT techniques to one component to create a virtual product, then runs the two filters in the Master's fixed order (benefit first, feasibility second) and records the result per virtual product, ending with the prescribed credit line. Reader order in every output: 1) the 3 line box, 2) the full framework output ending with the prescribed credit line, 3) the plain block. The plain block is explanatory and is not the Master's framework content; it sits in its own bounded container after the full framework output, presents nothing as the Master's content beyond restating the framework output, and its next steps are only the observations and checks the framework itself calls for (listing components, applying a technique, running the two filters in order).

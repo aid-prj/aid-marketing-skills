@@ -1,4 +1,5 @@
 # Evals: brand-dynamic-equilibrium-audit
+Test the version stated in the front matter of SKILL.md, and record that version with the result. Run each case a second time with a business of a different kind from the one in the prompt (what is sold, who buys, how often), and judge it by the same criteria.
 
 | ID | Case | Prompt Summary | Pass Criteria |
 | --- | --- | --- | --- |

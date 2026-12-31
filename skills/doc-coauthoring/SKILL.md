@@ -21,6 +21,16 @@ description: "Write a document together with the user in three stages, after Ant
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1. Header block
 
 - FW ID: FW-CN-020
@@ -31,6 +41,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 ## F2. Source pin
 
 - Exact source: Anthropic's doc-coauthoring skill, anthropics/skills repository, skills/doc-coauthoring/SKILL.md, pinned at commit 00756142ab04c82a447693cf373c4e0c554d1005, fetched in full first-hand on 2026-12-20 (SHA-256 2e47d78846faeea4a56e9809c52700087a15a2155a3f293a3efbaded81398ef4; identical at main and at the prior hold's pin, verified by diff). Full record: source-gate.md in this folder. Local copy: source-skill-fetched.md.
+- Where a record or local copy named above is not in this folder, open the pinned public source at the commit given and work from that.
 - Evidence labels: [A] the pinned supplied document, here the fetched source; [C] an author's documented case; [I] interpretation; [P] named practitioner material; [Local] a local design choice.
 - Absent evidence is written "not supplied" in working notes and 「未確認」 or 「未実施」 inside reader outputs, never filled in.
 

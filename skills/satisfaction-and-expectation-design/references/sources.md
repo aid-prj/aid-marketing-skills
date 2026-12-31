@@ -1,4 +1,5 @@
 # Sources for satisfaction-and-expectation-design
+The entry numbers in the CITATION_CHECK.md column refer to a maintainers' checking record that is not in this repository. To check a citation, use the confirmed printed page in the book itself.
 
 Daisuke Otobe, 『ブランディングの文法』 (Sendenkaigi, 2026).
 

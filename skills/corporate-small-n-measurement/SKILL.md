@@ -21,6 +21,16 @@ description: "Measure and make disciplined directional decisions on low-sample c
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 
 - Skill ID: this skill
@@ -81,6 +91,7 @@ Field 3. Leading-indicator triangulation (`kpi-tree` ladder):
 Field 4. Confounder and single-whale audit:
 - Explicit check of 4 corporate confounders: (1) fiscal calendar / seasonality, (2) sales/CS/distributor execution variance, (3) concurrent marketing/pricing/competitor moves, (4) single-account ("whale") distortion (show result with the largest single account removed).
 - Label confounder risk: **Low**, **Moderate**, or **High (Cannot Attribute)**.
+- The four confounders are the minimum. List every other change, inside or outside the business, that could move this metric in the same window, and check each one the same way before setting the label.
 
 Field 5. Directional evidence grade and uncertainty range:
 - Classify the overall read into one of 4 honest grades:

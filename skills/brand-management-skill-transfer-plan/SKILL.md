@@ -21,10 +21,21 @@ description: "Structures a phased capability-transfer plan so an in-house corpor
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 - **Skill**: Brand Management Skill Transfer Plan (ブランドマネジメント内製化・スキル移管計画)
 - **Canonical slug**: `brand-management-skill-transfer-plan`
 - **Version**: `1.1.0`
+- The `version` field in the front matter is the current one. Use it wherever this file asks for a version, including the metadata block.
 - **Chain home**: C14: Marketing Organization, Brand Management System and Leader Advisory (Stage 5b)
 - **Target user**: Japanese in-house marketing heads, brand managers, and teams moving from external consulting/agency reliance to self-sufficient brand operation.
 - **Core deliverable**: Prevent brand strategy from staying locked inside external partner slide decks by sequencing clear shadowing, co-piloting, and solo-ownership gates.
@@ -70,6 +81,7 @@ Before locking any final formal recommendation, executive approval, or policy co
 Produce the following 5 copy-pasteable Japanese Markdown sections:
 1. **内製化スコープ＆「社内保持 vs 外部活用」線引き表**:
    - 業務領域ごとに「社内で必ず内製する中核判断（戦略・顧客理解・ブランド定義・最終承認）」と「外部の専門性を活用し続ける領域（実査・専門制作等）」を明確化。
+   - かっこ内の業務は分け方の見本であり、答えではない。業務ごとに、判断を外に出すと何を失うか、社内にその力と時間があるか、どのくらいの頻度で要るかを調べ、その根拠を添えて線を引く。
 2. **3段階スキル移管ロードマップ（見本観察 -> 共同運転 -> 社内単独運用）**:
    - 表形式（フェーズ／期間目安／社内担当の役割／外部または先輩の役割／移管対象ドキュメント／次段階へ進む合格ゲート）。
 3. **中核モデル運用移管チェックリスト**:

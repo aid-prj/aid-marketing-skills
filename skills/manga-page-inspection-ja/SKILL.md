@@ -11,6 +11,16 @@ description: "Mandatory page-by-page visual inspection and QA gate for Japanese 
 
 For visuals, follow the [theme rules](../../templates/theme.md). Show how colors, type and style fit the brand strategy, identity or user input. Use neutral grayscale only as fallback. Never copy slide colors into logos.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 Skill slug: manga-page-inspection-ja | Skill: Business Manga Page Inspection (Japanese QA Gate) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: mandatory visual inspection of rendered Japanese business and marketing manga pages (every single page opened and visually verified) before publishing on Note, an owned hub, X, or PDF handouts.
 Scope statement: this skill produces only the seven-field Japanese Business Manga Page Inspection Report at F3 (manuscript intake and page-count parity, right-to-left panel flow and layout variety audit, speech-bubble readability and lettering audit, character/wardrobe/background continuity audit, educational payoff and marketing accuracy audit, page-by-page defect ledger with retake instructions, and 30-point gate score and publish disposition). It is strictly model-agnostic and tool-agnostic: it applies equally to hand-drawn, vector-assembled, or AI-assisted manga pages produced in any illustration workflow without naming or requiring any specific rendering engine or AI model. It does not write the original manga script or storyboard (handled by `business-manga-explainer-ja` and `storyboard-and-shot-list`). The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
@@ -78,6 +88,7 @@ Field 7. Gate score and publish disposition:
 
 Credit: Library maintainers
 END OUTPUT SPEC
+Reader and setting for this manga: where a line says "corporate marketer", "office" or "workplace", judge against the reader, the setting and the lesson named in the approved script, and check that setting's own clothing, talk and customs. Score dimensions 5 and 6 for that reader.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - Every single rendered page (`page1` to `pageN`) was visually opened and checked.

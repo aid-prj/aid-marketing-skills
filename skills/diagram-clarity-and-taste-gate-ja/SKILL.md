@@ -9,6 +9,16 @@ description: "Pre-output clarity, honesty, and visual taste gate for Japanese ma
 
 # Diagram Clarity and Taste Gate (Japanese Dual-Audience QA)
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 Skill slug: diagram-clarity-and-taste-gate-ja | Skill: Diagram Clarity and Taste Gate (Japanese Dual-Audience QA) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: pre-publish visual hierarchy, Japanese label legibility, connector hygiene, chart honesty, and paired Markdown twin verification for marketing framework sheets, process diagrams, and data visualizations.
 Scope statement: this skill produces only the seven-field Diagram Clarity and Taste Gate report at F3 (asset intake and style-token lock, semantic pattern and complexity-budget audit, connector and Japanese label-legibility audit, anti-slop visual taste gate, chart honesty and encoding audit, dual-audience paired Markdown twin check, and pass/fix disposition). It is strictly model-agnostic and tool-agnostic: every rule applies to static SVG, PNG, PDF, slide graphics, or HTML diagrams authored in any drawing, charting, or publishing environment without naming or requiring any vendor tool. It does not invent data, does not replace upstream framework analysis, and does not perform statutory legal clearance. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
@@ -88,6 +98,9 @@ Field 7. Gate score and pass/fix disposition:
 
 Credit: Library maintainers
 END OUTPUT SPEC
+**Relationship not named in Field 2:** state in one sentence what relationship the reader must see, then choose the form in which that relationship is visible with the labels hidden. Judge the match on that sentence, not on the nearest named pair.
+
+**Style elements that belong to the brand:** where the business has a written visual identity, check Field 4 against it. An element the identity calls for is not a failure by itself; fail it only when it hides the hierarchy, the meaning or the text.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - Rendered image was visually inspected (not inferred from source text alone).

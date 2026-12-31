@@ -23,6 +23,16 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 Header: FW ID naming-scout. Framework name: Naming Scout. Author credit: Naming Scout v1.0.1, by me-shaon (Ahmed Shamim). Skill version v0.1.2. Master: naming-scout Master v1.0 (settled 2026-12-20, local master.md in this lane; Drive Doc ID recorded in the lane state record after upload).
 Source pin: me-shaon, Naming Scout v1.0.0, GitHub commit 1d733e58b253f39d229bcb007d2482f166bc4f14, MIT License. Held basis: Drive zip E2E7E9_me-shaon-naming-scout.zip, fetched 2026-12-18, copied unchanged. Evidence labels: [P] pinned primary. [Local] prior the library identification record for this exact ID. No secondary sources.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## Purpose
 
 Run the Naming Scout workflow for one naming brief: interview first, derive metaphor territories, generate in rounds, filter for brand quality before any check, verify only what the chosen clearance profile calls for and only at honest states, then report the answer first. The two halves stay separate: finding good names, and deciding whether a name is usable. Availability is a constraint to be priced, never a naming criterion.

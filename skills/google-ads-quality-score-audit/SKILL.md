@@ -23,6 +23,16 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 Status: DRAFT v0.2, built 2026-12-21 from the execution discovery (Batch 2, Row 8, ads on a small budget). Source: queue entry Q08-02. Fidelity self-check written beside this file (fidelity-self-check-this skillv0.1.md). v0.2 corrects one point found by independent fidelity judging of v0.1 (verdict: fidelity-verdict-independent-this skill.md): the F2 count note named the wrong fields for the two not-held slot lines (Field 2 and Field 4); the slots are carried in Field 3 and Field 4, and the note now says so. Nothing else changed. The value read is still owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill publishes nothing and changes no ad account by itself; it produces the audit record and the fix list, and the reader (or the operating seat under the reader's approval) makes the changes.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 
 - FW ID: this skill
@@ -33,6 +43,8 @@ Status: DRAFT v0.2, built 2026-12-21 from the execution discovery (Batch 2, Row 
 - Last checked against sources: 2026-12-21.
 - Job of this skill: given one running Google Ads account (or one campaign set within it) and access to its ads and landing pages as the reader supplies them, run the source's 30 checks in the source's three pillars and produce (a) the audit record of F3, each check marked with what was found, and (b) the fix list in the order the audit surfaces it, with the source's benchmark stated as the practitioner's heuristic it is.
 - Scope statement: an audit of Quality Score factors in an existing Google Ads account. Not a starter setup (this skill), not campaign consolidation (this skill), and not a guarantee of any Quality Score value: the benchmark below is the source author's practical heuristic, recorded as such, and Google does not publish the scoring the heuristic estimates.
+- A check that cannot apply to this offer, its market or the rules on its advertising is marked "not applicable", with the reason, and does not enter the fix list. The audit runs 28 checks, as the count note in F2 explains.
+- Campaign consolidation is `google-ads-campaign-consolidation`. The starter setup line named here is not in this library.
 - Disposition of the other Row 8 entries: Q08-02 is this skill. The queue records it as distinct from Q08-04 (the starter, which also serves this row) and from Q08-07 (consolidation); all convert separately. Q08-01, Q08-03, Q08-05 (inside this skill), and Q08-06 convert separately in this same batch.
 
 ## F2 Source pin and evidence discipline

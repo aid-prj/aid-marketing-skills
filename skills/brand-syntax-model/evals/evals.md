@@ -1,4 +1,6 @@
 # Evals: brand-syntax-model
+Before a run, write down the `version` in the skill's front matter as the version under test.
+E1 uses the same case as the worked example in SKILL.md, so a pass can come from copying. Also run E1 on a case from a different category that is not in the skill, and record both results.
 
 | ID | Case | Prompt Summary | Pass Criteria |
 | --- | --- | --- | --- |

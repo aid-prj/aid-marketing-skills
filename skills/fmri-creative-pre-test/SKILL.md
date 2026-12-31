@@ -22,6 +22,16 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 Header: fmri-creative-pre-test, fMRI, framework, Creative Pre-Test stage. Credit: Falk, Berkman and Lieberman (2012); Gore (2003); Poldrack (2006), as pinned in the Master. Skill version v0.1.3. Master: fmri-creative-pre-test Master v1.0, 2026-12-20 (Doc ID recorded in the lane gate records after upload).
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## Purpose
 Audit an fMRI study design, report, or vendor claim about advertising: decide, per claim, whether it may be carried as a bounded group-level ranking hypothesis, must be downgraded to exploratory, or must be rejected. This skill does not run scans, does not diagnose anyone, and never presents a brain activation as proof an ad will sell.
 
@@ -62,6 +72,7 @@ Criterion, units (participants, stimuli, independent outcomes, never merged), BO
 
 ## Exclusions, named
 No vendor proprietary protocol, scanner pipeline, preprocessing recipe, statistical threshold, or norm database. No EEG, EDA, or facial EMG material (separate line fmri-creative-pre-test). No Venkatraman et al. (2015) findings. No Huettel (2014) textbook material. No individual diagnosis, lie detection, or per-person reading. No claim that activation proves sales, liking, desire, intent, quitting, enrollment, or completion where the criterion was calls or inquiries.
+EEG, EDA and facial EMG material is covered by `neurophysiological-measures`.
 
 ## Plain layer rules
 The plain block form is fixed: 結論, なぜ, 次にやること (up to 3 this week), スタッフへの伝え方. No unexplained jargon, no new claims, and it never claims more than the framework output. Reader limits: at most 2 numbers in ①, at most 3 in ③, at most 3 jargon terms explained at first use, one running example, one analogy at most, no evidence tags or rule numbers in ① and ③. Actions name who, when, what, effort, and money; missing who or when is marked 【要確認】.
@@ -98,6 +109,7 @@ A run of `fmri-creative-pre-test` is **NOT complete** until the filled framework
 - **Core question:** Did the brain scan pick the ads that worked?
 - **Template slide count:** 5
 - **Visual layout and drawing structure:** the same ads put in order three times, joined by lines that cross, with six circles for the six possible orders; then each claim as a full line as far as the facts go and a dashed line beyond
+- **Drawing note:** the scene, items and counts in the layout line above come from the template's own sample. Keep the structure and draw this run's own ads or stimuli, comparison measures and orderings.
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).

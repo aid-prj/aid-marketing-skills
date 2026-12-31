@@ -23,6 +23,16 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 22, deciding the concept; the thin rows batch under gap inventory item A10). Source: queue entry Q22-01, the row's only candidate (117 saves). Fidelity self-check written beside this file (fidelity-self-check-this skillv0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill changes nothing in any tool itself; it produces the run record of F3, and the reader runs the interviews, the sizing, and the tests by their own hand and with AI help where the source assigns it.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 
 - FW ID: this skill
@@ -104,6 +114,8 @@ Field 10. Hold and open line. Every phase not performed or scaled, named with it
 出典行：最後に次の1行をそのまま書く。
 出典：ライブラリ管理者「this skill Who/Whatコンセプト決定7フェーズ」v0.1、2026-12-21。土台はXの実務記事1件（田部正樹 @tabemasaki1、2026-08-10、保存117件）であり、外部の著者の理論ではない。手順は記事の順序のままに記し、追加は[Local]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
 END OUTPUT SPEC
+Routing: for the full brand definition use `brand-holotype`, and for the wording of a position use `positioning-statement`. This skill does neither.
+Use of the concept story: write it for the places where this offer's buyers, sellers and staff will really meet it, found in Fields 1 to 4.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
 

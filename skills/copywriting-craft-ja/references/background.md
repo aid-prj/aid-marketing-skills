@@ -15,3 +15,4 @@
 - Readers: marketers inside Japanese companies, often in small teams, who already use AI tools and read on phones and desktops.
 - Language notes: katakana loanwords often carry an everyday trade meaning that differs from the intended one, so the misread check is essential. Rhythm in beats of five and seven sounds is often pleasant, and reading aloud is the practical test.
 - Reader language sources: replies and comments on posts, article comments, survey answers, and feedback forms.
+- Use Profile 1 only when the Audience input is that group. For any other audience, write the same three entries (who they are and how they read, how they use words, where their own words can be found) from this run's Audience and Reader Language Evidence before Stage 2.

@@ -22,6 +22,16 @@ In a [preflight rebuild](../../docs/preflight-rebuild.md), run this step only fo
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 Skill: Flagship Discovery Article to Owned-Hub Repurposing (JA) | Canonical slug: note-to-owned-hub-repurposing-ja | Author credit: Library maintainers | Skill version: v1.0.2 (2026-12-28) | Scope: single-source editorial repurposing workflow converting one flagship discovery-platform article into an owned-hub edition, a receipt-library card, and a 3-minute corporate-inbox digest.
 Scope statement: this skill produces only the seven-field Single-Source Repurposing Pack defined at F3. It eliminates redundant rewriting while preventing search cannibalization between discovery platforms and the owned hub, preserving factual fidelity (zero new unverified claims added during repurposing), and keeping total repurposing effort within a `<= 45`-minute operational ceiling per flagship piece. Strictly model-agnostic, platform-agnostic, and tool-agnostic. Never fabricates new proof, quotes, or metrics when adapting an article.
@@ -95,6 +105,8 @@ Gate rule:
 - Handoff targets: `receipt-library-curation-and-packaging-ja` (proof library filing), `b2b-newsletter-writing-and-subject-line-ja` (pre-send email gate), `owned-hub-architecture-and-ja-localization` (taxonomy governance).
 - Exact skills executed in this run.
 END OUTPUT SPEC
+
+How to fill Fields 2 to 5 for this publisher: the reader, reading place and digest length come from this publisher's own readers. The page parts, such as a starter block or a reminder, are chosen by what the reader has to do with this article. The proof card holds the kind of proof this article really contains, and a before and after pair is one kind. The time ceiling is the one this team can keep, set before the work starts.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - Verify all 7 fields exist in order.

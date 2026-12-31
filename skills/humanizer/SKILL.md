@@ -21,6 +21,16 @@ description: "Edit an English draft so it stops sounding machine-written, after 
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 
 FW ID: FW-CN-010 | Framework: Humanizer | Author credit: blader/humanizer (GitHub), in the exact form of the credit line prescribed in the Master's §2S | Skill version: v0.1.8 (first compiled skill for this line; no prior skill exists) | Master template of record: Framework Study Master v1.4 (the Framework Study Master template)
@@ -146,6 +156,7 @@ C. Inflation and borrowed authority: P12 Overused AI words (weak alone); P13 Inf
 D. Formatting by rule: P19 Bold as decoration; P20 Decorative headings; P21 Curly quotation marks (weak alone).
 E. Leftovers from the chat and the draft: P22 Chatbot residue; P23 Knowledge-limit disclaimers and guesses; P24 A heading repeated in the first sentence; P25 Writing about the document instead of its subject (weak alone).
 F. Writing for the wrong reader: P26 Re-explaining what the reader knows.
+The keep-exceptions for each pattern are in the public source at the commit pinned in F2; read them there before marking a pattern. If that source cannot be opened, leave a passage as written when it carries real information in both halves, and say the exceptions were not checked.
 
 Protection rules (Master §3 and SKILL.md, What to protect; these take precedence over every pattern): copy direct quotations exactly, including punctuation and quote marks; keep claims, attributions, citations, names, dates and numbers; preserve rankings, ties, comparisons and limits; keep the distinction between a cause and a correlation, a plan and a promise, an attempt and a result; preserve requests, deadlines, exceptions and anything the reader needs to act on; leave the writer's conclusion and its strength intact.
 

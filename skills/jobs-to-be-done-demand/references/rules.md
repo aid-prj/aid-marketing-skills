@@ -66,6 +66,7 @@ The following frameworks, taxonomies, terms, and moves are **explicitly excluded
 6. **Custom Direct/Related grid** - excluded (D10). Must use only the Master's **functional / social / emotional** dimensions with per-dimension evidence states (`evidenced`, `contradicted`, `unknown`).
 7. **Product features, benefits, category names, or vague filler inside job statements** - excluded (`使いやすい`, `便利`, `コスパ`, `"convenient"`, `"high quality"`, `"delicious"`, `"save time"`, `"be happy"`, or un-evidenced stock motives like `"wants to feel confident"`).
 8. **Force-fitting & deterministic claims** - excluded: collapsing contrasting episodes into one job (`P6-E1`), filling unknown dimensions with invented motives (`INV3`), declaring a job settled or "most important" without per-dimension evidence/claim trail/rival explanations/uncertainty (`D17`), treating a recommendation as an implementation or measured result (`INV6`), or claiming unread `B16` (*Competing Against Luck*) coverage.
+Separate skills for the excluded methods: Switch / Four Forces is `switch-interview-four-forces`, and Outcome-Driven Innovation is `outcome-driven-innovation`. Run the three plain-block tests in the self-check list as the person who will actually read this output.
 
 ---
 

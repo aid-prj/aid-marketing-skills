@@ -136,6 +136,7 @@ P4. The yearly-cycle buyer, whose last order was 200 days ago on her regular ann
 P5. The lapsed-frequent segment is described as the safest segment because its F scores are the base's highest. (Breaks F-e.)
 P6. The output states that the top segment will certainly buy again and puts a future revenue figure on it. (Breaks F-i.)
 14.4 Test briefs: 3 constructed briefs, one each for packaged good (mail order), service/retail, B2B, using named working businesses. Written in full in this line's cases.md.
+The cases.md file named above is not in this repository. To run the test, write one brief per kind of business named above from a real purchase record, and recompute every score from that record.
 14.5 Pass bar: every checklist item present and correct on all 3 outputs; no fatal error; reviewer catches every planted error before its scores count. Second run only for a failed item. Plain AI output is shown beside the results for readers and is not the gate.
 14.6 Who runs it: Independent non-maker verification pass (model-agnostic).
 

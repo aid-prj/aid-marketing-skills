@@ -10,6 +10,16 @@ description: "Check facts, names, numbers and quotations in English text written
 
 # Fact-Checking and Citations (Japanese-writer variant)
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 FW ID: SK-W14-JE | Framework: Fact-checking and citations | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.0 | Master: SK-W14-JE Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field checking output at F3 (draft and source record, claim trace, numbers and names check, quotation and citation check, flags cuts and marks, decision). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as checking and recording steps. JE variant only: the cross-language check points (the SK-W18 drift classes applied to numbers, names, and claims) live in this file; the EN variant is a separate line and file with none of that material. The drift classes are referenced from SK-W18, a passed line, and are not rebuilt here. Each checked framework keeps its own credit line, carried exactly as its Master prescribes.
@@ -27,6 +37,7 @@ Field 5. Flags, cuts, and marks: every claim recorded as untraced or changed in 
 Field 6. Result and decision: one decision (release, release after the corrections recorded in Field 5 are made, or hold), the corrections and cuts stated in one line, the marks that remain in the checked text listed or stated as none, and one sentence on what this check did not verify.
 Credit line, written exactly as the last line of every output: 出典：ライブラリ管理者
 END OUTPUT SPEC
+[Local] The two kinds of draft named in Field 1 are not the full range. For any other text, go claim by claim: ask who or what could show that this claim is true, take the dated record closest to that origin as the one it must answer to, and copy it into Field 1. A claim that no such record supports is recorded as untraced.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - FC1. Is Field 1 complete (draft copied, record named and copied, claims numbered, numbers, dates, names, and quotations marked) before any checking?

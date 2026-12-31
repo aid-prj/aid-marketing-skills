@@ -108,11 +108,13 @@ Read when needed:
 - `references/history/`: the v0.1 and v0.2 runtimes, kept whole.
 - `references/sources-and-credit.md`, `references/changelog.md` (including where every earlier rule went).
 If a file cannot be loaded, say which one and continue only with what was read. Do not rebuild a missing file from memory.
+When `references/concepts.md` is absent, work from the steps in SKILL.md and this file. When `references/quote_check.md` is absent, use no direct Porter quotes and give page locators only. The absence of these files does not stop the diagnosis.
 
 ## Where it sits in the chain (internal; never name these in an answer)
 - Upstream: Five Forces (porter-tradeoffs) and Five Forces as Strategy (porter-tradeoffs) describe the industry. This skill can use their output as context but does not need it.
 - This skill: is the company's current strategy a real one, where is it weak, and what should be fixed first?
 - Downstream: the FICC Strategy Quadrant (porter-tradeoffs) builds or rebuilds strategy using this diagnosis. Brand Holotype Model (porter-tradeoffs) comes after strategy.
+- The skills meant in this section are `porters-five-forces` (upstream, industry structure), `structural-move-appraisal` (upstream, one structural move), `ficc-strategy-quadrant` (downstream) and `brand-holotype` (after strategy).
 
 ## Inputs
 **What the skill needs** (the library):
@@ -233,6 +235,7 @@ Job and evidence:
 11. Are all Porter quotes FOUND lines from `references/quote_check.md`, 15 words or fewer, with printed HBR page; and are the library and I rules not presented as Porter's?
 12. Is the exact credit line present verbatim (outside the counted lines in a short form)?
 13. Are ① まず3行 and ③ わかりやすい説明ブロック placed FIRST (before ②), and does the first screen of ② (verdict, top three weak spots, fix-first) stand alone ahead of the tables?
+    - Order in force for this check and for the failure modes above: ① first, then ②, then ③, as the Reader Layers Rule (F8) sets it.
 14. Are internal codes, skill or stage names, rule numbers and tags absent from the answer?
 15. Is the material sorted into fact / company claim / forecast, with activity facts counted by the step 0 definition, and is confidence set by the single-fact removal test?
 16. For a group-level plan, is the unit the largest segment by profit (and any named growth driver), with the group portfolio said to be outside the article?

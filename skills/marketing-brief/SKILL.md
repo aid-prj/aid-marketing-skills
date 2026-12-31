@@ -24,6 +24,16 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 **In this skill:** Research the audience and give sources and dates. Preserve actual sign-offs. If pending, record the brief as a draft and the approval as deferred. Continue the working draft. Keep an unmet acceptance check open until real approval is recorded.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## Inputs / Outputs / Failure behaviour
 
 **Inputs**
@@ -94,6 +104,7 @@ A brief enters this contract when its header says `Brief contract: transition 1.
 | Unbriefed rework | section 13 | Requests not written in the brief are not added after the proposal; a real change goes through a revised brief that both leads sign again (p. 290). | `UNBRIEFED_REWORK_RULE_MISSING`, `UNBRIEFED_REWORK_RULE_WEAK` |
 
 If Before perception and After perception say the same thing, the checker fails `PERCEPTION_NO_SHIFT`.
+**When no outside agency is involved:** the two sign-offs stand for the side that asks for the work and the side that makes it. Put the role that owns the result on the client line and the role that makes the piece on the agency line, keep both labels so the checker can read them, and date both. If one person holds both roles, record that person on both lines and say so.
 
 **Briefs written under marketing-brief 1.1.x:** they carry none of these fields and no contract line, so they stay under the 1.1 contract. They **pass** when they meet every 1.1 requirement, and fail only for a 1.1 problem. They are not put on HOLD for lacking the transition fields. Add the fields and the contract line when the brief is next reissued.
 

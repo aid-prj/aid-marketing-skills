@@ -29,6 +29,7 @@
 * [Local] P6 = FICC blog, ブランドの大義を強化する上で目指すべき「6つの成立要件」, 2025.10.23, https://www.ficc.jp/blog/brand-purpose-six-principles/ . Locators: P6-intro, P6-r1 to P6-r6 (the six numbered requirements).
 * [Local] VL = FICC blog, ビジョンラダー article, 2023.10.4, https://www.ficc.jp/blog/vision-ladder/ . It does not describe the quadrant; it is not used for any rule here.
 * [Local] E/SB-n = the nth bullet of "What the FICC article itself says" in "Reference: carried from v0.2", where v0.2 carries fuller quotes from Q.
+* [Local] Where the v0.2 reference is not in this folder, open Q at the address above and read the passage at the Q locator given beside the E/SB pointer. An audit of an existing strategy uses the link, premise and source checks in sections 5 to 8 of the output format.
 * [Local] Source pins Q1–Q5 (from Master v0.3):
    * [A] Q1: 「模倣できない」 (FICC2025, four-arrow list, line 84)：competitive relation is expressed as a non-imitation test on distinctive resources/functions.
    * [A] Q2: 「提供可能にする」 (FICC2025, four-arrow list, line 85)：resource-to-benefit relation concerns ability to provide the benefit.
@@ -182,6 +183,7 @@ Must have exactly these four parts, with zero unexplained jargon:
    * 次にやること (up to 3 concrete actions, this week).
    * スタッフへの伝え方 (2 to 3 sentences the reader can say as is, to staff or a boss).
 (Translate or explain any needed term once in plain words using: パーパス／大義→何のためにやるか, 競合・収益源→売り上げは誰の財布から来るか, 独自機能・資源→ライバルにまねできない自分の店だけの強み, ベネフィット→お客さんが受け取る良いこと, ターゲット→その良いことがほしくてたまらない人, 欲求→ほしくなる気持ち, 模倣できない→ライバルが簡単にはまねできない, リンク監査→つながりの点検, ポートフォリオ→店や事業の集まり全体. Say the same thing as Sections 1–12: no new claims, no softening, and keep unknowns explicit in plain words.)
+(In these explanations, replace 店, 財布 and お客さん with what this organisation and its buyers really are. Read the block, in SC-7 too, as the person who will act on it in this organisation and who does not know marketing terms.)
 
 ## Internal Self-Check Gate (MANDATORY - Execute Before Presenting Output)
 

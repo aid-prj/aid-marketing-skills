@@ -21,6 +21,16 @@ description: "Report campaign results against pre-launch expectations (or flagge
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 FW ID: WF-07 | Framework: 07 Reporting (library original workflow skill) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v0.1.7 | Master: WF-07 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field report at F3 (decision and route, results against the pre-launch observables, main page numbers, stuck points and behaviour measures, limits, recommendations as inputs to the iteration decision step). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as observations and checks plus naming the owner's decision at the iteration decision step as the owner's. The three-route ending is this line's chartered multiple-choice ending, tied to the chain. Boundaries: the originating strategy chain sets observables and strategy; the launch step executes and records; the iteration decision step decides and approves changes. This skill does none of those jobs.
@@ -51,6 +61,8 @@ Field 5. Limits and what was not measured: each observable that could not be mea
 Field 6. Recommendations as inputs to the iteration decision step: each recommendation stated as an input for the iteration decision step to decide, tied to the Field 2 result or Field 4 stuck point it rests on. The report recommends; it does not approve, schedule, or enact any change. The owner receives the report; changes are approved at the iteration decision step, not inside the report.
 Credit line, written exactly as the last line of every output: Credit: Library maintainers.
 END OUTPUT SPEC
+
+**Stuck points for any offer:** a stuck point is any place where the intended audience stopped, hesitated or misunderstood on the way to the target action. Take it from whatever record this business has of people choosing, buying or using the offer, and name the record and its count. "Readers" means that audience, and "owned channels" means any place the business itself runs. Where sales pass through others or are recorded late, state the delay and what is not visible in Field 5.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - RP1. Is Field 1 first, with the decision in one sentence and exactly one route, its hand, and its receiving step?

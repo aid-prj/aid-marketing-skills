@@ -25,6 +25,16 @@ Apply S-E6 and every approval stop below to cleared creative work and formal han
 
 **In this skill:** write the approval point into the output and go on. A missing brief or approval does not stop the step: build the brief from what was given, and ask for approval on the finished result.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## Objective and Test (STAC)
 
 - **Specific:** Execute Step 2 of the campaign workflow: translate an approved brief and verified intake bottleneck into a coherent strategic approach (diagnosis, guiding policy, target/channel/creative direction) and hand it cleanly to planning before creative work begins, under the F3 contract.
@@ -75,6 +85,8 @@ BEGIN OUTPUT SPEC
 [W] Item=Decision trail | Value=Every fact in the hand traces to the approved brief or is marked not supplied or provisional. A change to the decision, the target perception, or the observable reopens this step; a change to wording alone does not.
 Credit: workflow-strategy.
 END OUTPUT SPEC
+
+**Steps 01 and plan:** the library has no separate workflow skill for these two steps. For 01, use the brief the person already has, or build one from what was given in the form that fits the job. For the plan step, use `perception-flow` and carry its record forward as the plan. "Return to 01" means repairing that brief, then continuing.
 
 The eleven fields are produced in the block's order: Received brief check; Decision; Route taken; Current perception; Target perception; Gap; What to stop or refuse; Observable measurement will check; Plan-layer reference carried in the hand; Human approval point; Time and cost (agency vs own route). After the framework output, every output carries the plain explanation block, then the multiple-choice next steps tied to the chain, and the credit line as the output's last element, character exact.
 

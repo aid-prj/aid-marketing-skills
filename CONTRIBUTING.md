@@ -28,6 +28,10 @@ Quote a description that contains a colon followed by a space, so that YAML read
 
 A skill must run from whatever it is given, even one line. Do not add a stop that waits for the requester: missing inputs are looked up, then guessed and listed as assumed. Only publishing, sending, spending, things that cannot be undone, and the safety holds named in the rule wait for a yes. A new skill that has any stop, hold or approval step carries the "Run from whatever you are given" section right under its title; copy it from any skill.
 
+## Any-business rule
+
+A skill holds method only and must work for any product, service or company its name does not rule out. Do not write in a preset answer, mix, count, channel or audience: say what to find out, and let the framework's own fields decide what is researched. A list treated as complete names its axis or its source, with no overlaps and no gaps; otherwise call it a set of examples. Before opening a pull request, run a changed skill on at least three businesses that differ in what is sold, who buys and how it is regulated, and check that the answers differ for reasons found in the run.
+
 ## Checks to run before opening a pull request
 
     python3 -m unittest discover -s tests -v

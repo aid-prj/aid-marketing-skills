@@ -20,6 +20,16 @@ description: " Enforces Facts-First / Zero-Added-Opinions drafting, a structured
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 Skill: Social Native Post and Caption Writing (Multi-Platform Japanese Copy & Series Variation) | Slug: social-native-post-and-caption-writing | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.4 (2026-12-28) | Scope: Track A social copy execution for Chain C6 Stage 9 (Distribution, beside `japanese-x-channel`) and Chain C5 Stage 4/6 (Social creative copy), using `social-execution-packet-spec`.
 Scope statement: this skill produces finished, native Japanese social copy for the Threads app, Instagram captions, LinkedIn posts, TikTok and Reels captions, designed multi-post X threads, and cross-platform social promo sets for a finished Note article. It is strictly model-agnostic and tool-agnostic: it enforces process discipline (Facts-First primary fact sheet, Zero-Added-Opinions rule, human voice pass, and Full-Week Series Variation Audit) regardless of what editor or AI chat the marketer uses. It does not replace `japanese-x-channel` (single X cut-downs from a Note article), `ai-output-quality-and-voice-control` (company-wide voice standard), or visual/video packet skills. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
@@ -88,6 +98,7 @@ Field 7. Canonical QA Handoff and Disclosure Wiring (`qa_handoff`):
 Credit line (verbatim at bottom of working record):
 `Source: Library maintainers Social Native Post and Caption Writing (v1.0.2) | Track A Execution Output`
 END OUTPUT SPEC
+Field 1 does not need a writer with a personal story. Where there is none, or the brand itself speaks, collect the facts from whichever sources exist: the offer, its customers, third parties, or events in the world, each with its source, and write not supplied for a question that does not apply. In Field 3, letters A to F are labels for counting repetition, not the full range of openings: name any other type by what it makes the reader notice first, and count it the same way. In Field 2, plan only the platforms this audience uses, and for one not listed, look up its current format and norms before drafting.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 1. First-Hand Fact Sheet completed before drafting, with zero invented facts, impressions, or examples?

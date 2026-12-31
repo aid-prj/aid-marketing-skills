@@ -23,6 +23,16 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Row 14, selling online). Source: queue entry Q14-03. Fidelity self-check written beside this file (fidelity-self-check-this skillv0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill lists or sources nothing itself; it produces the scoring record of F3, and the decision stays the reader's.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 
 - FW ID: this skill
@@ -93,6 +103,8 @@ Field 4. Decision and open line. The reader's decision (list, source, or pass), 
 出典行：最後に次の1行をそのまま書く。
 出典：ライブラリ管理者「this skill 小さなECの商品選び6つの物差し」v0.1、2026-12-21。土台はXの実務投稿1件（DTC Midas @DTCMidas、2026-11-06、保存273件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[Local]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
 END OUTPUT SPEC
+The six criteria are this one source's list and stay unscored for anything outside it. In Field 4, separately name anything that could stop this product being sold or bought (permission, safety, product rules, platform rules, supply), found by looking at the rules and conditions of its own category, and settle it before a list or source decision. If the trade form is neither of those named, set the weighting from how that trade earns money and record the reason.
+Where F1 writes "this skill" for a neighbouring job, it means another skill: the store launch is `ec-store-launch-qa-checklist`, and pricing is `single-item-and-bundle-pricing` or `two-stage-price-tiered-lineup`. The self-check file named in the status line is not in this repository; use F4.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
 

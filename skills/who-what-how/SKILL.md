@@ -20,6 +20,16 @@ description: "Settle who the brand is for, what it promises and how it delivers,
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 Canonical slug: who-what-how | Framework: P&G Who, What, and How | Author credit: in the exact form of the credit line prescribed in the Master section 2 (the framework is a P&G company practice; no personal author is credited) | Skill version: v0.1.6 | Master: who-what-how Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: SECONDARY, cross-checked. The triad is settled from three independent published accounts read in full (Japan Inc; AlleyWatch, 2016, a former P&G brand manager; a report of Marc Pritchard, P&G Chief Brand Officer, on the WARC podcast The Effective CMO). A held primary (Lafley and Charan, The Game-Changer, 2008, Chapter 3) supports the Who element's depth rules only, labelled [A] in the Master. No element is presented as P&G's verbatim internal wording, and no single author is claimed for the framework.
@@ -102,6 +112,8 @@ Every change is a new version saved as a new file beside the old; a new version 
 
 ## Procedure (Master section 7 order)
 Name the brand and its owner. Write the Who from the case facts (who buys and uses it, in what situation, with what need, identifiable and reachable); if it cannot be written in that form, mark it undefined and write the defining step first, and design no What or How. Write the What (what the brand represents, and the benefit provided, tied to the Who's stated need); a benefit with no ground in the case facts is written as unconfirmed with its checking step. Write the How in four routes (product, packaging, communication, retail experience), each item stating which Who it reaches and which What it delivers. Run the matching check in order (Who to What, then What to How); list every mismatch and unlinked item with an owner and a deadline. Write the exclusions by name and the next checks for every undefined and unconfirmed item. Branches: a How already running that conflicts with the settled Who or What is recorded as a mismatch with an owner, and the Who and What are never rewritten to fit it; a second Who is carried only as its own separate set with its own matching check.
+
+When the offer has no package or no shelf, read the four routes by the job each does: the product is what the person uses; the packaging is the first form in which they meet the offer and judge it before use; communication is what they are told; the retail experience is wherever they compare, agree and pay, including through someone who sells or decides for them. Where the person who uses the offer and the person who chooses or pays differ, say which Who each item serves. A route with truly no counterpart is written as not applicable with the reason. This reading is an application aid, not P&G's wording.
 ---
 
 ## Version note (2026-12-27)

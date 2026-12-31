@@ -10,9 +10,20 @@ description: "Give bad news early and plainly, with facts, effect and options. U
 
 # Difficult Conversations and Bad News
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 FW ID: SK-B20 | Framework: Difficult conversations and bad news | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.0 | Master: SK-B20 Master v1.1 (2026-12-21), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's seven-field conversation record at F3. The plain block at F8 is a chartered explanatory layer: separate container, after the full framework output, not the Master's content, nothing presented as the Master's, no distortion, and its next steps stay inside the Master's scope as checking, recording, and evidence-gathering steps. Boundaries on the face of this skill: SK-B37 Error recovery and apology (passed) owns error recovery and apology after the library's own mistake; this skill structures only the conversation that carries facts that are not an apology matter. SK-B21 Complaint handling and de-escalation is a separate catalogue line (not yet built) and owns the complainant's complaint process. SK-B05 Respecting people's time (passed) binds in full: time stated honestly, never understated, no urgency manufactured. SK-B02 Safety, honesty and AI disclosure (passed) binds in full: no claim beyond its record.
+Names for the codes in this file: SK-B37 is `error-recovery-and-apology`, SK-B21 is `complaint-handling` (it is in this library), and SK-B02 is `honesty-and-ai-disclosure`. For SK-B05, follow the rule as it is stated in this file. Where this file says the library's own mistake or error, read it as the mistake of the business or person using this skill.
 
 ## F2 Source pin
 Pin: Skills Map v0.3, Part B entry B-20 (local file, Part B, Delivery; ranked summary rank 20; Part D re-rank row 29). Labels: [A] held source, [Local] local design and standing project rules from the build brief. Absent evidence: "not supplied". Not held, no rule rests on them: Difficult Conversations (Stone, Patton, Heen), Crucial Conversations (Patterson et al.), the SPIKES protocol, Nonviolent Communication, and Radical Candor. The SPIKES paper's identity was verified as SECONDARY in this lane (Baile et al., The Oncologist, 2000); no lawful hold of its text was verified and no step sequence is imported. Band B caveat: the Map is a planning draft flagging its entrants UNVERIFIED; this skill rests on the Map entry alone for subject matter, plus the brief's standing rules marked [Local] (news plain and early, facts from the record, effect named, what happens next, owner and client decisions named as theirs, no softening into a different fact, no burying under praise, no promised outcome beyond the record, no scripted manipulation, no wording before the facts are established).

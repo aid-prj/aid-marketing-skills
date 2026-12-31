@@ -23,6 +23,16 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 Status: PRODUCTION v1.0.0 (2026-12-28; upgraded from v0.1 DRAFT built 2026-12-21 from execution discovery Row 11, queue entry Q11-02). Execution layer: weekly update applies (Section W). This skill sends nothing and changes nothing itself; it produces the governed run record of F3 and the corporate production layer below for Owner approval.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 
 - FW ID: three-part-retention-loop
@@ -52,6 +62,7 @@ Tools required: any email or messaging automation platform (with LINE Official A
 Tool dependency judgment (vendor-agnostic rule): email and messaging automation are standard corporate capabilities; no step in this skill requires any specific SaaS vendor, and a run on any email or messaging automation platform the team already uses (including LINE Official Account for Japanese B2C where relevant) is complete.
 
 Overlap carried openly: step 2's pause email and Q11-05 (adding a pause or skip option instead of cancel-only, pause-option-flow) both answer a cancellation with a pause. Governing note: this skill's pause is a timed email inside the retention loop, sent 3 to 5 days before the next order when the survey names overstock; Q11-05's pause is a standing option placed beside cancel in the cancel flow itself. Each skill names the other; neither is merged into the other, and a reader may run either or both.
+`pause-option-flow` is not in this library. When a standing pause beside cancel is what the business needs, record it as an open item in Field 4 with what it would have to offer.
 
 Recorded cautions from the discovery record, carried as the record's notes and never presented as the source's own words: check the unit cost of mystery gifts against margin; the pre-cancel pause workflow applies to recurring or subscription orders.
 
@@ -91,6 +102,7 @@ Field 4. Hold and open line. Every step not set, every element not performed, an
 出典行：最後に次の1行をそのまま書く。
 出典：ライブラリ管理者「Three-Part Retention Loop（解約を減らす3つの仕掛け）」v1.0.1、2026-12-28。法人B2B/B2C向け本番レイヤーおよびツール非依存の標準化設計は[Local]による。利用するメール・メッセージ配信基盤の機能仕様は使用前に各基盤の最新案内で確認する。
 END OUTPUT SPEC
+Let the survey's own top reasons decide what step 2 offers; a pause answers only the reasons a pause would solve. Set the timing by counting back from this business's own billing, renewal or notice date and the time the customer needs to decide, and say where it differs from the source's 3 to 5 days.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
 

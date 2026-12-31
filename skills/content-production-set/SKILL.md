@@ -21,6 +21,16 @@ description: "Plan a pair of articles from the same facts, one that starts from 
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 ID: FW-MED-022 | Skill: Content Production Set, execution | Author credit: in the exact credit line at F3 | Skill version: v0.1.6 | Master: FW-MED-022 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's seven-field article set output at F3, as the form layer on top of the Article Production Waterfall (the gate sequence, not rebuilt; catalogue check and boundary in source-gate.md). The plain block at F8 is a chartered explanatory layer: separate container after the full output, not the Master's framework content, nothing presented as the Master's, no distortion, next steps inside checking and preparing the article set. This skill is the production specification the drafting seat runs under. Drafting is preparation only; nothing is published, posted, or scheduled.
@@ -39,6 +49,7 @@ Field 6. Claim list and frozen facts check: every claim in the drafts listed and
 Field 7. Plain block: after the full framework output above, a separate bounded plain block in the standard shape (結論 in one sentence, なぜ in 2 to 3 sentences, 次にやること with up to 3 concrete actions for this week that stay inside checking and preparing the article set, スタッフへの伝え方 in 2 to 3 sentences the reader can say as is), stating the same content as the fields above, with no new claim, no softening, and no unexplained jargon. For a REFUSE run this block states the refusal and what must happen before production can start.
 Credit line, written exactly as the last line of every output: 出典：ライブラリ管理者
 END OUTPUT SPEC
+[Local] Publishers who are not explaining a skill from this library: the pair is one article that starts from the reader's trouble and one that explains the idea behind the answer. In place of the framework, use the mechanism, method, standard or finding this offer rests on, with its named source; in place of the pass record and annex, use verified facts and the reader's need found in this run; in place of the skill's sample output, use real evidence of the idea at work. Keep each of the eight parts by the reader question it answers: where this reader would not ask it, write what they do ask at that point. Set the worked example in this reader's own situation.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - CP1. Is the Field 1 gate result correct on the supplied record, and, if there is no pass, does the output refuse with no draft, lesson, or sample?

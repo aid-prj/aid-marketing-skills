@@ -21,6 +21,16 @@ description: "Synthesize the-mom-test and discovery-interview transcripts plus w
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 Skill ID: this skill | Skill: Discovery Synthesis and Validation Threshold Gate | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28) | Scope: reusable pre-build discovery synthesis and validation-threshold gate for Japanese in-house corporate product marketing, new-business development, B2B/SaaS, and B2C launch teams operating Chain C4.
 Scope statement: this skill takes raw discovery records from `the-mom-test`, `discovery-interview`, sales call logs, and `monetizing-innovation` willingness-to-pay conversations, filters out compliments and hypothetical future promises, quantifies recurring past-behaviour pain and commercial commitment signals against explicit minimum evidence thresholds, and pre-registers numeric PASS and KILL thresholds for the next validation experiment (`validate-before-building` or `pretotyping`). It does NOT conduct interviews, write product specifications, or execute launch campaigns. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
@@ -94,6 +104,7 @@ Credit line (fixed, verbatim, at the close of every output):
 - **Japanese Executive Lead First:** Open every Japanese output with a plain-Japanese summary (`顧客検証の現在地・仮PASS/KILL基準・次の2週間アクション`) translating commitment levels into everyday business Japanese (例: 口頭の好意＝レベル0、行動・時間・予算コミット＝レベル2〜3).
 - **Collapsible English Audit Footer:** Move English audit metrics (`k_active / k`, `Level 0-3 commitment`, `DISCONFIRMED`, `CI1-CI7`) to an optional collapsible footer (`<details><summary>検証メモ（任意）</summary>...</details>`).
 END OUTPUT SPEC
+**When none of the three Field 4 motions fits:** before reading the results, name who uses, who chooses and who pays, how many such people or organisations can be reached, how often the purchase happens and what a wrong decision would cost. Set the sample, role coverage and pass rates from those facts, record the reason, and lock them. Do not borrow the nearest row, and do not change the thresholds after the results are seen.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - CI1: Did Field 1 exclude compliments, future-tense promises, and internal opinions from the valid denominator `N`?

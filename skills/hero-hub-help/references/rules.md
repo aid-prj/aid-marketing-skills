@@ -84,6 +84,7 @@ Every change is a new version saved as a new Doc beside the old; a new version i
 
 ## Elements (summary; the Master's section 3 is the record)
 O audience/objective/primary role; L Help (P1) / Hygiene (H1), searched-for needs answered; U Hub, the recurring reason to return; H Hero, the occasional broad tent-pole, with its intended activation and evidence status; K objective-linked measurement (2-3 selected primary metrics as advice); V the version/case/attribution ledger [Local]. Full definitions, locators, rubrics, and illegal moves: Master §3.
+Where a line here sends you to the Master for detail this file does not carry, work from the definitions and rules in this skill and from the public source it names, and record any detail still missing as not supplied; never supply it from memory.
 
 ## Contrastive pair (from the candidate's Part 13.1; study material only, never test material)
 A fictional private review copies a publisher's estimated impact ratings into its own project record as independently validated local outcomes, then marks an unrun plan as passed. Correct: keep the publisher ratings labelled estimates, separate from local observations and formal gates; no measured outcome, score contribution, or pass exists without actual assessed evidence. Incorrect: treat estimated planning impact as observed local performance and certify a test that never ran. (E5/E6 and the claim gate.)

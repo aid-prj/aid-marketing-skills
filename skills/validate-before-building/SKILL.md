@@ -23,6 +23,16 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 Status: PRODUCTION v1.0.0 (2026-12-28). Originally drafted 2026-12-21 from execution discovery (Row 13, queue entry Q13-01); upgraded 2026-12-28 to corporate production v1.0.0 per the Chain C2 to C6 meta-audit, aligned with working-backwards and discovery-synthesis-and-validation. Execution layer: the weekly update applies (Section W). This skill never launches live pages or contracts on its own; it structures the pre-build validation test, records observed commitments against pre-registered thresholds, and hands the Go/No-Go packet to the Owner.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 
 - FW ID: this skill
@@ -33,6 +43,7 @@ Status: PRODUCTION v1.0.0 (2026-12-28). Originally drafted 2026-12-21 from execu
 - Last checked against sources: 2026-12-28.
 - Job of this skill: given one offer a reader is about to build a product, service system, or shop setup around, run the source's two validation moves in the source's order (sell the offer as a simple PDF proposal to real prospects; put up a simple landing page and measure genuine inquiry and sign-up demand), and produce the run record of F3, so the build decision rests on measured willingness to buy.
 - Scope statement: the pre-build validation only. Not the build itself, not the first-customer acquisition after a validated launch (the row's founder-led first customers line, this skill), and not a full launch plan (the row's launch prompt line, this skill).
+- Neighbouring skill: winning the first customers after a validated launch is `founder-led-first-customers`, not this skill.
 - Disposition of the other Row 13 entries: the build queue names no survivor or fold ruling inside Row 13 (its sections 2C and 2D name no Row 13 cluster or silo pair); the three entries are distinct sub-jobs and each converts separately. Q13-02 (founder-led first customers) and Q13-03 (the 10-part launch prompt) each build as their own line in this folder, and neither is merged into this skill.
 
 ## F2 Source pin and evidence discipline
@@ -147,6 +158,7 @@ To serve Japanese in-house corporate product, new-business, B2B/SaaS, and B2C la
    - **Offer Anchor (`working-backwards`):** The validation artifact (PDF proposal, executive brief, or landing page) must match the customer problem, benefit, and pricing promise locked in the `working-backwards` PR/FAQ.
    - **Pre-Registered Thresholds (`discovery-synthesis-and-validation`):** Before any validation move starts, import Field 5 from `discovery-synthesis-and-validation`: the falsifiable hypothesis, target cohort, primary commitment metric (Level 2 or Level 3 commitment preferred; vanity clicks alone are forbidden), numeric **PASS threshold**, numeric **KILL / PIVOT threshold**, timebox, and maximum budget cap. If formal discovery sample thresholds have not yet been met (UX-C4-01), keep full-build sign-off gated, **but do not dead-end the user**: draft a **Provisional PASS/KILL Threshold Table** tagged `[PROVISIONAL - NEEDS N MORE INTERVIEWS]` and a **1-Page Japanese Discovery Sprint Request (`追加検証2週間・予算申請メモ`)** so the team can secure committee approval for the missing interviews while locking the validation contract.
 2. **Corporate Validation Modes (extending the original 2 moves to enterprise/corporate realities):**
+   - **When buyers of this offer do not decide from a proposal or a page:** keep what each move proves. Move 1 proves that a real buyer, or the party who decides for them, commits to the actual offer at its actual price. Move 2 proves that people who were not approached ask for it on their own. Find where and how this offer is really bought, run both tests there with the closest real commitment that can be observed, and record in Fields 2 and 3 what replaced the proposal or page and why. Check first what may be offered, claimed or sold before launch in this category.
    - **Move 1 Corporate Equivalent (Direct Commercial Offer Test):** For B2B/enterprise, send a 1-to-3-page PDF proposal or executive solution brief with real scope, delivery timeline, and price to qualified target accounts (`monetizing-innovation` price band included) and record concrete commitments (paid pilot, signed LOI, formal procurement review, or explicit rejection reason).
    - **Move 2 Corporate Equivalent (Controlled Market-Pull Test):** Run a focused landing page, waitlist-with-qualification, pre-order/deposit page, or concierge booking flow under corporate legal, brand, and disclosure approval (`platform-disclosure-rules`, `publishing-qa`). Never publish deceptive fake-door claims that damage corporate brand trust; state clearly when an offer is a limited pilot, pre-order, or early-access cohort.
 3. **Objective Scoring & Go / Pivot / Kill Gate:**

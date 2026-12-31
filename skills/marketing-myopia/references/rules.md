@@ -71,6 +71,7 @@ Every reader-facing output produced by this skill obeys the Master template §16
 ## Exclusions, Named (F5)
 The following are excluded by the Master and prohibited in any output of this skill. The runtime's "Forbidden Language and Illegal Moves (Strict Exclusions)" section, carried in full inside the runtime below, is the operative enforcement list; this section names the exclusions at skill level.
 1. **Strategy choice and its neighbours as output**: investment choices, diversification mandates, pricing, positioning, implementation plans, and legal market definitions. This skill diagnoses a business definition and hands off to strategy (marketing-myopia); it never decides. (Master Parts 1, 9, 10.)
+   - "Hands off to strategy (marketing-myopia)" does not mean this skill: hand D6 to the strategy skill that fits the open question, or to `front-door-triage` when that is not clear.
 2. **Five Forces industry-structure analysis and JTBD/customer research as substitute outputs**: both are neighbouring jobs to route to, never frameworks to import into this diagnosis. (Master Part 1, Misuse and neighbours.)
 3. **Noun-only verdicts**: declaring myopia or product-led orientation from a product name, technical specialization, R&D spending, mass-production efficiency, market success, or silence. (Master Parts 3, 6.4; failure modes NM3/BR1.)
 4. **Invented evidence**: fabricated quotations, invented figures, attributed intentions or mental states without supplied evidence ("mind-reading"), and historical anecdotes (railroads, Hollywood, oil) used as proof about the case at hand. (Master Parts 3, 8.)
@@ -350,6 +351,7 @@ Internal Self-Check Gate (Mandatory Before Presenting Output)
          * Checklist CL1–CL8: Verify every Yes / No / N/A cell in Section 8 is accurate, evidenced by a Fact ID or explicit reason, and repaired if No.
          * Common Failure Modes (F1–F5 / NM1–NM7 / BR1–BR5): Verify none occurred (including NM3/BR1 noun-only verdict, NM4 empty relabeling, NM6/BR4 generic advice or mind-reading). This check is internal only; its rows never print in Section 8 or anywhere else in the output.
          * Plain-Explanation Check (the library): Read ONLY Section 9 as a small shop owner with no marketing background:
+         * Reader for this check: take the person who will act on this diagnosis, as recorded in D0, and assume that person has no marketing background. Use the small shop owner only when that is who the reader is.
          * (1) Can I restate it in my own words?
          * (2) Do I know what to do this week?
          * (3) Does it match Sections 1–7 identically (no new claims, no softening, no unexplained jargon)?

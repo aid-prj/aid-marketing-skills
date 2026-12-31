@@ -20,6 +20,16 @@ description: "Writes Japanese fixed-package service listings for Coconala and Cr
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 Skill: Marketplace Listing and Sample Case Study (JA) | Canonical slug: marketplace-listing-and-sample-case-study-ja | Author credit: Library maintainers | Skill version: v1.1.1 (2026-12-29) | Scope: turning one approved offer row from `marketplace-offer-portfolio-and-pricing-ja` into a complete Japanese fixed-package listing pack for Coconala and/or CrowdWorks, paired with a real sample case study card.
 Scope statement: the existing Coconala listing package skill covers Coconala only and excludes CrowdWorks. This skill closes that gap by defining a shared listing core plus platform adapters for Coconala and for CrowdWorks fixed packages. It mandates upfront AI-involvement disclosure in the settled neutral sense: a structured AI marketing process enables low pricing, fast turnaround, and transparent review before delivery. It mandates a real sample case study built from a verified chain output, showing the actual problem-to-framework or before-and-after transformation. A blank template alone never satisfies the sample requirement. It produces drafts for owner review. It publishes, posts, edits, and messages nothing. It is strictly model-agnostic and tool-agnostic: disclosure refers to "a structured AI marketing process" and never names an AI model, vendor, or tool.
@@ -102,6 +112,7 @@ Gate procedure:
 2. Read each aloud as a buyer would scan it. If the deliverable or the solved problem is not clear within 2 seconds, rewrite.
 3. Record PASS or FAIL for each of the three rules above in checklist row 13.
 4. STOP: if any rule fails, the pack is not handed off. Rewrite and re-run the gate. A failing title or catchcopy is never patched by adding explanation elsewhere in the body.
+5. The PASS and FAIL texts above only demonstrate the three rules. Never reuse their wording, offer type, sentence ending or before-and-after pattern as a starting point. Take the words from the approved offer row (E1), the scope row (E2) and how buyers of this service describe the problem, and run the 2-Second Scan Test as the buyer named in E2.
 
 ### 2. Upfront AI-involvement disclosure (mandatory)
 - State plainly, near the top, that the deliverable is produced with a structured AI marketing process, reviewed before delivery, and that this is why the price is lower than a comparable human-delivered service and the turnaround is short.
@@ -109,6 +120,7 @@ Gate procedure:
 - State that AI output is never delivered as it stands, and that the buyer's materials are used only for that request and not for AI learning.
 - Never delete or soften the AI explanation. Never name an AI model, vendor, or tool.
 - Never imply that a human consultant personally performs every step, and never claim human-equivalent credentials that are not supplied.
+- The disclosure must describe how this deliverable is really made. Confirm from the production record and E8 which steps use AI, whether a review takes place, how buyer materials are handled, and whether the price and turnaround differ from a comparable service. Write only the parts that are confirmed, and adapt the settled form wherever one of its statements is not true for this seller.
 
 ### 3. Real sample case study card (mandatory)
 Each listing pack is paired with one sample case study card built from a verified chain output (E5).

@@ -34,6 +34,16 @@ For one requested line, heading or other specific piece outside the specialist c
 
 `INTAKE FIRST` does not stop. Fill the intake yourself from what was given and what you find, pick the best-supported chain (Chain 1 when unsure), say which one, and start it in the same reply. The crisis screen and the harm check still apply; a harm finding is an answer to give, not a missing input.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## Inputs / Outputs / Failure behaviour
 
 **Inputs**
@@ -63,6 +73,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Front
 
 ## Procedure
 Execute strictly in v0.2.1 router order (R0 to R8):
+Organisation type is not limited to the two named here. Record what the organisation actually is, then choose the intake by how it works: `corporate-marketing-intake` where decisions pass through several people and records exist, `little-data-intake` where one or two people decide and records are few.
 1. R0 Record: capture pain, org type (corporate vs. local small business), role, deadline, limits, and supplied/not-supplied facts (Field 1).
 2. R1 Crisis screen: if live incident/crisis with days-level deadline, route immediately to C10 (recording `paused_chain` and `paused_stage` if interrupting).
 3. R0/R2 Solo / 兼務 Overload Pre-Check and Domain lens: if a solo, 兼務, or 1 to 2 person marketer presents 3+ competing operational tasks under capacity/deadline overload, route directly via Row 2A to C1 Stage 0S (`solo-marketer-capacity-triage`). Otherwise run `cynefin-problem-routing`: Chaotic -> C10; Confused -> issue `DECOMPOSE` into `confused_components` and re-enter R0 per component; Complex -> set `probe_first_mode: true` and proceed through R3 to R6 (carrying `probe_first_mode: true` into R7 Rows 6 to 13 including Row 6A if matched, else Row 14 C1); Clear/Complicated -> set `probe_first_mode: false` and proceed to R3.

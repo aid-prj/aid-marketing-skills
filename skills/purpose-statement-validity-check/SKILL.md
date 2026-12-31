@@ -21,6 +21,16 @@ description: "6-criteria acceptance gate (合格 / 要修正 / 保留) that stre
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 - **Skill**: Purpose Statement Validity Check (パーパス・理念文の妥当性検証ゲート)
 - **Canonical slug**: `purpose-statement-validity-check`
@@ -149,6 +159,7 @@ Place internal status tags only inside an optional collapsed block at the end of
 ## Procedure
 1. Receive the draft purpose/vision statements in scope and minimal competitive/decision context from the records (retain the skip cue for gaps, without extra questions).
 2. Run the Competitor Swap Test and the other 5 validity axes systematically.
+   If the organisation has no direct rivals, or fewer than three, swap in the names its people and the public would turn to or compare it with instead, and say which were used. Read the job functions in axis 4 as the ones this organisation really has.
 3. Assign plain-Japanese verdict (合格 / 要修正 / 保留) using explicit thresholds: any '不合格' on Distinctiveness or Credibility blocks 合格.
 4. Draft concrete keep/remove rewrite options tied directly to the weakest criteria.
 5. Output Assumption Ledger and routing handoff (proceed vs. revise), keeping English tokens (PASS/FIX/HOLD) strictly in the optional metadata footer.

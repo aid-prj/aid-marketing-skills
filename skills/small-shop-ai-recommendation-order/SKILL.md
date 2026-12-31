@@ -23,6 +23,16 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 Status: DRAFT v0.1, built 2026-12-21 from the execution discovery (Conversions Batch A, Row 1, getting found). Source: queue entry Q01-03. Fidelity self-check written beside this file (fidelity-self-check-this skillv0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill publishes nothing and posts nothing itself; it produces the run record of F3, and the reader makes the changes, runs the ads, and writes the posts by their own hand in their own accounts.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 
 - FW ID: this skill
@@ -91,6 +101,8 @@ Field 6. Hold and open line. Every part not run, every basic not yet uniform, an
 出典行：最後に次の1行をそのまま書く。
 出典：ライブラリ管理者「this skill AIにすすめられる店になるための、小さな店の仕事の順番」v0.1、2026-12-21。土台はXの実務投稿1件（なつゆめ @hatsu_note、2026-11-30、保存358件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[Local]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
 END OUTPUT SPEC
+Field 2 holds the job "reach nearby people who can buy now". If this shop's customers do not use the channel the source names, or cannot be shown its ads, find where they do look, run the job there, and record the change as this run's, not the source's. Before Fields 3 and 4, look up what this trade may ask for, publish or advertise about its customers; where a voice or story may not be used, record that and keep the other fields.
+Where F1 and F5 write "this skill" for a neighbouring job, they mean another skill: the full profile playbook is `google-maps-gbp-playbook`; look the others up in the library by job. The self-check file named in the status line is not in this repository; use F4.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
 

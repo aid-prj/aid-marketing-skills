@@ -21,6 +21,16 @@ description: "Guides corporate teams to design results-oriented SNS and PR progr
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 - **Skill**: SNS and PR Program Design (成果につながる企業SNS広報・テストマーケティング設計モジュール)
 - **Canonical slug**: `sns-pr-program-design`
@@ -72,10 +82,12 @@ Produce the following 5 copy-pasteable Japanese Markdown sections:
    - 誰のどんな日常文脈（CEP）に入り込み、ブランドへの知覚をどう変えるかを1枚で定義。単なるフォロワー数追いから脱却する方針を明示。
 2. **編集方針・コンテンツの柱＆トンマナ固定ルール**:
    - 読者の課題と継続できる取材量から選ぶ柱（例は「専門知見・顧客課題解決」「自社の開発・現場ストーリー」「対話・FAQ」）と、投稿前に必ず守る事実優先・過度な誇張禁止・炎上予防の3原則。
+   - 上の3本柱は一例であり既定値ではない。柱は、(1) この商品・組織について起こすべき知覚変化と、(2) 素材の出どころ（自社、顧客、第三者、世の中の出来事）の組み合わせから、対象カテゴリーの実例を調べて立てる。柱の数は互いに重ならず必要な知覚変化を覆う数とし、各柱に理由を書く。
 3. **成果接続KPIツリー（先行指標 -> 行動指標 -> 事業貢献）**:
    - いいね数だけの虚栄指標を避け、保存・プロフィール遷移・指名検索・問い合わせ／応募など次行動へつながる計測設計。
 4. **4週間スモール・テストマーケティング実践計画**:
    - 使える時間の範囲で、仮説の違いがわかる切り口を比較検証する4週間スプリント表（仮説／検証投稿テーマ／判定指標／4週目の継続・撤退判断基準）。
+   - 本数、期間、比較する切り口の数は、確認した体制・予算・承認時間と、判定指標に差が出るまでに必要な期間から決め、根拠を書く。専任チームや広告予算、外部パートナーがある場合は、それを前提に組む。
 5. **仮置き前提台帳（Assumption Ledger）＆次工程ハンドオフ**: 具体的な投稿制作へ進む場合は `social-execution-packet-spec`・`social-native-post-and-caption-writing`・`social-image-and-carousel-packet`・`short-form-vertical-video-packet` へ接続する引き継ぎブロック。
 
 ### 3. Inbound and Outbound Handoff Contracts

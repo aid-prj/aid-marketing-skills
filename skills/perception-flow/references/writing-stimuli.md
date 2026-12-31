@@ -4,6 +4,8 @@
 
 Each of the seven stimulus boxes holds the thing the target reader actually meets, so that reading that box alone starts the move from the current perception to the next one, as the opening of a real advertisement or article would. That move is what prepares the reader for the Target CTA of the stage.
 
+Where this file says "work", "own work" or "busy reader", read the part of life in which the locked target meets the need, as the strategy and the Target Reader record it. Where the stimulus is met rather than read (the product, its pack, a place, a person or a moment of service), the box states what the target sees, touches or experiences there, and the tests show or describe exactly that.
+
 A box that only describes a kind of stimulus, such as "open with a scene where the reader pauses before a meeting", tells the writer what to plan but gives the reader nothing to react to. The team then cannot tell whether the stimulus works until the article or advertisement is already made.
 
 
@@ -136,6 +138,8 @@ Every person, object or procedure named in the box must be identifiable from the
 
 The target readers work in different industries. A scene tied to one industry, such as one product category, makes readers from other industries treat it as someone else's case. Use a situation shared across industries, such as a monthly report, a plan or a proposal for a meeting, or show the pattern in general terms that any reader can map onto their own work.
 
+Apply this to the locked target, not to every reader. When the target is one group, use the situation that group shares; when it spans several groups, use a situation that all of them recognise.
+
 ### (e) Later stages carry the shareable thing itself
 
 From satisfaction onward, including the move to repeat use and to advocacy, the box states a checkable fact about the thing the reader would reuse or share: the procedure, the output, or passing it on, together with the result it produces. Do not compare the reader with a colleague who is doing worse. Readers read that comparison as boasting and reject it, and a comparison gives them nothing to pass on.
@@ -235,6 +239,8 @@ Do not write a general claim into a box to satisfy a reader who asks for "always
 
 Use the skeptic types named in the locked panel. Write the box so that type can still start the next perception. These patterns come from the repeated misses of skeptical readers, and from research on proof for skeptical business readers: show the mechanism and the intermediate step, keep conditions visible, and let the reader draw the conclusion.
 
+Derive the types from the objections and doubts found for this offer and this target. A pattern below applies only when its type is in the locked panel; for any other type, name the doubt, then write the box so that it shows the observation that would settle it.
+
 - Blames the AI tool. State what the reader does first, and what comes back differently because of that action. A better count alone can be read as the tool's luck. The link between the reader's action and the changed reply is what this reader can attribute to the way of asking.
 - One run proves nothing. State the intermediate step between the action and the result, so the reader can check the link in their own work. Do not claim that it always works. When the transition is about using the same way again, show a later occasion, not only the first result.
 - Reads a scene as a procedure. Write a present-tense statement about the reader's work that the reader can verify as true or false. Do not write the box as an instruction to follow, and do not write a finished report of something already shared. A record of inputs and counts is read as a procedure.
@@ -258,6 +264,7 @@ A discovery can still be part of the message, but only as something the message 
 ## Constraints kept from the calibration ruling
 
 - Box 5, the move into satisfaction, must show a visibly observed reduction in fixing. Do not echo the target wording in place of that observation.
+- Read "fixing" as the burden this offer removes or the expectation it meets, as the strategy names it. Box 5 shows an observed change in that, and the constraints on tools, tasks and conditions in this list apply only where the offer has them.
 - Give each box a different concrete discovery. Do not reuse the same business finding in every box.
 - Do not write a box as telegraphic steps, such as an input, then an answer, then a realization joined as a procedure. Write a present-tense statement the reader can check against their own work, as a message to the reader, not as narration.
 - Keep the stage designed for each skeptic's objection clearly present: framing contrast on the same tool, two or more distinct tasks at repeat use, a checkable present-tense statement without step syntax, written as a message to the reader, controlled conditions or anonymization, and a discovery the reader observes.
@@ -319,6 +326,7 @@ A discovery can still be part of the message, but only as something the message 
 - **Hidden company name:** No earlier checker rule covered this. `COMPANY_NAME_HIDDEN` is a configurable backstop (`--company-hiding-patterns`). A generic placeholder such as 某社 or A社, or wording that hides the company name, fails. The event must stand on what is shown.
 - **Required evidence (v0.2.32):** Each transition record lists `required_evidence` entries with stable ids. Candidates and final boxes declare `evidence_id` and `evidence_span`, and the blind verifier judges whether the span shows the required evidence. See Required evidence ids and transitions files below.
 - **Request-and-verify pair:** Boxes 6 and 7 together must cover both requesting work and verifying output. The pair is configurable per brief.
+- **Setting the pair for another offer:** Take the two parts from what this offer asks of its user at repeat use and at recommendation: the act the person performs, and how that person sees that it worked. Record them in `evidence_parts` under the part names the checker expects, and say in the record what each one means here. "Solo practitioner" in the next line means the person acting alone, whatever their role.
 - **Solo practitioner:** Box 7 declares `solo_viable: true` and a `solo_rationale`. A boss, team or reviewer named as a required actor fails `SOLO_NOT_VIABLE`.
 - **Upstream terms:** In any box, a term from a locked upstream record is accepted only as a documented deliberate paraphrase with the source record ID or file, its lock version or date, and the source text cited. A bare or undocumented entry fails `DELIBERATE_PARAPHRASE_UNDOCUMENTED`. Other terms absent from the voice-of-customer file stay under the CTA-only `--brand-terms` rule.
 

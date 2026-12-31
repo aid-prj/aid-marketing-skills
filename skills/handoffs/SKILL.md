@@ -10,9 +10,20 @@ description: "Hand work over to a named person with the real file, its state, wh
 
 # Handoffs
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 FW ID: SK-B25 | Framework: Handoffs (agent to agent, agent to human, to client) | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.0 | Master: SK-B25 Master v1.1 (2026-12-20, reader order patch 2026-12-21), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field handoff check at F3 (handoff intake, handoff inventory, handoff check and verdict per element, the handoff or the held notice, confirmation check, decision and limits). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as checking and record-gathering steps. Boundaries: SK-B12 Status updates (a separate catalogue line, not yet built) owns the status update during work; this skill owns the transfer moment itself. SK-A19 Skill packaging (passed) packages a skill for distribution; this skill hands over work in progress or completed work between workers. This skill never claims done for what the record does not show done, and it does not publish anything.
+Status updates are now covered by `status-updates`, and reporting a result to a decision maker (SK-B24) by `presenting-results`. SK-A19 is not in this library.
 
 ## F2 Source pin
 Pin: Skills Map v0.3, Part B B-25 entry and Part D re-rank at rank 38, the library's standing handoff rule as carried in the lane charter (delivered only when the real work file is in place and its link is posted naming the task, version or date, what was actually done, what is still missing, and who picks it up next, with a request that that person confirm they can open the file; a chat summary, plan, or acknowledgment is not a handoff), plus the lane charter for this line (the real object named with its verified state and checking method; done only for what the record shows; a named receiver, never "the team"; delivery not complete until a confirmation or a recorded substitute check exists). Band B caveat: the Map is a planning draft flagging its entrants UNVERIFIED; this skill rests on the Map entry and the lane charter alone. Not held: SBAR; I-PASS; the library's own rules as a document. No rule rests on any of them. Labels: [Local] library original. Absent evidence: "not supplied".

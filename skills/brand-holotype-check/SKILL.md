@@ -21,6 +21,16 @@ description: "Check an existing brand definition on the eight elements of 音部
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 
 - Framework: MT-012, Brand Holotype Model 8-element check (method). The check companion to brand-holotype-check Brand Holotype Model.
@@ -33,6 +43,7 @@ Master version: v1.0.
 
 - Source pin: 「Brand Holotype & Perception Flow Operating Framework」, native operating framework file, references/originals/native/brand_holotype_perception_flow_framework.md. Operative sections for this skill: section 1 (the eight elements, §1.1 to §1.8), section 2 (coherence and the stable layer), section 9 (terminology), section 10 (output structure), section 11 (quality checks).
 - Element ground truth: the settled brand-holotype-check Master and skill v1.8.1 govern what each element must hold. This skill's Master (MT-012 Master v1.0) governs the check.
+- The skill that defines the eight elements in this library is `brand-holotype`. Read the element definitions in its current version before checking, and use them where an older version or a file outside the repository is named here.
 - Evidence labels: [A] pinned source, [C] author case, [I] interpretation, [P] named practitioner material, [Local] local design choice. Labels live in builder records, never in reader-facing output.
 - Absent evidence is written 未確認 or 欠落, never filled in. No numeric score exists in the source; none is produced.
 

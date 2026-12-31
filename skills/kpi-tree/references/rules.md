@@ -184,6 +184,7 @@ The source's own worked material: the three hypothetical initiative illustration
 ### 14.4 Test briefs
 
 The run's three cold cases from the queue's test cases Doc (1zBQoPA8-IImhPu81lZ_Qaj8trVcxkcJBmZxoF7fkZoo): C13 (service, SaaS for restaurants; one-person marketer), C15 (service/retail, three internal-medicine clinics), C12 (B2B, parts manufacturer). Sealed answer Docs are never opened or used. The candidate's dev smokes KTSM1-KTSM6 are exposed fixtures and never enter this pack's scored run.
+If those case documents cannot be opened, write three cases for the run instead, chosen so that they differ in what is sold, who pays and how revenue arrives. Keep each expected answer away from the session that runs the skill, and record which cases were used.
 
 ### 14.5 Pass bar
 

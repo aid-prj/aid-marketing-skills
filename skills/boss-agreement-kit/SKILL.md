@@ -23,6 +23,7 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 - ID: boss-agreement-kit
 - Version: v1.0.1 (2026-12-28, production; V4 UX pilot polish on v1.0.0)
+- The current version is the one in the front matter; the line above records an earlier release.
 - Master: boss-agreement-kit Master v1.1 (catalogue entry 597; v1.0 with items 8, 9 and 12 of the output specification replaced on 2026-12-22)
 - Chain layer: execution
 - Job, one sentence: turn one completed framework result (or one front door result) into the internal case for agreement, carried in one of four formats, always with one page the reader can hand to the decider as it is, without changing the result.
@@ -30,6 +31,16 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 - What the author does not give: Minto's text covers the opening and the order of reasons. It gives no one-page paper for a decider, so that page is never presented as Minto's, or as any other author's or company's.
 - Files this skill depends on: pyramid-principle and scqa-opening only. If either one leaves the library, take its letter out of item 8. Formats (a) and (d) are written out in full below and need no other file.
 - What this skill is not for: running a framework, choosing a strategy, or deciding. The run comes first and stays upstream; the named decider decides.
+
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## Inputs
 

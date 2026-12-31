@@ -120,6 +120,9 @@ Field 7. Chain Wiring and Handoff Contract (Field 10 Compliance):
 
 Credit: Kotler, Rackham and Krishnaswamy (2006), "Ending the War Between Sales and Marketing", Harvard Business Review (R0607E); Forrester B2B Revenue Waterfall principles (2021); Japanese corporate revenue-handoff practice (2019); the library Corporate Production Layer v1.0.0 (2026-12-28).
 END OUTPUT SPEC
+Reason codes and friction patterns: the listed codes and patterns are a starting set. Before launch, read the company's own recent rejections, losses and field comments, add a code for every reason that recurs and has no code, drop those that cannot occur, and then freeze that list for the pilot so counts can be compared. Keep one code for "other, with a note" and review it at each joint review.
+Company and channel: the teams and roles named here are examples of the two sides of a handoff. Use this company's real ones, in its own country and language; in Mode B the buyer is whoever decides whether the offer is stocked, listed, prescribed, specified or recommended.
+Verdict wording: `HYPOTHESIS DRAFT - AWAITING FIELD-SALES AGREEMENT` is the Mode B form of `HYPOTHESIS DRAFT - AWAITING SALES OWNER INPUT`, not a separate verdict.
 
 ## F4 Stop-and-ask and escalation gates
 - **Stage 2 UNTRUSTED (Mode A)**: hard stop. Do not run Mode A until `funnel-measurement-trust-check` reaches `TRUSTED` or `PROVISIONAL`.

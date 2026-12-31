@@ -23,6 +23,16 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 Status: DRAFT v0.2, built 2026-12-21 from the execution discovery (Row 6, writing that sells; the row's outreach system); v0.2 corrects only the count of the second source's quoted material in the F2 pin and the custody statements that repeat it (independent fidelity verdict on v0.1, disagreement D1) and updates the version markers; no technique changed. Survivor source: queue entry Q06-02, with queue entry Q06-05 carried inside this build as its template appendix, per the build queue's ruling (execution-build-queue-2026-12-21.md, section 2C.7). Fidelity self-check written beside this file (fidelity-self-check-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill publishes nothing, posts nothing, and sends nothing; it produces a cold outreach email script, its check record, and its testing record. Sending is the reader's own act, outside this skill.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 
 - FW ID: SK-EX-COLD-EMAIL
@@ -101,6 +111,7 @@ Field 9. Hold and open line. Every question failed or not supplied (Field 1), ev
 出典行：最後に次の1行をそのまま書く。
 出典：ライブラリ管理者「SK-EX-COLD-EMAIL コールドメール脚本の書き方」v0.2、2026-12-21。土台はXの実務記事・投稿2件（Will @bretonwill、2026-12-13、保存434件／Eric Nowoslawski @ENowoslawski、2026-11-25、保存272件）であり、外部の著者の理論ではない。手順は出典の順序のままに記し、追加は[Local]と明記した箇所だけである。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
 END OUTPUT SPEC
+[Local] Small lists: 1,000 or more sends for each offer is the source's volume. Where the number of people this business may lawfully contact is smaller, keep the source's testing order, plan the volume the list allows, record it in Field 8 as below the source's volume, and name no winning offer from it. Check the right to contact each recipient with `consent-based-outreach` before Field 4.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with the build, never shown in output)
 

@@ -24,6 +24,16 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 Status: DRAFT v0.1.2, built 2026-12-21 from the execution discovery (Row 4, short video and photos). Source: queue entry Q04-05. Fidelity self-check written beside this file (fidelity-self-check-reference-swap-ai-ugc-video-test-v0.1.md). Independent fidelity judging and the value read are owed before this line is offered through the front door. Execution layer: the weekly update applies (Section W). This skill generates and posts nothing itself; it produces the swap test record of F3, and the reader runs the generation, the organic posting, and any ad spend in their own accounts.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 
 - Skill slug: reference-swap-ai-ugc-video-test
@@ -48,6 +58,7 @@ The source used five videos. This is a record of that example. Size the actual r
 (2) Post all 5 organically first, then run only the best-performing organic videos as paid ads on the reader's ad platform.
 
 The step 1 prompt is carried character for character from the held block, verified by programmatic string match at build time. The braces {video} and {character sheet} are the source's own slots, filled with the reader's reference video and character sheet.
+The word for the person in that prompt describes the source's own video. When running it, use the word that fits the person in this reference video, and keep the features this offer needs kept; record both as departures in Field 2.
 
 Not built, recorded on the face of the skill: the source's step 3 connects an external funnel-building service to build a web-to-app onboarding quiz funnel. It is excluded because it is a different job from the video test (an app onboarding funnel, not the making or filtering of UGC videos) and because the queue's caution marks it app-specific. If it is ever built, it is built as its own line from its own held source, not folded into this one.
 

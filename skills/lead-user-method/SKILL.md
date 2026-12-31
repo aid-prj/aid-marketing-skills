@@ -20,6 +20,16 @@ description: "Find people who are ahead of a trend and already solve the problem
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 Canonical slug: lead-user-method | Framework: Lead User Method, developed by Eric von Hippel | Author credit: Eric von Hippel, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.6 | Master: lead-user-method Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: PRIMARY method paper held and read [A]: Herstatt and von Hippel (1992), "Developing New Product Concepts Via the Lead User Method: A Case Study in a 'Low Tech' Field", Journal of Product Innovation Management 1992;9: 213-221, read first hand in full on 2026-12-20 and recorded in source-gate.md. Cross-checks: Wikipedia "Lead user" and a 2022 systematic review, both read 2026-12-20. Elements resting only on the secondary records (the handbook phase names, pyramiding as a named search technique, analogue markets) are marked [secondary] in the Master and are never presented as the [A] paper's words. Von Hippel (1986) and (1988) are lineage only: neither was read first hand, and no run quotes them or claims a page in them.

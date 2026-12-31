@@ -22,6 +22,16 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 **In this skill:** Research available facts. Missing identifiers limit business-specific research, not the rest of the draft. Carry the actual readiness result and known gaps forward without asking for identifiers in place of the problem. Keep unsupported features out.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 Canonical slug: little-data-intake | Framework: Little-Data Intake | Author credit: Library maintainers, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.6 | Master: little-data-intake Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Scope statement, on the skill's face: this skill produces only the Master's own output, a minimum fact sheet for one business, gathered from free sources, specified at F3. The Master limits the procedure to intake: it feeds a run and does not close one, and it is not a measurement skill (measurement is little-data-intake, kept out by name at F5). The plain explanation block inside F3 is a chartered explanatory layer: it sits in a separate bounded container after Field 8, it is not the Master's procedure content, nothing in it is presented as the Master's content, it does not distort the fields, and its next steps stay inside the Master's scope as observations and gathering steps only. There is no other addition layer in this skill. The whole procedure is library original; nothing in this skill presents any part of it as an external author's work.
@@ -29,6 +39,7 @@ Scope statement, on the skill's face: this skill produces only the Master's own 
 ## F2 Source pin and evidence discipline
 Pin [Local]: library original procedure, "Little-Data Intake", designed for this project and recorded in the audit reconciliation of 2026-12-20 (proposal P4, finding S13). No external author, book, article, or framework is a source for this skill, and none is claimed.
 Keyword records: the project's own Rakko keyword sets (main collection 2026-12-19, 7,108 keywords, held in the project's keyword sheet). Field 4 uses those records by method only: read the trade and area words and the counts the record gives.
+Where that keyword sheet cannot be opened, gather the search words and counts for this run from a keyword source that can be reached, and record the source, the place and language it covers, and the date.
 Evidence labels: [A] author statement in a pinned source, [C] source case, [I] interpretation, [P] named secondary material, [Local] local design choice. Every rule in this skill is [Local]. Absent evidence is written "not supplied", never filled in. In judging cases, the case sheet's simulated source material is the only source material; no real business's data is fetched.
 
 ## Required Evidence Inputs
@@ -58,6 +69,7 @@ Plain explanation block: after Field 8, a separate bounded block in exactly this
 Credit line: the last element of every output is the exact credit line below.
 出典：ライブラリ管理者「Little-Data Intake（少ない情報からの入口調査）」ライブラリ 内製手順（2026年）。本スキルは the library の内製手順であり、外部の著者の理論ではない。
 END OUTPUT SPEC
+Presence for any small business: Field 2 records facts from wherever this business shows itself and wherever its customers speak about it; the map listing is one such place and is used only if the business has one. Location means the area or market it sells in, which may be a country, a language or online only, and that satisfies the location test in Field 7. In Field 3, find competitors by what buyers would use instead, not only by nearness. Where the lines here name `little-data-intake` for measurement or as the front door, the skills meant are `small-n-measurement` and `front-door-triage`.
 The eight fields are produced in that order inside the fact sheet, followed by the plain explanation block, and the credit line is the output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

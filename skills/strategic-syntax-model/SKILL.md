@@ -22,6 +22,16 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 Layer: Layer 1 brand-agnostic domain capability. All brand specifics enter through generic input slots (Business Objective, Brand Context Pack, Resource Inventory, Market Evidence).
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## Objective
 
 Prevent teams from jumping directly from an annual sales or profit target to disconnected 4P tactics. This skill connects the six steps of strategy to the Brand Syntax Model so every 4P action traces back to a consumer-unit objective reinterpretation and a verifiable resource advantage.
@@ -84,6 +94,7 @@ Use the [brand sequence](../../docs/Marketer_Problem_Spectrum_Chain_Router_v6.md
 4. **Step 3 - Search Three Resource Buckets (pp. 131-132, 143-145):** map internal and external assets across 4P, Brand Equity, and Target Consumers, noting overlooked assets that can be reframed.
    - Count time, experience, technology, past work, channel relations, loyal users and even a competitor's activity as possible resources; a resource often does not look like one (Chapter 3).
 5. **Step 4 - Select Resource-Advantage Path (pp. 132-133, 146-149):** compare candidate reinterpretations against competitors using resource concentration and Lanchester First/Second Law dynamics. Pick one path and state why alternatives were rejected.
+   - Before picking, multiply out each path and compare the result with the gap in the objective, showing the sum and the period. A path that does not close the gap is not the answer yet: change a lever within what the evidence supports, combine paths, or report the shortfall. The worked example below shows the form of the record only; do not reuse its levers or conclusion.
    - If no candidate has a resource advantage, do not force one: go back to the reinterpretations, look for resources not yet seen, or build them (Chapter 3).
 6. **Step 5 - Draft Strategy Prose (pp. 133-134):** write a concise one-paragraph strategy statement connecting Objective, Consumer-Unit Reinterpretation, and Resource Advantage.
    - A drafting shape from the book: "By [when], to achieve [higher purpose], to make [reinterpreted purpose] happen, concentrate on [the resource that gives the advantage]." It is a tool for drafting, not a substitute for thinking: if the sentence reads wrong, go back to the reinterpretation or the resources.

@@ -25,6 +25,16 @@ Status: DRAFT v0.3, built 2026-12-21 in the judge-and-fix loop; supersedes the v
 
 Changes in v0.3, in short (the four corrections from fidelity-verdict-v0.2.md): the pre-send check is named as the source names it, the pre-send check (§6, five items), in F2 source 5, Field 12(f), and CL12, replacing the unsupported label "six-point"; Field 12(f)'s first check item is restored to the source's wording, no 【】 placeholders remain; the pin dates for source 7's fees and AI checks are corrected per file (v1.6, 2026-12-08; v1.7, 2026-12-09) in F1 and F2; and Field 9(3)'s free-revision scope restores the corpus's third member, obvious typos, beside factual errors and transcription slips. The credit line is updated to v0.3. Nothing else changed.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## Required Evidence Inputs
 
 Before producing any final recommendation, diagnosis, or commitment with **Coconala Listing Package** (`coconala-listing-package`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Write a complete listing for a service on Coconala: title, catch copy, who it is for, service text, price check, FAQ and image plan. Use when offering a skill on ココナラ. Draft):

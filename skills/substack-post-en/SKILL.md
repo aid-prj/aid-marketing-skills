@@ -10,12 +10,23 @@ description: "Prepare a Substack post for native English readers: title, section
 
 # Substack Posts (Native-English Variant)
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 FW ID: SK-W11-EN | Skill: Substack posts, native-English variant | Author credit: in the exact credit line at F3 | Skill version: v0.1.0 | Master: SK-W11-EN Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field Substack post package at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as drafting and checking steps.
 
 ## F2 Source pin
 Pin: Substack writer documentation and support pages held via channel plan Section 3.3 (2026-12-20); worked examples draft 38 and draft 39 Substack drafts (held). Labels: [A] platform facts, [Local] local craft design. Absent evidence: "not supplied".
+The drafts named here are maintainers' records and are not in this library; no run needs them. Take platform facts from Substack's own current help pages, and take voice and form from this writer's own posts or from posts its readers already read.
 
 ## F3 MANDATORY OUTPUT RULES (verbatim from Master section 2S)
 BEGIN OUTPUT SPEC

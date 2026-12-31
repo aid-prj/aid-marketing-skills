@@ -22,6 +22,16 @@ description: "Step 4 of the campaign workflow: make approved creative into finis
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 
 FW ID: WF-04 | Framework: 04 Production (Agency Workflow, step 4 of 8) | Author credit: workflow-production only, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.1 | Master: WF-04 Master v1.2 (settled 2026-12-20; v1.1 cure 2026-12-20), basis writing AI assistant's standing WF amendments (2026-12-20) and the drafted WF-04 row in this lane | Master template of record: Framework Study Master v1.4.
@@ -181,6 +191,7 @@ EL8 Deviation: any difference from the approved creative; an unapproved improvem
 - C-1: the basis is an approved authoring record for this workflow (the standing amendments) plus the assigned chain position, not an external text. This skill's filling rules are workflow design, labelled as such in the Master, and are never presented as an external author's doctrine.
 - C-2: no documented source case exists. Constructed teaching material in the Master is labelled constructed and is never presented as a real client's production.
 - C-3: WF-03 is not built, and workflow-production is a separate narrower line for video. This skill takes the WF-03 hand off as assigned and states the workflow-production boundary on its face; it restates neither line's procedure.
+- C-3 update: WF-03 is now in this library as `workflow-creative`; take its approved creative hand as this step's input. Where this file sends video work to "workflow-production", use the library's video skills that fit the piece, starting from `communication-design-for-video`, and bring the finished file back to the checks in this step.
 
 ## Solo mode (workflow extension, chartered by Master v1.2 amendment 2026-12-21)
 

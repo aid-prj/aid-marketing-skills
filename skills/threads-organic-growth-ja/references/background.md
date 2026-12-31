@@ -11,6 +11,7 @@
   - The For You feed models positive signals including Like, Reply, Repost, Quote, Screenshot (a save proxy), Profile Tap + Like, Follow Author, and Click / View, and negative signals including Scroll Past, Hide / Show Less, and Report. It also applies same-account feed spacing, so rapid back-to-back posts from one account are separated rather than stacked.
   - Replies can be recommended standalone in For You feeds to people who follow neither the original author nor the replier. Every outbound reply on another account's thread can therefore act as a discovery post for a cold audience.
 - Format findings `[CITED]`, measured on other accounts and treated as `[HYPOTHESIS]` for any brand until measured on its own account:
+  - The studies below are described without title, publisher or link. Before a figure decides a format, find the study or a newer one and record its title, publisher, date and link; if it cannot be found, treat the figure as `[UNVERIFIED]` and choose the format from the brand's own results.
   - Replying to comments on the account's own Threads posts: about +42% engagement (study of 128,000 Threads posts, February 2026).
   - Multi-image carousels: about 2.3x the engagement of text-only posts (East Asia and Japan study of about 6,000 posts, December 2026).
   - Planned, link-free multi-post threads: about 1.6x likes; threads of 3 or more parts about 2x. Putting an external link in part 2 underperformed single posts.

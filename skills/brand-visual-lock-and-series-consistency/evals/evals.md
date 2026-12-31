@@ -1,4 +1,5 @@
 # Behaviour evals: brand-visual-lock-and-series-consistency
+Before a run, read the `version` in the skill's front matter and record that as the version under test. The number below is the version these cases were first written for.
 
 Skill version under test: 1.0.1. These evals test whether an agent following the skill keeps every version tied to one approved master.
 

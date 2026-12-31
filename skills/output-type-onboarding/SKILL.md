@@ -22,6 +22,16 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 - Skill slug: output-type-onboarding | Skill version: v1.0.1 (2026-12-29) | Layer: Layer 1 (brand-agnostic, domain-agnostic, tool-agnostic)
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## Inputs / Outputs / Failure behaviour
 
 **Inputs**
@@ -59,6 +69,8 @@ Outputs:
 2. **Research current best practice.** Find out what helps the target readers understand this kind of output and take the intended action. Record the research date and the sources. Keep the reasons behind each chosen practice, rather than copying a checklist.
 
 3. **Measure the live platform.** Measure the actual area readers can see on desktop and mobile, including cropping and overlapping interface elements. Record the live URL, measurement time, and visible area. A mock, an upload size, or a platform help page is not a live measurement. If a surface cannot be measured yet, hold the type.
+
+   For an output met off screen, the live platform is the real place and object: measure what can be seen, heard or handled at the real distance, light, size and time, on the finished surface or its production proof. In the live URL field give the address where the dated record of that measurement is kept.
 
 4. **Lock the STAC objective and criteria.** Write a Specific, Testable, Achievable, and Consistent objective with `stac-objective-setting`: the Perception Flow Model stage, the perception change, and the Target CTA. Derive scoring dimensions with observable reader evidence. Lock the criteria before drafting the first piece.
 

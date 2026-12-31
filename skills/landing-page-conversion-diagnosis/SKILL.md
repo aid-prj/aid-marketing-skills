@@ -23,6 +23,16 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 Status: PRODUCTION v1.0.0 (2026-12-28). Originally drafted 2026-12-21 from execution discovery (Row 21, queue entry Q21-01, 145 saves); upgraded 2026-12-28 to corporate production v1.0.0 per the Chain C2 to C6 meta-audit to cover full corporate landing pages, B2B/B2C inquiry flows, and post-submit lead follow-up. Execution layer: the weekly update applies (Section W). This skill changes nothing on any page itself; it produces the diagnosis record of F3 and the corporate branch diagnosis below.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## Required Evidence Inputs
 
 Before producing any final recommendation, diagnosis, or commitment with **Traffic Is Up, LP Is Read, Still Not Selling: Diagnosis & Competitor Comparison Fix** (`landing-page-conversion-diagnosis`), confirm that the following domain-specific evidence inputs are supplied with an explicit **source** and **recency/date** (decision scope: Diagnose why a corporate landing page, inquiry form, or lead-follow-up step fails to convert across search, organic, paid social, and B2B/B2C traffic, combining the 3-step...):
@@ -58,6 +68,8 @@ Field 7. Hold and open line. Every step not performed, every count not yet in, a
 出典行：最後に次の1行をそのまま書く。
 出典：ライブラリ管理者「this skill アクセスはあるのに売れないLP診断」v0.1、2026-12-21。土台はXの実務投稿1件（大澤 @osawa_FlyEdge、2024-06-25、保存145件）であり、外部の著者の理論ではない。手順は投稿の順序のままに記し、追加は[Local]と明記した箇所だけである（本スキルに追加はない）。ツール名と利用条件は2026-12-21時点の記録であり、使用前に各ツールの現在の案内で再確認する。
 END OUTPUT SPEC
+Branch fit: Field 2 states the cause the evidence supports, which may not be competitor comparison. Where the drop sits in Branch B or C of `references/rules.md`, or the evidence points to a cause before or outside the comparison, record that cause and its evidence in Field 2, write Fields 3 to 5 as "not performed" with the reason, and tie Field 6 to the cause found.
+Row numbers in this skill are build labels and lead to no file. For discovery work, choose the library skill that fits how this offer's buyers look for it.
 
 ## Procedure
 

@@ -46,6 +46,7 @@ These five rules override any generic copywriting or tagline method:
 
 1. **Benefit, Spun Positive:** The tagline MUST state the **benefit**, spun **positive**. It NEVER states the problem, pain, frustration, or negative current state. The reader understands the problem through the benefit.
 2. **Customer's Voice ("I can ___"):** Anchor every candidate in a single plain-language customer-voice capability statement: `"I can ___"` (Japanese: `「自分で＿＿＿できる」` / `「＿＿＿できるようになる」`). The tagline is the compressed, memorable expression of that capability.
+   The capability form covers what the customer can now do, have, feel, enjoy or count on, alone or as a group. Use the wording that is true for this offer, and keep it in the customer's voice.
 3. **Read Off Perception Flow, Never Invented in a Copy Session:** Every candidate MUST trace directly to the Perception Flow's benefit proposal (Stimulus 1 and the target's positive perception shift). Discard any line invented from clever wordplay or generic brainstorming that cannot trace back to the flow.
 4. **Marketing Copy vs. Tagline Separation:**
    - A line that raises the problem or names the customer's frustration (for example: `「任せたはずの原稿を、また自分で書き直している。」`) is **marketing copy** (issue-raising / ad hook), **NOT a tagline**. Route such lines to ad/post copy, never to the tagline slot.
@@ -111,6 +112,7 @@ Keep in the Working Record (never on the Delivered Sheet):
 - Exact upstream Brand Holotype Model and Perception Flow citations (version, date, alignment state)
 - Problem-raising phrases separated out as marketing copy
 - Full candidate table with pass/fail notes for every F6 test
+  - F6 holds seven tests; record all seven, One Idea per Line included.
 - Rejected candidates and why they failed
 - Any working assumptions or open owner questions
 

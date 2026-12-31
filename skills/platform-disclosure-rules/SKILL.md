@@ -10,6 +10,16 @@ description: "Check a post for sponsorship, gifts or hidden advertising against 
 
 # Platform Policy, Disclosure and Stealth-Marketing Rules
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 FW ID: SK-S15 | Framework: Platform policy, disclosure and stealth-marketing rules | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.5 | Master: SK-S15 Master v1.1 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field disclosure check at F3 (item intake, relationship and content record, requirement record, verdict per item, finished wording, limits and next check). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as checking and record-gathering steps. This skill checks commercial relationships against held disclosure requirements; it does not give legal advice, does not state that an item complies with the law, does not write or schedule the item, and never produces wording that hides a relationship.
@@ -27,6 +37,8 @@ Field 5. Finished wording: for items that passed Field 4 as disclose and ready o
 Field 6. Limits and next check: what passed, what was corrected and how, what is held and which record would unblock it, and what was refused and why, each in one line; what remains not held or unsupplied; the name of the person or record owner who picks up each held item; and one sentence stating that this run gives working rules and disclosure forms from held records only, that it is not legal advice, and that it does not publish, post, or schedule anything.
 Credit line, written exactly as the last line of every output: 出典：ライブラリ管理者 Platform policy, disclosure and stealth-marketing rules, 2026-12-20. ライブラリ内製であり、外部の著者の理論ではない。
 END OUTPUT SPEC
+Finding every relationship for Field 1: ask two questions of everyone behind the item, what of value passes or is expected, in either direction and at any time, and what tie exists with the seller, its owners or its rivals. Record each answer that could change how a reader weighs the item, whether or not Field 1 names its kind.
+Requirement sources for Field 3: settle first in which countries the item will be seen, on which platform, and whether the product category has advertising rules of its own. Look up the current official text for each, record it with its source and date, and use it as a held source; where none can be found, "not held" stands. The checklist wording follows the country and language of the item.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - PD1. Is every commercial relationship and content feature in the brief listed in Field 1, in order, exactly as stated, including a claimed absence of any relationship?

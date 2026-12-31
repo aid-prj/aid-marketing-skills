@@ -22,6 +22,16 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 Layer: Layer 1 brand-agnostic domain capability. Brand DNA records, 4P history, and equity metrics enter through generic input slots.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## Objective
 
 Prevent brands from dying prematurely: either from leaving 4P stagnant until it becomes obsolete, or from resetting brand DNA every time a brand manager rotates. This audit checks whether a brand sustains Dynamic Equilibrium so brand memory compounds into multi-year profit rather than cancelling itself out.
@@ -37,6 +47,7 @@ Source basis: Daisuke Otobe, 『ブランディングの文法』 (Sendenkaigi, 
 | Brand Equity & Business Trend | Yes | Multi-year trend in awareness/association/repeat/margin or unit price, plus agreed finance definition of Brand ROI if ROI is being debated. |
 
 ### Failure Behaviour
+Set the look-back period by how often this category renews its product, price, channels and communication; three years is the usual case. For a brand younger than that, audit from its launch. State the period used. For a service or an organisation, read the 4P as what people receive, what they give up for it, where they get it and how they hear of it.
 
 If Locked Brand DNA or the 4P history is missing, stop and output `HOLD: Research Required` naming the missing records. Never score Dynamic Equilibrium from a single ad or an undated summary.
 

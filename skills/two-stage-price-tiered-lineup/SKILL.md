@@ -21,6 +21,16 @@ description: "Design a production corporate tiered pricing lineup (Entry/Core Of
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## Objective and Test (STAC)
 
 - **Specific:** Design a governed corporate two-stage tiered pricing lineup (Entry/Core Offer + High-Ticket Flagship/Enterprise Anchor) paired with `good-better-best-tiering` and wired into Owner approval, `decision-journal-and-kill-criteria`, and rollback under the F3 contract.
@@ -38,8 +48,10 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 ## Framework Operational Gates (Mandatory Before Release)
 
 1. **Nagle & Müller Tier Fence & Non-Cannibalization Gate**: Verify clear value fences separating Entry/Core and Flagship/Enterprise tiers. PASS: >= 2 explicit, verifiable scope/SLA fences separate tiers AND both tiers clear the target gross margin floor (e.g., >= 65%); FAIL: overlapping scope that lets Enterprise buyers downgrade to Entry or either tier misses margin floor. Library operating threshold (not from Nagle & Müller): the >= 2 fences minimum and >= 65% margin floor are library pricing rules, not figures stated by Nagle & Müller.
+   Take the margin floor from this business's own costs, category and financial target, and write where it came from. The 65% is a placeholder that many goods, resale and service lines cannot meet; missing it is not a fail when the business's own floor is met.
 2. **Ramanujam & Tacke WTP-Driven Flagship Gate**: Confirm every Flagship add-on maps to a documented high-WTP buyer outcome rather than random feature stuffing. PASS: 100% of Flagship deliverables cite a buyer outcome/risk-reduction driver and delivery-hour cost; FAIL: uncosted or arbitrary feature padding. Library operating threshold (not from Ramanujam & Tacke): the 100% outcome-mapping rule is a library completeness check, not a figure stated by Ramanujam & Tacke.
 3. **Simon Price-Anchor Contrast Gate**: Verify the Flagship price establishes a credible high-ticket anchor relative to Entry. PASS: Flagship-to-Entry price ratio >= 3x (or justified by verified delivery-cost ratio) AND `decision-journal-and-kill-criteria` + rollback are attached for Owner approval; FAIL: compressed ratio (< 2x) with no anchor contrast or missing kill criteria. Library operating threshold (not from Simon): the >= 3x anchor ratio and < 2x compressed-ratio trigger are library pricing rules, not figures stated by Simon.
+   Judge the gap between tiers by what buyers in this category compare and what each tier really delivers. A smaller gap passes when buyers see the difference and choose between the tiers; a gap set only to reach 3x fails.
 
 Status: PRODUCTION v1.0.0 (2026-12-28; upgraded from v0.1 DRAFT built 2026-12-21 from execution discovery Row 7, queue entry Q07-02). Execution layer: weekly update applies (Section W). This skill sets no live price itself; it produces the governed run record of F3 and the corporate production layer below for Owner approval.
 
@@ -84,6 +96,7 @@ Corporate-run mapping (corporate runs only): record, per tier, the contracts, su
 出典行：最後に次の1行をそのまま書く。
 出典：ライブラリ管理者「Two-Stage Price-Tiered Lineup（松竹梅・二段階価格ラインナップ設計）」v1.0.1、2026-12-28。法人B2B/FMCG/SaaS向けGood-Better-Best・チャネル配分設計および営業本部向け確認カード形式は[Local]による標準化設計である。
 END OUTPUT SPEC
+Use as many tiers and steps as this lineup really has. The six steps, the goods and the watch on tote bags belong to the source case and are not rows to fill; in Fields 2 to 4, put the business's own steps in order of price.
 
 ## Procedure
 

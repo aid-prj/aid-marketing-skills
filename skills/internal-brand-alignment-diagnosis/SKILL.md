@@ -21,6 +21,16 @@ description: "Diagnoses gaps between stated brand purpose, department missions, 
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 - **Skill**: Internal Brand Alignment Diagnosis (社内ブランド整合・理念浸透ギャップ診断)
 - **Canonical slug**: `internal-brand-alignment-diagnosis`
@@ -67,6 +77,7 @@ Before locking any final formal recommendation, executive approval, or policy co
   - **② 実務ワークシート本体**: 下掲のコア構成を自然な日本語見出し・コピー可能なMarkdown表で簡潔に出力する。
   - **③ 詳細記録のオンデマンド分離**: 仮置き前提台帳と次工程ハンドオフは既定では要点テーブル（3〜5行）に圧縮し、監査用の全量記録はユーザーが `「詳細記録を表示」` と指示したときのみ展開する。
 - **日本企業実務アンカー（部門間KPI衝突と管理職負荷）**: ポスターやスローガン配布の表層施策を禁止し、営業の短期売上KPIとブランド約束の衝突、および管理職が評価・称賛で現場に送っている無意識シグナルを必ず1つ以上特定する。
+- **上の行の読み方**: 目標や評価の衝突と管理職のシグナルは、必ず調べる項目であり、必ず見つける答えではない。どの部門のどの目標が約束とぶつかるかは材料から決め、材料に見当たらなければ「見当たらない」と、調べた範囲と一緒に書く。
 Produce the following 5 copy-pasteable Japanese Markdown sections:
 1. **エグゼクティブ要約（60秒サマリー）**: 最も深刻なズレの起点（理念・部門翻訳・評価運用・日常接点のどこで断絶しているか）と、最初に着手すべき優先施策トップ3を明記。
 2. **4層整合ギャップ診断マップ（Alignment Gap Map）**:

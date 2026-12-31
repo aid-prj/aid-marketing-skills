@@ -11,6 +11,16 @@ description: "Build a prose-first Japanese editorial story arc for Note and long
 
 Follow [run evidence](../../docs/run-evidence.md). Continue the supported draft across gaps, preserve unverified claims outside the copy and keep holds open. A draft is never approval. Show filled frameworks inline as pictures.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 Skill slug: editorial-narrative-arc-ja | Skill: Editorial Narrative Arc (Native Japanese) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.1 (2026-12-28) | Scope: prose-first Japanese editorial story-arc architecture for Note articles and long-form Japanese marketing explainers and case studies for the audience in the brief.
 Scope statement: this skill produces only the seven-field Japanese editorial narrative-arc blueprint at F3 (narrative intake and upstream locks, arc selection gate, beat-by-beat narrative blueprint, Japanese editorial craft and H2 mapping, evidence and fabrication audit, prose-first and visual-companion boundary, and downstream handoff contract). It translates general narrative and strategy frameworks (`story-spine`, `storybrand-sb7`, `strategy-as-a-story`, `strategic-narrative-and-pr-story`, `case-study-writing`) into native Japanese Note prose craft before `article-outline-ja`, `japanese-note-channel`, `framework-explainer-ja`, and `note-long-form-article-ja` execute. It is strictly model-agnostic and tool-agnostic: every rule is written as editorial craft and works in any writing environment without naming or requiring any AI model or vendor tool. It does not write the full article body, does not generate manga panels or images, and does not replace `line-editing-ja`, `fact-checking-ja`, or `publishing-qa`. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
@@ -87,6 +97,7 @@ Record the exact next skills in order and confirm no step is skipped:
 
 Credit: Library maintainers
 END OUTPUT SPEC
+[Local] What is fixed in Field 2 is the job of each beat and its order. Who narrates, what went wrong, what was looked into, what method came out of it and what it produced are taken from this article's own supplied facts and reader, and may have nothing to do with AI output or in-house marketing. The two arcs cover teaching a framework and explaining one case. For any other narrative article, record in Field 2 that neither arc fits, state the article's job, and plan the beats with `story-spine`.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - Every beat in Field 3 passes the causal-link check (no coincidences, ending contrasts with opening).

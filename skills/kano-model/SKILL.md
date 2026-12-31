@@ -26,6 +26,16 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 - Master: kano-model Master v1.0 (settled 2026-12-20), local text at a working file. Master Doc ID: not held in the local record.
 - Source pin: held primary, Kano, "Life Cycle and Creation of Attractive Quality", retrieved in full as a PDF, for the theory, the six patterns, the questionnaire style, the Others rules, the life cycle, and the documented cases [A]; the 1984 paper's abstract held via CiNii (DOI 10.20684/quality.14.2_147) [A]; cross-checked secondary for the paired question wording, the 5 by 5 evaluation table, the mode and tie rule, the Better and Worse coefficients, and the priority reading, from Berger and colleagues (Center for Quality of Management Journal, 1993) and independent method guides [SECONDARY]. Evidence labels used in this skill: [A] held primary, [C] author's documented case, [I] interpretation, [P] named practitioner material, [Local] local design choice. Absent evidence is written "not supplied", never filled in.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## What this skill does
 
 Given a named offering, its quality elements, and paired answers (or paired answer tallies) from a named respondent group, it converts every answer pair by the fixed evaluation table, counts A, O, M, I, R, Q per element, reads each element's category by the mode rule, computes the Better and Worse coefficients, and writes the priority reading in M, then O, then A order, ending with the prescribed credit line. Reader order in every output: 1) the 3 line box, 2) the full framework output ending with the prescribed credit line, 3) the plain block. The plain block is explanatory and is not the Master's framework content; it sits in its own bounded container after the full framework output, presents nothing as the Master's content beyond restating the framework output, and its next steps are only the observations and checks the framework itself calls for (securing a Must-Be element, re-surveying, checking a flagged question).

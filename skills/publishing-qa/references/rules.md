@@ -44,6 +44,7 @@ For every Japanese Note long-form article, framework explainer, owned-hub page, 
 - At least `3 / 4` simulated personas grounded in the current target-reader evidence verdict `試す (Yes)` with `0 / 4` `試さない (No)`
 
 If the reader simulation record is missing or failed, `publishing-qa` must issue `STOP` and route the draft back to `output-quality-reader-simulator-ja` for revision and re-test before final approval.
+Build the simulated readers in this gate and the next from the target reader of this piece, as its plan names them. The corporate marketer personas apply only when that is who the piece is for.
 
 ## Mandatory Social Feed Pre-Publish Gate (v0.1.4, 2026-12-28)
 For every Japanese X post, X thread, or Threads post, `publishing-qa` may NOT issue a `READY` decision until `social-feed-skepticism-simulator-ja` (v1.0.0) has been executed and recorded with a `合格` verdict:
@@ -117,6 +118,7 @@ For every long-form Japanese Note article, `publishing-qa` records these editori
 - The card is not placed after the body, exercises, and sources, or it appears in the opening or mid-flow.
 - The order is not: one H2, a 2-line plain-text disclosure before the card (wording from the Brand Voice & House Style specification or the brand overlay), custom article-specific copy, title and author, the platform's native retailer card (full URL on a standalone line, then Enter), then the explicit `Amazonで『書名』を見る` text link with the identical URL.
 - Any URL is not the full format `https://www.amazon.co.jp/dp/<ASIN>?tag=[AFFILIATE_TAG]`, or a short link is used.
+  For a card on another retailer or in another country, apply the same test with that retailer's own product address and tracking field.
 - The book replaces a primary source, or the card shows a price, star rating, sales count, or conversion guarantee, or a test purchase was made.
 - The post-save reload check is missing or shows an `href` that no longer contains `<ASIN>` or `tag=[AFFILIATE_TAG]`, or the 375px mobile or desktop render check is missing or failed.
 - The disclosure wording was not supplied: issue **`HOLD: Research Required`** (mapped to `STOP`) naming it.
@@ -128,6 +130,7 @@ Every candidate piece MUST pass all five deterministic checks below before `READ
 3. **Zero Off-Platform Funnel Gates (Note):** Confirm ZERO off-platform gating prompts (`続きはLINEで`, forced external signup walls) appear in Note articles; every Note ends with full standalone in-app value.
 4. **Fact vs. Reconstruction Disclosure and Epistemic Tagging:** Confirm every case study or research piece explicitly separates primary facts from framework reconstruction, carries dated primary-source citations, and strictly separates `確認済み` (verified), `仮説` (hypothesis), and `未確認` (unverified, never printed as settled fact); zero unverified duration or lift claims.
 5. **Audience and voice:** Compare every example, the register, self-reference and any closing line with the current brief, dated reader evidence and approved voice. STOP on a mismatch, an unsupported audience exclusion or a missing verification record. Check full framework names where used, including `Brand Holotype Model`, zero em dashes (U+2014) or horizontal bars (U+2015), zero AI model/vendor/seat/personal names, and 100% manual X publishing compliance.
+   Judge check 5 against this piece: its examples must fit the reader its plan names, and its naming, punctuation and posting limits are the ones its organisation has set. The audience and limits written in check 5 bind only a publisher whose own rules state them.
 
 ## Dispatch Quality Gate Before Release (v0.1.15, 2026-12-29)
 

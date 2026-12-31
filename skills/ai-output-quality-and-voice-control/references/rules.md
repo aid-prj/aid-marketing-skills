@@ -15,6 +15,7 @@ Scope statement: this skill produces only the eight-field AI Output Quality Stan
 - AQ7. Does Field 8 include the Drift Logging protocol feeding recurring patterns back into C12's weekly Living-Chain Refresh Protocol, and is the copy-pasteable Japanese Markdown record delivered (with the optional PNG summary card visually verified only when requested and rendered)?
 
 ## F5 Exclusions
+Where this file names a version of another skill, use the version now in that skill's folder and leave its current output rules untouched.
 Naming, ranking, comparing, or recommending specific AI models or model vendors; using automated AI-detector tools as a quality gate; issuing blind full-text rewrites instead of findings and suggested fixes for human decision; modifying `stop-ai-slop-jp` v0.1.8's fixed output contract; citing non-Japanese-native editing or fact-checking variants instead of canonical `fact-checking-ja` and `line-editing-ja` for Japanese corporate text; inventing primary facts, experiences, customer quotes, or voice reference samples; drafting single-article campaign copy in place of C6; bypassing Stage 3 Locked AI Governance Mandate.
 
 ## F6 No additions rule

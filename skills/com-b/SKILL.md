@@ -20,6 +20,16 @@ description: "Diagnose why a behaviour does not happen with COM-B (capability, o
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 Canonical slug: com-b | Framework: COM-B (behaviour system at the hub of the Behaviour Change Wheel) | Author credit: Michie, van Stralen and West, in the exact credit line at F3 | Skill version: v0.1.6 | Master: com-b Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field COM-B diagnosis and linked function selection at F3. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as diagnosis and checking steps.
@@ -50,6 +60,7 @@ Field 5. What this diagnosis rules out: the functions and policies not selected 
 Field 6. Decision and limits: one decision (proceed with the selected functions, hold and gather the named evidence, or restate the target behaviour first), the smallest first delivery step inside the selected functions, and one sentence on what the diagnosis does not show, including that a component with no variance in this group can still be a necessary condition.
 Credit line, written exactly as the last line of every output: 出典：Michie, van Stralen and West, "The behaviour change wheel: A new method for characterising and designing behaviour change interventions", Implementation Science 6:42 (2011).
 END OUTPUT SPEC
+Where to read the links: open the paper named in the credit line (open access) and take the component-to-function links from its Table 2 and the function-to-policy links from its Table 3. If the tables cannot be opened in this run, record each link used as still to be checked against the paper.
 
 ## F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output)
 - CB1. Is the target a specified behaviour by a specified actor, not only an outcome?

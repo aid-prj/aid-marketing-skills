@@ -21,6 +21,16 @@ description: "Explain why people keep behaving in a certain way through tension,
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## F1 Header block
 FW ID: MT-008 (twin identifier TT-08) | Framework: Insight definition (tension, friction, contradiction) | Author credit: in the exact form of the credit line prescribed in the Master section 2 (Methods Index TT-08; definition text from the installed Marketer's 企画GPT foundation document, references/originals/kikaku/08_Marketing_Foundation.md, section 2; 作成：ライブラリ管理者) | Skill version: v0.1.7 | Master: MT-008 Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
 Basis, on the skill's face: [A] held primary. The method's name, group, and question are held in Methods Index row TT-08; the definition of insight is held in 08_Marketing_Foundation.md section 2, final paragraph, bounded by its section 1 discipline. Row TT-08 carries no Notes text and names no original file; that gap is recorded in the lane's source-gate.md and on the Master's face, and no rule in this skill rests on text that is not held.
@@ -58,6 +68,7 @@ BEGIN OUTPUT SPEC
 10. 出典行：最後に次の行をそのまま置く。
 出典：Methods Index TT-08「インサイトの定義（緊張・摩擦・矛盾）」。定義の本文は、インストール済みMarketerの企画GPT基礎資料（references/originals/kikaku/08_Marketing_Foundation.md）第2節による。作成：ライブラリ管理者。
 END OUTPUT SPEC
+七つの要素を見終えたら、どれにも入らない理由が材料にないかを確かめる。本人の気持ちの外にある理由（決める人、決まり、選べる範囲、知っているかどうか）も含めて見る。あれば、項目4の最後に「七つの外」として根拠と一緒に書く。同じ材料が二つの要素に当てはまるときは、行動をよりよく説明するほうに一度だけ書き、もう一方にはその旨を書く。
 The ten items are produced in that order inside the framework output, and the credit line is the framework output's last element, character exact.
 
 ## F4 Mandatory self check list (verbatim from the Master, section 13.1; run at the end of every output, recorded with the build, never shown in an output)

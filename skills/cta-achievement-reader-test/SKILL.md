@@ -22,6 +22,16 @@ For a [preflight rebuild](../../docs/preflight-rebuild.md), read references/rule
 
 Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` stay as written, because they protect people and the public. Publishing, sending, spending and anything that cannot be undone wait for the owner's yes. Never present an invented quote, number, case or source as fact, and leave what you could not confirm out of reader-facing content. Crisis, legal, consent, privacy and safety limits work as written. Where interviewing or coaching the person is the job they asked for, do it, starting from what you already have. Inside a chain, do not question them: answer intake and interview questions from records and public sources, and leave any interview script as a next check.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## Objective and Test (STAC)
 
 - **Specific:** Stress-test a finished deliverable with 10 skeptical target readers (from the Brand Holotype Model) to determine whether each would take the locked Target CTA right now, requiring >= 9/10 (90%) to PASS and mapping any failure to its upstream root cause before a fresh re-test.
@@ -133,6 +143,9 @@ PASS: <next QA gate, for example output-quality-reader-simulator-ja where applic
 
 Credit: Library maintainers
 END OUTPUT SPEC
+**Fitting the test to this reader:** keep the five persona axes, but take the values on each axis from this Target Reader's own situation. For role authority, use who decides, who pays, who uses and who influences in this purchase, and use the places and moments where this reader really meets the piece.
+
+**When the final act happens later or in another place:** the locked Target CTA is the nearest observable step this reader can take at the moment of contact. Judge `ACHIEVED` on that step, and record the later act it leads to. The 9 of 10 bar does not change.
 
 ### Objective anchor, score ledger, and research refresh (v1.0.1)
 - **Objective:** a score is meaningful only against what the output is meant to do for its reader. Score every dimension by how well it moves this reader toward this output's perception change and Target CTA, not by generic craft.

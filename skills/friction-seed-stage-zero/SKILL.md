@@ -22,6 +22,16 @@ Unchanged: the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-g
 
 **In this skill:** look for a real, dated friction first. If you find none, take the most likely one, list it as assumed, and write the piece without claiming it happened.
 
+## Any product, service or company (applies to every line of this skill)
+
+This applies to every line in this skill and its files. The work may be for goods, software, services, regulated products or organisations of any size, selling to people or to companies, online or not.
+
+- Examples, lists, channels, platforms, numbers, budgets, team roles, documents and data sources named here show what kind of thing is needed. They do not say what this business is, and no list here is complete unless its named source says so. Take the real ones from this business and from what the run finds, and add what this case needs.
+- Where a line asks for evidence or a system this business does not have, use the closest thing it has or that can be found, and record what was used. Judge how recent it must be by how fast this market moves.
+- Where a line assumes a kind of business, buyer, budget or language that does not fit, keep the line's purpose and use what fits. Write in the language the person wrote in.
+- A skill whose name or description names one channel, country, language or trade keeps that scope. A named framework's own elements, and credit and source lines, stay as their authors set them.
+- Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
+
 ## Required Evidence Inputs
 Before any record is produced, verify that all required inputs are supplied, specific, and confirmed (gated by `decision-research-readiness-gate`):
 1. **Content Request (required):** the request as received, with its source and date, including any topic or framework name it names. If missing, stop.
@@ -36,6 +46,7 @@ Before any record is produced, verify that all required inputs are supplied, spe
 10. **Project Overlay Rules (optional):** any project-specific configuration supplied by the requester, used only as input and never written into this skill.
 
 Run `decision-research-readiness-gate` on these inputs. If input 1, 2, 3, 4, 5, 7, or 9 is missing or unconfirmed, stop immediately and return **`HOLD: Research Required`**, naming each missing input and what record must supply it. If the friction source cannot be tied to a dated item in Outside Reality Sources or the Evidence Store, return `HOLD: Research Required` for `friction_source`. Never invent a friction, a source, a test result, a counter-argument attributed to a real person, or an owner decision.
+Name the piece's job first. Where its job is to argue or explain, run every step below. Where its job is something else, such as informing, offering, instructing, warning or giving pleasure, the seed is the dated real fact or occasion that makes the piece worth the reader's time now; record it as `friction_source`, and run the Consensus Take and Claim Crucible only on any claim the piece makes. Write "no thesis needed" in `surviving_thesis` with the reason when it makes none.
 
 ## F3 MANDATORY OUTPUT RULES
 BEGIN OUTPUT SPEC

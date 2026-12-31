@@ -78,6 +78,7 @@ Before a brief is sent, build it with `dispatch-quality-gate`'s `scripts/aid_bri
 When the work comes back, run `aid_dispatch_gate.py --stage show` before it is shown to its owner. A non-zero exit means the work is not ready: return it with the missing steps named. Do not edit the manifest to fake a PASS; do the missing step.
 
 ## Anti-Excuse Table
+Row 13A is a row of the routing table in `skills/front-door-triage/references/rules.md`.
 
 | Excuse | Why it fails | Required action |
 |---|---|---|

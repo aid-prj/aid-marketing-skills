@@ -60,6 +60,7 @@ A run of `product-video-plan` is **NOT complete** until the filled framework tem
 - **Core question:** Which moment makes people get it?
 - **Template slide count:** 5
 - **Visual layout and drawing structure:** a phone showing the actual product demonstration, beside a five-line plan; then the running time cut into its parts at their real length, a picture under each
+- **What to draw in it:** this run's own decisive scene, its own video length and its own part times. The scene and the length named in the line above show where things go, not what to show.
 
 **Visual rendering and verification rules:**
 1. Render the filled template matching the layout structure above as a clean, high-resolution `PNG` image file (if the template spans multiple slides, render the primary summary slide or a clean multi-panel/multi-slide PNG set covering every filled element).
