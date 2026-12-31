@@ -2,6 +2,11 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2026-12-31: a wording check for the brand sheet
+
+- [brand-holotype](./skills/brand-holotype/SKILL.md) 1.25.0 and [brand-holotype-check](./skills/brand-holotype-check/SKILL.md) 0.1.11: every box is checked for whose voice it is in, whether it fits that box's definition, and which words can go. No text was removed.
+- Not yet run on three different businesses or on a smaller model.
+
 ## 2026-12-31: a brand's second face passes the visual check
 
 - [visual-template-and-token-gate](./skills/visual-template-and-token-gate/SKILL.md) 1.0.3: a logo or tagline face declared in the design tokens now passes the token check. The check had rejected every face but the main one. A declared variable that holds a different font still fails.

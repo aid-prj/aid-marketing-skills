@@ -2,7 +2,7 @@
 name: brand-holotype
 legacy_id: brand-holotype
 description: "Define a brand's Brand Holotype Model (ブランド・ホロタイプ・モデル, 音部大輔) after strategy is set: the eight-element fixed definition (purpose and cause, market and competitors, target, benefit, features, equity, personality, icon) that every later expression and decision is judged against, delivered as a checked sheet and a verified filled template image. Use when a brand definition must be written, rebuilt, checked, or kept consistent over time, or when later work needs the locked brand sheet."
-version: "1.24.1"
+version: "1.25.0"
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
@@ -64,8 +64,29 @@ This step is not optional. Run it on every brand sheet, inside a chain or alone.
 3. If the reader misses any of the three, or the check finds something the run can mend, change the sheet and repeat from step 2 with a new reader.
 4. Stop only when one fresh reader gets all three and the check has nothing left that the run can mend. If two rounds in a row change no choice, stop, say what still fails and ask the owner. What only the owner can decide, or only real use can prove, goes to the owner as one question, written as a requirement with a date. Never report such a point as passed.
 5. Record each round: what was said or found, what changed, and the result. Where no fresh reader is possible, say so and do not report the sheet as clicked.
+6. Run the wording check below on the version you are about to show, and again after any change of words.
 
 Before asking for approval, also draw the sheet with the four connections as one slide, so the reader sees which arrows hold: add `links` (four `{mark, note}` in loop order, `holds: false` for one that fails) to the sheet data and run `python3 template/render_loop_sheet.py run.json out.png`. This is a checking slide; the delivered print sheet keeps its own layout.
+
+## Wording check: one voice per box (required before asking for approval)
+
+A sheet can hold and still read badly when a box speaks in another box's voice. For each box, ask who is saying the line, then hold the words to that box.
+
+| Box | Who is speaking | What the words must be |
+|---|---|---|
+| 大義 (Purpose where shown, Vision, Mission, Value, Role) | the brand, about itself | Vision: the world it wants. Mission: what it does to get there. Value: what it holds to. Role: the part this brand plays, not a stance or a feature. |
+| 市場・競合 | the strategist, naming things | The category, and what the buyer does instead to get the same benefit: names or behaviours, not an argument. |
+| ターゲット消費者 | the strategist, describing a person | Need, role and behaviour. A demographic only where it changes a choice. |
+| ベネフィット | the buyer | What the buyer gets or becomes able to do, with the buyer as subject. |
+| エクイティ | the buyer's memory | The association in the words the buyer would use about the brand, not the brand's wish to be remembered. |
+| パーソナリティ | the buyer, picturing a person | One figure the buyer would expect this benefit from, not a list of services or procedures (Section P in [the rules](references/rules.md)). |
+| アイコン | what the buyer recognizes | Names, marks and objects. |
+| 機能・性能 | the product | What the product is or does, with the product as subject, not what the user does. |
+
+1. **Voice:** rewrite a line that speaks as anyone other than the speaker in its row.
+2. **Definition:** keep in a box only what that box is for. Move or cut the rest.
+3. **Words:** take out each word and read again. If the meaning stays, leave it out. This is for the words on the sheet, never for a skill's or a source's text.
+4. **Show the change:** give old → new beside the sheet. Approved lines change only on the owner's yes.
 
 ## Required Evidence Inputs
 
