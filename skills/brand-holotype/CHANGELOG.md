@@ -1,7 +1,8 @@
 # Changelog: brand-holotype
 
-Current version: 1.23.0 (frontmatter).
+Current version: 1.24.0 (frontmatter).
 
+- v1.24.0 (2026-12-31): Mending a weak connection and looping with fresh readers until the sheet is understood is now a required step before approval, with a stop rule. The verbatim output specification moved word for word to references/output-spec.md.
 - v1.23.0 (2026-12-31): The sheet now shows how four of its elements connect as one loop around 大義, so no separate quadrant step is run.
 - v1.22.4 (2026-12-30): Template v1.7 uses the current brief’s colors and font with a visible reason. Empty data slots replace the example answers.
 

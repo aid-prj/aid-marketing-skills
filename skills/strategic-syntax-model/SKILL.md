@@ -1,6 +1,6 @@
 ---
 name: strategic-syntax-model
-version: "1.0.2"
+version: "1.0.3"
 description: "Connect a business objective to brand meaning and 4P using the Strategic Syntax Model: reinterpret monetary targets into consumer units, mine resources across 4P, brand equity, and target consumers, and select the highest resource-advantage path. Use before campaign or annual planning when translating revenue goals into brand strategy. For campaign step-2 execution from an approved brief, see workflow-strategy."
 ---
 
@@ -108,38 +108,25 @@ Use the [brand sequence](../../docs/Marketer_Problem_Spectrum_Chain_Router_v6.md
    - A drafting shape from the book: "By [when], to achieve [higher purpose], to make [reinterpreted purpose] happen, concentrate on [the resource that gives the advantage]." It is a tool for drafting, not a substitute for thinking: if the sentence reads wrong, go back to the reinterpretation or the resources.
 7. **Step 6 - Define Deployment and 4P Handoff (pp. 134, 149-150, 155):** state how the strategy hands off to `brand-syntax-model`, `brand-holotype` (Concept and Target), and `perception-flow` (4P Embodiment), and name the cross-functional alignment checks.
    - Deployment means people make the strategy their own: give each a role, tie their measures to evaluation, and involve them in making it. Sending or announcing it is not deployment (Chapter 3).
+   - [Library addition] **Write all three as decisions, for a team of any size.** Naming "roles, evaluation, participation" is not an answer. A team can be one person with helpers, suppliers or AI tools.
+     - Role: who does what for this strategy, including who approves and who checks work they did not make.
+     - Evaluation: the measure for each role, where it is read, and the value that counts as done. At least one measure is the objective's own.
+     - Participation: who joins the making, research or preparation, at which point, and what their input can change. People who only receive the result have not taken part.
+8. **Step 7 - Carry the strategy out through the 4P (pp. 149-151).** The book numbers the 4P area ⑦: it is where the strategy is carried out, not a seventh planning step. The 4P translate the strategy into something the consumer can perceive. Fill all four here at decision level; `brand-syntax-model` and `perception-flow` add detail later and do not replace this.
+   - [Library addition] **Derive each P from the picked strategy only.** For each, write one or two short lines that say what exactly, where or when, and how it will be checked.
+     - Product: what the target receives or uses, and the part of it where they experience the benefit. It must use the resource picked in Step 4.
+     - Price: what the target gives up against what they do now, in money, time, effort or risk. With no price, say so and name what is given up instead.
+     - Place: where they get it and where they start using it, and what could stop this target there.
+     - Promotion: the moment they have the problem, what reaches them then, and which proof of the benefit it shows.
+   - Trace each line back: name the word in the strategy sentence, benefit or target it serves. A line that would fit a rival unchanged, or serves none of them, is redone. If a P needs more resources than there are, go back to Step 2 or 3.
+   - Where a real choice exists, compare two or three options by what each gets and costs, pick one and give the reason. Do not invent a choice where a fact or an owner's decision already settles it. Record known limits and unproven figures beside the P they touch.
+   - A channel name, a P's name or "to be decided" is not a finished line. An unsettled fact is marked with what would settle it; the working pick still stands.
 
 ## Output Template
 
-```markdown
-# Strategic Syntax Model Record
-- **Mode:** New Brand | Annual Plan | Upward Discovery
-- **SMAC Objective:** [Specific, Measurable, Achievable, Consistent statement + gap]
-- **Consumer-Unit Reinterpretation Table:**
-  | Option | Benefit Attractiveness (WTP) | Target Headcount | Frequency | Market Creation (WHERE) | Verdict |
-  | --- | --- | --- | --- | --- | --- |
-- **Evidence and sum for each option** (library addition; same options, same order):
-  | Option | Evidence for (source, date) | Evidence against, or none found after searching | The sum, with observed and estimated figures marked | Result against the goal and period (closes / short by / cannot be judged yet) |
-  | --- | --- | --- | --- | --- |
-- **Three-Bucket Resource Audit:**
-  - 4P Capabilities: [...]
-  - Brand Meaning / Equity Feedback Assets: [...]
-  - Target Consumer Assets: [...]
-- **Resource Advantage & Scale Check:** [Chosen path, Lanchester 1st/2nd Law rationale, rejected paths]
-- **Strategy Prose (Step 5):** [One concise paragraph]
-- **Organizational Deployment & Downstream Handoff (Step 6):**
-  - Concept & Target handoff -> `brand-syntax-model` / `brand-holotype`
-  - 4P Embodiment handoff -> `perception-flow`
-  - Objective-to-4P Jump Guard: PASS | FAIL
-```
+Fill the template in [references/output-template.md](references/output-template.md), which also holds the worked example. Read it before you write the output. It is part of this skill.
 
-For an offer with no price, head the benefit column "Given up / saved" in place of "WTP". A sheet shown to the person carries the evidence and sum columns too; a verdict without them is not finished.
-
-## Worked Example (Generic)
-
-- **Input:** Regional specialty coffee roaster ("Harbor Roast") aims to add JPY 120M in annual recurring revenue within 12 months (SMAC). Existing direct-to-consumer subscribers = 1,800; monthly spend = JPY 3,200. Assets: 24-hour roast-to-ship fulfillment, 42% repeat rate among remote workers, zero mass-TV budget.
-- **Reinterpretation:** Option A (broad mass awareness to add 4,000 casual buyers) fails the Lanchester Second Law check against national chains. Option B (increase monthly frequency from 1.0 to 1.4 packs via weekday morning ritual bundles + add 1,600 remote-worker subscribers via employer-perk referrals, moving monthly spend per pack from JPY 3,200 to 3,400, which adds about JPY 125M a year) wins on localized resource advantage (Lanchester First Law) using fresh-roast speed and loyal subscriber networks.
-- **Handoff:** Locks strategy prose and passes Concept/Target to `brand-syntax-model` and 4P orchestration to `perception-flow`.
+**Draw the slide when the strategy is picked.** Once Step 5's sentence stands, fill [the 16:9 slide](template/strategic-syntax-model-sheet.html) from this record with `python3 template/render_sheet.py run.json out.png` and show the picture inline; for an empty one to work on, run `--blank out.png`. The keys are listed at the top of the template. Copy the picked wording as it stands, use the run's [theme](../../templates/theme.md), and decide the parts of `deployment` (Step 6) and `four_p` (Step 7) before drawing; the renderer refuses a bare label. While options are still being compared, show the tables above instead.
 
 ## Cross-References
 

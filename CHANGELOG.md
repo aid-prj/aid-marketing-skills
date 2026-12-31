@@ -2,6 +2,13 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2026-12-31: mend weak brand sheets, and a strategy slide
+
+- [brand-holotype](./skills/brand-holotype/SKILL.md) 1.24.0: a weak connection is changed, not only marked, and the sheet loops with fresh readers until they get who it is for, why this brand and why not the rival. [brand-holotype-check](./skills/brand-holotype-check/SKILL.md) 0.1.9 gives a working version with its fix list.
+- [strategic-syntax-model](./skills/strategic-syntax-model/SKILL.md) 1.0.3: the 4P step and role, evaluation and participation are written as decisions, and the picked strategy is drawn as a 16:9 slide.
+- Long blocks moved word for word into each skill's references folder. No text was removed.
+- Not yet run on three different businesses or on a smaller model.
+
 ## 2026-12-31: story checks from The Story Paradox
 
 - Added eleven skills (0.1.0, draft): `sway-audit`, `narrative-transportation`, `story-war-and-virality`, `story-grammar-checker`, `villain-audit`, `myth-mirror`, `heider-simmel-self-test`, `storyverse-and-polarization`, `infocalypse-evidence-check`, `sniff-your-own-story`, `bespoke-persuasion-threat-model`.

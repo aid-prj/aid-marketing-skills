@@ -1,11 +1,11 @@
 "use strict";
 // Optional local drawing backend. The Python entry points validate the run and
-// control records first. Only the two checked-in templates supply executable code.
+// control records first. Only the checked-in templates listed below supply executable code.
 const fs = require("node:fs");
 const path = require("node:path");
 const vm = require("node:vm");
 
-// Both sheets contain Japanese labels or credit, even with English input.
+// The sheets contain Japanese labels or credit, even with English input.
 // Canvas may report nonzero text widths while painting spaces or missing-glyph boxes.
 function prepareLocalType(createCanvas, data) {
   const { GlobalFonts } = require("@napi-rs/canvas");
@@ -47,7 +47,7 @@ function prepareLocalType(createCanvas, data) {
 
 async function render() {
   const kind = process.argv[2];
-  if (!["brand-holotype", "perception-flow"].includes(kind)) throw Error("Unknown template");
+  if (!["brand-holotype", "perception-flow", "strategic-syntax-model"].includes(kind)) throw Error("Unknown template");
   const { createCanvas } = require("@napi-rs/canvas");
   const filename = path.join(__dirname, "..", "skills", kind, "template", kind + "-sheet.html");
   const html = fs.readFileSync(filename, "utf8");
@@ -76,7 +76,7 @@ async function render() {
   await vm.runInNewContext(scripts[0][1], env, { filename, timeout: 15000 });
   const result = window.RESULT;
   if (!result || typeof result.ok !== "boolean" ||
-      (result.ok && (result.blank !== (data === null) ||
+      (result.ok && (result.blank !== (data === null || data.blank === true) ||
                      !result.png?.startsWith("data:image/png;base64,")))) {
     throw Error("Invalid template result");
   }

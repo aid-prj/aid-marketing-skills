@@ -1,0 +1,163 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Strategic Syntax Model</title>
+<style>/*__DESIGN_TOKENS_ROOT__*/
+body{margin:0;background:var(--color-bg)}#out{display:block;width:100%;max-width:1920px;margin:0 auto}
+@media print{.design-reason{display:none}}</style>
+<img id="out" alt=""><div class="design-reason" id="design-reason"></div>
+<!-- One 16:9 slide for the Strategic Syntax Model (戦略構文モデル, 音部大輔). Replace null below with the sheet data and change nothing else.
+Structure, from 『ブランディングの文法』 pp. 135-157: strategy (steps 1-6) sits above the Brand Syntax Model, read from the upper left;
+restated purpose joins Benefit (attractiveness) and Target (people x times); 7 is the 4P, where the strategy is carried out;
+brand equity goes back up as a resource for the next strategy.
+Keys (all text): brand, higher_purpose, objective, restated_purpose, resources, resource_advantage, strategy_sentence,
+benefit, target, market. deployment: {roles, evaluation, participation}. four_p: {product, price, place, promotion}.
+Optional: date, lang ("en"), theme (see resolveTheme). Every part needs a decision; a bare label is refused.
+Finished values only. {"blank":true,"theme":{...}} draws the empty sheet in a theme. -->
+<script id="data" type="application/json">null</script>
+<script>
+// Supply a fresh theme per sheet. Explain each choice from this brand's objective
+// and strategy, existing identity or user input in reason. Never use slides as logo inputs.
+// Colors: bg, ink, accent, rule, soft_fill, secondary_label, accent_tint (six-digit hex).
+// font is a CSS family list. Only the surrounding page shows the rationale.
+function resolveTheme(theme, host, en=false) {
+  const css=getComputedStyle(document.documentElement);
+  const token=k=>css.getPropertyValue(k).trim();
+  let reason=theme?.reason;
+  if(theme==null){
+    const raw=token("--design-reason");
+    if(raw.startsWith('"')&&raw.endsWith('"'))
+      reason=raw.slice(1,-1).replace(/\\([0-9a-f]{1,6})\s?/gi,(_,code)=>String.fromCodePoint(parseInt(code,16)));
+  }
+  reason=typeof reason==="string"&&!reason.trim().startsWith("<")?reason.trim():"";
+  const source=(key,prop)=>reason?(theme==null?token(prop):theme[key]):null;
+  const set=(prop,value)=>{host.style.setProperty(prop,value);return value};
+  const color=(key,gray)=>{
+    const prop="--color-"+key.replaceAll("_","-"), value=source(key,prop);
+    if(typeof value==="string"&&/^#([\da-f]{3}|[\da-f]{6}|[\da-f]{8})$/i.test(value))
+      return set(prop,value.length===4?value.replace(/[\da-f]/gi,d=>d+d):value);
+    return set(prop,"#"+gray.toString(16).padStart(2,"0").repeat(3));
+  };
+  const bg=color("bg",255);
+  const dark=bg.slice(1,7).match(/../g).reduce((v,c,i)=>
+    v+[.2126,.7152,.0722][i]*Math.pow(parseInt(c,16)/255,2.2),0)<.18;
+  const font=source("font","--font-primary");
+  const valid=typeof font==="string"&&font.trim()&&CSS.supports("font-family",font)&&!/[();{}]/.test(font);
+  return {bg,ink:color("ink",dark?255:0),accent:color("accent",dark?240:34),
+    rule:color("rule",dark?148:128),soft_fill:color("soft_fill",dark?30:245),
+    secondary_label:color("secondary_label",dark?216:80),accent_tint:color("accent_tint",dark?46:230),
+    font:set("--font-primary",valid?font:"system-ui"),
+    reason:reason||(en?"No supported design choices supplied. Using grayscale and system type.":
+      "配色と書体の根拠がないため、グレースケールと端末の標準書体を使いました。")};
+}
+(()=>{
+const d=JSON.parse(document.getElementById("data").textContent), blank=d===null||d.blank===true, v=d||{}, en=v.lang==="en";
+const T=resolveTheme(v.theme,document.body,en), errors=[];
+document.getElementById("design-reason").textContent=T.reason;
+const L=en?{name:"Strategic Syntax Model",upper:"Strategy",lower:"Brand",
+ higher_purpose:"Higher purpose",objective:"Objective",o:"1  State the purpose",r:"2  Restate it",s:"3  Find resources",a:"4  Resource advantage",
+ w:"5  Write the strategy",e:"6  Bring it to the organisation",
+ b:"Brand meaning: benefit (WHAT)",p:"7  4P (HOW)",t:"Target (WHO)",m:"Market (WHERE)",
+ bl:"2 Attractiveness",tl:"2 People × times bought or used",loop:"Brand equity becomes a resource for the next strategy",
+ roles:"Roles",evaluation:"Evaluation",participation:"Taking part",
+ credit:"Strategic Syntax Model: Daisuke Otobe (音部大輔), 『ブランディングの文法』"}:
+{name:"戦略構文モデル",upper:"戦略",lower:"ブランド",
+ higher_purpose:"上位の目的",objective:"目標",o:"① 目的を明示する",r:"② 目的を再解釈する",s:"③ 資源を探索する",a:"④ 資源優勢を確立する",
+ w:"⑤ 文章に書く",e:"⑥ 組織に展開する",
+ b:"ブランドの意味＝ベネフィット（WHAT）",p:"⑦ 4P（HOW）",t:"ターゲット消費者（WHO）",m:"市場（WHERE）",
+ bl:"②の魅力度",tl:"②の人数 × 購入・使用回数",loop:"ブランド・エクイティは、次の戦略の資源になる",
+ roles:"役割",evaluation:"評価",participation:"参加",
+ credit:"戦略構文モデル（Strategic Syntax Model）：音部大輔『ブランディングの文法』"};
+const ASK=en?{brand:"Brand",higher_purpose:"What is this for?",objective:"What state, by when? Specific, measurable, achievable, consistent.",
+ restated_purpose:"\u201cIt succeeded. What happened?\u201d Say it in people, times or price.",resources:"Look in the 4P, the brand\u2019s meaning and the target consumers.",
+ resource_advantage:"Which resource is large enough for this purpose?",
+ strategy_sentence:"By [when], to achieve [higher purpose], to make [restated purpose] happen, concentrate on [the resource that gives the advantage].",
+ benefit:"What good thing happens to the consumer? The consumer is the subject.",target:"Who is it for? Are there enough of them to reach the purpose?",
+ market:"What is it compared with? How does \u201ca good product\u201d change?",
+ roles:"Who does what for this strategy?",evaluation:"Which measure shows each role worked?",participation:"Who joins the making, research or preparation, and when?",
+ product:"What do they receive or use, and which part of it lets them feel the benefit?",price:"What do they give up, in money, time or effort, against what they do now?",
+ place:"Where do they get it and start using it, and what could stop them there?",promotion:"At what moment, through what, do they see which proof of the benefit?"}:
+{brand:"ブランド名",higher_purpose:"なんのために達成するのか",objective:"いつまでに、どんな状態にするのか。\n具体的・測定可能・実現可能・一貫",
+ restated_purpose:"「成功した。なにが起きたのか」を、消費者の人数・回数・価格で書く",resources:"4P、ブランドの意味、ターゲット消費者の中から探す",
+ resource_advantage:"目的に対して、十分に大きい資源はどれか",
+ strategy_sentence:"［いつ］までに、［上位の目的］を達成するために、［再解釈した目的］を実現するべく、［活用すべき優勢な資源］に集中・注力する。",
+ benefit:"消費者にとっての「いいこと」はなにか。主語は消費者",target:"誰に届けるのか。目的を達成できる人数がいるか",
+ market:"なにと比べられるのか。「いい商品」の定義をどう変えるのか",
+ roles:"この戦略のために、誰がなにをするのか",evaluation:"役割ごとに、どの数字で評価するのか",participation:"策定・調査・準備に、誰がいつ加わるのか",
+ product:"なにを受け取り、使うのか。どこでベネフィットを体験できるのか",price:"お金・時間・手間をどれだけ払うのか。いまのやり方と比べてどうか",
+ place:"どこで手に入れ、どこで使い始めるのか。そこで止まる理由はなにか",promotion:"どんなときに、なにを通して、ベネフィットのどの証拠を見るのか"};
+const PARTS={deployment:["roles","evaluation","participation"],four_p:["product","price","place","promotion"]}, NAMES=["Product","Price","Place","Promotion"];
+const has=k=>typeof v[k]==="string"&&v[k].trim();
+if(!blank)for(const k of Object.keys(ASK))if(!Object.values(PARTS).flat().includes(k)&&!has(k))errors.push(k+": missing. Fill it from the strategy record, or finish that step first.");
+if("date" in v&&!has("date"))errors.push("date: empty. Write it or leave the key out.");
+const part=(g,k)=>{const x=v[g]?.[k];return typeof x==="string"&&x.trim()?x.trim():blank?ASK[k]:""};
+if(!blank)for(const [g,ks] of Object.entries(PARTS))for(const k of ks){const x=part(g,k);
+ if(!x||x.toLowerCase()===k||x===L[k])errors.push(g+"."+k+": missing. Write the decision, derived from the strategy sentence.")}
+const val=k=>has(k)?v[k].trim():blank?ASK[k]:"";
+const W=1920,H=1080,c=document.createElement("canvas");c.width=W*2;c.height=H*2;const g=c.getContext("2d");g.scale(2,2);
+g.fillStyle=T.bg;g.fillRect(0,0,W,H);g.textBaseline="alphabetic";
+// One type scale: title, strategy sentence, body, label, note. Size and weight step down together.
+const TITLE=40,HERO=32,STEP=26,BODY=24,NOTE=18,MIN=22;
+const font=(z,b)=>g.font=(b===true?"700 ":b?b+" ":"400 ")+z+"px "+T.font;
+// Break between words, and keep closing marks with the text before and opening marks with the text after.
+const seg=new Intl.Segmenter(en?"en":"ja",{granularity:"word"});
+const wrap=(t,w)=>{const out=[];for(const p of t.split("\n")){const u=[];
+ for(const {segment:s} of seg.segment(p)){const q=u[u.length-1];
+  if(q!==undefined&&(!en&&(/[0-9０-９]$/.test(q)&&/^[人件枚分年月日社回行版個台本名歳円%％]/.test(s)||/(^|[^\u4e00-\u9fff])[逆再未非各]$/.test(q)&&/^[\u4e00-\u9fff]/.test(s))||/^[、。，．！？」』）)】］”’,.!?:;ー・]/.test(s)||/[「『（(【［“‘]$/.test(q)||!en&&/^[\u3040-\u309f]{1,3}$/.test(s)&&/[^、。」』）］]$/.test(q)&&q.length<9))u[u.length-1]+=s;else u.push(s)}
+ let l="";for(let s of u){if(l&&g.measureText(l+s.trimEnd()).width>w){out.push(l.trimEnd());l=""}
+  while(g.measureText(s.trimEnd()).width>w&&s.length>1){let n=s.length;while(n>1&&g.measureText(s.slice(0,n)).width>w)n--;out.push(s.slice(0,n));s=s.slice(n)}l+=s}
+ out.push(l.trimEnd())}return out};
+const text=(name,t,x,y,w,h,z,min,o={})=>{let lines,lh;for(;;z--){font(z,o.bold);lines=wrap(t,w);lh=z*(o.lh||1.45);if(lines.length*lh<=h+1||z<=min)break}
+ if(lines.length*lh>h+1)errors.push(name+": overflows its place. Shorten the wording without dropping its meaning.");
+ g.fillStyle=o.color||T.ink;g.textAlign=o.align||"left";const ax=o.align==="right"?x+w:o.align==="center"?x+w/2:x;
+ lines.forEach((l,i)=>g.fillText(l,ax,y+i*lh+z*1.08));g.textAlign="left";return y+lines.length*lh};
+const one=(t,x,y,w,z,o)=>text("label",t,x,y,w,z*1.45,z,NOTE,o);
+const path=(p,w=1.5,col=T.ink)=>{g.strokeStyle=col;g.lineWidth=w;g.beginPath();p.forEach(([x,y],i)=>i?g.lineTo(x,y):g.moveTo(x,y));g.stroke()};
+const arrow=(p,w=1.5,col=T.ink)=>{path(p,w,col);const [a,b]=p.slice(-2),t=Math.atan2(b[1]-a[1],b[0]-a[0]),s=11;path([[b[0]-s*Math.cos(t-.5),b[1]-s*Math.sin(t-.5)],b,[b[0]-s*Math.cos(t+.5),b[1]-s*Math.sin(t+.5)]],w,col)};
+const box=(x,y,w,h)=>{g.strokeStyle=T.ink;g.lineWidth=1.5;g.strokeRect(x,y,w,h)};
+const M=60,R=1820,PAD=20,MUTE={color:T.secondary_label},BOLD={bold:true};
+const body=(name,t,x,y,w,h,o={})=>text(name,t,x,y,w,h,BODY,MIN,{lh:1.32,...o});
+const step=(t,x,y,w,o={})=>text("label",t,x,y,w,STEP*1.4,STEP,BODY-2,{bold:true,...o});
+const wide=(t,z,b)=>{font(z,b);return g.measureText(t).width};
+// Head
+one(L.name,M,30,900,TITLE,BOLD);
+text("brand",val("brand")+(has("date")?"\u3000"+v.date:""),1000,42,R-1000,34,BODY,NOTE,{align:"right"});
+// Strategy: 1 to 4, left to right
+const y1=124,h1=236,X=[[60,780],[872,294],[1199,294],[1526,294]];
+[["o"],["r","restated_purpose"],["s","resources"],["a","resource_advantage"]].forEach(([l,k],i)=>{const [x,w]=X[i];box(x,y1,w,h1);step(L[l],x+14,y1+10,w-18);
+ if(k)body(k,val(k),x+PAD,y1+56,w-PAD*2,h1-62);
+ if(i)arrow([[X[i-1][0]+X[i-1][1]+3,y1+h1/2],[x-3,y1+h1/2]],2)});
+{const [x]=X[0],nx=x+PAD,tx=x+PAD+(en?170:122),tw=x+X[0][1]-PAD-tx;
+ one(L.higher_purpose,nx,y1+61,tx-nx-6,NOTE,MUTE);const y=body("higher_purpose",val("higher_purpose"),tx,y1+56,tw,66);
+ const oy=Math.max(y+8,y1+126);one(L.objective,nx,oy+5,tx-nx-6,NOTE,MUTE);body("objective",val("objective"),tx,oy,tw,y1+h1-oy-4)}
+// 5 the sentence: the one line set large
+const y2=376,h2=124,ly=y2+STEP*.7;g.fillStyle=T.accent;g.fillRect(M,y2,8,h2);
+step(L.w,M+32,y2,700,{color:T.accent});
+{const sx=X[3][0]+X[3][1]/2;arrow([[sx,y1+h1],[sx,ly],[M+32+wide(L.w,STEP,true)+18,ly]],2)}
+text("strategy_sentence",val("strategy_sentence"),M+32,y2+38,R-M-32,h2-36,HERO,BODY,{bold:!blank,lh:1.36});
+// 6 the organisation: three decisions side by side
+const y5=510;path([[M+32,y5],[R,y5]],1);
+text("label",L.e,M+32,y5+12,en?200:270,70,STEP,BODY-2,{bold:true,lh:1.3});
+{const x0=en?312:370,cw=(R-x0)/3,lw=en?142:66;
+PARTS.deployment.forEach((k,i)=>{const x=x0+cw*i;
+ text("label",L[k],x,y5+12,lw-6,34,BODY,NOTE,BOLD);
+ body("deployment."+k,part("deployment",k),x+lw,y5+12,cw-lw-(i<2?20:0),68)})}
+// Brand Syntax Model: meaning, 4P, target, market
+const y3=648,rh=76,h3=rh*4,TX=636;arrow([[M+4,y2+h2],[M+4,y3-3]],2);
+const B=[[60,370,"b","benefit","bl"],[1450,370,"t","target","tl"]];
+for(const [x,w,l,k,tag] of B){box(x,y3,w,h3);const y=text("label",L[l].replace("（","\n（"),x+PAD,y3+14,w-PAD*1.5,66,BODY,NOTE,{bold:true,lh:1.3});
+ body(k,val(k),x+PAD,y+14,w-PAD*2,y3+h3-y-20);one(L[tag],x+(k==="benefit"?PAD:0),y3-28,w,NOTE,MUTE)}
+step(L.p,474,y3-42,500);
+PARTS.four_p.forEach((k,i)=>{const y=y3+i*rh,t=part("four_p",k);path([[474,y],[1406,y]],1);
+ one(NAMES[i],474,y+(rh-BODY*1.45)/2,150,BODY,BOLD);
+ font(BODY);const n=Math.min(2,wrap(t,1406-TX).length),top=(rh-BODY*1.32*n)/2;body("four_p."+k,t,TX,y+top-1,1406-TX,rh-top)});
+path([[474,y3+h3],[1406,y3+h3]],1);
+arrow([[430,y3+h3/2],[471,y3+h3/2]],2);arrow([[1409,y3+h3/2],[1447,y3+h3/2]],2);
+const y4=976;text("label",L.m,M,y4,230,34,BODY,NOTE,BOLD);
+body("market",val("market"),300,y4,R-300,34);
+// Equity returns to the resources
+const gx=1862,ex=X[2][0]+X[2][1]/2;path([[R,y3+h3/2],[gx,y3+h3/2],[gx,108],[ex,108]],1.5);arrow([[ex,108],[ex,y1-2]],1.5);
+one(L.loop,ex+20,82,R-ex-20,NOTE,{align:"right",...MUTE});
+one(L.credit,M,1030,1400,16,MUTE);
+const png=errors.length?null:c.toDataURL("image/png");if(png){const i=document.getElementById("out");i.src=png;i.alt=L.name+" "+(v.brand||"")}
+else document.getElementById("design-reason").textContent=errors.join("\n");
+window.RESULT={ok:!errors.length,errors,blank,png,reason:T.reason};
+})();
+</script></html>
