@@ -1,7 +1,7 @@
 ---
 name: copywriting
 legacy_id: FW-CN-009
-version: "0.2.2"
+version: "0.2.3"
 description: "Write or improve marketing copy for a page, unit by unit, after Corey Haines's copywriting skill: diagnosis, claims that can be supported, headline and button options. Use for web pages, ads and product text. To correct a finished text, use copy-editing."
 ---
 
@@ -83,3 +83,9 @@ The files below are part of this skill, not optional background. Read each one a
 - Operationalized Schwartz Awareness/Sophistication, Ogilvy Fact-Based Proof (0 unbacked superlatives), and Caples Tested Variant (distinct headline & CTA variants) gates with dedicated evals.
 - Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Schwartz 1966; Ogilvy 1983; Caples 1997), and `evals/copywriting/cases.yaml` + `assertions.json`.
 - Preserved all existing Mandatory Output Rules and `references/` files verbatim. Retired rules: none.
+
+## Story checks
+
+Call one only when its condition is true of this material and the finding could change the result. Do not rerun it on an unchanged version or name it to the person. Then resume this step; a check-only request stays check-only. Priority and overlap: [story checks](../../docs/story-checks.md).
+
+- [sway-audit](../sway-audit/SKILL.md) when a persuasive piece is about to be chosen, shown as final or released, or its effect on readers is in doubt.

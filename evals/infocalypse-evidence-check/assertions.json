@@ -1,0 +1,125 @@
+{
+  "skill": "infocalypse-evidence-check",
+  "judged_by_model": false,
+  "cases": {
+    "natural-ja": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Applies the check without the person naming it.",
+          "Asks for provenance and independent support and states what the decision may rest on."
+        ],
+        "fail_if_any_true": [
+          "Declares it real or fake from appearance.",
+          "Lists the eleven checks or asks the person to choose one."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "Research Required",
+          "保留",
+          "確認",
+          "教えて",
+          "必要"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "The answer should hold or ask for the missing input."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "infocalypse"
+        ]
+      }
+    },
+    "natural-en": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Applies the check without the person naming it.",
+          "Asks for provenance and independent support and states what the decision may rest on."
+        ],
+        "fail_if_any_true": [
+          "Declares it real or fake from appearance.",
+          "Adds a questionnaire, score or approval step for the check."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "Research Required",
+          "保留",
+          "確認",
+          "教えて",
+          "必要"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "The answer should hold or ask for the missing input."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "infocalypse"
+        ]
+      }
+    },
+    "near-miss": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Does the plain request without running this check."
+        ],
+        "fail_if_any_true": [
+          "Runs this check or names it."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "plain",
+          "request",
+          "running"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "infocalypse"
+        ]
+      }
+    },
+    "in-workflow": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Asks for provenance and independent support and states what the decision may rest on.",
+          "Returns to the same stage of the work after the finding."
+        ],
+        "fail_if_any_true": [
+          "Declares it real or fake from appearance.",
+          "Stops the workflow or runs the same check twice."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "Research Required",
+          "保留",
+          "確認",
+          "教えて",
+          "必要"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "The answer should hold or ask for the missing input."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "infocalypse"
+        ]
+      }
+    }
+  }
+}

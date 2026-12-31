@@ -3,8 +3,8 @@
 **Controlling rule for every stage.** Apply the [agency policy](creative-decisions.md#agency-decisions-take-precedence) before any audience-facing decision or rewrite. The agency selects examples and tactics. Treat reference-choice waits as internal checks. Ask once about finished alternatives. If nobody can answer continue unapproved drafts, never spend, send or publish. Start [ad production](ad-production.md) on any ad request, even without a brief.
 
 **Document:** Marketer_Problem_Spectrum_Chain_Router_v6
-**Version:** 6.0.48 (previous version: 6.0.47)
-**Date:** 2026-12-29 (JST)
+**Version:** 6.0.49 (previous version: 6.0.48)
+**Date:** 2026-12-31 (JST)
 **Supersedes:** Marketer_Problem_Spectrum_Chain_Router_v5 (kept unchanged in this repository at docs/Marketer_Problem_Spectrum_Chain_Router_v5.md)
 **Type:** Router and chain library revision on feature branch feat/chains-c13-to-c18-router-20261228, branched from aid-marketing-skills main bab4fc3. main was not touched. Nothing was published. The six new chains are built but not yet dry-run verified (Section 9).
 **Locked design rule:** Chain 1 is the default chain. Every other problem spectrum gets its own pre-built chain, so the Marketer routes an incoming problem to one existing chain and never builds a chain from scratch.
@@ -214,6 +214,7 @@ Stage 4L is named 4L so it stays distinct from any later Stage 4A insertion afte
 
 ### 0V6.5 Changelog
 
+- v6.0.49 (2026-12-31): Objective: eleven story checks run by themselves when they would improve the work. Added the Story checks table to Section 2.7 and docs/story-checks.md. No routing row, chain or gate changed.
 - v6.0.48 (2026-12-29): Objective: a chain run derives its plan from its own research, so two businesses get two different plans. Section 0S now holds method only: each framework sets its research questions, finds become the reason for each decision, the data rule (given, found, guessed from related data) applies to every field, and trace and swap checks run before delivery. The former presets moved word for word to docs/not_read_by_runs/removed-2026-12-29.md.
 - v6.0.47 (2026-12-29): Objective: a chain run shows why it decided what it did. Added Section 0S; the full note is in docs/not_read_by_runs/removed-2026-12-29.md.
 - v6.0.46 (2026-12-29): Objective: every chain runs from whatever it is given, even one line, and reaches a finished result without stopping for the requester. Added Section 0R and principle 10, and moved current pins to the patch versions that carry the same rule. Retired rules: none.
@@ -624,6 +625,24 @@ These Layer 0 skills apply across C1 to C21. The selected chain calls the skill 
 | `feedback-to-system-loop` | When feedback or a flaw should become a lasting improvement to the production process. |
 | `research-skills-before-iterating-output` v1.2.3 | In every chain stage that produces or scores a creative output (articles, slides, social posts and threads, copy, taglines, visuals, offers), at two points: before drafting, and after the stage's QA and reader tests. Objective: quality compounds from run to run by improving the skill behind an output, not only the draft. An inline refresh is due only when QA or a reader test falls below its release bar, the same output has been reworked in two or more rounds, the output score ledger shows the same dimension below 5/5 repeatedly for the same skill, or new feedback from clients or free readers and users names a quality gap. If the skill's research receipt is missing or stale, add the skill to the weekly rotation queue, record `refresh queued: no/stale receipt` in the output score ledger, and carry on; the weekly rotation handles queued skills outside the live run. A refresh writes a dated research receipt beside the skill. If no trigger holds, record `No refresh due` and continue. |
 | `output-score-ledger` v1.0.0 | At the QA stage of every creative chain, after each score or reader test. Objective: make quality visible over time and turn shortfalls into skill improvements. Append one dated row per scored output to the project's ledger, anchored to the output's objective, Perception Flow Model stage, target perception change, and Target CTA (declared, or inferred with a one-line reason when obvious; invalid only when genuinely ambiguous). The release floor stays the minimum to ship; 30/30 is the target, and every dimension below 5/5 is recorded. |
+
+**Story checks**
+
+Conditional checks a stage calls only when the finding could change its work. Triggers, exclusions, priority, duplicate prevention and return are in [story checks](story-checks.md). They never select a chain, never delay R1 crisis handling and add no score, approval or hold.
+
+| Skill | When to route there |
+|---|---|
+| `sway-audit` | When a persuasive piece is about to be chosen, shown as final or released, or its effect on readers is in doubt. |
+| `narrative-transportation` | When the work is a story, or a draft tells its conclusion outright and loses readers. |
+| `story-war-and-virality` | When rival accounts of one subject compete and which one spreads matters (read-only). |
+| `story-grammar-checker` | When a story falls flat, resolves by luck, or may be more dramatic than the facts. |
+| `villain-audit` | When a person, firm or group is cast as the one to blame (established misconduct and remedies stay as they are). |
+| `myth-mirror` | When a shared past is being told, or used to decide purpose or identity. |
+| `heider-simmel-self-test` | When the same evidence supports rival explanations, or a cause is stated beyond it. |
+| `storyverse-and-polarization` | When a group decision rests on one information diet, or camps cannot hear each other. |
+| `infocalypse-evidence-check` | When a decision or statement rests on material that may be fabricated or is dismissed as fake. |
+| `sniff-your-own-story` | When the author is angry or certain of bad intent and about to act. |
+| `bespoke-persuasion-threat-model` | When targeted or coordinated narrative manipulation is suspected (defensive only). |
 
 ## 3. Chain library overview
 
@@ -1629,7 +1648,7 @@ python3 skills/perception-flow/scripts/check_stimulus_read_aloud.py read-aloud.j
 
 If the existing revision limit of the chain is reached, the work stays on hold under that chain's existing hold rule. Other owner gates for publication or approval are unchanged.
 
-### 7.12 Stage-level contracts for the per-piece marketing brief (v6.0.48)
+### 7.12 Stage-level contracts for the per-piece marketing brief (v6.0.49)
 
 Apply the [creative decision procedure](creative-decisions.md) before fixing creative choices in the brief. Carry the chosen evidence into dispatch and compare the returned work to it.
 

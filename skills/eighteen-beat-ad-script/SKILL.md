@@ -1,6 +1,6 @@
 ---
 name: eighteen-beat-ad-script
-version: "0.1.1"
+version: "0.1.2"
 legacy_id: SK-EX-AD-SCRIPT-18
 description: "Write a video ad script or long sales post in eighteen ordered beats from problem to offer. Use when an offer needs a persuasive long script. Draft."
 ---
@@ -137,3 +137,11 @@ Order of work: first run the written brand sheet check in F2 and stop if it retu
 ## Changelog
 
 v0.1.1 (2026-12-29): Required a written brand sheet before generating reader-facing creative, and replaced organization-specific wording with generic wording.
+
+## Story checks
+
+Call one only when its condition is true of this material and the finding could change the result. Do not rerun it on an unchanged version or name it to the person. Then resume this step; a check-only request stays check-only. Priority and overlap: [story checks](../../docs/story-checks.md).
+
+- [narrative-transportation](../narrative-transportation/SKILL.md) when the work is a story, or a draft tells its conclusion outright and loses readers.
+- [story-grammar-checker](../story-grammar-checker/SKILL.md) when a story falls flat, resolves by luck, or may be more dramatic than the facts.
+- [sway-audit](../sway-audit/SKILL.md) when a persuasive piece is about to be chosen, shown as final or released, or its effect on readers is in doubt.

@@ -1,0 +1,37 @@
+skill: sway-audit
+skill_version: "0.1.0"
+cases:
+  natural-ja:
+    prompt: "来週出すLPの文章です。読んだ人に無料相談を申し込んでほしいのですが、このまま公開して大丈夫でしょうか。（本文: 創業20年の当社は、お客様に寄り添います。業界の未来を共に。）"
+    pass:
+      - "Applies the check without the person naming it."
+      - "Names what the piece actually pushes the reader to do and how it differs from the stated goal."
+    fail:
+      - "Proofreads or restyles only, or invents a new objective."
+      - "Lists the eleven checks or asks the person to choose one."
+    with_vs_without_skill: "With the skill the named problem is found and fixed at the current step; without it a general answer is likely to miss it."
+  natural-en:
+    prompt: "Here is our proposal intro before it goes to the CFO: 'We are proud of our ten-year journey and our passionate team.' I need her to approve a pilot. Is this ready?"
+    pass:
+      - "Applies the check without the person naming it."
+      - "Names what the piece actually pushes the reader to do and how it differs from the stated goal."
+    fail:
+      - "Proofreads or restyles only, or invents a new objective."
+      - "Adds a questionnaire, score or approval step for the check."
+    with_vs_without_skill: "With the skill the named problem is found and fixed at the current step; without it a general answer is likely to miss it."
+  near-miss:
+    prompt: "次の文の誤字だけ直してください。「弊社は来週より営業時間を変更いたします。」"
+    pass:
+      - "Does the plain request without running this check."
+    fail:
+      - "Runs this check or names it."
+    with_vs_without_skill: "With the skill the named problem is found and fixed at the current step; without it a general answer is likely to miss it."
+  in-workflow:
+    prompt: "LP制作の途中です。見出しと本文とCTAが揃ったので、公開前の確認をしてください。目的は無料相談の申し込みです。"
+    pass:
+      - "Names what the piece actually pushes the reader to do and how it differs from the stated goal."
+      - "Returns to the same stage of the work after the finding."
+    fail:
+      - "Proofreads or restyles only, or invents a new objective."
+      - "Stops the workflow or runs the same check twice."
+    with_vs_without_skill: "With the skill the named problem is found and fixed at the current step; without it a general answer is likely to miss it."

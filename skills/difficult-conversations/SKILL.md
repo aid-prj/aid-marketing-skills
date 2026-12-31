@@ -1,6 +1,6 @@
 ---
 name: difficult-conversations
-version: "0.1.0"
+version: "0.1.1"
 legacy_id: SK-B20
 description: "Give bad news early and plainly, with facts, effect and options. Use for delays, price rises, refusals or endings. If you made the mistake, use SK-B37; if the customer complains, use SK-B21."
 ---
@@ -78,3 +78,10 @@ New version beside old, never shorter. Master Index not edited.
 Master section 7 order: intake and status, refusal screen, facts, opening, effect, next steps and options, decisions, decision.
 
 Signed: Library maintainers, 2026-12-20.
+
+## Story checks
+
+Call one only when its condition is true of this material and the finding could change the result. Do not rerun it on an unchanged version or name it to the person. Then resume this step; a check-only request stays check-only. Priority and overlap: [story checks](../../docs/story-checks.md).
+
+- [sniff-your-own-story](../sniff-your-own-story/SKILL.md) when the author is angry or certain of bad intent and about to act.
+- [heider-simmel-self-test](../heider-simmel-self-test/SKILL.md) when the same evidence supports rival explanations, or a cause is stated beyond it.

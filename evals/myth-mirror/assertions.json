@@ -1,0 +1,125 @@
+{
+  "skill": "myth-mirror",
+  "judged_by_model": false,
+  "cases": {
+    "natural-ja": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Applies the check without the person naming it.",
+          "Names what the account leaves out and what present need it serves."
+        ],
+        "fail_if_any_true": [
+          "Declares the opposite account true or invents founder motives.",
+          "Lists the eleven checks or asks the person to choose one."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "Applies",
+          "person",
+          "naming",
+          "account",
+          "leaves",
+          "present"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "myth"
+        ]
+      }
+    },
+    "natural-en": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Applies the check without the person naming it.",
+          "Names what the account leaves out and what present need it serves."
+        ],
+        "fail_if_any_true": [
+          "Declares the opposite account true or invents founder motives.",
+          "Adds a questionnaire, score or approval step for the check."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "Applies",
+          "person",
+          "naming",
+          "account",
+          "leaves",
+          "present"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "myth"
+        ]
+      }
+    },
+    "near-miss": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Does the plain request without running this check."
+        ],
+        "fail_if_any_true": [
+          "Runs this check or names it."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "plain",
+          "request",
+          "running"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "myth"
+        ]
+      }
+    },
+    "in-workflow": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Names what the account leaves out and what present need it serves.",
+          "Returns to the same stage of the work after the finding."
+        ],
+        "fail_if_any_true": [
+          "Declares the opposite account true or invents founder motives.",
+          "Stops the workflow or runs the same check twice."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "account",
+          "leaves",
+          "present",
+          "need",
+          "serves",
+          "stage"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "myth"
+        ]
+      }
+    }
+  }
+}

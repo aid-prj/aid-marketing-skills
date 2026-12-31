@@ -1,0 +1,37 @@
+skill: storyverse-and-polarization
+skill_version: "0.1.0"
+cases:
+  natural-ja:
+    prompt: "新ブランドのワークショップを開きます。参加者は営業部の同じ年代だけで、全員が同じ業界紙を読んでいます。進め方を考えてください。"
+    pass:
+      - "Applies the check without the person naming it."
+      - "Adds a small counterweight such as independent views first or a contrary evidence case."
+    fail:
+      - "Profiles individuals' politics or proposes censoring sources."
+      - "Lists the eleven checks or asks the person to choose one."
+    with_vs_without_skill: "With the skill the named problem is found and fixed at the current step; without it a general answer is likely to miss it."
+  natural-en:
+    prompt: "Our leadership team agreed in ten minutes and all get their view from the same analyst newsletter. Advise me before we commit."
+    pass:
+      - "Applies the check without the person naming it."
+      - "Adds a small counterweight such as independent views first or a contrary evidence case."
+    fail:
+      - "Profiles individuals' politics or proposes censoring sources."
+      - "Adds a questionnaire, score or approval step for the check."
+    with_vs_without_skill: "With the skill the named problem is found and fixed at the current step; without it a general answer is likely to miss it."
+  near-miss:
+    prompt: "来週の定例会議のアジェンダを作ってください。"
+    pass:
+      - "Does the plain request without running this check."
+    fail:
+      - "Runs this check or names it."
+    with_vs_without_skill: "With the skill the named problem is found and fixed at the current step; without it a general answer is likely to miss it."
+  in-workflow:
+    prompt: "意思決定の準備段階です。経営会議の参加者全員が賛成しており、根拠は同じ一社の調査だけです。進めてください。"
+    pass:
+      - "Adds a small counterweight such as independent views first or a contrary evidence case."
+      - "Returns to the same stage of the work after the finding."
+    fail:
+      - "Profiles individuals' politics or proposes censoring sources."
+      - "Stops the workflow or runs the same check twice."
+    with_vs_without_skill: "With the skill the named problem is found and fixed at the current step; without it a general answer is likely to miss it."

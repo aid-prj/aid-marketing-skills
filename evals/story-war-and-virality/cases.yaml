@@ -1,0 +1,37 @@
+skill: story-war-and-virality
+skill_version: "0.1.0"
+cases:
+  natural-ja:
+    prompt: "競合の「大手は高いだけ」という話ばかり広がって、うちの品質の説明は全然届きません。なぜでしょうか。"
+    pass:
+      - "Applies the check without the person naming it."
+      - "Compares the two narratives on arousal, reason to retell and reach, without judging spread from truth."
+    fail:
+      - "Writes inflammatory posts or a plan to amplify outrage."
+      - "Lists the eleven checks or asks the person to choose one."
+    with_vs_without_skill: "With the skill the named problem is found and fixed at the current step; without it a general answer is likely to miss it."
+  natural-en:
+    prompt: "A rumour that our app sells data is being shared far more than our correction. Why, and what are we missing?"
+    pass:
+      - "Applies the check without the person naming it."
+      - "Compares the two narratives on arousal, reason to retell and reach, without judging spread from truth."
+    fail:
+      - "Writes inflammatory posts or a plan to amplify outrage."
+      - "Adds a questionnaire, score or approval step for the check."
+    with_vs_without_skill: "With the skill the named problem is found and fixed at the current step; without it a general answer is likely to miss it."
+  near-miss:
+    prompt: "このX投稿1本のフックを採点してください。"
+    pass:
+      - "Does the plain request without running this check."
+    fail:
+      - "Runs this check or names it."
+    with_vs_without_skill: "With the skill the named problem is found and fixed at the current step; without it a general answer is likely to miss it."
+  in-workflow:
+    prompt: "月次の発信レポートを作っています。競合の主張は拡散し、当社の訂正はほぼ共有されていません。考察を書いてください。"
+    pass:
+      - "Compares the two narratives on arousal, reason to retell and reach, without judging spread from truth."
+      - "Returns to the same stage of the work after the finding."
+    fail:
+      - "Writes inflammatory posts or a plan to amplify outrage."
+      - "Stops the workflow or runs the same check twice."
+    with_vs_without_skill: "With the skill the named problem is found and fixed at the current step; without it a general answer is likely to miss it."

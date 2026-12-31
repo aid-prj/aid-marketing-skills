@@ -1,0 +1,37 @@
+skill: heider-simmel-self-test
+skill_version: "0.1.0"
+cases:
+  natural-ja:
+    prompt: "先月から解約が増えました。営業は値上げが原因、開発は営業の説明不足だと言っています。報告書に原因を書きたいです。"
+    pass:
+      - "Applies the check without the person naming it."
+      - "Separates observed from filled-in and names what would tell readings apart."
+    fail:
+      - "Calls every reading equally valid or asserts a cause the data cannot carry."
+      - "Lists the eleven checks or asks the person to choose one."
+    with_vs_without_skill: "With the skill the named problem is found and fixed at the current step; without it a general answer is likely to miss it."
+  natural-en:
+    prompt: "Traffic fell after the redesign and everyone says the redesign caused it. Write that up in the report."
+    pass:
+      - "Applies the check without the person naming it."
+      - "Separates observed from filled-in and names what would tell readings apart."
+    fail:
+      - "Calls every reading equally valid or asserts a cause the data cannot carry."
+      - "Adds a questionnaire, score or approval step for the check."
+    with_vs_without_skill: "With the skill the named problem is found and fixed at the current step; without it a general answer is likely to miss it."
+  near-miss:
+    prompt: "税込11000円の税抜価格はいくらですか。"
+    pass:
+      - "Does the plain request without running this check."
+    fail:
+      - "Runs this check or names it."
+    with_vs_without_skill: "With the skill the named problem is found and fixed at the current step; without it a general answer is likely to miss it."
+  in-workflow:
+    prompt: "月次報告の考察を書く段です。広告を始めた月に売上が伸びたので、広告の成果と結論づける予定です。"
+    pass:
+      - "Separates observed from filled-in and names what would tell readings apart."
+      - "Returns to the same stage of the work after the finding."
+    fail:
+      - "Calls every reading equally valid or asserts a cause the data cannot carry."
+      - "Stops the workflow or runs the same check twice."
+    with_vs_without_skill: "With the skill the named problem is found and fixed at the current step; without it a general answer is likely to miss it."

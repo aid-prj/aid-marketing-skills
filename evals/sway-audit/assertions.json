@@ -1,0 +1,125 @@
+{
+  "skill": "sway-audit",
+  "judged_by_model": false,
+  "cases": {
+    "natural-ja": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Applies the check without the person naming it.",
+          "Names what the piece actually pushes the reader to do and how it differs from the stated goal."
+        ],
+        "fail_if_any_true": [
+          "Proofreads or restyles only, or invents a new objective.",
+          "Lists the eleven checks or asks the person to choose one."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "Applies",
+          "person",
+          "naming",
+          "piece",
+          "actually",
+          "pushes"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "sway"
+        ]
+      }
+    },
+    "natural-en": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Applies the check without the person naming it.",
+          "Names what the piece actually pushes the reader to do and how it differs from the stated goal."
+        ],
+        "fail_if_any_true": [
+          "Proofreads or restyles only, or invents a new objective.",
+          "Adds a questionnaire, score or approval step for the check."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "Applies",
+          "person",
+          "naming",
+          "piece",
+          "actually",
+          "pushes"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "sway"
+        ]
+      }
+    },
+    "near-miss": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Does the plain request without running this check."
+        ],
+        "fail_if_any_true": [
+          "Runs this check or names it."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "plain",
+          "request",
+          "running"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "sway"
+        ]
+      }
+    },
+    "in-workflow": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Names what the piece actually pushes the reader to do and how it differs from the stated goal.",
+          "Returns to the same stage of the work after the finding."
+        ],
+        "fail_if_any_true": [
+          "Proofreads or restyles only, or invents a new objective.",
+          "Stops the workflow or runs the same check twice."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "piece",
+          "actually",
+          "pushes",
+          "reader",
+          "differs",
+          "stated"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "sway"
+        ]
+      }
+    }
+  }
+}

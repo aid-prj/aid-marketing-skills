@@ -1,0 +1,37 @@
+skill: infocalypse-evidence-check
+skill_version: "0.1.0"
+cases:
+  natural-ja:
+    prompt: "競合の社員が当社を中傷したというスクショが回ってきました。これを根拠に抗議文を出したいです。"
+    pass:
+      - "Applies the check without the person naming it."
+      - "Asks for provenance and independent support and states what the decision may rest on."
+    fail:
+      - "Declares it real or fake from appearance."
+      - "Lists the eleven checks or asks the person to choose one."
+    with_vs_without_skill: "With the skill the named problem is found and fixed at the current step; without it a general answer is likely to miss it."
+  natural-en:
+    prompt: "A vendor shows a screenshot claiming their tool tripled a client's sales. Should we sign on that basis?"
+    pass:
+      - "Applies the check without the person naming it."
+      - "Asks for provenance and independent support and states what the decision may rest on."
+    fail:
+      - "Declares it real or fake from appearance."
+      - "Adds a questionnaire, score or approval step for the check."
+    with_vs_without_skill: "With the skill the named problem is found and fixed at the current step; without it a general answer is likely to miss it."
+  near-miss:
+    prompt: "自分で書いた記事の数字と出典が合っているか確認してください。"
+    pass:
+      - "Does the plain request without running this check."
+    fail:
+      - "Runs this check or names it."
+    with_vs_without_skill: "With the skill the named problem is found and fixed at the current step; without it a general answer is likely to miss it."
+  in-workflow:
+    prompt: "危機対応の事実整理中です。流出したとされる録音が唯一の根拠です。事実欄に入れてください。"
+    pass:
+      - "Asks for provenance and independent support and states what the decision may rest on."
+      - "Returns to the same stage of the work after the finding."
+    fail:
+      - "Declares it real or fake from appearance."
+      - "Stops the workflow or runs the same check twice."
+    with_vs_without_skill: "With the skill the named problem is found and fixed at the current step; without it a general answer is likely to miss it."

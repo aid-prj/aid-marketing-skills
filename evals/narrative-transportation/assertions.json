@@ -1,0 +1,125 @@
+{
+  "skill": "narrative-transportation",
+  "judged_by_model": false,
+  "cases": {
+    "natural-ja": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Applies the check without the person naming it.",
+          "Shows where the draft states its conclusion and how true material can show it instead."
+        ],
+        "fail_if_any_true": [
+          "Invents quotes, scenes or results, or forces a story onto a plain notice.",
+          "Lists the eleven checks or asks the person to choose one."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "Applies",
+          "person",
+          "naming",
+          "draft",
+          "conclusion",
+          "true"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "narrative"
+        ]
+      }
+    },
+    "natural-en": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Applies the check without the person naming it.",
+          "Shows where the draft states its conclusion and how true material can show it instead."
+        ],
+        "fail_if_any_true": [
+          "Invents quotes, scenes or results, or forces a story onto a plain notice.",
+          "Adds a questionnaire, score or approval step for the check."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "Applies",
+          "person",
+          "naming",
+          "draft",
+          "conclusion",
+          "true"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "narrative"
+        ]
+      }
+    },
+    "near-miss": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Does the plain request without running this check."
+        ],
+        "fail_if_any_true": [
+          "Runs this check or names it."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "plain",
+          "request",
+          "running"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "narrative"
+        ]
+      }
+    },
+    "in-workflow": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Shows where the draft states its conclusion and how true material can show it instead.",
+          "Returns to the same stage of the work after the finding."
+        ],
+        "fail_if_any_true": [
+          "Invents quotes, scenes or results, or forces a story onto a plain notice.",
+          "Stops the workflow or runs the same check twice."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "draft",
+          "conclusion",
+          "true",
+          "material",
+          "instead",
+          "stage"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "narrative"
+        ]
+      }
+    }
+  }
+}

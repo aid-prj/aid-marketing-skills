@@ -1,6 +1,6 @@
 ---
 name: front-door-triage
-version: "0.5.14"
+version: "0.5.15"
 description: "Front-door router for marketing problems: screens live crises, classifies the problem type, checks evidence, finds the binding constraint, and routes to one of 21 pre-built chains (C1 to C21) with a complete route record. Use when a marketing problem arrives and the right chain is not yet known."
 ---
 
@@ -85,6 +85,15 @@ Organisation type is not limited to the two named here. Record what the organisa
 7. R6 Measurement check: if a decided change is already running and only unread, issue `MEASUREMENT ONLY` -> C11.
 8. R7 Deterministic chain selection: apply the first-matching-row table to select one pre-built chain (C1 to C21, including Rows 2A, 6A, and 10A to 10I).
 9. R8 RouteRecord & close: emit the complete RouteRecord, carried result, exclusions, boss-ready line, and first action; run F4 self-check; deliver dual-mode output (copy-pasteable Markdown default; optional verified PNG when requested) in F8 layers.
+
+## Story checks during triage
+
+Routing rows, output fields and gates do not change. When a condition below is true and the finding could change the route or the carried result, apply that check inside the current step, fold the finding into the field that step already fills, and continue. Never name the check or add a question. A check-only request stays check-only.
+
+- R1 to R3: facts that rest on disputed or possibly fabricated material, [infocalypse-evidence-check](../infocalypse-evidence-check/SKILL.md). Crisis routing still comes first and is never delayed.
+- R4: the reader's explanation reads more into the facts than they show, or parties read them differently, [heider-simmel-self-test](../heider-simmel-self-test/SKILL.md).
+- R0 and R8: the request is written in anger and asks for an immediate reply or action, [sniff-your-own-story](../sniff-your-own-story/SKILL.md).
+- R8: carry any other matching condition to the chosen chain stage through [story checks](../../docs/story-checks.md); do not run it here.
 
 ## Skills Executed
 - `publishing-qa` v0.1.5, aid-marketing-skills: PASS: hygiene and release gate check of this file before the integration pull request.

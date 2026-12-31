@@ -1,7 +1,7 @@
 ---
 name: incident-fact-base
 legacy_id: SK-CR-002
-version: "1.0.4"
+version: "1.0.5"
 description: "Build a live corporate incident fact sheet separating confirmed operational facts, unconfirmed claims, chronological timeline, impact scope, and legal/PR holds BEFORE any public crisis statement or apology is drafted."
 ---
 
@@ -175,3 +175,10 @@ Canonical the library standalone skill `SK-CR-002` (`incident-fact-base`), creat
 ## Delivered-Sheet Gate (2026-12-27 Standing Override)
 
 - Before handing the completed run to the owner, verify every F3 field against the supplied evidence, confirm zero unlabelled assumptions or fabricated numbers, confirm every handoff slug matches the active repository registry, and, when an optional PNG summary card is rendered, confirm it passes the legibility check above.
+
+## Story checks
+
+Call one only when its condition is true of this material and the finding could change the result. Do not rerun it on an unchanged version or name it to the person. Then resume this step; a check-only request stays check-only. Priority and overlap: [story checks](../../docs/story-checks.md).
+
+- [infocalypse-evidence-check](../infocalypse-evidence-check/SKILL.md) when a decision or statement rests on material that may be fabricated or is dismissed as fake.
+- [heider-simmel-self-test](../heider-simmel-self-test/SKILL.md) when the same evidence supports rival explanations, or a cause is stated beyond it.

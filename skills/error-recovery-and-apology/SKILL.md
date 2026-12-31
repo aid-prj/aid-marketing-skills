@@ -1,7 +1,7 @@
 ---
 name: error-recovery-and-apology
 legacy_id: SK-B37
-version: "0.1.3"
+version: "0.1.4"
 description: "Own up to a mistake with a specific apology, a checked fix and prevention. Use when you or your business made the error."
 ---
 
@@ -79,3 +79,10 @@ Master section 7 order: intake and status, specifics, apology or checking statem
 
 ## Changelog (v0.1.3)
 - v0.1.3 (2026-12-28, UX-C10-03): Replaced hardcoded internal apology voice with the issuing organization's verified corporate voice (`organization_name` from `incident-fact-base` Field 1 or supplied brief).
+
+## Story checks
+
+Call one only when its condition is true of this material and the finding could change the result. Do not rerun it on an unchanged version or name it to the person. Then resume this step; a check-only request stays check-only. Priority and overlap: [story checks](../../docs/story-checks.md).
+
+- [villain-audit](../villain-audit/SKILL.md) when a person, firm or group is cast as the one to blame (established misconduct and remedies stay as they are).
+- [sniff-your-own-story](../sniff-your-own-story/SKILL.md) when the author is angry or certain of bad intent and about to act.

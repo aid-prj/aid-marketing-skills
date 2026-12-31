@@ -1,7 +1,7 @@
 ---
 name: publishing-qa
 legacy_id: publishing-qa
-version: "0.1.16"
+version: "0.1.17"
 description: "Check one piece just before publishing: right version, images, links, credits, numbers and search fields. Use as the last gate for an article or page. For a queue of scheduled posts, use scheduled-queue-qa."
 ---
 
@@ -73,3 +73,10 @@ The files below are part of this skill, not optional background. Read each one a
 - [references/rules.md](references/rules.md): read before you produce the output, and again before you finish. It holds: F1 Header block; F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output); F5 Exclusions; F6 No additions rule; F7 Deviation classes; F8 Reader layers; F9 Internal self-check gate; F10 Test hooks; F11 No leakage; F12 Custody; Mandatory Reader Simulation Pre-Publish Gate (v0.1.6, 2026-12-28); Mandatory Social Feed Pre-Publish Gate (v0.1.4, 2026-12-28); Required CTA Objective and Achievement Gates (v0.1.9, required since v0.1.14, 2026-12-29); Note Prompt-Article Pre-Publish Checks (v0.1.10, 2026-12-29); Strategy- and Framework-Driven Visual Architecture Check for Long-Form Note Articles (v0.1.11, 2026-12-29); 3-Part Dual-Audience Quality Bar (v0.1.11, 2026-12-29); Editorial Checks and Optional Book Recommendation Card Gate (v0.1.12, 2026-12-29); Must-Follow Pre-Publish Hygiene and Epistemic Gate (v0.1.7, 2026-12-28); Dispatch Quality Gate Before Release (v0.1.15, 2026-12-29).
 - [references/background.md](references/background.md): read when you need the source, evidence labels or a worked example. It holds: F2 Source pin.
 - [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Changelog; Changelog (v0.1.15).
+
+## Story checks
+
+Call one only when its condition is true of this material and the finding could change the result. Do not rerun it on an unchanged version or name it to the person. Then resume this step; a check-only request stays check-only. Priority and overlap: [story checks](../../docs/story-checks.md).
+
+- [sway-audit](../sway-audit/SKILL.md) when a persuasive piece is about to be chosen, shown as final or released, or its effect on readers is in doubt.
+- [infocalypse-evidence-check](../infocalypse-evidence-check/SKILL.md) when a decision or statement rests on material that may be fabricated or is dismissed as fake.
