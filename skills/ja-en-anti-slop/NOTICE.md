@@ -1,9 +1,5 @@
 # Work by others in this skill
 
-## Finishing rules (日英の仕上げ): Minoru's unslop
-
-The section "日英の文章を仕上げる / Finishing rules" in SKILL.md is the text of `unslop-ja-en`, from Minoru's unslop skill. No author line or licence came with the text this library received, so this library's MIT licence is not claimed for it.
-
 ## Japanese review: Daichi Nagashima, stop-ai-slop-jp
 
 Source: https://github.com/iKora128/stop-ai-slop-jp (pinned revision e09d32796f253a62693885757cea484c275d06f2)

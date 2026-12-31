@@ -1,6 +1,6 @@
 # Japanese review (moved from stop-ai-slop-jp 0.1.13)
 
-This file is the former `stop-ai-slop-jp` skill, moved whole into `ja-en-anti-slop`. Read [the main page](../SKILL.md) first: its section "Which rule wins" comes before anything here or in the pinned primary.
+This file is the former `stop-ai-slop-jp` skill, moved whole into `ja-en-anti-slop`. [The main page](../SKILL.md) says when to run this review and when to only finish a draft.
 
 Where this file's original title or older notes say `stop-ai-slop-jp`, they mean this review.
 

@@ -17,6 +17,10 @@ This list covers the library as a whole. The newest version is at the top.
 - [purpose-sharpening](./skills/purpose-sharpening/SKILL.md) 0.1.2, front-door-triage 0.5.16 and Router v6.0.50: Row 10D-2 for a budget or plan to be approved with no memo yet, in four stages, without spending a reply on the purpose.
 - `scripts/render_chat_sheet.py` and its offline copy draw the source, the reason, what was not chosen and what it changes at the foot of each picture. Before, they were required and then left out. Existing skill text was not removed.
 
+## 2026-12-31: finishing text without a licence removed
+
+- [ja-en-anti-slop](./skills/ja-en-anti-slop/SKILL.md) 2.0.0 no longer holds the Japanese and English finishing rules that came from another author without a licence. Finishing a Japanese draft now runs the Japanese review's passes; an English draft goes to [humanizer](./skills/humanizer/SKILL.md); the five checks run on both. The skill no longer translates between the two languages.
+
 ## 2026-12-31: one skill for AI-sounding writing
 
 - Added [ja-en-anti-slop](./skills/ja-en-anti-slop/SKILL.md) 1.0.0. It joins Minoru's unslop (finishing Japanese and English drafts) and the Japanese review that was `stop-ai-slop-jp`, with the five checks. The review, its rules, source notes and history moved there whole. No text was removed.
