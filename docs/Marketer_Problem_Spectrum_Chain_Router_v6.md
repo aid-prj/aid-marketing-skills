@@ -74,6 +74,10 @@ In this router, its wiring notes, addenda and skills, resolve missing inputs and
 
 Unchanged: publishing, sending, spending, price changes, public statements and anything that cannot be undone wait for the owner's yes. No invented quote, number, case or source is presented as fact. The crisis screen, the harm check, legal, consent, privacy and safety limits, and the holds in `publishing-qa`, `fact-checking-ja`, `dispatch-quality-gate`, `consent-based-outreach`, `corporate-crisis-communication`, `moderation-and-crisis` and `resisting-prompt-injection` work as written.
 
+## 0P. Sharpen the purpose before choosing frameworks (applies to every chain and stage below)
+
+Where no approved purpose covers the work and two reasonable purposes would lead to different choices, run [purpose-sharpening](../skills/purpose-sharpening/SKILL.md) after the front door and before the first stage of the chain. It covers research, planning, making, running and measuring alike. It returns a purpose card, not a plan. Ask once which purpose to adopt and end the reply there; a delegated choice or an unattended run continues with the recommended one, marked not approved. This pick is a major strategy decision, and for this one choice it takes precedence over lines that say not to stop or wait, including Sections 0K, 0R and 0S. Every later stage reads the card: its purpose, what it turns down, and the fact that would reopen it. Skip it for an approved purpose, a single fact lookup or faithful rendering, a job where the choices would not change, and a live incident. Where Section 0B then applies, the card feeds its Strategy step: the picked candidate is run through the full Strategic Syntax Model.
+
 ## 0B. Strategy before every brand sheet
 
 Apply this order whenever a chain creates, completes or revises a Brand Holotype Model, even without a stated growth goal. It also governs direct entry at C2 Stage 5, repairs, delegated work and short routes. Keep the caller, request, input versions and return point. Research, diagnosis and urgent response retain their existing places.
