@@ -1,5 +1,6 @@
 # brand-holotype history
 
+- 1.26.0 (2026-12-31): Objective: the benefit is something the buyer wants, delivered by the functions, not a justification. Added references/benefit-ladder.md and its pointer. No text was removed.
 - 1.25.0 (2026-12-31): Objective: every box reads in its own voice with no spare words. Added the wording check to SKILL.md and to the mend loop. No text was removed.
 - 1.24.1 (2026-12-31): Objective: the reader sees which connections hold, and an approved purpose is never lost. Added a checking slide of the four connections (`template/render_loop_sheet.py`) and the approved-purpose rule. No text was removed.
 

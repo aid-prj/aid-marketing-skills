@@ -2,7 +2,7 @@
 name: brand-holotype
 legacy_id: brand-holotype
 description: "Define a brand's Brand Holotype Model (ブランド・ホロタイプ・モデル, 音部大輔) after strategy is set: the eight-element fixed definition (purpose and cause, market and competitors, target, benefit, features, equity, personality, icon) that every later expression and decision is judged against, delivered as a checked sheet and a verified filled template image. Use when a brand definition must be written, rebuilt, checked, or kept consistent over time, or when later work needs the locked brand sheet."
-version: "1.25.0"
+version: "1.26.0"
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
@@ -58,6 +58,8 @@ In the notes beside the sheet, say whether each arrow holds, and give the source
 ## Mend and loop until it clicks (required before asking for approval)
 
 This step is not optional. Run it on every brand sheet, inside a chain or alone.
+
+Before naming the benefit, climb [the benefit ladder](references/benefit-ladder.md). The benefit is what the buyer wants, not a reason to justify the purchase, and the functions must deliver it.
 
 1. Test the four connections above and each element's definition. Where one fails or holds only on a condition, or a claim has no grounds, change the choice itself by [the mend steps](references/mend.md). A label or new wording alone is not a mend.
 2. Show the drawn sheet alone to a reader who has seen no earlier version and no notes: a fresh helper or session where the tool has one, or else a separate reading that starts from the picture only. Have them say who it is for, why this brand, and why not the rival. Then run [brand-holotype-check](../brand-holotype-check/SKILL.md) on the same version.
