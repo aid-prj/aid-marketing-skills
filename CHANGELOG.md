@@ -2,6 +2,13 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2026-12-31: an insight step before the customer journey
+
+- [insight-definition](./skills/insight-definition/SKILL.md) 0.1.8 now sets the first state of a customer journey from real voices: [the method](./skills/insight-definition/references/journey-start.md) keeps quotes apart from readings, looks for counter-evidence and offers about three starting states to pick from. It needs only ordinary web search.
+- [perception-flow](./skills/perception-flow/SKILL.md) 0.3.8 and Router v6 run that step before the journey is drawn.
+- The output specification of insight-definition moved word for word to its references folder. No text was removed.
+- Not yet run on three different businesses or on a smaller model.
+
 ## 2026-12-31: five more checks for Japanese AI-sounding text
 
 - [stop-ai-slop-jp](./skills/stop-ai-slop-jp/SKILL.md) 0.1.13 also checks for leftovers of the work, unclear referents and mixed names, pairs of words nobody says, unchecked counts and claims, and too many commas and brackets. The checks are library additions, marked apart from the original work. No text was removed.
