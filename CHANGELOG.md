@@ -2,6 +2,11 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2026-12-31: a wording check for the brand sheet
+
+- [brand-holotype](./skills/brand-holotype/SKILL.md) 1.25.0 and [brand-holotype-check](./skills/brand-holotype-check/SKILL.md) 0.1.11: every box is checked for whose voice it is in, whether it fits that box's definition, and which words can go. No text was removed.
+- Not yet run on three different businesses or on a smaller model.
+
 ## 2026-12-31: a last pass before anything is shown
 
 - [The stage board](./docs/creative-decisions.md#the-last-pass-before-anything-is-shown), which every skill opens before a creative choice, now ends each finished piece with five checks: purpose, cut, hierarchy, keep and proof. Proof also reads each line for who is speaking and whether it fits its box. Cutting never takes out an article's pictures and examples or the explanation a strategy needs.
