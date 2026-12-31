@@ -1,6 +1,6 @@
 ---
 name: purpose-sharpening
-version: "0.1.0"
+version: "0.1.1"
 description: "Sharpen the purpose before choosing frameworks: write two or three customer-side purposes that differ in who changes and how, run each thinly through strategy, 4P, perception change and market, rewrite the purpose where the choices split, and hand over a purpose card to pick from. Use after the front door and before a chain or framework skill, when what counts as success is not settled and would change what gets done."
 ---
 
@@ -89,9 +89,27 @@ Ask: the work has succeeded. What happened to whom?
 
 Each candidate names who changes, how they change, and the situation in which it happens. All candidates serve the same upper objective, over the same period, inside the same resource limit. They must differ in who changes or in how. A different channel, tactic or wording is not a different purpose.
 
+### 2a. Check the sum before writing any candidate up
+
+Do the cheapest test first. For each candidate, one line: who would have to do what differently, how many of them, how often and at what price, over the same period and inside the same resource limit. Then compare the result with the gap. Show the sum and where each figure comes from, and never invent one.
+
+Give each candidate one of three verdicts:
+
+| Verdict | When | What happens next |
+| --- | --- | --- |
+| Could close the gap | The sum can reach it with figures you have | Written up in step 3 |
+| Cannot close the gap | Even the highest figures the facts allow fall short | Not written up; keep its line and its sum |
+| Cannot be judged yet | A figure it needs is missing, or the objective has no numbers | Written up in step 3; name the figure that would settle it |
+
+Only a sum that fails on known figures drops a candidate. A missing figure or a low estimate does not. Before dropping one, check whether it closes the gap together with another on figures you already have, counting shared people, money and time once; if so, write the pair up as one candidate. A partner that needs a missing figure does not rescue it: the one that fails is dropped, and the partner keeps its own verdict. Beside a missing figure, write how large it would have to be, so the person can see whether that is likely.
+
+If only one candidate is left, try once to write another that could reach the gap. If none can reach it, say so before anything else, go back to step 2 to restate the change or find other resources, and if that fails write up the ones that come closest, marked as falling short and by how much.
+
 ### 3. Run each candidate thinly, to the same depth
 
 For every candidate, one line per item:
+
+Here and in the steps below, "every candidate" means every one that step 2a did not drop.
 
 | Item | Question |
 | --- | --- |
@@ -169,7 +187,7 @@ Rewrite where a candidate failed, then check again only the choices the new word
 | Not confirmed | What the choice leans on that nobody has checked |
 | Next decision | The first thing to settle after the pick |
 
-Fill one card, for the recommended purpose. Render it as a picture and show it inline, with the other candidates compared under it (see [run evidence](../../docs/run-evidence.md)). Then, in a few lines: the recommended purpose and why, each other candidate in one line with the choice where it parts, and one question asking which to adopt. Recommend the candidate whose resource advantage is best supported; where that cannot be judged yet, say so and give the reason as a guess. Where nothing tells them apart, say that plainly; an unattended run then takes the one that is cheapest to reverse. If the person picks another candidate, fill its card before going on. The thin runs and the tests to break them stay in the working record; show them when asked.
+Fill one card, for the recommended purpose. Render it as a picture and show it inline, with the other candidates compared under it (see [run evidence](../../docs/run-evidence.md)). Then, in a few lines: the recommended purpose and why, each other candidate in one line with the choice where it parts, and one question asking which to adopt. Recommend the candidate whose resource advantage is best supported; where that cannot be judged yet, say so and give the reason as a guess. Where nothing tells them apart, say that plainly; an unattended run then takes the one that is cheapest to reverse. If the person picks another candidate, fill its card before going on. Show each candidate dropped in step 2a in one line with its sum, so the person can correct a figure. Say which missing figure would bring it back, alone or with another. The thin runs and the tests to break them stay in the working record; show them when asked.
 
 ## After the pick
 

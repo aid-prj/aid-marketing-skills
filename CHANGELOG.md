@@ -4,6 +4,7 @@ This list covers the library as a whole. The newest version is at the top.
 
 ## Unreleased - 2026-12-31
 
+- [Purpose Sharpening](./skills/purpose-sharpening/SKILL.md) v0.1.1 checks the sum before writing a candidate up (step 2a). A candidate that cannot close the gap on known figures is not developed; one with missing figures stays in as cannot be judged yet. No text was removed.
 - Added [Purpose Sharpening](./skills/purpose-sharpening/SKILL.md), a layer between the front door and the framework skills. It writes two or three customer-side purposes, runs each thinly through strategy, 4P, perception change and market, rewrites the purpose where the choices split, and hands over a purpose card for the person to pick from. Router v6 adds Section 0P and front-door-triage v0.5.14 points to it. The book's part (音部大輔『ブランディングの文法』) and this library's extension are named separately. No text was removed.
 
 ## Unreleased - 2026-12-30
