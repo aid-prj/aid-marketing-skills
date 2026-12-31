@@ -41,6 +41,7 @@ def configure(c, method):
                      count=9 if i < 10 else 11) for i in range(20)])
         elif method == "C":
             m.update(ad_id=ident, current_id=ident, first_seen=day(30), active=True)
+            card["recheck"]["outcome"]["observation"] += " ad %s running since %s" % (ident, day(30))
         elif method == "D":
             m.update(term="T", market="Q", rank=10, searched=day())
         elif method == "E":

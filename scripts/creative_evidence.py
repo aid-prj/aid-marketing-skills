@@ -111,6 +111,22 @@ def _response(m, source):
     return passed, f"{count} ÷ {baseline:g} {'≥' if passed else '<'} 3×"
 
 
+_ENDED = re.compile(r"stopped|\bended\b|inactive|no longer (running|active)|not running"
+                    r"|day 1 only|停止|終了|掲載なし|非アクティブ", re.IGNORECASE)
+
+
+def _disputed(m, observation, start):
+    """A claimed running ad must not contradict, or lack, its own dated observation.
+
+    This only excludes. It cannot confirm a status, and free wording can evade it.
+    """
+    text = unicodedata.normalize("NFKC", observation)
+    dates = {start.isoformat(), start.strftime("%Y/%m/%d"), f"{start.year}/{start.month}/{start.day}",
+             f"{start.year}年{start.month}月{start.day}日", f"{start:%b} {start.day}, {start.year}",
+             f"{start.day} {start:%b} {start.year}", f"{start:%B} {start.day}, {start.year}"}
+    return bool(m.get("ended")) or bool(_ENDED.search(text)) or not any(d in text for d in dates)
+
+
 def _qualify(method, m, source, spec, today):
     """Return admissibility and a short observed number, never a business claim."""
     if method == "N":
@@ -155,6 +171,8 @@ def _qualify(method, m, source, spec, today):
         start = _day(m["first_seen"])
         days = (accessed - start).days
         require(days >= 0, "Invalid ad observation interval")
+        if _disputed(m, signal, start):
+            return False, None
         return accessed == today and m["active"] and days >= 30, f"{days}d"
     if method == "D":
         rank = _count(m["rank"])
@@ -223,6 +241,17 @@ def options_key(rows):
     return sha256(json.dumps(rows, allow_nan=False, sort_keys=True).encode()).hexdigest()
 
 
+def _suitability(panel, rows):
+    """Separate participation from whether any option is fit to use."""
+    verdicts = [r.get("verdicts") for r in panel["readers"]]
+    if not all(isinstance(v, dict) and set(v) == {r["id"] for r in rows}
+               and all(type(x) is bool for x in v.values()) for v in verdicts):
+        return "unknown", []
+    passing = [r["id"] for r in rows
+               if sum(v[r["id"]] for v in verdicts) * 10 >= 8 * len(verdicts)]
+    return ("suitable" if passing else "rebuild"), passing
+
+
 def _panel(panel, rows):
     require(panel["options_key"] == options_key(rows), "Retest changed variations")
     readers = panel["readers"]
@@ -276,6 +305,16 @@ def finish(creative, preflight, evidence, sources):
             count, simulated = _panel(panel, final) if panel else (0, False)
             result.update(readers=count, simulated=simulated)
             result["enough"] &= count >= 10
+            fit, passing = _suitability(panel, final) if panel else ("unknown", [])
+            result.update(suitability=fit, suitable=passing)
+            if fit == "rebuild":
+                result["enough"] = False
+                evidence["rebuild"] = True
+                summaries.append(f"{name}　全案が読者評価で不合格。前提か仕掛けを変えて作り直し" if jp else
+                                 f"{name} · Every option failed readers. Rebuild the premise or mechanism")
+            elif fit == "suitable":
+                require(action == "pending" or choice["id"] in passing,
+                        "Do not select an option the readers rejected")
             label = ("模擬を含む" if jp else "including simulation") if simulated else (
                 ("実読者" if jp else "human") if count else ("未実施" if jp else "untested"))
             summaries.append(f"{name}　参考事例。読者評価 {count}人（{label}）" if jp else

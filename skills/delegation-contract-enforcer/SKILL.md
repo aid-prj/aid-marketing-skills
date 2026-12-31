@@ -220,3 +220,7 @@ The files below are part of this skill, not optional background. Read each one a
 - [references/rules.md](references/rules.md): read before you produce the output, and again before you finish. It holds: F1 Header block; F4 Mandatory self-check (run at end of every output, recorded with build, never shown in output); F5 Exclusions; F6 No additions rule; F7 Deviation classes; F8 Reader layers; F9 Internal self-check gate; F10 Test hooks; F11 No leakage; F12 Custody; Anti-Patterns; Dispatch Quality Gate and Receiver Refusal Rule (v1.2.0); Anti-Excuse Table; Questions to the Owner.
 - [references/background.md](references/background.md): read when you need the source, evidence labels or a worked example. It holds: F2 Source pin and evidence discipline; Worked Example (brand-agnostic).
 - [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Changelog.
+
+## Drafting continues under a hold
+
+A HOLD or refusal from this check holds release, publication, spend and the final verdict. Concepts, roughs, rewrites and retests continue, as set out in [which rule wins](../../docs/creative-decisions.md#agency-decisions-take-precedence). Never issue a false lock to get past it.

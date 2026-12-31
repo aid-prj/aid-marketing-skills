@@ -4,6 +4,10 @@
 
 ## Agency decisions take precedence
 
+**Develop the idea before words or frames.** Run [idea development](idea-development.md) for every piece: name the change, invent the moment, test that readers understand it, and when all fail change the failed decision, make something else and retest. Eligibility comes before preference. This applies to every channel and format.
+
+**Which rule wins.** A HOLD, STOP, LOCKED requirement or missing foundation anywhere in a chain, skill or gate, including dispatch and delegation checks, holds the final verdict, approval, release, publication and spend. It does not hold research, provisional foundations, concepts, roughs, rewrites or retests, which continue with their assumptions visible in the working record. Safety, rights, product truth, permission, cost and a person's request to only check still bind.
+
 This controls all direct skills, chains, reviews, rewrites and unlisted choices. It supersedes conflicting votes on sources or tactics, waits for draft approval and automatic sign-off. The **agency selects references**. Read retained reference-choice waits as internal checks. The client chooses finished alternatives. Preserve safety, rights, factual checks, costs and release gates.
 
 Reopen approved decisions and evidence. Fill missing strategy, quadrant, Brand Holotype Model and Perception Flow Model in order. Draw each filled sheet. Label estimates with reasons and unknowns explicitly. Reflow or supply a working PNG without certifying print layout.

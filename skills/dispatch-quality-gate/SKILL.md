@@ -77,3 +77,7 @@ An output in another form (printed, physical, spoken, filmed, live or built into
 ## Failure Handling
 
 Never edit a manifest to fake a PASS. Complete the missing step, and if a finished deliverable failed QA, fix the upstream skill first and rebuild from scratch (`delete-and-rebuild-rule`).
+
+## Drafting continues under a hold
+
+A HOLD or refusal from this check holds release, publication, spend and the final verdict. Concepts, roughs, rewrites and retests continue, as set out in [which rule wins](../../docs/creative-decisions.md#agency-decisions-take-precedence). Never issue a false lock to get past it.

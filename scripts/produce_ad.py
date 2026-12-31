@@ -12,11 +12,13 @@ if __package__:
     from .ad_access import plan
     from .check_creative import check
     from .check_preflight import check_preflight, filled, require
+    from .concept_gate import status
     from .render_motion_ad import render
 else:
     from ad_access import plan
     from check_creative import check
     from check_preflight import check_preflight, filled, require
+    from concept_gate import status
     from render_motion_ad import render
 
 
@@ -25,6 +27,7 @@ def bind(record, checked, spec):
     evidence = checked["evidence"]
     require(evidence["status"] in {"supported", "unproven"} and evidence["decisions"],
             "Verify each creative decision first")
+    require(not evidence.get("rebuild"), "Every option failed readers: redevelop before production")
     require(evidence["choice"] in {"client", "recommended"}, "Resolve the finished options first")
     selected = c["selection"]["id"]
     rows = record["preflight"]["rounds"][-1] if "preflight" in record else c["options"]
@@ -55,8 +58,9 @@ def bind(record, checked, spec):
     for shot in spec["scenes"]:
         filled(shot["prompt"], "resolved shot prompt")
     filled(spec["edit"], "edit instructions")
+    comprehension = status(record.get("concept"), selected)
     return dict(option=selected, evidence=evidence["status"], choice=evidence["choice"],
-                approved=False, publication=False, spend=False)
+                approved=False, publication=False, spend=False, comprehension=comprehension)
 
 
 def produce(record, folder, spec_path, output):

@@ -83,3 +83,7 @@ The files below are part of this skill, not optional background. Read each one a
 - Operationalized Schwartz Awareness/Sophistication, Ogilvy Fact-Based Proof (0 unbacked superlatives), and Caples Tested Variant (distinct headline & CTA variants) gates with dedicated evals.
 - Additive hardening: added Objective and Test (STAC) gate, verified Primary Frameworks (Schwartz 1966; Ogilvy 1983; Caples 1997), and `evals/copywriting/cases.yaml` + `assertions.json`.
 - Preserved all existing Mandatory Output Rules and `references/` files verbatim. Retired rules: none.
+
+## Idea before frames
+
+Before this step, follow [idea development](../../docs/idea-development.md). For each beat or panel record start state, event, end state, what the viewer infers, the claim source and the shot. Test the rough without the pitch. If readers cannot get it, change the failed premise or mechanism and retest before polishing.

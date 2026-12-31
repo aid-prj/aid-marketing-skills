@@ -3,6 +3,7 @@ import argparse
 from hashlib import sha256
 import json
 from pathlib import Path
+import subprocess
 from subprocess import TimeoutExpired
 
 from PIL import Image
@@ -13,12 +14,14 @@ if __package__:
     from .check_preflight import filled, require
     from .check_creative import check
     from .produce_ad import bind
+    from .concept_gate import final_view
 else:
     from ad_access import plan
     from check_ad_cut import check as check_cut, digest, inspect, LOCAL, run
     from check_preflight import filled, require
     from check_creative import check
     from produce_ad import bind
+    from concept_gate import final_view
 
 
 def media_key(role, path, expected):
@@ -73,6 +76,48 @@ def assets(access, folder, protected=()):
     return jobs
 
 
+def _frame(path, at_s):
+    """One small grayscale frame for a rough source-to-export comparison."""
+    data = subprocess.run(["ffmpeg", "-v", "error", "-nostdin", *LOCAL, "-ss", "%.3f" % at_s,
+                           "-i", str(path.resolve()), "-frames:v", "1", "-vf", "scale=16:16,format=gray",
+                           "-f", "rawvideo", "pipe:1"], capture_output=True, timeout=120).stdout
+    require(len(data) == 256, "No frame at the recorded time")
+    return data
+
+
+def _distance(a, b):
+    return sum(abs(x - y) for x, y in zip(a, b)) / len(a)
+
+
+def timeline_check(timeline, scenes, clips, final, limit=48.0):
+    """Require shot order, contiguous ranges and footage that matches its claimed job.
+
+    The picture comparison is coarse. It catches swapped or unrelated footage,
+    not subtle edits, and never replaces watching the export.
+    """
+    require(isinstance(timeline, list) and len(timeline) == len(scenes)
+            and all(isinstance(row, dict) for row in timeline),
+            "Record each shot with its job, source range and output range")
+    require({row["job"] for row in timeline} == set(clips), "Connect every shot to generated footage")
+    length = inspect(final, digest(final))["duration"]
+    end = 0.0
+    for index, row in enumerate(timeline):
+        require(row["shot"] == index, "Shots are out of storyboard order")
+        a, b, c, d = (row[k] for k in ("source_in", "source_out", "out_in", "out_out"))
+        require(all(type(v) in (int, float) for v in (a, b, c, d)) and 0 <= a < b and c < d
+                and abs(c - end) <= 0.1, "Record contiguous source and output ranges")
+        end = d
+        got = _frame(final, (c + d) / 2)
+        source = a + (b - a) / 2
+        scores = {job: _distance(got, _frame(path, source if job == row["job"] else
+                                             inspect(path, digest(path))["duration"] / 2))
+                  for job, path in clips.items()}
+        mine = scores[row["job"]]
+        require(mine <= limit and mine <= min(scores.values()) + 4,
+                "The export does not show the recorded footage at shot %d" % index)
+    require(abs(end - length) <= 0.1, "Unrecorded material in the export")
+
+
 def delivery(record, images, spec, access, folder, review, first, final):
     checked = check(record, images, "finish")
     result = bind(record, checked, spec)
@@ -85,12 +130,13 @@ def delivery(record, images, spec, access, folder, review, first, final):
     protected = {card["recheck"]["digest"] for card in record["creative"]["board"]["examples"]}
     protected.add(digest(Path(images) / record["creative"]["image"]))
     jobs = assets(access, folder, protected)
-    timeline = access["timeline"]
-    require(isinstance(timeline, list) and len(timeline) == len(spec["scenes"])
-            and set(timeline) == {j for j in jobs if jobs[j] == "video"},
-            "Connect every shot to generated footage")
     require(access["final_sha256"] == digest(final), "Edit changed after source review")
-    return dict(result, **check_cut(review, first, final))
+    clips = {row["job"]: folder / row["file"] for row in access["assets"].get("video", [])
+             if jobs.get(row["job"]) == "video"}
+    timeline_check(access["timeline"], spec["scenes"], clips, final)
+    seen = final_view(record.get("concept"), record["creative"]["selection"]["id"],
+                      {row["shot"] for row in access["timeline"]}, access["final_sha256"])
+    return dict(result, **check_cut(review, first, final), **seen)
 
 
 if __name__ == "__main__":

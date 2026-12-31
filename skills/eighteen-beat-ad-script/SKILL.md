@@ -137,3 +137,7 @@ Order of work: first run the written brand sheet check in F2 and stop if it retu
 ## Changelog
 
 v0.1.1 (2026-12-29): Required a written brand sheet before generating reader-facing creative, and replaced organization-specific wording with generic wording.
+
+## Idea before frames
+
+Before this step, follow [idea development](../../docs/idea-development.md). For each beat or panel record start state, event, end state, what the viewer infers, the claim source and the shot. Test the rough without the pitch. If readers cannot get it, change the failed premise or mechanism and retest before polishing.
