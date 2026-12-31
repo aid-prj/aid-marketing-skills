@@ -102,6 +102,19 @@ def allowed_fonts(tokens):
     return fams
 
 
+def font_list(value):
+    return [part.strip().strip('"').strip("'").lower() for part in value.split(",")]
+
+
+def font_roles(design):
+    """Extra faces the brand declares, such as one for its logo or tagline, keyed by CSS variable."""
+    roles = {}
+    for spec in design.get("typography", {}).values():
+        if isinstance(spec, dict) and isinstance(spec.get("css_variable"), str) and isinstance(spec.get("stack"), str):
+            roles[spec["css_variable"]] = font_list(spec["stack"])
+    return roles
+
+
 def lint_file(path, tokens, mode="standard"):
     with open(path, "r", encoding="utf-8") as f:
         text = f.read()
@@ -110,6 +123,7 @@ def lint_file(path, tokens, mode="standard"):
     design, colors, reason = resolve_design(tokens, mode)
     allowed_cols = allowed_colors_for_mode(tokens, mode)
     allowed_fams = allowed_fonts(design)
+    roles = font_roles(design)
     if not reason:
         violations.append({
             "code": "MISSING_DESIGN_REASON",
@@ -151,6 +165,8 @@ def lint_file(path, tokens, mode="standard"):
             return False
         if kind == "font" and key == "--font-primary":
             return True  # Device default when no brand font is supplied.
+        if kind == "font" and key in roles:
+            return key in declarations and all(font_list(val) == roles[key] for val in declarations[key])
         if kind == "color" and key in palette:
             return all(isinstance(palette[key], str) and HEX_RE.fullmatch(val)
                        and norm_hex(val) == norm_hex(palette[key]) for val in declarations.get(key, []))

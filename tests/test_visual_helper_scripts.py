@@ -119,6 +119,30 @@ class TokenLint(Fixture):
         self.assertEqual(r.returncode, 2)
 
 
+class FontRoles(Fixture):
+    """A brand's second face passes only through its own declared variable and stack."""
+
+    def lint(self, declared):
+        with open(self.tokens, encoding="utf-8") as f:
+            tokens = json.load(f)
+        tokens.setdefault("typography", {})["wordmark"] = {"css_variable": "--font-wordmark", "stack": '"Logo Face", sans-serif'}
+        roles = os.path.join(self.tmp, "roles.json")
+        with open(roles, "w", encoding="utf-8") as f:
+            json.dump(tokens, f)
+        page = os.path.join(self.tmp, "roles.html")
+        with open(page, "w", encoding="utf-8") as f:
+            f.write('<html data-design-tokens="x"><style>:root { --font-wordmark: ' + declared
+                    + '; } .w { font-family: var(--font-wordmark); }</style><body></body></html>')
+        r = run("token_lint.py", page, "--tokens", roles, "--json")
+        return [v["code"] for v in json.loads(r.stdout)["results"][0]["violations"]]
+
+    def test_declared_stack_passes(self):
+        self.assertNotIn("UNRESOLVED_TOKEN", self.lint('"Logo Face", sans-serif'))
+
+    def test_other_font_under_the_role_variable_fails(self):
+        self.assertIn("UNRESOLVED_TOKEN", self.lint('"Comic Sans MS", sans-serif'))
+
+
 class VisualGate(Fixture):
     def registry(self, status="registered"):
         p = os.path.join(self.tmp, "template_registry.json")
