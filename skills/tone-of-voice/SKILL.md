@@ -1,7 +1,7 @@
 ---
 name: tone-of-voice
-version: "1.0.1"
-description: "Set a brand's voice from its positioning and from real writing, put it on one page (voice phrase, three \"We're X, never Y\" contrasts, good news, bad news, asking to act), and write every later text in it without sounding like AI. Use when someone wants a brand voice or tone of voice, before writing posts, articles, mails or notices for a brand, or when a text sounds generic or like AI."
+version: "1.1.0"
+description: "Set a brand's voice from its positioning and from real writing, put it on one horizontal slide (personality, voice phrase, three \"We're X, never Y\" contrasts, good news, bad news, asking to act), and write every later text in it without sounding like AI. Use when someone wants a brand voice or tone of voice, before writing posts, articles, mails or notices for a brand, or when a text sounds generic or like AI."
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
@@ -44,19 +44,20 @@ Most bad "brand voice" is a mix-up of 2 and 3: every text gets the same shape, a
 
 ## What comes out
 
-**1. The one page,** as a picture, in the brand's language. Its boxes, in this order:
+**1. The one page: a horizontal slide,** drawn as a picture, in the brand's language. On it, in this order:
 
-1. voice phrase, two to five words, with its two edges: too safe, too far
-2. from the strategy: reader and moment, positioning, benefit, who speaks
+1. from the strategy: who it's for, what's different, what they get
+2. **the brand's personality,** from the brand sheet, and beside it the voice phrase: how that person talks
 3. three contrasts, "We're X, never Y", each with a line written our way and the same message on the wrong side
 4. same voice, another day: good news, bad news, asking someone to act
-5. for every writer: who speaks, how sentences end, words we use, words we don't
-6. the real pieces it comes from
-7. the rival test and its result, and what is still open
+
+A second slide behind it is for the people who write: the positioning whole, the two edges (too safe, too far), who speaks, how sentences end, words we use and don't, the real pieces it comes from, the rival test and what isn't known yet.
 
 **2. The voice file** behind it, with the picked passages whole. It's private, because it holds other people's writing.
 
 **3. Texts** written from both, each through part 3.
+
+**The page isn't finished until it reads like a person wrote it.** Every line on it goes through [ja-en-anti-slop](../ja-en-anti-slop/SKILL.md). A stranger reads both slides and marks each line that is odd or needs a second look. Another stranger sees only our lines and says who wrote them: they should describe the brand's personality. How: [the one-page brand voice](references/voice-page.md), section 7.
 
 **The page isn't finished until a rival's line has failed on it.** A reader who knows nothing of the work gets the phrase and the contrasts, and real lines by rivals mixed with ours, and says which words of the page each line breaks. A rival's line breaks none? It got through: redo the contrast, not the line. How it's done and what to redo: [the one-page brand voice](references/voice-page.md), section 6.
 
@@ -90,4 +91,4 @@ This applies to every line in this skill and its files. The work may be for good
 - [references/shelf.md](references/shelf.md): real pieces sorted by manner, with links. Read it for the board.
 - [references/thirty-tips.md](references/thirty-tips.md): tips against AI-sounding text and what each did. Look things up in it.
 - [references/HISTORY.md](references/HISTORY.md): what changed, what was tested and what wasn't.
-- [template/render_page.py](template/render_page.py): draws the page.
+- [template/render_page.py](template/render_page.py): draws the slide and the one behind it.

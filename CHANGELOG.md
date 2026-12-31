@@ -7,6 +7,12 @@ This list covers the library as a whole. The newest version is at the top.
 - brand-holotype 1.30.0: `references/competitor-choice.md` finds what the reader would really hand in, buy or do without the offer, and tells the source of growth, category competitor, benefit competitor and tools apart. Router Section 0B runs it before the sheet.
 - positioning-statement 1.10.0: the comparison comes from the sheet; a different finding is reported for the person to decide.
 
+## 2027-01-01: the voice page is a horizontal slide that reads like a person wrote it
+
+- [tone-of-voice](./skills/tone-of-voice/SKILL.md) 1.1.0: the page is a 16:9 slide with less on it and larger type, in a real text face. It shows the brand's personality from the brand sheet beside the voice phrase. What only writers need stands on a second slide.
+- Every line goes through [ja-en-anti-slop](./skills/ja-en-anti-slop/SKILL.md). One stranger marks odd lines; another says who wrote them, and should describe the brand's personality.
+- Run again on the three made-up businesses with AI readers. Two passed; the insurance one failed, was redone and passed narrowly. Not yet tried with a real owner's customers or a smaller model.
+
 ## 2027-01-01: a horizontal slide for every output, and four checks for positioning
 
 - Every chain skill without its own sheet now has `template/slide.json`, drawn by `scripts/render_slide.py` as a 16:9 slide; rules in `templates/slide.md`, pointed to from `docs/run-evidence.md`.
