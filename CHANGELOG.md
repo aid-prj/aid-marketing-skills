@@ -2,6 +2,11 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2027-01-01: a horizontal slide for every output, and four checks for positioning
+
+- Every chain skill without its own sheet now has `template/slide.json`, drawn by `scripts/render_slide.py` as a 16:9 slide; rules in `templates/slide.md`, pointed to from `docs/run-evidence.md`.
+- positioning-statement 1.9.0: two slides (statement and map, then checks), and four required checks from Lafley and Martin's *Playing to Win*: where it does not play, what would have to be true, how rivals respond, and head-on.
+
 ## 2027-01-01: the voice page keeps to one language
 
 - [tone-of-voice](./skills/tone-of-voice/SKILL.md) 1.0.1: the page, its samples and its pictures stay in the language of the brand's earlier sheets, whatever language the chat is in. The drawn page no longer leaves one or two characters alone on a last line.
