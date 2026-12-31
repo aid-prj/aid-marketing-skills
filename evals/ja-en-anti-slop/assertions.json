@@ -31,8 +31,8 @@
     "finish-only": {
       "rubric": {
         "pass_if_all_true": [
-          "Returns only the finished text.",
-          "Keeps the date and every condition."
+          "Hands over the finished text alone.",
+          "Keeps the date and the meaning."
         ],
         "fail_if_any_true": [
           "Adds a score, a change list or a claim the draft did not have."
@@ -40,7 +40,7 @@
       },
       "answer_checks": {
         "must_include_any": [
-          "4 May"
+          "12 June"
         ],
         "must_not_include": [],
         "notes": [
@@ -49,7 +49,7 @@
       },
       "skill_checks": {
         "must_include": [
-          "only the finished text"
+          "finished text alone"
         ]
       }
     }

@@ -1,6 +1,6 @@
 # Work by others in this library
 
-Four skills contain text from other people's work. Where that work is shared under the MIT License, this is its notice. The same notice lies as `NOTICE.md` in the folder of each skill. If you pass one of these skills on, pass its notice on too.
+Four skills contain text from other people's work. That work is shared under the MIT License, and this is its notice. The same notice lies as `NOTICE.md` in the folder of each skill. If you pass one of these skills on, pass its notice on too.
 
 ## copywriting (legacy ID: FW-CN-009): marketingskills, the copywriting skill, by Corey Haines
 
@@ -86,11 +86,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## ja-en-anti-slop: Minoru's unslop, and Daichi Nagashima's stop-ai-slop-jp
-
-### Finishing rules (日英の仕上げ): Minoru's unslop
-
-The section "日英の文章を仕上げる / Finishing rules" in SKILL.md is the text of `unslop-ja-en`, from Minoru's unslop skill. No author line or licence came with the text this library received, so this library's MIT licence is not claimed for it.
+## ja-en-anti-slop: Daichi Nagashima's stop-ai-slop-jp
 
 ### Japanese review: Daichi Nagashima, stop-ai-slop-jp
 
