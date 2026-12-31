@@ -2,7 +2,7 @@
 name: brand-holotype
 legacy_id: brand-holotype
 description: "Define a brand's Brand Holotype Model (ブランド・ホロタイプ・モデル, 音部大輔) after strategy is set: the eight-element fixed definition (purpose and cause, market and competitors, target, benefit, features, equity, personality, icon) that every later expression and decision is judged against, delivered as a checked sheet and a verified filled template image. Use when a brand definition must be written, rebuilt, checked, or kept consistent over time, or when later work needs the locked brand sheet."
-version: "1.26.0"
+version: "1.27.0"
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
@@ -89,6 +89,8 @@ A sheet can hold and still read badly when a box speaks in another box's voice. 
 2. **Definition:** keep in a box only what that box is for. Move or cut the rest.
 3. **Words:** take out each word and read again. If the meaning stays, leave it out. This is for the words on the sheet, never for a skill's or a source's text.
 4. **Show the change:** give old → new beside the sheet. Approved lines change only on the owner's yes.
+5. **Examples are not features:** an example the owner gives shows what they mean. It goes on the sheet only if this product does it and the owner asks for it.
+6. **First-time reader:** have someone who has seen nothing else read every line. Rewrite any line they cannot explain at once, or read two ways. Show the sheet only when none is left.
 
 ## Required Evidence Inputs
 
