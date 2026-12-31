@@ -66,6 +66,17 @@ The seven fields are produced in that order inside the framework output, and the
 Fix Field 1 first: identify the document, its issuer, its date, and its stated total; record the strategy source (the owner's statement, or the `corporate-marketing-intake` record where available); record the price range basis status in one of its three forms. Read the document against the strategy as supplied and write Field 3; write Field 2 from what survives the same reading plus the internal consistency checks. Run the structural price check (arithmetic, double pricing, priced scope against described scope) and, only where a range basis exists, the range comparison; write Field 4. Walk the described work end to end and list what it needs that the document omits or leaves unpriced; write Field 5. List every consequential number with no source, period, or denominator; write Field 6. Apply the Master's edges and write Field 7: one verdict, its resting findings, the questions before signing, and any condition a signature must carry. Branches: no strategy supplied, Field 3 records the check as not run and no strategy is reconstructed from the document; no range held, Field 4 carries structural findings only and no market judgment in either direction; document incomplete, Field 1 names the missing part and the verdict reflects it.
 ---
 
+## Buyer stakes check before approval
+
+Run this before the verdict in Field 7. It adds no field and no market price: report it inside Field 7, as a finding, a condition or an owner's question.
+
+- Set the total outlay, including the unpriced items from Field 5, against the size of the owner's operation (or of the budget unit that pays), the other needs competing for the same working money, and what waiting would cost over the next three to nine months (or the period this owner's own cycle makes realistic). Use only supplied or looked-up facts and mark estimates.
+- If the operation cannot plausibly earn the outlay back, say so, and propose a smaller scope to ask the issuer for, or not signing.
+- If the facts to judge this are missing, name them as questions for the owner. Do not guess the owner's finances.
+- Don't use when: the purchase is small enough that losing all of it would not change any other decision, or the person asked only for a check of arithmetic, wording or one clause.
+
+Lineage: this check draws on Blair Enns (Pricing Creativity) and Peter Drucker on profit and risk. The wording and the steps are this library's own, not theirs.
+
 ## Required reading (part of this skill)
 
 The files below are part of this skill, not optional background. Read each one at the point named and follow it exactly. If a file cannot be read, stop and say so instead of continuing without it.

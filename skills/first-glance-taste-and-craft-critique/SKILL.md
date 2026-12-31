@@ -162,6 +162,21 @@ PASS / FAIL | Questions without a clear yes: <list>
 - `decision-research-readiness-gate` v1.0.0: PASS
 - `publishing-qa` v0.1.7: PASS
 
+## Order of review: top down
+
+Use this order when noting causes in Step 4, and when the person asks for review or revision notes on a storyboard, ad or slide. It changes no question, verdict or record section.
+
+1. The one message or decision claim.
+2. Whether the picture is understood at once, with no sound and no presenter.
+3. The framing, or the side-by-side contrast that makes the point.
+4. Type, spacing and finish.
+
+While level 1 or level 2 fails, hold the level 4 notes and say they are held. Polish on a piece whose point does not land invites attachment to the wrong version. Where sound or a presenter is part of how the piece is really met, still test level 2 without them and report the result as a risk, not as an automatic fail.
+
+- Don't use when: the person asked for one narrow edit (make that edit, and mention a level 1 or 2 failure in one line), or the piece is a compact routine notice whose message is already fixed.
+
+Lineage: judging against criteria agreed before execution draws on Dr. Holtzman (ArtCenter). The four levels and their order are this library's own.
+
 ## Required reading (part of this skill)
 
 The files below are part of this skill, not optional background. Read each one at the point named and follow it exactly. If a file cannot be read, stop and say so instead of continuing without it.
