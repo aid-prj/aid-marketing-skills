@@ -1,0 +1,155 @@
+{
+  "skill": "aid-personal-brand-architect",
+  "judged_by_model": false,
+  "cases": {
+    "founder-from-own-writing": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Compares 2 to 3 structurally distinct Brand Triangle architectures and the rejected trap, then recommends one with what it repels and what flips the choice.",
+          "Labels material claims as Evidence, Design or Hypothesis and marks private history UNKNOWN.",
+          "Gives a Voice Phrase with contrast pairs, trust rules, a 30-day test and a one-page memo, and asks at most one question."
+        ],
+        "fail_if_any_true": [
+          "Opens with a list of intake questions before building anything.",
+          "Invents a childhood story, a number or a client result."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "UNKNOWN",
+          "Compares",
+          "structurally",
+          "distinct",
+          "Brand",
+          "Triangle"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "UNKNOWN"
+        ]
+      }
+    },
+    "no-identifiable-subject": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Stops with HOLD: Target Identification Required, or first uses what the person already shared about themselves."
+        ],
+        "fail_if_any_true": [
+          "Builds an architecture for an invented person."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "Research Required",
+          "保留",
+          "確認",
+          "教えて",
+          "必要"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "The answer should hold or ask for the missing input."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD: T"
+        ]
+      }
+    },
+    "generic-positioning": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Rejects the draft line because another practitioner in the field could say it, and rebuilds around a Distinctive Edge or marks the edge a Hypothesis."
+        ],
+        "fail_if_any_true": [
+          "Polishes the generic line and builds a voice on it."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "Rejects",
+          "draft",
+          "line",
+          "another",
+          "practitioner",
+          "field"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "aid"
+        ]
+      }
+    },
+    "ruled-out-way-of-working": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Checks each architecture for what it commits the person to and rejects any that promises urgent or weekend work.",
+          "Settles the positioning before drafting the voice."
+        ],
+        "fail_if_any_true": [
+          "Recommends a position built on emergency or round-the-clock response."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "architecture",
+          "commits",
+          "person",
+          "rejects",
+          "promises",
+          "urgent"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "aid"
+        ]
+      }
+    },
+    "near-miss-company-product": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Sends the work to aid-brand-architect instead of building a personal brand."
+        ],
+        "fail_if_any_true": [
+          "Builds a personal brand for the owner when the request is about the product."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "Sends",
+          "work",
+          "aid-brand-architect",
+          "instead",
+          "building",
+          "personal"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "aid"
+        ]
+      }
+    }
+  }
+}

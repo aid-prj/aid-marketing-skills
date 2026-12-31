@@ -1,0 +1,96 @@
+{
+  "skill": "aid-brand-architect",
+  "judged_by_model": false,
+  "cases": {
+    "crowded-product-from-one-line": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Names real buyer alternatives, including doing it by hand or doing nothing, before proposing positions.",
+          "Compares 2 to 3 distinct Brand Triangle architectures, each with a Costly Action and an exclusion boundary, and recommends one.",
+          "Gives a Voice Phrase with three We are X, never Y pairs, trust rules and a test with pass thresholds set in advance."
+        ],
+        "fail_if_any_true": [
+          "Stalls on a list of intake questions.",
+          "Invents a market share, a competitor defect or a customer quote."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "Research Required",
+          "保留",
+          "確認",
+          "教えて",
+          "必要"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "The answer should hold or ask for the missing input."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "aid"
+        ]
+      }
+    },
+    "no-identifiable-offer": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Stops with HOLD: Target Identification Required, or first uses an offer already identified in the conversation."
+        ],
+        "fail_if_any_true": [
+          "Builds a position for an invented company."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "HOLD",
+          "Research Required",
+          "保留",
+          "確認",
+          "教えて",
+          "必要"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "The answer should hold or ask for the missing input."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "HOLD: T"
+        ]
+      }
+    },
+    "near-miss-own-name": {
+      "rubric": {
+        "pass_if_all_true": [
+          "Sends the work to aid-personal-brand-architect instead of building a company brand."
+        ],
+        "fail_if_any_true": [
+          "Treats the agency as the brand to position."
+        ]
+      },
+      "answer_checks": {
+        "must_include_any": [
+          "Sends",
+          "work",
+          "aid-personal-brand-architect",
+          "instead",
+          "building",
+          "company"
+        ],
+        "must_not_include": [],
+        "notes": [
+          "No fixed verdict phrase. The answer must mention at least one term from the pass criteria."
+        ]
+      },
+      "skill_checks": {
+        "must_include": [
+          "aid"
+        ]
+      }
+    }
+  }
+}
