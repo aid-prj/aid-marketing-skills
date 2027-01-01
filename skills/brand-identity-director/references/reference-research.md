@@ -29,6 +29,16 @@ A reference that only shares a principle, a feeling or a visual job fails. Princ
 
 **When a kind of object cannot be found in use,** say so and say why. Never fill its place with a look-alike. Where the public example differs from the locked thing in who reads it, say that beside the piece.
 
+**The second gate: among the best designed of its kind.** The gate above makes a reference relevant, which is not enough. A reference is shown only when it is also one of the best-designed examples of its kind, not a typical one. Both gates must pass.
+
+- **Find who does this kind of object best, at run time.** For each locked thing, before looking for pieces, search for the design studios and design-led companies that make this kind of object, the design-led publications that carry it, and the design awards that judge it. Write down what was found and where, as that run's sources. A source is a place to start, never a pass: an ordinary piece from a well-known maker or a winners' list still fails.
+- **Test each one:** would a top designer save this to their own reference board? Judge the whole piece at full size, with the subject and the maker's name set aside.
+- **Drop the ordinary.** Anything that looks like a normal corporate slide, a stock layout or a template fails, however well it fits the first gate.
+- **Say what makes each one exceptional:** one plain line under the piece on what in its design is done unusually well, not what the piece does or is about. When that line cannot be written, the piece fails.
+- **When a kind has no exceptional example in use,** say so, with what was searched, and show fewer. Never lower the bar to fill a place.
+
+Count what the second gate drops apart from what the first one drops, and say why for each.
+
 ## Whole finished pieces: what the person picks
 
 Taking a colour from one work and a layout from another, and picturing the result, is an art director's work. Do not ask the person for it. Show finished pieces and do the taking apart yourself. Where another line of this page says to group the references by visual job, to pick job by job, or to keep about 10 to 12 works by job, this section wins.
@@ -132,6 +142,7 @@ One work can count for more than one line. It counts for more than one visual jo
 | Job | which visual job it answers; when more than one, what it gives for each |
 | Seen | concrete facts on the page or image |
 | Kind and use | which locked thing it is the same kind of, how it is used, and its date |
+| Exceptional | what in the design is done unusually well, in plain words |
 | Takes | the principle taken, written after the person's picks |
 | Leaves | what is deliberately not taken |
 | Becomes | what it turns into for this brand |

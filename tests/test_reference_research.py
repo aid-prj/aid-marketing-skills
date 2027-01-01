@@ -85,6 +85,17 @@ class ReferenceResearch(unittest.TestCase):
                        "Never fill its place with a look-alike"):
             self.assertIn(phrase, section)
 
+    def test_a_reference_is_also_among_the_best_of_its_kind(self):
+        text = read(RESEARCH)
+        start = text.index("**The second gate")
+        self.assertLess(text.index("## What is being designed now"), start)
+        self.assertLess(start, text.index("## Whole finished pieces"))
+        section = text[start:text.index("## Whole finished pieces")]
+        for phrase in ("Both gates must pass", "at run time", "never a pass",
+                       "would a top designer save this to their own reference board", "Drop the ordinary",
+                       "Say what makes each one exceptional", "show fewer"):
+            self.assertIn(phrase, section)
+
     def test_taste_is_judged_in_order(self):
         text = read(TASTE)
         levels = re.findall(r"^\d\. \*\*(.+?)\*\*", text, re.M)
