@@ -2,13 +2,17 @@
 name: perception-flow
 legacy_id: perception-flow
 description: "Map and design customer perception shifts step by step using the Perception Flow Model (パーセプションフロー・モデル)."
-version: "0.3.9"
+version: "0.4.0"
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
 # SKILL: perception-flow Perception Flow® Model （パーセプションフロー・モデル) v0.3.5
+
+## The first requirement: it clicks
+
+Before the reader test, the form rules, the sheet and every delivery rule here, read [references/click.md](references/click.md) and follow it. Nothing is shown until every stimulus lets the reader change their own view, each line follows from the step before and the approved steps upstream, and the flow ties to the brand and strategy. A line that only states the answer fails.
 
 ## Run from whatever you are given
 

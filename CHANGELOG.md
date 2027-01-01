@@ -2,6 +2,14 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2027-01-01: every decision is derived, never made up
+
+- [The stage board](./docs/creative-decisions.md#every-decision-is-derived-never-made-up), which every skill opens, and the [chain router](./docs/Marketer_Problem_Spectrum_Chain_Router_v6.md): each decision shows the earlier decisions and research it comes from and why they lead to it. With no source it is researched, and marked unproven if nothing turns up. No text was removed.
+
+## 2027-01-01: a reader journey has to click before it is shown
+
+- [perception-flow](./skills/perception-flow/SKILL.md) 0.4.0: "it clicks" is the first requirement, ahead of the reader test and the format. The reader changes their own view at every step, each line follows from the line before and the approved steps upstream, and it ties to the brand and strategy. A stimulus that only states the answer now fails, in the scoring rules and in the checker. Nothing is shown until it clicks. No text was removed.
+
 ## 2027-01-01: writing and slides are planned from the reader's side
 
 - [The stage board](./docs/creative-decisions.md#plan-how-it-will-be-read-before-writing-or-building-it), which every drafting and slide skill opens: before drafting, decide what the reader gets at a glance and what from a full read, then sketch the whole piece and check it from the reader's side before producing it. No new step, stop or question.

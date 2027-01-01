@@ -2187,6 +2187,10 @@ def check(record, sheet=None, panel=None, voc=None, reaction_panel=None, reactio
     ids = [x.get("id") if isinstance(x, dict) else None for x in items]
     if len(items) != 7 or any(not isinstance(i, int) or isinstance(i, bool) for i in ids) or sorted(ids) != list(range(1, 8)):
         return errors + ["record must contain stimuli 1 to 7 exactly once each"], lines
+    for x in sorted(items, key=lambda x: x["id"]):
+        told = stimulus_states_answer(x.get("stimulus"), x.get("to"))
+        if told:
+            errors.append(f"stimulus {x['id']}: STIMULUS_STATES_ANSWER: {told}")
 
     sheet_items = None
     if sheet is not None:
@@ -3828,6 +3832,31 @@ def check_v5_structure(data, strict=True):
     return errors, lines
 
 
+def stimulus_states_answer(stimulus, to_text, threshold=0.5):
+    """Backstop for the click: a box that mostly repeats the next perception states the answer.
+
+    Measures how much of the to-perception's wording already sits in the box.
+    It catches copied answers only. A paraphrased answer is for the scorer.
+    """
+    if not isinstance(stimulus, str) or not isinstance(to_text, str):
+        return None
+    if not stimulus.strip() or not to_text.strip():
+        return None
+    if _has_japanese(to_text):
+        n = DEFAULT_RESTATE_JP_NGRAM + 1
+        want = _jp_ngrams(_norm(to_text), n, JP_RESTATE_STOPWORDS)
+        have = _jp_ngrams(_norm(stimulus), n, JP_RESTATE_STOPWORDS)
+    else:
+        want = {s for _, s in _en_tokens(to_text, EN_RESTATE_STOPWORDS)}
+        have = {s for _, s in _en_tokens(stimulus, EN_RESTATE_STOPWORDS)}
+    if len(want) < 3:
+        return None
+    ratio = len(want & have) / len(want)
+    if ratio >= threshold:
+        return f"the box already holds {ratio:.0%} of the next perception's wording"
+    return None
+
+
 def main(argv):
     args = list(argv[1:])
     patterns = None
@@ -3913,6 +3942,11 @@ def main(argv):
             flag = capability_ending(text, patterns) if isinstance(text, str) else None
             if flag and forms.get(n) != WITNESSED_EVENT:
                 problems = problems + [f"capability-ending backstop: final clause ends with {flag}"]
+            states = data.get("states") if isinstance(data, dict) else None
+            if isinstance(states, list) and len(states) == 8 and isinstance(states[n], dict):
+                told = stimulus_states_answer(text, states[n].get("perception"))
+                if told:
+                    problems = problems + [f"STIMULUS_STATES_ANSWER: {told}"]
             print(f"stimulus {n}: form " + ("PASS" if not problems else "FAIL"))
             for problem in problems:
                 print(f"  {problem}")

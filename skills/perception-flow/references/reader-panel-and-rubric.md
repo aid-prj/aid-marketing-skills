@@ -2,6 +2,14 @@
 
 Read this together with [writing-stimuli.md](writing-stimuli.md) before any stimulus is drafted, and again before the maker pretest and the non-maker review are scored.
 
+## First, it has to click
+
+Read [The first requirement: it clicks](click.md) before this file. The panel, the floors and the checker below come after it, and a passing score never stands in for it.
+
+- A box that says the next perception, or the answer to it, fails before any score.
+- An answer that reaches the next perception by repeating what the box says is `restated`, even when the reader connects it to their own work. Count it as reached only when their words come from what they saw, tried or compared.
+- Where the box names something the reader meets, show that thing to the reader. A score given on the description alone does not count.
+
 ## Objective
 
 A stimulus passes only when the readers who will actually meet it reach the next perception. A pretest written by the maker can pass while an independent review fails, when the maker's simulated readers are more cooperative, or are judged more loosely, than the reviewer's. In one recorded case the maker pretest scored 9 to 10 of 10 on every stimulus, and the blind non-maker review scored 5 to 6 of 10 on the same boxes. The gap came from the readers and the judging, not from the text. The fix is to lock who reads and how answers are judged before drafting, and to make both tests use that same lock.

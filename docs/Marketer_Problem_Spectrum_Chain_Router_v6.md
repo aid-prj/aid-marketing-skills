@@ -108,6 +108,8 @@ At each step reuse current approved work within its scope. Check the actual deci
 
 ## 0S. Method only: each framework asks, the run researches, the sheet shows why (v6.0.48; applies to every chain run)
 
+Every decision at every step also follows [every decision is derived, never made up](creative-decisions.md#every-decision-is-derived-never-made-up).
+
 Keep working sheets visible throughout. A stage board still requires the choice in [Section 0C](#0c-creative-decisions) before creative production, even when sample research or output planning has already begun.
 
 This section wins over every line in this router, its wiring notes and addenda, and the skills it calls that keeps framework work out of sight: plain conclusions only, show the sheet on request, one combined answer, reply length caps, hidden framework or field names, or one visual card per run. Section 0R (no stopping) stays in force: sheets are shown as the chain runs and wait for no approval. Internal codes, check records and skill IDs stay hidden as before.
