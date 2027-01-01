@@ -2,6 +2,10 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2027-01-02: what a brand board holds
+
+- [brand-identity-director](./skills/brand-identity-director/SKILL.md) 0.4.1: [the brand board](./skills/brand-identity-director/references/brand-board.md) is one composed sheet with the wordmark, the brand in use where it really meets its people, each colour with its job and code, the lockup and type hierarchy, and one photo treatment. No text was removed.
+
 ## 2027-01-02: build from the picked brands' own pictures, and deliver a brand board
 
 - [brand-identity-director](./skills/brand-identity-director/SKILL.md) 0.4.0: when the picks are whole brands, the run attaches those brands' own pictures, names each design element's job in the prompt without looks or ideas of its own, checks for anything copied, and varies the liked result one thing at a time ([method](./skills/brand-identity-director/references/from-picked-brands.md)). The skill's output is now a brand board that reads on a phone. No text was removed.

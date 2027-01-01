@@ -29,6 +29,21 @@ class PickedBrandsBoard(unittest.TestCase):
         self.assertIn("**The output is a brand board,**", text)
         self.assertIn("It reads on a phone", text)
 
+    def test_the_board_shows_the_real_places_the_brand_meets_people(self):
+        text = read(BASE + "references/brand-board.md")
+        for line in (
+            "Variations, tests and candidates are for choosing; they are not the board",
+            "where this brand really meets its people",
+            "Each colour with its job and its code",
+            "One consistent photo treatment",
+            "disclaimer lines",
+            "where its user meets and uses it",
+            "exactly as a user would see it",
+            "no placeholder bars",
+        ):
+            self.assertIn(line, text)
+        self.assertIn("references/brand-board.md", read(BASE + "SKILL.md"))
+
 
 if __name__ == "__main__":
     unittest.main()
