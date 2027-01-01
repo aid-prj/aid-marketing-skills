@@ -1,6 +1,6 @@
 ---
 name: tone-of-voice
-version: "1.2.0"
+version: "1.3.0"
 description: "Set a brand's voice from its positioning and from real writing, put it on one horizontal slide (personality, voice phrase, three \"We're X, never Y\" contrasts, good news, bad news, asking to act), and write every later text in it without sounding like AI. Use when someone wants a brand voice or tone of voice, before writing posts, articles, mails or notices for a brand, or when a text sounds generic or like AI."
 ---
 
@@ -51,13 +51,13 @@ Most bad "brand voice" is a mix-up of 2 and 3: every text gets the same shape, a
 3. three contrasts, "We're X, never Y", each with a line written our way and the same message on the wrong side
 4. same voice, another day: good news, bad news, asking someone to act
 
-A second slide behind it is for the people who write: the positioning whole, the two edges (too safe, too far), who speaks, how polite we are, how sentences end, words we use and don't, the real pieces it comes from, the rival test and what isn't known yet.
+A second slide behind it is for the people who write: the positioning whole, the two edges (too safe, too far), who speaks, what this person stands behind, how polite we are, how sentences end, words we use and don't, the real pieces it comes from, the rival test and what isn't known yet.
 
 **2. The voice file** behind it, with the picked passages whole. It's private, because it holds other people's writing.
 
 **3. Texts** written from both, each through part 3.
 
-**The page isn't finished until it reads like a person wrote it.** Every line on it goes through [ja-en-anti-slop](../ja-en-anti-slop/SKILL.md). A stranger reads both slides and marks each line that is odd or needs a second look. Another stranger sees only our lines and says who wrote them: they should describe the brand's personality. A third reads them as the customer who has never met the brand, and marks each as too casual, right or too stiff: **how polite a brand is, is decided on its own and not taken from the personality.** How: [the one-page brand voice](references/voice-page.md), section 7.
+**The page isn't finished until it reads like a person wrote it.** Every line on it goes through [ja-en-anti-slop](../ja-en-anti-slop/SKILL.md). A stranger reads both slides and marks each line that is odd or needs a second look. Another stranger sees only our lines and says who wrote them: they should describe the brand's personality. A third reads them as the customer who has never met the brand, and marks each as too casual, right or too stiff: **how polite a brand is, is decided on its own and not taken from the personality.** A fourth is asked whether this person, at their best, would really say each line, and how it could be taken badly. **The personality decides more than the sound. It decides the conduct:** how this person recommends, owns a mistake and asks, and what they'd never say. That is worked out before the first line, and every later line is held to it. How: [the one-page brand voice](references/voice-page.md), section 7.
 
 **The page isn't finished until a rival's line has failed on it.** A reader who knows nothing of the work gets the phrase and the contrasts, and real lines by rivals mixed with ours, and says which words of the page each line breaks. A rival's line breaks none? It got through: redo the contrast, not the line. How it's done and what to redo: [the one-page brand voice](references/voice-page.md), section 6.
 

@@ -1,6 +1,6 @@
 ---
 name: ja-en-anti-slop
-version: "2.0.0"
+version: "2.1.0"
 description: "Finish or review a Japanese or English draft so it stops sounding AI-written, keeping its meaning. Use when text reads stiff, uniform or AIっぽい. A Japanese draft can also get a scored review."
 ---
 
@@ -30,10 +30,10 @@ Finishing is a wording pass. The files below are used only for how to find and f
 - A sales word that states nothing anyone could check is an AI tell and may go. A promise of an effect or result is a claim: keep it and ask.
 
 - **Japanese draft.** Run passes 3 to 7 of the procedure in [references/japanese-review.md](references/japanese-review.md), with [references/rules.md](references/rules.md) and the source named in [references/background.md](references/background.md). Hand over only the rewritten text. As that review's decision trail says, a fix that would change the meaning stays out of the text: leave the wording and ask about it after the text.
-- **English draft.** Use [humanizer](../humanizer/SKILL.md) for the English AI tells and hand over only its rewritten text. Then run the five checks below.
+- **English draft.** Use [humanizer](../humanizer/SKILL.md) for the English AI tells and hand over only its rewritten text. Then run the six checks below.
 - **Both languages in one draft.** Treat each part in its own language and keep the parts in order. Do not translate.
 
-## 毎回見る5点 / Five checks in every pass
+## 毎回見る6点 / Six checks in every pass
 
 In the Japanese review, use the fuller form under "Library additions" in [references/rules.md](references/rules.md).
 
@@ -44,3 +44,4 @@ In the Japanese review, use the fuller form under "Library additions" in [refere
 3. **翻訳調と言わない組み合わせ / Pairs nobody says.** 声に出して読み、その分野の人が言わない組み合わせを、実際に使う言い方に替える。迷い、調べられないときは原文を残す。 Read it aloud and replace literal translations and word pairs that people in the field do not say. If unsure and unable to check, keep the original.
 4. **確かめていない数と主張 / Unchecked numbers and claims.** 件数、範囲の言い切り、完了の報告、効果の約束を下書きと材料で確かめる。合わないもの、裏づけが取れないものは、推測で直さず本文は変えないで、本文のあとで書き手に尋ねる。 Check counts, sweeping claims, "done" reports and promised effects against the draft and the material supplied. Never fix one by guessing. Leave the claim as it is and ask about it after the text. Do not question facts the writer plainly knows.
 5. **読点とかっこ / Crowded sentences.** 読み返さないと追えない文は語順を変えるか分け、要らない読点を取る。かっこの要る中身は本文に組み込み、情報は落とさない。 Reorder or split a sentence that takes two readings. Fold a needed aside into the sentence, keep brackets the reader checks against (readings, units, sources), and lose no information.
+6. **話し手の振る舞い / Conduct, and the worst reading.** 相手に向けて言っている文は、まず「このブランドの人柄なら、頼ってくれている相手に本当にこう言うか」を考える。人柄や声の決まりがあればそれに照らし、なければ書き手の役目で信用されている人を思い浮かべる。どんな人柄でも、自分がすすめたこと、出した数字、約束、失敗は、話し手が引き受ける。相手に渡して離れる行は、その人が言う言い方に直す。次に、急いでいて、前に嫌な思いをしていて、書き手を知らない人になって一行ずつ読む。「この文は、どう悪く取れるか」「この人は何を一人でやることになるか」を先に考える。ふつうの読み手が本当にそう受け取りそうな行は、丁寧でも正しくても直す。語尾をやわらげるのでは直らない。抜けていること（すすめる案と理由、こちらがすること、いつまでか）を、下書きと材料にある事実で足す。足す事実がないとき、約束の大きさなど意味が変わるときは本文を変えず、どう取られるかと直す案を本文のあとで伝える。 First ask of each line that speaks to somebody: would this brand's personality, at its best, really say this to somebody who counts on them? Use the brand's voice file or sheet. Without one, think of somebody trusted in the writer's role. Whatever the personality, the speaker keeps their own part: their advice, numbers, promises and mistakes. A line that hands those over is put the way this person would say it. Then read it as a busy reader who has been let down before and doesn't know the writer. Ask first how it could be taken badly and what it leaves them to do alone. If a sensible reader could really hear that, mend it, however polite and correct it is: add what is missing from facts in the draft or the material (what we recommend and why, what we do, by when). If the facts are missing or the meaning, a promise included, would change, leave the line and give the reading and your suggestion after the text. The whole check: [the last pass](../../docs/creative-decisions.md#the-last-pass-before-anything-is-shown), number 6.

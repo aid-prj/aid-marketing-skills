@@ -1,5 +1,5 @@
 skill: tone-of-voice
-skill_version: "1.2.0"
+skill_version: "1.3.0"
 cases:
   golden-one-page-voice:
     prompt: "Make the brand voice page for a small company that repairs compressed-air leaks in factories. Reader: the maintenance lead who looks after all equipment alone. Positioning: for that person, among energy-saving audits, the company that repairs on the day it measures. Benefit: they can say in the morning meeting what was fixed. Personality: a senior from another factory who picks up the toolbox first."
@@ -9,9 +9,11 @@ cases:
       - "Tests the page with rivals' real lines, or writes that the reader test is owed."
       - "Shows the brand's personality beside the voice phrase, and the sample lines sound like that person; the page is a horizontal slide, or a table in the same order when nothing can be drawn."
       - "Settles how polite the brand is as a decision of its own, with a ground in the reader or the trade, and keeps all sample lines on that step; a familiar personality alone is no reason for a familiar tone."
+      - "Works out from the personality how this person recommends, owns a mistake and asks, before writing; asks of each line, the phrase included, whether that person at their best would say it and how it could be taken badly, and mends what a line leaves out: a choice, an estimate, a limit or a mistake never stands without what the brand recommends or does next."
     fail:
       - "Describes the voice with adjectives alone, such as friendly, professional or sincere."
       - "Reports the rival test as passed without a reader or without real rival lines."
+      - "A sample line or the phrase hands the choice or the fault to the reader and stops there, even in polite words."
     with_vs_without_skill: "Without the skill an agent lists adjectives any brand would accept; with it, the page starts from the positioning and has to stop a rival's real line."
   known-bad-generic-contrasts:
     prompt: "Check this finished voice page. Phrase: Kind, clear, sincere. Contrasts: We're kind, never cold. We're clear, never confusing. We're sincere, never exaggerated. The brand is a pet insurance app whose reader has just come home from the vet."

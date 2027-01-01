@@ -18,6 +18,8 @@ Mixed order, names covered. Give it to somebody who knows nothing about the job:
 > 3. 人が書いたもの、機械が書いたものはどれですか。どこで分かりましたか。
 > 4. 作りが同じに見えるものはどれですか。
 
+Does the text speak to somebody about their choice, their money, their work or their trouble? Then a second new reader, in that person's place, gets it alone and is asked whether the person in the personality line, at their best, would say it, how each line could be taken badly, and what it leaves them to do alone: the question stands in [the one-page brand voice](voice-page.md), section 7, number 6. The four questions above don't bring this out.
+
 | What they say | What it means | Go to |
 |---|---|---|
 | the weak text did fine | the test sleeps. Take another reader, throw this result away | 3 |
@@ -30,6 +32,8 @@ Mixed order, names covered. Give it to somebody who knows nothing about the job:
 | "too neat", "a little play", "made as a piece" | everything in it pays off | 2.5, *not too well built*; better, the owner's own telling, 2.2 |
 | had to read a line twice | who did it is missing | 2.6 |
 | "somebody playing a part" | the voice sits only in the endings | 2.2, and line 8 |
+| felt dropped, blamed, talked down to, pushed, or promised too much, even as an aside | the line says what we think and not what we do for them | 2.5: what we recommend and why, what we do next, or a smaller promise. Then a new reader |
+| "a good one wouldn't say that" | the line was put together from rules, or the voice file has no conduct | 2, the paragraph before step 5: say it whole, as this person would |
 | read by the wrong person | right text, wrong reader. Test again with the reader it's for | 3 |
 
 A real text sometimes gets called a machine too. So look at the reasons, and at where yours stands among the real ones, not at the verdict alone. One reader from the brand's own customers counts for more than ten AI chats.

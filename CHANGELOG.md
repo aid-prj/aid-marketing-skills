@@ -2,6 +2,13 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2027-01-01: the personality sets how a brand behaves, and every line is held to it
+
+- [The stage board](./docs/creative-decisions.md), which every skill opens, has a new rule for any line a brand or owner says to someone: work out from the personality how this person recommends, gives an uncertain number, owns a mistake, refuses and asks, before the first line. Under every personality lies one floor: the speaker keeps their own part.
+- Its [last pass](./docs/creative-decisions.md#the-last-pass-before-anything-is-shown) has a sixth check, conduct: would this person, at their best, say this, and how could the reader take it badly? One "no" fails the line, whatever else it passed.
+- [tone-of-voice](./skills/tone-of-voice/SKILL.md) 1.3.0: conduct is worked out before the contrasts, stands on the second slide, and has a reader of its own.
+- [ja-en-anti-slop](./skills/ja-en-anti-slop/SKILL.md) 2.1.0: the same check in the wording pass.
+
 ## 2027-01-01: how polite a brand is, is decided and checked
 
 - [tone-of-voice](./skills/tone-of-voice/SKILL.md) 1.2.0: politeness is settled on its own, from the reader and the trade, and no longer follows from the personality. A reader in the customer's place marks every sample line as too casual, right or too stiff before the page is shown.
