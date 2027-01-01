@@ -2,7 +2,7 @@
 name: brand-identity-director
 legacy_id: brand-identity-director
 description: "Turn a brand strategy and its names into rendered brand identity boards (Brand Identity Director): visual direction drawn from the strategy, researched references shown first, a separate image for each viable visual direction, with a recommendation. Use after naming, or when a brand needs a logo, visual identity or full brand board."
-version: "0.3.0"
+version: "0.3.1"
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
@@ -49,6 +49,7 @@ When the definition is missing, start the [brand sequence](../../docs/Marketer_P
 
 1. **From naming to boards.** Keep the naming comparison on one image. Develop full boards for names taken forward into identity work. With no names yet, run the loop first. When the person brings a name, board that name.
 2. **Visual directions.** For open identity work, aim for about three genuinely distinct visual directions in total. Adjust to the request and the research. Show each viable direction on its own board, mark the recommendation and omit weak alternatives. If none qualifies, explain what needs to change.
+   When checks leave fewer than the person needs to choose from, search or draft again before showing, as [the look order](references/look-order.md) says under when checks cut the choices. This applies to references, directions and boards alike.
 3. **Boards are images in the chat,** never only a written description. Show each by the first way the environment can do: an image generation tool, giving it the researched reference images as inputs; an artifact or canvas; code that saves a PNG. Say in one line which way was used. Verify and embed the actual image directly. If no rendering path works, deliver the board text and record image delivery as incomplete.
 4. **References first.** Show the researched reference images or their links before the directions; this is part of the answer, not a stop for approval of the references themselves. The person's pick from them is a real stop: show them numbered, ask once which make them stop, up to three, end the message there and wait, with no direction, draft or recommendation of your own beside them. Directions are made only from the picks, as [the stage board](../../docs/creative-decisions.md) says.
 5. **Files the method names that are not in this library** (a shared protocol, artifact contracts, a vocabulary page, a source index and companion skills marked "not part of this library") are not needed: this page and its references stand on their own.

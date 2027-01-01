@@ -2,6 +2,11 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2027-01-02: when checks cut the choices, find more
+
+- [brand-identity-director](./skills/brand-identity-director/SKILL.md) 0.3.1: when checks leave fewer references, directions or boards than the person needs to choose from, the run searches or drafts again before showing. The checks stay as they are, and a short set is shown only after new passes bring nothing more, with how short it is and what was searched. No text was removed.
+- New test: tests/test_refill_after_checks.py.
+
 ## 2027-01-01: a look follows a shown order from the strategy
 
 - [brand-identity-director](./skills/brand-identity-director/SKILL.md) 0.3.0: new [look order](./skills/brand-identity-director/references/look-order.md). A changed strategy, target, benefit or personality reopens an approved look; visual jobs and tensions, the reader's world and category codes, then one page of tone and manner the person approves before any example search; then their picks, a direction and the full look. Every shown step says what the person is meant to do. No text was removed.
