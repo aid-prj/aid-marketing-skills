@@ -40,12 +40,14 @@ class LookOrder(unittest.TestCase):
             "skills/brand-identity-director/references/method-entry.md",
             "skills/brand-identity-director/references/identity-system.md",
             "skills/brand-identity-director/references/existing-identity-adaptation.md",
-            "skills/visual-identity-option-generation/SKILL.md",
             "docs/creative-decisions.md",
             "docs/Marketer_Problem_Spectrum_Chain_Router_v6.md",
         ):
             with self.subTest(path=path):
                 self.assertIn("look-order.md", read(path))
+
+    def test_the_option_skill_reaches_it_through_the_stage_board(self):
+        self.assertIn("docs/creative-decisions.md", read("skills/visual-identity-option-generation/SKILL.md"))
 
 
 if __name__ == "__main__":

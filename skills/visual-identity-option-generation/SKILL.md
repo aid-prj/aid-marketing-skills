@@ -1,12 +1,11 @@
 ---
 name: visual-identity-option-generation
-version: "1.0.3"
+version: "1.0.2"
 description: "Layer 1 brand-agnostic skill for generating and screening visual-identity and logo-lockup option sets via the project image routing config. Enforces objective cascade, generator-led reference research, full-brief and real-asset handoff, complete lockups only, pre-scoring stylistic-range checks, live-size reader tests, and non-maker picks. For resizing an approved master, see brand-visual-lock-and-series-consistency. Returns HOLD: Research Required when inputs are missing."
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
 **Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
-**A new or reopened look** follows [the look order](../brand-identity-director/references/look-order.md) first: no option is made before the person has approved the page of tone and manner and picked real examples.
 
 # Visual Identity Option Generation
 
@@ -34,7 +33,7 @@ This applies to every line in this skill and its files. The work may be for good
 - Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## F1 Header block
-Skill slug: visual-identity-option-generation | Skill: Visual Identity Option Generation | Skill version: v1.0.3 (2027-01-01) | Layer: Layer 1 brand-agnostic domain capability (brand-agnostic, model-agnostic, tool-agnostic) | Scope: generating, screening, and testing a stylistically diverse option set for a brand visual identity, logo lockup, wordmark pairing, or profile header identity before locking one approved master.
+Skill slug: visual-identity-option-generation | Skill: Visual Identity Option Generation | Skill version: v1.0.2 (2026-12-29) | Layer: Layer 1 brand-agnostic domain capability (brand-agnostic, model-agnostic, tool-agnostic) | Scope: generating, screening, and testing a stylistically diverse option set for a brand visual identity, logo lockup, wordmark pairing, or profile header identity before locking one approved master.
 
 Core objective: a visual-identity or logo-lockup option set that reaches the owner looks professionally stylish, covers a genuinely different range of styles, and is complete (every asset in place), so the owner never has to steer the generation himself.
 
