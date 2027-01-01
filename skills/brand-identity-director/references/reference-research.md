@@ -8,6 +8,18 @@ What stays as before:
 - No colour or type is carried over from an earlier run, a sheet or a template.
 - Every reference stays inside the decided direction.
 
+## Whole finished pieces: what the person picks
+
+Taking a colour from one work and a layout from another, and picturing the result, is an art director's work. Do not ask the person for it. Show finished pieces and do the taking apart yourself. Where another line of this page says to group the references by visual job, to pick job by job, or to keep about 10 to 12 works by job, this section wins.
+
+- **Show each piece as it met the public:** a whole ad, poster, book cover, article header or thumbnail, never a cut-out detail, a type specimen or a design-system page.
+- **Take pieces from where the reader already is,** in the brand's language first: popular thumbnails, article headers, business book covers, ads for work tools and the like.
+- **Each piece passes both bars.** This reader likes it or it is well regarded, shown by a named fact such as an award, a sales or ranking place or a like count; where no such fact is found, say so beside the piece. And it is clearly well made, judged at full size: strong type and spacing, a professional finish. Drop loud or cheap-looking thumbnails and template ads, even when they got clicks. Popularity alone does not qualify a piece.
+- **Show about 12, and fewer rather than pad.** Each image is sharp enough to judge on a phone.
+- **Designers' archives and specimen sources are for judging craft,** not for the set the person picks from.
+- **Ask for up to 3 the person likes as a whole,** and wait. Numbers are enough.
+- **The six visual jobs are your analysis.** After the picks, take each picked piece apart into type, colour, pictures, layout, marks and diagrams, note what the picks share, and draw the directions from that, saying which pick each part comes from. A picked piece may use type the brand has not chosen; type the brand has already decided still stands.
+
 ## 1. Start from the decided direction
 
 Write the visual job and the tension in one or two lines, each traced to the approved page.

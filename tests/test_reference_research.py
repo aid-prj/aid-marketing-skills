@@ -55,6 +55,17 @@ class ReferenceResearch(unittest.TestCase):
         self.assertIn("picks job by job", read(BASE + "references/look-order.md"))
         self.assertIn("job by job", read(BASE + "SKILL.md"))
 
+    def test_the_person_picks_whole_pieces(self):
+        text = read(RESEARCH)
+        start = text.index("## Whole finished pieces")
+        section = text[start:text.index("## 1. Start from the decided direction")]
+        for phrase in ("this section wins", "as it met the public", "both bars", "Popularity alone does not qualify",
+                       "fewer rather than pad", "up to 3", "The six visual jobs are your analysis"):
+            self.assertIn(phrase, section)
+        for path in (BASE + "SKILL.md", BASE + "references/look-order.md"):
+            with self.subTest(path=path):
+                self.assertIn("whole finished pieces", read(path))
+
     def test_taste_is_judged_in_order(self):
         text = read(TASTE)
         levels = re.findall(r"^\d\. \*\*(.+?)\*\*", text, re.M)

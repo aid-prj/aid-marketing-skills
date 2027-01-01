@@ -43,6 +43,8 @@ When the person changes a line, mend the page and show it again. When they later
 
 Search only inside the approved page. Show real, opened work as [the stage board](../../../docs/creative-decisions.md) says, and say under each which line of the page it serves. The person picks job by job, as [reference research](reference-research.md) says. Wait for the picks.
 
+What the person picks is up to three whole finished pieces, and the visual jobs are what the run analyses after the picks, as [reference research](reference-research.md) says under whole finished pieces. This wins over “job by job” above.
+
 Do this search as [reference research](reference-research.md) says: type jobs for each format, all six visual jobs with a search of their own for each, three search lanes, sources that can be read, about ten to twelve kept works with their annotations. Judge them with [typography taste](typography-taste.md).
 
 Search design first, as [reference research](reference-research.md) says under "Design first, meaning last": choose each work because it is good design with the right feeling, and only then check it against the page. Name the line a work serves after it is chosen. Where a work serves no single line but breaks none, say which feeling word it carries.
