@@ -12,6 +12,9 @@ This list covers the library as a whole. The newest version is at the top.
 - Added before merge: a gate on every reference. The run first reads what is locked and treats those as the things being designed; a reference passes only when it is the same kind of object used the same way, whole and in use, current, and not an ad. Failures are dropped, counted and explained. This replaces “any kind of finished design”.
 - Added before merge: a second gate. A reference must also be among the best-designed examples of its kind. The run finds the makers, publications and awards for each kind at run time, asks whether a top designer would save the piece, drops ordinary slides and templates, says what makes each one exceptional, and shows fewer when none is good enough.
 - Added before merge: no source is listed. The reference step names no source, site, studio or award; each round works out where to look from the workflow stage, the locked objects and the audience, and says why each source was chosen. This replaces the list of readable sources.
+- Added before merge: what the person has turned down is recorded across rounds, with their reasons, and every candidate is checked against it before it is shown.
+- Added before merge: a design studio's or maker's own covers and spreads count, though they are not the locked object in use. The quality bar, the date rule and no ads stay; mock-up scenes and art shown alone still fail.
+- Added before merge: each run goes to the makers' own project pages, those the person named among them, and searches design inspiration and gallery sites whose rules allow it. Naming none in the skill does not leave them out.
 - New test: tests/test_reference_research.py.
 
 ## 2027-01-01: a look follows a shown order from the strategy

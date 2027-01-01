@@ -103,6 +103,30 @@ class ReferenceResearch(unittest.TestCase):
             self.assertIn(phrase, text)
         self.assertNotRegex(text, r"https?://")
 
+    def test_rejections_are_kept_and_checked(self):
+        text = read(RESEARCH)
+        start = text.index("**What the person has turned down stays turned down.**")
+        self.assertLess(start, text.index("**The gate.**"))
+        section = text[start:text.index("**The gate.**")]
+        for phrase in ("record of rejections", "their own words and the reason", "carry it across rounds",
+                       "Check every candidate against every line of the record before showing it"):
+            self.assertIn(phrase, section)
+        self.assertIn("counting the rejection drops apart", text)
+
+    def test_makers_covers_and_spreads_count_and_nothing_else_is_let_in(self):
+        text = read(RESEARCH)
+        for phrase in ("A maker's own covers and spreads count", "Only covers and spreads are let in like this",
+                       "an invented mock-up scene and art shown on its own still fail", "Rules 3 and 4 still hold",
+                       "and so does the second gate"):
+            self.assertIn(phrase, text)
+
+    def test_makers_and_inspiration_sites_are_searched(self):
+        text = read(RESEARCH)
+        for phrase in ("open their own project pages", "any the person has named or praised",
+                       "Search design inspiration and gallery sites too", "That shuts none of them out",
+                       "robots.txt and terms allow it"):
+            self.assertIn(phrase, text)
+
     def test_taste_is_judged_in_order(self):
         text = read(TASTE)
         levels = re.findall(r"^\d\. \*\*(.+?)\*\*", text, re.M)

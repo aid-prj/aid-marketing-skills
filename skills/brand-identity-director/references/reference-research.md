@@ -14,6 +14,8 @@ This section wins over every other line in this skill about which references a p
 
 **Find where the work stands first.** Before any search, read what is already locked at this stage: the decisions, the approved layouts and the pieces the brand has said it will make. Write each locked thing down as an object and its use: what it is, who holds it, where and for what. Those are the things being designed. While channels are not yet chosen, they are these locked things, not posts for a platform. Once channels are chosen, look at what those platforms really show on screen today and design for that.
 
+**What the person has turned down stays turned down.** Before any search, read the run's record of rejections; where there is none, start one from everything they have already turned down in this work. For each rejected round or piece, write what it was, their own words and the reason, and mark a reason you worked out yourself as a guess. Add to it as soon as they reject something, keep it with the run and carry it across rounds. Check every candidate against every line of the record before showing it, and drop each one that repeats a rejected fault. A later word from them beats an earlier one.
+
 **The gate.** A reference passes only when all four hold:
 
 1. It is the same kind of object as one of the locked things, used the same way.
@@ -21,17 +23,21 @@ This section wins over every other line in this skill about which references a p
 3. It is current, mostly from the last few years, unless the step explicitly asks for history. Record its date; when no date can be found, it fails.
 4. It is not an advertisement.
 
+**A maker's own covers and spreads count.** A cover or a spread that a design studio or maker designed, opened on their own pages, may be shown although it is not the same kind of object as a locked thing (rule 1) and is a cover or a spread rather than that object in use (rule 2). Rules 3 and 4 still hold, and so does the second gate. Say beside it that it came in this way and which locked thing its design can inform. Only covers and spreads are let in like this, shown flat or photographed as made: an invented mock-up scene and art shown on its own still fail.
+
 A reference that only shares a principle, a feeling or a visual job fails. Principles come out of the person's picks afterwards and never go into the search.
 
 **Cover the whole look.** The passing set shows type, colour, images, layout, graphic devices and diagrams. Type may be the strongest, never the only one. One reference may show several of them. Say which of the six no passing reference shows.
 
-**Check before showing.** Run every candidate through the gate one by one, and record its locked thing, whether it is whole and in use, its date, and whether it is an ad. Drop each one that fails. Tell the person how many were dropped and why.
+**Check before showing.** Run every candidate through the gate one by one, and record its locked thing, whether it is whole and in use, its date, and whether it is an ad. For a maker's cover or spread let in as above, record that instead of the first two. Then run it against the record of rejections. Drop each one that fails. Tell the person how many were dropped and why, counting the rejection drops apart.
 
-**When a kind of object cannot be found in use,** say so and say why. Never fill its place with a look-alike. Where the public example differs from the locked thing in who reads it, say that beside the piece.
+**When a kind of object cannot be found in use,** say so and say why. Never fill its place with a look-alike; a maker's cover or spread let in above does not fill it. Where the public example differs from the locked thing in who reads it, say that beside the piece.
 
 **The second gate: among the best designed of its kind.** The gate above makes a reference relevant, which is not enough. A reference is shown only when it is also one of the best-designed examples of its kind, not a typical one. Both gates must pass.
 
 - **Work out where to look, at run time, fresh each round.** Start from what is being designed now and who it is for. For each locked thing, find who makes the best-designed examples of that kind of object today for this audience and culture, in the brand's own language and outside it, and where that work is recognised: by peers in the field, by awards that judge it, in curated collections and on practitioners' own reference boards. Carry no list over from an earlier round. Write each source down with why it was chosen for this round. A source is a place to start, never a pass: an ordinary piece from a well-known maker or a winners' list still fails.
+- **Go to the makers' own work.** Find the studios and individual makers whose work for this audience is the most beautiful now, any the person has named or praised among them, and open their own project pages, not only lists about them. Start from who makes beautiful work, not from the rules on the approved page.
+- **Search design inspiration and gallery sites too:** places where designers show, collect and save work. There are many. Find which of them serve this kind of object this round, and open those whose robots.txt and terms allow it. A piece from one meets the same gates as any other.
 - **Test each one:** would a top practitioner in this field save it to their own reference board? Judge the whole piece at full size, with the subject and the maker's name set aside.
 - **Drop the ordinary.** Anything that looks like a normal corporate slide, a stock layout or a template fails, however well it fits the first gate.
 - **Say what makes each one exceptional:** one plain line under the piece on what in its design is done unusually well, not what the piece does or is about. When that line cannot be written, the piece fails.
@@ -85,7 +91,7 @@ A search that starts from the approved lines tends to bring back things that act
 1. **Start from the reader and the field.** Look at what the people this brand is for already read, use and rate highly, and what serious work in their field looks like. Search for it. Mark each finding seen (with its source), guessed or unknown.
 2. **Gather what the person has already given.** Collect the design references they have handed over, praised or kept in this work, and their own words about them. Open them and write down what they share: size jumps, weights, space, grid, colour use, pictures. These set the bar. One kept for study only is not shown or copied.
 3. **Distill a few feeling words.** From the reader research, the person's words and the approved page, write about three words for how the work should feel. Show where each came from. They describe a feeling, not a subject or an object.
-4. **Search for strong design that has that feeling, whatever its topic.** Look for work a designer would call good with the subject hidden, in the style or tradition the person has asked for and in line with the references from step 2. A work does not need to be about the brand's subject or rules, but it must pass the gate: the same kind of object, used the same way.
+4. **Search for strong design that has that feeling, whatever its topic.** Look for work a designer would call good with the subject hidden, in the style or tradition the person has asked for and in line with the references from step 2. A work does not need to be about the brand's subject or rules, but it must pass the gate: the same kind of object, used the same way, or a maker's own cover or spread as the gate allows.
 5. **Let the approved page drop misfits, at the end.** Use its lines to remove a work that would break one. They never choose what to search for, and a work is never kept only because it illustrates a line.
 
 Before showing the set, cover the topic of each work and ask: is this still good design, and does it carry the feeling words? If not, drop it. When fewer works pass than section 4 asks for, show the ones that pass and say which minimum is not met.
@@ -100,10 +106,10 @@ Search in the brand's language and in English. For Japanese work that means term
 
 ## 3. Where to look
 
-This step names no source, site, studio or award. Who does good work for a kind of object, and which pages can be read, change. Work them out each round, as the second gate above says, and say why each one was chosen.
+This step names no source, site, studio or award. That shuts none of them out: studios, makers, inspiration and gallery sites and awards are all searched. Who does good work for a kind of object, and which pages can be read, change. Work them out each round, as the second gate above says, and say why each one was chosen.
 
 - **Start where an agent can actually read the page.** Open a source before counting on it. Record the ones that could not be opened and use others.
-- **Mix kinds of source.** A maker's own pages show one taste, so set them beside work that others have recognised: awards, curated collections, publications and practitioners' boards.
+- **Mix kinds of source.** A maker's own pages show one taste, so set them beside work that others have recognised: awards, curated collections, publications, practitioners' boards and design inspiration or gallery sites.
 
 Respect each site's robots.txt and terms. When a site turns the run away, record it and use another. Do not reach the same page through a copy, cache or mirror.
 
@@ -132,7 +138,7 @@ One work can count for more than one line. It counts for more than one visual jo
 | Link and creator | where it was opened, and who made it |
 | Job | which visual job it answers; when more than one, what it gives for each |
 | Seen | concrete facts on the page or image |
-| Kind and use | which locked thing it is the same kind of, how it is used, and its date |
+| Kind and use | which locked thing it is the same kind of, how it is used, and its date; for a maker's cover or spread, that it is one, which locked thing it informs, and its date |
 | Exceptional | what in the design is done unusually well, in plain words |
 | Takes | the principle taken, written after the person's picks |
 | Leaves | what is deliberately not taken |
