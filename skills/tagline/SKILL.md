@@ -2,13 +2,13 @@
 name: tagline
 legacy_id: SK-TAGLINE
 description: "Derive and test a brand tagline directly from a completed Brand Holotype Model and Perception Flow benefit proposal, stating the positive benefit in the customer's voice ('I can ___'). Use at Stage 3 of the Brand-to-Copy Chain after Perception Flow."
-version: "0.1.9"
+version: "0.1.10"
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
 **Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
-# SKILL: SK-TAGLINE Brand Tagline Derivation (タグライン設計) v0.1.9
+# SKILL: SK-TAGLINE Brand Tagline Derivation (タグライン設計) v0.1.10
 
 Before generating, compare successful examples and locate the connection each reader makes. Using the approved promise as a control, test the line and its support without the rationale. Have an independent reader state what it means and what is new. Retain the near misses and explain the lost meaning or discovery. Use the evidence to determine the number and range of viable options. See [run evidence](../../docs/run-evidence.md).
 
@@ -60,7 +60,7 @@ No candidate, draft or recommendation exists until the owner has picked. This fo
 2. Choose six to eight that differ in what they do: one calls to something, one promises, one names a moment, one is plain, one plays. At most two from the owner's trade and at most two famous ones. The owner's current line hangs beside them, named as theirs, unless they turned it down.
 3. Show them numbered: the exact words, who said them, the link, and a picture of the line where it can be shown. Above them one sentence: who this is for and what the business is there for. No praise and no pick of your own. Ask: which ones make you stop? Up to three numbers, and a word on why if they know. 目がとまったのは、どれですか？ 番号を3つまで。 End the message there.
 4. Find the part that clicked, not the line: the thing it stands for, who is speaking, how plain it is, the twist, the rhythm, the length, one word. Say back what the picks share. None picked: ask what was missing and look once more.
-5. Record each part: part, from which line, what is taken, what it becomes for this business, and one mark: picked, settled, meaning or guess. One part carries what the business is there for.
+5. Record each part: part, from which line, what is taken, what it becomes for this business, and one mark: picked, settled, meaning or guess. One part carries what the business is there for. A guessed part opens ideas and never closes them.
 6. Keep the picked lines in front of you while writing. Each candidate names the picked part that leads it. Lay each beside the line it comes from: same words or same turn is too near.
 
 Only when nobody can be asked (a scheduled or unattended run, or the owner has said to choose for them), pick yourself, mark it "my guess" and show the board with the finished lines.
@@ -102,6 +102,7 @@ From the completed Brand Holotype Model and Perception Flow sheets, extract and 
 - Initial perception shift: State 1 (current perception) -> Stimulus 1 (知覚刺激 ①) -> State 2 (new perception)
 - Brand boundaries / forbidden claims (what public copy must never say)
 - Existing Incumbent tagline (if any; state "None" if greenfield)
+- The situation the benefit is needed in, and what the customer would do instead: [keep it in play](references/rules.md#keep-the-readers-situation-in-play)
 - The whole offer: every function on the Brand Holotype Model and what each Perception Flow stimulus delivers, first to last, grouped in the order the customer meets them. Count what the customer gets from the offer; a stimulus that only informs or persuades adds no group
 
 ### Step 2: Lock the Customer-Voice Benefit Statement ("I can ___")
@@ -129,6 +130,8 @@ Read distinct tagline candidates directly off the locked `"I can ___"` benefit s
 - **Action / Imperative:** Invites the customer into the new capability with a positive verb.
 - **Contrast-Free Rhythm / Parallel:** Uses clean cadence (especially in Japanese). If the line has two halves, both express the same single promise (never problem-vs-solution, and never two different benefits joined by a comma).
 - **Ultra-Compressed Essence:** Shortest possible form (2 to 4 words EN / 8 to 14 chars JP) that still carries the one core promise cold.
+
+Draft both with and without that situation, and screen both.
 
 Hard drafting constraints:
 - Respect every Brand Holotype Model exclusion (forbidden words, unprovable claims, internal audience labels).

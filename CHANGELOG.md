@@ -2,6 +2,10 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2027-01-01: a tagline keeps the reader's situation in play
+
+- [tagline](./skills/tagline/SKILL.md) 0.1.10: record what the reader has in hand when the benefit matters and draft with and without it; a guess about the picks cannot rule ideas out; a word pointing at nothing on the page, or a line a rival could say, is mended and retested. No text was removed.
+
 ## 2027-01-01: named steps run, on record
 
 - [creative decisions](./docs/creative-decisions.md): every step a skill names is recorded as it happens; it is left out only on the person's word or a missing input, never for time or because it looks small.
