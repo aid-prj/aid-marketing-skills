@@ -35,6 +35,8 @@ Each line of the page carries, in this order:
 4. what is like this brand and what is not, as a pair,
 5. what it rules out.
 
+The page also names the feeling the look must give the reader. It is kept apart from two other things: the personality is how the brand behaves, and the benefit is what the reader gets; the feeling is what the reader has in themselves on meeting the brand. Derive it by crossing the brand with an analysis of who the target is and what they are trying to prove, gain or protect, as section 4 of the method researches them, because one feeling word calls for a different look for a different reader. Write it as a sentence the reader could say, mark it observed or guessed, and let the person approve or change it with the page.
+
 Add how anything already locked, such as type or a mark, fits. A line that could not rule a design in or out is not finished. Use what steps 1 and 2 found. Where evidence is missing, mark the line as a guess.
 
 When the person changes a line, mend the page and show it again. When they later reject a design, ask which line it fails.
@@ -42,6 +44,8 @@ When the person changes a line, mend the page and show it again. When they later
 ## 4. Real examples, and the person's picks
 
 Search only inside the approved page. Show real, opened work as [the stage board](../../../docs/creative-decisions.md) says, and say under each which line of the page it serves. The person picks up to three that make them stop. Wait for the picks.
+
+When what is being chosen is the brand's overall look and feel, compare whole art directions, not single pieces: each example is one brand shown with several pieces in use, and the brands are set side by side with like pieces, so the person can judge which gives the feeling on the page. Then follow [building from picked brands](from-picked-brands.md).
 
 ## 5. About three directions
 

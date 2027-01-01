@@ -2,6 +2,11 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2027-01-02: fixes made to finished identity work, written into the method
+
+- [brand-identity-director](./skills/brand-identity-director/SKILL.md) 0.5.0: the feeling the look must give is named apart from personality and benefit and approved with the tone page; overall look and feel is compared brand against brand; boards show only what exists today; after a look is chosen it is carried into slide templates, every framework and working document, title headers where a platform does not set them and profile icons; a part the person says to keep stays locked. No text was removed.
+- [tagline](./skills/tagline/SKILL.md) 0.1.11: words that only stress are cut, and the line's roles match the strategy. No text was removed.
+
 ## 2027-01-02: one brand board and one key visual
 
 brand-identity-director 0.4.3: a run delivers one brand board and one key visual for each brand direction, each made in a single generation, the key visual following its own board.

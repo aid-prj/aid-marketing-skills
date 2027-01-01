@@ -283,6 +283,18 @@ Document the creative direction, concrete art-direction briefs, rendered compari
 
 Do not copy source-example wording into specimen text. Derive task-specific content from the approved brand, audience, actual communication job and evidence, or identify neutral specimen content as such without creating a new brand claim. Keep the actual brand name, supported claims and necessary qualifications accurate. The supporting guide may explain the design logic at length; the board must remain visually legible.
 
+### The working pieces that follow an approved look
+
+This comes after the person has chosen the look, on top of section 10's stress test, which stays selective. A brand is used in its daily documents and accounts, so the system is not complete with a board. Make these in the approved look, editable, without waiting to be asked for each one. Take the real decks, documents, places and accounts from this business and what is already decided; do not add a channel nobody has chosen.
+
+- **Slide templates** for the decks this business really makes, with each kind of page those decks need.
+- **A template for every framework and working document** that the brand work and the business use. List them all first from the chain record, the skills that ran and the business's own documents, and make the whole list, not a selection. Keep each framework's own fields, and its author's elements and credit lines.
+- **One look everywhere.** Working sheets take the approved colour, type and layout as the public pieces do. Where an earlier locked rule says otherwise, such as a rule that keeps working sheets plain, do not follow it or drop it silently: name the rule, ask whether it changes, and record the answer.
+- **Picture headers for each place the brand publishes.** Check on that platform's own current pages or screens whether it sets the title over the picture. Where it does not, make a version with the title set on the picture in the brand's type. Where it does, keep a version without words, with calm room for the platform's title.
+- **Profile icons** for each account. Design for that platform's crop and check at the size a feed shows. By default the mark sits on one of the brand's own pictures, in a colour that reads there, as large as the crop allows; use a flat mark on plain colour when the person prefers it or the mark cannot be read over a picture. Show about three to choose from.
+
+Render and inspect every piece, and say which were not tried in the program the person will use.
+
 ## 12. Revision, delivery and handoff
 
 For a narrow revision, inspect the complete existing identity and the actual change request. Preserve a locked territory and unaffected choices, update the affected element and its dependent behaviors or applications, and refresh any board or guide content that would otherwise contradict the change. Do not rebuild the entire identity or silently modify the strategy to accommodate a local preference. Record material version changes and their reason.
