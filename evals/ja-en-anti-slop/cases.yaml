@@ -1,5 +1,5 @@
 skill: ja-en-anti-slop
-skill_version: "2.1.0"
+skill_version: "2.1.1"
 cases:
   stiff-draft:
     prompt: "この文章を確認してください。『本施策においては、顧客体験の向上を図ることが重要であると言えるでしょう。さらに、多角的な視点から検討を進めることが求められます。まさに、変革の時が来ているのです。』"

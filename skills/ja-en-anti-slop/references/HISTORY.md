@@ -17,4 +17,5 @@
 - ja-en-anti-slop 2.0.0: the finishing text that came from another author without a licence was removed at the owner's request, with the rules that existed only to let it win a clash. The Japanese review's own rules apply again as written. Finishing now runs the Japanese review's passes, or humanizer for English, then the five checks.
 
 ## Version note (2027-01-01)
+- ja-en-anti-slop 2.1.1: the sixth check now carries a floor for every brand: no line shows a trait a reader would hold against a person.
 - ja-en-anti-slop 2.1.0: a sixth check, conduct and the worst reading. A brand line had passed the wording, politeness and personality checks and was turned down by the owner as irresponsible (無責任). The wording pass is the last pass most texts get, so the check stands here as well as in the library's last pass. It is the library's own, kept apart from the pinned primary. No text was removed.

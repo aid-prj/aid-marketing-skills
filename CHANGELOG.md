@@ -2,6 +2,13 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2027-01-01: no brand shows a fault, whatever its personality
+
+- [The stage board](./docs/creative-decisions.md): a floor that no personality, wish for edge or habit of the trade overrides. The personality decides how a brand is responsible, honest and respectful, never whether. Edge stays as far as the reader enjoys or respects it. The last pass asks of every line which trait the reader would give the speaker.
+- [brand-holotype](./skills/brand-holotype/SKILL.md) 1.31.0: a personality that carries a fault no longer passes the sheet's own test.
+- [tone-of-voice](./skills/tone-of-voice/SKILL.md) 1.4.0: a fault in the personality, the phrase or a contrast is replaced by the strength that was meant before any line is written, and the owner is told.
+- [ja-en-anti-slop](./skills/ja-en-anti-slop/SKILL.md) 2.1.1: the same floor in its sixth check.
+
 ## 2027-01-01: the personality sets how a brand behaves, and every line is held to it
 
 - [The stage board](./docs/creative-decisions.md), which every skill opens, has a new rule for any line a brand or owner says to someone: work out from the personality how this person recommends, gives an uncertain number, owns a mistake, refuses and asks, before the first line. Under every personality lies one floor: the speaker keeps their own part.

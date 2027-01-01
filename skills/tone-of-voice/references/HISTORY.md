@@ -1,5 +1,18 @@
 # History
 
+## 1.4.0 (2027-01-01)
+
+The owner went one step further: no brand should sound irresponsible or have any negative trait. 1.3.0 had a floor for responsibility only, and a personality with a fault in it could still be written as given.
+
+- Section 2: no personality may hold a fault. What a reader would hold against a person is replaced by the strength that was meant, before any line is written, and the owner is told.
+- Section 4: the edge never lands on the reader; the X of a contrast is never a fault, not even a proud one.
+- Section 7: the customer says in one word what sort of person is speaking.
+- The same floor stands in the library's shared document, the brand sheet's personality test and the wording pass.
+
+**What was tried,** with new AI readers, on two made-up brands whose sheets ask for trouble: a skincare shop as "the brutally honest friend who doesn't care what you think" (English) and a bathhouse as a foul-mouthed stubborn old man who says "leave if you don't like it" (Japanese). Both faults were named, replaced and reported. A blind reader gave every line of both a good word, said "yes, I'd take it badly" to none, and still found a clear edge in both. Small gaps stayed: a fault owned up to, without a word on what the people it reached do today.
+
+**What wasn't tried:** real owners and customers, a smaller AI.
+
 ## 1.3.0 (2027-01-01)
 
 An owner turned down a page because its phrase and a sample line sounded irresponsible: they offered help and then left the decision with the reader. The owner's remark on it: shouldn't the personality and the voice set such standards?

@@ -47,7 +47,14 @@ Copy these lines into the voice file **as they stand**, each with the document a
 
    - **Take the personality at its best.** A colleague means a good one, a joker means one you'd still lend your keys to. Answer from *this* person: a cheeky one owns a mistake differently from a quiet one. An answer that fits every brand isn't finished.
    - **Look at a real one.** Open one to three passages in which somebody like this advises, admits or asks, one person to another: a letter, an interview, an answer to a customer. The picked pieces often can't show it, because a post is told to a crowd. None to be had? Mark the answers as guesses.
-   - **One floor lies under every personality: the speaker keeps their own part.** The reader decides what is theirs to decide. Our advice, our numbers, our promises and our mistakes stay ours, and no line hands them over or walks away from them. Does the personality on the sheet go below that floor ("carefree, leaves it to you")? Then the sheet has a manner and no conduct. Keep the manner, and tell the owner what you added.
+   - **No personality may hold a fault.** Before you answer the table, read the personality line, and later each contrast and the phrase, as the reader: is there a trait in it they'd hold against a person (irresponsible, careless, arrogant, cold, evasive, pushy, scornful, or one of their own naming)? Then it isn't used as it stands. Write the strength that was meant, and go on with that:
+
+     | On the sheet | The fault a reader hears | The strength to keep | Where the edge stops |
+     |---|---|---|---|
+     | the trait, as written | in their words | what it does for them | the point where they'd stop enjoying or respecting it |
+
+     The personality decides how this brand is responsible, honest and respectful, never whether. Show the owner the mended line beside theirs. An approved line stays on the brand sheet until they agree, and the voice is written from the strength meanwhile.
+   - **The first thing the floor asks: the speaker keeps their own part.** The reader decides what is theirs to decide. Our advice, our numbers, our promises and our mistakes stay ours, and no line hands them over or walks away from them. Does the personality on the sheet go below that floor ("carefree, leaves it to you")? Then the sheet has a manner and no conduct. Keep the manner, and tell the owner what you added.
    - It goes into the voice file as **CONDUCT**, and in one line on the second slide ("What they stand behind"), because every writer after you writes from that slide. It's a decision of the brand: the owner sees it and can change it.
 5. **Three contrasts,** by section 4.
 6. **The voice phrase,** last, out of the three.
@@ -90,6 +97,7 @@ A line that needs a fact uses one from the record. There is none? Write it with 
 **A contrast is "We're X, never Y".** X is something a reader can hear. Y is where X goes wrong when it's overdone, or what the usual sound does.
 
 - **It has two roots:** a strategy line, and something the picked pieces do or the brand's own text does. Only one root? It's taste, or it's theory. Go back.
+- **X is never a fault, not even a proud one.** "We don't flatter" can be lived as truthful or as rude. Write the strength, so that no writer can read it the other way.
 - **Y must tempt.** A sensible company does Y on an ordinary day and thinks it's good. "Clear, never confusing" forbids what nobody wants. Turn X round: would a good company be proud of the opposite? No → it's a poster value. Throw it out.
 - **The three look at different sides:** one at what we say or leave out, one at how we stand to the reader, one at **how a sentence of ours sounds**. Without the last, an honest line in the manner of a ministry gets through.
 - **Say it the way you'd tell a new colleague,** in the natural form of your language. "We're X, never Y" is the thought, not a mould to pour words into. Somebody who hears it once can repeat it and knows what to do.
@@ -118,6 +126,7 @@ A line that needs a fact uses one from the record. There is none? Write it with 
 
 **Every line shows the conduct.** A line can sound like the personality, stand on the right step of politeness, stop every rival, and still be one this person would be ashamed of. The usual cause: it was put together from the brand sheet's words and the length of the box, and nobody asked what it says about the speaker. "The customer decides" is a good value. Said to the customer, it's somebody stepping back.
 
+- **The edge never lands on the reader.** A tease, a hard truth or a refusal is aimed at the problem, at us, or at the usual way of doing things. Would this reader, in this moment, smile or nod? Then it stays. Would they feel small, brushed off or hurried? Then it goes, and the strength under it stays.
 - **Say it whole, then shorten.** Imagine the one reader across the table. Write what this person would tell them, as long as it takes. Then cut it to the box. The speaker's part got lost? Take a smaller subject for that box. Never keep the thinner line because it fits.
 - **When it can't all fit, this stays, in this order.** First, what the reader would be left alone without. In a mistake: that it was ours, how those it reached are now (safe, paid back, still waiting), that we're sorry, what we've done. In a recommendation: the pick and its reason. In a warning or an uncertain number: what to do about it, or what we do. In something new: what the reader may do with it, as an offer and not as if they'd agreed. "We can now" with nothing in it for them is an announcement. Then the detail. What had to go stands in the next box or in the voice file: one fact may fill two boxes when the second says the rest of our part. Each box still has to be fair to the reader when it's read alone.
 - **Bad news stands in the main clause.** Told in passing, inside a sentence about our help, it reads as hidden.
@@ -209,13 +218,13 @@ One "too casual" or "too stiff" that names a word is enough to change that line.
 
 6. **The conduct, asked openly.** The same customer as in 5, but a new reader, so that nothing they've been asked before leads them. They get the phrase as a line said to them, and our lines:
 
-> A. The company describes itself as this person: [the personality line, and the conduct]. Think of the best one like that you know. For each line: would they say this, in these words, to somebody who counts on them? Yes or no, and for a no, what they'd say instead. What does the speaker take on, and what is left to you?
+> A. The company describes itself as this person: [the personality line, and the conduct]. Think of the best one like that you know. For each line: would they say this, in these words, to somebody who counts on them? Yes or no, and for a no, what they'd say instead. What does the speaker take on, and what is left to you? From this line alone, what sort of person is speaking: one word, good or bad?
 > B. You're tired, the last company let you down, and you don't know this one. For each line: how could you take it badly? One or two words of your own, and copy the part that does it. Would you really take it that way: yes, a little, no? After this line, who does what? Is anything left for you to deal with alone? At the end: which promise do you think they can't keep?
 
-> A. この会社を人にたとえると、こういう人です。［人柄の一行と、振る舞い］ あなたの知っている中で、いちばん信用できるそういう人を思い浮かべてください。一行ずつ、その人は、頼ってくれている相手に、この言葉で言いますか。「はい／いいえ」で答え、「いいえ」なら、その人ならどう言うかを書いてください。話し手は何を引き受けていて、何があなたに残りますか。
+> A. この会社を人にたとえると、こういう人です。［人柄の一行と、振る舞い］ あなたの知っている中で、いちばん信用できるそういう人を思い浮かべてください。一行ずつ、その人は、頼ってくれている相手に、この言葉で言いますか。「はい／いいえ」で答え、「いいえ」なら、その人ならどう言うかを書いてください。話し手は何を引き受けていて、何があなたに残りますか。この一行だけを読んで、話し手はどんな人だと思いますか。よい所でも悪い所でも、ひと言で。
 > B. 疲れていて、前の会社には嫌な思いをさせられ、この会社のことは知りません。一行ずつ答えてください。悪く取ると、どう取れますか。自分の言葉でひと言と、そう取れる部分を写してください。本当にそう取りそうですか（はい／少し／いいえ）。この文のあと、誰が何をしますか。あなたが一人で何とかすることになるものはありますか。最後に、守れなさそうな約束はどれですか。
 
-Don't name the fault you're looking for, and don't give them a list: they'd look for that and pass by the rest. Every "no" in A and every "yes" in B is mended. Two or more "no"? Then the lines didn't come from the conduct: go back to it in section 2 and write them new, instead of patching them. The reader says "no" to a line that follows the conduct? Then the conduct itself is wrong. A "little" is mended or gets a written reason. Mend what the line leaves out and not its manners, then ask a new reader, because the mend can bring a new fault.
+Don't name the fault you're looking for, and don't give them a list: they'd look for that and pass by the rest. Every "no" in A, every bad word for the speaker, and every "yes" in B is mended. Two or more "no"? Then the lines didn't come from the conduct: go back to it in section 2 and write them new, instead of patching them. The reader says "no" to a line that follows the conduct? Then the conduct itself is wrong. A "little" is mended or gets a written reason. Mend what the line leaves out and not its manners, then ask a new reader, because the mend can bring a new fault.
 
 **Each reader only answers what they're asked.** The proofreader finds grammar, the customer in 5 finds manners. When one of them adds a remark outside their question ("it feels a bit like being let go"), that's the most valuable thing in the report. Carry it over to 6. It never disappears because the question it answered wasn't asked.
 
@@ -234,6 +243,7 @@ Before you show it:
 - [ ] The three situations are there, and sound like one person.
 - [ ] The personality on the slide is the one from the brand sheet, and a reader who saw only our lines described that person.
 - [ ] How polite: the step is written down with its ground, all six lines stand on it, and a reader in the customer's place marked none of them too casual or too stiff.
+- [ ] No fault in the personality, the phrase, a contrast or a line: a reader's one word for the speaker was never one they'd hold against a person. What was mended, and the strength kept in its place, was told to the owner.
 - [ ] Conduct: it was worked out from the personality before the lines, stands in the voice file, and in one line on the second slide. A new reader said of every line, the phrase included, that this person at their best would say it, and nothing of the speaker's is left with the reader. No worst reading marked "yes" is left, every "a little" is mended or has its reason written down, and every remark from the other readers was followed up.
 - [ ] Every line went through the clean-up skill, and a stranger read both slides. Nothing they stumbled over is left.
 - [ ] Looked at in half size: the phrase is seen first, no line breaks inside a word or a phrase, nothing is crowded.
