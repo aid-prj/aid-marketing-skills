@@ -1,6 +1,6 @@
 # The brand board
 
-The board is one composed sheet that shows the identity as a system. Variations, tests and candidates are for choosing; they are not the board.
+The board is one composed sheet that shows the identity as a system. Variations, tests and candidates are for choosing; they are not the board. A key visual or poster is a different output: when a board is asked for, never return a key visual, and let no single picture or piece dominate the sheet.
 
 ## What it must hold
 
@@ -20,6 +20,7 @@ It also says, in one line each, who the look is for, against what and with which
 
 ## How to make it
 
+- Make the board in a single generation from the references: one request that names everything the board must hold, with its exact wording and values. Do not generate the elements separately and assemble them.
 - Work out the touchpoints first, from the locked strategy and journey, and say which stage each one serves.
 - When the identity is built from picked brands, follow [building from picked brands](from-picked-brands.md): the board is made from those brands' own pictures and the element jobs, not from this project's earlier drafts. One direction has one board.
 - Set colour codes and type specimens from the real values and fonts. Take colour values from the board's own pictures.

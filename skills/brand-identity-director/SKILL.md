@@ -2,7 +2,7 @@
 name: brand-identity-director
 legacy_id: brand-identity-director
 description: "Turn a brand strategy and its names into rendered brand identity boards (Brand Identity Director): visual direction drawn from the strategy, researched references shown first, a separate image for each viable visual direction, with a recommendation. Use after naming, or when a brand needs a logo, visual identity or full brand board."
-version: "0.4.1"
+version: "0.4.2"
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.

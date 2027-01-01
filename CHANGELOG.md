@@ -2,6 +2,10 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2027-01-02: a brand board is not a key visual
+
+brand-identity-director 0.4.2: asking for a board returns the board, never a key visual or poster, and no single picture dominates the sheet. The board is made in a single generation from the references, not assembled from separately generated elements.
+
 ## 2027-01-02: what a brand board holds
 
 - [brand-identity-director](./skills/brand-identity-director/SKILL.md) 0.4.1: [the brand board](./skills/brand-identity-director/references/brand-board.md) is one composed sheet with the wordmark, the brand in use where it really meets its people, each colour with its job and code, the lockup and type hierarchy, and one photo treatment. No text was removed.
