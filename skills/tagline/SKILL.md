@@ -2,13 +2,13 @@
 name: tagline
 legacy_id: SK-TAGLINE
 description: "Derive and test a brand tagline directly from a completed Brand Holotype Model and Perception Flow benefit proposal, stating the positive benefit in the customer's voice ('I can ___'). Use at Stage 3 of the Brand-to-Copy Chain after Perception Flow."
-version: "0.1.6"
+version: "0.1.7"
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
-# SKILL: SK-TAGLINE Brand Tagline Derivation (タグライン設計) v0.1.6
+# SKILL: SK-TAGLINE Brand Tagline Derivation (タグライン設計) v0.1.7
 
 Before generating, compare successful examples and locate the connection each reader makes. Using the approved promise as a control, test the line and its support without the rationale. Have an independent reader state what it means and what is new. Retain the near misses and explain the lost meaning or discovery. Use the evidence to determine the number and range of viable options. See [run evidence](../../docs/run-evidence.md).
 
@@ -47,7 +47,29 @@ This applies to every line in this skill and its files. The work may be for good
 - If the Brand Holotype Model or the benefit proposal is missing, stop. Do not invent the benefit.
 - A line that fails the non-tagline filter is dropped before selection.
 - A line that stands for only one part of the offer is dropped, however well it reads.
+- A shortlist is not reported while a skill under "Skills this step runs" is neither run nor explained.
 - A previously locked tagline is not reused until it is re-checked against the current strategy.
+
+## Skills this step runs
+
+A tagline draws on more of the library than this file. Open each skill below at the point named, run it on this line job with this file's rules in force, and record in the Working Record what it found. Where a skill cannot finish for lack of evidence, record the gap and continue the draft. Where a skill's own rule conflicts with this file, such as the positive-benefit, one-promise or whole-offer rule, this file decides and the conflict is recorded. These skills add tests and drafting steps; none of them replaces a test in F6.
+
+| When | Skill | What it does for the line |
+| --- | --- | --- |
+| Before drafting | [research-skills-before-iterating-output](../research-skills-before-iterating-output/SKILL.md), pre-draft check | Reads the research receipt of each skill in this table and says whether any needs a refresh first. |
+| Before drafting | [stac-objective-setting](../stac-objective-setting/SKILL.md) | Locks what this line must change in the reader and how it is scored, before any line exists. |
+| Before drafting | [levels-of-awareness-and-sophistication](../levels-of-awareness-and-sophistication/SKILL.md) | Says what a line beside the name must do for this market: explain what the offer is, or give a reason to care. |
+| Before drafting | [tone-of-voice](../tone-of-voice/SKILL.md) | The decided voice filters every candidate. Run it first when no voice is decided. |
+| Drafting (Step 4) | [copywriting-craft-ja](../copywriting-craft-ja/SKILL.md), any language | Reader language and insight, many angles written before any judging, first cut, ten cold readers, sound check, one sub-line. A failed set is written again from a new insight, not patched. |
+| Screening (Step 5) | [unique-selling-proposition](../unique-selling-proposition/SKILL.md) | Tests each surviving line's claim: true, not claimed by rivals, and strong enough to matter to the buyer. |
+| Screening (Step 5) | [honesty-and-ai-disclosure](../honesty-and-ai-disclosure/SKILL.md), and [fact-checking-ja](../fact-checking-ja/SKILL.md) or [fact-checking-en](../fact-checking-en/SKILL.md) when the line or sub-line carries a checkable claim | Finds promises and claims the evidence does not carry. |
+| Before showing | [sway-audit](../sway-audit/SKILL.md) | Reads what each shortlisted line actually pushes the reader to think and do, against what it is meant to do. |
+| Before showing | [ja-en-anti-slop](../ja-en-anti-slop/SKILL.md), Finish | Removes AI wording from every line and every word shown beside it. |
+| After testing | [output-score-ledger](../output-score-ledger/SKILL.md), then the post-QA check of `research-skills-before-iterating-output` | Records the scores and says whether a skill needs research before the next round. |
+
+Not run on the line itself: `brand-mantra` (an internal phrase); `positioning-statement`, `ries-trout-positioning` and `zag-only-test` (they settle the position, which arrives here as an input); `copywriting`, `scientific-advertising`, `storybrand-sb7` and `slippery-slide-and-triggers` (pages and full sales messages); `line-editing-ja` (running prose); `cta-achievement-reader-test` (a finished piece with a locked action, at release). Run one of them when the owner asks for it or the placement needs it.
+
+The report to the owner says which of these ran and which did not, with the reason.
 
 ## F5 Step-by-step derivation procedure
 

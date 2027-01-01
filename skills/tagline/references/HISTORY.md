@@ -1,5 +1,7 @@
 ## F12 Changelog
 
+- v0.1.7 (2027-01-01): The step now names and runs the library skills that write and test a short line, with their place in the procedure, and records each as run or explained. Reason: a run used this file and the anti-slop finish only and skipped the copy craft, objective, claim and audit skills. All earlier rules are kept.
+
 - v0.1.6 (2027-01-01): A line stands for the whole offer. The anchor step now lists every function and every journey stimulus, the benefit is written to serve all of them, and an eighth test drops a line that reads as one feature or one step. The one-promise rule, the read-off-the-flow rule and all earlier tests are kept. Reason: a run delivered lines that each covered one part of the offer only.
 
 - v0.1.4 (2026-12-29): Added the objective-first one idea per line check to the doctrine, benefit locking, drafting, screening, and revalidation. Supporting ideas move to the bio or sub-line. Replaced internal framework codes with readable names and moved brand-specific visual and naming references to the generic Brand Voice / House Style input slot.
