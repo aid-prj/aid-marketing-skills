@@ -4,8 +4,8 @@ version: "1.0.3"
 description: "Layer 1 brand-agnostic skill that keeps every size, scene, or wording version of a brand visual consistent with one approved master. Every version is derived from the approved master, never from another version, and checked side by side against it. The brief has three parts: invariants, scene, and lighting that keeps the product's true colour. The fixed description stays identical, and only one named slot changes per version. Returns HOLD: Research Required when a required input is missing."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Brand Visual Lock and Series Consistency
 

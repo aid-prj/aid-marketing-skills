@@ -4,8 +4,8 @@ version: "1.0.5"
 description: "Aligns sales and marketing in two modes: B2B lead handoff (lead criteria, two-way service levels, rejection reasons, shared outcome measures) and B2C or consumer-goods brand-to-sales alignment (one-page pitch sheet, brand versus price-promotion tension, sales briefings, field feedback). Ends with executive sign-off. Use when sales and marketing disagree about leads, handoffs or promotions."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Sales and Marketing Handoff Alignment (Two-Mode: B2B Lead-to-Revenue & B2C/FMCG Brand-to-Sales)
 

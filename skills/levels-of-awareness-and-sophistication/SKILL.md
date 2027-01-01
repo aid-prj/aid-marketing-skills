@@ -4,8 +4,8 @@ version: "0.2.6"
 description: "Diagnose how aware the market is and how many similar claims it has heard, in the five levels and stages of awareness and sophistication, and set what the headline must do. Use before writing ads or landing pages."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Five Levels of Awareness and Market Sophistication
 

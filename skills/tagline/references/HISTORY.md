@@ -1,5 +1,7 @@
 ## F12 Changelog
 
+- v0.1.8 (2027-01-01): Real lines are shown and picked before any line is written, and nothing is written or reported without that board. Reason: every run wrote lines with no board, because a library rule told the AI to choose the references itself. All earlier rules are kept.
+
 - v0.1.7 (2027-01-01): The step now names and runs the library skills that write and test a short line, with their place in the procedure, and records each as run or explained. Reason: a run used this file and the anti-slop finish only and skipped the copy craft, objective, claim and audit skills. All earlier rules are kept.
 
 - v0.1.6 (2027-01-01): A line stands for the whole offer. The anchor step now lists every function and every journey stimulus, the benefit is written to serve all of them, and an eighth test drops a line that reads as one feature or one step. The one-promise rule, the read-off-the-flow rule and all earlier tests are kept. Reason: a run delivered lines that each covered one part of the offer only.

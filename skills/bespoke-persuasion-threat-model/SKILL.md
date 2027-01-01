@@ -5,8 +5,8 @@ version: "0.1.0"
 description: "Assess, for defence only, whether people are being targeted with narratives tailored to them or fed by a coordinated story operation, and what reduces the exposure. Use when personalised media, look-alike accounts, synthetic messages, oddly well-aimed content or a campaign pushing opposed groups apart is suspected. 自分や社員や顧客が狙い撃ちの情報を見せられている気がする、なりすましや組織的な書き込みでは、対立をあおる動きがある、この個別化された広告や動画は操作では、という相談で使う。Never for building targeting or influence campaigns."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Bespoke Persuasion Threat Model (defensive)
 

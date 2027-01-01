@@ -5,8 +5,8 @@ version: "0.1.0"
 description: "Look at what a person or group takes in and who they talk it over with, and design counterweights before a shared decision. Use for team decisions where everyone agrees too fast or two camps cannot hear each other, brand or strategy workshops, leadership advice, research that leans on one source or channel. 会議で全員同じ意見になる、部門や世代で話がかみ合わない、情報源が偏っている、ワークショップの参加者や材料の組み方、経営層への助言、という相談で使う。Not for a routine meeting agenda or judging anyone's politics."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Storyverse and Polarisation Hygiene
 

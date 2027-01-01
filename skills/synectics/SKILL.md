@@ -4,8 +4,8 @@ version: "0.1.6"
 description: "Look at one owned problem from new viewpoints with William J. J. Gordon's synectics: excursions through analogies, then force-fitting them back to the problem. Use when a team is too close to a problem and needs fresh angles to test."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Synectics
 

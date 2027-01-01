@@ -4,8 +4,8 @@ version: "1.2.5"
 description: "Describe a brand's personality on Jennifer L. Aaker's five dimensions: sincerity, excitement, competence, sophistication and ruggedness. Use when asking what kind of person the brand would be, before setting tone or look."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Brand Personality Dimensions (Aaker 1997)
 

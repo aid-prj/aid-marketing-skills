@@ -107,16 +107,12 @@ def prepare(record, folder):
         if link:
             outcome_links[card["id"]] = link
     refs = {v["id"]: v for v in board["examples"]}
+    require(c.get("mode") != "agency",
+            "The person picks the references. Ask them, or record who told you to choose")
     assessment = assess(c)
     if "evidence" in c:
-        c.setdefault("mode", "agency")
+        c.setdefault("mode", "interactive")
     mode = c["mode"]
-    if mode == "agency":
-        # Reuse the automatic presentation branch without attributing a
-        # delegation or a tactical question to the person. Preserve the
-        # agency identity on the record and in the scoped fingerprint.
-        mode = "delegated"
-        c = dict(c, delegation=board["reason"], automatic_note=board["reason"])
     require(mode in ("interactive", "delegated", "unattended"), "Select an explicit mode")
     if mode == "interactive":
         question = plain(c["question"])

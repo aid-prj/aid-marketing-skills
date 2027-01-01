@@ -1,6 +1,6 @@
 # Review and rebuild a draft before release
 
-**Controlling rule for every stage.** Apply the [agency policy](creative-decisions.md#agency-decisions-take-precedence) before any audience-facing decision or rewrite. The agency selects examples and tactics. Treat reference-choice waits as internal checks. Ask once about finished alternatives. If nobody can answer continue unapproved drafts, never spend, send or publish. Start [ad production](ad-production.md) on any ad request, even without a brief.
+**Controlling rule for every stage.** Apply the [agency policy](creative-decisions.md#agency-decisions-take-precedence) before any audience-facing decision or rewrite. The agency finds the examples and chooses tactics. The person picks the examples before anything creative is made, so wait at that pick. Ask once about finished alternatives. If nobody can answer continue unapproved drafts, never spend, send or publish. Start [ad production](ad-production.md) on any ad request, even without a brief.
 
 Fix and rerun recoverable failures now. Try the same original, another authorized publication and other relevant works in turn. Disclose unknown effects, then develop provisional options after selection. Redraw broken images from their fields. Keep the selected sources fixed. Omit unverified invitations and finish the alternatives and rescoring. Rebuild from the decision while writing remains fixable. Do not return a process report. Follow [the recovery procedure](creative-record.md#recover-and-continue) before treating a missing input as a blocker.
 

@@ -16,12 +16,12 @@ import json, os, sys
 # Only the listed pre-existing files lacked room for this exact mandatory
 # cross-library pointer. Their prior content ceilings, including any spare
 # room, still apply. Count duplicates, different wording and all new skills.
-ENTRY = b'\n**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.\n'
+ENTRY = b'\n**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.\n'
 SHARED_ENTRY = frozenset(['b2b-landing-page-wireframe-and-copy-ja', 'brand-holotype', 'consent-based-outreach', 'copywriting-craft-ja', 'cta-achievement-reader-test', 'deliverable-objective-and-cta-definition', 'foundation-order-gate', 'frontier-idea-localization-craft', 'meta-ads-small-test-playbook', 'perception-flow', 'positioning-statement', 'reference-swap-ai-ugc-video-test', 'social-feed-skepticism-simulator-ja', 'social-image-and-carousel-packet'])
 
 
 # Only the pre-existing files below lacked room for this exact routing line.
-CLIENT = b'**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.\n'
+CLIENT = b'**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.\n'
 CLIENT_ENTRY = frozenset(['brand-holotype', 'cold-email-scripts', 'communication-design-for-video', 'consent-based-outreach', 'copywriting-craft-ja', 'cta-achievement-reader-test', 'data-figures-and-charts', 'delete-and-rebuild-rule', 'deliverable-objective-and-cta-definition', 'feedback-to-system-loop', 'foundation-order-gate', 'frontier-idea-understanding-gap-bridge', 'google-maps-gbp-playbook', 'hyper-specific-local-landing-pages', 'landing-page-cro-and-design-qa-ja', 'marketplace-listing-and-sample-case-study-ja', 'marketplace-offer-portfolio-and-pricing-ja', 'meta-ads-small-test-playbook', 'monthly-marketing-calendar', 'naming-scout', 'perception-flow', 'presenting-results', 'readable-slide-design-check', 'receipt-library-curation-and-packaging-ja', 'recency-rules', 'regression-guardrail-mining', 'skill-prose-ablation-and-determinism-audit', 'social-execution-packet-spec', 'strategic-narrative-and-pr-story', 'web-page-ux-and-trust-simulator-ja', 'weekly-social-content-loop', 'workflow-iteration', 'workflow-launch', 'workflow-media', 'workflow-production'])
 
 

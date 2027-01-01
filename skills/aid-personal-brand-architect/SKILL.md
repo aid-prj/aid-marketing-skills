@@ -4,8 +4,8 @@ version: "1.0.1"
 description: "Builds a personal brand from very little input: researches the person's public work, compares 2 to 3 distinct Brand Triangles with trade-offs, then gives a voice phrase, trust rules and a 30-day test. Use for a personal brand, personal positioning or its audit (パーソナルブランディング), including a solo business sold under the person's own name, not for a bio or headline alone. For a company or product brand, use aid-brand-architect."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Personal Brand Architect
 

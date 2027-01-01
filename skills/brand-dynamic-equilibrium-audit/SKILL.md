@@ -4,8 +4,8 @@ version: "1.0.1"
 description: "Audit whether a brand maintains Dynamic Equilibrium by preserving Target and Benefit DNA while actively renewing 4P, screening for the three causes of premature brand decline and name-only renewal traps. Use during annual brand reviews, leadership handovers, or before a brand renewal. For evaluating a new-category brand extension, see brand-extension-fit."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Brand Dynamic Equilibrium Audit
 

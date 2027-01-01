@@ -4,8 +4,8 @@ version: "1.2.2"
 description: "Checks every handoff to a worker, subagent, teammate, or external agent. Use before dispatch and when delegated work comes back. The brief must name the objective and target action, the exact skill and template paths, the quality gates, and the proof-of-execution record required on return. Rejects a return that lacks that record or skipped a required step."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 On a creative handoff require both an actual dispatch receipt and CREATIVE_CHOICE: CHECKED from the same record. Refuse a diagnostic or HOLD, even if a manifest check passed. Confirm the matching board selection and recheck the transformed work at show.
 

@@ -177,6 +177,12 @@ class Creative(unittest.TestCase):
                 present_board(self.data, self.dir)
             self.assertEqual(show.call_count, 3)
 
+    def test_the_maker_cannot_pick_for_a_reachable_person(self):
+        self.c["mode"] = "agency"
+        self.c["choice"]["source"] = "agency"
+        with self.assertRaisesRegex(ValueError, "person picks"):
+            self.check()
+
     def test_user_can_delegate_on_the_choice_turn(self):
         self.c["choice"].update(source="delegated", response="D", automatic_note="N")
         self.assertIn("N", self.check()["notes"])

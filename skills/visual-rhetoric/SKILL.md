@@ -5,8 +5,8 @@ version: "0.1.8"
 description: "Judge one finished picture or ad for one named lay audience with Sonja K. Foss's visual rhetoric: does it qualify, what is presented and suggested, what function it has, and how well it serves it. Use when asking what an existing image communicates and whether it does its job."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Visual Rhetoric
 

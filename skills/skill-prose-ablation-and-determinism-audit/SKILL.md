@@ -4,8 +4,8 @@ version: "1.0.1"
 description: "Audits a skill document for prose bloat and rules that are not enforced. Use when a skill is long or its rules are only prose. Tags each rule as checkable, judgment, or human gate, proposes checks, and keeps a prose section only if a blinded comparison shows it improves the result. Holds if real briefs or a rubric are missing."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Skill Prose Ablation and Determinism Audit
 

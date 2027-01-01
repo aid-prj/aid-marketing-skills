@@ -4,8 +4,8 @@ version: "1.0.2"
 description: "Pre-decision evidence gate that runs before any strategy, pricing, offer, channel, positioning, portfolio, or chain-routing decision. Builds an Evidence Brief that separates verified facts (with source and date) from critical unknowns that could flip the decision, issues a binary GO or HOLD: Research Required verdict, and lists the exact research queries and checks to run on HOLD. Strictly model-agnostic and tool-agnostic."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Decision Research Readiness Gate (意思決定前リサーチ準備ゲート)
 

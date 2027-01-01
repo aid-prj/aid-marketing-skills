@@ -4,8 +4,8 @@ version: "1.0.1"
 description: "Design Perception Flow Model later states (First Impression, Usage Experience, Attachment) using the three mechanisms of emotional satisfaction, 7-to-8/10 slight-exceed expectation calibration across three levers, Elevator Model target exclusion, and Switching Costs. Use when post-purchase drop-off or ad overpromising hurts repeat. For pre-agreement service scope disclaimers, see expectation-setting."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Satisfaction and Expectation Design
 

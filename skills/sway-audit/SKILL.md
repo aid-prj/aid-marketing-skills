@@ -5,8 +5,8 @@ version: "0.1.0"
 description: "Find what a message actually pushes its readers to think, feel and do, and where that differs from what its writer says it is for. Use before an ad, sales copy, landing page, executive proposal, CTA or announcement goes out, and when someone asks in any words what a piece is really doing, or says it reads well but may be steering readers the wrong way. この文章は読んだ人に何をさせるのか、意図どおり伝わるか、煽っていないか、公開や提出の前に見てほしい、という相談で使う。Not for proofreading or fact checks."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Sway Audit
 

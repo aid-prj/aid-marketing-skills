@@ -5,8 +5,8 @@ version: "1.1.1"
 description: "Trains in-house corporate marketers (and co-working partner teams) to move upstream from tactical order-taking to business-problem framing, Brand Holotype Model alignment, strategic proposal evaluation, and shared brand-equity stewardship in Japanese Markdown. Use when an in-house team wants to move from taking orders to framing business problems."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Agency Upstream Capability Curriculum (外部パートナー上流連携・戦略オリエン高度化カリキュラム)
 

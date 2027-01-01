@@ -4,8 +4,8 @@ version: "1.0.1"
 description: "Builds brand positioning and voice for a company, product or service from very little input: audits real buyer alternatives, compares 2 to 3 distinct Brand Triangles backed by a costly action, then gives a voice phrase, trust rules and a market test. Use to build or rebuild a brand position and its voice (ブランド構築). Not for a tagline, logo, voice guide, recruiting brand or one-line statement alone, or a person's own brand."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Brand Architect
 

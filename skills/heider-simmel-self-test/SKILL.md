@@ -5,8 +5,8 @@ version: "0.1.0"
 description: "Separate what the evidence shows from the story being read into it, and map the other stories people see in the same material. Use when results, data, footage, messages or events are ambiguous or disputed, a team has jumped to one explanation, people read the same numbers differently, or a report states a cause the data cannot carry. 同じ数字や出来事の解釈が割れる、原因を決めつけていないか、この結果は本当にそう読めるのか、報告の解釈が言い過ぎでないか、という相談で使う。Not when the facts are settled and only action is needed."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Heider-Simmel Self-test
 

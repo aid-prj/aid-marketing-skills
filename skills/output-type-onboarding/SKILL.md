@@ -4,8 +4,8 @@ version: "1.0.1"
 description: "Use before producing the first piece of a new output type, such as a new header, article format, carousel, slide, diagram, or video, and when improving the approved example for an existing type. Builds a reusable library from dated best-practice research, live platform measurements, a registered template, locked STAC criteria, and an approved exemplar, so readers receive consistent work that fits the place they see it."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Output Type Onboarding
 

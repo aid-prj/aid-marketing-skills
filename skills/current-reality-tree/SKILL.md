@@ -5,8 +5,8 @@ version: "1.0.2"
 description: "Finds the one or two root causes behind many symptoms with Goldratt's Current Reality Tree: list concrete undesirable effects, connect them with if-then logic, and isolate the causes that drive most symptoms. Use at the start of root-problem diagnosis when several problems appear at once. Hands off to double-loop-learning and theory-of-constraints."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Current Reality Tree (Theory of Constraints Thinking Processes)
 

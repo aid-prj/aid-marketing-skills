@@ -4,8 +4,8 @@ version: "1.0.1"
 description: "Turns past rejected drafts, failed quality runs, and review findings into checks that catch the same defect again. Use when past failures should become guardrails. Clusters repeat defects by cause, and accepts a check only after it fails on the defect and passes on a corrected example. Holds if past defect records are missing."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Regression Guardrail Mining
 

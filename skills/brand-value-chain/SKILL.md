@@ -4,8 +4,8 @@ version: "0.1.6"
 description: "Trace how marketing spending becomes brand value with Keller and Lehmann's brand value chain: programme, customer mindset, market results, shareholder value. Use when money is spent on marketing but results do not follow, to find where the chain breaks."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Brand Value Chain
 

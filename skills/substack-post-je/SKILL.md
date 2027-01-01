@@ -5,8 +5,8 @@ legacy_id: SK-W11-JE
 description: "Prepare an English Substack post for a Japanese writer, with a check before sending and account set-up. Use when the writer works from Japanese. For native English writers, use SK-W11-EN."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Substack Posts (Japanese-Writer Variant)
 

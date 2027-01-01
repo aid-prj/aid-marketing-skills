@@ -5,8 +5,8 @@ version: "1.1.1"
 description: "Designs a staged internal brand adoption program progressing from Recognition to Empathy, Daily Behavior, and Business Results, including internal touchpoint initiatives, manager 1-on-1 dialogue prompts, and an internal champion plan in Japanese Markdown. Use when planning how employees adopt the brand purpose."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Purpose Penetration Program Design (パーパス・理念浸透プログラム設計)
 

@@ -4,8 +4,8 @@ version: "1.0.4"
 description: "Builds one master strategic narrative and PR story above individual campaigns, decks, press releases, and posts. Use when a brand needs one coherent story across PR, executive communications, sales, and content. Covers the world shift, the structural enemy, the promised land, proof points, and how each channel tells the story."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Strategic Narrative and PR Story Architecture
 

@@ -5,8 +5,8 @@ version: "0.1.0"
 description: "Check your own heated version of events before acting on it: what is shown, what is added, what else could explain it, and what not to do while angry. Use when the person is furious, outraged, certain someone is acting in bad faith, about to fire off a reply, post or complaint, facing a hard conversation, or answering criticism in a hurry. 頭にきた、許せない、絶対にわざとだ、すぐ反論したい、この返信を今送りたい、クレームや批判に言い返したい、難しい話し合いの前、という相談で使う。Not for calm questions, or for someone describing abuse or danger."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Sniff Your Own Story
 

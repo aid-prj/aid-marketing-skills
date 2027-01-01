@@ -4,8 +4,8 @@ version: "1.0.1"
 description: "Rewrites rules and checklist items that say what to do without saying why. Use when a rule, quota, or constraint has no stated objective. Traces each rule to a user or system outcome, keeps true hard limits with their reasons, and retires obsolete rules only with owner confirmation. Holds if required inputs are missing."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Objective-First Rule Refactoring
 

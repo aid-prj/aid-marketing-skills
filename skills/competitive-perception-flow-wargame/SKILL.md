@@ -4,8 +4,8 @@ version: "1.0.1"
 description: "Run the five-step Competitive Wargaming Exercise using the Perception Flow Model as shared operating system: present draft flows, rotate seats as named competitors, build counter Perception Flow Models, present counter-moves, and return to harden the own plan and early-warning KPIs. Use before launching a major campaign or brand plan. For internal purpose-alignment workshops, see stakeholder-workshop-design-kit."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Competitive Perception Flow Wargame
 

@@ -4,8 +4,8 @@ version: "1.0.3"
 description: "Pauses for a file-level diagnosis before any patch when a flaw is flagged, a quality gate fails, or someone wants to add a new rule or skill. Use when an output fails or a fix is proposed. Classifies the failure as Missing Skill, Unwired Skill, Skipped Skill, or Wrong Objective, and routes to the matching remedy."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Root Cause Before Action
 

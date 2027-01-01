@@ -5,8 +5,8 @@ version: "0.1.7"
 description: "Develop a product idea from the customer backwards: answer five questions about the customer and draft the press release first. Use at the very start of a new product or service. For a decision memo in the same style, use amazon-six-pager-and-pr-faq."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Working Backwards
 

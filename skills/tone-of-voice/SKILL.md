@@ -4,8 +4,8 @@ version: "1.4.0"
 description: "Set a brand's voice from its positioning and from real writing, put it on one horizontal slide (personality, voice phrase, three \"We're X, never Y\" contrasts, good news, bad news, asking to act), and write every later text in it without sounding like AI. Use when someone wants a brand voice or tone of voice, before writing posts, articles, mails or notices for a brand, or when a text sounds generic or like AI."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Tone of voice
 

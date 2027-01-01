@@ -4,8 +4,8 @@ version: "0.1.7"
 description: "Audit whether a business's skills and resources lead to an advantage customers see, and then to results, after Day and Wensley. Use when sales fall and you want to see at which link the advantage is lost."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Sources, Position, Performance Advantage Audit (Day and Wensley)
 

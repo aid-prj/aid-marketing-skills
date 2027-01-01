@@ -5,8 +5,8 @@ version: "0.1.6"
 description: "Rewrite an objective, put a decision on a one-page memo, check it against the overall blueprint and brief a partner, after Coup Marketing Company's documents. Use when a strategy must be carried through a team or agency."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Coup Marketing Items (the Coup document set)
 

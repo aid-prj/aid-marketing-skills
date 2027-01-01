@@ -4,8 +4,8 @@ version: "2.1.1"
 description: "Finish or review a Japanese or English draft so it stops sounding AI-written, keeping its meaning. Use when text reads stiff, uniform or AIっぽい. A Japanese draft can also get a scored review."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 In this skill, finishing a draft is not such a choice. See "Finishing" before doing anything the two lines above ask.
 
 # ja-en-anti-slop

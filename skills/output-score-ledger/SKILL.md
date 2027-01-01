@@ -4,8 +4,8 @@ version: "1.0.3"
 description: "Keeps one score ledger per project for every scored creative or analytical output. Use when recording a score, or when checking repeated shortfalls. Records the objective anchor, dimension scores, reader-test result, release-floor result, and any research refresh. Repeated shortfalls trigger research-skills-before-iterating-output. The release floor stays the minimum to ship; 30/30 is the target."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Output Score Ledger
 

@@ -2,6 +2,13 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2027-01-01: you pick the real examples before anything creative is made
+
+- [creative decisions](./docs/creative-decisions.md), every skill's opening lines, the router and the shared guides: the AI finds real examples and the person picks which to work from, before any words, names, pictures, logos, video, slides or posts are made. The AI picks only when nobody can be asked, and marks it "my guess". A new last-pass check stops a creative result that has no shown board.
+- `scripts/check_creative.py` refuses a record where the maker picked for a person who could be asked.
+- [tagline](./skills/tagline/SKILL.md) 0.1.8: a board of six to eight real lines and the owner's picks come before any line.
+- This replaces the earlier rule that the AI chose the references itself. No other rule was removed.
+
 ## 2027-01-01: the tagline step runs the skills that write and test a line
 
 - [tagline](./skills/tagline/SKILL.md) 0.1.7: names the objective, awareness, voice, copy craft, proposition, honesty, fact, sway, finish and score skills at their place in the step, and records each as run or explained. No text was removed.

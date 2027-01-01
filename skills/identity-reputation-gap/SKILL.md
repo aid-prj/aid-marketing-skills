@@ -5,8 +5,8 @@ version: "0.1.7"
 description: "Compare what a brand intends with how it is seen, after Leslie de Chernatony: vision, culture, positioning, personality, relationships and presentation against reputation. Use when outsiders' picture differs from what the owner and staff believe."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # de Chernatony, Brand Identity System (Identity to Reputation Gap)
 
