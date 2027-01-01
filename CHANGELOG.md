@@ -2,6 +2,11 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2027-01-02: when checks cut the choices, find more
+
+- [brand-identity-director](./skills/brand-identity-director/SKILL.md) 0.3.1: when checks leave fewer references, directions or boards than the person needs to choose from, the run searches or drafts again before showing. The checks stay as they are, and a short set is shown only after new passes bring nothing more, with how short it is and what was searched. No text was removed.
+- New test: tests/test_refill_after_checks.py.
+
 ## 2027-01-01: reference research and typography taste for a look
 
 - [brand-identity-director](./skills/brand-identity-director/SKILL.md) 0.4.0: new [reference research](./skills/brand-identity-director/references/reference-research.md), run after the tone and manner and before directions (type jobs per format, three search lanes, sources an agent can read, six to ten annotated works shown for the person's picks, no copying of reference images, and a private picture board only when the person asks), and new [typography taste](./skills/brand-identity-director/references/typography-taste.md) (fit, then legibility at real size, then craft, with Japanese checks and learning sources). Behance is used only when it opens in a real browser and its rules allow. No text was removed.
@@ -15,6 +20,7 @@ This list covers the library as a whole. The newest version is at the top.
 - Added before merge: what the person has turned down is recorded across rounds, with their reasons, and every candidate is checked against it before it is shown.
 - Added before merge: a design studio's or maker's own covers and spreads count, though they are not the locked object in use. The quality bar, the date rule and no ads stay; mock-up scenes and art shown alone still fail.
 - Added before merge: each run goes to the makers' own project pages, those the person named among them, and searches design inspiration and gallery sites whose rules allow it. Naming none in the skill does not leave them out.
+- Added before merge: when the checks cut the set, the run searches again, differently and with the same gates, before showing it.
 - New test: tests/test_reference_research.py.
 
 ## 2027-01-01: a look follows a shown order from the strategy

@@ -45,6 +45,8 @@ A reference that only shares a principle, a feeling or a visual job fails. Princ
 
 Count what the second gate drops apart from what the first one drops, and say why for each.
 
+**When the checks cut the set, find more before showing.** Do as [the look order](look-order.md) says under when checks cut the choices: search again, differently, with both gates and the record of rejections unchanged. Every line on this page that says to show fewer, or to say which minimum is not met, applies only after new searches bring nothing more.
+
 ## Whole finished pieces: what the person picks
 
 Taking a colour from one work and a layout from another, and picturing the result, is an art director's work. Do not ask the person for it. Show finished pieces and do the taking apart yourself. Where another line of this page says to group the references by visual job, to pick job by job, or to keep about 10 to 12 works by job, this section wins.

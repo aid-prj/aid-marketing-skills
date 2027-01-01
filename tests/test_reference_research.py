@@ -127,6 +127,12 @@ class ReferenceResearch(unittest.TestCase):
                        "robots.txt and terms allow it"):
             self.assertIn(phrase, text)
 
+    def test_a_cut_set_is_refilled(self):
+        text = read(RESEARCH)
+        for phrase in ("find more before showing", "under when checks cut the choices",
+                       "only after new searches bring nothing more"):
+            self.assertIn(phrase, text)
+
     def test_taste_is_judged_in_order(self):
         text = read(TASTE)
         levels = re.findall(r"^\d\. \*\*(.+?)\*\*", text, re.M)

@@ -68,3 +68,12 @@ The person has not read this method. Each time a step is shown, open with plain 
 Do not show a method term without saying what it means. Before sending, read it as someone who has never seen the method: if they could not tell what to do next, rewrite it.
 
 Steps 1 and 2 are for reading and need no answer of their own, so they are shown as they are done or together with the page of step 3. The stops are the page in step 3, the picks in step 4 and the choice in step 5. Only when nobody can be asked (a scheduled or unattended run, or the person has said to choose for them), go on with your own judgement, write "my guess" on the page and the board, and show them with the results.
+
+## When checks cut the choices, find more
+
+This holds wherever the person is shown things to choose from: references, directions and boards. It comes before any line that says to show fewer or to omit a weak one.
+
+- **Count what is left after the checks.** When drops leave fewer than the step asks for, or too few to make a real choice, do not show that set yet. Go back and search, or draft, again.
+- **Search differently, using why the others failed.** Change the search words, the places looked and the makers or fields, so the next pass does not bring back the same kind of failure.
+- **Keep the checks as they are.** Never lower a bar, widen what counts or bring back a dropped piece to fill the set.
+- **Stop when new passes bring nothing that holds up.** Only then show a short set, and say in plain words how many short it is, what was searched and what would be needed to find more.
