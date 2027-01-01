@@ -80,6 +80,8 @@ Record the source, the inspected application and its date or current-use evidenc
 
 ### Present the visual research
 
+Once the tone and manner is decided, gather and show the references as [reference research](reference-research.md) says, and judge them with [typography taste](typography-taste.md). What follows still applies.
+
 Apply the user’s requested presentation scope. Images-only delivery overrides the default visible research and explanatory handoff below; retain the research and evaluation internally. Reference-to-output comparison is an internal quality check. Do not create side-by-side reference sheets, comparison montages or galleries unless the user requests them. When references are requested, show them separately from the standalone candidate images unless a comparison layout is explicitly requested.
 
 Match the reference medium and recency to the user's request. When advertising or campaign graphics are requested, inspect the actual advertisements and finished graphic applications; a brand's website, reputation or category relevance is not a substitute. Select references for demonstrable craft in color relationships, typography, photography or illustration, composition and the integration of these elements. Explain both their creative strength and the transferable principle. Separate craft references from evidence of audience preference. Verify campaign dates rather than treating publication or crawl dates as launch dates. When discussing trends, compare recurring formal characteristics across independent recent work, identify the sample's limits and counterexamples, and distinguish an observed pattern from a market-wide trend or an isolated stylistic choice.

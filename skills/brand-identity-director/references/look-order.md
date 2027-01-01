@@ -43,9 +43,11 @@ When the person changes a line, mend the page and show it again. When they later
 
 Search only inside the approved page. Show real, opened work as [the stage board](../../../docs/creative-decisions.md) says, and say under each which line of the page it serves. The person picks up to three that make them stop. Wait for the picks.
 
+Do this search as [reference research](reference-research.md) says: type jobs for each format, three search lanes, sources that can be read, six to ten kept works with their annotations. Judge them with [typography taste](typography-taste.md).
+
 ## 5. About three directions
 
-Build them from the picks and the approved page, as section 5 of the method says. Each says which lines of the page it follows. The person picks one, asks for changes or asks for a new round. Wait.
+Build them from the picks and the approved page, as section 5 of the method says. Each says which lines of the page it follows. Judge each with [typography taste](typography-taste.md) before showing it. The person picks one, asks for changes or asks for a new round. Wait.
 
 ## 6. The full look
 

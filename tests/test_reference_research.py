@@ -1,0 +1,48 @@
+"""A look gathers annotated references before any direction.
+
+references/reference-research.md says how step 4 of the look order is done, and
+references/typography-taste.md says how type is judged.
+"""
+import os
+import re
+import unittest
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+BASE = "skills/brand-identity-director/"
+RESEARCH = BASE + "references/reference-research.md"
+TASTE = BASE + "references/typography-taste.md"
+
+
+def read(path):
+    with open(os.path.join(ROOT, path), encoding="utf-8") as handle:
+        return handle.read()
+
+
+class ReferenceResearch(unittest.TestCase):
+    def test_routes_point_to_it(self):
+        for path in (
+            BASE + "SKILL.md",
+            BASE + "references/look-order.md",
+            BASE + "references/identity-system.md",
+            BASE + "references/behance-design-research.md",
+        ):
+            with self.subTest(path=path):
+                self.assertIn("reference-research.md", read(path))
+        self.assertIn("typography-taste.md", read(BASE + "references/look-order.md"))
+
+    def test_the_counts_and_the_stop(self):
+        text = read(RESEARCH)
+        for phrase in ("20 to 30", "6 to 10", "at least 3", "at least 2", "at least 1", "1 or 2 counterexamples",
+                       "Never copy or redistribute reference images", "robots.txt", "before any direction"):
+            self.assertIn(phrase, text)
+
+    def test_taste_is_judged_in_order(self):
+        text = read(TASTE)
+        levels = re.findall(r"^\d\. \*\*(.+?)\*\*", text, re.M)
+        self.assertEqual(len(levels), 3)
+        for level, word in zip(levels, ("personality", "Legibility", "Craft")):
+            self.assertIn(word, level)
+
+
+if __name__ == "__main__":
+    unittest.main()
