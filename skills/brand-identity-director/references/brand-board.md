@@ -1,6 +1,6 @@
 # The brand board
 
-The board is one composed sheet that shows the identity as a system. Variations, tests and candidates are for choosing; they are not the board.
+The board is one composed sheet that shows the identity as a system. Variations, tests and candidates are for choosing; they are not the board. A key visual or poster is a different output: when a board is asked for, never return a key visual, and let no single picture or piece dominate the sheet.
 
 ## What it must hold
 
