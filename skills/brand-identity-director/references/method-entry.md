@@ -32,6 +32,8 @@ Interpret the strategy visually; do not invent a new audience, purpose, benefit,
 
 ## Choose the identity mode
 
+Before choosing to keep or adapt an existing look, run step 0 of [the look order](look-order.md): a changed strategy, target, benefit or personality reopens it, whatever an earlier approval or list says.
+
 For existing guidelines, logos, fonts, colours, websites or assets applied to new formats, read [existing-identity adaptation](existing-identity-adaptation.md) in full and distinguish preserve/adapt from create. Inspect authoritative assets and constraints before rendering. A request for social/blog assets does not reopen an established identity. Preserve exact masters, rights limits and verified exports.
 
 For fresh identity development or material typography, colour or composition changes, read [reference-to-design judgment](reference-to-design-judgment.md) in full alongside the complete method and existing researched lenses. Retain observable research-to-decision and rejection/revision evidence; attractive mockups and a named panel alone do not establish quality.
@@ -39,6 +41,8 @@ For fresh identity development or material typography, colour or composition cha
 For applicable design research, include [Behance and independent visual references](behance-design-research.md). Inspect actual project artwork and extract the mechanism rather than copying a source's visual signature. This adds a source, not a substitute for audience research or the original method.
 
 ## Apply the complete identity process
+
+For a new or reopened look, [the look order](look-order.md) says what is shown before any design and where the work stops: the person approves one page of tone and manner before any example search.
 
 For create or material redesign, use the full reference to extract meaning and visual imperatives, derive task-specific visual tensions, investigate category codes, generate genuinely distinct territories, evaluate them and render draft boards for selection. For preserve/adapt, apply the existing-system route and the relevant full-method execution, rights and stress-test checks without reopening territory selection. Develop the selected system, its guide and relevant applications in the subsequent stage. Preserve knowledge acquisition, fixation checks, divergent exploration, concept/research iteration and convergent judgment throughout; these are a repeatable search process, not a deterministic formula or a substitute for taste and evidence.
 

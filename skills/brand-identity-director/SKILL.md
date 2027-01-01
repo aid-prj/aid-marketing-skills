@@ -2,7 +2,7 @@
 name: brand-identity-director
 legacy_id: brand-identity-director
 description: "Turn a brand strategy and its names into rendered brand identity boards (Brand Identity Director): visual direction drawn from the strategy, researched references shown first, a separate image for each viable visual direction, with a recommendation. Use after naming, or when a brand needs a logo, visual identity or full brand board."
-version: "0.2.2"
+version: "0.3.0"
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
@@ -26,7 +26,7 @@ This applies to every line in this skill and its files. The work may be for good
 
 ## Read the whole method before working
 
-Read [references/method-entry.md](references/method-entry.md) (scope, modes, what it needs and produces) and [references/identity-system.md](references/identity-system.md) (the full process) to the end, plus the reference files each of them calls for. This page does not replace or shorten them.
+Read [references/method-entry.md](references/method-entry.md) (scope, modes, what it needs and produces) and [references/identity-system.md](references/identity-system.md) (the full process) to the end, plus the reference files each of them calls for, and [references/look-order.md](references/look-order.md) (what is shown, in which order, before any design). This page does not replace or shorten them.
 
 ## Run from whatever you are given
 
@@ -55,3 +55,4 @@ When the definition is missing, start the [brand sequence](../../docs/Marketer_P
 6. **No inherited colours or type.** Choose them from the strategy and the researched references, show why, and never carry them over from a framework sheet, a template or an earlier run.
 7. **Check each identity before showing it.** The lettering itself works as the logo, with a clear order of reading. One wordmark, unchanged, holds on every item this business would really use, small and large; take the items from the business and the research. Show the brand in its real moment of use, where and when the buyer meets it. No disclaimer or provisional note on a board; leave out what is not confirmed.
 8. **References and options stay inside the decided direction.** Take the strategy, personality, voice, tone and manner decided before this step, show only references and directions that stay inside them, and say on the board which direction filtered them. When no voice is defined yet, settle it first.
+9. **A look has a shown order.** For a new or reopened look, or a material change of colour, layout or pictures, follow [the look order](references/look-order.md): check whether the approved look still stands (a changed strategy, target, benefit or personality reopens it), show the visual jobs and tensions, then the reader's world and category codes, then one page of tone and manner. The person approves that page before any example is searched. Then they pick real examples, then a direction, and the full look follows. The page's approval is a real stop like the pick, including where rule 1 above or another line says to keep drafting. Every shown step says in plain words what the person is meant to do with it.

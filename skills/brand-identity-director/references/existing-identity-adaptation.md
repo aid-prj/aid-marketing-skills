@@ -13,6 +13,8 @@ Separate explicit rules, observed recurring relationships and provisional inferr
 
 ## Preserve / adapt / create
 
+First run step 0 of [the look order](look-order.md). If the strategy, target, benefit or personality changed since the look was approved, this is not preserve or adapt: the look is reopened.
+
 Preserve means exact assets and approved behaviour within an existing format. Adapt means change format, crop, hierarchy or content while retaining protected recognition and rules. Create means develop a new identity or an explicitly authorised redesign through the full fresh/selected-system method. Confirm the mode from the request and evidence; a new social size does not authorise a rebrand. An established identity can be deliberately unfashionable and still be faithfully adapted. Do not impose a fashion aesthetic against its equity.
 
 ## Translate the system, not one screenshot

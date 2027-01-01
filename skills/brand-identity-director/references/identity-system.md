@@ -17,6 +17,8 @@ For a fresh/open identity, the default first-stage endpoint is a set of rendered
 
 ## 1. Establish the actual strategic input
 
+When a look already exists, first run step 0 of [the look order](look-order.md): a changed strategy, target, benefit or personality reopens it.
+
 Read the complete latest Brand Holotype, not only an executive summary or selected fields. Inspect the relationships among all eight elements and the evidence, assumptions, constraints and corrections that qualify them. Interpret those decisions before selecting fonts, colors or imagery.
 
 | Strategic input | Identity interpretation to derive from the actual task |
@@ -54,6 +56,8 @@ These tensions form the visual strategy: a reasoned search boundary between esta
 
 ## 4. Investigate category codes and break fixation
 
+For a new or reopened look, reference search starts only after the person has approved the tone and manner page of [the look order](look-order.md). The category codes are gathered before that page, as evidence for it.
+
 Run [strategy to reference](strategy-to-reference.md) to turn the intended buying moment into visual jobs and source selection.
 
 Start reference research from the established target’s shared need and the situations in which that need matters. Research who is likely to experience it and how their life or work circumstances shape the task: demographic characteristics may be evidence-supported descriptions or explicit extrapolations, but must not replace the need-defined target or be treated as automatic taste preferences. Preserve the actual strategy; do not invent a narrower audience to justify a preferred design.
@@ -84,7 +88,7 @@ Reference quality and audience relevance are separate requirements. A well-made 
 
 Before presenting design directions derived from the research, show the user a concise, curated set of the actual consequential reference images or screenshots that were inspected. Use inline images or an immediately viewable reference gallery at a size that exposes the relevant design qualities; tool-only previews, brand names, source links, text summaries and claims that research was done are insufficient. Retain the collection with the deliverables and make it accessible from the final handoff. For a revision, show new or materially changed references and reuse the existing visible collection where applicable.
 
-Caption each reference with its source link and attribution, the application inspected and date/status when relevant, its connection to the target's need or cultural context, and the specific visual quality informing the work. Distinguish evidence about the audience from a design hypothesis or the user's requested aesthetic. Explain consequential limitations and distinguish reference assets from original generated concepts; do not substitute invented reference images. Show the research in commentary as soon as it is useful and continue authorized work without creating an approval pause. The pause that always stays is the person's pick of real examples: before any direction, concept, study or board of your own is made, show the numbered references, ask which make them stop, end there and wait ([the stage board](../../../docs/creative-decisions.md)). If image display or source access is unavailable, state the concrete limit and provide the best accessible source material rather than claiming the references were shown. Derive each collection from the current brief; do not hard-code particular reference brands, visual styles or a fixed number of examples into the workflow.
+Caption each reference with its source link and attribution, the application inspected and date/status when relevant, its connection to the target's need or cultural context, and the specific visual quality informing the work. Distinguish evidence about the audience from a design hypothesis or the user's requested aesthetic. Explain consequential limitations and distinguish reference assets from original generated concepts; do not substitute invented reference images. Show the research in commentary as soon as it is useful and continue authorized work without creating an approval pause. The pause that always stays is the person's pick of real examples: before any direction, concept, study or board of your own is made, show the numbered references, ask which make them stop, end there and wait ([the stage board](../../../docs/creative-decisions.md)). For a new or reopened look, the person's approval of the tone and manner page ([the look order](look-order.md)) is a second such pause, and it comes before the references. If image display or source access is unavailable, state the concrete limit and provide the best accessible source material rather than claiming the references were shown. Derive each collection from the current brief; do not hard-code particular reference brands, visual styles or a fixed number of examples into the workflow.
 
 ### Translate concrete elements into an original arrangement
 

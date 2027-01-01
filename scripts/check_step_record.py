@@ -2,6 +2,7 @@
 """Check that every step a skill names was run, in order, on record.
 
 Usage: python3 scripts/check_step_record.py <skill folder> <record.json>
+       python3 scripts/check_step_record.py --chain <record.json>
 
 Reads the "Skills this step runs" table of the skill's SKILL.md and a record of
 events written while the work was done. It checks the record against the table.
@@ -59,6 +60,68 @@ def entry_problems(name, event, conditional):
     return [f"{name}: {status} needs '{f}' written out" for f in need[status] if not said(event, f)]
 
 
+def check_chain(record):
+    """A run of several steps: list first, reread before each, nothing early."""
+    plan = record.get("plan") if isinstance(record, dict) else None
+    events = record.get("events") if isinstance(record, dict) else None
+    if not isinstance(plan, list) or not plan or not all(isinstance(p, dict) for p in plan):
+        return ["no 'plan' list: at the start, list every step, its skill and where the person answers"]
+    problems = [f"plan step {i + 1}: needs a 'name' and a 'skill'"
+                for i, p in enumerate(plan) if not (p.get("name") and p.get("skill"))]
+    if problems:
+        return problems
+    if not isinstance(events, list) or not all(isinstance(e, dict) for e in events):
+        return ["the record needs an 'events' list, written in the order things happened"]
+    names = [p["name"] for p in plan]
+    if len(set(names)) != len(names):
+        return ["two steps in the plan have the same name"]
+    made, answered, left_out, begun, last = set(), set(), set(), set(), None
+    for event in events:
+        kind, name = event.get("step"), event.get("name")
+        if kind == "recap":
+            last = event
+            continue
+        if kind in ("begin", "output", "answer", "leave_out") and name not in names:
+            problems.append(f"{name}: not on the list made at the start; add it to the plan first")
+        elif kind == "begin":
+            if not last or last.get("now") != name:
+                problems.append(f"{name}: begun without rereading the list and saying it is the step now")
+            else:
+                for field in ("done", "skill", "next"):
+                    if field not in last:
+                        problems.append(f"{name}: the reread before it leaves out '{field}'")
+            for earlier in plan[: names.index(name)]:
+                before = earlier["name"]
+                if before in left_out:
+                    continue
+                if before not in made:
+                    problems.append(f"{name}: begun before '{before}' had its output")
+                elif earlier.get("answer") and before not in answered:
+                    problems.append(f"{name}: begun before the person's answer on '{before}'")
+            begun.add(name)
+            last = None
+        elif kind == "output":
+            if name not in begun:
+                problems.append(f"{name}: output recorded for a step that was never begun")
+            if said(event, "output"):
+                made.add(name)
+            else:
+                problems.append(f"{name}: 'output' needs what was made, written out")
+        elif kind == "answer":
+            if name not in made:
+                problems.append(f"{name}: an answer recorded before there was anything to answer")
+            elif str(event.get("quote", "")).strip() or event.get("guess") is True:
+                answered.add(name)
+            else:
+                problems.append(f"{name}: 'answer' needs the person's words, or a marked guess")
+        elif kind == "leave_out":
+            found = entry_problems(name, event, True)
+            problems += found
+            if not found:
+                left_out.add(name)
+    return problems
+
+
 def check(skill_dir, record):
     skill_dir = Path(skill_dir)
     text = (skill_dir / "SKILL.md").read_text(encoding="utf-8")
@@ -111,7 +174,7 @@ def main(argv):
         return 2
     try:
         record = json.loads(Path(argv[2]).read_text(encoding="utf-8"))
-        problems = check(argv[1], record)
+        problems = check_chain(record) if argv[1] == "--chain" else check(argv[1], record)
     except (OSError, ValueError) as error:
         problems = [str(error)]
     for problem in problems:
