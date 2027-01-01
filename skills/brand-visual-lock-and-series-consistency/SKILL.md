@@ -1,6 +1,6 @@
 ---
 name: brand-visual-lock-and-series-consistency
-version: "1.0.3"
+version: "1.0.4"
 description: "Layer 1 brand-agnostic skill that keeps every size, scene, or wording version of a brand visual consistent with one approved master. Every version is derived from the approved master, never from another version, and checked side by side against it. The brief has three parts: invariants, scene, and lighting that keeps the product's true colour. The fixed description stays identical, and only one named slot changes per version. Returns HOLD: Research Required when a required input is missing."
 ---
 
@@ -31,7 +31,7 @@ This applies to every line in this skill and its files. The work may be for good
 - Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## F1 Header block
-Skill slug: brand-visual-lock-and-series-consistency | Skill: Brand Visual Lock and Series Consistency | Skill version: v1.0.3 (2026-12-29) | Layer: Layer 1 brand-agnostic domain capability (brand-agnostic, model-agnostic, tool-agnostic) | Scope: planning and checking the size, scene, and wording versions of one approved brand visual, such as a key visual, banner, social image, cover, or product scene.
+Skill slug: brand-visual-lock-and-series-consistency | Skill: Brand Visual Lock and Series Consistency | Skill version: v1.0.4 (2026-12-29, latest update 2027-01-02) | Layer: Layer 1 brand-agnostic domain capability (brand-agnostic, model-agnostic, tool-agnostic) | Scope: planning and checking the size, scene, and wording versions of one approved brand visual, such as a key visual, banner, social image, cover, or product scene.
 
 **Visual source:** Explain each color, font and style beside the work using brand goals and strategy, client identity or user input. Neutral grayscale is the only fallback. Never take logo colors from slides. Keep the approved master intact.
 
@@ -79,6 +79,7 @@ If a required input is missing, unapproved, or stale, stop and return **`HOLD: R
 - **Why It Matters:** each edit made on top of an earlier version degrades shape, logo, and proportions a little more, and the drift adds up across a series.
 - **Guiding Principle:** approve one master per asset. Derive every size, scene, or wording version from that approved master, never from another version. A version whose source is another version is rejected, and it is made again from the master.
 - **Example Implementation:** a square, a vertical, and a wide banner of one key visual are each derived from the approved key visual. The wide banner is not derived from the vertical banner.
+- **Each size is made fresh:** to derive a version is to make a new picture composed for its size, with the approved master as its reference. It is never a crop, cut-out or stretch of the master or of another version. The [shared rule](../../docs/creative-decisions.md#one-picture-made-fresh-for-each-size) gives the details.
 
 ### Rule 2: Three-part brief
 - **Objective:** the product and brand stay true while the scene changes.
@@ -168,5 +169,6 @@ AI assets that needed at least one manual fix: <count> of <AI assets reviewed>
 See [evals/evals.md](evals/evals.md).
 
 ## Changelog
+- v1.0.4 (2027-01-02): Rule 1 says that each size is a new picture made from the approved master as reference, never a crop or stretch. No text was removed.
 - v1.0.1 (2026-12-29): Added Rule 5, the manual fix count for AI assets: each AI asset records whether it needed manual fixes, with logo, colour, and font corrections counted, and the record shows how many AI assets needed manual fixes beside the number reviewed.
 - v1.0.0 (2026-12-29): Initial release. Single approved master for every version, three-part brief, fixed description with one named slot per version, and side-by-side check of each version against the master.

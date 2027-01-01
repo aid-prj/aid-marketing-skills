@@ -292,6 +292,7 @@ This comes after the person has chosen the look, on top of section 10's stress t
 - **One look everywhere.** Working sheets take the approved colour, type and layout as the public pieces do. Where an earlier locked rule says otherwise, such as a rule that keeps working sheets plain, do not follow it or drop it silently: name the rule, ask whether it changes, and record the answer.
 - **Picture headers for each place the brand publishes.** Check on that platform's own current pages or screens whether it sets the title over the picture. Where it does not, make a version with the title set on the picture in the brand's type. Where it does, keep a version without words, with calm room for the platform's title.
 - **Profile icons** for each account. Design for that platform's crop and check at the size a feed shows. By default the mark sits on one of the brand's own pictures, in a colour that reads there, as large as the crop allows; use a flat mark on plain colour when the person prefers it or the mark cannot be read over a picture. Show about three to choose from.
+- **One picture made fresh for each size.** Every header, icon, cover, slide picture and board picture above is composed for its own size and shape, from the approved picture and references, and never cropped, cut out or stretched from another one. The [shared rule](../../../docs/creative-decisions.md#one-picture-made-fresh-for-each-size) gives the details.
 
 Render and inspect every piece, and say which were not tried in the program the person will use.
 
