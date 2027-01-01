@@ -2,6 +2,10 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2027-01-01: writing and slides are planned from the reader's side
+
+- [The stage board](./docs/creative-decisions.md#plan-how-it-will-be-read-before-writing-or-building-it), which every drafting and slide skill opens: before drafting, decide what the reader gets at a glance and what from a full read, then sketch the whole piece and check it from the reader's side before producing it. No new step, stop or question.
+
 ## 2027-01-01: no brand shows a fault, whatever its personality
 
 - [The stage board](./docs/creative-decisions.md): a floor that no personality, wish for edge or habit of the trade overrides. The personality decides how a brand is responsible, honest and respectful, never whether. Edge stays as far as the reader enjoys or respects it. The last pass asks of every line which trait the reader would give the speaker.
