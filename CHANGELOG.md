@@ -2,6 +2,10 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2027-01-01: a journey's stimuli are general, not examples
+
+- [perception-flow](./skills/perception-flow/SKILL.md) 0.4.3: the sheet's stimulus box holds what reaches the reader at that step, stated generally, and the seven cover the whole offering. Sample copy, cases and figures are made from it for testing and production, off the sheet. The box wording rules apply to those samples. No text was removed.
+
 ## 2027-01-01: a target is the people who share a need
 
 - [brand-holotype](./skills/brand-holotype/SKILL.md) 1.33.0 ([the target line](./skills/brand-holotype/references/target-line.md)), [ficc-strategy-quadrant](./skills/ficc-strategy-quadrant/SKILL.md) 1.3.14, [brand-holotype-check](./skills/brand-holotype-check/SKILL.md) 0.1.16, [positioning-statement](./skills/positioning-statement/SKILL.md) 1.10.1, [insight-definition](./skills/insight-definition/SKILL.md) 0.1.9 and [perception-flow](./skills/perception-flow/SKILL.md) 0.4.2: the target line names the need and who has it. What blocks the need moves to the journey's first state. The need is asked of readers before they see the line. No text was removed.

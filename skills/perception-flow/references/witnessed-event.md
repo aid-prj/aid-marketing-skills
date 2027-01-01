@@ -1,5 +1,7 @@
 # Witnessed-event form (moved word for word from SKILL.md, 2026-12-31; part of the skill)
 
+The box forms here apply to the samples a reader meets. The sheet's box holds the general stimulus: [stimulus and samples](stimulus-level.md).
+
 ## Witnessed-event form and intended-shift scoring (v0.2.31, evidence checks v0.2.32)
 
 - **Reading the stimulus rules for any offer:** the reader is the locked Target Reader of this brand, and "work" or "task" means the moment of that reader's life or job in which the offer matters. A stimulus may be any of the 4P. Where it is not words, write the observable event the reader meets, and test that description. `solo_viable` means that one such reader can take the box 7 step alone with what they have; it does not call for a sole trader.

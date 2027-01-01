@@ -1,0 +1,21 @@
+# The sheet holds the stimulus, not a sample of it
+
+Part of [perception-flow](../SKILL.md). It holds method only; every answer comes from the run's research and its owner. It adds to [writing stimuli](writing-stimuli.md), [the witnessed-event form](witnessed-event.md), [the build steps](build.md) and step 4 of the skill, and nothing there is removed. Where one of them asks the stimulus box itself to be the copy, event or sentence the reader meets, this section decides what goes on the sheet, and that rule applies to the samples below.
+
+## Two texts for each stimulus
+
+1. **The stimulus (on the sheet).** What has to reach the reader at this transition: the kind of experience, information or proof, and what in it lets them change their own view. State it so that every execution made for this step would fall under it. It holds no sample copy, quoted line, sample figure, single case, page layout or list of example items.
+2. **The samples (off the sheet).** The page, message, question, event or product screen a reader actually meets, made from the stimulus. Use them for [the click test](click.md) and hand them to production in the creative brief. Keep them in the working record.
+
+## Cover the whole offering
+
+- List every part the offering claims, from the brand sheet's function box or the product's own record, from the start of the reader's job to what happens after the result.
+- Place each part in the stimulus of the transition where the reader meets it. The seven together cover the offering. A part left out is recorded with the reason.
+- Do not turn this into a feature list. Each box still serves one transition, and it says what the reader experiences.
+
+## Checks
+
+- The click rule still holds: a general stimulus that only states the conclusion, or that any brand in the category could use unchanged, fails.
+- Test with samples made from the general stimulus. Where none can be made yet, show readers the general line, and record that only the idea was tested, not an execution.
+- Rules about the wording of a box (read-aloud, one-read length, witnessed event, capability ending) and the checker apply to the samples. Run the checker on the test record with a test copy of the sheet data that holds the samples; do not rewrite the sheet's general line to pass it.
+- A perception that depended on a detail of a removed sample is checked again and rewritten from what readers say.
