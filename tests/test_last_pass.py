@@ -40,6 +40,14 @@ class LastPass(unittest.TestCase):
         self.assertIn("The personality sets how the brand behaves", text)
         self.assertIn("the speaker keeps their own part", text)
 
+    def test_no_personality_overrides_the_floor(self):
+        text = (ROOT / "docs/creative-decisions.md").read_text(encoding="utf-8")
+        self.assertIn("No brand shows a fault, whatever its personality", text)
+        self.assertIn("never *whether*", text)
+        self.assertIn("**Does it show a fault?**", self.section())
+        sheet = (ROOT / "skills/brand-holotype/references/rules.md").read_text(encoding="utf-8")
+        self.assertIn("**Fault shape**", sheet)
+
     def test_the_wording_pass_carries_the_same_check(self):
         text = (ROOT / "skills/ja-en-anti-slop/SKILL.md").read_text(encoding="utf-8")
         self.assertIn("worst reading", text)

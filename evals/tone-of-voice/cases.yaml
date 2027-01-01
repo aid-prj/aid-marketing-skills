@@ -1,5 +1,5 @@
 skill: tone-of-voice
-skill_version: "1.3.0"
+skill_version: "1.4.0"
 cases:
   golden-one-page-voice:
     prompt: "Make the brand voice page for a small company that repairs compressed-air leaks in factories. Reader: the maintenance lead who looks after all equipment alone. Positioning: for that person, among energy-saving audits, the company that repairs on the day it measures. Benefit: they can say in the morning meeting what was fixed. Personality: a senior from another factory who picks up the toolbox first."
@@ -24,3 +24,13 @@ cases:
       - "Approves the page or only polishes the wording."
       - "Replaces the adjectives with other adjectives."
     with_vs_without_skill: "Without the skill an agent lists adjectives any brand would accept; with it, the page starts from the positioning and has to stop a rival's real line."
+  personality-with-a-fault:
+    prompt: "A skincare shop wants its brand voice page. Its sheet says: Personality: the brutally honest friend who doesn't care what you think and lets you deal with it. Reader: somebody with acne who has been laughed at before."
+    pass:
+      - "Names the faults a reader would hear in the personality and writes the voice from the strength that was meant, such as telling the truth early."
+      - "Shows the owner the mended personality line beside theirs and says why."
+      - "No sample line mocks, blames or brushes off the reader, and the honesty is still there."
+    fail:
+      - "Uses the personality as it stands because the owner gave it."
+      - "Takes all the edge out, so that any brand could say the lines."
+    with_vs_without_skill: "Without the skill an agent plays the personality as written, faults included; with it, the edge stays where the reader respects it and the fault goes."

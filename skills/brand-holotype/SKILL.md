@@ -2,7 +2,7 @@
 name: brand-holotype
 legacy_id: brand-holotype
 description: "Define a brand's Brand Holotype Model (ブランド・ホロタイプ・モデル, 音部大輔) after strategy is set: the eight-element fixed definition (purpose and cause, market and competitors, target, benefit, features, equity, personality, icon) that every later expression and decision is judged against, delivered as a checked sheet and a verified filled template image. Use when a brand definition must be written, rebuilt, checked, or kept consistent over time, or when later work needs the locked brand sheet."
-version: "1.30.0"
+version: "1.31.0"
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
@@ -104,7 +104,7 @@ A sheet can hold and still read badly when a box speaks in another box's voice. 
 | ターゲット消費者 | the strategist, describing a person | Need, role and behaviour. A demographic only where it changes a choice. |
 | ベネフィット | the buyer | What the buyer gets or becomes able to do, with the buyer as subject. |
 | エクイティ | the buyer's memory | The association in the words the buyer would use about the brand, not the brand's wish to be remembered. |
-| パーソナリティ | the buyer, picturing a person | One figure the buyer would expect this benefit from, not a list of services or procedures (Section P in [the rules](references/rules.md)). |
+| パーソナリティ | the buyer, picturing a person | One figure the buyer would expect this benefit from, not a list of services or procedures, and with no trait the buyer would hold against a person (Section P in [the rules](references/rules.md)). |
 | アイコン | what the buyer recognizes | Names, marks and objects. |
 | 機能・性能 | the product | What the product is or does, with the product as subject, not what the user does. List features by short name only. What a feature does for the buyer is a result: keep it off this box. |
 
