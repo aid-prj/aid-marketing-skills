@@ -2,6 +2,10 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2027-01-02: one brand board and one key visual
+
+brand-identity-director 0.4.3: a run delivers one brand board and one key visual for each brand direction, each made in a single generation, the key visual following its own board.
+
 ## 2027-01-02: a brand board is not a key visual
 
 brand-identity-director 0.4.2: asking for a board returns the board, never a key visual or poster, and no single picture dominates the sheet. The board is made in a single generation from the references, not assembled from separately generated elements.
