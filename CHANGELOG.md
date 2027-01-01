@@ -9,6 +9,7 @@ This list covers the library as a whole. The newest version is at the top.
 - Added before merge: every round covers six visual jobs (typography, colour, images, layout, graphic devices, diagrams and data), each with its own search, about ten to twelve works in all, grouped by job and picked job by job. This replaces "six to ten" and "up to three" for a look.
 - Added before merge: the person picks whole finished pieces (about 12 shown, fewer rather than padded; up to 3 as a whole), taken from where the reader already is, each both liked or well regarded and clearly well made. The six visual jobs are now what the run analyses after the picks. This replaces picking job by job.
 - Added before merge: look references are not tied to advertising or to platforms that are not decided. Each piece is there for its design, with one plain line on which line of the approved page it fits; an award or a like count is never the reason. This replaces taking pieces from the reader's platforms and the liked-or-well-regarded bar.
+- Added before merge: a gate on every reference. The run first reads what is locked and treats those as the things being designed; a reference passes only when it is the same kind of object used the same way, whole and in use, current, and not an ad. Failures are dropped, counted and explained. This replaces “any kind of finished design”.
 - New test: tests/test_reference_research.py.
 
 ## 2027-01-01: a look follows a shown order from the strategy

@@ -8,12 +8,33 @@ What stays as before:
 - No colour or type is carried over from an earlier run, a sheet or a template.
 - Every reference stays inside the decided direction.
 
+## What is being designed now, and the gate every reference passes
+
+This section wins over every other line in this skill about which references a person is shown to pick from.
+
+**Find where the work stands first.** Before any search, read what is already locked at this stage: the decisions, the approved layouts and the pieces the brand has said it will make. Write each locked thing down as an object and its use: what it is, who holds it, where and for what. Those are the things being designed. While channels are not yet chosen, they are these locked things, not posts for a platform. Once channels are chosen, look at what those platforms really show on screen today and design for that.
+
+**The gate.** A reference passes only when all four hold:
+
+1. It is the same kind of object as one of the locked things, used the same way.
+2. It is shown whole and in use, not as a detail, a book spread or a standalone file.
+3. It is current, mostly from the last few years, unless the step explicitly asks for history. Record its date; when no date can be found, it fails.
+4. It is not an advertisement.
+
+A reference that only shares a principle, a feeling or a visual job fails. Principles come out of the person's picks afterwards and never go into the search.
+
+**Cover the whole look.** The passing set shows type, colour, images, layout, graphic devices and diagrams. Type may be the strongest, never the only one. One reference may show several of them. Say which of the six no passing reference shows.
+
+**Check before showing.** Run every candidate through the gate one by one, and record its locked thing, whether it is whole and in use, its date, and whether it is an ad. Drop each one that fails. Tell the person how many were dropped and why.
+
+**When a kind of object cannot be found in use,** say so and say why. Never fill its place with a look-alike. Where the public example differs from the locked thing in who reads it, say that beside the piece.
+
 ## Whole finished pieces: what the person picks
 
 Taking a colour from one work and a layout from another, and picturing the result, is an art director's work. Do not ask the person for it. Show finished pieces and do the taking apart yourself. Where another line of this page says to group the references by visual job, to pick job by job, or to keep about 10 to 12 works by job, this section wins.
 
 - **Show each piece as it met the public:** a whole page or spread, report figure, leaflet, book cover, poster or article header, never a cut-out detail, a type specimen or a design-system page.
-- **A look is not tied to a platform or to advertising.** Where the platforms and media are decided, take pieces from where the reader already is, in the brand's language first. Where they are not decided, assume none and name none: take finished design of any kind that fits the approved page.
+- **A look is not tied to a platform or to advertising.** Where the platforms and media are decided, take pieces from where the reader already is, in the brand's language first. Where they are not decided, assume none and name none: search for the locked things themselves, as the gate above says.
 - **Advertisements belong in the set only when the work to be made is advertising,** and never when the person says to leave them out. An ad is often praised for its idea or its offer, which says little about a look.
 - **Each piece is there for its design.** It is clearly well made, judged at full size: strong type and spacing, a professional finish. Set its message, offer and maker aside and ask whether the design itself still does the work. An award, a ranking or a like count may be noted beside a piece but is never the reason it is shown. Drop loud or cheap-looking thumbnails and template work, even when they got clicks. Popularity alone does not qualify a piece.
 - **Say in one plain line under each piece which line of the approved page it fits and what in the look shows it.** No copy or campaign ideas.
@@ -54,7 +75,7 @@ A search that starts from the approved lines tends to bring back things that act
 1. **Start from the reader and the field.** Look at what the people this brand is for already read, use and rate highly, and what serious work in their field looks like. Search for it. Mark each finding seen (with its source), guessed or unknown.
 2. **Gather what the person has already given.** Collect the design references they have handed over, praised or kept in this work, and their own words about them. Open them and write down what they share: size jumps, weights, space, grid, colour use, pictures. These set the bar. One kept for study only is not shown or copied.
 3. **Distill a few feeling words.** From the reader research, the person's words and the approved page, write about three words for how the work should feel. Show where each came from. They describe a feeling, not a subject or an object.
-4. **Search for strong design that has that feeling, whatever its topic.** Look for work a designer would call good with the subject hidden, in the style or tradition the person has asked for and in line with the references from step 2. A work does not need to be about the brand's subject, field or rules.
+4. **Search for strong design that has that feeling, whatever its topic.** Look for work a designer would call good with the subject hidden, in the style or tradition the person has asked for and in line with the references from step 2. A work does not need to be about the brand's subject or rules, but it must pass the gate: the same kind of object, used the same way.
 5. **Let the approved page drop misfits, at the end.** Use its lines to remove a work that would break one. They never choose what to search for, and a work is never kept only because it illustrates a line.
 
 Before showing the set, cover the topic of each work and ask: is this still good design, and does it carry the feeling words? If not, drop it. When fewer works pass than section 4 asks for, show the ones that pass and say which minimum is not met.
@@ -63,7 +84,7 @@ Before showing the set, cover the topic of each work and ask: is this still good
 
 1. **The same job.** Type anywhere that already does what this brand's type has to do.
 2. **The same format.** Real work in each format on the list, once formats are decided.
-3. **Neighbouring fields and design history.** Posters, books, editorial work, signs, documents, archives.
+3. **Neighbouring fields and design history.** Posters, books, editorial work, signs, documents, archives. These are for judging craft. A piece from them is shown for picking only when it passes the gate, and history only when the step asks for it.
 
 Search in the brand's language and in English. For Japanese work that means terms such as タイポグラフィ, 文字組み, 和文, 明朝, ゴシック and ポスター beside the English ones.
 
@@ -98,7 +119,7 @@ Collect about 20 to 30 candidates and log each with why it was kept or dropped. 
 - at least 3 chosen for their typography;
 - at least 1 to 2 for each of the other five visual jobs;
 - at least 2 with type in the script the brand writes in (for a Japanese brand, Japanese type);
-- at least 1 from an award or an archive, not a current feed;
+- at least 1 from an award or an archive, not a current feed, when the step asks for history;
 - 1 or 2 counterexamples: well made, but wrong for this brand. Show them apart, say why they are wrong, and do not number them for picking.
 
 One work can count for more than one line. It counts for more than one visual job only when its annotation says what it gives for each. Keep works that differ in what they do. If a minimum cannot be met, say which and why; do not fill the place with a weak piece.
@@ -110,7 +131,8 @@ One work can count for more than one line. It counts for more than one visual jo
 | Link and creator | where it was opened, and who made it |
 | Job | which visual job it answers; when more than one, what it gives for each |
 | Seen | concrete facts on the page or image |
-| Takes | the principle taken |
+| Kind and use | which locked thing it is the same kind of, how it is used, and its date |
+| Takes | the principle taken, written after the person's picks |
 | Leaves | what is deliberately not taken |
 | Becomes | what it turns into for this brand |
 | Format | which format on the list it helps, or "not decided" |

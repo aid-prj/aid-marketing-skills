@@ -74,6 +74,17 @@ class ReferenceResearch(unittest.TestCase):
             self.assertIn(phrase, text)
         self.assertNotIn("popular thumbnails, article headers", text)
 
+    def test_every_reference_passes_the_gate(self):
+        text = read(RESEARCH)
+        start = text.index("## What is being designed now")
+        self.assertLess(start, text.index("## Whole finished pieces"))
+        section = text[start:text.index("## Whole finished pieces")]
+        for phrase in ("This section wins", "read what is already locked", "same kind of object", "used the same way",
+                       "whole and in use", "current", "not an advertisement", "only shares a principle",
+                       "type, colour, images, layout, graphic devices and diagrams", "how many were dropped and why",
+                       "Never fill its place with a look-alike"):
+            self.assertIn(phrase, section)
+
     def test_taste_is_judged_in_order(self):
         text = read(TASTE)
         levels = re.findall(r"^\d\. \*\*(.+?)\*\*", text, re.M)
