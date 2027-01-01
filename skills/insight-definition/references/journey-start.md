@@ -4,7 +4,7 @@ Run this between the Brand Holotype Model and the Perception Flow Model, to set 
 
 ## Who the first state is about
 
-Unless the brand's strategy says otherwise, start from a buyer who is not satisfied, still buys from the competitor, and has not yet noticed the issue behind it. Take the competitor and the buyer from the brand sheet. Where the run has no brand sheet, infer them and mark them as inferred.
+Unless the brand's strategy says otherwise, start from a buyer who is not satisfied, still buys from the competitor, and has not yet noticed the issue behind it. Take the competitor and the buyer from the brand sheet. Where the run has no brand sheet, infer them and mark them as inferred. The sheet's target names only the need the buyer shares with others. What gets in the way of that need is not missing from the sheet: finding it, in buyers' own words, is this state's job.
 
 ## Ground rules
 

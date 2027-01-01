@@ -3,8 +3,8 @@ name: positioning-statement
 legacy_id: positioning-statement
 description: "Writes a brand positioning statement the way Bobby J. Calder sets it out: one sentence with a target insight, the category customers compare with, and a meaningful point of difference, written for the team. Use when someone asks for a positioning statement, or to check or rewrite one."
 metadata:
-  version: "1.10.0"
-version: "1.10.0"
+  version: "1.10.1"
+version: "1.10.1"
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
@@ -91,7 +91,7 @@ You MUST execute this exact sequence silently before producing the final visible
    - GATE 2 (F1 One Sentence, One Language - D1): Is the positioning statement exactly ONE clean, natural Japanese sentence? Are the diagnosis, alternatives, and component breakdowns ALSO written in clean, natural single-language Japanese with ZERO hybrid English-template scaffolding ("To...", "our brand is the...", "that...")?
    - GATE 3 (F2/F3 Target Placement - D2): Does the sentence explicitly start with 「[Target] にとって、」? Is the target the clearly identifiable FIRST independent element, NOT embedded inside a relative clause?
      - In any other language, GATE 2 and GATE 3 ask for the same thing in that language: one natural sentence that opens by saying to whom it is addressed.
-   - GATE 4 (F4/F5 Target Content): Does the target carry a psychological insight (or mark it 要確認)? Is it free of audience size, market attractiveness, and media?
+   - GATE 4 (F4/F5 Target Content): Does the target carry a psychological insight (or mark it 要確認)? Is it free of audience size, market attractiveness, and media? Where a brand sheet exists, use its target as written: what blocks that need belongs to the journey and is not added to the target here.
    - GATE 5 (F6 Category - D3): Is the category a specific, familiar frame of reference that customers actually compare with in reality, NOT a generic placeholder?
    - GATE 6 (F7/F8 Point of Difference - D4): Does it distinguish within that category and point to a real, personally meaningful experience? Is it free of vague words ("high quality", "reliable", "great service", 「おいしい」 alone) and NOT a temporary seasonal capacity or scheduling convenience?
      - Separate a passing gap in the calendar from availability, speed or ease that the business is built to deliver all the time. The second can be the point of difference when customers value it and a brief fact supports it.
