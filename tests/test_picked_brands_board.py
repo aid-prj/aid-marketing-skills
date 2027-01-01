@@ -38,6 +38,8 @@ class PickedBrandsBoard(unittest.TestCase):
             "One consistent photo treatment",
             "disclaimer lines",
             "never return a key visual",
+            "one brand board and one key visual",
+            "following that board",
             "in a single generation from the references",
             "where its user meets and uses it",
             "exactly as a user would see it",
