@@ -52,7 +52,7 @@ Apply the [creative decision procedure](creative-decisions.md) across all 21 cha
 
 Read [the stage board rule](#0c-creative-decisions) before sample selection. Choosing what to borrow is a separate decision from accepting the finished work.
 
-Before collecting any sample, take the brand direction already decided upstream: strategy, brand definition and personality, voice, tone and manner, look, or whatever came before this step. A board carries only real examples that stay inside it, and the options made from them stay inside it too, so every choice the person can make is safe. Variety comes from different ways of building inside the direction. The board says in one line which direction filtered it. When nothing defines a voice yet, that is settled first, without stopping to ask.
+Before collecting any sample, take the brand direction already decided upstream: strategy, brand definition and personality, voice, tone and manner, look, or whatever came before this step. A board carries only real examples that stay inside it, and the options made from them stay inside it too, so every choice the person can make is safe. Variety comes from different ways of building inside the direction. The board says in one line which direction filtered it. When nothing defines a voice yet, that is settled first, without stopping to ask, apart from the person's pick of real examples before any line is written in it.
 
 ## 0E. Every finished output ends with where to go next (owner ruling 2026-12-30; applies to every chain and stage below)
 

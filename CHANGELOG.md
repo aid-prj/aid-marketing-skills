@@ -2,6 +2,13 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2027-01-01: the pick is a stop everywhere
+
+- brand-identity-director 0.2.2: the library run rule and two reference files said showing references is no approval stop. Each now says the person's pick from them stops the work before any direction is made.
+- docs/creative-decisions.md: a line anywhere that says to keep drafting without waiting, or that references are not a stop, never covers the pick.
+- docs chain router: settling a voice does not skip the pick.
+- New test: tests/test_pick_is_a_stop.py.
+
 ## 2027-01-01: a tagline keeps the reader's situation in play
 
 - [tagline](./skills/tagline/SKILL.md) 0.1.10: record what the reader has in hand when the benefit matters and draft with and without it; a guess about the picks cannot rule ideas out; a word pointing at nothing on the page, or a line a rival could say, is mended and retested. No text was removed.
