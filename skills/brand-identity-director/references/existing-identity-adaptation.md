@@ -17,6 +17,8 @@ First run step 0 of [the look order](look-order.md). If the strategy, target, be
 
 Preserve means exact assets and approved behaviour within an existing format. Adapt means change format, crop, hierarchy or content while retaining protected recognition and rules. Create means develop a new identity or an explicitly authorised redesign through the full fresh/selected-system method. Confirm the mode from the request and evidence; a new social size does not authorise a rebrand. An established identity can be deliberately unfashionable and still be faithfully adapted. Do not impose a fashion aesthetic against its equity.
 
+Where adapting changes a picture's format or crop, make a new picture for that size with the approved one and its references attached; do not cut or stretch the old one. See [one picture made fresh for each size](../../../docs/creative-decisions.md#one-picture-made-fresh-for-each-size).
+
 ## Translate the system, not one screenshot
 
 Interpret mark placement/clear space, type hierarchy, colour-area roles, alignment/grid, imagery, texture, recurring devices and their limits. Use approved master assets deterministically for precise logos and text; generated imagery can supply separately identified new image content when authorised. Match production fonts only with verified access; record any fallback and its metric/glyph differences. Preserve exact wording and claim limits.

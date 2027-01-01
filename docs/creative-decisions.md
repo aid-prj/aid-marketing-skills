@@ -17,6 +17,20 @@ This holds for every decision at every step of every chain and every single skil
 - **With no source, research it.** If nothing turns up, say so, mark the decision unproven and carry on. Never present an invention as fact, and do not stop to ask for it.
 - **Keep the line unbroken.** When an earlier decision or finding changes, reopen every decision that came from it.
 
+## One picture made fresh for each size
+
+This holds for every skill that makes, places, adapts or reuses a picture: photographs, illustrations, boards, key visuals, headers, covers, icons, banners, social images, slide and page pictures, and diagrams.
+
+- **Make each size fresh.** A picture is composed to be balanced at the size and shape it is seen at. Make a new picture for each one, with the approved picture and the chosen references attached.
+- **Never crop an existing one.** No cropping, cutting out, trimming or stretching a finished picture into another size or shape. Where a smaller size needs a different balance, make it for that size.
+- **The mask is part of the size.** Where a platform shows only part of an upload, such as a round profile icon, compose for what will be seen and check it there.
+- **When the shape cannot be made,** use a tool that makes it, or change the layout to a shape that can be made, and say which.
+- **Marks and lettering** come from their approved files, placed and scaled as a whole.
+- **Show before replacing.** A picture the person already picked stays until they have seen the new one beside it.
+- **Check what is already in use.** Find pictures cut or stretched from another one, make them again under these rules and say which they were.
+
+Where another line derives a new size or crop from an approved master, the master is the reference and the new size is made from it, not cut from it.
+
 ## Named steps run, on record
 
 This holds for every skill and chain that names steps or other skills to run, creative or not. A step that is named and quietly left out makes a result look finished when it is not.

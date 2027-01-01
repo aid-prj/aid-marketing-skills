@@ -1,5 +1,7 @@
 ## Changelog
 
+v0.3.3 (2027-01-02): Every header, thumbnail and social card is made fresh for its own size and shape; no crop or stretch of an existing picture. No text was removed.
+
 v0.3.0 (2026-12-29): Added live visible-area measurement (desktop and mobile) and live-render verification before the non-maker final check; stated that help-page upload sizes are inputs, never proof; neutralized bare project-name mentions and added frontmatter version.
 
 
