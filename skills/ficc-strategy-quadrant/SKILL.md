@@ -1,10 +1,10 @@
 ---
 name: ficc-strategy-quadrant
-version: "1.3.13"
+version: "1.3.14"
 legacy_id: ficc-strategy-quadrant
 description: "Builds a brand's marketing strategy as a strategy loop (戦略の輪): a purpose at the centre and four connected choices (source of sales growth, unique function or resource, benefit, and target defined by desire), with each link argued and audited. Not for diagnosis alone. Use when building a brand's marketing strategy from its diagnosis."
 metadata:
-  version: "1.3.13"
+  version: "1.3.14"
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
@@ -104,7 +104,7 @@ Before producing any final recommendation, diagnosis, or commitment with **Strat
 
 ### Step 5. ターゲット (T: which customers to win, defined by the 欲求 the benefit stimulates)
 
-* Choose who, among the people now buying or considering the chosen source, the brand is for: the people whose 欲求 (desire) this benefit stimulates. Define them by that 欲求 and a use situation. Demographics may describe them; they do not define them. Separate user, payer, and beneficiary if they differ.
+* Choose who, among the people now buying or considering the chosen source, the brand is for: the people whose 欲求 (desire) this benefit stimulates. Define them by that 欲求 and a use situation. Demographics may describe them; they do not define them. Separate user, payer, and beneficiary if they differ. [Line rule](../brand-holotype/references/target-line.md)
 * [C] A good target definition lets you tell, for any one person, whether they are in or out; names the situation in which the 欲求 arises; and can be counted or estimated.
 * Close arrow B → T 「欲求を刺激する」 (E3): is there evidence of desire (behaviour, repeat, willingness to pay, stated preference against the alternative), or only of relevance? Say which. Relevance alone is a conditional answer (holds if), not a holds.
 

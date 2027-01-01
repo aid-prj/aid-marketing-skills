@@ -2,7 +2,7 @@
 name: brand-holotype
 legacy_id: brand-holotype
 description: "Define a brand's Brand Holotype Model (ブランド・ホロタイプ・モデル, 音部大輔) after strategy is set: the eight-element fixed definition (purpose and cause, market and competitors, target, benefit, features, equity, personality, icon) that every later expression and decision is judged against, delivered as a checked sheet and a verified filled template image. Use when a brand definition must be written, rebuilt, checked, or kept consistent over time, or when later work needs the locked brand sheet."
-version: "1.32.0"
+version: "1.33.0"
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
@@ -56,6 +56,8 @@ Four of the sheet's elements are one loop around 大義. Check the loop before t
 | ベネフィット | ベネフィット | 欲求を刺激する → ターゲット | there is evidence of desire, not only of relevance |
 | ターゲット (defined by the desire) | ターゲット消費者 | 購入・検討する → 競合・収益源 | this target does buy or consider that source |
 | 大義・ビジネス目的 (centre) | 大義 | defines all four | all four can be defended under one purpose |
+
+The ターゲット消費者 box names the people by the need they share. What blocks that need is left off the box and handed to the journey as its first state (現状): write the line by [the target line](references/target-line.md).
 
 In the notes beside the sheet, say whether each arrow holds, and give the source of growth with its sum and the option not chosen. [Steps 1 to 9 here](../ficc-strategy-quadrant/SKILL.md) show how to work each choice.
 

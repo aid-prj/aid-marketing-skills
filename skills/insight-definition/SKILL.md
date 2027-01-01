@@ -1,7 +1,7 @@
 ---
 name: insight-definition
 legacy_id: MT-008
-version: "0.1.8"
+version: "0.1.9"
 description: "Explain why people keep behaving in a certain way through tension, friction and contradiction, and state an insight at its true strength. Use when research exists but no insight has been put into words."
 ---
 

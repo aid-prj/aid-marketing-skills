@@ -2,6 +2,10 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2027-01-01: a target is the people who share a need
+
+- [brand-holotype](./skills/brand-holotype/SKILL.md) 1.33.0 ([the target line](./skills/brand-holotype/references/target-line.md)), [ficc-strategy-quadrant](./skills/ficc-strategy-quadrant/SKILL.md) 1.3.14, [brand-holotype-check](./skills/brand-holotype-check/SKILL.md) 0.1.16, [positioning-statement](./skills/positioning-statement/SKILL.md) 1.10.1, [insight-definition](./skills/insight-definition/SKILL.md) 0.1.9 and [perception-flow](./skills/perception-flow/SKILL.md) 0.4.2: the target line names the need and who has it. What blocks the need moves to the journey's first state. The need is asked of readers before they see the line. No text was removed.
+
 ## 2027-01-01: words are finished before anything is shown
 
 - [The stage board](./docs/creative-decisions.md#the-last-pass-before-anything-is-shown), which every skill opens: the last pass now runs the ja-en-anti-slop Finish on every piece before it is shown, whichever skill made it, and reads each line once as somebody who was not in the work. Before this, only the Marketer entry called it. No text was removed.
