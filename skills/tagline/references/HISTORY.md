@@ -1,5 +1,7 @@
 ## F12 Changelog
 
+- v0.1.9 (2027-01-01): Every skill named for the step runs at its place, on record, and a check script stops a left-out, late or explained-away row; wanting and recall are tested apart; the moment of use is checked. Reason: a run wrote lines first, ran the objective and audience checks afterwards and left the research check out, because "neither run nor explained" let any explanation pass. All earlier rules are kept.
+
 - v0.1.8 (2027-01-01): Real lines are shown and picked before any line is written, and nothing is written or reported without that board. Reason: every run wrote lines with no board, because a library rule told the AI to choose the references itself. All earlier rules are kept.
 
 - v0.1.7 (2027-01-01): The step now names and runs the library skills that write and test a short line, with their place in the procedure, and records each as run or explained. Reason: a run used this file and the anti-slop finish only and skipped the copy craft, objective, claim and audit skills. All earlier rules are kept.

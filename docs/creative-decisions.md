@@ -17,6 +17,17 @@ This holds for every decision at every step of every chain and every single skil
 - **With no source, research it.** If nothing turns up, say so, mark the decision unproven and carry on. Never present an invention as fact, and do not stop to ask for it.
 - **Keep the line unbroken.** When an earlier decision or finding changes, reopen every decision that came from it.
 
+## Named steps run, on record
+
+This holds for every skill and chain that names steps or other skills to run, creative or not. A step that is named and quietly left out makes a result look finished when it is not.
+
+- **Fill the record as you work.** Each named step gets a line when it happens, with what it found. A record written afterwards from memory is not one.
+- **Order is part of the step.** A step that comes before drafting is on record before any draft. Found missing later, it is run and the draft is made again.
+- **Two reasons leave a step out:** the person said to leave it out, in their words, or a named input or tool is missing and you say what you tried. Time, length, cost, a step that looks small or obvious, and "later" are not reasons. A missing research record means do the research.
+- **Check before showing.** Where the skill has a "Skills this step runs" table, write `{"events": [...]}` in order and run [the step check](../scripts/check_step_record.py). The events are `{"step": "picks", "picks": [...]}`, one `{"skill": name, "status": "run", "found": ...}` per row (or `owner_skipped` with `quote`, `blocked` with `missing` and `tried`, `not_applicable` with `because` for a row that has a condition), `{"step": "first_draft"}`, and `{"step": "post_qa_check", "status": ..., "found": ...}` where the table asks for it. Without code, walk the table row by row against the record.
+- **Say it in the hand-over.** Name in plain words any step that did not run and why.
+- **Its limit.** No rule or script can force a step in a chat. The check makes a missing step visible to whoever runs it; it cannot tell whether a step was done well.
+
 ## Agency decisions take precedence
 
 This controls all direct skills, chains, reviews, rewrites and unlisted choices. It supersedes conflicting votes on sources or tactics, waits for draft approval and automatic sign-off. The agency finds the references and **the person picks them** before anything is made ([from research to delivery](#from-research-to-delivery)). A wait for that pick is a real wait. The client chooses finished alternatives. Preserve safety, rights, factual checks, costs and release gates.
