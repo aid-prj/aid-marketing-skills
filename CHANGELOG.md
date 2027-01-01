@@ -2,6 +2,13 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2027-01-01: a look follows a shown order from the strategy
+
+- [brand-identity-director](./skills/brand-identity-director/SKILL.md) 0.3.0: new [look order](./skills/brand-identity-director/references/look-order.md). A changed strategy, target, benefit or personality reopens an approved look; visual jobs and tensions, the reader's world and category codes, then one page of tone and manner the person approves before any example search; then their picks, a direction and the full look. Every shown step says what the person is meant to do. No text was removed.
+- [creative decisions](./docs/creative-decisions.md), which every creative skill follows first, and the chain router point to it.
+- New test: tests/test_look_order.py.
+- [creative decisions](./docs/creative-decisions.md): a run of several steps shows its list of steps, skills and answer points at the start, rereads it before each step and does not start a step before the last one's output and the person's pick exist. `scripts/check_step_record.py --chain` fails a record that does. New test: tests/test_chain_step_list.py.
+
 ## 2027-01-01: the pick is a stop everywhere
 
 - brand-identity-director 0.2.2: the library run rule and two reference files said showing references is no approval stop. Each now says the person's pick from them stops the work before any direction is made.

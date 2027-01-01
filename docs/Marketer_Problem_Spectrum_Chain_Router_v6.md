@@ -52,7 +52,7 @@ Apply the [creative decision procedure](creative-decisions.md) across all 21 cha
 
 Read [the stage board rule](#0c-creative-decisions) before sample selection. Choosing what to borrow is a separate decision from accepting the finished work.
 
-Before collecting any sample, take the brand direction already decided upstream: strategy, brand definition and personality, voice, tone and manner, look, or whatever came before this step. A board carries only real examples that stay inside it, and the options made from them stay inside it too, so every choice the person can make is safe. Variety comes from different ways of building inside the direction. The board says in one line which direction filtered it. When nothing defines a voice yet, that is settled first, without stopping to ask, apart from the person's pick of real examples before any line is written in it.
+Before collecting any sample, take the brand direction already decided upstream: strategy, brand definition and personality, voice, tone and manner, look, or whatever came before this step. A board carries only real examples that stay inside it, and the options made from them stay inside it too, so every choice the person can make is safe. Variety comes from different ways of building inside the direction. The board says in one line which direction filtered it. When nothing defines a voice yet, that is settled first, without stopping to ask, apart from the person's pick of real examples before any line is written in it. For a look, the tone and manner decided upstream is the one page of [the look order](../skills/brand-identity-director/references/look-order.md), which the person approves before any example is collected. A look approved under an earlier strategy, target, benefit or personality is reopened, not treated as decided.
 
 ## 0E. Every finished output ends with where to go next (owner ruling 2026-12-30; applies to every chain and stage below)
 
@@ -227,6 +227,7 @@ Stage 4L is named 4L so it stays distinct from any later Stage 4A insertion afte
 
 ### 0V6.5 Changelog
 
+- v6.0.50, second addition of 2027-01-01: Objective: a look follows from the strategy in steps the person can see. Section 0D now points to the look order: a changed strategy reopens an approved look, and one page of tone and manner is approved before any example. No row, chain, gate or text was removed.
 - v6.0.50, addition of 2027-01-01: Objective: a brand's texts sound like that brand from the first line. Wired tone-of-voice after positioning-statement in Section 0B, C2 Stage 5, C6 Stage 3 and the living-doc table. No row, chain, gate or text was removed.
 - v6.0.50 (2026-12-31): Objective: a person who needs an amount approved gets the memo with its return in the first reply. Added Row 10D-2 and the C16 short route, and an exception in Section 0P. No text was removed.
 - v6.0.49 (2026-12-31): Objective: eleven story checks run by themselves when they would improve the work. Added the Story checks table to Section 2.7 and docs/story-checks.md. No routing row, chain or gate changed.
