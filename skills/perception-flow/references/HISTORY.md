@@ -1,5 +1,6 @@
 ## Changelog
 
+- **v0.4.0 (2027-01-01):** Objective: a flow that does not make the reader change their own view is never shown. "It clicks" is now the first requirement, ahead of the reader test and the format. A stimulus that states the answer fails (`STIMULUS_STATES_ANSWER`). No text was removed.
 - **v0.3.9 (2026-12-31):** Objective: a sheet whose reader test has not run or not passed never looks finished. The renderer stamps it as a draft. The witnessed-event section moved word for word to `references/witnessed-event.md`. No text was removed.
 
 - **v0.3.6 (2026-12-29):** Objective: the sheet reaches a reader in a chat that cannot run code. Added `template/chat-sheet.html`, a short copy of the locked sheet that takes the same data, and the Chat sheet section. The locked template is unchanged.

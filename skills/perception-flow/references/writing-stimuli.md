@@ -1,5 +1,9 @@
 # Writing perceptual stimuli for the Perception Flow Model
 
+## First, it has to click
+
+[The first requirement: it clicks](click.md) comes before every rule in this file. Write what the reader meets and can find something in, not what you want them to conclude. Where a form rule below would force the box to say the answer, or would stop the reader trying something themselves, keep the click, and record the form failure and the reason.
+
 ## Objective
 
 Each of the seven stimulus boxes holds the thing the target reader actually meets, so that reading that box alone starts the move from the current perception to the next one, as the opening of a real advertisement or article would. That move is what prepares the reader for the Target CTA of the stage.

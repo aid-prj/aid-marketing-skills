@@ -7,6 +7,16 @@
 
 **Writing and slides are planned from the reader's side.** Before drafting anything that is read or paged through, [plan how it will be read](#plan-how-it-will-be-read-before-writing-or-building-it): what the reader gets at a glance and from a full read, and the whole rough plan checked before it is made.
 
+## Every decision is derived, never made up
+
+This holds for every decision at every step of every chain and every single skill, strategy and creative alike, and it is checked before anything is shown.
+
+- **Say what it comes from.** Earlier decisions that are in force, research findings with their sources, or facts about this business that the owner supplied. A decision may rest on a combination of them. Show every one, and how together they lead to it.
+- **Say why that leads to it.** Give the reasoning from those sources to the decision. A source named beside a line is not a derivation.
+- **Take each source away.** If the decision would stand unchanged without a source, it did not come from that source. Remove it from the record. If none is left, the decision is not derived.
+- **With no source, research it.** If nothing turns up, say so, mark the decision unproven and carry on. Never present an invention as fact, and do not stop to ask for it.
+- **Keep the line unbroken.** When an earlier decision or finding changes, reopen every decision that came from it.
+
 ## Agency decisions take precedence
 
 This controls all direct skills, chains, reviews, rewrites and unlisted choices. It supersedes conflicting votes on sources or tactics, waits for draft approval and automatic sign-off. The **agency selects references**. Read retained reference-choice waits as internal checks. The client chooses finished alternatives. Preserve safety, rights, factual checks, costs and release gates.

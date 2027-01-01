@@ -9,6 +9,10 @@ Run `python3 template/render_sheet.py run.json out.png --chat` in the skill dire
 
 **Sheet theme.** Follow the [theme rules](../../../templates/theme.md) for colors, fonts and style. Show the reason beside the sheet. Only neutral grayscale and system type may fill gaps. Do not transfer slide styling to logos. The optional top-level `theme` is rendering metadata, never an additional content field. Worked examples demonstrate the method only and supply no answers.
 
+## Click first
+
+[The first requirement: it clicks](click.md) comes before every rule in this file. Run it before the F4 self-check and the F9 gate. A flow that does not click is not complete and is not shown, however the other checks read.
+
 ## F1 Header block
 
 - FW ID: perception-flow
