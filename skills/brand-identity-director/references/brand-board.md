@@ -16,6 +16,15 @@ A run delivers both for each brand direction: one brand board and one key visual
 
 It also says, in one line each, who the look is for, against what and with which benefit.
 
+## Only what exists today
+
+The board and the key visual show the offer at the stage it is really at. Before choosing the things shown, list what exists today and what is only planned, from the person's own words and the latest record.
+
+- Do not present the offer as a service, product or shop when it is not one yet.
+- Show no screen, button, sign-up, price, terms of sale, user count, testimonial or result figure that does not exist.
+- While the offer is not open, show what its people can really meet today, taken from where it publishes and shows itself.
+- Where sample wording stands in for content not written yet, say so when handing the board over, not on the board.
+
 ## Which real things, and how they are shown
 
 - Derive them from what this brand actually is and where its user meets and uses it. An example board shows the kind of board, not which things to put on it.
