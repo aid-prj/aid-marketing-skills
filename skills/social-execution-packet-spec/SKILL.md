@@ -4,8 +4,8 @@ version: "1.0.4"
 description: "Strictly model-agnostic, tool-agnostic shared Execution Packet specification for social copy, social images and carousels, and short-form vertical video. Plugs into Chain C5 Stage 6 and Chain C6 Stage 9 with an explicit external-adapter boundary rule, observable-terms visual briefing, brand-lock invariants, deterministic Japanese text placement, and concrete keep/remove single-weakest-point retake criteria. Use when preparing a social copy, image or video brief for production."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 [Ads](../../docs/ad-models.md)
 
 # Social Execution Packet Spec (Shared Vendor-Neutral Output Contract)

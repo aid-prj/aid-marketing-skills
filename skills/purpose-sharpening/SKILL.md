@@ -4,8 +4,8 @@ version: "0.1.2"
 description: "Sharpen the purpose before choosing frameworks: write two or three customer-side purposes that differ in who changes and how, run each thinly through strategy, 4P, perception change and market, rewrite the purpose where the choices split, and hand over a purpose card to pick from. Use after the front door and before a chain or framework skill, when what counts as success is not settled and would change what gets done."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Purpose Sharpening
 

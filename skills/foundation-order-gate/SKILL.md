@@ -4,8 +4,8 @@ version: "1.2.1"
 description: "Checks, before any brief, outline, or draft, that the foundation exists in order: Strategy, Canonical Quadrant, Brand Holotype Model, Perception Flow Model, then the brief. Use before starting a brief or draft. Also checks that the brief has one STAC objective tied to a Perception Flow stage and one target action. Returns GO, GO with an inferred objective, or HOLD."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Foundation Order Gate
 

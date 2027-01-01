@@ -4,8 +4,8 @@ version: "1.0.2"
 description: "Layer 1 brand-agnostic skill for generating and screening visual-identity and logo-lockup option sets via the project image routing config. Enforces objective cascade, generator-led reference research, full-brief and real-asset handoff, complete lockups only, pre-scoring stylistic-range checks, live-size reader tests, and non-maker picks. For resizing an approved master, see brand-visual-lock-and-series-consistency. Returns HOLD: Research Required when inputs are missing."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Visual Identity Option Generation
 

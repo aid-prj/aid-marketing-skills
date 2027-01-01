@@ -4,8 +4,8 @@ version: "0.1.8"
 description: "Map customers, suppliers, competitors and complementors and look for ways to change the game (PARTS), after Brandenburger and Nalebuff. Use when others could make your offer worth more. It proposes no agreement with rivals on price or markets."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Value Net / Co-opetition (PARTS)
 

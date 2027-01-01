@@ -4,8 +4,8 @@ version: "1.0.3"
 description: "Writes short Japanese lines a reader meets at a glance: taglines, slogans, headlines, profile bios, post hooks, and section headings. Use when choosing one short line. Finds the reader insight first, writes several angles, then selects with a cold reader test and a sound check, and pairs the line with a sub-line. Holds if required inputs are missing."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Copywriting Craft (Japanese-first short lines)
 

@@ -5,8 +5,8 @@ version: "1.1.1"
 description: "Designs an in-house marketing operating model covering structure options, role boundaries, decision rights, cross-functional interfaces (sales, product, research, executives), and investment-based budget governance in copy-pasteable Japanese Markdown. Use when designing how a marketing organization is structured and decides."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Marketing Organization Operating Model Design (マーケティング組織・オペレーティングモデル設計)
 

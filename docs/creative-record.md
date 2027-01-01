@@ -1,6 +1,6 @@
 # Private record for a creative stage
 
-**Controlling rule for every stage.** Apply the [agency policy](creative-decisions.md#agency-decisions-take-precedence) before any audience-facing decision or rewrite. The agency selects examples and tactics. Treat reference-choice waits as internal checks. Ask once about finished alternatives. If nobody can answer continue unapproved drafts, never spend, send or publish. Start [ad production](ad-production.md) on any ad request, even without a brief.
+**Controlling rule for every stage.** Apply the [agency policy](creative-decisions.md#agency-decisions-take-precedence) before any audience-facing decision or rewrite. The agency finds the examples and chooses tactics. The person picks the examples before anything creative is made, so wait at that pick. Ask once about finished alternatives. If nobody can answer continue unapproved drafts, never spend, send or publish. Start [ad production](ad-production.md) on any ad request, even without a brief.
 
 Run the [decision procedure](creative-decisions.md) first. Use the same revision throughout. These are field definitions, not content to reuse. Keep records, paths and receipts private. Never supply an approval or a result on the person's behalf.
 

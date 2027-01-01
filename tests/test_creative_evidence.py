@@ -194,8 +194,9 @@ class Handoff(unittest.TestCase):
 
     def prepare(self, method):
         c = self.c
-        for field in ("choice", "question", "mode"):
+        for field in ("choice", "mode"):
             c.pop(field)
+        c["question"] = "Q?"
         cards = c["board"]["examples"]
         third = deepcopy(cards[0])
         img = Image.new("RGB", (130, 75), "white")
@@ -209,9 +210,9 @@ class Handoff(unittest.TestCase):
         c["image"] = "checked.png"
         render(c["board"], self.folder / c["image"])
         prepared = check(self.data, self.folder, "board")
-        self.assertEqual(c["mode"], "agency")
-        self.assertNotIn("?", prepared["message"])
-        c["choice"] = dict(receipt=prepared["receipt"], source="agency", selected=["A"], shown=True)
+        self.assertEqual(c["mode"], "interactive")
+        self.assertIn("Q?", prepared["message"])
+        c["choice"] = dict(receipt=prepared["receipt"], source="user", response="R", selected=["A"], shown=True)
         check(self.data, self.folder, "choose")
         self.data["preflight"].update(rounds=[self.rows], samples=[
             dict(source=r["url"], opened=True, signal=r["evidence"], fit=r["fit"], date=r["accessed"])
@@ -266,7 +267,7 @@ class Handoff(unittest.TestCase):
         del self.c["choice"]
         self.data["preflight"]["rounds"] = []
         receipt = check(self.data, self.folder, "board")["receipt"]
-        self.c["choice"] = dict(receipt=receipt, source="agency", selected=["A"], shown=True)
+        self.c["choice"] = dict(receipt=receipt, source="user", response="R", selected=["A"], shown=True)
         self.data["preflight"]["rounds"] = [self.rows]
         result = check(self.data, self.folder)
         self.assertEqual(result["evidence"]["status"], "unproven")

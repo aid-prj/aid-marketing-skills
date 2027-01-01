@@ -5,8 +5,8 @@ version: "0.1.0"
 description: "Check whether a narrative has manufactured a villain, and retell it keeping the conflict, the harm and the responsibility without the cartoon. Use for apologies, public statements, crisis replies, competitive or against-the-old-way messaging, and accounts of a conflict, when a draft blames a competitor, customer, department, vendor, predecessor or group. 謝罪文や声明が誰かのせいにして見える、競合や旧来のやり方を悪者にしている、部署や取引先や担当者を悪く書いた説明を直したい、相手を一方的に悪者にしていないか、という相談で使う。Not for softening proven wrongdoing."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Villain Audit and Villain-free Retelling
 

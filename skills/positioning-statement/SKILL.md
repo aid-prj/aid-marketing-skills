@@ -7,8 +7,8 @@ metadata:
 version: "1.10.1"
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 **Stage board.** This statement is an internal strategy worksheet that customers never see: check it by method K (source, readability and rule checks), with no reference works or success numbers. Follow the board in full when it is turned into anything customers see or hear.
 
 # Positioning Statement (Calder 2010)

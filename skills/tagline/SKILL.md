@@ -2,19 +2,19 @@
 name: tagline
 legacy_id: SK-TAGLINE
 description: "Derive and test a brand tagline directly from a completed Brand Holotype Model and Perception Flow benefit proposal, stating the positive benefit in the customer's voice ('I can ___'). Use at Stage 3 of the Brand-to-Copy Chain after Perception Flow."
-version: "0.1.7"
+version: "0.1.8"
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
-# SKILL: SK-TAGLINE Brand Tagline Derivation (タグライン設計) v0.1.7
+# SKILL: SK-TAGLINE Brand Tagline Derivation (タグライン設計) v0.1.8
 
 Before generating, compare successful examples and locate the connection each reader makes. Using the approved promise as a control, test the line and its support without the rationale. Have an independent reader state what it means and what is new. Retain the near misses and explain the lost meaning or discovery. Use the evidence to determine the number and range of viable options. See [run evidence](../../docs/run-evidence.md).
 
 ## Run from whatever you are given
 
-1. Start with available material. On new work the front door confirms the problem once. Skip if answered, continuing or urgent. Then keep drafting without waiting for more answers or sign-off. Treat later intake prompts as research tasks. Derive output counts from the request and findings, overriding preset quotas for options, summaries and plans. Keep method structure, safety and evidence checks.
+1. Start with available material. On new work the front door confirms the problem once. Skip if answered, continuing or urgent. Then keep drafting without waiting for more answers or sign-off, apart from the owner's pick of real lines below. Treat later intake prompts as research tasks. Derive output counts from the request and findings, overriding preset quotas for options, summaries and plans. Keep method structure, safety and evidence checks.
 2. Research before choosing. Use a product feature only when supplied or confirmed for this offer. Check it before the first suggestion too. A category pattern or competitor is not proof.
 3. Fill missing upstream work in order. Reuse approval only within its recorded scope. A new record or assumption is draft input, never approval or consent.
 4. Record estimates as 推定 with basis and verification steps. Leave unconfirmed claims out of copy and sheets.
@@ -48,7 +48,21 @@ This applies to every line in this skill and its files. The work may be for good
 - A line that fails the non-tagline filter is dropped before selection.
 - A line that stands for only one part of the offer is dropped, however well it reads.
 - A shortlist is not reported while a skill under "Skills this step runs" is neither run nor explained.
+- No line is written or reported without a shown board and the owner's picks, or "my guess" where nobody can be asked.
 - A previously locked tagline is not reused until it is re-checked against the current strategy.
+
+## Pick real lines before writing any
+
+No candidate, draft or recommendation exists until the owner has picked. This follows [the stage board](../../docs/creative-decisions.md) and holds when a brief says to derive only from locked decisions: they set what the line means, and real lines still come first.
+
+1. Look from the meaning, not only the trade: lines that did the same job, lines that stand for the same thought, another trade with the same problem, one from the last twelve months, one used ten years or more. Every line's exact words stand on a page you opened. Nothing you wrote hangs on the board.
+2. Choose six to eight that differ in what they do: one calls to something, one promises, one names a moment, one is plain, one plays. At most two from the owner's trade and at most two famous ones. The owner's current line hangs beside them, named as theirs, unless they turned it down.
+3. Show them numbered: the exact words, who said them, the link, and a picture of the line where it can be shown. Above them one sentence: who this is for and what the business is there for. No praise and no pick of your own. Ask: which ones make you stop? Up to three numbers, and a word on why if they know. 目がとまったのは、どれですか？ 番号を3つまで。 End the message there.
+4. Find the part that clicked, not the line: the thing it stands for, who is speaking, how plain it is, the twist, the rhythm, the length, one word. Say back what the picks share. None picked: ask what was missing and look once more.
+5. Record each part: part, from which line, what is taken, what it becomes for this business, and one mark: picked, settled, meaning or guess. One part carries what the business is there for.
+6. Keep the picked lines in front of you while writing. Each candidate names the picked part that leads it. Lay each beside the line it comes from: same words or same turn is too near.
+
+Only when nobody can be asked (a scheduled or unattended run, or the owner has said to choose for them), pick yourself, mark it "my guess" and show the board with the finished lines.
 
 ## Skills this step runs
 

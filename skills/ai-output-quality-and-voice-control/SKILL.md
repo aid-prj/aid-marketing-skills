@@ -5,8 +5,8 @@ version: "1.0.5"
 description: "Keeps AI-written corporate text in the brand voice and free of AI-sounding prose: a stance and fact brief, real voice samples, a list of things to avoid, and separate review passes for facts, translationese, rhythm and stock phrases. Use when AI-written corporate text must match the brand voice."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # AI Output Quality and Voice Control (Corporate Brand-Voice System)
 

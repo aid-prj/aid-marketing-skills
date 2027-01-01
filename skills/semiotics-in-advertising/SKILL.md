@@ -4,8 +4,8 @@ version: "0.1.8"
 description: "Read what one ad piece means to its audience through signs: what is shown, what it stands for, and which cultural codes it uses, in seven fields. Use when a picture, colour or symbol may be sending the wrong meaning, or when comparing the codes of a category."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Semiotics in advertising (signifier, signified, codes)
 

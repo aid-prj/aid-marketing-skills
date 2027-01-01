@@ -4,8 +4,8 @@ version: "0.4.6"
 description: "Diagnoses how an industry's structure spreads bargaining power and pressure on returns, using Porter's Five Forces. Use when the question is why profit stays in an industry, who captures the value, or which customer group or channel is more exposed. Not for investment, entry, or campaign choices."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Porter's Five Forces
 

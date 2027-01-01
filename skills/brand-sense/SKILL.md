@@ -4,8 +4,8 @@ version: "0.1.8"
 description: "Check a brand's touchpoints on all five senses after Martin Lindstrom's Brand Sense, including the smash test: is it recognisable without the logo? Use for shops, packages and services where sound, smell, touch or taste could be used."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Brand Sense
 

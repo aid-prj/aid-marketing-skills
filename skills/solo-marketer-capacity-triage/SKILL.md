@@ -4,8 +4,8 @@ version: "1.0.6"
 description: "Triages workload for solo, dual-role or one-to-two person Japanese corporate marketing teams: capacity inventory, the single binding bottleneck, a stop-doing and defer list, what stays in-house, a minimum reporting cadence, and a decision sanity check. Use when a solo or very small marketing team is overloaded."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Solo-Marketer Capacity Triage (ひとりマーケター業務トリアージ)
 

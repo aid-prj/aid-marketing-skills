@@ -4,8 +4,8 @@ version: "0.1.7"
 description: "Diagnose how strong one customer group's bond with a brand is on Susan Fournier's six facets, from love and commitment to partner quality, and name the weakest. Use when regulars exist and the question is what holds them or lets them drift."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Fournier, Brand Relationship Quality (BRQ)
 

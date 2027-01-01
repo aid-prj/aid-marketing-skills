@@ -5,8 +5,8 @@ legacy_id: four-email-win-back-sequence
 description: "Design and govern a production corporate B2B, B2C, or SaaS 4-email win-back sequence (Day 0 / Day 3 / Day 8 / Day 13) wired after churn-cause-diagnosis, with statutory opt-out compliance, CRM suppression, and decision-journal kill metrics."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # 4-Email Win-Back Sequence and Lapsed-Customer Angles
 

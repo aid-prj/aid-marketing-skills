@@ -4,8 +4,8 @@ version: "1.0.2"
 description: "Handles buyer intake for fixed-package marketplace orders. Use before purchase and after an order arrives. Builds intake questions, states what is out of scope, stops or escalates confidential material, detects scope creep, and enforces revision caps. Returns Go, Hold, or Clarify. Drafts only; no buyer message is sent without owner approval."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Marketplace Order Intake and Scope Guard (JA) (マーケットプレイス受注ヒアリングとスコープ管理)
 

@@ -5,8 +5,8 @@ version: "0.1.0"
 description: "Judge whether consequential text, audio, images, video, screenshots, reviews or vendor proof can be relied on, when anything can be fabricated and anything real dismissed as fake. Use for disputed or suspicious media, possible deepfakes, a screenshot or recording driving a decision, a vendor's case figures, and crisis fact gathering. この画像や音声や動画は本物か、スクショが出回っている、AIで作った偽物では、相手が捏造だと言っている、業者の実績や証拠を信じてよいか、という相談で使う。Not for checking the figures in your own draft."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Infocalypse Evidence Check
 

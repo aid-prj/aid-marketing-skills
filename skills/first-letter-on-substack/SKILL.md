@@ -5,8 +5,8 @@ legacy_id: SK-GROWTH-SUBSTACK
 description: "Start a letter on Substack that people want to read, for a small business or one person: an honest word on whether it fits, the promise, the About page, the welcome mail, the first issue written out, standalone Notes sized to the available material, and a rhythm one can keep. Use for 'start our Substack', 'should we write a newsletter there?' or 'what do I write first?'. Substackの最初の1通を、出せる形まで仕上げる。"
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # The first letter on Substack, finished / Substackの最初の1通を仕上げる
 

@@ -4,8 +4,8 @@ version: "1.0.1"
 description: "Diagnose whether a mature category's definition of a 'good product' has stagnated (10-year cycle check), map Product Category, Benefit, and Cross-Category (Time, Stomach, Wallet) competitors, and design an Attribute Rank Conversion hypothesis. Use when trapped in a price war or copying the category leader. For Category Entry Points, see category-entry-points; for positioning map execution, see ries-trout-positioning."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Market Creation via Attribute Rank Conversion
 

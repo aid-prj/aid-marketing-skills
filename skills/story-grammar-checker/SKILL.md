@@ -5,8 +5,8 @@ version: "0.1.0"
 description: "Check a story for the pattern of trouble and moral casting that holds audiences, where it breaks that pattern, and what keeping to it distorts. Use when reviewing storytelling creative, case studies, video or visual narratives, campaign narratives or a news-style account: the story falls flat, nothing is at stake, it ends by luck, everything is rosy, or it may be more dramatic than the facts. ストーリーが盛り上がらない、山場がない、都合よく解決する、良い話ばかりで嘘っぽい、ドラマ仕立てで事実がゆがんでいないか、という相談で使う。Not for lists, instructions or data with no story."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Story Grammar Checker
 

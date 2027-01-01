@@ -5,8 +5,8 @@ version: "0.1.0"
 description: "Compare rival narratives on one subject and explain which is likely to spread and why the other is losing, including a true or important one. Read-only analysis. Use for competitive narrative comparison, distribution reporting, listening and crisis monitoring: why is their version catching on, why does our correction get no traction, what is spreading about us. 競合の話ばかり広まる、訂正や正しい情報が届かない、どの話が拡散しそうか、うわさや批判の広がり方を見たい、という相談で使う。Not for writing posts, boosting reach or a single hostile comment."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Story War and Virality Analysis
 

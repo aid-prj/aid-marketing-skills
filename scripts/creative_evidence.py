@@ -176,7 +176,8 @@ def assess(creative):
                 "Research each decision before taking the agency route")
         return {"status": "legacy", "choice": "pending", "decisions": {}}
     e, board = creative["evidence"], creative["board"]
-    require(creative.get("mode", "agency") == "agency", "The agency chooses references")
+    require(creative.get("mode", "interactive") in ("interactive", "delegated", "unattended"),
+            "The person picks the references. Ask them, or record who told you to choose")
     try:
         today = datetime.now(ZoneInfo(e.get("timezone", "UTC"))).date()
     except ZoneInfoNotFoundError as exc:

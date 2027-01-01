@@ -5,8 +5,8 @@ legacy_id: SK-EX-PRINT-PREFLIGHT
 description: "Check a flyer or business card file before printing: colour mode, resolution, bleed, overprint, image links and QR code. Use just before sending a file to a printer. Draft."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # 5+1 Print-Submission Mistake-Prevention Checklist
 

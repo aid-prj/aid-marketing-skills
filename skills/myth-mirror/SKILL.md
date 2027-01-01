@@ -5,8 +5,8 @@ version: "0.1.0"
 description: "Test whether an account of a shared past is history or a case for the defence or the prosecution: what it leaves out, magnifies and serves today. Use for company histories, founding stories, anniversary pages, internal branding, purpose and culture work drawn from the past, and rival accounts of what happened. 社史、創業ストーリー、周年サイト、理念や社内ブランディングを過去の出来事から作るとき、美談になりすぎていないか、昔の体制を悪く言いすぎていないか、という相談で使う。Not for a dated list of facts."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Myth Mirror for Organisational and Collective Histories
 

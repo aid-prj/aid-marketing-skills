@@ -4,8 +4,8 @@ version: "1.0.2"
 description: "Repurpose each flagship Japanese discovery article (such as a Note long-form piece) into three synchronized owned-hub assets without duplicating writing effort: an owned-hub canonical or differentiated mirror edition, a standalone scannable proof receipt card, and a 3-minute work-inbox newsletter digest. Enforces strict canonical anti-cannibalization rules and a <= 45-minute repurposing time ceiling. Includes a >= 27/30 gate. Use when turning a flagship article into owned-hub assets."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Flagship Discovery Article to Owned-Hub Repurposing (JA)
 

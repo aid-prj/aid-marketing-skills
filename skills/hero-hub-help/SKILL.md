@@ -4,8 +4,8 @@ version: "0.3.8"
 description: "Sort a video or content plan into hero, hub and help pieces after YouTube's Creator Playbook for Brands. Use when a channel posts at random. It makes no posting schedule."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Hero-Hub-Help (コンテンツ計画)
 

@@ -5,8 +5,8 @@ version: "0.1.0"
 description: "Build or review a story so readers are drawn into it and reach the point themselves, or check what a story they received is planting in them. Use for case studies, story ads, narrative articles, scripts and strategy told as a story, and when a draft is correct but flat, preachy, boring, lecturing, or people drop off. 導入事例や記事や動画台本が説明くさい、押しつけがましい、引き込まれない、最後まで読まれない、この話に乗せられていないか確かめたい、という相談で使う。Not for reference text or short notices where people want plain facts."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Narrative Transportation Design and Review
 

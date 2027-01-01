@@ -4,8 +4,8 @@ version: "1.0.3"
 description: "Runs a monthly health, list hygiene, and rollback audit for a Japanese B2B owned hub and newsletter. Use when reviewing owned-media performance each month. Checks conversion, inactive subscribers, upkeep time, repeat use, and review load, then returns CONTINUE, SIMPLIFY, PAUSE, or ROLLBACK."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Owned-Media List Hygiene, Upkeep Ceiling, and Kill/Rollback Audit (JA)
 

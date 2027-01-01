@@ -5,8 +5,8 @@ legacy_id: SK-EX-AD-CREATIVE-RESEARCH
 description: "Collect a brand's or rival's longest-running Meta ads and real customer quotes to learn hooks and angles. Use before writing new ads. Also studies unpaid work that did better than its maker's usual, what failed, and what people use instead (work-and-alternatives mode). Draft."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # Competitor Top-Ad and Customer-Quote Creative Research
 

@@ -5,8 +5,8 @@ legacy_id: SK-EX-CONCEPT-7PHASE
 description: "Decide what a shop or service is, for whom and how it differs in seven phases, from market structure to a one-page concept story. Use when the concept itself is undecided. Draft."
 ---
 
-**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
-**Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
+**Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
+**Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 # 7-Phase Who/What Concept & Differentiation Playbook
 
