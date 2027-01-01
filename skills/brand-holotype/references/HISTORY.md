@@ -1,5 +1,6 @@
 # brand-holotype history
 
+- 1.32.0 (2027-01-01): Objective: a half of a benefit that no buyer wants cannot lock, and the people around the buying occasion are looked for. Added the unprompted test for each part of a benefit and a step on who judges the result, what the reader must stand behind and whom they measure themselves against. No text was removed.
 - 1.29.0 (2027-01-01): Objective: the function box is read at a glance. It now holds short feature names only; what a feature does for the buyer is a result and stays in the notes or the benefit. No rule was removed.
 - 1.28.0 (2027-01-01): Objective: a sheet that holds also gets suggestions that would make it click. Added a required step that names a missing or better element in each of the four areas (market and competition, target, benefit, functions), sorts function gaps into unnamed, weak and not built, and keeps unbuilt functions off the sheet. Method only. No rule was removed.
 - 1.27.0 (2027-01-01): Objective: the sheet claims only what the product does and every line is clear on first reading. Added two rules to the wording check and reworded one template subtitle so it names the arrows it means. No rule was removed.

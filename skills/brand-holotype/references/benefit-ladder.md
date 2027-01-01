@@ -16,6 +16,7 @@ A benefit should make the buyer want the brand. A line that only helps them just
 ## Test it
 
 - **Desire:** would the target want this before knowing the brand? If it reads as a reason to approve the purchase, climb again.
+- **Each part, unprompted:** a benefit often joins more than one want. Split it and test each part on its own. Before asking anyone, write for each part what a reader's own words must say to count and what does not count, how many fresh readers will be asked (more than one) and how many of them must bring a part up. Take off the page every word or fact that states a part; where one cannot be taken off, mark that part as prompted, not passed. Give a reader who has seen no wording only the target's situation and what they would see or try, and ask what they want now, in their own words, before they read the line. A part no reader brings up does not pass, even when readers agree with the line once they are shown it: agreeing is not wanting. Cut it, keep it as a reason to believe, or change the choice and test again. Where no fresh reader or real buyer can be reached, mark the part 未確認 beside the sheet. AI readers are a screen, not buyers.
 - **Delivery:** for each part of the benefit, name the function that makes it happen and what the buyer does and decides at that step. A part no function delivers is cut, or goes to the owner as a product gap with what to build.
 - **Rivals:** name what else the buyer does to get this same benefit. A new benefit means the benefit market is named again.
 

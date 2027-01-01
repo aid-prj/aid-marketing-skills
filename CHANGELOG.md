@@ -2,6 +2,11 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2027-01-01: wanting is tested before the reader sees the line
+
+- [brand-holotype](./skills/brand-holotype/SKILL.md) 1.32.0 and [brand-holotype-check](./skills/brand-holotype-check/SKILL.md) 0.1.15: each part of a benefit is tested by what readers say they want before they see it, and agreeing once shown no longer passes. Settling the competitor now also finds who judges the result, what the buyer must be able to stand behind and whom they measure themselves against.
+- [perception-flow](./skills/perception-flow/SKILL.md) 0.4.1: the click test checks each part of a stated want the same way. No text was removed.
+
 ## 2027-01-01: every decision is derived, never made up
 
 - [The stage board](./docs/creative-decisions.md#every-decision-is-derived-never-made-up), which every skill opens, and the [chain router](./docs/Marketer_Problem_Spectrum_Chain_Router_v6.md): each decision shows the earlier decisions and research it comes from and why they lead to it. With no source it is researched, and marked unproven if nothing turns up. No text was removed.

@@ -2,7 +2,7 @@
 name: brand-holotype
 legacy_id: brand-holotype
 description: "Define a brand's Brand Holotype Model (ブランド・ホロタイプ・モデル, 音部大輔) after strategy is set: the eight-element fixed definition (purpose and cause, market and competitors, target, benefit, features, equity, personality, icon) that every later expression and decision is judged against, delivered as a checked sheet and a verified filled template image. Use when a brand definition must be written, rebuilt, checked, or kept consistent over time, or when later work needs the locked brand sheet."
-version: "1.31.0"
+version: "1.32.0"
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
@@ -43,7 +43,7 @@ Fill `template/sheet-data.example.json` with finished values, preserve every fie
 
 ## Settle the competitor before the sheet (required)
 
-Before 市場・競合 is filled, find what this reader would actually hand in, buy or do without the offer, and tell the candidates apart: [references/competitor-choice.md](references/competitor-choice.md). Where research cannot settle it, mark it 推定. Positioning comes after the sheet and takes its competitor from it.
+Before 市場・競合 is filled, find what this reader would actually hand in, buy or do without the offer, and tell the candidates apart: [references/competitor-choice.md](references/competitor-choice.md). Where research cannot settle it, mark it 推定. Positioning comes after the sheet and takes its competitor from it. In the same step, find who judges the result, what the reader must be able to stand behind themselves and whom they measure themselves against (step 7 there).
 
 ## The four connections inside the sheet
 
@@ -66,8 +66,8 @@ This step is not optional. Run it on every brand sheet, inside a chain or alone.
 Before naming the benefit, climb [the benefit ladder](references/benefit-ladder.md). The benefit is what the buyer wants, not a reason to justify the purchase, and the functions must deliver it.
 
 1. Test the four connections above and each element's definition. Where one fails or holds only on a condition, or a claim has no grounds, change the choice itself by [the mend steps](references/mend.md). A label or new wording alone is not a mend.
-2. Show the drawn sheet alone to a reader who has seen no earlier version and no notes: a fresh helper or session where the tool has one, or else a separate reading that starts from the picture only. Have them say who it is for, why this brand, and why not the rival. Then run [brand-holotype-check](../brand-holotype-check/SKILL.md) on the same version.
-3. If the reader misses any of the three, or the check finds something the run can mend, change the sheet and repeat from step 2 with a new reader.
+2. Show the drawn sheet alone to a reader who has seen no earlier version and no notes: a fresh helper or session where the tool has one, or else a separate reading that starts from the picture only. Have them say who it is for, why this brand, and why not the rival. Before that reader sees any of the sheet, give them only the target's situation and ask what they want now, in their own words: this is the unprompted test in [the benefit ladder](references/benefit-ladder.md). Then run [brand-holotype-check](../brand-holotype-check/SKILL.md) on the same version.
+3. If the reader misses any of the three, any part of the benefit is missing from what they said unprompted, or the check finds something the run can mend, change the sheet and repeat from step 2 with a new reader.
 4. Stop only when one fresh reader gets all three and the check has nothing left that the run can mend. If two rounds in a row change no choice, stop, say what still fails and ask the owner. What only the owner can decide, or only real use can prove, goes to the owner as one question, written as a requirement with a date. Never report such a point as passed.
 5. Record each round: what was said or found, what changed, and the result. Where no fresh reader is possible, say so and do not report the sheet as clicked.
 6. Run the wording check below on the version you are about to show, and again after any change of words.
