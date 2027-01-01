@@ -40,7 +40,7 @@ Start where an agent can actually read the page. This set was checked on 1 Janua
 
 Respect each site's robots.txt and terms. When a site turns the run away, record it and use another. Do not reach the same page through a copy, cache or mirror.
 
-Never copy or redistribute reference images. Do not put them in a repository, a deliverable or a public page, and do not use them as artwork. The private board the person picks from may show a small screen capture of a page the run opened, with creator and link, where the site's terms allow it. Otherwise give the link and describe what is there.
+Never copy or redistribute reference images. No download, screen capture or crop of them goes into a repository, a deliverable, a public page or the board the person picks from, and none is used as artwork. The person sees each work at its own link. This is the one place that differs from the stage board, which asks for pictures on the board: for these references the link takes the picture's place.
 
 ## 4. Look, collect, keep
 
@@ -70,12 +70,12 @@ For type also note what can be seen: the class (明朝, ゴシック, デザイ�
 
 ## 6. Show the references, then wait
 
-Show the references and their annotations before any direction, as one board:
+Show the references and their annotations before any direction, as one page the person can read on their phone:
 
-- images large enough to show the type, checked at the width the person reads on;
 - numbered, and grouped by type job;
-- one short line of annotation under each, the full notes kept on record;
+- each with its link, so the person sees the work at its source;
+- one or two short lines of annotation under each, the full notes kept on record;
 - then the type principles drawn from the set, and what will not be copied;
 - then the sources used and the ones that could not be opened.
 
-Ask which make them stop, up to three, and end there. No direction, draft or recommendation of your own beside the board. Directions are made from the picks.
+Ask which make them stop, up to three, and end there. No direction, draft or recommendation of your own beside the references. Directions are made from the picks.
