@@ -40,7 +40,9 @@ Start where an agent can actually read the page. This set was checked on 1 Janua
 
 Respect each site's robots.txt and terms. When a site turns the run away, record it and use another. Do not reach the same page through a copy, cache or mirror.
 
-Never copy or redistribute reference images. No download, screen capture or crop of them goes into a repository, a deliverable, a public page or the board the person picks from, and none is used as artwork. The person sees each work at its own link. This is the one place that differs from the stage board, which asks for pictures on the board: for these references the link takes the picture's place.
+Never copy or redistribute reference images. No download, screen capture or crop of them goes into a repository, a deliverable or a public or shared page, and none is used as artwork. The person sees each work at its own link. This is the one place that differs from the stage board, which asks for pictures on the board: for these references the link takes the picture's place, unless the person asks for the picture board below.
+
+**A picture board, when the person asks for one.** It is for their own eyes, so they can see what they are picking: one screen capture of each work, from a page the run opened, with its creator. It is not passed on, and nothing is made from its pictures. Where a site's terms or a notice on the page forbid copying, show no capture: list the work with its link and say why.
 
 ## 4. Look, collect, keep
 
@@ -70,7 +72,7 @@ For type also note what can be seen: the class (明朝, ゴシック, デザイ�
 
 ## 6. Show the references, then wait
 
-Show the references and their annotations before any direction, as one page the person can read on their phone:
+Show the references and their annotations before any direction, as one page the person can read on their phone (or with the picture board, when they asked for it):
 
 - numbered, and grouped by type job;
 - each with its link, so the person sees the work at its source;

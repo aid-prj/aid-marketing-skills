@@ -33,7 +33,7 @@ class ReferenceResearch(unittest.TestCase):
     def test_the_counts_and_the_stop(self):
         text = read(RESEARCH)
         for phrase in ("20 to 30", "6 to 10", "at least 3", "at least 2", "at least 1", "1 or 2 counterexamples",
-                       "Never copy or redistribute reference images", "robots.txt", "before any direction"):
+                       "Never copy or redistribute reference images", "when the person asks for one", "robots.txt", "before any direction"):
             self.assertIn(phrase, text)
 
     def test_taste_is_judged_in_order(self):

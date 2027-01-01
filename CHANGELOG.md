@@ -4,7 +4,7 @@ This list covers the library as a whole. The newest version is at the top.
 
 ## 2027-01-01: reference research and typography taste for a look
 
-- [brand-identity-director](./skills/brand-identity-director/SKILL.md) 0.4.0: new [reference research](./skills/brand-identity-director/references/reference-research.md), run after the tone and manner and before directions (type jobs per format, three search lanes, sources an agent can read, six to ten annotated works shown for the person's picks, no copying of reference images), and new [typography taste](./skills/brand-identity-director/references/typography-taste.md) (fit, then legibility at real size, then craft, with Japanese checks and learning sources). Behance is used only when it opens in a real browser and its rules allow. No text was removed.
+- [brand-identity-director](./skills/brand-identity-director/SKILL.md) 0.4.0: new [reference research](./skills/brand-identity-director/references/reference-research.md), run after the tone and manner and before directions (type jobs per format, three search lanes, sources an agent can read, six to ten annotated works shown for the person's picks, no copying of reference images, and a private picture board only when the person asks), and new [typography taste](./skills/brand-identity-director/references/typography-taste.md) (fit, then legibility at real size, then craft, with Japanese checks and learning sources). Behance is used only when it opens in a real browser and its rules allow. No text was removed.
 - New test: tests/test_reference_research.py.
 
 ## 2027-01-01: a look follows a shown order from the strategy
