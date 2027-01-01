@@ -12,10 +12,12 @@ What stays as before:
 
 Taking a colour from one work and a layout from another, and picturing the result, is an art director's work. Do not ask the person for it. Show finished pieces and do the taking apart yourself. Where another line of this page says to group the references by visual job, to pick job by job, or to keep about 10 to 12 works by job, this section wins.
 
-- **Show each piece as it met the public:** a whole ad, poster, book cover, article header or thumbnail, never a cut-out detail, a type specimen or a design-system page.
-- **Take pieces from where the reader already is,** in the brand's language first: popular thumbnails, article headers, business book covers, ads for work tools and the like.
-- **Each piece passes both bars.** This reader likes it or it is well regarded, shown by a named fact such as an award, a sales or ranking place or a like count; where no such fact is found, say so beside the piece. And it is clearly well made, judged at full size: strong type and spacing, a professional finish. Drop loud or cheap-looking thumbnails and template ads, even when they got clicks. Popularity alone does not qualify a piece.
-- **Show about 12, and fewer rather than pad.** Each image is sharp enough to judge on a phone.
+- **Show each piece as it met the public:** a whole page or spread, report figure, leaflet, book cover, poster or article header, never a cut-out detail, a type specimen or a design-system page.
+- **A look is not tied to a platform or to advertising.** Where the platforms and media are decided, take pieces from where the reader already is, in the brand's language first. Where they are not decided, assume none and name none: take finished design of any kind that fits the approved page.
+- **Advertisements belong in the set only when the work to be made is advertising,** and never when the person says to leave them out. An ad is often praised for its idea or its offer, which says little about a look.
+- **Each piece is there for its design.** It is clearly well made, judged at full size: strong type and spacing, a professional finish. Set its message, offer and maker aside and ask whether the design itself still does the work. An award, a ranking or a like count may be noted beside a piece but is never the reason it is shown. Drop loud or cheap-looking thumbnails and template work, even when they got clicks. Popularity alone does not qualify a piece.
+- **Say in one plain line under each piece which line of the approved page it fits and what in the look shows it.** No copy or campaign ideas.
+- **Show about 8 to 12, and fewer rather than pad.** Each image is sharp enough to judge on a phone.
 - **Designers' archives and specimen sources are for judging craft,** not for the set the person picks from.
 - **Ask for up to 3 the person likes as a whole,** and wait. Numbers are enough.
 - **The six visual jobs are your analysis.** After the picks, take each picked piece apart into type, colour, pictures, layout, marks and diagrams, note what the picks share, and draw the directions from that, saying which pick each part comes from. A picked piece may use type the brand has not chosen; type the brand has already decided still stands.
@@ -25,6 +27,8 @@ Taking a colour from one work and a layout from another, and picturing the resul
 Write the visual job and the tension in one or two lines, each traced to the approved page.
 
 Then list the type jobs, format by format. Take the formats from what this brand really publishes, for example an article header and its body, a social image, a carousel cover and its inner slides, a banner. For each say what the type has to do there, and at what size and on what screen the reader meets it.
+
+Where the platforms and formats are not yet decided, do not list or assume any. Say that they are open, and keep this round to what holds in any of them.
 
 ## Cover every visual job, each with its own search
 
@@ -58,7 +62,7 @@ Before showing the set, cover the topic of each work and ask: is this still good
 ## 2. Search by job, in three lanes
 
 1. **The same job.** Type anywhere that already does what this brand's type has to do.
-2. **The same format.** Real work in each format on the list.
+2. **The same format.** Real work in each format on the list, once formats are decided.
 3. **Neighbouring fields and design history.** Posters, books, editorial work, signs, documents, archives.
 
 Search in the brand's language and in English. For Japanese work that means terms such as タイポグラフィ, 文字組み, 和文, 明朝, ゴシック and ポスター beside the English ones.
@@ -109,7 +113,7 @@ One work can count for more than one line. It counts for more than one visual jo
 | Takes | the principle taken |
 | Leaves | what is deliberately not taken |
 | Becomes | what it turns into for this brand |
-| Format | which format on the list it helps |
+| Format | which format on the list it helps, or "not decided" |
 
 For type also note what can be seen: the class (明朝, ゴシック, デザイン書体, serif, sans and so on), weight and contrast, the size jump from headline to body, line length and line height, how scripts mix, alignment and grid. Write "not checked" for what cannot be seen. For the other jobs note the same kind of fact: for colour, roughly how much of the surface each colour takes; for images, the style, crop and viewpoint; for layout, columns, margins and density; for devices, which marks repeat and where; for diagrams, how order, grouping and emphasis are shown.
 

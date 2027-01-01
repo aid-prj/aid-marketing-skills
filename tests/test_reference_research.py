@@ -59,12 +59,20 @@ class ReferenceResearch(unittest.TestCase):
         text = read(RESEARCH)
         start = text.index("## Whole finished pieces")
         section = text[start:text.index("## 1. Start from the decided direction")]
-        for phrase in ("this section wins", "as it met the public", "both bars", "Popularity alone does not qualify",
+        for phrase in ("this section wins", "as it met the public", "there for its design", "Popularity alone does not qualify",
                        "fewer rather than pad", "up to 3", "The six visual jobs are your analysis"):
             self.assertIn(phrase, section)
         for path in (BASE + "SKILL.md", BASE + "references/look-order.md"):
             with self.subTest(path=path):
                 self.assertIn("whole finished pieces", read(path))
+
+    def test_a_look_is_not_tied_to_ads_or_open_platforms(self):
+        text = read(RESEARCH)
+        for phrase in ("not tied to a platform or to advertising", "assume none and name none",
+                       "only when the work to be made is advertising", "never the reason it is shown",
+                       "do not list or assume any"):
+            self.assertIn(phrase, text)
+        self.assertNotIn("popular thumbnails, article headers", text)
 
     def test_taste_is_judged_in_order(self):
         text = read(TASTE)

@@ -8,6 +8,7 @@ This list covers the library as a whole. The newest version is at the top.
 - Added before merge: design first, meaning last. The search starts from the reader, the field and the references the person already gave, distills a few feeling words, looks for strong design with that feel whatever its topic, and uses the approved lines only to drop misfits. No text was removed.
 - Added before merge: every round covers six visual jobs (typography, colour, images, layout, graphic devices, diagrams and data), each with its own search, about ten to twelve works in all, grouped by job and picked job by job. This replaces "six to ten" and "up to three" for a look.
 - Added before merge: the person picks whole finished pieces (about 12 shown, fewer rather than padded; up to 3 as a whole), taken from where the reader already is, each both liked or well regarded and clearly well made. The six visual jobs are now what the run analyses after the picks. This replaces picking job by job.
+- Added before merge: look references are not tied to advertising or to platforms that are not decided. Each piece is there for its design, with one plain line on which line of the approved page it fits; an award or a like count is never the reason. This replaces taking pieces from the reader's platforms and the liked-or-well-regarded bar.
 - New test: tests/test_reference_research.py.
 
 ## 2027-01-01: a look follows a shown order from the strategy
