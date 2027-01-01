@@ -2,6 +2,10 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2027-01-01: words are finished before anything is shown
+
+- [The stage board](./docs/creative-decisions.md#the-last-pass-before-anything-is-shown), which every skill opens: the last pass now runs the ja-en-anti-slop Finish on every piece before it is shown, whichever skill made it, and reads each line once as somebody who was not in the work. Before this, only the Marketer entry called it. No text was removed.
+
 ## 2027-01-01: wanting is tested before the reader sees the line
 
 - [brand-holotype](./skills/brand-holotype/SKILL.md) 1.32.0 and [brand-holotype-check](./skills/brand-holotype-check/SKILL.md) 0.1.15: each part of a benefit is tested by what readers say they want before they see it, and agreeing once shown no longer passes. Settling the competitor now also finds who judges the result, what the buyer must be able to stand behind and whom they measure themselves against.
