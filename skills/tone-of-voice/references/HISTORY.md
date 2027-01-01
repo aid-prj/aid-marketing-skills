@@ -1,5 +1,21 @@
 # History
 
+## 1.3.0 (2027-01-01)
+
+An owner turned down a page because its phrase and a sample line sounded irresponsible: they offered help and then left the decision with the reader. The owner's remark on it: shouldn't the personality and the voice set such standards?
+
+**How it got through.** The brand sheet said "the user decides", and the writer said that to the user. The personality was used only for how the brand sounds. No step asked what this person does when somebody counts on them, and every check looked at something else: grammar, the personality, politeness, rivals. One reader did say that a line "feels a bit like being let go", but they had been asked about politeness, so the remark was filed as small.
+
+- New in section 2: **conduct,** worked out from the personality before any line is written, over one floor for every brand: the speaker keeps their own part.
+- Section 4: every line shows the conduct; say it whole, then shorten; what stays when it can't all fit.
+- Section 7: a reader who is asked openly whether this person at their best would say the line, and how it could be taken badly. Remarks outside a reader's question are carried over.
+- The second slide has a row for it ("Stands behind", 「引き受けること」). Data made for 1.2.0 needs the field `stands_by`.
+- The same rule and check stand in the library's shared document and in the wording pass, for every other skill that writes lines.
+
+**What was tried,** with new AI readers, on three made-up brands that have nothing in common: a bookkeeping help (Japanese), a cheeky bike hire (English), a quiet vet (Spanish). *The check:* three pages with ten bad lines planted. The 1.2.0 steps caught seven and passed all three phrases that stepped back. The new ones caught all ten and failed no good line. A blind reader given the page that was turned down put its phrase first among the lines they'd take badly. *The writing:* in the first try the new steps did little better than the old, because short boxes cut the apology and the next step. After "what stays" was added, a blind reader preferred the new lines for all three brands; lines this person wouldn't say went from six to two, lines really taken badly from four to two. The two left would have gone to the reader of section 7, which these runs skipped.
+
+**What wasn't tried:** real owners and customers, a smaller AI, a whole run with every reader, regulated trades.
+
 ## 1.2.0 (2027-01-01)
 
 A page whose personality was "a colleague" came out in the plain, familiar speech colleagues use with each other, and the owner turned it down as too casual. A reader had already called one line "a little familiar", and that had been taken as a pass. The cause: the step never decided how polite a brand is, so the tone was taken from the metaphor.

@@ -33,6 +33,22 @@ Copy these lines into the voice file **as they stand**, each with the document a
 3. **Write the direction** in two or three sentences from those answers. It isn't shown on the page. It filters the board.
    Then settle **how polite** the brand is, by "How polite" in section 4. It's decided here, before a line is written.
 4. **Real pieces.** Go through 1.1 to 1.5 of [set the voice](set-the-voice.md). The pieces come from inside the direction. The brand's own living text comes first, however short it is: take all there is. When you choose for an absent owner, the board is for you: open until two or three pieces fit, and list the ones you left out.
+   **Now the conduct: how this person behaves.** The personality line says who is standing there, and the pieces show how they sound. Neither says what they do when somebody counts on them, and that's what a reader trusts or doesn't. Work it out from the personality before any line is written:
+
+   | When this person… | write down |
+   |---|---|
+   | recommends | how they say their choice and its reason, and what they do if the other chooses differently |
+   | isn't sure | how they say so, what they say it rests on, and what they do when it turns out otherwise |
+   | was wrong, or has bad news | what they say first, and what they have already done or do next |
+   | refuses | what they say no to, and what they offer in its place |
+   | asks for something | what they do in return, and when |
+   | leaves | how far they go with the reader, and where they honestly stop |
+   | **would never say** | two or three sentences this person would be ashamed of, though others in the trade say them |
+
+   - **Take the personality at its best.** A colleague means a good one, a joker means one you'd still lend your keys to. Answer from *this* person: a cheeky one owns a mistake differently from a quiet one. An answer that fits every brand isn't finished.
+   - **Look at a real one.** Open one to three passages in which somebody like this advises, admits or asks, one person to another: a letter, an interview, an answer to a customer. The picked pieces often can't show it, because a post is told to a crowd. None to be had? Mark the answers as guesses.
+   - **One floor lies under every personality: the speaker keeps their own part.** The reader decides what is theirs to decide. Our advice, our numbers, our promises and our mistakes stay ours, and no line hands them over or walks away from them. Does the personality on the sheet go below that floor ("carefree, leaves it to you")? Then the sheet has a manner and no conduct. Keep the manner, and tell the owner what you added.
+   - It goes into the voice file as **CONDUCT**, and in one line on the second slide ("What they stand behind"), because every writer after you writes from that slide. It's a decision of the brand: the owner sees it and can change it.
 5. **Three contrasts,** by section 4.
 6. **The voice phrase,** last, out of the three.
 7. **The three situations,** by section 5.
@@ -43,7 +59,7 @@ Copy these lines into the voice file **as they stand**, each with the document a
 
 The language is settled first, by "One language for the whole piece of work" in [SKILL.md](../SKILL.md), and `lang` in the data follows it. Every box holds finished words in that language. What isn't settled is marked in that box, not at the foot.
 
-**It's a horizontal slide (16:9), read at a glance.** What a writer needs every day stands on it. What they look up stands on a second slide behind it. Too much for the slide? Cut words. The type never gets smaller. (J = Japanese characters, E = English letters with spaces. A line is one line on the slide. One line too many anywhere and the slide is refused.)
+**It's a horizontal slide (16:9), read at a glance.** What a writer needs every day stands on it. What they look up stands on a second slide behind it. Too much for the slide? Cut words. The type never gets smaller. (J = Japanese characters, where two narrow digits or letters count as one, E = English letters with spaces. A line is one line on the slide. One line too many anywhere and the slide is refused.)
 
 **The slide**
 
@@ -62,6 +78,7 @@ The language is settled first, by "One language for the whole piece of work" in 
 | **Positioning** | the approved statement, whole | two or three lines |
 | **Too safe / too far** | how you'd spot a text that is too tame for this brand, and one that overdoes it | two lines, J 19 · E 38 each |
 | **For every writer** | who speaks ("I", "we", nobody) · how polite, and how sentences end · about five words we use · about five we don't | one or two lines each |
+| **What they stand behind** | from the conduct: what this person always takes on themselves, and what they'd never say to get out of it | two lines, J 19 · E 38 each |
 | **What moves on which day** | good news, bad news, asking: what comes first, what goes up or down | one line each |
 | **Where it comes from** | the two or three real pieces that were picked: whose, and what we take. The full link stands in the voice file | two lines each |
 | **Rival test, and what isn't known yet** | whose lines, how many no contrast could stop, who read them · drafts, estimates, tests that are owed | one line each |
@@ -99,6 +116,18 @@ A line that needs a fact uses one from the record. There is none? Write it with 
 - **Politeness isn't distance.** After moving up a step, read the six lines again: is the person still there? Then the help sits in the words. Gone? It was only in the endings. Go back to what they notice.
 - **It can't be the contrast that does the work.** "We don't use です・ます" stops most rivals' lines and says nothing about the brand. Take it away and run the rival test in your head: the other two must still stop something.
 
+**Every line shows the conduct.** A line can sound like the personality, stand on the right step of politeness, stop every rival, and still be one this person would be ashamed of. The usual cause: it was put together from the brand sheet's words and the length of the box, and nobody asked what it says about the speaker. "The customer decides" is a good value. Said to the customer, it's somebody stepping back.
+
+- **Say it whole, then shorten.** Imagine the one reader across the table. Write what this person would tell them, as long as it takes. Then cut it to the box. The speaker's part got lost? Take a smaller subject for that box. Never keep the thinner line because it fits.
+- **When it can't all fit, this stays, in this order.** First, what the reader would be left alone without. In a mistake: that it was ours, how those it reached are now (safe, paid back, still waiting), that we're sorry, what we've done. In a recommendation: the pick and its reason. In a warning or an uncertain number: what to do about it, or what we do. In something new: what the reader may do with it, as an offer and not as if they'd agreed. "We can now" with nothing in it for them is an announcement. Then the detail. What had to go stands in the next box or in the voice file: one fact may fill two boxes when the second says the rest of our part. Each box still has to be fair to the reader when it's read alone.
+- **Bad news stands in the main clause.** Told in passing, inside a sentence about our help, it reads as hidden.
+- **Beside each line, two notes in the voice file:** what the speaker takes on here, and what is left to the reader. Something of ours on the reader's side? The line isn't done.
+- **A value is not a line.** Before a value goes into the phrase, a contrast or a sample line, ask what the reader gets when we act on it, and what we do then. Say that.
+- **Handing over a choice, an estimate, a limit or a mistake keeps us in it.** Our pick and its reason, what we do whichever they take, what we do next. The reader still decides. Is the pull too strong the other way, and we decide everything? That's the second edge: write it down as one.
+- **The phrase and the "never" carry this most,** because every later text is written from them. A phrase that steps back makes a hundred texts step back.
+- **Say no more than the brand does.** "Until it's done", "always", "everything" are promises. Name the part we really do.
+- Read each line for its conduct and its worst reading, number 6 of [the last pass](../../../docs/creative-decisions.md#the-last-pass-before-anything-is-shown), before any reader sees it.
+
 - A rule must be true of our own lines too. "Don't open with a request" above a sample that opens with a request teaches the opposite.
 - On the slide each "never" is said in the words of this brand's work, not as a slogan. The wrong line fails for that one reason and no other: a stranger sees at once what's wrong with it.
 - Good news has to be news to this reader. A line that praises us, or explains why the news is good for them, isn't something a person says. The fact is enough.
@@ -108,10 +137,12 @@ A line that needs a fact uses one from the record. There is none? Write it with 
 The voice stays, the volume moves. For each situation, start with **what the reader feels when it reaches them**, then say which contrast leads, what goes up, what goes down, and write one line about something this brand really has to say.
 
 - **Good news.** The pull is to celebrate ourselves. Say what changed for the reader. Praise stays with them or with what happened.
-- **Bad news** (a delay, a rise, a fault, a no). What happened, what it means for them, what we do and by when. Two lines hold two of these: on the slide, take what happened and what we do. The whole text stands in the voice file. No joke that needs a good mood. No "we apologise for any inconvenience" in place of the facts. Where people could be hurt, or law or a regulator is involved, the rules for that come first and the page doesn't apply.
+- **Bad news** (a delay, a rise, a fault, a no). Settle who gets it: the person it happened to, or everybody. The first is owed a "sorry" and their own case by name, not "the customer". What happened, what it means for them, what we do and by when. Two lines hold two of these: on the slide, take what happened and what we do. The whole text stands in the voice file. No joke that needs a good mood. No "we apologise for any inconvenience" in place of the facts. Where people could be hurt, or law or a regulator is involved, the rules for that come first and the page doesn't apply.
 - **Asking someone to act.** What they get, what happens right after they press or call, and that they can leave it. Never hurry anybody with a deadline that isn't real.
 
 Is there a fourth that this brand meets every week, such as a complaint, a technical answer or a refusal? Put it in the voice file with its line, and on the page only if it matters more than one of the three.
+
+For all three: when the line ends, does the reader know who does what next? "Try again", "please check", "it's up to you" with nothing from us beside it leaves them alone with it.
 
 Then read the three lines together. One person said them, on three different days. If the bad news sounds like a legal department, the voice stopped where it was needed.
 
@@ -158,7 +189,7 @@ Every redone page gets new lines and a new reader. Mend the page, never only the
 
 A page about language has to be good language itself. All the text goes through this, labels and rules as much as samples, after the contrasts stand and before it's drawn for the owner:
 
-1. **The clean-up skill.** Run [ja-en-anti-slop](../../ja-en-anti-slop/SKILL.md) in "finish" on every line of both slides (Japanese: its passes 3 to 7 and the five checks. English: only the tells listed in `humanizer`, none of its cards or reports, then the five checks). A line that would change its meaning stays, and is asked about.
+1. **The clean-up skill.** Run [ja-en-anti-slop](../../ja-en-anti-slop/SKILL.md) in "finish" on every line of both slides (Japanese: its passes 3 to 7 and the six checks. English: only the tells listed in `humanizer`, none of its cards or reports, then the six checks). A line that would change its meaning stays, and is asked about.
 2. **Aloud.** Read every line as a full sentence. A missing "what", "who" or particle that you can fill in because you know the work will stop a stranger. Shortened is fine. Broken isn't. In Japanese, look for words with two readings (入れます: いれます or はいれます) and write the one meant.
 3. **A reader who doesn't know the brand** gets the drawn slides and nothing else:
 
@@ -176,6 +207,18 @@ A page about language has to be good language itself. All the text goes through 
 
 One "too casual" or "too stiff" that names a word is enough to change that line. Two in the six, or "I wouldn't show this to anybody", and the step was wrong: go back to "How polite". "Mostly fine, a little familiar in places" is a finding, not a pass.
 
+6. **The conduct, asked openly.** The same customer as in 5, but a new reader, so that nothing they've been asked before leads them. They get the phrase as a line said to them, and our lines:
+
+> A. The company describes itself as this person: [the personality line, and the conduct]. Think of the best one like that you know. For each line: would they say this, in these words, to somebody who counts on them? Yes or no, and for a no, what they'd say instead. What does the speaker take on, and what is left to you?
+> B. You're tired, the last company let you down, and you don't know this one. For each line: how could you take it badly? One or two words of your own, and copy the part that does it. Would you really take it that way: yes, a little, no? After this line, who does what? Is anything left for you to deal with alone? At the end: which promise do you think they can't keep?
+
+> A. この会社を人にたとえると、こういう人です。［人柄の一行と、振る舞い］ あなたの知っている中で、いちばん信用できるそういう人を思い浮かべてください。一行ずつ、その人は、頼ってくれている相手に、この言葉で言いますか。「はい／いいえ」で答え、「いいえ」なら、その人ならどう言うかを書いてください。話し手は何を引き受けていて、何があなたに残りますか。
+> B. 疲れていて、前の会社には嫌な思いをさせられ、この会社のことは知りません。一行ずつ答えてください。悪く取ると、どう取れますか。自分の言葉でひと言と、そう取れる部分を写してください。本当にそう取りそうですか（はい／少し／いいえ）。この文のあと、誰が何をしますか。あなたが一人で何とかすることになるものはありますか。最後に、守れなさそうな約束はどれですか。
+
+Don't name the fault you're looking for, and don't give them a list: they'd look for that and pass by the rest. Every "no" in A and every "yes" in B is mended. Two or more "no"? Then the lines didn't come from the conduct: go back to it in section 2 and write them new, instead of patching them. The reader says "no" to a line that follows the conduct? Then the conduct itself is wrong. A "little" is mended or gets a written reason. Mend what the line leaves out and not its manners, then ask a new reader, because the mend can bring a new fault.
+
+**Each reader only answers what they're asked.** The proofreader finds grammar, the customer in 5 finds manners. When one of them adds a remark outside their question ("it feels a bit like being let go"), that's the most valuable thing in the report. Carry it over to 6. It never disappears because the question it answered wasn't asked.
+
 Mend what they mark, then ask a new reader about the changed lines. Their wording is a suggestion: keep an approved line and the owner's own words.
 
 ## 8. Check, draw, show, save
@@ -191,6 +234,7 @@ Before you show it:
 - [ ] The three situations are there, and sound like one person.
 - [ ] The personality on the slide is the one from the brand sheet, and a reader who saw only our lines described that person.
 - [ ] How polite: the step is written down with its ground, all six lines stand on it, and a reader in the customer's place marked none of them too casual or too stiff.
+- [ ] Conduct: it was worked out from the personality before the lines, stands in the voice file, and in one line on the second slide. A new reader said of every line, the phrase included, that this person at their best would say it, and nothing of the speaker's is left with the reader. No worst reading marked "yes" is left, every "a little" is mended or has its reason written down, and every remark from the other readers was followed up.
 - [ ] Every line went through the clean-up skill, and a stranger read both slides. Nothing they stumbled over is left.
 - [ ] Looked at in half size: the phrase is seen first, no line breaks inside a word or a phrase, nothing is crowded.
 - [ ] Rival test: done, with its result, or "owed".

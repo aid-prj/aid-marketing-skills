@@ -83,6 +83,8 @@ STAYS IN EVERY TEXT  one plain sentence each, with 3 to 6 words quoted from a pi
                      7 fun:            where it comes from (the event, themselves, nothing)
                      8 what they notice: in the same scene, what this voice sees and another walks past
                                        (what a customer did · what they got wrong themselves · what is missing · a number)
+CONDUCT              how this person, at their best, recommends · isn't sure · was wrong or has bad news · refuses · asks ·
+                     how far they go with the reader · what they'd never say. From the personality; passages with links, else "guess"
 CHANGES WITH THE KIND   opening, order, end, length. Never fixed here
 NEVER                what would make the owner say "that's not us"
 MATERIAL THEY LIKE   what kind of thing held them

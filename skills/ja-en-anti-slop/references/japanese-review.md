@@ -69,7 +69,7 @@ The five fields are produced in the block's order: 判定； 指摘リスト; �
 8. Run the full 35-item quick check in its five groups; score the five axes （立場、リズム、主体性、具体性、削減） at 1 to 10 each; state the total and, below 35 of 50, the rewrite verdict.
 9. Assemble the output in the F8 layer order, run F4, record it through F9, and close ② with the credit line character-exact.
 
-Library additions (2026-12-31): while doing passes 3 to 7, also run the five checks under "Library additions (2026-12-31)" in [rules.md](rules.md): 作業の残り、指す先と呼び名、翻訳調と言わない組み合わせ、確かめていない数と主張、読点とかっこの詰め込み. They are this library's own checks, kept apart from the pinned primary, and their findings go into the existing 指摘リスト and 書き換え文.
+Library additions (2026-12-31): while doing passes 3 to 7, also run the six checks under "Library additions (2026-12-31)" in [rules.md](rules.md): 作業の残り、指す先と呼び名、翻訳調と言わない組み合わせ、確かめていない数と主張、読点とかっこの詰め込み、話し手の振る舞いと悪く取られる一行. They are this library's own checks, kept apart from the pinned primary, and their findings go into the existing 指摘リスト and 書き換え文.
 
 Fix note (2026-12-21, pair-agreement audit): the reader order statement in this skill is restated to the governing order, ① box, ② full framework output, ③ plain block, following the Master's governing reader order. No other content is changed.
 
