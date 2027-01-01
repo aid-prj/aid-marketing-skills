@@ -14,6 +14,23 @@ Write the visual job and the tension in one or two lines, each traced to the app
 
 Then list the type jobs, format by format. Take the formats from what this brand really publishes, for example an article header and its body, a social image, a carousel cover and its inner slides, a banner. For each say what the type has to do there, and at what size and on what screen the reader meets it.
 
+## Cover every visual job, each with its own search
+
+A look is more than its type. Each round answers all six visual jobs below, so the person can choose the whole identity. Typography should still be the strongest part.
+
+| Visual job | What the references must show |
+|---|---|
+| **1. Typography** | headings and body, hierarchy, and how the brand's script mixes with Latin (for a Japanese brand: Japanese, Latin and mixed text) |
+| **2. Colour** | the palette and how it is used: proportion, backgrounds, what gets the accent, not only which colours |
+| **3. Images** | the style of illustration or photography, cropping, how people and objects are shown |
+| **4. Layout and composition** | grid, white space, density, how a page or a post is built |
+| **5. Graphic devices** | shapes, lines, frames, icons, the small marks that come back |
+| **6. Diagrams and data** | how frameworks, charts and step-by-step explanations look; give this room when the brand explains things often |
+
+Give each job its own search lane, with its own search words and its own sources. Do not fill one job with whatever another job's search left over. Within a job, use the three lanes of section 2 (the same job, the same format, neighbouring fields and history), reading "type" there as that job. Judge every job in the order [typography taste](typography-taste.md) gives: fit to the feeling, legibility at real size, then craft. Then ask of each work: is it really about this job?
+
+When a source forbids pictures or cannot be opened, look for another work for that job. Do not leave the job empty.
+
 ## Design first, meaning last: the order of the search
 
 A search that starts from the approved lines tends to bring back things that act the lines out: a screen, a form, a card or an object that is about the same subject, whatever its design. The person is choosing a look, so search for design first. This section sets the order in which sections 2 to 4 are used. The three lanes and the sources still apply inside it.
@@ -60,36 +77,38 @@ Never copy or redistribute reference images. No download, screen capture or crop
 
 Look at the actual images. A title, a caption, a list or a text summary does not count as having seen a reference.
 
-Collect about 20 to 30 candidates and log each with why it was kept or dropped. Keep 6 to 10, and among them:
+Collect about 20 to 30 candidates and log each with why it was kept or dropped. Keep about 10 to 12 for a round, and among them:
 
 - at least 3 chosen for their typography;
+- at least 1 to 2 for each of the other five visual jobs;
 - at least 2 with type in the script the brand writes in (for a Japanese brand, Japanese type);
 - at least 1 from an award or an archive, not a current feed;
 - 1 or 2 counterexamples: well made, but wrong for this brand. Show them apart, say why they are wrong, and do not number them for picking.
 
-One work can count for more than one line. Keep works that differ in what they do. If a minimum cannot be met, say which and why; do not fill the place with a weak piece.
+One work can count for more than one line. It counts for more than one visual job only when its annotation says what it gives for each. Keep works that differ in what they do. If a minimum cannot be met, say which and why; do not fill the place with a weak piece.
 
 ## 5. Annotate each kept reference
 
 | Line | What goes in it |
 |---|---|
 | Link and creator | where it was opened, and who made it |
+| Job | which visual job it answers; when more than one, what it gives for each |
 | Seen | concrete facts on the page or image |
 | Takes | the principle taken |
 | Leaves | what is deliberately not taken |
 | Becomes | what it turns into for this brand |
 | Format | which format on the list it helps |
 
-For type also note what can be seen: the class (明朝, ゴシック, デザイン書体, serif, sans and so on), weight and contrast, the size jump from headline to body, line length and line height, how scripts mix, alignment and grid. Write "not checked" for what cannot be seen.
+For type also note what can be seen: the class (明朝, ゴシック, デザイン書体, serif, sans and so on), weight and contrast, the size jump from headline to body, line length and line height, how scripts mix, alignment and grid. Write "not checked" for what cannot be seen. For the other jobs note the same kind of fact: for colour, roughly how much of the surface each colour takes; for images, the style, crop and viewpoint; for layout, columns, margins and density; for devices, which marks repeat and where; for diagrams, how order, grouping and emphasis are shown.
 
 ## 6. Show the references, then wait
 
 Show the references and their annotations before any direction, as one page the person can read on their phone (or with the picture board, when they asked for it):
 
-- numbered, and grouped by type job;
+- numbered, and grouped by visual job, with the job written on each, so the person chooses job by job and not from one pile;
 - each with its link, so the person sees the work at its source;
 - one or two short lines of annotation under each, the full notes kept on record;
 - then the type principles drawn from the set, and what will not be copied;
 - then the sources used and the ones that could not be opened.
 
-Ask which make them stop, up to three, and end there. No direction, draft or recommendation of your own beside the references. Directions are made from the picks.
+Ask which make them stop in each job, one or two for a job or none, say how to answer, and end there. Check the page or board at a phone width (390 pixels) before showing it. No direction, draft or recommendation of your own beside the references. Directions are made from the picks.

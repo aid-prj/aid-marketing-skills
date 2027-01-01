@@ -32,7 +32,7 @@ class ReferenceResearch(unittest.TestCase):
 
     def test_the_counts_and_the_stop(self):
         text = read(RESEARCH)
-        for phrase in ("20 to 30", "6 to 10", "at least 3", "at least 2", "at least 1", "1 or 2 counterexamples",
+        for phrase in ("20 to 30", "10 to 12", "at least 3", "at least 2", "at least 1", "1 or 2 counterexamples",
                        "Never copy or redistribute reference images", "when the person asks for one", "robots.txt", "before any direction"):
             self.assertIn(phrase, text)
 
@@ -45,6 +45,15 @@ class ReferenceResearch(unittest.TestCase):
             "Distill a few feeling words", "whatever its topic", "drop misfits, at the end")]
         self.assertEqual(order, sorted(order))
         self.assertIn("Design first, meaning last", read(BASE + "references/look-order.md"))
+
+    def test_every_visual_job_has_its_own_search(self):
+        text = read(RESEARCH)
+        for job in ("Typography", "Colour", "Images", "Layout and composition", "Graphic devices", "Diagrams and data"):
+            self.assertRegex(text, r"\| \*\*\d\. " + job + r"\*\*")
+        for phrase in ("its own search lane", "grouped by visual job", "in each job", "what it gives for each", "390 pixels"):
+            self.assertIn(phrase, text)
+        self.assertIn("picks job by job", read(BASE + "references/look-order.md"))
+        self.assertIn("job by job", read(BASE + "SKILL.md"))
 
     def test_taste_is_judged_in_order(self):
         text = read(TASTE)
