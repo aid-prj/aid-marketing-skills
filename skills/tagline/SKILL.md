@@ -2,13 +2,13 @@
 name: tagline
 legacy_id: SK-TAGLINE
 description: "Derive and test a brand tagline directly from a completed Brand Holotype Model and Perception Flow benefit proposal, stating the positive benefit in the customer's voice ('I can ___'). Use at Stage 3 of the Brand-to-Copy Chain after Perception Flow."
-version: "0.1.5"
+version: "0.1.6"
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and pick them yourself unless the person asks to. Trace every option.
 **Agency override.** We choose sources and tactics. Clients choose finished options. Apply the linked policy first.
 
-# SKILL: SK-TAGLINE Brand Tagline Derivation (タグライン設計) v0.1.4
+# SKILL: SK-TAGLINE Brand Tagline Derivation (タグライン設計) v0.1.6
 
 Before generating, compare successful examples and locate the connection each reader makes. Using the approved promise as a control, test the line and its support without the rationale. Have an independent reader state what it means and what is new. Retain the near misses and explain the lost meaning or discovery. Use the evidence to determine the number and range of viable options. See [run evidence](../../docs/run-evidence.md).
 
@@ -38,6 +38,7 @@ This applies to every line in this skill and its files. The work may be for good
 **Inputs**
 - A completed Brand Holotype Model and the Perception Flow benefit proposal.
 - The customer's voice benefit, stated as "I can ___".
+- The whole offer: every function on the Brand Holotype Model and what every Perception Flow stimulus delivers.
 
 **Outputs**
 - Aim for about three distinct, passing taglines in total, with a recommended lead and the craft screen result. Adapt to the brief and the quality of the work. Never pad the set. If none passes, report the failed checks and leave the incumbent in place.
@@ -45,6 +46,7 @@ This applies to every line in this skill and its files. The work may be for good
 **Failure behaviour**
 - If the Brand Holotype Model or the benefit proposal is missing, stop. Do not invent the benefit.
 - A line that fails the non-tagline filter is dropped before selection.
+- A line that stands for only one part of the offer is dropped, however well it reads.
 - A previously locked tagline is not reused until it is re-checked against the current strategy.
 
 ## F5 Step-by-step derivation procedure
@@ -59,6 +61,7 @@ From the completed Brand Holotype Model and Perception Flow sheets, extract and 
 - Initial perception shift: State 1 (current perception) -> Stimulus 1 (知覚刺激 ①) -> State 2 (new perception)
 - Brand boundaries / forbidden claims (what public copy must never say)
 - Existing Incumbent tagline (if any; state "None" if greenfield)
+- The whole offer: every function on the Brand Holotype Model and what each Perception Flow stimulus delivers, first to last, grouped in the order the customer meets them. Count what the customer gets from the offer; a stimulus that only informs or persuades adds no group
 
 ### Step 2: Lock the Customer-Voice Benefit Statement ("I can ___")
 Translate the Perception Flow benefit proposal into **one** positive, plain-language sentence in the customer's voice:
@@ -68,8 +71,9 @@ Translate the Perception Flow benefit proposal into **one** positive, plain-lang
   - Is it 100% positive (no complaint, no pain, no negation of a problem)?
   - Is it in the customer's voice (not the company's brag)?
   - Does it stay strictly within Brand Holotype Model boundaries?
-- If the upstream proposal contains several benefits, keep only the core promise in this sentence. Write the other benefits in the Working Record as supporting ideas for the bio or sub-line. A locked owner benefit sentence that contains several benefits is also split this way before drafting, and the split is recorded for the owner.
-- If the owner has already locked the exact `"I can ___"` benefit sentence, use that exact sentence verbatim as the anchor.
+  - Does it hold every group of the whole-offer list? Name the groups it serves. A sentence that serves only one feature or one step is widened to the benefit all of them serve. It stays something the customer wants, not a description of what the product does. Stop at the narrowest wording that holds them all, and keep the concrete thing the customer uses or the moment they recognise.
+- If the upstream proposal contains several benefits, keep only the core promise in this sentence. Write the other benefits in the Working Record as supporting ideas for the bio or sub-line. A locked owner benefit sentence that contains several benefits is also split this way before drafting, and the split is recorded for the owner. The core promise is the one the whole offer serves, not the promise of its first step or its easiest feature.
+- If the owner has already locked the exact `"I can ___"` benefit sentence, use that exact sentence verbatim as the anchor. If it covers only part of the offer, keep it as written, draft from a wider reading beside it, and record the difference for the owner.
 
 ### Step 3: Filter Out Non-Taglines Before Drafting
 Explicitly separate any upstream Stimulus 1 phrasing that is **problem-raising** (marketing copy) from the **positive benefit** it implies:
@@ -89,9 +93,10 @@ Hard drafting constraints:
 - Respect every Brand Holotype Model exclusion (forbidden words, unprovable claims, internal audience labels).
 - Zero internal jargon, zero strategy-speak, zero platitudes/superlatives ("best", "innovative", "next-gen", "revolutionary").
 - Zero em dashes (U+2014 or U+2015).
+- One promise wide enough to hold the whole offer: no list of features, and no single feature or journey step standing in for the rest. Naming the first and last step to mean the whole is allowed.
 
 ### Step 5: Run the Craft & Doctrine Screen (F6)
-Score every candidate (and the Incumbent, if present, judged honestly on the same grid) against all seven tests in F6. Eliminate any candidate that fails a hard gate (Positive Benefit, Customer Voice, Holotype Boundary, Cold-Read Clarity, One Idea per Line).
+Score every candidate (and the Incumbent, if present, judged honestly on the same grid) against all eight tests in F6. Eliminate any candidate that fails a hard gate (Positive Benefit, Customer Voice, Holotype Boundary, Cold-Read Clarity, One Idea per Line, Whole-Offer Coverage).
 
 ### Step 6: Recommend the strongest passing line
 When a line qualifies, select

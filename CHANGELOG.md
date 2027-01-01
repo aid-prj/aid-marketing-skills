@@ -2,6 +2,10 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2027-01-01: a tagline stands for the whole offer
+
+- [tagline](./skills/tagline/SKILL.md) 0.1.6: before drafting, list every function and every journey stimulus; write the one benefit they all serve; drop a line a cold reader takes as one feature or one step. No text was removed.
+
 ## 2027-01-01: a journey's stimuli are general, not examples
 
 - [perception-flow](./skills/perception-flow/SKILL.md) 0.4.3: the sheet's stimulus box holds what reaches the reader at that step, stated generally, and the seven cover the whole offering. Sample copy, cases and figures are made from it for testing and production, off the sheet. The box wording rules apply to those samples. No text was removed.

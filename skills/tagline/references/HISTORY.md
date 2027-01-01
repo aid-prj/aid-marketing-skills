@@ -1,5 +1,7 @@
 ## F12 Changelog
 
+- v0.1.6 (2027-01-01): A line stands for the whole offer. The anchor step now lists every function and every journey stimulus, the benefit is written to serve all of them, and an eighth test drops a line that reads as one feature or one step. The one-promise rule, the read-off-the-flow rule and all earlier tests are kept. Reason: a run delivered lines that each covered one part of the offer only.
+
 - v0.1.4 (2026-12-29): Added the objective-first one idea per line check to the doctrine, benefit locking, drafting, screening, and revalidation. Supporting ideas move to the bio or sub-line. Replaced internal framework codes with readable names and moved brand-specific visual and naming references to the generic Brand Voice / House Style input slot.
 
 - v0.1.3 (2026-12-29): Added F9b Revalidation Mode. A locked tagline is re-checked after an upstream change: compare dates, refuse stale upstream sheets, re-derive the reader benefit, score the incumbent on the same tests plus upstream fit, and give the owner a ranked shortlist without declaring a winner.
