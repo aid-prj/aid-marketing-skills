@@ -21,6 +21,8 @@ The sheet's 市場・競合 box, the positioning statement and the two-axis map 
 5. **Choose one for each, with its evidence.** Where research cannot settle an answer, name the best guess, mark it 推定 and give the cheapest way to find out, such as asking a few readers what they did the last time and what they would have done without it.
 6. **Say what follows.** If the answers point to different rivals, say which one the sheet's 市場・競合 box names and why, and what the others are. The map plots all of them. Show the finding on [template/slide-competitor.json](../template/slide-competitor.json).
 
+7. **Find the people around the occasion.** What the reader could use instead is only part of the contest. For the same occasion, find in their own words, behaviour data or a survey: who, if anyone, judges the result, and what they ask; what, if anything, the reader must then be able to answer, explain or stand behind themselves; and whom, if anyone, the reader measures themselves against. A person the reader measures themselves against is not a rival to the offer and does not go in the 市場・競合 box. It is a lead for the target and the benefit, and a part of the benefit taken from it passes only the unprompted test in [the benefit ladder](benefit-ladder.md). Record the source and date, or mark it 推定 with the cheapest way to find out. Record "none found" where none is.
+
 ## Keeping later steps the same
 
 A later step takes the competitor from the approved sheet. If its own research points to another, it reports the difference and what it rests on, and the person decides. It does not swap the competitor without saying so. A change the person accepts goes back into the sheet first.
