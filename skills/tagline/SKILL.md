@@ -2,13 +2,13 @@
 name: tagline
 legacy_id: SK-TAGLINE
 description: "Derive and test a brand tagline directly from a completed Brand Holotype Model and Perception Flow benefit proposal, stating the positive benefit in the customer's voice ('I can ___'). Use at Stage 3 of the Brand-to-Copy Chain after Perception Flow."
-version: "0.1.8"
+version: "0.1.9"
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
 **Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
-# SKILL: SK-TAGLINE Brand Tagline Derivation (タグライン設計) v0.1.8
+# SKILL: SK-TAGLINE Brand Tagline Derivation (タグライン設計) v0.1.9
 
 Before generating, compare successful examples and locate the connection each reader makes. Using the approved promise as a control, test the line and its support without the rationale. Have an independent reader state what it means and what is new. Retain the near misses and explain the lost meaning or discovery. Use the evidence to determine the number and range of viable options. See [run evidence](../../docs/run-evidence.md).
 
@@ -48,6 +48,7 @@ This applies to every line in this skill and its files. The work may be for good
 - A line that fails the non-tagline filter is dropped before selection.
 - A line that stands for only one part of the offer is dropped, however well it reads.
 - A shortlist is not reported while a skill under "Skills this step runs" is neither run nor explained.
+- "Explained" means one of the two reasons in "Every row runs, on record". No other reason counts.
 - No line is written or reported without a shown board and the owner's picks, or "my guess" where nobody can be asked.
 - A previously locked tagline is not reused until it is re-checked against the current strategy.
 
@@ -84,6 +85,10 @@ A tagline draws on more of the library than this file. Open each skill below at 
 Not run on the line itself: `brand-mantra` (an internal phrase); `positioning-statement`, `ries-trout-positioning` and `zag-only-test` (they settle the position, which arrives here as an input); `copywriting`, `scientific-advertising`, `storybrand-sb7` and `slippery-slide-and-triggers` (pages and full sales messages); `line-editing-ja` (running prose); `cta-achievement-reader-test` (a finished piece with a locked action, at release). Run one of them when the owner asks for it or the placement needs it.
 
 The report to the owner says which of these ran and which did not, with the reason.
+
+## Every row runs, on record
+
+Keep a step record from the first move and fill it as you go, never afterwards: the picks, then each skill in the table with what it found. Rows marked before drafting are on record before any line exists. A row is left out for two reasons only: the owner said to leave it out (quote them), or a named input or tool is missing (say what you tried). Time, length, cost, "small", "obvious" and "later" are not reasons. A missing research receipt is not a missing input: it means run the refresh. If a before-drafting row turns out to be missing after lines were written, run it and write the lines again. Before anything is shown, run `python3 scripts/check_step_record.py skills/tagline record.json`; where code cannot run, set the record beside the table row by row in the Working Record. No line is shown while a row fails. Record format and the limit of this check: [named steps run, on record](../../docs/creative-decisions.md#named-steps-run-on-record).
 
 ## F5 Step-by-step derivation procedure
 

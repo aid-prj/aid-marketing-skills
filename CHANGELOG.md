@@ -2,6 +2,12 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2027-01-01: named steps run, on record
+
+- [creative decisions](./docs/creative-decisions.md): every step a skill names is recorded as it happens; it is left out only on the person's word or a missing input, never for time or because it looks small.
+- `scripts/check_step_record.py` stops a result whose record leaves out a row, runs a before-drafting row afterwards or gives a reason of convenience. It cannot force a step or judge its quality.
+- [tagline](./skills/tagline/SKILL.md) 0.1.9: the step record, a research receipt, and separate tests for wanting and recall and for the moment of use. No text was removed.
+
 ## 2027-01-01: you pick the real examples before anything creative is made
 
 - [creative decisions](./docs/creative-decisions.md), every skill's opening lines, the router and the shared guides: the AI finds real examples and the person picks which to work from, before any words, names, pictures, logos, video, slides or posts are made. The AI picks only when nobody can be asked, and marks it "my guess". A new last-pass check stops a creative result that has no shown board.
