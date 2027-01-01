@@ -14,6 +14,18 @@ Write the visual job and the tension in one or two lines, each traced to the app
 
 Then list the type jobs, format by format. Take the formats from what this brand really publishes, for example an article header and its body, a social image, a carousel cover and its inner slides, a banner. For each say what the type has to do there, and at what size and on what screen the reader meets it.
 
+## Design first, meaning last: the order of the search
+
+A search that starts from the approved lines tends to bring back things that act the lines out: a screen, a form, a card or an object that is about the same subject, whatever its design. The person is choosing a look, so search for design first. This section sets the order in which sections 2 to 4 are used. The three lanes and the sources still apply inside it.
+
+1. **Start from the reader and the field.** Look at what the people this brand is for already read, use and rate highly, and what serious work in their field looks like. Search for it. Mark each finding seen (with its source), guessed or unknown.
+2. **Gather what the person has already given.** Collect the design references they have handed over, praised or kept in this work, and their own words about them. Open them and write down what they share: size jumps, weights, space, grid, colour use, pictures. These set the bar. One kept for study only is not shown or copied.
+3. **Distill a few feeling words.** From the reader research, the person's words and the approved page, write about three words for how the work should feel. Show where each came from. They describe a feeling, not a subject or an object.
+4. **Search for strong design that has that feeling, whatever its topic.** Look for work a designer would call good with the subject hidden, in the style or tradition the person has asked for and in line with the references from step 2. A work does not need to be about the brand's subject, field or rules.
+5. **Let the approved page drop misfits, at the end.** Use its lines to remove a work that would break one. They never choose what to search for, and a work is never kept only because it illustrates a line.
+
+Before showing the set, cover the topic of each work and ask: is this still good design, and does it carry the feeling words? If not, drop it. When fewer works pass than section 4 asks for, show the ones that pass and say which minimum is not met.
+
 ## 2. Search by job, in three lanes
 
 1. **The same job.** Type anywhere that already does what this brand's type has to do.

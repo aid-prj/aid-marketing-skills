@@ -36,6 +36,16 @@ class ReferenceResearch(unittest.TestCase):
                        "Never copy or redistribute reference images", "when the person asks for one", "robots.txt", "before any direction"):
             self.assertIn(phrase, text)
 
+    def test_design_is_searched_first(self):
+        text = read(RESEARCH)
+        start = text.index("## Design first, meaning last")
+        self.assertLess(start, text.index("## 2. Search by job"))
+        order = [text.index(step, start) for step in (
+            "Start from the reader and the field", "Gather what the person has already given",
+            "Distill a few feeling words", "whatever its topic", "drop misfits, at the end")]
+        self.assertEqual(order, sorted(order))
+        self.assertIn("Design first, meaning last", read(BASE + "references/look-order.md"))
+
     def test_taste_is_judged_in_order(self):
         text = read(TASTE)
         levels = re.findall(r"^\d\. \*\*(.+?)\*\*", text, re.M)

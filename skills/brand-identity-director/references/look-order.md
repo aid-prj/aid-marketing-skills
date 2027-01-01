@@ -45,6 +45,8 @@ Search only inside the approved page. Show real, opened work as [the stage board
 
 Do this search as [reference research](reference-research.md) says: type jobs for each format, three search lanes, sources that can be read, six to ten kept works with their annotations. Judge them with [typography taste](typography-taste.md).
 
+Search design first, as [reference research](reference-research.md) says under "Design first, meaning last": choose each work because it is good design with the right feeling, and only then check it against the page. Name the line a work serves after it is chosen. Where a work serves no single line but breaks none, say which feeling word it carries.
+
 ## 5. About three directions
 
 Build them from the picks and the approved page, as section 5 of the method says. Each says which lines of the page it follows. Judge each with [typography taste](typography-taste.md) before showing it. The person picks one, asks for changes or asks for a new round. Wait.
