@@ -9,7 +9,7 @@
 - Chain position: **Stage 3 of the Brand-to-Copy Chain** (`brand-holotype` -> `perception-flow` -> `tagline / SK-TAGLINE`)
 - Governing doctrine: Standing Tagline Doctrine (2026-12-27) + Marketing/Branding Doctrine (Market-ing = creating new markets by actualizing latent needs, mainly by issue raising; Branding = giving a name the meaning of a solution to create demand)
 - Craft basis: Verified primary tagline and copywriting craft sources (see F2)
-- Skill version: 0.1.5 (2026-12-29; one idea per line, generic framework names, generic Brand Voice / House Style input). Previous: 0.1.3 (2026-12-29; revalidation mode). Previous: 0.1.2 (2026-12-28). Previous: 0.1.1 (2026-12-28; chain record entry gate: the Perception Flow must have passed its named Step 9 reality check before Stage 3 consumes it). Previous: 0.1.0 (2026-12-27; initial researched build into the Brand-to-Copy Chain)
+- Skill version: 0.1.6 (2027-01-01; a line stands for the whole offer, not one part of it). Previous: 0.1.5 (2026-12-29; one idea per line, generic framework names, generic Brand Voice / House Style input). Previous: 0.1.3 (2026-12-29; revalidation mode). Previous: 0.1.2 (2026-12-28). Previous: 0.1.1 (2026-12-28; chain record entry gate: the Perception Flow must have passed its named Step 9 reality check before Stage 3 consumes it). Previous: 0.1.0 (2026-12-27; initial researched build into the Brand-to-Copy Chain)
 - Scope statement: This skill derives customer-facing brand tagline candidates strictly from completed upstream Brand Holotype Model and Perception Flow sheets, screens them against the positive-benefit doctrine and craft tests, and delivers a clean Tagline Derivation & Challenger Sheet. It does NOT invent taglines from a cold brief or standalone copy session, does NOT write campaign ad copy or post hooks, and does NOT automatically replace a locked incumbent tagline.
 
 ## F3 Chain contract and required upstream inputs
@@ -47,7 +47,7 @@ These five rules override any generic copywriting or tagline method:
 1. **Benefit, Spun Positive:** The tagline MUST state the **benefit**, spun **positive**. It NEVER states the problem, pain, frustration, or negative current state. The reader understands the problem through the benefit.
 2. **Customer's Voice ("I can ___"):** Anchor every candidate in a single plain-language customer-voice capability statement: `"I can ___"` (Japanese: `「自分で＿＿＿できる」` / `「＿＿＿できるようになる」`). The tagline is the compressed, memorable expression of that capability.
    The capability form covers what the customer can now do, have, feel, enjoy or count on, alone or as a group. Use the wording that is true for this offer, and keep it in the customer's voice.
-3. **Read Off Perception Flow, Never Invented in a Copy Session:** Every candidate MUST trace directly to the Perception Flow's benefit proposal (Stimulus 1 and the target's positive perception shift). Discard any line invented from clever wordplay or generic brainstorming that cannot trace back to the flow.
+3. **Read Off Perception Flow, Never Invented in a Copy Session:** Every candidate MUST trace directly to the Perception Flow's benefit proposal (Stimulus 1 and the target's positive perception shift, read together with the rest of the flow). Discard any line invented from clever wordplay or generic brainstorming that cannot trace back to the flow.
 4. **Marketing Copy vs. Tagline Separation:**
    - A line that raises the problem or names the customer's frustration (for example: `「任せたはずの原稿を、また自分で書き直している。」`) is **marketing copy** (issue-raising / ad hook), **NOT a tagline**. Route such lines to ad/post copy, never to the tagline slot.
    - A tagline sits beside the brand name as a durable positive promise of what the customer can now do.
@@ -60,12 +60,19 @@ These five rules override any generic copywriting or tagline method:
 - **Guiding principle:** Choose the single promise that is most central and most distinctive to the brand right now. The tagline carries that promise. A supporting benefit, a content edge, or an explanation of a word moves to the bio, the sub-line, or the article. Judge by what a cold reader perceives, not by punctuation: removing a comma does not merge two ideas, and a phrase that names the means and its result is still one idea only when the reader hears a single promise.
 - **Derived execution:** Before drafting, separate the upstream benefit proposal into the core promise and the supporting ideas. Draft every candidate from the core promise only. Show each candidate cold and ask the reader to say, in their own words, what the brand promises; count the distinct promises they name. If most readers name more than one, return to the core promise and derive new lines from scratch rather than trimming the old ones. Pair the chosen line with one sub-line that carries the most useful supporting idea or clears up a likely misreading.
 
+### The line stands for the whole offer: one part never speaks for the rest
+
+- **Objective:** A cold reader beside the brand name should expect the whole of what the brand does for them, not one feature or one step of it.
+- **Why it matters:** A tagline sits beside the name on everything the brand does, for as long as the brand does it. A line read off one feature, one journey step or the first stimulus alone makes the brand look like that part, and the reader never looks for the rest.
+- **Guiding principle:** Rule 3 above still holds: the line is read off the flow. The whole flow is read, not only its first stimulus, together with every function on the Brand Holotype Model. One idea per line still holds too: one promise wide enough to hold all of them, not a list of them.
+- **Derived execution:** Before drafting, list everything the offer does for the customer and group it in the order the customer meets it. Write the one benefit every group serves, and draft from that. Then set each line beside the list: ask a reader who has not seen the list what they would expect the brand to help them do, from start to finish, and mark which groups their answer reaches. A line that leads them to expect only one part fails, even when it passes the other tests. It passes when their answer reaches the groups that carry the benefit, from the start of the customer's path to its end; record any group missed and why it is secondary. With no such reader, use a fresh session given only the name, the category and the line, or mark the result as estimated in the Working Record. If no line is both wide enough and specific enough to pass, report which test each near miss fails and leave the incumbent in place.
+
 ## F6 Craft criteria and verification tests (JP and EN)
 
 Test the promise and the creative connection separately. Compare the independent reading with the plain benefit only after the reader responds. A comparison that repeats the benefit with different wording needs another idea. Choose the supported set before arranging it. Use the numeric formats where requested and show the reasons for close misses beside the credited sheet.
 
 
-Every candidate must pass all seven tests to reach the Delivered Sheet:
+Every candidate must pass all eight tests to reach the Delivered Sheet:
 
 | # | Test | Hard Gate? | Pass Standard | Fail Example / Disqualifier |
 | --- | --- | --- | --- | --- |
@@ -76,6 +83,7 @@ Every candidate must pass all seven tests to reach the Delivered Sheet:
 | 5 | **Competitor-Swap & Specificity Test** | YES | Specific enough that swapping in a generic competitor's name feels wrong or weakens the line (Reeves; Neumeier; Hopkins Ch. 7). | "Quality you can trust." / "Your partner for growth." (Swartz Mistake #1/#2). |
 | 6 | **Brevity, Cadence & Placement Test** | YES | **EN:** 3 to 7 words (max 8). **JP:** 10 to 20 characters (max 24). Reads cleanly aloud in one breath; fits beside the logo, hero header, and profile bio without shrinking. | Multi-clause committee sentence, awkward translationese, or tongue-twister. |
 | 7 | **One Idea per Line** | YES | A cold reader can restate the line as one promise. Record how many distinct ideas each reader perceives. The supporting idea is placed in the bio or sub-line. | A line that promises two benefits, such as faster delivery and a lower price, even when the two are joined smoothly. |
+| 8 | **Whole-Offer Coverage** | YES | A reader who has not seen the offer expects help across the groups of the whole-offer list that carry the benefit, from the start of the customer's path to its end, not in one of them only. | A line about one feature or one journey step, however clear or distinctive. |
 
 ## F7 Delivered output specification (Tagline Derivation & Challenger Sheet)
 
@@ -112,7 +120,8 @@ Keep in the Working Record (never on the Delivered Sheet):
 - Exact upstream Brand Holotype Model and Perception Flow citations (version, date, alignment state)
 - Problem-raising phrases separated out as marketing copy
 - Full candidate table with pass/fail notes for every F6 test
-  - F6 holds seven tests; record all seven, One Idea per Line included.
+  - F6 holds eight tests; record all eight, One Idea per Line and Whole-Offer Coverage included.
+- The whole-offer list and the groups each line's cold reader expected
 - Rejected candidates and why they failed
 - Any working assumptions or open owner questions
 
@@ -156,3 +165,4 @@ Before saving or delivering any output from this skill, verify:
 5. **0 internal jargon** or skill/gate codes on the delivered sheet.
 6. **One-idea check passed:** every delivered tagline candidate carries one promise, and supporting ideas sit in the separate bio or sub-line.
 7. **Positive-benefit check passed:** every delivered tagline candidate states the positive customer-voice benefit (`"I can ___"`), never the problem.
+8. **Whole-offer check passed:** every delivered tagline candidate stands for the whole offer, not one part of it.
