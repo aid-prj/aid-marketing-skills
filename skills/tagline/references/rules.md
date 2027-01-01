@@ -9,7 +9,7 @@
 - Chain position: **Stage 3 of the Brand-to-Copy Chain** (`brand-holotype` -> `perception-flow` -> `tagline / SK-TAGLINE`)
 - Governing doctrine: Standing Tagline Doctrine (2026-12-27) + Marketing/Branding Doctrine (Market-ing = creating new markets by actualizing latent needs, mainly by issue raising; Branding = giving a name the meaning of a solution to create demand)
 - Craft basis: Verified primary tagline and copywriting craft sources (see F2)
-- Skill version: 0.1.6 (2027-01-01; a line stands for the whole offer, not one part of it). Previous: 0.1.5 (2026-12-29; one idea per line, generic framework names, generic Brand Voice / House Style input). Previous: 0.1.3 (2026-12-29; revalidation mode). Previous: 0.1.2 (2026-12-28). Previous: 0.1.1 (2026-12-28; chain record entry gate: the Perception Flow must have passed its named Step 9 reality check before Stage 3 consumes it). Previous: 0.1.0 (2026-12-27; initial researched build into the Brand-to-Copy Chain)
+- Skill version: 0.1.7 (2027-01-01; runs the library skills that write and test a short line). Previous: 0.1.6 (2027-01-01; a line stands for the whole offer, not one part of it). Previous: 0.1.5 (2026-12-29; one idea per line, generic framework names, generic Brand Voice / House Style input). Previous: 0.1.3 (2026-12-29; revalidation mode). Previous: 0.1.2 (2026-12-28). Previous: 0.1.1 (2026-12-28; chain record entry gate: the Perception Flow must have passed its named Step 9 reality check before Stage 3 consumes it). Previous: 0.1.0 (2026-12-27; initial researched build into the Brand-to-Copy Chain)
 - Scope statement: This skill derives customer-facing brand tagline candidates strictly from completed upstream Brand Holotype Model and Perception Flow sheets, screens them against the positive-benefit doctrine and craft tests, and delivers a clean Tagline Derivation & Challenger Sheet. It does NOT invent taglines from a cold brief or standalone copy session, does NOT write campaign ad copy or post hooks, and does NOT automatically replace a locked incumbent tagline.
 
 ## F3 Chain contract and required upstream inputs
@@ -122,6 +122,7 @@ Keep in the Working Record (never on the Delivered Sheet):
 - Full candidate table with pass/fail notes for every F6 test
   - F6 holds eight tests; record all eight, One Idea per Line and Whole-Offer Coverage included.
 - The whole-offer list and the groups each line's cold reader expected
+- One line for each skill under "Skills this step runs": what it found, or why it did not run
 - Rejected candidates and why they failed
 - Any working assumptions or open owner questions
 
@@ -166,3 +167,4 @@ Before saving or delivering any output from this skill, verify:
 6. **One-idea check passed:** every delivered tagline candidate carries one promise, and supporting ideas sit in the separate bio or sub-line.
 7. **Positive-benefit check passed:** every delivered tagline candidate states the positive customer-voice benefit (`"I can ___"`), never the problem.
 8. **Whole-offer check passed:** every delivered tagline candidate stands for the whole offer, not one part of it.
+9. **Skills accounted for:** every skill under "Skills this step runs" is run or has its reason in the Working Record.

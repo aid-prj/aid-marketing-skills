@@ -2,6 +2,10 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2027-01-01: the tagline step runs the skills that write and test a line
+
+- [tagline](./skills/tagline/SKILL.md) 0.1.7: names the objective, awareness, voice, copy craft, proposition, honesty, fact, sway, finish and score skills at their place in the step, and records each as run or explained. No text was removed.
+
 ## 2027-01-01: a tagline stands for the whole offer
 
 - [tagline](./skills/tagline/SKILL.md) 0.1.6: before drafting, list every function and every journey stimulus; write the one benefit they all serve; drop a line a cold reader takes as one feature or one step. No text was removed.
