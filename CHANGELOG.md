@@ -11,6 +11,7 @@ This list covers the library as a whole. The newest version is at the top.
 - Added before merge: look references are not tied to advertising or to platforms that are not decided. Each piece is there for its design, with one plain line on which line of the approved page it fits; an award or a like count is never the reason. This replaces taking pieces from the reader's platforms and the liked-or-well-regarded bar.
 - Added before merge: a gate on every reference. The run first reads what is locked and treats those as the things being designed; a reference passes only when it is the same kind of object used the same way, whole and in use, current, and not an ad. Failures are dropped, counted and explained. This replaces “any kind of finished design”.
 - Added before merge: a second gate. A reference must also be among the best-designed examples of its kind. The run finds the makers, publications and awards for each kind at run time, asks whether a top designer would save the piece, drops ordinary slides and templates, says what makes each one exceptional, and shows fewer when none is good enough.
+- Added before merge: no source is listed. The reference step names no source, site, studio or award; each round works out where to look from the workflow stage, the locked objects and the audience, and says why each source was chosen. This replaces the list of readable sources.
 - New test: tests/test_reference_research.py.
 
 ## 2027-01-01: a look follows a shown order from the strategy

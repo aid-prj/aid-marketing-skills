@@ -92,9 +92,16 @@ class ReferenceResearch(unittest.TestCase):
         self.assertLess(start, text.index("## Whole finished pieces"))
         section = text[start:text.index("## Whole finished pieces")]
         for phrase in ("Both gates must pass", "at run time", "never a pass",
-                       "would a top designer save this to their own reference board", "Drop the ordinary",
+                       "would a top practitioner in this field save it to their own reference board", "Drop the ordinary",
                        "Say what makes each one exceptional", "show fewer"):
             self.assertIn(phrase, section)
+
+    def test_sources_are_worked_out_each_round(self):
+        text = read(RESEARCH)
+        for phrase in ("fresh each round", "for this audience and culture", "why it was chosen",
+                       "Carry no list over from an earlier round", "names no source, site, studio or award"):
+            self.assertIn(phrase, text)
+        self.assertNotRegex(text, r"https?://")
 
     def test_taste_is_judged_in_order(self):
         text = read(TASTE)

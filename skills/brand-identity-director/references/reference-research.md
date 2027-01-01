@@ -31,8 +31,8 @@ A reference that only shares a principle, a feeling or a visual job fails. Princ
 
 **The second gate: among the best designed of its kind.** The gate above makes a reference relevant, which is not enough. A reference is shown only when it is also one of the best-designed examples of its kind, not a typical one. Both gates must pass.
 
-- **Find who does this kind of object best, at run time.** For each locked thing, before looking for pieces, search for the design studios and design-led companies that make this kind of object, the design-led publications that carry it, and the design awards that judge it. Write down what was found and where, as that run's sources. A source is a place to start, never a pass: an ordinary piece from a well-known maker or a winners' list still fails.
-- **Test each one:** would a top designer save this to their own reference board? Judge the whole piece at full size, with the subject and the maker's name set aside.
+- **Work out where to look, at run time, fresh each round.** Start from what is being designed now and who it is for. For each locked thing, find who makes the best-designed examples of that kind of object today for this audience and culture, in the brand's own language and outside it, and where that work is recognised: by peers in the field, by awards that judge it, in curated collections and on practitioners' own reference boards. Carry no list over from an earlier round. Write each source down with why it was chosen for this round. A source is a place to start, never a pass: an ordinary piece from a well-known maker or a winners' list still fails.
+- **Test each one:** would a top practitioner in this field save it to their own reference board? Judge the whole piece at full size, with the subject and the maker's name set aside.
 - **Drop the ordinary.** Anything that looks like a normal corporate slide, a stock layout or a template fails, however well it fits the first gate.
 - **Say what makes each one exceptional:** one plain line under the piece on what in its design is done unusually well, not what the piece does or is about. When that line cannot be written, the piece fails.
 - **When a kind has no exceptional example in use,** say so, with what was searched, and show fewer. Never lower the bar to fill a place.
@@ -100,19 +100,10 @@ Search in the brand's language and in English. For Japanese work that means term
 
 ## 3. Where to look
 
-Start where an agent can actually read the page. This set was checked on 1 January 2027; check again, and add what the case needs.
+This step names no source, site, studio or award. Who does good work for a kind of object, and which pages can be read, change. Work them out each round, as the second gate above says, and say why each one was chosen.
 
-| Source | Use it for | How |
-|---|---|---|
-| [Fonts In Use](https://fontsinuse.com/) | real type in use, with typeface and designer named | browse by format; follow its robots.txt, which keeps some agents off its search pages and asks for a slow pace |
-| [Are.na](https://www.are.na/) | collections made by designers, including Japanese typography | through its API |
-| [Tokyo TDC](https://tokyotypedirectorsclub.org/) | awarded typography, Japanese and international | award pages |
-| [MUUUUU.ORG typography list](https://muuuuu.org/category/taglist/typo) | Japanese web typography and typesetting | the list pages |
-| [Brand New](https://www.underconsideration.com/brandnew/) and [BP&O](https://bpando.org/) | written reviews of identities, with reasons | articles |
-| [Design Reviewed](https://designreviewed.com/) | design history | archive pages |
-| Agency and studio case pages | how one system sets type across formats | mix them with awards and archives, since each shows one studio's taste |
-
-[Behance](behance-design-research.md) is a source only when it can be opened in a real browser. Automated access is blocked and its robots.txt asks AI crawlers to stay out, so an agent does not fetch it. A person can browse it and hand over what they like.
+- **Start where an agent can actually read the page.** Open a source before counting on it. Record the ones that could not be opened and use others.
+- **Mix kinds of source.** A maker's own pages show one taste, so set them beside work that others have recognised: awards, curated collections, publications and practitioners' boards.
 
 Respect each site's robots.txt and terms. When a site turns the run away, record it and use another. Do not reach the same page through a copy, cache or mirror.
 

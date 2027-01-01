@@ -1,7 +1,7 @@
 
 # Behance as a visual research source
 
-**Access, checked 1 January 2027.** Use Behance only when it can be opened in a real browser. Automated access is blocked and its robots.txt asks AI crawlers to stay out, so an agent does not fetch it; follow the site's robots.txt and terms, and let a person browse it and hand over what they like. Where it cannot be used, take the other sources in [reference research](reference-research.md). The guidance below applies when it is opened.
+**Access, checked 1 January 2027.** Use Behance only when it can be opened in a real browser. Automated access is blocked and its robots.txt asks AI crawlers to stay out, so an agent does not fetch it; follow the site's robots.txt and terms, and let a person browse it and hand over what they like. Where it cannot be used, work out other sources as [reference research](reference-research.md) says. The guidance below applies when it is opened.
 
 Use Behance for fresh identity, new-brand and material redesign reference research when relevant. Start from the intended audience, touchpoint and desired recognition, not the most popular style. Search Creative Work by concrete terms and use relevant creative-field and location filters where useful: [Behance search guide](https://help.behance.net/hc/en-us/articles/204483864-Guide-Search-Filter-Creative-Work). Search in the market's language as well as English when it leads to relevant work. Treat Behance as one input alongside real category assets, competitors, local design and cross-category precedents. Likes, visibility and a beautiful board are not evidence of commercial effectiveness, correct audience, rights or feasibility.
 
