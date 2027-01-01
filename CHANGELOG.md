@@ -2,6 +2,11 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2027-01-02: build from the picked brands' own pictures, and deliver a brand board
+
+- [brand-identity-director](./skills/brand-identity-director/SKILL.md) 0.4.0: when the picks are whole brands, the run attaches those brands' own pictures, names each design element's job in the prompt without looks or ideas of its own, checks for anything copied, and varies the liked result one thing at a time ([method](./skills/brand-identity-director/references/from-picked-brands.md)). The skill's output is now a brand board that reads on a phone. No text was removed.
+- New test: tests/test_picked_brands_board.py.
+
 ## 2027-01-02: when checks cut the choices, find more
 
 - [brand-identity-director](./skills/brand-identity-director/SKILL.md) 0.3.1: when checks leave fewer references, directions or boards than the person needs to choose from, the run searches or drafts again before showing. The checks stay as they are, and a short set is shown only after new passes bring nothing more, with how short it is and what was searched. No text was removed.
