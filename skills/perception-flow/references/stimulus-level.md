@@ -19,3 +19,13 @@ Part of [perception-flow](../SKILL.md). It holds method only; every answer comes
 - Test with samples made from the general stimulus. Where none can be made yet, show readers the general line, and record that only the idea was tested, not an execution.
 - Rules about the wording of a box (read-aloud, one-read length, witnessed event, capability ending) and the checker apply to the samples. Run the checker on the test record with a test copy of the sheet data that holds the samples; do not rewrite the sheet's general line to pass it.
 - A perception that depended on a detail of a removed sample is checked again and rewritten from what readers say.
+
+## Every other line on the sheet holds for the whole offering too
+
+The stimulus box is not the only place a sample gets in. States, behaviours, perceptions, media and KPI lines are written after readers have met samples, and a detail of one sample, one test run or one reader's situation can slip into any of them. The flow is for everyone the offering serves, so every line on the sheet holds for all of them.
+
+- No line holds a detail that is true only of the business, product, case or reader used in the test: what that run chose or answered, its kind of customer, the way it earns money, its figures, its words for things.
+- Before the sheet is shown, read every line for two other users the offering serves who differ from the test case in what they sell, whom they sell to and what they choose at each step. A line that stops being true or natural for either one is rewritten at the level that holds for both, and it still says what changes at that step. Record the two users and the result for each line.
+- A perception stays in the reader's voice. Make it general by saying what the reader now understands or can do, not what the sample's answer was.
+- A rewritten line is tested again with readers before it counts as passed.
+
