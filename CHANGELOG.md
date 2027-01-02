@@ -2,6 +2,11 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2027-01-02: the reader's own words, and no step they do not need
+
+- [The last pass](./docs/creative-decisions.md#the-last-pass-before-anything-is-shown), number 14: every word a reader sees is one that reader uses, found in their own writing; [the check before showing](./scripts/check_before_show.py) now asks for it under `words`. [ja-en-anti-slop](./skills/ja-en-anti-slop/SKILL.md) 2.1.3 checks single words, not only pairs.
+- Number 13 and [perception-flow](./skills/perception-flow/references/stimulus-level.md): the help goes in the reply to the thank-you, with its link and a short explanation; nothing is offered and then held back. The reply is short, spoken as a person sharing something they made, and true on the day it is sent; [consent-based-outreach](./skills/consent-based-outreach/SKILL.md) and [cold-email-scripts](./skills/cold-email-scripts/SKILL.md) say so, and [perception-flow](./skills/perception-flow/SKILL.md) is 0.4.6. No text was removed.
+
 ## 2027-01-02: earning customers through people who know you
 
 - A referral is treated as borrowed trust that every unasked pitch, shallow reading or broken promise uses up, and the skills now carry that from first contact to the next referral. The rules are the library owner's own practice; their effect as a whole has not been measured.

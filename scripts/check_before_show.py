@@ -11,7 +11,10 @@ message that hands them over when it is more than a line or two. It passes only
 when the record names exactly these texts (by hash, so a later edit makes the
 record stale), says what each of the anti-slop Finish checks found on them, and
 says which locked voice and tone rules the lines were read against (or that none
-are locked), and says who read them for disclaimers, and says what earlier
+are locked), says whose own writing the words were taken from ("words":
+{"reader": who reads this, "source": what of theirs was read, or that none was
+found, "found": what was changed or kept}), and says who read them for
+disclaimers, and says what earlier
 decisions the work came from: "register": {"file": "decision-register.json",
 "entries": [...]} (scripts/decision_register.py; every named entry must be
 current, and no text may still carry replaced wording), or {"none": why} when
@@ -101,6 +104,7 @@ def template(files):
             "range": {"types": {"kept": [], "dropped": []}, "style": {"kept": [], "tone": ""}, "none": ""},
             "finish": {"read": [], "checks": {c: "" for c in CHECKS}},
             "voice": {"source": "", "found": ""},
+            "words": {"reader": "", "source": "", "found": ""},
             "disclaimers": {"reader": "", "found": "", "kept": []},
             "register": {"file": "", "entries": [], "none": ""}}
 
@@ -174,6 +178,11 @@ def check(record, files, base="."):
         if not written(voice.get(field)):
             problems.append(f"voice.{field}: open the locked voice and tone and manner, read each line against them, "
                             "and write which were read and what was found (or that none are locked)")
+    words = record.get("words") if isinstance(record.get("words"), dict) else {}
+    for field in ("reader", "source", "found"):
+        if not written(words.get(field)):
+            problems.append(f"words.{field}: say who reads this, what of their own writing was read for the words "
+                            "they use (or that none was found), and what was changed or kept")
     for field in ("reader", "found"):
         if not written(disclaimers.get(field)):
             problems.append(f"disclaimers.{field}: say who read the texts for disclaimers and what they found")

@@ -29,3 +29,8 @@ The stimulus box is not the only place a sample gets in. States, behaviours, per
 - A perception stays in the reader's voice. Make it general by saying what the reader now understands or can do, not what the sample's answer was.
 - A rewritten line is tested again with readers before it counts as passed.
 
+## No step the reader does not need
+
+A stimulus hands the reader what it names. Write no stage, stimulus or action in which the reader has to ask, agree or wait for something already offered to them, unless it cannot be given without their answer. Where a stimulus says a thing is offered, the same stimulus delivers it and says what it is, in the reader's words and briefly. Every added exchange is work for the reader, loses some of them and reads as a hook.
+
+What a person receives from a stimulus is said in the words they use themselves, at their level, as briefly as stays clear, and as one person talking to another where a person sends it. Nothing it says about the thing or the sender is untrue on the day it reaches them.

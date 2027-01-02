@@ -200,6 +200,8 @@ class Chain(unittest.TestCase):
         record["finish"] = {"read": ["ja-en-anti-slop/SKILL.md"],
                             "checks": {c: "read every line, nothing to mend" for c in check_before_show.CHECKS}}
         record["voice"] = {"source": "no voice is locked for this work", "found": "plain words throughout"}
+        record["words"] = {"reader": "a fixture reader", "source": "no writing of theirs was found",
+                           "found": "everyday words throughout"}
         record["disclaimers"] = {"reader": "a reader who did not write it", "found": "none in any line", "kept": []}
         record["pages"] = {"none": "only the words of one chat message are shown"}
         record["range"] = {"none": "a fixture page, with no type or style to choose"}

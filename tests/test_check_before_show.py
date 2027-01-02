@@ -26,6 +26,8 @@ class BeforeShow(unittest.TestCase):
         r["finish"]["read"] = ["skills/ja-en-anti-slop/SKILL.md", "references/japanese-review.md", "references/rules.md"]
         r["finish"]["checks"] = {c: "read every line, nothing to mend here" for c in gate.CHECKS}
         r["voice"] = {"source": "the locked voice page and tone rules", "found": "each line keeps the rules of the voice"}
+        r["words"] = {"reader": "the people this message goes to", "source": "their own posts about the subject",
+                      "found": "each word is one they use themselves"}
         r["disclaimers"] = {"reader": "a second reader who did not write it", "found": "no disclaimer in any line", "kept": []}
         r["pages"] = {"none": "only the words of one chat message are shown"}
         r["new_wording"] = {"none": "a fixture line, written for no audience"}
@@ -177,6 +179,15 @@ class BeforeShow(unittest.TestCase):
         r = self.record()
         r["voice"] = {"source": "", "found": ""}
         self.assertTrue(any("voice." in p for p in gate.check(r, [self.file])))
+
+    def test_words_not_taken_from_the_reader_fail(self):
+        r = self.record()
+        r["words"] = {"reader": "the people this message goes to", "source": "", "found": ""}
+        problems = gate.check(r, [self.file])
+        self.assertTrue(any("words.source" in p for p in problems))
+        self.assertTrue(any("words.found" in p for p in problems))
+        del r["words"]
+        self.assertTrue(any("words.reader" in p for p in gate.check(r, [self.file])))
 
     def test_disclaimer_marks_fail(self):
         for line in ["まだ、その姿にはなっていません。", "効果は未確認です。", "AIDは便利です（仮説）", "This is not yet tested."]:
