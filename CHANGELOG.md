@@ -2,6 +2,11 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2027-01-02: work stays in the order of its plan
+
+- [The shared creative board](./docs/creative-decisions.md#the-next-step-comes-from-the-plan-in-order): the plan is opened before a step is proposed or started; the step is the first one still open; only the owner's own words move the order; every report names the next step.
+- `scripts/check_before_show.py` now needs `step`: the plan (`work-plan.json`), the step the text belongs to, the next one and the words that name it, or why there is no plan. It fails a step with an earlier one open, a step closed without the owner's yes, and "no plan" while one lies beside the work. No text was removed.
+
 ## 2027-01-02: every example on a board fits the brand before it hangs
 
 - [The shared creative board](./docs/creative-decisions.md#every-piece-on-a-board-fits-the-brand-before-it-hangs): before searching, the locked lines an example can be held to are written as yes-or-no questions; each candidate is answered from the opened piece; one no and it is not hung, and the search goes on. Also number 15 of the last pass.

@@ -56,6 +56,17 @@ answered for every piece and one that does not fit fails. Every outside link in
 a deck or page given to the check is a screened piece or is listed under
 other_links.
 
+Work stays in the order of its plan. "step" holds {"plan": "<path to
+work-plan.json, from the record's folder>", "task": "<the id or name this
+belongs to>", "next": "<the plan's next open step>", "said": "<the words in a
+shown text that name that next step>"}, or {"none": why there is no plan}, which
+is refused while a work-plan.json lies beside the record or the texts. The plan
+is {"tasks": [{"id", "name", "state": "open" | "done" | "skipped", "needs_ok",
+"their_words"}]} in order; a step that needed the owner's yes, or was skipped,
+is closed only with their words. Anything after the first open step fails,
+unless "out_of_order": {"their_words": <them asking for that step>, "told":
+<what you told them is still open before it, naming the first open step>}.
+
 With --plan it also holds the record against the plan: {"tasks": [{"name": ...,
 "skills": [...], "sources": [...]}]}. Every skill the task names must be on record
 under "task": {"skills": {"<skill>": {"status": "run", "found": ...}}}, or
@@ -79,6 +90,8 @@ import landscape  # noqa: E402
 CHECKS = ["leftovers", "referents", "pairs", "claims", "crowding", "conduct"]
 READ = ["ja-en-anti-slop/SKILL.md"]
 READ_JA = ["references/japanese-review.md", "references/rules.md"]
+PLAN = "work-plan.json"
+STATES = {"open", "done", "skipped"}
 MARKS = [
     r"【要確認】", r"[（(](案|仮|仮説|推定|未定)[）)]", r"未確認", r"未検証", r"未判定",
     r"下書きです|下書きで、", r"まだ[^。\n]{0,20}(ません|ない|途中)", r"確定していません", r"※",
@@ -115,6 +128,7 @@ def template(files):
             "new_wording": {"none": ""},
             "range": {"types": {"kept": [], "dropped": []}, "style": {"kept": [], "tone": ""}, "none": ""},
             "board": {"none": ""},
+            "step": {"plan": "", "task": "", "next": "", "said": "", "none": ""},
             "finish": {"read": [], "checks": {c: "" for c in CHECKS}},
             "voice": {"source": "", "found": ""},
             "words": {"reader": "", "source": "", "found": ""},
@@ -122,14 +136,14 @@ def template(files):
             "register": {"file": "", "entries": [], "none": ""}}
 
 
-def registers_near(files, base):
-    """Register files in the working folder, the record's folder, the texts' folders and above them."""
+def registers_near(files, base, filename=None):
+    """Register files (or plans) in the working folder, the record's folder, the texts' folders and above them."""
     seen, found = set(), []
     for start in [Path.cwd(), Path(base)] + [Path(f).resolve().parent for f in files]:
         for folder in [start.resolve(), *start.resolve().parents]:
             if folder not in seen:
                 seen.add(folder)
-                path = folder / decision_register.REGISTER
+                path = folder / (filename or decision_register.REGISTER)
                 if path.is_file():
                     found.append(path)
     return found
@@ -178,6 +192,7 @@ def check(record, files, base="."):
                             "run the pass on this version and record it")
     problems += check_pages(record, shaped) + check_wording(record, texts) + check_range(record)
     problems += check_board(record, files)
+    problems += check_step(record, files, base)
     read = [str(r) for r in finish.get("read") or []]
     need = READ + (READ_JA if any(KANA.search(t) for t in texts.values()) else [])
     for wanted in need:
@@ -379,8 +394,70 @@ def check_board(record, files):
     return problems
 
 
+def check_step(record, files, base):
+    """Nothing is shown for a step while an earlier step of the plan is open."""
+    field = record.get("step") if isinstance(record.get("step"), dict) else {}
+    if not field:
+        return ['step: name the plan step this belongs to, or write {"none": "<why there is no plan>"}']
+    if not str(field.get("plan", "")).strip():
+        near = registers_near(files, base, PLAN)
+        if near:
+            return [f"step: a plan lies at {near[0]}; name the step this belongs to, 'none' is not accepted"]
+        return [] if written(field.get("none")) else ["step.none: write why there is no plan"]
+    path = Path(str(field["plan"]))
+    path = path if path.is_absolute() else Path(base) / path
+    try:
+        plan = json.loads(path.read_text(encoding="utf-8"))
+        tasks = [t for t in plan["tasks"] if isinstance(t, dict)]
+        assert tasks
+    except (OSError, ValueError, KeyError, TypeError, AssertionError) as error:
+        return [f"step.plan: cannot read the plan at {path}: {error!r}"]
+    problems, keys = [], []
+    for number, task in enumerate(tasks, 1):
+        key = str(task.get("id") or task.get("name") or "").strip()
+        label = key or f"number {number}"
+        if not key or key in keys:
+            problems.append(f"plan.{label}: every step needs its own id or name")
+        keys.append(key)
+        state = task.get("state")
+        if state not in STATES:
+            problems.append(f"plan.{label}: state is 'open', 'done' or 'skipped'")
+        elif state == "skipped" or (state == "done" and task.get("needs_ok")):
+            if len(str(task.get("their_words", "")).strip()) < 2:
+                problems.append(f"plan.{label}: closed without the owner's words; it is still open")
+    if problems:
+        return problems
+
+    def find(value):
+        value = str(value or "").strip()
+        hits = [i for i, t in enumerate(tasks) if value and value in (str(t.get("id", "")), str(t.get("name", "")))]
+        return hits[0] if len(hits) == 1 else None
+
+    open_steps = [i for i, t in enumerate(tasks) if t["state"] == "open"]
+    here = find(field.get("task"))
+    if here is None:
+        return [f"step.task: {field.get('task')!r} is not a step in the plan"]
+    earlier = [i for i in open_steps if i < here]
+    if earlier:
+        first = keys[earlier[0]]
+        asked = field.get("out_of_order") if isinstance(field.get("out_of_order"), dict) else {}
+        if not written(asked.get("their_words")) or first not in str(asked.get("told", "")):
+            problems.append(f"step: {keys[here]} is out of order, {first} is still open ({len(earlier)} open before it). "
+                            f"Do {first}. Only the owner moves the order: their words asking for this step, "
+                            "and what you told them is still open")
+    after = [i for i in open_steps if i != here]
+    if after:
+        if find(field.get("next")) != after[0]:
+            problems.append(f"step.next: the plan's next open step is {keys[after[0]]}")
+        said = str(field.get("said", "")).strip()
+        texts = [Path(f).read_text(encoding="utf-8") for f in files if Path(f).is_file() and not has_pages(f)]
+        if len(said) < 6 or not any(said in text for text in texts):
+            problems.append("step.said: the words you hand over must name the next step; quote them here")
+    return problems
+
+
 def check_task(record, plan, name):
-    tasks = [t for t in (plan.get("tasks") or []) if isinstance(t, dict) and t.get("name") == name] if isinstance(plan, dict) else []
+    tasks = [t for t in (plan.get("tasks") or []) if isinstance(t, dict) and name in (t.get("name"), t.get("id"))] if isinstance(plan, dict) else []
     if len(tasks) != 1:
         return [f"plan: one task named {name!r} is needed, found {len(tasks)}"]
     skills = tasks[0].get("skills") or []
