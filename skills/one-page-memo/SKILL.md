@@ -1,7 +1,7 @@
 ---
 name: one-page-memo
-version: "1.0.14"
-description: "Builds a one-page persuasion memo with an eight-part persuasion structure before any slide work. Use when a proposal needs approval, including strategy approval, budget gates, and sales-marketing sign-off. Covers the recipient, the title, the purpose, the problem, the solution, concerns, and the agreement asked for."
+version: "1.1.0"
+description: "Builds a one-page persuasion memo with an eight-part persuasion structure before any slide work. Use when a proposal needs approval, including a proposal a buyer asked for, strategy approval, budget gates, and sales-marketing sign-off. Covers the recipient, the title, the purpose, the problem, the solution, concerns, and the agreement asked for."
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
@@ -64,7 +64,7 @@ Before producing any final recommendation, diagnosis, or commitment with **One-P
 
 The files below are part of this skill, not optional background. Read each one at the point named and follow it exactly. If a file cannot be read, stop and say so instead of continuing without it.
 
-- [references/rules.md](references/rules.md): read before you produce the output, and again before you finish. It holds: F1 Header block; F3 MANDATORY OUTPUT RULES; F4 Stop-and-ask and escalation gates; F5 Exclusions; F6 Corporate Production Layer additions (v1.0.0); F7 Output packaging; F8 Plain explanation layer (chartered); F9 Quality gates and Delivered-Sheet Gate; F10 Test hooks; F11 No leakage; F12 Custody.
+- [references/rules.md](references/rules.md): read before you produce the output, and again before you finish. It holds: F1 Header block; F3 MANDATORY OUTPUT RULES; F4 Stop-and-ask and escalation gates; F5 Exclusions; F6 Corporate Production Layer additions (v1.0.0); F7 Output packaging; F8 Plain explanation layer (chartered); F9 Quality gates and Delivered-Sheet Gate; F10 Test hooks; F11 No leakage; F12 Custody; F13 Proposals to a buyer.
 - [references/background.md](references/background.md): read when you need the source, evidence labels or a worked example. It holds: F2 Source pin and evidence discipline.
 - [references/HISTORY.md](references/HISTORY.md): read only to see what changed. It holds: Changelog.
 
