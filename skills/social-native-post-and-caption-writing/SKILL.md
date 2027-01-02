@@ -1,11 +1,13 @@
 ---
 name: social-native-post-and-caption-writing
-version: "1.0.4"
+version: "1.0.5"
 description: " Enforces Facts-First / Zero-Added-Opinions drafting, a structured human voice pass wired to ja-en-anti-slop -> line-editing-ja -> fact-checking-ja -> publishing-qa, and a Full-Week Series Variation Audit that counts repeated openings and closings across a week. Use when writing Japanese social posts or captions."
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
 **Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
+
+**No line before the pick.** Before writing a single line of a message, mail or post, show real ones that were answered or worked and wait for the person's pick, also for a test, a sample or an offer trial ([the rule](../../docs/creative-decisions.md#the-last-pass-before-anything-is-shown), number 12).
 
 # Social Native Post and Caption Writing (Multi-Platform Japanese Copy & Series Variation)
 
@@ -31,7 +33,7 @@ This applies to every line in this skill and its files. The work may be for good
 - Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## F1 Header block
-Skill: Social Native Post and Caption Writing (Multi-Platform Japanese Copy & Series Variation) | Slug: social-native-post-and-caption-writing | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.4 (2026-12-28) | Scope: Track A social copy execution for Chain C6 Stage 9 (Distribution, beside `japanese-x-channel`) and Chain C5 Stage 4/6 (Social creative copy), using `social-execution-packet-spec`.
+Skill: Social Native Post and Caption Writing (Multi-Platform Japanese Copy & Series Variation) | Slug: social-native-post-and-caption-writing | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.5 (2026-12-28) | Scope: Track A social copy execution for Chain C6 Stage 9 (Distribution, beside `japanese-x-channel`) and Chain C5 Stage 4/6 (Social creative copy), using `social-execution-packet-spec`.
 Scope statement: this skill produces finished, native Japanese social copy for the Threads app, Instagram captions, LinkedIn posts, TikTok and Reels captions, designed multi-post X threads, and cross-platform social promo sets for a finished Note article. It is strictly model-agnostic and tool-agnostic: it enforces process discipline (Facts-First primary fact sheet, Zero-Added-Opinions rule, human voice pass, and Full-Week Series Variation Audit) regardless of what editor or AI chat the marketer uses. It does not replace `japanese-x-channel` (single X cut-downs from a Note article), `ai-output-quality-and-voice-control` (company-wide voice standard), or visual/video packet skills. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline

@@ -20,6 +20,22 @@ register lies beside the record or the texts. It also scans the texts for the us
 of a disclaimer. It cannot prove that a pass was done well, or done at all, and
 it cannot recognise a disclaimer put in other words.
 
+Give it the pictures and files too, not only their words: every page, sheet,
+slide deck, board, PDF, drawing or video the person will open, exported where it
+lives behind a link. Any page taller than wide fails (scripts/landscape.py), and
+so does one it cannot measure. "pages" in the record names each of them with the
+approved template page it sits on, or why none applies; with none to give, say
+why under "pages": {"none": ...}. Only when the person asked, in their own words,
+for a tall picture or video, quote those words under "tall_asked": {"<file>": ...}.
+A document, deck or PDF is never tall.
+
+No wording is written before the person picked from a board of real examples.
+"new_wording" says which of the texts hold a line newly written for an audience:
+{"<file>": {"board": "<the board shown>", "picked": "<their words picking from it>"}},
+or "my_guess" in place of "picked" with why nobody could be asked, or
+{"none": "<why no new line is in these files>"}. A text that opens like a message
+(a greeting to a stranger, a mail subject) needs the board and the pick.
+
 With --plan it also holds the record against the plan: {"tasks": [{"name": ...,
 "skills": [...], "sources": [...]}]}. Every skill the task names must be on record
 under "task": {"skills": {"<skill>": {"status": "run", "found": ...}}}, or
@@ -35,6 +51,7 @@ import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import decision_register  # noqa: E402
+import landscape  # noqa: E402
 
 # Same six as "Six checks in every pass" in skills/ja-en-anti-slop/SKILL.md.
 CHECKS = ["leftovers", "referents", "pairs", "claims", "crowding", "conduct"]
@@ -47,6 +64,8 @@ MARKS = [
 ]
 EMPTY = {"", "ok", "done", "none", "n/a", "na", "yes", "ran", "checked", "pass", "問題なし", "なし"}
 KANA = re.compile(r"[぀-ヿ]")
+OPENERS = re.compile(r"^[\s>「\"]*(はじめまして|初めまして|突然のご連絡|件名[：:]|Subject:|Dear\s|(?:Hi|Hello|Hey)[ ,!])", re.M)
+DOCUMENTS = {".pdf", ".pptx", ".ppsx", ".potx", ".docx", ".dotx", ".xlsx", ".key", ".odp", ".odt"}
 
 
 def digest(path):
@@ -58,8 +77,19 @@ def written(value):
     return len(text) >= 12 and text.lower().rstrip(".。") not in EMPTY
 
 
+def has_pages(path):
+    """True for a picture or file with a shape, measurable or not."""
+    try:
+        return landscape.pages(path) is not None
+    except (OSError, landscape.Unmeasurable):
+        return True
+
+
 def template(files):
+    shaped = [Path(f).name for f in files if has_pages(f)]
     return {"shown": [{"file": Path(f).name, "sha256": digest(f)} for f in files],
+            "pages": {name: "" for name in shaped} or {"none": ""},
+            "new_wording": {"none": ""},
             "finish": {"read": [], "checks": {c: "" for c in CHECKS}},
             "voice": {"source": "", "found": ""},
             "disclaimers": {"reader": "", "found": "", "kept": []},
@@ -108,14 +138,19 @@ def check(record, files, base="."):
     finish = record.get("finish") if isinstance(record.get("finish"), dict) else {}
     disclaimers = record.get("disclaimers") if isinstance(record.get("disclaimers"), dict) else {}
     recorded = {e.get("sha256") for e in record.get("shown") or [] if isinstance(e, dict)}
-    texts = {}
+    texts, shaped = {}, {}
     for f in files:
         if not Path(f).is_file():
             problems.append(f"{f}: no such file")
             continue
-        texts[f] = Path(f).read_text(encoding="utf-8")
+        if has_pages(f):
+            shaped[Path(f).name] = f
+        else:
+            texts[f] = Path(f).read_text(encoding="utf-8")
         if digest(f) not in recorded:
-            problems.append(f"{f}: not the text on record; run the pass on this version and record it")
+            problems.append(f"{f}: not the {'version' if Path(f).name in shaped else 'text'} on record; "
+                            "run the pass on this version and record it")
+    problems += check_pages(record, shaped) + check_wording(record, texts)
     read = [str(r) for r in finish.get("read") or []]
     need = READ + (READ_JA if any(KANA.search(t) for t in texts.values()) else [])
     for wanted in need:
@@ -147,6 +182,56 @@ def check(record, files, base="."):
                     problems.append(f"{f}:{number}: disclaimer mark {hit.group(0)!r}; take it out of what is shown "
                                     "(or list the exact words under disclaimers.kept with why they stay)")
                     break
+    return problems
+
+
+def check_pages(record, shaped):
+    """Nothing tall is shown, and each page with a shape is on record."""
+    problems = []
+    named = record.get("pages") if isinstance(record.get("pages"), dict) else {}
+    asked = record.get("tall_asked") if isinstance(record.get("tall_asked"), dict) else {}
+    if not shaped and not written(named.get("none")):
+        problems.append("pages: give this check every picture, sheet, slide deck or PDF the person will open; "
+                        'if there is none, write why under pages: {"none": ...}')
+    for name in named:
+        if name != "none" and name not in shaped:
+            problems.append(f"pages.{name}: on record but not given to the check")
+    for name, path in shaped.items():
+        if not written(named.get(name)):
+            problems.append(f"pages.{name}: write which approved template page it is on, or why none applies")
+        try:
+            found = landscape.tall(path)
+        except (OSError, landscape.Unmeasurable) as error:
+            problems.append(f"{path}: cannot be measured, so it cannot be shown: {error}")
+            continue
+        if found and not (Path(path).suffix.lower() not in DOCUMENTS and written(asked.get(name))):
+            label, width, height = found[0]
+            problems.append(f"{path}: {label} is taller than wide ({width:g} x {height:g}); "
+                            "remake it landscape, on the approved template")
+    return problems
+
+
+def check_wording(record, texts):
+    """No newly written line without the person's pick from real examples."""
+    problems = []
+    wording = record.get("new_wording") if isinstance(record.get("new_wording"), dict) else {}
+    if not wording:
+        return ['new_wording: say which texts hold a newly written line, with the board and the pick, '
+                'or {"none": "<why not>"}']
+    entries = {name: entry for name, entry in wording.items() if name != "none"}
+    if not entries and not written(wording.get("none")):
+        problems.append("new_wording.none: write why no newly written line is in these files")
+    for name, entry in entries.items():
+        entry = entry if isinstance(entry, dict) else {}
+        if not written(entry.get("board")):
+            problems.append(f"new_wording.{name}.board: name the board of real examples the person saw; "
+                            "without one the line is not written yet")
+        if not (str(entry.get("picked", "")).strip() or written(entry.get("my_guess"))):
+            problems.append(f"new_wording.{name}.picked: quote their pick (or my_guess, with why nobody could be asked)")
+    for f, text in texts.items():
+        if OPENERS.search(text) and Path(f).name not in entries:
+            problems.append(f"{f}: reads as a newly written message; it needs the board and their pick "
+                            "under new_wording")
     return problems
 
 

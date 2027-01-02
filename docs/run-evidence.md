@@ -245,6 +245,7 @@ For an unavailable A4, the additional chat view is a field-by-field reading copy
 """Render ordered worksheet data as PNG. Display the resulting image in chat.
 
 python3 scripts/render_chat_sheet.py sheet.json sheet.png [--font-file PATH]
+The picture is always wider than tall: long sheets run in columns, read left to right.
 Uses Pillow and a local font. Fontconfig selects the system face by default.
 """
 import argparse
@@ -289,6 +290,29 @@ def holds_together(tokens, i):
     if b[0].isdigit():
         return a in ".．,，:：/~〜～–-−" and before[-1].isdigit() or a in "+-−±＋－"
     return False
+
+
+def landscape_columns(starts, end, column, edge):
+    """Place whole blocks in columns so the page is wider than tall.
+
+    starts are the tops of the blocks in one long strip. Returns the page width,
+    height and each block's shift (right, down). Nothing is cut or shrunk.
+    """
+    spans = list(zip(starts, starts[1:] + [end]))
+    for count in range(1, len(spans) + 1):
+        target = (end - starts[0]) / count
+        column_number, top, deepest, shifts = 0, starts[0], 0, []
+        for first, last in spans:
+            if last - top > target and first > top and column_number < count - 1:
+                column_number, top = column_number + 1, first
+            shifts.append((column_number * column, edge - top))
+            deepest = max(deepest, last - top)
+        width, height = count * column, deepest + 2 * edge
+        if width > height:
+            break
+    else:
+        width = height * 4 // 3
+    return width, height, shifts
 
 
 def render(data, target, font_file=None):
@@ -338,6 +362,7 @@ def render(data, target, font_file=None):
     margin = width // 18
     usable = width - 2 * margin
     planned, cursor = [], margin
+    starts = [margin]
     def add(text, size):
         nonlocal cursor
         ft = font(size)
@@ -346,7 +371,7 @@ def render(data, target, font_file=None):
             left, top, right, bottom = ft.getbbox(line)
             if right - left > usable:
                 raise ValueError("Oversized glyph. Check font coverage.")
-            planned.append(((margin - left, cursor - top), line, ft))
+            planned.append((len(starts) - 1, (margin - left, cursor - top), line, ft))
             cursor += max(bottom - top, size) + size // 3
         for paragraph in text.splitlines():
             line = ""
@@ -370,31 +395,36 @@ def render(data, target, font_file=None):
     add(title, 66)
     rules = []
     for label, value in rows:
+        starts.append(cursor)
         cursor += margin // 2
-        rules.append(cursor)
+        rules.append((len(starts) - 1, cursor))
         cursor += margin // 2
         add(label, 43)
         add(value, 51)
     if shown:
+        starts.append(cursor)
         cursor += margin // 2
-        rules.append(cursor)
+        rules.append((len(starts) - 1, cursor))
         cursor += margin // 2
         for label, value in shown:
             add(label, 32)
             add(value, 40)
             cursor += margin // 4
     if "credit" in data:
+        starts.append(cursor)
         cursor += margin // 2
         add(filled(data["credit"]), 40)
-    height = cursor + margin
-    if width * height > Image.MAX_IMAGE_PIXELS:
+    page, height, shifts = landscape_columns(starts, cursor, width, margin)
+    if page * height > Image.MAX_IMAGE_PIXELS:
         raise ValueError("Split at a field boundary and preserve the title and credit.")
-    im = Image.new("RGB", (width, height), bg)
+    im = Image.new("RGB", (page, height), bg)
     draw = ImageDraw.Draw(im)
-    for y in rules:
-        draw.line((margin, y, width - margin, y), fill=ink, width=2)
-    for xy, line, ft in planned:
-        draw.text(xy, line, fill=ink, font=ft)
+    for block, y in rules:
+        right, down = shifts[block]
+        draw.line((right + margin, y + down, right + width - margin, y + down), fill=ink, width=2)
+    for block, (x, y), line, ft in planned:
+        right, down = shifts[block]
+        draw.text((x + right, y + down), line, fill=ink, font=ft)
     with target.open("xb") as out:
         im.save(out, format="PNG")
     with Image.open(target) as saved:

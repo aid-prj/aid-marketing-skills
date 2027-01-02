@@ -1,12 +1,14 @@
 ---
 name: x-single-posts-en
-version: "0.2.1"
+version: "0.2.2"
 legacy_id: SK-W08-EN
 description: "Cut a finished piece into single X posts for native English readers, with claims and counts checked. Use for an English source. For a Japanese writer posting in English, use SK-W08-JE."
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
 **Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
+
+**No line before the pick.** Before writing a single line of a message, mail or post, show real ones that were answered or worked and wait for the person's pick, also for a test, a sample or an offer trial ([the rule](../../docs/creative-decisions.md#the-last-pass-before-anything-is-shown), number 12).
 
 # X Single Posts (Native English)
 
@@ -50,7 +52,7 @@ This applies to every line in this skill and its files. The work may be for good
 2. **Kahneman System 1 Feed Triage Gate**: Test whether a scrolling reader grasps the single governing point in the first 12 words without re-reading. PASS: main claim appears within the first 12 words in plain active syntax (1 claim per post); FAIL: claim is buried after word 12 or requires multi-clause decoding. Library operating threshold (not from Kahneman): the first-12-words placement rule is a library feed-triage limit, not a figure stated by Kahneman.
 
 ## F1 Header block
-FW ID: SK-W08-EN | Framework: X single posts, native-English variant | Author credit: X platform counting rules and draft 39 paired draft sets (B2 cutting forms), in the exact credit line at F3 | Skill version: v0.2.1 | Master: SK-W08-EN Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-W08-EN | Framework: X single posts, native-English variant | Author credit: X platform counting rules and draft 39 paired draft sets (B2 cutting forms), in the exact credit line at F3 | Skill version: v0.2.2 | Master: SK-W08-EN Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field post set at F3, for a native English reader, from a supplied source piece. It contains no Japanese source handling, no back-translation check, and no cross-language material; that is SK-W08-JE, a separate line. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as drafting and checking steps.
 
 ## F2 Source pin

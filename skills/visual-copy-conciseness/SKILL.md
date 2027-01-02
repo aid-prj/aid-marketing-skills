@@ -1,11 +1,13 @@
 ---
 name: visual-copy-conciseness
-version: "1.1.1"
+version: "1.1.2"
 description: "Shortens visual copy so a slide, diagram, chart, carousel card, or framework sheet is easy to grasp on desktop and at phone width. Use before rendering a visual. Removes repeated and non-essential prose, keeps plain words, and checks phone readability. Holds if required inputs are missing."
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
 **Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
+
+**Landscape only.** Nothing this skill shows a person is taller than wide: pages, sheets, boards, decks, pictures and video. Use columns or more pages, never a narrow or phone layout in its place, and put sheets on the person's approved templates. This comes before any portrait size, one-column board or phone layout written elsewhere in this skill; a tall picture or video is made only when the person asked for that format by name. Give the files to [the check before showing](../../scripts/check_before_show.py) ([the rule](../../docs/creative-decisions.md#the-last-pass-before-anything-is-shown), number 11).
 
 # Visual Copy Conciseness
 

@@ -1,11 +1,13 @@
 ---
 name: product-video-plan
-version: "0.1.9"
+version: "0.1.10"
 description: "Plan one product video that can be shot: viewer, problem, what to show, support for claims, timed script and shot list. Use to show how a product or service works."
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
 **Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
+
+**Landscape only.** Nothing this skill shows a person is taller than wide: pages, sheets, boards, decks, pictures and video. Use columns or more pages, never a narrow or phone layout in its place, and put sheets on the person's approved templates. This comes before any portrait size, one-column board or phone layout written elsewhere in this skill; a tall picture or video is made only when the person asked for that format by name. Give the files to [the check before showing](../../scripts/check_before_show.py) ([the rule](../../docs/creative-decisions.md#the-last-pass-before-anything-is-shown), number 11).
 For ads, apply [model and connection rules](../../docs/ad-models.md) outside the neutral packet before generation, retries or acceptance.
 
 # Product Video Skill

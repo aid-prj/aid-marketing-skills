@@ -1,11 +1,13 @@
 ---
 name: brand-syntax-model
-version: "1.0.2"
+version: "1.0.3"
 description: "Map or reverse-engineer a brand through the Brand Syntax Model grammar: WHO and WHAT (Brand as Meaning) first, WHERE (Marketing as Market Creation) second, and HOW (4P or 7P Embodiment) third. Use when structuring a brand architecture or analyzing a competitor case without copying surface 4P tactics. For the P&G Who-What-How triad check on a one-page plan, see who-what-how."
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
 **Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
+
+**Landscape only.** Nothing this skill shows a person is taller than wide: pages, sheets, boards, decks, pictures and video. Use columns or more pages, never a narrow or phone layout in its place, and put sheets on the person's approved templates. This comes before any portrait size, one-column board or phone layout written elsewhere in this skill; a tall picture or video is made only when the person asked for that format by name. Give the files to [the check before showing](../../scripts/check_before_show.py) ([the rule](../../docs/creative-decisions.md#the-last-pass-before-anything-is-shown), number 11).
 
 # Brand Syntax Model
 

@@ -25,6 +25,7 @@ class MotionAd(unittest.TestCase):
         self.output = self.base / "cut.mp4"
         self.spec = dict(
             width=320, height=400, fps=24, font=face.path, font_rights="fixture",
+            tall_asked="fixture: the person asked for a tall cut",
             rights_checked=True, claims_checked=True,
             palette=dict(background="#ffffff", ink="#222222", accent="#002288"),
             references={"r": dict(url="https://example.invalid/1", opened=True,
@@ -33,6 +34,12 @@ class MotionAd(unittest.TestCase):
             scenes=[dict(seconds=1, title="A", subtitle="B", checked=True, references=["r"], sources=["s", "t"]),
                     dict(seconds=1.25, title="B", checked=True, references=["r"], sources=["t"])],
             sound="sfx")
+
+    def test_a_tall_cut_needs_the_persons_own_request(self):
+        del self.spec["tall_asked"]
+        with self.assertRaisesRegex(ValueError, "tall"):
+            self.run_cut()
+        self.assertFalse(self.output.exists())
 
     def run_cut(self):
         self.source.write_text(json.dumps(self.spec), encoding="utf-8")

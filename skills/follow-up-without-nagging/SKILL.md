@@ -1,12 +1,14 @@
 ---
 name: follow-up-without-nagging
-version: "0.1.1"
+version: "0.1.2"
 legacy_id: SK-B28
 description: "Write one polite follow-up when a reply, decision, material or payment is awaited, after checking that it has not arrived. Use for unanswered quotes and overdue replies."
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
 **Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
+
+**No line before the pick.** Before writing a single line of a message, mail or post, show real ones that were answered or worked and wait for the person's pick, also for a test, a sample or an offer trial ([the rule](../../docs/creative-decisions.md#the-last-pass-before-anything-is-shown), number 12).
 
 # Follow-up and Nudging Without Nagging
 
@@ -32,7 +34,7 @@ This applies to every line in this skill and its files. The work may be for good
 - Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## F1 Header block
-FW ID: SK-B28 | Framework: Follow-up and nudging without nagging | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.1 | Master: SK-B28 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-B28 | Framework: Follow-up and nudging without nagging | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.2 | Master: SK-B28 Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field follow-up output at F3, for one awaited item owed by one named person or party, plus the plain block at F8. It writes the one follow-up message when a reply, a decision, materials, or a payment is awaited: one message that restates what is awaited, from whom, since when, and what happens next, stating only facts from the record, with a consequence stated only where a prior agreement records it. Before any wording, it checks the record: where the item already arrived, it stops the follow-up and corrects the record; after the one follow-up, silence closes the ask and the closure is recorded with the item's next state named (proceed without, drop, or owner decision). Boundaries: SK-B05 Respecting people's time (passed) owns the time contract: at most one follow-up after silence, after which a decline or silence closes the ask; this skill writes that one follow-up and never a second chase, and never sets a contract term of its own. SK-B03 Inbound triage (passed) owns the inbound channel; this skill owns outbound follow-up on an open item only, and hands an arrival it finds to the inbound record without answering it. SK-B12 Status updates is a separate catalogue line (not yet built); this skill never writes a status update. Nothing is sent by this skill; the final wording goes to the standing human gate. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as observation, checking, and evidence-gathering steps; it may name a decision only the owner can make, as the owner's, with later steps gated on it, and never decides in the framework's place. Band B caveat: the basis Map is a planning draft flagging its entrants UNVERIFIED; this skill rests on the Map entry alone, and no rule rests on an entrant text the entry names, which is not held. No interval, cadence, or reply-rate claim is made anywhere in this skill.
 Status updates are now covered by `status-updates`. SK-B03 and SK-B05 are not in this library: apply the limits as they are written here, without looking for those skills.
 
