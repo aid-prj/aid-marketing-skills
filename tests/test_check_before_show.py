@@ -34,6 +34,7 @@ class BeforeShow(unittest.TestCase):
         r["register"] = {"none": "a one-off line, made from no earlier decision"}
         r["range"] = {"none": "a status line, with no type or style to choose"}
         r["board"] = {"none": "no board of real examples is shown here"}
+        r["step"] = {"none": "a fixture line that belongs to no plan"}
         return r
 
     def picture(self, width, height, name="sheet.png"):
@@ -272,6 +273,48 @@ class BeforeShow(unittest.TestCase):
 
     def test_plan_without_the_task_fails(self):
         self.assertTrue(gate.check_task(self.record(), {"tasks": []}, "draft"))
+
+    def planned(self, tasks, **step):
+        path = Path(self.tmp.name) / gate.PLAN
+        path.write_text(json.dumps({"tasks": tasks}), encoding="utf-8")
+        self.write("Next is S002, the pinned settings.\n")
+        r = self.record()
+        r["step"] = dict({"plan": gate.PLAN, "next": "S002", "said": "Next is S002"}, **step)
+        return [p for p in gate.check(r, [self.file], self.tmp.name) if p.startswith(("step", "plan"))]
+
+    PLAN_STEPS = [{"id": "S001", "state": "done"}, {"id": "S002", "state": "open"},
+                  {"id": "S003", "state": "open"}, {"id": "S004", "state": "open"}]
+
+    def test_the_first_open_step_may_be_shown(self):
+        self.assertEqual(self.planned(self.PLAN_STEPS, task="S001"), [])
+        self.assertEqual(self.planned(self.PLAN_STEPS, task="S002", next="S003", said="Next is S002"), [])
+
+    def test_a_later_step_is_blocked_while_an_earlier_one_is_open(self):
+        problems = self.planned(self.PLAN_STEPS, task="S004")
+        self.assertTrue(any("S004 is out of order, S002 is still open" in p for p in problems), problems)
+
+    def test_only_the_owners_words_move_the_order_and_they_are_told_what_stays_open(self):
+        asked = {"their_words": "do S004 now, before the rest", "told": ""}
+        self.assertTrue(self.planned(self.PLAN_STEPS, task="S004", out_of_order=asked))
+        asked["told"] = "S002 and S003 are still open before it"
+        self.assertEqual(self.planned(self.PLAN_STEPS, task="S004", out_of_order=asked), [])
+
+    def test_the_hand_over_names_the_plans_next_step(self):
+        self.assertTrue(self.planned(self.PLAN_STEPS, task="S001", next="S003"))
+        self.assertTrue(self.planned(self.PLAN_STEPS, task="S001", said="Shall I find some articles?"))
+
+    def test_a_step_is_not_closed_without_the_owners_yes(self):
+        steps = [{"id": "S001", "state": "done", "needs_ok": True}, {"id": "S002", "state": "open"}]
+        self.assertTrue(self.planned(steps, task="S002", next="", said=""))
+        steps[0]["their_words"] = "Lock it"
+        self.assertEqual(self.planned(steps, task="S002", next="", said=""), [])
+
+    def test_a_plan_beside_the_work_cannot_be_waved_away(self):
+        (Path(self.tmp.name) / gate.PLAN).write_text(json.dumps({"tasks": self.PLAN_STEPS}), encoding="utf-8")
+        self.assertTrue(any("'none' is not accepted" in p for p in gate.check(self.record(), [self.file], self.tmp.name)))
+        r = self.record()
+        del r["step"]
+        self.assertTrue(any(p.startswith("step:") for p in gate.check(r, [self.file], self.tmp.name)))
 
     def test_no_record_fails(self):
         self.assertEqual(gate.main([str(Path(self.tmp.name) / "none.json"), self.file]), 1)
