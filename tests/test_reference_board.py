@@ -95,7 +95,7 @@ class Board(unittest.TestCase):
                                  source, self.out], text=True, check=True, capture_output=True)
         self.assertEqual(json.loads(result.stdout)["png"], str(self.out))
         with Image.open(self.out) as out:
-            self.assertEqual(out.width, 1170)
+            self.assertGreater(out.width, out.height)
             self.assertEqual(out.format, "PNG")
 
     @unittest.skipUnless(shutil.which("fc-match"), "No system font lookup")

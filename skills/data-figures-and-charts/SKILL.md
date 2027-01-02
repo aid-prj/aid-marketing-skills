@@ -1,12 +1,14 @@
 ---
 name: data-figures-and-charts
-version: "0.1.2"
+version: "0.1.3"
 legacy_id: data-figures-and-charts
 description: "Specify one chart or data figure from supplied numbers: chart type, axes, scales, labels and honesty rules. Use before a figure is drawn. To audit an existing graph, use graphical-perception."
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
 **Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
+
+**Landscape only.** Nothing this skill shows a person is taller than wide: pages, sheets, boards, decks, pictures and video. Use columns or more pages, never a narrow or phone layout in its place, and put sheets on the person's approved templates. This comes before any portrait size, one-column board or phone layout written elsewhere in this skill; a tall picture or video is made only when the person asked for that format by name. Give the files to [the check before showing](../../scripts/check_before_show.py) ([the rule](../../docs/creative-decisions.md#the-last-pass-before-anything-is-shown), number 11).
 
 # Data figures and charts (radar, leaderboards)
 
@@ -33,7 +35,7 @@ This applies to every line in this skill and its files. The work may be for good
 
 ## F1 Header block
 
-Skill slug: data-figures-and-charts | Framework: Data figures and charts (radar, leaderboards) | Author credit: Library maintainers only, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.2 | Master: Data figures and charts Master v1.1 (settled 2026-12-20), basis the Skills Map v0.3, Part A, skill 8 entry only (library original) | Master template of record: Framework Study Master v1.4.
+Skill slug: data-figures-and-charts | Framework: Data figures and charts (radar, leaderboards) | Author credit: Library maintainers only, in the exact form of the credit line prescribed in the Master's section 2S | Skill version: v0.1.3 | Master: Data figures and charts Master v1.1 (settled 2026-12-20), basis the Skills Map v0.3, Part A, skill 8 entry only (library original) | Master template of record: Framework Study Master v1.4.
 
 Scope statement (on the skill's face): this skill produces only the Master's own output, the one figure specification at F3. The Master limits this skill to specifying figures and charts: the data, the chart type, the axes, the scales, the labels, and the honesty rules. This skill does NOT render images; rendering belongs to the reader's own charting or layout route, which follows the specification exactly. The Master's own scope statement stands: a book's own figure may be used only under the R5 conditions (primary text held, one figure per article, cropped to the figure, credited with author, title and page, never as cover art), and this skill's own charts are built from the run's data, never copied from a book. The plain explanation block at F8 is a chartered explanatory layer under the 2026-12-20 plain layer ruling: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside this skill's scope. There is no other addition layer in this skill.
 

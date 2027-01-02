@@ -1,11 +1,13 @@
 ---
 name: b2b-newsletter-sequence-ja
-version: "1.0.3"
+version: "1.0.4"
 description: "Design and audit Japanese B2B corporate marketer newsletters and welcome/nurture email sequences. Adapts lifecycle sequence craft (one email, one job; value before ask; clear subject lines) into Japanese corporate-inbox reality: spam-filter safety, plain-text and HTML desk readability, consent and opt-out hygiene under Japan's Specified Electronic Mail Act, and a pre-send quality gate. Strictly model-agnostic and tool-agnostic."
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
 **Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
+
+**No line before the pick.** Before writing a single line of a message, mail or post, show real ones that were answered or worked and wait for the person's pick, also for a test, a sample or an offer trial ([the rule](../../docs/creative-decisions.md#the-last-pass-before-anything-is-shown), number 12).
 
 # B2B Newsletter and Email Sequence Design (Japanese Corporate Inbox)
 
@@ -33,7 +35,7 @@ This applies to every line in this skill and its files. The work may be for good
 - Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## F1 Header block
-Skill slug: b2b-newsletter-sequence-ja | Skill: B2B Newsletter and Email Sequence Design (Japanese Corporate Inbox) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28) | Scope: sequence architecture, individual email drafting, subject-line and preview-text discipline, Japanese corporate spam-filter safety, plain-text/HTML readability, and opt-out hygiene for B2B newsletters aimed at Japanese in-house corporate marketers.
+Skill slug: b2b-newsletter-sequence-ja | Skill: B2B Newsletter and Email Sequence Design (Japanese Corporate Inbox) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.4 (2026-12-28) | Scope: sequence architecture, individual email drafting, subject-line and preview-text discipline, Japanese corporate spam-filter safety, plain-text/HTML readability, and opt-out hygiene for B2B newsletters aimed at Japanese in-house corporate marketers.
 Scope statement: this skill produces only the seven-field Japanese B2B Newsletter and Sequence Blueprint at F3 (sequence intake and job-per-email map, welcome/nurture cadence and trigger logic, subject-line and preview-text specification, individual email body and plain-text/HTML readability structure, Japanese corporate spam-filter and deliverability hygiene audit, consent and opt-out compliance check, and pre-send quality score and disposition). It is strictly model-agnostic and tool-agnostic: it works with any email service provider, CRM, or owned-media newsletter platform without naming or locking into any vendor tool or AI model. It does not configure DNS records automatically and does not constitute legal advice. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline

@@ -1,6 +1,6 @@
 ---
 name: ficc-strategy-quadrant
-version: "1.3.14"
+version: "1.3.15"
 legacy_id: ficc-strategy-quadrant
 description: "Builds a brand's marketing strategy as a strategy loop (戦略の輪): a purpose at the centre and four connected choices (source of sales growth, unique function or resource, benefit, and target defined by desire), with each link argued and audited. Not for diagnosis alone. Use when building a brand's marketing strategy from its diagnosis."
 metadata:
@@ -9,6 +9,8 @@ metadata:
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
 **Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
+
+**Landscape only.** Nothing this skill shows a person is taller than wide: pages, sheets, boards, decks, pictures and video. Use columns or more pages, never a narrow or phone layout in its place, and put sheets on the person's approved templates. This comes before any portrait size, one-column board or phone layout written elsewhere in this skill; a tall picture or video is made only when the person asked for that format by name. Give the files to [the check before showing](../../scripts/check_before_show.py) ([the rule](../../docs/creative-decisions.md#the-last-pass-before-anything-is-shown), number 11).
 
 # Strategy Loop (戦略の輪)
 

@@ -1,12 +1,14 @@
 ---
 name: business-manga-explainer-ja
 legacy_id: SK-BM-001
-version: "1.0.3"
+version: "1.0.4"
 description: "Strictly model-agnostic and tool-agnostic Japanese business manga explainer skill for library Note framework articles and case studies. Selects the locked story arc (Framework 4-beat or Case Study 5-beat), locks the 社内マーケター character sheet and visual-consistency contract, writes a Markdown name (ネーム) that doubles as the dual-audience Markdown twin, builds a tool-neutral panel prompt packet, and runs a vision and Japanese text-garble acceptance gate before any page is used."
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
 **Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
+
+**Landscape only.** Nothing this skill shows a person is taller than wide: pages, sheets, boards, decks, pictures and video. Use columns or more pages, never a narrow or phone layout in its place, and put sheets on the person's approved templates. This comes before any portrait size, one-column board or phone layout written elsewhere in this skill; a tall picture or video is made only when the person asked for that format by name. Give the files to [the check before showing](../../scripts/check_before_show.py) ([the rule](../../docs/creative-decisions.md#the-last-pass-before-anything-is-shown), number 11).
 
 # Business Manga Explainer (JA)
 
@@ -32,7 +34,7 @@ This applies to every line in this skill and its files. The work may be for good
 - Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## F1 Header block
-Skill ID: SK-BM-001 | Skill: Business Manga Explainer (JA) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.3 (2026-12-28) | Scope: Japanese business and explainer manga pages that carry a library Note framework article or case study as a short story, for in-house corporate marketers and general readers.
+Skill ID: SK-BM-001 | Skill: Business Manga Explainer (JA) | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.0.4 (2026-12-28) | Scope: Japanese business and explainer manga pages that carry a library Note framework article or case study as a short story, for in-house corporate marketers and general readers.
 Scope statement: this skill turns one library Note topic into a short Japanese manga story told by the recurring persona 社内マーケター. It is strictly model-agnostic and tool-agnostic: every rule is written as craft (story beats, character lock, panel order, bubble text budget, acceptance checks) and works in whatever writing tool, image tool, or layout tool the marketer already uses. It never recommends, requires, or names a specific AI model, image engine, or vendor tool. Manga rendering is optional: the Markdown name (ネーム) is always delivered and is readable on its own as the story version of the article, so a text-only runtime still gets a complete deliverable. The skill does not publish, does not invent case facts or results, and does not replace line-editing-ja, fact-checking-ja, or publishing-qa. The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline

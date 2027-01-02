@@ -2,11 +2,13 @@
 name: brand-identity-director
 legacy_id: brand-identity-director
 description: "Turn a brand strategy and its names into rendered brand identity boards (Brand Identity Director): visual direction drawn from the strategy, researched references shown first, a separate image for each viable visual direction, with a recommendation. Use after naming, or when a brand needs a logo, visual identity or full brand board."
-version: "0.5.1"
+version: "0.5.2"
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
 **Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
+
+**Landscape only.** Nothing this skill shows a person is taller than wide: pages, sheets, boards, decks, pictures and video. Use columns or more pages, never a narrow or phone layout in its place, and put sheets on the person's approved templates. This comes before any portrait size, one-column board or phone layout written elsewhere in this skill; a tall picture or video is made only when the person asked for that format by name. Give the files to [the check before showing](../../scripts/check_before_show.py) ([the rule](../../docs/creative-decisions.md#the-last-pass-before-anything-is-shown), number 11).
 
 # Brand Identity Director
 

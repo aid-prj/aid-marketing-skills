@@ -1,11 +1,13 @@
 ---
 name: copywriting-craft-ja
-version: "1.0.3"
+version: "1.0.4"
 description: "Writes short Japanese lines a reader meets at a glance: taglines, slogans, headlines, profile bios, post hooks, and section headings. Use when choosing one short line. Finds the reader insight first, writes several angles, then selects with a cold reader test and a sound check, and pairs the line with a sub-line. Holds if required inputs are missing."
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
 **Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
+
+**No line before the pick.** Before writing a single line of a message, mail or post, show real ones that were answered or worked and wait for the person's pick, also for a test, a sample or an offer trial ([the rule](../../docs/creative-decisions.md#the-last-pass-before-anything-is-shown), number 12).
 
 # Copywriting Craft (Japanese-first short lines)
 

@@ -2,7 +2,10 @@ import json
 import sys
 import tempfile
 import unittest
+import zipfile
 from pathlib import Path
+
+from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import check_before_show as gate  # noqa: E402
@@ -24,7 +27,88 @@ class BeforeShow(unittest.TestCase):
         r["finish"]["checks"] = {c: "read every line, nothing to mend here" for c in gate.CHECKS}
         r["voice"] = {"source": "the locked voice page and tone rules", "found": "each line keeps the rules of the voice"}
         r["disclaimers"] = {"reader": "a second reader who did not write it", "found": "no disclaimer in any line", "kept": []}
+        r["pages"] = {"none": "only the words of one chat message are shown"}
+        r["new_wording"] = {"none": "a fixture line, written for no audience"}
         return r
+
+    def picture(self, width, height, name="sheet.png"):
+        path = str(Path(self.tmp.name) / name)
+        Image.new("RGB", (width, height), "white").save(path)
+        return path
+
+    def with_page(self, path):
+        r = self.record()
+        r["shown"] += gate.template([path])["shown"]
+        r["pages"] = {Path(path).name: "the approved one-page template, page one"}
+        return r
+
+    def test_landscape_page_passes(self):
+        path = self.picture(1600, 900)
+        self.assertEqual(gate.check(self.with_page(path), [self.file, path]), [])
+
+    def test_tall_page_fails_in_every_format(self):
+        deck = Path(self.tmp.name) / "deck.pptx"
+        with zipfile.ZipFile(deck, "w") as package:
+            package.writestr("ppt/presentation.xml", '<p:presentation><p:sldSz cx="6858000" cy="12192000"/></p:presentation>')
+        paper = Path(self.tmp.name) / "paper.docx"
+        with zipfile.ZipFile(paper, "w") as package:
+            package.writestr("word/document.xml", "<w:document><w:body/></w:document>")
+        drawing = Path(self.tmp.name) / "drawing.svg"
+        drawing.write_text('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 900"/>', encoding="utf-8")
+        for path in [self.picture(1170, 3000), self.picture(1080, 1920, "story.jpg"),
+                     self.picture(595, 842, "a4.pdf"), str(deck), str(paper), str(drawing)]:
+            with self.subTest(path=Path(path).name):
+                found = gate.check(self.with_page(path), [self.file, path])
+                self.assertTrue(any("taller than wide" in p for p in found), found)
+
+    def test_picture_saved_under_a_text_name_is_still_measured(self):
+        path = self.picture(900, 1600, "sheet.png")
+        renamed = Path(path).with_name("sheet.txt")
+        Path(path).rename(renamed)
+        found = gate.check(self.with_page(str(renamed)), [self.file, str(renamed)])
+        self.assertTrue(any("taller than wide" in p for p in found), found)
+
+    def test_unmeasurable_file_fails(self):
+        path = Path(self.tmp.name) / "sheet.bin"
+        path.write_bytes(b"\x00\xfe\xff\x81 not a known picture")
+        found = gate.check(self.with_page(str(path)), [self.file, str(path)])
+        self.assertTrue(any("cannot be measured" in p for p in found), found)
+
+    def test_tall_picture_needs_their_words_and_a_document_is_never_tall(self):
+        picture = self.picture(1080, 1920, "story.png")
+        r = self.with_page(picture)
+        r["tall_asked"] = {"story.png": "their words: make me one vertical story video still"}
+        self.assertEqual(gate.check(r, [self.file, picture]), [])
+        paper = self.picture(595, 842, "a4.pdf")
+        r = self.with_page(paper)
+        r["tall_asked"] = {"a4.pdf": "their words: make me one vertical story video still"}
+        self.assertTrue(any("taller than wide" in p for p in gate.check(r, [self.file, paper])))
+
+    def test_pages_must_be_named_and_given(self):
+        r = self.record()
+        del r["pages"]
+        self.assertTrue(any(p.startswith("pages:") for p in gate.check(r, [self.file])))
+        r = self.record()
+        r["pages"] = {"sheet.png": "the approved one-page template, page one"}
+        self.assertTrue(any("not given to the check" in p for p in gate.check(r, [self.file])))
+
+    def test_new_wording_needs_a_board_and_their_pick(self):
+        r = self.record()
+        del r["new_wording"]
+        self.assertTrue(any(p.startswith("new_wording:") for p in gate.check(r, [self.file])))
+        r = self.record()
+        r["new_wording"] = {"page.txt": {"picked": "2 and 4"}}
+        self.assertTrue(any("board" in p for p in gate.check(r, [self.file])))
+        r["new_wording"] = {"page.txt": {"board": "the board of eight real messages"}}
+        self.assertTrue(any("picked" in p for p in gate.check(r, [self.file])))
+        r["new_wording"] = {"page.txt": {"board": "the board of eight real messages", "picked": "2 and 4"}}
+        self.assertEqual(gate.check(r, [self.file]), [])
+
+    def test_a_drafted_message_cannot_be_called_no_new_wording(self):
+        for opening in ["はじめまして、記事を読みました。", "突然のご連絡失礼します。", "Hi, I read your post.", "件名：ご相談"]:
+            self.write(opening + "\n")
+            found = gate.check(self.record(), [self.file])
+            self.assertTrue(any("newly written message" in p for p in found), opening)
 
     def test_complete_record_passes(self):
         self.assertEqual(gate.check(self.record(), [self.file]), [])

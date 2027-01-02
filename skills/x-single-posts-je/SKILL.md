@@ -1,12 +1,14 @@
 ---
 name: x-single-posts-je
-version: "0.2.1"
+version: "0.2.2"
 legacy_id: SK-W08-JE
 description: "Write single English X posts for a Japanese writer, with the intent noted in Japanese and checked afterwards. Use when the source or the thinking is Japanese. For an English source, use SK-W08-EN."
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
 **Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
+
+**No line before the pick.** Before writing a single line of a message, mail or post, show real ones that were answered or worked and wait for the person's pick, also for a test, a sample or an offer trial ([the rule](../../docs/creative-decisions.md#the-last-pass-before-anything-is-shown), number 12).
 
 # X single posts (Japanese-writer variant)
 
@@ -50,7 +52,7 @@ This applies to every line in this skill and its files. The work may be for good
 2. **Heath & Heath SUCCESs Concreteness Gate**: Score the cut post on Simple (1 single core claim) and Concrete (observable object/action rather than abstract nouns) plus back-translation fidelity. PASS: exactly 1 core claim, >= 1 observable action/object, and 100% meaning match on Japanese back-translation; FAIL: >= 2 competing claims, abstract-only phrasing, or back-translation drift. Library operating threshold (not from Heath & Heath): the 1-claim, 100% back-translation and >= 2 competing-claim counts are library checks, not figures stated by Heath & Heath.
 
 ## F1 Header block
-FW ID: SK-W08-JE | Framework: X single posts, Japanese-writer variant | Author credit: the channel drafting plan basis, in the exact credit line at F3 | Skill version: v0.2.1 | Master: SK-W08-JE Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-W08-JE | Framework: X single posts, Japanese-writer variant | Author credit: the channel drafting plan basis, in the exact credit line at F3 | Skill version: v0.2.2 | Master: SK-W08-JE Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's five-field X single post cut at F3, for a Japanese writer publishing in English. It carries none of the SK-W08-EN native-speaker material. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as cutting and checking steps.
 
 ## F2 Source pin

@@ -70,6 +70,8 @@ def plan(spec, base):
     w, h, rate = spec["width"], spec["height"], spec["fps"]
     need(all(type(n) is int and 240 <= n <= 3840 and n % 2 == 0 for n in (w, h))
          and type(rate) is int and 12 <= rate <= 60, "Check dimensions and frame rate")
+    need(h <= w or str(spec.get("tall_asked") or "").strip(),
+         "A video is landscape or square. For a tall one, quote the person's own request under tall_asked")
     need(spec.get("style", "center") in {"left", "center"}, "Check alignment")
     palette = spec["palette"]
     bg, ink, accent = [palette[k] for k in ("background", "ink", "accent")]

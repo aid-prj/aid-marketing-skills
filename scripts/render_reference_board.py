@@ -5,6 +5,7 @@ python3 scripts/render_reference_board.py board.json new.png --folder DIR
 Use --display only in a visible notebook. Render the original reference image
 only when permitted. For a restricted source, supply your own structure diagram
 and record the restriction in rights. A diagram never counts as an original.
+The board is always wider than tall: examples run in columns, read left to right.
 Review and redact inputs before use. Verify authorship, evidence and permissions
 separately. The renderer cannot establish them from pixels or declarations.
 """
@@ -18,9 +19,9 @@ from urllib.parse import urlsplit
 from PIL import Image, ImageChops, ImageDraw, ImageFont, ImageOps
 
 if __package__:
-    from .render_chat_sheet import display_sheet, filled
+    from .render_chat_sheet import display_sheet, filled, landscape_columns
 else:
-    from render_chat_sheet import display_sheet, filled
+    from render_chat_sheet import display_sheet, filled, landscape_columns
 
 
 def _need(condition, message):
@@ -163,6 +164,7 @@ def _draw(board, folder, font_file):
     fonts = {n: ImageFont.truetype(face, n, index=int(index or 0)) for n in (43, 49, 55, 64)}
     y, left, available = 54, 63, 1044
     lines, rules, tiles = [], [], []
+    starts = [y]
 
     def add(text, size=43):
         nonlocal y
@@ -173,12 +175,12 @@ def _draw(board, folder, font_file):
             for word in words:
                 for part in (list(word) if f.getlength(word) > available else [word]):
                     if line and f.getlength(line + part) > available - 10:
-                        lines.append((line, y, f))
+                        lines.append((len(starts) - 1, line, y, f))
                         y += size + 18
                         line = ""
                     line += part if line else part.lstrip()
             if line:
-                lines.append((line, y, f))
+                lines.append((len(starts) - 1, line, y, f))
                 y += size + 18
         y += 5
 
@@ -189,8 +191,9 @@ def _draw(board, folder, font_file):
     add(("おすすめ　" if ja else "Recommended   ") + " + ".join(board["recommended"]), 49)
     add(board["reason"])
     for row in board["examples"]:
+        starts.append(y)
         y += 26
-        rules.append(y)
+        rules.append((len(starts) - 1, y))
         y += 35
         add(row["id"] + "   " + row["label"], 55)
         original = row["kind"] == "original"
@@ -203,7 +206,7 @@ def _draw(board, folder, font_file):
         if quote:
             add(row["excerpt"], 55)
         pic = pictures[row["id"]]
-        tiles.append((pic, y))
+        tiles.append((len(starts) - 1, pic, y))
         y += pic.height + 26
         observed = row["result"] == "observed"
         note = ("確認した反応" if ja else "Observed") if observed else ("成果は不明" if ja else "Outcome unknown")
@@ -212,23 +215,27 @@ def _draw(board, folder, font_file):
         for key, jp, en in (("structure", "構成", "Structure"), ("mechanism", "働き", "Mechanism"),
                             ("balance", "配分", "Balance"), ("fit", "合う理由", "Brand fit")):
             add((jp if ja else en) + "   " + row[key])
-    _need(1170 * (y + 48) <= 40_000_000, "Condense notes without dropping decisions or sources")
+    page, height, shifts = landscape_columns(starts, y, 1170, 48)
+    _need(page * height <= 40_000_000, "Condense notes without dropping decisions or sources")
     probe = fonts[43]
     missing = bytes(probe.getmask(chr(0x10ffff)))
-    for ch in set("".join(text for text, _, _ in lines)):
+    for ch in set("".join(text for _, text, _, _ in lines)):
         _need(ch.isspace() or bytes(probe.getmask(ch)) != missing, "Choose a font covering all fields")
-    im = Image.new("RGB", (1170, y + 48), "white")
+    im = Image.new("RGB", (page, height), "white")
     draw = ImageDraw.Draw(im)
-    for top in rules:
-        draw.line((left, top, left + available, top), fill="black", width=3)
-    for text, top, font in lines:
+    for block, top in rules:
+        right, down = shifts[block]
+        draw.line((right + left, top + down, right + left + available, top + down), fill="black", width=3)
+    for block, text, top, font in lines:
+        right, down = shifts[block]
         x0, y0, x1, y1 = font.getbbox(text)
         _need(x1 - x0 <= available and y1 - y0 < font.size + 18, "Check font size and spacing")
-        draw.text((left - x0, top - y0), text, font=font, fill="black")
-    for pic, top in tiles:
+        draw.text((right + left - x0, top + down - y0), text, font=font, fill="black")
+    for block, pic, top in tiles:
         if isinstance(pic, _Excerpt):
             continue
-        im.paste(pic, ((1170 - pic.width) // 2, top))
+        right, down = shifts[block]
+        im.paste(pic, (right + (1170 - pic.width) // 2, top + down))
     return info, im
 
 

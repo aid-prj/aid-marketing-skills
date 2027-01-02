@@ -322,6 +322,7 @@ def main(argv=None):
     ap.add_argument("--tokens", required=True, help="Path to design_tokens.json")
     ap.add_argument("--template-root", help="Base directory for relative template/exemplar paths")
     ap.add_argument("--json", action="store_true", help="Print JSON report")
+    ap.add_argument("--tall-asked", help="The person's own words asking for a tall picture; without them a tall canvas is refused")
     args = ap.parse_args(argv)
 
     with open(args.registry, "r", encoding="utf-8") as f:
@@ -390,6 +391,10 @@ def main(argv=None):
         return 2
     W = int(t_entry["canvas"]["width"])
     H = int(t_entry["canvas"]["height"])
+    if H > W and not str(args.tall_asked or "").strip():
+        sys.stderr.write(f"REFUSED: a {W} x {H} canvas is taller than wide. Use a landscape template, "
+                         "or quote the person's own request for a tall picture with --tall-asked.\n")
+        return 1
     dom_items = render_and_measure_dom(chrome, out_html, W, H, out_abs)
 
     # Step 3: Safe-zone crop overlays & automated geometry checks

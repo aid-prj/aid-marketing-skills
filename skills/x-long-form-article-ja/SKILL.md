@@ -1,11 +1,13 @@
 ---
 name: x-long-form-article-ja
-version: "1.1.2"
+version: "1.1.3"
 description: "Draft a native Japanese X Article with evidence-backed visual planning and distribution copy. Verify composer access and link policy, offer a fallback when access is uncertain, and keep publishing manual."
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
 **Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
+
+**No line before the pick.** Before writing a single line of a message, mail or post, show real ones that were answered or worked and wait for the person's pick, also for a test, a sample or an offer trial ([the rule](../../docs/creative-decisions.md#the-last-pass-before-anything-is-shown), number 12).
 
 # Japanese X Long-Form Article and Companion Cards
 
@@ -53,7 +55,7 @@ This applies to every line in this skill and its files. The work may be for good
 3. **Mayer Multimedia Coherence Gate**: Audit each planned visual card for extraneous prose and visual-verbal alignment. PASS: each card carries exactly 1 core claim and <= 45 Japanese characters of body copy (excluding title/label); FAIL: any card exceeds 1 core claim or packs dense multi-sentence paragraphs. Library operating threshold (not from Mayer): the 45-Japanese-character card cap is a library card-length limit, not a figure stated by Mayer.
 
 ## F1 Header block
-Skill slug: x-long-form-article-ja | Skill: Japanese X Long-Form Article and Companion Cards | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.1.2 (2026-12-28) | Scope: native Japanese X long-form Article drafting and companion visual planning for the audience in the brief. Short posts and threads remain with `japanese-x-channel`.
+Skill slug: x-long-form-article-ja | Skill: Japanese X Long-Form Article and Companion Cards | Author credit: Library maintainers, in the exact credit line at F3 | Skill version: v1.1.3 (2026-12-28) | Scope: native Japanese X long-form Article drafting and companion visual planning for the audience in the brief. Short posts and threads remain with `japanese-x-channel`.
 Scope statement: this skill produces only the seven-field X Long-Form Article Execution Packet at F3. It is strictly model-agnostic and tool-agnostic: it does not auto-publish, does not schedule, and does not assume X Article composer access on any account without dated verification. When composer access is unverified, it issues `HOLD: Research Required` and supplies a clean fallback reshape recommendation (Note + X pair or carousel). The plain block at F8 is a chartered explanatory layer: separate container, no distortion, next steps inside this skill's scope.
 
 ## F2 Source pin and evidence discipline

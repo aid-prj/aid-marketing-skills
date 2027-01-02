@@ -1,11 +1,13 @@
 ---
 name: carousel-and-diagram-sequence-brief
-version: "1.0.1"
+version: "1.0.2"
 description: "Layer 1 brand-agnostic skill that writes the slide-by-slide brief for a carousel or diagram sequence before design. One point per slide, the line-length limit of the social image and carousel packet, and a check for wording that promises results. Aspect ratio follows the locked convention by reference: finished slides 16:9, explanatory diagrams and comparison charts 4:5 (1080x1350). Returns HOLD: Research Required when a required input is missing."
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
 **Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
+
+**Landscape only.** Nothing this skill shows a person is taller than wide: pages, sheets, boards, decks, pictures and video. Use columns or more pages, never a narrow or phone layout in its place, and put sheets on the person's approved templates. This comes before any portrait size, one-column board or phone layout written elsewhere in this skill; a tall picture or video is made only when the person asked for that format by name. Give the files to [the check before showing](../../scripts/check_before_show.py) ([the rule](../../docs/creative-decisions.md#the-last-pass-before-anything-is-shown), number 11).
 
 # Carousel and Diagram Sequence Brief
 
@@ -31,7 +33,7 @@ This applies to every line in this skill and its files. The work may be for good
 - Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## F1 Header block
-Skill slug: carousel-and-diagram-sequence-brief | Skill: Carousel and Diagram Sequence Brief | Skill version: v1.0.1 (2026-12-29) | Layer: Layer 1 brand-agnostic domain capability (brand-agnostic, model-agnostic, tool-agnostic) | Scope: the wording and order brief for one carousel, swipe sequence, or sequence of explanatory diagrams or comparison charts, written before slide design.
+Skill slug: carousel-and-diagram-sequence-brief | Skill: Carousel and Diagram Sequence Brief | Skill version: v1.0.2 (2026-12-29) | Layer: Layer 1 brand-agnostic domain capability (brand-agnostic, model-agnostic, tool-agnostic) | Scope: the wording and order brief for one carousel, swipe sequence, or sequence of explanatory diagrams or comparison charts, written before slide design.
 
 Core objective: a reader swiping through a sequence understands one point per slide, can read every line at phone size, and is not promised a result the content cannot support.
 
