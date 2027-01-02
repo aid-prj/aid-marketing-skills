@@ -33,6 +33,7 @@ class BeforeShow(unittest.TestCase):
         r["new_wording"] = {"none": "a fixture line, written for no audience"}
         r["register"] = {"none": "a one-off line, made from no earlier decision"}
         r["range"] = {"none": "a status line, with no type or style to choose"}
+        r["board"] = {"none": "no board of real examples is shown here"}
         return r
 
     def picture(self, width, height, name="sheet.png"):
@@ -52,6 +53,63 @@ class BeforeShow(unittest.TestCase):
                       "style": style if style is not None else
                       {"kept": ["plain, direct"], "tone": "the locked voice page, its first rule"}}
         return r
+
+    def board(self, fits=True, seen="the headline asks it"):
+        r = self.record()
+        r["board"] = {"rules": [{"id": "polite", "rule": "is it written politely to the reader?",
+                                 "from": "the locked voice page"}],
+                      "pieces": [{"name": "one", "link": "https://example.com/a",
+                                  "checks": {"polite": {"fits": fits, "seen": seen}}}]}
+        return r
+
+    def deck(self, *urls):
+        path = str(Path(self.tmp.name) / "board.pptx")
+        rels = "".join(f'<Relationship Id="r{i}" Type="hyperlink" Target="{u}" TargetMode="External"/>'
+                       for i, u in enumerate(urls))
+        with zipfile.ZipFile(path, "w") as z:
+            z.writestr("ppt/presentation.xml", '<p:presentation><p:sldSz cx="12192000" cy="6858000"/></p:presentation>')
+            z.writestr("ppt/slides/_rels/slide1.xml.rels", f"<Relationships>{rels}</Relationships>")
+        return path
+
+    def with_deck(self, r, path):
+        r["shown"] += gate.template([path])["shown"]
+        r["pages"] = {Path(path).name: "the approved one-page template, page one"}
+        return gate.check(r, [self.file, path])
+
+    def test_a_screened_board_passes(self):
+        self.assertEqual(gate.check(self.board(), [self.file]), [])
+        self.assertEqual(self.with_deck(self.board(), self.deck("https://example.com/a")), [])
+
+    def test_board_is_needed(self):
+        r = self.record()
+        del r["board"]
+        self.assertTrue(any(p.startswith("board:") for p in gate.check(r, [self.file])))
+        r["board"] = {"none": ""}
+        self.assertTrue(any(p.startswith("board:") for p in gate.check(r, [self.file])))
+
+    def test_a_piece_that_does_not_fit_is_not_hung(self):
+        for r in (self.board(fits=False), self.board(fits="yes")):
+            self.assertTrue(any("it is not hung" in p for p in gate.check(r, [self.file])))
+        r = self.board()
+        r["board"]["pieces"][0]["checks"] = {}
+        self.assertTrue(any("was not answered" in p for p in gate.check(r, [self.file])))
+        self.assertTrue(any("opened piece" in p for p in gate.check(self.board(seen=""), [self.file])))
+
+    def test_pieces_need_a_screen_and_a_link(self):
+        r = self.board()
+        r["board"]["rules"] = []
+        self.assertTrue(any("write the screen" in p for p in gate.check(r, [self.file])))
+        r = self.board()
+        del r["board"]["pieces"][0]["link"]
+        self.assertTrue(any("link that was opened" in p for p in gate.check(r, [self.file])))
+
+    def test_a_deck_link_nobody_screened_fails(self):
+        path = self.deck("https://example.com/a", "https://example.com/unscreened")
+        self.assertTrue(any("unscreened is neither" in p for p in self.with_deck(self.board(), path)))
+        self.assertTrue(any("is neither" in p for p in self.with_deck(self.record(), path)))
+        r = self.board()
+        r["board"]["other_links"] = {"https://example.com/unscreened": "our own rules page, not a piece"}
+        self.assertEqual(self.with_deck(r, path), [])
 
     def test_wide_types_and_one_style_pass(self):
         self.assertEqual(gate.check(self.ranged(), [self.file]), [])

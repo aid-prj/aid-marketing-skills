@@ -204,6 +204,7 @@ class Chain(unittest.TestCase):
                            "found": "everyday words throughout"}
         record["disclaimers"] = {"reader": "a reader who did not write it", "found": "none in any line", "kept": []}
         record["pages"] = {"none": "only the words of one chat message are shown"}
+        record["board"] = {"none": "no board of real examples is shown here"}
         record["range"] = {"none": "a fixture page, with no type or style to choose"}
         record["new_wording"] = {"none": "a fixture line, written for no audience"}
         record["register"] = {"file": str(self.path) if entries is not None else "", "entries": entries or [], "none": none}

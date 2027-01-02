@@ -2,6 +2,11 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2027-01-02: every example on a board fits the brand before it hangs
+
+- [The shared creative board](./docs/creative-decisions.md#every-piece-on-a-board-fits-the-brand-before-it-hangs): before searching, the locked lines an example can be held to are written as yes-or-no questions; each candidate is answered from the opened piece; one no and it is not hung, and the search goes on. Also number 15 of the last pass.
+- `scripts/check_before_show.py` now needs `board`: the questions, each piece with its link and answers, or why no board is shown. Every outside link in a deck or page must be a screened piece or be explained. No text was removed.
+
 ## 2027-01-02: the reader's own words, and no step they do not need
 
 - [The last pass](./docs/creative-decisions.md#the-last-pass-before-anything-is-shown), number 14: every word a reader sees is one that reader uses, found in their own writing; [the check before showing](./scripts/check_before_show.py) now asks for it under `words`. [ja-en-anti-slop](./skills/ja-en-anti-slop/SKILL.md) 2.1.3 checks single words, not only pairs.

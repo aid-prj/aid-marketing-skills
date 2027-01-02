@@ -46,6 +46,16 @@ at most two styles; while the shown thing is the style choice itself,
 "style": {"asking": "<what the person was asked>"}. Or {"none": why nothing shown
 has a type or style to choose}, which a newly written line cannot use.
 
+Every board of real examples is screened against what is locked before it hangs.
+"board" holds {"rules": [{"id": ..., "rule": "<a locked line as a yes-or-no
+question>", "from": "<where it is locked>"}], "pieces": [{"name": ..., "link":
+..., "checks": {"<rule id>": {"fits": true, "seen": "<the words or place on the
+opened piece that show it>"}}}], "other_links": {"<url>": "<why it is not a
+piece>"}}, or {"none": why no board of examples is shown}. Every rule is
+answered for every piece and one that does not fit fails. Every outside link in
+a deck or page given to the check is a screened piece or is listed under
+other_links.
+
 With --plan it also holds the record against the plan: {"tasks": [{"name": ...,
 "skills": [...], "sources": [...]}]}. Every skill the task names must be on record
 under "task": {"skills": {"<skill>": {"status": "run", "found": ...}}}, or
@@ -58,6 +68,8 @@ import json
 from pathlib import Path
 import re
 import sys
+import zipfile
+import html
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import decision_register  # noqa: E402
@@ -102,6 +114,7 @@ def template(files):
             "pages": {name: "" for name in shaped} or {"none": ""},
             "new_wording": {"none": ""},
             "range": {"types": {"kept": [], "dropped": []}, "style": {"kept": [], "tone": ""}, "none": ""},
+            "board": {"none": ""},
             "finish": {"read": [], "checks": {c: "" for c in CHECKS}},
             "voice": {"source": "", "found": ""},
             "words": {"reader": "", "source": "", "found": ""},
@@ -164,6 +177,7 @@ def check(record, files, base="."):
             problems.append(f"{f}: not the {'version' if Path(f).name in shaped else 'text'} on record; "
                             "run the pass on this version and record it")
     problems += check_pages(record, shaped) + check_wording(record, texts) + check_range(record)
+    problems += check_board(record, files)
     read = [str(r) for r in finish.get("read") or []]
     need = READ + (READ_JA if any(KANA.search(t) for t in texts.values()) else [])
     for wanted in need:
@@ -292,6 +306,76 @@ def check_range(record):
                         "(or, while the person is choosing the style, write what they were asked under style.asking)")
     if not written(style.get("tone")):
         problems.append("range.style.tone: write the locked tone and manner the styles were read against")
+    return problems
+
+
+def outside_links(path):
+    """Outside links a person can open from a deck or a web page."""
+    suffix = Path(path).suffix.lower()
+    found = []
+    if suffix in {".pptx", ".ppsx", ".potx"}:
+        try:
+            with zipfile.ZipFile(path) as deck:
+                for name in deck.namelist():
+                    if name.startswith("ppt/slides/_rels/") and name.endswith(".rels"):
+                        for tag in re.findall(r"<Relationship\b[^>]*>", deck.read(name).decode("utf-8", "replace")):
+                            target = re.search(r'Target="(https?://[^"]+)"', tag)
+                            if target and 'TargetMode="External"' in tag:
+                                found.append(html.unescape(target.group(1)))
+        except (OSError, zipfile.BadZipFile):
+            return []
+    elif suffix in {".html", ".htm"}:
+        text = Path(path).read_text(encoding="utf-8", errors="replace")
+        found = [html.unescape(u) for u in re.findall(r'<a\b[^>]*?href="(https?://[^"]+)"', text)]
+    return sorted(set(found))
+
+
+def check_board(record, files):
+    """No piece hangs on a board unless every locked rule was answered for it and fits."""
+    board = record.get("board") if isinstance(record.get("board"), dict) else {}
+    if not board:
+        return ['board: screen every example shown against what is locked, '
+                'or write {"none": "<why no board of examples is shown>"}']
+    problems = []
+    pieces = board.get("pieces") or []
+    rules = board.get("rules") or []
+    other = board.get("other_links") if isinstance(board.get("other_links"), dict) else {}
+    known = {str(url) for url, why in other.items() if written(why)}
+    if not pieces and not written(board.get("none")):
+        problems.append("board: list the rules and the pieces shown, or write under 'none' why no board is shown")
+    if pieces:
+        ids = []
+        for rule in rules:
+            rule = rule if isinstance(rule, dict) else {}
+            name = str(rule.get("id", "")).strip()
+            if not name or not written(rule.get("rule")) or not str(rule.get("from", "")).strip():
+                problems.append(f"board.rules.{name or '?'}: give an id, the locked line as a question, "
+                                "and where it is locked")
+            else:
+                ids.append(name)
+        if not ids:
+            problems.append("board.rules: write the screen before the pieces; with nothing locked, "
+                            "screen against the reader and the job")
+        for number, piece in enumerate(pieces, 1):
+            piece = piece if isinstance(piece, dict) else {}
+            label = str(piece.get("name") or number)
+            link = str(piece.get("link", "")).strip()
+            if not link:
+                problems.append(f"board.pieces.{label}: give the link that was opened")
+            known.add(link)
+            checks = piece.get("checks") if isinstance(piece.get("checks"), dict) else {}
+            for name in ids:
+                answer = checks.get(name) if isinstance(checks.get(name), dict) else {}
+                if answer.get("fits") is not True:
+                    problems.append(f"board.pieces.{label}: does not fit or was not answered on {name!r}; "
+                                    "it is not hung, search for another")
+                elif len(str(answer.get("seen", "")).strip()) < 6:
+                    problems.append(f"board.pieces.{label}.{name}: quote or point at what on the opened piece shows it")
+    for f in files:
+        if Path(f).is_file():
+            for url in outside_links(f):
+                if url not in known:
+                    problems.append(f"{f}: link {url} is neither a screened piece nor listed under board.other_links")
     return problems
 
 
