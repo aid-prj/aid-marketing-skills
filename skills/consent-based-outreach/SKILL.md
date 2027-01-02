@@ -1,6 +1,6 @@
 ---
 name: consent-based-outreach
-version: "0.1.2"
+version: "0.1.3"
 legacy_id: SK-B34
 description: "Write one first message to one person or business only where there is a lawful, recorded reason to contact them. Use before any cold contact. For the cold email method itself, use this skill."
 ---
@@ -11,6 +11,8 @@ description: "Write one first message to one person or business only where there
 **No line before the pick.** Before writing a single line of a message, mail or post, show real ones that were answered or worked and wait for the person's pick, also for a test, a sample or an offer trial ([the rule](../../docs/creative-decisions.md#the-last-pass-before-anything-is-shown), number 12).
 
 **Comment first.** The first contact is a short comment on the person's own post, with no offer, link, product introduction or ask; the account it is posted from shows who is writing. Field 3's one ask is written only after they have said thank you, simply, with nothing else bundled, and with no thank-you nothing more is sent. This comes before Field 3 and F3's order wherever they differ ([the rule](../../docs/creative-decisions.md#the-last-pass-before-anything-is-shown), number 13).
+
+**The reply to their thank-you.** One message: the thing itself or its link, with what it is for in the words they use, short, spoken as a person passing on something they made, and true on the day it is sent. No asking whether they want it and no second step; in this reply the thing itself takes the place of Field 3's ask. The comment and this reply are part of this skill also where a scope or exclusion line below leaves social platforms out: write and show the two messages on their own, without the six fields or the wait for records that a planned programme needs. Every safety limit still applies. Every word is one they would say themselves (number 13 and number 14 of [the rule](../../docs/creative-decisions.md#the-last-pass-before-anything-is-shown)).
 
 # Outbound Outreach (Consent-Based)
 
