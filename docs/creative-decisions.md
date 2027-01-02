@@ -76,6 +76,7 @@ Work leaves a plan one small step at a time. The last message suggests something
 4. **Every report names the plan's next step.**
 5. **A step is closed when it was done, or when the owner skipped it in their words.** One that needed their yes stays open without it.
 6. **Keep the plan readable by the check,** as `work-plan.json` beside the work, and update it when a step closes. [The check before showing](../scripts/check_before_show.py) takes it under `step` and fails a step with an earlier one open. Without code, write the first open step at the top of the record before anything else.
+7. **In Claude Code the order is not left to memory.** [The stop check](../scripts/plan_order_stop.py) reads every finished reply and holds back one that works on or proposes a later step. It needs the line `Plan step: <id> (<open or done>). Next: <id>`. It cannot see work the reply does not mention.
 
 ## Agency decisions take precedence
 

@@ -2,6 +2,10 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2027-01-02: a reply out of plan order is held back
+
+- `scripts/plan_order_stop.py`, run by Claude Code on every finished reply (`.claude/settings.json`): a reply that works on, proposes or asks about a later step of the plan while an earlier one is open does not go out. It reads the same `work-plan.json` as the check before showing, which stays on the owner's side and out of this repository. Only words the owner typed in the session move the order. No text was removed.
+
 ## 2027-01-02: work stays in the order of its plan
 
 - [The shared creative board](./docs/creative-decisions.md#the-next-step-comes-from-the-plan-in-order): the plan is opened before a step is proposed or started; the step is the first one still open; only the owner's own words move the order; every report names the next step.

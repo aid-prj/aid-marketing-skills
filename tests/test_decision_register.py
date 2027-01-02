@@ -2,6 +2,7 @@
 import contextlib
 import io
 import json
+import os
 import sys
 import tempfile
 import unittest
@@ -22,6 +23,9 @@ class Chain(unittest.TestCase):
     def setUp(self):
         tmp = tempfile.TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
+        # A real plan may lie in the top folder; these records belong to none.
+        self.addCleanup(os.chdir, os.getcwd())
+        os.chdir(tmp.name)
         self.dir = Path(tmp.name)
         self.path = self.dir / "decision-register.json"
         self.runs = 0

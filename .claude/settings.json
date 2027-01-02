@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/plan_order_stop.py\" || exit 2",
+            "timeout": 20
+          }
+        ]
+      }
+    ]
+  }
+}
