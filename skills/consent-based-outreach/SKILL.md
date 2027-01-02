@@ -1,6 +1,6 @@
 ---
 name: consent-based-outreach
-version: "0.1.1"
+version: "0.1.2"
 legacy_id: SK-B34
 description: "Write one first message to one person or business only where there is a lawful, recorded reason to contact them. Use before any cold contact. For the cold email method itself, use this skill."
 ---
@@ -9,6 +9,8 @@ description: "Write one first message to one person or business only where there
 **Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 **No line before the pick.** Before writing a single line of a message, mail or post, show real ones that were answered or worked and wait for the person's pick, also for a test, a sample or an offer trial ([the rule](../../docs/creative-decisions.md#the-last-pass-before-anything-is-shown), number 12).
+
+**Comment first.** The first contact is a short comment on the person's own post, with no offer, link, product introduction or ask; the account it is posted from shows who is writing. Field 3's one ask is written only after they have said thank you, simply, with nothing else bundled, and with no thank-you nothing more is sent. This comes before Field 3 and F3's order wherever they differ ([the rule](../../docs/creative-decisions.md#the-last-pass-before-anything-is-shown), number 13).
 
 # Outbound Outreach (Consent-Based)
 
@@ -23,7 +25,7 @@ This applies to every line in this skill and its files. The work may be for good
 - Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## F1 Header block
-FW ID: this skill | Framework: Outbound outreach (consent-based) | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.1 | Master: this skill Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: this skill | Framework: Outbound outreach (consent-based) | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.2 | Master: this skill Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field outreach output at F3, for one named person or business, one contact point, one purpose, and one first contact, plus the plain block at F8. Outreach is consent-based by charter: a first contact is prepared only where a lawful, recorded basis exists for contacting that person (they asked, they are a public business contact point for exactly this kind of enquiry, or an introduction was made), and the basis is carried in the output; where no basis is recorded, the output is the basis record to build first, not a message. The message states plainly who is writing, why this person, and what is being asked, with a costless way to decline or opt out that is honoured on the record at once. Boundaries: this skill (passed) owns engaging with other accounts on social platforms; this skill owns direct outbound contact (email, message, letter) to named people or businesses only. this skill (passed) owns the time contract: at most one follow-up after silence, then silence closes the ask; this skill writes that follow-up, and this skill never writes a follow-up itself. The honesty rules of this skill and this skill bind: no message claims a prior relationship, a referral, or a shared contact that does not exist, and the writer is identified plainly. No bought or scraped list is used without a recorded lawful basis per entry. No volume, reply rate, or deliverability claim is made anywhere, none is held. The skill prepares messages and records; sending is a human act outside the skill. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as observation, checking, and evidence-gathering steps; it may name a decision only the owner can make, as the owner's, with later steps gated on it, and never decides in the framework's place. Band B caveat: the basis Map is a planning draft flagging its entrants UNVERIFIED; this skill rests on the Map entry plus the lane charter alone, and no rule rests on an entrant text or an external law text, neither of which is held.
 
 ## F2 Source pin

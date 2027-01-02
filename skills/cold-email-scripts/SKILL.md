@@ -1,6 +1,6 @@
 ---
 name: cold-email-scripts
-version: "0.1.2"
+version: "0.1.3"
 legacy_id: SK-EX-COLD-EMAIL
 description: "Write one short cold email from a clear list and one real offer, with a ten-point check. Use for business-to-business outreach. Check consent rules first with SK-B34. Draft."
 ---
@@ -9,6 +9,8 @@ description: "Write one short cold email from a clear list and one real offer, w
 **Agency override.** We choose tactics. Clients pick examples and finished options. Apply the linked policy first.
 
 **No line before the pick.** Before writing a single line of a message, mail or post, show real ones that were answered or worked and wait for the person's pick, also for a test, a sample or an offer trial ([the rule](../../docs/creative-decisions.md#the-last-pass-before-anything-is-shown), number 12).
+
+**Comment first, offer after a thank-you.** This method's offer is not the first contact with someone who has written something: comment on their post first, and use the offer only after they have said thank you, short and plain, never as a pitch ([the rule](../../docs/creative-decisions.md#the-last-pass-before-anything-is-shown), number 13).
 
 # Cold Email Scripts: List First, Ten-Point Check, Test the Offer
 

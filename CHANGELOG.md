@@ -14,6 +14,10 @@ This list covers the library as a whole. The newest version is at the top.
 - [satisfaction-and-expectation-design](./skills/satisfaction-and-expectation-design/SKILL.md) 1.1.0: delivered client work goes one step past what the client expects.
 - The source pins of three skills moved word for word into their references/background.md to keep them within the size budget. No text was removed.
 
+## 2027-01-02: comment first, and offer only after a thank-you
+
+- [The last pass](./docs/creative-decisions.md#the-last-pass-before-anything-is-shown), number 13: a first contact is a short comment on the person's own post; help is proposed only after they say thank you, simply; no pitches. [consent-based-outreach](./skills/consent-based-outreach/SKILL.md), [cold-email-scripts](./skills/cold-email-scripts/SKILL.md) and [follow-up-without-nagging](./skills/follow-up-without-nagging/SKILL.md) point to it. No text was removed.
+
 ## 2027-01-02: types stay wide, styles stay narrow
 
 - [The shared creative board](./docs/creative-decisions.md#types-stay-wide-styles-stay-narrow): wherever types and styles are chosen, every type that applies is kept and styles are narrowed to one or two of the locked tone. The person is asked about style, not to choose between types.
