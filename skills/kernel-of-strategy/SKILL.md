@@ -1,6 +1,6 @@
 ---
 name: kernel-of-strategy
-version: "0.1.10"
+version: "0.1.11"
 description: "Write a strategy as Richard Rumelt's kernel: diagnosis, guiding policy and coherent actions. Use when a plan is a list of goals or wishes and not yet a strategy."
 ---
 
@@ -34,7 +34,7 @@ This applies to every line in this skill and its files. The work may be for good
 
 - Canonical slug: kernel-of-strategy
 - Framework: Rumelt's Kernel of Strategy, Richard P. Rumelt, Good Strategy Bad Strategy (Crown Business, 2011).
-- Skill version: v0.1.10 (2026-12-20)
+- Skill version: v0.1.11 (2026-12-20)
 - Master: kernel-of-strategy Master v1.0 (settled 2026-12-20); Master Doc ID recorded at upload in the build record.
 
 ## F2. Source pin
@@ -238,4 +238,4 @@ This self-contained design specification governs every visual deliverable (frame
 - **Exit save (`strategy-and-target-lock.md`):** Save the locked strategy kernel (diagnosis, guiding policy, and coherent actions) to `strategy-and-target-lock.md` in the user's persistent workspace, project knowledge, project files, shared drive, or agent memory.
 - **Load -> Detect Delta -> Versioned Update:** Before writing, load the existing `strategy-and-target-lock.md` when present. When new relevant input arrives, detect the delta against the loaded `strategy-and-target-lock.md`, write or propose a dated versioned update stating what changed, why, and the effective date, and preserve prior decision history rather than silently overwriting.
 
-Upstream-change cascade rule: when `strategy-and-target-lock.md` changes, show the user the existing dependent canonical outputs (`ficc-strategy-quadrant`, `positioning-statement`, `brand-holotype-lock.md`, `pfm-lock.md`, `cep-map-lock.md`, `brand-voice-lock.md`, `pricing-and-economics-lock.md`, `content-type-optimizer`, and `monthly-marketing-calendar`), ask which ones to cascade-update now, apply dated versioned updates to approved docs, and mark every deferred dependent doc `STALE (upstream strategy-and-target-lock.md changed YYYY-MM-DD)`.
+Upstream-change cascade rule: when `strategy-and-target-lock.md` changes, show the user the existing dependent canonical outputs (`ficc-strategy-quadrant`, `positioning-statement`, `brand-holotype-lock.md`, `pfm-lock.md`, `cep-map-lock.md`, `brand-voice-lock.md`, `pricing-and-economics-lock.md`, `content-type-optimizer`, and `monthly-marketing-calendar`), redo what [the register](../../docs/decision-register.md) lists as out of date, top down, and mark every one not yet redone `STALE (upstream strategy-and-target-lock.md changed YYYY-MM-DD)`.

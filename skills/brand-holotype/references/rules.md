@@ -464,7 +464,7 @@ History: the preserved historical bodies (v1.5.0 body, v1.4.0 body, the v1.4.0 u
 - **Exit save (`brand-holotype-lock.md`):** Save `brand-holotype-lock.md` as the canonical Markdown twin beside the rendered Brand Holotype Model PNG in the user's persistent workspace, project knowledge, project files, shared drive, or agent memory.
 - **Load -> Detect Delta -> Versioned Update:** Before writing, load the existing `brand-holotype-lock.md` when present. When new relevant input arrives, detect the delta against the loaded `brand-holotype-lock.md`, write or propose a dated versioned update stating what changed, why, and the effective date, and preserve prior decision history rather than silently overwriting.
 
-Upstream-change cascade rule: when `brand-holotype-lock.md` changes, show the user the existing dependent canonical outputs (`pfm-lock.md`, `brand-voice-lock.md`, `content-type-optimizer`, and `social-execution-packet-spec`), ask which ones to cascade-update now, apply dated versioned updates to approved docs, and mark every deferred dependent doc `STALE (upstream brand-holotype-lock.md changed YYYY-MM-DD)`.
+Upstream-change cascade rule: when `brand-holotype-lock.md` changes, show the user the existing dependent canonical outputs (`pfm-lock.md`, `brand-voice-lock.md`, `content-type-optimizer`, and `social-execution-packet-spec`), redo what [the decision register](../../../docs/decision-register.md) lists as out of date, top down, and mark every one not yet redone `STALE (upstream brand-holotype-lock.md changed YYYY-MM-DD)`.
 
 
 ## Section T5. Optional Purpose Row, Benefit Archetypes, Value Language, Meaning Continuity and Target Checks (v1.22.0, 2026-12-29)

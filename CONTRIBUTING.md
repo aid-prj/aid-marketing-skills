@@ -32,6 +32,10 @@ A skill must run from whatever it is given, even one line. Do not add a stop tha
 
 A skill holds method only and must work for any product, service or company its name does not rule out. Do not write in a preset answer, mix, count, channel or audience: say what to find out, and let the framework's own fields decide what is researched. A list treated as complete names its axis or its source, with no overlaps and no gaps; otherwise call it a set of examples. Before opening a pull request, run a changed skill on at least three businesses that differ in what is sold, who buys and how it is regulated, and check that the answers differ for reasons found in the run.
 
+## When you replace a rule
+
+Add the old wording to `docs/replaced-rules.json` and run `python3 scripts/check_replaced_rules.py`. It fails while any other page still says it. Keep the old lines in `docs/not_read_by_runs/`.
+
 ## Checks to run before opening a pull request
 
     python3 -m unittest discover -s tests -v

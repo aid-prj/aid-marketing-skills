@@ -389,7 +389,7 @@ The step is complete when the reality check record exists, every part has one ve
 - **Exit save (`pfm-lock.md`):** Save the locked Perception Flow Model sheet to `pfm-lock.md` in the user's persistent workspace, project knowledge, project files, shared drive, or agent memory.
 - **Load -> Detect Delta -> Versioned Update:** Before writing, load the existing `pfm-lock.md` when present. When new relevant input arrives, detect the delta against the loaded `pfm-lock.md`, write or propose a dated versioned update stating what changed, why, and the effective date, and preserve prior decision history rather than silently overwriting.
 
-Upstream-change cascade rule: when `pfm-lock.md` changes, show the user the existing dependent canonical outputs (`content-type-optimizer`, `monthly-marketing-calendar`, and `social-execution-packet-spec`), ask which ones to cascade-update now, apply dated versioned updates to approved docs, and mark every deferred dependent doc `STALE (upstream pfm-lock.md changed YYYY-MM-DD)`.
+Upstream-change cascade rule: when `pfm-lock.md` changes, show the user the existing dependent canonical outputs (`content-type-optimizer`, `monthly-marketing-calendar`, and `social-execution-packet-spec`), redo what [the decision register](../../../docs/decision-register.md) lists as out of date, top down, and mark every one not yet redone `STALE (upstream pfm-lock.md changed YYYY-MM-DD)`.
 
 ## Solo-Owner Minimum Intake（最小入力・個人事業主向け）
 [Local] 個人事業主や小規模店舗から「SNSや広告を出しても来店につながらない」といった口頭相談を受けた場合、8段階の設計に入る前に次の4点だけを短い1往復で集める。欠けている項目は「未確認（not supplied）」と明記して進める：

@@ -1,7 +1,7 @@
 ---
 name: workflow-strategy
 legacy_id: WF-02
-version: "0.5.1"
+version: "0.5.2"
 description: "Step 2 of the campaign workflow: decide the approach from an approved brief and hand it to planning. Use when a brief is approved and creative work has not begun."
 ---
 
