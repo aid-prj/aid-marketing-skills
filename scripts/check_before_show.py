@@ -11,7 +11,12 @@ message that hands them over when it is more than a line or two. It passes only
 when the record names exactly these texts (by hash, so a later edit makes the
 record stale), says what each of the anti-slop Finish checks found on them, and
 says which locked voice and tone rules the lines were read against (or that none
-are locked), and says who read them for disclaimers. It also scans the texts for the usual marks
+are locked), and says who read them for disclaimers, and says what earlier
+decisions the work came from: "register": {"file": "decision-register.json",
+"entries": [...]} (scripts/decision_register.py; every named entry must be
+current, and no text may still carry replaced wording), or {"none": why} when
+nothing shown was made from an earlier decision. "none" is refused while a
+register lies beside the record or the texts. It also scans the texts for the usual marks
 of a disclaimer. It cannot prove that a pass was done well, or done at all, and
 it cannot recognise a disclaimer put in other words.
 
@@ -45,6 +50,7 @@ import re
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import decision_register  # noqa: E402
 import landscape  # noqa: E402
 
 # Same six as "Six checks in every pass" in skills/ja-en-anti-slop/SKILL.md.
@@ -86,10 +92,44 @@ def template(files):
             "new_wording": {"none": ""},
             "finish": {"read": [], "checks": {c: "" for c in CHECKS}},
             "voice": {"source": "", "found": ""},
-            "disclaimers": {"reader": "", "found": "", "kept": []}}
+            "disclaimers": {"reader": "", "found": "", "kept": []},
+            "register": {"file": "", "entries": [], "none": ""}}
 
 
-def check(record, files):
+def registers_near(files, base):
+    """Register files in the working folder, the record's folder, the texts' folders and above them."""
+    seen, found = set(), []
+    for start in [Path.cwd(), Path(base)] + [Path(f).resolve().parent for f in files]:
+        for folder in [start.resolve(), *start.resolve().parents]:
+            if folder not in seen:
+                seen.add(folder)
+                path = folder / decision_register.REGISTER
+                if path.is_file():
+                    found.append(path)
+    return found
+
+
+def check_register(record, files, base):
+    field = record.get("register") if isinstance(record.get("register"), dict) else {}
+    entries = [str(e) for e in field.get("entries") or []]
+    name, why = str(field.get("file") or "").strip(), written(field.get("none"))
+    if not name:
+        if not why:
+            return ["register: name the decision register and the entries shown, "
+                    'or write {"none": why nothing here comes from an earlier decision}']
+        near = registers_near(files, base)
+        if near:
+            return [f"register: 'none' cannot be used, there is a register at {near[0]}; name it and the entries shown"]
+        return []
+    path = Path(name)
+    if not path.is_absolute():
+        path = Path(base) / path if (Path(base) / path).is_file() else path
+    if not entries and not why:
+        return ["register: list the entries that are shown (or write 'none': why this shows no recorded piece)"]
+    return decision_register.show_problems(path, entries, [f for f in files if Path(f).is_file()])
+
+
+def check(record, files, base="."):
     problems = []
     if not files:
         return ["name the text files that are about to be shown"]
@@ -130,6 +170,7 @@ def check(record, files):
             problems.append(f"disclaimers.{field}: say who read the texts for disclaimers and what they found")
     kept = [k for k in disclaimers.get("kept") or []
             if isinstance(k, dict) and str(k.get("text", "")).strip() and written(k.get("because"))]
+    problems += check_register(record, files, base)
     for f, text in texts.items():
         for number, line in enumerate(text.splitlines(), 1):
             rest = line
@@ -246,7 +287,7 @@ def main(argv):
     except (OSError, ValueError) as error:
         print(f"FAIL: cannot read the record: {error}")
         return 1
-    problems = check(record, argv[1:])
+    problems = check(record, argv[1:], Path(argv[0]).resolve().parent)
     if plan_path:
         try:
             plan = json.loads(Path(plan_path).read_text(encoding="utf-8"))

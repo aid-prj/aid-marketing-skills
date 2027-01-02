@@ -29,6 +29,7 @@ class BeforeShow(unittest.TestCase):
         r["disclaimers"] = {"reader": "a second reader who did not write it", "found": "no disclaimer in any line", "kept": []}
         r["pages"] = {"none": "only the words of one chat message are shown"}
         r["new_wording"] = {"none": "a fixture line, written for no audience"}
+        r["register"] = {"none": "a one-off line, made from no earlier decision"}
         return r
 
     def picture(self, width, height, name="sheet.png"):

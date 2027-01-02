@@ -4,6 +4,13 @@
 Usage: python3 scripts/check_step_record.py <skill folder> <record.json>
        python3 scripts/check_step_record.py --chain <record.json>
 
+In a chain, a step that gets a new output after later steps were made from it
+leaves those steps out of date, and the record fails until each is begun again
+(or recorded "holds" with why). A change made outside a step is written as
+{"step": "change", "name": <step>, "quote": <the person's words>}. A plan step
+may list the earlier steps it is made from under "uses"; without it, every
+earlier step. "touches" on a change names earlier steps it also changes.
+
 Reads the "Skills this step runs" table of the skill's SKILL.md and a record of
 events written while the work was done. It checks the record against the table.
 It cannot prove that a step was done well, or done at all: it stops a step from
@@ -76,12 +83,29 @@ def check_chain(record):
     if len(set(names)) != len(names):
         return ["two steps in the plan have the same name"]
     made, answered, left_out, begun, last = set(), set(), set(), set(), None
+    stale = {}  # step -> the earlier change it was made before
+
+    def changed(source, touched=()):
+        """Mark every step made from `source` (and from those) as out of date."""
+        spread = [source]
+        for step in touched:
+            if step in made and step != source:
+                stale[step] = source
+                spread.append(step)
+        for item in spread:
+            for later in plan[names.index(item) + 1:]:
+                step = later["name"]
+                uses = later.get("uses")
+                if step in made and step != source and step not in spread and (not uses or item in uses):
+                    stale[step] = source
+                    spread.append(step)
+
     for event in events:
         kind, name = event.get("step"), event.get("name")
         if kind == "recap":
             last = event
             continue
-        if kind in ("begin", "output", "answer", "leave_out") and name not in names:
+        if kind in ("begin", "output", "answer", "leave_out", "change", "holds") and name not in names:
             problems.append(f"{name}: not on the list made at the start; add it to the plan first")
         elif kind == "begin":
             if not last or last.get("now") != name:
@@ -96,6 +120,10 @@ def check_chain(record):
                     continue
                 if before not in made:
                     problems.append(f"{name}: begun before '{before}' had its output")
+                elif before in stale and (not plan[names.index(name)].get("uses")
+                                         or before in plan[names.index(name)]["uses"]):
+                    problems.append(f"{name}: begun while '{before}' is out of date since '{stale[before]}' changed; "
+                                    "redo that one first")
                 elif earlier.get("answer") and before not in answered:
                     problems.append(f"{name}: begun before the person's answer on '{before}'")
             begun.add(name)
@@ -104,7 +132,13 @@ def check_chain(record):
             if name not in begun:
                 problems.append(f"{name}: output recorded for a step that was never begun")
             if said(event, "output"):
+                # a new result after the chain moved on, or a redo: the old yes was for the old one,
+                # and what was built on it is out of date
+                if name in made and (name in stale or any(l in made for l in names[names.index(name) + 1:])):
+                    answered.discard(name)
+                    changed(name)
                 made.add(name)
+                stale.pop(name, None)
             else:
                 problems.append(f"{name}: 'output' needs what was made, written out")
         elif kind == "answer":
@@ -114,11 +148,36 @@ def check_chain(record):
                 answered.add(name)
             else:
                 problems.append(f"{name}: 'answer' needs the person's words, or a marked guess")
+        elif kind == "change":
+            if name not in made:
+                continue
+            if not str(event.get("quote", "")).strip() and not said(event, "because"):
+                problems.append(f"{name}: 'change' needs the person's words ('quote') or why ('because')")
+            answered.discard(name)
+            stale[name] = name
+            touched = event.get("touches") or []
+            unknown = [t for t in touched if t not in names]
+            problems += [f"{t}: named in 'touches' but not on the list" for t in unknown]
+            changed(name, [t for t in touched if t in names])
+        elif kind == "holds":
+            if name not in stale:
+                problems.append(f"{name}: 'holds' on a step that nothing changed under")
+            elif not said(event, "because"):
+                problems.append(f"{name}: 'holds' needs 'because': why it is still right")
+            elif any(b in stale for b in (plan[names.index(name)].get("uses") or names[: names.index(name)])):
+                problems.append(f"{name}: redo or re-check the earlier steps first")
+            else:
+                stale.pop(name)
         elif kind == "leave_out":
             found = entry_problems(name, event, True)
             problems += found
             if not found:
                 left_out.add(name)
+    for step in names:
+        if step in stale:
+            why = "its result was changed and not made again" if stale[step] == step else \
+                f"made before '{stale[step]}' changed"
+            problems.append(f"{step}: out of date, {why}; begin it again, or record 'holds' with why")
     return problems
 
 

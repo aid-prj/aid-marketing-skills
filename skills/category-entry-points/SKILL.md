@@ -1,7 +1,7 @@
 ---
 name: category-entry-points
 legacy_id: category-entry-points
-version: "0.1.10"
+version: "0.1.11"
 description: "List the moments that make people think of a category and choose which ones a brand should be linked with, after Jenni Romaniuk. Use when people know the brand but do not think of it at the right time."
 ---
 
@@ -33,7 +33,7 @@ This applies to every line in this skill and its files. The work may be for good
 
 ## F1 Header block
 FW ID: category-entry-points | Framework: Category Entry Points (CEPs), the cues category buyers use to access their memories when faced with a buying situation | Author credit: Jenni Romaniuk, in the exact form of the credit line prescribed in the Master section 2 | Skill version: v0.1.9 | Master: category-entry-points Master v1.0 (settled 2026-12-20) | Master template of record: Framework Study Master v1.4
-Skill version: v0.1.10 (2026-12-31), the current one.
+Skill version: v0.1.11 (2026-12-31), the current one.
 Basis, on the skill's face: held primary, Jenni Romaniuk, Category Entry Points in a B2B World (The B2B Institute at LinkedIn, 2022), full report read first hand; foundation paper Romaniuk and Sharp (2004) on brand salience held locally and read first hand. Better Brand Health (2023) and Building Distinctive Brand Assets (2018) are not held and no element of this skill rests on them.
 Scope statement, on the skill's face: this skill produces only the Master's own output, a CEP portfolio for one named category and brand, specified at F3. It decides which buying situations the brand prioritises building memory links to, which it drops and why, through which touchpoints each priority situation is shown together with the brand, and how the links are measured. It does not design the product, the price, or distribution; it does not design the colours, shapes, or sounds that identify the brand; it does not write benefit claims as entry points. The plain explanation block at F8 is a chartered explanatory layer: it is not the Master's framework content, it presents nothing as the Master's content, and its next steps stay inside the Master's scope as the elicitation, record, sequencing, and survey steps the framework itself calls for. There is no other addition layer in this skill.
 
@@ -141,7 +141,7 @@ This dated gate overrides any conflicting legacy lines above for delivered frame
 - **Exit save (`cep-map-lock.md`):** Save the locked Category Entry Points map to `cep-map-lock.md` in the user's persistent workspace, project knowledge, project files, shared drive, or agent memory.
 - **Load -> Detect Delta -> Versioned Update:** Before writing, load the existing `cep-map-lock.md` when present. When new relevant input arrives, detect the delta against the loaded `cep-map-lock.md`, write or propose a dated versioned update stating what changed, why, and the effective date, and preserve prior decision history rather than silently overwriting.
 
-Upstream-change cascade rule: when `cep-map-lock.md` changes, show the user the existing dependent canonical outputs (`content-type-optimizer`, `monthly-marketing-calendar`, and `social-execution-packet-spec`), ask which ones to cascade-update now, apply dated versioned updates to approved docs, and mark every deferred dependent doc `STALE (upstream cep-map-lock.md changed YYYY-MM-DD)`.
+Upstream-change cascade rule: when `cep-map-lock.md` changes, show the user the existing dependent canonical outputs (`content-type-optimizer`, `monthly-marketing-calendar`, and `social-execution-packet-spec`), redo what [the decision register](../../docs/decision-register.md) lists as out of date, top down, and mark every one not yet redone `STALE (upstream cep-map-lock.md changed YYYY-MM-DD)`.
 
 ## Changelog
 
