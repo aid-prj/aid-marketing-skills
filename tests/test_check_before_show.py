@@ -1,4 +1,5 @@
 import json
+import os
 import sys
 import tempfile
 import unittest
@@ -14,6 +15,9 @@ import check_before_show as gate  # noqa: E402
 class BeforeShow(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
+        # A real plan may lie in the top folder; these records belong to none.
+        self.addCleanup(os.chdir, os.getcwd())
+        os.chdir(self.tmp.name)
         self.addCleanup(self.tmp.cleanup)
         self.file = str(Path(self.tmp.name) / "page.txt")
         self.write("これは見せる文です。\n")

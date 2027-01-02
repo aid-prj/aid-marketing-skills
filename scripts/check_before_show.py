@@ -394,24 +394,14 @@ def check_board(record, files):
     return problems
 
 
-def check_step(record, files, base):
-    """Nothing is shown for a step while an earlier step of the plan is open."""
-    field = record.get("step") if isinstance(record.get("step"), dict) else {}
-    if not field:
-        return ['step: name the plan step this belongs to, or write {"none": "<why there is no plan>"}']
-    if not str(field.get("plan", "")).strip():
-        near = registers_near(files, base, PLAN)
-        if near:
-            return [f"step: a plan lies at {near[0]}; name the step this belongs to, 'none' is not accepted"]
-        return [] if written(field.get("none")) else ["step.none: write why there is no plan"]
-    path = Path(str(field["plan"]))
-    path = path if path.is_absolute() else Path(base) / path
+def read_plan(path):
+    """The plan's steps, their ids and what is wrong with it. The stop check uses it too."""
     try:
         plan = json.loads(path.read_text(encoding="utf-8"))
         tasks = [t for t in plan["tasks"] if isinstance(t, dict)]
         assert tasks
     except (OSError, ValueError, KeyError, TypeError, AssertionError) as error:
-        return [f"step.plan: cannot read the plan at {path}: {error!r}"]
+        return [], [], [f"step.plan: cannot read the plan at {path}: {error!r}"]
     problems, keys = [], []
     for number, task in enumerate(tasks, 1):
         key = str(task.get("id") or task.get("name") or "").strip()
@@ -425,6 +415,21 @@ def check_step(record, files, base):
         elif state == "skipped" or (state == "done" and task.get("needs_ok")):
             if len(str(task.get("their_words", "")).strip()) < 2:
                 problems.append(f"plan.{label}: closed without the owner's words; it is still open")
+    return tasks, keys, problems
+
+
+def check_step(record, files, base):
+    """Nothing is shown for a step while an earlier step of the plan is open."""
+    field = record.get("step") if isinstance(record.get("step"), dict) else {}
+    if not field:
+        return ['step: name the plan step this belongs to, or write {"none": "<why there is no plan>"}']
+    if not str(field.get("plan", "")).strip():
+        near = registers_near(files, base, PLAN)
+        if near:
+            return [f"step: a plan lies at {near[0]}; name the step this belongs to, 'none' is not accepted"]
+        return [] if written(field.get("none")) else ["step.none: write why there is no plan"]
+    path = Path(str(field["plan"]))
+    tasks, keys, problems = read_plan(path if path.is_absolute() else Path(base) / path)
     if problems:
         return problems
 

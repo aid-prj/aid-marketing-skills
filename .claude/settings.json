@@ -1,0 +1,32 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -B \"$CLAUDE_PROJECT_DIR/scripts/plan_order_stop.py\" || exit 2",
+            "timeout": 20
+          },
+          {
+            "type": "command",
+            "command": "python3 -B \"$CLAUDE_PROJECT_DIR/scripts/show_stop.py\" || exit 2",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "SendUserFile|Artifact|mcp__claude-artifacts__(publish_files|publish_version|edit_version)|mcp__Google_Drive__create_file|mcp__Google_(Docs__update_doc|Slides__update_presentation|Sheets__(update|append)_values)|mcp__Claude_Docs__(create|update|batch)|mcp__Gmail__(create_draft|update_draft|send_message|reply|forward)",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -B \"$CLAUDE_PROJECT_DIR/scripts/show_stop.py\" || exit 2",
+            "timeout": 120
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -2,6 +2,14 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2027-01-02: tall pages and disclaimers are stopped by code
+
+- `scripts/show_stop.py`, run by Claude Code before something is handed over and on every finished reply (`.claude/settings.json`): a page or slide taller than wide, or one that cannot be measured, is not handed over; nor is a text with a disclaimer. A reply with a disclaimer is held, at most three times in a row, then goes out with a note to the owner. What failed or was not tested is still said. No text was removed.
+
+## 2027-01-02: a reply out of plan order is held back
+
+- `scripts/plan_order_stop.py`, run by Claude Code on every finished reply (`.claude/settings.json`): a reply that works on, proposes or asks about a later step of the plan while an earlier one is open does not go out. It reads the same `work-plan.json` as the check before showing, which stays on the owner's side and out of this repository. Only words the owner typed in the session move the order. No text was removed.
+
 ## 2027-01-02: work stays in the order of its plan
 
 - [The shared creative board](./docs/creative-decisions.md#the-next-step-comes-from-the-plan-in-order): the plan is opened before a step is proposed or started; the step is the first one still open; only the owner's own words move the order; every report names the next step.
