@@ -2,6 +2,11 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2027-01-02: nothing is shown without a record, and every task names its skills
+
+- [ja-en-anti-slop](./skills/ja-en-anti-slop/SKILL.md) 2.1.2 and [the last pass](./docs/creative-decisions.md#the-last-pass-before-anything-is-shown): the exact texts about to be shown are recorded and read by `scripts/check_before_show.py`; one-off drafts count; brand lines, published content and delivered sheets carry no disclaimers; each line is read against the locked voice and tone and manner, and a childish or talking-down register fails.
+- [Plans and tasks](./docs/creative-decisions.md#the-plan-names-the-skills-and-each-task-is-done-from-its-sources): each task names every skill it needs and the sources to reopen, is not done until the skills are on record, and each finished step ends with the next one. No text was removed.
+
 ## 2027-01-02: every line on a journey sheet stays general
 
 - [perception-flow](./skills/perception-flow/SKILL.md) 0.4.4: states, behaviours, perceptions, media and KPI lines hold for everyone the offering serves, not only stimulus boxes; each line is read for two unlike users before the sheet is shown. No text was removed.

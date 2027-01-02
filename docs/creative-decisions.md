@@ -43,6 +43,15 @@ This holds for every skill and chain that names steps or other skills to run, cr
 - **Its limit.** No rule or script can force a step in a chat. The check makes a missing step visible to whoever runs it; it cannot tell whether a step was done well.
 - **A run of several steps says its list, and says it again.** At the start, write and show the list: every step, the skill that does it and where the person answers, taken from the chain being run. Before each step, reread that list and say what is done, what is now and with which skill, and what comes next, in a few short lines. Do not start a step until the one before it has its output and, where one is due, the person's answer or pick. Saying the list is not enough by itself: the output and the pick have to exist. With code, record it and run `python3 scripts/check_step_record.py --chain <record.json>`.
 
+## The plan names the skills, and each task is done from its sources
+
+This holds for every plan, build list or chain of tasks.
+
+- **Name every skill for each task:** all that are needed to do it to the highest quality, in order. A task that shows anyone writing ends with the Finish pass and its record. A missing skill is named as missing.
+- **Name each task's sources:** the person's decisions and corrections that touch it, in their words, and links to the earlier outputs it builds on. The plan is one document, so that someone who cannot see the conversation can work from it.
+- **Each time a task is performed,** reopen its sources first and check the new output against them. It is not done until every named skill is on record.
+- **After every finished step,** say the next one: the step, what to make, what to decide, and which skills to use.
+
 ## Agency decisions take precedence
 
 This controls all direct skills, chains, reviews, rewrites and unlisted choices. It supersedes conflicting votes on sources or tactics, waits for draft approval and automatic sign-off. The agency finds the references and **the person picks them** before anything is made ([from research to delivery](#from-research-to-delivery)). A wait for that pick is a real wait. The client chooses finished alternatives. Preserve safety, rights, factual checks, costs and release gates.
@@ -156,6 +165,10 @@ Run this on the finished piece, whatever it is (words, a picture, a page, a slid
 7. **Board first.** Anything creative was made from a board of real works the person saw and picked from, or, where nobody could be asked, from one marked "my guess" that goes out with the result. Point to that board and that pick for this piece. If you cannot, the piece is not a result, so don't show it as one: make the board, ask, and make the piece again from the picked parts.
 
 8. **Plain words, last.** The words of whatever is shown, including pages, sheets, slides, captions, comparisons, drafts and the message that hands them over, go through the Finish in [ja-en-anti-slop](../skills/ja-en-anti-slop/SKILL.md) before anyone sees them, whichever skill or route made them. Then read each line once as somebody who was not in the work: a line that needs a second reading, points at something it does not name, or uses a work label, a number from an earlier list or a framework word this reader has not been given is rewritten in plain words. Where nothing on record says what it means, leave it and ask; never fill the meaning in. Approved and quoted words stay exactly. Lines that were tested with readers and then changed are read against what the test showed. Keep in the record that both were done; where either was not, say so in the hand-over sentence of number 5.
+
+9. **On record, and the record is read.** Number 8 was once skipped by work made outside any skill run, and a record that nothing read did not stop it. So before anything is shown, write the record and run [the check before showing](../scripts/check_before_show.py) on the exact final texts, with `--plan` and `--task` where there is a plan. One-off drafts, comparison pages and mock-ups count. No passing record, nothing is shown. A text edited after the pass goes through it again. Brand lines, published content and delivered sheets carry no disclaimer, caveat or "not yet" mark; the strength of the evidence stays in the record, and a disclosure that law or a platform requires stays. Without code, set the record beside these lines one by one. The check cannot tell whether a pass was done well.
+
+10. **Voice and register.** Clear and free of AI tells is not the same as sounding like this brand. Before showing, open the locked voice and tone and manner again and read every line against them: how it opens, who is speaking, how it ends, the words it uses and avoids. Then read it beside real writing this reader takes seriously. A line that talks down to a working adult, sounds like a recruiting poster or a lesson for children, or breaks a locked voice rule fails, however plain it is. Simplifying for a first-time reader never lowers the register. Record which voice and tone were read and what was found.
 
 ### When the look words are abstract or pull against each other
 

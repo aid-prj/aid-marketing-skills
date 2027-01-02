@@ -19,3 +19,4 @@
 ## Version note (2027-01-01)
 - ja-en-anti-slop 2.1.1: the sixth check now carries a floor for every brand: no line shows a trait a reader would hold against a person.
 - ja-en-anti-slop 2.1.0: a sixth check, conduct and the worst reading. A brand line had passed the wording, politeness and personality checks and was turned down by the owner as irresponsible (無責任). The wording pass is the last pass most texts get, so the check stands here as well as in the library's last pass. It is the library's own, kept apart from the pinned primary. No text was removed.
+- ja-en-anti-slop 2.1.2: a text that is going to be seen is recorded and checked by scripts/check_before_show.py.
