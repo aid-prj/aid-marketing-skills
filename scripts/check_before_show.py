@@ -36,6 +36,13 @@ or "my_guess" in place of "picked" with why nobody could be asked, or
 {"none": "<why no new line is in these files>"}. A text that opens like a message
 (a greeting to a stranger, a mail subject) needs the board and the pick.
 
+Types stay wide and styles stay narrow. "range" says what was chosen:
+{"types": {"kept": ["..."], "dropped": [{"type": "...", "because": "..."}]},
+"style": {"kept": ["...", "..."], "tone": "<the locked tone it matches>"}}, with
+at most two styles; while the shown thing is the style choice itself,
+"style": {"asking": "<what the person was asked>"}. Or {"none": why nothing shown
+has a type or style to choose}, which a newly written line cannot use.
+
 With --plan it also holds the record against the plan: {"tasks": [{"name": ...,
 "skills": [...], "sources": [...]}]}. Every skill the task names must be on record
 under "task": {"skills": {"<skill>": {"status": "run", "found": ...}}}, or
@@ -65,6 +72,7 @@ MARKS = [
 EMPTY = {"", "ok", "done", "none", "n/a", "na", "yes", "ran", "checked", "pass", "問題なし", "なし"}
 KANA = re.compile(r"[぀-ヿ]")
 OPENERS = re.compile(r"^[\s>「\"]*(はじめまして|初めまして|突然のご連絡|件名[：:]|Subject:|Dear\s|(?:Hi|Hello|Hey)[ ,!])", re.M)
+NOT_A_REASON = re.compile(r"(?i)too many|too much work|more work|favou?rite|多すぎ|手間がかか|好みだから")
 DOCUMENTS = {".pdf", ".pptx", ".ppsx", ".potx", ".docx", ".dotx", ".xlsx", ".key", ".odp", ".odt"}
 
 
@@ -90,6 +98,7 @@ def template(files):
     return {"shown": [{"file": Path(f).name, "sha256": digest(f)} for f in files],
             "pages": {name: "" for name in shaped} or {"none": ""},
             "new_wording": {"none": ""},
+            "range": {"types": {"kept": [], "dropped": []}, "style": {"kept": [], "tone": ""}, "none": ""},
             "finish": {"read": [], "checks": {c: "" for c in CHECKS}},
             "voice": {"source": "", "found": ""},
             "disclaimers": {"reader": "", "found": "", "kept": []},
@@ -150,7 +159,7 @@ def check(record, files, base="."):
         if digest(f) not in recorded:
             problems.append(f"{f}: not the {'version' if Path(f).name in shaped else 'text'} on record; "
                             "run the pass on this version and record it")
-    problems += check_pages(record, shaped) + check_wording(record, texts)
+    problems += check_pages(record, shaped) + check_wording(record, texts) + check_range(record)
     read = [str(r) for r in finish.get("read") or []]
     need = READ + (READ_JA if any(KANA.search(t) for t in texts.values()) else [])
     for wanted in need:
@@ -232,6 +241,48 @@ def check_wording(record, texts):
         if OPENERS.search(text) and Path(f).name not in entries:
             problems.append(f"{f}: reads as a newly written message; it needs the board and their pick "
                             "under new_wording")
+    return problems
+
+
+def check_range(record):
+    """Types stay wide and styles stay narrow."""
+    chosen = record.get("range") if isinstance(record.get("range"), dict) else {}
+    types = chosen.get("types") if isinstance(chosen.get("types"), dict) else {}
+    style = chosen.get("style") if isinstance(chosen.get("style"), dict) else {}
+    kept = [str(t).strip() for t in types.get("kept") or [] if str(t).strip()]
+    if not kept and written(chosen.get("none")):
+        wording = record.get("new_wording") if isinstance(record.get("new_wording"), dict) else {}
+        if [name for name in wording if name != "none"]:
+            return ["range: a newly written line has a type and a style; record both instead of 'none'"]
+        return []
+    if not kept:
+        return ["range: write the types kept, each type dropped with why it does not apply, and the style; "
+                'or {"none": "<why nothing shown has a type or style to choose>"}']
+    problems = []
+    dropped = types.get("dropped") or []
+    if len(kept) == 1 and not dropped:
+        problems.append("range.types: one type alone needs the others that were looked at, "
+                        "each with why it does not apply")
+    reasons = []
+    for entry in dropped:
+        entry = entry if isinstance(entry, dict) else {}
+        name, why = str(entry.get("type", "")).strip(), str(entry.get("because", "")).strip()
+        if not name or not written(why):
+            problems.append(f"range.types.dropped.{name or '?'}: name the type and write why it does not apply here")
+        elif NOT_A_REASON.search(why):
+            problems.append(f"range.types.dropped.{name}: that does not make a type not apply; "
+                            "keep it and order it later")
+        reasons.append(why)
+    if len([r for r in reasons if r]) != len(set(r for r in reasons if r)):
+        problems.append("range.types.dropped: each type needs its own reason, not one reason for several")
+    if written(style.get("asking")):
+        return problems
+    styles = [str(t).strip() for t in style.get("kept") or [] if str(t).strip()]
+    if not 1 <= len(styles) <= 2:
+        problems.append("range.style.kept: narrow to one or two styles that match the locked tone "
+                        "(or, while the person is choosing the style, write what they were asked under style.asking)")
+    if not written(style.get("tone")):
+        problems.append("range.style.tone: write the locked tone and manner the styles were read against")
     return problems
 
 

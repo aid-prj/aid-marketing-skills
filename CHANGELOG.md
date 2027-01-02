@@ -2,6 +2,11 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2027-01-02: types stay wide, styles stay narrow
+
+- [The shared creative board](./docs/creative-decisions.md#types-stay-wide-styles-stay-narrow): wherever types and styles are chosen, every type that applies is kept and styles are narrowed to one or two of the locked tone. The person is asked about style, not to choose between types.
+- `scripts/check_before_show.py` now needs `range`: types kept, each dropped one with why it does not apply, and at most two styles with their tone. The same line is in content-type-optimizer's [content kinds](./skills/content-type-optimizer/references/content-kinds.md). No text was removed.
+
 ## 2027-01-02: nothing tall is shown, and no line is written before the pick
 
 - [The last pass](./docs/creative-decisions.md#the-last-pass-before-anything-is-shown), numbers 11 and 12: `scripts/check_before_show.py` now takes the pictures and files too and fails on any page taller than wide or one it cannot measure (`scripts/landscape.py`), and on a newly written message without a board of real examples and the person's pick.

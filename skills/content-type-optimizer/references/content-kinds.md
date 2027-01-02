@@ -6,6 +6,8 @@ The title above is from the earlier version. The range now comes from the grid b
 
 A kind is not picked from a list. It is made for this business where two questions cross: which change in the reader's perception the piece has to cause, and where its material comes from. Each crossing is something to research, in this business's own category.
 
+**Keep the set of kinds wide.** [Types stay wide, styles stay narrow](../../../docs/creative-decisions.md#types-stay-wide-styles-stay-narrow) holds here: a kind is dropped, or given `CUT`, only when it does not apply to this business, reader or place, or has failed here on record, and the reason is written. A kind that fits but ranks low or waits for capacity stays, with its place in the order. The styles are the one or two of the locked tone, the same across kinds.
+
 ### Before the grid
 
 - **Whose change.** Name each group of people the business needs something from, buyers or not, from the person's facts and the run's finds. A group with a different journey gets its own pass through the grid.

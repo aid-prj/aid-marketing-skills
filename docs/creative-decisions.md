@@ -43,6 +43,16 @@ This holds for every skill and chain that names steps or other skills to run, cr
 - **Its limit.** No rule or script can force a step in a chat. The check makes a missing step visible to whoever runs it; it cannot tell whether a step was done well.
 - **A run of several steps says its list, and says it again.** At the start, write and show the list: every step, the skill that does it and where the person answers, taken from the chain being run. Before each step, reread that list and say what is done, what is now and with which skill, and what comes next, in a few short lines. Do not start a step until the one before it has its output and, where one is due, the person's answer or pick. Saying the list is not enough by itself: the output and the pick have to exist. With code, record it and run `python3 scripts/check_step_record.py --chain <record.json>`.
 
+## Types stay wide, styles stay narrow
+
+This holds for every skill and chain that chooses types, styles or both: messages, posts, articles, mails, pictures, video, slides, names and plans. A **type** is what a piece does, such as a how-to, a comparison, a customer's story, an offer or a question. A **style** is how it sounds or looks: tone, manner, register and art direction.
+
+- **Types: keep the set wide.** Start from every type that could do the job here. Drop one only when it does not apply to this business, reader or place, and write why. That there are too many, that one is more work, or that another is your favourite does not drop it. Put them in an order and start some later; a type that waits is still in the set.
+- **Styles: narrow to one or two** that match the locked tone and manner and voice. Different types are made in the same voice, not one voice for each type.
+- **The person is not asked to choose between types.** Show them the set; they may say one does not apply. What they are asked about is style. Before a tone is locked, the board or the options they choose from are that question.
+- Where another line asks for a few distinct options, they differ in type and idea inside the narrowed style.
+- **Record it** under `range` for [the check before showing](../scripts/check_before_show.py): the types kept, each type dropped with why it does not apply, and the one or two styles with the tone they were read against. While the shown thing is the style choice itself, write what the person was asked under `style.asking`. Where nothing shown has a type or a style to choose, write why under `range.none`; a newly written line always has both.
+
 ## When something earlier changes
 
 A change to an earlier decision, rule or approved file makes everything built on it out of date. Put it in [the decision register](decision-register.md): it lists what to redo, top down, and the check before showing fails while anything shown is out of date. Redoing a piece is a new run of its skill, with its picks, template and checks, never an edit of the old file.
