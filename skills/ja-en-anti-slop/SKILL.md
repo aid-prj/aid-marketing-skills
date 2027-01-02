@@ -1,6 +1,6 @@
 ---
 name: ja-en-anti-slop
-version: "2.1.1"
+version: "2.1.2"
 description: "Finish or review a Japanese or English draft so it stops sounding AI-written, keeping its meaning. Use when text reads stiff, uniform or AIっぽい. A Japanese draft can also get a scored review."
 ---
 
@@ -32,6 +32,8 @@ Finishing is a wording pass. The files below are used only for how to find and f
 - **Japanese draft.** Run passes 3 to 7 of the procedure in [references/japanese-review.md](references/japanese-review.md), with [references/rules.md](references/rules.md) and the source named in [references/background.md](references/background.md). Hand over only the rewritten text. As that review's decision trail says, a fix that would change the meaning stays out of the text: leave the wording and ask about it after the text.
 - **English draft.** Use [humanizer](../humanizer/SKILL.md) for the English AI tells and hand over only its rewritten text. Then run the six checks below.
 - **Both languages in one draft.** Treat each part in its own language and keep the parts in order. Do not translate.
+
+**Before it is shown.** Reading this page's headings is not running it. When the finished text is going to be seen, record what each of the six checks below found on that exact text and run [the check before showing](../../scripts/check_before_show.py); the rule is in [the last pass](../../docs/creative-decisions.md#the-last-pass-before-anything-is-shown), number 9. The record stays out of what is handed over.
 
 ## 毎回見る6点 / Six checks in every pass
 
