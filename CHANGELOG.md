@@ -2,6 +2,10 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2027-01-02: every line on a journey sheet stays general
+
+- [perception-flow](./skills/perception-flow/SKILL.md) 0.4.4: states, behaviours, perceptions, media and KPI lines hold for everyone the offering serves, not only stimulus boxes; each line is read for two unlike users before the sheet is shown. No text was removed.
+
 ## 2027-01-02: every size of a picture is made fresh
 
 - [The shared creative board](./docs/creative-decisions.md#one-picture-made-fresh-for-each-size): each size and shape of a picture is composed and made for itself from the approved picture and references; no finished picture is cropped, cut out or stretched into another size. [brand-identity-director](./skills/brand-identity-director/SKILL.md) 0.5.1, [brand-visual-lock-and-series-consistency](./skills/brand-visual-lock-and-series-consistency/SKILL.md) 1.0.4 and [headers-thumbnails-social-cards](./skills/headers-thumbnails-social-cards/SKILL.md) 0.3.3 point to the same rule. No text was removed.
