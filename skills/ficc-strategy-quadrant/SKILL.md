@@ -1,6 +1,6 @@
 ---
 name: ficc-strategy-quadrant
-version: "1.3.14"
+version: "1.3.15"
 legacy_id: ficc-strategy-quadrant
 description: "Builds a brand's marketing strategy as a strategy loop (戦略の輪): a purpose at the centre and four connected choices (source of sales growth, unique function or resource, benefit, and target defined by desire), with each link argued and audited. Not for diagnosis alone. Use when building a brand's marketing strategy from its diagnosis."
 metadata:

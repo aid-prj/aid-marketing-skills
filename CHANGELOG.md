@@ -2,6 +2,13 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2027-01-02: a change early in a chain reaches everything built on it
+
+- [The decision register](./docs/decision-register.md): decisions and made pieces are recorded with what they were made from. A change lists what is out of date in redo order, nothing is recorded on top of it, and a redo is a new run of the skill.
+- `scripts/check_before_show.py` now needs the register entries shown (or why there are none) and fails on anything out of date or still carrying replaced wording. `scripts/check_step_record.py --chain` reopens later steps when an earlier result changes; before, a step once done stayed done.
+- The cascade rule in brand-holotype, brand-holotype-check, category-entry-points, ficc-strategy-quadrant, front-door-triage, kernel-of-strategy, perception-flow, playing-to-win and workflow-strategy no longer asks which pieces to update. The old lines are kept in `docs/not_read_by_runs/`.
+- `scripts/check_replaced_rules.py`: a replaced rule fails the tests while any page still says it.
+
 ## 2027-01-02: nothing is shown without a record, and every task names its skills
 
 - [ja-en-anti-slop](./skills/ja-en-anti-slop/SKILL.md) 2.1.2 and [the last pass](./docs/creative-decisions.md#the-last-pass-before-anything-is-shown): the exact texts about to be shown are recorded and read by `scripts/check_before_show.py`; one-off drafts count; brand lines, published content and delivered sheets carry no disclaimers; each line is read against the locked voice and tone and manner, and a childish or talking-down register fails.

@@ -1,6 +1,6 @@
 ---
 name: playing-to-win
-version: "0.5.4"
+version: "0.5.5"
 description: "Make one strategy choice through five linked questions, after A. G. Lafley and Roger L. Martin: aspiration, where to play, how to win, capabilities, systems. Use when a business must choose a market and a way to win in it."
 ---
 

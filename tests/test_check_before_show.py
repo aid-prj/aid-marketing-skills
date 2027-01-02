@@ -24,6 +24,7 @@ class BeforeShow(unittest.TestCase):
         r["finish"]["checks"] = {c: "read every line, nothing to mend here" for c in gate.CHECKS}
         r["voice"] = {"source": "the locked voice page and tone rules", "found": "each line keeps the rules of the voice"}
         r["disclaimers"] = {"reader": "a second reader who did not write it", "found": "no disclaimer in any line", "kept": []}
+        r["register"] = {"none": "a one-off line, made from no earlier decision"}
         return r
 
     def test_complete_record_passes(self):
