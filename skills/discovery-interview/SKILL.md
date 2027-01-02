@@ -1,8 +1,8 @@
 ---
 name: discovery-interview
-version: "0.1.1"
+version: "0.2.0"
 legacy_id: SK-B04
-description: "Prepare and record a first conversation with a client: opening, questions, what was said, gaps and follow-up. Use at the start of a client job."
+description: "Prepare and record a first conversation with a client or possible buyer: opening, questions, what was said, gaps and follow-up. Use at the start of a client job or before offering a proposal."
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
@@ -32,12 +32,9 @@ This applies to every line in this skill and its files. The work may be for good
 - Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## F1 Header block
-FW ID: this skill | Framework: Discovery interviews (asking the right questions) | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.1 | Master: this skill Master v1.1 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: this skill | Framework: Discovery interviews (asking the right questions) | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.2.0 | Master: this skill Master v1.1 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field discovery interview output at F3 (opening contract, question set, record of what was said, coverage and gaps, follow-up and repair, decision and limits). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as observation, checking, and record-gathering steps. Boundaries: discovery-interview Little-Data Intake owns the intake form and its ENOUGH / TOO THIN verdicts; this skill owns the live question craft that feeds it and never fills the form or gives its verdict. this skill Interview pieces turns an exchange into a publishable piece; this skill's records are working intake, not pieces, and are never written to be published. The flagship (P1) will call skills like this one; this skill is standalone and is not the flagship. This skill never plants an answer in a question, never fills an unanswered question, and does not publish anything.
 Names for the neighbouring skills: the intake form and its ENOUGH / TOO THIN verdicts belong to `little-data-intake`, and turning an exchange into a publishable piece belongs to `interview-and-qa-piece`. This holds wherever this file names those two jobs.
-
-## F2 Source pin
-Pin: Skills Map v0.3, Part B B-04 entry, plus the lane charter for this line (questions do not plant answers; what was actually said is recorded separately from inference; an unanswered question stays unanswered; the set is bounded with a stated purpose, number, and time up front). Band B caveat: the Map is a planning draft flagging its entrants UNVERIFIED; this skill rests on the Map entry alone. Not held: The Mom Test; Switch Interview / Four Forces; SPIN Selling question types; Motivational Interviewing; Flawless Consulting contracting; ACTA-lite. No rule rests on any of them. Labels: [Local] library original. Absent evidence: "not supplied", "not yet asked", "unanswered", "still unknown".
 
 ## Required Evidence Inputs
 
@@ -111,3 +108,10 @@ New version beside old, never shorter. Master Index not edited.
 Master section 7 order: state the opening contract, build and check the question set, record what was actually said with inference labelled, state coverage need by need, rebuild and name follow-ups, record the decision with limits.
 
 Fix note, 2026-12-21 (governing reader order pass): this version follows this skill Master v1.1. Its reader order statements are aligned to the governing reader order (box first, full framework output second, plain block last); the previous version stated the superseded sequence (box, plain block, framework output), as did the previous Master. Only reader order statements, version strings, and this note differ from the previous version. The previous version is preserved beside this file, unedited.
+
+## Required reading (part of this skill)
+
+Read these and follow them. If one cannot be read, say so and stop.
+
+- [references/before-a-proposal.md](references/before-a-proposal.md): read for a talk with a possible buyer, with the Buyer discovery check.
+- [references/background.md](references/background.md): F2 source pin and evidence labels.

@@ -2,6 +2,18 @@
 
 This list covers the library as a whole. The newest version is at the top.
 
+## 2027-01-02: earning customers through people who know you
+
+- A referral is treated as borrowed trust that every unasked pitch, shallow reading or broken promise uses up, and the skills now carry that from first contact to the next referral. The rules are the library owner's own practice; their effect as a whole has not been measured.
+- [referrals-testimonials-case-studies](./skills/referrals-testimonials-case-studies/SKILL.md) 0.2.0: one person to find, trusted people first, help before asking, thanks before the ask, the introduced person's yes before any introduction, stages recorded ([method](./skills/referrals-testimonials-case-studies/references/earning-the-introduction.md)).
+- [discovery-interview](./skills/discovery-interview/SKILL.md) 0.2.0: ask why it is a problem, say it back, then ask whether to propose.
+- [one-page-memo](./skills/one-page-memo/SKILL.md) 1.1.0: proposals to a buyer start from why the thing was asked for and compare real alternatives.
+- [objection-handling](./skills/objection-handling/SKILL.md) 0.2.0: three different kinds of "too expensive", and a proposal that did not pass.
+- [negotiation](./skills/negotiation/SKILL.md) 0.2.0: free finished work, success-only pay, impossible dates and future work as payment.
+- [expectation-setting](./skills/expectation-setting/SKILL.md) 0.2.0: what must be settled before work starts.
+- [satisfaction-and-expectation-design](./skills/satisfaction-and-expectation-design/SKILL.md) 1.1.0: delivered client work goes one step past what the client expects.
+- The source pins of three skills moved word for word into their references/background.md to keep them within the size budget. No text was removed.
+
 ## 2027-01-02: types stay wide, styles stay narrow
 
 - [The shared creative board](./docs/creative-decisions.md#types-stay-wide-styles-stay-narrow): wherever types and styles are chosen, every type that applies is kept and styles are narrowed to one or two of the locked tone. The person is asked about style, not to choose between types.

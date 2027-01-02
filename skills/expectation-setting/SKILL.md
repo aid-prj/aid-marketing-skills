@@ -1,6 +1,6 @@
 ---
 name: expectation-setting
-version: "0.1.0"
+version: "0.2.0"
 legacy_id: SK-B11
 description: "Check what an offer promises about results, time and scope, and write what the client can expect. Use before a job starts."
 ---
@@ -21,7 +21,7 @@ This applies to every line in this skill and its files. The work may be for good
 - Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## F1 Header block
-FW ID: SK-B11 | Framework: Expectation setting | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.0 | Master: SK-B11 Master v1.1 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: SK-B11 | Framework: Expectation setting | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.2.0 | Master: SK-B11 Master v1.1 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field expectation check at F3 (offer intake, expectation inventory, promise check and verdict per element, the expectation text or the held notice, honesty check, decision and limits). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as checking and record-gathering steps. Boundaries: FW-OQA-027 (passed, P10) owns acceptance checking after delivery; this skill sets expectations BEFORE purchase or agreement. SK-W29 Landing page copy (passed) writes page copy; this skill supplies the expectation content a page or listing must carry. SK-B52 Marketplace rules compliance (in build) checks listings against held rules; this skill applies no marketplace rule. This skill never promises an outcome no held record supports, and it does not publish anything.
 
 ## F2 Source pin
@@ -76,3 +76,13 @@ New version beside old, never shorter. Master Index not edited.
 Master section 7 order: quote the request and record the offer, build the per-element inventory, give one verdict per element and the text verdict, write the text or the held notice, run the honesty check, record the decision with limits.
 
 Fix note, 2026-12-21 (governing reader order pass): this version follows SK-B11 Master v1.1. Its reader order statements are aligned to the governing reader order (box first, full framework output second, plain block last); the previous version stated the superseded sequence (box, plain block, framework output), as did the previous Master. Only reader order statements, version strings, and this note differ from the previous version. The previous version is preserved beside this file, unedited.
+
+## Agreement to start (inside Fields 1 to 6)
+
+[Local] The library owner's own sales practice, added 2027-01-02. Its effect as a whole has not been measured. A buyer who likes a proposal has not yet said what they agreed to, and work begun on that yes is where the two sides' expectations split.
+
+Before work starts, record these in Field 1 and state them in Field 4: under what the buyer will receive, the scope, what counts as done and how revisions and additions are handled; under what the buyer must supply, who does what on both sides, with one contact for the buyer and one accountable person for the seller, when material and checks are due, and what must be in place to start; with the price, how it is paid; and the period.
+
+A missing point follows the rules already above. An unsettled scope or finish line is held. A missing date keeps the sentence that the period is set per engagement, and work does not start until it is named. Any other missing point is listed in Field 6 as open before the start, not assumed. Preparation asked for before then is agreed as work, with its own fee. When the plan changes, the new content is approved again.
+
+For a small or standard purchase, the need, the fit, the price and the date, said plainly, are enough.

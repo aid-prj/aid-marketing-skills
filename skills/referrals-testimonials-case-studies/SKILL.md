@@ -1,8 +1,8 @@
 ---
 name: referrals-testimonials-case-studies
-version: "0.1.1"
+version: "0.2.0"
 legacy_id: SK-B31
-description: "Ask one client for a referral, testimonial or case study and record exactly what they allow. Use after a finished job. To write the case study, use this skill."
+description: "Ask a client for a referral, testimonial or case study and record what they allow, or earn an introduction from someone who trusts you. Use after a finished job or to find new buyers through your contacts."
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
@@ -32,12 +32,9 @@ This applies to every line in this skill and its files. The work may be for good
 - Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## F1 Header block
-FW ID: this skill | Framework: Referrals, testimonials and case studies | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.1 | Master: this skill Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
+FW ID: this skill | Framework: Referrals, testimonials and case studies | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.2.0 | Master: this skill Master v1.0 (2026-12-20), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field permission output at F3, for one client and one finished job, plus the plain block at F8. It asks a client for a referral, a testimonial, or case study use; records the permission state (what exactly was agreed, for what use, named or anonymised); and prepares material only within that state. Hard rules: no testimonial is ever drafted for a client to sign as if their own words (fabrication; this skill's honesty rules bind); a client's words are quoted only as recorded; a referral ask never carries an incentive that is not disclosed, and never pressures (this skill's time rules bind, at most one follow-up); an anonymised use still needs permission, anonymisation never cures a missing permission; results figures travel only with their records (this skill's rule). Boundaries: this skill (passed) owns reviews and ratings on platforms; this skill (passed) writes case studies from case records; this skill (in build) converts finished jobs into case records; this skill (passed) owns credibility building and its rule that a trust claim is a claim; this skill (in build) prepares private recognition. Nothing is sent by this skill; the ask and any prepared material go to the standing human gate. The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as observation, checking, and evidence-gathering steps; it may name a decision only the owner can make, as the owner's, with later steps gated on it, and never decides in the framework's place. Band B caveat: the basis Map is a planning draft flagging its entrants UNVERIFIED; this skill rests on the Map entry plus the lane charter, and no rule rests on an entrant text, which is not held.
-Reading this file for any business: "the library" means the business that asks; "client" means the person or company that bought or used the offer; "finished job" means the purchase, use or service the record covers. Neighbouring skills: platform reviews are in `reviews-and-ratings`, writing the case study is in `case-study-writing`, credibility is in `trust-and-credibility`, private thanks are in `recognition`.
-
-## F2 Source pin
-Pin: Skills Map v0.3, Part B entry B-31, with the Part D re-rank row for B-31 and the B-54 entry in the same file as boundary records only, held locally and read first-hand, plus the lane charter in the task brief. Labels: [A] Map-held, [Local] local design. Absent evidence written "not supplied". Credit the library only; no external author. Not held: The Referral Engine (Jantsch), case study practice, NPS promoter follow-up, named in the entry as entrants only; a web search in the lane verified no lawful open full text of the Jantsch book.
+Reading this file for any business: "the library" means the business that asks; "client" means the person or company that bought or used the offer; "finished job" means the purchase, use or service the record covers. For a referral only, "client" may be a person who trusts the owner. Neighbouring skills: platform reviews are in `reviews-and-ratings`, writing the case study is in `case-study-writing`, credibility is in `trust-and-credibility`, private thanks are in `recognition`.
 
 ## Required Evidence Inputs
 
@@ -101,3 +98,10 @@ Every change is a new version saved beside the old; a new version is never short
 
 ## Procedure
 Step 1: build Field 1 from the supplied records only. Step 2: state Field 2 per use. Step 3: word the ask in Field 3 for any use sought and not yet permitted. Step 4: prepare in Field 4 only what Field 2 permits. Step 5: name everything not done in Field 5, with the honest alternative for a refusal. Step 6: decide in Field 6, exactly one decision. Then run the F4 self-check, record its result with the build, and append the F8 plain block and the exact credit line.
+
+## Required reading (part of this skill)
+
+Read these and follow them. If one cannot be read, say so and stop.
+
+- [references/earning-the-introduction.md](references/earning-the-introduction.md): read for any referral, before Field 1, including from someone who has not bought.
+- [references/background.md](references/background.md): F2 source pin and evidence labels.

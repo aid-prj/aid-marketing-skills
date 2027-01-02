@@ -1,6 +1,6 @@
 ---
 name: objection-handling
-version: "0.1.1"
+version: "0.2.0"
 legacy_id: SK-B17
 description: "Answer one objection from a possible customer with facts on record and without pressure. Use when someone says it is too expensive, not now or not sure. For objections to a plan, use MT-010."
 ---
@@ -32,13 +32,10 @@ This applies to every line in this skill and its files. The work may be for good
 - Legal, safety, platform and professional rules that apply to this offer come first. Look them up.
 
 ## F1 Header block
-FW ID: this skill | Framework: Objection handling | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.1.1 | Master: this skill Master v1.1 (2026-12-20, reader order patch 2026-12-21), local a working file | Template: Framework Study Master v1.4.
+FW ID: this skill | Framework: Objection handling | Author credit: Library maintainers only, in the exact credit line at F3 | Skill version: v0.2.0 | Master: this skill Master v1.1 (2026-12-20, reader order patch 2026-12-21), local a working file | Template: Framework Study Master v1.4.
 Scope statement: this skill produces only the Master's six-field objection handling output at F3 (objection intake, what is actually being said, record answer, wording given or wording refused, honesty and pressure check, decision with door state and route). The plain block at F8 is a chartered explanatory layer: separate container, not the Master's content, nothing presented as the Master's, no distortion, next steps inside the Master's scope as checking and record-gathering steps. Boundaries: this skill Sales conversations and qualification (in build) runs the sales conversation; this skill owns only the objection moment inside or after it. this skill Lead qualification and fit (passed) makes the fit judgment; a fit fact is routed there and never argued away here. this skill Complaint handling and de-escalation (in build) owns complaints; an objection is not a complaint. This skill never offers a discount, deadline, or proof no record supplies, never re-argues a plain no, and does not publish anything.
 
 Where a line in this file routes to "this skill" without a name: a fit fact goes to `lead-qualification`, a complaint to `complaint-handling`, proof and stated limits to `trust-and-credibility`, and the one later contact to `follow-up-without-nagging`. No separate skill for running the sales conversation is in this library, so record its next step for the person who holds the conversation.
-
-## F2 Source pin
-Pin: Skills Map v0.3, Part B B-17 entry (ranked 17, Sales) and Part D re-rank at rank 49, plus the lane charter for this line (an objection is information first: price, timing, trust, fit, authority, or a plain no; answer only with records: price by the recorded scope and the hypothesis price stated as a hypothesis, never an on-the-spot discount, trust by the credibility record with this skill binding, never invented proof; a plain no is a complete answer, recorded and never re-argued, with this skill's one follow-up the whole of any later contact; no technique may make someone accept what they have not understood or what is not true, with this skill's instruction-authority spirit and this skill's honesty rules binding in full; prices only as recorded hypothesis prices, the test price set in the pricing record (from plan v9 section 2), stated as hypothesis prices under test, no market price range held). Band B caveat: the Map is a planning draft flagging its entrants UNVERIFIED; this skill rests on the Map entry and the lane charter alone. Not held: Feel-Felt-Found; LAER (Carew International); Sandler; Never Split the Difference (Voss) labelling. A web verification attempt in this lane found public descriptions and no lawful open hold. No rule rests on any of them and no named script's formula is used. Labels: [Local] library original. Absent evidence: "not supplied".
 
 ## Required Evidence Inputs
 
@@ -105,3 +102,10 @@ New version beside old, never shorter. Master Index not edited.
 Master section 7 order: quote the objection and record the context and records, settle exactly one reading, build the record answer or the recorded no for that reading only, give the wording or refuse it by name with the recorded answer instead, run the honesty and pressure check, record the decision with its door state and route.
 
 Fix note, 2026-12-21 (fidelity fix track 1, Master order class fix): v0.1.1 changes only the F8 reader order statement, restated as layer 1, layer 2, layer 3 to match Master v1.1 (reader order patch, 2026-12-21). The built case outputs already follow this order; no output is changed.
+
+## Required reading (part of this skill)
+
+Read these and follow them. If one cannot be read, say so and stop.
+
+- [references/price-and-turned-down.md](references/price-and-turned-down.md): read when the objection is about price, or a proposal did not pass.
+- [references/background.md](references/background.md): F2 source pin and evidence labels.

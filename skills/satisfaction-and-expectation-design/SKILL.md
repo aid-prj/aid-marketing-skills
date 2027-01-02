@@ -1,7 +1,7 @@
 ---
 name: satisfaction-and-expectation-design
-version: "1.0.1"
-description: "Design Perception Flow Model later states (First Impression, Usage Experience, Attachment) using the three mechanisms of emotional satisfaction, 7-to-8/10 slight-exceed expectation calibration across three levers, Elevator Model target exclusion, and Switching Costs. Use when post-purchase drop-off or ad overpromising hurts repeat. For pre-agreement service scope disclaimers, see expectation-setting."
+version: "1.1.0"
+description: "Design Perception Flow Model later states (First Impression, Usage Experience, Attachment) using the three mechanisms of emotional satisfaction, 7-to-8/10 slight-exceed expectation calibration across three levers, Elevator Model target exclusion, and Switching Costs. Use when post-purchase drop-off or ad overpromising hurts repeat. Also plans how delivered client work goes a step past what the client expects. For pre-agreement service scope disclaimers, see expectation-setting."
 ---
 
 **Before any creative choice or rewrite**, follow [the stage board](../../docs/creative-decisions.md) first. Derive brand fit, open real work, show linked pictures and results, and let the person pick before anything is made. Trace every option.
@@ -83,6 +83,18 @@ If Product Reality or Current Acquisition Promises are missing, stop and output 
 4. **Write Target Exclusion Spec (Lever 3 / Elevator Model):** name the exact buyer profiles NOT to acquire and how acquisition copy/targeting filters them out.
 5. **Apply Between-People, Input-Output Gap, and Switching Cost Checks:** specify how the brand sits between people, whether the category requires reliability or playful unpredictability, and how Transition 6 overcomes old switching costs and builds Attachment (State 7).
 6. **Hand off to `perception-flow`:** deliver the calibrated States 5-7 stimuli and exclusion rules cleanly into the Perception Flow Model sheet.
+
+## Delivered client work (services and projects)
+
+[Local] The library owner's own sales practice, added 2027-01-02; it is not part of the book source above, and its effect as a whole has not been measured. Doing exactly what was specified is the floor, because people do not feel much about what they took for granted. The next introduction also depends on it: the client's result is what repays the trust of whoever introduced them.
+
+1. Meet the agreed requirements first. A defect is fixed as the seller's own duty, never tied to new work or a fee.
+2. From the talks and the proposal, write what the client thinks they will get.
+3. Add one step past it that lowers their effort or worry, and find its place from how they will actually use the work. It stays inside the agreed work. More volume or unasked features add a burden; work with a new purpose goes to `change-requests-and-scope-creep`.
+4. Pass what was promised in the sale to whoever delivers, and tell the client early when something goes wrong.
+5. Check after delivery that the person who uses it can use it. Record their actual reaction apart from the plan; delivery alone shows neither satisfaction nor business effect.
+
+For delivered client work the exclusion spec, the 10-point score and the perception-flow handoff below do not apply. Write four lines instead: agreed, expected, one step past, checked reaction.
 
 ## Output Template
 

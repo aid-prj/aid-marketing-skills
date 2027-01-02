@@ -10,3 +10,5 @@
 - RETIRED: Primary source: [SOURCE] FICC (2016), "説得する力 : ワンページメモライティング", https://www.ficc.jp/blog/one-page-memo-writing/ (published 2016-03-04). Grounded directly in the five attitude-shift stages, the eight-part persuasion sequence, and the text-first pre-slide rule. | Reason: the memo is now credited to P&G at the library owner's request; the structure and its rules stay as they were (2026-12-31).
 - RETIRED: Credit: FICC (2016), "説得する力 : ワンページメモライティング", https://www.ficc.jp/blog/one-page-memo-writing/; the library Corporate Production Layer v1.0.3 (2026-12-28). | Reason: the memo is now credited to P&G at the library owner's request; the structure and its rules stay as they were (2026-12-31).
 - RETIRED: Author credit: FICC (2016), in the exact credit line at F3 | Reason: the memo is now credited to P&G at the library owner's request (2026-12-31).
+
+- v1.1.0 (2027-01-02): F13 added in rules.md for proposals to a buyer. Nothing removed.
