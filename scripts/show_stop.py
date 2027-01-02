@@ -92,7 +92,10 @@ def words_in(path, kind):
     if kind == "pdf":
         if shutil.which("pdftotext"):
             return subprocess.run(["pdftotext", str(path), "-"], capture_output=True, text=True, errors="replace", timeout=60).stdout
-        from pypdf import PdfReader
+        try:
+            from pypdf import PdfReader
+        except ImportError as error:
+            raise landscape.Unmeasurable("install poppler or pypdf to read the words of a PDF") from error
         return "\n".join(page.extract_text() or "" for page in PdfReader(str(path)).pages)
     if kind == "zip":
         with zipfile.ZipFile(path) as package:
@@ -141,8 +144,12 @@ def file_problems(path, name, said):
     kind = landscape.kind(Path(path).read_bytes())
     if kind == "zip" and Path(name).suffix.lower() == ".zip":
         return []  # a bundle to keep, not a page to look at
-    return tall_problems(path, name, said) + [
-        f"{name}: {p}" for p in disclaimers(words_in(path, kind), (HEDGES, UNFINISHED), said)]
+    problems = tall_problems(path, name, said)
+    try:
+        words = words_in(path, kind)
+    except landscape.Unmeasurable as error:
+        return problems + [f"{name}: {error}"]
+    return problems + [f"{name}: {p}" for p in disclaimers(words, (HEDGES, UNFINISHED), said)]
 
 
 def strings(value, key=""):

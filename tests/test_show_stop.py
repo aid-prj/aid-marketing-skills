@@ -4,6 +4,7 @@ import json
 import os
 from pathlib import Path
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -60,7 +61,12 @@ class ShowStop(unittest.TestCase):
             code, why = self.send(name, tall)
             self.assertEqual(code, 2, name)
             self.assertRegex(why, "taller than wide|upright page", name)
-            self.assertEqual(self.send(name, wide), (0, ""), name)
+            code, why = self.send(name, wide)
+            if name == "a.pdf" and not (shutil.which("pdftotext") or importlib.util.find_spec("pypdf")):
+                self.assertEqual(code, 2)  # words that cannot be read are never a pass
+                self.assertIn("to read the words of a PDF", why)
+            else:
+                self.assertEqual((code, why), (0, ""), name)
 
     @staticmethod
     def pdf(width, height):
