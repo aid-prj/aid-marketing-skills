@@ -30,6 +30,7 @@ class BeforeShow(unittest.TestCase):
         r["pages"] = {"none": "only the words of one chat message are shown"}
         r["new_wording"] = {"none": "a fixture line, written for no audience"}
         r["register"] = {"none": "a one-off line, made from no earlier decision"}
+        r["range"] = {"none": "a status line, with no type or style to choose"}
         return r
 
     def picture(self, width, height, name="sheet.png"):
@@ -42,6 +43,48 @@ class BeforeShow(unittest.TestCase):
         r["shown"] += gate.template([path])["shown"]
         r["pages"] = {Path(path).name: "the approved one-page template, page one"}
         return r
+
+    def ranged(self, kept=("how-to", "comparison", "offer"), dropped=(), style=None):
+        r = self.record()
+        r["range"] = {"types": {"kept": list(kept), "dropped": list(dropped)},
+                      "style": style if style is not None else
+                      {"kept": ["plain, direct"], "tone": "the locked voice page, its first rule"}}
+        return r
+
+    def test_wide_types_and_one_style_pass(self):
+        self.assertEqual(gate.check(self.ranged(), [self.file]), [])
+
+    def test_range_is_needed(self):
+        r = self.record()
+        del r["range"]
+        self.assertTrue(any(p.startswith("range:") for p in gate.check(r, [self.file])))
+
+    def test_one_type_needs_the_others_looked_at(self):
+        self.assertTrue(gate.check(self.ranged(kept=["how-to"]), [self.file]))
+        left = [{"type": "customer story", "because": "no customer has used it yet, so there is none to tell"}]
+        self.assertEqual(gate.check(self.ranged(kept=["how-to"], dropped=left), [self.file]), [])
+
+    def test_a_type_is_not_dropped_for_work_or_number(self):
+        for because in ("there are too many of them already", "it is more work than the others"):
+            r = self.ranged(dropped=[{"type": "video", "because": because}])
+            self.assertTrue(any("does not make a type not apply" in p for p in gate.check(r, [self.file])))
+
+    def test_one_reason_does_not_drop_several(self):
+        why = "this does not apply to this business"
+        r = self.ranged(dropped=[{"type": "video", "because": why}, {"type": "poll", "because": why}])
+        self.assertTrue(any("own reason" in p for p in gate.check(r, [self.file])))
+
+    def test_styles_are_one_or_two_with_their_tone(self):
+        three = {"kept": ["a", "b", "c"], "tone": "the locked voice page, its first rule"}
+        self.assertTrue(gate.check(self.ranged(style=three), [self.file]))
+        self.assertTrue(gate.check(self.ranged(style={"kept": ["a"]}), [self.file]))
+        asking = {"asking": "which of these three looks, before any tone is locked"}
+        self.assertEqual(gate.check(self.ranged(style=asking), [self.file]), [])
+
+    def test_new_wording_cannot_skip_the_range(self):
+        r = self.record()
+        r["new_wording"] = {Path(self.file).name: {"board": "a board of eight real ones", "picked": "2 and 5"}}
+        self.assertTrue(any("newly written line has a type" in p for p in gate.check(r, [self.file])))
 
     def test_landscape_page_passes(self):
         path = self.picture(1600, 900)
@@ -103,6 +146,7 @@ class BeforeShow(unittest.TestCase):
         r["new_wording"] = {"page.txt": {"board": "the board of eight real messages"}}
         self.assertTrue(any("picked" in p for p in gate.check(r, [self.file])))
         r["new_wording"] = {"page.txt": {"board": "the board of eight real messages", "picked": "2 and 4"}}
+        r["range"] = self.ranged()["range"]
         self.assertEqual(gate.check(r, [self.file]), [])
 
     def test_a_drafted_message_cannot_be_called_no_new_wording(self):
