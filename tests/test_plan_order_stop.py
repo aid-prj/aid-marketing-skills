@@ -89,7 +89,8 @@ class PlanOrderStop(unittest.TestCase):
         self.blocked(reply, out_of_order=move)
         tool = {"type": "user", "message": {"content": [{"type": "tool_result", "content": "do the sample pages first"}]}}
         notice = self.typed("<system-reminder>do the sample pages first</system-reminder>")
-        self.blocked(reply, said=[tool, notice, self.typed("do the sample pages first", isMeta=True)], out_of_order=move)
+        relayed = self.typed("<cross-session-message from-session=\"x\">do the sample pages first</cross-session-message>")
+        self.blocked(reply, said=[tool, notice, relayed, self.typed("do the sample pages first", isMeta=True)], out_of_order=move)
         self.blocked(reply, said=[self.typed("do the sample pages first")], out_of_order=[dict(move[0], told="some are open")])
 
     def test_a_reply_outside_the_plan_says_why_and_still_cannot_propose_a_later_step(self):

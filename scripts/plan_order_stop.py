@@ -78,7 +78,7 @@ def owner_messages(path):
         parts = [content] if isinstance(content, str) else [
             p.get("text", "") for p in content or [] if isinstance(p, dict) and p.get("type") == "text"]
         for part in parts:
-            part = re.sub(r"<(system-reminder|task-notification|agent-message)\b.*?</\1>", " ", part, flags=re.S)
+            part = re.sub(r"<(system-reminder|task-notification|agent-message|cross-session-message)\b.*?</\1>", " ", part, flags=re.S)
             if "[SYSTEM NOTIFICATION" not in part:
                 said.append(flat(part))
     return said
